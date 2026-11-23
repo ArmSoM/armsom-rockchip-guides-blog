@@ -11,6 +11,7 @@ category: "production"
 products: ["P2pro"]
 tags: ["RK3308B-S", "RK3308", "P2pro", "Audio", "IoT", "ArmSoM"]
 image: "/assets/localized/figures/zh/78f330fa9389998a71fb.png"
+last_modified_at: '2026-11-23'
 ---
 
 ![原始配图 — ArmSoM P2 Pro](/assets/localized/figures/zh/78f330fa9389998a71fb.png)
@@ -61,3 +62,7 @@ aplay -l
 - [P2 Pro — Docs](https://docs.armsom.org/armsom-p2pro)
 - [P2 Pro — ArmSoM](https://www.armsom.org/product-page/p2pro)
 - [P2 Pro — BSP](https://github.com/ArmSoM/armsom-p2pro-bsp)
+
+## 麦克风阵列测试与验收
+
+- [ArmSoM 麦克风阵列测试与验收指南：扬声器、录音一致性与语音功能](/zh/articles/rockchip-microphone-array-test/)

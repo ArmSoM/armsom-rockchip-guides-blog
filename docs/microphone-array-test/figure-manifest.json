@@ -1,0 +1,119 @@
+[
+  {
+    "figure": 1,
+    "page": 5,
+    "bbox": [
+      87,
+      271.5,
+      509.25,
+      421.5
+    ],
+    "url": "/assets/microphone-array-test/figure-01.png",
+    "method": "PDF rendering of both original figure-1 panels, no added labels",
+    "sha256": "0ae997732587d3099ce164788150d151c78dabbd7de12d8213c18b30352e6d18"
+  },
+  {
+    "figure": 2,
+    "page": 5,
+    "bbox": [
+      46.5,
+      495.75,
+      549.75,
+      637.5
+    ],
+    "url": "/assets/microphone-array-test/figure-02.png",
+    "method": "Original embedded PNG, byte-preserved",
+    "sha256": "28f92366c5ae613d9b89ecf98f6cb4c594e5c15e8233cd517776abbd2bbb0289"
+  },
+  {
+    "figure": 3,
+    "page": 6,
+    "bbox": [
+      46.5,
+      283.5,
+      549.75,
+      510.0
+    ],
+    "url": "/assets/microphone-array-test/figure-03.png",
+    "method": "Original embedded PNG, byte-preserved",
+    "sha256": "2669d783e928cf86ddc5d6687eeb3003be88510ee2fa37033e6e5462cdba7d59"
+  },
+  {
+    "figure": 4,
+    "page": 7,
+    "bbox": [
+      46.5,
+      384.75,
+      549.75,
+      657.75
+    ],
+    "url": "/assets/microphone-array-test/figure-04.png",
+    "method": "Original embedded PNG, byte-preserved",
+    "sha256": "e3d287feb6832747975997c916c3493bc0de2017c971cc1a4fce019aa12ca105"
+  },
+  {
+    "figure": 5,
+    "page": 8,
+    "bbox": [
+      77.25,
+      91.49998474121094,
+      519.0,
+      327.0
+    ],
+    "url": "/assets/microphone-array-test/figure-05.png",
+    "method": "Original embedded PNG, byte-preserved",
+    "sha256": "cf98b1845c7255f09f86897c91ecc804084df026efba6e8e7ed5d3bf1db9e746"
+  },
+  {
+    "figure": 6,
+    "page": 8,
+    "bbox": [
+      56.25,
+      494.25,
+      540.0,
+      765.0
+    ],
+    "url": "/assets/microphone-array-test/figure-06.png",
+    "method": "Original embedded PNG, byte-preserved",
+    "sha256": "cf4cd9988bf81c8affdee2c6f93cc8de740b915d6dc1b7beba9cd6c35d7daa43"
+  },
+  {
+    "figure": 7,
+    "page": 9,
+    "bbox": [
+      46.5,
+      84.00001525878906,
+      549.7499389648438,
+      255.75
+    ],
+    "url": "/assets/microphone-array-test/figure-07.png",
+    "method": "Original embedded PNG, byte-preserved",
+    "sha256": "b83439e7ba729d57f410c2aa70ba90aed7948cd74e118b12d00350c5b669350b"
+  },
+  {
+    "figure": 8,
+    "page": 10,
+    "bbox": [
+      63.75,
+      45.0,
+      532.5,
+      416.9999694824219
+    ],
+    "url": "/assets/microphone-array-test/figure-08.png",
+    "method": "Original embedded PNG, byte-preserved",
+    "sha256": "151cabf7bac11ca2e3f6b74568d1525dfc1606e1b29c45f5250b105d76efb4a3"
+  },
+  {
+    "figure": 9,
+    "page": 11,
+    "bbox": [
+      46.5,
+      45.0,
+      549.75,
+      297.75
+    ],
+    "url": "/assets/microphone-array-test/figure-09.png",
+    "method": "Original embedded PNG, byte-preserved",
+    "sha256": "22c110bae1f837c741b2e0598fdf07656a64ae3dda31810d70f2d97e7e0b8176"
+  }
+]

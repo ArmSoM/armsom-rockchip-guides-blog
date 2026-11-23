@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "rockchip-microphone-array-test",
+    "lang": "zh",
+    "title": "ArmSoM 麦克风阵列测试与验收指南：扬声器、录音一致性与语音功能",
+    "url": "/zh/articles/rockchip-microphone-array-test/"
+  },
+  {
+    "slug": "rockchip-microphone-array-test",
+    "lang": "en",
+    "title": "ArmSoM microphone array testing: loudspeakers, recording consistency and voice functions",
+    "url": "/articles/rockchip-microphone-array-test/"
+  },
+  {
+    "slug": "rockchip-microphone-array-test",
+    "lang": "ru",
+    "title": "Испытания микрофонного массива ArmSoM: динамик, согласованность каналов и голосовые функции",
+    "url": "/ru/articles/rockchip-microphone-array-test/"
+  },
+  {
+    "slug": "rockchip-microphone-array-test",
+    "lang": "de",
+    "title": "ArmSoM-Mikrofonarrays testen: Lautsprecher, Kanalkonsistenz und Sprachfunktionen",
+    "url": "/de/articles/rockchip-microphone-array-test/"
+  }
+]

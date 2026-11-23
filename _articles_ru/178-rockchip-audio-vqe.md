@@ -11,6 +11,7 @@ category: "media"
 reference_products: ["P2pro"]
 products: []
 tags: [ArmSoM, Rockchip, Audio]
+last_modified_at: '2026-11-23'
 ---
 
 {% raw %}
@@ -446,3 +447,7 @@ param->model_bf_en = EN_Fastaec | EN_STDT | EN_AES | EN_Anr | EN_Dereverberation
 ```
 
 {% endraw %}
+
+## Проверка и приёмка микрофонного массива
+
+- [Испытания микрофонного массива ArmSoM: динамик, согласованность каналов и голосовые функции](/ru/articles/rockchip-microphone-array-test/)

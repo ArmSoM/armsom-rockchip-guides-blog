@@ -11,6 +11,7 @@ category: "production"
 products: ["P2pro"]
 tags: ["RK3308B-S", "RK3308", "P2pro", "Audio", "IoT", "ArmSoM"]
 image: "/assets/localized/figures/de/78f330fa9389998a71fb.png"
+last_modified_at: '2026-11-23'
 ---
 
 ![Originalabbildung — ArmSoM P2 Pro](/assets/localized/figures/de/78f330fa9389998a71fb.png)
@@ -61,3 +62,7 @@ Hardwarestand, Image, Kernel, Soundkartenkonfiguration, Mikrofone und Versorgung
 - [P2 Pro — Docs](https://docs.armsom.org/armsom-p2pro)
 - [P2 Pro — ArmSoM](https://www.armsom.org/product-page/p2pro)
 - [P2 Pro — BSP](https://github.com/ArmSoM/armsom-p2pro-bsp)
+
+## Mikrofonarrays prüfen und abnehmen
+
+- [ArmSoM-Mikrofonarrays testen: Lautsprecher, Kanalkonsistenz und Sprachfunktionen](/de/articles/rockchip-microphone-array-test/)
