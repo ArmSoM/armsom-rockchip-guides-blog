@@ -1,0 +1,262 @@
+{
+  "date": "2026-11-23",
+  "source_checks": [
+    {
+      "lang": "zh",
+      "figures": 9,
+      "checklist_rows": 12,
+      "formula_parity": true,
+      "thresholds": true,
+      "links": true,
+      "headings": 23
+    },
+    {
+      "lang": "en",
+      "figures": 9,
+      "checklist_rows": 12,
+      "formula_parity": true,
+      "thresholds": true,
+      "links": true,
+      "headings": 23
+    },
+    {
+      "lang": "ru",
+      "figures": 9,
+      "checklist_rows": 12,
+      "formula_parity": true,
+      "thresholds": true,
+      "links": true,
+      "headings": 23
+    },
+    {
+      "lang": "de",
+      "figures": 9,
+      "checklist_rows": 12,
+      "formula_parity": true,
+      "thresholds": true,
+      "links": true,
+      "headings": 23
+    },
+    {
+      "lang": "zh",
+      "figures": 6,
+      "code_blocks": 22,
+      "code_parity": true,
+      "ainr_fields": 21,
+      "debug_variables": 8,
+      "tables": [
+        6,
+        3,
+        4
+      ],
+      "links": true
+    },
+    {
+      "lang": "en",
+      "figures": 6,
+      "code_blocks": 22,
+      "code_parity": true,
+      "ainr_fields": 21,
+      "debug_variables": 8,
+      "tables": [
+        6,
+        3,
+        4
+      ],
+      "links": true
+    },
+    {
+      "lang": "ru",
+      "figures": 6,
+      "code_blocks": 22,
+      "code_parity": true,
+      "ainr_fields": 21,
+      "debug_variables": 8,
+      "tables": [
+        6,
+        3,
+        4
+      ],
+      "links": true
+    },
+    {
+      "lang": "de",
+      "figures": 6,
+      "code_blocks": 22,
+      "code_parity": true,
+      "ainr_fields": 21,
+      "debug_variables": 8,
+      "tables": [
+        6,
+        3,
+        4
+      ],
+      "links": true
+    }
+  ],
+  "built_pages": 16,
+  "new_article_pages": 8,
+  "original_figures": 15,
+  "checks": [
+    {
+      "url": "/zh/articles/rockchip-microphone-array-test/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 9
+    },
+    {
+      "url": "/articles/rockchip-microphone-array-test/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 9
+    },
+    {
+      "url": "/ru/articles/rockchip-microphone-array-test/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 9
+    },
+    {
+      "url": "/de/articles/rockchip-microphone-array-test/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 9
+    },
+    {
+      "url": "/zh/articles/p2pro-voice-audio-applications/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 1
+    },
+    {
+      "url": "/zh/articles/178-rockchip-audio-vqe/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 12
+    },
+    {
+      "url": "/articles/p2pro-voice-audio-applications/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 1
+    },
+    {
+      "url": "/articles/178-rockchip-audio-vqe/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 12
+    },
+    {
+      "url": "/ru/articles/p2pro-voice-audio-applications/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 1
+    },
+    {
+      "url": "/ru/articles/178-rockchip-audio-vqe/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 12
+    },
+    {
+      "url": "/de/articles/p2pro-voice-audio-applications/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 1
+    },
+    {
+      "url": "/de/articles/178-rockchip-audio-vqe/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 12
+    },
+    {
+      "url": "/zh/articles/rockchip-audio-algorithm-effect-tuning/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 6
+    },
+    {
+      "url": "/articles/rockchip-audio-algorithm-effect-tuning/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 6
+    },
+    {
+      "url": "/ru/articles/rockchip-audio-algorithm-effect-tuning/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 6
+    },
+    {
+      "url": "/de/articles/rockchip-audio-algorithm-effect-tuning/",
+      "title": true,
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "images": 6
+    }
+  ]
+}

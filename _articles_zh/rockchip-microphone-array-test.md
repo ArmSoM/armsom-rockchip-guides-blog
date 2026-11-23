@@ -281,3 +281,5 @@ ArmSoM P2 Pro 基于 RK3308B-S，其官方文档列有 40-pin 上的 MIC 和 PDM
 - [P2 Pro — Docs](https://docs.armsom.org/armsom-p2pro)
 
 原文还引用 `Rockchip_Developer_Guide_Audio_Algorithm_Effect_Tuning_CN.pdf` 与 `Rockchip_Developer_Guide_Audio_Algorithm_VQE_Introduction_CN.pdf` 作为算法参数说明。调参时应核对所用 SDK 的实际接口与版本；本文负责说明测什么、如何测和怎样记录结果。
+
+- [ArmSoM 音频效果调试指南：增益标定、回采与 Rockit VQE](/zh/articles/rockchip-audio-algorithm-effect-tuning/)

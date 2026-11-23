@@ -281,3 +281,5 @@ Produktunterlagen und nächste Entwicklungsschritte:
 - [P2 Pro — Docs](https://docs.armsom.org/armsom-p2pro)
 
 Für Algorithmusparameter verweist die Quelle außerdem auf `Rockchip_Developer_Guide_Audio_Algorithm_Effect_Tuning_CN.pdf` und `Rockchip_Developer_Guide_Audio_Algorithm_VQE_Introduction_CN.pdf`. Gleichen Sie diese Angaben mit Schnittstellen und Version Ihres SDK ab. Dieser Leitfaden beschreibt, was gemessen wird, wie die Messung erfolgt und wie das Ergebnis dokumentiert wird.
+
+- [ArmSoM-Audiotuning: Gain-Kalibrierung, Loopback und Rockit VQE](/de/articles/rockchip-audio-algorithm-effect-tuning/)

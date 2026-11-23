@@ -281,3 +281,5 @@ Product resources and further reading:
 - [P2 Pro — Docs](https://docs.armsom.org/armsom-p2pro)
 
 The source also references `Rockchip_Developer_Guide_Audio_Algorithm_Effect_Tuning_CN.pdf` and `Rockchip_Developer_Guide_Audio_Algorithm_VQE_Introduction_CN.pdf` for parameter details. Match those instructions to the actual SDK interfaces and version. This guide establishes what to measure, how to measure it and how to record the result.
+
+- [ArmSoM audio tuning: gain calibration, loopback and Rockit VQE](/articles/rockchip-audio-algorithm-effect-tuning/)

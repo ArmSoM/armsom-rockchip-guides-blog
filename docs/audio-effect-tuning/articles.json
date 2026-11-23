@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "rockchip-audio-algorithm-effect-tuning",
+    "lang": "zh",
+    "title": "ArmSoM 音频效果调试指南：增益标定、回采与 Rockit VQE",
+    "url": "/zh/articles/rockchip-audio-algorithm-effect-tuning/"
+  },
+  {
+    "slug": "rockchip-audio-algorithm-effect-tuning",
+    "lang": "en",
+    "title": "ArmSoM audio tuning: gain calibration, loopback and Rockit VQE",
+    "url": "/articles/rockchip-audio-algorithm-effect-tuning/"
+  },
+  {
+    "slug": "rockchip-audio-algorithm-effect-tuning",
+    "lang": "ru",
+    "title": "Настройка аудио ArmSoM: усиление, опорный сигнал и Rockit VQE",
+    "url": "/ru/articles/rockchip-audio-algorithm-effect-tuning/"
+  },
+  {
+    "slug": "rockchip-audio-algorithm-effect-tuning",
+    "lang": "de",
+    "title": "ArmSoM-Audiotuning: Gain-Kalibrierung, Loopback und Rockit VQE",
+    "url": "/de/articles/rockchip-audio-algorithm-effect-tuning/"
+  }
+]

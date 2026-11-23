@@ -1,0 +1,666 @@
+[
+  {
+    "slug": "rockchip-audio-algorithm-effect-tuning",
+    "lang": "zh",
+    "status": 200,
+    "toc": 15,
+    "languageSwitch": true,
+    "activeSection": true,
+    "desktopOverflow": false,
+    "mobileOverflow": false,
+    "collapsibleToc": true,
+    "imageLoaded": true,
+    "librarySearch": true,
+    "blocks": [
+      {
+        "tag": "TABLE",
+        "width": 346,
+        "scroll": 409,
+        "overflow": "auto"
+      },
+      {
+        "tag": "TABLE",
+        "width": 346,
+        "scroll": 494,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 518,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 478,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 438,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 518,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 366,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 531,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 564,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 353,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 439,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 478,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 399,
+        "overflow": "auto"
+      },
+      {
+        "tag": "TABLE",
+        "width": 346,
+        "scroll": 548,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 531,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 504,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 504,
+        "overflow": "auto"
+      }
+    ],
+    "pageErrors": []
+  },
+  {
+    "slug": "rockchip-audio-algorithm-effect-tuning",
+    "lang": "en",
+    "status": 200,
+    "toc": 15,
+    "languageSwitch": true,
+    "activeSection": true,
+    "desktopOverflow": false,
+    "mobileOverflow": false,
+    "collapsibleToc": true,
+    "imageLoaded": true,
+    "librarySearch": true,
+    "blocks": [
+      {
+        "tag": "TABLE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "TABLE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 518,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 478,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 438,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 518,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 366,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 531,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 564,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 353,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 439,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 478,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 399,
+        "overflow": "auto"
+      },
+      {
+        "tag": "TABLE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 531,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 504,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 504,
+        "overflow": "auto"
+      }
+    ],
+    "pageErrors": []
+  },
+  {
+    "slug": "rockchip-audio-algorithm-effect-tuning",
+    "lang": "ru",
+    "status": 200,
+    "toc": 15,
+    "languageSwitch": true,
+    "activeSection": true,
+    "desktopOverflow": false,
+    "mobileOverflow": false,
+    "collapsibleToc": true,
+    "imageLoaded": true,
+    "librarySearch": true,
+    "blocks": [
+      {
+        "tag": "TABLE",
+        "width": 346,
+        "scroll": 456,
+        "overflow": "auto"
+      },
+      {
+        "tag": "TABLE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 562,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 519,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 475,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 374,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 562,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 396,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 576,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 612,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 382,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 475,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 519,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 374,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 432,
+        "overflow": "auto"
+      },
+      {
+        "tag": "TABLE",
+        "width": 346,
+        "scroll": 389,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 576,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 547,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 547,
+        "overflow": "auto"
+      }
+    ],
+    "pageErrors": []
+  },
+  {
+    "slug": "rockchip-audio-algorithm-effect-tuning",
+    "lang": "de",
+    "status": 200,
+    "toc": 15,
+    "languageSwitch": true,
+    "activeSection": true,
+    "desktopOverflow": false,
+    "mobileOverflow": false,
+    "collapsibleToc": true,
+    "imageLoaded": true,
+    "librarySearch": true,
+    "blocks": [
+      {
+        "tag": "TABLE",
+        "width": 346,
+        "scroll": 414,
+        "overflow": "auto"
+      },
+      {
+        "tag": "TABLE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 518,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 478,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 438,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 518,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 366,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 531,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 564,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 353,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 439,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 478,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 399,
+        "overflow": "auto"
+      },
+      {
+        "tag": "TABLE",
+        "width": 346,
+        "scroll": 403,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 346,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 531,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 504,
+        "overflow": "auto"
+      },
+      {
+        "tag": "PRE",
+        "width": 346,
+        "scroll": 504,
+        "overflow": "auto"
+      }
+    ],
+    "pageErrors": []
+  }
+]

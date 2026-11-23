@@ -1,0 +1,80 @@
+[
+  {
+    "figure": 1,
+    "page": 5,
+    "bbox": [
+      75.52161407470703,
+      28.999998092651367,
+      520.4783935546875,
+      223.34022521972656
+    ],
+    "url": "/assets/audio-effect-tuning/figure-01.png",
+    "method": "Original embedded image, byte-preserved",
+    "sha256": "b0d2f193a832663e698cbf2ada252c066d16c6f3f568970f701ef5ce94758167"
+  },
+  {
+    "figure": 2,
+    "page": 6,
+    "bbox": [
+      75.52161407470703,
+      188.82374572753906,
+      520.4783325195312,
+      336.6424255371094
+    ],
+    "url": "/assets/audio-effect-tuning/figure-02.jpg",
+    "method": "Original embedded image, byte-preserved",
+    "sha256": "909bc7af4fabe6413965897ca49a99dc3aaf557082366b669cef7c597757faa0"
+  },
+  {
+    "figure": 3,
+    "page": 7,
+    "bbox": [
+      75.52161407470703,
+      29.00015640258789,
+      520.4783325195312,
+      325.38787841796875
+    ],
+    "url": "/assets/audio-effect-tuning/figure-03.png",
+    "method": "Original embedded image, byte-preserved",
+    "sha256": "578b9168f1649323c976435afeb737f1438fb0a2255a397fc1d3ce4ae41b0b3f"
+  },
+  {
+    "figure": 4,
+    "page": 8,
+    "bbox": [
+      75.52161407470703,
+      178.31951904296875,
+      520.4783325195312,
+      357.65283203125
+    ],
+    "url": "/assets/audio-effect-tuning/figure-04.png",
+    "method": "Original embedded image, byte-preserved",
+    "sha256": "53ca1054cdec5fc1bfc845f790dadc02a940b59ec97e047ccf72112707c94f7e"
+  },
+  {
+    "figure": 5,
+    "page": 8,
+    "bbox": [
+      75.52161407470703,
+      463.4521789550781,
+      520.4783325195312,
+      642.03515625
+    ],
+    "url": "/assets/audio-effect-tuning/figure-05.png",
+    "method": "Original embedded image, byte-preserved",
+    "sha256": "c3b2d70a17a8cc15885999a36033a377fd7088978e48dc113dafc01190d224b1"
+  },
+  {
+    "figure": 6,
+    "page": 9,
+    "bbox": [
+      75.52161407470703,
+      29.000167846679688,
+      520.4783325195312,
+      213.5859375
+    ],
+    "url": "/assets/audio-effect-tuning/figure-06.png",
+    "method": "Original embedded image, byte-preserved",
+    "sha256": "c7200db947979ef85eccbdc11654e9a156f199a9d817ffc0a12950bc8ea6fa0f"
+  }
+]

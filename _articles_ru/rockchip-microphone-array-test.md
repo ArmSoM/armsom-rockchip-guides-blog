@@ -281,3 +281,5 @@ ArmSoM P2 Pro построен на RK3308B-S. В документации ук�
 - [P2 Pro — Docs](https://docs.armsom.org/armsom-p2pro)
 
 Для параметров алгоритмов исходник также ссылается на `Rockchip_Developer_Guide_Audio_Algorithm_Effect_Tuning_CN.pdf` и `Rockchip_Developer_Guide_Audio_Algorithm_VQE_Introduction_CN.pdf`. Сопоставляйте их с интерфейсами и версией фактически используемого SDK. Эта статья определяет, что измерять, как это делать и как фиксировать результат.
+
+- [Настройка аудио ArmSoM: усиление, опорный сигнал и Rockit VQE](/ru/articles/rockchip-audio-algorithm-effect-tuning/)
