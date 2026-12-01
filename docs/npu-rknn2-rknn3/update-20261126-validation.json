@@ -1,0 +1,989 @@
+{
+  "date": "2026-11-26",
+  "state": "pre_release_validation_passed",
+  "publication_approved_on": "2026-12-01",
+  "hardware_inference_tested": false,
+  "preview": "http://127.0.0.1:4055/zh/articles/rockchip-npu-rknn2-rknn3-getting-started/",
+  "source": {
+    "path": "D:\\software\\mp.weixin.qq.com_s_67VJOwm3z00N_u6xIudwdA.png",
+    "sha256": "a8b06e79ae5d50987dab649b0067a0fef30f6e4f105e15cf8362683c77c48f41",
+    "width": 1349,
+    "height": 13009
+  },
+  "additional_evidence": [
+    {
+      "repo": "rknn-toolkit2",
+      "commit": "2c723177a94fac65cbc036d722907ddbc91980cf",
+      "path": "rknpu2/runtime/Android/librknn_api/include/rknn_api.h",
+      "url": "https://raw.githubusercontent.com/airockchip/rknn-toolkit2/2c723177a94fac65cbc036d722907ddbc91980cf/rknpu2/runtime/Android/librknn_api/include/rknn_api.h",
+      "sha256": "2d4160cd868efd7b83a72587e411c16d6972da5876e067bd73665cea778ce666",
+      "bytes": 36524
+    },
+    {
+      "repo": "rknn-toolkit2",
+      "commit": "2c723177a94fac65cbc036d722907ddbc91980cf",
+      "path": "rknpu2/examples/rknn_yolov5_android_apk_demo/app/CMakeLists.txt",
+      "url": "https://raw.githubusercontent.com/airockchip/rknn-toolkit2/2c723177a94fac65cbc036d722907ddbc91980cf/rknpu2/examples/rknn_yolov5_android_apk_demo/app/CMakeLists.txt",
+      "sha256": "ea5590415b3eed0072263b70a94ef7c3f65d0a30cef7e18a32f3a2fce2843a98",
+      "bytes": 2239
+    },
+    {
+      "repo": "rknn-toolkit2",
+      "commit": "2c723177a94fac65cbc036d722907ddbc91980cf",
+      "path": "rknpu2/examples/rknn_yolov5_android_apk_demo/app/build.gradle",
+      "url": "https://raw.githubusercontent.com/airockchip/rknn-toolkit2/2c723177a94fac65cbc036d722907ddbc91980cf/rknpu2/examples/rknn_yolov5_android_apk_demo/app/build.gradle",
+      "sha256": "46f5112b65c33a365bd4e4264f1fbec25303628727186f2e3f813fc65426968d",
+      "bytes": 1712
+    },
+    {
+      "repo": "rknn-toolkit2",
+      "commit": "2c723177a94fac65cbc036d722907ddbc91980cf",
+      "path": "rknpu2/examples/rknn_yolov5_android_apk_demo/app/src/main/cpp/yolo_image.cc",
+      "url": "https://raw.githubusercontent.com/airockchip/rknn-toolkit2/2c723177a94fac65cbc036d722907ddbc91980cf/rknpu2/examples/rknn_yolov5_android_apk_demo/app/src/main/cpp/yolo_image.cc",
+      "sha256": "ae48c09dde61067b9f9ed7b4fd8145e6f6dcf7426d204178d63ac9590b550705",
+      "bytes": 15018
+    },
+    {
+      "repo": "rknn3-toolkit",
+      "commit": "141883c8e11b05ef4cca4a69d8a7572c4d855191",
+      "path": "rknn3-runtime/rknn3-api/include/rknn3_api.h",
+      "url": "https://raw.githubusercontent.com/airockchip/rknn3-toolkit/141883c8e11b05ef4cca4a69d8a7572c4d855191/rknn3-runtime/rknn3-api/include/rknn3_api.h",
+      "sha256": "8bde96cd26bc7d59848961e8bde0a71ca0a7b2e96e2a63ca3e8b1f2929c7c9df",
+      "bytes": 101809
+    }
+  ],
+  "content": [
+    {
+      "lang": "zh",
+      "headings": 24,
+      "code_blocks": 22,
+      "images": 3,
+      "table_rows": [
+        7,
+        3,
+        3,
+        3,
+        6,
+        5,
+        10
+      ],
+      "commands_equal": true,
+      "shell_syntax": true,
+      "internal_links": true
+    },
+    {
+      "lang": "en",
+      "headings": 24,
+      "code_blocks": 22,
+      "images": 3,
+      "table_rows": [
+        7,
+        3,
+        3,
+        3,
+        6,
+        5,
+        10
+      ],
+      "commands_equal": true,
+      "shell_syntax": true,
+      "internal_links": true
+    },
+    {
+      "lang": "ru",
+      "headings": 24,
+      "code_blocks": 22,
+      "images": 3,
+      "table_rows": [
+        7,
+        3,
+        3,
+        3,
+        6,
+        5,
+        10
+      ],
+      "commands_equal": true,
+      "shell_syntax": true,
+      "internal_links": true
+    },
+    {
+      "lang": "de",
+      "headings": 24,
+      "code_blocks": 22,
+      "images": 3,
+      "table_rows": [
+        7,
+        3,
+        3,
+        3,
+        6,
+        5,
+        10
+      ],
+      "commands_equal": true,
+      "shell_syntax": true,
+      "internal_links": true
+    }
+  ],
+  "built_pages": [
+    {
+      "lang": "zh",
+      "url": "/zh/articles/rockchip-npu-rknn2-rknn3-getting-started/",
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "updated_visible": true,
+      "images": 3,
+      "headings": 24,
+      "code_blocks": 22
+    },
+    {
+      "lang": "en",
+      "url": "/articles/rockchip-npu-rknn2-rknn3-getting-started/",
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "updated_visible": true,
+      "images": 3,
+      "headings": 24,
+      "code_blocks": 22
+    },
+    {
+      "lang": "ru",
+      "url": "/ru/articles/rockchip-npu-rknn2-rknn3-getting-started/",
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "updated_visible": true,
+      "images": 3,
+      "headings": 24,
+      "code_blocks": 22
+    },
+    {
+      "lang": "de",
+      "url": "/de/articles/rockchip-npu-rknn2-rknn3-getting-started/",
+      "canonical": true,
+      "hreflang": true,
+      "search": true,
+      "sitemap": true,
+      "jsonld": true,
+      "updated_visible": true,
+      "images": 3,
+      "headings": 24,
+      "code_blocks": 22
+    }
+  ],
+  "browser": [
+    {
+      "slug": "rockchip-npu-rknn2-rknn3-getting-started",
+      "lang": "zh",
+      "status": 200,
+      "toc": 24,
+      "languageSwitch": true,
+      "activeSection": true,
+      "desktopOverflow": false,
+      "mobileOverflow": false,
+      "collapsibleToc": true,
+      "imageLoaded": true,
+      "librarySearch": true,
+      "blocks": [
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 553,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 499,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 414,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 617,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 801,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 623,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 584,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 630,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 887,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 722,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 590,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 663,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 874,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 531,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 524,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 610,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 392,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 432,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 644,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 412,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 405,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 445,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 601,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 511,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 702,
+          "overflow": "auto"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "slug": "rockchip-npu-rknn2-rknn3-getting-started",
+      "lang": "en",
+      "status": 200,
+      "toc": 24,
+      "languageSwitch": true,
+      "activeSection": true,
+      "desktopOverflow": false,
+      "mobileOverflow": false,
+      "collapsibleToc": true,
+      "imageLoaded": true,
+      "librarySearch": true,
+      "blocks": [
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 502,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 366,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 617,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 801,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 623,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 584,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 630,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 887,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 722,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 590,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 663,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 874,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 531,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 524,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 610,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 392,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 384,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 526,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 412,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 405,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 445,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 582,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 702,
+          "overflow": "auto"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "slug": "rockchip-npu-rknn2-rknn3-getting-started",
+      "lang": "ru",
+      "status": 200,
+      "toc": 24,
+      "languageSwitch": true,
+      "activeSection": true,
+      "desktopOverflow": false,
+      "mobileOverflow": false,
+      "collapsibleToc": true,
+      "imageLoaded": true,
+      "librarySearch": true,
+      "blocks": [
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 543,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 401,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 473,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 670,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 871,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 677,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 634,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 684,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 965,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 785,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 641,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 720,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 951,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 576,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 569,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 663,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 425,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 417,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 579,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 446,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 360,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 439,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 483,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 638,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 763,
+          "overflow": "auto"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "slug": "rockchip-npu-rknn2-rknn3-getting-started",
+      "lang": "de",
+      "status": 200,
+      "toc": 24,
+      "languageSwitch": true,
+      "activeSection": true,
+      "desktopOverflow": false,
+      "mobileOverflow": false,
+      "collapsibleToc": true,
+      "imageLoaded": true,
+      "librarySearch": true,
+      "blocks": [
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 512,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 474,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 543,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 617,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 801,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 623,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 584,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 630,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 887,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 722,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 590,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 663,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 874,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 531,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 524,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 610,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 392,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 440,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 576,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 412,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 405,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 445,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 550,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "TABLE",
+          "width": 346,
+          "scroll": 346,
+          "overflow": "auto"
+        },
+        {
+          "tag": "PRE",
+          "width": 346,
+          "scroll": 702,
+          "overflow": "auto"
+        }
+      ],
+      "pageErrors": []
+    }
+  ],
+  "figures": [
+    {
+      "lang": "zh",
+      "bounds": true
+    },
+    {
+      "lang": "en",
+      "bounds": true
+    },
+    {
+      "lang": "ru",
+      "bounds": true
+    },
+    {
+      "lang": "de",
+      "bounds": true
+    }
+  ],
+  "user_revision": [
+    {
+      "lang": "zh",
+      "source_footer_removed": true,
+      "zero5_section": "55-armsom-zero5让边缘-ai-进入更紧凑的设备",
+      "zero5_links": 2
+    },
+    {
+      "lang": "en",
+      "source_footer_removed": true,
+      "zero5_section": "55-armsom-zero5-bringing-edge-ai-into-compact-devices",
+      "zero5_links": 2
+    },
+    {
+      "lang": "ru",
+      "source_footer_removed": true,
+      "zero5_section": "55-armsom-zero5-ии-на-периферии-в-компактном-устройстве",
+      "zero5_links": 2
+    },
+    {
+      "lang": "de",
+      "source_footer_removed": true,
+      "zero5_section": "55-armsom-zero5-edge-ai-für-kompakte-geräte",
+      "zero5_links": 2
+    }
+  ]
+}
