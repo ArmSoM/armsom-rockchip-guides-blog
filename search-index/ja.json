@@ -1,0 +1,4 @@
+---
+layout: null
+---
+{% assign all_articles = site.articles_ja %}{% include search-index-items.json %}

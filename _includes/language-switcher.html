@@ -1,0 +1,15 @@
+<span class="languages">
+{% assign switch_base = page.url %}{% if locale.prefix != '' %}{% assign switch_base = page.url | remove_first: locale.prefix %}{% endif %}
+{% for target_locale in site.data.locales %}
+{% assign target_url = target_locale.prefix | append: '/' %}{% assign counterpart = nil %}{% assign missing_translation = false %}
+{% if page.translation_key %}
+{% assign counterpart = site[target_locale.collection] | where: 'translation_key', page.translation_key | first %}
+{% unless counterpart %}{% assign missing_translation = true %}{% endunless %}
+{% else %}
+{% assign target_path = target_locale.prefix | append: switch_base %}{% assign counterpart = site.pages | where: 'url', target_path | first %}
+{% if page.layout == 'library' %}{% assign target_url = target_locale.prefix | append: '/library/' %}{% endif %}
+{% endif %}
+{% if counterpart %}{% assign target_url = counterpart.url %}{% endif %}
+<a href="{{ target_url | relative_url }}" lang="{{ target_locale.code }}" {% if language == target_locale.code %}aria-current="true"{% endif %}{% if missing_translation %} title="{{ site.data.hub[target_locale.code].languageHome | default: site.data.hub[target_locale.code].home | escape }}"{% endif %}>{{ target_locale.label }}</a>
+{% endfor %}
+</span>

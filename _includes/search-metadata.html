@@ -1,18 +1,14 @@
-{% assign canonical = page.url | absolute_url %}
-<link rel="canonical" href="{{ canonical | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+{% assign metadata_language = page.lang | default: 'en' %}
+{% assign metadata_locale = site.data.locales | where: 'code', metadata_language | first %}
+{% assign base_path = page.url %}{% if metadata_locale.prefix != '' %}{% assign base_path = page.url | remove_first: metadata_locale.prefix %}{% endif %}
+{% for target_locale in site.data.locales %}
+{% assign counterpart = nil %}
 {% if page.translation_key %}
-{% assign variants = site.articles | concat: site.articles_zh | concat: site.articles_ru | concat: site.articles_de | where: 'translation_key', page.translation_key %}
-{% for variant in variants %}
-<link rel="alternate" hreflang="{{ variant.lang }}" href="{{ variant.url | absolute_url | escape }}">
-{% if variant.lang == 'en' %}<link rel="alternate" hreflang="x-default" href="{{ variant.url | absolute_url | escape }}">{% endif %}
-{% endfor %}
+{% assign counterpart = site[target_locale.collection] | where: 'translation_key', page.translation_key | first %}
 {% elsif page.layout == 'hub-home' or page.layout == 'library' or page.layout == 'learning-paths' %}
-{% assign base_path = page.url %}
-{% if page.lang == 'zh' %}{% assign base_path = page.url | remove_first: '/zh' %}{% elsif page.lang == 'ru' %}{% assign base_path = page.url | remove_first: '/ru' %}{% elsif page.lang == 'de' %}{% assign base_path = page.url | remove_first: '/de' %}{% endif %}
-{% assign zh_path = '/zh' | append: base_path %}{% assign ru_path = '/ru' | append: base_path %}{% assign de_path = '/de' | append: base_path %}
-{% assign en_page = site.pages | where: 'url', base_path | first %}{% assign zh_page = site.pages | where: 'url', zh_path | first %}{% assign ru_page = site.pages | where: 'url', ru_path | first %}{% assign de_page = site.pages | where: 'url', de_path | first %}
-{% if en_page %}<link rel="alternate" hreflang="en" href="{{ base_path | absolute_url }}"><link rel="alternate" hreflang="x-default" href="{{ base_path | absolute_url }}">{% endif %}
-{% if zh_page %}<link rel="alternate" hreflang="zh" href="{{ zh_path | absolute_url }}">{% endif %}
-{% if ru_page %}<link rel="alternate" hreflang="ru" href="{{ ru_path | absolute_url }}">{% endif %}
-{% if de_page %}<link rel="alternate" hreflang="de" href="{{ de_path | absolute_url }}">{% endif %}
+{% assign target_path = target_locale.prefix | append: base_path %}{% assign counterpart = site.pages | where: 'url', target_path | first %}
 {% endif %}
+{% if counterpart %}<link rel="alternate" hreflang="{{ target_locale.code }}" href="{{ counterpart.url | absolute_url | escape }}">
+{% if target_locale.code == 'en' %}<link rel="alternate" hreflang="x-default" href="{{ counterpart.url | absolute_url | escape }}">{% endif %}{% endif %}
+{% endfor %}

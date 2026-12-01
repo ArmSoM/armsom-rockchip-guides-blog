@@ -38,14 +38,14 @@ articles = Dir.glob(File.join(root, '_articles*', '*.md')).map do |path|
 end
 sources.each do |key, record|
   variants = articles.select { |a| a['translation_key'] == key }.map { |a| a['lang'] }.sort
-  errors << "Missing language version: #{key}" unless variants == %w[de en ru zh]
-  errors << "Incomplete localized scope: #{key}" unless record['scope'].keys.sort == %w[de en ru zh]
+  errors << "Missing language version: #{key}" unless (%w[de en ru zh ja fr] - variants).empty?
+  errors << "Incomplete localized scope: #{key}" unless (variants - record['scope'].keys).empty?
   record['sources'].each do |source|
     errors << "Empty source label: #{key}" if source['label'].to_s.empty?
     url = source['url']
     if url.start_with?('/articles/')
       slug = url.split('/')[2]
-      %w[_articles _articles_zh _articles_ru _articles_de].each do |collection|
+      %w[_articles _articles_zh _articles_ru _articles_de _articles_ja _articles_fr].each do |collection|
         errors << "Missing internal source #{collection}/#{slug}" unless File.file?(File.join(root, collection, "#{slug}.md"))
       end
     else
@@ -54,4 +54,4 @@ sources.each do |key, record|
   end
 end
 abort errors.join("\n") unless errors.empty?
-puts "PASS: #{products.size} product identities, #{aliases.size} aliases, #{articles.size} article variants, #{sources.size * 4} localized scope/source panels."
+puts "PASS: #{products.size} product identities, #{aliases.size} aliases, #{articles.size} article variants, #{sources.values.sum { |s| s['scope'].size }} localized scope/source panels."

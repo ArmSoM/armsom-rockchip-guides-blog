@@ -8,8 +8,7 @@
     {% assign share_image = candidate_image %}
   {% endif %}
 {% endif %}
-{% assign share_locale = 'en_US' %}
-{% case page.lang %}{% when 'zh' %}{% assign share_locale = 'zh_CN' %}{% when 'ru' %}{% assign share_locale = 'ru_RU' %}{% when 'de' %}{% assign share_locale = 'de_DE' %}{% endcase %}
+{% assign social_language = page.lang | default: 'en' %}{% assign social_locale = site.data.locales | where: 'code', social_language | first %}{% assign share_locale = social_locale.og_locale | default: 'en_US' %}
 <meta property="og:site_name" content="ArmSoM Blog">
 <meta property="og:type" content="{% if page.layout == 'article' %}article{% else %}website{% endif %}">
 <meta property="og:title" content="{{ share_title | escape }}">

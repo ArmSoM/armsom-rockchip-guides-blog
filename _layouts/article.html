@@ -3,7 +3,7 @@ layout: default
 ---
 {% include hub-context.html %}
 <article class="article-shell">
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ home_path | relative_url }}">{{ ui.home }}</a><span aria-hidden="true">/</span><a href="{{ library_path | relative_url }}">{{ ui.catalog }}</a><span aria-hidden="true">/</span><a href="{{ library_path | relative_url }}?category={{ page.category }}">{{ ui.categories[page.category] }}</a></nav>
+<nav class="breadcrumbs" aria-label="{{ ui.breadcrumb | default: 'Breadcrumb' }}"><a href="{{ home_path | relative_url }}">{{ ui.home }}</a><span aria-hidden="true">/</span><a href="{{ library_path | relative_url }}">{{ ui.catalog }}</a><span aria-hidden="true">/</span><a href="{{ library_path | relative_url }}?category={{ page.category }}">{{ ui.categories[page.category] }}</a></nav>
 <p class="eyebrow">{{ ui.categories[page.category] }}</p><h1>{{ page.title }}</h1><p class="dek">{{ page.description }}</p>
 {% assign minutes = page.content | number_of_words | plus: 199 | divided_by: 200 | at_least: 1 %}
 {% include article-info.html %}
@@ -12,14 +12,15 @@ layout: default
 {% assign asset_root = '/assets/' | relative_url %}{% capture relative_prefix %}src="../assets/{% endcapture %}{% capture absolute_prefix %}src="{{ asset_root }}{% endcapture %}
 {% assign first_heading = content | split: '</h1>' | first %}{% capture heading_block %}{{ first_heading }}</h1>{% endcapture %}
 {% assign toc_title = 'On this page' %}{% if language == 'zh' %}{% assign toc_title = '文章目录' %}{% elsif language == 'ru' %}{% assign toc_title = 'Содержание' %}{% elsif language == 'de' %}{% assign toc_title = 'Inhaltsverzeichnis' %}{% endif %}
+{% assign toc_title = ui.toc | default: toc_title %}
 <div class="article-reading-layout">
 <aside class="article-toc" hidden><details><summary>{{ toc_title }}</summary><nav aria-label="{{ toc_title }}"><ol></ol></nav></details></aside>
 <div class="article-content">{{ content | remove_first: heading_block | replace: relative_prefix, absolute_prefix | replace: '<img ', '<img loading="lazy" decoding="async" ' | replace_first: 'loading="lazy"', 'loading="eager" fetchpriority="high"' }}</div>
 </div>
 <script src="{{ '/assets/article-toc.js' | relative_url }}" defer></script>
 {% include article-resources.html %}
-<section class="related"><h2>{{ ui.related }}</h2><div class="cards">
+{% capture related_cards %}
 {% assign related_count = 0 %}{% assign seen = '|' %}
 {% for article in ordered %}{% if article.category == page.category and article.translation_key != page.translation_key and related_count < 3 %}{% include article-card.html %}{% assign related_count = related_count | plus: 1 %}{% capture seen %}{{ seen }}{{ article.translation_key }}|{% endcapture %}{% endif %}{% endfor %}
 {% for article in ordered %}{% assign shares_product = false %}{% for product in page.products %}{% if article.products contains product %}{% assign shares_product = true %}{% endif %}{% endfor %}{% if shares_product and article.translation_key != page.translation_key and related_count < 3 %}{% unless seen contains article.translation_key %}{% include article-card.html %}{% assign related_count = related_count | plus: 1 %}{% endunless %}{% endif %}{% endfor %}
-</div></section><p class="back"><a href="{{ library_path | relative_url }}?category={{ page.category }}">{{ ui.topic }} →</a> · <a href="{{ paths_path | relative_url }}">{{ ui.routes }} →</a></p></article>
+{% endcapture %}{% if related_count > 0 %}<section class="related"><h2>{{ ui.related }}</h2><div class="cards">{{ related_cards }}</div></section>{% endif %}<p class="back"><a href="{{ library_path | relative_url }}?category={{ page.category }}">{{ ui.topic }} →</a> · <a href="{{ paths_path | relative_url }}">{{ ui.routes }} →</a></p></article>

@@ -26,3 +26,20 @@ de:
   boardsTitle: "Ihr Board. Ihr Ausgangspunkt."
   boardsIntro: "Direkt zu Leitfäden, die zu Ihrer ArmSoM-Plattform passen."
   view: "Leitfäden entdecken"
+ja:
+  title: ArmSoM で始める Rockchip Linux とエッジ AI。
+  intro: ボードの初回起動から周辺機器のドライバー、RKNN 推論、AMP リアルタイムシステムまで。必要な技術をボードや開発課題から探せます。
+  choose: ボードを選ぶ
+  boardsTitle: お使いのボードから始める
+  boardsIntro: ArmSoM 製品の公式資料と、対応する日本語ガイドを確認できます。
+  view: ガイドを見る
+fr:
+  title: 'Développez avec ArmSoM : Linux et IA embarquée sur Rockchip.'
+  intro: Du premier démarrage aux pilotes de périphériques, à l’inférence RKNN et
+    aux systèmes temps réel AMP. Choisissez votre carte ou recherchez une tâche de
+    développement.
+  choose: Choisir ma carte
+  boardsTitle: Commencez par votre carte
+  boardsIntro: Retrouvez la documentation officielle de votre plateforme ArmSoM et
+    les guides disponibles en français.
+  view: Explorer les guides

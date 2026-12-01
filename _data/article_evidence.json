@@ -7,18 +7,28 @@
       },
       {
         "label": "ArmSoM CM5 · Docs",
-        "url": "https://docs.armsom.org/armsom-cm5"
+        "url": "https://docs.armsom.org/armsom-cm5",
+        "labels": {
+          "ja": "ArmSoM CM5 · ドキュメント",
+          "fr": "ArmSoM CM5 · Documentation"
+        }
       },
       {
         "label": "ArmSoM Sige5 · Docs",
-        "url": "https://docs.armsom.org/armsom-sige5"
+        "url": "https://docs.armsom.org/armsom-sige5",
+        "labels": {
+          "ja": "ArmSoM Sige5 · ドキュメント",
+          "fr": "ArmSoM Sige5 · Documentation"
+        }
       }
     ],
     "scope": {
       "zh": "芯片能力依据 Rockchip 资料；CM5 核心板与 Sige5 单板的接口以各自手册为准。本文提供选型和应用建议，没有新增板卡性能实测。",
       "en": "Chip capabilities are based on Rockchip material. Interfaces on the CM5 module and Sige5 SBC follow their respective manuals. This is selection and application guidance, without new board benchmarks.",
       "ru": "Возможности чипа приведены по материалам Rockchip. Интерфейсы модуля CM5 и одноплатного компьютера Sige5 определяются их руководствами. Статья содержит рекомендации по выбору и применению, без новых аппаратных тестов.",
-      "de": "Die Chipfunktionen basieren auf Rockchip-Unterlagen. Für Schnittstellen des CM5-Moduls und des Sige5-SBC gelten die jeweiligen Handbücher. Der Artikel bietet Auswahl- und Anwendungshinweise ohne neue Board-Benchmarks."
+      "de": "Die Chipfunktionen basieren auf Rockchip-Unterlagen. Für Schnittstellen des CM5-Moduls und des Sige5-SBC gelten die jeweiligen Handbücher. Der Artikel bietet Auswahl- und Anwendungshinweise ohne neue Board-Benchmarks.",
+      "ja": "チップの機能は Rockchip 資料に基づきます。CM5 モジュールと Sige5 SBC のインターフェースは各製品マニュアルに従ってください。選定と応用の解説であり、新たなボード性能測定は行っていません。",
+      "fr": "Les fonctions de la puce reposent sur les documents Rockchip. Les interfaces du module CM5 et de la carte Sige5 suivent leurs manuels respectifs. Il s’agit de conseils de choix et d’application, sans nouveau test de performances matériel."
     },
     "source_reviewed_on": "2026-11-14",
     "new_hardware_test_performed": false
@@ -31,22 +41,36 @@
       },
       {
         "label": "ArmSoM AIM7 · Docs",
-        "url": "https://docs.armsom.org/armsom-aim7"
+        "url": "https://docs.armsom.org/armsom-aim7",
+        "labels": {
+          "ja": "ArmSoM AIM7 · ドキュメント",
+          "fr": "ArmSoM AIM7 · Documentation"
+        }
       },
       {
         "label": "ArmSoM Sige7 · Docs",
-        "url": "https://docs.armsom.org/armsom-sige7"
+        "url": "https://docs.armsom.org/armsom-sige7",
+        "labels": {
+          "ja": "ArmSoM Sige7 · ドキュメント",
+          "fr": "ArmSoM Sige7 · Documentation"
+        }
       },
       {
         "label": "ArmSoM LM7 · Docs",
-        "url": "https://docs.armsom.org/armsom-lm7"
+        "url": "https://docs.armsom.org/armsom-lm7",
+        "labels": {
+          "ja": "ArmSoM LM7 · ドキュメント",
+          "fr": "ArmSoM LM7 · Documentation"
+        }
       }
     ],
     "scope": {
       "zh": "本文区分 RK3588 芯片规格与 AIM7、Sige7、LM7 的实际硬件设计。SoC 的控制器数量不能直接当作产品可用接口数量；应用建议尚需按镜像、外设和散热条件验证。",
       "en": "RK3588 chip specifications are distinguished from the hardware designs of AIM7, Sige7 and LM7. SoC controller counts are not product port counts. Application suggestions require validation with the chosen image, peripherals and cooling.",
       "ru": "Характеристики RK3588 отделены от аппаратной реализации AIM7, Sige7 и LM7. Число контроллеров SoC не равно числу доступных разъёмов продукта. Сценарии требуют проверки с выбранным образом ОС, периферией и охлаждением.",
-      "de": "RK3588-Chipspezifikationen und die Hardwareausführungen von AIM7, Sige7 und LM7 werden getrennt betrachtet. SoC-Controller sind nicht gleich verfügbare Produktanschlüsse. Anwendungen müssen mit dem gewählten Systemabbild, Zubehör und Kühlsystem geprüft werden."
+      "de": "RK3588-Chipspezifikationen und die Hardwareausführungen von AIM7, Sige7 und LM7 werden getrennt betrachtet. SoC-Controller sind nicht gleich verfügbare Produktanschlüsse. Anwendungen müssen mit dem gewählten Systemabbild, Zubehör und Kühlsystem geprüft werden.",
+      "ja": "RK3588 のチップ仕様と AIM7、Sige7、LM7 のハードウェア設計を区別します。SoC のコントローラー数は製品の利用可能な端子数ではありません。応用案は選択した OS イメージ、周辺機器、冷却条件で検証してください。",
+      "fr": "Les spécifications de la puce RK3588 sont distinguées des réalisations matérielles AIM7, Sige7 et LM7. Le nombre de contrôleurs du SoC n’est pas celui des ports du produit. Validez les usages avec l’image système, les périphériques et le refroidissement choisis."
     },
     "source_reviewed_on": "2026-11-14",
     "new_hardware_test_performed": false
@@ -55,22 +79,36 @@
     "sources": [
       {
         "label": "ArmSoM CM7S · Docs",
-        "url": "https://docs.armsom.org/armsom-cm7s"
+        "url": "https://docs.armsom.org/armsom-cm7s",
+        "labels": {
+          "ja": "ArmSoM CM7S · ドキュメント",
+          "fr": "ArmSoM CM7S · Documentation"
+        }
       },
       {
         "label": "ArmSoM Sige7S · Docs",
-        "url": "https://docs.armsom.org/armsom-sige7s"
+        "url": "https://docs.armsom.org/armsom-sige7s",
+        "labels": {
+          "ja": "ArmSoM Sige7S · ドキュメント",
+          "fr": "ArmSoM Sige7S · Documentation"
+        }
       },
       {
         "label": "RK3588S Datasheet V1.3",
-        "url": "/articles/rk3588s-datasheet-v13/"
+        "url": "/articles/rk3588s-datasheet-v13/",
+        "labels": {
+          "ja": "RK3588S データシート V1.3",
+          "fr": "Fiche technique RK3588S V1.3"
+        }
       }
     ],
     "scope": {
       "zh": "基于 RK3588S V1.3 数据手册及 CM7S、Sige7S 文档。芯片上限不等于板卡所有功能可同时开启；应用场景是工程建议，未新增吞吐、功耗或模型推理实测。",
       "en": "Based on the RK3588S V1.3 datasheet and CM7S/Sige7S documentation. Chip limits do not establish that every board function can run concurrently. Scenarios are engineering suggestions, without new throughput, power or inference measurements.",
       "ru": "Основано на даташите RK3588S V1.3 и документации CM7S/Sige7S. Предельные возможности чипа не подтверждают одновременную работу всех функций платы. Сценарии являются инженерными рекомендациями без новых измерений скорости, мощности или инференса.",
-      "de": "Grundlage sind das RK3588S-Datenblatt V1.3 und die CM7S-/Sige7S-Dokumentation. Chipgrenzen belegen keinen gleichzeitigen Betrieb aller Boardfunktionen. Die Szenarien sind technische Anregungen ohne neue Durchsatz-, Leistungsaufnahme- oder Inferenzmessungen."
+      "de": "Grundlage sind das RK3588S-Datenblatt V1.3 und die CM7S-/Sige7S-Dokumentation. Chipgrenzen belegen keinen gleichzeitigen Betrieb aller Boardfunktionen. Die Szenarien sind technische Anregungen ohne neue Durchsatz-, Leistungsaufnahme- oder Inferenzmessungen.",
+      "ja": "RK3588S V1.3 データシートと CM7S/Sige7S の資料に基づきます。チップの上限値はボード上の全機能の同時動作を保証しません。用途例は設計上の提案であり、処理速度、消費電力、推論性能の新たな実測はありません。",
+      "fr": "Fondé sur le datasheet RK3588S V1.3 et la documentation CM7S/Sige7S. Les limites de la puce ne prouvent pas que toutes les fonctions de la carte peuvent fonctionner simultanément. Les scénarios sont des suggestions d’ingénierie, sans nouvelles mesures de débit, de puissance ou d’inférence."
     },
     "source_reviewed_on": "2026-11-14",
     "new_hardware_test_performed": false
@@ -79,7 +117,11 @@
     "sources": [
       {
         "label": "ArmSoM CM5 · Docs",
-        "url": "https://docs.armsom.org/armsom-cm5"
+        "url": "https://docs.armsom.org/armsom-cm5",
+        "labels": {
+          "ja": "ArmSoM CM5 · ドキュメント",
+          "fr": "ArmSoM CM5 · Documentation"
+        }
       },
       {
         "label": "Raspberry Pi Compute Module 5",
@@ -90,7 +132,9 @@
       "zh": "适用于 CM5 迁移评估，不能理解为所有 CM4/CM5 载板、引脚和系统镜像都能直接替换。按 CM5 硬件版本核对引脚、内存、供电和 BSP；软件迁移需要独立验证。",
       "en": "For evaluating a migration to ArmSoM CM5, not a universal replacement claim for CM4/CM5 carriers, pins or images. Check pin assignments, memory, power and BSP for the specific CM5 revision; validate software separately.",
       "ru": "Для оценки перехода на ArmSoM CM5, без заявления о прямой замене всех плат-носителей, выводов и образов CM4/CM5. Сверяйте распиновку, память, питание и BSP с конкретной ревизией CM5; ПО проверяется отдельно.",
-      "de": "Zur Bewertung einer Migration auf ArmSoM CM5; keine pauschale Austauschbarkeit aller CM4-/CM5-Trägerplatinen, Pins oder Systemabbilder. Pinbelegung, Speicher, Versorgung und BSP für die konkrete CM5-Version prüfen; Software separat validieren."
+      "de": "Zur Bewertung einer Migration auf ArmSoM CM5; keine pauschale Austauschbarkeit aller CM4-/CM5-Trägerplatinen, Pins oder Systemabbilder. Pinbelegung, Speicher, Versorgung und BSP für die konkrete CM5-Version prüfen; Software separat validieren.",
+      "ja": "ArmSoM CM5 への移行を検討するための資料です。CM4/CM5 の全キャリア、ピン、OS イメージをそのまま置き換えられるという主張ではありません。CM5 のリビジョンごとにピン配置、メモリー、電源、BSP を確認し、ソフトウェアも別途検証してください。",
+      "fr": "Pour évaluer une migration vers ArmSoM CM5, sans revendiquer un remplacement universel des cartes porteuses, brochages ou images CM4/CM5. Vérifiez les broches, la mémoire, l’alimentation et le BSP de la révision CM5 concernée ; validez séparément le logiciel."
     },
     "source_reviewed_on": "2026-11-14",
     "new_hardware_test_performed": false
@@ -99,11 +143,19 @@
     "sources": [
       {
         "label": "ArmSoM AIM7 · Docs",
-        "url": "https://docs.armsom.org/armsom-aim7"
+        "url": "https://docs.armsom.org/armsom-aim7",
+        "labels": {
+          "ja": "ArmSoM AIM7 · ドキュメント",
+          "fr": "ArmSoM AIM7 · Documentation"
+        }
       },
       {
         "label": "NVIDIA Jetson modules",
-        "url": "https://developer.nvidia.com/embedded/jetson-modules"
+        "url": "https://developer.nvidia.com/embedded/jetson-modules",
+        "labels": {
+          "ja": "NVIDIA Jetson モジュール",
+          "fr": "Modules NVIDIA Jetson"
+        }
       },
       {
         "label": "Rockchip RKNN-Toolkit2",
@@ -114,7 +166,9 @@
       "zh": "本文是迁移评估指南，不将 AIM7 宣称为 Jetson Nano/Orin 的通用即插即用替代品。CUDA、TensorRT、模型转换与载板兼容性均需单独检查，未提供跨平台性能实测。",
       "en": "A migration assessment, not a claim that AIM7 is a universal plug-in replacement for Jetson Nano/Orin. CUDA, TensorRT, model conversion and carrier compatibility require separate checks. No cross-platform benchmark is supplied.",
       "ru": "Руководство по оценке миграции, а не заявление об универсальной прямой замене Jetson Nano/Orin на AIM7. CUDA, TensorRT, преобразование моделей и совместимость плат-носителей проверяются отдельно. Сравнительных аппаратных тестов нет.",
-      "de": "Eine Migrationsbewertung, keine Zusage eines universellen Steckersatzes für Jetson Nano/Orin durch AIM7. CUDA, TensorRT, Modellkonvertierung und Trägerplatinen-Kompatibilität müssen separat geprüft werden. Es liegen keine plattformübergreifenden Benchmarks vor."
+      "de": "Eine Migrationsbewertung, keine Zusage eines universellen Steckersatzes für Jetson Nano/Orin durch AIM7. CUDA, TensorRT, Modellkonvertierung und Trägerplatinen-Kompatibilität müssen separat geprüft werden. Es liegen keine plattformübergreifenden Benchmarks vor.",
+      "ja": "移行評価の資料であり、AIM7 がすべての Jetson Nano/Orin をそのまま置き換えられるという主張ではありません。CUDA、TensorRT、モデル変換、キャリア互換性は個別確認が必要です。プラットフォーム間の性能実測は含みません。",
+      "fr": "Évaluation de migration, sans présenter AIM7 comme un remplacement universel directement interchangeable avec Jetson Nano/Orin. CUDA, TensorRT, conversion des modèles et compatibilité des cartes porteuses nécessitent des vérifications distinctes. Aucun benchmark comparatif n’est fourni."
     },
     "source_reviewed_on": "2026-11-14",
     "new_hardware_test_performed": false
@@ -123,18 +177,28 @@
     "sources": [
       {
         "label": "ArmSoM CM7S · Docs",
-        "url": "https://docs.armsom.org/armsom-cm7s"
+        "url": "https://docs.armsom.org/armsom-cm7s",
+        "labels": {
+          "ja": "ArmSoM CM7S · ドキュメント",
+          "fr": "ArmSoM CM7S · Documentation"
+        }
       },
       {
         "label": "ArmSoM Sige7S · Docs",
-        "url": "https://docs.armsom.org/armsom-sige7s"
+        "url": "https://docs.armsom.org/armsom-sige7s",
+        "labels": {
+          "ja": "ArmSoM Sige7S · ドキュメント",
+          "fr": "ArmSoM Sige7S · Documentation"
+        }
       }
     ],
     "scope": {
       "zh": "比较 CM7S 核心板与 Sige7S 单板两条开发路线。相同 SoC 不代表镜像、接口或附件可互换；CM7S 的连接器和硬件版本限制应以实际版本文档为准。",
       "en": "Compares development with the CM7S module and Sige7S SBC. Sharing a SoC does not make images, interfaces or accessories interchangeable. Check CM7S connector and revision limitations in the documentation for the actual hardware.",
       "ru": "Сравнение разработки на модуле CM7S и одноплатном компьютере Sige7S. Общая SoC не означает взаимозаменяемость образов, интерфейсов или аксессуаров. Ограничения разъёмов и ревизий CM7S сверяйте с документацией конкретного оборудования.",
-      "de": "Vergleicht Entwicklungswege mit dem CM7S-Modul und dem Sige7S-SBC. Ein gemeinsamer SoC macht Systemabbilder, Schnittstellen oder Zubehör nicht austauschbar. Einschränkungen der CM7S-Steckverbinder und Hardwareversion anhand der passenden Dokumentation prüfen."
+      "de": "Vergleicht Entwicklungswege mit dem CM7S-Modul und dem Sige7S-SBC. Ein gemeinsamer SoC macht Systemabbilder, Schnittstellen oder Zubehör nicht austauschbar. Einschränkungen der CM7S-Steckverbinder und Hardwareversion anhand der passenden Dokumentation prüfen.",
+      "ja": "CM7S モジュールと Sige7S SBC での開発を比較します。同じ SoC でも、OS イメージ、インターフェース、アクセサリーが相互利用できるとは限りません。実機に対応する資料で CM7S のコネクターとリビジョンの制約を確認してください。",
+      "fr": "Compare le développement sur le module CM7S et la carte Sige7S. Un SoC commun ne rend pas les images, interfaces ou accessoires interchangeables. Vérifiez les limites de connectique et de révision CM7S dans la documentation du matériel concerné."
     },
     "source_reviewed_on": "2026-11-14",
     "new_hardware_test_performed": false
@@ -143,7 +207,11 @@
     "sources": [
       {
         "label": "ArmSoM P2 Pro · Docs",
-        "url": "https://docs.armsom.org/armsom-p2pro"
+        "url": "https://docs.armsom.org/armsom-p2pro",
+        "labels": {
+          "ja": "ArmSoM P2 Pro · ドキュメント",
+          "fr": "ArmSoM P2 Pro · Documentation"
+        }
       },
       {
         "label": "Rockchip RK3308",
@@ -154,7 +222,9 @@
       "zh": "以 RK3308B-S 数据手册与 P2 Pro 文档为依据。手册与产品页的频率说法存在差异，本文保留差异，不用通用 RK3308 规格替代 B-S 版本和板卡实配。",
       "en": "Uses the RK3308B-S datasheet and P2 Pro documentation. Frequency claims differ between sources and remain explicitly distinguished. Generic RK3308 specifications are not substituted for the B-S variant or actual board configuration.",
       "ru": "Используются даташит RK3308B-S и документация P2 Pro. Значения частоты в источниках различаются и не объединяются. Общие характеристики RK3308 не заменяют данные версии B-S и фактической конфигурации платы.",
-      "de": "Basiert auf dem RK3308B-S-Datenblatt und der P2-Pro-Dokumentation. Unterschiedliche Frequenzangaben bleiben getrennt ausgewiesen. Allgemeine RK3308-Daten ersetzen weder die B-S-Variante noch die tatsächliche Boardkonfiguration."
+      "de": "Basiert auf dem RK3308B-S-Datenblatt und der P2-Pro-Dokumentation. Unterschiedliche Frequenzangaben bleiben getrennt ausgewiesen. Allgemeine RK3308-Daten ersetzen weder die B-S-Variante noch die tatsächliche Boardkonfiguration.",
+      "ja": "RK3308B-S データシートと P2 Pro 資料を使用します。資料によって周波数の記載が異なるため区別しています。一般的な RK3308 の仕様を B-S 型番や実際のボード構成に置き換えてはいません。",
+      "fr": "Utilise le datasheet RK3308B-S et la documentation P2 Pro. Les fréquences diffèrent selon les sources et restent explicitement distinguées. Les spécifications génériques RK3308 ne remplacent pas celles de la variante B-S ou de la configuration réelle de la carte."
     },
     "source_reviewed_on": "2026-11-14",
     "new_hardware_test_performed": false
@@ -163,18 +233,28 @@
     "sources": [
       {
         "label": "ArmSoM CM5 · Docs",
-        "url": "https://docs.armsom.org/armsom-cm5"
+        "url": "https://docs.armsom.org/armsom-cm5",
+        "labels": {
+          "ja": "ArmSoM CM5 · ドキュメント",
+          "fr": "ArmSoM CM5 · Documentation"
+        }
       },
       {
         "label": "Libretro · Building RetroArch on ArmSoM CM5",
-        "url": "https://github.com/libretro/docs/blob/master/docs/guides/armsom-cm5.md"
+        "url": "https://github.com/libretro/docs/blob/master/docs/guides/armsom-cm5.md",
+        "labels": {
+          "ja": "Libretro · ArmSoM CM5 で RetroArch をビルド",
+          "fr": "Libretro · Compiler RetroArch sur ArmSoM CM5"
+        }
       }
     ],
     "scope": {
       "zh": "本文区分演示素材中的游戏试玩与 Libretro 文档中的源码构建验证。运行结论限于相应环境和记录，不代表所有核心、游戏或系统镜像均已兼容。",
       "en": "The article distinguishes gameplay checks in the demonstration materials from source-build validation in the Libretro documentation. Results apply only to the recorded environments, not every core, game or system image.",
       "ru": "Статья разделяет проверки игр из демонстрационных материалов и проверку сборки из исходников в документации Libretro. Результаты относятся только к указанным условиям, а не ко всем ядрам, играм или образам ОС.",
-      "de": "Der Artikel unterscheidet Spielprüfungen aus dem Demomaterial von der Validierung des Quellcode-Builds in der Libretro-Dokumentation. Ergebnisse gelten nur für die dokumentierten Umgebungen, nicht für alle Cores, Spiele oder Systemabbilder."
+      "de": "Der Artikel unterscheidet Spielprüfungen aus dem Demomaterial von der Validierung des Quellcode-Builds in der Libretro-Dokumentation. Ergebnisse gelten nur für die dokumentierten Umgebungen, nicht für alle Cores, Spiele oder Systemabbilder.",
+      "ja": "デモ資料で確認できるゲーム動作と、Libretro 資料に基づくソースビルドの検証を区別します。結果は記録された環境に限られ、すべてのコア、ゲーム、OS イメージに適用されるものではありません。",
+      "fr": "L’article distingue les vérifications de jeu visibles dans les démonstrations de la validation de compilation décrite par Libretro. Les résultats concernent les environnements consignés, pas tous les cœurs, jeux ou systèmes."
     },
     "source_reviewed_on": "2026-11-14",
     "new_hardware_test_performed": false
@@ -187,18 +267,28 @@
       },
       {
         "label": "Armbian · Board support rules",
-        "url": "https://docs.armbian.com/contribute/board-support-rules/"
+        "url": "https://docs.armbian.com/contribute/board-support-rules/",
+        "labels": {
+          "ja": "Armbian · ボードサポートの区分",
+          "fr": "Armbian · Niveaux de support des cartes"
+        }
       },
       {
         "label": "Armbian · Getting started",
-        "url": "https://docs.armbian.com/getting-started/"
+        "url": "https://docs.armbian.com/getting-started/",
+        "labels": {
+          "ja": "Armbian · はじめに",
+          "fr": "Armbian · Premiers pas"
+        }
       }
     ],
     "scope": {
       "zh": "这是板卡与镜像选择、首次启动和维护流程指南。下载与支持等级以 Armbian 当前对应板卡/载板页面为准；本文不能证明所有 ArmSoM 型号及外设均已适配。",
       "en": "A guide to board/image selection, first boot and maintenance. Downloads and support tiers follow the current Armbian entry for the exact board/carrier. This article does not establish support for every ArmSoM model or peripheral.",
       "ru": "Руководство по выбору платы и образа, первому запуску и обслуживанию. Загрузки и уровень поддержки определяются актуальной страницей Armbian для конкретной платы или платы-носителя. Статья не подтверждает поддержку всех моделей ArmSoM и периферии.",
-      "de": "Ein Leitfaden zu Board- und Image-Auswahl, Erststart und Wartung. Downloads und Supportstufen richten sich nach dem aktuellen Armbian-Eintrag der konkreten Platine. Der Artikel belegt keine Unterstützung sämtlicher ArmSoM-Modelle oder Peripheriegeräte."
+      "de": "Ein Leitfaden zu Board- und Image-Auswahl, Erststart und Wartung. Downloads und Supportstufen richten sich nach dem aktuellen Armbian-Eintrag der konkreten Platine. Der Artikel belegt keine Unterstützung sämtlicher ArmSoM-Modelle oder Peripheriegeräte.",
+      "ja": "ボードとイメージの選択、初回起動、保守を扱うガイドです。ダウンロードとサポート区分は、該当するボードとキャリアの最新 Armbian ページに従ってください。すべての ArmSoM 製品や周辺機器への対応を保証するものではありません。",
+      "fr": "Guide de sélection de carte et d’image, de premier démarrage et de maintenance. Les téléchargements et niveaux de support suivent l’entrée Armbian actuelle de la carte et de sa porteuse. Cet article ne prouve pas la prise en charge de tous les modèles ArmSoM ni de tous les périphériques."
     },
     "source_reviewed_on": "2026-11-14",
     "new_hardware_test_performed": false
@@ -207,7 +297,11 @@
     "sources": [
       {
         "label": "ArmSoM Sige7 · Docs",
-        "url": "https://docs.armsom.org/armsom-sige7"
+        "url": "https://docs.armsom.org/armsom-sige7",
+        "labels": {
+          "ja": "ArmSoM Sige7 · ドキュメント",
+          "fr": "ArmSoM Sige7 · Documentation"
+        }
       },
       {
         "label": "Armbian · Sige7",
@@ -222,7 +316,9 @@
       "zh": "案例与照片来自用户提供的 UberNAS 社区资料，描述的是用户原型，而非已上架整机套装。资料未注明完整软件版本，也未提供覆盖不同负载与环境的温升测试。",
       "en": "The case and photographs come from user-supplied UberNAS community materials and describe a user prototype, not a retail appliance bundle. Complete software versions and thermal tests across loads and environments are not provided.",
       "ru": "Кейс и фотографии из предоставленных пользователем материалов сообщества UberNAS описывают пользовательский прототип, а не готовый комплект в продаже. Полные версии ПО и температурные тесты при разных нагрузках и условиях не приведены.",
-      "de": "Fallstudie und Fotos aus dem vom Nutzer bereitgestellten UberNAS-Community-Material beschreiben einen Nutzerprototyp, kein fertiges Verkaufspaket. Vollständige Softwareversionen und Temperaturtests für verschiedene Lasten und Umgebungen fehlen."
+      "de": "Fallstudie und Fotos aus dem vom Nutzer bereitgestellten UberNAS-Community-Material beschreiben einen Nutzerprototyp, kein fertiges Verkaufspaket. Vollständige Softwareversionen und Temperaturtests für verschiedene Lasten und Umgebungen fehlen.",
+      "ja": "事例と写真は利用者から提供された UberNAS コミュニティ資料に基づきます。市販完成品のセットではなく、利用者による試作品です。全ソフトウェアの版や、負荷・環境を変えた網羅的な熱試験は提示されていません。",
+      "fr": "Le cas et les photographies proviennent de documents communautaires UberNAS fournis par l’utilisateur. Ils décrivent un prototype utilisateur, pas un ensemble commercial prêt à l’emploi. Les versions logicielles complètes et les essais thermiques selon les charges et environnements ne sont pas fournis."
     },
     "source_reviewed_on": "2026-11-14",
     "new_hardware_test_performed": false

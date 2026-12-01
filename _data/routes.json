@@ -111,5 +111,75 @@
       "007-drm-kms-multi-display",
       "008-rockchip-hardware-video-pipelines"
     ]
+  ],
+  "ja": [
+    [
+      "最初のボードを立ち上げる",
+      "Linux プラットフォームの選択、復旧可能な起動、ストレージの安全な扱い方を学びます。",
+      "002-rk3576-vs-rk3588-edge-linux",
+      "003-first-boot-serial-recovery",
+      "010-boot-media-emmc-flashing"
+    ],
+    [
+      "エッジ AI の処理系を構築する",
+      "カメラを接続し、RKNN モデルを実行して、継続運転時の動作を測定します。",
+      "005-v4l2-gstreamer-camera-pipeline",
+      "006-rknn-edge-deployment",
+      "011-thermal-performance-observability"
+    ],
+    [
+      "試作から製品化へ進む",
+      "ボード選定、キャリアボードの検証、復旧できる更新方式を順に検討します。",
+      "021-migration-scorecard-armsom",
+      "019-cm5-carrier-production",
+      "015-ota-buildroot-debian-armsom"
+    ],
+    [
+      "インターフェースとマルチメディア",
+      "デバイスツリー、ディスプレイ出力、ハードウェア動画処理を順に学びます。",
+      "004-device-tree-overlays-gpio-i2c-spi",
+      "007-drm-kms-multi-display",
+      "008-rockchip-hardware-video-pipelines"
+    ],
+    [
+      "RKNN2 と RKNN3 で NPU 開発を始める",
+      "スタックの選択からモデル変換、Android 統合、ローカル LLM まで進みます。",
+      "rockchip-npu-rknn2-rknn3-getting-started"
+    ]
+  ],
+  "fr": [
+    [
+      "Mettre en service votre première carte",
+      "Choisissez une plateforme Linux, préparez un démarrage récupérable et sécurisez le stockage.",
+      "002-rk3576-vs-rk3588-edge-linux",
+      "003-first-boot-serial-recovery",
+      "010-boot-media-emmc-flashing"
+    ],
+    [
+      "Construire un pipeline d’IA embarquée",
+      "Connectez une caméra, déployez un modèle RKNN et mesurez son comportement en fonctionnement continu.",
+      "005-v4l2-gstreamer-camera-pipeline",
+      "006-rknn-edge-deployment",
+      "011-thermal-performance-observability"
+    ],
+    [
+      "Passer du prototype au produit",
+      "Choisissez une carte, validez votre carte porteuse et prévoyez des mises à jour récupérables.",
+      "021-migration-scorecard-armsom",
+      "019-cm5-carrier-production",
+      "015-ota-buildroot-debian-armsom"
+    ],
+    [
+      "Interfaces et multimédia",
+      "Découvrez le Device Tree, la sortie vidéo et les pipelines vidéo matériels.",
+      "004-device-tree-overlays-gpio-i2c-spi",
+      "007-drm-kms-multi-display",
+      "008-rockchip-hardware-video-pipelines"
+    ],
+    [
+      "Débuter sur NPU avec RKNN2 et RKNN3",
+      "Du choix de la pile à la conversion du modèle, à Android et aux LLM locaux.",
+      "rockchip-npu-rknn2-rknn3-getting-started"
+    ]
   ]
 }

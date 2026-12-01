@@ -26,5 +26,19 @@
     "extras": "Trägerplatinen und Zubehör",
     "reference": "Die Zuordnung umfasst Plattformreferenzen und bestätigt keine Hardwaretests. SoC, BSP und Schnittstellen jeder Anleitung prüfen.",
     "related": "Anleitungen"
+  },
+  "ja": {
+    "docs": "公式ドキュメント",
+    "more": "すべてのボードとモジュール",
+    "extras": "キャリアボードとアクセサリー",
+    "reference": "プラットフォームの参考記事を含みます。関連付けは実機検証を意味しません。各記事の SoC、BSP、インターフェース要件をご確認ください。",
+    "related": "件の関連ガイド"
+  },
+  "fr": {
+    "docs": "Documentation officielle",
+    "more": "Toutes les cartes et tous les modules",
+    "extras": "Cartes porteuses et accessoires",
+    "reference": "Inclut des références de plateformes. Cette association ne prouve pas une validation matérielle : vérifiez le SoC, le BSP et les interfaces requis par chaque article.",
+    "related": "guides associés"
   }
 }

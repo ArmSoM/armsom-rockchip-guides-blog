@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-01",
+  "status": "pre-release validation passed; publication approved by user on 2026-12-01",
+  "article_counts": {
+    "en": 607,
+    "zh": 609,
+    "ru": 607,
+    "de": 607,
+    "ja": 609,
+    "fr": 609
+  },
+  "new_article_files": 1216,
+  "existing_npu_translations": 2,
+  "page_checks": 4068,
+  "browser_page_checks": 56,
+  "source_structure_totals_new_translations": {
+    "code_blocks": 21118,
+    "headings": 32208,
+    "table_rows": 72874,
+    "images": 6132
+  },
+  "source_validation": {
+    "errors": [],
+    "anchor_errors": [],
+    "unchanged_literal_reference_lines": [
+      {
+        "slug": "203-rockchip-linux-secure-boot",
+        "lang": "fr",
+        "text": "Rockchip_Developer_Guide_UBoot_Nextdev_CN.pdf; Rockchip-Secure-Boot-Application-Note-V1.9.pdf; Rockchip-Secure-Boot2.0.pdf; SDK/kernel/Documentation/device-mapper/; https://android.googlesource.com/pl"
+      }
+    ]
+  },
+  "rendered_validation": {
+    "pages": 4068,
+    "search_counts": {
+      "en": 607,
+      "zh": 609,
+      "ru": 607,
+      "de": 607,
+      "ja": 609,
+      "fr": 609
+    },
+    "errors": [],
+    "link_errors": [],
+    "fragment_errors": [],
+    "localized_search_bytes": {
+      "en": 266944,
+      "zh": 265796,
+      "ru": 317753,
+      "de": 269517,
+      "ja": 305182,
+      "fr": 291406
+    }
+  },
+  "quality_scope": [
+    "Machine-assisted full draft translation, with targeted editorial corrections.",
+    "Automated checks do not establish that every paragraph is semantically correct or idiomatic.",
+    "Original-language figures are retained except for the previously localized NPU diagrams.",
+    "No new hardware tests or live search-indexing claims."
+  ]
+}

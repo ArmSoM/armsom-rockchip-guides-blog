@@ -1,0 +1,85 @@
+---
+title: RK3308熱、ESDおよび生産レビュー
+description: RK3308熱、ESDおよび生産の検討。 実際のボードのリビジョンの回路制約、ソースパラメータ、検証。
+excerpt: 実際のボードのリビジョンの回路制約、ソースパラメータ、検証。
+translation_key: rk3308-thermal-esd-production-design
+slug: rk3308-thermal-esd-production-design
+lang: ja
+date: '2026-11-10'
+author: ArmSoM 編集部
+category: production
+products:
+- P2pro
+tags:
+- RK3308
+- ハードウェア設計
+- ArmSoM
+image: /assets/localized/figures/en/7ba8e5527b097870542e.png
+last_modified_at: '2026-12-01'
+translation_status: draft
+translation_method: machine-assisted; editorial review pending
+---
+
+# RK3308熱、ESDおよび生産レビュー
+
+RK3308ハードウェア設計ガイドV1.0(2018-09-14)に基づいて、2023 V1.1の互換性ノートを使用して、バリアント境界を特定します。 P2 Pro は RK3308B-S を使用します。歴史的な参照は、ボードのデザインを置き換えません。 このページの翻訳は、ページごとの完全ではありません。 ソース値はArmSoM測定ではありません。 実際のインターフェース、SDK/BSP、カーネル、ファームウェアを基板のリビジョンにチェックします。
+
+**RK3308硬件设计指南_V1.0_20180914.pdf** · §3–6
+
+## サーマルデータにはテストボード境界があります {#thermal-data-has-a-test-board-boundary}
+
+ソース熱抵抗は、ArmSoMボード測定ではなく、指定されたパッケージ、PCBおよび環境のシミュレーションリファレンスです。 板面積、銅、気流、隣接する電力機器、ヒートシンクの温度変化、単体θJAは冷却ニーズを判断できません。 記録最大周囲、エンクロージャ、実際のワークロード、周波数および熱方針は、両方のダイ温度と重要なコンポーネントの表面を測定します。 ソフトウェア回転、緊急停止および通常の操作の冷却は別の保護装置であり、別の1を取り替えません。
+
+## ESDは、コンポーネントだけでなく、排出経路を必要とします {#esd-needs-a-discharge-path-not-just-a-component}
+
+コネクターおよび排出の記入項目の近くの保護を、地面への短い、連続的なリターンと置いて下さい。 地上のコネクターおよび盾は確実に;敏感な時計、調整し、騒音および板端から離れた可聴周波保ちます。 EMIのフィルタキャパシタンスを高速完全性を犠牲にしない。 TVSデバイス、共通モードチョーク、コネクタの変更後に信号の品質をリセットします。 システム受諾はESDおよび支えられたワークロード、録音の調整、可聴周波騒音およびコミュニケーションの間違いの後の熱プラグ、回復を含むべきです。
+
+## 累積水分曝露を追跡 {#track-cumulative-moisture-exposure}
+
+ガイドは、168時間の累積床寿命を≤30°C/60%RHでMSL3を仕様します。 時計は、ロットが行に戻すたびに再起動しません。 密封された貯蔵の参照は≤40°C、<90%RHおよび12か月です。 露出限界が超過されるか、湿気の表示が異常なら、パッケージの厚さ、過剰な露出および温度のための残余条件を選んで下さい。 ガイドには、MSL1の「≤300°C」のエントリーが疑わしいものがあります。ストレージの設定として使用することはありません。 はんだペースト、基板熱量、パッケージプロセスのリフロープロファイルを修飾し、測定されたプロファイルとロットレコードを保持します。
+
+## ソースのrebakeの参照 {#source-rebake-reference}
+
+| 温度 | 床寿命オーバーラン >72h | 床ライフオーバーラン ≤72h |
+| --- | --- | --- |
+| 125°C +10/-0°C | 9h | 7h |
+| 90°C +8/-0°C | 33h | 23h |
+| 40°C +5/-0°C | 13d | 9d |
+
+ソース条件のためだけ: MSL3、パッケージのボディ厚さ≥1.6mm。 時間は、低温ベーキングが優先されると、記載された最小値です。 トレイとコンポーネントの温度制限をチェックします。 別のパッケージまたは組み立てられた板のためのプロシージャを妨げないで下さい。
+
+## ソース図とレビューページ {#source-figures-and-review-pages}
+
+中国語のみのオリジナルは、このバッチでご利用いただけます。 同じソースイメージを4言語で使用し、図文を保持する。画像ラベルは翻訳されていない。 編集可能。 ページの数字は、物理的なPDFページです。
+
+[![RK3308熱、ESDおよび生産レビュー・PDF 51](/assets/localized/figures/en/7ba8e5527b097870542e.png)](/assets/localized/figures/en/7ba8e5527b097870542e.png)
+
+PDF 51 データシート
+
+[![RK3308熱、ESDおよび生産レビュー・PDF 54](/assets/localized/figures/en/1e3e29363043f6364a1b.png)](/assets/localized/figures/en/1e3e29363043f6364a1b.png)
+
+PDF 61 データシート
+
+[![RK3308熱、ESDおよび生産レビュー・PDF 56](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.png)](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.png)
+
+PDF 61 データシート
+
+[![RK3308熱、ESDおよび生産レビュー・PDF 58](/assets/localized/figures/en/00f8191074d7a65b8b88.png)](/assets/localized/figures/en/00f8191074d7a65b8b88.png)
+
+PDF 83 データシート
+
+[![RK3308熱、ESDおよび生産レビュー・PDF 59](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.png)](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.png)
+
+PDF 61 データシート
+
+## ArmSoM製品とドキュメント {#armsom-products-and-documentation}
+
+- [ArmSoM P2 Pro](https://www.armsom.org/product-page/p2pro)・[P2 Pro Docs](https://docs.armsom.org/armsom-p2pro)
+
+## 続きを読みます {#continue-reading}
+
+- [シリーズ内容](/ja/articles/rk3308-hardware-design-series/)
+- [RK3308 起動とストレージ:クロック、FLASH_SEL と回復](/ja/articles/rk3308-clock-boot-storage-design/)
+- [RK3308 パワーと DDR: レール、スタンバイ、S バリアント](/ja/articles/rk3308-power-ddr-hardware-design/)
+- [RK3308 マイク配列:アナログ、I2S、PDM、ループバック](/ja/articles/rk3308-audio-array-hardware-design/)
+- [RK3308周辺機器:USB、RMII、ディスプレイ、デバッグ](/ja/articles/rk3308-usb-network-peripheral-design/)

@@ -38,7 +38,9 @@
       "compatibility": null
     },
     "fact_status": "identity_verified; other fields require SKU, hardware revision and source review before publication",
-    "open_questions": []
+    "open_questions": [],
+    "ja": "RK3588 プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3588. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "Sige7S": {
     "name": "Sige7S",
@@ -84,7 +86,9 @@
       "compatibility": null
     },
     "fact_status": "Named non-null fields transcribed from linked official Docs; SKU and revision caveats retained. Null fields are not verified. No hardware test or supply commitment.",
-    "open_questions": []
+    "open_questions": [],
+    "ja": "RK3588S プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3588S. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "Sige5": {
     "name": "Sige5",
@@ -129,7 +133,9 @@
     "fact_status": "Named non-null fields transcribed from linked official Docs; SKU and revision caveats retained. Null fields are not verified. No hardware test or supply commitment.",
     "open_questions": [
       "RAM option range differs between the key specification (8/16 GB) and comparison table (4/8/16 GB); confirm the actual SKU."
-    ]
+    ],
+    "ja": "RK3576 プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3576. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "CM7S": {
     "name": "CM7S",
@@ -178,7 +184,9 @@
     "fact_status": "Named non-null fields transcribed from linked official Docs; SKU and revision caveats retained. Null fields are not verified. No hardware test or supply commitment.",
     "open_questions": [
       "Docs records a CN2 pin 2/4 issue in V1.1 and a planned fix in V1.2; do not assume the fix is released without a version-specific record."
-    ]
+    ],
+    "ja": "RK3588S プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3588S. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "CM5": {
     "name": "CM5",
@@ -226,7 +234,9 @@
     "open_questions": [
       "RAM type is hardware-revision dependent: V1.3 LPDDR5 versus V2.0 LPDDR4X. The same page also describes V2.0 as forthcoming; current availability is not verified.",
       "Pin 21 compatibility issue is described for V1.2 and fixed in V1.3. Do not claim universal CM4/CM5 drop-in compatibility."
-    ]
+    ],
+    "ja": "RK3576 プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3576. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "AIM7": {
     "name": "AIM7",
@@ -271,7 +281,9 @@
     "open_questions": [
       "RAM option lists differ (8/16/32 GB versus 8/32 GB); confirm SKU.",
       "Jetson form-factor comparisons are not evidence of CUDA/TensorRT compatibility or universal carrier-board compatibility."
-    ]
+    ],
+    "ja": "RK3588 プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3588. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "Sige3": {
     "name": "Sige3",
@@ -312,7 +324,9 @@
       "compatibility": null
     },
     "fact_status": "identity_verified; other fields require SKU, hardware revision and source review before publication",
-    "open_questions": []
+    "open_questions": [],
+    "ja": "RK3568B2 プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3568B2. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "Sige1": {
     "name": "Sige1",
@@ -353,7 +367,9 @@
       "compatibility": null
     },
     "fact_status": "identity_verified; other fields require SKU, hardware revision and source review before publication",
-    "open_questions": []
+    "open_questions": [],
+    "ja": "RK3528 プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3528. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "Sige6": {
     "name": "Sige6",
@@ -396,7 +412,9 @@
       "compatibility": null
     },
     "fact_status": "Named non-null fields transcribed from linked official Docs; SKU and revision caveats retained. Null fields are not verified. No hardware test or supply commitment.",
-    "open_questions": []
+    "open_questions": [],
+    "ja": "Allwinner A733 プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme Allwinner A733. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "CM1": {
     "name": "CM1",
@@ -437,7 +455,9 @@
       "compatibility": null
     },
     "fact_status": "identity_verified; other fields require SKU, hardware revision and source review before publication",
-    "open_questions": []
+    "open_questions": [],
+    "ja": "RK3506J プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3506J. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "CM3": {
     "name": "CM3",
@@ -479,7 +499,9 @@
       "compatibility": null
     },
     "fact_status": "Named non-null fields transcribed from linked official Docs; SKU and revision caveats retained. Null fields are not verified. No hardware test or supply commitment.",
-    "open_questions": []
+    "open_questions": [],
+    "ja": "RK3568 プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3568. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "AIM3": {
     "name": "AIM3",
@@ -522,7 +544,9 @@
     "fact_status": "identity_verified; other fields require SKU, hardware revision and source review before publication",
     "open_questions": [
       "Docs module description and listed dimensions/power resemble an SBC; dimensions, power and connector compatibility need schematic confirmation."
-    ]
+    ],
+    "ja": "RK3568 プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3568. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "AIM5": {
     "name": "AIM5",
@@ -566,7 +590,9 @@
     "open_questions": [
       "RAM type differs: LPDDR5 in key specifications versus LPDDR4X in comparison table.",
       "The Docs purchase link points to AIM7, not AIM5. Do not reuse it as an AIM5 product link."
-    ]
+    ],
+    "ja": "RK3576 プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3576. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "LM7": {
     "name": "LM7",
@@ -610,7 +636,9 @@
       "compatibility": null
     },
     "fact_status": "Named non-null fields transcribed from linked official Docs; SKU and revision caveats retained. Null fields are not verified. No hardware test or supply commitment.",
-    "open_questions": []
+    "open_questions": [],
+    "ja": "RK3588 プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3588. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "W3": {
     "name": "W3",
@@ -651,7 +679,9 @@
       "compatibility": null
     },
     "fact_status": "identity_verified; other fields require SKU, hardware revision and source review before publication",
-    "open_questions": []
+    "open_questions": [],
+    "ja": "RK3588 プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3588. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "Forge1": {
     "name": "Forge1",
@@ -692,7 +722,9 @@
       "compatibility": null
     },
     "fact_status": "identity_verified; other fields require SKU, hardware revision and source review before publication",
-    "open_questions": []
+    "open_questions": [],
+    "ja": "RK3506J プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3506J. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "P2 Pro": {
     "name": "P2 Pro",
@@ -740,7 +772,9 @@
       "CPU: Docs includes 1.2 GHz and 1.3 GHz; the existing RK3308B-S article also cites 1.1 GHz from its datasheet. Do not collapse these into a maximum.",
       "RAM: 512 MB in overview versus 256/512 MB in the table.",
       "Weight: 42 g versus 30 g."
-    ]
+    ],
+    "ja": "RK3308B-S プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3308B-S. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   },
   "KVM": {
     "name": "KVM",
@@ -783,6 +817,8 @@
     "fact_status": "identity_verified; other fields require SKU, hardware revision and source review before publication",
     "open_questions": [
       "Existing Blog registry said RK3568B2; current product Docs identifies RK3568. Use the verified family; B2 suffix is not confirmed here."
-    ]
+    ],
+    "ja": "RK3568 プラットフォームの参考情報。サンプルを利用する前にボード、キャリア、BSP をご確認ください。",
+    "fr": "Références pour la plateforme RK3568. Vérifiez la carte, la carte porteuse et le BSP avant d’utiliser les exemples."
   }
 }

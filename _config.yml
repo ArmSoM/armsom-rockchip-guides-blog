@@ -13,6 +13,10 @@ collections:
     output: true
   articles_de:
     output: true
+  articles_ja:
+    output: true
+  articles_fr:
+    output: true
 defaults:
   - scope:
       path: ""
@@ -42,3 +46,17 @@ defaults:
       layout: article
       lang: de
       permalink: /de/articles/:name/
+  - scope:
+      path: ""
+      type: articles_ja
+    values:
+      layout: article
+      lang: ja
+      permalink: /ja/articles/:name/
+  - scope:
+      path: ""
+      type: articles_fr
+    values:
+      layout: article
+      lang: fr
+      permalink: /fr/articles/:name/

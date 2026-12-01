@@ -9,6 +9,8 @@
   const pager = shell.querySelector('.pagination'), size = 9;
   let items = [], activePage = 1, ready = false;
   const base = new URL(form.action);
+  const searchText = value => String(value || '').normalize('NFKC').toLocaleLowerCase(shell.dataset.lang)
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe');
   function restore() {
     const params = new URLSearchParams(location.search);
     query.value = (params.get('q') || '').slice(0, 200);
@@ -34,10 +36,10 @@
   }
   function render(writeHistory = false, focus = false) {
     if (!ready) return;
-    const terms = query.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+    const terms = searchText(query.value).trim().split(/\s+/).filter(Boolean);
     const filtered = items.filter(item => {
       const alternateNames = Object.keys(productAliases).filter(alias => (item.products || []).includes(productAliases[alias]));
-      const haystack = [item.title, item.description, ui.categories[item.category], ...(item.products || []), ...alternateNames, ...(item.tags || [])].join(' ').toLocaleLowerCase();
+      const haystack = searchText([item.title, item.description, ui.categories[item.category], ...(item.products || []), ...alternateNames, ...(item.tags || [])].join(' '));
       return (!category.value || item.category === category.value) &&
         (!product.value || (item.products || []).includes(product.value)) &&
         terms.every(term => haystack.includes(term));

@@ -55,3 +55,49 @@ de:
   open: "Leitfaden lesen"
   taskNames: ["Board starten", "Peripherie verbinden", "KI-Modell bereitstellen", "Echtzeitsystem entwickeln", "Projekt migrieren"]
   taskDescriptions: ["Linux-Einrichtung, serielle Konsole und Wiederherstellung.", "Device Tree, GPIO, I2C und SPI.", "RKNN-Modelle und Inferenzabläufe.", "AMP-Architektur und Kommunikation zwischen Kernen.", "Plattformen vergleichen und Integration planen."]
+ja:
+  featured: 保存しておきたい技術ガイド
+  featuredIntro: 実践的なチュートリアルと詳しいリファレンス。
+  tasks: 何を開発しますか？
+  tasksIntro: 開発課題に合うガイドを探しましょう。
+  guide: 実践ガイド
+  reference: 技術リファレンス
+  start: 入門
+  advanced: 応用
+  practical: 実践
+  open: ガイドを読む
+  taskNames:
+  - ボードを起動
+  - 周辺機器を接続
+  - AI モデルを実行
+  - リアルタイムシステムを開発
+  - プロジェクトを移行
+  taskDescriptions:
+  - Linux の設定、シリアル接続、復旧。
+  - Device Tree、GPIO、I2C、SPI。
+  - RKNN のモデル変換と推論。
+  - AMP の構成とコア間通信。
+  - プラットフォーム比較と統合計画。
+fr:
+  featured: Guides à conserver
+  featuredIntro: Des tutoriels pratiques et des références détaillées.
+  tasks: Quel est votre projet ?
+  tasksIntro: Choisissez une tâche pour trouver les guides utiles.
+  guide: Guide pratique
+  reference: Référence technique
+  start: Premiers pas
+  advanced: Avancé
+  practical: Pratique
+  open: Lire le guide
+  taskNames:
+  - Démarrer une carte
+  - Connecter des périphériques
+  - Déployer un modèle IA
+  - Créer un système temps réel
+  - Migrer un projet
+  taskDescriptions:
+  - Installation Linux, console série et récupération.
+  - Device Tree, GPIO, I2C et SPI.
+  - Conversion de modèles RKNN et inférence.
+  - Architecture AMP et communication entre cœurs.
+  - Comparaison des plateformes et intégration.

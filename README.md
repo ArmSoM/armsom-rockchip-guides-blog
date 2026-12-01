@@ -32,8 +32,12 @@ For a detailed CM5/CM5-IO Device Tree walkthrough, see the standalone [English](
 | 简体中文 | [首页](https://blog.armsom.org/zh/) | [文章目录](https://blog.armsom.org/zh/library/) | [`_articles_zh/`](_articles_zh/) |
 | Русский | [Главная](https://blog.armsom.org/ru/) | [Каталог](https://blog.armsom.org/ru/library/) | [`_articles_ru/`](_articles_ru/) |
 | Deutsch | [Startseite](https://blog.armsom.org/de/) | [Artikelbibliothek](https://blog.armsom.org/de/library/) | [`_articles_de/`](_articles_de/) |
+| 日本語 | [ホーム](https://blog.armsom.org/ja/) | [記事一覧](https://blog.armsom.org/ja/library/) | [`_articles_ja/`](_articles_ja/) |
+| Français | [Accueil](https://blog.armsom.org/fr/) | [Bibliothèque](https://blog.armsom.org/fr/library/) | [`_articles_fr/`](_articles_fr/) |
 
-English, Chinese, and Russian cover the current article collection. German is available for a subset of articles. Shared `translation_key` values connect corresponding pages; the header links to an article's translation when it exists. Repository content may appear ahead of the published site while releases roll out.
+The site provides English, Chinese, Russian, German, Japanese and French interfaces and article collections. Japanese and French cover all 609 current topics; English, Russian and German have 607, with two older outlook articles available in Chinese, Japanese and French. Shared `translation_key` values connect corresponding pages; the header links to an article's translation when it exists. Repository content may appear ahead of the published site while releases roll out.
+
+The new Japanese and French article collections are machine-assisted translations with targeted editorial corrections, approved for publication on 2026-12-01. Their front matter records the editorial review status; further language editing is still pending. Original-language technical figures are retained where localized artwork is not available. See [the rollout and validation notes](docs/localization-ja-fr-20261201.md).
 
 ## What you will find
 
@@ -61,6 +65,8 @@ If you already have a checkout, run the last two commands from its root director
 - 中文: <http://127.0.0.1:4000/zh/>
 - Русский: <http://127.0.0.1:4000/ru/>
 - Deutsch: <http://127.0.0.1:4000/de/>
+- 日本語: <http://127.0.0.1:4000/ja/>
+- Français: <http://127.0.0.1:4000/fr/>
 
 To generate the static website without starting a server:
 
@@ -77,12 +83,14 @@ _articles/          English articles
 _articles_zh/       Chinese articles
 _articles_ru/       Russian articles
 _articles_de/       German articles
+_articles_ja/       Japanese articles
+_articles_fr/       French articles
 docs/              Standalone guides, original figures and editorial notes
 assets/            Editable SVG diagrams, styles and browser scripts
 _data/             Localized interface labels and learning paths
 _includes/         Shared template fragments
 _layouts/          Article, homepage and library layouts
-zh/ ru/ de/        Localized homepage, library and learning-path entry pages
+zh/ ru/ de/ ja/ fr/ Localized homepage, library and learning-path entry pages
 _config.yml        Jekyll collections, routes and production URL
 search-index.json  Search-index template
 sitemap.xml        Sitemap template

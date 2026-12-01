@@ -46,5 +46,29 @@
     "close": "Schließen",
     "alt": "QR-Code für den offiziellen WeChat-Kontakt von ArmSoM",
     "wa": "ArmSoM über WhatsApp kontaktieren"
+  },
+  "ja": {
+    "contact": "ArmSoM に問い合わせる",
+    "wechat": "WeChat",
+    "title": "WeChat でお問い合わせ",
+    "hint": "QR コードを読み取り、ArmSoM の技術担当者にご相談ください",
+    "services": "技術サポート・見積もり・サンプル・ODM",
+    "save": "QR コードを保存",
+    "tip": "スマートフォンでは QR コードを保存し、WeChat のスキャン画面からアルバムを選択してください。",
+    "close": "閉じる",
+    "alt": "ArmSoM 公式 WeChat お問い合わせ QR コード",
+    "wa": "WhatsApp で ArmSoM に問い合わせる"
+  },
+  "fr": {
+    "contact": "Contacter ArmSoM",
+    "wechat": "WeChat",
+    "title": "Échangez avec nous sur WeChat",
+    "hint": "Scannez le code pour contacter un conseiller technique ArmSoM",
+    "services": "Assistance technique · Devis · Échantillons · ODM",
+    "save": "Enregistrer le code QR",
+    "tip": "Sur mobile, enregistrez le code QR, puis sélectionnez-le dans votre album depuis le scanner WeChat.",
+    "close": "Fermer",
+    "alt": "Code QR du contact officiel ArmSoM sur WeChat",
+    "wa": "Contacter ArmSoM sur WhatsApp"
   }
 }
