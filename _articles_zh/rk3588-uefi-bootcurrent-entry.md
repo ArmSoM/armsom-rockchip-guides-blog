@@ -14,7 +14,7 @@ tags:
 - UEFI
 - GPT
 image: /assets/engineering-notes-20261208/rk3588-uefi-bootcurrent-entry.webp
-social_image: /assets/engineering-notes-20261208/rk3588-uefi-bootcurrent-entry-share.png
+social_image: /assets/engineering-notes-20261208/rk3588-uefi-bootcurrent-entry-share.webp
 social_image_alt: BootCurrent 指向本次启动条目，再按 GPT GUID 找到 EFI 分区
 ---
 

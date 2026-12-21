@@ -14,7 +14,7 @@ tags:
 - V4L2
 - interlaced
 image: /assets/engineering-notes-20261208/bt656-interlaced-field-order-capture.webp
-social_image: /assets/engineering-notes-20261208/bt656-interlaced-field-order-capture-share.png
+social_image: /assets/engineering-notes-20261208/bt656-interlaced-field-order-capture-share.webp
 social_image_alt: 正しい時間順とペアごとに逆転した場合の目印の水平位置
 ---
 

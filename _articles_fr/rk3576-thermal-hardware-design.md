@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p254.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p254.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,7 +56,7 @@ Utilisez l'enceinte finale, l'orientation et la température ambiante pour CPU, 
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Conception thermique RK3576: résistance thermique, conduction des PCB et charges durables · 4-1](/assets/rk3576-hardware-series-2/rk3576-en-p254.png)](/assets/rk3576-hardware-series-2/rk3576-en-p254.png)
+[![Conception thermique RK3576: résistance thermique, conduction des PCB et charges durables · 4-1](/assets/rk3576-hardware-series-2/rk3576-en-p254.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p254.webp)
 
 Original anglais · PDF 254 · 4-1
 

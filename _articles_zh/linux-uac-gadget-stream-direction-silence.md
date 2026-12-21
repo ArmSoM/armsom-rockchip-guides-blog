@@ -14,8 +14,8 @@ tags:
 - USB Audio
 - UAC
 - ALSA
-image: /assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.png
-social_image: /assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.png
+image: /assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.webp
+social_image: /assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.webp
 social_image_alt: UAC 方向以主机为准，主机播放对应设备侧接收。
 ---
 
@@ -34,7 +34,7 @@ aplay -D hw:1,0 probe-48k-stereo.wav
 arecord -D hw:1,0 -f S16_LE -r 48000 -c 2 -d 5 -t wav uac-test.wav
 ```
 
-![UAC 方向以主机为准，主机播放对应设备侧接收。](/assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.png)
+![UAC 方向以主机为准，主机播放对应设备侧接收。](/assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.webp)
 
 *UAC 方向以主机为准，主机播放对应设备侧接收。*
 

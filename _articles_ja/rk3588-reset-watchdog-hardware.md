@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p29.png
+image: /assets/rk3588-hardware-series/rk3588-en-p29.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ RK806-1/2は起動の遅れの後でRESETBを解放します;操作の間にそ�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588 リセット、 watchdog および熱保護 ・ 2-3](/assets/rk3588-hardware-series/rk3588-en-p29.png)](/assets/rk3588-hardware-series/rk3588-en-p29.png)
+[![RK3588 リセット、 watchdog および熱保護 ・ 2-3](/assets/rk3588-hardware-series/rk3588-en-p29.webp)](/assets/rk3588-hardware-series/rk3588-en-p29.webp)
 
 英語オリジナル・PDF 29・2-3
 
-[![RK3588 リセット、 watchdog および熱保護 · 2-5](/assets/rk3588-hardware-series/rk3588-en-p30.png)](/assets/rk3588-hardware-series/rk3588-en-p30.png)
+[![RK3588 リセット、 watchdog および熱保護 · 2-5](/assets/rk3588-hardware-series/rk3588-en-p30.webp)](/assets/rk3588-hardware-series/rk3588-en-p30.webp)
 
 オリジナル・PDF 30・2-5
 

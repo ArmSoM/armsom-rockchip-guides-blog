@@ -14,7 +14,7 @@ tags:
 - Radxa
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Unabhängig davon, ob Sie den offiziellen Radxa-Download oder das ArmSoM-Release-Image verwenden, sollten Datei, Quelle, Board-Typ und nachfolgende Änderungen aufgezeichnet werden. Dateinamen und -daten sind nur für die unterstützte Suche geeignet.
@@ -41,7 +41,7 @@ Ersetzen Sie board-image.img durch den tatsächlichen Dateinamen und geben Sie a
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-cm5) · [CM5 · Produktseite](https://www.armsom.org/cm5)
 - [Radxa ROCK 5B offizielle Download-Seite](https://docs.radxa.com/en/rock5/rock5b/download)

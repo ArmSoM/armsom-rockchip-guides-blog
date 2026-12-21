@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 USB ペリフェラル モードには、正しいボード ポート、データ ケーブル、コントローラーの役割、および構成されたデバイス機能の組み合わせが必要です。 ZERO 3 のさまざまなインターフェイスの使用は、特定のボード図に従って確認する必要があります。
@@ -33,7 +33,7 @@ USB ペリフェラル モードには、正しいボード ポート、デー�
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Radxa ZERO 3 シリーズ ハードウェア インターフェイス](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

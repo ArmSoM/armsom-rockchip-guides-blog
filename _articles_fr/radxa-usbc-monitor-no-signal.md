@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Lors du choix d'un écran portable pour la série ROCK ou ArmSoM, vous devez confirmer si le port de la carte peut produire de la vidéo, si l'écran peut accepter le mode correspondant et comment les deux côtés sont alimentés. Vous ne pouvez pas tirer des conclusions basées uniquement sur l’apparence de l’articulation.
@@ -33,7 +33,7 @@ Placez le port de la carte utilisé, le modèle d'écran, le câble, l'alimentat
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Interface matérielle de la série Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

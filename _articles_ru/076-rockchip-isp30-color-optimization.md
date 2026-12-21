@@ -91,7 +91,7 @@ excerpt: "Полный материал ISP30 V3.0.2: белые точки и �
 
 <!-- Source EN PDF p.10, block 15 -->
 
-![Рисунок английского исходника, PDF p.10, #15](/docs/rockchip-isp30-color-optimization/assets/en-p10-figure1.png)
+![Рисунок английского исходника, PDF p.10, #15](/docs/rockchip-isp30-color-optimization/assets/en-p10-figure1.webp)
 
 *Рисунок английского исходника, PDF p.10, #15.*
 
@@ -280,7 +280,7 @@ manualPara.cfg.wbgain = [1,1,1,1];
 
 <!-- Source EN PDF p.15, block 51 -->
 
-![Рисунок английского исходника, PDF p.15, #51](/docs/rockchip-isp30-color-optimization/assets/en-p15-figure1.png)
+![Рисунок английского исходника, PDF p.15, #51](/docs/rockchip-isp30-color-optimization/assets/en-p15-figure1.webp)
 
 *Рисунок английского исходника, PDF p.15, #51.*
 
@@ -325,7 +325,7 @@ manualPara.cfg.wbgain = [1,1,1,1];
 
 <!-- Source EN PDF p.16, block 60 -->
 
-![Рисунок английского исходника, PDF p.16, #60](/docs/rockchip-isp30-color-optimization/assets/en-p16-figure1.png)
+![Рисунок английского исходника, PDF p.16, #60](/docs/rockchip-isp30-color-optimization/assets/en-p16-figure1.webp)
 
 *Рисунок английского исходника, PDF p.16, #60.*
 
@@ -350,7 +350,7 @@ manualPara.cfg.wbgain = [1,1,1,1];
 
 <!-- Source EN PDF p.17, block 66 -->
 
-![Рисунок английского исходника, PDF p.17, #66](/docs/rockchip-isp30-color-optimization/assets/en-p17-figure1.png)
+![Рисунок английского исходника, PDF p.17, #66](/docs/rockchip-isp30-color-optimization/assets/en-p17-figure1.webp)
 
 *Рисунок английского исходника, PDF p.17, #66.*
 
@@ -402,7 +402,7 @@ y0,y1,y2,yoffset]
 
 <!-- Source EN PDF p.18, block 78 -->
 
-![Рисунок английского исходника, PDF p.18, #78](/docs/rockchip-isp30-color-optimization/assets/en-p18-figure1.png)
+![Рисунок английского исходника, PDF p.18, #78](/docs/rockchip-isp30-color-optimization/assets/en-p18-figure1.webp)
 
 *Рисунок английского исходника, PDF p.18, #78.*
 
@@ -441,7 +441,7 @@ y0,y1,y2,yoffset]
 
 <!-- Source EN PDF p.19, block 87 -->
 
-![Рисунок английского исходника, PDF p.19, #87](/docs/rockchip-isp30-color-optimization/assets/en-p19-figure1.png)
+![Рисунок английского исходника, PDF p.19, #87](/docs/rockchip-isp30-color-optimization/assets/en-p19-figure1.webp)
 
 *Рисунок английского исходника, PDF p.19, #87.*
 
@@ -463,7 +463,7 @@ y0,y1,y2,yoffset]
 
 <!-- Source EN PDF p.20, block 91 -->
 
-![Рисунок английского исходника, PDF p.20, #91](/docs/rockchip-isp30-color-optimization/assets/en-p20-figure1.png)
+![Рисунок английского исходника, PDF p.20, #91](/docs/rockchip-isp30-color-optimization/assets/en-p20-figure1.webp)
 
 *Рисунок английского исходника, PDF p.20, #91.*
 
@@ -519,7 +519,7 @@ y0,y1,y2,yoffset]
 
 <!-- Source EN PDF p.22, block 101 -->
 
-![Рисунок английского исходника, PDF p.22, #101](/docs/rockchip-isp30-color-optimization/assets/en-p22-figure1.png)
+![Рисунок английского исходника, PDF p.22, #101](/docs/rockchip-isp30-color-optimization/assets/en-p22-figure1.webp)
 
 *Рисунок английского исходника, PDF p.22, #101.*
 
@@ -654,7 +654,7 @@ y0,y1,y2,yoffset]
 
 <!-- Source EN PDF p.26, block 126 -->
 
-![Рисунок английского исходника, PDF p.26, #126](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure1.png)
+![Рисунок английского исходника, PDF p.26, #126](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure1.webp)
 
 *Рисунок английского исходника, PDF p.26, #126.*
 
@@ -664,7 +664,7 @@ Prob_i = probLV_i * probDis_i * probWP_i
 
 <!-- Source EN PDF p.26, block 127 -->
 
-![Рисунок английского исходника, PDF p.26, #127](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure2.png)
+![Рисунок английского исходника, PDF p.26, #127](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure2.webp)
 
 *Рисунок английского исходника, PDF p.26, #127.*
 
@@ -682,7 +682,7 @@ probDis_i
 
 <!-- Source EN PDF p.26, block 130 -->
 
-![Рисунок английского исходника, PDF p.26, #130](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure3.png)
+![Рисунок английского исходника, PDF p.26, #130](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure3.webp)
 
 *Рисунок английского исходника, PDF p.26, #130.*
 
@@ -699,7 +699,7 @@ probDis_i
 
 <!-- Source EN PDF p.26, block 133 -->
 
-![Рисунок английского исходника, PDF p.26, #133](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure4.png)
+![Рисунок английского исходника, PDF p.26, #133](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure4.webp)
 
 *Рисунок английского исходника, PDF p.26, #133.*
 
@@ -725,7 +725,7 @@ probLV_i
 
 <!-- Source EN PDF p.27, block 138 -->
 
-![Рисунок английского исходника, PDF p.27, #138](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure1.png)
+![Рисунок английского исходника, PDF p.27, #138](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure1.webp)
 
 *Рисунок английского исходника, PDF p.27, #138.*
 
@@ -743,7 +743,7 @@ probLV_i
 
 <!-- Source EN PDF p.27, block 141 -->
 
-![Рисунок английского исходника, PDF p.27, #141](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure2.png)
+![Рисунок английского исходника, PDF p.27, #141](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure2.webp)
 
 *Рисунок английского исходника, PDF p.27, #141.*
 
@@ -788,7 +788,7 @@ probWP_i
 
 <!-- Source EN PDF p.28, block 149 -->
 
-![Рисунок английского исходника, PDF p.28, #149](/docs/rockchip-isp30-color-optimization/assets/en-p28-figure1.png)
+![Рисунок английского исходника, PDF p.28, #149](/docs/rockchip-isp30-color-optimization/assets/en-p28-figure1.webp)
 
 *Рисунок английского исходника, PDF p.28, #149.*
 
@@ -859,7 +859,7 @@ probWP_i
 
 <!-- Source EN PDF p.31, block 161 -->
 
-![Рисунок английского исходника, PDF p.31, #161](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure1.png)
+![Рисунок английского исходника, PDF p.31, #161](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure1.webp)
 
 *Рисунок английского исходника, PDF p.31, #161.*
 
@@ -873,7 +873,7 @@ probWP_i
 
 <!-- Source EN PDF p.31, block 164 -->
 
-![Рисунок английского исходника, PDF p.31, #164](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure2.png)
+![Рисунок английского исходника, PDF p.31, #164](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure2.webp)
 
 *Рисунок английского исходника, PDF p.31, #164.*
 
@@ -883,7 +883,7 @@ probWP_i
 
 <!-- Source EN PDF p.32, block 166 -->
 
-![Рисунок английского исходника, PDF p.32, #166](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure1.png)
+![Рисунок английского исходника, PDF p.32, #166](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure1.webp)
 
 *Рисунок английского исходника, PDF p.32, #166.*
 
@@ -893,7 +893,7 @@ probWP_i
 
 <!-- Source EN PDF p.32, block 168 -->
 
-![Рисунок английского исходника, PDF p.32, #168](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure2.png)
+![Рисунок английского исходника, PDF p.32, #168](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure2.webp)
 
 *Рисунок английского исходника, PDF p.32, #168.*
 
@@ -903,7 +903,7 @@ probWP_i
 
 <!-- Source EN PDF p.33, block 170 -->
 
-![Рисунок английского исходника, PDF p.33, #170](/docs/rockchip-isp30-color-optimization/assets/en-p33-figure1.png)
+![Рисунок английского исходника, PDF p.33, #170](/docs/rockchip-isp30-color-optimization/assets/en-p33-figure1.webp)
 
 *Рисунок английского исходника, PDF p.33, #170.*
 
@@ -1132,7 +1132,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.38, block 231 -->
 
-![Рисунок английского исходника, PDF p.38, #231](/docs/rockchip-isp30-color-optimization/assets/en-p38-figure1.png)
+![Рисунок английского исходника, PDF p.38, #231](/docs/rockchip-isp30-color-optimization/assets/en-p38-figure1.webp)
 
 *Рисунок английского исходника, PDF p.38, #231.*
 
@@ -1146,7 +1146,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.39, block 234 -->
 
-![Рисунок английского исходника, PDF p.39, #234](/docs/rockchip-isp30-color-optimization/assets/en-p39-figure1.png)
+![Рисунок английского исходника, PDF p.39, #234](/docs/rockchip-isp30-color-optimization/assets/en-p39-figure1.webp)
 
 *Рисунок английского исходника, PDF p.39, #234.*
 
@@ -1156,13 +1156,13 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.39, block 236 -->
 
-![Рисунок английского исходника, PDF p.39, #236](/assets/localized/figures/en/014c46032e77018a6696.png)
+![Рисунок английского исходника, PDF p.39, #236](/assets/localized/figures/en/014c46032e77018a6696.webp)
 
 *Рисунок английского исходника, PDF p.39, #236.*
 
 <!-- Source EN PDF p.40, block 237 -->
 
-![Рисунок английского исходника, PDF p.40, #237](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure1.png)
+![Рисунок английского исходника, PDF p.40, #237](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure1.webp)
 
 *Рисунок английского исходника, PDF p.40, #237.*
 
@@ -1180,7 +1180,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.40, block 241 -->
 
-![Рисунок английского исходника, PDF p.40, #241](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure2.png)
+![Рисунок английского исходника, PDF p.40, #241](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure2.webp)
 
 *Рисунок английского исходника, PDF p.40, #241.*
 
@@ -1190,7 +1190,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.41, block 243 -->
 
-![Рисунок английского исходника, PDF p.41, #243](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure1.png)
+![Рисунок английского исходника, PDF p.41, #243](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure1.webp)
 
 *Рисунок английского исходника, PDF p.41, #243.*
 
@@ -1200,13 +1200,13 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.41, block 245 -->
 
-![Рисунок английского исходника, PDF p.41, #245](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure2.png)
+![Рисунок английского исходника, PDF p.41, #245](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure2.webp)
 
 *Рисунок английского исходника, PDF p.41, #245.*
 
 <!-- Source EN PDF p.42, block 246 -->
 
-![Рисунок английского исходника, PDF p.42, #246](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure1.png)
+![Рисунок английского исходника, PDF p.42, #246](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure1.webp)
 
 *Рисунок английского исходника, PDF p.42, #246.*
 
@@ -1228,7 +1228,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.42, block 251 -->
 
-![Рисунок английского исходника, PDF p.42, #251](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure2.png)
+![Рисунок английского исходника, PDF p.42, #251](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure2.webp)
 
 *Рисунок английского исходника, PDF p.42, #251.*
 
@@ -1242,7 +1242,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.43, block 254 -->
 
-![Рисунок английского исходника, PDF p.43, #254](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure1.png)
+![Рисунок английского исходника, PDF p.43, #254](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure1.webp)
 
 *Рисунок английского исходника, PDF p.43, #254.*
 
@@ -1252,7 +1252,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.43, block 256 -->
 
-![Рисунок английского исходника, PDF p.43, #256](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure2.png)
+![Рисунок английского исходника, PDF p.43, #256](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure2.webp)
 
 *Рисунок английского исходника, PDF p.43, #256.*
 
@@ -1266,13 +1266,13 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.44, block 259 -->
 
-![Рисунок английского исходника, PDF p.44, #259](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure1.png)
+![Рисунок английского исходника, PDF p.44, #259](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure1.webp)
 
 *Рисунок английского исходника, PDF p.44, #259.*
 
 <!-- Source EN PDF p.44, block 260 -->
 
-![Рисунок английского исходника, PDF p.44, #260](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure2.png)
+![Рисунок английского исходника, PDF p.44, #260](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure2.webp)
 
 *Рисунок английского исходника, PDF p.44, #260.*
 
@@ -1330,7 +1330,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.45, block 269 -->
 
-![Рисунок английского исходника, PDF p.45, #269](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure1.png)
+![Рисунок английского исходника, PDF p.45, #269](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure1.webp)
 
 *Рисунок английского исходника, PDF p.45, #269.*
 
@@ -1340,7 +1340,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.45, block 271 -->
 
-![Рисунок английского исходника, PDF p.45, #271](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure2.png)
+![Рисунок английского исходника, PDF p.45, #271](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure2.webp)
 
 *Рисунок английского исходника, PDF p.45, #271.*
 
@@ -1370,7 +1370,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.46, block 278 -->
 
-![Рисунок английского исходника, PDF p.46, #278](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure1.png)
+![Рисунок английского исходника, PDF p.46, #278](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure1.webp)
 
 *Рисунок английского исходника, PDF p.46, #278.*
 
@@ -1380,7 +1380,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.46, block 280 -->
 
-![Рисунок английского исходника, PDF p.46, #280](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure2.png)
+![Рисунок английского исходника, PDF p.46, #280](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure2.webp)
 
 *Рисунок английского исходника, PDF p.46, #280.*
 
@@ -1406,7 +1406,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.47, block 286 -->
 
-![Рисунок английского исходника, PDF p.47, #286](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure1.png)
+![Рисунок английского исходника, PDF p.47, #286](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure1.webp)
 
 *Рисунок английского исходника, PDF p.47, #286.*
 
@@ -1420,7 +1420,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.47, block 289 -->
 
-![Рисунок английского исходника, PDF p.47, #289](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure2.png)
+![Рисунок английского исходника, PDF p.47, #289](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure2.webp)
 
 *Рисунок английского исходника, PDF p.47, #289.*
 
@@ -1430,7 +1430,7 @@ CWF:
 
 <!-- Source EN PDF p.48, block 291 -->
 
-![Рисунок английского исходника, PDF p.48, #291](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure1.png)
+![Рисунок английского исходника, PDF p.48, #291](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure1.webp)
 
 *Рисунок английского исходника, PDF p.48, #291.*
 
@@ -1440,7 +1440,7 @@ D50
 
 <!-- Source EN PDF p.48, block 293 -->
 
-![Рисунок английского исходника, PDF p.48, #293](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure2.png)
+![Рисунок английского исходника, PDF p.48, #293](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure2.webp)
 
 *Рисунок английского исходника, PDF p.48, #293.*
 
@@ -1450,7 +1450,7 @@ D65
 
 <!-- Source EN PDF p.49, block 295 -->
 
-![Рисунок английского исходника, PDF p.49, #295](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure1.png)
+![Рисунок английского исходника, PDF p.49, #295](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure1.webp)
 
 *Рисунок английского исходника, PDF p.49, #295.*
 
@@ -1460,7 +1460,7 @@ D75
 
 <!-- Source EN PDF p.49, block 297 -->
 
-![Рисунок английского исходника, PDF p.49, #297](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure2.png)
+![Рисунок английского исходника, PDF p.49, #297](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure2.webp)
 
 *Рисунок английского исходника, PDF p.49, #297.*
 
@@ -1470,7 +1470,7 @@ HZ
 
 <!-- Source EN PDF p.50, block 299 -->
 
-![Рисунок английского исходника, PDF p.50, #299](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure1.png)
+![Рисунок английского исходника, PDF p.50, #299](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure1.webp)
 
 *Рисунок английского исходника, PDF p.50, #299.*
 
@@ -1480,7 +1480,7 @@ TL84
 
 <!-- Source EN PDF p.50, block 301 -->
 
-![Рисунок английского исходника, PDF p.50, #301](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure2.png)
+![Рисунок английского исходника, PDF p.50, #301](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure2.webp)
 
 *Рисунок английского исходника, PDF p.50, #301.*
 
@@ -1514,7 +1514,7 @@ TL84
 
 <!-- Source EN PDF p.51, block 309 -->
 
-![Рисунок английского исходника, PDF p.51, #309](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure1.png)
+![Рисунок английского исходника, PDF p.51, #309](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure1.webp)
 
 *Рисунок английского исходника, PDF p.51, #309.*
 
@@ -1558,7 +1558,7 @@ processing awb_gain_algo — итоговый wbgain на выходе моду�
 
 <!-- Source EN PDF p.51, block 317 -->
 
-![Рисунок английского исходника, PDF p.51, #317](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure2.png)
+![Рисунок английского исходника, PDF p.51, #317](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure2.webp)
 
 *Рисунок английского исходника, PDF p.51, #317.*
 
@@ -1633,7 +1633,7 @@ runInterval — интервал выполнения в кадрах.
 
 <!-- Source EN PDF p.52, block 332 -->
 
-![Рисунок английского исходника, PDF p.52, #332](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure1.png)
+![Рисунок английского исходника, PDF p.52, #332](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure1.webp)
 
 *Рисунок английского исходника, PDF p.52, #332.*
 
@@ -1709,7 +1709,7 @@ type0: gain ==> stategy_result.gain ==> wbGainType1+wbGainType3 ==> wbgain_s1 ==
 
 <!-- Source EN PDF p.52, block 336 -->
 
-![Рисунок английского исходника, PDF p.52, #336](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure2.png)
+![Рисунок английского исходника, PDF p.52, #336](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure2.webp)
 
 *Рисунок английского исходника, PDF p.52, #336.*
 
@@ -1814,7 +1814,7 @@ type0: gain ==> stategy_result.gain ==> wbGainType1+wbGainType3 ==> wbgain_s1 ==
 
 <!-- Source EN PDF p.54, block 357 -->
 
-![Рисунок английского исходника, PDF p.54, #357](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure1.png)
+![Рисунок английского исходника, PDF p.54, #357](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure1.webp)
 
 *Рисунок английского исходника, PDF p.54, #357.*
 
@@ -1836,7 +1836,7 @@ type0: gain ==> stategy_result.gain ==> wbGainType1+wbGainType3 ==> wbgain_s1 ==
 
 <!-- Source EN PDF p.54, block 362 -->
 
-![Рисунок английского исходника, PDF p.54, #362](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure2.png)
+![Рисунок английского исходника, PDF p.54, #362](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure2.webp)
 
 *Рисунок английского исходника, PDF p.54, #362.*
 
@@ -1846,7 +1846,7 @@ type0: gain ==> stategy_result.gain ==> wbGainType1+wbGainType3 ==> wbgain_s1 ==
 
 <!-- Source EN PDF p.55, block 364 -->
 
-![Рисунок английского исходника, PDF p.55, #364](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure1.png)
+![Рисунок английского исходника, PDF p.55, #364](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure1.webp)
 
 *Рисунок английского исходника, PDF p.55, #364.*
 
@@ -1856,7 +1856,7 @@ type0: gain ==> stategy_result.gain ==> wbGainType1+wbGainType3 ==> wbgain_s1 ==
 
 <!-- Source EN PDF p.55, block 366 -->
 
-![Рисунок английского исходника, PDF p.55, #366](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure2.png)
+![Рисунок английского исходника, PDF p.55, #366](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure2.webp)
 
 *Рисунок английского исходника, PDF p.55, #366.*
 
@@ -1886,7 +1886,7 @@ AWB Simulaton также показывает R G B и Y точки. Сравн�
 
 <!-- Source EN PDF p.56, block 373 -->
 
-![Рисунок английского исходника, PDF p.56, #373](/docs/rockchip-isp30-color-optimization/assets/en-p56-figure1.png)
+![Рисунок английского исходника, PDF p.56, #373](/docs/rockchip-isp30-color-optimization/assets/en-p56-figure1.webp)
 
 *Рисунок английского исходника, PDF p.56, #373.*
 
@@ -1904,7 +1904,7 @@ AWB Simulaton также показывает R G B и Y точки. Сравн�
 
 <!-- Source EN PDF p.57, block 377 -->
 
-![Рисунок английского исходника, PDF p.57, #377](/docs/rockchip-isp30-color-optimization/assets/en-p57-figure1.png)
+![Рисунок английского исходника, PDF p.57, #377](/docs/rockchip-isp30-color-optimization/assets/en-p57-figure1.webp)
 
 *Рисунок английского исходника, PDF p.57, #377.*
 
@@ -1946,7 +1946,7 @@ AWB Simulaton также показывает R G B и Y точки. Сравн�
 
 <!-- Source EN PDF p.58, block 388 -->
 
-![Рисунок английского исходника, PDF p.58, #388](/docs/rockchip-isp30-color-optimization/assets/en-p58-figure1.png)
+![Рисунок английского исходника, PDF p.58, #388](/docs/rockchip-isp30-color-optimization/assets/en-p58-figure1.webp)
 
 *Рисунок английского исходника, PDF p.58, #388.*
 
@@ -1956,7 +1956,7 @@ AWB Simulaton также показывает R G B и Y точки. Сравн�
 
 <!-- Source EN PDF p.59, block 390 -->
 
-![Рисунок английского исходника, PDF p.59, #390](/docs/rockchip-isp30-color-optimization/assets/en-p59-figure1.png)
+![Рисунок английского исходника, PDF p.59, #390](/docs/rockchip-isp30-color-optimization/assets/en-p59-figure1.webp)
 
 *Рисунок английского исходника, PDF p.59, #390.*
 
@@ -2038,7 +2038,7 @@ b. В AWB Simulator проверьте, превышает ли distance соо�
 
 <!-- Source EN PDF p.60, block 399 -->
 
-![Рисунок английского исходника, PDF p.60, #399](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure1.png)
+![Рисунок английского исходника, PDF p.60, #399](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure1.webp)
 
 *Рисунок английского исходника, PDF p.60, #399.*
 
@@ -2048,7 +2048,7 @@ b. В AWB Simulator проверьте, превышает ли distance соо�
 
 <!-- Source EN PDF p.60, block 401 -->
 
-![Рисунок английского исходника, PDF p.60, #401](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure2.png)
+![Рисунок английского исходника, PDF p.60, #401](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure2.webp)
 
 *Рисунок английского исходника, PDF p.60, #401.*
 
@@ -2074,7 +2074,7 @@ b. В AWB Simulator проверьте, превышает ли distance соо�
 
 <!-- Source EN PDF p.60, block 407 -->
 
-![Рисунок английского исходника, PDF p.60, #407](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure3.png)
+![Рисунок английского исходника, PDF p.60, #407](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure3.webp)
 
 *Рисунок английского исходника, PDF p.60, #407.*
 
@@ -2094,7 +2094,7 @@ b. В AWB Simulator проверьте, превышает ли distance соо�
 
 <!-- Source EN PDF p.61, block 410 -->
 
-![Рисунок английского исходника, PDF p.61, #410](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure1.png)
+![Рисунок английского исходника, PDF p.61, #410](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure1.webp)
 
 *Рисунок английского исходника, PDF p.61, #410.*
 
@@ -2104,7 +2104,7 @@ b. В AWB Simulator проверьте, превышает ли distance соо�
 
 <!-- Source EN PDF p.61, block 412 -->
 
-![Рисунок английского исходника, PDF p.61, #412](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure2.png)
+![Рисунок английского исходника, PDF p.61, #412](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure2.webp)
 
 *Рисунок английского исходника, PDF p.61, #412.*
 
@@ -2118,7 +2118,7 @@ b. В AWB Simulator проверьте, превышает ли distance соо�
 
 <!-- Source EN PDF p.61, block 415 -->
 
-![Рисунок английского исходника, PDF p.61, #415](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure3.png)
+![Рисунок английского исходника, PDF p.61, #415](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure3.webp)
 
 *Рисунок английского исходника, PDF p.61, #415.*
 
@@ -2193,7 +2193,7 @@ Line 7253: [00:02:59.945211][ACCM]:XCAM DEBUG rk_aiq_accm_algo.cpp:56: wbGain:1.
 
 <!-- Source EN PDF p.62, block 422 -->
 
-![Рисунок английского исходника, PDF p.62, #422](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure1.png)
+![Рисунок английского исходника, PDF p.62, #422](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure1.webp)
 
 *Рисунок английского исходника, PDF p.62, #422.*
 
@@ -2207,7 +2207,7 @@ Line 7253: [00:02:59.945211][ACCM]:XCAM DEBUG rk_aiq_accm_algo.cpp:56: wbGain:1.
 
 <!-- Source EN PDF p.62, block 424 -->
 
-![Рисунок английского исходника, PDF p.62, #424](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure2.png)
+![Рисунок английского исходника, PDF p.62, #424](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure2.webp)
 
 *Рисунок английского исходника, PDF p.62, #424.*
 
@@ -2265,7 +2265,7 @@ Line 7253: [00:02:59.945211][ACCM]:XCAM DEBUG rk_aiq_accm_algo.cpp:56: wbGain:1.
 
 <!-- Source EN PDF p.63, block 435 -->
 
-![Рисунок английского исходника, PDF p.63, #435](/docs/rockchip-isp30-color-optimization/assets/en-p63-figure1.png)
+![Рисунок английского исходника, PDF p.63, #435](/docs/rockchip-isp30-color-optimization/assets/en-p63-figure1.webp)
 
 *Рисунок английского исходника, PDF p.63, #435.*
 
@@ -2314,7 +2314,7 @@ Line 7253: [00:02:59.945211][ACCM]:XCAM DEBUG rk_aiq_accm_algo.cpp:56: wbGain:1.
 
 Модуль CCM использует два способа: (1) выбирает параметры CCM источника с минимальным евклидовым расстоянием между стандартным усилением баланса белого и статистическим значением; (2) взвешивает матрицы CCM вероятностями расстояния между стандартным и статистическим усилениями каждого источника. Вероятность расстояния prob вычисляется следующим образом:
 
-![Векторные формулы вероятности расстояния](/docs/rockchip-isp30-color-optimization/assets/en-p64-vector-formulas.png)
+![Векторные формулы вероятности расстояния](/docs/rockchip-isp30-color-optimization/assets/en-p64-vector-formulas.webp)
 
 ```text
 dist = sqrt((Rgain-awbGain[0])^2 * wr + (Bgain-awbGain[1])^2 * wb)
@@ -2475,7 +2475,7 @@ prob = exp(-dist^2 / sigma^2)
 
 <!-- Source EN PDF p.67, block 479 -->
 
-![Рисунок английского исходника, PDF p.67, #479](/docs/rockchip-isp30-color-optimization/assets/en-p67-figure1.png)
+![Рисунок английского исходника, PDF p.67, #479](/docs/rockchip-isp30-color-optimization/assets/en-p67-figure1.webp)
 
 *Рисунок английского исходника, PDF p.67, #479.*
 
@@ -2517,7 +2517,7 @@ prob = exp(-dist^2 / sigma^2)
 
 <!-- Source EN PDF p.68, block 489 -->
 
-![Рисунок английского исходника, PDF p.68, #489](/docs/rockchip-isp30-color-optimization/assets/en-p68-figure1.png)
+![Рисунок английского исходника, PDF p.68, #489](/docs/rockchip-isp30-color-optimization/assets/en-p68-figure1.webp)
 
 *Рисунок английского исходника, PDF p.68, #489.*
 
@@ -2682,13 +2682,13 @@ b. В противном случае оригинал относит это к 
 
 <!-- Source EN PDF p.70, block 526 -->
 
-![Рисунок английского исходника, PDF p.70, #526](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure1.png)
+![Рисунок английского исходника, PDF p.70, #526](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure1.webp)
 
 *Рисунок английского исходника, PDF p.70, #526.*
 
 <!-- Source EN PDF p.70, block 527 -->
 
-![Рисунок английского исходника, PDF p.70, #527](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure2.png)
+![Рисунок английского исходника, PDF p.70, #527](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure2.webp)
 
 *Рисунок английского исходника, PDF p.70, #527.*
 
@@ -2726,13 +2726,13 @@ b. В противном случае оригинал относит это к 
 
 <!-- Source EN PDF p.71, block 536 -->
 
-![Рисунок английского исходника, PDF p.71, #536](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure1.png)
+![Рисунок английского исходника, PDF p.71, #536](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure1.webp)
 
 *Рисунок английского исходника, PDF p.71, #536.*
 
 <!-- Source EN PDF p.71, block 537 -->
 
-![Рисунок английского исходника, PDF p.71, #537](/assets/localized/figures/en/74d049e6f97d86f85725.png)
+![Рисунок английского исходника, PDF p.71, #537](/assets/localized/figures/en/74d049e6f97d86f85725.webp)
 
 *Рисунок английского исходника, PDF p.71, #537.*
 
@@ -2742,7 +2742,7 @@ b. В противном случае оригинал относит это к 
 
 <!-- Source EN PDF p.71, block 539 -->
 
-![Рисунок английского исходника, PDF p.71, #539](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure3.png)
+![Рисунок английского исходника, PDF p.71, #539](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure3.webp)
 
 *Рисунок английского исходника, PDF p.71, #539.*
 
@@ -2756,7 +2756,7 @@ RGB зелёного RK равны 64 85 90, целевые — 65 86 69. Сле
 
 <!-- Source EN PDF p.72, block 542 -->
 
-![Рисунок английского исходника, PDF p.72, #542](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure1.png)
+![Рисунок английского исходника, PDF p.72, #542](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure1.webp)
 
 *Рисунок английского исходника, PDF p.72, #542.*
 
@@ -2805,7 +2805,7 @@ RGB зелёного RK равны 64 85 90, целевые — 65 86 69. Сле
 
 <!-- Source EN PDF p.72, block 547 -->
 
-![Рисунок английского исходника, PDF p.72, #547](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure2.png)
+![Рисунок английского исходника, PDF p.72, #547](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure2.webp)
 
 *Рисунок английского исходника, PDF p.72, #547.*
 
@@ -2819,7 +2819,7 @@ RGB зелёного RK равны 64 85 90, целевые — 65 86 69. Сле
 
 <!-- Source EN PDF p.72, block 549 -->
 
-![Рисунок английского исходника, PDF p.72, #549](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure3.png)
+![Рисунок английского исходника, PDF p.72, #549](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure3.webp)
 
 *Рисунок английского исходника, PDF p.72, #549.*
 
@@ -2833,7 +2833,7 @@ a_i1 + a_i2 + a_i3 = 1
 
 <!-- Source EN PDF p.72, block 551 -->
 
-![Рисунок английского исходника, PDF p.72, #551](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure4.png)
+![Рисунок английского исходника, PDF p.72, #551](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure4.webp)
 
 *Рисунок английского исходника, PDF p.72, #551.*
 
@@ -2847,7 +2847,7 @@ a_ii >= 1
 
 <!-- Source EN PDF p.72, block 553 -->
 
-![Рисунок английского исходника, PDF p.72, #553](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure5.png)
+![Рисунок английского исходника, PDF p.72, #553](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure5.webp)
 
 *Рисунок английского исходника, PDF p.72, #553.*
 
@@ -2857,7 +2857,7 @@ a13
 
 <!-- Source EN PDF p.72, block 554 -->
 
-![Рисунок английского исходника, PDF p.72, #554](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure6.png)
+![Рисунок английского исходника, PDF p.72, #554](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure6.webp)
 
 *Рисунок английского исходника, PDF p.72, #554.*
 
@@ -2871,7 +2871,7 @@ a31
 
 <!-- Source EN PDF p.73, block 556 -->
 
-![Рисунок английского исходника, PDF p.73, #556](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure1.png)
+![Рисунок английского исходника, PDF p.73, #556](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure1.webp)
 
 *Рисунок английского исходника, PDF p.73, #556.*
 
@@ -2885,7 +2885,7 @@ a21
 
 <!-- Source EN PDF p.73, block 558 -->
 
-![Рисунок английского исходника, PDF p.73, #558](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure2.png)
+![Рисунок английского исходника, PDF p.73, #558](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure2.webp)
 
 *Рисунок английского исходника, PDF p.73, #558.*
 
@@ -2899,7 +2899,7 @@ a23
 
 <!-- Source EN PDF p.73, block 561 -->
 
-![Рисунок английского исходника, PDF p.73, #561](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure3.png)
+![Рисунок английского исходника, PDF p.73, #561](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure3.webp)
 
 *Рисунок английского исходника, PDF p.73, #561.*
 
@@ -2909,7 +2909,7 @@ a13
 
 <!-- Source EN PDF p.73, block 562 -->
 
-![Рисунок английского исходника, PDF p.73, #562](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure4.png)
+![Рисунок английского исходника, PDF p.73, #562](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure4.webp)
 
 *Рисунок английского исходника, PDF p.73, #562.*
 
@@ -2919,7 +2919,7 @@ a31
 
 <!-- Source EN PDF p.73, block 563 -->
 
-![Рисунок английского исходника, PDF p.73, #563](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure5.png)
+![Рисунок английского исходника, PDF p.73, #563](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure5.webp)
 
 *Рисунок английского исходника, PDF p.73, #563.*
 
@@ -2929,7 +2929,7 @@ a13
 
 <!-- Source EN PDF p.73, block 564 -->
 
-![Рисунок английского исходника, PDF p.73, #564](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure6.png)
+![Рисунок английского исходника, PDF p.73, #564](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure6.webp)
 
 *Рисунок английского исходника, PDF p.73, #564.*
 
@@ -2943,7 +2943,7 @@ a31
 
 <!-- Source EN PDF p.73, block 566 -->
 
-![Рисунок английского исходника, PDF p.73, #566](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure7.png)
+![Рисунок английского исходника, PDF p.73, #566](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure7.webp)
 
 *Рисунок английского исходника, PDF p.73, #566.*
 
@@ -2953,7 +2953,7 @@ a23
 
 <!-- Source EN PDF p.73, block 567 -->
 
-![Рисунок английского исходника, PDF p.73, #567](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure8.png)
+![Рисунок английского исходника, PDF p.73, #567](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure8.webp)
 
 *Рисунок английского исходника, PDF p.73, #567.*
 
@@ -2967,7 +2967,7 @@ a21
 
 <!-- Source EN PDF p.73, block 569 -->
 
-![Рисунок английского исходника, PDF p.73, #569](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure9.png)
+![Рисунок английского исходника, PDF p.73, #569](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure9.webp)
 
 *Рисунок английского исходника, PDF p.73, #569.*
 
@@ -2977,7 +2977,7 @@ a23
 
 <!-- Source EN PDF p.73, block 570 -->
 
-![Рисунок английского исходника, PDF p.73, #570](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure10.png)
+![Рисунок английского исходника, PDF p.73, #570](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure10.webp)
 
 *Рисунок английского исходника, PDF p.73, #570.*
 
@@ -2987,7 +2987,7 @@ a21
 
 <!-- Source EN PDF p.73, block 572 -->
 
-![Рисунок английского исходника, PDF p.73, #572](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure11.png)
+![Рисунок английского исходника, PDF p.73, #572](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure11.webp)
 
 *Рисунок английского исходника, PDF p.73, #572.*
 
@@ -2997,7 +2997,7 @@ a13
 
 <!-- Source EN PDF p.73, block 573 -->
 
-![Рисунок английского исходника, PDF p.73, #573](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure12.png)
+![Рисунок английского исходника, PDF p.73, #573](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure12.webp)
 
 *Рисунок английского исходника, PDF p.73, #573.*
 
@@ -3007,7 +3007,7 @@ a11
 
 <!-- Source EN PDF p.73, block 574 -->
 
-![Рисунок английского исходника, PDF p.73, #574](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure13.png)
+![Рисунок английского исходника, PDF p.73, #574](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure13.webp)
 
 *Рисунок английского исходника, PDF p.73, #574.*
 
@@ -3021,7 +3021,7 @@ a12
 
 <!-- Source EN PDF p.73, block 576 -->
 
-![Рисунок английского исходника, PDF p.73, #576](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure14.png)
+![Рисунок английского исходника, PDF p.73, #576](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure14.webp)
 
 *Рисунок английского исходника, PDF p.73, #576.*
 
@@ -3031,7 +3031,7 @@ a33
 
 <!-- Source EN PDF p.73, block 577 -->
 
-![Рисунок английского исходника, PDF p.73, #577](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure15.png)
+![Рисунок английского исходника, PDF p.73, #577](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure15.webp)
 
 *Рисунок английского исходника, PDF p.73, #577.*
 
@@ -3041,7 +3041,7 @@ a31
 
 <!-- Source EN PDF p.73, block 578 -->
 
-![Рисунок английского исходника, PDF p.73, #578](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure16.png)
+![Рисунок английского исходника, PDF p.73, #578](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure16.webp)
 
 *Рисунок английского исходника, PDF p.73, #578.*
 
@@ -3051,7 +3051,7 @@ a32
 
 <!-- Source EN PDF p.73, block 580 -->
 
-![Рисунок английского исходника, PDF p.73, #580](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure17.png)
+![Рисунок английского исходника, PDF p.73, #580](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure17.webp)
 
 *Рисунок английского исходника, PDF p.73, #580.*
 
@@ -3061,7 +3061,7 @@ a21
 
 <!-- Source EN PDF p.73, block 581 -->
 
-![Рисунок английского исходника, PDF p.73, #581](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure18.png)
+![Рисунок английского исходника, PDF p.73, #581](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure18.webp)
 
 *Рисунок английского исходника, PDF p.73, #581.*
 
@@ -3079,7 +3079,7 @@ a22
 
 <!-- Source EN PDF p.73, block 584 -->
 
-![Рисунок английского исходника, PDF p.73, #584](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure19.png)
+![Рисунок английского исходника, PDF p.73, #584](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure19.webp)
 
 *Рисунок английского исходника, PDF p.73, #584.*
 
@@ -3089,7 +3089,7 @@ a22
 
 <!-- Source EN PDF p.73, block 585 -->
 
-![Рисунок английского исходника, PDF p.73, #585](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure20.png)
+![Рисунок английского исходника, PDF p.73, #585](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure20.webp)
 
 *Рисунок английского исходника, PDF p.73, #585.*
 
@@ -3099,7 +3099,7 @@ a23
 
 <!-- Source EN PDF p.73, block 586 -->
 
-![Рисунок английского исходника, PDF p.73, #586](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure21.png)
+![Рисунок английского исходника, PDF p.73, #586](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure21.webp)
 
 *Рисунок английского исходника, PDF p.73, #586.*
 
@@ -3109,7 +3109,7 @@ a21
 
 <!-- Source EN PDF p.73, block 587 -->
 
-![Рисунок английского исходника, PDF p.73, #587](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure22.png)
+![Рисунок английского исходника, PDF p.73, #587](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure22.webp)
 
 *Рисунок английского исходника, PDF p.73, #587.*
 
@@ -3119,7 +3119,7 @@ a31
 
 <!-- Source EN PDF p.73, block 588 -->
 
-![Рисунок английского исходника, PDF p.73, #588](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure23.png)
+![Рисунок английского исходника, PDF p.73, #588](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure23.webp)
 
 *Рисунок английского исходника, PDF p.73, #588.*
 
@@ -3129,7 +3129,7 @@ a32
 
 <!-- Source EN PDF p.73, block 589 -->
 
-![Рисунок английского исходника, PDF p.73, #589](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure24.png)
+![Рисунок английского исходника, PDF p.73, #589](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure24.webp)
 
 *Рисунок английского исходника, PDF p.73, #589.*
 
@@ -3147,7 +3147,7 @@ a33
 
 <!-- Source EN PDF p.73, block 593 -->
 
-![Рисунок английского исходника, PDF p.73, #593](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure25.png)
+![Рисунок английского исходника, PDF p.73, #593](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure25.webp)
 
 *Рисунок английского исходника, PDF p.73, #593.*
 
@@ -3157,7 +3157,7 @@ a33
 
 <!-- Source EN PDF p.74, block 595 -->
 
-![Рисунок английского исходника, PDF p.74, #595](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure1.png)
+![Рисунок английского исходника, PDF p.74, #595](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure1.webp)
 
 *Рисунок английского исходника, PDF p.74, #595.*
 
@@ -3167,7 +3167,7 @@ a33
 
 <!-- Source EN PDF p.74, block 597 -->
 
-![Рисунок английского исходника, PDF p.74, #597](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure2.png)
+![Рисунок английского исходника, PDF p.74, #597](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure2.webp)
 
 *Рисунок английского исходника, PDF p.74, #597.*
 
@@ -3181,7 +3181,7 @@ G' = a21*R + a22*G + a23*B
 
 <!-- Source EN PDF p.74, block 599 -->
 
-![Рисунок английского исходника, PDF p.74, #599](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure3.png)
+![Рисунок английского исходника, PDF p.74, #599](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure3.webp)
 
 *Рисунок английского исходника, PDF p.74, #599.*
 
@@ -3195,7 +3195,7 @@ G' = a21*R + a22*G + a23*B
 
 <!-- Source EN PDF p.74, block 601 -->
 
-![Рисунок английского исходника, PDF p.74, #601](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure4.png)
+![Рисунок английского исходника, PDF p.74, #601](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure4.webp)
 
 *Рисунок английского исходника, PDF p.74, #601.*
 
@@ -3209,7 +3209,7 @@ a21
 
 <!-- Source EN PDF p.74, block 603 -->
 
-![Рисунок английского исходника, PDF p.74, #603](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure5.png)
+![Рисунок английского исходника, PDF p.74, #603](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure5.webp)
 
 *Рисунок английского исходника, PDF p.74, #603.*
 
@@ -3219,7 +3219,7 @@ a22
 
 <!-- Source EN PDF p.74, block 605 -->
 
-![Рисунок английского исходника, PDF p.74, #605](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure6.png)
+![Рисунок английского исходника, PDF p.74, #605](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure6.webp)
 
 *Рисунок английского исходника, PDF p.74, #605.*
 
@@ -3233,7 +3233,7 @@ a22
 
 <!-- Source EN PDF p.74, block 607 -->
 
-![Рисунок английского исходника, PDF p.74, #607](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure7.png)
+![Рисунок английского исходника, PDF p.74, #607](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure7.webp)
 
 *Рисунок английского исходника, PDF p.74, #607.*
 
@@ -3247,7 +3247,7 @@ a22
 
 <!-- Source EN PDF p.75, block 610 -->
 
-![Рисунок английского исходника, PDF p.75, #610](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure1.png)
+![Рисунок английского исходника, PDF p.75, #610](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure1.webp)
 
 *Рисунок английского исходника, PDF p.75, #610.*
 
@@ -3257,7 +3257,7 @@ a22
 
 <!-- Source EN PDF p.75, block 612 -->
 
-![Рисунок английского исходника, PDF p.75, #612](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure2.png)
+![Рисунок английского исходника, PDF p.75, #612](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure2.webp)
 
 *Рисунок английского исходника, PDF p.75, #612.*
 
@@ -3271,7 +3271,7 @@ a22
 
 <!-- Source EN PDF p.75, block 614 -->
 
-![Рисунок английского исходника, PDF p.75, #614](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure4.png)
+![Рисунок английского исходника, PDF p.75, #614](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure4.webp)
 
 *Рисунок английского исходника, PDF p.75, #614.*
 
@@ -3281,7 +3281,7 @@ a23
 
 <!-- Source EN PDF p.75, block 615 -->
 
-![Рисунок английского исходника, PDF p.75, #615](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure3.png)
+![Рисунок английского исходника, PDF p.75, #615](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure3.webp)
 
 *Рисунок английского исходника, PDF p.75, #615.*
 
@@ -3291,7 +3291,7 @@ a22
 
 <!-- Source EN PDF p.75, block 616 -->
 
-![Рисунок английского исходника, PDF p.75, #616](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure5.png)
+![Рисунок английского исходника, PDF p.75, #616](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure5.webp)
 
 *Рисунок английского исходника, PDF p.75, #616.*
 
@@ -3305,7 +3305,7 @@ a21
 
 <!-- Source EN PDF p.75, block 618 -->
 
-![Рисунок английского исходника, PDF p.75, #618](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure6.png)
+![Рисунок английского исходника, PDF p.75, #618](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure6.webp)
 
 *Рисунок английского исходника, PDF p.75, #618.*
 
@@ -3315,7 +3315,7 @@ a21
 
 <!-- Source EN PDF p.75, block 620 -->
 
-![Рисунок английского исходника, PDF p.75, #620](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure7.png)
+![Рисунок английского исходника, PDF p.75, #620](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure7.webp)
 
 *Рисунок английского исходника, PDF p.75, #620.*
 
@@ -3329,7 +3329,7 @@ a31
 
 <!-- Source EN PDF p.75, block 622 -->
 
-![Рисунок английского исходника, PDF p.75, #622](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure8.png)
+![Рисунок английского исходника, PDF p.75, #622](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure8.webp)
 
 *Рисунок английского исходника, PDF p.75, #622.*
 
@@ -3339,7 +3339,7 @@ a32
 
 <!-- Source EN PDF p.75, block 623 -->
 
-![Рисунок английского исходника, PDF p.75, #623](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure9.png)
+![Рисунок английского исходника, PDF p.75, #623](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure9.webp)
 
 *Рисунок английского исходника, PDF p.75, #623.*
 
@@ -3349,13 +3349,13 @@ a33
 
 <!-- Source EN PDF p.75, block 625 -->
 
-![Рисунок английского исходника, PDF p.75, #625](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure10.png)
+![Рисунок английского исходника, PDF p.75, #625](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure10.webp)
 
 *Рисунок английского исходника, PDF p.75, #625.*
 
 <!-- Source EN PDF p.76, block 626 -->
 
-![Рисунок английского исходника, PDF p.76, #626](/docs/rockchip-isp30-color-optimization/assets/en-p76-figure1.png)
+![Рисунок английского исходника, PDF p.76, #626](/docs/rockchip-isp30-color-optimization/assets/en-p76-figure1.webp)
 
 *Рисунок английского исходника, PDF p.76, #626.*
 
@@ -3404,7 +3404,7 @@ CCM приближает цвет при разных источниках к ч
 
 <!-- Source EN PDF p.77, block 636 -->
 
-![Рисунок английского исходника, PDF p.77, #636](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure1.png)
+![Рисунок английского исходника, PDF p.77, #636](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure1.webp)
 
 *Рисунок английского исходника, PDF p.77, #636.*
 
@@ -3418,7 +3418,7 @@ CCM приближает цвет при разных источниках к ч
 
 <!-- Source EN PDF p.77, block 639 -->
 
-![Рисунок английского исходника, PDF p.77, #639](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure2.png)
+![Рисунок английского исходника, PDF p.77, #639](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure2.webp)
 
 *Рисунок английского исходника, PDF p.77, #639.*
 
@@ -3494,13 +3494,13 @@ RKISP 3D-LutTool на основе LAB преобразует декартовы
 
 <!-- Source EN PDF p.79, block 654 -->
 
-![Рисунок английского исходника, PDF p.79, #654](/docs/rockchip-isp30-color-optimization/assets/en-p79-figure1.png)
+![Рисунок английского исходника, PDF p.79, #654](/docs/rockchip-isp30-color-optimization/assets/en-p79-figure1.webp)
 
 *Рисунок английского исходника, PDF p.79, #654.*
 
 <!-- Source EN PDF p.80, block 655 -->
 
-![Рисунок английского исходника, PDF p.80, #655](/docs/rockchip-isp30-color-optimization/assets/en-p80-figure1.png)
+![Рисунок английского исходника, PDF p.80, #655](/docs/rockchip-isp30-color-optimization/assets/en-p80-figure1.webp)
 
 *Рисунок английского исходника, PDF p.80, #655.*
 
@@ -3510,13 +3510,13 @@ RKISP 3D-LutTool на основе LAB преобразует декартовы
 
 <!-- Source EN PDF p.81, block 657 -->
 
-![Рисунок английского исходника, PDF p.81, #657](/docs/rockchip-isp30-color-optimization/assets/en-p81-figure1.png)
+![Рисунок английского исходника, PDF p.81, #657](/docs/rockchip-isp30-color-optimization/assets/en-p81-figure1.webp)
 
 *Рисунок английского исходника, PDF p.81, #657.*
 
 <!-- Source EN PDF p.82, block 658 -->
 
-![Рисунок английского исходника, PDF p.82, #658](/docs/rockchip-isp30-color-optimization/assets/en-p82-figure1.png)
+![Рисунок английского исходника, PDF p.82, #658](/docs/rockchip-isp30-color-optimization/assets/en-p82-figure1.webp)
 
 *Рисунок английского исходника, PDF p.82, #658.*
 
@@ -3574,7 +3574,7 @@ RKISP 3D-LutTool на основе LAB преобразует декартовы
 
 <!-- Source EN PDF p.83, block 672 -->
 
-![Рисунок английского исходника, PDF p.83, #672](/docs/rockchip-isp30-color-optimization/assets/en-p83-figure1.png)
+![Рисунок английского исходника, PDF p.83, #672](/docs/rockchip-isp30-color-optimization/assets/en-p83-figure1.webp)
 
 *Рисунок английского исходника, PDF p.83, #672.*
 
@@ -3584,7 +3584,7 @@ RKISP 3D-LutTool на основе LAB преобразует декартовы
 
 <!-- Source EN PDF p.84, block 674 -->
 
-![Рисунок английского исходника, PDF p.84, #674](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure1.png)
+![Рисунок английского исходника, PDF p.84, #674](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure1.webp)
 
 *Рисунок английского исходника, PDF p.84, #674.*
 
@@ -3594,7 +3594,7 @@ RKISP 3D-LutTool на основе LAB преобразует декартовы
 
 <!-- Source EN PDF p.84, block 676 -->
 
-![Рисунок английского исходника, PDF p.84, #676](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure2.png)
+![Рисунок английского исходника, PDF p.84, #676](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure2.webp)
 
 *Рисунок английского исходника, PDF p.84, #676.*
 

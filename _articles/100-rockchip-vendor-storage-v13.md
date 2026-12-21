@@ -46,7 +46,7 @@ Features:
 
 <!-- English PDF p.5 -->
 
-![2. Vendor Storage Architecture: original English figure, page 5](/docs/rockchip-vendor-storage-v13/assets/en-p005-figure-01.png)
+![2. Vendor Storage Architecture: original English figure, page 5](/docs/rockchip-vendor-storage-v13/assets/en-p005-figure-01.webp)
 
 *2. Vendor Storage Architecture: original English figure, page 5*
 
@@ -60,7 +60,7 @@ Features:
 
 <!-- English PDF p.6 -->
 
-![3.1 SPI NOR Data Layout: original English figure, page 6](/docs/rockchip-vendor-storage-v13/assets/en-p006-figure-01.png)
+![3.1 SPI NOR Data Layout: original English figure, page 6](/docs/rockchip-vendor-storage-v13/assets/en-p006-figure-01.webp)
 
 *3.1 SPI NOR Data Layout: original English figure, page 6*
 
@@ -70,7 +70,7 @@ Features:
 
 <!-- English PDF p.6 -->
 
-![3.2 Raw NAND and SPI NAND Data Layout: original English figure, page 6](/docs/rockchip-vendor-storage-v13/assets/en-p006-figure-02.png)
+![3.2 Raw NAND and SPI NAND Data Layout: original English figure, page 6](/docs/rockchip-vendor-storage-v13/assets/en-p006-figure-02.webp)
 
 *3.2 Raw NAND and SPI NAND Data Layout: original English figure, page 6*
 
@@ -80,7 +80,7 @@ Features:
 
 <!-- English PDF p.7 -->
 
-![3.3 EMMC Data Layout: original English figure, page 7](/docs/rockchip-vendor-storage-v13/assets/en-p007-figure-01.png)
+![3.3 EMMC Data Layout: original English figure, page 7](/docs/rockchip-vendor-storage-v13/assets/en-p007-figure-01.webp)
 
 *3.3 EMMC Data Layout: original English figure, page 7*
 
@@ -90,7 +90,7 @@ Features:
 
 <!-- English PDF p.7 -->
 
-![3.4 Data Structure: original English figure, page 7](/docs/rockchip-vendor-storage-v13/assets/en-p007-figure-02.png)
+![3.4 Data Structure: original English figure, page 7](/docs/rockchip-vendor-storage-v13/assets/en-p007-figure-02.webp)
 
 *3.4 Data Structure: original English figure, page 7*
 
@@ -285,7 +285,7 @@ Menuconfig
 
 <!-- English PDF p.13 -->
 
-![4.1 API For NON GKI kernel: original English figure, page 13](/docs/rockchip-vendor-storage-v13/assets/en-p013-figure-01.png)
+![4.1 API For NON GKI kernel: original English figure, page 13](/docs/rockchip-vendor-storage-v13/assets/en-p013-figure-01.webp)
 
 *4.1 API For NON GKI kernel: original English figure, page 13*
 
@@ -363,7 +363,7 @@ Select SN option and input SN value, press ENTER key to add SN item to write req
 
 <!-- English PDF p.14 -->
 
-![5. PC Demo Tool: original English figure, page 14](/docs/rockchip-vendor-storage-v13/assets/en-p014-figure-01.png)
+![5. PC Demo Tool: original English figure, page 14](/docs/rockchip-vendor-storage-v13/assets/en-p014-figure-01.webp)
 
 *5. PC Demo Tool: original English figure, page 14*
 
@@ -373,7 +373,7 @@ Press Burning button will write data to vendor storage
 
 <!-- English PDF p.15 -->
 
-![5. PC Demo Tool: original English figure, page 15](/docs/rockchip-vendor-storage-v13/assets/en-p015-figure-01.png)
+![5. PC Demo Tool: original English figure, page 15](/docs/rockchip-vendor-storage-v13/assets/en-p015-figure-01.webp)
 
 *5. PC Demo Tool: original English figure, page 15*
 
@@ -383,7 +383,7 @@ Select SN option and press Read button to read data form vendor storage
 
 <!-- English PDF p.15 -->
 
-![5. PC Demo Tool: original English figure, page 15](/docs/rockchip-vendor-storage-v13/assets/en-p015-figure-02.png)
+![5. PC Demo Tool: original English figure, page 15](/docs/rockchip-vendor-storage-v13/assets/en-p015-figure-02.webp)
 
 *5. PC Demo Tool: original English figure, page 15*
 

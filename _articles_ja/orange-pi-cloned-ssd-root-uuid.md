@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 ブートローダー、カーネル、およびルート ファイルシステムはそれぞれ異なるメディアから取得される場合があり、フルディスク クローンは同じパーティション ID をコピーする場合があります。 Orange Pi または ArmSoM ストレージの移行が完了したら、レイヤーごとに確認する必要があります。
@@ -41,7 +41,7 @@ cat /proc/cmdline
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [lsblk util-linux のマニュアル ソース コード](https://github.com/util-linux/util-linux/blob/master/lsblk-cmd/lsblk.8.adoc)

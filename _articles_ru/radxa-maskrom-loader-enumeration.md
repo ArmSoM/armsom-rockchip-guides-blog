@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Maskrom и Loader находятся на разных стадиях, а статус в хост-инструменте более осуждающий, чем «индикатор платы горит». Имея дело со своим ROCK 5B, запишите текущую ситуацию и данные, которые вы хотите сохранить, прежде чем выбирать официальный процесс восстановления.
@@ -33,7 +33,7 @@ Maskrom и Loader находятся на разных стадиях, а ста
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B Официальная инструкция по восстановлению Maskrom](https://docs.radxa.com/en/rock5/rock5b/low-level-dev/install-os/rkdevtool_maskrom)

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Der häufigste Grund ist, dass bei der Nachbearbeitung vergessen wird, die zusätzlichen Kanten zu subtrahieren. Beim Anpassen von YOLO auf dem Rockchip-Board sollten gleichzeitig die Originalbildgröße, die skalierte Größe und die tatsächliche vierseitige Polsterung aufgezeichnet werden. Die Modelleingabegröße allein kann nicht alle Transformationen wiederherstellen.
@@ -41,7 +41,7 @@ Verwenden Sie für die Regression eine Markierung in der Nähe der oberen linken
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Rockchip RKNN Model Zoo](https://github.com/airockchip/rknn_model_zoo)

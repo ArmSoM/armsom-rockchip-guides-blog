@@ -14,8 +14,8 @@ tags:
 - GPT
 - parameter.txt
 - eMMC
-image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.png
+image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.webp
 social_image_alt: Новая граница заходит на 2 МиБ в соседний раздел с отметки 20 МиБ.
 ---
 
@@ -35,7 +35,7 @@ print(hex(end), overlap * 512 // (1024**2))
 # 0xb000 2
 ```
 
-![Новая граница заходит на 2 МиБ в соседний раздел с отметки 20 МиБ.](/assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.png)
+![Новая граница заходит на 2 МиБ в соседний раздел с отметки 20 МиБ.](/assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.webp)
 
 *Новая граница заходит на 2 МиБ в соседний раздел с отметки 20 МиБ.*
 

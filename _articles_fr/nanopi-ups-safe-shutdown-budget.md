@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Laissez le système détecter une panne de courant, mettre fin aux nouvelles écritures, finaliser la base de données et le système de fichiers et s'arrêter avant que la batterie ne s'épuise. Il existe également une perte de conversion et un vieillissement entre la plaque signalétique de la batterie et la charge réelle de la machine.
@@ -42,7 +42,7 @@ Après un arrêt complet, rétablissez l'alimentation secteur et observez si l'a
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Manuel d'utilisation des outils réseau UPS](https://networkupstools.org/docs/user-manual.chunked/index.html)

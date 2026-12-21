@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "linux"
 products: ["Sige5"]
 tags: ["Armbian", "Sige5", "eMMC", "NVMe"]
-image: "/assets/rk3576/sige5.png"
-social_image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
+social_image: "/assets/rk3576/sige5.webp"
 social_image_alt: "Einplatinencomputer ArmSoM Sige5"
 ---
 
 Sie stecken eine frisch beschriebene microSD-Karte in den Sige5, schalten ihn ein und sehen Ihre alten Anwendungen. Prüfen Sie zuerst, welches Gerät unter `/` eingehängt ist. Dass der Dateimanager die Karte oder eine SSD anzeigt, belegt nur, dass Linux sie erkennt.
 
 
-![Einplatinencomputer ArmSoM Sige5](/assets/rk3576/sige5.png)
+![Einplatinencomputer ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 ## Das Root-Dateisystem zum Datenträger zurückverfolgen
 

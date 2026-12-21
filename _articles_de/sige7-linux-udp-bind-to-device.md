@@ -16,8 +16,8 @@ tags:
 - Linux
 - UDP
 - SO_BINDTODEVICE
-image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png
-social_image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png
+image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.webp
+social_image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.webp
 social_image_alt: SSH läuft auf dem Sige7 über eth0. Der an eth1 gebundene UDP-Socket sendet von 192.0.2.10 an Port 5005 auf 192.0.2.20.
 ---
 
@@ -27,7 +27,7 @@ Setzen Sie am UDP-Socket unter Linux **`SO_BINDTODEVICE`** und binden Sie den So
 
 Der [ArmSoM Sige7](https://www.armsom.org/sige7) mit RK3588 hat zwei 2,5-GbE-Ports. Ein Kabel führt ins Verwaltungsnetz, das andere direkt zum Messrechner. Angenommen, SSH funktioniert und der Sender gibt eine Bytezahl aus, doch am Rechner kommt nichts an. Prüfen Sie getrennt, welche Route Linux wählt, an welchem Port das Paket sichtbar ist und was der empfangende Prozess liest.
 
-![SSH läuft auf dem Sige7 über eth0. Der an eth1 gebundene UDP-Socket sendet von 192.0.2.10 an Port 5005 auf 192.0.2.20.](/assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png)
+![SSH läuft auf dem Sige7 über eth0. Der an eth1 gebundene UDP-Socket sendet von 192.0.2.10 an Port 5005 auf 192.0.2.20.](/assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.webp)
 
 *Beispiel für ein getrenntes Testnetz. Prüfen Sie die Zuordnung auf Ihrer Platine. Die Position der Buchse allein verrät den Schnittstellennamen nicht.*
 

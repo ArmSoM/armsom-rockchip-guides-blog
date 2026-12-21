@@ -64,7 +64,7 @@ Remarque : En raison de différents lots de production, le type et l'emplacement
 
 RK3562 carte de développement:
 
-![Figure source anglaise · PDF 8](/assets/images/rknn-v250/sdkquick/en/p008-figure-01.png)
+![Figure source anglaise · PDF 8](/assets/images/rknn-v250/sdkquick/en/p008-figure-01.webp)
 
 * Chiffre source en anglais · PDF 8*
 
@@ -72,7 +72,7 @@ Figure 2-1 Tableau de développement RK3562
 
 RK3566 carte de développement:
 
-![Figure source anglaise · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-01.png)
+![Figure source anglaise · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-01.webp)
 
 * Chiffre source anglais · PDF 9*
 
@@ -80,7 +80,7 @@ Figure 2-2 Tableau de développement RK3566
 
 RK3568 carte de développement:
 
-![Figure source anglaise · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-02.png)
+![Figure source anglaise · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-02.webp)
 
 * Chiffre source anglais · PDF 9*
 
@@ -88,7 +88,7 @@ Figure 2-3 Tableau de développement RK3568
 
 RK3588 carte de développement:
 
-![Figure source anglaise · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-03.png)
+![Figure source anglaise · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-03.webp)
 
 * Chiffre source anglais · PDF 9*
 
@@ -96,7 +96,7 @@ Figure 2-4 Tableau de développement RK3588
 
 RK3576 carte de développement:
 
-![Figure source en anglais · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-01.png)
+![Figure source en anglais · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-01.webp)
 
 * Chiffre source en anglais · PDF 10*
 
@@ -104,7 +104,7 @@ Figure 2-5 Tableau de développement RK3576
 
 RV1126B carte de développement:
 
-![Figure source en anglais · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-02.png)
+![Figure source en anglais · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-02.webp)
 
 * Chiffre source en anglais · PDF 10*
 
@@ -112,7 +112,7 @@ Figure 2-6 Tableau de développement RV1126B
 
 RV1126B carte de développement (vue latérale):
 
-![Figure source en anglais · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-03.png)
+![Figure source en anglais · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-03.webp)
 
 * Chiffre source en anglais · PDF 10*
 
@@ -122,7 +122,7 @@ Figure 2-7 Tableau de développement RV1126B (vue latérale)
 
 Câble de données USB-A (pour les cartes de développement RK3562/RK3568):
 
-![Figure source anglaise · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-01.png)
+![Figure source anglaise · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-01.webp)
 
 * Chiffre source en anglais · PDF 11*
 
@@ -130,7 +130,7 @@ Figure 2-8 Câble de données USB-A (pour les cartes de développement RK3562/RK
 
 Câble de données micro USB (pour la carte de développement RK3566):
 
-![Figure source anglaise · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-02.png)
+![Figure source anglaise · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-02.webp)
 
 * Chiffre source en anglais · PDF 11*
 
@@ -138,7 +138,7 @@ Figure 2-9 Câble de données Micro USB (pour carte de développement RK3566)
 
 Câble de données USB-C (pour les cartes de développement RK3576/RK3588):
 
-![Figure source anglaise · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-03.png)
+![Figure source anglaise · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-03.webp)
 
 * Chiffre source en anglais · PDF 11*
 
@@ -148,7 +148,7 @@ Figure 2-10 Câble de données USB-C (pour les cartes de développement RK3576/R
 
 Adaptateur d'alimentation avec sortie 12V-2A (pour les cartes de développement RK3562/RK3566/RK3568):
 
-![Chiffre source en anglais · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-01.png)
+![Chiffre source en anglais · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-01.webp)
 
 * Chiffre source en anglais · PDF 12*
 
@@ -156,7 +156,7 @@ Figure 2-11 Adaptateur d'alimentation avec sortie 12V-2A (pour les cartes de dé
 
 Adaptateur d'alimentation avec sortie 12V-3A (pour les cartes de développement RK3576/RK3588):
 
-![Chiffre source en anglais · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-02.png)
+![Chiffre source en anglais · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-02.webp)
 
 * Chiffre source en anglais · PDF 12*
 

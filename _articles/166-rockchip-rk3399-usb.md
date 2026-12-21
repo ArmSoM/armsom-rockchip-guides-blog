@@ -48,7 +48,7 @@ Note:
 
 5. The USB 3.1/DP Combo PHY supports 4 x lanes, which can simultaneously support USB 3.1 + DP 2 x lanes; The internal connection relationship of RK3399 USB controllers and PHYs (excluding HSIC), as well as the corresponding common USB physical interfaces, are shown in Figure 1-1 below.
 
-![Original technical figure 1, English PDF page 6](/docs/rockchip-rk3399-usb/assets/en-p006-figure-01.png)
+![Original technical figure 1, English PDF page 6](/docs/rockchip-rk3399-usb/assets/en-p006-figure-01.webp)
 
 *Original technical figure 1, English PDF page 6*
 
@@ -70,7 +70,7 @@ Figure 1-1 Schematic diagram of RK3399 USB controller and PHY connections Note:
 
 RK3399 USB can support the common USB interface types as shown in Figure 2-1. During product design, the USB hardware circuit can be flexibly designed according to the actual application scenario requirements.
 
-![Original technical figure 2, English PDF page 7](/docs/rockchip-rk3399-usb/assets/en-p007-figure-01.png)
+![Original technical figure 2, English PDF page 7](/docs/rockchip-rk3399-usb/assets/en-p007-figure-01.webp)
 
 *Original technical figure 2, English PDF page 7*
 
@@ -82,13 +82,13 @@ Figure 2-1 USB Interface Types Supported by RK3399
 
 The RK3588 Type-C0/1 supports full-function Type-C interface capabilities, as shown in Figure 2-2 below, with the main features supported as follows: Support for Type-C PD (requires an external Type-C Controller Chip) Support for USB 3.1 Gen1 5Gbps data transfer Support for DP Alternate Mode
 
-![Original technical figure 3, English PDF page 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-01.png)
+![Original technical figure 3, English PDF page 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-01.webp)
 
 *Original technical figure 3, English PDF page 8*
 
 Figure 2-2 Type-C USB 3.1/DP Interface The pin definition for the male and female ends of the Type-C interface is shown in Figure 2-3 below.
 
-![Original technical figure 4, English PDF page 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-02.png)
+![Original technical figure 4, English PDF page 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-02.webp)
 
 *Original technical figure 4, English PDF page 8*
 
@@ -160,7 +160,7 @@ RK3399 Type-C0 can be split into an independent Type-A USB 3.1 interface and a D
 
 The RK3399 can be simplified to a Type-C USB 2.0 only interface. As shown in Figure 2-4: Supports Type-C PD (requires an external Type-C Controller Chip) Supports USB 2.0 480Mbps data transfer Does not support DP Alternate Mode This design approach is primarily aimed at simplifying the hardware circuit design, but it will reduce the maximum USB transfer rate. At the same time, to accommodate this interface design, significant modifications to the Linux USB DTS are required. Please refer to Type-C USB 2.0 Only DTS Configuration.
 
-![Original technical figure 5, English PDF page 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-01.png)
+![Original technical figure 5, English PDF page 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-01.webp)
 
 *Original technical figure 5, English PDF page 12*
 
@@ -172,7 +172,7 @@ Figure 2-4 Type-C USB 2.0 Only Interface
 
 The RK3399 can support up to 2 Type-A USB 3.1 interfaces, including: Type-C0 to Type-A USB 3.1 Type-C1 to Type-A USB 3.1
 
-![Original technical figure 6, English PDF page 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-02.png)
+![Original technical figure 6, English PDF page 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-02.webp)
 
 *Original technical figure 6, English PDF page 12*
 
@@ -182,7 +182,7 @@ Figure 2-5 Type-A USB 3.1 Interface
 
 The RK3399 can support up to 4 Type-A USB 2.0 interfaces, including: Type-C0 to Type-A USB 2.0 Type-C1 to Type-A USB 2.0 USB 2.0 HOST0 USB 2.0 HOST1
 
-![Original technical figure 7, English PDF page 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-01.png)
+![Original technical figure 7, English PDF page 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-01.webp)
 
 *Original technical figure 7, English PDF page 13*
 
@@ -194,7 +194,7 @@ Figure 2-6 Type-A USB 2.0 Interface
 
 The RK3399 Type-C0/1 can support the interface design of Micro USB 3.1. However, considering the larger PCB area occupied by the Micro USB 3.1 interface, it is currently less commonly used in products. The pin difference between Micro USB 3.1 and Type-A USB 3.1 is mainly the addition of the OTG ID pin, which is used for hardware automatic detection of ID voltage levels and switching software automatic switching of OTG Device/HOST mode. The OTG ID pin needs to be connected to the RK3399 TYPEC0_ID pin (Type_C1 corresponds to TYPEC1_ID), and the ID is internally pulled up to a high voltage level of 1.8V in the chip, so there is no need for external circuit pull-up.
 
-![Original technical figure 8, English PDF page 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-02.png)
+![Original technical figure 8, English PDF page 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-02.webp)
 
 *Original technical figure 8, English PDF page 13*
 
@@ -204,7 +204,7 @@ Figure 2-7 Micro USB 3.1 Interface
 
 The RK3399 Type-C0 can support the interface design of Micro USB 2.0. This design approach is primarily aimed at simplifying the hardware circuit design, but it will reduce the maximum USB transfer rate. The pin difference between Micro USB 2.0 and Type-A USB 2.0 is mainly the addition of the OTG ID pin, which is used for hardware automatic detection of ID voltage levels and switching between OTG Device/HOST mode. The OTG ID pin needs to be connected to the RK3399 TYPEC0_ID pin. The ID is already pulled up to a high voltage level of 1.8V internally within the chip, so there is no need for external circuit pull-up.
 
-![Original technical figure 9, English PDF page 14](/docs/rockchip-rk3399-usb/assets/en-p014-figure-01.png)
+![Original technical figure 9, English PDF page 14](/docs/rockchip-rk3399-usb/assets/en-p014-figure-01.webp)
 
 *Original technical figure 9, English PDF page 14*
 

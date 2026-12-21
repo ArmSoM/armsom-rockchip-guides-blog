@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Writing a good image for the SSD is only part of the story. When judging "cannot boot from NVMe", you should first find where the boot chain stops.
@@ -42,7 +42,7 @@ The same boot chain diagram can also be drawn on other RK3588 boards, but the SP
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B official FAQ](https://docs.radxa.com/en/rock5/rock5b/faq)

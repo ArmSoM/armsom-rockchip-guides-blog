@@ -14,7 +14,7 @@ tags:
 - RK1828
 - RKNN3
 - AI
-image: /assets/rk182x/sodimm-block.png
+image: /assets/rk182x/sodimm-block.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,7 +51,7 @@ RGAはBT.601/709の転換、ダイザーリング、8192×8192の源/4096×4096�
 
 ## 3. . インターフェイスと多重化 {#3-interfaces-and-multiplexing}
 
-![USB/PCIe 多重化、ソース Fig.1-1](/assets/rk182x/sodimm-mux.png)
+![USB/PCIe 多重化、ソース Fig.1-1](/assets/rk182x/sodimm-mux.webp)
 
 2つのコンボPHYsは2つのPCIe2.1コントローラーおよび1つのUSB3.0 DRDのコントローラーに役立ちます;USBのSuperSpeedは1つのPHYに多重です。 各PCIeリンクは、方向ごとのx1、RC/EP、2.5/5.0Gbpsです。 条件のない同時ポートとして、すべてのUSB/PCIe関数をカウントしないでください。
 
@@ -71,9 +71,9 @@ RGAはBT.601/709の転換、ダイザーリング、8192×8192の源/4096×4096�
 
 ## 4. . 典型的なホスト接続 {#4-typical-host-connections}
 
-![モジュールブロック図、図1.1-2](/assets/rk182x/sodimm-block.png)
-![PCIe接続、図1-3](/assets/rk182x/sodimm-pcie.png)
-![USB3.0 接続、図1-4](/assets/rk182x/sodimm-usb.png)
+![モジュールブロック図、図1.1-2](/assets/rk182x/sodimm-block.webp)
+![PCIe接続、図1-3](/assets/rk182x/sodimm-pcie.webp)
+![USB3.0 接続、図1-4](/assets/rk182x/sodimm-usb.webp)
 
 PCIe は、ホスト RC, モジュール PCIe0 EP,12V/4A を、2.7kΩ ブート選択抵抗器で使用しています。 USB の例では、USB0 と 0Ω を選択します。 リセット、CLKREQ、WAKE/PERST、SMBus、デバッグUART/JTAG、ファンPWM/タコメータ、図と最終参照設計に対する見直し。 偽りだけでは、未確認のキャリアを強制しないでください。
 
@@ -81,9 +81,9 @@ PCIe は、ホスト RC, モジュール PCIe0 EP,12V/4A を、2.7kΩ ブート�
 
 モジュールは260ピンSO-DIMMのコネクターat0.5mmピッチが付いている69.6×45mmを測定します。 ベアボードのデッサン show1.20±0.12mm PCBの厚さおよび2.40mm/1.25mm 2つの側面の最高のコンポーネントの高さ。 ヒートシンクとソケットを使用可能に。寸法はmmです。
 
-![ベアトップとサイド、図2-1/2-2](/assets/rk182x/sodimm-bare-top-side.png)
-![底面とヒートシンクの上/側、図2〜2〜2](/assets/rk182x/sodimm-bottom-heatsink.png)
-![ヒートシンク底、図2.2-6](/assets/rk182x/sodimm-heatsink-bottom.png)
+![ベアトップとサイド、図2-1/2-2](/assets/rk182x/sodimm-bare-top-side.webp)
+![底面とヒートシンクの上/側、図2〜2〜2](/assets/rk182x/sodimm-bottom-heatsink.webp)
+![ヒートシンク底、図2.2-6](/assets/rk182x/sodimm-heatsink-bottom.webp)
 
 完全な260ピンリスト。 マウス名、RSVD、NC、およびソースのダブルスラッシュをピン195に保存します。
 

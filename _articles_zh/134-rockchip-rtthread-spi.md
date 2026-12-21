@@ -73,7 +73,7 @@ RK SPI slave mode 基础传输流程为:
 
 <!-- cn PDF p.5 -->
 
-![中文原稿配图 (p.5)](/assets/localized/figures/en/30d4be675e78028c3a33.png)
+![中文原稿配图 (p.5)](/assets/localized/figures/en/30d4be675e78028c3a33.webp)
 
 *中文原稿配图 (p.5)*
 
@@ -87,7 +87,7 @@ Slave 端:用户层调用传输接口:支持单工只读、只写,或者全双�
 
 <!-- cn PDF p.6 -->
 
-![中文原稿配图 (p.6)](/docs/rockchip-rtthread-spi/assets/cn-p006-figure-01.png)
+![中文原稿配图 (p.6)](/docs/rockchip-rtthread-spi/assets/cn-p006-figure-01.webp)
 
 *中文原稿配图 (p.6)*
 

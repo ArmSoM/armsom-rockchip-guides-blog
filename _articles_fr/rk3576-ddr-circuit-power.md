@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series/rk3576-en-p36.png
+image: /assets/rk3576-hardware-series/rk3576-en-p36.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -59,11 +59,11 @@ Dans RK3576_Template_LP4XD200P132SD6_24X34_2133MHz, LPDDR4 utilise la puissance 
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 référence de conception-guide · 2-13](/assets/rk3576-hardware-series/rk3576-en-p36.png)](/assets/rk3576-hardware-series/rk3576-en-p36.png)
+[![RK3576 référence de conception-guide · 2-13](/assets/rk3576-hardware-series/rk3576-en-p36.webp)](/assets/rk3576-hardware-series/rk3576-en-p36.webp)
 
 Original anglais · PDF 36 · 2-13
 
-[![RK3576 référence de guide de conception · 2-15](/assets/rk3576-hardware-series/rk3576-en-p37.png)](/assets/rk3576-hardware-series/rk3576-en-p37.png)
+[![RK3576 référence de guide de conception · 2-15](/assets/rk3576-hardware-series/rk3576-en-p37.webp)](/assets/rk3576-hardware-series/rk3576-en-p37.webp)
 
 Original anglais · PDF 37 · 2-15
 

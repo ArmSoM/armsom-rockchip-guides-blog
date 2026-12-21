@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7S
 - RK3588S
-image: /assets/rk3588s/sige7s.png
+image: /assets/rk3588s/sige7s.webp
 ---
 
 При установке тройки в один корпус также необходимо проверить высоту укладки, крепления и воздуховоды. При проектировании корпуса для Orange Pi или Sige7S выберите точный номер платы и версию компонента, а затем проверьте самые высокие точки в разрезе.
@@ -34,7 +34,7 @@ image: /assets/rk3588s/sige7s.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7S](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S](/assets/rk3588s/sige7s.webp)
 
 - [ArmSoM Sige7S · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7s) · [Sige7S · Страница продукта](https://www.armsom.org/sige7s)
 - [Официальная конфигурация уровня платы Orange Pi 5](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

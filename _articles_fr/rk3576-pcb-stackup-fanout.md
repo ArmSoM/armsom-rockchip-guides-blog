@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p170.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p170.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ La référence de huit couches est TOP-GND-POWER-POWER/SIGNAL-GND-SIGNAL-GND-BOT
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 empilement et ventilation des PCB : six couches/huit couches et BGA à points mixtes · Tableau 3-1](/assets/rk3576-hardware-series-2/rk3576-en-p170.png)](/assets/rk3576-hardware-series-2/rk3576-en-p170.png)
+[![RK3576 empilement et ventilation des PCB : six couches/huit couches et BGA à points mixtes · Tableau 3-1](/assets/rk3576-hardware-series-2/rk3576-en-p170.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p170.webp)
 
 Original anglais · PDF 170 · Tableau 3-1
 
-[![RK3576 Empilement et élimination des PCB : six couches/huit couches et points mixtes BGA · 3-3 / 3-4](/assets/rk3576-hardware-series-2/rk3576-en-p173.png)](/assets/rk3576-hardware-series-2/rk3576-en-p173.png)
+[![RK3576 Empilement et élimination des PCB : six couches/huit couches et points mixtes BGA · 3-3 / 3-4](/assets/rk3576-hardware-series-2/rk3576-en-p173.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p173.webp)
 
 Original anglais · PDF 173 · 3-3 / 3-4
 

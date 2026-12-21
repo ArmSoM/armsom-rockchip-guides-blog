@@ -66,7 +66,7 @@ DRCはエンコードされたルールのみをチェックします。チャ�
 
 ## ソースの図 {#source-illustration}
 
-[![ソースイラスト — rk3588](/assets/hardware-design-series/rk3588-en.png)](/assets/hardware-design-series/rk3588-en.png)
+[![ソースイラスト — rk3588](/assets/hardware-design-series/rk3588-en.webp)](/assets/hardware-design-series/rk3588-en.webp)
 
 英語の原資料に掲載された図です。リファレンス設計を示すもので、ArmSoM ボードの回路図ではありません。
 
@@ -120,15 +120,15 @@ L2がコンデンサーの下で取り除かれる場合、L3は地面を提供�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588高速PCB:パッドと8GT /秒を超えるバイス・3-36](/assets/rk3588-hardware-series/rk3588-en-p204.png)](/assets/rk3588-hardware-series/rk3588-en-p204.png)
+[![RK3588高速PCB:パッドと8GT /秒を超えるバイス・3-36](/assets/rk3588-hardware-series/rk3588-en-p204.webp)](/assets/rk3588-hardware-series/rk3588-en-p204.webp)
 
 オリジナル・PDF 204・3-36
 
-[![RK3588高速PCB:パッドと8GT /秒を超えるビアス・3-40](/assets/rk3588-hardware-series/rk3588-en-p206.png)](/assets/rk3588-hardware-series/rk3588-en-p206.png)
+[![RK3588高速PCB:パッドと8GT /秒を超えるビアス・3-40](/assets/rk3588-hardware-series/rk3588-en-p206.webp)](/assets/rk3588-hardware-series/rk3588-en-p206.webp)
 
 オリジナル・PDF 206・3-40
 
-[![RK3588 高速基板: 8GT/s の上のパッドそしてビア · 3-41](/assets/rk3588-hardware-series/rk3588-en-p207.png)](/assets/rk3588-hardware-series/rk3588-en-p207.png)
+[![RK3588 高速基板: 8GT/s の上のパッドそしてビア · 3-41](/assets/rk3588-hardware-series/rk3588-en-p207.webp)](/assets/rk3588-hardware-series/rk3588-en-p207.webp)
 
 オリジナル・PDF 207・3-41
 

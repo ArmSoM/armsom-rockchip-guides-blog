@@ -13,8 +13,8 @@ tags:
 - RK3572
 - BGA
 - PCB
-image: /assets/rk3572-datasheet/marking-top.png
-social_image: /assets/rk3572-datasheet/marking-top.png
+image: /assets/rk3572-datasheet/marking-top.webp
+social_image: /assets/rk3572-datasheet/marking-top.webp
 social_image_alt: Gehäusemarkierung und Draufsicht des RK3572 laut Herstellerzeichnung
 ---
 
@@ -24,7 +24,7 @@ Im Bild der Gehäusebeschriftung liegt die Markierung unten links, in der Draufs
 
 Bild 2-1 zeigt die Beschriftung, Bild 2-2 die Oberseite und Bild 2-3 die dem Betrachter zugewandten Lötkugeln. A1 in der Seitenansicht von Bild 2-4 ist ein mechanisches Maß.
 
-![Gehäusemarkierung und Draufsicht des RK3572 laut Herstellerzeichnung](/assets/rk3572-datasheet/marking-top.png)
+![Gehäusemarkierung und Draufsicht des RK3572 laut Herstellerzeichnung](/assets/rk3572-datasheet/marking-top.webp)
 
 ## Drei Punkte im Layout prüfen
 
@@ -32,7 +32,7 @@ A1 im Layout von oben markieren. Zwei benannte Kugeln aus der Anschlussliste so 
 
 Die Bildnummern beziehen sich auf V1.0. Für Bibliotheken ab V1.1 die Zeichnung, Balltabelle und Änderungshistorie der Zielrevision mit derselben Dreipunktprüfung abgleichen.
 
-![RK3572 von der Kugelseite und mechanische Seitenansicht](/assets/rk3572-datasheet/package-bottom-side.png)
+![RK3572 von der Kugelseite und mechanische Seitenansicht](/assets/rk3572-datasheet/package-bottom-side.webp)
 
 ## Die Bestückung dokumentieren
 

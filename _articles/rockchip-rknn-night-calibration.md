@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 If both are missed, training data, exposure, or optical conditions are more worthy of priority. If the error occurs mainly after quantization, then proceed to the calibration set. This avoids masking problems by repeatedly adjusting the threshold.
@@ -41,7 +41,7 @@ First only replace the calibration sample, keeping the model, input size and boa
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

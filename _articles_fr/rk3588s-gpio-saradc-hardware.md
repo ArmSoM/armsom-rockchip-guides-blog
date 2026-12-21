@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/4089eeb956f322909b90.png
+image: /assets/localized/figures/en/4089eeb956f322909b90.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,7 +51,7 @@ SARADC est 12 bits, 1MS/s, 0–1.8V avec huit entrées; IN0_BOOT est dédié et 
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S GPIO et SARADC : entrées de domaines et de boutons · 2-69](/assets/localized/figures/en/4089eeb956f322909b90.png)](/assets/localized/figures/en/4089eeb956f322909b90.png)
+[![RK3588S GPIO et SARADC : entrées de domaines et de boutons · 2-69](/assets/localized/figures/en/4089eeb956f322909b90.webp)](/assets/localized/figures/en/4089eeb956f322909b90.webp)
 
 Original chinois · PDF 81 · 2-69
 

@@ -13,7 +13,7 @@ tags:
 - RK3568
 - ハードウェア設計
 - PCB
-image: /assets/localized/figures/en/cc5eb92bd99dc2865836.png
+image: /assets/localized/figures/en/cc5eb92bd99dc2865836.webp
 excerpt: RK3568の最小システム:クロック、リセット、ブート、デバッグ — ソースベースの回路、インターフェイスの制約、PCBおよび検証境界。
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -55,11 +55,11 @@ UART2_RX_M0/TX_M0 に 100Ω抵抗器と TVS を含んだ。 このページ 25 �
 
 ソースページスクリーンショットは、回路ラベルとコンテキストを保存します。 記事のテキストとパラメータテーブルは編集可能になります。 中国語ガイドの英語版は付属していませんので、その数字は中国語を4つの言語で残しています。 別々の英語PCBガイドからのイメージはそれに応じて分類されます。 ページの参照は、物理的なPDFページです。
 
-[![RK3568の最小システム:時計、リセット、ブート、デバッグ - 中国ハードウェアガイド、PDF 20](/assets/localized/figures/en/cc5eb92bd99dc2865836.png)](/assets/localized/figures/en/cc5eb92bd99dc2865836.png)
+[![RK3568の最小システム:時計、リセット、ブート、デバッグ - 中国ハードウェアガイド、PDF 20](/assets/localized/figures/en/cc5eb92bd99dc2865836.webp)](/assets/localized/figures/en/cc5eb92bd99dc2865836.webp)
 
 中国語のハードウェアガイド・PDF 20
 
-[![RK3568の最小システム:時計、リセット、ブート、デバッグ - 中国ハードウェアガイド、PDF 22](/assets/localized/figures/en/1d9ae64a8bf7c739ed8c.png)](/assets/localized/figures/en/1d9ae64a8bf7c739ed8c.png)
+[![RK3568の最小システム:時計、リセット、ブート、デバッグ - 中国ハードウェアガイド、PDF 22](/assets/localized/figures/en/1d9ae64a8bf7c739ed8c.webp)](/assets/localized/figures/en/1d9ae64a8bf7c739ed8c.webp)
 
 中国語のハードウェアガイド・PDF 22
 

@@ -92,7 +92,7 @@ Matmul APIは、NPU(RK2118 / RV1103シリーズ/ RV1106シリーズ)で行列乗
 
 #### 4.1.1.2 MATMUL API FLOW CHART(マルチ) {#4112-matmul-api-flow-chart}
 
-![ソース技術図](/assets/images/rknn-v250/sdk-guide/en/p090-vector-929.png)
+![ソース技術図](/assets/images/rknn-v250/sdk-guide/en/p090-vector-929.webp)
 
 図4-1 基本のMatmul APIの流れ図
 
@@ -172,7 +172,7 @@ Per-Group メソッド: スケールと zp 配列の長さは N*K/group_size で
 
 ##### 4.1.1.3.2 動的形状入力のマトリックスの乗算 {#41132-matrix-multiplication-of-dynamic-shape-input}
 
-![ソース技術図](/assets/images/rknn-v250/sdk-guide/en/p095-vector-973.png)
+![ソース技術図](/assets/images/rknn-v250/sdk-guide/en/p095-vector-973.webp)
 
 図4-2 動的形状入力のためのMatmul API呼び出しプロセス
 
@@ -216,7 +216,7 @@ NPUは専用のハードウェアアーキテクチャなので、MxKやKxNな�
 
 RK3566/RK3568プラットフォームとint8データ型を例にすると、[M,K]から[K/8,M,8]に変形した行列Aの要素が下図に示されます。
 
-![ソース技術図](/assets/images/rknn-v250/sdk-guide/en/p097-vector-1012.png)
+![ソース技術図](/assets/images/rknn-v250/sdk-guide/en/p097-vector-1012.webp)
 
 図4-3 整形部の要素対応図 [M,K]から[K/8,M,8]へ変換
 
@@ -252,7 +252,7 @@ subK){
 
 RK3566/RK3568プラットフォームとint8データタイプを例にすると、[K,N]から[N/16,K/32,16,32]に変形した行列Bの要素が下図に示されます。
 
-![ソース技術図](/assets/images/rknn-v250/sdk-guide/en/p099-vector-1026.png)
+![ソース技術図](/assets/images/rknn-v250/sdk-guide/en/p099-vector-1026.webp)
 
 図4-4 ドット8型マトリクスBの要素対応図は[K, N]から[N/16, K/32, 16, 32]に変わっていました。
 

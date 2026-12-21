@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Bei der Auswahl offiziell unterstützter PoE-Zubehörteile müssen Sie die Platinennummer, das mit Strom versorgte Modul, die Switch-Stromversorgungsfähigkeit und den Installationsort des Zubehörs überprüfen. Beim Wechsel zu einer ArmSoM-Lösung müssen Sie außerdem unabhängig prüfen, ob ein externer Splitter oder ein anderes Design mit Stromversorgung erforderlich ist.
@@ -33,7 +33,7 @@ Testen Sie, ob das Gerät nach dem Neustart des Switches und der Wiederherstellu
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Hardware-Schnittstelle der Radxa ROCK 5B-Serie](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

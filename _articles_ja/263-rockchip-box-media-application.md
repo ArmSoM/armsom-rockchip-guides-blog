@@ -41,7 +41,7 @@ Source version 2.0.1 は、RK プラットフォームの Rockchip Box メディ
 
 ### 1.1 ホーム画面と基本操作 {#11-home-screen-and-basic-operation}
 
-![図1:メディアセンターホーム画面](/docs/rockchip-box-media-application/images/p006-01.png)
+![図1:メディアセンターホーム画面](/docs/rockchip-box-media-application/images/p006-01.webp)
 
 *図1:メディアセンターホーム画面 — 中国語/英語のソースPDF共有、オリジナルスクリーンショット、p。 必須項目
 
@@ -51,7 +51,7 @@ Source version 2.0.1 は、RK プラットフォームの Rockchip Box メディ
 2. 左/右はメディアカテゴリを選択します。 開いたことを確認します。
 3. メニューは、NFS/Samba を追加し、ネットワーク DLNA またはすべてのデバイスを更新し、DLNA 表示名を設定し、状態やその他の設定を有効にします。
 
-![図2:ホームメニュー](/docs/rockchip-box-media-application/images/p007-01.png)
+![図2:ホームメニュー](/docs/rockchip-box-media-application/images/p007-01.webp)
 
 *図2:ホームメニュー — 中国語/英語のPDF共有、オリジナルスクリーンショット、p。 郵便番号
 
@@ -68,7 +68,7 @@ Source version 2.0.1 は、RK プラットフォームの Rockchip Box メディ
 
 ### 2.1 ビデオ再生 {#21-video-playback}
 
-![図3:ビデオプレーヤー](/docs/rockchip-box-media-application/images/p009-01.png)
+![図3:ビデオプレーヤー](/docs/rockchip-box-media-application/images/p009-01.webp)
 
 *図3:ビデオプレーヤー — 共有中国語/英語のソースPDF、元のスクリーンショット、p。 会員数
 
@@ -79,29 +79,29 @@ Source version 2.0.1 は、RK プラットフォームの Rockchip Box メディ
 3. 右/左から高速/左に、右/左を右折/左折します。
 4. メニューは、下部のコントロールを開きます。 PIP は、システム PIP 機能が有効になっているだけに表示されます。
 
-![図4:ビデオメニュー](/docs/rockchip-box-media-application/images/p010-01.png)
+![図4:ビデオメニュー](/docs/rockchip-box-media-application/images/p010-01.webp)
 
 *図4:ビデオメニュー — 中国語/英語のPDF共有、オリジナルスクリーンショット、p。 営業期間
 
 参照は、正確な再生位置(図5)を選択します。
 
-![図5: 参照](/docs/rockchip-box-media-application/images/p010-02.png)
+![図5: 参照](/docs/rockchip-box-media-application/images/p010-02.webp)
 
 *図5: 参照 — 共有中国語/英語のソースPDF; 元のスクリーンショット、p。 営業期間
 
 設定には、表示スケーリング、チャンネル選択、再生モード、字幕、オーディオトラック、および3Dモードが含まれます。
 
-![図6:ビデオ設定](/docs/rockchip-box-media-application/images/p011-01.png)
+![図6:ビデオ設定](/docs/rockchip-box-media-application/images/p011-01.webp)
 
 *図6:動画の設定 — 中国語/英語のPDF共有、オリジナルスクリーンショット、p. お電話でのお問い合わせ
 
 PIP は、映像で再生します。他のアプリがメディアセンターを離れると実行できるようにします。 最近のタスクとPIPを中心とするホームを保持します。 画面をフルに復元したり、PIPを閉じたり、一時停止したりすることができます。
 
-![図7: PIP再生](/assets/localized/figures/en/034c8def3cc9b1d8f878.png)
+![図7: PIP再生](/assets/localized/figures/en/034c8def3cc9b1d8f878.webp)
 
 *図7:PIP再生 — 共有中国語/英語のソースPDF、元のスクリーンショット、p。 お電話でのお問い合わせ
 
-![図8: PIP制御](/docs/rockchip-box-media-application/images/p012-01.png)
+![図8: PIP制御](/docs/rockchip-box-media-application/images/p012-01.webp)
 
 *図8:PIP制御 — 共有中国語/英語のソースPDF、元のスクリーンショット、p。 日 時
 
@@ -115,13 +115,13 @@ RK DLNAは3つの装置のタイプが付いている複数のスクリーンの
 
 互換性を維持し、サードパーティのDLNA干渉を回避するために、RK DLNAは、メディアセンターに統合され、迅速な製品統合を実現します。 メディアセンターDLNAまたはDLNAガイドアプリから有効 サービスステータス`Opened`では、電話/PC DLNAアプリは、関連する操作をキャストし実行することができます。 未使用の場合、図9のオリジナルキャストガイドに従ってください。
 
-![図9: DLNAガイド](/docs/rockchip-box-media-application/images/p013-01.png)
+![図9: DLNAガイド](/docs/rockchip-box-media-application/images/p013-01.webp)
 
 *図9:DLNAガイド — 中国語/英語の共有ソースPDF、オリジナルスクリーンショット、p。 日 時
 
 ### 2.3 音楽再生 {#23-music-playback}
 
-![図10:音楽プレーヤー](/assets/localized/figures/en/be852f969d50d483d381.png)
+![図10:音楽プレーヤー](/assets/localized/figures/en/be852f969d50d483d381.webp)
 
 *図10:音楽プレーヤー — 中国語/英語のPDF共有、オリジナルスクリーンショット、p。 日 時
 
@@ -131,7 +131,7 @@ RK DLNAは3つの装置のタイプが付いている複数のスクリーンの
 2. 左/右は再生位置を調整します。
 3. メニューが図11を開きます。 再生モードは再生モードを設定します。画像は背景を設定します。
 
-![図11:音楽メニュー](/docs/rockchip-box-media-application/images/p015-01.png)
+![図11:音楽メニュー](/docs/rockchip-box-media-application/images/p015-01.webp)
 
 *図11:音楽メニュー — 中国語/英語のPDF共有、オリジナルスクリーンショット、p。 日 時 分
 
@@ -139,20 +139,20 @@ RK DLNAは3つの装置のタイプが付いている複数のスクリーンの
 
 ファイルまたは画像で画像を選択し、確認します。 デフォルト: 自動的に各**5秒を前方に移動し、バックグラウンドミュージックを有効にします。
 
-![図12:画像表示](/docs/rockchip-box-media-application/images/p016-01.png)
+![図12:画像表示](/docs/rockchip-box-media-application/images/p016-01.webp)
 
 *図12:画像表示 — 共有中国語/英語のソースPDF、元のスクリーンショット、p。 16.* の
 
 1. 自動的にトグルをオンにします。
 2. メニューは下図メニューを開きます。
 
-![図13: 絵のメニュー](/docs/rockchip-box-media-application/images/p016-02.png)
+![図13: 絵のメニュー](/docs/rockchip-box-media-application/images/p016-02.webp)
 
 *図13:写真メニュー — 中国語/英語のPDF共有、オリジナルスクリーンショット、p。 16.* の
 
 ズームイン/アウトはズーム制御を開きます。 設定は、遷移モード、間隔、画像詳細の可視性を設定するために図14を開きます。 再生中のバックグラウンド音楽を有効に/無効にするダイアログを開きます。
 
-![図14:画像の設定](/docs/rockchip-box-media-application/images/p017-01.png)
+![図14:画像の設定](/docs/rockchip-box-media-application/images/p017-01.webp)
 
 *図14:写真の設定 — 中国語/英語のPDF共有、オリジナルスクリーンショット、p。 日 時 分
 
@@ -160,7 +160,7 @@ RK DLNAは3つの装置のタイプが付いている複数のスクリーンの
 
 ### 2.5 APKインストール {#25-apk-installation}
 
-![図15: APKインストール](/docs/rockchip-box-media-application/images/p018-01.png)
+![図15: APKインストール](/docs/rockchip-box-media-application/images/p018-01.webp)
 
 *図15:APKインストール — 共有中国語/英語のソースPDF; 元のスクリーンショット、p. 日 時 分
 
@@ -170,61 +170,61 @@ RK DLNAは3つの装置のタイプが付いている複数のスクリーンの
 
 ローカルストレージ(内部、SD、USB、ポータブルディスク)、Samba/NFS、LANディスカバーDLNA UPnPデバイス/ファイルの管理。 Samba と NFS は手動で追加してマウントする必要があります。Samba の例は次のとおりです。
 
-![図16:ネットワークデバイスを追加](/docs/rockchip-box-media-application/images/p019-01.png)
+![図16:ネットワークデバイスを追加](/docs/rockchip-box-media-application/images/p019-01.webp)
 
 *図16:ネットワークデバイスを追加 — 共有中国語/英語のソースPDF、元のスクリーンショット、p。 日 時 分
 
 Samba デバイスを追加し、ネットワークアドレス、ユーザー名、パスワードを入力してマウントします。 図17は成功を示しています。
 
-![図17: サンドバマウント](/docs/rockchip-box-media-application/images/p019-02.png)
+![図17: サンドバマウント](/docs/rockchip-box-media-application/images/p019-02.webp)
 
 *図17:Samba搭載 — 中国語/英語のPDF共有、オリジナルスクリーンショット、p。 日 時 分
 
 ネットワークデバイスを削除するには、デバイスを削除し、ダイアログで選択します。
 
-![図18:ネットワークデバイスを削除します](/docs/rockchip-box-media-application/images/p020-01.png)
+![図18:ネットワークデバイスを削除します](/docs/rockchip-box-media-application/images/p020-01.webp)
 
 *図18:ネットワークデバイスを削除 — 共有中国語/英語のソースPDF、元のスクリーンショット、p。 日 時 分
 
-![図19:ディレクトリビュー](/docs/rockchip-box-media-application/images/p020-02.png)
+![図19:ディレクトリビュー](/docs/rockchip-box-media-application/images/p020-02.webp)
 
 *図19:ディレクトリビュー — 共有中国語/英語のソースPDF、元のスクリーンショット、p。 日 時 分
 
 ホーム画面でデバイスの File を選択し、確定するとディレクトリが開きます。Menu から開く図 20 のメニューには、コピー、削除、移動、名前変更、並べ替え、ファイル検索、および原資料で「蓝牙分析 / bluetooth analysis」と表記された項目があります。中国語・英語の両資料に説明がないため、本記事ではこれを Bluetooth 共有と読み替えていません。
 
-![図20:ファイル操作](/docs/rockchip-box-media-application/images/p021-01.png)
+![図20:ファイル操作](/docs/rockchip-box-media-application/images/p021-01.webp)
 
 *図20:ファイル操作 — 中国語/英語のPDF共有、オリジナルスクリーンショット、p。 21.* 受付
 
 リストはディレクトリ構造、フォルダーが最初に、ファイルごとに次ぎます。 アイテムを選択/ダウンします。 右上のプレビューと詳細は、そのタイプによって異なります。
 
-![図21:フォルダプレビュー](/docs/rockchip-box-media-application/images/p021-02.png)
+![図21:フォルダプレビュー](/docs/rockchip-box-media-application/images/p021-02.webp)
 
 *図21:フォルダプレビュー — 共有中国語/英語のソースPDF、元のスクリーンショット、p。 21.* 受付
 
-![図22:ビデオプレビュー](/docs/rockchip-box-media-application/images/p021-03.png)
+![図22:ビデオプレビュー](/docs/rockchip-box-media-application/images/p021-03.webp)
 
 *図22:動画プレビュー — 中国語/英語のPDF共有、オリジナルスクリーンショット、p. 21.* 受付
 
 1. **フォルダ:**フォルダアイコン、名前、子供ファイル/フォルダカウント。 同じページでお子様の読み込みを確認します。 英語はサブフォルダカウントのみと言います。中国語にはファイルやフォルダーが含まれており、ここで保存されます。
 2. **Video:** サムネイルが利用可能な場合、それ以外の場合はデフォルトのビデオアイコン。 詳細情報:ファイル名、サイズ、タイプ、期間、最終変更時刻。 再生を開始するビデオを確認します。
 
-![図23:音楽プレビュー](/docs/rockchip-box-media-application/images/p022-01.png)
+![図23:音楽プレビュー](/docs/rockchip-box-media-application/images/p022-01.webp)
 
 *図23:音楽プレビュー — 中国語/英語のPDF共有、オリジナルスクリーンショット、p。 日 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 分 時 分 時 分 時 分 時 分 時 分 分 時 分 時 時 時 時 分 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時
 
-![図24: プレビュー](/docs/rockchip-box-media-application/images/p022-02.png)
+![図24: プレビュー](/docs/rockchip-box-media-application/images/p022-02.webp)
 
 *図24:画像プレビュー — 共有中国語/英語のソースPDF、元のスクリーンショット、p。 日 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 分 時 分 時 分 時 分 時 分 時 分 分 時 分 時 時 時 時 分 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時
 
 3. **Music:** アルバムアート 利用可能な場合、それ以外の場合はデフォルトの音楽アイコン。 映像に似ている内容 開始音楽の確認
 4. **画像:** 利用可能な場合はサムネイル、それ以外の場合はデフォルトの画像アイコン。 細部ライン:ファイル名、サイズ、タイプ、最後の変更の時間、記述。 写真を閲覧することを確認します。
 
-![図25: APKプレビュー](/docs/rockchip-box-media-application/images/p023-01.png)
+![図25: APKプレビュー](/docs/rockchip-box-media-application/images/p023-01.webp)
 
 *図25:APKプレビュー — 共有中国語/英語のソースPDF; 元のスクリーンショット、p. 日 時 分
 
-![図26: 他のファイルタイプ](/docs/rockchip-box-media-application/images/p023-02.png)
+![図26: 他のファイルタイプ](/docs/rockchip-box-media-application/images/p023-02.webp)
 
 *図26:他のファイルタイプ — 共有中国語/英語のソースPDF、元のスクリーンショット、p。 日 時 分
 

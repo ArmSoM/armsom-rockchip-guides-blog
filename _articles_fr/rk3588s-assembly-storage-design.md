@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/08ed03b27a5705dedf67.png
+image: /assets/localized/figures/en/08ed03b27a5705dedf67.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ RK3588S est MSL3 avec une durée de vie de 168 heures à ≤30°C/60%RH. Enregis
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![Montage et stockage RK3588S : reflow, MSL3 et enregistrements de cuisson · 6-4](/assets/localized/figures/en/08ed03b27a5705dedf67.png)](/assets/localized/figures/en/08ed03b27a5705dedf67.png)
+[![Montage et stockage RK3588S : reflow, MSL3 et enregistrements de cuisson · 6-4](/assets/localized/figures/en/08ed03b27a5705dedf67.webp)](/assets/localized/figures/en/08ed03b27a5705dedf67.webp)
 
 Original chinois · PDF 238 · 6-4
 
-[![Montage et stockage RK3588S : reflow, MSL3 et enregistrements de cuisson · 7-2](/assets/localized/figures/en/4049e952506b2916141d.png)](/assets/localized/figures/en/4049e952506b2916141d.png)
+[![Montage et stockage RK3588S : reflow, MSL3 et enregistrements de cuisson · 7-2](/assets/localized/figures/en/4049e952506b2916141d.webp)](/assets/localized/figures/en/4049e952506b2916141d.webp)
 
 Original chinois · PDF 240 · 7-2
 

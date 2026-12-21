@@ -21,7 +21,7 @@ tags:
 - RV1103
 date: '2026-11-23'
 last_modified_at: '2026-11-23'
-image: /assets/audio-effect-tuning/figure-01.png
+image: /assets/audio-effect-tuning/figure-01.webp
 ---
 
 Audio tuning starts with the acoustics and the capture/playback path, then moves to algorithms. Clipped input, a mismatched echo reference or a distorted loudspeaker cannot be solved reliably by repeatedly changing noise-reduction settings. This guide proceeds from product requirements through clean output calibration, sweep recording, ADC gain, VQE configuration and diagnostic data.
@@ -45,7 +45,7 @@ The source’s preference for analog microphones in far-field work is applicatio
 
 ## 2. Understand AEC: near end, far end and reference
 
-[![Figure 1: acoustic echo cancellation workflow](/assets/audio-effect-tuning/figure-01.png)](/assets/audio-effect-tuning/figure-01.png)
+[![Figure 1: acoustic echo cancellation workflow](/assets/audio-effect-tuning/figure-01.webp)](/assets/audio-effect-tuning/figure-01.webp)
 
 *Figure 1: acoustic echo cancellation workflow*
 
@@ -94,7 +94,7 @@ tinyplay /data/sine1000_16khz_2ch.wav -D 0 -d 0
 
 ### 3.2 Calculate power from differential voltage
 
-[![Figure 3: maximum clean sine wave after RC filtering](/assets/audio-effect-tuning/figure-03.png)](/assets/audio-effect-tuning/figure-03.png)
+[![Figure 3: maximum clean sine wave after RC filtering](/assets/audio-effect-tuning/figure-03.webp)](/assets/audio-effect-tuning/figure-03.webp)
 
 *Figure 3: maximum clean sine wave after RC filtering*
 
@@ -147,11 +147,11 @@ rk_mpi_ao_test -i /data/sweep_16k_20_8000_16b_2ch.wav --sound_card_name=hw:0,0 \
 
 The example recording has **2ch**: left is MIC capture and right is digital loopback. In this setup the reference PCM matches the PCM sent for playback. This ordering belongs to the example; verify mapping again on other images.
 
-[![Figure 5: clipping in the sweep recording](/assets/audio-effect-tuning/figure-05.png)](/assets/audio-effect-tuning/figure-05.png)
+[![Figure 5: clipping in the sweep recording](/assets/audio-effect-tuning/figure-05.webp)](/assets/audio-effect-tuning/figure-05.webp)
 
 *Figure 5: clipping in the sweep recording*
 
-[![Figure 6: magnified clipped waveform](/assets/audio-effect-tuning/figure-06.png)](/assets/audio-effect-tuning/figure-06.png)
+[![Figure 6: magnified clipped waveform](/assets/audio-effect-tuning/figure-06.webp)](/assets/audio-effect-tuning/figure-06.webp)
 
 *Figure 6: magnified clipped waveform*
 

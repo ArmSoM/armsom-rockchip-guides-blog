@@ -26,7 +26,7 @@ Prerequisites: ConfigFS removal/relinking and bind/unbind interrupt active Gadge
 
 Figure 1 shows the UVC data flow in Linux 4.19. The left side identifies USB Device UVC modules and their kernel code paths; the right side shows the USB Host equivalents. This guide concerns USB Device-side troubleshooting. Its methods are based on Rockchip Linux 4.19, do not apply to every kernel version and do not cover UVC application troubleshooting.
 
-![Technical figure from Chinese source](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p004-figure-01.png)
+![Technical figure from Chinese source](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p004-figure-01.webp)
 
 Figure 1. Linux 4.19 UVC communication flow.
 
@@ -36,7 +36,7 @@ Figure 1. Linux 4.19 UVC communication flow.
 
 A USB protocol analyzer captures bus traffic in real time for packet and protocol analysis. Figure 2 shows a typical USB 2.0 connection: insert the analyzer between USB Device and Host and install its analysis software on the computer. It is the most direct and effective way to determine whether a fault originates on the Device or Host side.
 
-![Technical figure from Chinese source](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p005-figure-01.png)
+![Technical figure from Chinese source](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p005-figure-01.webp)
 
 Figure 2. USB analyzer connection. An analyzer helps investigate these common UVC problems:
 
@@ -264,7 +264,7 @@ Five common causes follow:
 
 2. Incorrect bandwidth negotiation through probe control/commit control. Before preview, Host and Device negotiate bandwidth [6], as shown in Figure 3.
 
-![Technical figure from Chinese source](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p012-figure-01.png)
+![Technical figure from Chinese source](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p012-figure-01.webp)
 
 Figure 3. UVC parameter negotiation. (1) Host sends desired settings (PROBE). (2) Device adjusts them to its capabilities and replies (PROBE). (3) Host accepts them with COMMIT. (4) Device sets format, resolution and bandwidth from the committed values.
 

@@ -161,7 +161,7 @@ RT-Thread の I/O デバイスモデルに組み込まれています。 最下:
 
 <!-- cn PDF p.7 -->
 
-![中国のソース図(p.7)](/assets/localized/figures/en/3c9f689349e71ed9bdfd.png)
+![中国のソース図(p.7)](/assets/localized/figures/en/3c9f689349e71ed9bdfd.webp)
 
 *中国語のソース図(p.7)*
 
@@ -278,7 +278,7 @@ rt_device_register()は、RTスレッドI/O管理のコントローラーを登�
 
 <!-- cn PDF p.9 -->
 
-![中国のソース図(p.9)](/docs/rockchip-rtthread-usb/assets/cn-p009-figure-01.png)
+![中国のソース図(p.9)](/docs/rockchip-rtthread-usb/assets/cn-p009-figure-01.webp)
 
 *中国語のソース図(p.9)*
 
@@ -323,7 +323,7 @@ usbd     USB Slave Device     0
 
 <!-- cn PDF p.10 -->
 
-![中国のソース図(p.10)](/docs/rockchip-rtthread-usb/assets/cn-p010-figure-01.png)
+![中国のソース図(p.10)](/docs/rockchip-rtthread-usb/assets/cn-p010-figure-01.webp)
 
 *中国語のソース図(p.10)*
 
@@ -422,7 +422,7 @@ HID作成/登録シーケンス:
 
 <!-- cn PDF p.12 -->
 
-![中国のソース図(p.12)](/docs/rockchip-rtthread-usb/assets/cn-p012-figure-01.png)
+![中国のソース図(p.12)](/docs/rockchip-rtthread-usb/assets/cn-p012-figure-01.webp)
 
 *中国語のソース図(p.12)*
 
@@ -450,7 +450,7 @@ usb_pcd_init()
 
 <!-- cn PDF p.13 -->
 
-![中国のソース図(p.13)](/docs/rockchip-rtthread-usb/assets/cn-p013-figure-01.png)
+![中国のソース図(p.13)](/docs/rockchip-rtthread-usb/assets/cn-p013-figure-01.webp)
 
 *中国語のソース図(p.13)*
 
@@ -1033,7 +1033,7 @@ RT-Thread Components  --->
 
 <!-- cn PDF p.23 -->
 
-![中国のソース図(p.23)](/assets/localized/figures/en/8be9f0480af8629f726c.png)
+![中国のソース図(p.23)](/assets/localized/figures/en/8be9f0480af8629f726c.webp)
 
 *中国語のソース図(p.23)*
 
@@ -1422,7 +1422,7 @@ RT-Thread rockchip common drivers  --->
 
 <!-- cn PDF p.31 -->
 
-![中国のソース図(p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-01.png)
+![中国のソース図(p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-01.webp)
 
 *中国語のソース図(p.31)*
 
@@ -1450,7 +1450,7 @@ rt_usbh_class_driver_enable()
 
 <!-- cn PDF p.31 -->
 
-![中国のソース図(p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-02.png)
+![中国のソース図(p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-02.webp)
 
 *中国語のソース図(p.31)*
 

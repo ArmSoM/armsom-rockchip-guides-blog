@@ -29,7 +29,7 @@ translation_method: machine-assisted; editorial review pending
 
 ドキュメント化された Android8.1+ RK プラットフォームは、DRM (ダイレクトレンダリングマネージャ) を使用します。 上部インターフェイスはDRMパラメータを設定しています。HWCはlibdrmで最終的に適用されます。 図は、TVSetting → rkdisplay → HWC → libdrm → カーネルを示しています。
 
-![ディスプレイ設定フロー](/docs/rockchip-android-box-display/images/display-flow.png)
+![ディスプレイ設定フロー](/docs/rockchip-android-box-display/images/display-flow.webp)
 
 ディスプレイ設定フロー - 元のソース図、PDFページ5(CN)。
 
@@ -62,7 +62,7 @@ DRM_MODE_FLAG_NVSYNC (1<<3)
 DRM_MODE_FLAG_INTERLACE (1<<4)
 ```
 
-![決断のタイミングの定義](/docs/rockchip-android-box-display/images/mode-timing.png)
+![決断のタイミングの定義](/docs/rockchip-android-box-display/images/mode-timing.webp)
 
 解像度のタイミング定義 - 元のソース図、PDFページ6(CN)。
 
@@ -91,11 +91,11 @@ TARGET_BASE_PARAMETER_IMAGE := device/rockchip/rk3328/baseparameter.img
 | -b | BCSH50,50,50,50 |
 | -R | 1 リセットユーザ設定のみ;2 バックアップを含むパーティションをリセット |
 
-![saveBaseParameterの助け](/docs/rockchip-android-box-display/images/tool-help.png)
+![saveBaseParameterの助け](/docs/rockchip-android-box-display/images/tool-help.webp)
 
 saveBaseParameterヘルプ - 元のソース図; PDFページ7 (CN).
 
-![パーティションデータ例](/docs/rockchip-android-box-display/images/partition-dump.png)
+![パーティションデータ例](/docs/rockchip-android-box-display/images/partition-dump.webp)
 
 パーティションデータ例 - 元のソース図、PDFページ8(CN)。
 
@@ -126,7 +126,7 @@ struct disp_info aux;
 
 上記は、第8KBアドレス範囲を占める。この範囲は、オフセット8KBで始まる。 sizeof(disp_info)は8KBではないので、補助アクセスの前に、別々にレコードを読み書きする。 図は、drm_display_mode52B、overscan12B、format4B、depth4B、feature4B、hwc_inital_info140B、bcsh8B、reserve512B、lut_data6KB+4をラベル付けます。 これらは、検証済みのABI:theではないソースコードのラベルで、lut_dataには16ビットサイズと31024-entry16-bit配列があり、実際のSDKヘッダーに対するアライメント/レイアウトを確認しています。
 
-![主要な/auxの仕切りのレイアウト](/docs/rockchip-android-box-display/images/partition-layout.png)
+![主要な/auxの仕切りのレイアウト](/docs/rockchip-android-box-display/images/partition-layout.webp)
 
 主/aux の仕切りのレイアウト - 元の源図; PDF ページ 9 (CN)。
 
@@ -231,7 +231,7 @@ uint16_t lblue[1024];
 
 工場出荷時の設定は、初期設定をそのまま保存し、初期設定を解除します。 図は、同じ8KBの分離で、その半分の最初の16KBにmain_backupとAUX_backupを配置します。
 
-![バックアップレイアウト](/docs/rockchip-android-box-display/images/backup-layout.png)
+![バックアップレイアウト](/docs/rockchip-android-box-display/images/backup-layout.webp)
 
 バックアップレイアウト - 元のソース図、PDFページ11(CN)。
 

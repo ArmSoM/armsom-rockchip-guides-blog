@@ -14,8 +14,8 @@ tags:
 - Armbian
 - systemd
 - CM5
-image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png
-social_image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png
+image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.webp
+social_image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.webp
 social_image_alt: One relative filename resolves to two paths depending on the launch directory.
 ---
 
@@ -27,7 +27,7 @@ Suppose you enter `/opt/vision` before starting the binary. Opening `config/cam.
 
 Replace `vision.service` with your system unit. Inspect both the original unit and its drop-ins. With the usual root and no working directory configured, a system service starts in / and will try `/config/cam.ini`. The last command checks a live main process.
 
-![One relative filename resolves to two paths depending on the launch directory.](/assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png)
+![One relative filename resolves to two paths depending on the launch directory.](/assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.webp)
 
 *One relative filename resolves to two paths depending on the launch directory.*
 

@@ -14,8 +14,8 @@ tags:
 - MCU
 - RGB888
 - '8080'
-image: /assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.png
-social_image: /assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.png
+image: /assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.webp
+social_image: /assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.webp
 social_image_alt: Zwei Busformate erfordern unterschiedliche Taktraten. Die gestrichelte Linie markiert die Beispielgrenze.
 ---
 
@@ -34,7 +34,7 @@ Jede Übertragung soll mindestens 66 ns dauern. Neun Takte müssen diesen Zeitra
 24 × 345 × 505 × 9 × 3 = 112 897 800 Hz
 ```
 
-![Zwei Busformate erfordern unterschiedliche Taktraten. Die gestrichelte Linie markiert die Beispielgrenze.](/assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.png)
+![Zwei Busformate erfordern unterschiedliche Taktraten. Die gestrichelte Linie markiert die Beispielgrenze.](/assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.webp)
 
 *Zwei Busformate erfordern unterschiedliche Taktraten. Die gestrichelte Linie markiert die Beispielgrenze.*
 

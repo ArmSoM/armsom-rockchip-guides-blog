@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p293.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p293.webp"
 ---
 
 
@@ -42,7 +42,7 @@ Check die-to-interface, heatsink, enclosure and ambient paths, mounting pressure
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 thermal design: reference resistance and system validation · 4-1](/assets/rk3588-hardware-series/rk3588-en-p293.png)](/assets/rk3588-hardware-series/rk3588-en-p293.png)
+[![RK3588 thermal design: reference resistance and system validation · 4-1](/assets/rk3588-hardware-series/rk3588-en-p293.webp)](/assets/rk3588-hardware-series/rk3588-en-p293.webp)
 
 English original · PDF 293 · 4-1
 

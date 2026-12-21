@@ -117,7 +117,7 @@ This function is used by the Torch model to automatically sparse the model weigh
 
 The model weights are sparsified (set to zero) in a user-defined manner during the training stage. The specific methods include 4:2 input direction sparsification, 4:2 output direction sparsification, 16:4 input and output sparsification, and 16:4 output and input sparsification. The implementation principle of 4:2 input direction sparsification is shown in Figure 4-9: along the input direction of the model weights, two of every four consecutive values are selected and set to zero. Note that when the specified direction of the model weights is not 4-aligned, a padding operation will be performed.
 
-![Figure 4-9 4:2 input direction sparsity principle diagram ](/assets/images/rknn-v250/sdk-guide/en/p130-figure-01.png)
+![Figure 4-9 4:2 input direction sparsity principle diagram ](/assets/images/rknn-v250/sdk-guide/en/p130-figure-01.webp)
 
 Figure 4-9 4:2 input direction sparsity principle diagram
 
@@ -219,11 +219,11 @@ When deploying with the C API, first use RKNN-Toolkit2 to set the " sparse_infer
 
 When using Python code for inference, you can set verbose=True when building the RKNN object to enable the log that prints the sparsification status of each layer; when using the C API for inference, set the environment variable RKNN_LOG_LEVEL=4 to enable the log that prints the sparsification status of each layer. The log information is as follows:
 
-![Figure 4-10 4:2 input direction sparsification Python printing log ](/assets/images/rknn-v250/sdk-guide/en/p132-figure-01.png)
+![Figure 4-10 4:2 input direction sparsification Python printing log ](/assets/images/rknn-v250/sdk-guide/en/p132-figure-01.webp)
 
 Figure 4-10 4:2 input direction sparsification Python printing log
 
-![Figure 4-11 4:2 input direction sparsification C API printing log ](/assets/images/rknn-v250/sdk-guide/en/p133-figure-01.png)
+![Figure 4-11 4:2 input direction sparsification C API printing log ](/assets/images/rknn-v250/sdk-guide/en/p133-figure-01.webp)
 
 Figure 4-11 4:2 input direction sparsification C API printing log
 

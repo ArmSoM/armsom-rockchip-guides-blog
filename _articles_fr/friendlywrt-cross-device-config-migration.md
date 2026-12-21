@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Avant la migration, conservez les points de récupération disponibles du périphérique d'origine, puis divisez la configuration en stratégies commerciales, liaisons d'interface et identités de périphérique, et transférez-les un par un vers le nouveau système.
@@ -33,7 +33,7 @@ Avant le basculement officiel, marquez le câble de passerelle d'origine et enre
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Construction de FriendlyWrt et sortie de FriendlyELEC](https://github.com/friendlyarm/Actions-FriendlyWrt)

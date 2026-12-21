@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Enregistrez d'abord la version mineure de Python, les bits système et les sources de dépendance sur la carte source, puis créez un nouvel environnement virtuel dans l'image cible. Le code source et les entrées de test peuvent être migrés avec le projet.
@@ -42,7 +42,7 @@ python3 -m pip debug --verbose
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Documentation du logiciel du système d'exploitation Raspberry Pi](https://www.raspberrypi.com/documentation/computers/os.html)

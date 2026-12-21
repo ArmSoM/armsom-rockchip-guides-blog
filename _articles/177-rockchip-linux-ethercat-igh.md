@@ -28,7 +28,7 @@ Source ambiguities retained: alias -p 0 0 is annotated as changing to1; ec_stmma
 
 IgH EtherCAT is an open-source EtherCAT master station designed to run on Linux systems. The IgH EtherCAT master communicates with EtherCAT slave devices by constructing a Linux character device, allowing applications to access the EtherCAT master module through the character device. The IgH EtherCAT development package includes EtherCAT tools, which provide various commands that can be executed at the Linux application level. These commands enable direct access to and configuration of slave devices, such as setting slave addresses, displaying bus configurations, displaying PDO data, and reading and writing SDO parameters.
 
-![Source diagram](/docs/rockchip-linux-ethercat-igh/assets/en-p005-figure-01.png)
+![Source diagram](/docs/rockchip-linux-ethercat-igh/assets/en-p005-figure-01.webp)
 
 For more details, please refer to the official website of IgH: IgH EtherCAT Documentation
 
@@ -378,11 +378,11 @@ ethercat cstruct
 
 With the basic information obtained above, you can write a simple EtherCAT IgH application, which can refer to the code in ethercat_igh\examples\dc_user\main.c . Replace the PDO information obtained by ethercat cstruct with the el3102_pdo_entries and el4102_pdos in the official example to perform a simple initialization. The main process is as follows:
 
-![Source diagram](/docs/rockchip-linux-ethercat-igh/assets/en-p015-figure-01.png)
+![Source diagram](/docs/rockchip-linux-ethercat-igh/assets/en-p015-figure-01.webp)
 
 Here is an example of a self-developed demo by RK as a reference: Below is the topology diagram of the RK self-developed demo:
 
-![Source diagram](/docs/rockchip-linux-ethercat-igh/assets/en-p016-figure-02.png)
+![Source diagram](/docs/rockchip-linux-ethercat-igh/assets/en-p016-figure-02.webp)
 
 The master station is connected to one MADHT1505BA1 via an Ethernet cable, and the MADHT1505BA1 is connected to another MADHT1505BA1 via an Ethernet cable, with the motors connected to the drive MADHT1505BA1 using power cables and encoder cables. You can obtain the application of the RK self-developed demo from the following location:
 

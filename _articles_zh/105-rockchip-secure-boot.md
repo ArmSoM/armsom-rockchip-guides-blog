@@ -49,19 +49,19 @@ excerpt: "Rockchip Secure Boot 完整应用指南：签名、eFuse、OTP 与验�
 
 ### 2.1 安全启动流程
 
-![英文原稿技术图，第 8](/docs/rockchip-secure-boot/assets/en-p008-figure-01.png)
+![英文原稿技术图，第 8](/docs/rockchip-secure-boot/assets/en-p008-figure-01.webp)
 
 图 1-1 安全启动过程
 
 ### 2.2 安全启动顺序
 
-![英文原稿技术图，第 9](/docs/rockchip-secure-boot/assets/en-p009-figure-01.png)
+![英文原稿技术图，第 9](/docs/rockchip-secure-boot/assets/en-p009-figure-01.webp)
 
 图 1-2 安全启动顺序
 
 ### 2.3 MaskRom 启动第一加载器（RKminiLoader/U-Boot）
 
-![英文原稿技术图，第 9](/docs/rockchip-secure-boot/assets/en-p009-figure-02.png)
+![英文原稿技术图，第 9](/docs/rockchip-secure-boot/assets/en-p009-figure-02.webp)
 
 图 1-3-1 MaskRom 到 loader 的顺序。Flash 用户分区内第一加载器的布局。表 1-1 第一加载器数据布局。
 
@@ -102,11 +102,11 @@ typedef struct tagBOOT_HEADER
 
 ### 2.4 第一加载器启动 U-Boot（可选的第二级加载器）
 
-![英文原稿技术图，第 11](/docs/rockchip-secure-boot/assets/en-p011-figure-01.png)
+![英文原稿技术图，第 11](/docs/rockchip-secure-boot/assets/en-p011-figure-01.webp)
 
 图 1-4-1 启动 U-Boot
 
-![英文原稿技术图，第 11](/docs/rockchip-secure-boot/assets/en-p011-figure-02.png)
+![英文原稿技术图，第 11](/docs/rockchip-secure-boot/assets/en-p011-figure-02.webp)
 
 U-Boot 分区为4MB，共4份；原图范围和内容如下。
 
@@ -144,7 +144,7 @@ typedef struct tag_second_loader_hdr
 
 ### 2.5 U-Boot 启动包含 Linux 内核的 boot 镜像
 
-![英文原稿技术图，第 12](/docs/rockchip-secure-boot/assets/en-p012-figure-01.png)
+![英文原稿技术图，第 12](/docs/rockchip-secure-boot/assets/en-p012-figure-01.webp)
 
 图 1-5 U-Boot 到 boot 的顺序。表 1-2 boot 数据布局。
 
@@ -244,7 +244,7 @@ RK3326、PX30 和 RK3308 使用 4096 bit OTP 实现安全启动。表 2-3 OTP �
 
 5. 检查安全启动已启用
 
-![英文原稿技术图，第 18](/docs/rockchip-secure-boot/assets/en-p018-figure-01.png)
+![英文原稿技术图，第 18](/docs/rockchip-secure-boot/assets/en-p018-figure-01.webp)
 
 图 3-1 操作流程
 
@@ -254,7 +254,7 @@ RK3326、PX30 和 RK3308 使用 4096 bit OTP 实现安全启动。表 2-3 OTP �
 
 编译 Android 后，使用 `./mkimage.sh ota` 生成镜像。
 
-![英文原稿技术图，第 21](/docs/rockchip-secure-boot/assets/en-p021-figure-01.png)
+![英文原稿技术图，第 21](/docs/rockchip-secure-boot/assets/en-p021-figure-01.webp)
 
 ```text
 ./mkimage.sh ota
@@ -274,7 +274,7 @@ create system.img... done.
 
 参阅 RKTools/windows/AndroidTool/rockdev/package-file，该文件控制需要打包的文件。以 RK3288 为例，修改 bootloader 路径，注释 resource 和 kernel 行，将 backup 设置为 RESERVED。
 
-![英文原稿技术图，第 21](/docs/rockchip-secure-boot/assets/en-p021-figure-02.png)
+![英文原稿技术图，第 21](/docs/rockchip-secure-boot/assets/en-p021-figure-02.webp)
 
 ```text
 # NAME      Relative path
@@ -302,7 +302,7 @@ recover-script  recover-script
 
 图 4-2 控制打包的 package-file。把 RKTools/windows 目录复制到 Windows 系统，然后运行 AndroidTool/rockdev/mkupdate.bat 生成 update.img。
 
-![英文原稿技术图，第 22](/docs/rockchip-secure-boot/assets/en-p022-figure-01.png)
+![英文原稿技术图，第 22](/docs/rockchip-secure-boot/assets/en-p022-figure-01.webp)
 
 图 4-3 打包脚本
 
@@ -312,7 +312,7 @@ recover-script  recover-script
 
 ### 6.1 生成 RSA 密钥
 
-![英文原稿技术图，第 24](/docs/rockchip-secure-boot/assets/en-p024-figure-01.png)
+![英文原稿技术图，第 24](/docs/rockchip-secure-boot/assets/en-p024-figure-01.webp)
 
 图 5-1 生成密钥
 
@@ -320,35 +320,35 @@ recover-script  recover-script
 
 此密钥用于签名固件和 OTA，请备份到安全存储。密钥对非常重要，必须妥善保管；丢失或泄露会使产品面临高风险，原有设备也将无法继续更新。必须在整个产品生命周期内维护该密钥。
 
-![英文原稿技术图，第 25](/docs/rockchip-secure-boot/assets/en-p025-figure-01.png)
+![英文原稿技术图，第 25](/docs/rockchip-secure-boot/assets/en-p025-figure-01.webp)
 
 图 5-2 保存密钥
 
 ### 6.3 加载 RSA 密钥
 
-![英文原稿技术图，第 25](/docs/rockchip-secure-boot/assets/en-p025-figure-02.png)
+![英文原稿技术图，第 25](/docs/rockchip-secure-boot/assets/en-p025-figure-02.webp)
 
 图 5-3 加载密钥
 
 ### 6.4 配置
 
-![英文原稿技术图，第 26](/docs/rockchip-secure-boot/assets/en-p026-figure-01.png)
+![英文原稿技术图，第 26](/docs/rockchip-secure-boot/assets/en-p026-figure-01.webp)
 
 选择 SoC 平台。
 
-![英文原稿技术图，第 26](/docs/rockchip-secure-boot/assets/en-p026-figure-02.png)
+![英文原稿技术图，第 26](/docs/rockchip-secure-boot/assets/en-p026-figure-02.webp)
 
 efuse 选项把 RSA 公钥哈希存入 eFuse，并启用安全启动 ROM（原稿推荐）。soft 用于特殊应用，不启用安全启动 ROM，使用 RSA1024 和 SHA160。
 
-![英文原稿技术图，第 26](/docs/rockchip-secure-boot/assets/en-p026-figure-03.png)
+![英文原稿技术图，第 26](/docs/rockchip-secure-boot/assets/en-p026-figure-03.webp)
 
 每个产品型号只生成一次 RSA KEY，请备份，否则可能无法再次升级固件或 OTA。
 
-![英文原稿技术图，第 26](/docs/rockchip-secure-boot/assets/en-p026-figure-04.png)
+![英文原稿技术图，第 26](/docs/rockchip-secure-boot/assets/en-p026-figure-04.webp)
 
 加载备份 RSA 密钥，支持 openssl 生成的 .pem 格式。
 
-![英文原稿技术图，第 26](/docs/rockchip-secure-boot/assets/en-p026-figure-05.png)
+![英文原稿技术图，第 26](/docs/rockchip-secure-boot/assets/en-p026-figure-05.webp)
 
 签名固件。
 
@@ -356,7 +356,7 @@ efuse 选项把 RSA 公钥哈希存入 eFuse，并启用安全启动 ROM（原�
 
 原文要求“确保 boot.img 和 recovery.img 包含在 kernel image 中”，参阅打包命令。此包含关系措辞存在疑点，保留原信息，不据此推断镜像结构。
 
-![英文原稿技术图，第 26](/docs/rockchip-secure-boot/assets/en-p026-figure-06.png)
+![英文原稿技术图，第 26](/docs/rockchip-secure-boot/assets/en-p026-figure-06.webp)
 
 ```text
 ./mkimage.sh ota
@@ -372,11 +372,11 @@ create system.img... done.
 
 图 5-4 镜像打包命令。打开固件镜像：
 
-![英文原稿技术图，第 27](/docs/rockchip-secure-boot/assets/en-p027-figure-01.png)
+![英文原稿技术图，第 27](/docs/rockchip-secure-boot/assets/en-p027-figure-01.webp)
 
 图 5-5 SecureBootTool 选择固件。签名后的固件：
 
-![英文原稿技术图，第 27](/docs/rockchip-secure-boot/assets/en-p027-figure-02.png)
+![英文原稿技术图，第 27](/docs/rockchip-secure-boot/assets/en-p027-figure-02.webp)
 
 图 5-6 已签名固件
 
@@ -412,7 +412,7 @@ D. 电路说明：各芯片平台的 eFuse 编程电压不同（如 1.5/1.8/2.5V
 
 推荐供电方式见下图。a) PartA：eFuse 供电电路，按上述电压选择合适 LDO，可放在主板或 PCBA 测试板。b) PartB：eFuse 电源脚通过 R4（47R–10K）下拉保持低电平，防止误操作。若电源电路位于测试板，SoC 主板需增加对应测试点，便于夹具探针接触。注意：a) RK3126C 的 eFuse 电源与 ADC 复用，不能接下拉电阻。b) RK3228/RK3229 建议调为 1.55–1.6V 以提高稳定性。c) 板载供电时，图中的 eFuse_PWREN 必须分配独立 GPIO 控制 LDO，确保正常工作时 VCC_eFuse 脚没有电压输出。详见 Rockchip 参考原理图；若未分配 GPIO，原稿要求联系厂商或使用外部供电。
 
-![英文原稿技术图，第 31](/docs/rockchip-secure-boot/assets/en-p031-figure-01.png)
+![英文原稿技术图，第 31](/docs/rockchip-secure-boot/assets/en-p031-figure-01.webp)
 
 图 6-1 eFuse 电路
 
@@ -420,25 +420,25 @@ D. 电路说明：各芯片平台的 eFuse 编程电压不同（如 1.5/1.8/2.5V
 
 RK3328 和 RK3228H 支持 OTP 编程，无需外部供电电路。OTP_VCC18（PIN16）始终由 VCC_18 供电；只需执行 OTP 编程的专用时序，无需额外硬件改动。
 
-![英文原稿技术图，第 31](/docs/rockchip-secure-boot/assets/en-p031-figure-02.png)
+![英文原稿技术图，第 31](/docs/rockchip-secure-boot/assets/en-p031-figure-02.webp)
 
 图 6-2 OTP 电路
 
 ### 7.2 工具界面
 
-![英文原稿技术图，第 31](/docs/rockchip-secure-boot/assets/en-p031-figure-03.png)
+![英文原稿技术图，第 31](/docs/rockchip-secure-boot/assets/en-p031-figure-03.webp)
 
 图 6-3 工具界面
 
 ### 7.3 加载已签名固件
 
-![英文原稿技术图，第 32](/docs/rockchip-secure-boot/assets/en-p032-figure-01.png)
+![英文原稿技术图，第 32](/docs/rockchip-secure-boot/assets/en-p032-figure-01.webp)
 
 图 6-4 加载已签名固件
 
 ### 7.4 单击 Run 开始
 
-![英文原稿技术图，第 32](/docs/rockchip-secure-boot/assets/en-p032-figure-02.png)
+![英文原稿技术图，第 32](/docs/rockchip-secure-boot/assets/en-p032-figure-02.webp)
 
 图 6-5 芯片编程
 
@@ -454,11 +454,11 @@ RK3228H、RK3328、RK3326、RK3308 和 PX30 支持 OTP 编程，公钥哈希需�
 
 2. 使用 SecureBootTool V1.9 或更新版本。打开工具目录 config.ini，找到 sign_flag=，设置 sign_flag=0x20（bit5=1），使 RKMiniLoader 能写 OTP。保存后重新打开 SecureBootTool.exe，对固件或 RKMiniLoader 重新签名。
 
-![英文原稿技术图，第 33](/docs/rockchip-secure-boot/assets/en-p033-figure-01.png)
+![英文原稿技术图，第 33](/docs/rockchip-secure-boot/assets/en-p033-figure-01.webp)
 
 图 6-6-1 工具
 
-![英文原稿技术图，第 34](/docs/rockchip-secure-boot/assets/en-p034-figure-01.png)
+![英文原稿技术图，第 34](/docs/rockchip-secure-boot/assets/en-p034-figure-01.webp)
 
 ```text
 [System]
@@ -481,7 +481,7 @@ sign_nonce=
 
 3. 使用重新签名的固件或 RKMiniLoader 烧录，然后重启。启动过程中 RKMiniLoader 生成公钥哈希、写入 OTP 并启用安全启动。
 
-![英文原稿技术图，第 35](/docs/rockchip-secure-boot/assets/en-p035-figure-01.png)
+![英文原稿技术图，第 35](/docs/rockchip-secure-boot/assets/en-p035-figure-01.webp)
 
 图 6-6-3 OTP 流程
 
@@ -493,11 +493,11 @@ sign_nonce=
 
 打开已签名固件，通过 USB 将已编程 eFuse 的设备连接 PC。
 
-![英文原稿技术图，第 37](/docs/rockchip-secure-boot/assets/en-p037-figure-01.png)
+![英文原稿技术图，第 37](/docs/rockchip-secure-boot/assets/en-p037-figure-01.webp)
 
 图 7-1 升级工具1。选择 Upgrade，单击 Run 开始升级并等待完成。
 
-![英文原稿技术图，第 38](/docs/rockchip-secure-boot/assets/en-p038-figure-01.png)
+![英文原稿技术图，第 38](/docs/rockchip-secure-boot/assets/en-p038-figure-01.webp)
 
 图 7-2 升级工具2
 
@@ -507,7 +507,7 @@ sign_nonce=
 
 使用串口工具（如 SecureCRT）读取启动日志。`Secure Boot Mode: 0x1` 或 `SecureMode = 0x1` 表示安全启动已开启。
 
-![英文原稿技术图，第 40](/docs/rockchip-secure-boot/assets/en-p040-figure-01.png)
+![英文原稿技术图，第 40](/docs/rockchip-secure-boot/assets/en-p040-figure-01.webp)
 
 图 8-1 启动日志
 
@@ -515,11 +515,11 @@ sign_nonce=
 
 已编程 eFuse 的设备启用安全启动 ROM，不能从未签名固件启动。升级未签名或密钥不匹配的固件应失败；匹配签名的固件应成功启动。RK3128 和 RK3126 会在 wait for loader 阶段失败。
 
-![英文原稿技术图，第 41](/docs/rockchip-secure-boot/assets/en-p041-figure-01.png)
+![英文原稿技术图，第 41](/docs/rockchip-secure-boot/assets/en-p041-figure-01.webp)
 
 图 8-2 升级失败1。其他 SoC 在 Download Boot 阶段失败：
 
-![英文原稿技术图，第 41](/docs/rockchip-secure-boot/assets/en-p041-figure-02.png)
+![英文原稿技术图，第 41](/docs/rockchip-secure-boot/assets/en-p041-figure-02.webp)
 
 图 8-3 升级失败2
 
@@ -531,6 +531,6 @@ Secure Debug 仅支持关闭安全启动校验，以便升级未签名内核并�
 
 ### 10.2 安全调试流程
 
-![安全调试流程（英文原图）](/docs/rockchip-secure-boot/assets/en-p043-secure-debug.png)
+![安全调试流程（英文原图）](/docs/rockchip-secure-boot/assets/en-p043-secure-debug.webp)
 
 {% endraw %}

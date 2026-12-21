@@ -14,7 +14,7 @@ tags:
 - 友善之臂
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Sige7 的双 2.5GbE 可以承担另一种布局。选型先按 WAN、业务 LAN 和维护网络分配角色，再判断第三个物理口是否有价值。
@@ -41,7 +41,7 @@ Sige7 的双 2.5GbE 可以承担另一种布局。选型先按 WAN、业务 LAN 
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPi R6S 手册](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

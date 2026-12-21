@@ -14,8 +14,8 @@ tags:
 - RK3588
 - HDMI RX
 - V4L2
-image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png
-social_image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png
+image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp
+social_image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp
 social_image_alt: The application holds indices 0 through 3. Reuse requires completed consumption and a successful requeue.
 ---
 
@@ -37,7 +37,7 @@ v4l2-ctl -d "$dev" --stream-mmap=4 --stream-poll \
   --stream-count=120 --stream-to=/dev/null
 ```
 
-![The application holds indices 0 through 3. Reuse requires completed consumption and a successful requeue.](/assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png)
+![The application holds indices 0 through 3. Reuse requires completed consumption and a successful requeue.](/assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp)
 
 *The application holds indices 0 through 3. Reuse requires completed consumption and a successful requeue.*
 

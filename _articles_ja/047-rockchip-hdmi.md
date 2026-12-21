@@ -72,11 +72,11 @@ HDMI を有効にするには、以下を追加します。
 
 Rockchip プラットフォームでは、HDMI、DP、CVBS などのディスプレイ インターフェイスの画像データは VOP から取得されます。
 
-![中国産の原料、p.の技術的な図。 5月5日](/docs/rockchip-hdmi/assets/cn-p5-1.png)
+![中国産の原料、p.の技術的な図。 5月5日](/docs/rockchip-hdmi/assets/cn-p5-1.webp)
 
 RK3288 や RK3399 などの 2 つの VOP を持つプラットフォームは、VOPB (4K) と VOPL (2K のみ) を提供します。これらは、2 つのディスプレイ インターフェイスにバインドでき、その割り当ては交換できます。各ディスプレイ インターフェイスは 1 つの VOP に結合することができます。
 
-![中国産の原料、p.の技術的な図。 6 の 6](/docs/rockchip-hdmi/assets/cn-p6-1.png)
+![中国産の原料、p.の技術的な図。 6 の 6](/docs/rockchip-hdmi/assets/cn-p6-1.webp)
 
 DTS でディスプレイ ノードを有効にすると、そのインターフェイスの VOPB ポートと VOPL ポートの両方が有効になります。未使用の VOP ポートを無効にします。たとえば、HDMI を VOPB にバインドする場合は、次を追加します。
 
@@ -100,7 +100,7 @@ VOP2以降では、複数のVOPではなく複数のVP(Video Port)出力を含�
 
 RK356X VOP-to-HDMI パスは以下の通りです。
 
-![中国産の原料、p.の技術的な図。 6 の 6](/docs/rockchip-hdmi/assets/cn-p6-2.png)
+![中国産の原料、p.の技術的な図。 6 の 6](/docs/rockchip-hdmi/assets/cn-p6-2.webp)
 
 HDMIはVP0かVP1に結合できます。4K出力のためにVP0は推薦されます:
 
@@ -117,7 +117,7 @@ HDMIはVP0かVP1に結合できます。4K出力のためにVP0は推薦され�
 
 RK3588 VOP-to-HDMI パスは以下の通りです。
 
-![中国産の原料、p.の技術的な図。 七五三十七](/docs/rockchip-hdmi/assets/cn-p7-1.png)
+![中国産の原料、p.の技術的な図。 七五三十七](/docs/rockchip-hdmi/assets/cn-p7-1.webp)
 
 RK3588 は、同一のパフォーマンスで 2 つの HDMITX インスタンスを実装しています。それぞれは VP0、VP1 または VP2 にバインドできます。
 
@@ -1133,7 +1133,7 @@ HWC は、この構成ファイルを上方に渡す前に、この構成ファ�
 
 タイミングの定義を以下に示します。
 
-![中国産の原料、p.の技術的な図。 日 時 時 分](/docs/rockchip-hdmi/assets/cn-p31-1.png)
+![中国産の原料、p.の技術的な図。 日 時 時 分](/docs/rockchip-hdmi/assets/cn-p31-1.webp)
 
 #### 2.2.5 HDMI 設定オプション {#225-hdmi-settings-options}
 
@@ -1163,7 +1163,7 @@ int value = SystemProperties.getInt("persist.hdmi.ui.state", ???);
 cat /sys/kenrel/debug/dri/0/summary
 ```
 
-![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi/assets/cn-p32-1.png)
+![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi/assets/cn-p32-1.webp)
 
 上のログは、HDMIに接続されたRK3399から出力されます。 3種類の情報を提供します。
 
@@ -1201,7 +1201,7 @@ output_mode の共通値は drivers/gpu/drm/rockchip/rockchip_drm_vop.h で定�
 
 /sys/class/drm は、ドライバーが登録されたグラフィックデバイスをリストします。以下の RK3399 BOX ディレクトリには、HDMI と DP を表す card0-HDMI-A-1 と card0-DP-1 が含まれています。
 
-![中国産の原料、p.の技術的な図。 ツイート](/docs/rockchip-hdmi/assets/cn-p33-1.png)
+![中国産の原料、p.の技術的な図。 ツイート](/docs/rockchip-hdmi/assets/cn-p33-1.webp)
 
 たとえば、card0-HDMI-A-1 には次のものが含まれます。
 
@@ -1236,9 +1236,9 @@ Date: Mon Nov 27 16:56:21 2017 +0800
 cat /sys/kernel/debug/dw-hdmi/status
 ```
 
-![中国産の原料、p.の技術的な図。 ツイート](/docs/rockchip-hdmi/assets/cn-p33-2.png)
+![中国産の原料、p.の技術的な図。 ツイート](/docs/rockchip-hdmi/assets/cn-p33-2.webp)
 
-![中国産の原料、p.の技術的な図。 日 時 時 分](/docs/rockchip-hdmi/assets/cn-p34-1.png)
+![中国産の原料、p.の技術的な図。 日 時 時 分](/docs/rockchip-hdmi/assets/cn-p34-1.webp)
 
 HDMI 出力ステータスは PHY 状態を報告します。詳細は、PHY が有効な場合にのみ表示されます。
 
@@ -1297,7 +1297,7 @@ echo 06 8002 > /sys/kenrel/debug/dw-hdmi/phy
 cat /sys/kernel/debug/cec/cec0/status
 ```
 
-![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi/assets/cn-p35-1.png)
+![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi/assets/cn-p35-1.webp)
 
 上記の出力は次のことを意味します。
 
@@ -1799,7 +1799,7 @@ Date: Thu Dec 28 10:16:17 2023 +0800
 
 これらのコミットが存在しない場合は、次の変更を適用します。
 
-![中国産の原料、p.の技術的な図。 480 の](/docs/rockchip-hdmi/assets/cn-p46-1.png)
+![中国産の原料、p.の技術的な図。 480 の](/docs/rockchip-hdmi/assets/cn-p46-1.webp)
 
 読みやすいソースコードの転写。スクリーンショット自体はトリミングされています。これは完全に適用可能なパッチではありません。
 
@@ -1855,7 +1855,7 @@ index bdc96cd4..6653dfa 100644
 
 Recovery はデュアル ディスプレイもホットプラグもサポートしていません。 HDMI 出力の場合、存在しない場合は以下の変更を追加し、HDMI が既に接続されている状態で起動します。
 
-![中国産の原料、p.の技術的な図。 480 の](/docs/rockchip-hdmi/assets/cn-p46-2.png)
+![中国産の原料、p.の技術的な図。 480 の](/docs/rockchip-hdmi/assets/cn-p46-2.webp)
 
 読みやすいソースコードの転写。スクリーンショット自体はトリミングされています。これは完全に適用可能なパッチではありません。
 
@@ -1882,7 +1882,7 @@ index 03e33b7..f4d5fc7 100644
 
 (3) Android 9.x 以降は RkOutputManager が必要です。このコミットに RK3399 コードを更新してください。
 
-![中国産の原料、p.の技術的な図。 人気カテゴリー](/docs/rockchip-hdmi/assets/cn-p47-1.png)
+![中国産の原料、p.の技術的な図。 人気カテゴリー](/docs/rockchip-hdmi/assets/cn-p47-1.webp)
 
 読みやすいソースコードの転写。スクリーンショット自体はトリミングされています。これは完全に適用可能なパッチではありません。
 
@@ -1970,17 +1970,17 @@ HDMI 認証機関は通常、申請フォーム (通常は Excel ワークブッ
 
 まず、ワークシートの下部にあるタブを調べます。次に例を示します。
 
-![中国産の原料、p.の技術的な図。 人件数: 48](/docs/rockchip-hdmi/assets/cn-p48-1.png)
+![中国産の原料、p.の技術的な図。 人件数: 48](/docs/rockchip-hdmi/assets/cn-p48-1.webp)
 
 各 HDMI 機能には、それぞれのシートに情報が必要です。サポートされていない機能については、シートを完成させる必要はありません。一般的なシートは次のとおりです。
 
 [一般] は通常必須であり、HDMI 入出力数および HDCP/CEC サポートなどの基本的なデバイス情報が含まれます。これらの回答により、後でどのシートが必要になるかが決まります。たとえば、HDMI_input_count=0 は HDMI 入力がないことを意味するため、Sink CDF は不要です。
 
-![中国産の原料、p.の技術的な図。 日 時 時 分](/docs/rockchip-hdmi/assets/cn-p49-1.png)
+![中国産の原料、p.の技術的な図。 日 時 時 分](/docs/rockchip-hdmi/assets/cn-p49-1.webp)
 
 ソース CDF は、HDMI 出力を備えたデバイスに必要であり、そのカウントが「一般」に入力されます。通常、サポートされている出力解像度、カラー形式、および関連機能を要求します。
 
-![中国産の原料、p.の技術的な図。 日 時 時 分](/docs/rockchip-hdmi/assets/cn-p49-2.png)
+![中国産の原料、p.の技術的な図。 日 時 時 分](/docs/rockchip-hdmi/assets/cn-p49-2.webp)
 
 HDMI 入力を備えたデバイスにはシンク CDF が必要です。通常、サポートされている入力解像度、カラー形式、および EDID 情報を要求します。
 
@@ -1988,7 +1988,7 @@ HDMI 入力を備えたデバイスにはシンク CDF が必要です。通常�
 
 各シートは通常、通常のExcelテーブルのように完成したいくつかのテーブルが含まれています。 例: Source CDF の Video テーブル:
 
-![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi/assets/cn-p50-1.png)
+![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi/assets/cn-p50-1.webp)
 
 実際のデバイスに従ってすべてのフィールドを入力します。上記の Source_HDMI_YCbCr の場合、列はフィールド、その説明、許可される値、および申請者の回答を示します。 HDMI が YCbCr を出力できるかどうかを尋ねます。サポートされている場合は Y を選択し、サポートされていない場合は N を選択します。
 

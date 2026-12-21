@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 カメラ、RGA、およびディスプレイが並行して動作する場合、バッファを取得キューに早めに戻すと、次のフレームでまだ表示されているデータが上書きされる可能性があります。
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Linux カーネル DMA-BUF の同期と共有](https://docs.kernel.org/driver-api/dma-buf.html)

@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7S
 - RK3588S
-image: /assets/rk3588s/sige7s.png
+image: /assets/rk3588s/sige7s.webp
 ---
 
 Сканер, камеру и USB-накопитель можно использовать независимо, и не ожидается, что все три будут работать одновременно. Перед заменой платы следует нарисовать реальные порты и топологию восходящего канала.
@@ -40,7 +40,7 @@ journalctl -k -b
 
 ## Документация платы и источники
 
-![ArmSoM Sige7S](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S](/assets/rk3588s/sige7s.webp)
 
 - [ArmSoM Sige7S · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7s) · [Sige7S · Страница продукта](https://www.armsom.org/sige7s)
 - [Официальная конфигурация уровня платы Orange Pi 5B](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

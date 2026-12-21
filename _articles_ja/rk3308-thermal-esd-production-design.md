@@ -14,7 +14,7 @@ tags:
 - RK3308
 - ハードウェア設計
 - ArmSoM
-image: /assets/localized/figures/en/7ba8e5527b097870542e.png
+image: /assets/localized/figures/en/7ba8e5527b097870542e.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,23 +52,23 @@ RK3308ハードウェア設計ガイドV1.0(2018-09-14)に基づいて、2023 V1
 
 中国語のみのオリジナルは、このバッチでご利用いただけます。 同じソースイメージを4言語で使用し、図文を保持する。画像ラベルは翻訳されていない。 編集可能。 ページの数字は、物理的なPDFページです。
 
-[![RK3308熱、ESDおよび生産レビュー・PDF 51](/assets/localized/figures/en/7ba8e5527b097870542e.png)](/assets/localized/figures/en/7ba8e5527b097870542e.png)
+[![RK3308熱、ESDおよび生産レビュー・PDF 51](/assets/localized/figures/en/7ba8e5527b097870542e.webp)](/assets/localized/figures/en/7ba8e5527b097870542e.webp)
 
 PDF 51 データシート
 
-[![RK3308熱、ESDおよび生産レビュー・PDF 54](/assets/localized/figures/en/1e3e29363043f6364a1b.png)](/assets/localized/figures/en/1e3e29363043f6364a1b.png)
+[![RK3308熱、ESDおよび生産レビュー・PDF 54](/assets/localized/figures/en/1e3e29363043f6364a1b.webp)](/assets/localized/figures/en/1e3e29363043f6364a1b.webp)
 
 PDF 61 データシート
 
-[![RK3308熱、ESDおよび生産レビュー・PDF 56](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.png)](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.png)
+[![RK3308熱、ESDおよび生産レビュー・PDF 56](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.webp)](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.webp)
 
 PDF 61 データシート
 
-[![RK3308熱、ESDおよび生産レビュー・PDF 58](/assets/localized/figures/en/00f8191074d7a65b8b88.png)](/assets/localized/figures/en/00f8191074d7a65b8b88.png)
+[![RK3308熱、ESDおよび生産レビュー・PDF 58](/assets/localized/figures/en/00f8191074d7a65b8b88.webp)](/assets/localized/figures/en/00f8191074d7a65b8b88.webp)
 
 PDF 83 データシート
 
-[![RK3308熱、ESDおよび生産レビュー・PDF 59](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.png)](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.png)
+[![RK3308熱、ESDおよび生産レビュー・PDF 59](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.webp)](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.webp)
 
 PDF 61 データシート
 

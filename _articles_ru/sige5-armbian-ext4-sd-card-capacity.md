@@ -14,8 +14,8 @@ tags:
 - Sige5
 - Armbian
 - ext4
-image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png
-social_image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png
+image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.webp
+social_image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.webp
 social_image_alt: В примере основной перепад виден между картой и разделом. Размеры округлены.
 ---
 
@@ -29,7 +29,7 @@ social_image_alt: В примере основной перепад виден �
 
 Приведите единицы к одной системе. Номинальные 64 ГБ равны примерно 59,6 ГиБ. Этим не объяснить раздел в 8 ГиБ. Команды выводят байты. Сравните SIZE из `lsblk` с общим объёмом в df.
 
-![В примере основной перепад виден между картой и разделом. Размеры округлены.](/assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png)
+![В примере основной перепад виден между картой и разделом. Размеры округлены.](/assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.webp)
 
 *В примере основной перепад виден между картой и разделом. Размеры округлены.*
 

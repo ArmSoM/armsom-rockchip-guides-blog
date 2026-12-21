@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-84.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-84.webp
 ---
 
 ## Область применения
@@ -31,17 +31,17 @@ image: /assets/rk3572-hardware-20261119/guide-en-2-84.png
 | Combo PHY1 | PCIe0_M1 / SATA0_M1 / USB3_DRD1 |
 | Combo PHY2 | PCIe1 / SATA1 |
 
-[![Соответствие PCIe-контроллеров и PHY](/assets/rk3572-hardware-20261119/guide-en-2-84.png)](/assets/rk3572-hardware-20261119/guide-en-2-84.png)
+[![Соответствие PCIe-контроллеров и PHY](/assets/rk3572-hardware-20261119/guide-en-2-84.webp)](/assets/rk3572-hardware-20261119/guide-en-2-84.webp)
 
 *Соответствие PCIe-контроллеров и PHY*
 
 Руководство V1.1 явно указывает два PCIe 2.1 x1, только RC без EP, и два SATA-контроллера. Datasheet V1.1 перечисляет две группы PCIe/SATA/USB и одну PCIe/SATA — три мультиплексируемых PHY. Контроллеры и PHY являются разными ресурсами. Нельзя складывать варианты MUX и заявлять три независимых PCIe/SATA; выведенные интерфейсы определяются платой.
 
-[![Опорная комбинация USB2 и PCIe0](/assets/rk3572-hardware-20261119/guide-en-2-66.png)](/assets/rk3572-hardware-20261119/guide-en-2-66.png)
+[![Опорная комбинация USB2 и PCIe0](/assets/rk3572-hardware-20261119/guide-en-2-66.webp)](/assets/rk3572-hardware-20261119/guide-en-2-66.webp)
 
 *Опорная комбинация USB2 и PCIe0*
 
-[![Опорная комбинация USB2 и SATA0](/assets/rk3572-hardware-20261119/guide-en-2-67.png)](/assets/rk3572-hardware-20261119/guide-en-2-67.png)
+[![Опорная комбинация USB2 и SATA0](/assets/rk3572-hardware-20261119/guide-en-2-67.webp)](/assets/rk3572-hardware-20261119/guide-en-2-67.webp)
 
 *Опорная комбинация USB2 и SATA0*
 
@@ -49,11 +49,11 @@ image: /assets/rk3572-hardware-20261119/guide-en-2-84.png
 
 PCIE0/1_REFCLKP/N поддерживает вход и выход, по умолчанию выдаёт такт внешнему EP. Определите источник 100 MHz; оба конца нельзя делать выходами. TX требует 100 nF, желательно 0201; RX и REFCLK — прямое соединение. Инверсия TXP/TXN поддерживается протоколом, но не разрешает произвольную перестановку тактов, линий и управления.
 
-[![Опорный такт как выход](/assets/rk3572-hardware-20261119/guide-en-2-87.png)](/assets/rk3572-hardware-20261119/guide-en-2-87.png)
+[![Опорный такт как выход](/assets/rk3572-hardware-20261119/guide-en-2-87.webp)](/assets/rk3572-hardware-20261119/guide-en-2-87.webp)
 
 *Опорный такт как выход*
 
-[![Опорный такт как вход](/assets/rk3572-hardware-20261119/guide-en-2-88.png)](/assets/rk3572-hardware-20261119/guide-en-2-88.png)
+[![Опорный такт как вход](/assets/rk3572-hardware-20261119/guide-en-2-88.webp)](/assets/rk3572-hardware-20261119/guide-en-2-88.webp)
 
 *Опорный такт как вход*
 
@@ -66,7 +66,7 @@ PCIE0/1_REFCLKP/N поддерживает вход и выход, по умол
 
 ## 3. SATA, горячее подключение и PM
 
-[![SATA-контроллеры и Combo PHY](/assets/rk3572-hardware-20261119/guide-en-2-82.png)](/assets/rk3572-hardware-20261119/guide-en-2-82.png)
+[![SATA-контроллеры и Combo PHY](/assets/rk3572-hardware-20261119/guide-en-2-82.webp)](/assets/rk3572-hardware-20261119/guide-en-2-82.webp)
 
 *SATA-контроллеры и Combo PHY*
 

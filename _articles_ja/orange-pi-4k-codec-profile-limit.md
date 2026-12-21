@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 同じサイズの 2 つのビデオは、ハ​​ードウェアとプレーヤーにまったく異なる圧力をかける可能性があります。 Orange Pi または ArmSoM 再生端末を構築するには、まず、失敗したファイル用のストリーム データ カードを作成します。
@@ -41,7 +41,7 @@ sample.mp4 を独自のテスト ファイルに置き換えます。
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [FFmpeg の ffprobe ドキュメント](https://ffmpeg.org/ffprobe.html)

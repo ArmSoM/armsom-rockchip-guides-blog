@@ -65,7 +65,7 @@ Aucun test de remplacement de puces ou de la monnaie de la caméra n'a été eff
 
 ## Illustration source {#source-illustration}
 
-[![Graphique de la source — s2](/assets/localized/figures/en/8730ca95ff6a48827127.png)](/assets/localized/figures/en/8730ca95ff6a48827127.png)
+[![Graphique de la source — s2](/assets/localized/figures/en/8730ca95ff6a48827127.webp)](/assets/localized/figures/en/8730ca95ff6a48827127.webp)
 
 Original chinois; aucun chiffre correspondant en anglais n'a été trouvé dans les matériaux fournis. Conception de référence, pas un schéma de tableau ArmSoM.
 
@@ -117,11 +117,11 @@ Le tableau 1-1 modifie les horloges AN37 et AN38 de RK3588S GND à RK3588S2. Le 
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S versus RK3588S2 : PHYs et compatibilité avec la caméra · 1-2](/assets/localized/figures/en/20e86657453d343a49fe.png)](/assets/localized/figures/en/20e86657453d343a49fe.png)
+[![RK3588S versus RK3588S2 : PHYs et compatibilité avec la caméra · 1-2](/assets/localized/figures/en/20e86657453d343a49fe.webp)](/assets/localized/figures/en/20e86657453d343a49fe.webp)
 
 Original chinois · PDF 18 · 1-2
 
-[![RK3588S versus RK3588S2 : PHYs et compatibilité avec la caméra · 1-3](/assets/localized/figures/en/3bb2b80602aff74e6c23.png)](/assets/localized/figures/en/3bb2b80602aff74e6c23.png)
+[![RK3588S versus RK3588S2 : PHYs et compatibilité avec la caméra · 1-3](/assets/localized/figures/en/3bb2b80602aff74e6c23.webp)](/assets/localized/figures/en/3bb2b80602aff74e6c23.webp)
 
 Original chinois · PDF 19 · 1-3
 

@@ -37,19 +37,19 @@ ArmSoM平台参考：本文完整整理原厂《RK固件升级失败原因分析
 
 量产工具提示：
 
-![原稿截图或图表，PDF第2页，第1图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-01.png)
+![原稿截图或图表，PDF第2页，第1图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-01.webp)
 
 开发工具提示:
 
-![原稿截图或图表，PDF第2页，第2图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-02.png)
+![原稿截图或图表，PDF第2页，第2图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-02.webp)
 
 量产工具log目录下log文件提示:
 
-![原稿截图或图表，PDF第3页，第3图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-01.png)
+![原稿截图或图表，PDF第3页，第3图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-01.webp)
 
 开发工具log目录下log文件提示:
 
-![原稿截图或图表，PDF第3页，第4图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-02.png)
+![原稿截图或图表，PDF第3页，第4图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-02.webp)
 
 出现这种问题可能的原因:
 
@@ -85,19 +85,19 @@ ArmSoM平台参考：本文完整整理原厂《RK固件升级失败原因分析
 
 量厂工具提示:
 
-![原稿截图或图表，PDF第4页，第5图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-01.png)
+![原稿截图或图表，PDF第4页，第5图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-01.webp)
 
 开发工具提示:
 
-![原稿截图或图表，PDF第4页，第6图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-02.png)
+![原稿截图或图表，PDF第4页，第6图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-02.webp)
 
 量产工具log目录下log文件提示:
 
-![原稿截图或图表，PDF第5页，第7图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-01.png)
+![原稿截图或图表，PDF第5页，第7图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-01.webp)
 
 开发工具log目录下log文件提示:
 
-![原稿截图或图表，PDF第5页，第8图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-02.png)
+![原稿截图或图表，PDF第5页，第8图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-02.webp)
 
 出现这种问题可能的原因:
 
@@ -123,15 +123,15 @@ ArmSoM平台参考：本文完整整理原厂《RK固件升级失败原因分析
 
 量产工具提示准备IDB失败:
 
-![原稿截图或图表，PDF第6页，第9图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-01.png)
+![原稿截图或图表，PDF第6页，第9图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-01.webp)
 
 量产工具log目录下log文件提示:
 
-![原稿截图或图表，PDF第6页，第10图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-02.png)
+![原稿截图或图表，PDF第6页，第10图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-02.webp)
 
 开发工具提示写入ID_BLOCK失败:
 
-![原稿截图或图表，PDF第7页，第11图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p007-figure-01.png)
+![原稿截图或图表，PDF第7页，第11图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p007-figure-01.webp)
 
 开发工具log目录下log文件提示没有找到NAND FLASH,写入ID_BLOCK失败:
 
@@ -159,7 +159,7 @@ ArmSoM平台参考：本文完整整理原厂《RK固件升级失败原因分析
 
 4. 如果有串口,可以接串口来帮助分析焊接问题下面是正常的机器打印的串口信息,里面有打印FLASH ID.使用EMMC的机器,正常不会打印FLASH ID。
 
-![原稿截图或图表，PDF第8页，第12图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p008-figure-01.png)
+![原稿截图或图表，PDF第8页，第12图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p008-figure-01.webp)
 
 FLASH ID第一个byte 为厂家信息:
 
@@ -195,89 +195,89 @@ Flash ID第二个byte 为容量信息,下表为常用容量的ID:
 
 1. 打印信息如下,那么就是NAND FLASH没有焊好或者EMMC没有焊好。
 
-![原稿截图或图表，PDF第9页，第13图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p009-figure-01.png)
+![原稿截图或图表，PDF第9页，第13图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p009-figure-01.webp)
 
 2. 打印信息如下,只贴了两片NAND FLASH,但是系统却认到4片NAND FLASH,这种情况是是NAND FLASHCS没有焊好。
 
-![原稿截图或图表，PDF第10页，第14图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-01.png)
+![原稿截图或图表，PDF第10页，第14图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-01.webp)
 
 3. 打印信息如下,贴了两片NAND FLASH,系统也可以认到两片NANDFLASH的ID,但是ID是错误的,根据前面的表格,第一个字节是2c,是美光的NAND FLASH,第二个字节是8C,是错误的,正确的应该是88,可以确定是NAND FLASH没有焊好。
 
-![原稿截图或图表，PDF第10页，第15图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-02.png)
+![原稿截图或图表，PDF第10页，第15图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-02.webp)
 
 ### 2.4. 写入IDB失败
 
 量产工具提示写入ID_BLOCK失败：
 
-![原稿截图或图表，PDF第11页，第16图](/assets/localized/figures/en/6b83396022819731c41d.png)
+![原稿截图或图表，PDF第11页，第16图](/assets/localized/figures/en/6b83396022819731c41d.webp)
 
 开发工具提示写入ID_BLOCK失败:
 
-![原稿截图或图表，PDF第11页，第17图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p011-figure-02.png)
+![原稿截图或图表，PDF第11页，第17图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p011-figure-02.webp)
 
 开发工具log目录下log提示比较出错:
 
-![原稿截图或图表，PDF第12页，第18图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-01.png)
+![原稿截图或图表，PDF第12页，第18图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-01.webp)
 
 量产工具log目录下log提示:
 
-![原稿截图或图表，PDF第12页，第19图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-02.png)
+![原稿截图或图表，PDF第12页，第19图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-02.webp)
 
 并且LOG目录中有几个bin文件:
 
-![原稿截图或图表，PDF第12页，第20图](/assets/localized/figures/en/125b08234da50d649109.png)
+![原稿截图或图表，PDF第12页，第20图](/assets/localized/figures/en/125b08234da50d649109.webp)
 
 用文件内容比较工具比较文件名前缀相同,后缀为“flash”和”file”的两个文件,例如比较:
 
-![原稿截图或图表，PDF第13页，第21图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-01.png)
+![原稿截图或图表，PDF第13页，第21图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-01.webp)
 
 下面这种情况,只有一个bits或者几个bits差异的,是DDR问题,参考“2.2.下载BootCode成功后测试设备失败”的处理方法。
 
-![原稿截图或图表，PDF第13页，第22图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-02.png)
+![原稿截图或图表，PDF第13页，第22图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-02.webp)
 
 下面这种情况,有非常多的bits不同,一般是NANDFLASH有问题,可以多升级几次固件看是否可以解决. 如果NAND FLASH电源纹波太大或者没有使用滤波电容,可能也会出现这个问题。电源正常的情况下多次升级不能解决的,需要更换NAND FLASH解决。
 
-![原稿截图或图表，PDF第13页，第23图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-03.png)
+![原稿截图或图表，PDF第13页，第23图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-03.webp)
 
 ### 2.5. 下载固件失败
 
 量产工具提示下载固件失败：
 
-![原稿截图或图表，PDF第14页，第24图](/assets/localized/figures/en/57ce9b4014559971daeb.png)
+![原稿截图或图表，PDF第14页，第24图](/assets/localized/figures/en/57ce9b4014559971daeb.webp)
 
 量产工具log目录下log提示WriteLBA failed,出错代码 (-3):
 
-![原稿截图或图表，PDF第14页，第25图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-02.png)
+![原稿截图或图表，PDF第14页，第25图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-02.webp)
 
 量产工具log目录下log提示ReadLBA failed,出错代码 (-4):
 
-![原稿截图或图表，PDF第14页，第26图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-03.png)
+![原稿截图或图表，PDF第14页，第26图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-03.webp)
 
 这两种情况,都是USB通讯中断了,参考“2.1.Boot Code下载失败”处理办法。
 
 量产工具log目录下log提示RKA_File_Check failed:
 
-![原稿截图或图表，PDF第15页，第27图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p015-figure-01.png)
+![原稿截图或图表，PDF第15页，第27图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p015-figure-01.webp)
 
 这种情况下log目下还会生成两个,一个是固件要写到flash的数据,一个是flash里面读出来错误 数据:
 
-![原稿截图或图表，PDF第15页，第28图](/assets/localized/figures/en/53f5c7e24e52644f0eda.png)
+![原稿截图或图表，PDF第15页，第28图](/assets/localized/figures/en/53f5c7e24e52644f0eda.webp)
 
 用文件内容比较工具比较这两个文件:下面这种情况,只有一个bits或者几个bits差异的,是DDR问题,参考“2.2.下载BootCode成功后测试设备失败”的处理方法。
 
-![原稿截图或图表，PDF第16页，第29图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-01.png)
+![原稿截图或图表，PDF第16页，第29图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-01.webp)
 
-![原稿截图或图表，PDF第16页，第30图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-02.png)
+![原稿截图或图表，PDF第16页，第30图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-02.webp)
 
 大量bit不同通常指向NAND问题。原稿建议尝试量产工具“修复”模式，或先用开发工具“擦除IDB”再刷写。两种操作可能清除数据及启动元数据，必须先备份并确认目标。下面保留原按钮图。
 
-![原稿截图或图表，PDF第16页，第31图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-03.png)
+![原稿截图或图表，PDF第16页，第31图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-03.webp)
 
 完成所选修复/擦除及必要检查后，再重新升级固件。
 
 如果NAND FLASH电源纹波太大或者没有使用滤波电容,可能也会出现这个问题。如果电源正常并重新升级不能解决问题,需要更换NAND FLASH解决问题。
 
-![原稿截图或图表，PDF第16页，第32图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-04.png)
+![原稿截图或图表，PDF第16页，第32图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-04.webp)
 
 开发工具的提示及log信息和量产工具的log类似,可以参考量产工具的情况处理。
 
@@ -285,11 +285,11 @@ Flash ID第二个byte 为容量信息,下表为常用容量的ID:
 
 量产工具下载时提示芯片校验失败，通常是所选固件与SoC不匹配；开发阶段也可能是固件打包参数错。原稿称开发工具不校验芯片信息，错误固件可能导致不开机或回到升级模式，应改刷正确固件。
 
-![原稿截图或图表，PDF第17页，第33图](/assets/localized/figures/en/4bb112bb7a31b1d3da6f.png)
+![原稿截图或图表，PDF第17页，第33图](/assets/localized/figures/en/4bb112bb7a31b1d3da6f.webp)
 
 上图的固件是rk30的,打包时参数配置错误,配置成RK29了。解决办法:打开文件mkupdate.bat,修改
 
-![原稿截图或图表，PDF第17页，第34图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-02.png)
+![原稿截图或图表，PDF第17页，第34图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-02.webp)
 
 ```bat
 Afptool -pack ./ Image\update.img
@@ -301,7 +301,7 @@ pause
 
 针对本RK30示例，将RKImageMaker.exe的芯片参数改为`-RK30`。
 
-![原稿截图或图表，PDF第17页，第35图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-03.png)
+![原稿截图或图表，PDF第17页，第35图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-03.webp)
 
 ```bat
 Afptool -pack ./ Image\update.img
@@ -319,7 +319,7 @@ pause
 
 情况一、 用开发工具升级固件后,不开机,连接USB在在升级模式,串口信息提示如下:
 
-![原稿截图或图表，PDF第18页，第36图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p018-figure-01.png)
+![原稿截图或图表，PDF第18页，第36图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p018-figure-01.webp)
 
 串口图中的可辨识关键状态（节选；完整日志仍见原图）：
 
@@ -338,7 +338,7 @@ Start RockUsb...
 
 这种情况,都是升级固件时,升级了misc.img,没有升级recovery.img引起的。
 
-![原稿截图或图表，PDF第19页，第37图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p019-figure-01.png)
+![原稿截图或图表，PDF第19页，第37图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p019-figure-01.webp)
 
 解决办法:重新升级recovery.img或者往misc分区写入一个大于32KB的其他文件清除misc分区中的命令。情况二、RK3329、RK3368等平台,没有烧录trust.img的话也会出现升级后不能启动。解决办法:升级对应的trust.img
 
@@ -350,15 +350,15 @@ Start RockUsb...
 
 2. 用示波器测上电时序。CMD最好与EMMC VCCQ一起上电；若CMD晚于VCCQ，部分EMMC无法引导。
 
-![原稿截图或图表，PDF第20页，第38图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-01.png)
+![原稿截图或图表，PDF第20页，第38图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-01.webp)
 
 3. 用示波器测量CMD 、CLK线上是否有毛刺。如果有毛刺,部分EMMC 将无法引导开机。如下图所示。目前发现在RK3066 + TI的PMU会有此毛刺。解决方法是改变上电时序。
 
-![原稿截图或图表，PDF第20页，第39图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-02.png)
+![原稿截图或图表，PDF第20页，第39图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-02.webp)
 
 4. 用示波器测量CMD 、CLK、DATA线上过冲是否严重,可考虑接串联电阻匹配。下图中CLK 振铃较大可能引起逻辑错误。
 
-![原稿截图或图表，PDF第21页，第40图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p021-figure-01.png)
+![原稿截图或图表，PDF第21页，第40图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p021-figure-01.webp)
 
 5. 测量VCC纹波，必要时考虑合适滤波电容。
 
@@ -380,15 +380,15 @@ Start RockUsb...
 
 1. 先查硬件原理图和版图。CMD, DATA0-DATA7都要上拉,上拉电阻建议10K。检查上拉电阻是否虚焊。PCB版图上EMMC信号线不能通过连接NC脚走线。下图是某客户通过NC脚链接到EMMC的DATA6,导致开机慢的PCB图。
 
-![原稿截图或图表，PDF第22页，第41图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p022-figure-01.png)
+![原稿截图或图表，PDF第22页，第41图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p022-figure-01.webp)
 
 (2)用示波器测量DATO-DATA7。在上电过程中DATA线的上升时间必须小于2us。如下图所示。图2是图1红色椭圆处波形展开,图2中DATA线的上升时间需小于2us。图1
 
-![原稿截图或图表，PDF第23页，第42图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-01.png)
+![原稿截图或图表，PDF第23页，第42图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-01.webp)
 
 图2
 
-![原稿截图或图表，PDF第23页，第43图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-02.png)
+![原稿截图或图表，PDF第23页，第43图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-02.webp)
 
 ### 3.5. Android运行中EMMC读写报错
 
@@ -403,13 +403,13 @@ Start RockUsb...
 1. 检查EMMC电源是否受到外部干扰，例如开启WIFI；原稿建议EMMC独立供电。
 2. 用示波器测量Bus timing是否符合要求。下图为DDR模式下CLK下降沿采样Holdtime不足、可能导致逻辑错误的案例。
 
-![原稿截图或图表，PDF第24页，第44图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p024-figure-01.png)
+![原稿截图或图表，PDF第24页，第44图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p024-figure-01.webp)
 
 ### 3.6. EMMC功耗
 
 原稿给出读写电流100-300mA、待机100-700uA。影响因素有速度模式、EMMC频率和容量、接口电压、温度、厂商工艺及上拉电阻。下图仅是某个未明确型号的EMMC典型参考，不是所有器件的保证限值。
 
-![原稿截图或图表，PDF第25页，第45图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p025-figure-01.png)
+![原稿截图或图表，PDF第25页，第45图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p025-figure-01.webp)
 
 Ta=25°C @3.3V
 

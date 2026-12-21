@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 両方が欠けている場合は、トレーニング データ、露出、または光学条件を優先する価値があります。エラーが主に量子化後に発生する場合は、キャリブレーション セットに進みます。これにより、しきい値を繰り返し調整することでマスキングの問題が回避されます。
@@ -41,7 +41,7 @@ image: /assets/rk3576/sige5.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

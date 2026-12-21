@@ -14,8 +14,8 @@ tags:
 - RKNN
 - librknnrt.so
 - RK3588
-image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png
-social_image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png
+image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.webp
+social_image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.webp
 social_image_alt: 示例中两个内存段来自同一文件，磁盘上同路径的新文件已有另一个 inode。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 示例中两个内存段来自同一文件，磁盘上同路�
 
 maps 每行有权限、设备号、inode 和路径。同一文件的代码段和数据段常占多行，先按设备号和 inode 分组。`readelf` 展示主程序声明的依赖和搜索路径。插件用 `dlopen` 延迟打开的库可能不会出现在主程序的 `NEEDED` 中。
 
-![示例中两个内存段来自同一文件，磁盘上同路径的新文件已有另一个 inode。](/assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png)
+![示例中两个内存段来自同一文件，磁盘上同路径的新文件已有另一个 inode。](/assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.webp)
 
 *示例中两个内存段来自同一文件，磁盘上同路径的新文件已有另一个 inode。*
 

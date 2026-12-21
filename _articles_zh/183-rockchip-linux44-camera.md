@@ -1035,7 +1035,7 @@ each module log has following ascending levels:
 
 <!-- cn PDF p.23; unit 170 -->
 
-![原稿技术图 · CN PDF p.23](/docs/rockchip-linux44-camera/assets/en-p024-vector-01.png)
+![原稿技术图 · CN PDF p.23](/docs/rockchip-linux44-camera/assets/en-p024-vector-01.webp)
 
 userspace_app kernel_rkisp1_driver rkisp_3A_server 3A_Tunning_Thread
 
@@ -1363,7 +1363,7 @@ Mipi Dphy的代码则位于 drivers/phy/rockchip/phy-rockchip-mipi-rx.c 。它�
 
 <!-- cn PDF p.29; unit 212 -->
 
-![原稿技术图 · CN PDF p.29](/docs/rockchip-linux44-camera/assets/en-p031-vector-01.png)
+![原稿技术图 · CN PDF p.29](/docs/rockchip-linux44-camera/assets/en-p031-vector-01.webp)
 
 Userspace Application
 

@@ -16,7 +16,7 @@ tags:
 - RK3588
 - conception matérielle
 - ArmSoM
-image: /assets/hardware-reference-20261110/rk3588-nvr-p12.png
+image: /assets/hardware-reference-20261110/rk3588-nvr-p12.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -32,7 +32,7 @@ La source cible `RK_NVR_DEMO1_RK3588_LP4XD200P232SD8_V21_20211228.DSN`, avec RK3
 
 
 
-[![Schéma du système NVR RK3588](/assets/hardware-reference-20261110/rk3588-nvr-p12.png)](/assets/hardware-reference-20261110/rk3588-nvr-p12.png)
+[![Schéma du système NVR RK3588](/assets/hardware-reference-20261110/rk3588-nvr-p12.webp)](/assets/hardware-reference-20261110/rk3588-nvr-p12.webp)
 
 *RK3588 NVR schéma système — chiffre original chinois; aucune figure anglaise correspondante n'a été trouvée dans ce lot. `Rockchip_RK3588_NVR_User_Guide_V1.0_CN_20220421.pdf`, PDF p. 12.*
 
@@ -52,7 +52,7 @@ Dix ports SATA sont créés par extension. Ce ne sont pas dix contrôleurs indé
 
 
 
-[![Tableau de référence NVR RK3588](/assets/localized/figures/en/814b19053a185327150b.png)](/assets/localized/figures/en/814b19053a185327150b.png)
+[![Tableau de référence NVR RK3588](/assets/localized/figures/en/814b19053a185327150b.webp)](/assets/localized/figures/en/814b19053a185327150b.webp)
 
 *RK3588 NVR reference-board layout — Figure originale chinoise; aucun chiffre correspondant en anglais n'a été trouvé dans ce lot. `Rockchip_RK3588_NVR_User_Guide_V1.0_CN_20220421.pdf`, PDF p. 14.*
 

@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Linux 要生成网络接口，还需要支持该设备的驱动成功绑定并完成初始化。ROCK 或 ArmSoM 扩展网卡不出现时，先保留设备与驱动两组证据。
@@ -41,7 +41,7 @@ journalctl -k -b
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Radxa ROCK 5A 的 PCIe E Key 接口](https://docs.radxa.com/en/rock5/rock5a/getting-started/interface-usage/pcie-e-key)

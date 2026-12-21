@@ -154,7 +154,7 @@ bsp/rockchip/common/drivers/drv_usbhost.c /* RT-Thread 与 HAL USB Host EHCI&OHC
 
 <!-- cn PDF p.7 -->
 
-![Рисунок китайского оригинала (p.7)](/assets/localized/figures/en/3c9f689349e71ed9bdfd.png)
+![Рисунок китайского оригинала (p.7)](/assets/localized/figures/en/3c9f689349e71ed9bdfd.webp)
 
 *Рисунок китайского оригинала (p.7)*
 
@@ -271,7 +271,7 @@ rt_device_register() регистрирует контроллер в I/O RT-Thr
 
 <!-- cn PDF p.9 -->
 
-![Рисунок китайского оригинала (p.9)](/docs/rockchip-rtthread-usb/assets/cn-p009-figure-01.png)
+![Рисунок китайского оригинала (p.9)](/docs/rockchip-rtthread-usb/assets/cn-p009-figure-01.webp)
 
 *Рисунок китайского оригинала (p.9)*
 
@@ -316,7 +316,7 @@ Host регистрируется rt_device_register(). Поток USBHub сле
 
 <!-- cn PDF p.10 -->
 
-![Рисунок китайского оригинала (p.10)](/docs/rockchip-rtthread-usb/assets/cn-p010-figure-01.png)
+![Рисунок китайского оригинала (p.10)](/docs/rockchip-rtthread-usb/assets/cn-p010-figure-01.webp)
 
 *Рисунок китайского оригинала (p.10)*
 
@@ -415,7 +415,7 @@ hidd     Character Device     0
 
 <!-- cn PDF p.12 -->
 
-![Рисунок китайского оригинала (p.12)](/docs/rockchip-rtthread-usb/assets/cn-p012-figure-01.png)
+![Рисунок китайского оригинала (p.12)](/docs/rockchip-rtthread-usb/assets/cn-p012-figure-01.webp)
 
 *Рисунок китайского оригинала (p.12)*
 
@@ -443,7 +443,7 @@ usb_pcd_init()
 
 <!-- cn PDF p.13 -->
 
-![Рисунок китайского оригинала (p.13)](/docs/rockchip-rtthread-usb/assets/cn-p013-figure-01.png)
+![Рисунок китайского оригинала (p.13)](/docs/rockchip-rtthread-usb/assets/cn-p013-figure-01.webp)
 
 *Рисунок китайского оригинала (p.13)*
 
@@ -1026,7 +1026,7 @@ RT-Thread Components  --->
 
 <!-- cn PDF p.23 -->
 
-![Рисунок китайского оригинала (p.23)](/assets/localized/figures/en/8be9f0480af8629f726c.png)
+![Рисунок китайского оригинала (p.23)](/assets/localized/figures/en/8be9f0480af8629f726c.webp)
 
 *Рисунок китайского оригинала (p.23)*
 
@@ -1415,7 +1415,7 @@ RT-Thread rockchip common drivers  --->
 
 <!-- cn PDF p.31 -->
 
-![Рисунок китайского оригинала (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-01.png)
+![Рисунок китайского оригинала (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-01.webp)
 
 *Рисунок китайского оригинала (p.31)*
 
@@ -1443,7 +1443,7 @@ rt_usbh_class_driver_enable()
 
 <!-- cn PDF p.31 -->
 
-![Рисунок китайского оригинала (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-02.png)
+![Рисунок китайского оригинала (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-02.webp)
 
 *Рисунок китайского оригинала (p.31)*
 

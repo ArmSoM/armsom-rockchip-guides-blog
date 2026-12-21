@@ -88,7 +88,7 @@ RK3576 指南提供芯片级约束，CM5 文档提供模块级边界，载板原
 
 ## 原文配图
 
-[![原文配图 — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
+[![原文配图 — rk3576](/assets/hardware-design-series/rk3576-en.webp)](/assets/hardware-design-series/rk3576-en.webp)
 
 中文稿原图。 参考设计，不是 ArmSoM 板卡原理图。
 

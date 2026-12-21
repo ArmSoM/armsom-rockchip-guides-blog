@@ -14,8 +14,8 @@ tags:
 - RK3568
 - SATA
 - FBS
-image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.png
-social_image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.png
+image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.webp
+social_image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.webp
 social_image_alt: Add concurrent reads over one interval. The sum of individual peaks is only a reference.
 ---
 
@@ -32,7 +32,7 @@ lsblk -d -o NAME,TRAN,MODEL
 dmesg | grep -Ei 'ahci|pmp|fbs|sata link|reset'
 ```
 
-![Add concurrent reads over one interval. The sum of individual peaks is only a reference.](/assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.png)
+![Add concurrent reads over one interval. The sum of individual peaks is only a reference.](/assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.webp)
 
 *Add concurrent reads over one interval. The sum of individual peaks is only a reference.*
 

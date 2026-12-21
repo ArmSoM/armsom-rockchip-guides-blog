@@ -12,7 +12,7 @@
 
 ## 2. DTS、DTSI、DTB 与 DTBO
 
-![RK3576 Linux device tree and overlay architecture](assets/device-tree-overlay-architecture.png)
+![RK3576 Linux device tree and overlay architecture](assets/device-tree-overlay-architecture.webp)
 
 *图 1：设备树与 Overlay 关系示意（ArmSoM 原创示意图；非启动时序图）*
 
@@ -29,7 +29,7 @@ sudo dtc -I fs -O dts -o rk3576-running.dts /proc/device-tree
 
 根据 [ArmSoM I2C 官方文档](https://docs.armsom.org/interface-usage/i2c)，CM5-IO 40-pin 连接器的 I2C3_SDA_M0 位于物理 Pin 3，I2C3_SCL_M0 位于物理 Pin 5。I2C7 M1 使用 Pin 19/23，I2C4 M3 使用 Pin 27/29。文档另有 I2C6 Pin 89/88，不能视作 40-pin 排针编号，发布前须核对连接器定义。上述 CM5-IO 定义不可直接套用于 Sige5。
 
-![I2C SDA SCL bus connection diagram](assets/i2c-sda-scl-bus.png)
+![I2C SDA SCL bus connection diagram](assets/i2c-sda-scl-bus.webp)
 
 *图 2：I2C SDA/SCL 多设备连接概念图（原创示意，非 CM5-IO 原理图；实际需上拉）*
 
@@ -121,7 +121,7 @@ i2c-gpio-example {
 
 ## 8. i2c-rk3x 故障排查
 
-![Rockchip RK3576 I2C debugging workflow](assets/rk3576-i2c-debugging-workflow.png)
+![Rockchip RK3576 I2C debugging workflow](assets/rk3576-i2c-debugging-workflow.webp)
 
 *图 3：从设备树到波形的调试路径（原创流程示意）*
 

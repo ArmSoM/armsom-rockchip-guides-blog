@@ -14,8 +14,8 @@ tags:
 - RK3568
 - CLK_WIFI
 - Pinmux
-image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.png
-social_image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.png
+image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.webp
+social_image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.webp
 social_image_alt: Проверяйте путь от источника через мультиплексор до входа периферии.
 ---
 
@@ -33,7 +33,7 @@ grep -iE 'wifi|clkout|cifout' clk/clk_summary
 grep -iE 'wifi|clkout|cifout' pinctrl/*/pinmux-pins
 ```
 
-![Проверяйте путь от источника через мультиплексор до входа периферии.](/assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.png)
+![Проверяйте путь от источника через мультиплексор до входа периферии.](/assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.webp)
 
 *Проверяйте путь от источника через мультиплексор до входа периферии.*
 

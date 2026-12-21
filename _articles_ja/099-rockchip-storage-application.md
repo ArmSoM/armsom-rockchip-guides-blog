@@ -75,7 +75,7 @@ translation_method: machine-assisted; editorial review pending
 
 広い意味では、フラッシュは、NANDフラッシュとNORフラッシュ技術に基づいてすべての非揮発性ストレージを含みます。EMMCやSPIフラッシュは、RKデバイスで一般的に使用されるだけでなく、PCIe SSD、SATA SSD、およびUFSなど、近年より精通しています。 次の導入は、その違いを説明しています。 ストレージデバイスは主に2つの部品で構成されています:ストレージダイとインターフェイスコントローラ、一般的にダイとコントローラーと呼ばれます。
 
-![2.1 フラッシュストレージの種類:元の英語ソース、ページ 7](/docs/rockchip-storage-application/assets/en-p007-figure-01.png)
+![2.1 フラッシュストレージの種類:元の英語ソース、ページ 7](/docs/rockchip-storage-application/assets/en-p007-figure-01.webp)
 
 *2.1 フラッシュストレージタイプ: 元の英語ソース、ページ 7*
 
@@ -104,7 +104,7 @@ translation_method: machine-assisted; editorial review pending
 
 金型メーカー、ストレージブランド、RKコントローラ間の関係について説明しています。
 
-![2.1 フラッシュストレージの種類:元の英語ソース、ページ9](/assets/localized/figures/en/12081e517cbda9f2f76f.png)
+![2.1 フラッシュストレージの種類:元の英語ソース、ページ9](/assets/localized/figures/en/12081e517cbda9f2f76f.webp)
 
 *2.1 フラッシュストレージタイプ: 元の英語ソース、ページ9*
 
@@ -143,11 +143,11 @@ SLC NAND、SPI NAND、SPI NOR: GigaDevice 選択リファレンスを使用し�
 
 <!-- Chinese baseline PDF p.9 -->
 
-![2.4 一般的なフラッシュパッケージ:元の英語ソース、ページ10](/docs/rockchip-storage-application/assets/en-p010-figure-01.png)
+![2.4 一般的なフラッシュパッケージ:元の英語ソース、ページ10](/docs/rockchip-storage-application/assets/en-p010-figure-01.webp)
 
 *2.4 一般的なフラッシュパッケージ:元の英語ソース、10*
 
-![2.4 一般的なフラッシュパッケージ:元の英語ソース、ページ11](/docs/rockchip-storage-application/assets/en-p011-figure-01.png)
+![2.4 一般的なフラッシュパッケージ:元の英語ソース、ページ11](/docs/rockchip-storage-application/assets/en-p011-figure-01.webp)
 
 *2.4 一般的なフラッシュパッケージ:元の英語ソース、ページ11*
 
@@ -155,7 +155,7 @@ SLC NAND、SPI NAND、SPI NOR: GigaDevice 選択リファレンスを使用し�
 
 <!-- Chinese baseline PDF p.10 -->
 
-![2.4 一般的なフラッシュパッケージ:元の英語ソース、ページ11](/assets/localized/figures/en/863be94ba17a71405814.png)
+![2.4 一般的なフラッシュパッケージ:元の英語ソース、ページ11](/assets/localized/figures/en/863be94ba17a71405814.webp)
 
 *2.4 一般的なフラッシュパッケージ:元の英語ソース、ページ11*
 
@@ -195,7 +195,7 @@ SLC NAND、SPI NAND、SPI NOR: GigaDevice 選択リファレンスを使用し�
 
 一般的なSLC NAND構造を使用して、NANDフラッシュ配列の物理的構造は、例として:
 
-![2.6 NANDの基本原則:元の英語ソース、13ページ](/docs/rockchip-storage-application/assets/en-p013-figure-01.png)
+![2.6 NANDの基本原則:元の英語ソース、13ページ](/docs/rockchip-storage-application/assets/en-p013-figure-01.webp)
 
 *2.6 NANDの基本原則:原文の英語ソース、13ページ*
 
@@ -211,7 +211,7 @@ SLC NAND、SPI NAND、SPI NOR: GigaDevice 選択リファレンスを使用し�
 
 <!-- Chinese baseline PDF p.13 -->
 
-![2.6 NANDの基本原則:元の英語ソース、14ページ](/docs/rockchip-storage-application/assets/en-p014-figure-01.png)
+![2.6 NANDの基本原則:元の英語ソース、14ページ](/docs/rockchip-storage-application/assets/en-p014-figure-01.webp)
 
 *2.6 NANDの基本原則:原文の英語ソース、14ページ*
 
@@ -226,11 +226,11 @@ SLC NAND、SPI NAND、SPI NOR: GigaDevice 選択リファレンスを使用し�
 
 <!-- Chinese baseline PDF p.14 -->
 
-![2.6 NANDの基本原則:元の英語ソース、ページ15](/docs/rockchip-storage-application/assets/en-p015-figure-01.png)
+![2.6 NANDの基本原則:元の英語ソース、ページ15](/docs/rockchip-storage-application/assets/en-p015-figure-01.webp)
 
 *2.6 NANDの基本原則:オリジナル英語ソース、ページ15*
 
-![2.6 NANDの基本原則:元の英語ソース、ページ15](/docs/rockchip-storage-application/assets/en-p015-figure-02.png)
+![2.6 NANDの基本原則:元の英語ソース、ページ15](/docs/rockchip-storage-application/assets/en-p015-figure-02.webp)
 
 *2.6 NANDの基本原則:オリジナル英語ソース、ページ15*
 
@@ -243,7 +243,7 @@ SLC NAND、SPI NAND、SPI NOR: GigaDevice 選択リファレンスを使用し�
 - TLC: 3ビット、8レベル0〜7。
 - QLC:4ビット、16レベル0〜15。
 
-![2.6 NANDの基本原則:元の英語ソース、ページ16](/docs/rockchip-storage-application/assets/en-p016-figure-01.png)
+![2.6 NANDの基本原則:元の英語ソース、ページ16](/docs/rockchip-storage-application/assets/en-p016-figure-01.webp)
 
 *2.6 NANDの基本原則:原文の英語ソース、16ページ*
 
@@ -460,7 +460,7 @@ SPI NORの特別ノート:
 
 起動プロセスは、システム電源オンから完了した起動までのソフトウェアシーケンスです。次の図は、Linuxのスタートアップを示しています。
 
-![4. . デバイス起動フロー:元の英語ソース、ページ24](/docs/rockchip-storage-application/assets/en-p024-vector-01.png)
+![4. . デバイス起動フロー:元の英語ソース、ページ24](/docs/rockchip-storage-application/assets/en-p024-vector-01.webp)
 
 *2. . デバイス起動フロー:元の英語ソース、24ページ*
 
@@ -536,11 +536,11 @@ SPI NORの特別ノート:
 
 RK チップが電源を入れた後、最初の実行されたコードは、チップに統合される不変なマスクコードです。AP と MCU の両方が統合されます。BOOTROM は最初に実行され、周辺ストレージを検出し、ローダーコードをロードします。プローブの注文はチップによって異なります。次のフローチャートは 1 つの BOOTROM ブート例です。
 
-![4.3 BOOTROM フロー:元の英語ソース、ページ 28](/docs/rockchip-storage-application/assets/en-p028-vector-01.png)
+![4.3 BOOTROM フロー:元の英語ソース、ページ 28](/docs/rockchip-storage-application/assets/en-p028-vector-01.webp)
 
 *4.3 BOOTROM フロー:原発の英語ソース、28ページ*
 
-![4.3 BOOTROM フロー: 原発の英語ソース、29ページ](/docs/rockchip-storage-application/assets/en-p029-vector-01.png)
+![4.3 BOOTROM フロー: 原発の英語ソース、29ページ](/docs/rockchip-storage-application/assets/en-p029-vector-01.webp)
 
 *4.3 BOOTROM フロー:原発の英語ソース、29ページ*
 
@@ -598,7 +598,7 @@ RK SDK ビルドは、通常 MiniloaderAll.bin イメージを生成します。
 
 はじめに:ミニローダーはRKクローズドソースプレローダーファームウェアで、通常ddr.binとusbplug.binをloader.binとしてパッケージ化し、次の構造でパッケージ化されています。
 
-![4.4.1 ミネーター: 原発の英語ソース、31ページ](/docs/rockchip-storage-application/assets/en-p031-figure-01.png)
+![4.4.1 ミネーター: 原発の英語ソース、31ページ](/docs/rockchip-storage-application/assets/en-p031-figure-01.webp)
 
 *4.4.1 オリジナルイングリッシュソース、31ページ*
 
@@ -630,7 +630,7 @@ Nand、SPI Nand、SPI Nor）⽅案专⽤的 Pre Loader，内带rk ftl算法，�
 
 BOOTROM と同様に、Pre Loader は異なるストレージ周辺機器をプローブし、さまざまなストレージタイプをサポートしています。
 
-![4.4.1 ミネーター: 原発の英語ソース、32ページ](/docs/rockchip-storage-application/assets/en-p032-vector-02.png)
+![4.4.1 ミネーター: 原発の英語ソース、32ページ](/docs/rockchip-storage-application/assets/en-p032-vector-02.webp)
 
 *4.4.1 オリジナルイングリッシュソース、32ページ*
 
@@ -638,7 +638,7 @@ BOOTROM と同様に、Pre Loader は異なるストレージ周辺機器をプ�
 
 ブートの流れ:
 
-![4.4.1 ミネーター: 原発の英語ソース、33ページ](/docs/rockchip-storage-application/assets/en-p033-vector-01.png)
+![4.4.1 ミネーター: 原発の英語ソース、33ページ](/docs/rockchip-storage-application/assets/en-p033-vector-01.webp)
 
 *4.4.1 オリジナルイングリッシュソース、33ページ*
 
@@ -650,7 +650,7 @@ BOOTROM と同様に、Pre Loader は異なるストレージ周辺機器をプ�
 
 導入:
 
-![4.4.2 u-boot spl:元の英語のソース、ページ34](/assets/localized/figures/en/c65067f8aa2575333a5a.png)
+![4.4.2 u-boot spl:元の英語のソース、ページ34](/assets/localized/figures/en/c65067f8aa2575333a5a.webp)
 
 *4.4.2 u-boot spl: 元の英語のソース、ページ 34*
 
@@ -686,7 +686,7 @@ BOOTROM プロセスを念頭に置いて、次のように「xxx.bin をロー�
 
 SPLの貯蔵の調査順序:
 
-![4.4.2 u-boot spl:元の英語のソース、ページ35](/docs/rockchip-storage-application/assets/en-p035-vector-01.png)
+![4.4.2 u-boot spl:元の英語のソース、ページ35](/docs/rockchip-storage-application/assets/en-p035-vector-01.webp)
 
 *4.4.2 u-boot spl: 元の英語のソース、ページ 35*
 
@@ -713,17 +713,17 @@ Trying fit image at 0x4000 sector
 
 ブートの流れ:
 
-![4.4.2 u-boot spl:元の英語のソース、ページ36](/docs/rockchip-storage-application/assets/en-p036-vector-01.png)
+![4.4.2 u-boot spl:元の英語のソース、ページ36](/docs/rockchip-storage-application/assets/en-p036-vector-01.webp)
 
 *4.4.2 u-boot spl: 元の英語のソース、ページ 36*
 
 > 英語版のソース追加: ページ 36–37 追加のローダープローブ・オーダーとブートフローのペアが SPL テキストの後、後続のローダーセクションで繰り返されます。 中国ソースには、その位置で数字はありません。 それらは、ソースの順番で下に保持する; 配置は、彼らは異なる SPL 専用のフローを記述することを確立していません。
 
-![4.4.2 u-boot spl:元の英語のソース、ページ36](/docs/rockchip-storage-application/assets/en-p036-vector-02.png)
+![4.4.2 u-boot spl:元の英語のソース、ページ36](/docs/rockchip-storage-application/assets/en-p036-vector-02.webp)
 
 *4.4.2 u-boot spl: 元の英語のソース、ページ 36*
 
-![4.4.2 u-boot spl:元の英語のソース、ページ 37](/docs/rockchip-storage-application/assets/en-p037-vector-01.png)
+![4.4.2 u-boot spl:元の英語のソース、ページ 37](/docs/rockchip-storage-application/assets/en-p037-vector-01.webp)
 
 *4.4.2 u-boot spl: 元の英語のソース、ページ 37*
 
@@ -744,13 +744,13 @@ Trying fit image at 0x4000 sector
 
 貯蔵の調査順序:
 
-![4.4.3 ローダー:元の英語のソース、ページ 38](/docs/rockchip-storage-application/assets/en-p038-vector-02.png)
+![4.4.3 ローダー:元の英語のソース、ページ 38](/docs/rockchip-storage-application/assets/en-p038-vector-02.webp)
 
 *4.4.3 ローダー: 原発の英語ソース、38ページ*
 
 ブートの流れ:
 
-![4.4.3 ローダー:元の英語のソース、ページ 39](/docs/rockchip-storage-application/assets/en-p039-vector-01.png)
+![4.4.3 ローダー:元の英語のソース、ページ 39](/docs/rockchip-storage-application/assets/en-p039-vector-01.webp)
 
 *4.4.3 ローダー: 原発の英語ソース、39* のページ
 
@@ -764,7 +764,7 @@ Trying fit image at 0x4000 sector
 
 ほとんどのストレージデバイスは、フラットマップされていない:ユーザー論理セクターアドレス(LBA)は、フラッシュ物理部門のアドレス(PBA)に変換されます。 このマッピングは、FTL (フラッシュ翻訳レイヤー)で、摩耗、悪いブロック、およびゴミ収集のアカウントです。 FTLの有無にかかわらず、ユーザーは、論理的なアドレスだけを考慮する必要があります。 ソフトウェアは翻訳を処理します。 セクターアドレス0x4000にアクセスするには、関係は次のとおりです。
 
-![5.1.1 翻訳のアドレス作成入門: 原文の英語ソース、40ページ](/docs/rockchip-storage-application/assets/en-p040-figure-01.png)
+![5.1.1 翻訳のアドレス作成入門: 原文の英語ソース、40ページ](/docs/rockchip-storage-application/assets/en-p040-figure-01.webp)
 
 *5.1.1 翻訳のアドレス作成入門: 原文の英語ソース、40ページ*
 
@@ -772,7 +772,7 @@ Trying fit image at 0x4000 sector
 
 <!-- Chinese baseline PDF p.36 -->
 
-![5.1.1 翻訳のアドレス作成入門: 原文の英語ソース、ページ41](/docs/rockchip-storage-application/assets/en-p041-figure-01.png)
+![5.1.1 翻訳のアドレス作成入門: 原文の英語ソース、ページ41](/docs/rockchip-storage-application/assets/en-p041-figure-01.webp)
 
 *5.1.1 翻訳のアドレス作成入門: 原文の英語ソース、ページ41*
 
@@ -780,7 +780,7 @@ Trying fit image at 0x4000 sector
 
 #### 5.1.2 パーティションと論理データアドレス {#512-partitions-and-logical-data-addresses}
 
-![5.1.2 パーティションと論理データアドレス: 元の英語ソース、ページ 42](/docs/rockchip-storage-application/assets/en-p042-figure-01.png)
+![5.1.2 パーティションと論理データアドレス: 元の英語ソース、ページ 42](/docs/rockchip-storage-application/assets/en-p042-figure-01.webp)
 
 *5.1.2 パーティションと論理データアドレス: 元の英語ソース、ページ 42*
 
@@ -944,7 +944,7 @@ ENV(環境変数)は、グローバルデータ管理と転送のためのUボ�
 
 <!-- Chinese baseline PDF p.41 -->
 
-![5.3 パラメータのパーティションテーブル編集ツール:元の英語ソース、ページ 47](/docs/rockchip-storage-application/assets/en-p047-figure-01.png)
+![5.3 パラメータのパーティションテーブル編集ツール:元の英語ソース、ページ 47](/docs/rockchip-storage-application/assets/en-p047-figure-01.webp)
 
 *5.3 パラメータのパーティションテーブル編集ツール:元の英語ソース、ページ 47*
 
@@ -988,7 +988,7 @@ USB アップグレードは、ロックスブとファストブートの 2 つ�
 
 #### 6.1.1 フロー図 {#611-flow-diagram}
 
-![6.1.1 フロー図:元の英語のソース、ページ49](/docs/rockchip-storage-application/assets/en-p049-vector-01.png)
+![6.1.1 フロー図:元の英語のソース、ページ49](/docs/rockchip-storage-application/assets/en-p049-vector-01.webp)
 
 *6.1.1 フロー図: 原文の英語ソース、ページ49*
 
@@ -1008,13 +1008,13 @@ GPT/RKPartition レイアウトでは、AP SDK は、完全なファームウェ
 
 <!-- Chinese baseline PDF p.44 -->
 
-![6.1.2 Windows: RKDevTool:元の英語のソース、ページ50](/docs/rockchip-storage-application/assets/en-p050-figure-01.png)
+![6.1.2 Windows: RKDevTool:元の英語のソース、ページ50](/docs/rockchip-storage-application/assets/en-p050-figure-01.webp)
 
 *6.1.2 Windows: RKDevTool:元の英語のソース、ページ50*
 
 高度な機能:
 
-![6.1.2 Windows: RKDevTool:元の英語のソース、ページ50](/docs/rockchip-storage-application/assets/en-p050-figure-02.png)
+![6.1.2 Windows: RKDevTool:元の英語のソース、ページ50](/docs/rockchip-storage-application/assets/en-p050-figure-02.webp)
 
 *6.1.2 Windows: RKDevTool:元の英語のソース、ページ50*
 
@@ -1060,7 +1060,7 @@ GPT/RKPartition レイアウトでは、AP SDK は、完全なファームウェ
 
 一部のAPは、オープンソースのENVパーティション情報スキームをサポートしています。 パーティションテーブルとブータは、ENVに書かれており、cmdlineを介してカーネルに渡されます。 専用画像パックとアップグレードツールが提供されます。 ツールインターフェイス:
 
-![6.1.3 Windows: SocToolKit:元の英語ソース、ページ51](/assets/localized/figures/en/e01de6ab5e53850621da.png)
+![6.1.3 Windows: SocToolKit:元の英語ソース、ページ51](/assets/localized/figures/en/e01de6ab5e53850621da.webp)
 
 *6.1.3 Windows: SocToolKit:元の英語ソース、ページ51*
 
@@ -1070,7 +1070,7 @@ Linux ツールは、Android ツールと似た機能を提供します。 ツ�
 
 <!-- Chinese baseline PDF p.46 -->
 
-![6.1.4 Linux: upgrade_tool: 元の英語のソース、ページ52](/docs/rockchip-storage-application/assets/en-p052-figure-01.png)
+![6.1.4 Linux: upgrade_tool: 元の英語のソース、ページ52](/docs/rockchip-storage-application/assets/en-p052-figure-01.webp)
 
 ※6.1.4 Linux: upgrade_tool: 原発の英語ソース、52*
 
@@ -1084,7 +1084,7 @@ Linux ツールは、Android ツールと似た機能を提供します。
 
 <!-- Chinese baseline PDF p.47 -->
 
-![6.1.6 生産ツール:元の英語ソース、ページ53](/docs/rockchip-storage-application/assets/en-p053-figure-01.png)
+![6.1.6 生産ツール:元の英語ソース、ページ53](/docs/rockchip-storage-application/assets/en-p053-figure-01.webp)
 
 *6.1.6 生産ツール:元の英語ソース、ページ53*
 
@@ -1106,7 +1106,7 @@ SD_Firmware_ToolはSDのアップグレード カードにupdate.imgを書きま
 
 <!-- Chinese baseline PDF p.48 -->
 
-![6.2 SDカードアップグレード:元の英語ソース、ページ54](/docs/rockchip-storage-application/assets/en-p054-figure-01.png)
+![6.2 SDカードアップグレード:元の英語ソース、ページ54](/docs/rockchip-storage-application/assets/en-p054-figure-01.webp)
 
 ※2 SDカードのアップグレード:オリジナル英語ソース、54ページ*
 
@@ -1124,7 +1124,7 @@ UARTは、サポートされているチップのアップグレードをLinux�
 
 <!-- Chinese baseline PDF p.49 -->
 
-![6.3 UARTのアップグレード:元の英語ソース、ページ55](/assets/localized/figures/en/436fcf823820db23b45b.png)
+![6.3 UARTのアップグレード:元の英語ソース、ページ55](/assets/localized/figures/en/436fcf823820db23b45b.webp)
 
 *6.3 UARTアップグレード:オリジナル英語ソース、ページ55*
 
@@ -1132,7 +1132,7 @@ UARTは、サポートされているチップのアップグレードをLinux�
 
 SpiImageToolsは、update.imgを専用のプログラマー用の画像に変換します。 ツールインターフェイス:
 
-![6.4 EMMCイメージプログラミング:元の英語のソース、ページ55](/assets/localized/figures/en/6f5fd99cacd62f14b8df.png)
+![6.4 EMMCイメージプログラミング:元の英語のソース、ページ55](/assets/localized/figures/en/6f5fd99cacd62f14b8df.webp)
 
 ※6.4 EMMCイメージプログラミング:オリジナル英語ソース、ページ55*
 

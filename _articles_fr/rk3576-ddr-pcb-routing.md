@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series/rk3576-en-p228.png
+image: /assets/rk3576-hardware-series/rk3576-en-p228.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -59,7 +59,7 @@ Pour LPDDR4X VDD2/VDDQ et LPDDR5 VDD2H, les limites d'impédance pour 100kHz–1
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 référence de guide de conception · 3-112 / 3-113](/assets/rk3576-hardware-series/rk3576-en-p228.png)](/assets/rk3576-hardware-series/rk3576-en-p228.png)
+[![RK3576 référence de guide de conception · 3-112 / 3-113](/assets/rk3576-hardware-series/rk3576-en-p228.webp)](/assets/rk3576-hardware-series/rk3576-en-p228.webp)
 
 Original anglais · PDF 228 · 3-112 / 3-113
 

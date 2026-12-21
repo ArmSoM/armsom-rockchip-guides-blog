@@ -962,7 +962,7 @@ cat capture
 
 <!-- en PDF p.19 -->
 
-![Оригинальный рисунок английского PDF — p.19](/docs/rockchip-linux-pwm/assets/en-p019-figure-01.png)
+![Оригинальный рисунок английского PDF — p.19](/docs/rockchip-linux-pwm/assets/en-p019-figure-01.webp)
 
 Читаемые обозначения выводов и цепей схемы (пусто — цепь не подписана):
 

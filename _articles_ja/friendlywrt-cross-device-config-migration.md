@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 移行前に、元のデバイスの利用可能な復旧ポイントを保持し、構成をビジネス ポリシー、インターフェイス バインディング、デバイス ID に分割し、それらを新しいシステムに 1 つずつ転送します。
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [FriendlyWrt の構築と FriendlyELEC のリリース](https://github.com/friendlyarm/Actions-FriendlyWrt)

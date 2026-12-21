@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 When migrating a Raspberry Pi probe, bringing the exact sensor model, address jumpers, and driver name to the new board can reduce the time spent guessing faults based on just a hexadecimal address.
@@ -40,7 +40,7 @@ ls /sys/bus/i2c/devices/
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Raspberry Pi hardware and system configuration](https://www.raspberrypi.com/documentation/computers/configuration.html)

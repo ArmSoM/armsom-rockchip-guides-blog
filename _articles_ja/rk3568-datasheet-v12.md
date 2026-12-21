@@ -14,7 +14,7 @@ tags:
 - RK3568
 - ハードウェア設計
 - ArmSoM
-image: /assets/datasheet-series-20261110/rk3568-datasheet-p19.png
+image: /assets/datasheet-series-20261110/rk3568-datasheet-p19.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -30,7 +30,7 @@ RK3568は、4つのCortex-A55のコア、専用メディアエンジンと幅広
 
 
 
-[![RK3568ベンダーブロック図](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)
+[![RK3568ベンダーブロック図](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)
 
 *RK3568 ベンダーブロック図 — オリジナル英語図 `Rockchip RK3568 Datasheet V1.2-20210601.pdf`、PDF p。 日 時 分
 

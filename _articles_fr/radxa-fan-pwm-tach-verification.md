@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Le contrôle de la vitesse dépend également du type de ventilateur, de la définition de l'interface, de la stratégie d'entraînement et de la direction du flux d'air. Lors de l'achat d'un ventilateur ROCK 5B ou Sige7, vous devez vérifier la tension, la séquence des broches de la prise et si le ventilateur prend en charge la mesure de la vitesse ou le réglage de la vitesse en fonction du type exact de carte.
@@ -33,7 +33,7 @@ Lors de tests contrôlés, vérifiez comment le système signale une panne de ve
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Interface matérielle de la série Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

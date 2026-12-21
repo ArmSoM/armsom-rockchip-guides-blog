@@ -15,7 +15,7 @@ tags:
 - RK3506
 - ハードウェア設計
 - ArmSoM
-image: /assets/localized/figures/en/bdd931e32247192fbac6.png
+image: /assets/localized/figures/en/bdd931e32247192fbac6.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -72,23 +72,23 @@ RMIIの参照は50Ω±10%、クロック/データ不一致<100milおよび長�
 
 中国語のみのオリジナルは、このバッチでご利用いただけます。 同じソースイメージを4言語で使用し、図文を保持する。画像ラベルは翻訳されていない。 編集可能。 ページの数字は、物理的なPDFページです。
 
-[![RK3506の産業インターフェイス:RMII、FlexBus、DSMCおよび制御・PDF 76](/assets/localized/figures/en/bdd931e32247192fbac6.png)](/assets/localized/figures/en/bdd931e32247192fbac6.png)
+[![RK3506の産業インターフェイス:RMII、FlexBus、DSMCおよび制御・PDF 76](/assets/localized/figures/en/bdd931e32247192fbac6.webp)](/assets/localized/figures/en/bdd931e32247192fbac6.webp)
 
 PDF 74 データシート
 
-[![RK3506の産業インターフェイス:RMII、FlexBus、DSMCおよび制御・PDF 79](/assets/localized/figures/en/beca1c7834ff107db949.png)](/assets/localized/figures/en/beca1c7834ff107db949.png)
+[![RK3506の産業インターフェイス:RMII、FlexBus、DSMCおよび制御・PDF 79](/assets/localized/figures/en/beca1c7834ff107db949.webp)](/assets/localized/figures/en/beca1c7834ff107db949.webp)
 
 PDF 74 データシート
 
-[![RK3506の産業インターフェイス:RMII、FlexBus、DSMCおよび制御・PDF 83](/assets/localized/figures/en/3a8c0cb96885ca50ed42.png)](/assets/localized/figures/en/3a8c0cb96885ca50ed42.png)
+[![RK3506の産業インターフェイス:RMII、FlexBus、DSMCおよび制御・PDF 83](/assets/localized/figures/en/3a8c0cb96885ca50ed42.webp)](/assets/localized/figures/en/3a8c0cb96885ca50ed42.webp)
 
 PDF 83 のコンバーターをダウンロード
 
-[![RK3506の産業インターフェイス:RMII、FlexBus、DSMCおよび制御・PDF 124](/assets/localized/figures/en/4c5cffd2ec27092dba49.png)](/assets/localized/figures/en/4c5cffd2ec27092dba49.png)
+[![RK3506の産業インターフェイス:RMII、FlexBus、DSMCおよび制御・PDF 124](/assets/localized/figures/en/4c5cffd2ec27092dba49.webp)](/assets/localized/figures/en/4c5cffd2ec27092dba49.webp)
 
 PDF 124 データシート
 
-[![RK3506の産業インターフェイス:RMII、FlexBus、DSMCおよび制御・PDF 125](/assets/localized/figures/en/f12abe87974153c17366.png)](/assets/localized/figures/en/f12abe87974153c17366.png)
+[![RK3506の産業インターフェイス:RMII、FlexBus、DSMCおよび制御・PDF 125](/assets/localized/figures/en/f12abe87974153c17366.webp)](/assets/localized/figures/en/f12abe87974153c17366.webp)
 
 PDF 135 データシート
 

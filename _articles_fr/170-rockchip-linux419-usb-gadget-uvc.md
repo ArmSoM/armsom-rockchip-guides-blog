@@ -35,7 +35,7 @@ Préalables: ConfigFS suppression/relien et lier/débrancher les services Gadget
 
 La figure 1 montre le flux de données UVC dans Linux 4.19. Le côté gauche identifie les modules UVC USB Device et leurs chemins de code du noyau; le côté droit montre les équivalents USB Host. Ce guide concerne le dépannage côté périphérique USB. Ses méthodes sont basées sur Rockchip Linux 4.19, ne s'appliquent pas à chaque version du noyau et ne couvrent pas le dépannage d'application UVC.
 
-![Chiffre technique tiré de la source chinoise](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p004-figure-01.png)
+![Chiffre technique tiré de la source chinoise](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p004-figure-01.webp)
 
 Graphique 1. Linux 4.19 Flux de communication UVC.
 
@@ -45,7 +45,7 @@ Graphique 1. Linux 4.19 Flux de communication UVC.
 
 Un analyseur de protocole USB capte le trafic de bus en temps réel pour l'analyse des paquets et des protocoles. La figure 2 montre une connexion USB 2.0 typique : insérez l'analyseur entre le périphérique USB et l'hôte et installez son logiciel d'analyse sur l'ordinateur. C'est la façon la plus directe et efficace de déterminer si une faute provient du côté de l'appareil ou de l'hôte.
 
-![Chiffre technique tiré de la source chinoise](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p005-figure-01.png)
+![Chiffre technique tiré de la source chinoise](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p005-figure-01.webp)
 
 Graphique 2. Connexion de l'analyseur USB. Un analyseur aide à étudier ces problèmes courants de UVC:
 
@@ -273,7 +273,7 @@ Cinq causes communes suivent:
 
 2. Négociation de bande passante incorrecte par le contrôle de la sonde/contrôle de l'engagement. Avant l'aperçu, l'hôte et l'appareil négocient la bande passante [6], comme le montre la figure 3.
 
-![Chiffre technique tiré de la source chinoise](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p012-figure-01.png)
+![Chiffre technique tiré de la source chinoise](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p012-figure-01.webp)
 
 Graphique 3. Négociation des paramètres UVC. (1) L'hôte envoie les paramètres souhaités (PROBE). (2) L'appareil les ajuste à ses capacités et réponses (PROBE). (3) L'hôte les accepte avec COMMIT. (4) Les paramètres de l'appareil sont format, résolution et bande passante à partir des valeurs engagées.
 

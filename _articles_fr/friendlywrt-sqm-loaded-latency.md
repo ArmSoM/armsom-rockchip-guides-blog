@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 L'un des objectifs de SQM est de contrôler les délais d'attente sous charge. Pour évaluer s'il vaut la peine d'activer la passerelle NanoPi, vous devez mesurer les délais à vide et à pleine charge, et si l'ensemble du processeur peut toujours gérer le travail de mise en forme.
@@ -33,7 +33,7 @@ Les projets de vidéoconférence peuvent être disposés à sacrifier une petite
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Gestion intelligente des files d'attente OpenWrt](https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm)

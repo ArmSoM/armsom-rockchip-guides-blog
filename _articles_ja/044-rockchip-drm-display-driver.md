@@ -69,11 +69,11 @@ translation_method: machine-assisted; editorial review pending
 
 ディスプレイ システム全体のハードウェア フレームワークを次の図に示します。
 
-![ソース図: 1. Rockchipプラットフォーム表示サブシステム(DSS)の概要、PDF p 七五三十七](/docs/rockchip-drm-display-driver/assets/en-p7-X148.png)
+![ソース図: 1. Rockchipプラットフォーム表示サブシステム(DSS)の概要、PDF p 七五三十七](/docs/rockchip-drm-display-driver/assets/en-p7-X148.webp)
 
 VOP 1.0 ディスプレイ サブシステム アーキテクチャ
 
-![ソース図: 1. Rockchipプラットフォーム表示サブシステム(DSS)の概要、PDF p 七五三十七](/docs/rockchip-drm-display-driver/assets/en-p7-X150.png)
+![ソース図: 1. Rockchipプラットフォーム表示サブシステム(DSS)の概要、PDF p 七五三十七](/docs/rockchip-drm-display-driver/assets/en-p7-X150.webp)
 
 VOP 2.0 ディスプレイ サブシステム アーキテクチャ
 
@@ -119,11 +119,11 @@ Linux 4.4 カーネル以降、Rockchip プラットフォーム上のディス�
 
 ### 2.2 表示パス {#22-display-path}
 
-![出典図:2.2 展示パス、PDF p 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p9-X162.png)
+![出典図:2.2 展示パス、PDF p 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p9-X162.webp)
 
 ### 2.3 DRM ドライバーと libdrm の間の対話プロセス {#23-interaction-process-between-drm-driver-and-libdrm}
 
-![出典図:DRMドライバーとlibdrmの2.3インタラクションプロセス。 PDF p。 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p10-X166.png)
+![出典図:DRMドライバーとlibdrmの2.3インタラクションプロセス。 PDF p。 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p10-X166.webp)
 
 ## 3. . ソフトウェアドライバ {#3-software-drivers}
 
@@ -133,11 +133,11 @@ U-Boot のディスプレイ ドライバーは主に、起動ロゴ表示と充
 
 Rockchip プラットフォームでは、ブート ロゴは通常、U-Boot ロゴの表示とカーネル ロゴの表示の 2 段階に分かれています。
 
-![出典図:3.1 Uボットドライバ、PDF p。 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p10-X167.png)
+![出典図:3.1 Uボットドライバ、PDF p。 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p10-X167.webp)
 
 デフォルトの U-Boot ロゴ
 
-![出典図:3.1 Uボットドライバ、PDF p。 日 時 時](/docs/rockchip-drm-display-driver/assets/en-p11-X173.png)
+![出典図:3.1 Uボットドライバ、PDF p。 日 時 時](/docs/rockchip-drm-display-driver/assets/en-p11-X173.webp)
 
 デフォルトのカーネルロゴ
 
@@ -212,7 +212,7 @@ connect 属性については、後の「DTS 構成」の章の詳細な説明�
 
 例えば、DSI0フルスクリーンにロゴ出力を表示する必要がある場合は、route_dis0のモード属性を「フルスクリーン」に変更します。
 
-![出典図: 3.1.4 ロゴ表示アプリケーションの説明; PDF p. 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p13-X187.png)
+![出典図: 3.1.4 ロゴ表示アプリケーションの説明; PDF p. 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p13-X187.webp)
 
 3\. . ロゴの映像の条件
 
@@ -487,13 +487,13 @@ rockchip-drm display-subsystem: failed to show loader logo
 
 dtsファイルでは、選択したノードを見つけて、bootargsの最後にclk_ignore_unusedを追加します。例えば、bootargs = "xxxx clk_ignore_unused";
 
-![ソース図: 3.1.6U-BootロゴからLinuxカーネルロゴへの移行中に画面のフリッカーやディスプレイの問題を分析します。 PDF p. 18](/docs/rockchip-drm-display-driver/assets/en-p18-X212.png)
+![ソース図: 3.1.6U-BootロゴからLinuxカーネルロゴへの移行中に画面のフリッカーやディスプレイの問題を分析します。 PDF p. 18](/docs/rockchip-drm-display-driver/assets/en-p18-X212.webp)
 
 5 円 Uブートロゴとカーネルロゴの異なるサイズ
 
 Rockchipプラットフォームは、U-Bootロゴとカーネルロゴの画像が同じ解像度サイズを持っていることが必要です。 U-ブートロゴが正常に表示されている場合は、カーネルステージに異常な表示があります。カーネルディレクトリ内のロゴの解像度とlogo_kernel.bmpが一貫性のあるかどうかを確認することができます。
 
-![ソース図: 3.1.6U-BootロゴからLinuxカーネルロゴへの移行中に画面のフリッカーやディスプレイの問題を分析します。 PDF p. 18](/docs/rockchip-drm-display-driver/assets/en-p18-X213.png)
+![ソース図: 3.1.6U-BootロゴからLinuxカーネルロゴへの移行中に画面のフリッカーやディスプレイの問題を分析します。 PDF p. 18](/docs/rockchip-drm-display-driver/assets/en-p18-X213.webp)
 
 6 円 カーネル初期化中にGPIOが再初期化されるパワー
 
@@ -538,7 +538,7 @@ drivers/phy/rockchip/
 
 #### 3.2.3 ドライバーのロードプロセス {#323-driver-loading-process}
 
-![出典図: 3.2.3 ドライバーの読み込みプロセス; PDF p. 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p20-X221.png)
+![出典図: 3.2.3 ドライバーの読み込みプロセス; PDF p. 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p20-X221.webp)
 
 DRM ドライバーは、一連のディスプレイ関連モジュールのドライバーを組み合わせたものであることに注意してください。これには、バックライト、パネル、rgb、lvds、dsi、edp、lvds、hdmi、vop などのディスプレイ パス上の依存モジュールが含まれます。これらの相互に依存するモジュールがすべてロードされた場合にのみ、drm システム全体が正常に開始されます。
 
@@ -754,7 +754,7 @@ vop: vop@fe040000 {
 
 このノードは、VOP ハードウェア リソースを記述し、VOP ドライバー rockchip_drm_vop.c/rockchip_drm_vop2.c のロードを制御します。以下の表示パスの接続関係について説明します。
 
-![ソース図:3.2.4.1 基本構成; PDF p. 日 時](/docs/rockchip-drm-display-driver/assets/en-p25-X236.png)
+![ソース図:3.2.4.1 基本構成; PDF p. 日 時](/docs/rockchip-drm-display-driver/assets/en-p25-X236.webp)
 
 vop_out: ポートノードは、VOPの出力チャンネルを記述します。 VOPの3つの独立した出力パスに対応するvp0/1/2。
 
@@ -1215,31 +1215,31 @@ COLOR_RANGE
 
 #### 4.3.1 RK3528 VPと各ディスプレイインタフェース間の接続関係 {#431-connection-relationship-between-rk3528-vp-and-each-display-interface}
 
-![ソース図: RK3528 VPと各ディスプレイインタフェース間の4.3.1接続関係; PDF p。 日 時 間 時 分](/docs/rockchip-drm-display-driver/assets/en-p36-X280.png)
+![ソース図: RK3528 VPと各ディスプレイインタフェース間の4.3.1接続関係; PDF p。 日 時 間 時 分](/docs/rockchip-drm-display-driver/assets/en-p36-X280.webp)
 
 それらの中, VP0の4K解像度は4096x2304であり、VP1の576i解像度は720x576です。 より詳細なコンテンツについては、ディスプレイインターフェイスとビデオ出力プロセッサの章を参照してください。 《RockchipRK3528データシート]
 
 #### 4.3.2 RK3562 VPと各ディスプレイインタフェース間の接続関係 {#432-connection-relationship-between-rk3562-vp-and-each-display-interface}
 
-![ソース図: RK3562 VPと各ディスプレイインタフェース間の4.3.2接続関係; PDF p。 日 時 時 分](/docs/rockchip-drm-display-driver/assets/en-p37-X285.png)
+![ソース図: RK3562 VPと各ディスプレイインタフェース間の4.3.2接続関係; PDF p。 日 時 時 分](/docs/rockchip-drm-display-driver/assets/en-p37-X285.webp)
 
 それらの中、VP0の2K解像度は2048x1080です。 より詳細なコンテンツについては、<Rockchip RK3562データシートの表示インターフェイスとビデオ出力プロセッサの章を参照してください。
 
 #### 4.3.3 RK3568 VPと各ディスプレイインタフェース間の接続関係 {#433-connection-relationship-between-rk3568-vp-and-each-display-interface}
 
-![ソース図: RK3568 VPと各ディスプレイインタフェース間の4.3.3接続関係; PDF p。 日 時 時 分](/docs/rockchip-drm-display-driver/assets/en-p37-X236.png)
+![ソース図: RK3568 VPと各ディスプレイインタフェース間の4.3.3接続関係; PDF p。 日 時 時 分](/docs/rockchip-drm-display-driver/assets/en-p37-X236.webp)
 
 詳細は、<Rockchip RK3568データシート>の Display Interface および Video output の章を参照してください。
 
 #### 4.3.4 RK3576 VPと各ディスプレイインタフェース間の接続関係 {#434-connection-relationship-between-rk3576-vp-and-each-display-interface}
 
-![ソース図: RK3576 VPと各ディスプレイインタフェース間の4.3.4接続関係; PDF p。 385円](/docs/rockchip-drm-display-driver/assets/en-p38-X290.png)
+![ソース図: RK3576 VPと各ディスプレイインタフェース間の4.3.4接続関係; PDF p。 385円](/docs/rockchip-drm-display-driver/assets/en-p38-X290.webp)
 
 上記図のVP1に対応した2K解像度は2560x1600であることに注意してください。 詳細コンテンツについては、<Rockchip RK3576データシートの表示インターフェースとビデオ出力プロセッサの章を参照してください。
 
 #### 4.3.5 RK3588 VPと各ディスプレイインタフェース間の接続関係 {#435-connection-relationship-between-rk3588-vp-and-each-display-interface}
 
-![ソース図: RK3588 VPと各ディスプレイインタフェース間の4.3.5接続関係; PDF p。 385円](/docs/rockchip-drm-display-driver/assets/en-p38-X291.png)
+![ソース図: RK3588 VPと各ディスプレイインタフェース間の4.3.5接続関係; PDF p。 385円](/docs/rockchip-drm-display-driver/assets/en-p38-X291.webp)
 
 出力RK3588サポート8KのHDMIとDPが出力されることに注意してください。ただし、8K出力モードでは、VP0とVP1の両方を同時に占有する必要があります。したがって、製品に8Kディスプレイの出力が必要な場合は、他のディスプレイインターフェイスをVP1に接続しない注意を払う必要があります。詳細なコンテンツについては、《RockchipRK3588データシートの表示インタフェースおよびビデオ出力プロセッサの章を参照してください。
 
@@ -1302,7 +1302,7 @@ RK3399 は VOP、VOPB[VOP0] および VOPL[VOP1] の 2 つの VOP を持って�
 
 RK3528は2つのビデオポートを持っています。 ビデオポートのdclkツリーは、次の図に示されています。
 
-![出典図:4.5.2.1 RK3528 DCLKの概要; PDF p. 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p40-X305.png)
+![出典図:4.5.2.1 RK3528 DCLKの概要; PDF p. 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p40-X305.webp)
 
 ビデオポート0のdclkでは、hdmi_phy_pll または dclk_vp0_src のいずれかが親時計として指定できます。dclk_vp0_src の場合、CPLL または GPLL は親時計として指定できます。
 
@@ -1326,7 +1326,7 @@ PLL を他の IP モジュールと共有する
 
 RK3562は1つのビデオポートしかありません。 ビデオポートのdclkツリーは、次の図に示されています。
 
-![出典図:4.5.3.1 RK3562 DCLKの概要; PDF p. 61 の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の](/docs/rockchip-drm-display-driver/assets/en-p41-X310.png)
+![出典図:4.5.3.1 RK3562 DCLKの概要; PDF p. 61 の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の](/docs/rockchip-drm-display-driver/assets/en-p41-X310.webp)
 
 dclk は、VPLL、GPLL、APLL のいずれかを親クロックとして指定できます。 HPLL は現在オーディオ専用に割り当てられており、VOP では使用できません。
 
@@ -1352,7 +1352,7 @@ PLL を他の IP モジュールと共有する
 
 RK3568は3つのビデオポートを持っています。 各ビデオポートのdclkツリーは、次の図に示されています。
 
-![出典図:4.5.4.1 RK3568 DCLKの概要; PDF p. 61 の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の](/docs/rockchip-drm-display-driver/assets/en-p41-X311.png)
+![出典図:4.5.4.1 RK3568 DCLKの概要; PDF p. 61 の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の](/docs/rockchip-drm-display-driver/assets/en-p41-X311.webp)
 
 すべてのビデオ ポートの dclk では、VPLL、GPLL、CPLL、および HPLL のいずれかを親クロックとして指定できます。
 
@@ -1381,7 +1381,7 @@ PLL を他の IP モジュールと共有する
 
 RK3576は3つのビデオポートを持っています。 各ビデオポートのdclkツリーは、次の図に示されています。
 
-![出典図:4.5.5.1 RK3576 DCLKの概要; PDF p. スコア: 42](/docs/rockchip-drm-display-driver/assets/en-p42-X318.png)
+![出典図:4.5.5.1 RK3576 DCLKの概要; PDF p. スコア: 42](/docs/rockchip-drm-display-driver/assets/en-p42-X318.webp)
 
 すべてのビデオポートのdclkについては、hdmi_phy_pllまたはdclk_vpx_src0 / 1/2のいずれかが親時計として指定することができます。 dclk_vpx_src0 / 1/2の場合、VPLL、CPLL、GPLL、BPLL、およびLPLLは、その親時計として指定することができます。
 
@@ -1414,7 +1414,7 @@ dclk_vp0/1/はGPLLにデフォルトで縛られます
 
 各ビデオ ポートのデフォルトの親クロックのバインド関係は次のとおりです。
 
-![出典図:4.5.5.1 RK3576 DCLKの概要; PDF p. スコア: 43](/docs/rockchip-drm-display-driver/assets/en-p43-X323.png)
+![出典図:4.5.5.1 RK3576 DCLKの概要; PDF p. スコア: 43](/docs/rockchip-drm-display-driver/assets/en-p43-X323.webp)
 
 hdmi_phy_pllの特徴は次のとおりです。
 
@@ -1702,7 +1702,7 @@ DTS の構成は次のとおりです。
 
 RK3588は4つのビデオポートを持っています。 各ビデオポートのdclkツリーは、次の図に示されています。
 
-![出典図:4.5.6.1 RK3588 DCLKの概要; PDF p. 人件数: 48](/docs/rockchip-drm-display-driver/assets/en-p48-X338.png)
+![出典図:4.5.6.1 RK3588 DCLKの概要; PDF p. 人件数: 48](/docs/rockchip-drm-display-driver/assets/en-p48-X338.webp)
 
 dclk_vp0/1/2 では、hdmi_phy0_pll、hdmi_phy1_pll、dclk_vpx_src0/1/2 は親時計として指定できます。dclk_vpx_src0/1/2、V0PLL、CPLL、GPLL、AUPLL は親時計として指定できます。
 
@@ -1735,7 +1735,7 @@ CPLL、GPLL、AUPLL の特徴は次のとおりです。
 
 各ビデオ ポートのデフォルトの親クロックのバインド関係は次のとおりです。
 
-![出典図:4.5.6.1 RK3588 DCLKの概要; PDF p. 日 時 時 分](/docs/rockchip-drm-display-driver/assets/en-p49-X343.png)
+![出典図:4.5.6.1 RK3588 DCLKの概要; PDF p. 日 時 時 分](/docs/rockchip-drm-display-driver/assets/en-p49-X343.webp)
 
 hdmi_phy0_pll と hdmi_phy1_pll の特徴は次のとおりです。
 
@@ -2204,7 +2204,7 @@ VOP 2.0 アーキテクチャを備えたチップの場合、統合ディスプ
 
 VOP2のコネクタミラー技術は、複数のディスプレイインターフェイスを同時に駆動し、同じ表示タイミングを出力し、同じコンテンツを表示することができます。
 
-![ソースコード:5.1コネクタミラー、PDF p 83,00円](/docs/rockchip-drm-display-driver/assets/en-p58-X366.png)
+![ソースコード:5.1コネクタミラー、PDF p 83,00円](/docs/rockchip-drm-display-driver/assets/en-p58-X366.webp)
 
 図のように、RK3588では、コネクタミラー技術を介して、2つのHDMI / eDPsは、VP0に接続され、2つのDPはVP1に接続され、2つのMIPI DSIはVP2に接続されています。 VP3は、BT656とBT1120を介して同時に7チャンネルを出力することができ、各ビデオディスプレイのタイミングで同じです。
 
@@ -2252,7 +2252,7 @@ VOP2のコネクタミラー技術は、複数のディスプレイインター�
 
 VOP2が提供するコネクタスプリット機能は、mipiデュアルチャネルモードと同様の技術です。 1つのビデオポートの出力を2つのパスに水平に分割し、2つのディスプレイインターフェイスを同時に運転して同じ表示タイミングが独立したコンテンツを表示することができます。
 
-![ソース図: 5.2 コネクタ分割; PDF p. 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p60-X374.png)
+![ソース図: 5.2 コネクタ分割; PDF p. 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p60-X374.webp)
 
 上の図に示すように、VP0 で分割モードが有効になっている場合、VP0 の出力は 2 つのディスプレイ インターフェイス (HDMI0/1、eDP0/1、または VP0 に接続できるその他のディスプレイ インターフェイス) を同時に駆動できます。 2 つの表示インターフェイスに表示される内容は、VP0 の出力内容を左右に分割したものです。たとえば、VP0 が 3840x1080 の解像度で出力する場合、2 つのディスプレイ インターフェイスはそれぞれ 1920x1080 で表示されます。
 
@@ -2358,27 +2358,27 @@ Rockchip の分割モードとの主な違いは、2 つの異なるディスプ
 
 . . SOC 24対応 RGB 出力のハードウェア接続方法
 
-![ソース図: VOP 1.0 RGB インターフェイスの 6.1.1 ハードウェア接続方法; PDF p. 61 人](/docs/rockchip-drm-display-driver/assets/en-p62-X379.png)
+![ソース図: VOP 1.0 RGB インターフェイスの 6.1.1 ハードウェア接続方法; PDF p. 61 人](/docs/rockchip-drm-display-driver/assets/en-p62-X379.webp)
 
 3\. . 18ビットRGB出力に対応したSOCのハードウェア接続方法
 
-![ソース図: VOP 1.0 RGB インターフェイスの 6.1.1 ハードウェア接続方法; PDF p. 61 円](/docs/rockchip-drm-display-driver/assets/en-p63-X385.png)
+![ソース図: VOP 1.0 RGB インターフェイスの 6.1.1 ハードウェア接続方法; PDF p. 61 円](/docs/rockchip-drm-display-driver/assets/en-p63-X385.webp)
 
 4\。 VOP1.0のMCUインターフェースでは、DATAラインの接続方法はRGBパラレル接続と同じです。なお、RGB パラレル接続の 4 つのクロック信号は、MCU インターフェースの制御信号に多重化されています。具体的な対応は以下の通りです。
 
-![ソース図: VOP 1.0 RGB インターフェイスの 6.1.1 ハードウェア接続方法; PDF p. 61 円](/docs/rockchip-drm-display-driver/assets/en-p63-X386.png)
+![ソース図: VOP 1.0 RGB インターフェイスの 6.1.1 ハードウェア接続方法; PDF p. 61 円](/docs/rockchip-drm-display-driver/assets/en-p63-X386.webp)
 
 #### 6.1.2 VOP 2.0以降のRGBインターフェースのハードウェア接続方法 {#612-hardware-connection-method-of-rgb-interface-in-vop-20-and-later-versions}
 
-![ソースコード: 6.1.2 VOP 2.0 および後バージョンの RGB インターフェイスのハードウェア接続方法; PDF p. のりょう の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の](/docs/rockchip-drm-display-driver/assets/en-p64-X389.png)
+![ソースコード: 6.1.2 VOP 2.0 および後バージョンの RGB インターフェイスのハードウェア接続方法; PDF p. のりょう の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の](/docs/rockchip-drm-display-driver/assets/en-p64-X389.webp)
 
 #### 6.1.3 表示モードインデックスの違いに対応したソフトウェア構成 {#613-software-configuration-corresponding-to-different-display-mode-index}
 
-![ソース図: 6.1.3 ソフトウェア構成 異なる表示モードのインデックスに対応します。 PDF p. 64](/docs/rockchip-drm-display-driver/assets/en-p64-X390.png)
+![ソース図: 6.1.3 ソフトウェア構成 異なる表示モードのインデックスに対応します。 PDF p. 64](/docs/rockchip-drm-display-driver/assets/en-p64-X390.webp)
 
 #### 6.1.4 BT.656、BT.1120のハードウェア接続方法 {#614-hardware-connection-method-of-bt656-and-bt1120}
 
-![出典図:BT.656とBT.1120の6.1.4ハードウェア接続方法;PDF p。 のりょう の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の](/docs/rockchip-drm-display-driver/assets/en-p64-X391.png)
+![出典図:BT.656とBT.1120の6.1.4ハードウェア接続方法;PDF p。 のりょう の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の の](/docs/rockchip-drm-display-driver/assets/en-p64-X391.webp)
 
 受信端のY / U / Vの異なる処理命令によると、表示色が間違っている場合は、適応のためのDTSで異なるbus_formatsを調整することができます。 BT.656とBT.1120には、それぞれ次の4つの構成があります。
 
@@ -2408,27 +2408,27 @@ MEDIA_BUS_FMTの定義は、以下を参照することができます。
 
 ### 6.2 LVDS データマッピング {#62-lvds-data-mapping}
 
-![出典図: 6.2 LVDSデータマッピング、PDF p かまさきの](/docs/rockchip-drm-display-driver/assets/en-p65-X397.png)
+![出典図: 6.2 LVDSデータマッピング、PDF p かまさきの](/docs/rockchip-drm-display-driver/assets/en-p65-X397.webp)
 
 ## 7. . スキャンタイミング指示 {#7-scan-timing-instructions}
 
 ### 7.1 共通スキャンのタイミング図 {#71-common-scan-timing-diagram}
 
-![ソース図: 7.1 共通スキャンタイミング図; PDF p. スコア: 6](/docs/rockchip-drm-display-driver/assets/en-p66-X403.png)
+![ソース図: 7.1 共通スキャンタイミング図; PDF p. スコア: 6](/docs/rockchip-drm-display-driver/assets/en-p66-X403.webp)
 
 ### 7.2 DRM のスキャンタイミングの定義 {#72-drms-definition-of-scan-timing}
 
-![ソース図: 7.2 DRMのスキャンタイミングの定義; PDF p. スコア: 6](/docs/rockchip-drm-display-driver/assets/en-p66-X405.png)
+![ソース図: 7.2 DRMのスキャンタイミングの定義; PDF p. スコア: 6](/docs/rockchip-drm-display-driver/assets/en-p66-X405.webp)
 
 ### 7.3 ソフトウェア構成の対応関係と変換 {#73-corresponding-relationship-and-conversion-of-software-configuration}
 
-![ソース図: 7.3 ソフトウェア構成の対応と変換; PDF p. 61 の](/docs/rockchip-drm-display-driver/assets/en-p67-X409.png)
+![ソース図: 7.3 ソフトウェア構成の対応と変換; PDF p. 61 の](/docs/rockchip-drm-display-driver/assets/en-p67-X409.webp)
 
-![ソース図: 7.3 ソフトウェア構成の対応と変換; PDF p. 61 の](/docs/rockchip-drm-display-driver/assets/en-p67-X411.png)
+![ソース図: 7.3 ソフトウェア構成の対応と変換; PDF p. 61 の](/docs/rockchip-drm-display-driver/assets/en-p67-X411.webp)
 
 ### 7.4 現在設定されているタイミングの表示 {#74-viewing-the-currently-configured-timing}
 
-![ソース図: 7.4 構成されているタイミングを閲覧する; PDF p. 61 の](/docs/rockchip-drm-display-driver/assets/en-p67-X412.png)
+![ソース図: 7.4 構成されているタイミングを閲覧する; PDF p. 61 の](/docs/rockchip-drm-display-driver/assets/en-p67-X412.webp)
 
 ## 8. . 帯域幅計算方法 {#8-bandwidth-calculation-method}
 
@@ -2436,7 +2436,7 @@ MEDIA_BUS_FMTの定義は、以下を参照することができます。
 
 1080P ARGB 形式の画像データを例にします。
 
-![出典図:画像の8.1帯域幅;PDF p. 83 人](/docs/rockchip-drm-display-driver/assets/en-p68-X418.png)
+![出典図:画像の8.1帯域幅;PDF p. 83 人](/docs/rockchip-drm-display-driver/assets/en-p68-X418.webp)
 
 ARGB形式の1ピクセルが占めるメモリサイズ：4Byte
 
@@ -2446,7 +2446,7 @@ ARGB形式の1ピクセルが占めるメモリサイズ：4Byte
 
 データの形式が YUV420SP(NV12) に変更されている場合:
 
-![出典図:画像の8.1帯域幅;PDF p. 83 人](/docs/rockchip-drm-display-driver/assets/en-p68-X419.png)
+![出典図:画像の8.1帯域幅;PDF p. 83 人](/docs/rockchip-drm-display-driver/assets/en-p68-X419.webp)
 
 NV12 形式の 1 つのピクセルで占めるメモリサイズ: 1.5 バイト
 
@@ -2456,7 +2456,7 @@ NV12 形式の 1 つのピクセルで占めるメモリサイズ: 1.5 バイト
 
 ### 8.2 ディスプレイインターフェイスの帯域幅 {#82-bandwidth-of-the-display-interface}
 
-![出典図: 8.2 ディスプレイインタフェースの帯域幅; PDF p. 83 人](/docs/rockchip-drm-display-driver/assets/en-p68-X420.png)
+![出典図: 8.2 ディスプレイインタフェースの帯域幅; PDF p. 83 人](/docs/rockchip-drm-display-driver/assets/en-p68-X420.webp)
 
 上図で設定されたタイミングを例にとると、現在のタイミングで 60 フレームのリフレッシュに必要な dclk は 131994240 Hz で、丸め後の dts は実際には 132000000 Hz に設定されます。
 
@@ -2492,7 +2492,7 @@ x8(bpc) : 各コンポーネントのビット深度が 8 ビットであるこ�
 cat /sys/kernel/debug/dri/0/summary
 ```
 
-![出典図: 9.1.1 コマンドを使用して; PDF p. 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p70-X431.png)
+![出典図: 9.1.1 コマンドを使用して; PDF p. 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p70-X431.webp)
 
 このコマンドは、カーネルの debugfs 関数に依存していることに注意すべきです。 カーネルが debugfs 関数を有効化しないか、 デバッグ ノードをマウントしていない場合は、カーネルが CONFIG_DEBUG_FS オプションを有効にし、次のコマンドで手動でマウントできるようにする必要があります。
 
@@ -2510,13 +2510,13 @@ mount -t debugfs none /sys/kernel/debug
 
 4\。青い部分はVOP層の情報です。最初のディスプレイ デバイスは、サイズ 1536x2048、形式 XRGB の win0 レイヤーをオンにします。 2 番目のディスプレイ デバイスは、サイズ 1280x720、形式 XRGB の win0 レイヤーをオンにします。 src と dst は、ソース データと表示のサイズと位置を表します。 src と dst のサイズが一致しない場合、VOP は次の図に示すようにスケーリング処理を実行します。
 
-![出典図: 9.1.2 パラメーターの説明、PDF p。 71 の](/docs/rockchip-drm-display-driver/assets/en-p71-X437.png)
+![出典図: 9.1.2 パラメーターの説明、PDF p。 71 の](/docs/rockchip-drm-display-driver/assets/en-p71-X437.webp)
 
 5\。オレンジ色の部分はVOP HDRとCSCのステータス情報です。 SDR は、アプリケーションによって送信されるデータが SDR 形式であることを示します。 HDR形式のデータの場合はHDRというキーワードが表示されます。
 
 6\. VOP2プラットフォームの要約情報は、以前のプラットフォームと同じです。ただし、以前のVOPがビデオポートに変更され、レイヤー名は元のwinxからC Cluster-winxまたはEsmart-winxに変更されます。
 
-![出典図: 9.1.2 パラメーターの説明、PDF p。 71 の](/docs/rockchip-drm-display-driver/assets/en-p71-X438.png)
+![出典図: 9.1.2 パラメーターの説明、PDF p。 71 の](/docs/rockchip-drm-display-driver/assets/en-p71-X438.webp)
 
 7\. 各レイヤーは、以下のフォーマット属性を持っています。 これは、AB24、XR24、NV12などの標準的な4cc値であり、このレイヤーによって表示されるフレームバッファ内のデータの形式を示すなどです。 特定の意味は、[drm 4cc](https://elixir.bootlin.com/linux/latest/source/include/uapi/drm/drm_fourcc.h)に参照することができます。
 
@@ -2558,7 +2558,7 @@ Linux-6.1 以降カーネルでデフォルトでこの関数がサポートさ�
 
 まず、Linuxカーネルがメニュー設定を行なうようにするには、CONFIG_ROCKCHIP_DRM_DEBUGオプションを有効にする必要があります。
 
-![出典図: 9.2.1 使用説明書、PDF p. 74 人](/docs/rockchip-drm-display-driver/assets/en-p72-X443.png)
+![出典図: 9.2.1 使用説明書、PDF p. 74 人](/docs/rockchip-drm-display-driver/assets/en-p72-X443.webp)
 
 1 円 表示されるバッファの1フレームをダンプ
 
@@ -2591,11 +2591,11 @@ Disable color bar:
 
 1 円 color_barが1に設定されるときの表示効果
 
-![出典図:9.3 VPのセルフテストモードを使用してカラーバーを表示; PDF p. 73 の](/docs/rockchip-drm-display-driver/assets/en-p73-X451.png)
+![出典図:9.3 VPのセルフテストモードを使用してカラーバーを表示; PDF p. 73 の](/docs/rockchip-drm-display-driver/assets/en-p73-X451.webp)
 
 . . color_barが2に設定されるときの表示効果
 
-![出典図:9.3 VPのセルフテストモードを使用してカラーバーを表示; PDF p. 73 の](/docs/rockchip-drm-display-driver/assets/en-p73-X452.png)
+![出典図:9.3 VPのセルフテストモードを使用してカラーバーを表示; PDF p. 73 の](/docs/rockchip-drm-display-driver/assets/en-p73-X452.webp)
 
 製品で画面が表示できない、または表示に異常がある場合、次のプロセスに従って VP セルフテスト モードを使用してデバッグできます。
 
@@ -2679,7 +2679,7 @@ DRM GEM を通じて適用されるバッファの使用状況は、次のコマ
 cat /sys/kernel/debug/dri/0/mm_dump
 ```
 
-![出典図: 9.7 DRMバッファの使用状況を見る; PDF p. トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン](/docs/rockchip-drm-display-driver/assets/en-p75-X460.png)
+![出典図: 9.7 DRMバッファの使用状況を見る; PDF p. トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン](/docs/rockchip-drm-display-driver/assets/en-p75-X460.webp)
 
 ### 9.8 GPIO 状態の表示 {#98-view-the-gpio-state}
 
@@ -2689,7 +2689,7 @@ cat /sys/kernel/debug/dri/0/mm_dump
 cat /sys/kernel/debug/gpio
 ```
 
-![ソース図: 9.8 GPIOの状態を見る; PDF p. トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン](/docs/rockchip-drm-display-driver/assets/en-p75-X461.png)
+![ソース図: 9.8 GPIOの状態を見る; PDF p. トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン トン](/docs/rockchip-drm-display-driver/assets/en-p75-X461.webp)
 
 ### 9.9 モードテストの使用法 {#99-usage-of-modetest}
 
@@ -2890,13 +2890,13 @@ modetest -M rockchip -s 156@71:1920x1080
 
 上記コマンドで、HDMI-A-1と71のIDがVP0のIDであるHDMI-A-1に類似したスプートカラーバーをHDMI-A-1に表示できます。
 
-![出典図: 9.9 モデテストの使用法; PDF p. 91,00円](/docs/rockchip-drm-display-driver/assets/en-p79-X475.jpg)
+![出典図: 9.9 モデテストの使用法; PDF p. 91,00円](/docs/rockchip-drm-display-driver/assets/en-p79-X475.webp)
 
 3\. . 手動でいくつかのdrm属性の値を変更します。
 
 その他の使用方法については、次の使用説明を参照してください。
 
-![出典図: 9.9 モデテストの使用法; PDF p. 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p80-X478.png)
+![出典図: 9.9 モデテストの使用法; PDF p. 日 時 分](/docs/rockchip-drm-display-driver/assets/en-p80-X478.webp)
 
 modetest は、plane、crtc、connector などの Drm リソースを ID で指定することに注意してください。これらの ID は、modetest または次のコマンドを通じてクエリできます。
 
@@ -2994,7 +2994,7 @@ cat /sys/class/drm/card0-HDMI-A-1/edid > /data/edid.bin
 cat /sys/kernel/debug/dw-hdmi/status
 ```
 
-![出典: 9.13 HDMIステータスの表示、PDF p 所在地:東京都](/docs/rockchip-drm-display-driver/assets/en-p81-X484.png)
+![出典: 9.13 HDMIステータスの表示、PDF p 所在地:東京都](/docs/rockchip-drm-display-driver/assets/en-p81-X484.webp)
 
 ## 日 時 よくある質問 {#10-faq}
 
@@ -3002,7 +3002,7 @@ cat /sys/kernel/debug/dw-hdmi/status
 
 次のようなログが表示される場合があります。
 
-![出典: 10.1 VOP POST_BUF_EMPTY; PDF p. 83 人](/docs/rockchip-drm-display-driver/assets/en-p82-X490.png)
+![出典: 10.1 VOP POST_BUF_EMPTY; PDF p. 83 人](/docs/rockchip-drm-display-driver/assets/en-p82-X490.webp)
 
 考えられる理由は次のとおりです。
 
@@ -3016,7 +3016,7 @@ cat /sys/kernel/debug/dw-hdmi/status
 
 次の図に示すように、iommu pagefault エラーが発生しているかどうかを確認します。その場合は、まずテスト用に最新のコードに更新してみてください。最新のコードに問題がまだ存在する場合は、remine システムを送信し、関連するログを添付してください。
 
-![出典: 10.1 VOP POST_BUF_EMPTY; PDF p. 83 人](/docs/rockchip-drm-display-driver/assets/en-p82-X492.png)
+![出典: 10.1 VOP POST_BUF_EMPTY; PDF p. 83 人](/docs/rockchip-drm-display-driver/assets/en-p82-X492.webp)
 
 3\. . 論理電圧が低い
 
@@ -3138,7 +3138,7 @@ make ARCH=arm rv1106_defconfig rv1106-evb.config
 
 VOP IOMMU をオフにすると、DRM を通じて適用されたメモリが CMA メモリから割り当てられます。システムのデフォルトの CMA メモリ サイズは 16M です。シーンの要件に応じて、対応するサイズに調整する必要があります。そうしないと、メモリ割り当てが失敗する可能性があります。
 
-![出典図:iommuを消すための10.5方法;PDF p。 83 人](/docs/rockchip-drm-display-driver/assets/en-p84-X502.png)
+![出典図:iommuを消すための10.5方法;PDF p。 83 人](/docs/rockchip-drm-display-driver/assets/en-p84-X502.webp)
 
 ### 10.6 各種インターフェースのアプリケーションリファレンスドキュメント {#106-application-reference-documents-for-various-interfaces}
 
@@ -3215,7 +3215,7 @@ RK3588は2 DSCを持っています。 HDMI0とDSI0は、スライスの数を�
 
 RV1106およびRV1103プラットフォームでは、dclk_vopのクロックソースはGPLLまたはCPLLです。 デフォルト周波数はそれぞれ1188000のKHzおよび1000000のKHzです。 CRUモジュールは、dclk_vop対応の周波数ディビジョン係数が32であるように設計されています。
 
-![出典図:RV1106/RV1103の小型解像度画面の問題点/PDF p. 83 の](/docs/rockchip-drm-display-driver/assets/en-p86-X513.png)
+![出典図:RV1106/RV1103の小型解像度画面の問題点/PDF p. 83 の](/docs/rockchip-drm-display-driver/assets/en-p86-X513.webp)
 
 したがって、2 つの PLL における dclk_vop の最小周波数は、デフォルトで 37125 KHz と 31250 KHz になります。画面が対応している解像度のピクセルクロックが上記周波数未満の場合、点灯しない、表示が異常になるなどの不具合が発生する可能性があります。より低い解像度のディスプレイ デバイス (たとえば、ピクセル クロック 27000 KHz で解像度 720x480p60/720x576p60) をサポートする必要がある場合、クロック ソース GPLL または CPLL の周波数を変更することによってのみ、dclk_vop でサポートされる最小周波数を下げることができます。
 

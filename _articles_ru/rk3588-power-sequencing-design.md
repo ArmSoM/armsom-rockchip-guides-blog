@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/localized/figures/en/f72c6f61806e02f034c7.png"
+image: "/assets/localized/figures/en/f72c6f61806e02f034c7.webp"
 ---
 
 
@@ -42,7 +42,7 @@ image: "/assets/localized/figures/en/f72c6f61806e02f034c7.png"
 
 Ниже страницы источника со схемами или временными диаграммами; нажмите для полного разрешения. Обозначения и номиналы относятся к эталонной схеме, не к схеме изделия ArmSoM.
 
-[![Порядок питания RK3588: RESETn и S0/S3 · 2-61](/assets/localized/figures/en/f72c6f61806e02f034c7.png)](/assets/localized/figures/en/f72c6f61806e02f034c7.png)
+[![Порядок питания RK3588: RESETn и S0/S3 · 2-61](/assets/localized/figures/en/f72c6f61806e02f034c7.webp)](/assets/localized/figures/en/f72c6f61806e02f034c7.webp)
 
 Английский оригинал · PDF 81 · 2-61
 

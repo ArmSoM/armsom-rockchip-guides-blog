@@ -9,7 +9,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "PCB"]
-image: "/assets/localized/figures/en/e0e01aac2112038d5d2f.png"
+image: "/assets/localized/figures/en/e0e01aac2112038d5d2f.webp"
 excerpt: "RK3568 以太网硬件：双 GMAC、RGMII 与 QSGMII — 依据原稿核对电路、接口约束、PCB 与验证边界。"
 ---
 
@@ -45,15 +45,15 @@ RGMII 的 TX 数据/使能相对 TXCLK、RX 数据/有效相对 RXCLK 分别匹�
 
 下列为原稿页面截图，供核对电路、图例与上下文，正文及参数表保留为可编辑文字。中文主指南没有对应英文整稿，因此其截图在四语中均保留中文；独立英文 PCB 稿的截图明确标为英文来源。PDF 页码均为物理页码。
 
-[![RK3568 以太网硬件：双 GMAC、RGMII 与 QSGMII — 中文硬件设计指南, PDF 82](/assets/localized/figures/en/e0e01aac2112038d5d2f.png)](/assets/localized/figures/en/e0e01aac2112038d5d2f.png)
+[![RK3568 以太网硬件：双 GMAC、RGMII 与 QSGMII — 中文硬件设计指南, PDF 82](/assets/localized/figures/en/e0e01aac2112038d5d2f.webp)](/assets/localized/figures/en/e0e01aac2112038d5d2f.webp)
 
 中文硬件设计指南 · PDF 82
 
-[![RK3568 以太网硬件：双 GMAC、RGMII 与 QSGMII — 中文硬件设计指南, PDF 126](/assets/localized/figures/en/8987acd50c866165f594.png)](/assets/localized/figures/en/8987acd50c866165f594.png)
+[![RK3568 以太网硬件：双 GMAC、RGMII 与 QSGMII — 中文硬件设计指南, PDF 126](/assets/localized/figures/en/8987acd50c866165f594.webp)](/assets/localized/figures/en/8987acd50c866165f594.webp)
 
 中文硬件设计指南 · PDF 126
 
-[![RK3568 以太网硬件：双 GMAC、RGMII 与 QSGMII — 中文硬件设计指南, PDF 187](/assets/localized/figures/en/5ebb7808f93295d98311.png)](/assets/localized/figures/en/5ebb7808f93295d98311.png)
+[![RK3568 以太网硬件：双 GMAC、RGMII 与 QSGMII — 中文硬件设计指南, PDF 187](/assets/localized/figures/en/5ebb7808f93295d98311.webp)](/assets/localized/figures/en/5ebb7808f93295d98311.webp)
 
 中文硬件设计指南 · PDF 187
 

@@ -320,7 +320,7 @@ Für ein Local-Bus-Gerät ergibt sich folgender Speicherraum:
 
 <!-- Source EN PDF p.9, block 23 -->
 
-![Technische Originalabbildung — PDF S. 9](/docs/rockchip-dsmc/assets/en-p09-figure1.png)
+![Technische Originalabbildung — PDF S. 9](/docs/rockchip-dsmc/assets/en-p09-figure1.webp)
 
 Editierbare Übertragung der Abbildung:
 
@@ -345,7 +345,7 @@ Ist der Slave ein PSRAM, konfiguriert rockchip,ranges die Größe des maximalen 
 
 <!-- Source EN PDF p.10, block 27 -->
 
-![Technische Originalabbildung — PDF S. 10](/docs/rockchip-dsmc/assets/en-p10-figure1.png)
+![Technische Originalabbildung — PDF S. 10](/docs/rockchip-dsmc/assets/en-p10-figure1.webp)
 
 Editierbare Übertragung der Abbildung:
 
@@ -362,7 +362,7 @@ Ist der Slave ein Local-Bus-Gerät, konfiguriert rockchip,ranges die Größe des
 
 <!-- Source EN PDF p.10, block 29 -->
 
-![Technische Originalabbildung — PDF S. 10](/docs/rockchip-dsmc/assets/en-p10-figure2.png)
+![Technische Originalabbildung — PDF S. 10](/docs/rockchip-dsmc/assets/en-p10-figure2.webp)
 
 Editierbare Übertragung der Abbildung:
 
@@ -560,7 +560,7 @@ Wenn beispielsweise map, ranges = `<0x0 0x10000000 0x0 0x2000000>`; konfiguriert
 
 <!-- Source EN PDF p.14, block 56 -->
 
-![Technische Originalabbildung — PDF S. 14](/docs/rockchip-dsmc/assets/en-p14-figure1.png)
+![Technische Originalabbildung — PDF S. 14](/docs/rockchip-dsmc/assets/en-p14-figure1.webp)
 
 Editierbare Übertragung der Abbildung:
 
@@ -585,7 +585,7 @@ Auch bei Local Bus besitzt jeder Slave aus Sicht des DSMC-Controllers dieselbe K
 
 <!-- Source EN PDF p.15, block 60 -->
 
-![Technische Originalabbildung — PDF S. 15](/docs/rockchip-dsmc/assets/en-p15-figure1.png)
+![Technische Originalabbildung — PDF S. 15](/docs/rockchip-dsmc/assets/en-p15-figure1.webp)
 
 Editierbare Übertragung der Abbildung:
 
@@ -606,7 +606,7 @@ Sind beim Slave 2 Bereiche aktiviert, wird die Größe jedes Bereichs im DTS des
 
 <!-- Source EN PDF p.15, block 63 -->
 
-![Technische Originalabbildung — PDF S. 15](/docs/rockchip-dsmc/assets/en-p15-figure2.png)
+![Technische Originalabbildung — PDF S. 15](/docs/rockchip-dsmc/assets/en-p15-figure2.webp)
 
 Editierbare Übertragung der Abbildung:
 
@@ -647,7 +647,7 @@ Für den Informationsaustausch verfügbare Register:
 
 <!-- Source EN PDF p.16, block 70 -->
 
-![Technische Originalabbildung — PDF S. 16](/docs/rockchip-dsmc/assets/en-p16-figure1.png)
+![Technische Originalabbildung — PDF S. 16](/docs/rockchip-dsmc/assets/en-p16-figure1.webp)
 
 Editierbare Übertragung der Abbildung:
 

@@ -32,7 +32,7 @@ excerpt: "Полный FAQ накопителей Rockchip: запись, UBIFS,
 
 <!-- Chinese PDF p.6 -->
 
-![1.1 Роль Loader при записи: китайский оригинал, стр. 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-01.png)
+![1.1 Роль Loader при записи: китайский оригинал, стр. 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-01.webp)
 
 *1.1 Роль Loader при записи: китайский оригинал, стр. 6*
 
@@ -46,7 +46,7 @@ excerpt: "Полный FAQ накопителей Rockchip: запись, UBIFS,
 
 <!-- Chinese PDF p.6 -->
 
-![1.2 Ошибки инструмента записи flash: китайский оригинал, стр. 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-02.png)
+![1.2 Ошибки инструмента записи flash: китайский оригинал, стр. 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-02.webp)
 
 *1.2 Ошибки инструмента записи flash: китайский оригинал, стр. 6*
 
@@ -238,7 +238,7 @@ Android tool: экспорт прошивки в режиме maskrom:
 
 <!-- Chinese PDF p.9 -->
 
-![1.7.1 Export Image: китайский оригинал, стр. 9](/docs/rockchip-storage-faq/assets/cn-p009-figure-01.png)
+![1.7.1 Export Image: китайский оригинал, стр. 9](/docs/rockchip-storage-faq/assets/cn-p009-figure-01.webp)
 
 *1.7.1 Export Image: китайский оригинал, стр. 9*
 
@@ -273,7 +273,7 @@ Toolskit:
 
 <!-- Chinese PDF p.10 -->
 
-![1.7.1 Export Image: китайский оригинал, стр. 10](/assets/localized/figures/en/3007267b7d3b037cd7ae.png)
+![1.7.1 Export Image: китайский оригинал, стр. 10](/assets/localized/figures/en/3007267b7d3b037cd7ae.webp)
 
 *1.7.1 Export Image: китайский оригинал, стр. 10*
 
@@ -287,7 +287,7 @@ Toolskit:
 
 <!-- Chinese PDF p.11 -->
 
-![1.7.2 Dump All: китайский оригинал, стр. 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-01.png)
+![1.7.2 Dump All: китайский оригинал, стр. 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-01.webp)
 
 *1.7.2 Dump All: китайский оригинал, стр. 11*
 
@@ -301,7 +301,7 @@ Toolskit:
 
 <!-- Chinese PDF p.11 -->
 
-![1.7.3 Flash Stress Test: китайский оригинал, стр. 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-02.png)
+![1.7.3 Flash Stress Test: китайский оригинал, стр. 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-02.webp)
 
 *1.7.3 Flash Stress Test: китайский оригинал, стр. 11*
 
@@ -315,7 +315,7 @@ Toolskit:
 
 <!-- Chinese PDF p.12 -->
 
-![1.7.4 Flash Erase All: китайский оригинал, стр. 12](/docs/rockchip-storage-faq/assets/cn-p012-figure-01.png)
+![1.7.4 Flash Erase All: китайский оригинал, стр. 12](/docs/rockchip-storage-faq/assets/cn-p012-figure-01.webp)
 
 *1.7.4 Flash Erase All: китайский оригинал, стр. 12*
 
@@ -1121,7 +1121,7 @@ Android tool:
 
 <!-- Chinese PDF p.25 -->
 
-![3.3 Повреждение EMMC либо потеря прошивки после эксплуатации: китайский оригинал, стр. 25](/docs/rockchip-storage-faq/assets/cn-p025-figure-01.png)
+![3.3 Повреждение EMMC либо потеря прошивки после эксплуатации: китайский оригинал, стр. 25](/docs/rockchip-storage-faq/assets/cn-p025-figure-01.webp)
 
 *3.3 Повреждение EMMC либо потеря прошивки после эксплуатации: китайский оригинал, стр. 25*
 
@@ -1185,7 +1185,7 @@ PCB: если неисправны все образцы, вероятна пр�
 
 <!-- Chinese PDF p.27 -->
 
-![3.4 EMMC остаётся в maskrom после обновления: китайский оригинал, стр. 27](/docs/rockchip-storage-faq/assets/cn-p027-figure-01.png)
+![3.4 EMMC остаётся в maskrom после обновления: китайский оригинал, стр. 27](/docs/rockchip-storage-faq/assets/cn-p027-figure-01.webp)
 
 *3.4 EMMC остаётся в maskrom после обновления: китайский оригинал, стр. 27*
 
@@ -1323,7 +1323,7 @@ T/A и S/A в списке поддержки: IP контроллера RK SPI 
 
 <!-- Chinese PDF p.30 -->
 
-![4.8 Интерфейсы MTD и mtd_block в U-Boot: китайский оригинал, стр. 30](/assets/localized/figures/en/e198efb8bae5d31e1463.png)
+![4.8 Интерфейсы MTD и mtd_block в U-Boot: китайский оригинал, стр. 30](/assets/localized/figures/en/e198efb8bae5d31e1463.webp)
 
 *4.8 Интерфейсы MTD и mtd_block в U-Boot: китайский оригинал, стр. 30*
 
@@ -1391,7 +1391,7 @@ FSPI (ранее SFC) поддерживает только временную �
 
 <!-- Chinese PDF p.31 -->
 
-![5.3 Setup/hold FSPI не измеряется: китайский оригинал, стр. 31](/docs/rockchip-storage-faq/assets/cn-p031-figure-01.png)
+![5.3 Setup/hold FSPI не измеряется: китайский оригинал, стр. 31](/docs/rockchip-storage-faq/assets/cn-p031-figure-01.webp)
 
 *5.3 Setup/hold FSPI не измеряется: китайский оригинал, стр. 31*
 
@@ -1598,7 +1598,7 @@ drivers/rkflash/sfc_nand_mtd_bbt.c
 
 <!-- Chinese PDF p.35 -->
 
-![7.3 Программатор SLC NAND не поддерживает образы мастер-устройства: китайский оригинал, стр. 35](/docs/rockchip-storage-faq/assets/cn-p035-figure-01.png)
+![7.3 Программатор SLC NAND не поддерживает образы мастер-устройства: китайский оригинал, стр. 35](/docs/rockchip-storage-faq/assets/cn-p035-figure-01.webp)
 
 *7.3 Программатор SLC NAND не поддерживает образы мастер-устройства: китайский оригинал, стр. 35*
 
@@ -1616,7 +1616,7 @@ OOB (метаданные и BCH) добавляется при создании
 
 <!-- Chinese PDF p.36 -->
 
-![7.4 Образы программатора SLC NAND содержат data и OOB: китайский оригинал, стр. 36](/assets/localized/figures/en/04fe51724e6183e4d7bc.png)
+![7.4 Образы программатора SLC NAND содержат data и OOB: китайский оригинал, стр. 36](/assets/localized/figures/en/04fe51724e6183e4d7bc.webp)
 
 *7.4 Образы программатора SLC NAND содержат data и OOB: китайский оригинал, стр. 36*
 
@@ -1630,7 +1630,7 @@ OOB (метаданные и BCH) добавляет контроллер; по�
 
 <!-- Chinese PDF p.37 -->
 
-![7.5 Образы SDK SLC NAND содержат data без OOB: китайский оригинал, стр. 37](/assets/localized/figures/en/371bfa6a27194ec1ba0f.png)
+![7.5 Образы SDK SLC NAND содержат data без OOB: китайский оригинал, стр. 37](/assets/localized/figures/en/371bfa6a27194ec1ba0f.webp)
 
 *7.5 Образы SDK SLC NAND содержат data без OOB: китайский оригинал, стр. 37*
 
@@ -1644,7 +1644,7 @@ OOB (метаданные и BCH) добавляет контроллер; по�
 
 <!-- Chinese PDF p.37 -->
 
-![7.6 Размещение ECC SLC NAND в ПО: китайский оригинал, стр. 37](/docs/rockchip-storage-faq/assets/cn-p037-figure-02.png)
+![7.6 Размещение ECC SLC NAND в ПО: китайский оригинал, стр. 37](/docs/rockchip-storage-faq/assets/cn-p037-figure-02.webp)
 
 *7.6 Размещение ECC SLC NAND в ПО: китайский оригинал, стр. 37*
 
@@ -1945,7 +1945,7 @@ Date:   Thu Dec 17 16:05:27 2020 +0800
 
 <!-- Chinese PDF p.43 -->
 
-![8.5 Защита BBT SPI NAND во flash: китайский оригинал, стр. 43](/docs/rockchip-storage-faq/assets/cn-p043-figure-01.png)
+![8.5 Защита BBT SPI NAND во flash: китайский оригинал, стр. 43](/docs/rockchip-storage-faq/assets/cn-p043-figure-01.webp)
 
 *8.5 Защита BBT SPI NAND во flash: китайский оригинал, стр. 43*
 
@@ -2025,7 +2025,7 @@ Date:   Sun Sep 24 20:24:00 2023 +0800
 
 <!-- Chinese PDF p.45 -->
 
-![8.7 Образы SDK SPI NAND содержат data без OOB: китайский оригинал, стр. 45](/assets/localized/figures/en/4c460ba5971c7f506519.png)
+![8.7 Образы SDK SPI NAND содержат data без OOB: китайский оригинал, стр. 45](/assets/localized/figures/en/4c460ba5971c7f506519.webp)
 
 *8.7 Образы SDK SPI NAND содержат data без OOB: китайский оригинал, стр. 45*
 

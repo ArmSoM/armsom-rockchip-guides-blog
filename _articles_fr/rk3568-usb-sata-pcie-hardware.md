@@ -13,7 +13,7 @@ tags:
 - RK3568
 - conception matérielle
 - PCB
-image: /assets/localized/figures/en/0c45e741d4f64656ad87.png
+image: /assets/localized/figures/en/0c45e741d4f64656ad87.webp
 excerpt: 'Extension haute vitesse RK3568: USB, SATA, PCIe et horloges — Circuits basés sur des sources, contraintes d''interface, limites PCB et validation.'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -55,15 +55,15 @@ Geler le contrôleur, PHY, horloge, groupe IO, puissance et matrice DTS avant le
 
 Les captures d'écran de la page source conservent les étiquettes et le contexte des circuits; les tableaux de texte et de paramètres des articles restent modifiables. Aucune édition en anglais du guide principal chinois n'a été fournie, de sorte que ses chiffres restent en chinois dans les quatre langues. Les images du guide des PCB anglais sont étiquetées en conséquence. Les références de page sont des pages PDF physiques.
 
-[![Extension haute vitesse RK3568: USB, SATA, PCIe et horloges — Guide matériel chinois, PDF 74](/assets/localized/figures/en/0c45e741d4f64656ad87.png)](/assets/localized/figures/en/0c45e741d4f64656ad87.png)
+[![Extension haute vitesse RK3568: USB, SATA, PCIe et horloges — Guide matériel chinois, PDF 74](/assets/localized/figures/en/0c45e741d4f64656ad87.webp)](/assets/localized/figures/en/0c45e741d4f64656ad87.webp)
 
 Guide du matériel chinois · PDF 74
 
-[![Extension haute vitesse RK3568: USB, SATA, PCIe et horloges — Guide matériel chinois, PDF 80](/assets/rk3568-hardware-series/rk3568-cn-p80.png)](/assets/rk3568-hardware-series/rk3568-cn-p80.png)
+[![Extension haute vitesse RK3568: USB, SATA, PCIe et horloges — Guide matériel chinois, PDF 80](/assets/rk3568-hardware-series/rk3568-cn-p80.webp)](/assets/rk3568-hardware-series/rk3568-cn-p80.webp)
 
 Guide matériel chinois · PDF 80
 
-[![Extension haute vitesse RK3568: USB, SATA, PCIe et horloges — Guide matériel chinois, PDF 88](/assets/localized/figures/en/f1f220d19a660a508e3f.png)](/assets/localized/figures/en/f1f220d19a660a508e3f.png)
+[![Extension haute vitesse RK3568: USB, SATA, PCIe et horloges — Guide matériel chinois, PDF 88](/assets/localized/figures/en/f1f220d19a660a508e3f.webp)](/assets/localized/figures/en/f1f220d19a660a508e3f.webp)
 
 Guide du matériel chinois · PDF 88
 

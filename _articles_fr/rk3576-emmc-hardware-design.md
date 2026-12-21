@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p39.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p39.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -57,11 +57,11 @@ Appliquer les contraintes ci-dessous et préserver les chemins de retour au sol 
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Matériel RK3576 eMMC : fournitures, pull-ups et routage HS400 · 2-18](/assets/rk3576-hardware-series-2/rk3576-en-p39.png)](/assets/rk3576-hardware-series-2/rk3576-en-p39.png)
+[![Matériel RK3576 eMMC : fournitures, pull-ups et routage HS400 · 2-18](/assets/rk3576-hardware-series-2/rk3576-en-p39.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p39.webp)
 
 Original anglais · PDF 39 · 2-18
 
-[![Matériel RK3576 eMMC : fournitures, pull-ups et routage HS400 · 2-19](/assets/rk3576-hardware-series-2/rk3576-en-p40.png)](/assets/rk3576-hardware-series-2/rk3576-en-p40.png)
+[![Matériel RK3576 eMMC : fournitures, pull-ups et routage HS400 · 2-19](/assets/rk3576-hardware-series-2/rk3576-en-p40.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p40.webp)
 
 Original anglais · PDF 40 · 2-19
 

@@ -35,7 +35,7 @@ Media Center — Box TV-приложение для обнаружения вн�
 
 ### 1.1 Главный экран и основные операции
 
-![Рисунок 1: главный экран](/docs/rockchip-box-media-application/images/p006-01.png)
+![Рисунок 1: главный экран](/docs/rockchip-box-media-application/images/p006-01.webp)
 
 *Рисунок 1: главный экран — Исходный снимок из двуязычной PDF, p. 6.*
 
@@ -45,7 +45,7 @@ Media Center — Box TV-приложение для обнаружения вн�
 2. Влево/вправо выбирает категорию; подтверждение открывает ее.
 3. Меню (рисунок 2) добавляет NFS/Samba, обновляет DLNA или все устройства, настраивает имя DLNA и включение.
 
-![Рисунок 2: главное меню](/docs/rockchip-box-media-application/images/p007-01.png)
+![Рисунок 2: главное меню](/docs/rockchip-box-media-application/images/p007-01.webp)
 
 *Рисунок 2: главное меню — Исходный снимок из двуязычной PDF, p. 7.*
 
@@ -62,7 +62,7 @@ Media Center автоматически сканирует и классифиц
 
 ### 2.1 Воспроизведение видео
 
-![Рисунок 3: видеопроигрыватель](/docs/rockchip-box-media-application/images/p009-01.png)
+![Рисунок 3: видеопроигрыватель](/docs/rockchip-box-media-application/images/p009-01.webp)
 
 *Рисунок 3: видеопроигрыватель — Исходный снимок из двуязычной PDF, p. 9.*
 
@@ -73,29 +73,29 @@ Media Center автоматически сканирует и классифиц
 3. Удержание ускоренно перематывает.
 4. Меню открывает нижнюю панель; PIP виден только при системной PIP Feature.
 
-![Рисунок 4: меню видео](/docs/rockchip-box-media-application/images/p010-01.png)
+![Рисунок 4: меню видео](/docs/rockchip-box-media-application/images/p010-01.webp)
 
 *Рисунок 4: меню видео — Исходный снимок из двуязычной PDF, p. 10.*
 
 Seek задает точную позицию (рисунок 5).
 
-![Рисунок 5: Seek](/docs/rockchip-box-media-application/images/p010-02.png)
+![Рисунок 5: Seek](/docs/rockchip-box-media-application/images/p010-02.webp)
 
 *Рисунок 5: Seek — Исходный снимок из двуязычной PDF, p. 10.*
 
 Setting включает масштаб, каналы, режим воспроизведения, субтитры, звуковые дорожки и 3D.
 
-![Рисунок 6: настройки видео](/docs/rockchip-box-media-application/images/p011-01.png)
+![Рисунок 6: настройки видео](/docs/rockchip-box-media-application/images/p011-01.webp)
 
 *Рисунок 6: настройки видео — Исходный снимок из двуязычной PDF, p. 11.*
 
 PIP позволяет выйти из Media Center к другим приложениям. Удержание Home показывает недавние задачи и центрирует PIP; можно вернуть полный экран, закрыть или приостановить PIP.
 
-![Рисунок 7: PIP](/assets/localized/figures/en/034c8def3cc9b1d8f878.png)
+![Рисунок 7: PIP](/assets/localized/figures/en/034c8def3cc9b1d8f878.webp)
 
 *Рисунок 7: PIP — Исходный снимок из двуязычной PDF, p. 11.*
 
-![Рисунок 8: управление PIP](/docs/rockchip-box-media-application/images/p012-01.png)
+![Рисунок 8: управление PIP](/docs/rockchip-box-media-application/images/p012-01.webp)
 
 *Рисунок 8: управление PIP — Исходный снимок из двуязычной PDF, p. 12.*
 
@@ -109,13 +109,13 @@ RK DLNA — многоэкранный компонент трех типов:
 
 Для совместимости и исключения конфликтов со сторонним DLNA компонент отдельно встроен в Media Center. Включите его через DLNA или приложение-помощник. При Service Status `Opened` телефон/ПК с DLNA может передавать контент и выполнять связанные операции. При проблемах см. рисунок 9.
 
-![Рисунок 9: инструкция DLNA](/docs/rockchip-box-media-application/images/p013-01.png)
+![Рисунок 9: инструкция DLNA](/docs/rockchip-box-media-application/images/p013-01.webp)
 
 *Рисунок 9: инструкция DLNA — Исходный снимок из двуязычной PDF, p. 13.*
 
 ### 2.3 Музыка
 
-![Рисунок 10: музыкальный проигрыватель](/assets/localized/figures/en/be852f969d50d483d381.png)
+![Рисунок 10: музыкальный проигрыватель](/assets/localized/figures/en/be852f969d50d483d381.webp)
 
 *Рисунок 10: музыкальный проигрыватель — Исходный снимок из двуязычной PDF, p. 14.*
 
@@ -125,7 +125,7 @@ RK DLNA — многоэкранный компонент трех типов:
 2. Влево/вправо меняет позицию.
 3. Меню открывает рисунок 11: Play Mode — режим, Image — фон.
 
-![Рисунок 11: меню музыки](/docs/rockchip-box-media-application/images/p015-01.png)
+![Рисунок 11: меню музыки](/docs/rockchip-box-media-application/images/p015-01.webp)
 
 *Рисунок 11: меню музыки — Исходный снимок из двуязычной PDF, p. 15.*
 
@@ -133,20 +133,20 @@ RK DLNA — многоэкранный компонент трех типов:
 
 Выберите изображение в File или Image. По умолчанию автосмена каждые **5 секунд**, плавный переход и фоновая музыка.
 
-![Рисунок 12: изображение](/docs/rockchip-box-media-application/images/p016-01.png)
+![Рисунок 12: изображение](/docs/rockchip-box-media-application/images/p016-01.webp)
 
 *Рисунок 12: изображение — Исходный снимок из двуязычной PDF, p. 16.*
 
 1. Подтверждение переключает автопоказ.
 2. Меню открывает нижнюю панель.
 
-![Рисунок 13: меню изображений](/docs/rockchip-box-media-application/images/p016-02.png)
+![Рисунок 13: меню изображений](/docs/rockchip-box-media-application/images/p016-02.webp)
 
 *Рисунок 13: меню изображений — Исходный снимок из двуязычной PDF, p. 16.*
 
 Zoom In/Out открывает масштаб. Settings (рисунок 14) задает переход, интервал и показ сведений. Music включает/выключает фоновую музыку при показе.
 
-![Рисунок 14: настройки изображений](/docs/rockchip-box-media-application/images/p017-01.png)
+![Рисунок 14: настройки изображений](/docs/rockchip-box-media-application/images/p017-01.webp)
 
 *Рисунок 14: настройки изображений — Исходный снимок из двуязычной PDF, p. 17.*
 
@@ -154,7 +154,7 @@ Zoom In/Out открывает масштаб. Settings (рисунок 14) за
 
 ### 2.5 Установка APK
 
-![Рисунок 15: установка APK](/docs/rockchip-box-media-application/images/p018-01.png)
+![Рисунок 15: установка APK](/docs/rockchip-box-media-application/images/p018-01.webp)
 
 *Рисунок 15: установка APK — Исходный снимок из двуязычной PDF, p. 18.*
 
@@ -164,61 +164,61 @@ Zoom In/Out открывает масштаб. Settings (рисунок 14) за
 
 Управляются локальные носители (внутренний, SD, USB, переносные диски), Samba/NFS и найденные в LAN DLNA UPnP/файлы. Samba и NFS добавляются вручную; далее пример Samba.
 
-![Рисунок 16: добавление сетевого устройства](/docs/rockchip-box-media-application/images/p019-01.png)
+![Рисунок 16: добавление сетевого устройства](/docs/rockchip-box-media-application/images/p019-01.webp)
 
 *Рисунок 16: добавление сетевого устройства — Исходный снимок из двуязычной PDF, p. 19.*
 
 Выберите Add Samba device, введите адрес, имя и пароль; результат на рисунке 17.
 
-![Рисунок 17: Samba подключена](/docs/rockchip-box-media-application/images/p019-02.png)
+![Рисунок 17: Samba подключена](/docs/rockchip-box-media-application/images/p019-02.webp)
 
 *Рисунок 17: Samba подключена — Исходный снимок из двуязычной PDF, p. 19.*
 
 Для удаления выберите delete devices и устройство в диалоге.
 
-![Рисунок 18: удаление устройства](/docs/rockchip-box-media-application/images/p020-01.png)
+![Рисунок 18: удаление устройства](/docs/rockchip-box-media-application/images/p020-01.webp)
 
 *Рисунок 18: удаление устройства — Исходный снимок из двуязычной PDF, p. 20.*
 
-![Рисунок 19: каталог](/docs/rockchip-box-media-application/images/p020-02.png)
+![Рисунок 19: каталог](/docs/rockchip-box-media-application/images/p020-02.webp)
 
 *Рисунок 19: каталог — Исходный снимок из двуязычной PDF, p. 20.*
 
 Выберите File устройства на главном экране. Меню (рисунок 20) содержит копирование, удаление, перемещение, переименование, сортировку, поиск и «Bluetooth analysis». Обе версии пишут 蓝牙分析 / bluetooth analysis без объяснения; это не заменяется передачей по Bluetooth.
 
-![Рисунок 20: операции с файлами](/docs/rockchip-box-media-application/images/p021-01.png)
+![Рисунок 20: операции с файлами](/docs/rockchip-box-media-application/images/p021-01.webp)
 
 *Рисунок 20: операции с файлами — Исходный снимок из двуязычной PDF, p. 21.*
 
 Список следует структуре каталогов: папки, затем файлы. Вверх/вниз выбирает объект; предпросмотр и сведения справа зависят от типа.
 
-![Рисунок 21: папка](/docs/rockchip-box-media-application/images/p021-02.png)
+![Рисунок 21: папка](/docs/rockchip-box-media-application/images/p021-02.webp)
 
 *Рисунок 21: папка — Исходный снимок из двуязычной PDF, p. 21.*
 
-![Рисунок 22: видео](/docs/rockchip-box-media-application/images/p021-03.png)
+![Рисунок 22: видео](/docs/rockchip-box-media-application/images/p021-03.webp)
 
 *Рисунок 22: видео — Исходный снимок из двуязычной PDF, p. 21.*
 
 1. **Папка:** значок, имя, число дочерних файлов/папок. Подтверждение загружает их здесь же. Английский упоминает только подпапки; сохранен полный китайский смысл.
 2. **Видео:** миниатюра или стандартный значок; имя, размер, тип, длительность, время изменения. Подтверждение запускает видео.
 
-![Рисунок 23: музыка](/docs/rockchip-box-media-application/images/p022-01.png)
+![Рисунок 23: музыка](/docs/rockchip-box-media-application/images/p022-01.webp)
 
 *Рисунок 23: музыка — Исходный снимок из двуязычной PDF, p. 22.*
 
-![Рисунок 24: изображение](/docs/rockchip-box-media-application/images/p022-02.png)
+![Рисунок 24: изображение](/docs/rockchip-box-media-application/images/p022-02.webp)
 
 *Рисунок 24: изображение — Исходный снимок из двуязычной PDF, p. 22.*
 
 3. **Музыка:** обложка или стандартный значок; сведения как у видео. Подтверждение запускает музыку.
 4. **Изображение:** миниатюра или стандартный значок. Строки: имя, размер, тип, время изменения, описание. Подтверждение открывает просмотр.
 
-![Рисунок 25: APK](/docs/rockchip-box-media-application/images/p023-01.png)
+![Рисунок 25: APK](/docs/rockchip-box-media-application/images/p023-01.webp)
 
 *Рисунок 25: APK — Исходный снимок из двуязычной PDF, p. 23.*
 
-![Рисунок 26: прочие файлы](/docs/rockchip-box-media-application/images/p023-02.png)
+![Рисунок 26: прочие файлы](/docs/rockchip-box-media-application/images/p023-02.webp)
 
 *Рисунок 26: прочие файлы — Исходный снимок из двуязычной PDF, p. 23.*
 

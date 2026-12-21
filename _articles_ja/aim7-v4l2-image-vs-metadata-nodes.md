@@ -14,8 +14,8 @@ tags:
 - AIM7
 - RK3588
 - V4L2
-image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png
-social_image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png
+image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.webp
+social_image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.webp
 social_image_alt: 画像と統計を出すノードの例です。番号は環境で変わります。
 ---
 
@@ -27,7 +27,7 @@ AIM7 に `v4l-utils` を用意し、機器別に一覧を出します。`/dev/me
 
 `VIDIOC_QUERYCAP` の Capabilities に Device Capabilities フラグがあれば Device Caps を参照します。Video Capture と Video Capture Multiplanar は画像の候補です。Metadata Capture 専用なら統計などを返します。Video Output にはアプリからデータを送ります。
 
-![画像と統計を出すノードの例です。番号は環境で変わります。](/assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png)
+![画像と統計を出すノードの例です。番号は環境で変わります。](/assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.webp)
 
 *画像と統計を出すノードの例です。番号は環境で変わります。*
 

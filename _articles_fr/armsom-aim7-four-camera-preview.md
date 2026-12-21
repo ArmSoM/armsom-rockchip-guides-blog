@@ -54,7 +54,7 @@ Les deux fenêtres du haut montrent les caméras IMX219; les deux dernières mon
 
 AIM7 combine quatre cœurs Cortex-A76 et quatre cœurs Cortex-A55 CPU avec un NPU évalué jusqu'à 6 TOPS (INT8). Les connexions sont exposées par le panneau de support. Cet article concerne la combinaison **AIM7 et AIM-IO**; la configuration du câblage et de l'image ne peut être supposée s'appliquer à chaque carte porteuse. [Spécifications du produit AIM7](https://www.armsom.org/aim7)
 
-[![Configuration physique AIM7 et AIM-IO avec quatre fenêtres de prévisualisation de la caméra](/assets/armsom-aim7-four-camera-preview/demo-still.png)](/assets/armsom-aim7-four-camera-preview/demo-still.png)
+[![Configuration physique AIM7 et AIM-IO avec quatre fenêtres de prévisualisation de la caméra](/assets/armsom-aim7-four-camera-preview/demo-still.webp)](/assets/armsom-aim7-four-camera-preview/demo-still.webp)
 
 *La configuration physique et quatre fenêtres de prévisualisation du matériau fourni, en conservant le câblage d'origine et le contenu de l'écran.*
 

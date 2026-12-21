@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p301.png
+image: /assets/rk3588-hardware-series/rk3588-en-p301.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -54,11 +54,11 @@ RK3588は、MSL3で、168時間の床寿命を1時間で1時間で1時間で1時
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588アセンブリとストレージ:リフロー、MSL3およびベークレコード·6-4](/assets/rk3588-hardware-series/rk3588-en-p301.png)](/assets/rk3588-hardware-series/rk3588-en-p301.png)
+[![RK3588アセンブリとストレージ:リフロー、MSL3およびベークレコード·6-4](/assets/rk3588-hardware-series/rk3588-en-p301.webp)](/assets/rk3588-hardware-series/rk3588-en-p301.webp)
 
 オリジナル・PDF 301・6-4
 
-[![RK3588アセンブリとストレージ:リフロー、MSL3およびベークレコード·7-2](/assets/rk3588-hardware-series/rk3588-en-p303.png)](/assets/rk3588-hardware-series/rk3588-en-p303.png)
+[![RK3588アセンブリとストレージ:リフロー、MSL3およびベークレコード·7-2](/assets/rk3588-hardware-series/rk3588-en-p303.webp)](/assets/rk3588-hardware-series/rk3588-en-p303.webp)
 
 オリジナル・PDF 303・7-2
 

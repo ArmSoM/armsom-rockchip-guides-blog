@@ -14,7 +14,7 @@ tags:
 - NV12
 - MPP
 image: /assets/engineering-notes-20261208/gstreamer-rockchip-negotiated-caps.webp
-social_image: /assets/engineering-notes-20261208/gstreamer-rockchip-negotiated-caps-share.png
+social_image: /assets/engineering-notes-20261208/gstreamer-rockchip-negotiated-caps-share.webp
 social_image_alt: 変換器の入力で NV12、出力で RGB が選ばれる様子
 ---
 

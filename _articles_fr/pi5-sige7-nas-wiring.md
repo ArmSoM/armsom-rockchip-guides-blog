@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Le chemin d'extension PCIe du Raspberry Pi 5 est différent de l'interface M.2 de la carte Sige7, et les exigences d'espace du châssis, de câblage et de maintenance pour les deux configurations changeront également.
@@ -42,7 +42,7 @@ Déterminez si le rack de disques peut être démonté individuellement, si le v
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Spécifications du produit Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)

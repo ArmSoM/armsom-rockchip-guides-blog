@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Les répertoires de projets contiennent souvent un grand nombre de fichiers courts, d'opérations de métadonnées et d'étapes de liaison. Lorsque vous comparez le stockage d'extension du Raspberry Pi 5 à la configuration NVMe de Sige7, priorisez les tâches que l'équipe de test attend réellement quotidiennement.
@@ -33,7 +33,7 @@ Par exemple, une seule construction complète et quarante constructions incréme
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Spécifications du produit Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)

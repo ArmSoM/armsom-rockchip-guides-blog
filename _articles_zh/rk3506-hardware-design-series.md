@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506", "hardware design", "ArmSoM"]
-image: "/assets/rk3506-hardware-series/rk3506-cn-p20.png"
+image: "/assets/rk3506-hardware-series/rk3506-cn-p20.webp"
 ---
 
 # RK3506 硬件设计系列

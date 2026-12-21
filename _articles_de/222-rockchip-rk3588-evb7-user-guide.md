@@ -95,7 +95,7 @@ Der RK3588 ist ein leistungsfähiger, stromsparender Anwendungsprozessor mit 4 C
 
 <!-- source:en p12 unit:11 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p012-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p012-figure-01.webp)
 
 <!-- source:en p12 unit:12 -->
 
@@ -115,7 +115,7 @@ Das RK3588-EVB7-System verwendet RK3588 mit einem einzelnen RK806-1-PMIC. Der Sp
 
 <!-- source:en p13 unit:17 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p013-system-block.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p013-system-block.webp)
 
 <!-- source:en p13 unit:18 -->
 
@@ -260,7 +260,7 @@ Anordnung der EVB7-Schnittstellen:
 
 <!-- source:en p15 unit:50 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p015-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p015-figure-01.webp)
 
 <!-- source:en p15 unit:51 -->
 
@@ -268,7 +268,7 @@ Abbildung 1-3. EVB7-Schnittstellen auf der Vorderseite
 
 <!-- source:en p16 unit:53 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p016-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p016-figure-01.webp)
 
 <!-- source:en p16 unit:54 -->
 
@@ -336,7 +336,7 @@ Vor der Aktualisierung muss der Treiber installiert werden. Nachfolgend die Inst
 
 <!-- source:en p17 unit:71 -->
 
-![RK3588 EVB7](/assets/localized/figures/en/4517bf2bb55ded10b633.png)
+![RK3588 EVB7](/assets/localized/figures/en/4517bf2bb55ded10b633.webp)
 
 <!-- source:en p17 unit:72 -->
 
@@ -376,11 +376,11 @@ Für den RK3588 EVB7 stehen zwei Update-Verfahren zur Verfügung:
 
 <!-- source:en p18 unit:82 -->
 
-![RK3588 EVB7](/assets/localized/figures/en/5299183841e28e860a94.png)
+![RK3588 EVB7](/assets/localized/figures/en/5299183841e28e860a94.webp)
 
 <!-- source:en p18 unit:83 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p018-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p018-figure-02.webp)
 
 <!-- source:en p18 unit:84 -->
 
@@ -412,11 +412,11 @@ Abbildung 1-6. Wechsel in den Loader-Programmiermodus
 
 <!-- source:en p19 unit:92 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p019-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p019-figure-01.webp)
 
 <!-- source:en p19 unit:93 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p019-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p019-figure-02.webp)
 
 <!-- source:en p19 unit:94 -->
 
@@ -436,7 +436,7 @@ Den MINI-USB-Debug-Anschluss des Boards mit dem PC verbinden. Im Windows-Geräte
 
 <!-- source:en p20 unit:99 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p020-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p020-figure-01.webp)
 
 <!-- source:en p20 unit:100 -->
 
@@ -448,11 +448,11 @@ Im Terminal „Quick Connect“ öffnen, die serielle Schnittstelle und die pass
 
 <!-- source:en p21 unit:103 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p021-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p021-figure-01.webp)
 
 <!-- source:en p21 unit:104 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p021-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p021-figure-02.webp)
 
 <!-- source:en p21 unit:105 -->
 
@@ -460,7 +460,7 @@ Abbildung 1-9. Konfiguration des seriellen Terminals
 
 <!-- source:en p22 unit:107 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p022-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p022-figure-01.webp)
 
 <!-- source:en p22 unit:108 -->
 
@@ -488,7 +488,7 @@ Abbildung 1-10. Serielle Debug-Ausgabe
 
 <!-- source:en p22 unit:114 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p022-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p022-figure-02.webp)
 
 <!-- source:en p22 unit:115 -->
 
@@ -504,7 +504,7 @@ Abbildung 1-11. Erfolgreiche ADB-Verbindung
 
 <!-- source:en p23 unit:118 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p023-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p023-figure-01.webp)
 
 <!-- source:en p23 unit:119 -->
 
@@ -516,7 +516,7 @@ Abbildung 2-1. Ansicht des RK3588 EVB7
 
 <!-- source:en p24 unit:121 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p024-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p024-figure-01.webp)
 
 <!-- source:en p24 unit:122 -->
 
@@ -562,15 +562,15 @@ Steckverbindermodelle aus der chinesischen Quelle: Board 61082-081402LF; Gegenst
 
 <!-- source:en p25 unit:129 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p025-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p025-figure-01.webp)
 
 <!-- source:en p25 unit:130 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p025-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p025-figure-02.webp)
 
 <!-- source:en p26 unit:131 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p026-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p026-figure-01.webp)
 
 <!-- source:en p26 unit:132 -->
 
@@ -606,11 +606,11 @@ Das Netzteil liefert 12 V/3 A. Ein vorgeschalteter Abwärtswandler erzeugt VCC4V
 
 <!-- source:en p27 unit:140 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p027-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p027-figure-01.webp)
 
 <!-- source:en p27 unit:141 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p027-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p027-figure-02.webp)
 
 <!-- source:en p27 unit:142 -->
 
@@ -630,7 +630,7 @@ Abbildung 3-1. DC12V-Eingang, vorgeschalteter Buck-Wandler und PMIC
 
 <!-- source:en p28 unit:146 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-01.webp)
 
 <!-- source:en p28 unit:147 -->
 
@@ -638,7 +638,7 @@ Abbildung 3-2. Position der LPDDR4x-Bausteine
 
 <!-- source:en p28 unit:148 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-02.webp)
 
 <!-- source:en p28 unit:149 -->
 
@@ -646,7 +646,7 @@ Abbildung 3-3. Position von eMMC. Position der Taste für den MASKROM-Programmie
 
 <!-- source:en p28 unit:150 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-03.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-03.webp)
 
 <!-- source:en p28 unit:151 -->
 
@@ -662,7 +662,7 @@ Die RTC-Schaltung verwendet HYM8563TS mit Versorgung vom Board oder einer eigene
 
 <!-- source:en p29 unit:154 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p029-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p029-figure-01.webp)
 
 <!-- source:en p29 unit:155 -->
 
@@ -678,7 +678,7 @@ SARADC_IN1 dient als RECOVER-Erkennung mit 12-Bit-Auflösung. Über V+/REC läss
 
 <!-- source:en p29 unit:158 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p029-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p029-figure-02.webp)
 
 <!-- source:en p29 unit:159 -->
 
@@ -694,7 +694,7 @@ Die Stromanschlüsse für SATA-Geräte liefern 12V beziehungsweise 5V.
 
 <!-- source:en p30 unit:162 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p030-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p030-figure-01.webp)
 
 <!-- source:en p30 unit:163 -->
 
@@ -722,7 +722,7 @@ Der Standard-PCIe3.0-Steckverbinder ermöglicht die Kommunikation mit einer exte
 
 <!-- source:en p30 unit:169 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p030-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p030-figure-02.webp)
 
 <!-- source:en p30 unit:170 -->
 
@@ -754,7 +754,7 @@ Zur Anbindung der externen PHYs dienen der integrierte Gigabit-Ethernet-MAC bezi
 
 <!-- source:en p31 unit:177 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p031-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p031-figure-01.webp)
 
 <!-- source:en p31 unit:178 -->
 
@@ -770,7 +770,7 @@ Das Board stellt einen 7-poligen SATA-Anschluss bereit.
 
 <!-- source:en p31 unit:181 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p031-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p031-figure-02.webp)
 
 <!-- source:en p31 unit:182 -->
 
@@ -786,7 +786,7 @@ Das Board unterstützt Videoausgabe über DP bis 4K@60.
 
 <!-- source:en p32 unit:185 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p032-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p032-figure-01.webp)
 
 <!-- source:en p32 unit:186 -->
 
@@ -818,7 +818,7 @@ Das Board verwendet das kombinierte Wi-Fi-/BT-Modul AMPAK AP6398S mit folgenden 
 
 <!-- source:en p32 unit:193 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p032-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p032-figure-02.webp)
 
 <!-- source:en p32 unit:194 -->
 
@@ -834,7 +834,7 @@ Das Board besitzt einen USB-UART-Wandler mit MINI-USB-Debugschnittstelle.
 
 <!-- source:en p33 unit:197 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p033-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p033-figure-01.webp)
 
 <!-- source:en p33 unit:198 -->
 
@@ -850,7 +850,7 @@ Das EVB sieht jeweils eine RS485- und eine RS232-Schnittstelle vor.
 
 <!-- source:en p33 unit:201 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p033-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p033-figure-02.webp)
 
 <!-- source:en p33 unit:202 -->
 
@@ -858,7 +858,7 @@ Abbildung 3-14. RS485-Steckverbinder
 
 <!-- source:en p34 unit:203 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p034-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p034-figure-01.webp)
 
 <!-- source:en p34 unit:204 -->
 
@@ -874,7 +874,7 @@ Der MIPI-D/CPHY-Eingang verwendet den vertikalen 80-poligen Steckverbinder 61082
 
 <!-- source:en p34 unit:208 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p034-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p034-figure-02.webp)
 
 <!-- source:en p34 unit:209 -->
 
@@ -939,7 +939,7 @@ Der MIPI-DPHY-Eingang verwendet den vertikalen 80-poligen Steckverbinder 61082-0
 
 <!-- source:en p36 unit:214 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p036-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p036-figure-01.webp)
 
 <!-- source:en p36 unit:215 -->
 
@@ -1012,7 +1012,7 @@ Eine vollständige TYPEC-Schnittstelle unterstützt:
 
 <!-- source:en p38 unit:222 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p038-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p038-figure-01.webp)
 
 <!-- source:en p38 unit:223 -->
 
@@ -1028,7 +1028,7 @@ Die Platine stellt einen USB3.0-OTG-Port als Standard-A-Anschluss für USB3.0-St
 
 <!-- source:en p38 unit:226 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p038-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p038-figure-02.webp)
 
 <!-- source:en p38 unit:227 -->
 
@@ -1044,7 +1044,7 @@ Das Board unterstützt einen USB2.0-HOST- und einen USB2.0-OTG-Anschluss für US
 
 <!-- source:en p39 unit:230 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p039-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p039-figure-01.webp)
 
 <!-- source:en p39 unit:231 -->
 
@@ -1060,7 +1060,7 @@ Zwei HDMI-Standard-A-Ausgänge unterstützen HDMI2.1 und Video bis 8K@60fps.
 
 <!-- source:en p39 unit:234 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p039-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p039-figure-02.webp)
 
 <!-- source:en p39 unit:235 -->
 
@@ -1076,7 +1076,7 @@ Das Board besitzt einen HDMI2.0-Videoeingang bis 4K60fps.
 
 <!-- source:en p40 unit:238 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p040-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p040-figure-01.webp)
 
 <!-- source:en p40 unit:239 -->
 
@@ -1092,7 +1092,7 @@ Das Board sieht einen Lüfteranschluss für 12-V-/5-V-Lüfter mit Drehzahlregelu
 
 <!-- source:en p40 unit:242 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p040-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p040-figure-02.webp)
 
 <!-- source:en p40 unit:243 -->
 
@@ -1124,7 +1124,7 @@ Die Platine ist mit einem IMX415-Modul für bis zu 8 Millionen Pixel ausgestatte
 
 <!-- source:en p41 unit:250 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p041-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p041-figure-01.webp)
 
 <!-- source:en p41 unit:251 -->
 
@@ -1169,7 +1169,7 @@ Das Board sieht zwei Lautsprecheranschlüsse vor; zwei Standardlautsprecher sind
 
 <!-- source:en p42 unit:255 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p042-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p042-figure-01.webp)
 
 <!-- source:en p42 unit:256 -->
 

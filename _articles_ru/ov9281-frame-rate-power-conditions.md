@@ -14,7 +14,7 @@ tags:
 - CSI-2
 - RAW10
 image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions.webp
-social_image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions-share.png
+social_image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions-share.webp
 social_image_alt: Полезный поток RAW10 при полном разрешении OV9281 в расчёте на две линии CSI-2
 ---
 

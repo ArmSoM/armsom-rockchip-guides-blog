@@ -30,7 +30,7 @@ Die Quelle nennt unter anderem RK3066, RK3168, RK3188, RK3288, RK312X, RK3036, R
 
 Die Originalabbildungen zeigen GPT und traditionelle cmdline-Partitionierung. Dateien unterscheiden sich je nach Projekt und Plattform; erläutert werden die RK3326-Referenzdefinitionen. Der Bildcode ist zusätzlich transkribiert; umgebrochene CMDLINE-Texte wurden zu logischen Zeilen verbunden.
 
-![Abbildung 1: GPT-Partitionierung](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-01.png)
+![Abbildung 1: GPT-Partitionierung](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-01.webp)
 
 ```text
 FIRMWARE_VER:8.1
@@ -45,7 +45,7 @@ TYPE:GPT
 CMDLINE:mtdparts=rk29xxnand:0x00002000@0x00004000(uboot),0x00002000@0x00006000(trust),0x00002000@0x00008000(misc),0x00008000@0x0000a000(resource),0x00010000@0x00012000(kernel),0x00010000@0x00022000(boot),0x00020000@0x00032000(recovery),0x00038000@0x00052000(backup),0x00002000@0x0008a000(security),0x00100000@0x0008c000(cache),0x00400000@0x0018c000(system),0x00008000@0x0058c000(metadata),0x00080000@0x00594000(vendor),0x00080000@0x00614000(oem),0x00000400@0x00694000(frp),-@0x00694400(userdata:grow)
 ```
 
-![Abbildung 2: traditionelle cmdline-Partitionierung](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-02.png)
+![Abbildung 2: traditionelle cmdline-Partitionierung](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-02.webp)
 
 ```text
 FIRMWARE_VER:8.1

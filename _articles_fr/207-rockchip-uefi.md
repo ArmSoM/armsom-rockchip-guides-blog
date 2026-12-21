@@ -89,7 +89,7 @@ $cp kernel/arch/arm64/boot/dts/rockchip/rk3588-evb1-lp4-v10-linux.dtb uefi/edk2-
 
 Les façons de graver le firmware pour le démarrage de la carte à partir de eMMC et SPI Nor Flash sont différentes: Démarrer à partir de eMMC
 
-![Boîte de dialogue clignotante à partir de la source anglaise](/docs/rockchip-uefi/assets/en-p005-figure-01.png)
+![Boîte de dialogue clignotante à partir de la source anglaise](/docs/rockchip-uefi/assets/en-p005-figure-01.webp)
 
 Le démarrage de la carte depuis eMMC nécessite un fichier paramètre, donc au moins les 3 fichiers suivants sont nécessaires pour être gravés :
 
@@ -119,7 +119,7 @@ uuid:boot=7A3F0000-0000-446A-8000-702F00006273
 
 Démarrage de SPI ni Flash
 
-![Boîte de dialogue clignotante à partir de la source anglaise](/docs/rockchip-uefi/assets/en-p006-figure-01.png)
+![Boîte de dialogue clignotante à partir de la source anglaise](/docs/rockchip-uefi/assets/en-p006-figure-01.webp)
 
 La façon de graver le firmware pour SPI Nor Flash est différente de eMMC, aucun fichier de paramètres n'est requis:
 

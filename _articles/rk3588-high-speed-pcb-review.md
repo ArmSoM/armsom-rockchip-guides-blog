@@ -58,7 +58,7 @@ A carrier is only part of an ArmSoM module's channel. Likewise, successful appli
 
 ## Source illustration
 
-[![Source illustration — rk3588](/assets/hardware-design-series/rk3588-en.png)](/assets/hardware-design-series/rk3588-en.png)
+[![Source illustration — rk3588](/assets/hardware-design-series/rk3588-en.webp)](/assets/hardware-design-series/rk3588-en.webp)
 
 Original from the English document, shared by EN/RU/DE. Reference design, not an ArmSoM board schematic.
 
@@ -112,15 +112,15 @@ If L2 is removed below a capacitor, L3 must provide ground; if L2/L3 are removed
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 high-speed PCB: pads and vias above 8GT/s · 3-36](/assets/rk3588-hardware-series/rk3588-en-p204.png)](/assets/rk3588-hardware-series/rk3588-en-p204.png)
+[![RK3588 high-speed PCB: pads and vias above 8GT/s · 3-36](/assets/rk3588-hardware-series/rk3588-en-p204.webp)](/assets/rk3588-hardware-series/rk3588-en-p204.webp)
 
 English original · PDF 204 · 3-36
 
-[![RK3588 high-speed PCB: pads and vias above 8GT/s · 3-40](/assets/rk3588-hardware-series/rk3588-en-p206.png)](/assets/rk3588-hardware-series/rk3588-en-p206.png)
+[![RK3588 high-speed PCB: pads and vias above 8GT/s · 3-40](/assets/rk3588-hardware-series/rk3588-en-p206.webp)](/assets/rk3588-hardware-series/rk3588-en-p206.webp)
 
 English original · PDF 206 · 3-40
 
-[![RK3588 high-speed PCB: pads and vias above 8GT/s · 3-41](/assets/rk3588-hardware-series/rk3588-en-p207.png)](/assets/rk3588-hardware-series/rk3588-en-p207.png)
+[![RK3588 high-speed PCB: pads and vias above 8GT/s · 3-41](/assets/rk3588-hardware-series/rk3588-en-p207.webp)](/assets/rk3588-hardware-series/rk3588-en-p207.webp)
 
 English original · PDF 207 · 3-41
 

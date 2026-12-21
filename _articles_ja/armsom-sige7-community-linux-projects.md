@@ -18,7 +18,7 @@ tags:
 - コミュニティ
 - NAS
 - エッジAI
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -28,7 +28,7 @@ translation_method: machine-assisted; editorial review pending
 
 ArmSoM Sige7は、RK3588コンピューティング、ネットワーク、ストレージの接続をコンパクトなボードにまとめました。 この記事では、既存のArmSoMNASユーザーストーリーを具体的な例として、Linuxプロジェクトを計画するための出発点としてコミュニティの議論を使用します。
 
-![公式ArmSoM Sige7製品イラスト](/assets/rk3588/sige7.png)
+![公式ArmSoM Sige7製品イラスト](/assets/rk3588/sige7.webp)
 
 ※Sige7公式商品作品です。 ハードウェアのリビジョンと設定のドキュメントを確認してください。*
 
@@ -54,7 +54,7 @@ ArmSoM Sige7は、RK3588コンピューティング、ネットワーク、ス�
 
 弊社が公開した**ArmSoMNASのユーザーストーリー**は、Sige7とデュアルNVMe拡張、UPS、OLED、ポータブルネットワークストレージのプロトタイプを構築するためのモジュラーエンクロージャを組み合わせた開発者プロジェクトです。
 
-![ArmSoMNAS ユーザプロトタイプがディスプレイとキーボードに接続](/assets/armsomnas-case/compact-desktop.png)
+![ArmSoMNAS ユーザプロトタイプがディスプレイとキーボードに接続](/assets/armsomnas-case/compact-desktop.webp)
 
 ※ArmSoMNASの公開ユーザーストーリーから写真が届きます。 拡張モジュールとエンクロージャは、そのプロジェクトに属しています。標準のSige7アクセサリやJeffのテストセットアップではありません。*
 

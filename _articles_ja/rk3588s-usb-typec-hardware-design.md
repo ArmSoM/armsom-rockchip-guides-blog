@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/566ee6e0b8c26ed6a786.png
+image: /assets/localized/figures/en/566ee6e0b8c26ed6a786.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -55,11 +55,11 @@ USB3 HOST2はSATA/PCIeでリソースを共有します。同時に3つすべて
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S USBとタイプC:コントローラ、PHY、回復・2-72](/assets/localized/figures/en/566ee6e0b8c26ed6a786.png)](/assets/localized/figures/en/566ee6e0b8c26ed6a786.png)
+[![RK3588S USBとタイプC:コントローラ、PHY、回復・2-72](/assets/localized/figures/en/566ee6e0b8c26ed6a786.webp)](/assets/localized/figures/en/566ee6e0b8c26ed6a786.webp)
 
 中国語オリジナル・PDF 83・2-72
 
-[![RK3588S USBとタイプC:コントローラ、PHY、回復・2-80](/assets/localized/figures/en/1ff5caab5b1bcd075086.png)](/assets/localized/figures/en/1ff5caab5b1bcd075086.png)
+[![RK3588S USBとタイプC:コントローラ、PHY、回復・2-80](/assets/localized/figures/en/1ff5caab5b1bcd075086.webp)](/assets/localized/figures/en/1ff5caab5b1bcd075086.webp)
 
 中国語オリジナル・PDF 86・2-80
 

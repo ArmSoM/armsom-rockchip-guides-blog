@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 树莓派 5 与 Sige7 的供电要求要分别查手册，调试时则可以沿用同一套对照实验。首先区分整机重启、USB 总线复位和文件系统报错。
@@ -41,7 +41,7 @@ image: /assets/rk3588/sige7.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Raspberry Pi 5 产品规格](https://www.raspberrypi.com/products/raspberry-pi-5/)

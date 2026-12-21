@@ -549,7 +549,7 @@ Android14は、USBドライバのDriverAssitantをV5.1.1バージョンにアッ
 RKTools/windows/AndroidTool/AndroidTool_Release_v3.28
 ```
 
-![元の技術的な図 1](/docs/rockchip-rk3576-android14-sdk/assets/en-p014-figure-01.png)
+![元の技術的な図 1](/docs/rockchip-rk3576-android14-sdk/assets/en-p014-figure-01.webp)
 
 Linux の書き込みツール: RK3576 プラットフォームで書き込みするファームウェアは、Linux アップグレードツール バージョン 2.30 以降が必要です。 ツールの場所: `RKTools/linux/Linux_Upgrade_Tool/Linux_Upgrade_Tool_v2.30`。
 
@@ -639,7 +639,7 @@ fastboot flash odm odm.img
 
 Note: 起動モードに入った後、以下の画面にデバイスの相対情報が表示されます。
 
-![元の技術的な図2](/docs/rockchip-rk3576-android14-sdk/assets/en-p016-figure-01.png)
+![元の技術的な図2](/docs/rockchip-rk3576-android14-sdk/assets/en-p016-figure-01.webp)
 
 注意: 動的でないパーティションでfastbootを使用するときにブートローダを入力してください。
 
@@ -859,15 +859,15 @@ https://redmine.rock-chips.com/projects/rockchip_patch/issues
 
 ステップ2:アカウントにアクセスする
 
-![元の技術的な図3](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-01.png)
+![元の技術的な図3](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-01.webp)
 
 ステップ3:メール通知タイプを選択 下記図で、選択した項目のすべての通知を受信するためにメール通知ドロップダウンを選択します
 
-![元の技術的な図4](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-02.png)
+![元の技術的な図4](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-02.webp)
 
 ステップ4: 下記のパッチリリース項目を、保存 チェック を選択します。
 
-![元の技術的な図5](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-03.png)
+![元の技術的な図5](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-03.webp)
 
 完了: サブスクリプションが成功すると、Rockchipは、パッチがRedmineに登録されたメールアドレスを介してリリースされると、電子メール通知を受け取ることができます。
 
@@ -1330,7 +1330,7 @@ df。
 
 装置テストは工場の装置テスト全体に、主に組み立ての後で周辺コンポーネントが普通働かせるかどうかテスト使用されます。 SDK は、以下に示すように、計算機の「000.=」コードを入力することで、DeviceTest に入ります。
 
-![元の技術的な図6](/docs/rockchip-rk3576-android14-sdk/assets/en-p030-figure-01.png)
+![元の技術的な図6](/docs/rockchip-rk3576-android14-sdk/assets/en-p030-figure-01.webp)
 
 工場では、このインターフェイスに従って対応する周辺機器をテストできます。 チェックを「チェック」をクリックして、アイテムを一つずつテストします。 成功すると、失敗した場合は、失敗したら、画面に最終結果が表示されます。 赤いとは、失敗したアイテム、他はパスであり、工場は試験結果に基づいてそれに応じて修理することができます。 また、お客様がツールをカスタマイズする必要がある場合は、対応するソースコードのFAEにご連絡ください。
 
@@ -1348,7 +1348,7 @@ RKTools\windows\DriverAssitant_v5.1.1.zip
 
 RKTools/windows/AndroidTool/AndroidTool_Release_v3.28.zip ツールバージョンは、時間ごとに更新時間、同期および更新時間で行います。
 
-![元の技術的な図 7](/docs/rockchip-rk3576-android14-sdk/assets/en-p031-figure-01.png)
+![元の技術的な図 7](/docs/rockchip-rk3576-android14-sdk/assets/en-p031-figure-01.webp)
 
 ##### Linux版 {#linux-version}
 
@@ -2287,7 +2287,7 @@ SNは文字で始まり、14バイト以上でなければなりません。
 
 カーネルコンパイルは、以下のように失敗ログを強制します:
 
-![元の技術的な図8](/docs/rockchip-rk3576-android14-sdk/assets/en-p050-figure-01.png)
+![元の技術的な図8](/docs/rockchip-rk3576-android14-sdk/assets/en-p050-figure-01.webp)
 
 問題: システムのLZ4版は余りに低いです、そしてバージョン1.8.3以上は要求されます
 
@@ -2452,11 +2452,11 @@ ssh-keygen -t rsa -C "user@host"
 
 ユーザ名をメールアドレスに置き換えてください。
 
-![元の技術的な図9](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-01.png)
+![元の技術的な図9](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-01.webp)
 
 コマンドが正常に実行された後、ディレクトリ内のキーファイルを生成します。
 
-![元の技術的な図10](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-02.png)
+![元の技術的な図10](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-02.webp)
 
 生成された秘密鍵ファイルid_rsaとパスワードは慎重に保存し、id_rsa.pubをSDKリリースサーバ管理者にメールを通すようにしてください。
 
@@ -2490,7 +2490,7 @@ eval `keychain --eval ~/.ssh/id_rsa`
 
 異なるデバイスで使用するには、ssh プライベートキーファイルをid_rsaをターゲットデバイス「~/.ssh/id_rsa」にコピーできます。 間違った秘密鍵を使うとヒントの下が現れます。 正しい秘密鍵に交換してください。
 
-![元の技術的な図11](/docs/rockchip-rk3576-android14-sdk/assets/en-p055-figure-01.png)
+![元の技術的な図11](/docs/rockchip-rk3576-android14-sdk/assets/en-p055-figure-01.webp)
 
 正しい秘密鍵を追加した後、以下の画像のように示すコードをクローンするためにgitを使うことができます。
 
@@ -2516,7 +2516,7 @@ ssh の設定には、ssh_config ドキュメントを参照できます。
 ~$ man ssh_config
 ```
 
-![元の技術的な図13](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-01.png)
+![元の技術的な図13](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-01.webp)
 
 ssh を現在のユーザに設定するために、以下のコマンドを使用します。
 
@@ -2527,7 +2527,7 @@ ssh を現在のユーザに設定するために、以下のコマンドを使�
 
 以下に示すように、証明書の秘密鍵として別のディレクトリのsshファイル「~/.ssh1/id_rsa」を識別して下さい。 このようにして、異なるキーを切り替えることができます。
 
-![元の技術的な図14](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-02.png)
+![元の技術的な図14](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-02.webp)
 
 ### APPENDIX B-5 主要権限管理 {#appendix-b-5-key-authority-management}
 

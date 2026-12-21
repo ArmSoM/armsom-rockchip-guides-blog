@@ -16,7 +16,7 @@ tags:
 - NPU
 - LPDDR6
 - PDF
-image: /assets/rk3668-rel02/en/page-8.png
+image: /assets/rk3668-rel02/en/page-8.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -26,7 +26,7 @@ RK3668 combine traitement général, sur le dispositif AI, vidéo, affichage et 
 
 Cet article suit le document PDF de la série **REL02, daté du 2026-10-09 dans son nom de fichier, avec 9 pages**. Les pages de couverture et les pages techniques sont incluses comme images claires; cliquez dessus pour les agrandir. Le fichier PDF inchangé est téléchargeable ci-dessous. Les chiffres conservent la mise en page source, le texte étant localisé en anglais. Les données de la carte, les noms de modèles et les marques de source sont conservés. Il s'agit de traductions rédactionnelles, et non d'une édition officielle en anglais de Rockchip; le PDF original reste disponible pour comparaison. **Les graphiques sont des figures sources, et non des mesures ArmSoM. Les horloges prévues, les plans de chronométrage et d'interfaces d'ingénierie-échantillon ne sont pas des spécifications de production finales.**
 
-[![Figure localisée en anglais · Source PDF page 1: Couverture: RK3668 Application](/assets/rk3668-rel02/en/page-1.png)](/assets/rk3668-rel02/en/page-1.png)
+[![Figure localisée en anglais · Source PDF page 1: Couverture: RK3668 Application](/assets/rk3668-rel02/en/page-1.webp)](/assets/rk3668-rel02/en/page-1.webp)
 
 * Figure localisée en anglais · Source PDF page 1: Couverture: RK3668 Application.*
 
@@ -37,7 +37,7 @@ Page 2 identifie RK3668 comme une plate-forme de 6nm avec 6× Cortex-A725 + 2× 
 
 La page 3 donne **Q1 2027** pour les échantillons d'ingénierie (ES). Il s'agit d'un jalon de planification, pas d'une date de production en série ou d'un lancement de produit ArmSoM. Les détails de l'emballage restent à déterminer, avec une hauteur de 0,65 et aucune dimension finale de l'emballage. Le raccourci historique de la plate-forme dans la feuille de route devrait être vérifié par rapport à chaque documentation propre modèle lors de la sélection du matériel.
 
-[![Figure localisée en anglais · Source PDF page 2: Feuille de route phare du SoC](/assets/rk3668-rel02/en/page-2.png)](/assets/rk3668-rel02/en/page-2.png)
+[![Figure localisée en anglais · Source PDF page 2: Feuille de route phare du SoC](/assets/rk3668-rel02/en/page-2.webp)](/assets/rk3668-rel02/en/page-2.webp)
 
 * Figure localisée en anglais · Source PDF page 2 : Feuille de route du SoC.*
 
@@ -59,12 +59,12 @@ Le GPU est Mali G2 Pro MC4 à un **maximum attendu 1.1GHz**. La virtualisation a
 
 Le graphique CPU est marqué **kDMIPS**, pas un DMIPS simple. La source décrit le nombre multicore comme une somme linéaire et GB6 comme un seul cœur. MH30 est OpenGL ES 3.0 à 1080P hors écran. Les plates-formes d'essai complètes et les conditions d'exploitation sont absentes, de sorte que ces nombres ne sont pas des garanties de performance du produit.
 
-[![Figure localisée en anglais · Source PDF page 4: Comparaisons de l'architecture et des performances du CPU](/assets/rk3668-rel02/en/page-4.png)](/assets/rk3668-rel02/en/page-4.png)
+[![Figure localisée en anglais · Source PDF page 4: Comparaisons de l'architecture et des performances du CPU](/assets/rk3668-rel02/en/page-4.webp)](/assets/rk3668-rel02/en/page-4.webp)
 
 * Figure localisée en anglais · Page PDF source 4: Comparaisons de l'architecture et des performances du CPU.*
 
 
-[![Figure localisée en anglais · Page PDF source 5 : Configuration, performance et virtualisation du GPU](/assets/rk3668-rel02/en/page-5.png)](/assets/rk3668-rel02/en/page-5.png)
+[![Figure localisée en anglais · Page PDF source 5 : Configuration, performance et virtualisation du GPU](/assets/rk3668-rel02/en/page-5.webp)](/assets/rk3668-rel02/en/page-5.webp)
 
 * Figure localisée en anglais · Source PDF page 5 : Configuration, performance et virtualisation du GPU.*
 
@@ -77,7 +77,7 @@ Les formats entiers incluent INT2/INT3/INT4/INT6/INT8/INT16; les formats à poin
 
 Ce sont des directions utiles pour les pipelines de vision/langue, la perception robotique et l'inférence de bord. Le pont ne permet pas d'établir le support d'un modèle particulier, la précision quantifiée, la longueur du contexte, les jetons/s ou la puissance soutenue. Tester la conversion, la couverture de l'opérateur, l'utilisation de la mémoire et la latence de bout en bout avec le SDK et les échantillons pertinents.
 
-[![Figure localisée en anglais · Source PDF page 6 : Formats NPU, caractéristiques et débit éparpillé](/assets/rk3668-rel02/en/page-6.png)](/assets/rk3668-rel02/en/page-6.png)
+[![Figure localisée en anglais · Source PDF page 6 : Formats NPU, caractéristiques et débit éparpillé](/assets/rk3668-rel02/en/page-6.webp)](/assets/rk3668-rel02/en/page-6.webp)
 
 * Figure localisée en anglais · Source PDF page 6 : formats NPU, caractéristiques et débits clairs.*
 
@@ -90,7 +90,7 @@ La page 3 énumère séparément les LPDDR5x-8533 et LPDDR6-10667 64 bits, suivi
 
 Le stockage comprend l'UFS 4.0, deux voies, Gear5B (11.7 GB/s), eMMC 5.1, SDMMC et SPI. L'aperçu donne également les noms NVMe, SFC, eMMC HS400 et --SDIO 3.0 avec HS200. Ce dernier libellé est conservé dans l'image source; son association de mode nécessite une documentation d'interface formelle plutôt qu'une correction éditoriale. La bande passante de l'UFS n'est pas un débit de système de fichiers soutenu.
 
-[![Figure localisée en anglais · Source PDF page 7: Bande passante de mémoire et de stockage](/assets/rk3668-rel02/en/page-7.png)](/assets/rk3668-rel02/en/page-7.png)
+[![Figure localisée en anglais · Source PDF page 7: Bande passante de mémoire et de stockage](/assets/rk3668-rel02/en/page-7.webp)](/assets/rk3668-rel02/en/page-7.webp)
 
 * Figure localisée en anglais · Source PDF page 7 : Mémoire et bande passante de stockage.*
 
@@ -116,7 +116,7 @@ PCIe 5.0 dit - -4 contrôleurs , mais aussi liste `1*4-lane+2*2-lane, 2*1-lane`,
 
 De même, le décodage, l'encodage et les affichages multiples 8K sont des limites indiquées séparément, et non la preuve que tous les formats, sorties et tâches d'IA peuvent fonctionner simultanément à leur maximum. Les caractéristiques du domaine de la sécurité n'établissent pas de niveau de certification de sécurité fonctionnelle.
 
-[![Figure localisée en anglais · Page PDF source 3: Aperçu des spécifications RK3668](/assets/rk3668-rel02/en/page-3.png)](/assets/rk3668-rel02/en/page-3.png)
+[![Figure localisée en anglais · Page PDF source 3: Aperçu des spécifications RK3668](/assets/rk3668-rel02/en/page-3.webp)](/assets/rk3668-rel02/en/page-3.webp)
 
 * Figure localisée en anglais · Source PDF page 3: RK3668 aperçu des spécifications.*
 
@@ -136,7 +136,7 @@ Page 8 liste les serveurs Android, les écrans interactifs, NVR, CVR, le contrô
 
 Commencez par le goulot d'étranglement de l'application. Un NAS a besoin de plus d'un numéro de génération PCIe : le réseautage et SATA peuvent partager des ressources. Un robot a besoin de plus que TOPS : la latence de capture à contrôle est importante.
 
-[![Figure localisée en anglais · Source PDF page 8 : Dix directives pour la demande](/assets/rk3668-rel02/en/page-8.png)](/assets/rk3668-rel02/en/page-8.png)
+[![Figure localisée en anglais · Source PDF page 8 : Dix directives pour la demande](/assets/rk3668-rel02/en/page-8.webp)](/assets/rk3668-rel02/en/page-8.webp)
 
 * Figure localisée en anglais · Source PDF page 8 : Dix directives de demande.*
 

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 If the model frame is passed directly to RGA, an error may be reported when the target is close to the edge. The business frame and the actual sampling frame should be kept separately to facilitate explanation of position differences after cropping.
@@ -33,7 +33,7 @@ Select at least the upper left, lower right and very narrow rectangles, and reco
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Rockchip librga interface and constraints](https://github.com/airockchip/librga)

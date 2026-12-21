@@ -93,7 +93,7 @@ person @ (79 354 122 516) 0.339
 
 The default input image is model/bus.jpg and the result image is as shown below:
 
-![English source figure · PDF 27](/assets/images/rknn-v250/sdkquick/en/p027-figure-01.png)
+![English source figure · PDF 27](/assets/images/rknn-v250/sdkquick/en/p027-figure-01.webp)
 
 *English source figure · PDF 27*
 
@@ -157,7 +157,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 The output image is as follows:
 
-![English source figure · PDF 29](/assets/images/rknn-v250/sdkquick/en/p029-figure-01.png)
+![English source figure · PDF 29](/assets/images/rknn-v250/sdkquick/en/p029-figure-01.webp)
 
 *English source figure · PDF 29*
 

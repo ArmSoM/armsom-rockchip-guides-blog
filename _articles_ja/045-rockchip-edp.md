@@ -43,13 +43,13 @@ translation_method: machine-assisted; editorial review pending
 
 libdrm を介したアプリケーションと DRM ドライバー間の対話プロセスは次のとおりです。
 
-![源の技術的な図(EN、6)](/docs/rockchip-edp/assets/en-p6-1.png)
+![源の技術的な図(EN、6)](/docs/rockchip-edp/assets/en-p6-1.webp)
 
 ### 2.2 eDPインターフェイス システムフレームワーク {#22-edp-interface-system-framework}
 
 次の図は、eDPの典型的なアプリケーションブロック図です。
 
-![出典技術図(EN, 7)](/docs/rockchip-edp/assets/en-p7-1.png)
+![出典技術図(EN, 7)](/docs/rockchip-edp/assets/en-p7-1.webp)
 
 eDPプロトコルは、埋め込まれたアプリケーションの方向にあるDP(ディスプレイポート)プロトコルの拡張であり、ラップトップ、タブレットコンピュータ、携帯電話などの製品分野に広く使用されています。
 
@@ -69,7 +69,7 @@ HPD は、シンク デバイスの動作ステータスを反映できます。
 
 ### 2.3 eDPリンクトレーニング {#23-edp-link-training}
 
-![出典技術図(EN、8)](/docs/rockchip-edp/assets/en-p8-1.png)
+![出典技術図(EN、8)](/docs/rockchip-edp/assets/en-p8-1.webp)
 
 上の図に示すように、リンク トレーニングのプロセスは次のとおりです。
 
@@ -731,7 +731,7 @@ bus_format = 1009
 
 次の図は、DTS パネルの例「lg,lp079qx1-sp0v」に対応するデータシートからの抜粋です。
 
-![出典技術図(EN、22)](/docs/rockchip-edp/assets/en-p22-1.png)
+![出典技術図(EN、22)](/docs/rockchip-edp/assets/en-p22-1.webp)
 
 上記のタイミング テーブルの編集可能な転記 (空白のノートは空白のままです):
 
@@ -778,9 +778,9 @@ index 8c1d0f37b8a3..e58dd8aae2ee 100644
 
 「lg,lp079qx1-sp0v」パネルの場合、パネル セルフテスト モードは、次の 2 つのイメージの間で動的に切り替わります。
 
-![出典技術図(EN、23)](/docs/rockchip-edp/assets/en-p23-1.png)
+![出典技術図(EN、23)](/docs/rockchip-edp/assets/en-p23-1.webp)
 
-![出典技術図(EN、24)](/docs/rockchip-edp/assets/en-p24-1.png)
+![出典技術図(EN、24)](/docs/rockchip-edp/assets/en-p24-1.webp)
 
 #### 4.2.2 コントローラセルフテストモード {#422-controller-self-test-mode}
 
@@ -805,7 +805,7 @@ index 8c1d0f37b8a3..07a9de32f910 100644
 
 eDPコントローラーの自己テスト モードはデフォルトで次のイメージを表示します:
 
-![出典技術図(EN、25)](/docs/rockchip-edp/assets/en-p25-1.png)
+![出典技術図(EN、25)](/docs/rockchip-edp/assets/en-p25-1.webp)
 
 #### 4.2.3 PSRモード {#423-psr-mode}
 
@@ -873,7 +873,7 @@ VOP2 によって提供されるコネクタ分割機能は、MIPI デュアル 
 
 3. DRMフレームワークは1つのコネクタのみを登録し、アプリケーションレイヤーはeDP0デバイスをクエリすることができます。
 
-![出典技術図(EN, 27)](/docs/rockchip-edp/assets/en-p27-1.png)
+![出典技術図(EN, 27)](/docs/rockchip-edp/assets/en-p27-1.webp)
 
 DTS 構成の例は Kernel-6.1 arch/arm64/boot/dts/rockchip/rk3588-vehicle-serdes-display-v20.dtsi で、主な構成は次のとおりです。
 
@@ -947,7 +947,7 @@ DTS 構成の例は Kernel-6.1 arch/arm64/boot/dts/rockchip/rk3588-vehicle-serde
 
 コネクタ分割機能は通常、単一の VP 駆動インターフェイスを 2 つの画面/モニターにマップしますが、2 つの同一のインターフェイスが単一の画面/モニターを駆動するシナリオでは、左側のディスプレイ インターフェイスの Rockchip,dual-channel プロパティを有効にする必要があります。
 
-![出典技術図(EN、28)](/docs/rockchip-edp/assets/en-p28-1.png)
+![出典技術図(EN、28)](/docs/rockchip-edp/assets/en-p28-1.webp)
 
 デュアルチャネル モードは、同じ実装メカニズムを共有するコネクタ分割機能のサブセットとして理解できます。違いは、左側のコネクタがマップされている場合、タイミングは VP の実際の出力タイミングと一致するように設定する必要があるのに対し、分割モード プロパティが有効になっている場合は、実際の VP タイミングの 1/2 になるように設定されるという点です。
 
@@ -1573,7 +1573,7 @@ Force HPD モードでは、シンク エンドの準備完了ステータスを
 
 タイミング設定については、「パネル DTS 設定」セクションを参照して、オシロスコープを使用して、enable-lay-ms/reset-lay-ms/prepare-lay-ms/unprepare-lay-ms/disable-delay-ms の設定を確認する必要があります。
 
-![ソース技術図(EN、41)](/docs/rockchip-edp/assets/en-p41-1.png)
+![ソース技術図(EN、41)](/docs/rockchip-edp/assets/en-p41-1.webp)
 
 データシートに従ってすべてのタイミング要件が満たされているが、まだ AUX エラーが存在する場合は、T3 (図に示すように、必要な ≤ 200 を超えている場合でも)、つまり準備遅延ミリ秒を適切に延長して、ソースが AUX 通信を開始する前にシンク側の準備が整っていることを確認できます。以下に例を示します。
 

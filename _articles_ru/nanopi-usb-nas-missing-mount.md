@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Если USB-диск, изначально висевший на этом пути, отключен, приложение может выйти из строя или при перезапуске оно может быть записано на системный диск в обычный каталог с тем же именем. Для небольшого NAS NanoPi или ArmSoM проверки существования каталога недостаточно.
@@ -42,7 +42,7 @@ df -h /srv/share
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Зависимость модуля systemd и последовательность запуска](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)

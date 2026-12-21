@@ -324,7 +324,7 @@ configs/rockchip/
 
 Buildroot utilise Weston DRM basé sur le protocole Wayland comme moteur d'affichage par défaut. Comme indiqué dans la figure suivante:
 
-![Figure technique de source anglaise](/docs/rockchip-buildroot/assets/en-p013-figure-01.png)
+![Figure technique de source anglaise](/docs/rockchip-buildroot/assets/en-p013-figure-01.webp)
 
 Ces applications Weston offrent quelques options de configuration de base pour les barres d'état, les arrière-plans, tels que le navigateur Chrome, Terminal, configuration des lanceurs, prévisualisation de la caméra, vidéo multicanaux, GPU, souris et autres démos. Pour plus de démos, elles peuvent être ajoutées via la configuration dans /etc/xdg/weston/weston.ini.d/*. Pour plus d'informations sur la configuration et l'utilisation des paramètres de Weston, consultez Weston Development. Remarque : Les cadres de l'assurance-chômage de tiers peuvent comporter le risque d'infraction sans autorisation commerciale. Si vous utilisez Buildroot QT/Enlightenment/Minigui/LVGL, ou d'autres cadres d'interface utilisateur sur la plateforme Rockchip, une autorisation et un soutien technique de tiers sont requis, étant donné que Rockchip ne fournit officiellement aucun soutien technique et maintenance connexe.
 
@@ -380,7 +380,7 @@ BR2_PACKAGE_EFL_WAYLAND=y
 
 L'interface de fonctionnement est affichée dans l'image suivante :
 
-![Figure technique de source anglaise](/docs/rockchip-buildroot/assets/en-p014-figure-01.png)
+![Figure technique de source anglaise](/docs/rockchip-buildroot/assets/en-p014-figure-01.webp)
 
 ### 11.3 Application de bureau LVGL {#113-lvgl-desktop-application}
 
@@ -397,7 +397,7 @@ BR2_PACKAGE_LVGL_DEMO_USE_DRM=y
 BR2_PACKAGE_FREETYPE=y
 ```
 
-![Figure technique de source anglaise](/docs/rockchip-buildroot/assets/en-p015-figure-01.png)
+![Figure technique de source anglaise](/docs/rockchip-buildroot/assets/en-p015-figure-01.webp)
 
 ## 12. Le Conseil de sécurité Utilisateur et mot de passe {#12-user-and-password}
 

@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p126.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p126.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ IO レート/(slots×width) を 1レーンのサンプルレートで追記し�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576 オーディオハードウェア:SAI、PDM、ASRC、マイクレイアウト・2-129](/assets/rk3576-hardware-series-2/rk3576-en-p126.png)](/assets/rk3576-hardware-series-2/rk3576-en-p126.png)
+[![RK3576 オーディオハードウェア:SAI、PDM、ASRC、マイクレイアウト・2-129](/assets/rk3576-hardware-series-2/rk3576-en-p126.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p126.webp)
 
 オリジナル・PDF 126・2-129
 
-[![RK3576 オーディオハードウェア:SAI、PDM、ASRC、マイクレイアウト・2-137](/assets/rk3576-hardware-series-2/rk3576-en-p143.png)](/assets/rk3576-hardware-series-2/rk3576-en-p143.png)
+[![RK3576 オーディオハードウェア:SAI、PDM、ASRC、マイクレイアウト・2-137](/assets/rk3576-hardware-series-2/rk3576-en-p143.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p143.webp)
 
 オリジナル・PDF 143・2-137
 

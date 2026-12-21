@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 When the Rockchip board stops at the logo screen after changing the image, first save the complete serial port record from power on and mark the last identifiable information. This is more effective than changing the bootloader when you see a static photo.
@@ -33,7 +33,7 @@ Attached is the complete cold start log, the final successful milestone, the fai
 
 ## Board documentation and references
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · hardware and interface manual](https://docs.armsom.org/armsom-cm5) · [CM5 · product page](https://www.armsom.org/cm5)
 - [Rockchip boot firmware and tools](https://github.com/rockchip-linux/rkbin)

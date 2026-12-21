@@ -60,7 +60,7 @@ RK801 — высокопроизводительная PMIC с 4 сильнот�
 
 <!-- en PDF p.6 -->
 
-![Английский оригинал — p.6](/docs/rockchip-rk801-pmic/assets/en-p006-figure-01.png)
+![Английский оригинал — p.6](/docs/rockchip-rk801-pmic/assets/en-p006-figure-01.webp)
 
 *Английский оригинал — p.6*
 
@@ -70,13 +70,13 @@ RK801 — высокопроизводительная PMIC с 4 сильнот�
 
 <!-- en PDF p.7 -->
 
-![Английский оригинал — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-01.png)
+![Английский оригинал — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-01.webp)
 
 *Английский оригинал — p.7*
 
 <!-- en PDF p.7 -->
 
-![Английский оригинал — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-02.png)
+![Английский оригинал — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-02.webp)
 
 *Английский оригинал — p.7*
 
@@ -283,7 +283,7 @@ DTS содержит подключение I2C, основной узел, regu
 
 <!-- en PDF p.11 -->
 
-![Английский оригинал — p.11](/docs/rockchip-rk801-pmic/assets/en-p011-figure-01.png)
+![Английский оригинал — p.11](/docs/rockchip-rk801-pmic/assets/en-p011-figure-01.webp)
 
 *Английский оригинал — p.11*
 

@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p195.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p195.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ CPU_BIG参照のインピーダンスのターゲットはArmSoMの測定では�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576 パワー基板と PDN: RK806S-5、フィードバック、高電流ループ ・ 3-48](/assets/rk3576-hardware-series-2/rk3576-en-p195.png)](/assets/rk3576-hardware-series-2/rk3576-en-p195.png)
+[![RK3576 パワー基板と PDN: RK806S-5、フィードバック、高電流ループ ・ 3-48](/assets/rk3576-hardware-series-2/rk3576-en-p195.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p195.webp)
 
 オリジナル・PDF 195・3-48
 
-[![RK3576 パワー基板と PDN: RK806S-5、フィードバック、高電流ループ ・ 3-59](/assets/localized/figures/en/c79a9b07f345124b063d.png)](/assets/localized/figures/en/c79a9b07f345124b063d.png)
+[![RK3576 パワー基板と PDN: RK806S-5、フィードバック、高電流ループ ・ 3-59](/assets/localized/figures/en/c79a9b07f345124b063d.webp)](/assets/localized/figures/en/c79a9b07f345124b063d.webp)
 
 オリジナル・PDF 202・359
 

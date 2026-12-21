@@ -115,7 +115,7 @@ Compatible Specification Universal Serial Bus Specification, Revision 2.0 Enhanc
 
 <!-- en PDF p.11; unit 16 -->
 
-![English-source technical figure, PDF p.11](/docs/rockchip-linux-usb/assets/en-p011-figure-01.png)
+![English-source technical figure, PDF p.11](/docs/rockchip-linux-usb/assets/en-p011-figure-01.webp)
 
 <!-- en PDF p.11; unit 17 -->
 
@@ -131,7 +131,7 @@ Compatible Specification Universal Serial Bus Specification, Revision 2.0 Featur
 
 <!-- en PDF p.12; unit 20 -->
 
-![English-source technical figure, PDF p.12](/docs/rockchip-linux-usb/assets/en-p012-figure-01.png)
+![English-source technical figure, PDF p.12](/docs/rockchip-linux-usb/assets/en-p012-figure-01.webp)
 
 <!-- en PDF p.12; unit 21 -->
 
@@ -151,7 +151,7 @@ Role Swap Protocol(RSP) USB 3.0 xHCI Host Features Support up to 64 devices Supp
 
 <!-- en PDF p.13; unit 25 -->
 
-![English-source technical figure, PDF p.13](/docs/rockchip-linux-usb/assets/en-p013-figure-01.png)
+![English-source technical figure, PDF p.13](/docs/rockchip-linux-usb/assets/en-p013-figure-01.webp)
 
 <!-- en PDF p.13; unit 26 -->
 
@@ -167,7 +167,7 @@ The USB 2.0 PHY supports two designs, one port and two ports. Figure 1-4 below i
 
 <!-- en PDF p.14; unit 29 -->
 
-![English-source technical figure, PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-01.png)
+![English-source technical figure, PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-01.webp)
 
 <!-- en PDF p.14; unit 30 -->
 
@@ -183,7 +183,7 @@ Support USB 3.0 (SuperSpeed only) Support DisplayPort 1.3 (RBR, HBR and HBR2 dat
 
 <!-- en PDF p.14; unit 33 -->
 
-![English-source technical figure, PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-02.png)
+![English-source technical figure, PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-02.webp)
 
 <!-- en PDF p.14; unit 34 -->
 
@@ -215,7 +215,7 @@ USB 2.0 works at 480MHz clock, it is suggested that the width of USB 2.0 DP/DM l
 
 <!-- en PDF p.15; unit 41 -->
 
-![English-source technical figure, PDF p.15](/assets/localized/figures/en/06232ec8ecf5a61a05d3.png)
+![English-source technical figure, PDF p.15](/assets/localized/figures/en/06232ec8ecf5a61a05d3.webp)
 
 <!-- en PDF p.15; unit 42 -->
 
@@ -223,7 +223,7 @@ Figure 2-1 USB 2.0 HOST pin in SoC The control circuit and interface circuit of 
 
 <!-- en PDF p.16; unit 43 -->
 
-![English-source technical figure, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-01.png)
+![English-source technical figure, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-01.webp)
 
 <!-- en PDF p.16; unit 44 -->
 
@@ -231,7 +231,7 @@ Figure 2-2 USB 2.0 Host VBUS control circuit and interface circuit
 
 <!-- en PDF p.16; unit 45 -->
 
-![English-source technical figure, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-02.png)
+![English-source technical figure, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-02.webp)
 
 <!-- en PDF p.16; unit 46 -->
 
@@ -247,7 +247,7 @@ HSIC (High Speed Inter Chip) uses 240 MHz DDR signal, so the transmission rate i
 
 <!-- en PDF p.16; unit 49 -->
 
-![English-source technical figure, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-03.png)
+![English-source technical figure, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-03.webp)
 
 <!-- en PDF p.16; unit 50 -->
 
@@ -271,7 +271,7 @@ USB_ID: Input signal, used to determine whether to switch to Host mode or Periph
 
 <!-- en PDF p.17; unit 55 -->
 
-![English-source technical figure, PDF p.17](/docs/rockchip-linux-usb/assets/en-p017-figure-01.png)
+![English-source technical figure, PDF p.17](/docs/rockchip-linux-usb/assets/en-p017-figure-01.webp)
 
 <!-- en PDF p.17; unit 56 -->
 
@@ -279,7 +279,7 @@ Figure 2-5 USB 2.0 OTG pin in SoC
 
 <!-- en PDF p.18; unit 57 -->
 
-![English-source technical figure, PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-01.png)
+![English-source technical figure, PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-01.webp)
 
 <!-- en PDF p.18; unit 58 -->
 
@@ -287,7 +287,7 @@ Figure 2-6 USB 2.0 OTG Micro-Interface
 
 <!-- en PDF p.18; unit 59 -->
 
-![English-source technical figure, PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-02.png)
+![English-source technical figure, PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-02.webp)
 
 <!-- en PDF p.18; unit 60 -->
 
@@ -295,7 +295,7 @@ Figure 2-7 USB 2.0 OTG_DET circuit
 
 <!-- en PDF p.19; unit 61 -->
 
-![English-source technical figure, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-01.png)
+![English-source technical figure, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-01.webp)
 
 <!-- en PDF p.19; unit 62 -->
 
@@ -311,15 +311,15 @@ The maximum transmission rate of USB 3.0 OTG is 5Gbps, which is downward compati
 
 <!-- en PDF p.19; unit 65 -->
 
-![English-source technical figure, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-02.png)
+![English-source technical figure, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-02.webp)
 
 <!-- en PDF p.19; unit 66 -->
 
-![English-source technical figure, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-03.png)
+![English-source technical figure, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-03.webp)
 
 <!-- en PDF p.20; unit 67 -->
 
-![English-source technical figure, PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-01.png)
+![English-source technical figure, PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-01.webp)
 
 <!-- en PDF p.20; unit 68 -->
 
@@ -327,7 +327,7 @@ Figure 2-9 Type-C interface definition
 
 <!-- en PDF p.20; unit 69 -->
 
-![English-source technical figure, PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-02.png)
+![English-source technical figure, PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-02.webp)
 
 <!-- en PDF p.20; unit 70 -->
 
@@ -335,7 +335,7 @@ Figure 2-10 USB 3.0 OTG pin in SoC
 
 <!-- en PDF p.21; unit 71 -->
 
-![English-source technical figure, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-01.png)
+![English-source technical figure, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-01.webp)
 
 <!-- en PDF p.21; unit 72 -->
 
@@ -343,7 +343,7 @@ Figure 2-11 USB 3.0 OTG Type-C interface
 
 <!-- en PDF p.21; unit 73 -->
 
-![English-source technical figure, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-02.png)
+![English-source technical figure, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-02.webp)
 
 <!-- en PDF p.21; unit 74 -->
 
@@ -351,11 +351,11 @@ Figure 2-12 USB 3.0 Type-C CC detection circuit (FUSB302)
 
 <!-- en PDF p.21; unit 75 -->
 
-![English-source technical figure, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-03.png)
+![English-source technical figure, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-03.webp)
 
 <!-- en PDF p.21; unit 76 -->
 
-![English-source technical figure, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-04.png)
+![English-source technical figure, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-04.webp)
 
 <!-- en PDF p.21; unit 77 -->
 
@@ -363,7 +363,7 @@ Figure 2-13 USB 3.0 VBUS Control Circuit-1 (Control by GPIO)
 
 <!-- en PDF p.22; unit 78 -->
 
-![English-source technical figure, PDF p.22](/docs/rockchip-linux-usb/assets/en-p022-figure-01.png)
+![English-source technical figure, PDF p.22](/docs/rockchip-linux-usb/assets/en-p022-figure-01.webp)
 
 <!-- en PDF p.22; unit 79 -->
 
@@ -411,7 +411,7 @@ GPIO is needed;
 
 <!-- en PDF p.23; unit 90 -->
 
-![English-source technical figure, PDF p.23](/docs/rockchip-linux-usb/assets/en-p023-figure-01.png)
+![English-source technical figure, PDF p.23](/docs/rockchip-linux-usb/assets/en-p023-figure-01.webp)
 
 <!-- en PDF p.23; unit 91 -->
 
@@ -439,7 +439,7 @@ For chips where the USB PHY's ID PIN is not packaged, ID GPIO is not mandatory b
 
 <!-- en PDF p.24; unit 97 -->
 
-![English-source technical figure, PDF p.24](/docs/rockchip-linux-usb/assets/en-p024-figure-01.png)
+![English-source technical figure, PDF p.24](/docs/rockchip-linux-usb/assets/en-p024-figure-01.webp)
 
 <!-- en PDF p.24; unit 98 -->
 
@@ -1356,7 +1356,7 @@ The Linux USB protocol stack is a layered architecture, as shown in Figure 5-1 b
 
 <!-- en PDF p.44; unit 217 -->
 
-![English-source technical figure, PDF p.44](/docs/rockchip-linux-usb/assets/en-p044-figure-01.png)
+![English-source technical figure, PDF p.44](/docs/rockchip-linux-usb/assets/en-p044-figure-01.webp)
 
 <!-- en PDF p.44; unit 218 -->
 
@@ -1647,7 +1647,7 @@ The USB 2.0 OTG uses a DWC2 controller. The system-level block diagram is shown 
 
 <!-- en PDF p.53; unit 258 -->
 
-![English-source technical figure, PDF p.53](/docs/rockchip-linux-usb/assets/en-p053-figure-01.png)
+![English-source technical figure, PDF p.53](/docs/rockchip-linux-usb/assets/en-p053-figure-01.webp)
 
 <!-- en PDF p.53; unit 259 -->
 
@@ -1655,7 +1655,7 @@ Figure 5-2 DWC2 controller system-level block diagram Figure 5-3 below illustrat
 
 <!-- en PDF p.54; unit 260 -->
 
-![English-source technical figure, PDF p.54](/assets/localized/figures/en/fae42477e2abd8c5501a.png)
+![English-source technical figure, PDF p.54](/assets/localized/figures/en/fae42477e2abd8c5501a.webp)
 
 <!-- en PDF p.54; unit 261 -->
 
@@ -1761,7 +1761,7 @@ The USB 2.0 Host controller is composed of a USB 2.0 EHCI controller and a USB 1
 
 <!-- en PDF p.58; unit 277 -->
 
-![English-source technical figure, PDF p.58](/docs/rockchip-linux-usb/assets/en-p058-figure-01.png)
+![English-source technical figure, PDF p.58](/docs/rockchip-linux-usb/assets/en-p058-figure-01.webp)
 
 <!-- en PDF p.58; unit 278 -->
 
@@ -1975,7 +1975,7 @@ USB 3.0 OTG Controller is DWC3 Controller, as shown in Figure 5-5 below.
 
 <!-- en PDF p.62; unit 301 -->
 
-![English-source technical figure, PDF p.62](/docs/rockchip-linux-usb/assets/en-p062-figure-01.png)
+![English-source technical figure, PDF p.62](/docs/rockchip-linux-usb/assets/en-p062-figure-01.webp)
 
 <!-- en PDF p.62; unit 302 -->
 
@@ -2277,9 +2277,9 @@ Based on the RK3506G EVB1 design, referring to the USB VBUSDET GPIO Hardware Cir
 
 <!-- en diagram text units 335–348: transcribed in flow appendix -->
 
-![Original flow; editable transcription at end, PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.png)
+![Original flow; editable transcription at end, PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.webp)
 
-![Original flow; editable transcription at end, PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.png)
+![Original flow; editable transcription at end, PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.webp)
 
 <!-- en PDF p.71; unit 349 -->
 
@@ -2295,9 +2295,9 @@ Based on the RK3506G EVB1 design, referring to the USB VBUSDET GPIO Hardware Cir
 
 <!-- en diagram text units 352–362: transcribed in flow appendix -->
 
-![Original flow; editable transcription at end, PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.png)
+![Original flow; editable transcription at end, PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.webp)
 
-![Original flow; editable transcription at end, PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.png)
+![Original flow; editable transcription at end, PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.webp)
 
 <!-- en PDF p.74; unit 363 -->
 
@@ -3251,7 +3251,7 @@ According to the USB 2.0 specification, when a USB peripheral is in an un-connec
 
 <!-- en PDF p.93; unit 508 -->
 
-![English-source technical figure, PDF p.93](/assets/localized/figures/en/83a8b999338ef973b019.png)
+![English-source technical figure, PDF p.93](/assets/localized/figures/en/83a8b999338ef973b019.webp)
 
 <!-- en PDF p.93; unit 509 -->
 
@@ -3259,7 +3259,7 @@ Figure 8-1 USB Charging Detection Process In the typical SDP detection process, 
 
 <!-- en PDF p.94; unit 510 -->
 
-![English-source technical figure, PDF p.94](/assets/localized/figures/en/5e0941a3fb8008191597.png)
+![English-source technical figure, PDF p.94](/assets/localized/figures/en/5e0941a3fb8008191597.webp)
 
 <!-- en PDF p.94; unit 511 -->
 
@@ -3267,7 +3267,7 @@ Figure 8-2 SDP detection signals In the typical DCP detection process, the D+/D-
 
 <!-- en PDF p.95; unit 512 -->
 
-![English-source technical figure, PDF p.95](/assets/localized/figures/en/60deeb567af56d83f79d.png)
+![English-source technical figure, PDF p.95](/assets/localized/figures/en/60deeb567af56d83f79d.webp)
 
 <!-- en PDF p.95; unit 513 -->
 
@@ -4618,13 +4618,13 @@ dev_mount udisk /mnt/udisk 1 /devices/platform/usb20_Host/usb2
 
 Each diagram is retained as two original PDF page fragments, not as a replacement for editable body text. VBUS: Device hotplug → VBUS voltage change → GPIO interrupt → check inverted GPIO. Low sends EXTCON_USB True; PHY sets bvalid high; rising-edge interrupt schedules otg_sm_work; charger detection; resume PHY; pull up DP and enumerate. High sends EXTCON_USB False; PHY sets bvalid low; controller disconnect interrupt; Gadget disconnect callback; suspend PHY; end. ID: OTG cable hotplug → ID GPIO interrupt. Low sends EXTCON_USB_HOST True; PHY sets IDDIG low; controller ID falling-edge interrupt; Host initialization; enable VBUS regulator. High sends EXTCON_USB_HOST False; PHY sets IDDIG high; controller ID rising-edge interrupt; Device initialization; disable VBUS regulator; end.
 
-![Original vector flow diagrams · EN PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.png)
+![Original vector flow diagrams · EN PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.webp)
 
-![Original vector flow diagrams · EN PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.png)
+![Original vector flow diagrams · EN PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.webp)
 
-![Original vector flow diagrams · EN PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.png)
+![Original vector flow diagrams · EN PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.webp)
 
-![Original vector flow diagrams · EN PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.png)
+![Original vector flow diagrams · EN PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.webp)
 
 ## Complete Chinese V2.4.0 VID/PID tables
 

@@ -23,7 +23,7 @@ Source:RK-SM-YF-504 V1.0.1,Chinese. This covers user resolution,scaling,color an
 
 The documented Android8.1+ RK platform uses DRM (Direct Rendering Manager). Upper interfaces configure DRM parameters;HWC ultimately applies them through libdrm. The diagram shows TVSetting → rkdisplay → HWC → libdrm → kernel.
 
-![Display settings flow](/docs/rockchip-android-box-display/images/display-flow.png)
+![Display settings flow](/docs/rockchip-android-box-display/images/display-flow.webp)
 
 Display settings flow - Original source figure; PDF page 5 (CN).
 
@@ -56,7 +56,7 @@ DRM_MODE_FLAG_NVSYNC (1<<3)
 DRM_MODE_FLAG_INTERLACE (1<<4)
 ```
 
-![Resolution timing definitions](/docs/rockchip-android-box-display/images/mode-timing.png)
+![Resolution timing definitions](/docs/rockchip-android-box-display/images/mode-timing.webp)
 
 Resolution timing definitions - Original source figure; PDF page 6 (CN).
 
@@ -85,11 +85,11 @@ This tool inspects,sets and exports the partition. Source:device/rockchip/common
 | -b | BCSH50,50,50,50 |
 | -R | 1 reset user settings only;2 reset partition including backup |
 
-![saveBaseParameter help](/docs/rockchip-android-box-display/images/tool-help.png)
+![saveBaseParameter help](/docs/rockchip-android-box-display/images/tool-help.webp)
 
 saveBaseParameter help - Original source figure; PDF page 7 (CN).
 
-![Partition data example](/docs/rockchip-android-box-display/images/partition-dump.png)
+![Partition data example](/docs/rockchip-android-box-display/images/partition-dump.webp)
 
 Partition data example - Original source figure; PDF page 8 (CN).
 
@@ -120,7 +120,7 @@ struct disp_info aux;
 
 main occupies the first8KB address range;aux starts at offset8KB. sizeof(disp_info) is not8KB,so read/write the records separately and seek8KB before auxiliary access. The diagram labels drm_display_mode52B,overscan12B,format4B,depth4B,feature4B,hwc_inital_info140B,bcsh8B,reserve512B,lut_data6KB+4. These are source-diagram labels,not a verified ABI:the shown lut_data has a16-bit size and three1024-entry16-bit arrays,so confirm alignment/layout against actual SDK headers.
 
-![Main/aux partition layout](/docs/rockchip-android-box-display/images/partition-layout.png)
+![Main/aux partition layout](/docs/rockchip-android-box-display/images/partition-layout.webp)
 
 Main/aux partition layout - Original source figure; PDF page 9 (CN).
 
@@ -225,7 +225,7 @@ uint16_t lblue[1024];
 
 The second half starts at512KB and preserves initial settings for factory reset. The diagram places main_backup and AUX_backup in the first16KB of that half,with the same8KB separation.
 
-![Backup layout](/docs/rockchip-android-box-display/images/backup-layout.png)
+![Backup layout](/docs/rockchip-android-box-display/images/backup-layout.webp)
 
 Backup layout - Original source figure; PDF page 11 (CN).
 

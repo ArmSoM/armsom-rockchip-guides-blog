@@ -13,8 +13,8 @@ tags:
 - I2C
 - Fast-mode
 - pull-up
-image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.png
-social_image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.png
+image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.webp
+social_image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.webp
 social_image_alt: Berechnetes Widerstandsfenster und zwei parallele 4,7-kΩ-Widerstände bei 200 pF
 ---
 
@@ -33,7 +33,7 @@ Rmax = 300 ns / (0.8473 × 200 pF) ≈ 1.77 kΩ
 tr ≈ 0.8473 × 2350 Ω × 200 pF ≈ 398 ns
 ```
 
-![Berechnetes Widerstandsfenster und zwei parallele 4,7-kΩ-Widerstände bei 200 pF](/assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.png)
+![Berechnetes Widerstandsfenster und zwei parallele 4,7-kΩ-Widerstände bei 200 pF](/assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.webp)
 
 ## Am entfernten Empfänger messen
 

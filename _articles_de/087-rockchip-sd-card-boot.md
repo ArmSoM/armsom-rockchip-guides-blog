@@ -46,7 +46,7 @@ Rockchip unterscheidet normale SD-Karten, Upgrade-Karten, Boot-Karten und Repara
 
 Rockchip stellt ein spezielles Werkzeug zur Erstellung von `update.img` bereit. Im Rockchip SDK das Verzeichnis `RKTools/linux/Linux_Pack_Firmware/rockdev/` öffnen, wie nachfolgend dargestellt.
 
-![Verzeichnis zur Firmware-Paketierung — Chinesisches Original, PDF-S. 4](/assets/localized/figures/en/d19dee7a517df074199d.png)
+![Verzeichnis zur Firmware-Paketierung — Chinesisches Original, PDF-S. 4](/assets/localized/figures/en/d19dee7a517df074199d.webp)
 
 *Verzeichnis zur Firmware-Paketierung — Chinesisches Original, PDF-S. 4*
 
@@ -107,7 +107,7 @@ Eine normale SD-Karte wird wie am PC verwendet. Sie dient in U-Boot und im Kerne
 
 Eine SD-Upgrade-Karte wird mit dem RK-Werkzeug erstellt und aktualisiert das System im lokalen Speicher, etwa eMMC oder NAND-Flash, ohne PC oder Netzwerk. Der Boot-Code wird in den reservierten Kartenbereich geschrieben, die Firmware auf die sichtbare Partition kopiert. Startet der Controller von der Karte, schreiben Boot- und Upgrade-Code die Firmware in den lokalen Hauptspeicher. Upgrade-Karten unterstützen außerdem PCBA-Tests und das Kopieren von Demo-Dateien. Das ermöglicht PC-unabhängige Updates und erhöht die Produktionseffizienz. Nachfolgend die Erstellungsschritte.
 
-![Dialog zur Erstellung einer Upgrade-Karte — Chinesisches Original, PDF-S. 6](/docs/rockchip-sd-card-boot/assets/cn-p06.png)
+![Dialog zur Erstellung einer Upgrade-Karte — Chinesisches Original, PDF-S. 6](/docs/rockchip-sd-card-boot/assets/cn-p06.webp)
 
 *Dialog zur Erstellung einer Upgrade-Karte — Chinesisches Original, PDF-S. 6*
 
@@ -162,7 +162,7 @@ Die Abbildung dient als Konfigurationsreferenz. Existiert bereits eine Upgrade-K
 
 Eine mit dem RK-Werkzeug erstellte Boot-Karte startet das Gerätesystem direkt von SD. Neu kompilierte Firmware lässt sich dadurch ohne Flashen des Gerätespeichers austauschen; die Karte kann auch als Hauptspeicher dienen. Hauptanwendungen sind SD-Boot und PCBA-Tests. PCBA-Tests sind lediglich eine Recovery-Funktion und sowohl mit Upgrade- als auch mit Boot-Karten möglich. Nachfolgend die Erstellungsschritte.
 
-![Dialog zur Erstellung einer Boot-Karte — Chinesisches Original, PDF-S. 8](/docs/rockchip-sd-card-boot/assets/cn-p08.png)
+![Dialog zur Erstellung einer Boot-Karte — Chinesisches Original, PDF-S. 8](/docs/rockchip-sd-card-boot/assets/cn-p08.webp)
 
 *Dialog zur Erstellung einer Boot-Karte — Chinesisches Original, PDF-S. 8*
 
@@ -217,7 +217,7 @@ Die Konfiguration ist in der Abbildung dargestellt.
 
 Eine Reparaturkarte arbeitet ähnlich wie eine Upgrade-Karte; das Firmware-Update erfolgt jedoch im SD-Upgrade-Code des pre-loader (miniloader). Das Werkzeug schreibt zunächst Boot-Code in den reservierten Bereich und kopiert anschließend die Firmware auf die sichtbare Partition. Beim SD-Start aktualisiert der Upgrade-Code den lokalen Hauptspeicher. Dies dient vor allem der Reparatur von Geräten mit beschädigter Firmware. Nachfolgend die Erstellungsschritte.
 
-![Dialog zur Erstellung einer Reparaturkarte — Chinesisches Original, PDF-S. 10](/docs/rockchip-sd-card-boot/assets/cn-p10.png)
+![Dialog zur Erstellung einer Reparaturkarte — Chinesisches Original, PDF-S. 10](/docs/rockchip-sd-card-boot/assets/cn-p10.webp)
 
 *Dialog zur Erstellung einer Reparaturkarte — Chinesisches Original, PDF-S. 10*
 
@@ -313,7 +313,7 @@ Der SD-Boot-Ablauf umfasst pre-loader/SPL und U-Boot. Sowohl pre-loader als auch
 
 ### 5.1 Boot-Ablauf des pre-loader
 
-![Originalablauf des pre-loader — Chinesisches Original, PDF-S. 13](/assets/localized/figures/en/a8e55ee227fc3d36dad6.png)
+![Originalablauf des pre-loader — Chinesisches Original, PDF-S. 13](/assets/localized/figures/en/a8e55ee227fc3d36dad6.webp)
 
 *Originalablauf des pre-loader — Chinesisches Original, PDF-S. 13*
 
@@ -321,7 +321,7 @@ Kopierbare Erläuterung: maskrom → pre-loader → Speichergeräte suchen. Ohne
 
 ### 5.2 SPL-Boot-Ablauf
 
-![Aus der Vektorvorlage extrahierter SPL-Ablauf — Chinesisches Original, PDF-S. 14](/assets/localized/figures/en/66cb5fc743393af77de5.png)
+![Aus der Vektorvorlage extrahierter SPL-Ablauf — Chinesisches Original, PDF-S. 14](/assets/localized/figures/en/66cb5fc743393af77de5.webp)
 
 *Aus der Vektorvorlage extrahierter SPL-Ablauf — Chinesisches Original, PDF-S. 14*
 
@@ -329,11 +329,11 @@ Start → SPL → Speichergeräte suchen. Ohne SD-Karte werden andere Speicherge
 
 ### 5.3 U-Boot-Ablauf
 
-![U-Boot-Ablauf, erster Teil — Chinesisches Original, PDF-S. 16](/assets/localized/figures/en/35afd9142cf27bd3e13a.png)
+![U-Boot-Ablauf, erster Teil — Chinesisches Original, PDF-S. 16](/assets/localized/figures/en/35afd9142cf27bd3e13a.webp)
 
 *U-Boot-Ablauf, erster Teil — Chinesisches Original, PDF-S. 16*
 
-![U-Boot-Ablauf, Fortsetzung auf der nächsten PDF-Seite — Chinesisches Original, PDF-S. 17](/assets/localized/figures/en/04aba36daf1f84840448.png)
+![U-Boot-Ablauf, Fortsetzung auf der nächsten PDF-Seite — Chinesisches Original, PDF-S. 17](/assets/localized/figures/en/04aba36daf1f84840448.webp)
 
 *U-Boot-Ablauf, Fortsetzung auf der nächsten PDF-Seite — Chinesisches Original, PDF-S. 17*
 

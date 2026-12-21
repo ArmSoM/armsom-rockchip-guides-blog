@@ -29,7 +29,7 @@ excerpt: "完整 RGB/MCU 协议、平台支持、引脚映射、设备树、初�
 
 RGB 接口也被称为 DPI（Display Pixel Interface） 接口，RGB 接口用于同步的信号有 Vsync、Hsync、Den（Enable）和 DCLK（Dotclk）四个引脚，根据同步方式的不同可以分为 DE mode 和 SYNC mode，Rockchip 平台RGB 接口的输出时序可以同时兼容两者。
 
-![DE 模式时序](/docs/rockchip-rgb-mcu/assets/cn-p4-1.png)
+![DE 模式时序](/docs/rockchip-rgb-mcu/assets/cn-p4-1.webp)
 
 *DE 模式时序*
 
@@ -39,7 +39,7 @@ DB[23:0] 数据是否有效仅由 Den 信号决定，低电平时数据有效，
 
 #### 1.1.2   SYNC Mode
 
-![SYNC 模式时序](/docs/rockchip-rgb-mcu/assets/cn-p5-1.png)
+![SYNC 模式时序](/docs/rockchip-rgb-mcu/assets/cn-p5-1.webp)
 
 *SYNC 模式时序*
 
@@ -51,7 +51,7 @@ MCU 接口也被称为 DBI 接口或 8080 接口，支持 TX 和 RX 端的双向
 
 #### 1.2.1   Write Timing
 
-![MCU 写时序](/docs/rockchip-rgb-mcu/assets/cn-p6-1.png)
+![MCU 写时序](/docs/rockchip-rgb-mcu/assets/cn-p6-1.webp)
 
 *MCU 写时序*
 
@@ -59,7 +59,7 @@ CSX、D/CX 和 WRX 引脚依次拉低，在 DB[23:0] 数据有效期间 WRX 信�
 
 #### 1.2.2   Read Timing
 
-![MCU 读时序及首个无效数据](/docs/rockchip-rgb-mcu/assets/cn-p6-2.png)
+![MCU 读时序及首个无效数据](/docs/rockchip-rgb-mcu/assets/cn-p6-2.webp)
 
 *MCU 读时序及首个无效数据*
 
@@ -374,7 +374,7 @@ data map 的完整定义可在 include/dt-bindings/display/rockchip_vop.h 中找
 
 ### 4.1   显示通路
 
-![VOP 1.0/2.0 的 RGB/MCU 通路](/docs/rockchip-rgb-mcu/assets/cn-p15-1.png)
+![VOP 1.0/2.0 的 RGB/MCU 通路](/docs/rockchip-rgb-mcu/assets/cn-p15-1.webp)
 
 *VOP 1.0/2.0 的 RGB/MCU 通路*
 
@@ -458,7 +458,7 @@ enable-gpios/reset-gpios 和 enable-delay-ms/reset-delay-ms/prepare-delay-ms/unp
 
 display-timings 时序节点屏幕 datasheet 会提供推荐配置，用戶也可以根据具体的应用需求在指定的上下阈值区间内微调，下图为示例 panel 节点配置对应的 panel datasheet：
 
-![示例 Panel 时序参数原表](/docs/rockchip-rgb-mcu/assets/cn-p17-1.png)
+![示例 Panel 时序参数原表](/docs/rockchip-rgb-mcu/assets/cn-p17-1.webp)
 
 *示例 Panel 时序参数原表*
 
@@ -605,7 +605,7 @@ EXPORT_SYMBOL(drm_mode_vrefresh);
 
 有些 RGB 屏需要主控通过 SPI 接口发送指令以完成初始化流程，drivers/gpu/drm/panel/panel-simple.c 支持 3-wire 9-bit serial interface 协议：
 
-![三线 9 位 SPI 初始化协议](/docs/rockchip-rgb-mcu/assets/cn-p20-1.png)
+![三线 9 位 SPI 初始化协议](/docs/rockchip-rgb-mcu/assets/cn-p20-1.webp)
 
 *三线 9 位 SPI 初始化协议*
 
@@ -1008,7 +1008,7 @@ mcu panel 通常需要通过初始化序列来初始化 display mode/pixel forma
 
 帧率的配置通常也在序列初始化阶段进行，需要跟《Panel 配置》中计算出的帧率相对应。下面是示例驱动 IC 手册中的说明：
 
-![FRMCTR1 帧率控制寄存器原表](/docs/rockchip-rgb-mcu/assets/cn-p27-1.png)
+![FRMCTR1 帧率控制寄存器原表](/docs/rockchip-rgb-mcu/assets/cn-p27-1.webp)
 
 *FRMCTR1 帧率控制寄存器原表*
 
@@ -1018,7 +1018,7 @@ mcu panel 通常需要通过初始化序列来初始化 display mode/pixel forma
 | 第 1 参数 | 1 | 1 | ↑ | XX | FRS[3:0] / 0 / 0 / DIVA[1:0] | B0h |
 | 第 2 参数 | 1 | 1 | ↑ | XX | 0 / 0 / 0 / RTNA[4:0] | 11h |
 
-![FRS 与帧率对应原表摘图](/docs/rockchip-rgb-mcu/assets/cn-p27-2.png)
+![FRS 与帧率对应原表摘图](/docs/rockchip-rgb-mcu/assets/cn-p27-2.webp)
 
 *FRS 与帧率对应原表摘图*
 
@@ -1041,15 +1041,15 @@ mcu panel 通常需要通过初始化序列来初始化 display mode/pixel forma
 
 mcu-timing 用于配置 MCU 接口 normal mode 控制信号 CSN/WEN/REN 的时序，各属性分别对应下图中各区间的时间。详细时序图及各区间的具体要求摘自示例 dts 配置对应 panel 模组的 datasheet。下面将介绍mcu-timing 中各属性及 display-timings 中 clock-frequency 属性的配置方法。
 
-![MCU normal mode 控制信号时序](/docs/rockchip-rgb-mcu/assets/cn-p28-1.png)
+![MCU normal mode 控制信号时序](/docs/rockchip-rgb-mcu/assets/cn-p28-1.webp)
 
 *MCU normal mode 控制信号时序*
 
-![Panel 写入/读取时序](/docs/rockchip-rgb-mcu/assets/cn-p28-2.png)
+![Panel 写入/读取时序](/docs/rockchip-rgb-mcu/assets/cn-p28-2.webp)
 
 *Panel 写入/读取时序*
 
-![Panel 驱动 IC 时序要求原表](/docs/rockchip-rgb-mcu/assets/cn-p29-1.png)
+![Panel 驱动 IC 时序要求原表](/docs/rockchip-rgb-mcu/assets/cn-p29-1.webp)
 
 *Panel 驱动 IC 时序要求原表*
 
@@ -1253,13 +1253,13 @@ static void mcu_interframe_work_func(struct work_struct *work)
 
 《硬件连接》章节。
 
-![RGB/MCU 引脚连接示例](/docs/rockchip-rgb-mcu/assets/cn-p33-1.png)
+![RGB/MCU 引脚连接示例](/docs/rockchip-rgb-mcu/assets/cn-p33-1.webp)
 
 *RGB/MCU 引脚连接示例*
 
 2\. 根据 panel datasheet 正确配置 enable/reset 控制引脚极性和上电时序，以及背光所用到的 pwm 通道。若为mcu 屏，还需要配置正确的初始化序列。
 
-![复位、使能及背光 PWM 连接示例](/docs/rockchip-rgb-mcu/assets/cn-p33-2.png)
+![复位、使能及背光 PWM 连接示例](/docs/rockchip-rgb-mcu/assets/cn-p33-2.webp)
 
 *复位、使能及背光 PWM 连接示例*
 

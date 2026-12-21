@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7S
 - RK3588S
-image: /assets/rk3588s/sige7s.png
+image: /assets/rk3588s/sige7s.webp
 ---
 
 スキャナ、カメラ、USB ディスクはそれぞれ独立して使用できますが、3 つすべてが同時に動作することは期待されていません。ボードを交換する前に、実際のポートとアップリンク トポロジを描画する必要があります。
@@ -40,7 +40,7 @@ journalctl -k -b
 
 ## ボードの技術資料
 
-![ArmSoM Sige7S](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S](/assets/rk3588s/sige7s.webp)
 
 - [ArmSoM Sige7S · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7s) · [Sige7S · 製品ページ](https://www.armsom.org/sige7s)
 - [Orange Pi 5B 公式ボードレベル構成](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

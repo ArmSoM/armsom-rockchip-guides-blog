@@ -42,17 +42,17 @@ RK860 is a high-efficiency 2.4MHz synchronous step-down DC/DC regulator capable 
 
 ### 1.3 Typical application diagrams
 
-![Figure 1-1. General application (English original).](/docs/rockchip-rk860-datasheet/images/p06-general.png)
+![Figure 1-1. General application (English original).](/docs/rockchip-rk860-datasheet/images/p06-general.webp)
 
 Figure 1-1. General application (English original).
 
-![Figure 1-2. Special application with C1≥1uF, AP/CAP and PCB routing (English original).](/docs/rockchip-rk860-datasheet/images/p07-special.png)
+![Figure 1-2. Special application with C1≥1uF, AP/CAP and PCB routing (English original).](/docs/rockchip-rk860-datasheet/images/p07-special.webp)
 
 Figure 1-2. Special application with C1≥1uF, AP/CAP and PCB routing (English original).
 
 ### 1.4 Pin assignment
 
-![Figure 1-3. Pin assignment, top view (English original).](/docs/rockchip-rk860-datasheet/images/p07-pins.png)
+![Figure 1-3. Pin assignment, top view (English original).](/docs/rockchip-rk860-datasheet/images/p07-pins.webp)
 
 Figure 1-3. Pin assignment, top view (English original).
 
@@ -206,35 +206,35 @@ Unless otherwise specified: typical application circuit, VIN=3.8V, VOUT=1.0V, L=
 
 All curves below are source examples, not ArmSoM measurements. Preserve their operating conditions when interpreting them.
 
-![Efficiency versus load current: Vin=3.3V, 4.2V, 5.0V (English original).](/docs/rockchip-rk860-datasheet/images/p14-efficiency.png)
+![Efficiency versus load current: Vin=3.3V, 4.2V, 5.0V (English original).](/docs/rockchip-rk860-datasheet/images/p14-efficiency.webp)
 
 Efficiency versus load current: Vin=3.3V, 4.2V, 5.0V (English original).
 
-![Ripple versus load current: Vin=3.8V (English original).](/docs/rockchip-rk860-datasheet/images/p14-ripple.png)
+![Ripple versus load current: Vin=3.8V (English original).](/docs/rockchip-rk860-datasheet/images/p14-ripple.webp)
 
 Ripple versus load current: Vin=3.8V (English original).
 
-![Shutdown from enable: Vin=3.8V, Vout=0.8V, Iout=7A (English original).](/docs/rockchip-rk860-datasheet/images/p14-shutdown.png)
+![Shutdown from enable: Vin=3.8V, Vout=0.8V, Iout=7A (English original).](/docs/rockchip-rk860-datasheet/images/p14-shutdown.webp)
 
 Shutdown from enable: Vin=3.8V, Vout=0.8V, Iout=7A (English original).
 
-![Startup from enable: Vin=3.8V, Vout=0.8V, Iout=7A (English original).](/docs/rockchip-rk860-datasheet/images/p14-startup.png)
+![Startup from enable: Vin=3.8V, Vout=0.8V, Iout=7A (English original).](/docs/rockchip-rk860-datasheet/images/p14-startup.webp)
 
 Startup from enable: Vin=3.8V, Vout=0.8V, Iout=7A (English original).
 
-![Load transient: Vin=3.8V, Vout=0.8V, Iout=0.05~3A, 1A/uS (English original).](/docs/rockchip-rk860-datasheet/images/p14-transient1.png)
+![Load transient: Vin=3.8V, Vout=0.8V, Iout=0.05~3A, 1A/uS (English original).](/docs/rockchip-rk860-datasheet/images/p14-transient1.webp)
 
 Load transient: Vin=3.8V, Vout=0.8V, Iout=0.05~3A, 1A/uS (English original).
 
-![Load transient: Vin=3.8V, Vout=0.8V, Iout=0.1~7A, 1A/uS (English original).](/docs/rockchip-rk860-datasheet/images/p14-transient2.png)
+![Load transient: Vin=3.8V, Vout=0.8V, Iout=0.1~7A, 1A/uS (English original).](/docs/rockchip-rk860-datasheet/images/p14-transient2.webp)
 
 Load transient: Vin=3.8V, Vout=0.8V, Iout=0.1~7A, 1A/uS (English original).
 
-![Short-circuit protection: Vin=3.8V, Vout=0.8V, Iout=7A~short (English original).](/docs/rockchip-rk860-datasheet/images/p15-short1.png)
+![Short-circuit protection: Vin=3.8V, Vout=0.8V, Iout=7A~short (English original).](/docs/rockchip-rk860-datasheet/images/p15-short1.webp)
 
 Short-circuit protection: Vin=3.8V, Vout=0.8V, Iout=7A~short (English original).
 
-![Short-circuit protection: Vin=3.8V, Vout=0.8V, Iout=short~7A (English original).](/docs/rockchip-rk860-datasheet/images/p15-short2.png)
+![Short-circuit protection: Vin=3.8V, Vout=0.8V, Iout=short~7A (English original).](/docs/rockchip-rk860-datasheet/images/p15-short2.webp)
 
 Short-circuit protection: Vin=3.8V, Vout=0.8V, Iout=short~7A (English original).
 
@@ -251,13 +251,13 @@ Short-circuit protection: Vin=3.8V, Vout=0.8V, Iout=short~7A (English original).
 
 ### 6.2 Top marking
 
-![Top marking (English original). DX: device mark; YY: date code; M: package code; XXXXX: die lot number, possibly letters; first pin indicated. The diagram maps DA/DB/DC/DD to RK860-0/1/2/3, whereas the ordering table uses D0/D1/D2/D3. Verify with the supplier.](/docs/rockchip-rk860-datasheet/images/p16-mark.png)
+![Top marking (English original). DX: device mark; YY: date code; M: package code; XXXXX: die lot number, possibly letters; first pin indicated. The diagram maps DA/DB/DC/DD to RK860-0/1/2/3, whereas the ordering table uses D0/D1/D2/D3. Verify with the supplier.](/docs/rockchip-rk860-datasheet/images/p16-mark.webp)
 
 Top marking (English original). DX: device mark; YY: date code; M: package code; XXXXX: die lot number, possibly letters; first pin indicated. The diagram maps DA/DB/DC/DD to RK860-0/1/2/3, whereas the ordering table uses D0/D1/D2/D3. Verify with the supplier.
 
 ### 6.3 Dimensions
 
-![Figure 6-1. WLCSP20, 0.4mm pitch; all dimensions in mm (English original).](/docs/rockchip-rk860-datasheet/images/p16-dimension.png)
+![Figure 6-1. WLCSP20, 0.4mm pitch; all dimensions in mm (English original).](/docs/rockchip-rk860-datasheet/images/p16-dimension.webp)
 
 Figure 6-1. WLCSP20, 0.4mm pitch; all dimensions in mm (English original).
 
@@ -276,11 +276,11 @@ PCB routing directly affects device performance.
 - Keep the GND pads of CIN, COUT and the chip on the same side, or close enough.
 - For a long feedback circuit, the original text says to follow Figure 6-2: place C1 close to COUT and connect VOUT from CAP. The actual special-case layout is labelled Figure 6-4 in the body; retain this numbering discrepancy when consulting the source.
 
-![Figure 6-3. General PCB layout (English original).](/docs/rockchip-rk860-datasheet/images/p17-layout1.png)
+![Figure 6-3. General PCB layout (English original).](/docs/rockchip-rk860-datasheet/images/p17-layout1.webp)
 
 Figure 6-3. General PCB layout (English original).
 
-![Figure 6-4. PCB layout for special cases (English original).](/docs/rockchip-rk860-datasheet/images/p17-layout2.png)
+![Figure 6-4. PCB layout for special cases (English original).](/docs/rockchip-rk860-datasheet/images/p17-layout2.webp)
 
 Figure 6-4. PCB layout for special cases (English original).
 
@@ -343,7 +343,7 @@ Table 7-4. Classification reflow profiles
 3. Every component in the test load must meet the classification-profile requirements.
 4. SMD packages already classified to a moisture-sensitivity level under earlier J-STD-020, JESD22-A112 (rescinded) or IPC-SM-786 (rescinded) procedures/criteria need not be reclassified unless a change in classification level or a higher peak classification temperature is desired.
 
-![Classification profile (source caption: “Figure 5-1”, English original).](/docs/rockchip-rk860-datasheet/images/p20-reflow.png)
+![Classification profile (source caption: “Figure 5-1”, English original).](/docs/rockchip-rk860-datasheet/images/p20-reflow.webp)
 
 Classification profile (source caption: “Figure 5-1”, English original).
 

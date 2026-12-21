@@ -75,7 +75,7 @@ Der RK3588 ist ein leistungsfähiger, stromsparender Anwendungsprozessor mit 4 C
 
 ### 1.2 Blockschaltbild des RK3588
 
-![RK3588-EVB1-Originalabbildung — 1](/docs/rockchip-rk3588-evb1/assets/en-p012-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 1](/docs/rockchip-rk3588-evb1/assets/en-p012-figure-01.webp)
 
 Abbildung 1-1. Blockschaltbild des RK3588
 
@@ -85,7 +85,7 @@ Abbildung 1-1. Blockschaltbild des RK3588
 
 Der RK3588 bildet den Kern des RK3588 EVB1. Als Stromversorgung sind zwei RK806-2-PMICs oder ein einzelner RK806-1 vorgesehen. LPDDR4X, eMMC, MIPI TX, SATA/PCIe und weitere externe Schnittstellen bilden eine stabile, serienfertigungstaugliche Lösung. Das folgende Blockschaltbild zeigt den Aufbau.
 
-![RK3588-EVB1-Originalabbildung — 2](/docs/rockchip-rk3588-evb1/assets/en-p013-system-block.png)
+![RK3588-EVB1-Originalabbildung — 2](/docs/rockchip-rk3588-evb1/assets/en-p013-system-block.webp)
 
 Abbildung 1-2. Systemblockschaltbild des RK3588 EVB1
 
@@ -161,11 +161,11 @@ Tabelle 1-1. Funktionsschnittstellen der Leiterplatte
 
 Anordnung der EVB1-Schnittstellen:
 
-![RK3588-EVB1-Originalabbildung — 3](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 3](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-01.webp)
 
 Abbildung 1-3. EVB1-Schnittstellen auf der Vorderseite
 
-![RK3588-EVB1-Originalabbildung — 4](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 4](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-02.webp)
 
 Abbildung 1-4. EVB1-Schnittstellen auf der Rückseite
 
@@ -199,7 +199,7 @@ Ein-/Ausschalten und Standby des EVB1:
 
 Vor dem EVB1-Update muss der Treiber installiert sein. Unter Windows im bereitgestellten Werkzeugordner DriverAssitant_v5.1.1 öffnen und DriverInstall.exe starten. Auf „Install Driver“ klicken und die Erfolgsmeldung abwarten. Ist bereits ein älterer Treiber installiert, zunächst „Uninstall Driver“ wählen und anschließend neu installieren.
 
-![RK3588-EVB1-Originalabbildung — 5](/assets/localized/figures/en/4517bf2bb55ded10b633.png)
+![RK3588-EVB1-Originalabbildung — 5](/assets/localized/figures/en/4517bf2bb55ded10b633.webp)
 
 Abbildung 1-5. Erfolgreiche Treiberinstallation
 
@@ -219,9 +219,9 @@ Für den RK3588 EVB1 stehen zwei Update-Verfahren zur Verfügung:
 
 5. Mit Execute das Update starten. Rechts werden Downloadfortschritt und Prüfstatus angezeigt.
 
-![RK3588-EVB1-Originalabbildung — 6](/assets/localized/figures/en/5299183841e28e860a94.png)
+![RK3588-EVB1-Originalabbildung — 6](/assets/localized/figures/en/5299183841e28e860a94.webp)
 
-![RK3588-EVB1-Originalabbildung — 7](/docs/rockchip-rk3588-evb1/assets/en-p017-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 7](/docs/rockchip-rk3588-evb1/assets/en-p017-figure-02.webp)
 
 Abbildung 1-6. Wechsel in den Loader-Programmiermodus
 
@@ -239,9 +239,9 @@ Liegt SARADC_IN0 vor dem Einschalten auf Low, startet das System im MASKROM-Modu
 
 5. Mit Execute das Update starten. Rechts werden Downloadfortschritt und Prüfstatus angezeigt.
 
-![RK3588-EVB1-Originalabbildung — 8](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 8](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-01.webp)
 
-![RK3588-EVB1-Originalabbildung — 9](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 9](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-02.webp)
 
 Abbildung 1-7. Wechsel in den MASKROM-Programmiermodus
 
@@ -251,19 +251,19 @@ Abbildung 1-7. Wechsel in den MASKROM-Programmiermodus
 
 Den MINI-USB-Debug-Anschluss der Platine mit dem Computer verbinden und die COM-Portnummer im Geräte-Manager ermitteln.
 
-![RK3588-EVB1-Originalabbildung — 10](/docs/rockchip-rk3588-evb1/assets/en-p019-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 10](/docs/rockchip-rk3588-evb1/assets/en-p019-figure-01.webp)
 
 Abbildung 1-8. Ermitteln der COM-Portnummer
 
 Im Terminal „Quick Connect“ öffnen, die serielle Schnittstelle und die passende Portnummer wählen. Die Baudrate auf 1.5M setzen (Standard des RK3588), unter Serial die Flusssteuerung deaktivieren und mit „Open“ die Debug-Verbindung öffnen.
 
-![RK3588-EVB1-Originalabbildung — 11](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 11](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-01.webp)
 
-![RK3588-EVB1-Originalabbildung — 12](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 12](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-02.webp)
 
 Abbildung 1-9. Konfiguration des seriellen Terminals
 
-![RK3588-EVB1-Originalabbildung — 13](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 13](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-01.webp)
 
 Abbildung 1-10. Serielle Debug-Ausgabe
 
@@ -277,7 +277,7 @@ Abbildung 1-10. Serielle Debug-Ausgabe
 
 4. Mit `adb shell` die Debug-Shell öffnen.
 
-![RK3588-EVB1-Originalabbildung — 14](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 14](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-02.webp)
 
 Abbildung 1-11. Erfolgreiche ADB-Verbindung
 
@@ -285,13 +285,13 @@ Abbildung 1-11. Erfolgreiche ADB-Verbindung
 
 ### 2.1 Platinenansicht
 
-![RK3588-EVB1-Originalabbildung — 15](/docs/rockchip-rk3588-evb1/assets/en-p022-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 15](/docs/rockchip-rk3588-evb1/assets/en-p022-figure-01.webp)
 
 Abbildung 2-1. RK3588 EVB1
 
 ### 2.2 Stromversorgungs-Blockschaltbild
 
-![RK3588-EVB1-Originalabbildung — 16](/docs/rockchip-rk3588-evb1/assets/en-p023-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 16](/docs/rockchip-rk3588-evb1/assets/en-p023-figure-01.webp)
 
 Abbildung 2-2. Blockschaltbild des RK3588 EVB1
 
@@ -323,11 +323,11 @@ Hinweis: Die I2C-Adressen einer Erweiterungsplatine dürfen nicht mit denen der 
 
 Bei Bedarf kann eine eigene Erweiterungsplatine entwickelt werden. U4600 und U4700 sind vertikale, zweireihige 80-polige Steckverbinder mit 0.3mm breiten Kontakten und 0.8mm Raster. Die folgenden Zeichnungen zeigen die Abmessungen.
 
-![RK3588-EVB1-Originalabbildung — 17](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 17](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-01.webp)
 
-![RK3588-EVB1-Originalabbildung — 18](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 18](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-02.webp)
 
-![RK3588-EVB1-Originalabbildung — 19](/docs/rockchip-rk3588-evb1/assets/en-p025-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 19](/docs/rockchip-rk3588-evb1/assets/en-p025-figure-01.webp)
 
 Abbildung 2-3. Leiterplatten-Footprint des vertikalen zweireihigen 80-poligen Steckverbinders mit 0.8mm Raster
 
@@ -345,9 +345,9 @@ Schaltplan und Leiterplattenprojekt des EVB1:
 
 Das Netzteil liefert 12V/3A. Ein vorgeschalteter Abwärtswandler erzeugt VCC5V0_SYS. Diese Spannung versorgt den PMIC, der die unterschiedlichen Systemspannungen bereitstellt. Die folgenden Bilder zeigen Netzteilanschluss, vorgeschalteten Buck-Wandler und PMIC.
 
-![RK3588-EVB1-Originalabbildung — 20](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 20](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-01.webp)
 
-![RK3588-EVB1-Originalabbildung — 21](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 21](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-02.webp)
 
 Abbildung 3-1. DC12V-Eingang, vorgeschalteter Buck-Wandler und PMIC
 
@@ -359,17 +359,17 @@ Abbildung 3-1. DC12V-Eingang, vorgeschalteter Buck-Wandler und PMIC
 
 - DDR: zwei LPDDR4x-Bausteine mit je 4GB, insgesamt 8GB.
 
-![RK3588-EVB1-Originalabbildung — 22](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 22](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-01.webp)
 
 Abbildung 3-2. Position von LPDDR4x und eMMC
 
-![RK3588-EVB1-Originalabbildung — 23](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 23](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-02.webp)
 
 Abbildung 3-3. Bestückungsplatz für SPI Flash
 
 Position der Taste zum Starten des MASKROM-Programmiermodus:
 
-![RK3588-EVB1-Originalabbildung — 24](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-03.png)
+![RK3588-EVB1-Originalabbildung — 24](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-03.webp)
 
 Abbildung 3-4. EVB1-Taste für den MASKROM-Modus
 
@@ -377,7 +377,7 @@ Abbildung 3-4. EVB1-Taste für den MASKROM-Modus
 
 Die RTC-Schaltung verwendet HYM8563TS und wird durch die Platine oder eine eigene Knopfzelle versorgt. Eine Batterie gehört nicht zum Standardlieferumfang; eine CR1220-3V-Knopfzelle muss separat beschafft werden. Damit läuft die Uhr auch bei ausgeschalteter Platine weiter. Die Kommunikation mit dem Hauptprozessor erfolgt über I2C.
 
-![RK3588-EVB1-Originalabbildung — 25](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 25](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-01.webp)
 
 Abbildung 3-5. RTC-Schaltung
 
@@ -385,7 +385,7 @@ Abbildung 3-5. RTC-Schaltung
 
 SARADC_IN1 dient als RECOVER-Erkennung mit 12-Bit-Auflösung. Über V+/REC lässt sich der LOADER-Programmiermodus starten. RESET ermöglicht einen Hardware-Reset und Neustart. Weitere Tasten sind V+, V-, ESC, MENU und PWRON. Ihre Positionen sind unten dargestellt.
 
-![RK3588-EVB1-Originalabbildung — 26](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 26](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-02.webp)
 
 Abbildung 3-6. Positionen der Tasten
 
@@ -393,7 +393,7 @@ Abbildung 3-6. Positionen der Tasten
 
 Die Stromanschlüsse für SATA-Geräte liefern 12V beziehungsweise 5V.
 
-![RK3588-EVB1-Originalabbildung — 27](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 27](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-01.webp)
 
 Abbildung 3-7. SATA-Stromausgänge 12V/5V
 
@@ -407,7 +407,7 @@ Der Standard-PCIe3.0-Steckverbinder ermöglicht die Kommunikation mit einer exte
 
 - Der 100MHz-Takt wird vom externen Taktbaustein PI6C557-05BLE bereitgestellt.
 
-![RK3588-EVB1-Originalabbildung — 28](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 28](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-02.webp)
 
 Abbildung 3-8. PCIex4-Steckverbinder
 
@@ -421,7 +421,7 @@ Zwei RJ45-Ports ermöglichen zwei Gigabit-Ethernet-Verbindungen. Der integrierte
 
 - RJ45 mit integriertem Übertrager zur galvanischen Trennung und Statusanzeige.
 
-![RK3588-EVB1-Originalabbildung — 29](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 29](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-01.webp)
 
 Abbildung 3-9. Gigabit-Netzwerkschnittstellen
 
@@ -429,7 +429,7 @@ Abbildung 3-9. Gigabit-Netzwerkschnittstellen
 
 Die Platine stellt zwei 7-polige SATA-Ports bereit.
 
-![RK3588-EVB1-Originalabbildung — 30](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 30](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-02.webp)
 
 Abbildung 3-10. „UART Debug Interface“ — Originalbeschriftung im SATA-Abschnitt
 
@@ -437,7 +437,7 @@ Abbildung 3-10. „UART Debug Interface“ — Originalbeschriftung im SATA-Absc
 
 Ein Standard-VGA-Videoausgang wird unterstützt; der RTD2166 ist standardmäßig bestückt.
 
-![RK3588-EVB1-Originalabbildung — 31](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 31](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-01.webp)
 
 Abbildung 3-11. VGA-Videoausgang
 
@@ -453,7 +453,7 @@ Als WIFI+BT-Modul wird AMPAK AP6275P verwendet. Merkmale:
 
 - WIFI-Daten werden über PCIe übertragen. Der RK3588 EVB1 ist standardmäßig mit zwei 2.4GHz/5GHz-Dualband-Antennen ausgestattet.
 
-![RK3588-EVB1-Originalabbildung — 32](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 32](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-02.webp)
 
 Abbildung 3-12. BT/WIFI-Antennenanschlüsse
 
@@ -461,7 +461,7 @@ Abbildung 3-12. BT/WIFI-Antennenanschlüsse
 
 Die Platine unterstützt Debugging über TYPEC und MINI USB.
 
-![RK3588-EVB1-Originalabbildung — 33](/docs/rockchip-rk3588-evb1/assets/en-p032-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 33](/docs/rockchip-rk3588-evb1/assets/en-p032-figure-01.webp)
 
 Abbildung 3-13. Debug-Schnittstellen
 
@@ -469,11 +469,11 @@ Abbildung 3-13. Debug-Schnittstellen
 
 Es sind 2 JTAG-Schnittstellen vorgesehen; die Abbildung zeigt ARM JTAG. Der Standard-JTAG-Anschluss unterstützt ARM/MCU JTAG mit Umschaltung per DIP-Schalter. Schalter 1/2 ON und 3/4 OFF wählen ARM JTAG; 1/2 OFF und 3/4 ON wählen MCU JTAG.
 
-![RK3588-EVB1-Originalabbildung — 34](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 34](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-01.webp)
 
 Abbildung 3-14. JTAG-Steckverbinder
 
-![RK3588-EVB1-Originalabbildung — 35](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 35](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-02.webp)
 
 Abbildung 3-15. DIP-Schalter
 
@@ -481,7 +481,7 @@ Abbildung 3-15. DIP-Schalter
 
 Der MIPI-D/CPHY-Eingang verwendet einen vertikalen 80-poligen Steckverbinder 61082-081402LF mit 0.8mm Raster (Maße siehe 2.4). Er unterstützt zwei MIPI-D/CPHY-Eingänge: zwei DPHY-Module mit je 4 Lanes oder zwei CPHY-Module mit je 3 Trios. Die maximale Rate beträgt für DPHY/CPHY jeweils 4.5Gbps/Lane und 5.7Gbps/Trio. Der Gegensteckverbinder ist 61083-081402LF. Die Footprint-Abmessungen stehen in Abschnitt 2.4. Eigene Erweiterungsplatinen können nach Bedarf erstellt werden.
 
-![RK3588-EVB1-Originalabbildung — 36](/docs/rockchip-rk3588-evb1/assets/en-p034-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 36](/docs/rockchip-rk3588-evb1/assets/en-p034-figure-01.webp)
 
 Abbildung 3-16. MIPI-D/CPHY-RX-Eingang
 
@@ -536,7 +536,7 @@ Tabelle 3-1. Signaldefinitionen von MIPI D/CPHY_RX
 
 Der MIPI-DPHY-Eingang verwendet einen vertikalen 80-poligen Steckverbinder 61082-081402LF mit 0.8mm Raster (siehe 2.4). Unterstützt werden zwei MIPI-DPHY-Module mit je 4 Lanes oder vier Eingänge mit je 2 Lanes, jeweils bis 2.5Gbps/Lane. Zusammen mit MIPI D/CPHY sind bis zu 6 Moduleingänge möglich. Der Gegensteckverbinder ist 61083-081402LF; Footprint-Maße siehe 2.4.
 
-![RK3588-EVB1-Originalabbildung — 37](/docs/rockchip-rk3588-evb1/assets/en-p036-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 37](/docs/rockchip-rk3588-evb1/assets/en-p036-figure-01.webp)
 
 Abbildung 3-17. MIPI-DPHY-Videoeingang
 
@@ -595,7 +595,7 @@ Eine vollständige TYPEC-Schnittstelle unterstützt:
 
 - DP1.4-Ausgabe.
 
-![RK3588-EVB1-Originalabbildung — 38](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 38](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-01.webp)
 
 Abbildung 3-18. TYPEC-Schnittstelle
 
@@ -603,7 +603,7 @@ Abbildung 3-18. TYPEC-Schnittstelle
 
 Die Platine stellt einen USB3.0-OTG-Port als Standard-A-Anschluss für USB3.0-Sticks und andere USB3.0-Geräte bereit.
 
-![RK3588-EVB1-Originalabbildung — 39](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 39](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-02.webp)
 
 Abbildung 3-19. USB3.0-OTG-Schnittstelle
 
@@ -611,7 +611,7 @@ Abbildung 3-19. USB3.0-OTG-Schnittstelle
 
 Zwei USB2.0-Kanäle sind in einem gestapelten Doppelanschluss zusammengefasst. Unterstützt werden etwa Maus, USB-Stick, Bluetooth und weitere USB-Geräte.
 
-![RK3588-EVB1-Originalabbildung — 40](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 40](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-01.webp)
 
 Abbildung 3-20. USB2.0-Host-Schnittstellen
 
@@ -619,7 +619,7 @@ Abbildung 3-20. USB2.0-Host-Schnittstellen
 
 Zwei HDMI-Standard-A-Ausgänge unterstützen HDMI2.1 und Video bis 8K@60fps.
 
-![RK3588-EVB1-Originalabbildung — 41](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 41](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-02.webp)
 
 Abbildung 3-21. HDMI-TX-Schnittstellen
 
@@ -627,7 +627,7 @@ Abbildung 3-21. HDMI-TX-Schnittstellen
 
 Ein HDMI-Eingang unterstützt HDMI2.0-Video.
 
-![RK3588-EVB1-Originalabbildung — 42](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 42](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-01.webp)
 
 Abbildung 3-22. HDMI-RX-Schnittstelle
 
@@ -635,7 +635,7 @@ Abbildung 3-22. HDMI-RX-Schnittstelle
 
 Der Lüfteranschluss unterstützt 12V/5V-Lüfter mit Drehzahlregelung. Standardmäßig ist ein 12V-Lüfter vorgesehen. Die Signalreihenfolge von links nach rechts lautet GND, 12V, SENSOR, CONTROL.
 
-![RK3588-EVB1-Originalabbildung — 43](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-02.png)
+![RK3588-EVB1-Originalabbildung — 43](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-02.webp)
 
 Abbildung 3-23. Lüfter-Stromanschluss
 
@@ -651,7 +651,7 @@ Die Platine besitzt ein IMX415-Modul; der Quelltext nennt bis zu „800W“ Pixe
 
 - Eine vorgesehene 24-polige MIPI-Schnittstelle ermöglicht bei Bedarf eine Erweiterung für Stereo-Vision.
 
-![RK3588-EVB1-Originalabbildung — 44](/docs/rockchip-rk3588-evb1/assets/en-p041-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 44](/docs/rockchip-rk3588-evb1/assets/en-p041-figure-01.webp)
 
 Abbildung 3-24. IMX415-Modulplatine
 
@@ -690,7 +690,7 @@ Tabelle 3-3. Erweiterungssignale des IMX415-Moduls
 
 Die Platine besitzt 2 Lautsprecheranschlüsse.
 
-![RK3588-EVB1-Originalabbildung — 45](/docs/rockchip-rk3588-evb1/assets/en-p042-figure-01.png)
+![RK3588-EVB1-Originalabbildung — 45](/docs/rockchip-rk3588-evb1/assets/en-p042-figure-01.webp)
 
 Abbildung 3-25. SPK-Anschluss
 

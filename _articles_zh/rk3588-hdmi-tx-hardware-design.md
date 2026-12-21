@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p138.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p138.webp"
 ---
 
 
@@ -43,11 +43,11 @@ REXT 为 8.2kΩ、1%。DDC 必须做 5V 电平转换，CEC 的 TX 参考为 27k�
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3588 HDMI TX：FRL、TMDS 与兼容电路 · 2-139](/assets/rk3588-hardware-series/rk3588-en-p138.png)](/assets/rk3588-hardware-series/rk3588-en-p138.png)
+[![RK3588 HDMI TX：FRL、TMDS 与兼容电路 · 2-139](/assets/rk3588-hardware-series/rk3588-en-p138.webp)](/assets/rk3588-hardware-series/rk3588-en-p138.webp)
 
 中文原稿 · PDF 126 · 2-139
 
-[![RK3588 HDMI TX：FRL、TMDS 与兼容电路 · 2-150](/assets/rk3588-hardware-series/rk3588-en-p144.png)](/assets/rk3588-hardware-series/rk3588-en-p144.png)
+[![RK3588 HDMI TX：FRL、TMDS 与兼容电路 · 2-150](/assets/rk3588-hardware-series/rk3588-en-p144.webp)](/assets/rk3588-hardware-series/rk3588-en-p144.webp)
 
 中文原稿 · PDF 132 · 2-150
 

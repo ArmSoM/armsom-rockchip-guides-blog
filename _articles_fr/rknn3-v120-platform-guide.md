@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-platform-guide-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-platform-guide-en.png
+image: /assets/rknn3-v120/rknn3-v120-platform-guide-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-platform-guide-en.webp
 social_image_alt: 'Plateformes et déploiement : Identifier la cible → Choisir le rôle de déploiement → Pin versions logicielles → Mesurer une référence'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ RKNN3 doit être évalué dans le cadre d'un système complet : où l'applicatio
 
 > Il s'agit d'un guide original d'interprétation et de mise en oeuvre technique basé sur la documentation officielle. Ce workflow n'a pas été vérifié sur le matériel ArmSoM. Correspond à la puce cible, SDK, Runtime, pilote et firmware avant le déploiement.
 
-[![Plateformes et déploiement : Identifier la cible → Choisir le rôle de déploiement → Pin versions logicielles → Mesurer une référence](/assets/rknn3-v120/rknn3-v120-platform-guide-en.png)](/assets/rknn3-v120/rknn3-v120-platform-guide-en.svg)
+[![Plateformes et déploiement : Identifier la cible → Choisir le rôle de déploiement → Pin versions logicielles → Mesurer une référence](/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp)](/assets/rknn3-v120/rknn3-v120-platform-guide-en.svg)
 
 *Exemple de flux de travail original ArmSoM; il ne représente pas les résultats des tests matériels. Ouvrez l'image pour sa version vectorisée.*
 

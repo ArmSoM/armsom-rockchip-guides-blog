@@ -13,7 +13,7 @@ tags:
 - RK3568
 - ハードウェア設計
 - PCB
-image: /assets/localized/figures/en/e0e01aac2112038d5d2f.png
+image: /assets/localized/figures/en/e0e01aac2112038d5d2f.webp
 excerpt: RK3568のイーサネット ハードウェア:二重GMAC、RGMIIおよびQSGMII — ソース ベースの回路、インターフェイス制約、PCBおよび検証境界。
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -52,15 +52,15 @@ RGMII TX データ/enable を TXCLK および RXCLK に別々に一致させて�
 
 ソースページスクリーンショットは、回路ラベルとコンテキストを保存します。 記事のテキストとパラメータテーブルは編集可能になります。 中国語ガイドの英語版は付属していませんので、その数字は中国語を4つの言語で残しています。 別々の英語PCBガイドからのイメージはそれに応じて分類されます。 ページの参照は、物理的なPDFページです。
 
-[![RK3568のイーサネット ハードウェア:二重GMAC、RGMIIおよびQSGMII —中国のハードウェア ガイド、PDF 82](/assets/localized/figures/en/e0e01aac2112038d5d2f.png)](/assets/localized/figures/en/e0e01aac2112038d5d2f.png)
+[![RK3568のイーサネット ハードウェア:二重GMAC、RGMIIおよびQSGMII —中国のハードウェア ガイド、PDF 82](/assets/localized/figures/en/e0e01aac2112038d5d2f.webp)](/assets/localized/figures/en/e0e01aac2112038d5d2f.webp)
 
 中国語のハードウェアガイド・PDF 82
 
-[![RK3568のイーサネット ハードウェア:二重GMAC、RGMIIおよびQSGMII —中国のハードウェア ガイド、PDF 126](/assets/localized/figures/en/8987acd50c866165f594.png)](/assets/localized/figures/en/8987acd50c866165f594.png)
+[![RK3568のイーサネット ハードウェア:二重GMAC、RGMIIおよびQSGMII —中国のハードウェア ガイド、PDF 126](/assets/localized/figures/en/8987acd50c866165f594.webp)](/assets/localized/figures/en/8987acd50c866165f594.webp)
 
 中国語のハードウェアガイド・PDF 126
 
-[![RK3568のイーサネット ハードウェア:二重GMAC、RGMIIおよびQSGMII —中国のハードウェア ガイド、PDF 187](/assets/localized/figures/en/5ebb7808f93295d98311.png)](/assets/localized/figures/en/5ebb7808f93295d98311.png)
+[![RK3568のイーサネット ハードウェア:二重GMAC、RGMIIおよびQSGMII —中国のハードウェア ガイド、PDF 187](/assets/localized/figures/en/5ebb7808f93295d98311.webp)](/assets/localized/figures/en/5ebb7808f93295d98311.webp)
 
 中国語のハードウェアガイド・PDF 187
 

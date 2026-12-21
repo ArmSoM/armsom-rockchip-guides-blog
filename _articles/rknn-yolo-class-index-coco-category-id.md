@@ -14,8 +14,8 @@ tags:
 - RKNN
 - YOLOv8
 - COCO
-image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png
-social_image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png
+image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.webp
+social_image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.webp
 social_image_alt: Model index 11 maps to stop sign; the COCO ID skips 12 and becomes 13.
 ---
 
@@ -27,7 +27,7 @@ With a fixed image and model on an ArmSoM board, log the zero-based class index,
 
 In Rockchip's YOLOv8 COCO example, index 0 is person and its dataset ID is 1. Index 11 is a better regression case. The label is stop sign and its dataset ID is 13. Adding one to the model index emits 12. Testing only person lets this error pass.
 
-![Model index 11 maps to stop sign; the COCO ID skips 12 and becomes 13.](/assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png)
+![Model index 11 maps to stop sign; the COCO ID skips 12 and becomes 13.](/assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.webp)
 
 *Model index 11 maps to stop sign; the COCO ID skips 12 and becomes 13.*
 

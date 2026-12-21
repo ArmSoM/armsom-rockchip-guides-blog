@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-68.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-68.webp
 ---
 
 ## Geltungsbereich
@@ -27,19 +27,19 @@ Bei RK3572 müssen USB-Daten- und Versorgungsrollen zusammenpassen. Type-C ist e
 
 RK3572 besitzt zwei USB3-DRD-Pfade. USB2 und SuperSpeed eines Pfads benötigen dieselbe HOST/DEVICE-Rolle. Combo PHY0 bedient wahlweise USB3 DRD0, PCIe0 M0 oder SATA0 M0; PHY1 entsprechend USB3 DRD1, PCIe0 M1 oder SATA0 M1. Verschiedene Schnittstellennamen erlauben keine gleichzeitige Belegung eines PHY.
 
-[![Combo-PHY0-Multiplexing](/assets/rk3572-hardware-20261119/guide-en-2-63.png)](/assets/rk3572-hardware-20261119/guide-en-2-63.png)
+[![Combo-PHY0-Multiplexing](/assets/rk3572-hardware-20261119/guide-en-2-63.webp)](/assets/rk3572-hardware-20261119/guide-en-2-63.webp)
 
 *Combo-PHY0-Multiplexing*
 
-[![USB3-DRD0-Referenzbeschaltung](/assets/rk3572-hardware-20261119/guide-en-2-68.png)](/assets/rk3572-hardware-20261119/guide-en-2-68.png)
+[![USB3-DRD0-Referenzbeschaltung](/assets/rk3572-hardware-20261119/guide-en-2-68.webp)](/assets/rk3572-hardware-20261119/guide-en-2-68.webp)
 
 *USB3-DRD0-Referenzbeschaltung*
 
-[![Combo-PHY1-Multiplexing](/assets/rk3572-hardware-20261119/guide-en-2-69.png)](/assets/rk3572-hardware-20261119/guide-en-2-69.png)
+[![Combo-PHY1-Multiplexing](/assets/rk3572-hardware-20261119/guide-en-2-69.webp)](/assets/rk3572-hardware-20261119/guide-en-2-69.webp)
 
 *Combo-PHY1-Multiplexing*
 
-[![USB3-DRD1-Referenzbeschaltung](/assets/rk3572-hardware-20261119/guide-en-2-74.png)](/assets/rk3572-hardware-20261119/guide-en-2-74.png)
+[![USB3-DRD1-Referenzbeschaltung](/assets/rk3572-hardware-20261119/guide-en-2-74.webp)](/assets/rk3572-hardware-20261119/guide-en-2-74.webp)
 
 *USB3-DRD1-Referenzbeschaltung*
 
@@ -47,7 +47,7 @@ RK3572 besitzt zwei USB3-DRD-Pfade. USB2 und SuperSpeed eines Pfads benötigen d
 
 Auch ein vorwiegend als Host genutztes Produkt benötigt Wartungszugang zu DRD0-DP/DM, VBUSDET und Maskrom. Referenzen kombinieren USB2 DRD0 mit einem für PCIe/SATA gewählten Hochgeschwindigkeits-PHY; dabei die passende MUX-Schaltung befolgen und keine inaktive SuperSpeed-Verbindung weiterführen. DRD0/DRD1 in Schaltung und Device Tree konsistent halten.
 
-[![USB2 DRD0 und Wartungsanschluss](/assets/rk3572-hardware-20261119/guide-en-2-75.png)](/assets/rk3572-hardware-20261119/guide-en-2-75.png)
+[![USB2 DRD0 und Wartungsanschluss](/assets/rk3572-hardware-20261119/guide-en-2-75.webp)](/assets/rk3572-hardware-20261119/guide-en-2-75.webp)
 
 *USB2 DRD0 und Wartungsanschluss*
 
@@ -60,7 +60,7 @@ Auch ein vorwiegend als Host genutztes Produkt benötigt Wartungszugang zu DRD0-
 | DP / DM | 2.2-Ω-Serienwiderstände |
 | SuperSpeed TX / RX | TX: 100 nF, 0201; RX: 0 Ω |
 
-[![Referenzteiler für VBUS-Erkennung](/assets/rk3572-hardware-20261119/guide-en-2-76.png)](/assets/rk3572-hardware-20261119/guide-en-2-76.png)
+[![Referenzteiler für VBUS-Erkennung](/assets/rk3572-hardware-20261119/guide-en-2-76.webp)](/assets/rk3572-hardware-20261119/guide-en-2-76.webp)
 
 *Referenzteiler für VBUS-Erkennung*
 
@@ -68,7 +68,7 @@ Auch ein vorwiegend als Host genutztes Produkt benötigt Wartungszugang zu DRD0-
 
 ## 4. Host-Strombegrenzung und Type-C-CC-Erkennung
 
-[![Referenzschaltung der USB-Host-Strombegrenzung](/assets/rk3572-hardware-20261119/guide-en-2-80.png)](/assets/rk3572-hardware-20261119/guide-en-2-80.png)
+[![Referenzschaltung der USB-Host-Strombegrenzung](/assets/rk3572-hardware-20261119/guide-en-2-80.webp)](/assets/rk3572-hardware-20261119/guide-en-2-80.webp)
 
 *Referenzschaltung der USB-Host-Strombegrenzung*
 
@@ -76,7 +76,7 @@ Host-5-V über einen Strombegrenzungsschalter führen und den GPIO-Pegel mit der
 
 ## 5. ESD und PCB gemeinsam auslegen
 
-[![Type-C-Schutzreferenz](/assets/rk3572-hardware-20261119/guide-en-2-81.png)](/assets/rk3572-hardware-20261119/guide-en-2-81.png)
+[![Type-C-Schutzreferenz](/assets/rk3572-hardware-20261119/guide-en-2-81.webp)](/assets/rk3572-hardware-20261119/guide-en-2-81.webp)
 
 *Type-C-Schutzreferenz*
 

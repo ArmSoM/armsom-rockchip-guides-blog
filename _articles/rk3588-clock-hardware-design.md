@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p27.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p27.webp"
 ---
 
 
@@ -43,11 +43,11 @@ Before stopping 24MHz, check wake-source dependencies. The low-power path uses P
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 clocks: 24MHz, 32kHz and layout · 2-1](/assets/rk3588-hardware-series/rk3588-en-p27.png)](/assets/rk3588-hardware-series/rk3588-en-p27.png)
+[![RK3588 clocks: 24MHz, 32kHz and layout · 2-1](/assets/rk3588-hardware-series/rk3588-en-p27.webp)](/assets/rk3588-hardware-series/rk3588-en-p27.webp)
 
 English original · PDF 27 · 2-1
 
-[![RK3588 clocks: 24MHz, 32kHz and layout · 3-43](/assets/rk3588-hardware-series/rk3588-en-p211.png)](/assets/rk3588-hardware-series/rk3588-en-p211.png)
+[![RK3588 clocks: 24MHz, 32kHz and layout · 3-43](/assets/rk3588-hardware-series/rk3588-en-p211.webp)](/assets/rk3588-hardware-series/rk3588-en-p211.webp)
 
 English original · PDF 211 · 3-43
 

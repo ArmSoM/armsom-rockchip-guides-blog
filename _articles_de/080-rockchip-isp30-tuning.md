@@ -73,7 +73,7 @@ ISP30 unterstützt die Verarbeitung üblicher Sensorbilddaten: automatische Wei�
 
 <!-- source: EN PDF p10; unit 10 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 10](/assets/localized/figures/en/adddb2080ded32a8611d.png)
+![Originalabbildung aus dem englischen PDF, Seite 10](/assets/localized/figures/en/adddb2080ded32a8611d.webp)
 
 <!-- source: EN PDF p10; unit 11 -->
 
@@ -149,7 +149,7 @@ Der gesamte Ablauf der linearen Bildabstimmung für IPC-Anwendungen ist in Abbil
 
 <!-- source: EN PDF p13; unit 21 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 13](/assets/localized/figures/en/a30b1c246b781e7e4dcc.png)
+![Originalabbildung aus dem englischen PDF, Seite 13](/assets/localized/figures/en/a30b1c246b781e7e4dcc.webp)
 
 <!-- source: EN PDF p13; unit 22 -->
 
@@ -177,7 +177,7 @@ Abschlusskriterium: Der Pfad des angebundenen Modus funktioniert, die grundlegen
 
 <!-- source: EN PDF p13; unit 29 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 13](/assets/localized/figures/en/50110fdb465cedb7aef5.png)
+![Originalabbildung aus dem englischen PDF, Seite 13](/assets/localized/figures/en/50110fdb465cedb7aef5.webp)
 
 <!-- source: EN PDF p14; unit 30 -->
 
@@ -199,7 +199,7 @@ Die lineare Abstimmung umfasst statische Laborszenen und reale Außenszenen. Im 
 
 <!-- source: EN PDF p14; unit 35 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 14](/assets/localized/figures/en/76f0b847552671d61be2.png)
+![Originalabbildung aus dem englischen PDF, Seite 14](/assets/localized/figures/en/76f0b847552671d61be2.webp)
 
 <!-- source: EN PDF p14; unit 36 -->
 
@@ -211,7 +211,7 @@ Abbildung 3-4 zeigt den grundlegenden Ablauf der Abstimmung der relevanten Bildq
 
 <!-- source: EN PDF p15; unit 38 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 15](/assets/localized/figures/en/6cd861594816fd908f64.png)
+![Originalabbildung aus dem englischen PDF, Seite 15](/assets/localized/figures/en/6cd861594816fd908f64.webp)
 
 <!-- source: EN PDF p15; unit 39 -->
 
@@ -231,7 +231,7 @@ Schritt 1: Zunächst die AE-Gewichtstabelle festlegen. Sie bestimmt den für die
 
 <!-- source: EN PDF p15; unit 43 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 15](/docs/rockchip-isp30-tuning/assets/en-p015-X365.png)
+![Originalabbildung aus dem englischen PDF, Seite 15](/docs/rockchip-isp30-tuning/assets/en-p015-X365.webp)
 
 Editierbare Übertragung des Quellscreenshots: AecGridWeight, GridWeightMode: NightGridWeight.
 
@@ -257,7 +257,7 @@ Schritt 3: Nach Gewichtstabelle und AE Route den AE-Zielwert für verschiedene B
 
 <!-- source: EN PDF p16; unit 47 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 16](/docs/rockchip-isp30-tuning/assets/en-p016-X368.png)
+![Originalabbildung aus dem englischen PDF, Seite 16](/docs/rockchip-isp30-tuning/assets/en-p016-X368.webp)
 
 <!-- source: EN PDF p16; unit 48 -->
 
@@ -297,7 +297,7 @@ Zuvor die verwendete Gammakurve bestätigen; üblich ist Gamma 2.2. Bei besonder
 
 <!-- source: EN PDF p17; unit 57 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 17](/docs/rockchip-isp30-tuning/assets/en-p017-X371.png)
+![Originalabbildung aus dem englischen PDF, Seite 17](/docs/rockchip-isp30-tuning/assets/en-p017-X371.webp)
 
 <!-- source: EN PDF p17; unit 58 -->
 
@@ -337,7 +337,7 @@ Schritt 1: Gamma als Grundlage des Bildkontrasts abstimmen. In einer statischen 
 
 <!-- source: EN PDF p18; unit 67 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 18](/docs/rockchip-isp30-tuning/assets/en-p018-X374.png)
+![Originalabbildung aus dem englischen PDF, Seite 18](/docs/rockchip-isp30-tuning/assets/en-p018-X374.webp)
 
 <!-- source: EN PDF p18; unit 68 -->
 
@@ -349,7 +349,7 @@ Schritt 2: Wenn nach Gamma-Abstimmung höhere Kontrastanforderungen bestehen, De
 
 <!-- source: EN PDF p19; unit 70 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 19](/docs/rockchip-isp30-tuning/assets/en-p019-X377.png)
+![Originalabbildung aus dem englischen PDF, Seite 19](/docs/rockchip-isp30-tuning/assets/en-p019-X377.webp)
 
 <!-- source: EN PDF p19; unit 71 -->
 
@@ -395,7 +395,7 @@ Zunächst Demosaic anhand der Auflösungstafel in der Laborlichtbox unter D65 be
 
 <!-- source: EN PDF p20; unit 82 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 20](/docs/rockchip-isp30-tuning/assets/en-p020-X380.png)
+![Originalabbildung aus dem englischen PDF, Seite 20](/docs/rockchip-isp30-tuning/assets/en-p020-X380.webp)
 
 <!-- source: EN PDF p20; unit 83 -->
 
@@ -423,7 +423,7 @@ Schritt 4: Mit Sharpen und Edgefilter Texturdetails und Kantenschärfe angemesse
 
 <!-- source: EN PDF p21; unit 89 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 21](/docs/rockchip-isp30-tuning/assets/en-p021-X383.png)
+![Originalabbildung aus dem englischen PDF, Seite 21](/docs/rockchip-isp30-tuning/assets/en-p021-X383.webp)
 
 <!-- source: EN PDF p21; unit 90 -->
 
@@ -439,7 +439,7 @@ Schritt 6: 3DNR ist entscheidend für das Gleichgewicht zwischen Rauschen und Sc
 
 <!-- source: EN PDF p21; unit 93 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 21](/docs/rockchip-isp30-tuning/assets/en-p021-X384.png)
+![Originalabbildung aus dem englischen PDF, Seite 21](/docs/rockchip-isp30-tuning/assets/en-p021-X384.webp)
 
 <!-- source: EN PDF p21; unit 94 -->
 
@@ -463,7 +463,7 @@ HDR-Bildqualität umfasst Dynamikumfang, Helligkeit, Klarheit und Rauschen, Tran
 
 <!-- source: EN PDF p22; unit 99 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 22](/assets/localized/figures/en/9353722e53403a6ce65d.png)
+![Originalabbildung aus dem englischen PDF, Seite 22](/assets/localized/figures/en/9353722e53403a6ce65d.webp)
 
 <!-- source: EN PDF p22; unit 100 -->
 
@@ -531,7 +531,7 @@ Im HDR-Modus werden für helle Bereiche bevorzugt kurze, für dunkle Bereiche la
 
 <!-- source: EN PDF p23; unit 118 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 23](/docs/rockchip-isp30-tuning/assets/en-p023-X392.png)
+![Originalabbildung aus dem englischen PDF, Seite 23](/docs/rockchip-isp30-tuning/assets/en-p023-X392.webp)
 
 <!-- source: EN PDF p23; unit 119 -->
 
@@ -565,7 +565,7 @@ Der HDR-Zusammenführungsbereich enthält Anteile langer und kurzer Frames. Zeit
 
 <!-- source: EN PDF p24; unit 128 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 24](/docs/rockchip-isp30-tuning/assets/en-p024-X396.png)
+![Originalabbildung aus dem englischen PDF, Seite 24](/docs/rockchip-isp30-tuning/assets/en-p024-X396.webp)
 
 <!-- source: EN PDF p24; unit 129 -->
 
@@ -585,7 +585,7 @@ Wie in Abbildung 3-14 eine ähnliche Szene in einer separaten Box aufbauen, ein 
 
 <!-- source: EN PDF p25; unit 133 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 25](/docs/rockchip-isp30-tuning/assets/en-p025-X399.png)
+![Originalabbildung aus dem englischen PDF, Seite 25](/docs/rockchip-isp30-tuning/assets/en-p025-X399.webp)
 
 <!-- source: EN PDF p25; unit 134 -->
 
@@ -651,7 +651,7 @@ Der AE-Steueralgorithmus vergleicht die eingehenden Helligkeitsstatistiken mit d
 
 <!-- source: EN PDF p26; unit 150 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 26](/docs/rockchip-isp30-tuning/assets/en-p026-X403.png)
+![Originalabbildung aus dem englischen PDF, Seite 26](/docs/rockchip-isp30-tuning/assets/en-p026-X403.webp)
 
 <!-- source: EN PDF p26; unit 151 -->
 
@@ -1220,7 +1220,7 @@ LinearAE
 
 <!-- source: EN PDF p36; unit 278 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 36](/docs/rockchip-isp30-tuning/assets/en-p036-X449.png)
+![Originalabbildung aus dem englischen PDF, Seite 36](/docs/rockchip-isp30-tuning/assets/en-p036-X449.webp)
 
 <!-- source: EN PDF p36; unit 279 -->
 
@@ -1644,7 +1644,7 @@ Strategieeigenschaften der Belichtungszerlegung. Die vom AE-Algorithmus berechne
 
 <!-- source: EN PDF p44; unit 372 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 44](/docs/rockchip-isp30-tuning/assets/en-p044-X449.png)
+![Originalabbildung aus dem englischen PDF, Seite 44](/docs/rockchip-isp30-tuning/assets/en-p044-X449.webp)
 
 <!-- source: EN PDF p44; unit 373 -->
 
@@ -2190,7 +2190,7 @@ Abbildung 4-3 Beispiel der Analogverstärkungs-Registerumrechnung
 
 <!-- source: EN PDF p59; unit 480 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 59](/docs/rockchip-isp30-tuning/assets/en-p059-X518.png)
+![Originalabbildung aus dem englischen PDF, Seite 59](/docs/rockchip-isp30-tuning/assets/en-p059-X518.webp)
 
 Die grobe SMIA-Verstärkungsregisterschnittstelle unterstützt Bruchteile in Einheiten von 1/256. Vier Parameter steuern die vier Bayer-Kanäle separat. Bei Anwendung digitaler Verstärkung die entstehenden LSB(s) mit Nullen auffüllen. Tabelle 15: Beispiele digitaler Verstärkung.
 
@@ -2544,7 +2544,7 @@ AEC erfasst Histogramme und blockweise Helligkeit. Das Bild wird gleichmäßig i
 
 <!-- source: EN PDF p68; unit 554 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 68](/docs/rockchip-isp30-tuning/assets/en-p068-X550.png)
+![Originalabbildung aus dem englischen PDF, Seite 68](/docs/rockchip-isp30-tuning/assets/en-p068-X550.webp)
 
 Editierbare Übertragung des ursprünglichen 15×15-AecGridWeight-Beispiels (225 Werte).
 
@@ -2620,7 +2620,7 @@ Die ISP-Schärfung besteht aus dem SHARP-Modul.
 
 <!-- source: EN PDF p69; unit 568 -->
 
-![Originalabbildung aus dem englischen PDF, S. 69](/docs/rockchip-isp30-tuning/assets/en-p069-X556.png)
+![Originalabbildung aus dem englischen PDF, S. 69](/docs/rockchip-isp30-tuning/assets/en-p069-X556.webp)
 
 <!-- source: EN PDF p69; unit 569 -->
 
@@ -4726,7 +4726,7 @@ Im Langbildmodus gibt es Bewegungskurven zwischen langem und mittlerem Bild (LM_
 
 <!-- source: EN PDF p102; unit 1066 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 102](/docs/rockchip-isp30-tuning/assets/en-p102-X759.png)
+![Originalabbildung aus dem englischen PDF, Seite 102](/docs/rockchip-isp30-tuning/assets/en-p102-X759.webp)
 
 <!-- source: EN PDF p102; unit 1067 -->
 
@@ -5034,7 +5034,7 @@ Die Überbelichtungskurve OECurve wird durch OECurve_smooth und OECurve_offset b
 
 <!-- source: EN PDF p107; unit 1131 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 107](/docs/rockchip-isp30-tuning/assets/en-p107-X781.png)
+![Originalabbildung aus dem englischen PDF, Seite 107](/docs/rockchip-isp30-tuning/assets/en-p107-X781.webp)
 
 <!-- source: EN PDF p107; unit 1132 -->
 
@@ -5065,7 +5065,7 @@ Im Bild beschreibt dieser Wert die Glättung der Übergangsbereiche zwischen lan
 
 <!-- source: EN PDF p108; unit 1138 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 108](/docs/rockchip-isp30-tuning/assets/en-p108-X786.png)
+![Originalabbildung aus dem englischen PDF, Seite 108](/docs/rockchip-isp30-tuning/assets/en-p108-X786.webp)
 
 <!-- source: EN PDF p108; unit 1139 -->
 
@@ -5085,7 +5085,7 @@ Besondere Werte: Bei 108 sind sämtliche Werte der Überbelichtungskurve 1023; k
 
 <!-- source: EN PDF p109; unit 1143 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 109](/docs/rockchip-isp30-tuning/assets/en-p109-X789.png)
+![Originalabbildung aus dem englischen PDF, Seite 109](/docs/rockchip-isp30-tuning/assets/en-p109-X789.webp)
 
 <!-- source: EN PDF p109; unit 1144 -->
 
@@ -5105,7 +5105,7 @@ Die tatsächliche Bewegungskurve im Langbildmodus wird durch die Parametersätze
 
 <!-- source: EN PDF p110; unit 1148 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 110](/docs/rockchip-isp30-tuning/assets/en-p110-X793.png)
+![Originalabbildung aus dem englischen PDF, Seite 110](/docs/rockchip-isp30-tuning/assets/en-p110-X793.webp)
 
 <!-- source: EN PDF p110; unit 1149 -->
 
@@ -5140,7 +5140,7 @@ Dieser Wert beschreibt die Glättung des Übergangsbereichs zwischen kurzen und 
 
 <!-- source: EN PDF p111; unit 1156 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 111](/docs/rockchip-isp30-tuning/assets/en-p111-X796.png)
+![Originalabbildung aus dem englischen PDF, Seite 111](/docs/rockchip-isp30-tuning/assets/en-p111-X796.webp)
 
 <!-- source: EN PDF p111; unit 1157 -->
 
@@ -5156,7 +5156,7 @@ Im Bild bezeichnet dieser Wert den Beginn der Verwendung kurzer Bilder bei Über
 
 <!-- source: EN PDF p112; unit 1160 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 112](/docs/rockchip-isp30-tuning/assets/en-p112-X799.png)
+![Originalabbildung aus dem englischen PDF, Seite 112](/docs/rockchip-isp30-tuning/assets/en-p112-X799.webp)
 
 <!-- source: EN PDF p112; unit 1161 -->
 
@@ -5176,7 +5176,7 @@ Die tatsächliche Bewegungskurve im Kurzbildmodus wird durch Coef, ms_thd0 und l
 
 <!-- source: EN PDF p113; unit 1165 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 113](/docs/rockchip-isp30-tuning/assets/en-p113-X793.png)
+![Originalabbildung aus dem englischen PDF, Seite 113](/docs/rockchip-isp30-tuning/assets/en-p113-X793.webp)
 
 <!-- source: EN PDF p113; unit 1166 -->
 
@@ -5729,7 +5729,7 @@ Die DrcGain-Kurve wird aus den drei Parametern DrcGain, Alpha und Clip gebildet.
 
 <!-- source: EN PDF p121; unit 1293 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 121](/docs/rockchip-isp30-tuning/assets/en-p121-X844.png)
+![Originalabbildung aus dem englischen PDF, Seite 121](/docs/rockchip-isp30-tuning/assets/en-p121-X844.webp)
 
 <!-- source: EN PDF p121; unit 1294 -->
 
@@ -5743,7 +5743,7 @@ DrcGain：
 
 DrcGain bestimmt den maximalen Verstärkungsfaktor, der zwei Bedingungen unterliegt:
 
-![DRC-Bedingungen](/docs/rockchip-isp30-tuning/assets/en-p121-vector-drc-constraints.png)
+![DRC-Bedingungen](/docs/rockchip-isp30-tuning/assets/en-p121-vector-drc-constraints.webp)
 
 `1 <= DrcGain <= 8`
 
@@ -5763,7 +5763,7 @@ Die folgende Abbildung zeigt den ungefähren Verlauf bei DrcGain = 1x (rot) und 
 
 <!-- source: EN PDF p122; unit 1300 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 122](/docs/rockchip-isp30-tuning/assets/en-p122-X847.png)
+![Originalabbildung aus dem englischen PDF, Seite 122](/docs/rockchip-isp30-tuning/assets/en-p122-X847.webp)
 
 <!-- source: EN PDF p122; unit 1301 -->
 
@@ -5775,7 +5775,7 @@ Alpha bestimmt die Steigung der DrcGain-Kurve. Die folgende Abbildung vergleicht
 
 <!-- source: EN PDF p123; unit 1303 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 123](/docs/rockchip-isp30-tuning/assets/en-p123-X850.png)
+![Originalabbildung aus dem englischen PDF, Seite 123](/docs/rockchip-isp30-tuning/assets/en-p123-X850.webp)
 
 <!-- source: EN PDF p123; unit 1304 -->
 
@@ -5789,7 +5789,7 @@ Clip：
 
 <!-- source: EN PDF p124; unit 1307 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 124](/docs/rockchip-isp30-tuning/assets/en-p124-X853.png)
+![Originalabbildung aus dem englischen PDF, Seite 124](/docs/rockchip-isp30-tuning/assets/en-p124-X853.webp)
 
 <!-- source: EN PDF p124; unit 1308 -->
 
@@ -5823,11 +5823,11 @@ Je größer Stength, desto mehr Details bleiben bei der Kompression heller Berei
 
 <!-- source: EN PDF p125; unit 1315 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 125](/docs/rockchip-isp30-tuning/assets/en-p125-X857.png)
+![Originalabbildung aus dem englischen PDF, Seite 125](/docs/rockchip-isp30-tuning/assets/en-p125-X857.webp)
 
 <!-- source: EN PDF p125; unit 1316 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 125](/docs/rockchip-isp30-tuning/assets/en-p125-X858.png)
+![Originalabbildung aus dem englischen PDF, Seite 125](/docs/rockchip-isp30-tuning/assets/en-p125-X858.webp)
 
 <!-- source: EN PDF p125; unit 1317 -->
 
@@ -5881,11 +5881,11 @@ GlobalContrast: Je größer der Wert, desto stärker der Gesamtkontrast, ausgeno
 
 <!-- source: EN PDF p126; unit 1328 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 126](/docs/rockchip-isp30-tuning/assets/en-p126-X863.png)
+![Originalabbildung aus dem englischen PDF, Seite 126](/docs/rockchip-isp30-tuning/assets/en-p126-X863.webp)
 
 <!-- source: EN PDF p126; unit 1329 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 126](/docs/rockchip-isp30-tuning/assets/en-p126-X864.png)
+![Originalabbildung aus dem englischen PDF, Seite 126](/docs/rockchip-isp30-tuning/assets/en-p126-X864.webp)
 
 <!-- source: EN PDF p126; unit 1330 -->
 
@@ -5893,11 +5893,11 @@ LoLitContrast: Je größer der Wert, desto stärker der Kontrast dunkler Bereich
 
 <!-- source: EN PDF p127; unit 1331 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 127](/docs/rockchip-isp30-tuning/assets/en-p127-X867.png)
+![Originalabbildung aus dem englischen PDF, Seite 127](/docs/rockchip-isp30-tuning/assets/en-p127-X867.webp)
 
 <!-- source: EN PDF p127; unit 1332 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 127](/docs/rockchip-isp30-tuning/assets/en-p127-X868.png)
+![Originalabbildung aus dem englischen PDF, Seite 127](/docs/rockchip-isp30-tuning/assets/en-p127-X868.webp)
 
 <!-- source: EN PDF p127; unit 1333 -->
 
@@ -5921,11 +5921,11 @@ Durch Änderung dieses Wertes lassen sich Artefakte an kontrastreichen Kanten ve
 
 <!-- source: EN PDF p128; unit 1338 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 128](/docs/rockchip-isp30-tuning/assets/en-p128-X872.png)
+![Originalabbildung aus dem englischen PDF, Seite 128](/docs/rockchip-isp30-tuning/assets/en-p128-X872.webp)
 
 <!-- source: EN PDF p128; unit 1339 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 128](/docs/rockchip-isp30-tuning/assets/en-p128-X873.png)
+![Originalabbildung aus dem englischen PDF, Seite 128](/docs/rockchip-isp30-tuning/assets/en-p128-X873.webp)
 
 <!-- source: EN PDF p128; unit 1340 -->
 
@@ -5949,7 +5949,7 @@ Dieses Modul umfasst Dehaze, Enhance und Hist. Dehaze wird hauptsächlich bei st
 
 <!-- source: EN PDF p129; unit 1345 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 129](/docs/rockchip-isp30-tuning/assets/en-p129-X878.png)
+![Originalabbildung aus dem englischen PDF, Seite 129](/docs/rockchip-isp30-tuning/assets/en-p129-X878.webp)
 
 <!-- source: EN PDF p129; unit 1346 -->
 
@@ -6291,7 +6291,7 @@ Zur Einstellung der Entnebelungsstärke werden die folgenden drei Parameter empf
 
 <!-- source: EN PDF p135; unit 1408 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 135](/docs/rockchip-isp30-tuning/assets/en-p135-X898.png)
+![Originalabbildung aus dem englischen PDF, Seite 135](/docs/rockchip-isp30-tuning/assets/en-p135-X898.webp)
 
 <!-- source: EN PDF p135; unit 1409 -->
 
@@ -6307,7 +6307,7 @@ Beim folgenden Eingangsbild wirkt die Entnebelung am Übergang zum Himmel mit gr
 
 <!-- source: EN PDF p136; unit 1412 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 136](/docs/rockchip-isp30-tuning/assets/en-p136-X903.png)
+![Originalabbildung aus dem englischen PDF, Seite 136](/docs/rockchip-isp30-tuning/assets/en-p136-X903.webp)
 
 <!-- source: EN PDF p136; unit 1413 -->
 
@@ -6323,7 +6323,7 @@ Bei cfg_tmax = 0.1 wird Nebel in Tiefenrichtung relativ gründlich entfernt und 
 
 <!-- source: EN PDF p136; unit 1416 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 136](/docs/rockchip-isp30-tuning/assets/en-p136-X904.png)
+![Originalabbildung aus dem englischen PDF, Seite 136](/docs/rockchip-isp30-tuning/assets/en-p136-X904.webp)
 
 <!-- source: EN PDF p136; unit 1417 -->
 
@@ -6363,7 +6363,7 @@ Die allgemeine Kontrastverbesserung wird über enhance_value eingestellt. enhanc
 
 <!-- source: EN PDF p137; unit 1425 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 137](/docs/rockchip-isp30-tuning/assets/en-p137-X908.png)
+![Originalabbildung aus dem englischen PDF, Seite 137](/docs/rockchip-isp30-tuning/assets/en-p137-X908.webp)
 
 <!-- source: EN PDF p137; unit 1426 -->
 
@@ -6375,7 +6375,7 @@ Vergleich von enhance_value
 
 <!-- source: EN PDF p137; unit 1428 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 137](/docs/rockchip-isp30-tuning/assets/en-p137-X909.png)
+![Originalabbildung aus dem englischen PDF, Seite 137](/docs/rockchip-isp30-tuning/assets/en-p137-X909.webp)
 
 <!-- source: EN PDF p137; unit 1429 -->
 
@@ -6417,7 +6417,7 @@ cfg_gratio: Hängt mit WT zusammen. Je größer WT und Gratio, desto größer GT
 
 <!-- source: EN PDF p138; unit 1438 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 138](/docs/rockchip-isp30-tuning/assets/en-p138-X913.png)
+![Originalabbildung aus dem englischen PDF, Seite 138](/docs/rockchip-isp30-tuning/assets/en-p138-X913.webp)
 
 <!-- source: EN PDF p138; unit 1439 -->
 
@@ -6437,7 +6437,7 @@ Das DPCC-Modul umfasst ISP DPCC und Sensor DPCC.
 
 <!-- source: EN PDF p138; unit 1443 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 138](/docs/rockchip-isp30-tuning/assets/en-p138-X914.png)
+![Originalabbildung aus dem englischen PDF, Seite 138](/docs/rockchip-isp30-tuning/assets/en-p138-X914.webp)
 
 <!-- source: EN PDF p138; unit 1444 -->
 
@@ -6455,7 +6455,7 @@ Aus den sechs Algorithmen können mehrere aktiviert und zu einem Erkennungsschem
 
 <!-- source: EN PDF p139; unit 1448 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 139](/docs/rockchip-isp30-tuning/assets/en-p139-X921.png)
+![Originalabbildung aus dem englischen PDF, Seite 139](/docs/rockchip-isp30-tuning/assets/en-p139-X921.webp)
 
 <!-- source: EN PDF p139; unit 1449 -->
 
@@ -6463,7 +6463,7 @@ Das ISP-DPCC-Modul unterstützt bis zu drei konfigurierbare Erkennungsschemata (
 
 <!-- source: EN PDF p139; unit 1450 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 139](/assets/localized/figures/en/cd459b250334e8730729.png)
+![Originalabbildung aus dem englischen PDF, Seite 139](/assets/localized/figures/en/cd459b250334e8730729.webp)
 
 <!-- source: EN PDF p139; unit 1451 -->
 
@@ -6501,7 +6501,7 @@ Da die drei Modi unterschiedliche Hardware-Erkennungsschemata verwenden, können
 
 <!-- source: EN PDF p140; unit 1460 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 140](/docs/rockchip-isp30-tuning/assets/en-p140-X929.png)
+![Originalabbildung aus dem englischen PDF, Seite 140](/docs/rockchip-isp30-tuning/assets/en-p140-X929.webp)
 
 <!-- source: EN PDF p140; unit 1461 -->
 
@@ -6676,7 +6676,7 @@ Hier lassen sich die Schwellen der Defektpixelbedingungen einstellen. Dazu gehö
 
 <!-- source: EN PDF p143; unit 1498 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 143](/docs/rockchip-isp30-tuning/assets/en-p143-X944.png)
+![Originalabbildung aus dem englischen PDF, Seite 143](/docs/rockchip-isp30-tuning/assets/en-p143-X944.webp)
 
 <!-- source: EN PDF p143; unit 1499 -->
 
@@ -7276,7 +7276,7 @@ Dieses Modul stellt die drei Gammakurven curve_normal, curve_hdr und curve_night
 
 <!-- source: EN PDF p151; unit 1627 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 151](/docs/rockchip-isp30-tuning/assets/en-p151-X977.png)
+![Originalabbildung aus dem englischen PDF, Seite 151](/docs/rockchip-isp30-tuning/assets/en-p151-X977.webp)
 
 <!-- source: EN PDF p151; unit 1628 -->
 
@@ -7389,7 +7389,7 @@ Die meisten Farbkameras verwenden einen einzigen Sensor zur Bilderfassung. Seine
 
 <!-- source: EN PDF p153; unit 1654 -->
 
-![Originalabbildung aus dem englischen PDF, Seite 153](/docs/rockchip-isp30-tuning/assets/en-p153-X991.png)
+![Originalabbildung aus dem englischen PDF, Seite 153](/docs/rockchip-isp30-tuning/assets/en-p153-X991.webp)
 
 <!-- source: EN PDF p153; unit 1655 -->
 

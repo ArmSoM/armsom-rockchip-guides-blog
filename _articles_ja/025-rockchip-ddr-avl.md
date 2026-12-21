@@ -83,7 +83,7 @@ RK3399では、rk3399_ddr_XXXMHz_v1.22.binとrk3399_bl31_v1.28.elfまたはそ�
 
 週コード 1937 (2019、第 37 週) 以降に製造された部品のみを使用できます。初期のパーツではクラッシュや不安定性が発生する可能性があります。
 
-![原点部分をマーキングする写真 \[5\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure01.png)
+![原点部分をマーキングする写真 \[5\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure01.webp)
 
 *ソースパーツマーキング写真[5]*
 
@@ -99,7 +99,7 @@ RK3568/RK3566では、ローダーをrk3568_ddr_xxxMHz_v1.09.bin / rk3566_ddr_xx
 
 週コード 2101 (2021、第 01 週) 以降の部分のみを使用できます。それ以前のパーツはクラッシュや不安定性を引き起こす可能性があります。
 
-![原点部分マーキング写真 \[8\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure02.png)
+![原点部分マーキング写真 \[8\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure02.webp)
 
 *ソースパーツマーキング写真[8]*
 
@@ -107,7 +107,7 @@ RK3568/RK3566では、ローダーをrk3568_ddr_xxxMHz_v1.09.bin / rk3566_ddr_xx
 
 週コード 2118 以降の部分のみを使用できます。 3 番目のマーキング行の最初の 4 桁は、2021 年の第 18 週を意味します。これより前の部分はクラッシュや不安定性を引き起こす可能性があります。
 
-![原点部分のマーキング写真 \[9\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure03.png)
+![原点部分のマーキング写真 \[9\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure03.webp)
 
 *ソースパーツマーキング写真[9]*
 
@@ -115,7 +115,7 @@ RK3568/RK3566では、ローダーをrk3568_ddr_xxxMHz_v1.09.bin / rk3566_ddr_xx
 
 週コード 022 以降の部分のみ使用できます。 4 番目のマーキング行の最初の 3 桁は、2020 年第 22 週を意味します。これより前の部分はクラッシュや不安定性を引き起こす可能性があります。
 
-![原点部分マーキング写真 \[10\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure04.png)
+![原点部分マーキング写真 \[10\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure04.webp)
 
 *ソースパーツマーキング写真[10]*
 
@@ -131,7 +131,7 @@ LPDDR4XモードはRK3568/RK3566で、DDR binをV1.13以降に更新します。
 
 週コード 201 以降の部分のみを使用できます。ソースでは、4 行目の最初の 3 桁が 2022、第 2 週と説明されています。以前のパーツがクラッシュする可能性があります。コード/日付の解釈には確認が必要です。
 
-![原点部分マーキング写真 \[13\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure05.png)
+![原点部分マーキング写真 \[13\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure05.webp)
 
 *ソースパーツマーキング写真[13]*
 
@@ -155,11 +155,11 @@ RK3588では、rk3588_ddr_lp4_2112MHz_lp5_2736MHz_v1.10.binとrk3588_bl31_v1.37.
 
 ソース サンプルの比較では、左側のサンプルは起動に失敗する可能性があります。正しいサンプルはソーステストに合格しました。
 
-![ソース部分マーキング写真 \[18\] — FAIL](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure06.png)
+![ソース部分マーキング写真 \[18\] — FAIL](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure06.webp)
 
 *ソース パーツ マーキング写真 [18] — 不合格*
 
-![ソース部分マーキング写真 \[18\] — パス](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure07.png)
+![ソース部分マーキング写真 \[18\] — パス](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure07.webp)
 
 *ソース パーツ マーキング写真 [18] — PASS*
 
@@ -171,7 +171,7 @@ RK3576 で、DDR bin を V1.04 以降に更新します。
 
 週コード 2328 以降の製品のみに S/A のマークが付けられます。 2328 より前の製品は該当せず、顧客のアプリケーションでは動作しない可能性があります。また、情報源には 3 行目の下 4 桁が 2024 年、第 11 週と記述されていますが、別の文には 2023 年、第 28 週と記載されています。この矛盾は確認のために保持されています。
 
-![原点部分マーキング写真 \[20\]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure01.png)
+![原点部分マーキング写真 \[20\]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure01.webp)
 
 *ソースパーツマーキング写真[20]*
 
@@ -187,7 +187,7 @@ DDR3_A15がDDRチップに接続されているテンプレートを使用しま
 
 週コード 2333、2409、2417、2419、2427、および 2431 の製品は要件を満たしていません。この例では、3 行目の最初の 4 桁を使用します。 2333 は 2023 年の第 33 週を意味します。
 
-![原点部分のマーキング写真 \[23\]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure02.png)
+![原点部分のマーキング写真 \[23\]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure02.webp)
 
 *ソースパーツマーキング写真[23]*
 
@@ -227,7 +227,7 @@ RK3576では、rk3576_ddr_lp4_2112MHz_lp5_2736MHz_v1.10.bin 以降を使用し�
 
 週コード2514の後のBWMYAX32P8A-64GはS/Aです;早い生産はN/Aであり、引用されたカスタマー アプリケーションで正しく働くことができません。 ソースは2514の「2025、週4」を呼ぶが、「週14」と言いますが、ロット締切りを確認します。 週コード2502の後のBWMYAX32P8A-32GはS/Aです; 前の生産はN/Aであり、2025の週2の前に示された顧客適用失敗があります。
 
-![原点部分マーキング写真 \[32\]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure03.png)
+![原点部分マーキング写真 \[32\]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure03.webp)
 
 *ソースパーツマーキング写真[32]*
 

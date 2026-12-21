@@ -1253,7 +1253,7 @@ Q2.11: Warum erzeugt RGB↔YUV starke Rosa-/Grünstiche, obwohl andere Funktione
 
 <!-- en PDF p.31 -->
 
-![Originalabbildung aus englischem PDF — p.31](/docs/rockchip-rga-faq/assets/en-p031-figure-01.png)
+![Originalabbildung aus englischem PDF — p.31](/docs/rockchip-rga-faq/assets/en-p031-figure-01.webp)
 
 *Originalabbildung aus englischem PDF — p.31*
 
@@ -1263,7 +1263,7 @@ Tatsächliches Ergebnis:
 
 <!-- en PDF p.32 -->
 
-![Originalabbildung aus englischem PDF — p.32](/docs/rockchip-rga-faq/assets/en-p032-figure-01.png)
+![Originalabbildung aus englischem PDF — p.32](/docs/rockchip-rga-faq/assets/en-p032-figure-01.webp)
 
 *Originalabbildung aus englischem PDF — p.32*
 
@@ -1281,7 +1281,7 @@ Q2.12: Wie werden OSD-Untertitel überlagert? Erwartetes Ergebnis:
 
 <!-- en PDF p.33 -->
 
-![Originalabbildung aus englischem PDF — p.33](/docs/rockchip-rga-faq/assets/en-p033-figure-01.png)
+![Originalabbildung aus englischem PDF — p.33](/docs/rockchip-rga-faq/assets/en-p033-figure-01.webp)
 
 *Originalabbildung aus englischem PDF — p.33*
 
@@ -1344,7 +1344,7 @@ Q2.16: Warum ist der Vordergrund bei alpha=0x0 nicht vollständig transparent? V
 
 <!-- en PDF p.35 -->
 
-![Originalabbildung aus englischem PDF — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-01.png)
+![Originalabbildung aus englischem PDF — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-01.webp)
 
 *Originalabbildung aus englischem PDF — p.35*
 
@@ -1354,7 +1354,7 @@ Erwartetes Ergebnis:
 
 <!-- en PDF p.35 -->
 
-![Originalabbildung aus englischem PDF — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-02.png)
+![Originalabbildung aus englischem PDF — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-02.webp)
 
 *Originalabbildung aus englischem PDF — p.35*
 
@@ -1364,7 +1364,7 @@ Tatsächliches Ergebnis:
 
 <!-- en PDF p.36 -->
 
-![Originalabbildung aus englischem PDF — p.36](/docs/rockchip-rga-faq/assets/en-p036-figure-01.png)
+![Originalabbildung aus englischem PDF — p.36](/docs/rockchip-rga-faq/assets/en-p036-figure-01.webp)
 
 *Originalabbildung aus englischem PDF — p.36*
 
@@ -1384,7 +1384,7 @@ Q2.18: Warum ist das gedrehte Bild gestreckt? Erwartetes Ergebnis:
 
 <!-- en PDF p.37 -->
 
-![Originalabbildung aus englischem PDF — p.37](/docs/rockchip-rga-faq/assets/en-p037-figure-01.png)
+![Originalabbildung aus englischem PDF — p.37](/docs/rockchip-rga-faq/assets/en-p037-figure-01.webp)
 
 *Originalabbildung aus englischem PDF — p.37*
 
@@ -1394,7 +1394,7 @@ Tatsächliches Ergebnis:
 
 <!-- en PDF p.38 -->
 
-![Originalabbildung aus englischem PDF — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-01.png)
+![Originalabbildung aus englischem PDF — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-01.webp)
 
 *Originalabbildung aus englischem PDF — p.38*
 
@@ -1408,7 +1408,7 @@ Q2.19: Warum ist skaliertes RGB888 schräg und zeigt schwarze Linien? Eingang (1
 
 <!-- en PDF p.38 -->
 
-![Originalabbildung aus englischem PDF — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-02.png)
+![Originalabbildung aus englischem PDF — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-02.webp)
 
 *Originalabbildung aus englischem PDF — p.38*
 
@@ -1418,7 +1418,7 @@ Ausgang (1282 × 720):
 
 <!-- en PDF p.39 -->
 
-![Originalabbildung aus englischem PDF — p.39](/docs/rockchip-rga-faq/assets/en-p039-figure-01.png)
+![Originalabbildung aus englischem PDF — p.39](/docs/rockchip-rga-faq/assets/en-p039-figure-01.webp)
 
 *Originalabbildung aus englischem PDF — p.39*
 
@@ -1438,7 +1438,7 @@ Q2.21: Warum erscheinen nach der Verarbeitung kurze schwarze oder grüne Streife
 
 <!-- en PDF p.40 -->
 
-![Originalabbildung aus englischem PDF — p.40](/docs/rockchip-rga-faq/assets/en-p040-figure-01.png)
+![Originalabbildung aus englischem PDF — p.40](/docs/rockchip-rga-faq/assets/en-p040-figure-01.webp)
 
 *Originalabbildung aus englischem PDF — p.40*
 

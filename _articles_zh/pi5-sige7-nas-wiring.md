@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Raspberry Pi 5 的 PCIe 扩展路径和 Sige7 板上的 M.2 接口不同，两种配置的机箱空间、布线和维护方式也会随之变化。
@@ -42,7 +42,7 @@ Raspberry Pi 5 的 PCIe 扩展路径和 Sige7 板上的 M.2 接口不同，两�
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Raspberry Pi 5 产品规格](https://www.raspberrypi.com/products/raspberry-pi-5/)

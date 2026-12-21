@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Rockchip SoC 的高速物理通道可能复用，板上的走线、跳线与设备树共同决定最后能启用什么。芯片框图只能回答第一层。
@@ -41,7 +41,7 @@ Rockchip SoC 的高速物理通道可能复用，板上的走线、跳线与设�
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [RK3576 与 RK3588 怎么选：ArmSoM 边缘 Linux 板卡选型指南](https://blog.armsom.org/zh/articles/002-rk3576-vs-rk3588-edge-linux/)

@@ -42,17 +42,17 @@ Der RK860 ist ein hocheffizienter synchroner DC/DC-Abwärtsregler mit 2.4MHz Sch
 
 ### 1.3 Typische Anwendungsschaltungen
 
-![Abbildung 1-1. Allgemeine Anwendung (englisches Original).](/docs/rockchip-rk860-datasheet/images/p06-general.png)
+![Abbildung 1-1. Allgemeine Anwendung (englisches Original).](/docs/rockchip-rk860-datasheet/images/p06-general.webp)
 
 Abbildung 1-1. Allgemeine Anwendung (englisches Original).
 
-![Abbildung 1-2. Sonderfall mit C1≥1uF, AP/CAP und Leiterbahnführung (englisches Original).](/docs/rockchip-rk860-datasheet/images/p07-special.png)
+![Abbildung 1-2. Sonderfall mit C1≥1uF, AP/CAP und Leiterbahnführung (englisches Original).](/docs/rockchip-rk860-datasheet/images/p07-special.webp)
 
 Abbildung 1-2. Sonderfall mit C1≥1uF, AP/CAP und Leiterbahnführung (englisches Original).
 
 ### 1.4 Anschlussanordnung
 
-![Abbildung 1-3. Anschlussanordnung, Draufsicht (englisches Original).](/docs/rockchip-rk860-datasheet/images/p07-pins.png)
+![Abbildung 1-3. Anschlussanordnung, Draufsicht (englisches Original).](/docs/rockchip-rk860-datasheet/images/p07-pins.webp)
 
 Abbildung 1-3. Anschlussanordnung, Draufsicht (englisches Original).
 
@@ -206,35 +206,35 @@ Sofern nicht anders angegeben: typische Anwendungsschaltung, VIN=3.8V, VOUT=1.0V
 
 Alle folgenden Kennlinien sind Quellenbeispiele und keine ArmSoM-Messungen. Bei der Interpretation sind die angegebenen Betriebsbedingungen zu beachten.
 
-![Wirkungsgrad über Laststrom: Vin=3.3V, 4.2V, 5.0V (englisches Original).](/docs/rockchip-rk860-datasheet/images/p14-efficiency.png)
+![Wirkungsgrad über Laststrom: Vin=3.3V, 4.2V, 5.0V (englisches Original).](/docs/rockchip-rk860-datasheet/images/p14-efficiency.webp)
 
 Wirkungsgrad über Laststrom: Vin=3.3V, 4.2V, 5.0V (englisches Original).
 
-![Restwelligkeit über Laststrom: Vin=3.8V (englisches Original).](/docs/rockchip-rk860-datasheet/images/p14-ripple.png)
+![Restwelligkeit über Laststrom: Vin=3.8V (englisches Original).](/docs/rockchip-rk860-datasheet/images/p14-ripple.webp)
 
 Restwelligkeit über Laststrom: Vin=3.8V (englisches Original).
 
-![Abschalten über Freigabe: Vin=3.8V, Vout=0.8V, Iout=7A (englisches Original).](/docs/rockchip-rk860-datasheet/images/p14-shutdown.png)
+![Abschalten über Freigabe: Vin=3.8V, Vout=0.8V, Iout=7A (englisches Original).](/docs/rockchip-rk860-datasheet/images/p14-shutdown.webp)
 
 Abschalten über Freigabe: Vin=3.8V, Vout=0.8V, Iout=7A (englisches Original).
 
-![Start über Freigabe: Vin=3.8V, Vout=0.8V, Iout=7A (englisches Original).](/docs/rockchip-rk860-datasheet/images/p14-startup.png)
+![Start über Freigabe: Vin=3.8V, Vout=0.8V, Iout=7A (englisches Original).](/docs/rockchip-rk860-datasheet/images/p14-startup.webp)
 
 Start über Freigabe: Vin=3.8V, Vout=0.8V, Iout=7A (englisches Original).
 
-![Lastsprung: Vin=3.8V, Vout=0.8V, Iout=0.05~3A, 1A/uS (englisches Original).](/docs/rockchip-rk860-datasheet/images/p14-transient1.png)
+![Lastsprung: Vin=3.8V, Vout=0.8V, Iout=0.05~3A, 1A/uS (englisches Original).](/docs/rockchip-rk860-datasheet/images/p14-transient1.webp)
 
 Lastsprung: Vin=3.8V, Vout=0.8V, Iout=0.05~3A, 1A/uS (englisches Original).
 
-![Lastsprung: Vin=3.8V, Vout=0.8V, Iout=0.1~7A, 1A/uS (englisches Original).](/docs/rockchip-rk860-datasheet/images/p14-transient2.png)
+![Lastsprung: Vin=3.8V, Vout=0.8V, Iout=0.1~7A, 1A/uS (englisches Original).](/docs/rockchip-rk860-datasheet/images/p14-transient2.webp)
 
 Lastsprung: Vin=3.8V, Vout=0.8V, Iout=0.1~7A, 1A/uS (englisches Original).
 
-![Kurzschlussschutz: Vin=3.8V, Vout=0.8V, Iout=7A~Kurzschluss (englisches Original).](/docs/rockchip-rk860-datasheet/images/p15-short1.png)
+![Kurzschlussschutz: Vin=3.8V, Vout=0.8V, Iout=7A~Kurzschluss (englisches Original).](/docs/rockchip-rk860-datasheet/images/p15-short1.webp)
 
 Kurzschlussschutz: Vin=3.8V, Vout=0.8V, Iout=7A~Kurzschluss (englisches Original).
 
-![Kurzschlussschutz: Vin=3.8V, Vout=0.8V, Iout=Kurzschluss~7A (englisches Original).](/docs/rockchip-rk860-datasheet/images/p15-short2.png)
+![Kurzschlussschutz: Vin=3.8V, Vout=0.8V, Iout=Kurzschluss~7A (englisches Original).](/docs/rockchip-rk860-datasheet/images/p15-short2.webp)
 
 Kurzschlussschutz: Vin=3.8V, Vout=0.8V, Iout=Kurzschluss~7A (englisches Original).
 
@@ -251,13 +251,13 @@ Kurzschlussschutz: Vin=3.8V, Vout=0.8V, Iout=Kurzschluss~7A (englisches Original
 
 ### 6.2 Oberseitenmarkierung
 
-![Oberseitenmarkierung (englisches Original). DX: Bausteinmarkierung; YY: Datumscode; M: Gehäusecode; XXXXX: Chipchargennummer, gegebenenfalls Buchstaben; erster Pin ist markiert. Die Zeichnung ordnet DA/DB/DC/DD den Varianten RK860-0/1/2/3 zu, die Bestelltabelle dagegen D0/D1/D2/D3. Beim Lieferanten prüfen.](/docs/rockchip-rk860-datasheet/images/p16-mark.png)
+![Oberseitenmarkierung (englisches Original). DX: Bausteinmarkierung; YY: Datumscode; M: Gehäusecode; XXXXX: Chipchargennummer, gegebenenfalls Buchstaben; erster Pin ist markiert. Die Zeichnung ordnet DA/DB/DC/DD den Varianten RK860-0/1/2/3 zu, die Bestelltabelle dagegen D0/D1/D2/D3. Beim Lieferanten prüfen.](/docs/rockchip-rk860-datasheet/images/p16-mark.webp)
 
 Oberseitenmarkierung (englisches Original). DX: Bausteinmarkierung; YY: Datumscode; M: Gehäusecode; XXXXX: Chipchargennummer, gegebenenfalls Buchstaben; erster Pin ist markiert. Die Zeichnung ordnet DA/DB/DC/DD den Varianten RK860-0/1/2/3 zu, die Bestelltabelle dagegen D0/D1/D2/D3. Beim Lieferanten prüfen.
 
 ### 6.3 Abmessungen
 
-![Abbildung 6-1. WLCSP20, Raster 0.4mm; alle Maße in mm (englisches Original).](/docs/rockchip-rk860-datasheet/images/p16-dimension.png)
+![Abbildung 6-1. WLCSP20, Raster 0.4mm; alle Maße in mm (englisches Original).](/docs/rockchip-rk860-datasheet/images/p16-dimension.webp)
 
 Abbildung 6-1. WLCSP20, Raster 0.4mm; alle Maße in mm (englisches Original).
 
@@ -276,11 +276,11 @@ Die Leiterbahnführung beeinflusst die Bausteinleistung unmittelbar.
 - GND-Pads von CIN, COUT und Chip auf derselben Seite oder ausreichend nahe anordnen.
 - Bei langer Rückführung verlangt der Originaltext Abbildung 6-2: C1 nahe COUT platzieren und VOUT vom Kondensator CAP aus anschließen. Das Sonderfall-Layout ist im Haupttext tatsächlich als Abbildung 6-4 bezeichnet; diese Nummerierungsabweichung beachten.
 
-![Abbildung 6-3. Allgemeines Leiterplattenlayout (englisches Original).](/docs/rockchip-rk860-datasheet/images/p17-layout1.png)
+![Abbildung 6-3. Allgemeines Leiterplattenlayout (englisches Original).](/docs/rockchip-rk860-datasheet/images/p17-layout1.webp)
 
 Abbildung 6-3. Allgemeines Leiterplattenlayout (englisches Original).
 
-![Abbildung 6-4. Leiterplattenlayout für Sonderfälle (englisches Original).](/docs/rockchip-rk860-datasheet/images/p17-layout2.png)
+![Abbildung 6-4. Leiterplattenlayout für Sonderfälle (englisches Original).](/docs/rockchip-rk860-datasheet/images/p17-layout2.webp)
 
 Abbildung 6-4. Leiterplattenlayout für Sonderfälle (englisches Original).
 
@@ -343,7 +343,7 @@ Tabelle 7-4. Klassifizierungs-Reflowprofile
 3. Alle Bauteile der Prüfladung müssen die Anforderungen des Klassifizierungsprofils erfüllen.
 4. SMD-Gehäuse, die nach früheren Verfahren/Kriterien von J-STD-020, JESD22-A112 (zurückgezogen) oder IPC-SM-786 (zurückgezogen) klassifiziert wurden, benötigen keine Neuklassifizierung, sofern keine Änderung der Stufe oder höhere Klassifizierungsspitzen­temperatur gewünscht ist.
 
-![Klassifizierungsprofil (Quellbeschriftung: „Figure 5-1“, englisches Original).](/docs/rockchip-rk860-datasheet/images/p20-reflow.png)
+![Klassifizierungsprofil (Quellbeschriftung: „Figure 5-1“, englisches Original).](/docs/rockchip-rk860-datasheet/images/p20-reflow.webp)
 
 Klassifizierungsprofil (Quellbeschriftung: „Figure 5-1“, englisches Original).
 

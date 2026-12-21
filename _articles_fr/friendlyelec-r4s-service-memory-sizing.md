@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Lors de l'évaluation des services hybrides sur NanoPi R4S ou ArmSoM, notez d'abord la configuration de mémoire spécifique de l'appareil, la période de conservation des journaux et la taille de la connexion, puis discutez du « combien de plug-ins peuvent être installés ».
@@ -33,7 +33,7 @@ Une fois que la mémoire de la passerelle est saturée, cela affectera l'ensembl
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Manuel FriendlyELEC NanoPi R4S](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R4S)

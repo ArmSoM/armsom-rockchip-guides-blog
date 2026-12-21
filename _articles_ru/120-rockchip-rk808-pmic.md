@@ -44,25 +44,25 @@ RK808 — высокопроизводительный PMIC с 4 сильнот�
 
 ### 1.3 Функции выводов
 
-![Оригинальный рисунок китайского PDF · p5](/docs/rockchip-rk808-pmic/assets/cn-p005-figure-01.png)
+![Оригинальный рисунок китайского PDF · p5](/docs/rockchip-rk808-pmic/assets/cn-p005-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p5*
 
 В следующих описаниях особое внимание уделите выводам SLEEP и INT.
 
-![Оригинальный рисунок китайского PDF · p6](/docs/rockchip-rk808-pmic/assets/cn-p006-figure-01.png)
+![Оригинальный рисунок китайского PDF · p6](/docs/rockchip-rk808-pmic/assets/cn-p006-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p6*
 
-![Оригинальный рисунок китайского PDF · p7](/docs/rockchip-rk808-pmic/assets/cn-p007-figure-01.png)
+![Оригинальный рисунок китайского PDF · p7](/docs/rockchip-rk808-pmic/assets/cn-p007-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p7*
 
-![Оригинальный рисунок китайского PDF · p8](/docs/rockchip-rk808-pmic/assets/cn-p008-figure-01.png)
+![Оригинальный рисунок китайского PDF · p8](/docs/rockchip-rk808-pmic/assets/cn-p008-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p8*
 
-![Оригинальный рисунок китайского PDF · p9](/docs/rockchip-rk808-pmic/assets/cn-p009-figure-01.png)
+![Оригинальный рисунок китайского PDF · p9](/docs/rockchip-rk808-pmic/assets/cn-p009-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p9*
 
@@ -186,7 +186,7 @@ RK808 — высокопроизводительный PMIC с 4 сильнот�
 
 2. Последовательность включения: требования к порядку включения линий могут различаться между SoC. Ниже приведены последовательности; конкретные требования уточняйте по актуальному datasheet.
 
-![Оригинальный рисунок китайского PDF · p11](/docs/rockchip-rk808-pmic/assets/cn-p011-figure-01.png)
+![Оригинальный рисунок китайского PDF · p11](/docs/rockchip-rk808-pmic/assets/cn-p011-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p11*
 

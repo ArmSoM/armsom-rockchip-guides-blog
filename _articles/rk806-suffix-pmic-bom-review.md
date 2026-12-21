@@ -16,8 +16,8 @@ tags:
 - PMIC
 - RK3576
 - RK3588
-image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png
-social_image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png
+image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.webp
+social_image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.webp
 social_image_alt: Read each example row independently before considering a replacement.
 ---
 
@@ -29,7 +29,7 @@ The document is V1.14 and the matching table is V4.26. One RK3576/J/S row lists 
 
 One RK3588 option uses two RK806-2 devices. A separate RK3588/J/S row combines RK806-1 with external RK860 regulators. Reducing the quantity to one without tracking the external rails loses a key part of that second design.
 
-![Read each example row independently before considering a replacement.](/assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png)
+![Read each example row independently before considering a replacement.](/assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.webp)
 
 *Read each example row independently before considering a replacement.*
 

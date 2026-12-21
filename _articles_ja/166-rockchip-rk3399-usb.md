@@ -57,7 +57,7 @@ RK3399は5 USB PHYsを、下記のもの支えます:2 USB 2.0のコンボPHYs�
 
 5. USB 3.1/DP のコンボ PHY は 4 つの x レーンを支えます。同時に USB 3.1 + DP 2 x lanes を支えます; RK3399 USB のコントローラーおよび PHY (HSIC を除いて)の内部関係の関係、また対応する共通の USB の物理的なインターフェイスは図 1 1-1 で示されます。
 
-![オリジナルテクニカルフィギュア1、英語PDFページ6](/docs/rockchip-rk3399-usb/assets/en-p006-figure-01.png)
+![オリジナルテクニカルフィギュア1、英語PDFページ6](/docs/rockchip-rk3399-usb/assets/en-p006-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア1、英語PDF6*
 
@@ -79,7 +79,7 @@ RK3399は5 USB PHYsを、下記のもの支えます:2 USB 2.0のコンボPHYs�
 
 RK3399 USBは図2-1で示されているように共通のUSBインターフェイスのタイプを支えることができます。 製品設計中、USBハードウェア回路は、実際のアプリケーションシナリオ要件に応じて柔軟に設計することができます。
 
-![オリジナルテクニカルフィギュア2、英語PDFページ7](/docs/rockchip-rk3399-usb/assets/en-p007-figure-01.png)
+![オリジナルテクニカルフィギュア2、英語PDFページ7](/docs/rockchip-rk3399-usb/assets/en-p007-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア2、英語PDFページ7*
 
@@ -91,13 +91,13 @@ RK3399 USBは図2-1で示されているように共通のUSBインターフェ�
 
 RK3588 Type-C0/1は、以下の図2-2で示すように、機能フル機能のType-Cインタフェース機能をサポートしています。Type-C PDのサポート(外部タイプCコントローラーチップが必要です) USB 3.1 Gen1 5Gbpsデータ転送サポート for DP Alternate Mode
 
-![オリジナルテクニカルフィギュア3、英語PDFページ8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-01.png)
+![オリジナルテクニカルフィギュア3、英語PDFページ8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア3、英語PDFページ8*
 
 図2-2 Type-C USB 3.1/DP インターフェース Type-C インターフェイスの男性と女性用のピン定義は、図2〜3で示します。
 
-![オリジナルテクニカルフィギュア4、英語PDFページ8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-02.png)
+![オリジナルテクニカルフィギュア4、英語PDFページ8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-02.webp)
 
 ※オリジナルテクニカルフィギュア4、英語PDFページ8*
 
@@ -169,7 +169,7 @@ RK3399 Type-C0 は、独立した Type-A USB 3.1 インターフェイスと DP 
 
 RK3399は、Type-C USB 2.0 にのみインターフェイスを簡素化できます。 図2-4に示すように:Type-C PD(外部タイプCコントローラーチップが必要)をサポートUSB 2.0 480Mbpsデータ転送はDPの代替モードをサポートしていません。この設計アプローチは、主にハードウェア回路の設計を簡素化することを目的としていますが、最大のUSB転送速度を削減します。 同時に、このインターフェイス設計に対応するために、Linux USB DTS への重要な変更が必要です。 設定は、DTS のみの Type-C USB 2.0 を参照してください。
 
-![オリジナルテクニカルフィギュア5、英語PDFページ12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-01.png)
+![オリジナルテクニカルフィギュア5、英語PDFページ12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア5、英語PDF12*
 
@@ -181,7 +181,7 @@ RK3399は、Type-C USB 2.0 にのみインターフェイスを簡素化でき�
 
 RK3399は、タイプC0からタイプA USB 3.1までの2種類のUSB 3.1インターフェイスをサポートできます。
 
-![オリジナルテクニカルフィギュア6、英語PDFページ12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-02.png)
+![オリジナルテクニカルフィギュア6、英語PDFページ12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-02.webp)
 
 ※オリジナルテクニカルフィギュア6、英語PDF12*
 
@@ -191,7 +191,7 @@ RK3399は、タイプC0からタイプA USB 3.1までの2種類のUSB 3.1イン�
 
 RK3399はタイプC0にタイプA USB 2.0のタイプC1へのタイプA USB 2.0のタイプC1にUSB 2.0 USB 2.0 HOST0 USB 2.0 HOST1を支えます
 
-![オリジナルテクニカルフィギュア7、英語PDF13ページ](/docs/rockchip-rk3399-usb/assets/en-p013-figure-01.png)
+![オリジナルテクニカルフィギュア7、英語PDF13ページ](/docs/rockchip-rk3399-usb/assets/en-p013-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア7、英語PDF13*
 
@@ -203,7 +203,7 @@ RK3399はタイプC0にタイプA USB 2.0のタイプC1へのタイプA USB 2.0�
 
 RK3399 Type-C0/1は、マイクロUSB 3.1のインターフェース設計をサポートできます。 しかし、マイクロUSB 3.1インターフェースで占める基板面積が大きいことを考えると、現在では製品に使われない。 マイクロUSB 3.1とType-A USB 3.1のピンの違いは、主にID電圧レベルのハードウェア自動検出とOTG Device/HOSTモードの自動切り替えに使用されるOTG IDピンの追加です。 OTG ID ピンは RK3399 TYPEC0_ID ピン (Type_C1 は TYPEC1_ID に対応) に接続し、ID は内部でチップ内の 1.8V の高電圧レベルまで引き込まれるので、外部回路のプルアップは不要です。
 
-![オリジナルテクニカルフィギュア8、英語PDF13ページ](/docs/rockchip-rk3399-usb/assets/en-p013-figure-02.png)
+![オリジナルテクニカルフィギュア8、英語PDF13ページ](/docs/rockchip-rk3399-usb/assets/en-p013-figure-02.webp)
 
 ※オリジナルテクニカルフィギュア8、英語PDF13*
 
@@ -213,7 +213,7 @@ RK3399 Type-C0/1は、マイクロUSB 3.1のインターフェース設計をサ
 
 RK3399 Type-C0はマイクロUSB 2.0のインターフェイス設計を支えることができます。 ハードウェア回路設計を簡素化する上で主に設計アプローチを目的としていますが、最大USB転送速度を削減します。 マイクロUSB 2.0とType-A USB 2.0のピンの違いは、主にID電圧レベルのハードウェア自動検出とOTGデバイス/HOSTモード間の切り替えに使用されるOTG IDピンの追加です。 OTG ID ピンは、RK3399 TYPEC0_ID ピンに接続する必要があります。 チップ内の1.8Vの高電圧レベルまでは既にIDが引き出されますので、外部回路のプルアップは不要です。
 
-![オリジナルテクニカルフィギュア9、英語PDFページ14](/docs/rockchip-rk3399-usb/assets/en-p014-figure-01.png)
+![オリジナルテクニカルフィギュア9、英語PDFページ14](/docs/rockchip-rk3399-usb/assets/en-p014-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア9、英語PDF14*
 

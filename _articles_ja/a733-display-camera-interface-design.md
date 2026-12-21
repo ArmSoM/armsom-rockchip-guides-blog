@@ -13,7 +13,7 @@ tags:
 - A733
 - ハードウェア設計
 - オールウィンター
-image: /assets/localized/figures/en/a09b9ed8c670824b87eb.png
+image: /assets/localized/figures/en/a09b9ed8c670824b87eb.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -44,11 +44,11 @@ MCSIA/B はそれぞれ 4 つの車線および MCSIC 2 の参照の最高 2Gbps
 
 これらは、元の中国図ラベルを保持するページキャプチャです。 マッチング英語のエディションが見つかりませんでした。中国語のオリジナルを4言語で使用しています。 テキストパラメータと手順はコピー可能であり、サポートチェックをキャプチャします。 ページの数字は、物理的なPDFページです。
 
-[![A733 ディスプレイとカメラ: 多重化、パワー、インプットブリッジ・A733-design・PDF 84](/assets/localized/figures/en/a09b9ed8c670824b87eb.png)](/assets/localized/figures/en/a09b9ed8c670824b87eb.png)
+[![A733 ディスプレイとカメラ: 多重化、パワー、インプットブリッジ・A733-design・PDF 84](/assets/localized/figures/en/a09b9ed8c670824b87eb.webp)](/assets/localized/figures/en/a09b9ed8c670824b87eb.webp)
 
-[![A733 ディスプレイとカメラ: 多重化、パワー、インプットブリッジ・A733-design・PDF 89](/assets/localized/figures/en/fd5b9818c71325a6d9ff.png)](/assets/localized/figures/en/fd5b9818c71325a6d9ff.png)
+[![A733 ディスプレイとカメラ: 多重化、パワー、インプットブリッジ・A733-design・PDF 89](/assets/localized/figures/en/fd5b9818c71325a6d9ff.webp)](/assets/localized/figures/en/fd5b9818c71325a6d9ff.webp)
 
-[![A733 ディスプレイとカメラ: 多重化、パワー、インプットブリッジ・A733-design・PDF 98](/assets/localized/figures/en/4315b6ab2d0328b526aa.png)](/assets/localized/figures/en/4315b6ab2d0328b526aa.png)
+[![A733 ディスプレイとカメラ: 多重化、パワー、インプットブリッジ・A733-design・PDF 98](/assets/localized/figures/en/4315b6ab2d0328b526aa.webp)](/assets/localized/figures/en/4315b6ab2d0328b526aa.webp)
 
 ## ArmSoMプラットフォームの選択 {#choosing-an-armsom-platform}
 

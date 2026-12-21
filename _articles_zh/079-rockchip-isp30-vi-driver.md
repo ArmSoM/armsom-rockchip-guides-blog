@@ -123,7 +123,7 @@ Linux Kernel-4.19
 
 在 RV1126/RV1109 和 RK356X 平台上，VICAP 和 ISP 是两个独立的图像处理 IP。如果 VICAP 采集的图像需要由 ISP 处理，驱动层需要生成 VICAP 对应接口的 v4l2 子设备，与 ISP 对应节点链接，为 ISP 驱动提供所需参数。ISP 驱动说明见“RKISP 驱动”，VICAP 驱动说明见“RKVICAP 驱动”。各 VICAP 接口与 ISP 的总体链接框图如下：
 
-![ISP 与 VICAP 连接拓扑 — 英文原图，PDF 第 10 页](/docs/rockchip-isp30-vi-driver/assets/en-p10-X243.jpg)
+![ISP 与 VICAP 连接拓扑 — 英文原图，PDF 第 10 页](/docs/rockchip-isp30-vi-driver/assets/en-p10-X243.webp)
 
 *ISP 与 VICAP 连接拓扑 — 英文原图，PDF 第 10 页*
 
@@ -175,11 +175,11 @@ RKISP 驱动主要基于 v4l2/media 框架，实现硬件配置、中断处理�
 
 RKISP2 支持接收 MIPI sensor 输出的 HDR 三帧或两帧模式。硬件通过 3 或 2 路 dmatx 将数据采集到 DDR，再通过 3 或 2 路 dmarx 读入 ISP，由 ISP 完成三帧或两帧合成。驱动链路如下：
 
-![三帧 HDR 链路 — 英文原图，PDF 第 13 页](/docs/rockchip-isp30-vi-driver/assets/en-p13-X256.png)
+![三帧 HDR 链路 — 英文原图，PDF 第 13 页](/docs/rockchip-isp30-vi-driver/assets/en-p13-X256.webp)
 
 *三帧 HDR 链路 — 英文原图，PDF 第 13 页*
 
-![两帧 HDR 链路 — 英文原图，PDF 第 13 页](/docs/rockchip-isp30-vi-driver/assets/en-p13-X257.png)
+![两帧 HDR 链路 — 英文原图，PDF 第 13 页](/docs/rockchip-isp30-vi-driver/assets/en-p13-X257.webp)
 
 *两帧 HDR 链路 — 英文原图，PDF 第 13 页*
 
@@ -213,7 +213,7 @@ RK356X 的 VICAP 仅有单核，包含 dvp 和 mipi 两个接口。dvp 对应 rk
 
 下图描述 RKVICAP 驱动设备的拓扑结构：
 
-![VICAP 接口拓扑 — 英文原图，PDF 第 15 页](/docs/rockchip-isp30-vi-driver/assets/en-p15-X267.jpg)
+![VICAP 接口拓扑 — 英文原图，PDF 第 15 页](/docs/rockchip-isp30-vi-driver/assets/en-p15-X267.webp)
 
 *VICAP 接口拓扑 — 英文原图，PDF 第 15 页*
 
@@ -221,7 +221,7 @@ RK356X 的 VICAP 仅有单核，包含 dvp 和 mipi 两个接口。dvp 对应 rk
 
 ## 7. 硬件框图
 
-![RK3588 VI 硬件框图 — 英文原图，PDF 第 16 页](/docs/rockchip-isp30-vi-driver/assets/en-p16-X270.png)
+![RK3588 VI 硬件框图 — 英文原图，PDF 第 16 页](/docs/rockchip-isp30-vi-driver/assets/en-p16-X270.webp)
 
 *RK3588 VI 硬件框图 — 英文原图，PDF 第 16 页*
 
@@ -235,7 +235,7 @@ RK356X 的 VICAP 仅有单核，包含 dvp 和 mipi 两个接口。dvp 对应 rk
 
 硬件最多支持采集 7 个 sensor：6MIPI + 1DVP，多 sensor 软件路径如下：
 
-![RK3588 多传感器链路 — 英文原图，PDF 第 16 页](/docs/rockchip-isp30-vi-driver/assets/en-p16-X271.png)
+![RK3588 多传感器链路 — 英文原图，PDF 第 16 页](/docs/rockchip-isp30-vi-driver/assets/en-p16-X271.webp)
 
 *RK3588 多传感器链路 — 英文原图，PDF 第 16 页*
 
@@ -268,7 +268,7 @@ RK356X 的 VICAP 仅有单核，包含 dvp 和 mipi 两个接口。dvp 对应 rk
 
 VICAP 采集 sensor 的 8K 数据，将左右两幅图分别送到两个 ISP 处理，再输出到 DDR，流程如下：
 
-![双 ISP 8K 合成 — 英文原图，PDF 第 18 页](/docs/rockchip-isp30-vi-driver/assets/en-p18-X281.png)
+![双 ISP 8K 合成 — 英文原图，PDF 第 18 页](/docs/rockchip-isp30-vi-driver/assets/en-p18-X281.webp)
 
 *双 ISP 8K 合成 — 英文原图，PDF 第 18 页*
 
@@ -7263,7 +7263,7 @@ remove 函数
 
 1.2) 获取 pwm 配置。按电机控制方式，AB 相的相位差为 90 度，可通过将 B 相 PWM 配置为中心对齐实现。在 dts 的 pwm 节点配置 center-aligned；详细参见 MP6507 设备注册（DTS）。
 
-![电机激励序列与绕组连接 — 英文原图，PDF 第 163 页](/docs/rockchip-isp30-vi-driver/assets/en-p163-X756.png)
+![电机激励序列与绕组连接 — 英文原图，PDF 第 163 页](/docs/rockchip-isp30-vi-driver/assets/en-p163-X756.webp)
 
 *电机激励序列与绕组连接 — 英文原图，PDF 第 163 页*
 
@@ -7346,7 +7346,7 @@ v4l2 子设备：v4l2_i2c_subdev_init。驱动要求 subdev 具有独立设备�
 
 3.1 梯形曲线：可如图按相等时间间隔和速度增量进行加减速。
 
-![电机梯形加速曲线 — 英文原图，PDF 第 165 页](/docs/rockchip-isp30-vi-driver/assets/en-p165-X763.png)
+![电机梯形加速曲线 — 英文原图，PDF 第 165 页](/docs/rockchip-isp30-vi-driver/assets/en-p165-X763.webp)
 
 *电机梯形加速曲线 — 英文原图，PDF 第 165 页*
 
@@ -7356,7 +7356,7 @@ v4l2 子设备：v4l2_i2c_subdev_init。驱动要求 subdev 具有独立设备�
 
 Vmin 为电机起步速度，Vmax 为目标速度。fac 为曲线系数，通常取 4~6，越大则曲线中段越陡。i 为速度段编号，若分 32 段加速，取值 0~31。Num 为速度段数的一半，分 32 段时 num 为 16。
 
-![电机 S 型加速曲线 — 英文原图，PDF 第 165 页](/docs/rockchip-isp30-vi-driver/assets/en-p165-X764.png)
+![电机 S 型加速曲线 — 英文原图，PDF 第 165 页](/docs/rockchip-isp30-vi-driver/assets/en-p165-X764.webp)
 
 *电机 S 型加速曲线 — 英文原图，PDF 第 165 页*
 
@@ -9124,7 +9124,7 @@ pixelformat：输出数据格式，如 BG12、NV12。
 
 非紧凑格式将传感器输出的 raw10、raw12 存储为 16 位并高位对齐。以 4 字节内存段为例，raw12 在内存中的排列如下：
 
-![非紧凑 RAW 内存布局 — 英文原图，PDF 第 207 页](/docs/rockchip-isp30-vi-driver/assets/en-p207-X900.png)
+![非紧凑 RAW 内存布局 — 英文原图，PDF 第 207 页](/docs/rockchip-isp30-vi-driver/assets/en-p207-X900.webp)
 
 *非紧凑 RAW 内存布局 — 英文原图，PDF 第 207 页*
 
@@ -9132,7 +9132,7 @@ pixelformat：输出数据格式，如 BG12、NV12。
 
 以 4 字节内存段为例，raw12 数据在内存中的排列如下：
 
-![紧凑 RAW 内存布局 — 英文原图，PDF 第 207 页](/docs/rockchip-isp30-vi-driver/assets/en-p207-X901.png)
+![紧凑 RAW 内存布局 — 英文原图，PDF 第 207 页](/docs/rockchip-isp30-vi-driver/assets/en-p207-X901.webp)
 
 *紧凑 RAW 内存布局 — 英文原图，PDF 第 207 页*
 
@@ -9583,7 +9583,7 @@ AE 日志打印开启方法如下：
 
 AE 日志包含 MeanLuma（亮度统计）、TmoMeanLuma（TMO 后亮度统计）、曝光参数等，可借此初步分析闪烁原因。
 
-![AE 曝光日志示例 — 英文原图，PDF 第 217 页](/docs/rockchip-isp30-vi-driver/assets/en-p217-X940.png)
+![AE 曝光日志示例 — 英文原图，PDF 第 217 页](/docs/rockchip-isp30-vi-driver/assets/en-p217-X940.webp)
 
 *AE 曝光日志示例 — 英文原图，PDF 第 217 页*
 
@@ -9604,7 +9604,7 @@ AE 日志包含 MeanLuma（亮度统计）、TmoMeanLuma（TMO 后亮度统计�
 
 (1) TMO 合成引起的闪烁如下图。过滤日志后，可以清楚看到短帧、中帧的统计值已稳定（两帧模式中中帧统计即长帧统计），但 TMO 后统计值仍跳变，说明 TMO 相关参数不适用于某些场景。此时可参考调试指南调整参数；仍无法解决时，请联系 RK IQ 工程师协助。
 
-![TMO 亮度跳变日志示例 — 英文原图，PDF 第 217 页](/docs/rockchip-isp30-vi-driver/assets/en-p217-X941.png)
+![TMO 亮度跳变日志示例 — 英文原图，PDF 第 217 页](/docs/rockchip-isp30-vi-driver/assets/en-p217-X941.webp)
 
 *TMO 亮度跳变日志示例 — 英文原图，PDF 第 217 页*
 
@@ -9809,7 +9809,7 @@ CISHdrTimeRegSumFac=1.00 6.00
 
 Sony DOL 文档有如下说明：
 
-![DOL 两帧设置与曝光公式 — 英文原图，PDF 第 222 页](/docs/rockchip-isp30-vi-driver/assets/en-p222-X957.png)
+![DOL 两帧设置与曝光公式 — 英文原图，PDF 第 222 页](/docs/rockchip-isp30-vi-driver/assets/en-p222-X957.webp)
 
 *DOL 两帧设置与曝光公式 — 英文原图，PDF 第 222 页*
 

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 遇到 Rockchip 板更换镜像后停在标志画面，先保存从上电开始的完整串口记录，标记最后一条可识别信息。这比看到一张静态照片就更换 bootloader 有效。
@@ -33,7 +33,7 @@ image: /assets/rk3576/cm5.png
 
 ## 板卡与技术资料
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 硬件与接口手册](https://docs.armsom.org/zh/armsom-cm5) · [CM5 产品页](https://www.armsom.org/cm5)
 - [Rockchip 启动固件与工具](https://github.com/rockchip-linux/rkbin)

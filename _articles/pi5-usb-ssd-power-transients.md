@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 The power supply requirements of Raspberry Pi 5 and Sige7 must be checked in the manuals respectively, and the same set of control experiments can be used during debugging. First, distinguish between machine restart, USB bus reset and file system error.
@@ -41,7 +41,7 @@ Use the original workload to run from cold start to hot stabilization, and conti
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Raspberry Pi 5 Product Specifications](https://www.raspberrypi.com/products/raspberry-pi-5/)

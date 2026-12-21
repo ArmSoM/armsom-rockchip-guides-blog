@@ -160,7 +160,7 @@ RV1126B/RV1126BP, выпущенные в 2025 году, поддерживаю�
 
 <!-- source-page: 6; block: en-0038 -->
 
-![Иллюстрация из оригинала: 2.2 Структурные схемы ACodec (p. 6)](assets/en-p006-fig01.png)
+![Иллюстрация из оригинала: 2.2 Структурные схемы ACodec (p. 6)](assets/en-p006-fig01.webp)
 
 <!-- source-page: 6; block: en-0039 -->
 
@@ -172,7 +172,7 @@ RV1106 и RV1103 поддерживают два входа АЦП для зап
 
 <!-- source-page: 7; block: en-0041 -->
 
-![Иллюстрация из оригинала: 2.2 Структурные схемы ACodec (p. 7)](assets/en-p007-fig01.png)
+![Иллюстрация из оригинала: 2.2 Структурные схемы ACodec (p. 7)](assets/en-p007-fig01.webp)
 
 <!-- source-page: 7; block: en-0042 -->
 
@@ -188,7 +188,7 @@ RV1126B/RV1126BP по умолчанию поддерживают два мал�
 
 <!-- source-page: 8; block: en-0045 -->
 
-![Иллюстрация из оригинала: 2.2 Структурные схемы ACodec (p. 8)](assets/en-p008-fig01.png)
+![Иллюстрация из оригинала: 2.2 Структурные схемы ACodec (p. 8)](assets/en-p008-fig01.webp)
 
 <!-- source-page: 8; block: en-0046 -->
 
@@ -783,7 +783,7 @@ rk_mpi_amix_test --control "SAI SDI0 Loopback Switch" --value "Enable"
 
 <!-- source-page: 16; block: en-0150 -->
 
-![Иллюстрация из оригинала: 3.4 Настройка ACodec RV1106B/RV1103B из пользовательского пространства (p. 16)](assets/en-p016-fig01.png)
+![Иллюстрация из оригинала: 3.4 Настройка ACodec RV1106B/RV1103B из пользовательского пространства (p. 16)](assets/en-p016-fig01.webp)
 
 <!-- source-page: 16; block: en-0151 -->
 
@@ -1045,7 +1045,7 @@ rk_mpi_ai_test --sound_card_name=default --device_rate 8000 --device_ch 3 --out_
 
 <!-- source-page: 21; block: en-0173 -->
 
-![Иллюстрация из оригинала: 3.5 Настройка ACodec RV1126B/RV1126BP из пользовательского пространства (p. 21)](assets/en-p021-fig01.png)
+![Иллюстрация из оригинала: 3.5 Настройка ACodec RV1126B/RV1126BP из пользовательского пространства (p. 21)](assets/en-p021-fig01.webp)
 
 <!-- source-page: 22; block: en-0174 -->
 

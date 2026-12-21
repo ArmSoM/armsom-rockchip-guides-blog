@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 由树莓派切换到 Sige5 时，最先要确认的是文件为哪块板、哪种启动介质准备，以及发布说明指定了什么写入方式。这个检查能避免把无法启动误判为 SD 卡损坏。
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Raspberry Pi 系统安装指南](https://www.raspberrypi.com/documentation/computers/getting-started.html)

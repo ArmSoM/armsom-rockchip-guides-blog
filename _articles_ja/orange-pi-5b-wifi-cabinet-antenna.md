@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 ワークステーションに設置した場合の信号は非常に良好ですが、マシン全体の受け入れに代わることはできません。 Orange Pi 5B または ArmSoM の無線拡張を伴う筐体を設計する場合は、まず特定の無線モジュールのアンテナ接続方法を確認し、全体の設計の一部としてアンテナの位置を考慮してください。
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Orange Pi 5B 公式ボードレベル構成](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

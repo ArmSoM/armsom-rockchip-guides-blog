@@ -15,7 +15,7 @@ products: ["Sige5", "Sige7", "CM5", "AIM7", "LM7"]
 tags: ["RK3576", "RK3588", "Linux", "ArmSoM", "Sige5", "Sige7", "CM5", "AIM7", "LM7"]
 keywords: "RK3576 vs RK3588, ArmSoM, Sige5, Sige7, CM5, AIM7, LM7, Linux"
 image: "/assets/002-rk3576-vs-rk3588-edge-linux-flow.svg"
-social_image: "/assets/social/002-rk3576-vs-rk3588-edge-linux-en.png"
+social_image: "/assets/social/002-rk3576-vs-rk3588-edge-linux-en.webp"
 social_image_alt: "RK3576 还是 RK3588？从实际板卡选起"
 ---
 

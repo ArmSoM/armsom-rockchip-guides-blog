@@ -241,7 +241,7 @@ RKNNモデルを推論すると、出力処理のNPU、入力処理の3つの主
 
 <!-- source EN p11 unit 73 -->
 
-![ソースから図 PDF — 11](/assets/images/rknn-v250/apis/runtime/en/p011-figure-01.png)
+![ソースから図 PDF — 11](/assets/images/rknn-v250/apis/runtime/en/p011-figure-01.webp)
 
 <!-- source EN p11 unit 74 -->
 
@@ -289,7 +289,7 @@ RKNNモデルを推論すると、出力処理のNPU、入力処理の3つの主
 
 <!-- source EN p12 unit 85 -->
 
-![ソースから図 PDF — 12](/assets/images/rknn-v250/apis/runtime/en/p012-figure-01.png)
+![ソースから図 PDF — 12](/assets/images/rknn-v250/apis/runtime/en/p012-figure-01.webp)
 
 <!-- source EN p12 unit 86 -->
 

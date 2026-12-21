@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "linux"
 products: ["Sige5"]
 tags: ["Armbian", "Sige5", "eMMC", "NVMe"]
-image: "/assets/rk3576/sige5.png"
-social_image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
+social_image: "/assets/rk3576/sige5.webp"
 social_image_alt: "ArmSoM Sige5 シングルボードコンピューター"
 ---
 
 書き込んだばかりの microSD を Sige5 に挿したのに、以前のアプリがデスクトップに残っている。こうしたときは `/` にマウントされたデバイスから調べます。ファイルマネージャーでカードや SSD が見えることは、Linux がそれを認識したという情報です。
 
 
-![ArmSoM Sige5 シングルボードコンピューター](/assets/rk3576/sige5.png)
+![ArmSoM Sige5 シングルボードコンピューター](/assets/rk3576/sige5.webp)
 
 ## ルートのパーティションを物理ディスクまでたどる
 

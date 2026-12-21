@@ -56,7 +56,7 @@ tags: ["RKNN", "Toolkit2", "RK3588", "RK3576", "V2.5.0"]
 
 Плата RK3562:
 
-![Рисунок английского оригинала · PDF 8](/assets/images/rknn-v250/sdkquick/en/p008-figure-01.png)
+![Рисунок английского оригинала · PDF 8](/assets/images/rknn-v250/sdkquick/en/p008-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 8*
 
@@ -64,7 +64,7 @@ tags: ["RKNN", "Toolkit2", "RK3588", "RK3576", "V2.5.0"]
 
 Плата RK3566:
 
-![Рисунок английского оригинала · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-01.png)
+![Рисунок английского оригинала · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 9*
 
@@ -72,7 +72,7 @@ tags: ["RKNN", "Toolkit2", "RK3588", "RK3576", "V2.5.0"]
 
 Плата RK3568:
 
-![Рисунок английского оригинала · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-02.png)
+![Рисунок английского оригинала · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-02.webp)
 
 *Рисунок английского оригинала · PDF 9*
 
@@ -80,7 +80,7 @@ tags: ["RKNN", "Toolkit2", "RK3588", "RK3576", "V2.5.0"]
 
 Плата RK3588:
 
-![Рисунок английского оригинала · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-03.png)
+![Рисунок английского оригинала · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-03.webp)
 
 *Рисунок английского оригинала · PDF 9*
 
@@ -88,7 +88,7 @@ tags: ["RKNN", "Toolkit2", "RK3588", "RK3576", "V2.5.0"]
 
 Плата RK3576:
 
-![Рисунок английского оригинала · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-01.png)
+![Рисунок английского оригинала · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 10*
 
@@ -96,7 +96,7 @@ tags: ["RKNN", "Toolkit2", "RK3588", "RK3576", "V2.5.0"]
 
 Плата RV1126B:
 
-![Рисунок английского оригинала · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-02.png)
+![Рисунок английского оригинала · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-02.webp)
 
 *Рисунок английского оригинала · PDF 10*
 
@@ -104,7 +104,7 @@ tags: ["RKNN", "Toolkit2", "RK3588", "RK3576", "V2.5.0"]
 
 Плата RV1126B, вид сбоку:
 
-![Рисунок английского оригинала · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-03.png)
+![Рисунок английского оригинала · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-03.webp)
 
 *Рисунок английского оригинала · PDF 10*
 
@@ -114,7 +114,7 @@ tags: ["RKNN", "Toolkit2", "RK3588", "RK3576", "V2.5.0"]
 
 Кабель USB-A для плат RK3562/RK3568:
 
-![Рисунок английского оригинала · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-01.png)
+![Рисунок английского оригинала · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 11*
 
@@ -122,7 +122,7 @@ tags: ["RKNN", "Toolkit2", "RK3588", "RK3576", "V2.5.0"]
 
 Кабель Micro USB для платы RK3566:
 
-![Рисунок английского оригинала · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-02.png)
+![Рисунок английского оригинала · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-02.webp)
 
 *Рисунок английского оригинала · PDF 11*
 
@@ -130,7 +130,7 @@ tags: ["RKNN", "Toolkit2", "RK3588", "RK3576", "V2.5.0"]
 
 Кабель USB-C для плат RK3576/RK3588:
 
-![Рисунок английского оригинала · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-03.png)
+![Рисунок английского оригинала · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-03.webp)
 
 *Рисунок английского оригинала · PDF 11*
 
@@ -140,7 +140,7 @@ tags: ["RKNN", "Toolkit2", "RK3588", "RK3576", "V2.5.0"]
 
 Блок питания с выходом 12V-2A для плат RK3562/RK3566/RK3568:
 
-![Рисунок английского оригинала · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-01.png)
+![Рисунок английского оригинала · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 12*
 
@@ -148,7 +148,7 @@ tags: ["RKNN", "Toolkit2", "RK3588", "RK3576", "V2.5.0"]
 
 Блок питания с выходом 12V-3A для плат RK3576/RK3588:
 
-![Рисунок английского оригинала · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-02.png)
+![Рисунок английского оригинала · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-02.webp)
 
 *Рисунок английского оригинала · PDF 12*
 

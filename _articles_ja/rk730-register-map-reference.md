@@ -16,7 +16,7 @@ tags:
 - データシート
 - ハードウェア設計
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-block.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-block.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -24,7 +24,7 @@ translation_method: machine-assisted; editorial review pending
 
 RK730データシートV1.2 に更新しました。 パラメーターは、ArmSoMハードウェア測定ではなく、ベンダー仕様です。 シリコンリビジョン、ボード接続、SDK/BSP、ドライバーのマッチング 付属の英語オリジナルから、全ての数字が来ます。
 
-[![RK730は参照を登録します:65の住所、調整し、グループを制御して下さい](/assets/rk3572-hardware-20261119/rk730-v12-block.png)](/assets/rk3572-hardware-20261119/rk730-v12-block.png)
+[![RK730は参照を登録します:65の住所、調整し、グループを制御して下さい](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)
 
 ※RK730 は、65 アドレス、リセット、管理グループ*を登録します。
 

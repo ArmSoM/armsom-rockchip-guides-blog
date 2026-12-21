@@ -13,7 +13,7 @@ tags:
 - RK3568
 - ハードウェア設計
 - PCB
-image: /assets/localized/figures/en/cf26b76c5584278ee111.png
+image: /assets/localized/figures/en/cf26b76c5584278ee111.webp
 excerpt: RK3568の生産検討:熱設計、ESD、アセンブリおよび貯蔵 — ソースベースの回路、インターフェイスの制約、PCBおよび検証境界。
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -56,15 +56,15 @@ translation_method: machine-assisted; editorial review pending
 
 ソースページスクリーンショットは、回路ラベルとコンテキストを保存します。 記事のテキストとパラメータテーブルは編集可能になります。 中国語ガイドの英語版は付属していませんので、その数字は中国語を4つの言語で残しています。 別々の英語PCBガイドからのイメージはそれに応じて分類されます。 ページの参照は、物理的なPDFページです。
 
-[![RK3568の生産の検討:熱設計、ESD、アセンブリおよび貯蔵–中国のハードウェア ガイド、PDF 190](/assets/localized/figures/en/cf26b76c5584278ee111.png)](/assets/localized/figures/en/cf26b76c5584278ee111.png)
+[![RK3568の生産の検討:熱設計、ESD、アセンブリおよび貯蔵–中国のハードウェア ガイド、PDF 190](/assets/localized/figures/en/cf26b76c5584278ee111.webp)](/assets/localized/figures/en/cf26b76c5584278ee111.webp)
 
 中国語のハードウェア ガイド・PDF 190
 
-[![RK3568の生産の検討:熱設計、ESD、アセンブリおよび貯蔵–中国のハードウェア ガイド、PDF 195](/assets/localized/figures/en/47267b7be6084de8cb64.png)](/assets/localized/figures/en/47267b7be6084de8cb64.png)
+[![RK3568の生産の検討:熱設計、ESD、アセンブリおよび貯蔵–中国のハードウェア ガイド、PDF 195](/assets/localized/figures/en/47267b7be6084de8cb64.webp)](/assets/localized/figures/en/47267b7be6084de8cb64.webp)
 
 中国語のハードウェアガイド・PDF 195
 
-[![RK3568の生産検討:熱設計、ESD、アセンブリおよび貯蔵–中国のハードウェア ガイド、PDF 198](/assets/localized/figures/en/ee0c81b8ca11f6ca0b89.png)](/assets/localized/figures/en/ee0c81b8ca11f6ca0b89.png)
+[![RK3568の生産検討:熱設計、ESD、アセンブリおよび貯蔵–中国のハードウェア ガイド、PDF 198](/assets/localized/figures/en/ee0c81b8ca11f6ca0b89.webp)](/assets/localized/figures/en/ee0c81b8ca11f6ca0b89.webp)
 
 中国語のハードウェアガイド・PDF 198
 

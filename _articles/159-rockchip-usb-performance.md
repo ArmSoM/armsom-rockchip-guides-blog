@@ -28,7 +28,7 @@ Source caveats: historical USB names, “400MBps?”, Webcam 648×480 / UYV and 
 
 Figure 1-1 shows a layered USB communication model: the host/device connection consists of connections at several layers. The bus-interface layer provides the physical connection and sends/receives data. The device layer is visible to USB system software, which uses it for general device operations. The application layer can provide additional functions to the host through cooperating client software. Device- and application-layer communication is logical; the bus-interface layer performs its corresponding physical communication.
 
-![Source figure — PDF p4](/docs/rockchip-usb-performance/assets/cn-p004-figure-01.png)
+![Source figure — PDF p4](/docs/rockchip-usb-performance/assets/cn-p004-figure-01.webp)
 
 Figure 1-1. USB Communication Flow
 
@@ -495,7 +495,7 @@ blkparse –i /dev/blktrace/ blktrace.blktrace.0 –o /dev/blktrace/blkparse.txt
 
 The source statistics show cfq merging 4k blocks into 1024 sectors, or 512K, before eMMC writes (Figure 2-1).
 
-![Source figure — PDF p14](/docs/rockchip-usb-performance/assets/cn-p014-figure-01.png)
+![Source figure — PDF p14](/docs/rockchip-usb-performance/assets/cn-p014-figure-01.webp)
 
 Figure 2-1. blktrace data. The source concludes that 3399 block-layer merging works correctly. See the linked blktrace I/O analysis for more detail.
 
@@ -521,7 +521,7 @@ Example UDP setup: Ubuntu PC server; RK3399 USB2/USB3 Host connected to UGREEN U
 
 [Source link](https://iperf.fr/iperf-doc.php)
 
-![Source figure — PDF p16](/assets/localized/figures/en/895c5456d07ea3d60bc7.png)
+![Source figure — PDF p16](/assets/localized/figures/en/895c5456d07ea3d60bc7.webp)
 
 Figure 2-2. Ubuntu PC IP setup. Screenshot values: IPv4 method **Manual**, address `192.168.1.1`, subnet mask `255.255.255.0`, gateway `192.168.1.1`. These are the source test setup, not universal network settings. Then run:
 
@@ -714,7 +714,7 @@ done
 
 Alternatively measure throughput with a USB3.0 Agilent analyzer (Figure 3-1).
 
-![Source figure — PDF p22](/docs/rockchip-usb-performance/assets/cn-p022-figure-01.png)
+![Source figure — PDF p22](/docs/rockchip-usb-performance/assets/cn-p022-figure-01.webp)
 
 Figure 3-1. Agilent USB3 throughput measurement. Source results: RK3399 frequency scaling, 250MBps read; small cores disabled and big cores fixed at 1.8, 300MBps read.
 

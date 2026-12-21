@@ -55,7 +55,7 @@ PLL основного контроллера формирует тактовы�
 
 <!-- source: EN PDF p6; unit 5 -->
 
-![Оригинальная схема подключения режима, EN p6](/docs/rockchip-gmac-mode-configuration/assets/en-p6-X116.png)
+![Оригинальная схема подключения режима, EN p6](/docs/rockchip-gmac-mode-configuration/assets/en-p6-X116.webp)
 
 *Оригинальная схема подключения режима: EN PDF p6.*
 
@@ -69,7 +69,7 @@ PLL основного контроллера формирует тактовы�
 
 <!-- source: EN PDF p7; unit 8 -->
 
-![Оригинальная схема подключения режима, EN p7](/docs/rockchip-gmac-mode-configuration/assets/en-p7-X121.png)
+![Оригинальная схема подключения режима, EN p7](/docs/rockchip-gmac-mode-configuration/assets/en-p7-X121.webp)
 
 *Оригинальная схема подключения режима: EN PDF p7.*
 
@@ -83,7 +83,7 @@ PLL основного контроллера формирует тактовы�
 
 <!-- source: EN PDF p8; unit 11 -->
 
-![Оригинальная схема подключения режима, EN p8](/docs/rockchip-gmac-mode-configuration/assets/en-p8-X125.png)
+![Оригинальная схема подключения режима, EN p8](/docs/rockchip-gmac-mode-configuration/assets/en-p8-X125.webp)
 
 *Оригинальная схема подключения режима: EN PDF p8.*
 
@@ -97,7 +97,7 @@ PLL основного контроллера формирует тактовы�
 
 <!-- source: EN PDF p9; unit 14 -->
 
-![Оригинальная схема подключения режима, EN p9](/docs/rockchip-gmac-mode-configuration/assets/en-p9-X129.png)
+![Оригинальная схема подключения режима, EN p9](/docs/rockchip-gmac-mode-configuration/assets/en-p9-X129.webp)
 
 *Оригинальная схема подключения режима: EN PDF p9.*
 
@@ -115,7 +115,7 @@ PLL основного контроллера формирует тактовы�
 
 <!-- source: EN PDF p10; unit 18 -->
 
-![Оригинальная схема подключения режима, EN p10](/docs/rockchip-gmac-mode-configuration/assets/en-p10-X134.png)
+![Оригинальная схема подключения режима, EN p10](/docs/rockchip-gmac-mode-configuration/assets/en-p10-X134.webp)
 
 *Оригинальная схема подключения режима: EN PDF p10.*
 
@@ -129,7 +129,7 @@ PLL основного контроллера формирует тактовы�
 
 <!-- source: EN PDF p11; unit 21 -->
 
-![Оригинальная схема подключения режима, EN p11](/docs/rockchip-gmac-mode-configuration/assets/en-p11-X138.png)
+![Оригинальная схема подключения режима, EN p11](/docs/rockchip-gmac-mode-configuration/assets/en-p11-X138.webp)
 
 *Оригинальная схема подключения режима: EN PDF p11.*
 

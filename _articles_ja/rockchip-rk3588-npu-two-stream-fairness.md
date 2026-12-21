@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 同時実行コンテキストまたはコア割り当てを考慮する前に、2 つの固定ビデオと同じターゲット フレーム レートをベースラインとします。コア設定の値は、現在のランタイム ライブラリとチップのサポート範囲によって異なります。
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

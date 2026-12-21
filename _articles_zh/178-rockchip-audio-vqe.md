@@ -56,7 +56,7 @@ Beamforming(以下简称BF)模块包括FAST_AEC模块、WAKEUP模块、ANR模块
 
 该流程通过唤醒进行机器应答以及定位,输出唤醒人所在位置的音频,具体流程如图1所示。
 
-![原稿技术图](/assets/localized/figures/en/c4d0a8ef803334be32d3.png)
+![原稿技术图](/assets/localized/figures/en/c4d0a8ef803334be32d3.webp)
 
 图 1 唤醒流程系统框图
 
@@ -78,7 +78,7 @@ Beamforming(以下简称BF)模块包括FAST_AEC模块、WAKEUP模块、ANR模块
 
 该流程不进行唤醒,除了Wakeup模块外其余模块均与唤醒流程相似,具体流程如图2所示。
 
-![原稿技术图](/assets/localized/figures/en/c580444d7f45774ba7c4.png)
+![原稿技术图](/assets/localized/figures/en/c580444d7f45774ba7c4.webp)
 
 图 2 通话流程系统框图
 
@@ -96,19 +96,19 @@ Beamforming(以下简称BF)模块包括FAST_AEC模块、WAKEUP模块、ANR模块
 
 多⻨克⻛通话算法提供两种不同的语音通路,以下为2中不同通路产生的效果,注该测试音频采用WV2215音箱,⻨克⻛采用MSM261D4030H1CPM,测试环境为瑞芯微演播室,音箱的频响和失真曲线如下所示:图 3 WV2215频响和失真曲线采用唤醒加噪声方式进行算法效果统计,左通道为原始输入,右通道为算法处理后输出。其中,左图均为频域图,右图为纯噪声区间内的时域统计结果。线性回声消除效果以下为线性回声处理结果,需要注意的该音频并非在专业声学环境测量,存在环境噪声,结果仅做参考。图 4 线性回声消除系统框图该场景下,回声消除平均在30dB左右。非线性回声消除效果
 
-![原稿技术图](/assets/localized/figures/en/957256d13b3219ef4e68.png)
+![原稿技术图](/assets/localized/figures/en/957256d13b3219ef4e68.webp)
 
-![原稿技术图](/assets/localized/figures/en/fe93493b42e41f09ba43.png)
+![原稿技术图](/assets/localized/figures/en/fe93493b42e41f09ba43.webp)
 
-![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p008-figure-03.png)
+![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p008-figure-03.webp)
 
-![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p008-figure-04.png)
+![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p008-figure-04.webp)
 
 以下为非线性回声处理结果,需要注意的该音频并非在专业声学环境测量,结果仅做参考。图 5 非线性回
 
-![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p008-figure-05.png)
+![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p008-figure-05.webp)
 
-![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p008-figure-06.png)
+![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p008-figure-06.webp)
 
 声消除系统框图该场景下,回声消除平均在40dB左右。
 
@@ -116,17 +116,17 @@ Beamforming(以下简称BF)模块包括FAST_AEC模块、WAKEUP模块、ANR模块
 
 以下为干扰测试,测试场地为瑞芯微演播室,测试声源1m处分⻉值为70dB,测试声源距离⻨阵5m,干扰声源1m处分⻉值为64dB,干扰声源距离⻨阵1m:唤醒流程效果以下为通用环境下唤醒测试,结果仅做参考:
 
-![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p009-figure-01.png)
+![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p009-figure-01.webp)
 
-![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p009-figure-02.png)
+![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p009-figure-02.webp)
 
 图 6 唤醒流程效果图该场景下,背景噪声消除平均在28dB左右。
 
 注:语音唤醒只用了固定波束以免造成语音的损伤。通话流程效果以下为通用环境下通话测试,结果仅做参考:
 
-![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p009-figure-03.png)
+![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p009-figure-03.webp)
 
-![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p009-figure-04.png)
+![原稿技术图](/docs/rockchip-audio-vqe/assets/en-p009-figure-04.webp)
 
 图 7 通话流程效果图该场景下,背景噪声消除平均在36dB左右。
 

@@ -49,19 +49,19 @@ excerpt: "Полное руководство Rockchip Secure Boot: подпис
 
 ### 2.1 Процесс безопасной загрузки
 
-![Рисунок английского оригинала, стр. 8](/docs/rockchip-secure-boot/assets/en-p008-figure-01.png)
+![Рисунок английского оригинала, стр. 8](/docs/rockchip-secure-boot/assets/en-p008-figure-01.webp)
 
 Рисунок 1-1 Процесс безопасной загрузки
 
 ### 2.2 Последовательность безопасной загрузки
 
-![Рисунок английского оригинала, стр. 9](/docs/rockchip-secure-boot/assets/en-p009-figure-01.png)
+![Рисунок английского оригинала, стр. 9](/docs/rockchip-secure-boot/assets/en-p009-figure-01.webp)
 
 Рисунок 1-2 Порядок безопасной загрузки
 
 ### 2.3 MaskRom запускает первый загрузчик (RKminiLoader/U-Boot)
 
-![Рисунок английского оригинала, стр. 9](/docs/rockchip-secure-boot/assets/en-p009-figure-02.png)
+![Рисунок английского оригинала, стр. 9](/docs/rockchip-secure-boot/assets/en-p009-figure-02.webp)
 
 Рисунок 1-3-1: последовательность MaskRom → loader. Размещение первого загрузчика в пользовательском разделе flash. Таблица 1-1: структура данных первого загрузчика.
 
@@ -102,11 +102,11 @@ typedef struct tagBOOT_HEADER
 
 ### 2.4 Первый загрузчик запускает U-Boot (необязательный второй загрузчик)
 
-![Рисунок английского оригинала, стр. 11](/docs/rockchip-secure-boot/assets/en-p011-figure-01.png)
+![Рисунок английского оригинала, стр. 11](/docs/rockchip-secure-boot/assets/en-p011-figure-01.webp)
 
 Рисунок 1-4-1 Запуск U-Boot
 
-![Рисунок английского оригинала, стр. 11](/docs/rockchip-secure-boot/assets/en-p011-figure-02.png)
+![Рисунок английского оригинала, стр. 11](/docs/rockchip-secure-boot/assets/en-p011-figure-02.webp)
 
 Область U-Boot: 4MB, 4 копии. Диапазоны и содержимое источника:
 
@@ -144,7 +144,7 @@ typedef struct tag_second_loader_hdr
 
 ### 2.5 U-Boot запускает boot-образ с ядром Linux
 
-![Рисунок английского оригинала, стр. 12](/docs/rockchip-secure-boot/assets/en-p012-figure-01.png)
+![Рисунок английского оригинала, стр. 12](/docs/rockchip-secure-boot/assets/en-p012-figure-01.webp)
 
 Рисунок 1-5: последовательность U-Boot → boot. Таблица 1-2: размещение данных boot.
 
@@ -244,7 +244,7 @@ RK3326, PX30 и RK3308 используют OTP 4096 bit для безопасн
 
 5. Проверьте включение безопасной загрузки
 
-![Рисунок английского оригинала, стр. 18](/docs/rockchip-secure-boot/assets/en-p018-figure-01.png)
+![Рисунок английского оригинала, стр. 18](/docs/rockchip-secure-boot/assets/en-p018-figure-01.webp)
 
 Рисунок 3-1 Порядок операций
 
@@ -254,7 +254,7 @@ RK3326, PX30 и RK3308 используют OTP 4096 bit для безопасн
 
 После сборки Android создайте образы командой `./mkimage.sh ota`.
 
-![Рисунок английского оригинала, стр. 21](/docs/rockchip-secure-boot/assets/en-p021-figure-01.png)
+![Рисунок английского оригинала, стр. 21](/docs/rockchip-secure-boot/assets/en-p021-figure-01.webp)
 
 ```text
 ./mkimage.sh ota
@@ -274,7 +274,7 @@ create system.img... done.
 
 Файл RKTools/windows/AndroidTool/rockdev/package-file определяет упаковываемые файлы. Для RK3288 измените путь bootloader, закомментируйте строки resource и kernel и задайте backup как RESERVED.
 
-![Рисунок английского оригинала, стр. 21](/docs/rockchip-secure-boot/assets/en-p021-figure-02.png)
+![Рисунок английского оригинала, стр. 21](/docs/rockchip-secure-boot/assets/en-p021-figure-02.webp)
 
 ```text
 # NAME      Relative path
@@ -302,7 +302,7 @@ recover-script  recover-script
 
 Рисунок 4-2: управляющий файл package-file. Скопируйте RKTools/windows в Windows и запустите AndroidTool/rockdev/mkupdate.bat для создания update.img.
 
-![Рисунок английского оригинала, стр. 22](/docs/rockchip-secure-boot/assets/en-p022-figure-01.png)
+![Рисунок английского оригинала, стр. 22](/docs/rockchip-secure-boot/assets/en-p022-figure-01.webp)
 
 Рисунок 4-3 Сценарий упаковки
 
@@ -312,7 +312,7 @@ recover-script  recover-script
 
 ### 6.1 Создание ключа RSA
 
-![Рисунок английского оригинала, стр. 24](/docs/rockchip-secure-boot/assets/en-p024-figure-01.png)
+![Рисунок английского оригинала, стр. 24](/docs/rockchip-secure-boot/assets/en-p024-figure-01.webp)
 
 Рисунок 5-1 Создание ключа
 
@@ -320,35 +320,35 @@ recover-script  recover-script
 
 Ключ используется для подписи прошивок и OTA; сохраните резервную копию в защищённом хранилище. Пара ключей крайне важна: потеря или утечка создаёт высокий риск для продукта, а существующие устройства больше нельзя будет обновлять. Храните ключ весь жизненный цикл продукта.
 
-![Рисунок английского оригинала, стр. 25](/docs/rockchip-secure-boot/assets/en-p025-figure-01.png)
+![Рисунок английского оригинала, стр. 25](/docs/rockchip-secure-boot/assets/en-p025-figure-01.webp)
 
 Рисунок 5-2 Сохранение ключа
 
 ### 6.3 Загрузка ключа RSA
 
-![Рисунок английского оригинала, стр. 25](/docs/rockchip-secure-boot/assets/en-p025-figure-02.png)
+![Рисунок английского оригинала, стр. 25](/docs/rockchip-secure-boot/assets/en-p025-figure-02.webp)
 
 Рисунок 5-3 Загрузка ключа
 
 ### 6.4 Настройка
 
-![Рисунок английского оригинала, стр. 26](/docs/rockchip-secure-boot/assets/en-p026-figure-01.png)
+![Рисунок английского оригинала, стр. 26](/docs/rockchip-secure-boot/assets/en-p026-figure-01.webp)
 
 Выберите платформу SoC.
 
-![Рисунок английского оригинала, стр. 26](/docs/rockchip-secure-boot/assets/en-p026-figure-02.png)
+![Рисунок английского оригинала, стр. 26](/docs/rockchip-secure-boot/assets/en-p026-figure-02.webp)
 
 Параметр efuse сохраняет хеш открытого ключа RSA в eFuse и включает secure boot ROM (рекомендация источника). soft предназначен для особых приложений, не включает secure boot ROM и использует RSA1024 и SHA160.
 
-![Рисунок английского оригинала, стр. 26](/docs/rockchip-secure-boot/assets/en-p026-figure-03.png)
+![Рисунок английского оригинала, стр. 26](/docs/rockchip-secure-boot/assets/en-p026-figure-03.webp)
 
 Для каждой модели продукта RSA KEY создаётся один раз; сохраните резервную копию, иначе обновление прошивки или OTA может стать невозможным.
 
-![Рисунок английского оригинала, стр. 26](/docs/rockchip-secure-boot/assets/en-p026-figure-04.png)
+![Рисунок английского оригинала, стр. 26](/docs/rockchip-secure-boot/assets/en-p026-figure-04.webp)
 
 Загрузите резервный ключ RSA; поддерживается .pem от openssl.
 
-![Рисунок английского оригинала, стр. 26](/docs/rockchip-secure-boot/assets/en-p026-figure-05.png)
+![Рисунок английского оригинала, стр. 26](/docs/rockchip-secure-boot/assets/en-p026-figure-05.webp)
 
 Подпишите прошивку.
 
@@ -356,7 +356,7 @@ recover-script  recover-script
 
 Источник требует «убедиться, что boot.img и recovery.img включены в kernel image»; см. команду упаковки. Формулировка включения сомнительна и сохранена без вывода о структуре образа.
 
-![Рисунок английского оригинала, стр. 26](/docs/rockchip-secure-boot/assets/en-p026-figure-06.png)
+![Рисунок английского оригинала, стр. 26](/docs/rockchip-secure-boot/assets/en-p026-figure-06.webp)
 
 ```text
 ./mkimage.sh ota
@@ -372,11 +372,11 @@ create system.img... done.
 
 Рисунок 5-4: команда упаковки. Откройте образ прошивки:
 
-![Рисунок английского оригинала, стр. 27](/docs/rockchip-secure-boot/assets/en-p027-figure-01.png)
+![Рисунок английского оригинала, стр. 27](/docs/rockchip-secure-boot/assets/en-p027-figure-01.webp)
 
 Рисунок 5-5: выбор прошивки в SecureBootTool. Подписанная прошивка:
 
-![Рисунок английского оригинала, стр. 27](/docs/rockchip-secure-boot/assets/en-p027-figure-02.png)
+![Рисунок английского оригинала, стр. 27](/docs/rockchip-secure-boot/assets/en-p027-figure-02.webp)
 
 Рисунок 5-6 Подписанная прошивка
 
@@ -412,7 +412,7 @@ D. Напряжения eFuse различаются по платформам (
 
 Рекомендуемая схема показана ниже. a) PartA: питание eFuse; выберите LDO по указанному напряжению, разместив его на основной или PCBA-тестовой плате. b) PartB: резистор R4 (47R–10K) удерживает питание eFuse на низком уровне против случайных операций. При питании от тестовой платы на основной плате SoC нужны тестовые точки для контактов оснастки. Внимание: a) питание eFuse RK3126C совмещено с ADC, резистор к земле недопустим; b) для RK3228/RK3229 рекомендуется 1.55–1.6V для стабильности; c) при onboard-питании назначьте eFuse_PWREN отдельный GPIO для LDO, обеспечив отсутствие напряжения на VCC_eFuse в нормальном режиме. См. эталонную схему Rockchip; если GPIO не выделен, источник требует обратиться к производителю или использовать внешнее питание.
 
-![Рисунок английского оригинала, стр. 31](/docs/rockchip-secure-boot/assets/en-p031-figure-01.png)
+![Рисунок английского оригинала, стр. 31](/docs/rockchip-secure-boot/assets/en-p031-figure-01.webp)
 
 Рисунок 6-1 Схема eFuse
 
@@ -420,25 +420,25 @@ D. Напряжения eFuse различаются по платформам (
 
 RK3328 и RK3228H поддерживают OTP без внешней схемы питания. OTP_VCC18 (PIN16) постоянно питается от VCC_18; достаточно специальной временной последовательности OTP без дополнительных аппаратных изменений.
 
-![Рисунок английского оригинала, стр. 31](/docs/rockchip-secure-boot/assets/en-p031-figure-02.png)
+![Рисунок английского оригинала, стр. 31](/docs/rockchip-secure-boot/assets/en-p031-figure-02.webp)
 
 Рисунок 6-2 Схема OTP
 
 ### 7.2 Интерфейс инструмента
 
-![Рисунок английского оригинала, стр. 31](/docs/rockchip-secure-boot/assets/en-p031-figure-03.png)
+![Рисунок английского оригинала, стр. 31](/docs/rockchip-secure-boot/assets/en-p031-figure-03.webp)
 
 Рисунок 6-3 Интерфейс инструмента
 
 ### 7.3 Загрузка подписанной прошивки
 
-![Рисунок английского оригинала, стр. 32](/docs/rockchip-secure-boot/assets/en-p032-figure-01.png)
+![Рисунок английского оригинала, стр. 32](/docs/rockchip-secure-boot/assets/en-p032-figure-01.webp)
 
 Рисунок 6-4 Загрузка подписанной прошивки
 
 ### 7.4 Нажмите Run для запуска
 
-![Рисунок английского оригинала, стр. 32](/docs/rockchip-secure-boot/assets/en-p032-figure-02.png)
+![Рисунок английского оригинала, стр. 32](/docs/rockchip-secure-boot/assets/en-p032-figure-02.webp)
 
 Рисунок 6-5 Программирование чипа
 
@@ -454,11 +454,11 @@ RK3228H, RK3328, RK3326, RK3308 и PX30 поддерживают OTP. Хеш о�
 
 2. Используйте SecureBootTool V1.9 или новее. В config.ini каталога инструмента найдите sign_flag= и задайте sign_flag=0x20 (bit5=1), разрешив запись OTP в RKMiniLoader. Сохраните, снова откройте SecureBootTool.exe и подпишите прошивку или RKMiniLoader.
 
-![Рисунок английского оригинала, стр. 33](/docs/rockchip-secure-boot/assets/en-p033-figure-01.png)
+![Рисунок английского оригинала, стр. 33](/docs/rockchip-secure-boot/assets/en-p033-figure-01.webp)
 
 Рисунок 6-6-1 Инструмент
 
-![Рисунок английского оригинала, стр. 34](/docs/rockchip-secure-boot/assets/en-p034-figure-01.png)
+![Рисунок английского оригинала, стр. 34](/docs/rockchip-secure-boot/assets/en-p034-figure-01.webp)
 
 ```text
 [System]
@@ -481,7 +481,7 @@ sign_nonce=
 
 3. Запишите заново подписанную прошивку или RKMiniLoader и перезагрузите. При запуске RKMiniLoader создаёт хеш открытого ключа, записывает его в OTP и включает безопасную загрузку.
 
-![Рисунок английского оригинала, стр. 35](/docs/rockchip-secure-boot/assets/en-p035-figure-01.png)
+![Рисунок английского оригинала, стр. 35](/docs/rockchip-secure-boot/assets/en-p035-figure-01.webp)
 
 Рисунок 6-6-3 Процесс OTP
 
@@ -493,11 +493,11 @@ sign_nonce=
 
 Откройте подписанную прошивку и подключите устройство с запрограммированным eFuse к ПК по USB.
 
-![Рисунок английского оригинала, стр. 37](/docs/rockchip-secure-boot/assets/en-p037-figure-01.png)
+![Рисунок английского оригинала, стр. 37](/docs/rockchip-secure-boot/assets/en-p037-figure-01.webp)
 
 Рисунок 7-1: инструмент обновления 1. Выберите Upgrade, нажмите Run и дождитесь окончания.
 
-![Рисунок английского оригинала, стр. 38](/docs/rockchip-secure-boot/assets/en-p038-figure-01.png)
+![Рисунок английского оригинала, стр. 38](/docs/rockchip-secure-boot/assets/en-p038-figure-01.webp)
 
 Рисунок 7-2 Инструмент обновления 2
 
@@ -507,7 +507,7 @@ sign_nonce=
 
 Считайте журнал запуска через UART, например SecureCRT. `Secure Boot Mode: 0x1` или `SecureMode = 0x1` указывает на включённую безопасную загрузку.
 
-![Рисунок английского оригинала, стр. 40](/docs/rockchip-secure-boot/assets/en-p040-figure-01.png)
+![Рисунок английского оригинала, стр. 40](/docs/rockchip-secure-boot/assets/en-p040-figure-01.webp)
 
 Рисунок 8-1 Журнал загрузки
 
@@ -515,11 +515,11 @@ sign_nonce=
 
 После программирования eFuse включается secure boot ROM: неподписанная прошивка не загружается. Обновление неподписанной прошивкой или подписью другого ключа должно завершиться ошибкой, совпадающая подпись — успешной загрузкой. RK3128 и RK3126 отказывают на этапе wait for loader.
 
-![Рисунок английского оригинала, стр. 41](/docs/rockchip-secure-boot/assets/en-p041-figure-01.png)
+![Рисунок английского оригинала, стр. 41](/docs/rockchip-secure-boot/assets/en-p041-figure-01.webp)
 
 Рисунок 8-2: ошибка обновления 1. Другие SoC отказывают на Download Boot:
 
-![Рисунок английского оригинала, стр. 41](/docs/rockchip-secure-boot/assets/en-p041-figure-02.png)
+![Рисунок английского оригинала, стр. 41](/docs/rockchip-secure-boot/assets/en-p041-figure-02.webp)
 
 Рисунок 8-3 Ошибка обновления 2
 
@@ -531,6 +531,6 @@ Secure Debug лишь отключает проверку безопасной �
 
 ### 10.2 Процесс защищённой отладки
 
-![Процесс защищённой отладки (английский оригинал)](/docs/rockchip-secure-boot/assets/en-p043-secure-debug.png)
+![Процесс защищённой отладки (английский оригинал)](/docs/rockchip-secure-boot/assets/en-p043-secure-debug.webp)
 
 {% endraw %}

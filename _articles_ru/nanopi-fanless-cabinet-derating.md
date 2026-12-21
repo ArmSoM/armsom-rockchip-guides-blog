@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 При выборе промышленных терминалов NanoPi или ArmSoM сначала определите температуру внутри шкафа, прилегающие источники тепла, направление установки и время непрерывной работы, а затем настройте долгосрочное нагрузочное испытание.
@@ -33,7 +33,7 @@ image: /assets/rk3506/forge1.jpg
 
 ## Документация платы и источники
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-forge1) · [Forge1 · Страница продукта](https://www.armsom.org/product-page/forge1)
 - [Инструкция по эксплуатации FriendlyELEC NanoPi R6S](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

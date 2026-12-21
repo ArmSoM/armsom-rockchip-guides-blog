@@ -13,8 +13,8 @@ tags:
 - Android
 - ramoops
 - pstore
-image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png
-social_image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png
+image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp
+social_image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp
 social_image_alt: Сохранённая запись сбоя и новый журнал ядра относятся к разным загрузкам
 ---
 
@@ -33,7 +33,7 @@ adb shell ls -la /sys/fs/pstore
 adb pull /sys/fs/pstore ./pstore-capture
 ```
 
-![Сохранённая запись сбоя и новый журнал ядра относятся к разным загрузкам](/assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png)
+![Сохранённая запись сбоя и новый журнал ядра относятся к разным загрузкам](/assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp)
 
 ## Если каталог пуст
 

@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p27.png
+image: /assets/rk3588-hardware-series/rk3588-en-p27.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ XOUT24M の 22Ω はドライブを制限します; 任意に XOUT24M と XIN24M
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588クロック:24MHz、32kHzとレイアウト・2-1](/assets/rk3588-hardware-series/rk3588-en-p27.png)](/assets/rk3588-hardware-series/rk3588-en-p27.png)
+[![RK3588クロック:24MHz、32kHzとレイアウト・2-1](/assets/rk3588-hardware-series/rk3588-en-p27.webp)](/assets/rk3588-hardware-series/rk3588-en-p27.webp)
 
 オリジナル・PDF 27・2-1
 
-[![RK3588クロック:24MHz、32kHzとレイアウト・3-43](/assets/rk3588-hardware-series/rk3588-en-p211.png)](/assets/rk3588-hardware-series/rk3588-en-p211.png)
+[![RK3588クロック:24MHz、32kHzとレイアウト・3-43](/assets/rk3588-hardware-series/rk3588-en-p211.webp)](/assets/rk3588-hardware-series/rk3588-en-p211.webp)
 
 オリジナル・PDF 211・3-43
 

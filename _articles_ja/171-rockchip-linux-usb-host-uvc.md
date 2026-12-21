@@ -34,7 +34,7 @@ translation_method: machine-assisted; editorial review pending
 
 図1は、Linux UVC通信を示しています。 左側はUSBデバイスUVCモジュールとカーネルパスを識別します。右側はUSBホストのカウンターパートを示しています。 このガイドは、主にRockchipLinux-5.10でホスト側UVCドライバを診断します。この方法は必ずしもすべてのカーネルに適用されず、UVCアプリケーションを診断しません。 ホストアプリケーションは、UVCドライバまたは一般的なUSB Devioドライバでlibusbを介してV4L2を介して通信することができます。 Rockchipは両方をサポートしています。アプリケーションはどの用途で使われているかを判断します。
 
-![中国原産の中国製オリジナル技術図](/docs/rockchip-linux-usb-host-uvc/assets/cn-p004-figure-01.png)
+![中国原産の中国製オリジナル技術図](/docs/rockchip-linux-usb-host-uvc/assets/cn-p004-figure-01.webp)
 
 図1. Linux UVC通信フロー
 
@@ -44,7 +44,7 @@ translation_method: machine-assisted; editorial review pending
 
 USBプロトコルアナライザは、パケットとプロトコル解析のリアルタイムでバストラフィックをキャプチャします。 図2は、一般的なUSB 2.0接続を示しています。デバイスとホスト間でのアナライザーを差し込み、PC上で対応する解析ソフトウェアをインストールします。 これは、障害がデバイスまたはホスト側にあるかどうかを識別するための最も直接かつ効果的な方法です。
 
-![中国原産の中国製オリジナル技術図](/docs/rockchip-linux-usb-host-uvc/assets/cn-p005-figure-01.png)
+![中国原産の中国製オリジナル技術図](/docs/rockchip-linux-usb-host-uvc/assets/cn-p005-figure-01.webp)
 
 図2. USBの検光子の関係。 アナライザは、これらの一般的なUVCの問題を調査するのに役立ちます。
 
@@ -483,11 +483,11 @@ index 03dfe96bceba..79ffe93b19ae 100644
 
 4. ヘッダー情報を Python スクリプト uvc-data.py に渡して、 txt ファイルを解析します。スクリプトは UVC イメージを自動的に .jpg ファイルに保存します。
 
-![中国原産の中国製オリジナル技術図](/docs/rockchip-linux-usb-host-uvc/assets/cn-p016-figure-01.png)
+![中国原産の中国製オリジナル技術図](/docs/rockchip-linux-usb-host-uvc/assets/cn-p016-figure-01.webp)
 
 図3. UVCアナライザデータ
 
-![中国原産の中国製オリジナル技術図](/docs/rockchip-linux-usb-host-uvc/assets/cn-p016-figure-02.png)
+![中国原産の中国製オリジナル技術図](/docs/rockchip-linux-usb-host-uvc/assets/cn-p016-figure-02.webp)
 
 図4. UVCテキストデータ。 Pythonフレームデコードスクリプトuvc-data.py:
 
@@ -693,7 +693,7 @@ usb 3: not running at top speed; connect to a high speed hub
 
 4. デバイスは、ホストCOMMITによると、フォーマット、解像度、帯域幅、およびその他のパラメータを設定します。
 
-![中国原産の中国製オリジナル技術図](/docs/rockchip-linux-usb-host-uvc/assets/cn-p021-figure-01.png)
+![中国原産の中国製オリジナル技術図](/docs/rockchip-linux-usb-host-uvc/assets/cn-p021-figure-01.webp)
 
 図5. UVCパラメータ交渉。 救済:分析者または usbmon を使用して、列挙とプレビュースタートの交換全体をキャプチャし、交渉を検証します。 問題としてプローブ/コミットが確認された場合、対応するドライバやアプリケーションロジックを変更します。
 

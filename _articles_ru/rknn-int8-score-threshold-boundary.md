@@ -13,8 +13,8 @@ tags:
 - RKNN
 - INT8
 - post-processing
-image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.png
-social_image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.png
+image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.webp
+social_image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.webp
 social_image_alt: Три соседних значения одного квантованного выхода по обе стороны порога
 ---
 
@@ -33,7 +33,7 @@ q = 20     (20 + 5) × 0.02 = 0.50
 q = 21     (21 + 5) × 0.02 = 0.52
 ```
 
-![Три соседних значения одного квантованного выхода по обе стороны порога](/assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.png)
+![Три соседних значения одного квантованного выхода по обе стороны порога](/assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.webp)
 
 ## Проследите кандидата
 

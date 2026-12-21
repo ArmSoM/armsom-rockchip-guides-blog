@@ -125,7 +125,7 @@ Rockchip SoC は、通常、内蔵の USB コントローラーがいくつか�
 
 <!-- en PDF p.11; unit 16 -->
 
-![英語版テクニカルフィギュア PDF p.11](/docs/rockchip-linux-usb/assets/en-p011-figure-01.png)
+![英語版テクニカルフィギュア PDF p.11](/docs/rockchip-linux-usb/assets/en-p011-figure-01.webp)
 
 <!-- en PDF p.11; unit 17 -->
 
@@ -141,7 +141,7 @@ Rockchip SoC は、通常、内蔵の USB コントローラーがいくつか�
 
 <!-- en PDF p.12; unit 20 -->
 
-![英語版テクニカルフィギュア PDF p.12](/docs/rockchip-linux-usb/assets/en-p012-figure-01.png)
+![英語版テクニカルフィギュア PDF p.12](/docs/rockchip-linux-usb/assets/en-p012-figure-01.webp)
 
 <!-- en PDF p.12; unit 21 -->
 
@@ -161,7 +161,7 @@ Rockchip SoC は、通常、内蔵の USB コントローラーがいくつか�
 
 <!-- en PDF p.13; unit 25 -->
 
-![英語版テクニカルフィギュア PDF p.13](/docs/rockchip-linux-usb/assets/en-p013-figure-01.png)
+![英語版テクニカルフィギュア PDF p.13](/docs/rockchip-linux-usb/assets/en-p013-figure-01.webp)
 
 <!-- en PDF p.13; unit 26 -->
 
@@ -177,7 +177,7 @@ USB 2.0 PHYは2つの設計、1つの港および2つの港を支えます。 �
 
 <!-- en PDF p.14; unit 29 -->
 
-![英語版テクニカルフィギュア PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-01.png)
+![英語版テクニカルフィギュア PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-01.webp)
 
 <!-- en PDF p.14; unit 30 -->
 
@@ -193,7 +193,7 @@ USB 2.0 PHYは2つの設計、1つの港および2つの港を支えます。 �
 
 <!-- en PDF p.14; unit 33 -->
 
-![英語版テクニカルフィギュア PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-02.png)
+![英語版テクニカルフィギュア PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-02.webp)
 
 <!-- en PDF p.14; unit 34 -->
 
@@ -225,7 +225,7 @@ USB 2.0は480MHzの時計で、USB 2.0 DP/DMラインの幅が7-8 MILおよび90
 
 <!-- en PDF p.15; unit 41 -->
 
-![英語版テクニカルフィギュア PDF p.15](/assets/localized/figures/en/06232ec8ecf5a61a05d3.png)
+![英語版テクニカルフィギュア PDF p.15](/assets/localized/figures/en/06232ec8ecf5a61a05d3.webp)
 
 <!-- en PDF p.15; unit 42 -->
 
@@ -233,7 +233,7 @@ USB 2.0は480MHzの時計で、USB 2.0 DP/DMラインの幅が7-8 MILおよび90
 
 <!-- en PDF p.16; unit 43 -->
 
-![英語版テクニカルフィギュア PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-01.png)
+![英語版テクニカルフィギュア PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-01.webp)
 
 <!-- en PDF p.16; unit 44 -->
 
@@ -241,7 +241,7 @@ USB 2.0は480MHzの時計で、USB 2.0 DP/DMラインの幅が7-8 MILおよび90
 
 <!-- en PDF p.16; unit 45 -->
 
-![英語版テクニカルフィギュア PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-02.png)
+![英語版テクニカルフィギュア PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-02.webp)
 
 <!-- en PDF p.16; unit 46 -->
 
@@ -257,7 +257,7 @@ HSIC(高速インターチップ)は240 MHz DDR信号を使用し、伝送速度
 
 <!-- en PDF p.16; unit 49 -->
 
-![英語版テクニカルフィギュア PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-03.png)
+![英語版テクニカルフィギュア PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-03.webp)
 
 <!-- en PDF p.16; unit 50 -->
 
@@ -281,7 +281,7 @@ USB_ID: ホストモードまたは周辺モードに切り替えるかどうか
 
 <!-- en PDF p.17; unit 55 -->
 
-![英語版テクニカルフィギュア PDF p.17](/docs/rockchip-linux-usb/assets/en-p017-figure-01.png)
+![英語版テクニカルフィギュア PDF p.17](/docs/rockchip-linux-usb/assets/en-p017-figure-01.webp)
 
 <!-- en PDF p.17; unit 56 -->
 
@@ -289,7 +289,7 @@ USB_ID: ホストモードまたは周辺モードに切り替えるかどうか
 
 <!-- en PDF p.18; unit 57 -->
 
-![英語版テクニカルフィギュア PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-01.png)
+![英語版テクニカルフィギュア PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-01.webp)
 
 <!-- en PDF p.18; unit 58 -->
 
@@ -297,7 +297,7 @@ USB_ID: ホストモードまたは周辺モードに切り替えるかどうか
 
 <!-- en PDF p.18; unit 59 -->
 
-![英語版テクニカルフィギュア PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-02.png)
+![英語版テクニカルフィギュア PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-02.webp)
 
 <!-- en PDF p.18; unit 60 -->
 
@@ -305,7 +305,7 @@ USB_ID: ホストモードまたは周辺モードに切り替えるかどうか
 
 <!-- en PDF p.19; unit 61 -->
 
-![英語版テクニカルフィギュア PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-01.png)
+![英語版テクニカルフィギュア PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-01.webp)
 
 <!-- en PDF p.19; unit 62 -->
 
@@ -321,15 +321,15 @@ USB 3.0 OTGの最大伝送速度は、USB 2.0 OTG機能と下向き互換性の�
 
 <!-- en PDF p.19; unit 65 -->
 
-![英語版テクニカルフィギュア PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-02.png)
+![英語版テクニカルフィギュア PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-02.webp)
 
 <!-- en PDF p.19; unit 66 -->
 
-![英語版テクニカルフィギュア PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-03.png)
+![英語版テクニカルフィギュア PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-03.webp)
 
 <!-- en PDF p.20; unit 67 -->
 
-![英語版テクニカルフィギュア PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-01.png)
+![英語版テクニカルフィギュア PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-01.webp)
 
 <!-- en PDF p.20; unit 68 -->
 
@@ -337,7 +337,7 @@ USB 3.0 OTGの最大伝送速度は、USB 2.0 OTG機能と下向き互換性の�
 
 <!-- en PDF p.20; unit 69 -->
 
-![英語版テクニカルフィギュア PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-02.png)
+![英語版テクニカルフィギュア PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-02.webp)
 
 <!-- en PDF p.20; unit 70 -->
 
@@ -345,7 +345,7 @@ USB 3.0 OTGの最大伝送速度は、USB 2.0 OTG機能と下向き互換性の�
 
 <!-- en PDF p.21; unit 71 -->
 
-![英語版テクニカルフィギュア PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-01.png)
+![英語版テクニカルフィギュア PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-01.webp)
 
 <!-- en PDF p.21; unit 72 -->
 
@@ -353,7 +353,7 @@ USB 3.0 OTGの最大伝送速度は、USB 2.0 OTG機能と下向き互換性の�
 
 <!-- en PDF p.21; unit 73 -->
 
-![英語版テクニカルフィギュア PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-02.png)
+![英語版テクニカルフィギュア PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-02.webp)
 
 <!-- en PDF p.21; unit 74 -->
 
@@ -361,11 +361,11 @@ USB 3.0 OTGの最大伝送速度は、USB 2.0 OTG機能と下向き互換性の�
 
 <!-- en PDF p.21; unit 75 -->
 
-![英語版テクニカルフィギュア PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-03.png)
+![英語版テクニカルフィギュア PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-03.webp)
 
 <!-- en PDF p.21; unit 76 -->
 
-![英語版テクニカルフィギュア PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-04.png)
+![英語版テクニカルフィギュア PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-04.webp)
 
 <!-- en PDF p.21; unit 77 -->
 
@@ -373,7 +373,7 @@ USB 3.0 OTGの最大伝送速度は、USB 2.0 OTG機能と下向き互換性の�
 
 <!-- en PDF p.22; unit 78 -->
 
-![英語版テクニカルフィギュア PDF p.22](/docs/rockchip-linux-usb/assets/en-p022-figure-01.png)
+![英語版テクニカルフィギュア PDF p.22](/docs/rockchip-linux-usb/assets/en-p022-figure-01.webp)
 
 <!-- en PDF p.22; unit 79 -->
 
@@ -421,7 +421,7 @@ GPIOが必要
 
 <!-- en PDF p.23; unit 90 -->
 
-![英語版テクニカルフィギュア PDF p.23](/docs/rockchip-linux-usb/assets/en-p023-figure-01.png)
+![英語版テクニカルフィギュア PDF p.23](/docs/rockchip-linux-usb/assets/en-p023-figure-01.webp)
 
 <!-- en PDF p.23; unit 91 -->
 
@@ -449,7 +449,7 @@ USB PHYのID PINがパッケージされていないチップでは、デバイ�
 
 <!-- en PDF p.24; unit 97 -->
 
-![英語版テクニカルフィギュア PDF p.24](/docs/rockchip-linux-usb/assets/en-p024-figure-01.png)
+![英語版テクニカルフィギュア PDF p.24](/docs/rockchip-linux-usb/assets/en-p024-figure-01.webp)
 
 <!-- en PDF p.24; unit 98 -->
 
@@ -1366,7 +1366,7 @@ Linux USB プロトコルスタックは、下図 5-1 に示すようにレイ�
 
 <!-- en PDF p.44; unit 217 -->
 
-![英語版テクニカルフィギュア PDF p.44](/docs/rockchip-linux-usb/assets/en-p044-figure-01.png)
+![英語版テクニカルフィギュア PDF p.44](/docs/rockchip-linux-usb/assets/en-p044-figure-01.webp)
 
 <!-- en PDF p.44; unit 218 -->
 
@@ -1657,7 +1657,7 @@ USB 2.0 OTG は DWC2 コントローラーを使用します。 以下は、シ�
 
 <!-- en PDF p.53; unit 258 -->
 
-![英語版テクニカルフィギュア PDF p.53](/docs/rockchip-linux-usb/assets/en-p053-figure-01.png)
+![英語版テクニカルフィギュア PDF p.53](/docs/rockchip-linux-usb/assets/en-p053-figure-01.webp)
 
 <!-- en PDF p.53; unit 259 -->
 
@@ -1665,7 +1665,7 @@ USB 2.0 OTG は DWC2 コントローラーを使用します。 以下は、シ�
 
 <!-- en PDF p.54; unit 260 -->
 
-![英語版のテクニカルフィギュア、PDF p.54](/assets/localized/figures/en/fae42477e2abd8c5501a.png)
+![英語版のテクニカルフィギュア、PDF p.54](/assets/localized/figures/en/fae42477e2abd8c5501a.webp)
 
 <!-- en PDF p.54; unit 261 -->
 
@@ -1771,7 +1771,7 @@ USB 2.0 ホスト コントローラーは USB 2.0 EHCI のコントローラー
 
 <!-- en PDF p.58; unit 277 -->
 
-![英語版テクニカルフィギュア PDF p.58](/docs/rockchip-linux-usb/assets/en-p058-figure-01.png)
+![英語版テクニカルフィギュア PDF p.58](/docs/rockchip-linux-usb/assets/en-p058-figure-01.webp)
 
 <!-- en PDF p.58; unit 278 -->
 
@@ -1985,7 +1985,7 @@ USB 3.0 OTGのコントローラーはDWC3のコントローラー、次図5-5�
 
 <!-- en PDF p.62; unit 301 -->
 
-![英語版テクニカルフィギュア PDF p.62](/docs/rockchip-linux-usb/assets/en-p062-figure-01.png)
+![英語版テクニカルフィギュア PDF p.62](/docs/rockchip-linux-usb/assets/en-p062-figure-01.webp)
 
 <!-- en PDF p.62; unit 302 -->
 
@@ -2287,9 +2287,9 @@ RK3506G EVB1の設計に基づいて、USB VBUSDET GPIOハードウェア回路�
 
 <!-- en diagram text units 335–348: transcribed in flow appendix -->
 
-![オリジナルフロー、最後に編集可能な転写、PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.png)
+![オリジナルフロー、最後に編集可能な転写、PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.webp)
 
-![オリジナルフロー、最後に編集可能な転写、PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.png)
+![オリジナルフロー、最後に編集可能な転写、PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.webp)
 
 <!-- en PDF p.71; unit 349 -->
 
@@ -2305,9 +2305,9 @@ RK3506G EVB1の設計に基づいて、USB VBUSDET GPIOハードウェア回路�
 
 <!-- en diagram text units 352–362: transcribed in flow appendix -->
 
-![オリジナルフロー、最後に編集可能な転写、PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.png)
+![オリジナルフロー、最後に編集可能な転写、PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.webp)
 
-![オリジナルフロー、最後に編集可能な転写、PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.png)
+![オリジナルフロー、最後に編集可能な転写、PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.webp)
 
 <!-- en PDF p.74; unit 363 -->
 
@@ -3261,7 +3261,7 @@ USB 2.0 仕様によると、USB 周辺機器が接続されていない状態�
 
 <!-- en PDF p.93; unit 508 -->
 
-![英語版のテクニカルフィギュア、PDF p.93](/assets/localized/figures/en/83a8b999338ef973b019.png)
+![英語版のテクニカルフィギュア、PDF p.93](/assets/localized/figures/en/83a8b999338ef973b019.webp)
 
 <!-- en PDF p.93; unit 509 -->
 
@@ -3269,7 +3269,7 @@ USB 2.0 仕様によると、USB 周辺機器が接続されていない状態�
 
 <!-- en PDF p.94; unit 510 -->
 
-![英文技術図 PDF p.94](/assets/localized/figures/en/5e0941a3fb8008191597.png)
+![英文技術図 PDF p.94](/assets/localized/figures/en/5e0941a3fb8008191597.webp)
 
 <!-- en PDF p.94; unit 511 -->
 
@@ -3277,7 +3277,7 @@ USB 2.0 仕様によると、USB 周辺機器が接続されていない状態�
 
 <!-- en PDF p.95; unit 512 -->
 
-![英文技術図 PDF p.95](/assets/localized/figures/en/60deeb567af56d83f79d.png)
+![英文技術図 PDF p.95](/assets/localized/figures/en/60deeb567af56d83f79d.webp)
 
 <!-- en PDF p.95; unit 513 -->
 
@@ -4628,13 +4628,13 @@ dev_mount udisk /mnt/udisk 1 /devices/platform/usb20_Host/usb2
 
 各図は、編集可能な本文の置換としてではなく、2つの元のPDFページフラグメントとして保持されます。 VBUS: デバイスホットプラグ → VBUS 電圧変更 → GPIO 割込み → 逆に GPIO をチェックします。 低速EXTCON_USBを送出します。 PHYは、高動を設定し、最新の割込みスケジュールotg_sm_work;充電器の検出; PHYを再開; DPをプルアップし、列挙します。 高いは、EXTCON_USB 偽物を送ります; PHY は低げたセット; コントローラーの切断の中断; ガジェットの切断コールバック; PHY を中断して下さい; 終わり。 ID: OTGケーブルホットプラグ → ID GPIO割込み 低速、EXTCON_USB_HOST True を送信します。 PHY は IDDIG を低く設定します。 コントローラ ID が停止します。 ホストの初期化; VBUS の調整を有効にします。 高いは、EXTCON_USB_HOSTの偽物を送ります; PHYはIDDIGを高く置きます; コントローラーIDの上昇端の中断; 装置初期化; VBUSの調整装置を無効にして下さい; 終わり。
 
-![オリジナルベクターフロー図・EN PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.png)
+![オリジナルベクターフロー図・EN PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.webp)
 
-![オリジナルベクターフロー図・EN PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.png)
+![オリジナルベクターフロー図・EN PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.webp)
 
-![オリジナルベクターフロー図・EN PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.png)
+![オリジナルベクターフロー図・EN PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.webp)
 
-![オリジナルベクターフロー図・EN PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.png)
+![オリジナルベクターフロー図・EN PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.webp)
 
 ## 完全な中国V2.4.0 VID/PIDのテーブル {#complete-chinese-v240-vidpid-tables}
 

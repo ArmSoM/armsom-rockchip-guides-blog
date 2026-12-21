@@ -11,12 +11,12 @@ author: "ArmSoM"
 category: "ai"
 products: ["CM7S", "Sige7S"]
 tags: ["RK3588S", "CM7S", "Sige7S", "ArmSoM", "Rockchip"]
-image: "/assets/rk3588s/block-diagram.png"
+image: "/assets/rk3588s/block-diagram.webp"
 ---
 
 RK3588S brings application processing, graphics, neural-network inference, video codecs and camera processing into one SoC. ArmSoM offers two ways to build around it: a **Sige7S single-board computer** for application prototyping, or a **CM7S system-on-module** for a custom carrier.
 
-![Original RK3588S block diagram](/assets/rk3588s/block-diagram.png)
+![Original RK3588S block diagram](/assets/rk3588s/block-diagram.webp)
 
 ## Separate the roles of CPU, GPU and NPU
 

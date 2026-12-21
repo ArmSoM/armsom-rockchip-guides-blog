@@ -19,7 +19,7 @@ tags:
 - RK3308
 date: '2026-11-23'
 last_modified_at: '2026-11-23'
-image: /assets/microphone-array-test/figure-01.png
+image: /assets/microphone-array-test/figure-01.webp
 ---
 
 麦克风阵列能录到声音，只是开发的起点。语音终端、会议设备和带扬声器的交互产品，还需要回答几个问题：最大音量会不会让录音削顶？各个麦克风的增益、时延和通道顺序是否一致？设备自己播放时，算法能否消除回声，同时保留用户说话的声音？
@@ -68,13 +68,13 @@ image: /assets/microphone-array-test/figure-01.png
 3. 保持 100% 音量播放 `white_noise.wav`，在麦克风位置测量声压，确认不超过 90 dB。
 4. 若出现截幅，查明从哪个电平开始削顶，逐步降低扬声器输出功率，直至波形恢复正常；声压超过 90 dB 时也应降低功率并复测。
 
-[![图 1：截幅波形（左）与正常波形（右）](/assets/microphone-array-test/figure-01.png)](/assets/microphone-array-test/figure-01.png)
+[![图 1：截幅波形（左）与正常波形（右）](/assets/microphone-array-test/figure-01.webp)](/assets/microphone-array-test/figure-01.webp)
 
 *图 1：截幅波形（左）与正常波形（右）*
 
 不要只检查某一个频率或只听声音是否失真。扫频可以暴露某些频段先发生的过载，图中的不同电平用于观察幅度变化。
 
-[![图 2：不同电平下的扫频信号](/assets/microphone-array-test/figure-02.png)](/assets/microphone-array-test/figure-02.png)
+[![图 2：不同电平下的扫频信号](/assets/microphone-array-test/figure-02.webp)](/assets/microphone-array-test/figure-02.webp)
 
 *图 2：不同电平下的扫频信号*
 
@@ -109,7 +109,7 @@ THD = sqrt(10^((-64 − (-30))/10) + 10^((-46 − (-30))/10))
 
 这是计算示例，不是合格结果。对多个测试频点分别计算，再连接成 THD 曲线，可以观察失真集中在哪些频段。
 
-[![图 3：扫频信号的频谱与谐波分析](/assets/microphone-array-test/figure-03.png)](/assets/microphone-array-test/figure-03.png)
+[![图 3：扫频信号的频谱与谐波分析](/assets/microphone-array-test/figure-03.webp)](/assets/microphone-array-test/figure-03.webp)
 
 *图 3：扫频信号的频谱与谐波分析*
 
@@ -139,7 +139,7 @@ THD = sqrt(10^((-64 − (-30))/10) + 10^((-46 − (-30))/10))
 3. 停止播放，再录制 **10 s**。
 4. 在 Audition 中比较有声段与静音段的能量，计算全频带信噪比，原文要求在 **20 dB 以上**。
 
-[![图 4：有声段与静音段的信噪比分析](/assets/microphone-array-test/figure-04.png)](/assets/microphone-array-test/figure-04.png)
+[![图 4：有声段与静音段的信噪比分析](/assets/microphone-array-test/figure-04.webp)](/assets/microphone-array-test/figure-04.webp)
 
 *图 4：有声段与静音段的信噪比分析*
 
@@ -154,7 +154,7 @@ THD = sqrt(10^((-64 − (-30))/10) + 10^((-46 − (-30))/10))
 
 逐个声孔操作并对应到录音通道，不能只封住整个外壳后记录一个总结果。
 
-[![图 5：依次封堵麦克风的密封性测试](/assets/microphone-array-test/figure-05.png)](/assets/microphone-array-test/figure-05.png)
+[![图 5：依次封堵麦克风的密封性测试](/assets/microphone-array-test/figure-05.webp)](/assets/microphone-array-test/figure-05.webp)
 
 *图 5：依次封堵麦克风的密封性测试*
 
@@ -164,13 +164,13 @@ THD = sqrt(10^((-64 − (-30))/10) + 10^((-46 − (-30))/10))
 
 当多个麦克风接收到相同信号时，采集幅度应基本一致。以 **100%** 音量播放 `swp_48k_16b.wav`，同时观察各路 MIC 的幅度。图 6 是幅度不一致的反例。
 
-[![图 6：幅度一致性不合格的示例](/assets/microphone-array-test/figure-06.png)](/assets/microphone-array-test/figure-06.png)
+[![图 6：幅度一致性不合格的示例](/assets/microphone-array-test/figure-06.webp)](/assets/microphone-array-test/figure-06.webp)
 
 *图 6：幅度一致性不合格的示例*
 
 如果某些频带的差异明显，应进一步测量每个麦克风的频响，原文要求各麦克风的频响差别控制在 **±1 dB** 之内。这里强调通道间一致性；下图的频响示例不能被当作所有产品必须达到的完整目标曲线。
 
-[![图 7：麦克风频响曲线示例](/assets/microphone-array-test/figure-07.png)](/assets/microphone-array-test/figure-07.png)
+[![图 7：麦克风频响曲线示例](/assets/microphone-array-test/figure-07.webp)](/assets/microphone-array-test/figure-07.webp)
 
 *图 7：麦克风频响曲线示例*
 
@@ -187,7 +187,7 @@ THD = sqrt(10^((-64 − (-30))/10) + 10^((-46 − (-30))/10))
 
 分别将声源放在距离阵列 **1 m** 的中心方向和侧面，播放 **1 kHz** 正弦波，计算各 MIC 间的信号时延。图 8 展示的是读取波形时延的方法，其中标出的 **4 个时延点** 是该图的示例，不替代上表的几何计算值。
 
-[![图 8：相位一致性与波形时延示例](/assets/microphone-array-test/figure-08.png)](/assets/microphone-array-test/figure-08.png)
+[![图 8：相位一致性与波形时延示例](/assets/microphone-array-test/figure-08.webp)](/assets/microphone-array-test/figure-08.webp)
 
 *图 8：相位一致性与波形时延示例*
 

@@ -14,8 +14,8 @@ tags:
 - RKNN
 - YOLOv8
 - COCO
-image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png
-social_image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png
+image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.webp
+social_image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.webp
 social_image_alt: 添字 11 の stop sign は欠番 12 をまたいで COCO ID 13 に対応します。
 ---
 
@@ -27,7 +27,7 @@ ArmSoM ボードで入力画像とモデルを固定し、分類出力のゼロ�
 
 Rockchip Model Zoo の YOLOv8 COCO 例では、インデックス 0 は person でカテゴリ ID は 1 です。インデックス 11 も確認します。これは stop sign で評価用 ID は 13 です。一律に 1 を足すと 12 となり、person だけのテストではこのずれを見落とします。
 
-![添字 11 の stop sign は欠番 12 をまたいで COCO ID 13 に対応します。](/assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png)
+![添字 11 の stop sign は欠番 12 をまたいで COCO ID 13 に対応します。](/assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.webp)
 
 *添字 11 の stop sign は欠番 12 をまたいで COCO ID 13 に対応します。*
 

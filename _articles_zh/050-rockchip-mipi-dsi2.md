@@ -32,7 +32,7 @@ DSI-2 是 MIPI 联盟定义的一组通信协议的一部分， DWC-MIPI-DSI2 �
 
 <!-- Source CN PDF p.6, block 2 -->
 
-![技术图，对应 PDF 6](/docs/rockchip-mipi-dsi2/assets/cn-p06-figure1.png)
+![技术图，对应 PDF 6](/docs/rockchip-mipi-dsi2/assets/cn-p06-figure1.webp)
 
 <!-- Source CN PDF p.6, block 3 -->
 
@@ -113,7 +113,7 @@ MIPI DSI-2 除了可以兼容 MIPI DSI 的所有协议功能外, 还增加支持
 
 <!-- Source CN PDF p.7, block 20 -->
 
-![技术图，对应 PDF 7](/assets/localized/figures/en/b770af64c02422c119fb.png)
+![技术图，对应 PDF 7](/assets/localized/figures/en/b770af64c02422c119fb.webp)
 
 原图可编辑转录：
 
@@ -135,7 +135,7 @@ RK3588 平台 MIPI DPHY 不同以往平台 MIPI DPHY 版本, 其带宽最高可�
 
 <!-- Source CN PDF p.8, block 23 -->
 
-![技术图，对应 PDF 8](/docs/rockchip-mipi-dsi2/assets/cn-p08-figure1.png)
+![技术图，对应 PDF 8](/docs/rockchip-mipi-dsi2/assets/cn-p08-figure1.webp)
 
 <!-- Source CN PDF p.8, block 24 -->
 
@@ -151,7 +151,7 @@ MIPI DSI基于差分信号传输，可以降低引脚数量和硬件设计复杂
 
 <!-- Source CN PDF p.8, block 27 -->
 
-![技术图，对应 PDF 8](/assets/localized/figures/en/d61db0456e0da6b96483.png)
+![技术图，对应 PDF 8](/assets/localized/figures/en/d61db0456e0da6b96483.webp)
 
 <!-- Source CN PDF p.8, block 28 -->
 
@@ -371,7 +371,7 @@ rk3588s-evb4: dsi0->dphy->1080p_panel && dsi1->dphy->cmd_dsc_panel;
 
 <!-- Source CN PDF p.13, block 54 -->
 
-![技术图，对应 PDF 13](/docs/rockchip-mipi-dsi2/assets/cn-p13-figure1.png)
+![技术图，对应 PDF 13](/docs/rockchip-mipi-dsi2/assets/cn-p13-figure1.webp)
 
 <!-- Source CN PDF p.13, block 55 -->
 
@@ -391,7 +391,7 @@ rk3588s-evb4: dsi0->dphy->1080p_panel && dsi1->dphy->cmd_dsc_panel;
 
 <!-- Source CN PDF p.14, block 59 -->
 
-![技术图，对应 PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure1.png)
+![技术图，对应 PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure1.webp)
 
 <!-- Source CN PDF p.14, block 60 -->
 
@@ -399,7 +399,7 @@ rk3588s-evb4: dsi0->dphy->1080p_panel && dsi1->dphy->cmd_dsc_panel;
 
 <!-- Source CN PDF p.14, block 61 -->
 
-![技术图，对应 PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure2.png)
+![技术图，对应 PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure2.webp)
 
 <!-- Source CN PDF p.14, block 62 -->
 
@@ -432,7 +432,7 @@ ECC [7:0] = 0x01
 
 <!-- Source CN PDF p.15, block 68 -->
 
-![技术图，对应 PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure1.png)
+![技术图，对应 PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure1.webp)
 
 <!-- Source CN PDF p.15, block 69 -->
 
@@ -444,7 +444,7 @@ ECC [7:0] = 0x01
 
 <!-- Source CN PDF p.15, block 71 -->
 
-![技术图，对应 PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure2.png)
+![技术图，对应 PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure2.webp)
 
 <!-- Source CN PDF p.16, block 72 -->
 
@@ -452,7 +452,7 @@ ECC [7:0] = 0x01
 
 <!-- Source CN PDF p.16, block 73 -->
 
-![技术图，对应 PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure1.png)
+![技术图，对应 PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure1.webp)
 
 <!-- Source CN PDF p.16, block 74 -->
 
@@ -460,7 +460,7 @@ ECC [7:0] = 0x01
 
 <!-- Source CN PDF p.16, block 75 -->
 
-![技术图，对应 PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure2.png)
+![技术图，对应 PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure2.webp)
 
 <!-- Source CN PDF p.17, block 76 -->
 
@@ -468,7 +468,7 @@ ECC [7:0] = 0x01
 
 <!-- Source CN PDF p.17, block 77 -->
 
-![技术图，对应 PDF 17](/docs/rockchip-mipi-dsi2/assets/cn-p17-figure1.png)
+![技术图，对应 PDF 17](/docs/rockchip-mipi-dsi2/assets/cn-p17-figure1.webp)
 
 <!-- Source CN PDF p.17, block 78 -->
 
@@ -493,7 +493,7 @@ ECC [7:0] = 0x01
 
 <!-- Source CN PDF p.18, block 81 -->
 
-![技术图，对应 PDF 18](/docs/rockchip-mipi-dsi2/assets/cn-p18-figure1.png)
+![技术图，对应 PDF 18](/docs/rockchip-mipi-dsi2/assets/cn-p18-figure1.webp)
 
 <!-- Source CN PDF p.18, block 82 -->
 
@@ -505,7 +505,7 @@ MIPI DSI 驱动中会自动按如下公式根据不同的工作模式进行带�
 
 <!-- Source CN PDF p.19, block 84 -->
 
-![技术图，对应 PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure1.png)
+![技术图，对应 PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure1.webp)
 
 原图可编辑转录：
 
@@ -542,7 +542,7 @@ DSC 是 Display Stream Compression 缩写，如下是一个完整的 DSC 系统�
 
 <!-- Source CN PDF p.19, block 87 -->
 
-![技术图，对应 PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure2.png)
+![技术图，对应 PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure2.webp)
 
 <!-- Source CN PDF p.19, block 88 -->
 
@@ -554,7 +554,7 @@ DSC为加速编码过程，并减少经过压缩失真，DSC导入界面（slice
 
 <!-- Source CN PDF p.20, block 90 -->
 
-![技术图，对应 PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure1.png)
+![技术图，对应 PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure1.webp)
 
 <!-- Source CN PDF p.20, block 91 -->
 
@@ -577,7 +577,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.20, block 95 -->
 
-![技术图，对应 PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure2.png)
+![技术图，对应 PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure2.webp)
 
 <!-- Source CN PDF p.21, block 96 -->
 
@@ -589,7 +589,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.21, block 98 -->
 
-![技术图，对应 PDF 21](/assets/localized/figures/en/74d8e14f53ef9a7f31bf.png)
+![技术图，对应 PDF 21](/assets/localized/figures/en/74d8e14f53ef9a7f31bf.webp)
 
 原图可编辑转录：
 
@@ -604,7 +604,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.21, block 100 -->
 
-![技术图，对应 PDF 21](/docs/rockchip-mipi-dsi2/assets/cn-p21-figure2.png)
+![技术图，对应 PDF 21](/docs/rockchip-mipi-dsi2/assets/cn-p21-figure2.webp)
 
 <!-- Source CN PDF p.21, block 101 -->
 
@@ -636,7 +636,7 @@ PPS 一共有128 bytes 长度，如下表会描述一些 DSC 系统需要的重�
 
 <!-- Source CN PDF p.22, block 108 -->
 
-![技术图，对应 PDF 22](/docs/rockchip-mipi-dsi2/assets/cn-p22-figure1.png)
+![技术图，对应 PDF 22](/docs/rockchip-mipi-dsi2/assets/cn-p22-figure1.webp)
 
 原图可编辑转录：
 
@@ -736,7 +736,7 @@ PPS 示例：1600 × 2560，slice 40。以下转录原图完整可见的字段�
 
 <!-- Source CN PDF p.23, block 116 -->
 
-![技术图，对应 PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure1.png)
+![技术图，对应 PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure1.webp)
 
 原图可编辑转录：
 
@@ -759,7 +759,7 @@ PPS 示例：1600 × 2560，slice 40。以下转录原图完整可见的字段�
 
 <!-- Source CN PDF p.23, block 119 -->
 
-![技术图，对应 PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure2.png)
+![技术图，对应 PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure2.webp)
 
 <!-- Source CN PDF p.24, block 120 -->
 
@@ -767,7 +767,7 @@ PPS 示例：1600 × 2560，slice 40。以下转录原图完整可见的字段�
 
 <!-- Source CN PDF p.24, block 121 -->
 
-![技术图，对应 PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure1.png)
+![技术图，对应 PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure1.webp)
 
 <!-- Source CN PDF p.24, block 122 -->
 
@@ -775,7 +775,7 @@ PPS 示例：1600 × 2560，slice 40。以下转录原图完整可见的字段�
 
 <!-- Source CN PDF p.24, block 123 -->
 
-![技术图，对应 PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure2.png)
+![技术图，对应 PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure2.webp)
 
 <!-- Source CN PDF p.25, block 124 -->
 
@@ -783,7 +783,7 @@ PPS 示例：1600 × 2560，slice 40。以下转录原图完整可见的字段�
 
 <!-- Source CN PDF p.25, block 125 -->
 
-![技术图，对应 PDF 25](/docs/rockchip-mipi-dsi2/assets/cn-p25-figure1.png)
+![技术图，对应 PDF 25](/docs/rockchip-mipi-dsi2/assets/cn-p25-figure1.webp)
 
 <!-- Source CN PDF p.25, block 126 -->
 
@@ -918,7 +918,7 @@ Documentation/devicetree/bindings/graph.txt
 
 <!-- Source CN PDF p.27, block 150 -->
 
-![技术图，对应 PDF 27](/docs/rockchip-mipi-dsi2/assets/cn-p27-figure1.png)
+![技术图，对应 PDF 27](/docs/rockchip-mipi-dsi2/assets/cn-p27-figure1.webp)
 
 <!-- Source CN PDF p.27, block 151 -->
 
@@ -1018,7 +1018,7 @@ MODE1:
 
 <!-- Source CN PDF p.29, block 159 -->
 
-![技术图，对应 PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure1.png)
+![技术图，对应 PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure1.webp)
 
 <!-- Source CN PDF p.29, block 160 -->
 
@@ -1026,7 +1026,7 @@ MODE2:
 
 <!-- Source CN PDF p.29, block 161 -->
 
-![技术图，对应 PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure2.png)
+![技术图，对应 PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure2.webp)
 
 <!-- Source CN PDF p.29, block 162 -->
 
@@ -1103,7 +1103,7 @@ MODE2:
 
 <!-- Source CN PDF p.31, block 168 -->
 
-![技术图，对应 PDF 31](/docs/rockchip-mipi-dsi2/assets/cn-p31-figure1.png)
+![技术图，对应 PDF 31](/docs/rockchip-mipi-dsi2/assets/cn-p31-figure1.webp)
 
 <!-- Source CN PDF p.31, block 169 -->
 
@@ -1190,7 +1190,7 @@ MODE2:
 
 <!-- Source CN PDF p.33, block 175 -->
 
-![技术图，对应 PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure1.png)
+![技术图，对应 PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure1.webp)
 
 <!-- Source CN PDF p.33, block 176 -->
 
@@ -1198,7 +1198,7 @@ MODE2:
 
 <!-- Source CN PDF p.33, block 177 -->
 
-![技术图，对应 PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure2.png)
+![技术图，对应 PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure2.webp)
 
 <!-- Source CN PDF p.34, block 178 -->
 
@@ -1224,7 +1224,7 @@ dsi0_panel: panel@0 {
 
 <!-- Source CN PDF p.34, block 182 -->
 
-![技术图，对应 PDF 34](/docs/rockchip-mipi-dsi2/assets/cn-p34-figure1.png)
+![技术图，对应 PDF 34](/docs/rockchip-mipi-dsi2/assets/cn-p34-figure1.webp)
 
 <!-- Source CN PDF p.34, block 183 -->
 
@@ -1244,7 +1244,7 @@ dsi0_panel: panel@0 {
 
 <!-- Source CN PDF p.35, block 187 -->
 
-![技术图，对应 PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure1.png)
+![技术图，对应 PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure1.webp)
 
 <!-- Source CN PDF p.35, block 188 -->
 
@@ -1272,7 +1272,7 @@ MIPI DSI 可以实现动态帧率切换，比如 120fps `<->` 60fps 之间动态
 
 <!-- Source CN PDF p.35, block 194 -->
 
-![技术图，对应 PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure2.png)
+![技术图，对应 PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure2.webp)
 
 <!-- Source CN PDF p.36, block 195 -->
 
@@ -1284,7 +1284,7 @@ MIPI DSI 可以实现动态帧率切换，比如 120fps `<->` 60fps 之间动态
 
 <!-- Source CN PDF p.36, block 197 -->
 
-![技术图，对应 PDF 36](/docs/rockchip-mipi-dsi2/assets/cn-p36-figure1.png)
+![技术图，对应 PDF 36](/docs/rockchip-mipi-dsi2/assets/cn-p36-figure1.webp)
 
 <!-- Source CN PDF p.36, block 198 -->
 
@@ -1296,7 +1296,7 @@ MIPI DSI 可以实现动态帧率切换，比如 120fps `<->` 60fps 之间动态
 
 <!-- Source CN PDF p.36, block 200 -->
 
-![技术图，对应 PDF 36](/assets/localized/figures/en/de47cf16672255ec1806.png)
+![技术图，对应 PDF 36](/assets/localized/figures/en/de47cf16672255ec1806.webp)
 
 <!-- Source CN PDF p.37, block 201 -->
 
@@ -1308,7 +1308,7 @@ MIPI DSI 可以实现动态帧率切换，比如 120fps `<->` 60fps 之间动态
 
 <!-- Source CN PDF p.37, block 203 -->
 
-![技术图，对应 PDF 37](/assets/localized/figures/en/a01dafd21e7353037ab2.png)
+![技术图，对应 PDF 37](/assets/localized/figures/en/a01dafd21e7353037ab2.webp)
 
 <!-- Source CN PDF p.37, block 204 -->
 
@@ -1316,7 +1316,7 @@ MIPI DSI 可以实现动态帧率切换，比如 120fps `<->` 60fps 之间动态
 
 <!-- Source CN PDF p.37, block 205 -->
 
-![技术图，对应 PDF 37](/docs/rockchip-mipi-dsi2/assets/cn-p37-figure2.png)
+![技术图，对应 PDF 37](/docs/rockchip-mipi-dsi2/assets/cn-p37-figure2.webp)
 
 原图可编辑转录：
 
@@ -1337,7 +1337,7 @@ MIPI DSI 可以实现动态帧率切换，比如 120fps `<->` 60fps 之间动态
 
 <!-- Source CN PDF p.38, block 207 -->
 
-![技术图，对应 PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure1.png)
+![技术图，对应 PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure1.webp)
 
 <!-- Source CN PDF p.38, block 208 -->
 
@@ -1361,7 +1361,7 @@ DSI 数据通道可以驱动到如下三种模式：
 
 <!-- Source CN PDF p.38, block 213 -->
 
-![技术图，对应 PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure2.png)
+![技术图，对应 PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure2.webp)
 
 原图可编辑转录：
 
@@ -1381,7 +1381,7 @@ DSI 数据通道可以驱动到如下三种模式：
 
 <!-- Source CN PDF p.39, block 216 -->
 
-![技术图，对应 PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure1.png)
+![技术图，对应 PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure1.webp)
 
 <!-- Source CN PDF p.39, block 217 -->
 
@@ -1393,7 +1393,7 @@ DSI 数据通道可以驱动到如下三种模式：
 
 <!-- Source CN PDF p.39, block 219 -->
 
-![技术图，对应 PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure2.png)
+![技术图，对应 PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure2.webp)
 
 原图可编辑转录：
 
@@ -1419,7 +1419,7 @@ DSI 数据通道可以驱动到如下三种模式：
 
 <!-- Source CN PDF p.40, block 222 -->
 
-![技术图，对应 PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure1.png)
+![技术图，对应 PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure1.webp)
 
 <!-- Source CN PDF p.40, block 223 -->
 
@@ -1427,7 +1427,7 @@ DSI 数据通道可以驱动到如下三种模式：
 
 <!-- Source CN PDF p.40, block 224 -->
 
-![技术图，对应 PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure2.png)
+![技术图，对应 PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure2.webp)
 
 <!-- Source CN PDF p.41, block 225 -->
 
@@ -1435,7 +1435,7 @@ DSI 数据通道可以驱动到如下三种模式：
 
 <!-- Source CN PDF p.41, block 226 -->
 
-![技术图，对应 PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure1.png)
+![技术图，对应 PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure1.webp)
 
 <!-- Source CN PDF p.41, block 227 -->
 
@@ -1465,7 +1465,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.41, block 232 -->
 
-![技术图，对应 PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure2.png)
+![技术图，对应 PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure2.webp)
 
 <!-- Source CN PDF p.41, block 233 -->
 
@@ -1473,7 +1473,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.42, block 234 -->
 
-![技术图，对应 PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure1.png)
+![技术图，对应 PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure1.webp)
 
 <!-- Source CN PDF p.42, block 235 -->
 
@@ -1485,7 +1485,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.42, block 237 -->
 
-![技术图，对应 PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure2.png)
+![技术图，对应 PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure2.webp)
 
 原图可编辑转录：
 
@@ -1497,7 +1497,7 @@ BTA 步骤：MCU 从 LP-11 开始；请求序列 LP-11 → LP-10 → LP-00 → L
 
 <!-- Source CN PDF p.43, block 239 -->
 
-![技术图，对应 PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure1.png)
+![技术图，对应 PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure1.webp)
 
 <!-- Source CN PDF p.43, block 240 -->
 
@@ -1513,7 +1513,7 @@ BTA 步骤：MCU 从 LP-11 开始；请求序列 LP-11 → LP-10 → LP-00 → L
 
 <!-- Source CN PDF p.43, block 243 -->
 
-![技术图，对应 PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure2.png)
+![技术图，对应 PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure2.webp)
 
 <!-- Source CN PDF p.43, block 244 -->
 
@@ -1521,7 +1521,7 @@ Example:
 
 <!-- Source CN PDF p.43, block 245 -->
 
-![技术图，对应 PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure3.png)
+![技术图，对应 PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure3.webp)
 
 <!-- Source CN PDF p.44, block 246 -->
 
@@ -1533,7 +1533,7 @@ Example:
 
 <!-- Source CN PDF p.44, block 248 -->
 
-![技术图，对应 PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure1.png)
+![技术图，对应 PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure1.webp)
 
 <!-- Source CN PDF p.44, block 249 -->
 
@@ -1545,7 +1545,7 @@ Example:
 
 <!-- Source CN PDF p.44, block 251 -->
 
-![技术图，对应 PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure2.png)
+![技术图，对应 PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure2.webp)
 
 <!-- Source CN PDF p.45, block 252 -->
 
@@ -1553,7 +1553,7 @@ Example:
 
 <!-- Source CN PDF p.45, block 253 -->
 
-![技术图，对应 PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure1.png)
+![技术图，对应 PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure1.webp)
 
 <!-- Source CN PDF p.45, block 254 -->
 
@@ -1561,7 +1561,7 @@ Example:
 
 <!-- Source CN PDF p.45, block 255 -->
 
-![技术图，对应 PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure2.png)
+![技术图，对应 PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure2.webp)
 
 <!-- Source CN PDF p.46, block 256 -->
 
@@ -1573,7 +1573,7 @@ Example:
 
 <!-- Source CN PDF p.46, block 258 -->
 
-![技术图，对应 PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure1.png)
+![技术图，对应 PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure1.webp)
 
 <!-- Source CN PDF p.46, block 259 -->
 
@@ -1585,7 +1585,7 @@ Example:
 
 <!-- Source CN PDF p.46, block 261 -->
 
-![技术图，对应 PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure2.png)
+![技术图，对应 PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure2.webp)
 
 <!-- Source CN PDF p.46, block 262 -->
 
@@ -1597,7 +1597,7 @@ Example:
 
 <!-- Source CN PDF p.47, block 264 -->
 
-![技术图，对应 PDF 47](/docs/rockchip-mipi-dsi2/assets/cn-p47-figure1.png)
+![技术图，对应 PDF 47](/docs/rockchip-mipi-dsi2/assets/cn-p47-figure1.webp)
 
 原图可编辑转录：
 
@@ -1612,7 +1612,7 @@ MIPI 协议中目前定义的绝大部分数据类型如下：
 
 <!-- Source CN PDF p.48, block 266 -->
 
-![技术图，对应 PDF 48](/docs/rockchip-mipi-dsi2/assets/cn-p48-figure1.png)
+![技术图，对应 PDF 48](/docs/rockchip-mipi-dsi2/assets/cn-p48-figure1.webp)
 
 原图可编辑转录：
 
@@ -1658,7 +1658,7 @@ MIPI 协议中目前定义的绝大部分数据类型如下：
 
 <!-- Source CN PDF p.49, block 269 -->
 
-![技术图，对应 PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure1.png)
+![技术图，对应 PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure1.webp)
 
 <!-- Source CN PDF p.49, block 270 -->
 
@@ -1666,7 +1666,7 @@ MIPI 协议中目前定义的绝大部分数据类型如下：
 
 <!-- Source CN PDF p.49, block 271 -->
 
-![技术图，对应 PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure2.png)
+![技术图，对应 PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure2.webp)
 
 <!-- Source CN PDF p.50, block 272 -->
 
@@ -1674,7 +1674,7 @@ MIPI 协议中目前定义的绝大部分数据类型如下：
 
 <!-- Source CN PDF p.50, block 273 -->
 
-![技术图，对应 PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure1.png)
+![技术图，对应 PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure1.webp)
 
 <!-- Source CN PDF p.50, block 274 -->
 
@@ -1682,7 +1682,7 @@ MIPI 协议中目前定义的绝大部分数据类型如下：
 
 <!-- Source CN PDF p.50, block 275 -->
 
-![技术图，对应 PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure2.png)
+![技术图，对应 PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure2.webp)
 
 <!-- Source CN PDF p.51, block 276 -->
 
@@ -1690,7 +1690,7 @@ MIPI 协议中目前定义的绝大部分数据类型如下：
 
 <!-- Source CN PDF p.51, block 277 -->
 
-![技术图，对应 PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure1.png)
+![技术图，对应 PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure1.webp)
 
 <!-- Source CN PDF p.51, block 278 -->
 
@@ -1698,7 +1698,7 @@ MIPI 协议中目前定义的绝大部分数据类型如下：
 
 <!-- Source CN PDF p.51, block 279 -->
 
-![技术图，对应 PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure2.png)
+![技术图，对应 PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure2.webp)
 
 <!-- Source CN PDF p.52, block 280 -->
 
@@ -1961,7 +1961,7 @@ kernel
 
 <!-- Source CN PDF p.56, block 312 -->
 
-![技术图，对应 PDF 56](/docs/rockchip-mipi-dsi2/assets/cn-p56-figure1.png)
+![技术图，对应 PDF 56](/docs/rockchip-mipi-dsi2/assets/cn-p56-figure1.webp)
 
 <!-- Source CN PDF p.57, block 313 -->
 
@@ -1969,7 +1969,7 @@ kernel
 
 <!-- Source CN PDF p.57, block 314 -->
 
-![技术图，对应 PDF 57](/docs/rockchip-mipi-dsi2/assets/cn-p57-figure1.png)
+![技术图，对应 PDF 57](/docs/rockchip-mipi-dsi2/assets/cn-p57-figure1.webp)
 
 <!-- Source CN PDF p.57, block 315 -->
 
@@ -2065,7 +2065,7 @@ MIPI DSI 有专⻔的 PIN 可以复用成 te。
 
 <!-- Source CN PDF p.59, block 329 -->
 
-![技术图，对应 PDF 59](/docs/rockchip-mipi-dsi2/assets/cn-p59-figure1.png)
+![技术图，对应 PDF 59](/docs/rockchip-mipi-dsi2/assets/cn-p59-figure1.webp)
 
 <!-- Source CN PDF p.59, block 330 -->
 
@@ -2965,7 +2965,7 @@ level 参考如下：
 
 <!-- Source CN PDF p.73, block 433 -->
 
-![技术图，对应 PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure1.png)
+![技术图，对应 PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure1.webp)
 
 原图可编辑转录：
 
@@ -2986,7 +2986,7 @@ level 参考如下：
 
 <!-- Source CN PDF p.73, block 434 -->
 
-![技术图，对应 PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure2.png)
+![技术图，对应 PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure2.webp)
 
 原图可编辑转录：
 
@@ -3039,11 +3039,11 @@ level: 0~7
 
 <!-- Source CN PDF p.73, block 438 -->
 
-![技术图，对应 PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure3.png)
+![技术图，对应 PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure3.webp)
 
 <!-- Source CN PDF p.74, block 439 -->
 
-![技术图，对应 PDF 74](/docs/rockchip-mipi-dsi2/assets/cn-p74-figure1.png)
+![技术图，对应 PDF 74](/docs/rockchip-mipi-dsi2/assets/cn-p74-figure1.webp)
 
 <!-- Source CN PDF p.74, block 440 -->
 

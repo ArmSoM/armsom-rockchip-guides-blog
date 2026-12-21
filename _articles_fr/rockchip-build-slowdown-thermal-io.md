@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 La pression de la mémoire, l'échange et les files d'attente de stockage peuvent également étendre la même tâche. Les mesures doivent être enregistrées au fil du temps, permettant de mapper les changements de vitesse à la température, à la fréquence ou au temps d'attente.
@@ -41,7 +41,7 @@ cat /sys/class/thermal/thermal_zone*/temp
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Interface de contrôle de température du noyau Linux](https://docs.kernel.org/driver-api/thermal/sysfs-api.html)

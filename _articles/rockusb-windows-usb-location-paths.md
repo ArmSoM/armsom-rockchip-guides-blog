@@ -14,8 +14,8 @@ tags:
 - RockUSB
 - Windows
 - USB
-image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png
-social_image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png
+image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.webp
+social_image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.webp
 social_image_alt: Two fixture ports on one host tree, with illustrative paths ending in USB(1) and USB(2).
 ---
 
@@ -27,7 +27,7 @@ Two boards in the same download mode can bind to the same driver and appear with
 
 With all writes stopped, move that board from port A to port B and collect the properties again. The USB(1) and USB(2) endings in the diagram are illustrative. Save the full paths on your host. Now put the second board on A and match the two present instances to the mapped ports.
 
-![Two fixture ports on one host tree, with illustrative paths ending in USB(1) and USB(2).](/assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png)
+![Two fixture ports on one host tree, with illustrative paths ending in USB(1) and USB(2).](/assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.webp)
 
 *Two fixture ports on one host tree, with illustrative paths ending in USB(1) and USB(2).*
 

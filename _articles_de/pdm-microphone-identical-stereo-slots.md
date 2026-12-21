@@ -14,8 +14,8 @@ tags:
 - PDM
 - P2 Pro
 - SDI
-image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png
-social_image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png
+image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.webp
+social_image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.webp
 social_image_alt: Die Mikrofone treiben DATA abwechselnd. Z bedeutet hochohmig.
 ---
 
@@ -42,7 +42,7 @@ print("L == R", sum(a == b for a, b in active), "/", len(active))
 
 Bei gemeinsamer DATA-Leitung nutzen beide Mikrofone entgegengesetzte L/R-Einstellungen und treiben die Leitung abwechselnd. Fehlt ein Mikrofon oder eine Lötverbindung, kann die hochohmige Leitung den letzten Pegel halten. Der Empfänger liest dasselbe Bit erneut.
 
-![Die Mikrofone treiben DATA abwechselnd. Z bedeutet hochohmig.](/assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png)
+![Die Mikrofone treiben DATA abwechselnd. Z bedeutet hochohmig.](/assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.webp)
 
 *Die Mikrofone treiben DATA abwechselnd. Z bedeutet hochohmig.*
 

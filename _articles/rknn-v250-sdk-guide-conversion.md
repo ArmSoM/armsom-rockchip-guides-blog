@@ -73,7 +73,7 @@ Sources and proofreading: Chinese follows Chinese V2.5.0 (182 pages); English, R
 
 RKNN-Toolkit2 provides rich functionality, including model conversion, performance analysis, deployment and debugging, etc. This section focuses on the model conversion function of RKNN- Toolkit2. Model conversion is one of the core functions of RKNN-Toolkit2. It allows users to convert deep learning models from various frameworks into RKNN format to run on RKNPU. The overall workflow is: model preparation → configuration of conversion parameters → loading and building the model → exporting the RKNN model → verifying the conversion result. Users can refer to the following model conversion flow chart to understand how to perform model conversion.
 
-![Figure 2-1 The flow chart of model conversion ](/assets/images/rknn-v250/sdk-guide/en/p029-figure-01.png)
+![Figure 2-1 The flow chart of model conversion ](/assets/images/rknn-v250/sdk-guide/en/p029-figure-01.webp)
 
 Figure 2-1 The flow chart of model conversion
 

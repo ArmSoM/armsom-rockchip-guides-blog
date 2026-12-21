@@ -95,7 +95,7 @@ Currently, there are four data layout formats of RKNN: NHWC , NCHW , NC1HWC2 , a
 
 The NHWC and NCHW data layouts are common data layouts in deep learning, and no additional explanation is given in this section. This section focuses on the storage and conversion of the NC1HWC2 data format dedicated to RKNPU hardware.
 
-![Figure 3-1 RKNPU NC1HWC2 data layout and storage ](/assets/images/rknn-v250/sdk-guide/en/p064-figure-01.png)
+![Figure 3-1 RKNPU NC1HWC2 data layout and storage ](/assets/images/rknn-v250/sdk-guide/en/p064-figure-01.webp)
 
 Figure 3-1 RKNPU NC1HWC2 data layout and storage
 
@@ -112,19 +112,19 @@ Next, the process of converting the NC1HWC2 data layout into NCHW and NHWC data 
 
 Taking the feature (1, 13, 2, 2) on RK3568 as an example, for the conversion of the data in the memory layout, according to the alignment requirements above, the NC1HWC2 corresponding to feature (1, 13, 2, 2) is (1, 2, 2, 2, 8). The storage of NC1HWC2 is shown in the figure below, where the red parts are invalid data added for alignment.
 
-![Figure 3-2 NC1HWC2 data layout expansion ](/assets/images/rknn-v250/sdk-guide/en/p065-figure-01.png)
+![Figure 3-2 NC1HWC2 data layout expansion ](/assets/images/rknn-v250/sdk-guide/en/p065-figure-01.webp)
 
 Figure 3-2 NC1HWC2 data layout expansion
 
 Remove the invalid data and convert it into NCHW , that is, (1, 13, 2, 2) data, which is arranged in memory as follows:
 
-![Figure 3-3 NCHW data layout ](/assets/images/rknn-v250/sdk-guide/en/p066-figure-01.png)
+![Figure 3-3 NCHW data layout ](/assets/images/rknn-v250/sdk-guide/en/p066-figure-01.webp)
 
 Figure 3-3 NCHW data layout
 
 Remove the invalid data and convert it into NHWC , that is, (1, 2, 2, 13) data, which is arranged in memory as follows:
 
-![Figure 3-4 NHWC data layout ](/assets/images/rknn-v250/sdk-guide/en/p067-figure-01.png)
+![Figure 3-4 NHWC data layout ](/assets/images/rknn-v250/sdk-guide/en/p067-figure-01.webp)
 
 Figure 3-4 NHWC data layout
 

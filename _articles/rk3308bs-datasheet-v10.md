@@ -10,10 +10,10 @@ author: "ArmSoM"
 category: "production"
 products: ["P2pro"]
 tags: ["RK3308B-S", "RK3308", "P2pro", "Audio", "IoT", "ArmSoM"]
-image: "/assets/rk3308bs/block-diagram.png"
+image: "/assets/rk3308bs/block-diagram.webp"
 ---
 
-![Original illustration — RK3308B-S](/assets/rk3308bs/block-diagram.png)
+![Original illustration — RK3308B-S](/assets/rk3308bs/block-diagram.webp)
 
 Download the original **RK3308B-S Datasheet V1.0, 2021-10-10, 72 pages**, with this engineering guide to architecture, audio, packaging, electrical limits and thermal data. This is not a line-by-line translation; complete ball maps, pin multiplexing and electrical tables remain in the PDF.
 
@@ -55,9 +55,9 @@ Controllers, internal links and board ports are different levels. Do not multipl
 
 ## Original package illustrations
 
-![RK3308B-S marking, original page 17](/assets/rk3308bs/marking.png)
+![RK3308B-S marking, original page 17](/assets/rk3308bs/marking.webp)
 
-![RK3308B-S top, side and bottom package views, original page 18](/assets/rk3308bs/package.png)
+![RK3308B-S top, side and bottom package views, original page 18](/assets/rk3308bs/package.webp)
 
 The manual specifies TFBGA355. Use official dimensions and tolerances for PCB footprints rather than measuring web images. Adjacent H-S package drawings must not be substituted.
 

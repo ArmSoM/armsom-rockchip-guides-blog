@@ -962,7 +962,7 @@ Beim Neustart werden GRF-Register möglicherweise nicht zurückgesetzt (second g
 
 <!-- en PDF p.19 -->
 
-![Originalabbildung aus englischem PDF — p.19](/docs/rockchip-linux-pwm/assets/en-p019-figure-01.png)
+![Originalabbildung aus englischem PDF — p.19](/docs/rockchip-linux-pwm/assets/en-p019-figure-01.webp)
 
 Lesbare Pin- und Netzbezeichnungen im Schaltplan (leer: kein Netzlabel im Bild):
 

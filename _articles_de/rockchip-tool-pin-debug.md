@@ -25,17 +25,17 @@ Das Handbuch nennt RK3588, RK3566, RK3568, RV1126, RV1109, RV1106, RV1103 und RK
 Vor jedem Vorgang den SoC wählen. Die Pin-Seite zeigt Multiplexfunktionen nach Pin/GPIO: Function-Suche, Rechtsklick zum Ausgeben des Einstellbefehls, Doppelklick bei verbundenem Gerät zum direkten Anwenden. Pin- und IO-Nummern sind sortierbar. IOmux gruppiert die steuerbaren Signale nach Modul.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f01.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f01.png" alt="Chip auswählen und Projekt öffnen" width="551" height="242" style="width:100%;max-width:551px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f01.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f01.webp" alt="Chip auswählen und Projekt öffnen" width="551" height="242" style="width:100%;max-width:551px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 1: Chip auswählen und Projekt öffnen</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f02.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f02.png" alt="Pins und alternative Funktionen in der Pin-Ansicht" width="1026" height="380" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f02.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f02.webp" alt="Pins und alternative Funktionen in der Pin-Ansicht" width="1026" height="380" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 2: Pins und alternative Funktionen in der Pin-Ansicht</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f01.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f01.png" alt="IOmux nach Funktionsmodulen anzeigen" width="1026" height="425" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f01.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f01.webp" alt="IOmux nach Funktionsmodulen anzeigen" width="1026" height="425" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 3: IOmux nach Funktionsmodulen anzeigen</strong></figcaption>
 </figure>
 
@@ -44,7 +44,7 @@ Vor jedem Vorgang den SoC wählen. Die Pin-Seite zeigt Multiplexfunktionen nach 
 Die Kommunikation erfolgt über ADB. Projekt öffnen, ADB am Gerät aktivieren, den Rechner verbinden und das Verbindungssymbol anklicken.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f02.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f02.png" alt="Gerät verbinden" width="738" height="152" style="width:100%;max-width:738px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f02.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f02.webp" alt="Gerät verbinden" width="738" height="152" style="width:100%;max-width:738px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 4: Gerät verbinden</strong></figcaption>
 </figure>
 
@@ -53,17 +53,17 @@ Die Kommunikation erfolgt über ADB. Projekt öffnen, ADB am Gerät aktivieren, 
 Alle IOMUX-Register lesen, um Pin und IOmux zu aktualisieren. Offline-Definitionen ersetzen keine tatsächlichen Gerätewerte.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f03.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f03.png" alt="IOMUX vom Gerät lesen" width="879" height="149" style="width:100%;max-width:879px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f03.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f03.webp" alt="IOMUX vom Gerät lesen" width="879" height="149" style="width:100%;max-width:879px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 5: IOMUX vom Gerät lesen</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f01.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f01.png" alt="Aktuelle Funktionen in der IOmux-Ansicht" width="1026" height="606" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f01.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f01.webp" alt="Aktuelle Funktionen in der IOmux-Ansicht" width="1026" height="606" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 6: Aktuelle Funktionen in der IOmux-Ansicht</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f02.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f02.png" alt="Aktivierte Funktionen in der Pin-Ansicht hervorgehoben" width="1026" height="516" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f02.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f02.webp" alt="Aktivierte Funktionen in der Pin-Ansicht hervorgehoben" width="1026" height="516" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 7: Aktivierte Funktionen in der Pin-Ansicht hervorgehoben</strong></figcaption>
 </figure>
 
@@ -72,7 +72,7 @@ Alle IOMUX-Register lesen, um Pin und IOmux zu aktualisieren. Offline-Definition
 Aktivieren eines Funktions-IO in IOmux wählt diese Funktion; Deaktivieren wählt GPIO. Bei Konflikten lässt sich die Änderung abbrechen oder bestätigen.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f01.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f01.png" alt="Hinweis auf einen Funktionskonflikt" width="554" height="249" style="width:100%;max-width:554px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f01.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f01.webp" alt="Hinweis auf einen Funktionskonflikt" width="554" height="249" style="width:100%;max-width:554px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 8: Hinweis auf einen Funktionskonflikt</strong></figcaption>
 </figure>
 
@@ -81,12 +81,12 @@ Aktivieren eines Funktions-IO in IOmux wählt diese Funktion; Deaktivieren wähl
 Einen aktivierten Funktions-IO markieren und per Rechtsklick Pull-Einstellung und Treiberstärke lesen oder ändern. Die Vorlage zeigt EMMC_CLKOUT; vor Änderungen die Nutzung durch den Speichercontroller prüfen.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f02.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f02.png" alt="Pull-Widerstand und Treiberstärke von EMMC_CLKOUT anzeigen" width="897" height="276" style="width:100%;max-width:897px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f02.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f02.webp" alt="Pull-Widerstand und Treiberstärke von EMMC_CLKOUT anzeigen" width="897" height="276" style="width:100%;max-width:897px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 9: Pull-Widerstand und Treiberstärke von EMMC_CLKOUT anzeigen</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f03.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f03.png" alt="Eigenschaften von EMMC_CLKOUT einstellen" width="557" height="271" style="width:100%;max-width:557px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f03.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f03.webp" alt="Eigenschaften von EMMC_CLKOUT einstellen" width="557" height="271" style="width:100%;max-width:557px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 10: Eigenschaften von EMMC_CLKOUT einstellen</strong></figcaption>
 </figure>
 
@@ -95,12 +95,12 @@ Einen aktivierten Funktions-IO markieren und per Rechtsklick Pull-Einstellung un
 Das Beispiel verwendet GPIO1C3. Das GPIO-Häkchen zeigt den GPIO-Modus; Richtung stammt aus GPIO `ddr`, Ausgangspegel aus `dr`, IO-Spannung aus PMU `vsel`, Portpegel aus `ext_port`. `ddr` ist hier ein Richtungsregister, kein DDR-Speicher.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f01.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f01.png" alt="GPIO-Zustand und Signalpegel" width="1026" height="315" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f01.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f01.webp" alt="GPIO-Zustand und Signalpegel" width="1026" height="315" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 11: GPIO-Zustand und Signalpegel</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f02.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f02.png" alt="Eigenschaften von GPIO1C3 einstellen" width="533" height="401" style="width:100%;max-width:533px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f02.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f02.webp" alt="Eigenschaften von GPIO1C3 einstellen" width="533" height="401" style="width:100%;max-width:533px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 12: Eigenschaften von GPIO1C3 einstellen</strong></figcaption>
 </figure>
 
@@ -109,12 +109,12 @@ Das Beispiel verwendet GPIO1C3. Das GPIO-Häkchen zeigt den GPIO-Modus; Richtung
 Das Werkzeug liest den regulator-summary-Knoten per `cat` und wertet alle Domains aus. Das Handbuch nennt keinen vollständigen Knotenpfad.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f03.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f03.png" alt="Regulator-Informationen auslesen" width="1026" height="292" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f03.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f03.webp" alt="Regulator-Informationen auslesen" width="1026" height="292" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 13: Regulator-Informationen auslesen</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f01.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f01.png" alt="Regulator- und Versorgungsdomäneninformationen" width="1026" height="413" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f01.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f01.webp" alt="Regulator- und Versorgungsdomäneninformationen" width="1026" height="413" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 14: Regulator- und Versorgungsdomäneninformationen</strong></figcaption>
 </figure>
 
@@ -123,12 +123,12 @@ Das Werkzeug liest den regulator-summary-Knoten per `cat` und wertet alle Domain
 Das Spannungswahlregister wird als Domain-Liste dargestellt. Abschnitt 1.8 schreibt `vesl`, Abschnitt 1.6 `vsel`; diese Abweichung bleibt dokumentiert. Ein Auswahlwert ist keine gemessene Spannung.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f02.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f02.png" alt="Spannungsdomänen-Auswahl auslesen" width="566" height="160" style="width:100%;max-width:566px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f02.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f02.webp" alt="Spannungsdomänen-Auswahl auslesen" width="566" height="160" style="width:100%;max-width:566px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 15: Spannungsdomänen-Auswahl auslesen</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f03.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f03.png" alt="Vsel-Werte der Versorgungsdomänen" width="252" height="340" style="width:100%;max-width:252px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f03.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f03.webp" alt="Vsel-Werte der Versorgungsdomänen" width="252" height="340" style="width:100%;max-width:252px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 16: Vsel-Werte der Versorgungsdomänen</strong></figcaption>
 </figure>
 
@@ -137,12 +137,12 @@ Das Spannungswahlregister wird als Domain-Liste dargestellt. Abschnitt 1.8 schre
 Ausgewählte IOs je Modul ausgeben, um bei mehreren Modi die tatsächlich aktive Gruppe zu bestimmen.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f04.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f04.png" alt="IOmux-Konfiguration prüfen" width="635" height="136" style="width:100%;max-width:635px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f04.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f04.webp" alt="IOmux-Konfiguration prüfen" width="635" height="136" style="width:100%;max-width:635px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 17: IOmux-Konfiguration prüfen</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f01.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f01.png" alt="Prüfergebnisse der IOmux-Modi nach Modul" width="1026" height="503" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f01.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f01.webp" alt="Prüfergebnisse der IOmux-Modi nach Modul" width="1026" height="503" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 18: Prüfergebnisse der IOmux-Modi nach Modul</strong></figcaption>
 </figure>
 
@@ -151,7 +151,7 @@ Ausgewählte IOs je Modul ausgeben, um bei mehreren Modi die tatsächlich aktive
 Nach dem Öffnen eines Projekts die GPIO-Konfiguration als Excel-Tabelle exportieren. Den SoC festhalten und statische Definitionen von gelesenen Gerätewerten unterscheiden.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f02.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f02.png" alt="Exportierte GPIO-Konfigurationstabelle" width="1026" height="571" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f02.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f02.webp" alt="Exportierte GPIO-Konfigurationstabelle" width="1026" height="571" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 19: Exportierte GPIO-Konfigurationstabelle</strong></figcaption>
 </figure>
 
@@ -160,12 +160,12 @@ Nach dem Öffnen eines Projekts die GPIO-Konfiguration als Excel-Tabelle exporti
 Bei geöffnetem Projekt lassen sich IOMUX-, Pull-, Treiberstärke- und Schmitt-Trigger-Befehle ohne Gerät nachschlagen. `help` zeigt die Syntax; die Vorlage demonstriert `gpio0a0`. Erzeugte Befehle bestätigen keine Eignung für die Trägerbeschaltung.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f01.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f01.png" alt="GPIO-Befehlshilfe ohne Geräteverbindung" width="1026" height="243" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f01.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f01.webp" alt="GPIO-Befehlshilfe ohne Geräteverbindung" width="1026" height="243" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 20: GPIO-Befehlshilfe ohne Geräteverbindung</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f02.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f02.png" alt="Registerbefehle für einen GPIO nachschlagen" width="1026" height="211" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f02.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f02.webp" alt="Registerbefehle für einen GPIO nachschlagen" width="1026" height="211" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 21: Registerbefehle für einen GPIO nachschlagen</strong></figcaption>
 </figure>
 

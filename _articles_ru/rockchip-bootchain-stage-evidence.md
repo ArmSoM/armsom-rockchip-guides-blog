@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Когда плата Rockchip останавливается на экране логотипа после смены изображения, сначала сохраните полную запись последовательного порта при включении питания и отметьте последнюю идентифицируемую информацию. Это эффективнее, чем менять загрузчик, когда вы видите статичное фото.
@@ -33,7 +33,7 @@ image: /assets/rk3576/cm5.png
 
 ## Документация платы и источники
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-cm5) · [CM5 · Страница продукта](https://www.armsom.org/cm5)
 - [Загрузочная прошивка и инструменты Rockchip](https://github.com/rockchip-linux/rkbin)

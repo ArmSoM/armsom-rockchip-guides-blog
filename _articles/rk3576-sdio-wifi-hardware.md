@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p82.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p82.webp"
 ---
 
 
@@ -48,11 +48,11 @@ Match module VDDIO, 32.768kHz clock voltage and UART/PCM direction. Keep the mod
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 SD cards and SDIO Wi-Fi: voltage switching, power and RF layout · 2-57](/assets/rk3576-hardware-series-2/rk3576-en-p82.png)](/assets/rk3576-hardware-series-2/rk3576-en-p82.png)
+[![RK3576 SD cards and SDIO Wi-Fi: voltage switching, power and RF layout · 2-57](/assets/rk3576-hardware-series-2/rk3576-en-p82.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p82.webp)
 
 English original · PDF 82 · 2-57
 
-[![RK3576 SD cards and SDIO Wi-Fi: voltage switching, power and RF layout · 3-145](/assets/rk3576-hardware-series-2/rk3576-en-p250.png)](/assets/rk3576-hardware-series-2/rk3576-en-p250.png)
+[![RK3576 SD cards and SDIO Wi-Fi: voltage switching, power and RF layout · 3-145](/assets/rk3576-hardware-series-2/rk3576-en-p250.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p250.webp)
 
 English original · PDF 250 · 3-145
 

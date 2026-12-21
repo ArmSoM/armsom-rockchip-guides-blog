@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/f9cb32cffa6eda5d5014.png"
+image: "/assets/localized/figures/en/f9cb32cffa6eda5d5014.webp"
 ---
 
 # RK3506: Thermik, ESD und Fertigungsprüfung
@@ -45,27 +45,27 @@ Nur für die Quellenbedingungen: MSL3, Gehäusedicke ≤1.4mm. Angegeben sind Mi
 
 Für diese Auswahl liegen nur chinesische Originale vor. Alle vier Sprachen verwenden dieselben Quellenbilder mit Abbildungskontext; Bildbeschriftungen wurden nicht übersetzt. Der Text ist editierbar. Seitenzahlen bezeichnen physische PDF-Seiten.
 
-[![RK3506: Thermik, ESD und Fertigungsprüfung · PDF 91](/assets/localized/figures/en/f9cb32cffa6eda5d5014.png)](/assets/localized/figures/en/f9cb32cffa6eda5d5014.png)
+[![RK3506: Thermik, ESD und Fertigungsprüfung · PDF 91](/assets/localized/figures/en/f9cb32cffa6eda5d5014.webp)](/assets/localized/figures/en/f9cb32cffa6eda5d5014.webp)
 
 PDF 91
 
-[![RK3506: Thermik, ESD und Fertigungsprüfung · PDF 95](/assets/localized/figures/en/4fdc1df707e8c66ab30f.png)](/assets/localized/figures/en/4fdc1df707e8c66ab30f.png)
+[![RK3506: Thermik, ESD und Fertigungsprüfung · PDF 95](/assets/localized/figures/en/4fdc1df707e8c66ab30f.webp)](/assets/localized/figures/en/4fdc1df707e8c66ab30f.webp)
 
 PDF 95
 
-[![RK3506: Thermik, ESD und Fertigungsprüfung · PDF 135](/assets/localized/figures/en/32bcc0952615d0f8dc3b.png)](/assets/localized/figures/en/32bcc0952615d0f8dc3b.png)
+[![RK3506: Thermik, ESD und Fertigungsprüfung · PDF 135](/assets/localized/figures/en/32bcc0952615d0f8dc3b.webp)](/assets/localized/figures/en/32bcc0952615d0f8dc3b.webp)
 
 PDF 135
 
-[![RK3506: Thermik, ESD und Fertigungsprüfung · PDF 143](/assets/localized/figures/en/92caea8d636655afc35f.png)](/assets/localized/figures/en/92caea8d636655afc35f.png)
+[![RK3506: Thermik, ESD und Fertigungsprüfung · PDF 143](/assets/localized/figures/en/92caea8d636655afc35f.webp)](/assets/localized/figures/en/92caea8d636655afc35f.webp)
 
 PDF 143
 
-[![RK3506: Thermik, ESD und Fertigungsprüfung · PDF 145](/assets/localized/figures/en/afc977d9f13f0b903195.png)](/assets/localized/figures/en/afc977d9f13f0b903195.png)
+[![RK3506: Thermik, ESD und Fertigungsprüfung · PDF 145](/assets/localized/figures/en/afc977d9f13f0b903195.webp)](/assets/localized/figures/en/afc977d9f13f0b903195.webp)
 
 PDF 145
 
-[![RK3506: Thermik, ESD und Fertigungsprüfung · PDF 146](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.png)](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.png)
+[![RK3506: Thermik, ESD und Fertigungsprüfung · PDF 146](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.webp)](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.webp)
 
 PDF 146
 

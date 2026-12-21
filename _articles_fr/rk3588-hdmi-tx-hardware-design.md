@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p138.png
+image: /assets/rk3588-hardware-series/rk3588-en-p138.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ REXT est de 8,2 k. DDC nécessite une traduction 5V; la référence TX CEC utili
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3588 HDMI TX: FRL, TMDS et circuits de compatibilité · 2-139](/assets/rk3588-hardware-series/rk3588-en-p138.png)](/assets/rk3588-hardware-series/rk3588-en-p138.png)
+[![RK3588 HDMI TX: FRL, TMDS et circuits de compatibilité · 2-139](/assets/rk3588-hardware-series/rk3588-en-p138.webp)](/assets/rk3588-hardware-series/rk3588-en-p138.webp)
 
 Original anglais · PDF 138 · 2-139
 
-[![RK3588 HDMI TX: FRL, TMDS et circuits de compatibilité · 2-150](/assets/rk3588-hardware-series/rk3588-en-p144.png)](/assets/rk3588-hardware-series/rk3588-en-p144.png)
+[![RK3588 HDMI TX: FRL, TMDS et circuits de compatibilité · 2-150](/assets/rk3588-hardware-series/rk3588-en-p144.webp)](/assets/rk3588-hardware-series/rk3588-en-p144.webp)
 
 Original anglais · PDF 144 · 2-150
 

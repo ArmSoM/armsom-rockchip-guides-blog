@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "media"
 products: ["Sige3"]
 tags: ["RK3568", "H.265", "GStreamer", "MPP"]
-image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.png"
-social_image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.png"
+image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp"
+social_image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp"
 social_image_alt: "Schéma fonctionnel Rockchip du RK3568 et de ses unités vidéo"
 ---
 
 **Rockchip spécifie un encodage matériel H.265 à 1920 × 1080 et 60 images par seconde sur le RK3568.** La mention 4K60 de la même page concerne le décodage. Pour un enregistreur, la capture, l’encodeur et le stockage doivent tenir la cadence ensemble. Voici comment vérifier votre configuration à partir de la spécification du constructeur. [Spécifications Rockchip du RK3568](https://www.rock-chips.com/a/en/products/RK35_Series/2021/0113/1276.html)
 
-![Schéma fonctionnel Rockchip du RK3568 et de ses unités vidéo](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)
+![Schéma fonctionnel Rockchip du RK3568 et de ses unités vidéo](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)
 
 ## Compter les images encodées
 

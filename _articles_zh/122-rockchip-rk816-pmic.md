@@ -66,17 +66,17 @@ PWM 模式:纹波瞬态响应好,效率低;PFM 模式:效率高,但是负载能�
 
 ### 1.3 芯片引脚功能
 
-![中文 PDF 原图 · p5](/docs/rockchip-rk816-pmic/assets/cn-p005-figure-01.png)
+![中文 PDF 原图 · p5](/docs/rockchip-rk816-pmic/assets/cn-p005-figure-01.webp)
 
 *中文 PDF 原图 · p5*
 
 下面描述中,SLEEP 和 INT 引脚需要重点关注:
 
-![中文 PDF 原图 · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-01.png)
+![中文 PDF 原图 · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-01.webp)
 
 *中文 PDF 原图 · p6*
 
-![中文 PDF 原图 · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-02.png)
+![中文 PDF 原图 · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-02.webp)
 
 *中文 PDF 原图 · p6*
 
@@ -206,7 +206,7 @@ DCDC 和 LDO 的运行时电压调节范围
 
 2. 上电时序每款 SOC 平台对各路电源上电时序要求可能不一样,目前上电时序有如下情况,具体请参考最新的datasheet:
 
-![中文 PDF 原图 · p8](/docs/rockchip-rk816-pmic/assets/cn-p008-figure-01.png)
+![中文 PDF 原图 · p8](/docs/rockchip-rk816-pmic/assets/cn-p008-figure-01.webp)
 
 *中文 PDF 原图 · p8*
 
@@ -669,7 +669,7 @@ regulator_put(rdev_logic);                              // 释放vdd_logic
 
 所以目前常用的debug 方式就是直接查看 rk816 的寄存器,通过如下节点:/sys/rk816/rk816_test读寄存器:echo r [addr] > /sys/rk816/rk816_test写寄存器:echo w [addr] [value] > /sys/rk816/rk816_test范例:echo r 0x2f > /sys/rk816/rk816_test // 读取0x2f寄存器的值,为0x9b
 
-![中文 PDF 原图 · p16](/docs/rockchip-rk816-pmic/assets/cn-p016-figure-01.png)
+![中文 PDF 原图 · p16](/docs/rockchip-rk816-pmic/assets/cn-p016-figure-01.webp)
 
 *中文 PDF 原图 · p16*
 
@@ -677,7 +677,7 @@ echo w 0x2f 0x9c > /sys/rk816/rk816_test // 设置0x2f寄存器的值为0x9c一�
 
 
 
-![中文 PDF 原图 · p17](/docs/rockchip-rk816-pmic/assets/cn-p017-figure-01.png)
+![中文 PDF 原图 · p17](/docs/rockchip-rk816-pmic/assets/cn-p017-figure-01.webp)
 
 *中文 PDF 原图 · p17*
 

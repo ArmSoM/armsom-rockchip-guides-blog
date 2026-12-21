@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 難しいのは、ネットワークが切断された後に履歴曲線を復元する方法です。まず各サンプリング レコードの一意の識別子を決定し、次にローカル キューとサーバー側の確認を設計して、重複ポイントやセグメントの欠落を回避します。
@@ -33,7 +33,7 @@ image: /assets/rk3506/forge1.jpg
 
 ## ボードの技術資料
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-forge1) · [Forge1 · 製品ページ](https://www.armsom.org/product-page/forge1)
 - [Orange Pi公式システム構築倉庫](https://github.com/orangepi-xunlong/orangepi-build)

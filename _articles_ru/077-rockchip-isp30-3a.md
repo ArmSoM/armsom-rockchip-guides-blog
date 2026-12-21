@@ -56,7 +56,7 @@ excerpt: "Полный материал RK3588 Linux 5.10: регистраци�
 
 <!-- Source EN PDF p.5, block 5 -->
 
-![Технический рисунок английского исходника, PDF p.5](/docs/rockchip-isp30-3a/assets/en-p05-figure1.png)
+![Технический рисунок английского исходника, PDF p.5](/docs/rockchip-isp30-3a/assets/en-p05-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.5.*
 
@@ -78,7 +78,7 @@ excerpt: "Полный материал RK3588 Linux 5.10: регистраци�
 
 <!-- Source EN PDF p.6, block 10 -->
 
-![Технический рисунок английского исходника, PDF p.6](/docs/rockchip-isp30-3a/assets/en-p06-figure1.png)
+![Технический рисунок английского исходника, PDF p.6](/docs/rockchip-isp30-3a/assets/en-p06-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.6.*
 
@@ -205,7 +205,7 @@ else
 
 <!-- Source EN PDF p.9, block 26 -->
 
-![Технический рисунок английского исходника, PDF p.9](/assets/localized/figures/en/e2c197fe395106ff4da0.png)
+![Технический рисунок английского исходника, PDF p.9](/assets/localized/figures/en/e2c197fe395106ff4da0.webp)
 
 *Технический рисунок английского исходника, PDF p.9.*
 
@@ -1285,7 +1285,7 @@ typedef struct rk_aiq_customAwb_single_hw_cfg_t {
 
 <!-- Source EN PDF p.30, block 225 -->
 
-![Технический рисунок английского исходника, PDF p.30](/docs/rockchip-isp30-3a/assets/en-p30-figure1.png)
+![Технический рисунок английского исходника, PDF p.30](/docs/rockchip-isp30-3a/assets/en-p30-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.30.*
 
@@ -1381,7 +1381,7 @@ typedef struct rk_aiq_rgb2xy_para_s {
 
 <!-- Source EN PDF p.31, block 244 -->
 
-![Технический рисунок английского исходника, PDF p.31](/docs/rockchip-isp30-3a/assets/en-p31-figure1.png)
+![Технический рисунок английского исходника, PDF p.31](/docs/rockchip-isp30-3a/assets/en-p31-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.31.*
 
@@ -1473,7 +1473,7 @@ typedef struct rk_aiq_awb_rt3dyuv_range_para_s {
 
 <!-- Source EN PDF p.33, block 259 -->
 
-![Технический рисунок английского исходника, PDF p.33](/docs/rockchip-isp30-3a/assets/en-p33-figure1.png)
+![Технический рисунок английского исходника, PDF p.33](/docs/rockchip-isp30-3a/assets/en-p33-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.33.*
 
@@ -1565,7 +1565,7 @@ typedef struct rk_aiq_awb_exc_range_v201_s {
 
 <!-- Source EN PDF p.35, block 278 -->
 
-![Технический рисунок английского исходника, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure1.png)
+![Технический рисунок английского исходника, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.35.*
 
@@ -1575,7 +1575,7 @@ typedef struct rk_aiq_awb_exc_range_v201_s {
 
 <!-- Source EN PDF p.35, block 280 -->
 
-![Технический рисунок английского исходника, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure2.png)
+![Технический рисунок английского исходника, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure2.webp)
 
 *Технический рисунок английского исходника, PDF p.35.*
 
@@ -1609,7 +1609,7 @@ typedef struct rk_aiq_awb_exc_range_v201_s {
 
 <!-- Source EN PDF p.36, block 288 -->
 
-![Технический рисунок английского исходника, PDF p.36](/assets/localized/figures/en/3f02f164fb8d4a83893a.png)
+![Технический рисунок английского исходника, PDF p.36](/assets/localized/figures/en/3f02f164fb8d4a83893a.webp)
 
 *Технический рисунок английского исходника, PDF p.36.*
 
@@ -1623,7 +1623,7 @@ Gamma преобразует входной RAW Sensor в представлен
 
 <!-- Source EN PDF p.36, block 291 -->
 
-![Технический рисунок английского исходника, PDF p.36](/docs/rockchip-isp30-3a/assets/en-p36-figure2.png)
+![Технический рисунок английского исходника, PDF p.36](/docs/rockchip-isp30-3a/assets/en-p36-figure2.webp)
 
 *Технический рисунок английского исходника, PDF p.36.*
 
@@ -1641,7 +1641,7 @@ Gamma преобразует входной RAW Sensor в представлен
 
 <!-- Source EN PDF p.37, block 295 -->
 
-![Технический рисунок английского исходника, PDF p.37](/docs/rockchip-isp30-3a/assets/en-p37-figure1.png)
+![Технический рисунок английского исходника, PDF p.37](/docs/rockchip-isp30-3a/assets/en-p37-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.37.*
 
@@ -1671,7 +1671,7 @@ FV чувствительно к источнику света. При расф�
 
 <!-- Source EN PDF p.38, block 302 -->
 
-![Технический рисунок английского исходника, PDF p.38](/docs/rockchip-isp30-3a/assets/en-p38-figure1.png)
+![Технический рисунок английского исходника, PDF p.38](/docs/rockchip-isp30-3a/assets/en-p38-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.38.*
 
@@ -1709,7 +1709,7 @@ FV чувствительно к источнику света. При расф�
 
 <!-- Source EN PDF p.39, block 311 -->
 
-![Технический рисунок английского исходника, PDF p.39](/docs/rockchip-isp30-3a/assets/en-p39-figure1.png)
+![Технический рисунок английского исходника, PDF p.39](/docs/rockchip-isp30-3a/assets/en-p39-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.39.*
 
@@ -1747,7 +1747,7 @@ FV поддерживает режим абсолютного значения �
 
 <!-- Source EN PDF p.40, block 321 -->
 
-![Технический рисунок английского исходника, PDF p.40](/docs/rockchip-isp30-3a/assets/en-p40-figure1.png)
+![Технический рисунок английского исходника, PDF p.40](/docs/rockchip-isp30-3a/assets/en-p40-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.40.*
 

@@ -10,8 +10,8 @@ author: "ArmSoM"
 category: "interfaces"
 products: []
 tags: ["RK3568", "RGMII", "Ethernet", "PHY"]
-image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png"
-social_image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png"
+image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp"
+social_image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp"
 social_image_alt: "TXC/TXD timing waveform from the Rockchip RGMII guide"
 ---
 
@@ -40,6 +40,6 @@ Statistic names and availability depend on the driver. A missing `rx_crc_errors`
 
 ## Decide who supplies the RGMII delay
 
-![TXC/TXD timing waveform from the Rockchip RGMII guide](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png)
+![TXC/TXD timing waveform from the Rockchip RGMII guide](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp)
 
 Map the MAC, PHY and PCB clock paths in each direction. Check PHY straps and registers, the Linux `phy-mode` and any Rockchip MAC delay settings. Modes such as `rgmii-id`, `rgmii-rxid` and `rgmii-txid` describe different PHY-side delay responsibilities. Check what the installed driver implements. Save the original configuration and use the board-specific delay-window procedure before retesting the same traffic and temperature conditions. [Linux PHY documentation](https://docs.kernel.org/networking/phy.html) · [Rockchip RGMII delay-window example](/articles/066-rockchip-rgmii-delayline/)

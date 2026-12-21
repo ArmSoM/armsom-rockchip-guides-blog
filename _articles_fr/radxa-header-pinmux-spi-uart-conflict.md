@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 La documentation répertoriant SPI, UART et PWM ne signifie pas que chaque ensemble de fonctions fonctionnera simultanément sur le même ensemble de broches physiques. Lors de l'évaluation de l'embase à broches ROCK 5B ou du remplacement de la carte de support par un ArmSoM, effectuez une allocation de ressources pour l'ensemble du projet.
@@ -33,7 +33,7 @@ Donnez la priorité à un autre ensemble de broches qui sont clairement mentionn
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Vérification du connecteur 40 broches pour Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/getting-started/interface-usage/pin-40-test)

@@ -48,7 +48,7 @@ Le contrôleur de mémoire série à double débit de données (SLAVE DSMC) sert
 
 <!-- Source EN PDF p.4, block 2 -->
 
-![Exemple de connexion source avec deux RK3506 EVB](/docs/rockchip-slave-dsmc/assets/en-p04-figure1.png)
+![Exemple de connexion source avec deux RK3506 EVB](/docs/rockchip-slave-dsmc/assets/en-p04-figure1.webp)
 
 <!-- Source EN PDF p.4, block 3 -->
 

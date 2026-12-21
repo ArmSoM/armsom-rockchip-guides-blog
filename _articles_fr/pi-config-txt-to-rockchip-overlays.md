@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Après le passage à Rockchip, ce qui mérite le plus d'être économisé est l'intention matérielle exprimée par cette ligne de configuration. Déterminez d’abord à quel groupe de broches le périphérique est connecté, quels contrôleurs et paramètres électriques sont requis, puis vérifiez l’entrée de l’arborescence du dispositif de chargement d’image cible.
@@ -41,7 +41,7 @@ cat /proc/cmdline
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Configuration matérielle et système du Raspberry Pi](https://www.raspberrypi.com/documentation/computers/configuration.html)

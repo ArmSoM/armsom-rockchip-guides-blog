@@ -15,7 +15,7 @@ tags:
 - データシート
 - ハードウェア設計
 - ArmSoM
-image: /assets/datasheet-series-20261110/rk3568-datasheet-p19.png
+image: /assets/datasheet-series-20261110/rk3568-datasheet-p19.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -26,7 +26,7 @@ translation_method: machine-assisted; editorial review pending
 RK3568・RockchipRK3568データシート V1.2-20210601.pdf・PDF 54-62.**
 
 
-[![RK3568の電気および熱ガイド:供給、I/Oおよび熱抵抗](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)
+[![RK3568の電気および熱ガイド:供給、I/Oおよび熱抵抗](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)
 
 ※オリジナル英語図、ソースPDF p 日 時 分
 

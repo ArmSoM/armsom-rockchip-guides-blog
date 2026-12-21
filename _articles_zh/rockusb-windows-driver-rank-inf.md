@@ -13,8 +13,8 @@ tags:
 - RockUSB
 - Windows
 - PnPUtil
-image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png
-social_image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png
+image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.webp
+social_image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.webp
 social_image_alt: 示例中旧包的排名数值更小，因此优先匹配。
 ---
 
@@ -32,7 +32,7 @@ pnputil /enum-devices /instanceid "$id" /drivers
 
 假设仓库里同时有 `oem14.inf` 和 `oem37.inf`。后者日期更新，前者的匹配排名数值更小。Windows 会优先选择前者。示意图里的数值只演示排序，实际报告请保留完整的十六进制值。
 
-![示例中旧包的排名数值更小，因此优先匹配。](/assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png)
+![示例中旧包的排名数值更小，因此优先匹配。](/assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.webp)
 
 *示例中旧包的排名数值更小，因此优先匹配。*
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p149.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p149.webp"
 ---
 
 
@@ -48,11 +48,11 @@ RTL8211F/FI 复位脚按原稿为 3.3V，保留近端 100nF；不能根据 RGMII
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 以太网硬件：RGMII 延时、PHY 时钟与网口保护 · 2-144](/assets/rk3576-hardware-series-2/rk3576-en-p149.png)](/assets/rk3576-hardware-series-2/rk3576-en-p149.png)
+[![RK3576 以太网硬件：RGMII 延时、PHY 时钟与网口保护 · 2-144](/assets/rk3576-hardware-series-2/rk3576-en-p149.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p149.webp)
 
 中文原稿 · PDF 136 · 2-144
 
-[![RK3576 以太网硬件：RGMII 延时、PHY 时钟与网口保护 · 2-149](/assets/rk3576-hardware-series-2/rk3576-en-p151.png)](/assets/rk3576-hardware-series-2/rk3576-en-p151.png)
+[![RK3576 以太网硬件：RGMII 延时、PHY 时钟与网口保护 · 2-149](/assets/rk3576-hardware-series-2/rk3576-en-p151.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p151.webp)
 
 中文原稿 · PDF 139 · 2-149
 

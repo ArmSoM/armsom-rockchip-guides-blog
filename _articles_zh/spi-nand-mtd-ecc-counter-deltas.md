@@ -14,8 +14,8 @@ tags:
 - SPI NAND
 - ECC
 - MTD
-image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png
-social_image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png
+image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.webp
+social_image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.webp
 social_image_alt: 同一 MTD 采样区间内只有纠正位数增加了 6。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 同一 MTD 采样区间内只有纠正位数增加了 6。
 
 在同一次启动中，记录业务实际读取的分区、数据范围、字节数和两次采样时刻。例：corrected_bits 从 17 到 23，ecc_failures 仍为 0，bad_blocks 一直是 2。可报告这段时间新增 6 个纠正位，未观察到不可纠正事件；累计的 2 个坏块不能据此判定为新增。
 
-![同一 MTD 采样区间内只有纠正位数增加了 6。](/assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png)
+![同一 MTD 采样区间内只有纠正位数增加了 6。](/assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.webp)
 
 *同一 MTD 采样区间内只有纠正位数增加了 6。*
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p184.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p184.webp"
 ---
 
 
@@ -43,15 +43,15 @@ The outer two ball rows illustrate 4mil escape traces, not a universal impedance
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 stackup and fanout: HDI versus through-hole · 3-1](/assets/rk3588-hardware-series/rk3588-en-p184.png)](/assets/rk3588-hardware-series/rk3588-en-p184.png)
+[![RK3588 stackup and fanout: HDI versus through-hole · 3-1](/assets/rk3588-hardware-series/rk3588-en-p184.webp)](/assets/rk3588-hardware-series/rk3588-en-p184.webp)
 
 English original · PDF 184 · 3-1
 
-[![RK3588 stackup and fanout: HDI versus through-hole · 3-5](/assets/rk3588-hardware-series/rk3588-en-p186.png)](/assets/rk3588-hardware-series/rk3588-en-p186.png)
+[![RK3588 stackup and fanout: HDI versus through-hole · 3-5](/assets/rk3588-hardware-series/rk3588-en-p186.webp)](/assets/rk3588-hardware-series/rk3588-en-p186.webp)
 
 English original · PDF 186 · 3-5
 
-[![RK3588 stackup and fanout: HDI versus through-hole · 3-9](/assets/rk3588-hardware-series/rk3588-en-p188.png)](/assets/rk3588-hardware-series/rk3588-en-p188.png)
+[![RK3588 stackup and fanout: HDI versus through-hole · 3-9](/assets/rk3588-hardware-series/rk3588-en-p188.webp)](/assets/rk3588-hardware-series/rk3588-en-p188.webp)
 
 English original · PDF 188 · 3-9
 

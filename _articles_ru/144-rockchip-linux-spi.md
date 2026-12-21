@@ -581,7 +581,7 @@ SPI master/slave обычно используют определённый пр
 
 <!-- cn PDF p.16 -->
 
-![Рисунок английского оригинала (p.19)](/docs/rockchip-linux-spi/assets/en-p019-figure-01.png)
+![Рисунок английского оригинала (p.19)](/docs/rockchip-linux-spi/assets/en-p019-figure-01.webp)
 
 *Рисунок английского оригинала (p.19)*
 
@@ -680,7 +680,7 @@ static const struct file_operations spidev_rkmst_misc_fops = {}          //注�
 
 <!-- cn PDF p.18 -->
 
-![Рисунок английского оригинала (p.21)](/docs/rockchip-linux-spi/assets/en-p021-figure-01.png)
+![Рисунок английского оригинала (p.21)](/docs/rockchip-linux-spi/assets/en-p021-figure-01.webp)
 
 *Рисунок английского оригинала (p.21)*
 

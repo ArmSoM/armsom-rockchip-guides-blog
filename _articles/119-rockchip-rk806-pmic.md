@@ -68,7 +68,7 @@ RK806 functions fall into three groups:
 
 <!-- cn PDF p.5 -->
 
-![Original figure from Chinese PDF — p.5](/docs/rockchip-rk806-pmic/assets/cn-p005-figure-01.png)
+![Original figure from Chinese PDF — p.5](/docs/rockchip-rk806-pmic/assets/cn-p005-figure-01.webp)
 
 *Original figure from Chinese PDF — p.5*
 
@@ -78,13 +78,13 @@ Pay particular attention to SLEEP and INT in the following description.
 
 <!-- cn PDF p.6 -->
 
-![Original figure from Chinese PDF — p.6](/docs/rockchip-rk806-pmic/assets/cn-p006-figure-01.png)
+![Original figure from Chinese PDF — p.6](/docs/rockchip-rk806-pmic/assets/cn-p006-figure-01.webp)
 
 *Original figure from Chinese PDF — p.6*
 
 <!-- cn PDF p.7 -->
 
-![Original figure from Chinese PDF — p.7](/docs/rockchip-rk806-pmic/assets/cn-p007-figure-01.png)
+![Original figure from Chinese PDF — p.7](/docs/rockchip-rk806-pmic/assets/cn-p007-figure-01.webp)
 
 *Original figure from Chinese PDF — p.7*
 
@@ -605,7 +605,7 @@ PMIC driver logic is simple; final register settings are central. A common debug
 
 <!-- cn PDF p.15 -->
 
-![Original figure from Chinese PDF — p.15](/docs/rockchip-rk806-pmic/assets/cn-p015-figure-01.png)
+![Original figure from Chinese PDF — p.15](/docs/rockchip-rk806-pmic/assets/cn-p015-figure-01.webp)
 
 Transcription of legible source-image content (source example; unreadable clipped edge fragments are not guessed):
 
@@ -641,7 +641,7 @@ vcc5v0_host               vdd_0v75_pll_s0        vddq_ddr_s0
 
 <!-- cn PDF p.16 -->
 
-![Original figure from Chinese PDF — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-01.png)
+![Original figure from Chinese PDF — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-01.webp)
 
 Transcription of legible source-image content (source example; unreadable clipped edge fragments are not guessed):
 
@@ -712,7 +712,7 @@ Each supply’s properties and voltage values can be found through the following
 
 <!-- cn PDF p.16 -->
 
-![Original figure from Chinese PDF — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-02.png)
+![Original figure from Chinese PDF — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-02.webp)
 
 Transcription of legible source-image content (source example; unreadable clipped edge fragments are not guessed):
 

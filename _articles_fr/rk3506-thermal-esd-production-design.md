@@ -15,7 +15,7 @@ tags:
 - RK3506
 - conception matérielle
 - ArmSoM
-image: /assets/localized/figures/en/f9cb32cffa6eda5d5014.png
+image: /assets/localized/figures/en/f9cb32cffa6eda5d5014.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,27 +53,27 @@ Seulement pour les conditions de source: MSL3, épaisseur du colis ≤1.4mm. Les
 
 Seuls les originaux chinois sont disponibles dans ce lot. Les quatre langues utilisent les mêmes images sources, conservant le contexte des figures; les étiquettes d'images ne sont pas traduites. La prose est modifiable. Les numéros de page sont des pages PDF physiques.
 
-[![RK3506 bilan thermique, ESD et production · PDF 91](/assets/localized/figures/en/f9cb32cffa6eda5d5014.png)](/assets/localized/figures/en/f9cb32cffa6eda5d5014.png)
+[![RK3506 bilan thermique, ESD et production · PDF 91](/assets/localized/figures/en/f9cb32cffa6eda5d5014.webp)](/assets/localized/figures/en/f9cb32cffa6eda5d5014.webp)
 
 PDF 91
 
-[![RK3506 bilan thermique, ESD et production · PDF 95](/assets/localized/figures/en/4fdc1df707e8c66ab30f.png)](/assets/localized/figures/en/4fdc1df707e8c66ab30f.png)
+[![RK3506 bilan thermique, ESD et production · PDF 95](/assets/localized/figures/en/4fdc1df707e8c66ab30f.webp)](/assets/localized/figures/en/4fdc1df707e8c66ab30f.webp)
 
 PDF 95
 
-[![RK3506 thermique, ESD et examen de la production · PDF 135](/assets/localized/figures/en/32bcc0952615d0f8dc3b.png)](/assets/localized/figures/en/32bcc0952615d0f8dc3b.png)
+[![RK3506 thermique, ESD et examen de la production · PDF 135](/assets/localized/figures/en/32bcc0952615d0f8dc3b.webp)](/assets/localized/figures/en/32bcc0952615d0f8dc3b.webp)
 
 PDF 135
 
-[![RK3506 thermique, ESD et examen de la production · PDF 143](/assets/localized/figures/en/92caea8d636655afc35f.png)](/assets/localized/figures/en/92caea8d636655afc35f.png)
+[![RK3506 thermique, ESD et examen de la production · PDF 143](/assets/localized/figures/en/92caea8d636655afc35f.webp)](/assets/localized/figures/en/92caea8d636655afc35f.webp)
 
 PDF 143
 
-[![RK3506 thermique, ESD et examen de la production · PDF 145](/assets/localized/figures/en/afc977d9f13f0b903195.png)](/assets/localized/figures/en/afc977d9f13f0b903195.png)
+[![RK3506 thermique, ESD et examen de la production · PDF 145](/assets/localized/figures/en/afc977d9f13f0b903195.webp)](/assets/localized/figures/en/afc977d9f13f0b903195.webp)
 
 PDF 145
 
-[![RK3506 thermique, ESD et examen de la production · PDF 146](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.png)](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.png)
+[![RK3506 thermique, ESD et examen de la production · PDF 146](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.webp)](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.webp)
 
 PDF 146
 

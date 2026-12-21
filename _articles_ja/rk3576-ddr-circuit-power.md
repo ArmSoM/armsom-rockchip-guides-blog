@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series/rk3576-en-p36.png
+image: /assets/rk3576-hardware-series/rk3576-en-p36.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -59,11 +59,11 @@ RK3576_Template_LP4XD200P132SD6_24X34_2133MHzでは、低スタンバイパワ�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576の設計ガイドの参照・2-13](/assets/rk3576-hardware-series/rk3576-en-p36.png)](/assets/rk3576-hardware-series/rk3576-en-p36.png)
+[![RK3576の設計ガイドの参照・2-13](/assets/rk3576-hardware-series/rk3576-en-p36.webp)](/assets/rk3576-hardware-series/rk3576-en-p36.webp)
 
 オリジナル・PDF 36・2-13
 
-[![RK3576の設計ガイドの参照・2-15](/assets/rk3576-hardware-series/rk3576-en-p37.png)](/assets/rk3576-hardware-series/rk3576-en-p37.png)
+[![RK3576の設計ガイドの参照・2-15](/assets/rk3576-hardware-series/rk3576-en-p37.webp)](/assets/rk3576-hardware-series/rk3576-en-p37.webp)
 
 オリジナル・PDF 37・2-15
 

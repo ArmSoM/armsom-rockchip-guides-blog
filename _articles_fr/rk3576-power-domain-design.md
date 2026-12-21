@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series/rk3576-en-p77.png
+image: /assets/rk3576-hardware-series/rk3576-en-p77.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -58,7 +58,7 @@ Le tableau 2-19 du fournisseur enregistre des charges de travail de modules extr
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 référence de conception-guide · 2-53](/assets/rk3576-hardware-series/rk3576-en-p77.png)](/assets/rk3576-hardware-series/rk3576-en-p77.png)
+[![RK3576 référence de conception-guide · 2-53](/assets/rk3576-hardware-series/rk3576-en-p77.webp)](/assets/rk3576-hardware-series/rk3576-en-p77.webp)
 
 Original anglais · PDF 77 · 2-53
 

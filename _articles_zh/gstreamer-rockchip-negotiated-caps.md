@@ -14,7 +14,7 @@ tags:
 - NV12
 - MPP
 image: /assets/engineering-notes-20261208/gstreamer-rockchip-negotiated-caps.webp
-social_image: /assets/engineering-notes-20261208/gstreamer-rockchip-negotiated-caps-share.png
+social_image: /assets/engineering-notes-20261208/gstreamer-rockchip-negotiated-caps-share.webp
 social_image_alt: 测试图像在转换器入口保持 NV12，出口协商为 RGB
 ---
 

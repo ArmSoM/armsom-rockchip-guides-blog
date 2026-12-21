@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p110.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p110.webp"
 ---
 
 
@@ -49,11 +49,11 @@ The connector supply reference is 4.8–5.3V with 1μF at the connector. High-sp
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 HDMI hardware: FRL/TMDS, DDC levels and protection · 2-107](/assets/rk3576-hardware-series-2/rk3576-en-p110.png)](/assets/rk3576-hardware-series-2/rk3576-en-p110.png)
+[![RK3576 HDMI hardware: FRL/TMDS, DDC levels and protection · 2-107](/assets/rk3576-hardware-series-2/rk3576-en-p110.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p110.webp)
 
 English original · PDF 110 · 2-107
 
-[![RK3576 HDMI hardware: FRL/TMDS, DDC levels and protection · 2-113](/assets/rk3576-hardware-series-2/rk3576-en-p113.png)](/assets/rk3576-hardware-series-2/rk3576-en-p113.png)
+[![RK3576 HDMI hardware: FRL/TMDS, DDC levels and protection · 2-113](/assets/rk3576-hardware-series-2/rk3576-en-p113.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p113.webp)
 
 English original · PDF 113 · 2-113
 

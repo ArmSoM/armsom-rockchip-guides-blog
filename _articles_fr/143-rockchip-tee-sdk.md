@@ -56,7 +56,7 @@ La technologie ARM TrustZone est une méthode de sécurité à l'échelle du sys
 
 L'architecture matérielle TrustZone est conçue pour fournir un cadre de sécurité qui permet aux appareils de résister aux nombreuses menaces spécifiques qu'ils vont rencontrer. La technologie TrustZone fournit une infrastructure qui permet aux concepteurs de SoC de choisir parmi un grand nombre de composants qui peuvent mettre en œuvre des fonctions spécifiques dans un environnement sécurisé, sans fournir une solution de sécurité fixe et immuable. L'objectif principal de l'architecture en matière de sécurité est de soutenir la construction d'un environnement programmable afin de prévenir des atteintes précises à la confidentialité et à l'intégrité des biens. Les plateformes dotées de ces fonctionnalités peuvent être utilisées pour construire une large gamme de solutions de sécurité, qui sont longues et laborieuses à construire en utilisant des méthodes traditionnelles.
 
-![Figure 1: Source anglaise page 11](/docs/rockchip-tee-sdk/assets/en-p011-figure-01.png)
+![Figure 1: Source anglaise page 11](/docs/rockchip-tee-sdk/assets/en-p011-figure-01.webp)
 
 * Figure 1: source anglaise page 11*
 
@@ -64,7 +64,7 @@ La sécurité du système peut être assurée en isolant toutes les ressources m
 
 #### 2.2.2 Architecture logicielle {#222-software-architecture}
 
-![Figure 2: Source anglaise page 12](/docs/rockchip-tee-sdk/assets/en-p012-figure-01.png)
+![Figure 2: Source anglaise page 12](/docs/rockchip-tee-sdk/assets/en-p012-figure-01.webp)
 
 * Figure 2: Source anglaise page 12*
 
@@ -870,7 +870,7 @@ Description des paramètres de l'outil : --key Pointez vers le fichier de clé a
 
 Le développeur utilise l'outil RKDevInfoWriteTool (version pas moins de 1.2.8) dans le répertoire RKTools du projet SDK pour écrire la clé de chiffrement TA. Avant utilisation, le développeur doit créer un nouveau fichier clé, ouvrir le fichier au format hexadécimal, modifier la clé de chiffrement 32 octets du développeur dans le fichier, ouvrir l'outil RKDevInfoWriteTool, sélectionner "Clause de chiffrement TA", et cliquer sur le bouton pour sélectionner le fichier clé créé par le développeur. Après que l'appareil entre en mode LOADER, cliquez sur le bouton "Ecrire" ("写入") pour écrire la clé. La clé sera écrite sur le périphérique OTP (la zone OTP ne peut pas être changée une fois écrite, de sorte que la clé ne peut être écrite qu'une fois sur le périphérique). Pour empêcher la divulgation de la clé de chiffrement TA, l'outil ne supporte pas la lecture de la clé de chiffrements TA.
 
-![Figure 3: Source anglaise page 37](/assets/localized/figures/en/52cfc6aaca203e9b3b39.png)
+![Figure 3: Source anglaise page 37](/assets/localized/figures/en/52cfc6aaca203e9b3b39.webp)
 
 *Figure 3: Source anglaise page 37*
 

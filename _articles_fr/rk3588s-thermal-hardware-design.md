@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/50ce26df0ff335c2650f.png
+image: /assets/localized/figures/en/50ce26df0ff335c2650f.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -50,7 +50,7 @@ Vérifiez l'interface, le réceptacle, l'enceinte et les voies ambiantes, la pre
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S conception thermique: résistance de référence et validation du système · 4-1](/assets/localized/figures/en/50ce26df0ff335c2650f.png)](/assets/localized/figures/en/50ce26df0ff335c2650f.png)
+[![RK3588S conception thermique: résistance de référence et validation du système · 4-1](/assets/localized/figures/en/50ce26df0ff335c2650f.webp)](/assets/localized/figures/en/50ce26df0ff335c2650f.webp)
 
 Original chinois · PDF 230 · 4-1
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p28.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p28.webp"
 ---
 
 
@@ -48,7 +48,7 @@ Hold SDMMC0_DETN (Pin 1U21) stable before power-up: high defaults to JTAG, low t
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 design-guide reference · 2-6](/assets/rk3576-hardware-series/rk3576-en-p28.png)](/assets/rk3576-hardware-series/rk3576-en-p28.png)
+[![RK3576 design-guide reference · 2-6](/assets/rk3576-hardware-series/rk3576-en-p28.webp)](/assets/rk3576-hardware-series/rk3576-en-p28.webp)
 
 English original · PDF 28 · 2-6
 

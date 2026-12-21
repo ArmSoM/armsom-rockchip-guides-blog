@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-84.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-84.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -33,17 +33,17 @@ RK3572 SSD、SATAドライブおよび速い周辺機器は、コネクターの
 | コロンボ PHY1 | PCIe0_M1 / SATA0_M1 / USB3_DRD1 |
 | コロンボ PHY2 | PCIe1 / SATA1 の特長 |
 
-[![PCIe コントローラー-PHY マップ](/assets/rk3572-hardware-20261119/guide-en-2-84.png)](/assets/rk3572-hardware-20261119/guide-en-2-84.png)
+[![PCIe コントローラー-PHY マップ](/assets/rk3572-hardware-20261119/guide-en-2-84.webp)](/assets/rk3572-hardware-20261119/guide-en-2-84.webp)
 
 *PCIe コントローラからPHY 地図へ*
 
 ハードウェアガイドV1.1は、EPモードのない2つのPCIe 2.1 x1コントローラー、RCのみ、SATAコントローラーを明示的に説明しています。 Datasheet V1.1 は PCIe/SATA/USB のコンボインターフェイスと 1 つの PCIe/SATA のコンボ インターフェイスを 2 つリストします。 3 つの多重化された PHY パス。 コントローラーのカウントと PHY は、異なるリソースを記述します。 代替のmuxルートを追加し、3つの独立したPCIeまたはSATAポートを主張しないでください。 露出されたインターフェイスは、ボードのデザインに依存しています。
 
-[![USB2とPCIe0の参照の組み合わせ](/assets/rk3572-hardware-20261119/guide-en-2-66.png)](/assets/rk3572-hardware-20261119/guide-en-2-66.png)
+[![USB2とPCIe0の参照の組み合わせ](/assets/rk3572-hardware-20261119/guide-en-2-66.webp)](/assets/rk3572-hardware-20261119/guide-en-2-66.webp)
 
 ※USB2とPCIe0*の参照の組み合わせ
 
-[![USB2とSATA0の参照の組み合わせ](/assets/rk3572-hardware-20261119/guide-en-2-67.png)](/assets/rk3572-hardware-20261119/guide-en-2-67.png)
+[![USB2とSATA0の参照の組み合わせ](/assets/rk3572-hardware-20261119/guide-en-2-67.webp)](/assets/rk3572-hardware-20261119/guide-en-2-67.webp)
 
 ※USB2とSATA0の参考組み合わせ*
 
@@ -51,11 +51,11 @@ RK3572 SSD、SATAドライブおよび速い周辺機器は、コネクターの
 
 PCIE0/1_REFCLKP/N は、外部 EP の出力にデフォルトで入力または出力することができます。 100 MHzクロックソースを特定します。両方の端を出力として設定しないでください。 TXは100 nFシリーズのコンデンサー、できれば0201を使用します;RXおよびREFCLKは指定として直接接続します。 TXP/TXN の極性反転は、プロトコル対応で、他のクロック、レーン、コントロールを交換する権限はありません。
 
-[![出力として参照時計](/assets/rk3572-hardware-20261119/guide-en-2-87.png)](/assets/rk3572-hardware-20261119/guide-en-2-87.png)
+[![出力として参照時計](/assets/rk3572-hardware-20261119/guide-en-2-87.webp)](/assets/rk3572-hardware-20261119/guide-en-2-87.webp)
 
 *出力時の参照時計*
 
-[![参照の時計は入力として](/assets/rk3572-hardware-20261119/guide-en-2-88.png)](/assets/rk3572-hardware-20261119/guide-en-2-88.png)
+[![参照の時計は入力として](/assets/rk3572-hardware-20261119/guide-en-2-88.webp)](/assets/rk3572-hardware-20261119/guide-en-2-88.webp)
 
 ※入力時の参考クロック*
 
@@ -68,7 +68,7 @@ PCIE0/1_REFCLKP/N は、外部 EP の出力にデフォルトで入力または�
 
 ## 3. . SATA配線、ホットプラグ、ポートマルチプライヤー {#3-sata-wiring-hot-plug-and-port-multipliers}
 
-[![SATAコントローラーとコンボPHY](/assets/rk3572-hardware-20261119/guide-en-2-82.png)](/assets/rk3572-hardware-20261119/guide-en-2-82.png)
+[![SATAコントローラーとコンボPHY](/assets/rk3572-hardware-20261119/guide-en-2-82.webp)](/assets/rk3572-hardware-20261119/guide-en-2-82.webp)
 
 *SATAコントローラーとコンボPHYs*
 

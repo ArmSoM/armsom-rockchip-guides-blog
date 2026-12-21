@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["CM7S", "Sige7S"]
 tags: ["RK3588S", "CM7S", "Sige7S", "ArmSoM", "Rockchip"]
-image: "/assets/rk3588s/cm7s.jpg"
+image: "/assets/rk3588s/cm7s.webp"
 ---
 
 Выбор RK3588S начинается с формата: готовая плата с разъёмами или модуль внутри вашего устройства? **Sige7S удобен для быстрого старта приложения, CM7S — для собственной платы-носителя.** Это не сравнение вычислительной мощности.
 
-![Вычислительный модуль ArmSoM CM7S](/assets/rk3588s/cm7s.jpg)
+![Вычислительный модуль ArmSoM CM7S](/assets/rk3588s/cm7s.webp)
 
 ## Выберите маршрут разработки
 
@@ -29,7 +29,7 @@ image: "/assets/rk3588s/cm7s.jpg"
 
 ## Sige7S: сначала приложение
 
-![Одноплатный компьютер ArmSoM Sige7S](/assets/rk3588s/sige7s.png)
+![Одноплатный компьютер ArmSoM Sige7S](/assets/rk3588s/sige7s.webp)
 
 Документация перечисляет Gigabit Ethernet, Wi-Fi 6, HDMI, USB и колодку расширения. Это отправная точка для терминала ИИ, управления дисплеем или Linux-прототипа. Камеру и экран выбирают по разъёмам и драйверам платы, а не по максимумам SoC.
 

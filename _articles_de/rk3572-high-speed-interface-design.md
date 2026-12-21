@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-84.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-84.webp
 ---
 
 ## Geltungsbereich
@@ -31,17 +31,17 @@ Bei SSDs, SATA-Laufwerken und schneller RK3572-Peripherie zuerst Controller und 
 | Combo PHY1 | PCIe0_M1 / SATA0_M1 / USB3_DRD1 |
 | Combo PHY2 | PCIe1 / SATA1 |
 
-[![Zuordnung von PCIe-Controllern und PHYs](/assets/rk3572-hardware-20261119/guide-en-2-84.png)](/assets/rk3572-hardware-20261119/guide-en-2-84.png)
+[![Zuordnung von PCIe-Controllern und PHYs](/assets/rk3572-hardware-20261119/guide-en-2-84.webp)](/assets/rk3572-hardware-20261119/guide-en-2-84.webp)
 
 *Zuordnung von PCIe-Controllern und PHYs*
 
 Hardware Guide V1.1 nennt ausdrücklich zwei PCIe-2.1-x1-Controller, nur RC ohne EP, sowie zwei SATA-Controller. Datenblatt V1.1 nennt zwei PCIe/SATA/USB- und eine PCIe/SATA-Combo-Schnittstelle: drei multiplexierte PHY-Pfade. Controller- und PHY-Zahlen beschreiben verschiedene Ressourcen. Alternative MUX-Routen dürfen nicht zu drei unabhängigen PCIe-/SATA-Ports addiert werden; herausgeführte Schnittstellen hängen vom Board ab.
 
-[![Referenzkombination aus USB2 und PCIe0](/assets/rk3572-hardware-20261119/guide-en-2-66.png)](/assets/rk3572-hardware-20261119/guide-en-2-66.png)
+[![Referenzkombination aus USB2 und PCIe0](/assets/rk3572-hardware-20261119/guide-en-2-66.webp)](/assets/rk3572-hardware-20261119/guide-en-2-66.webp)
 
 *Referenzkombination aus USB2 und PCIe0*
 
-[![Referenzkombination aus USB2 und SATA0](/assets/rk3572-hardware-20261119/guide-en-2-67.png)](/assets/rk3572-hardware-20261119/guide-en-2-67.png)
+[![Referenzkombination aus USB2 und SATA0](/assets/rk3572-hardware-20261119/guide-en-2-67.webp)](/assets/rk3572-hardware-20261119/guide-en-2-67.webp)
 
 *Referenzkombination aus USB2 und SATA0*
 
@@ -49,11 +49,11 @@ Hardware Guide V1.1 nennt ausdrücklich zwei PCIe-2.1-x1-Controller, nur RC ohne
 
 PCIE0/1_REFCLKP/N kann Eingang oder Ausgang sein, standardmäßig Ausgang zum EP. Die 100-MHz-Taktquelle festlegen und nicht beide Enden als Ausgang konfigurieren. TX erhält 100 nF in Serie, bevorzugt 0201; RX und REFCLK werden direkt verbunden. Protokollseitige TXP/TXN-Polaritätsumkehr erlaubt keine beliebigen weiteren Signalvertauschungen.
 
-[![Referenztakt als Ausgang](/assets/rk3572-hardware-20261119/guide-en-2-87.png)](/assets/rk3572-hardware-20261119/guide-en-2-87.png)
+[![Referenztakt als Ausgang](/assets/rk3572-hardware-20261119/guide-en-2-87.webp)](/assets/rk3572-hardware-20261119/guide-en-2-87.webp)
 
 *Referenztakt als Ausgang*
 
-[![Referenztakt als Eingang](/assets/rk3572-hardware-20261119/guide-en-2-88.png)](/assets/rk3572-hardware-20261119/guide-en-2-88.png)
+[![Referenztakt als Eingang](/assets/rk3572-hardware-20261119/guide-en-2-88.webp)](/assets/rk3572-hardware-20261119/guide-en-2-88.webp)
 
 *Referenztakt als Eingang*
 
@@ -66,7 +66,7 @@ PCIE0/1_REFCLKP/N kann Eingang oder Ausgang sein, standardmäßig Ausgang zum EP
 
 ## 3. SATA-Beschaltung, Hotplug und Port-Multiplier
 
-[![SATA-Controller und Combo PHYs](/assets/rk3572-hardware-20261119/guide-en-2-82.png)](/assets/rk3572-hardware-20261119/guide-en-2-82.png)
+[![SATA-Controller und Combo PHYs](/assets/rk3572-hardware-20261119/guide-en-2-82.webp)](/assets/rk3572-hardware-20261119/guide-en-2-82.webp)
 
 *SATA-Controller und Combo PHYs*
 

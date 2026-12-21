@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7S
 - RK3588S
-image: /assets/rk3588s/sige7s.png
+image: /assets/rk3588s/sige7s.webp
 ---
 
 Der Scanner, die Kamera und die USB-Festplatte können jeweils unabhängig voneinander verwendet werden und es ist nicht zu erwarten, dass alle drei gleichzeitig funktionieren. Bevor Sie die Platine austauschen, sollten Sie die tatsächlichen Ports und die Uplink-Topologie zeichnen.
@@ -40,7 +40,7 @@ journalctl -k -b
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7S](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S](/assets/rk3588s/sige7s.webp)
 
 - [ArmSoM Sige7S · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7s) · [Sige7S · Produktseite](https://www.armsom.org/sige7s)
 - [Offizielle Konfiguration auf Platinenebene des Orange Pi 5B](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

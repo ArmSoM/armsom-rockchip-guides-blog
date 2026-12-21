@@ -38,7 +38,7 @@ translation_method: machine-assisted; editorial review pending
 
 通常のワークフローは、クロックを有効または無効にし、そのレートを設定し、その親を選択するというものです。ソースでは実装が `drivers/clk/rockchip/clk-rk3xxx.c` にあります。 `include/dt-bindings/clock/rk3xxx-cru.h` または `include/dt-bindings/clock/rockchip,rk3xxx-cru.h` のバインディング ID。 `drivers/clk/rockchip/clk-xxx.c` での SoC 固有の処理。および汎用 API は `drivers/clk/` にあります。
 
-![時計ツリーのソース図](/docs/rockchip-clock/assets/Rockchip_Developer_Guide_Clock_EN-p6-X67.png)
+![時計ツリーのソース図](/docs/rockchip-clock/assets/Rockchip_Developer_Guide_Clock_EN-p6-X67.webp)
 
 ## 2. . PLL、バス、ゲート {#2-pll-buses-and-gates}
 

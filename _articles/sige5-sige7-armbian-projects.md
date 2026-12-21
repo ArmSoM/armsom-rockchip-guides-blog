@@ -10,10 +10,10 @@ author: "ArmSoM"
 category: "linux"
 products: ["Sige5", "Sige7"]
 tags: ["Armbian", "Linux", "ArmSoM", "Rockchip", "Debian", "Ubuntu"]
-image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
 ---
 
-![Sige5 / Sige7 with Armbian: six Linux projects worth building](/assets/rk3576/sige5.png)
+![Sige5 / Sige7 with Armbian: six Linux projects worth building](/assets/rk3576/sige5.webp)
 
 *Official ArmSoM product image; illustrated chip capabilities do not establish complete acceleration support in an Armbian image.*
 
@@ -33,7 +33,7 @@ These are hardware attributes, not throughput guarantees under Armbian. Storage,
 Armbian has separate [Sige5](https://armbian.com/boards/armsom-sige5) and [Sige7](https://armbian.com/boards/armsom-sige7) entries. Similar board shapes do not make images interchangeable. The entries currently have community status; the companion introduction covers image selection and first boot.
 
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 *Official ArmSoM product image; illustrated chip capabilities do not establish complete acceleration support in an Armbian image.*
 

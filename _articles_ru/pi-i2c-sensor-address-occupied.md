@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 При переносе зонда Raspberry Pi перенос точной модели датчика, адресных перемычек и имени драйвера на новую плату может сократить время, затрачиваемое на угадывание ошибок на основе только шестнадцатеричного адреса.
@@ -40,7 +40,7 @@ ls /sys/bus/i2c/devices/
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Конфигурация оборудования и системы Raspberry Pi](https://www.raspberrypi.com/documentation/computers/configuration.html)

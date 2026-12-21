@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7S
 - RK3588S
-image: /assets/rk3588s/sige7s.png
+image: /assets/rk3588s/sige7s.webp
 ---
 
 When installing the three into the same case, you also need to check the height stacking, fasteners and air ducts. When designing a case for an Orange Pi or Sige7S, select the exact board number and component version, then check the highest points with a cutaway view.
@@ -33,7 +33,7 @@ Close the cover, plug in the final cables and run the real load until the temper
 
 ## Board documentation and references
 
-![ArmSoM Sige7S](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S](/assets/rk3588s/sige7s.webp)
 
 - [ArmSoM Sige7S · hardware and interface manual](https://docs.armsom.org/armsom-sige7s) · [Sige7S · product page](https://www.armsom.org/sige7s)
 - [Orange Pi 5 official board level configuration](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

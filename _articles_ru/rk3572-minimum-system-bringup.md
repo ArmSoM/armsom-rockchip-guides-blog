@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-1.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-1.webp
 ---
 
 ## Область применения
@@ -25,7 +25,7 @@ image: /assets/rk3572-hardware-20261119/guide-en-2-1.png
 
 ## 1. Основной такт 24 MHz и нагрузочные ёмкости
 
-[![Опорная схема кварца 24 MHz](/assets/rk3572-hardware-20261119/guide-en-2-1.png)](/assets/rk3572-hardware-20261119/guide-en-2-1.png)
+[![Опорная схема кварца 24 MHz](/assets/rk3572-hardware-20261119/guide-en-2-1.webp)](/assets/rk3572-hardware-20261119/guide-en-2-1.webp)
 
 *Опорная схема кварца 24 MHz*
 
@@ -51,7 +51,7 @@ image: /assets/rk3572-hardware-20261119/guide-en-2-1.png
 
 ## 3. Длительность сброса и задержка после питания различаются
 
-[![Схема сброса RK3572](/assets/rk3572-hardware-20261119/guide-en-2-3.png)](/assets/rk3572-hardware-20261119/guide-en-2-3.png)
+[![Схема сброса RK3572](/assets/rk3572-hardware-20261119/guide-en-2-3.webp)](/assets/rk3572-hardware-20261119/guide-en-2-3.webp)
 
 *Схема сброса RK3572*
 
@@ -59,7 +59,7 @@ NPOR_u расположен на P32 и активен низким уровне
 
 RESET_L подтягивается к PMUIO0_VCC1V8; опорный конденсатор — 100 nF. Для внешнего watchdog предпочтителен открытый сток, исключающий конфликт с двунаправленным RESETB PMIC. Термозащита использует TSADC, RST_OUT и цепь сброса; не превращайте этот путь в обычный отладочный GPIO.
 
-[![Цепи сброса и термозащиты](/assets/rk3572-hardware-20261119/guide-en-2-4.png)](/assets/rk3572-hardware-20261119/guide-en-2-4.png)
+[![Цепи сброса и термозащиты](/assets/rk3572-hardware-20261119/guide-en-2-4.webp)](/assets/rk3572-hardware-20261119/guide-en-2-4.webp)
 
 *Цепи сброса и термозащиты*
 
@@ -81,7 +81,7 @@ SARADC_IN0_BOOT выбирает порядок загрузки; низкий �
 | 10 | 10 kΩ | 88.7 kΩ | 3680 | EMMC → SDMMC0_m0 → USB |
 | 11 | 10 kΩ | NC | 4095 | EMMC → USB |
 
-[![Резисторы загрузочного ADC](/assets/rk3572-hardware-20261119/guide-en-2-5.png)](/assets/rk3572-hardware-20261119/guide-en-2-5.png)
+[![Резисторы загрузочного ADC](/assets/rk3572-hardware-20261119/guide-en-2-5.webp)](/assets/rk3572-hardware-20261119/guide-en-2-5.webp)
 
 *Резисторы загрузочного ADC*
 

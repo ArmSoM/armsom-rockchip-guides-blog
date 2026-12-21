@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Bildes nicht garantiert. Beim Zählen, bei der Entfernungsmessung oder bei der Erkennung aus zwei Blickwinkeln kann eine falsche Bildpaarung stärker ins Gewicht fallen als die Inferenzzeit. Klären Sie, ob zwei Ansichten desselben Objekts genügen oder ob beide Kameras gleichzeitig belichten müssen.
@@ -42,7 +42,7 @@ Eine Zählung mit niedriger Geschwindigkeit kann zu Software-Paarungstoleranzen 
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Eine reproduzierbare Kamerapipeline mit V4L2 und GStreamer aufbauen](https://blog.armsom.org/de/articles/005-v4l2-gstreamer-camera-pipeline/)

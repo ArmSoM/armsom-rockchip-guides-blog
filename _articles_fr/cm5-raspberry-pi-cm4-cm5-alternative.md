@@ -17,7 +17,7 @@ tags:
 - Sige5
 - Rockchip
 - ArmSoM
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -25,7 +25,7 @@ translation_method: machine-assisted; editorial review pending
 
 Pour les projets qui envisagent Raspberry Pi CM4 ou CM5, ArmSoM CM5 offre une autre route basée sur RK3576 : huit cœurs CPU et un NPU dans un module compact, connecté aux périphériques d'application à travers un support. Il vaut la peine d'évaluer l'inférence locale ou une architecture révisée du système, la migration étant évaluée pour le produit réel.
 
-![Module de calcul ArmSoM CM5](/assets/rk3576/cm5.png)
+![Module de calcul ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 ## Deux significations de l'alternative {#two-meanings-of-alternative}
 

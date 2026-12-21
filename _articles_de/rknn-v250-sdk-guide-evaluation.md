@@ -139,7 +139,7 @@ ret = rknn.accuracy_analysis(inputs=[img_path], target=platform, device_id='515e
 
 Die Ergebnisse der Genauigkeitsanalyse sind nachfolgend dargestellt.
 
-![Abbildung 2-8: Ergebnisse der Genauigkeitsanalyse ](/assets/images/rknn-v250/sdk-guide/en/p059-figure-01.png)
+![Abbildung 2-8: Ergebnisse der Genauigkeitsanalyse ](/assets/images/rknn-v250/sdk-guide/en/p059-figure-01.webp)
 
 Abbildung 2-8: Ergebnisse der Genauigkeitsanalyse
 
@@ -187,7 +187,7 @@ DDR Current Frequency List:
 
 Ergebnisse der Leistungsbewertung:
 
-![Abbildung 2-9: Ergebnisse der Leistungsbewertung ](/assets/images/rknn-v250/sdk-guide/en/p060-figure-01.png)
+![Abbildung 2-9: Ergebnisse der Leistungsbewertung ](/assets/images/rknn-v250/sdk-guide/en/p060-figure-01.webp)
 
 Abbildung 2-9: Ergebnisse der Leistungsbewertung
 

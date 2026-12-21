@@ -63,11 +63,11 @@ kernel/drivers/gpu/drm/bridge/synopsys/
 
 在 Rockchip 的各个平台中，各种显示接口（HDMI、DP、CVBS等）输出的图像数据来自于 VOP：
 
-![技术图（中文稿对应位置）, p. 5](/docs/rockchip-hdmi/assets/cn-p5-1.png)
+![技术图（中文稿对应位置）, p. 5](/docs/rockchip-hdmi/assets/cn-p5-1.webp)
 
 如果平台存在两个 VOP（RK3288、RK3399）：VOPB（支持 4K）、VOPL（只支持 2K），两个 VOP 可以分别与两个显示接口绑定（一个显示接口只能和一个 VOP 绑定），且可以相互交换：
 
-![技术图（中文稿对应位置）, p. 6](/docs/rockchip-hdmi/assets/cn-p6-1.png)
+![技术图（中文稿对应位置）, p. 6](/docs/rockchip-hdmi/assets/cn-p6-1.webp)
 
 当 dts 中显示设备节点打开时，显示接口对应 VOPB 和 VOPL 的 ports 都会打开，所以需要关闭用不到的那个 VOP 对应的 port。比如 HDMI 绑定到 VOPB 需要添加：
 
@@ -91,7 +91,7 @@ VOP2 及其后版本，一个平台不再有多个 VOP。取而代之的是只�
 
 RK356X VOP 与 HDMI 的通路如图所示：
 
-![技术图（中文稿对应位置）, p. 6](/docs/rockchip-hdmi/assets/cn-p6-2.png)
+![技术图（中文稿对应位置）, p. 6](/docs/rockchip-hdmi/assets/cn-p6-2.webp)
 
 HDMI 可以绑定在 VP0 或 VP1 上，建议绑定 VP0 可以支持 4K 输出：
 
@@ -108,7 +108,7 @@ HDMI 可以绑定在 VP0 或 VP1 上，建议绑定 VP0 可以支持 4K 输出�
 
 RK3588 VOP 与 HDMI 的通路如图所示：
 
-![技术图（中文稿对应位置）, p. 7](/docs/rockchip-hdmi/assets/cn-p7-1.png)
+![技术图（中文稿对应位置）, p. 7](/docs/rockchip-hdmi/assets/cn-p7-1.webp)
 
 RK3588 有两个 HDMITX，两者在性能上完全相同，分别可以绑定在 VP0/1/2。
 
@@ -1124,7 +1124,7 @@ HWC 中会根据该配置文件对初始的分辨率进行过滤筛选后再传�
 
 具体时序说明⻅下图：
 
-![技术图（中文稿对应位置）, p. 31](/docs/rockchip-hdmi/assets/cn-p31-1.png)
+![技术图（中文稿对应位置）, p. 31](/docs/rockchip-hdmi/assets/cn-p31-1.webp)
 
 #### 2.2.5 HDMI 设置选项
 
@@ -1154,7 +1154,7 @@ int value = SystemProperties.getInt("persist.hdmi.ui.state", ???);
 cat /sys/kenrel/debug/dri/0/summary
 ```
 
-![技术图（中文稿对应位置）, p. 32](/docs/rockchip-hdmi/assets/cn-p32-1.png)
+![技术图（中文稿对应位置）, p. 32](/docs/rockchip-hdmi/assets/cn-p32-1.webp)
 
 上是 RK3399 连接 HDMI 时上述命令输出的 LOG，可以提供三种信息：
 
@@ -1192,7 +1192,7 @@ VOP 对应的 Connector 状态：VOPB 输出信号给 HDMI，bus_format = 0x2025
 
 /sys/class/drm 目录下可以看到驱动注册的各个显卡。下图是 RK3399 BOX 平台 DRM 目录结构，可以看到注册了 card0-HDMI-A-1 和 card0-DP-1 两种显示设备，分别表示 HDMI 和 DP。
 
-![技术图（中文稿对应位置）, p. 33](/docs/rockchip-hdmi/assets/cn-p33-1.png)
+![技术图（中文稿对应位置）, p. 33](/docs/rockchip-hdmi/assets/cn-p33-1.webp)
 
 以 card0-HDMI-A-1 为例，其目录下有以下文件：
 
@@ -1227,9 +1227,9 @@ Date: Mon Nov 27 16:56:21 2017 +0800
 cat /sys/kernel/debug/dw-hdmi/status
 ```
 
-![技术图（中文稿对应位置）, p. 33](/docs/rockchip-hdmi/assets/cn-p33-2.png)
+![技术图（中文稿对应位置）, p. 33](/docs/rockchip-hdmi/assets/cn-p33-2.webp)
 
-![技术图（中文稿对应位置）, p. 34](/docs/rockchip-hdmi/assets/cn-p34-1.png)
+![技术图（中文稿对应位置）, p. 34](/docs/rockchip-hdmi/assets/cn-p34-1.webp)
 
 HDMI Output Status 表示当前 PHY 状态，只有当 PHY 使能的时候才会有后续打印。
 
@@ -1288,7 +1288,7 @@ echo 06 8002 > /sys/kenrel/debug/dw-hdmi/phy
 cat /sys/kernel/debug/cec/cec0/status
 ```
 
-![技术图（中文稿对应位置）, p. 35](/docs/rockchip-hdmi/assets/cn-p35-1.png)
+![技术图（中文稿对应位置）, p. 35](/docs/rockchip-hdmi/assets/cn-p35-1.webp)
 
 打印结果如上图所示：
 
@@ -1790,7 +1790,7 @@ Date: Thu Dec 28 10:16:17 2023 +0800
 
 若当前代码不包含以上提交时，请做以下修改：
 
-![技术图（中文稿对应位置）, p. 46](/docs/rockchip-hdmi/assets/cn-p46-1.png)
+![技术图（中文稿对应位置）, p. 46](/docs/rockchip-hdmi/assets/cn-p46-1.webp)
 
 原图可辨认代码转录。截图本身在边界截断，以下不是完整可应用补丁。
 
@@ -1846,7 +1846,7 @@ index bdc96cd4..6653dfa 100644
 
 Recovery 下不支持双显，也不支持热插拔。若需要从 HDMI 显示，如果代码中没有如下修改，请添加如下的修改，然后插着 HDMI 开机。
 
-![技术图（中文稿对应位置）, p. 46](/docs/rockchip-hdmi/assets/cn-p46-2.png)
+![技术图（中文稿对应位置）, p. 46](/docs/rockchip-hdmi/assets/cn-p46-2.webp)
 
 原图可辨认代码转录。截图本身在边界截断，以下不是完整可应用补丁。
 
@@ -1873,7 +1873,7 @@ index 03e33b7..f4d5fc7 100644
 
 (3) 如果是 Android 9.X 及以上系统，需要启用 RkOutputManager 服务。3399 代码需更新到以下提交点。
 
-![技术图（中文稿对应位置）, p. 47](/docs/rockchip-hdmi/assets/cn-p47-1.png)
+![技术图（中文稿对应位置）, p. 47](/docs/rockchip-hdmi/assets/cn-p47-1.webp)
 
 原图可辨认代码转录。截图本身在边界截断，以下不是完整可应用补丁。
 
@@ -1961,17 +1961,17 @@ cat /sys/class/drm/card0-HDMI-A-1/modes
 
 首先关注表格下方的分⻚标签，如下方的例子：
 
-![技术图（中文稿对应位置）, p. 48](/docs/rockchip-hdmi/assets/cn-p48-1.png)
+![技术图（中文稿对应位置）, p. 48](/docs/rockchip-hdmi/assets/cn-p48-1.webp)
 
 HDMI 各项功能的认证需要填写各个分⻚中的内容，如果设备不支持某些功能，则对应分⻚不必填写。常⻅分⻚说明如下：
 
 General：一般申请表都有类似的⻚面，且必须填写。通常都是关于设备 HDMI 的一些基本信息。如设备有几个 HDMI IN 口、有几个 HDMI OUT 口、设备 HDMI 是否支持 HDCP, CEC 等功能。该分⻚选项往往也决定了后续分⻚是否需要填写。如 HDMI_input_count 填 0 的话，则说明设备不支持 HDMI IN，Sink CDF 分⻚就不必填写。
 
-![技术图（中文稿对应位置）, p. 49](/docs/rockchip-hdmi/assets/cn-p49-1.png)
+![技术图（中文稿对应位置）, p. 49](/docs/rockchip-hdmi/assets/cn-p49-1.webp)
 
 Source CDF：设备如果包含 HDMI OUT 口（General 分⻚中需要填写支持几个 HDMI OUT 口），需要填写这个分⻚，其中一般需要填写 HDMI OUT 支持输出哪些分辨率，支持哪些颜色格式等。
 
-![技术图（中文稿对应位置）, p. 49](/docs/rockchip-hdmi/assets/cn-p49-2.png)
+![技术图（中文稿对应位置）, p. 49](/docs/rockchip-hdmi/assets/cn-p49-2.webp)
 
 Sink CDF：设备如果包含 HDMI IN 口，需要填写这个分⻚，其中一般需要填写 HDMI IN 支持输入哪些分辨率，支持哪些颜色格式以及 EDID 相关信息等。
 
@@ -1979,7 +1979,7 @@ Repeater CDF：设备如果作为 HDMI Repeater 需要填写这个分⻚。 Rock
 
 每个分⻚一般包含若干个表格需要填写，填写方法与普通 excel 表格一致，以 Source CDF 分⻚下的Video 表格为例：
 
-![技术图（中文稿对应位置）, p. 50](/docs/rockchip-hdmi/assets/cn-p50-1.png)
+![技术图（中文稿对应位置）, p. 50](/docs/rockchip-hdmi/assets/cn-p50-1.webp)
 
 针对表格中的选项，根据设备的实际情况逐条填写。如上图中的 Source_HDMI_YCbCr 项目，表格第一列为项目名称，第二列为项目说明，第三列为可选值，第四列为申请人需要填写的值。根据描述，该项表明 HDMI 是否支持输出 YCbCr 颜色格式。如果支持该功能，则在右侧下拉列表中选择 Y ，反之则选择N。
 

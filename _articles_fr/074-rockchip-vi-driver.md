@@ -125,7 +125,7 @@ Noyau Linux-4.19
 
 Pour les plateformes RV1126/RV1109 et RK356X, VICAP et ISP sont deux IP de traitement d'image indépendantes. Si les images collectées par VICAP sont traitées par ISP, le sous-appareil v412 de l'interface correspondante de VICAP doit être généré au niveau du pilote pour relier au nœud correspondant au ISP. , Pour fournir les paramètres à utiliser pour le pilote ISP. Veuillez consulter le pilote RKISP pour la description du pilote ISP et le pilote RKVICAP pour la description du pilote VICAP. Le diagramme global des blocs des interfaces VICAP spécifiques et le lien ISP est le suivant:
 
-![Figure 1 originale en anglais, page 7](/docs/rockchip-vi-driver/assets/en-p7-X177.jpg)
+![Figure 1 originale en anglais, page 7](/docs/rockchip-vi-driver/assets/en-p7-X177.webp)
 
 *Figure 1 en anglais, page 7 en PDF*
 
@@ -172,11 +172,11 @@ Le diagramme de bloc suivant décrit la topologie du pilote RKISP:
 
 RKISP2 prend en charge la réception du capteur MIPI pour produire le mode HDR 3 images ou 2 images, le matériel collecte les données vers DDR via 3 ou 2 dmatx, puis lit le ISP via 3 ou 2 dmarx, et le ISP effectue une synthèse de 3 ou 2 images, la chaîne d'entraînement. La route est la suivante :
 
-![Figure originale anglaise 3, page 10](/docs/rockchip-vi-driver/assets/en-p10-X190.png)
+![Figure originale anglaise 3, page 10](/docs/rockchip-vi-driver/assets/en-p10-X190.webp)
 
 *Figure 3 originale en anglais, page PDF 10*
 
-![Figure originale en anglais 4, page 10](/docs/rockchip-vi-driver/assets/en-p10-X191.png)
+![Figure originale en anglais 4, page 10](/docs/rockchip-vi-driver/assets/en-p10-X191.webp)
 
 *Figure 4 originale en anglais, page PDF 10*
 
@@ -210,7 +210,7 @@ Veuillez vous référer à la méthode de lien dts spécifique de chaque interfa
 
 La figure suivante décrit la topologie du périphérique piloté par RKVICAP :
 
-![Figure 5 originale en anglais, page 12](/docs/rockchip-vi-driver/assets/en-p12-X201.jpg)
+![Figure 5 originale en anglais, page 12](/docs/rockchip-vi-driver/assets/en-p12-X201.webp)
 
 *Figure 5 originale en anglais, page PDF 12*
 
@@ -3806,7 +3806,7 @@ supprimer la fonction
 
 1.2) Obtenir la configuration pwm. Selon la méthode de contrôle du moteur, la différence de phase de phase AB est de 90 degrés. Cela peut être réalisé en alignant le centre du réglage PWM de la phase B. Configurer le centre-aligné au noeud dts pwm. Pour plus de détails, enregistrement seeMP6507 de périphérique(DTS);
 
-![Figure originale en anglais 6, page 85](/docs/rockchip-vi-driver/assets/en-p85-X457.png)
+![Figure originale en anglais 6, page 85](/docs/rockchip-vi-driver/assets/en-p85-X457.webp)
 
 * Figure 6 en anglais, page 85 en PDF*
 
@@ -3887,7 +3887,7 @@ Ce rappel implémente principalement les commandes de contrôle privé RK, impli
 
 3.1 Courbe trapézoïdale Vous pouvez simplement accélérer et ralentir à intervalles et vitesses égaux, comme le montre la figure.
 
-![Figure originale en anglais 7, page 86](/docs/rockchip-vi-driver/assets/en-p86-X460.png)
+![Figure originale en anglais 7, page 86](/docs/rockchip-vi-driver/assets/en-p86-X460.webp)
 
 * Figure originale anglaise 7, page 86 en format PDF*
 
@@ -3895,7 +3895,7 @@ Ce rappel implémente principalement les commandes de contrôle privé RK, impli
 
 Si l'accélération trapézoïdale n'est pas idéale, vous pouvez considérer l'accélération en forme de S, vous pouvez vous référer à la formule suivante : Vitesse = Vmin + ((Vmax-Vmin) / (1 + exp(-fac * (i-Num) / Num)); parmi eux, Vmin se réfère à la vitesse de démarrage du moteur Vmax se réfère à la vitesse cible du moteur fac est le coefficient de courbe, généralement dans la plage de 4 ~6, plus la valeur, le centre de la courbe i est le nombre de segments de vitesse, s'il est divisé en 32 segments pour accélérer, la valeur est 0~31 Num est la moitié du nombre de segments de vitesse. Si elle est divisée en 32 segments, num est 16
 
-![Figure originale en anglais 8, page 87](/docs/rockchip-vi-driver/assets/en-p87-X463.png)
+![Figure originale en anglais 8, page 87](/docs/rockchip-vi-driver/assets/en-p87-X463.webp)
 
 * Figure 8, version originale anglaise, page 87*
 
@@ -5303,7 +5303,7 @@ Remarque :
 
 Le type non compact désigne le stockage de données brutes10 et brutes12 par le capteur en 16 bits, alignés sur des bits élevés. En ce qui concerne l'arrangement de stockage des données brutes12 dans la mémoire, en prenant comme exemple un segment de mémoire à 4 octets, la méthode de stockage des données est la suivante:
 
-![Figure 9 originale en anglais, page 120](/docs/rockchip-vi-driver/assets/en-p120-X579.png)
+![Figure 9 originale en anglais, page 120](/docs/rockchip-vi-driver/assets/en-p120-X579.webp)
 
 * Figure 9 de l'original, PDF page 120*
 
@@ -5311,7 +5311,7 @@ Le type non compact désigne le stockage de données brutes10 et brutes12 par le
 
 En ce qui concerne l'arrangement de stockage des données brutes12 dans la mémoire, en prenant comme exemple un segment de mémoire à 4 octets, la méthode de stockage des données est la suivante:
 
-![Figure 10 originale anglaise, PDF page 120](/docs/rockchip-vi-driver/assets/en-p120-X580.png)
+![Figure 10 originale anglaise, PDF page 120](/docs/rockchip-vi-driver/assets/en-p120-X580.webp)
 
 * Figure 10, version originale anglaise, page 120*
 

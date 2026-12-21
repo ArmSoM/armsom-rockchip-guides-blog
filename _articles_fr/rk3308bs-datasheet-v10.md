@@ -17,13 +17,13 @@ tags:
 - Audio
 - IdO
 - ArmSoM
-image: /assets/rk3308bs/block-diagram.png
+image: /assets/rk3308bs/block-diagram.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![Illustration originale — RK3308B-S](/assets/rk3308bs/block-diagram.png)
+![Illustration originale — RK3308B-S](/assets/rk3308bs/block-diagram.webp)
 
 Téléchargez la fiche technique V1.0, 2021-10-10, 72 pages**originale**RK3308B-S, avec ce guide technique sur l'architecture, l'audio, l'emballage, les limites électriques et les données thermiques. Ce n'est pas une traduction linéaire; des cartes complètes de boules, des tables de multiplexage et des tables électriques restent dans le PDF.
 
@@ -65,9 +65,9 @@ Les contrôleurs, les liaisons internes et les ports de bord sont différents ni
 
 ## Illustrations originales du paquet {#original-package-illustrations}
 
-![Marquage RK3308B-S, page 17 originale](/assets/rk3308bs/marking.png)
+![Marquage RK3308B-S, page 17 originale](/assets/rk3308bs/marking.webp)
 
-![RK3308B-S vues des paquets de haut, de côté et de bas, page originale 18](/assets/rk3308bs/package.png)
+![RK3308B-S vues des paquets de haut, de côté et de bas, page originale 18](/assets/rk3308bs/package.webp)
 
 Le manuel spécifie TFBGA355. Utiliser les dimensions et tolérances officielles pour les empreintes de BPC plutôt que pour mesurer les images Web. Les dessins de colis H-S adjacents ne doivent pas être remplacés.
 

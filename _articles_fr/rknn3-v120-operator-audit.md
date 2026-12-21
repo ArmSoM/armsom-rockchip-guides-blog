@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-operator-audit-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-operator-audit-en.png
+image: /assets/rknn3-v120/rknn3-v120-operator-audit-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-operator-audit-en.webp
 social_image_alt: 'Contraintes de l''opérateur: Inventaire des nœuds graphiques → Sélectionnez la section cible → Vérifiez les types et les formes → Construisez un cas minimal'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ Une erreur de conversion courante est l'hypothèse qu'un opérateur énuméré d
 
 > Il s'agit d'un guide original d'interprétation et de mise en oeuvre technique basé sur la documentation officielle. Ce workflow n'a pas été vérifié sur le matériel ArmSoM. Correspond à la puce cible, SDK, Runtime, pilote et firmware avant le déploiement.
 
-[![Contraintes de l'opérateur: Inventaire des nœuds graphiques → Sélectionnez la section cible → Vérifiez les types et les formes → Construisez un cas minimal](/assets/rknn3-v120/rknn3-v120-operator-audit-en.png)](/assets/rknn3-v120/rknn3-v120-operator-audit-en.svg)
+[![Contraintes de l'opérateur: Inventaire des nœuds graphiques → Sélectionnez la section cible → Vérifiez les types et les formes → Construisez un cas minimal](/assets/rknn3-v120/rknn3-v120-operator-audit-en.webp)](/assets/rknn3-v120/rknn3-v120-operator-audit-en.svg)
 
 *Exemple de flux de travail original ArmSoM; il ne représente pas les résultats des tests matériels. Ouvrez l'image pour sa version vectorisée.*
 

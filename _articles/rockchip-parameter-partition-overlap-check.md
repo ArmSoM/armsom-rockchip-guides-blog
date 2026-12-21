@@ -14,8 +14,8 @@ tags:
 - GPT
 - parameter.txt
 - eMMC
-image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.png
+image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.webp
 social_image_alt: The old partition ends at 20 MiB. Growth consumes 2 MiB of its neighbor.
 ---
 
@@ -35,7 +35,7 @@ print(hex(end), overlap * 512 // (1024**2))
 # 0xb000 2
 ```
 
-![The old partition ends at 20 MiB. Growth consumes 2 MiB of its neighbor.](/assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.png)
+![The old partition ends at 20 MiB. Growth consumes 2 MiB of its neighbor.](/assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.webp)
 
 *The old partition ends at 20 MiB. Growth consumes 2 MiB of its neighbor.*
 

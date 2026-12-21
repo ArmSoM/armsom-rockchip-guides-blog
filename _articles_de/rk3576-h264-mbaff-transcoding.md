@@ -15,8 +15,8 @@ tags:
 - RK3576
 - H.264
 - MBAFF
-image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.png
-social_image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.png
+image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.webp
+social_image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.webp
 social_image_alt: Dekodieren, Kopieren und erneutes Kodieren stellen unterschiedliche Anforderungen.
 ---
 
@@ -38,7 +38,7 @@ ffmpeg -hide_banner -loglevel info -i sample.mp4 -map 0:v:0 \
   grep -E 'frame_mbs_only_flag|mb_adaptive_frame_field_flag'
 ```
 
-![Dekodieren, Kopieren und erneutes Kodieren stellen unterschiedliche Anforderungen.](/assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.png)
+![Dekodieren, Kopieren und erneutes Kodieren stellen unterschiedliche Anforderungen.](/assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.webp)
 
 *Dekodieren, Kopieren und erneutes Kodieren stellen unterschiedliche Anforderungen.*
 

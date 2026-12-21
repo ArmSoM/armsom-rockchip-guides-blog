@@ -19,7 +19,7 @@ tags:
 - 腕の動画
 - オープンソース
 - ユーザーストーリー
-image: /assets/armsomnas-case/compact-desktop.png
+image: /assets/armsomnas-case/compact-desktop.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -29,7 +29,7 @@ translation_method: machine-assisted; editorial review pending
 
 本事例は提供されたプロジェクト資料に基づき、プロジェクト名を **ArmSoMNAS** としています。Sige7 を使った設計を中心に紹介します。掲載するモジュールや写真はユーザープロジェクトのものであり、Sige7 に標準付属するアクセサリーではありません。
 
-[![デスクトップ設定のコンパクトプロトタイプで、プロジェクトチームによって撮影。](/assets/armsomnas-case/compact-desktop.png)](/assets/armsomnas-case/compact-desktop.png)
+[![デスクトップ設定のコンパクトプロトタイプで、プロジェクトチームによって撮影。](/assets/armsomnas-case/compact-desktop.webp)](/assets/armsomnas-case/compact-desktop.webp)
 
 ※プロジェクトチームで撮影したデスクトップ設定のコンパクトプロトタイプ※
 
@@ -56,7 +56,7 @@ translation_method: machine-assisted; editorial review pending
 
 ツインNVMeは、Sige7の背面にあるM.2インターフェイスに接続された2つのM.2 NVMeスロットを備えた拡張PCBです。 モジュールとして貯蔵を扱うことはSSDの選択、アセンブリ高さおよび冷却を精製する部屋を作成します。
 
-[![ツインNVMeプロトタイプを1台搭載し、2台目表示。](/assets/armsomnas-case/twin-nvme-module.png)](/assets/armsomnas-case/twin-nvme-module.png)
+[![ツインNVMeプロトタイプを1台搭載し、2台目表示。](/assets/armsomnas-case/twin-nvme-module.webp)](/assets/armsomnas-case/twin-nvme-module.webp)
 
 ※SSD搭載のNVMeプロトタイプと2番目のスロットを1つ搭載。*
 
@@ -68,7 +68,7 @@ RAID 0 はストライピングによって容量を利用しますが、ドラ�
 
 無線LANは、18650の形状の要素とUSB HID通信でRP2040に基づくスマートバッテリーコントローラーの2つのLiFePO4セルを使用します。 ソースは「RPi 2040」と書いています。この記事では、モジュールのドキュメントに対する確認の対象となる、従来のチップ名を使用します。
 
-[![供給されたプロジェクト材料からのUPSモジュールそして電池のホールダー。](/assets/armsomnas-case/ups-module.png)](/assets/armsomnas-case/ups-module.png)
+[![供給されたプロジェクト材料からのUPSモジュールそして電池のホールダー。](/assets/armsomnas-case/ups-module.webp)](/assets/armsomnas-case/ups-module.webp)
 
 ※UPSモジュール、付属のプロジェクト素材から電池ホルダーを取り付けます。*
 
@@ -80,7 +80,7 @@ RAID 0 はストライピングによって容量を利用しますが、ドラ�
 
 ディスプレイモジュールは、OLEDを2つのソフトウェア定義ボタンと組み合わせます。 恒久的に取り付けられたモニターがなくても、ローカルの状態と簡単なやり取りの場所を提供します。
 
-[![ネットワークおよびUSBのコネクター上のOLEDおよび2ボタン モジュール。](/assets/armsomnas-case/oled-buttons.png)](/assets/armsomnas-case/oled-buttons.png)
+[![ネットワークおよびUSBのコネクター上のOLEDおよび2ボタン モジュール。](/assets/armsomnas-case/oled-buttons.webp)](/assets/armsomnas-case/oled-buttons.webp)
 
 *ネットワークとUSBコネクタの2つのボタンモジュール。*
 
@@ -90,16 +90,16 @@ RAID 0 はストライピングによって容量を利用しますが、ドラ�
 
 Sige7 と Twin NVMe は、デスクトップストレージの小型プロトタイプを生成します。 UPS、OLED、ボタンを追加することで、より充実したモバイルシステムが生まれます。 ユーザーは、常にすべてのコンポーネントを運ぶのではなく、タスクに合ったモジュールを選択できます。
 
-[![完全装備のプロトタイプのネットワーク、USBおよび表示パネル。](/assets/armsomnas-case/assembled-front.png)](/assets/armsomnas-case/assembled-front.png)
+[![完全装備のプロトタイプのネットワーク、USBおよび表示パネル。](/assets/armsomnas-case/assembled-front.webp)](/assets/armsomnas-case/assembled-front.webp)
 
 ※設備の整った試作のネットワーク、USB、ディスプレイパネル※
-[![コネクターパネルと、装備の完全試作のエンクロージャー。](/assets/armsomnas-case/assembled-rear.png)](/assets/armsomnas-case/assembled-rear.png)
+[![コネクターパネルと、装備の完全試作のエンクロージャー。](/assets/armsomnas-case/assembled-rear.webp)](/assets/armsomnas-case/assembled-rear.webp)
 
 ※その他コネクタパネルと、装備の完全試作のエンクロージャー*
 
 試作は、フィン付きアルミニウムエンクロージャを使用します。 ケースはパッシブ冷却を記述し、設定オプションとしてアクティブな冷却についても言及します。 ファンの要件は、SSD、持続負荷、周囲温度およびエンクロージャの設計に依存します。 これらの条件をカバーする熱テストは供給されません。
 
-[![持ち運びケースに試作・ケーブルを施し、ポータブルフォーマットをイラスト化。](/assets/armsomnas-case/travel-kit.png)](/assets/armsomnas-case/travel-kit.png)
+[![持ち運びケースに試作・ケーブルを施し、ポータブルフォーマットをイラスト化。](/assets/armsomnas-case/travel-kit.webp)](/assets/armsomnas-case/travel-kit.webp)
 
 ※持ち運びケースに試作・ケーブルを施すことで、携帯形式を照らします。*
 
@@ -111,7 +111,7 @@ Sige7 と Twin NVMe は、デスクトップストレージの小型プロトタ
 
 [OpenMediaVault](https://www.openmediavault.org/)は、Webベースのストレージと共有管理を提供します。 ディスク、サービス、ステータスを 1 つのインターフェイスに持ち込むと、Linux ボードを管理可能な NAS に変換できます。 RAID、UPSの統合および余分特徴は版および構成に依然として依存します。
 
-[![OpenMediaVault リファレンススクリーンショットは、ケースに付属しています。 複数のドライブ、容量、温度、稼働時間は、このデュアルドライブのプロトタイプの測定ではありません。](/assets/armsomnas-case/omv-reference-dashboard.png)](/assets/armsomnas-case/omv-reference-dashboard.png)
+[![OpenMediaVault リファレンススクリーンショットは、ケースに付属しています。 複数のドライブ、容量、温度、稼働時間は、このデュアルドライブのプロトタイプの測定ではありません。](/assets/armsomnas-case/omv-reference-dashboard.webp)](/assets/armsomnas-case/omv-reference-dashboard.webp)
 
 ※OpenMediaVault 参照スクリーンショットは、ケースに付属しています。 複数のドライブ、容量、温度、稼働時間は、このデュアルドライブのプロトタイプの測定ではありません。*
 

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Reading aligned Rockchip video buffers as one continuous tight image can result in right-side misalignment or color plane shifts. First obtain the layout from the production buffer interface, rather than just deriving it from the screen size.
@@ -42,7 +42,7 @@ Save the original descriptor, the converted compact map and the screen display r
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Rockchip MPP and codec examples](https://github.com/rockchip-linux/mpp)

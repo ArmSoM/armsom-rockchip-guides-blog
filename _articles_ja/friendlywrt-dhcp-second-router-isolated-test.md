@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 NanoPi または ArmSoM 用の FriendlyWrt/OpenWrt の DHCP を検証するには、まず独立したスイッチまたは直接接続されたテスト用ラップトップを使用して、分離されたネットワーク セグメントを構築し、実験がオフィス内の通常のゲートウェイや印刷機器に影響を与えないようにします。
@@ -33,7 +33,7 @@ NanoPi または ArmSoM 用の FriendlyWrt/OpenWrt の DHCP を検証するに�
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [OpenWrt DHCP および DNS 構成](https://openwrt.org/docs/guide-user/base-system/dhcp)

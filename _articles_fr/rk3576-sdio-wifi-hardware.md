@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p82.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p82.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ Module de correspondance VDDIO, tension de l'horloge 32.768kHz et direction UART
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Cartes SD RK3576 et Wi-Fi SDIO : commutation de tension, alimentation et mise en page RF · 2-57](/assets/rk3576-hardware-series-2/rk3576-en-p82.png)](/assets/rk3576-hardware-series-2/rk3576-en-p82.png)
+[![Cartes SD RK3576 et Wi-Fi SDIO : commutation de tension, alimentation et mise en page RF · 2-57](/assets/rk3576-hardware-series-2/rk3576-en-p82.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p82.webp)
 
 Original anglais · PDF 82 · 2-57
 
-[![Cartes SD RK3576 et Wi-Fi SDIO : commutation de tension, alimentation et mise en page RF · 3-145](/assets/rk3576-hardware-series-2/rk3576-en-p250.png)](/assets/rk3576-hardware-series-2/rk3576-en-p250.png)
+[![Cartes SD RK3576 et Wi-Fi SDIO : commutation de tension, alimentation et mise en page RF · 3-145](/assets/rk3576-hardware-series-2/rk3576-en-p250.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p250.webp)
 
 Original anglais · PDF 250 · 3-145
 

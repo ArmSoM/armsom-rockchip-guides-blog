@@ -43,11 +43,11 @@ BT.656 et BT.1120 définissent respectivement les interfaces SDTV et HDTV. Les c
 
 ### 1.1 Synchronisation du balayage progressif (P) {#11-progressive-p-scan-timing}
 
-![Scannage progressif : vidéo active, suppression et positions EAV/SAV dans un cadre](/docs/rockchip-bt656-bt1120/assets/cn-p04-figure1.png)
+![Scannage progressif : vidéo active, suppression et positions EAV/SAV dans un cadre](/docs/rockchip-bt656-bt1120/assets/cn-p04-figure1.webp)
 
 ### 1.2 Synchronisation du balayage entrelacé (I) {#12-interlaced-i-scan-timing}
 
-![Scan entrelacé : vidéo active, codes de suppression et de référence pour deux champs](/docs/rockchip-bt656-bt1120/assets/cn-p05-figure1.png)
+![Scan entrelacé : vidéo active, codes de suppression et de référence pour deux champs](/docs/rockchip-bt656-bt1120/assets/cn-p05-figure1.webp)
 
 ### 1.3 Codes de référence temporelle {#13-timing-reference-codes}
 
@@ -60,7 +60,7 @@ Bit3 = F XOR V
 Bit2 = F XOR V XOR H
 ```
 
-![Affectation de bits de code de référence et définitions progressives/entrelacées](/docs/rockchip-bt656-bt1120/assets/cn-p06-figure1.png)
+![Affectation de bits de code de référence et définitions progressives/entrelacées](/docs/rockchip-bt656-bt1120/assets/cn-p06-figure1.webp)
 
 | Mot | 9 (MSB) | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 (LSB) |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -71,7 +71,7 @@ Bit2 = F XOR V XOR H
 
 La figure source définit en outre F=1 dans le champ/segment 2 et F=0 dans le champ/segment 1 pour les systèmes à trame entrelacée/segmentée. V=1 pendant la suppression de champ/segment et 0 ailleurs. Dans les systèmes progressifs F=0 ; V = 1 pendant la suppression de trame et 0 ailleurs. Dans les deux cas H=1 pour EAV et H=0 pour SAV. Les bits de protection pour chaque combinaison (F, V, H) suivent.
 
-![Tableau de protection-bit SAV/EAV](/docs/rockchip-bt656-bt1120/assets/cn-p07-figure1.png)
+![Tableau de protection-bit SAV/EAV](/docs/rockchip-bt656-bt1120/assets/cn-p07-figure1.webp)
 
 | Bit9 | F | V | H | P3 | P2 | P1 | P0 | Bit1 | Bit0 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -113,7 +113,7 @@ La combinaison de ces définitions donne les codes de référence temporelle sui
 
 Trois configurations de câblage sont prises en charge ci-dessous. Définissez la correspondance `bus_format` dans DTS ou dans le pilote du convertisseur en fonction du câblage réel.
 
-![BT.656 et deux systèmes de câblage BT.1120 avec bus_format](/docs/rockchip-bt656-bt1120/assets/cn-p08-figure1.png)
+![BT.656 et deux systèmes de câblage BT.1120 avec bus_format](/docs/rockchip-bt656-bt1120/assets/cn-p08-figure1.webp)
 
 | Interface | Horloge | D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | bus_format |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -267,7 +267,7 @@ Le câblage par défaut de RV1126B correspond respectivement à `ROCKCHIP_BT1120
 
 Pour correspondre au câblage RV1126 antérieur, RV1126B-P par défaut est de `ROCKCHIP_BT1120_DATA_MAP_DATA_PADLO` pour BT.1120 et `ROCKCHIP_BT656_DATA_MAP_PADLO` pour BT.656. Les connexions suivent.
 
-![Câblage par défaut RV1126B-P](/docs/rockchip-bt656-bt1120/assets/cn-p12-figure1.png)
+![Câblage par défaut RV1126B-P](/docs/rockchip-bt656-bt1120/assets/cn-p12-figure1.webp)
 
 | Interface | Horloge | D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | bus_format |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

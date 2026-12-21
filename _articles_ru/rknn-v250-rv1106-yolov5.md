@@ -108,7 +108,7 @@ python yolov5.py --model_path ../model/yolov5s_relu.onnx --img_show
 
 Входное изображение по умолчанию — model/bus.jpg. Ниже показан результат источника:
 
-![Рисунок английского оригинала · PDF 22](/assets/images/rknn-v250/rv1106/en/p022-figure-01.png)
+![Рисунок английского оригинала · PDF 22](/assets/images/rknn-v250/rv1106/en/p022-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 22*
 
@@ -192,7 +192,7 @@ adb pull /data/rknn_yolov5_demo/out.png .
 
 Изображение результата источника:
 
-![Рисунок английского оригинала · PDF 25](/assets/images/rknn-v250/rv1106/en/p025-figure-01.png)
+![Рисунок английского оригинала · PDF 25](/assets/images/rknn-v250/rv1106/en/p025-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 25*
 

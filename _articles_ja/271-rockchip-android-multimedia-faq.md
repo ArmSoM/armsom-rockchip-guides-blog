@@ -30,7 +30,7 @@ translation_method: machine-assisted; editorial review pending
 
 Windows/Linux で MediaInfo を使用して、コーデック、解像度、ビットレート、スキャンタイプ、ビット深さを調べます。 データシート/Codec Benchmark を比較し、チップ機能の必要な参照; 不足している場合はサプライヤーからそれらを入手してください。
 
-![出典図1、PDFページ3(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p03-1.png)
+![出典図1、PDFページ3(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p03-1.webp)
 
 出典図1、PDFページ3(中国語PDF)
 
@@ -227,11 +227,11 @@ adb shell busybox top
 top -H -p $(pidof com.quectel.quecencdectester)
 ```
 
-![出典図1、PDFページ9(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p09-2.png)
+![出典図1、PDFページ9(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p09-2.webp)
 
 出典図1、PDFページ9(中国語PDF)
 
-![出典図2、PDFページ9(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p09-3.png)
+![出典図2、PDFページ9(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p09-3.webp)
 
 出典図2、PDFページ9(中国語PDF)
 
@@ -242,7 +242,7 @@ simpleperf record -o /sdcard/perf.data -g -p 1349 --duration 10
 simpleperf report -i /sdcard/perf.data -g caller > /sdcard/perfdata
 ```
 
-![出典図1、PDFページ10(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p10-4.png)
+![出典図1、PDFページ10(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p10-4.webp)
 
 出典図1、PDFページ10(中国語PDF)
 
@@ -259,7 +259,7 @@ showmap $(pidof xxx)
 
 地図の一覧マッピング;RSS/PSSはinKです。 dmabufは、コピーのデコード/表示のためのION/DRM/dmaBufferHeapを使用しています。 初期化、破壊および情報変更で割り当て/リリースをチェックしてください。 mallocはalloc /mallocから来ており、 malloc Debugをサポートしています。 /dmabufはDMAを退会します。 mallocまたはaon:scudoはモールドのdenotesoc.oc.oc.
 
-![出典図1、PDFページ11(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p11-5.png)
+![出典図1、PDFページ11(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p11-5.webp)
 
 出典図1、PDFページ11(中国語PDF)
 
@@ -319,7 +319,7 @@ adb shell "logcat -c ;logcat" > hwc
 
 ソースの巻き込み式終了引用は、ASCII.4)エラーフレームログの場合は、入力フレームロスを確認してください。 ダンプ per1.4(ソースは誤ってチャプター4を言います)。 H264ツール:eseye/Vega H264アナライザー、H265:HEVCAnalyzer。 プレビューとPOCをチェックします。入力が有効であるが、ハードウェアのデコードが失敗した場合は、ソースとフルログカットを提出してください。
 
-![出典図1、PDFページ13(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p13-6.png)
+![出典図1、PDFページ13(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p13-6.webp)
 
 出典図1、PDFページ13(中国語PDF)
 
@@ -330,7 +330,7 @@ adb shell "logcat -c ;logcat" > hwc
 1. eseye/Vega の per-frameQP のインスペクト。 ソース例16–29. ブロックは40を超えるとぼかし、噛み合い/戦略をチューンする。 モザイク付きNormalQPは入力キャプチャが必要です。
 2. ユニバーサルビットレートテーブルなし:highQPの実際の≥targetは、ターゲットが低すぎて増加することを意味します。 実際の<ターゲットは、highQP:BITRATE_MODE_VBR をチェックします。 ターゲットの上の実際のところ:手動tuneQP。
 
-![出典図1、PDFページ14(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p14-7.png)
+![出典図1、PDFページ14(中国語PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p14-7.webp)
 
 出典図1、PDFページ14(中国語PDF)
 

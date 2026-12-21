@@ -14,8 +14,8 @@ tags:
 - PulseAudio
 - ALSA
 - ES8388
-image: /assets/fae-engineering-20261215/pulseaudio-headset-mic-source-routing-en.png
-social_image: /assets/fae-engineering-20261215/pulseaudio-headset-mic-source-routing-en.png
+image: /assets/fae-engineering-20261215/pulseaudio-headset-mic-source-routing-en.webp
+social_image: /assets/fae-engineering-20261215/pulseaudio-headset-mic-source-routing-en.webp
 social_image_alt: Проследите событие разъёма до входа и потока приложения.
 ---
 
@@ -36,7 +36,7 @@ pactl list short source-outputs
 pactl list sources
 ```
 
-![Проследите событие разъёма до входа и потока приложения.](/assets/fae-engineering-20261215/pulseaudio-headset-mic-source-routing-en.png)
+![Проследите событие разъёма до входа и потока приложения.](/assets/fae-engineering-20261215/pulseaudio-headset-mic-source-routing-en.webp)
 
 *Проследите событие разъёма до входа и потока приложения.*
 

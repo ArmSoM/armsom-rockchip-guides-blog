@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/37be56fd631aa0732179.png
+image: /assets/localized/figures/en/37be56fd631aa0732179.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ Préservez les trois fournitures TYPEC0_DP0 et le REXT de 8,2k-s, 1% même lorsq
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S DP et eDP: PHYs partagés, AUX et couplage · 2-122](/assets/localized/figures/en/37be56fd631aa0732179.png)](/assets/localized/figures/en/37be56fd631aa0732179.png)
+[![RK3588S DP et eDP: PHYs partagés, AUX et couplage · 2-122](/assets/localized/figures/en/37be56fd631aa0732179.webp)](/assets/localized/figures/en/37be56fd631aa0732179.webp)
 
 Original chinois · PDF 114 · 2-122
 
-[![RK3588S DP et eDP: PHYs, AUX et couplages partagés · 2-129](/assets/rk3588s-hardware-series/rk3588s-cn-p119.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p119.png)
+[![RK3588S DP et eDP: PHYs, AUX et couplages partagés · 2-129](/assets/rk3588s-hardware-series/rk3588s-cn-p119.webp)](/assets/rk3588s-hardware-series/rk3588s-cn-p119.webp)
 
 Original chinois · PDF 119 · 2-129
 

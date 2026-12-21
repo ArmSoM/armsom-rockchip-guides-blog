@@ -13,7 +13,7 @@ tags:
 - RK3568
 - ハードウェア設計
 - PCB
-image: /assets/localized/figures/en/2a4b543f2cd1aa1d3d5f.png
+image: /assets/localized/figures/en/2a4b543f2cd1aa1d3d5f.webp
 excerpt: RK3568 PCBの設計:積み重ね、脱出のルーティングおよびリターン・パス — ソースベースの回路、インターフェイス制約、PCBおよび検証境界。
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -55,15 +55,15 @@ translation_method: machine-assisted; editorial review pending
 
 ソースページスクリーンショットは、回路ラベルとコンテキストを保存します。 記事のテキストとパラメータテーブルは編集可能になります。 中国語ガイドの英語版は付属していませんので、その数字は中国語を4つの言語で残しています。 別々の英語PCBガイドからのイメージはそれに応じて分類されます。 ページの参照は、物理的なPDFページです。
 
-[![RK3568 PCBの設計:積み重ね、脱出のルーティングおよびリターン・パス—中国のハードウェア ガイド、PDF 137](/assets/localized/figures/en/2a4b543f2cd1aa1d3d5f.png)](/assets/localized/figures/en/2a4b543f2cd1aa1d3d5f.png)
+[![RK3568 PCBの設計:積み重ね、脱出のルーティングおよびリターン・パス—中国のハードウェア ガイド、PDF 137](/assets/localized/figures/en/2a4b543f2cd1aa1d3d5f.webp)](/assets/localized/figures/en/2a4b543f2cd1aa1d3d5f.webp)
 
 中国語のハードウェアガイド・PDF 137
 
-[![RK3568 PCBの設計:積み重ね、脱出のルーティングおよびリターン・パス—中国のハードウェア ガイド、PDF 138](/assets/localized/figures/en/cb2be08f0bda97dd66b6.png)](/assets/localized/figures/en/cb2be08f0bda97dd66b6.png)
+[![RK3568 PCBの設計:積み重ね、脱出のルーティングおよびリターン・パス—中国のハードウェア ガイド、PDF 138](/assets/localized/figures/en/cb2be08f0bda97dd66b6.webp)](/assets/localized/figures/en/cb2be08f0bda97dd66b6.webp)
 
 中国語のハードウェアガイド・PDF 138
 
-[![RK3568 PCBの設計: 積み重ね、脱出のルーティングおよびリターン・パス — 中国ハードウェア ガイド、PDF 141](/assets/localized/figures/en/4774ab7c28f6392e77f3.png)](/assets/localized/figures/en/4774ab7c28f6392e77f3.png)
+[![RK3568 PCBの設計: 積み重ね、脱出のルーティングおよびリターン・パス — 中国ハードウェア ガイド、PDF 141](/assets/localized/figures/en/4774ab7c28f6392e77f3.webp)](/assets/localized/figures/en/4774ab7c28f6392e77f3.webp)
 
 中国語のハードウェアガイド・PDF 141
 

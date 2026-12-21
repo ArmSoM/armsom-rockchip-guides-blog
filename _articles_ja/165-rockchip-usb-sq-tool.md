@@ -41,7 +41,7 @@ translation_method: machine-assisted; editorial review pending
 
 USB 2.0チューニング対応 RK1808, RK1820, RK2116, RK2118, RK3036, RK312X, RK3228, RK3288, RK3308, RK3308B-S, RK3326, RK3326S, RK3328, RK3399, RK3506, RK3528, RK3562, RK3566, RK3568, RK3576, RK3588, RK3588S, RV1103, RV1103B, RV1106, RV1109, RV1126, RV1126B, RV1126B-P, PX30 とりあえず PX30S. RK3328 現在サポートしているだけ USB2 .0 OTGとHOSTチューニングではなく、 USB3 .0 U2PHY.. USB 3.1 チューニング対応 RK1808, RK1820, RK3399, RK3528, RK3562, RK3566, RK3568, RK3576, RK3588 とりあえず RV1126B ; 開発/検証後に他のプラットフォームが計画されています。 ツールはWindows上でのみ実行されます。 ソースのダウンロード: https://redmine.rock-chips.com/documents/113 . . . Rockchip USB SQ Tool.exe を開きます。図1のプラットフォームセレクターが表示されます。 プラットフォームボタンを選択して、チューニングウィンドウを開きます。
 
-![中国ソースからのインターフェース図](/docs/rockchip-usb-sq-tool/assets/cn-p006-figure-01.png)
+![中国ソースからのインターフェース図](/docs/rockchip-usb-sq-tool/assets/cn-p006-figure-01.webp)
 
 図1. USB SQツールメインウィンドウ。 一部のプラットフォームでは、同じ PHY チューニングインターフェースを共有しているため、グループを表しています。 表1と2は、USB2.0とUSB3.1プラットフォームをマッピングして、その例のインターフェイスにマップします。
 
@@ -72,7 +72,7 @@ USB 2.0チューニング対応 RK1808, RK1820, RK2116, RK2118, RK3036, RK312X, 
 
 RK1808 USB2.0 チューニングは、RK3568と同じパラメータを持っています。 RK3568とは異なり、PHYレジスタには、上-16ビットのwrite_enableビットが搭載されているため、初期値を読み込むことは不要です。 パラメーターの説明は RK3568 USB2.0 サブセクションにあります。
 
-![中国ソースからのインターフェース図](/assets/localized/figures/en/1ee969962805c20a4dcf.png)
+![中国ソースからのインターフェース図](/assets/localized/figures/en/1ee969962805c20a4dcf.webp)
 
 図2. RK1808 USB2.0 PHYの調整インターフェイス
 
@@ -86,7 +86,7 @@ RK3399 USB2.0はTYPE-C0、TYPE-C1、HOST0およびHOST1を支えます。 調整
 
 3. パラメータを選択し、赤のボックス3で確認を押します。 隣接するフィールドは io コマンドを生成し、コード出力は box 5 で参照コードを生成します。
 
-![中国ソースからのインターフェース図](/assets/localized/figures/en/bb34ee32a153682f7f7d.png)
+![中国ソースからのインターフェース図](/assets/localized/figures/en/bb34ee32a153682f7f7d.webp)
 
 図3. RK3399 USB2.0 PHY 調整インターフェースRK3399 USB2.0 信号調整パラメータ。 
 
@@ -115,7 +115,7 @@ RK3568 USB2.0はOTG、HOST1、HOST2およびHOST3を支えます。 調整手順
 
 4. 赤い箱4で確認して下さい。 隣接フィールドは、io コマンドとコード出力をボックス 6 で生成し、参照コードを生成します。 重要:初期値フィールドにはデフォルトが含まれている。 手動で置換されていない場合、それらのデフォルトはチューニングに影響する可能性があります。 常に現在のレジスタ値を読み、テストの前に入力します。
 
-![中国ソースからのインターフェース図](/assets/localized/figures/en/84f1861ff683aea3953a.png)
+![中国ソースからのインターフェース図](/assets/localized/figures/en/84f1861ff683aea3953a.webp)
 
 図4. RK3568 USB2.0 PHYインターフェイス。 4つのカテゴリが提供されます:SQ、スクレンチのしきい値、切断しきい値およびB_Sessionvalid。 SQは、前エンファシス、目の高さ、足の率およびドライブの強さを調節します。 表4は、パラメータをリストします。
 
@@ -151,7 +151,7 @@ RK3568 は、閾値の切断を解除します。ホストの切断検出チュ�
 
 1. EOP の事前エンファシスを有効にします。, デフォルトで SDK で無効に, 図 5 で示されているように.
 
-![中国ソースからのインターフェース図](/assets/localized/figures/en/38a55f524ce61936f05d.png)
+![中国ソースからのインターフェース図](/assets/localized/figures/en/38a55f524ce61936f05d.webp)
 
 図5. EOP の事前エンファシスを有効活用する。
 
@@ -173,7 +173,7 @@ RK3588 USB2.0はタイプC0、タイプC1、USB2.0 HOST0およびUSB2.0 HOST1を
 
 3. パラメータを選択し、赤のボックス2で確認を押します。 隣接フィールドは io コマンドを生成し、コード出力をボックス 3 で生成します。
 
-![中国ソースからのインターフェース図](/assets/localized/figures/en/370bda39ef8a8d498fef.png)
+![中国ソースからのインターフェース図](/assets/localized/figures/en/370bda39ef8a8d498fef.webp)
 
 図6. RK3588 USB2.0 PHY 調整インターフェースRK3588 USB2.0 信号調整パラメータ。 
 
@@ -194,7 +194,7 @@ RK3588 USB2.0はタイプC0、タイプC1、USB2.0 HOST0およびUSB2.0 HOST1を
 
 RV1106 USB2.0は、プレエンファシス、その強度、ODT、目の高さ、スクリュック、バリド、および切断しきい値をサポートしています。 RV1103 と RV1103B は VBUS DET パッケージ ピンを欠いているため、Bvalid を調整できません。他のオプションは RV1106 にマッチします。
 
-![中国ソースからのインターフェース図](/assets/localized/figures/en/d3a9f7d9ed3cd96bf660.png)
+![中国ソースからのインターフェース図](/assets/localized/figures/en/d3a9f7d9ed3cd96bf660.webp)
 
 図7. RV1106 USB2.0 PHYの調整インターフェイス
 
@@ -214,7 +214,7 @@ RV1106 USB2.0は、プレエンファシス、その強度、ODT、目の高さ�
 
 RV1109 USB2.0は、足のレート、目の高さ、スクリュックをサポートし、しきい値を切断します。 RV1126 には同じオプションがあります。
 
-![中国ソースからのインターフェース図](/assets/localized/figures/en/8334c5bb4fd76c520bf9.png)
+![中国ソースからのインターフェース図](/assets/localized/figures/en/8334c5bb4fd76c520bf9.webp)
 
 図8. RV1109 USB2.0 PHYの調整インターフェイス
 
@@ -233,7 +233,7 @@ RV1109 USB2.0は、足のレート、目の高さ、スクリュックをサポ�
 
 RK1808 USB3.1はTxのドライバーの電圧、Txのドライバーの振動およびTxのドライバーの予備エンパシスの強さを支えます。
 
-![中国ソースからのインターフェース図](/docs/rockchip-usb-sq-tool/assets/cn-p018-figure-01.png)
+![中国ソースからのインターフェース図](/docs/rockchip-usb-sq-tool/assets/cn-p018-figure-01.webp)
 
 図9。 RK1808 USB3.1 PHYの調整インターフェイス
 
@@ -255,7 +255,7 @@ RK1820 USB3.1は完全なTxswingおよびTxmarginの低い振動およびTxmargi
 
 3. パラメータを選択し、赤のボックス3で確認を押します。 隣接するフィールドは io コマンドを生成し、コード出力をボックス コード出力でコード出力が参照コードを生成します。
 
-![中国ソースからのインターフェース図](/assets/localized/figures/en/b271cdd3e8649ee2da49.png)
+![中国ソースからのインターフェース図](/assets/localized/figures/en/b271cdd3e8649ee2da49.webp)
 
 ### 2.10 RK3399 USB3.1の調整インターフェイス {#210-rk3399-usb31-tuning-interface}
 
@@ -271,7 +271,7 @@ RK3399 USB3.1はOTG0およびOTG1を支えます。 ステップ:
 
 5. パラメータを選択し、赤のボックス5で確認を押します。 隣接フィールドは io コマンドを生成し、コード出力は ボックス 6 で参照コードを生成します。
 
-![中国ソースからのインターフェース図](/assets/localized/figures/en/cfba2426ee4f2b3c2be6.png)
+![中国ソースからのインターフェース図](/assets/localized/figures/en/cfba2426ee4f2b3c2be6.webp)
 
 図10. RK3399 USB3.1 PHY 調整インターフェースRK3399 USB3.1 信号調整パラメータ。 
 
@@ -285,7 +285,7 @@ RK3399 USB3.1はOTG0およびOTG1を支えます。 ステップ:
 
 RK3528 USB3.1は完全なTxswingおよびTxmarginの低い振動およびTxmargin、Tx Deemphasisおよびブーストのレベルを支えます。 RK3562 と RK3568 は、これらのオプションを共有します。
 
-![中国ソースからのインターフェース図](/assets/localized/figures/en/c4de060c0f443eb7b3b9.png)
+![中国ソースからのインターフェース図](/assets/localized/figures/en/c4de060c0f443eb7b3b9.webp)
 
 図11 RK3528 USB3.1 PHYの調整インターフェイス
 
@@ -314,7 +314,7 @@ RK3588 USB3.1の調整はUSB3-OTG0 (USB3&amp;Dpの櫛Phy0)、カバーします 
 
 6. パラメータを選択し、赤のボックス5で確認を押します。 隣接フィールドは io コマンドを生成し、コード出力は ボックス 7 で参照コードを生成します。
 
-![中国ソースからのインターフェース図](/assets/localized/figures/en/a230a04adf4e2fbb29af.png)
+![中国ソースからのインターフェース図](/assets/localized/figures/en/a230a04adf4e2fbb29af.webp)
 
 図12. RK3588 USB3.0 PHY 調整インターフェースRK3588 USB3.1 信号調整パラメータ。 
 

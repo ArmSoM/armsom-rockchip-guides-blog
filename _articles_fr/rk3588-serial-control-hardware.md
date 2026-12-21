@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p177.png
+image: /assets/rk3588-hardware-series/rk3588-en-p177.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ I2C utilise une traction de référence de 2,2k-.Ajustée pour le chargement et 
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3588 UART, SPI, CAN, I2C et PWM répartition · tableau:2-50](/assets/rk3588-hardware-series/rk3588-en-p177.png)](/assets/rk3588-hardware-series/rk3588-en-p177.png)
+[![RK3588 UART, SPI, CAN, I2C et PWM répartition · tableau:2-50](/assets/rk3588-hardware-series/rk3588-en-p177.webp)](/assets/rk3588-hardware-series/rk3588-en-p177.webp)
 
 Original anglais · PDF 177 · tableau:2-50
 

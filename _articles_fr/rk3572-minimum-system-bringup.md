@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-1.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-1.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -27,7 +27,7 @@ Lorsqu'un premier tableau RK3572 ne produit pas de sortie UART, vérifiez la pui
 
 ## 1. L'horloge 24 MHz et les condensateurs de charge {#1-the-24-mhz-clock-and-load-capacitors}
 
-[![Circuit de référence de cristal 24 MHz](/assets/rk3572-hardware-20261119/guide-en-2-1.png)](/assets/rk3572-hardware-20261119/guide-en-2-1.png)
+[![Circuit de référence de cristal 24 MHz](/assets/rk3572-hardware-20261119/guide-en-2-1.webp)](/assets/rk3572-hardware-20261119/guide-en-2-1.webp)
 
 * Circuit de référence de cristal 24 MHz*
 
@@ -53,7 +53,7 @@ La spécification externe de l'horloge du CCF est 32.768 kHz, ±30 ppm et 45 % �
 
 ## 3. Réinitialiser la largeur de l'impulsion et le délai de réglage de puissance diffèrent {#3-reset-pulse-width-and-power-settling-delay-differ}
 
-[![Circuit de réinitialisation RK3572](/assets/rk3572-hardware-20261119/guide-en-2-3.png)](/assets/rk3572-hardware-20261119/guide-en-2-3.png)
+[![Circuit de réinitialisation RK3572](/assets/rk3572-hardware-20261119/guide-en-2-3.webp)](/assets/rk3572-hardware-20261119/guide-en-2-3.webp)
 
 * Circuit de réinitialisation RK3572*
 
@@ -61,7 +61,7 @@ NPOR_u est sur P32 et est actif bas. Le guide spécifie au moins 100 cycles de l
 
 Tirez RESET_L jusqu'à PMUIO0_VCC1V8; le condensateur de débonflage de référence est 100 nF. Préférez une sortie externe de chien de garde ouverte pour éviter toute dispute avec le RESETB bidirectionnel de PMIC. La protection thermique peut agir par l'intermédiaire de TSADC, RST_OUT et de la chaîne de remise à zéro; ne pas réutiliser ce chemin comme un débogueur ordinaire GPIO.
 
-[![Voies de remise en état et de protection thermique](/assets/rk3572-hardware-20261119/guide-en-2-4.png)](/assets/rk3572-hardware-20261119/guide-en-2-4.png)
+[![Voies de remise en état et de protection thermique](/assets/rk3572-hardware-20261119/guide-en-2-4.webp)](/assets/rk3572-hardware-20261119/guide-en-2-4.webp)
 
 *Pistes de remise en état et de protection thermique*
 
@@ -83,7 +83,7 @@ SARADC_IN0_BOOT sélectionne l'ordre de démarrage; le tirer bas entre USB Maskr
 | 10 | 10 kΩ | 88.7 kΩ | 3680 | EMMC → SDMMC0_m0 → USB |
 | 11 | 10 kΩ | NC | 4095 | EMMC → USB |
 
-[![Configurations de résistance ADC de démarrage](/assets/rk3572-hardware-20261119/guide-en-2-5.png)](/assets/rk3572-hardware-20261119/guide-en-2-5.png)
+[![Configurations de résistance ADC de démarrage](/assets/rk3572-hardware-20261119/guide-en-2-5.webp)](/assets/rk3572-hardware-20261119/guide-en-2-5.webp)
 
 *Configurations de résistance ADC de la boîte de vitesses*
 

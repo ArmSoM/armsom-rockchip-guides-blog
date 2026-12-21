@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Путь расширения PCIe Raspberry Pi 5 отличается от интерфейса M.2 на плате Sige7, а также изменятся требования к пространству корпуса, кабелям и обслуживанию для этих двух конфигураций.
@@ -42,7 +42,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Технические характеристики Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)

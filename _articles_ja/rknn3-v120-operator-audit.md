@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-operator-audit-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-operator-audit-en.png
+image: /assets/rknn3-v120/rknn3-v120-operator-audit-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-operator-audit-en.webp
 social_image_alt: 'オペレータ制約: 在庫グラフノード → 対象セクションを選択 → チェックタイプと形状 → 最小限のケースを作成する'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ translation_method: machine-assisted; editorial review pending
 
 > 正式な文書に基づくオリジナルの技術解釈と実装ガイドです。 このワークフローはArmSoMハードウェアで検証されていない。 展開前にターゲットチップ、SDK、ランタイム、ドライバー、ファームウェアをマッチング。
 
-[![オペレータ制約: 在庫グラフノード → 対象セクションを選択 → チェックタイプと形状 → 最小限のケースを作成する](/assets/rknn3-v120/rknn3-v120-operator-audit-en.png)](/assets/rknn3-v120/rknn3-v120-operator-audit-en.svg)
+[![オペレータ制約: 在庫グラフノード → 対象セクションを選択 → チェックタイプと形状 → 最小限のケースを作成する](/assets/rknn3-v120/rknn3-v120-operator-audit-en.webp)](/assets/rknn3-v120/rknn3-v120-operator-audit-en.svg)
 
 ※原本ArmSoMワークフローイラストはハードウェアテスト結果ではありません。 ベクトル版のイメージを開きます。*
 

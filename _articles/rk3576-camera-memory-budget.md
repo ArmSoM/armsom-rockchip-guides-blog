@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Driver acquisition, preprocessing, display, and encoding may each have their own buffer queues. When selecting memory for the Sige5 edge vision device, first list the actual number of frames held by each stage.
@@ -41,7 +41,7 @@ Observe the memory peak value when two channels are started at the same time, di
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Building a Reproducible Camera Pipeline with V4L2 and GStreamer](https://blog.armsom.org/articles/005-v4l2-gstreamer-camera-pipeline/)

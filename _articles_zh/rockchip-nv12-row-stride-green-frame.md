@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 把对齐过的 Rockchip 视频缓冲当作连续的紧密图片读取，会导致右侧错位或颜色平面偏移。先从生产缓冲的接口获取布局，而非仅从画面大小推导。
@@ -42,7 +42,7 @@ image: /assets/rk3588/sige7.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Rockchip MPP 及编解码示例](https://github.com/rockchip-linux/mpp)

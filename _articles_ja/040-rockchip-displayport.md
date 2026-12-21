@@ -74,11 +74,11 @@ RK3576は1つの物理的なDPインターフェイスしか持っていませ�
 
 RK3576は3つのVOPのビデオ ポートおよび1つのDPのコントローラーを持っています。MSTモードでは、DPのコントローラーはVOPからの3つの表示ストリームまで受け取ることができます。各 Stream-0/1/2はビデオ ポート0/1/2からデータを受け取ることができます。SSTモードはstream-0だけを使用します;MSTモードはstream-0/1/2を使用することができます。
 
-![RK3576 VOPとDPストリーム接続](/docs/rockchip-displayport/assets/en-p6-1.png)
+![RK3576 VOPとDPストリーム接続](/docs/rockchip-displayport/assets/en-p6-1.webp)
 
 RK3588は4つのVOPのビデオ ポートおよび2つのDPのコントローラーを備えています。ビデオ ポート0/1/2だけは次としてDP0/1に、出力できます。
 
-![RK3588 VOPとデュアルDP接続](/docs/rockchip-displayport/assets/en-p7-1.png)
+![RK3588 VOPとデュアルDP接続](/docs/rockchip-displayport/assets/en-p7-1.webp)
 
 2つのRK3588 DPインターフェイスはMSTをサポートせず、内部でStream-0のみを受け入れます。 MSTのないプラットフォームでは、ビデオポートは、したがって、デフォルトでDPインターフェイスの Stream-0に出力します。
 
@@ -86,17 +86,17 @@ RK3588は4つのVOPのビデオ ポートおよび2つのDPのコントローラ
 
 アプリケーションに応じて、DP 出力には Type-C コネクタ、標準 DP コネクタ、または別のブリッジ/コンバータ チップを使用できます。
 
-![DP出力インターフェイスオプション](/docs/rockchip-displayport/assets/en-p8-1.png)
+![DP出力インターフェイスオプション](/docs/rockchip-displayport/assets/en-p8-1.webp)
 
 MSTモードでは、MSTモニターのダイッシュチェーンを使用して、RK3576は最大3つのモニターを接続できます。
 
-![MSTモニターデイジーチェーン](/docs/rockchip-displayport/assets/en-p8-2.png)
+![MSTモニターデイジーチェーン](/docs/rockchip-displayport/assets/en-p8-2.webp)
 
 デイジーチェーンの最後のモニターのみが SST モニターにできます。前述のすべてのモニターは MST をサポートする必要があります。
 
 または、MST ハブ経由で接続します。
 
-![MSTハブ接続](/docs/rockchip-displayport/assets/en-p9-1.png)
+![MSTハブ接続](/docs/rockchip-displayport/assets/en-p9-1.webp)
 
 MST HUB を使用する場合、接続される DP モニターは SST モニターまたは MST モニターのいずれかになります。
 
@@ -324,7 +324,7 @@ DP と USB3.0 は PHY を共有します。 PHY レーンの設定は、出力�
 
 DisplayPort Alt Mode は、PD (Power Delivery) ステート マシンを介してモニターと通信し、レーンをマッピングし、HPD 情報を伝達します。次の図は、PD を介して DP モードに入り、attention コマンドを使用して HPD 情報を転送する様子を示しています。
 
-![DP AltモードとHPD通知へのPDエントリー](/docs/rockchip-displayport/assets/en-p14-1.png)
+![DP AltモードとHPD通知へのPDエントリー](/docs/rockchip-displayport/assets/en-p14-1.webp)
 
 2.3.1.1 SST コントローラーの構成
 
@@ -404,7 +404,7 @@ PHY の設定は、MST なしでもプラットフォームと同じです。以
 
 Type-C の SBU1 と SBU2 は DP AUX_CH と多重されます。通常の向きでは、AUX_CH_P は SBU1 を使用し、AUX_CH_N は SBU2 を使用します (ソースではこの SUB2 と綴られています)。逆方向では、AUX_CH_P は SBU2 を使用し、AUX_CH_N は SBU1 を使用します。 DP では、AUX_CH_P をプルダウンし、AUX_CH_N をプルアップする必要があります。マッピングはコネクタの方向に応じて変化します。 Rockchip は 2 つの GPIO を使用して、SBU1 と SBU2 のプルアップ/プルダウン状態を制御します (DTS では sbu1-dc-gpios と sbu2-dc-gpios)。これらの GPIO は、以下に示す TYPEC0_SBU1_DC や TYPEC0_SBU2_DC などの回路図に従って構成します。 PHY ドライバーは、現在の方向に一致するように出力レベルを調整します。
 
-![SBU1/SBU2の引き込みおよびプルダウン回路](/docs/rockchip-displayport/assets/en-p16-1.png)
+![SBU1/SBU2の引き込みおよびプルダウン回路](/docs/rockchip-displayport/assets/en-p16-1.webp)
 
 `svid`:
 
@@ -623,7 +623,7 @@ rockchip,dp-lane-mux = <x x>；
 
 2レーンまたは4レーンのハードウェアの場合、設計は通常、以下のOPTION1またはOPTION2を使用します。
 
-![PHYレーンOPTION1/OPTION2マッピング](/docs/rockchip-displayport/assets/en-p20-1.png)
+![PHYレーンOPTION1/OPTION2マッピング](/docs/rockchip-displayport/assets/en-p20-1.webp)
 
 上記のピン マッピング テーブルの編集可能な転記:
 
@@ -907,7 +907,7 @@ pane-timing は、サポートされるタイミングを指定します。パ�
 
 コネクタ分割モードでは、DP0とDP1をそれぞれ送信する、同じ左右の半分に画像が分割されます。 この図では、DP0は左半分とDP1右側の半分です。
 
-![DPコネクタスプリットディスプレイ](/docs/rockchip-displayport/assets/en-p26-1.png)
+![DPコネクタスプリットディスプレイ](/docs/rockchip-displayport/assets/en-p26-1.webp)
 
 構成:
 
@@ -962,7 +962,7 @@ HDCP2.2は、認証用に別々のHDCP2コントローラーを使用します�
 
 RK3588、DP0/DP1 は HDCP0 に接続します:
 
-![RK3588 HDCP0およびDP0/DP1](/docs/rockchip-displayport/assets/en-p27-1.png)
+![RK3588 HDCP0およびDP0/DP1](/docs/rockchip-displayport/assets/en-p27-1.webp)
 
 これらのノードを DP HDCP2.2 で有効化します。
 
@@ -975,7 +975,7 @@ RK3588、DP0/DP1 は HDCP0 に接続します:
 
 RK3576では、DPはHDCP1に接続します:
 
-![RK3576 DPおよびHDCP1](/docs/rockchip-displayport/assets/en-p28-1.png)
+![RK3576 DPおよびHDCP1](/docs/rockchip-displayport/assets/en-p28-1.webp)
 
 これらのノードを DP HDCP2.2 で有効化します。
 
@@ -1322,7 +1322,7 @@ cat /sys/kernel/debug/dri/0/summary
 
 結果の VOP ステータスは次のとおりです。
 
-![ソースVOP-status例](/docs/rockchip-displayport/assets/en-p33-1.png)
+![ソースVOP-status例](/docs/rockchip-displayport/assets/en-p33-1.webp)
 
 ビデオ ポートx: 現在のビデオ ポートの状態。
 
@@ -1818,7 +1818,7 @@ conn: 0000000000000000
 
 DP-outputセクション(ソース cites セクション 1.1.3)で説明されているように、RK3576 MSTはMST HUBまたはMSTモニターが必要です。各入出力ポートには独立した番号があります。次のHUBには1つの入力と3つの出力があります。 ソースは誤って両方のグループが出力を呼び出します。
 
-![MST HUB 物理的なポート番号](/docs/rockchip-displayport/assets/en-p39-1.png)
+![MST HUB 物理的なポート番号](/docs/rockchip-displayport/assets/en-p39-1.webp)
 
 これらは外部デバイスに接続する物理ポートです。 DP は、出力ポート番号よりも小さい入力ポート番号を使用して、物理ポート番号 0 ～ 7 を割り当てます。 MST ハブの番号は通常 0 から始まります。このハブには 4 つのポートがあります。ポート 0 は入力、ポート 1/2/3 は出力です。 Port2 は SST モニターに接続し、次のトポロジを生成します。
 
@@ -1837,7 +1837,7 @@ conn: 0000000000000000
 
 MST モニタには通常、以下に示すように 1 つの DP 入力と 1 つの DP 出力があります。ソースは両方に対して「input」を繰り返します。
 
-![物理的および論理的な港を監察するMST](/docs/rockchip-displayport/assets/en-p40-1.png)
+![物理的および論理的な港を監察するMST](/docs/rockchip-displayport/assets/en-p40-1.webp)
 
 ここで、Port0 は入力、Port1 は出力、Port8 は内部モニター出力です。このような内部ポートは論理ポートであり、8 ～ 15 の番号が付けられます。追加のモニターをデイジーチェーン接続しない場合、トポロジは次のようになります。
 
@@ -1856,7 +1856,7 @@ conn: 0000000000000000
 
 MST モードでは、基本的な DP パケットはマルチストリーム トランスポート パケット（MTP）です。これには、タイム スロットとも呼ばれる、0 ～ 63 の番号が付けられた 64 個のリンク シンボルが含まれています。タイムスロット 0 は MTPH です。残りのスロットは表示ストリーム データを伝送します。 MTPフォーマットを以下に示します。
 
-![MTP パケットとタイムスロット](/docs/rockchip-displayport/assets/en-p41-1.png)
+![MTP パケットとタイムスロット](/docs/rockchip-displayport/assets/en-p41-1.webp)
 
 以下のペイロード情報では、port は MST デバイスのポート番号、vcpi はディスプレイ ストリーム番号、slots はそのストリームが占有するタイムスロット、pbn はその帯域幅割り当て、sink name はモニタ名です。
 
@@ -2202,7 +2202,7 @@ RK3588 DPはDPのデュアル モードを支えません。二重モード ケ�
 
 RK3588 VOP ACLK は 500M にデフォルトでデフォルトです。 4K 120Hz のような高ピクセルクロック出力は、その性能を上回ることができ、次の表示エラーを生成します。
 
-![高ピクセルクロック表示エラーのソース写真](/docs/rockchip-displayport/assets/en-p48-1.png)
+![高ピクセルクロック表示エラーのソース写真](/docs/rockchip-displayport/assets/en-p48-1.webp)
 
 この問題に対して、ソースは VOP ACLK を 800M に引き上げます。
 
@@ -2419,7 +2419,7 @@ RK3576 MSTによる3つの映し出された表示のために、最高は1920x1
 
 Linux DRM では、MST コネクタは動的に登録され、DP Stream-0/1/2 は 3 つのエンコーダとして登録されます。コネクタが接続されたとき、どのエンコーダが使用されるかはまだわかりません。上記の独立ディスプレイ構成では、解像度は 3 つのストリームのいずれもサポートしていない場合にのみフィルターされます。
 
-![MSTの解像度フィルタリング図](/docs/rockchip-displayport/assets/en-p53-1.png)
+![MSTの解像度フィルタリング図](/docs/rockchip-displayport/assets/en-p53-1.webp)
 
 DP ストリームと VOP ビデオ ポートは機能が異なるため、一部の解像度は特定のパスに出力できません。たとえば、3840x2160@60Hz は、Video Port2 -> DP Stream-2 では正常に表示できません。
 

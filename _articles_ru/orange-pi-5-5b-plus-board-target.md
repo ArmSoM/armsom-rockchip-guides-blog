@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 В моделях 5 и 5B используется RK3588S, а в 5 Plus — RK3588. При выборе образа следует искать официальную конфигурацию уровня платы из физической модели. Если вы хотите повторно использовать приложения на АрмСоМ, вам также следует повторно выбрать систему в соответствии с вашим типом платы.
@@ -41,7 +41,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Официальная конфигурация уровня платы Orange Pi 5](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

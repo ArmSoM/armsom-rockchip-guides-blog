@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: []
 tags: ["H618", "hardware design", "Allwinner"]
-image: "/assets/localized/figures/en/61f64d99e36d50511c40.png"
+image: "/assets/localized/figures/en/61f64d99e36d50511c40.webp"
 ---
 
 # H618-Inbetriebnahme: Flashen, DDR und Stabilitätsprüfung
@@ -51,9 +51,9 @@ cat /sys/kernel/debug/cpufreq_table
 
 Die Referenzseiten behalten chinesische Bildbeschriftungen. Keine passende englische Ausgabe gefunden; alle vier Sprachen verwenden die chinesischen Originale. Textparameter und Schritte bleiben kopierbar, Bilder dienen dem Abgleich. Nummern bezeichnen physische PDF-Seiten.
 
-[![H618-Inbetriebnahme: Flashen, DDR und Stabilitätsprüfung · H618-18 · PDF 8](/assets/localized/figures/en/61f64d99e36d50511c40.png)](/assets/localized/figures/en/61f64d99e36d50511c40.png)
+[![H618-Inbetriebnahme: Flashen, DDR und Stabilitätsprüfung · H618-18 · PDF 8](/assets/localized/figures/en/61f64d99e36d50511c40.webp)](/assets/localized/figures/en/61f64d99e36d50511c40.webp)
 
-[![H618-Inbetriebnahme: Flashen, DDR und Stabilitätsprüfung · H618-12 · PDF 10](/assets/localized/figures/en/7c47a206885029fb7a4d.png)](/assets/localized/figures/en/7c47a206885029fb7a4d.png)
+[![H618-Inbetriebnahme: Flashen, DDR und Stabilitätsprüfung · H618-12 · PDF 10](/assets/localized/figures/en/7c47a206885029fb7a4d.webp)](/assets/localized/figures/en/7c47a206885029fb7a4d.webp)
 
 ## ArmSoM-Plattform auswählen
 

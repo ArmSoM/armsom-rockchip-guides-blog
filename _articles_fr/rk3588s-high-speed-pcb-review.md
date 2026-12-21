@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/00b18f5666304d1a8e79.png
+image: /assets/localized/figures/en/00b18f5666304d1a8e79.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -50,15 +50,15 @@ Si L2 est enlevé sous un condensateur, L3 doit fournir du sol; si L2/L3 est enl
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S PCB à grande vitesse: plaquettes et vias au-dessus de 8GT/s · 3-30](/assets/localized/figures/en/00b18f5666304d1a8e79.png)](/assets/localized/figures/en/00b18f5666304d1a8e79.png)
+[![RK3588S PCB à grande vitesse: plaquettes et vias au-dessus de 8GT/s · 3-30](/assets/localized/figures/en/00b18f5666304d1a8e79.webp)](/assets/localized/figures/en/00b18f5666304d1a8e79.webp)
 
 Original chinois · PDF 163 · 3-30
 
-[![RK3588S PCB à haute vitesse: plaquettes et vias au-dessus de 8GT/s · 3-34](/assets/localized/figures/en/c83be9b8ae7e66ba7be9.png)](/assets/localized/figures/en/c83be9b8ae7e66ba7be9.png)
+[![RK3588S PCB à haute vitesse: plaquettes et vias au-dessus de 8GT/s · 3-34](/assets/localized/figures/en/c83be9b8ae7e66ba7be9.webp)](/assets/localized/figures/en/c83be9b8ae7e66ba7be9.webp)
 
 Original chinois · PDF 165 · 3-34
 
-[![RK3588S PCB à haute vitesse: tampons et vias au-dessus de 8GT/s · 3-36](/assets/localized/figures/en/b78d566d01b36b422b06.png)](/assets/localized/figures/en/b78d566d01b36b422b06.png)
+[![RK3588S PCB à haute vitesse: tampons et vias au-dessus de 8GT/s · 3-36](/assets/localized/figures/en/b78d566d01b36b422b06.webp)](/assets/localized/figures/en/b78d566d01b36b422b06.webp)
 
 Original chinois · PDF 166 · 3-36
 

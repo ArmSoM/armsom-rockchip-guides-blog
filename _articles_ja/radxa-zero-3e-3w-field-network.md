@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 キャビネットに固定する小型の基板を選択する場合、または ArmSoM 産業用端末の作成を準備する場合は、まず現場で敷設できるケーブルとメンテナンス チャネルを描画し、次に基板がどの程度小さいかを検討します。
@@ -33,7 +33,7 @@ image: /assets/rk3506/forge1.jpg
 
 ## ボードの技術資料
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-forge1) · [Forge1 · 製品ページ](https://www.armsom.org/product-page/forge1)
 - [Radxa ZERO 3 シリーズ ハードウェア インターフェイス](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

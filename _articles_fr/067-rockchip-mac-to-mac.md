@@ -434,7 +434,7 @@ Les interfaces RGMII nécessitent la configuration de Delayline. La pratique cou
 
 <!-- Source EN PDF p.11, unit 45 -->
 
-![Forme d'onde de phase TXC/TXD MAC-to-MAC — source FR PDF p.11](/docs/rockchip-mac-to-mac/assets/en-p11-figure1.png)
+![Forme d'onde de phase TXC/TXD MAC-to-MAC — source FR PDF p.11](/docs/rockchip-mac-to-mac/assets/en-p11-figure1.webp)
 
 *Forme d'onde de phase MAC à MAC TXC/TXD — source EN PDF p.11.*
 

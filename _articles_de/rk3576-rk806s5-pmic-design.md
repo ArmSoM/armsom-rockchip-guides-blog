@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p72.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p72.webp"
 ---
 
 
@@ -48,11 +48,11 @@ Die Wahl zwischen FB und VOUT hängt von BUCK und OTP ab; nicht alle Kanäle gle
 
 Die Referenzseiten enthalten die zugehörigen Schalt- oder Zeitdiagramme; für volle Auflösung anklicken. Bezeichner und Werte gehören zum Referenzentwurf, nicht zum Schaltplan eines ArmSoM-Produkts.
 
-[![RK3576-Referenzabbildung · 2-49](/assets/rk3576-hardware-series/rk3576-en-p72.png)](/assets/rk3576-hardware-series/rk3576-en-p72.png)
+[![RK3576-Referenzabbildung · 2-49](/assets/rk3576-hardware-series/rk3576-en-p72.webp)](/assets/rk3576-hardware-series/rk3576-en-p72.webp)
 
 Englisches Original · PDF 72 · 2-49
 
-[![RK3576-Referenzabbildung · 2-50](/assets/rk3576-hardware-series/rk3576-en-p73.png)](/assets/rk3576-hardware-series/rk3576-en-p73.png)
+[![RK3576-Referenzabbildung · 2-50](/assets/rk3576-hardware-series/rk3576-en-p73.webp)](/assets/rk3576-hardware-series/rk3576-en-p73.webp)
 
 Englisches Original · PDF 73 · 2-50
 

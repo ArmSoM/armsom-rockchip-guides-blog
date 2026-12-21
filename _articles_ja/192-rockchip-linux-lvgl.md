@@ -310,7 +310,7 @@ enum {
 
 OpenGL では、画面の中心はオリジン(0, 0)であり、X座標は右側に正当で、Y座標は上向きであり、Z座標はスクリーンと外側に正の垂直です。 そのため、キューブが回転せずに作成されると、ユーザの向きの方向は正(CUBE_FRONT)であり、次の図に示すように、残りの方向は同様に似ています(点線は見えない部分を示しています):
 
-![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p010-figure-01.png)
+![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p010-figure-01.webp)
 
 ### 6.3 構造の紹介 {#63-structure-introduction}
 
@@ -683,11 +683,11 @@ lv_gl はレンダーを自動トリガーできないため、アニメーシ�
 
 アニメーション説明 2枚の写真はキューブを回転させることで切り替わり、回転中にキューブが適切に減少します。
 
-![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p019-figure-01.png)
+![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p019-figure-01.webp)
 
 X軸を回転させることで、このアニメーションをよりよく観察できます。
 
-![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p019-figure-02.png)
+![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p019-figure-02.webp)
 
 コード紹介
 
@@ -745,7 +745,7 @@ void anim_cube_flip_end(lv_anim_t *a)
 
 アニメーション 記述 すべての表面の回転およびショーのイメージ。
 
-![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p021-figure-01.png)
+![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p021-figure-01.webp)
 
 コード紹介
 
@@ -766,7 +766,7 @@ void anim_cube_rotate_end(lv_anim_t *a)
 
 キューブを回転させ、シーケンスの立方体の6面を表示し、現在表示されている表面に文字を描画します。 歌詞でキャラクターを交換して、音楽と組み合わせて3Dの歌詞表示を達成することができます。
 
-![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p022-figure-01.png)
+![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p022-figure-01.webp)
 
 コード紹介
 
@@ -838,7 +838,7 @@ void anim_cube_lyric_end(lv_anim_t *a)
 
 アニメーション 説明 最初の画像は、内側と外側に展開し、第二の画像は2つの部分に分割され、画面外から内側に移動します。
 
-![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p024-figure-01.png)
+![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p024-figure-01.webp)
 
 コード紹介
 
@@ -883,7 +883,7 @@ void anim_fold_end(lv_anim_t *a)
 
 アニメーション 記述 6つの映像は各映像を表示するために回るバレルの形を形作ります
 
-![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p025-figure-01.png)
+![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p025-figure-01.webp)
 
 コード紹介
 
@@ -921,13 +921,13 @@ void anim_roller(void *var, int32_t v)
 void anim_roller_end(lv_anim_t *a)
 ```
 
-![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p026-figure-01.png)
+![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p026-figure-01.webp)
 
 #### 7.3.6 撹拌機テスト {#736-stiker-test}
 
 アニメーション 背景画像の1つの小さなグリッドを一度に動かし、一定の距離をステップし、小さな画像を貼り付けます。
 
-![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p026-figure-02.png)
+![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p026-figure-02.webp)
 
 コード紹介
 
@@ -961,7 +961,7 @@ void anim_stiker_end(lv_anim_t *a)
 
 アニメーション 説明 図に示すように、単純なスライドアウトDEMO、最初の画像は画面から左に徐々にスライドしますが、第二の画像は画面に左にスライドします
 
-![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p027-figure-01.png)
+![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p027-figure-01.webp)
 
 コード紹介
 
@@ -979,7 +979,7 @@ void anim_slide_out_end(lv_anim_t *a)
 
 アニメーション 説明 数字に示すように、単純なフェードインとフェードアウトDEMO、最初の画像の透明性は、画面から徐々に消え、第二の画像の透明度が増加し、徐々にスクリーンにフェードアウトします
 
-![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p028-figure-01.png)
+![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p028-figure-01.webp)
 
 コード紹介
 
@@ -997,7 +997,7 @@ void anim_fade_out_end(lv_anim_t *a)
 
 アニメーション 説明 2つのアニメーションを組み合わせます。 透明性を低下させながら最初のイメージがスライドし、第二の画像は画面にスライドします。
 
-![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p029-figure-01.png)
+![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p029-figure-01.webp)
 
 コード紹介
 
@@ -1016,7 +1016,7 @@ void anim_fade_slide_out_end(lv_anim_t *a)
 
 アニメーション 説明 6 枚の写真をスクロールします。 一番下から下にスクロールします。 画面に触れると、アニメーションは一時停止して指で動かします。 リリースすると、アニメーションは続行します。
 
-![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p030-figure-01.png)
+![英語版のソースからの技術図](/docs/rockchip-linux-lvgl/assets/en-p030-figure-01.webp)
 
 コード紹介
 

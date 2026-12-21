@@ -82,7 +82,7 @@ ISP30モジュールは、自動ホワイトバランス、自動露出、デモ
 
 <!-- source: EN PDF p10; unit 10 -->
 
-![オリジナルEN PDF図10](/assets/localized/figures/en/adddb2080ded32a8611d.png)
+![オリジナルEN PDF図10](/assets/localized/figures/en/adddb2080ded32a8611d.webp)
 
 <!-- source: EN PDF p10; unit 11 -->
 
@@ -158,7 +158,7 @@ IPC アプリケーション シナリオのリニア モード画像調整の�
 
 <!-- source: EN PDF p13; unit 21 -->
 
-![オリジナルEN PDF図13](/assets/localized/figures/en/a30b1c246b781e7e4dcc.png)
+![オリジナルEN PDF図13](/assets/localized/figures/en/a30b1c246b781e7e4dcc.webp)
 
 <!-- source: EN PDF p13; unit 22 -->
 
@@ -186,7 +186,7 @@ IPC アプリケーション シナリオのリニア モード画像調整の�
 
 <!-- source: EN PDF p13; unit 29 -->
 
-![オリジナルEN PDF図13](/assets/localized/figures/en/50110fdb465cedb7aef5.png)
+![オリジナルEN PDF図13](/assets/localized/figures/en/50110fdb465cedb7aef5.webp)
 
 <!-- source: EN PDF p14; unit 30 -->
 
@@ -208,7 +208,7 @@ IPC アプリケーション シナリオのリニア モード画像調整の�
 
 <!-- source: EN PDF p14; unit 35 -->
 
-![オリジナルEN PDF図14](/assets/localized/figures/en/76f0b847552671d61be2.png)
+![オリジナルEN PDF図14](/assets/localized/figures/en/76f0b847552671d61be2.webp)
 
 <!-- source: EN PDF p14; unit 36 -->
 
@@ -220,7 +220,7 @@ IPC アプリケーション シナリオのリニア モード画像調整の�
 
 <!-- source: EN PDF p15; unit 38 -->
 
-![オリジナルEN PDF図 15](/assets/localized/figures/en/6cd861594816fd908f64.png)
+![オリジナルEN PDF図 15](/assets/localized/figures/en/6cd861594816fd908f64.webp)
 
 <!-- source: EN PDF p15; unit 39 -->
 
@@ -240,7 +240,7 @@ IPC アプリケーション シナリオのリニア モード画像調整の�
 
 <!-- source: EN PDF p15; unit 43 -->
 
-![オリジナルEN PDF図 15](/docs/rockchip-isp30-tuning/assets/en-p015-X365.png)
+![オリジナルEN PDF図 15](/docs/rockchip-isp30-tuning/assets/en-p015-X365.webp)
 
 ソース スクリーンショットの編集可能な転写: AecGridWeight、GridWeightMode: NightGridWeight。
 
@@ -266,7 +266,7 @@ IPC アプリケーション シナリオのリニア モード画像調整の�
 
 <!-- source: EN PDF p16; unit 47 -->
 
-![オリジナルEN PDF図 16](/docs/rockchip-isp30-tuning/assets/en-p016-X368.png)
+![オリジナルEN PDF図 16](/docs/rockchip-isp30-tuning/assets/en-p016-X368.webp)
 
 <!-- source: EN PDF p16; unit 48 -->
 
@@ -306,7 +306,7 @@ AE モジュールの具体的なパラメータ調整については、本書�
 
 <!-- source: EN PDF p17; unit 57 -->
 
-![オリジナルEN PDF図 17](/docs/rockchip-isp30-tuning/assets/en-p017-X371.png)
+![オリジナルEN PDF図 17](/docs/rockchip-isp30-tuning/assets/en-p017-X371.webp)
 
 <!-- source: EN PDF p17; unit 58 -->
 
@@ -346,7 +346,7 @@ AWBとCCMモジュールの特定のチューニングについては、Rockchip
 
 <!-- source: EN PDF p18; unit 67 -->
 
-![オリジナルEN PDF図 18](/docs/rockchip-isp30-tuning/assets/en-p018-X374.png)
+![オリジナルEN PDF図 18](/docs/rockchip-isp30-tuning/assets/en-p018-X374.webp)
 
 <!-- source: EN PDF p18; unit 68 -->
 
@@ -358,7 +358,7 @@ AWBとCCMモジュールの特定のチューニングについては、Rockchip
 
 <!-- source: EN PDF p19; unit 70 -->
 
-![オリジナルEN PDF図 19](/docs/rockchip-isp30-tuning/assets/en-p019-X377.png)
+![オリジナルEN PDF図 19](/docs/rockchip-isp30-tuning/assets/en-p019-X377.webp)
 
 <!-- source: EN PDF p19; unit 71 -->
 
@@ -404,7 +404,7 @@ AWBとCCMモジュールの特定のチューニングについては、Rockchip
 
 <!-- source: EN PDF p20; unit 82 -->
 
-![オリジナルEN PDF図 20](/docs/rockchip-isp30-tuning/assets/en-p020-X380.png)
+![オリジナルEN PDF図 20](/docs/rockchip-isp30-tuning/assets/en-p020-X380.webp)
 
 <!-- source: EN PDF p20; unit 83 -->
 
@@ -432,7 +432,7 @@ Bayer NR は、前段のノイズ処理モジュールとして、強度を大�
 
 <!-- source: EN PDF p21; unit 89 -->
 
-![オリジナルEN PDF図21](/docs/rockchip-isp30-tuning/assets/en-p021-X383.png)
+![オリジナルEN PDF図21](/docs/rockchip-isp30-tuning/assets/en-p021-X383.webp)
 
 <!-- source: EN PDF p21; unit 90 -->
 
@@ -448,7 +448,7 @@ Bayer NR は、前段のノイズ処理モジュールとして、強度を大�
 
 <!-- source: EN PDF p21; unit 93 -->
 
-![オリジナルEN PDF図21](/docs/rockchip-isp30-tuning/assets/en-p021-X384.png)
+![オリジナルEN PDF図21](/docs/rockchip-isp30-tuning/assets/en-p021-X384.webp)
 
 <!-- source: EN PDF p21; unit 94 -->
 
@@ -472,7 +472,7 @@ HDR モードの場合、画質は主にダイナミック レンジ、明るさ
 
 <!-- source: EN PDF p22; unit 99 -->
 
-![オリジナルEN PDF図 22](/assets/localized/figures/en/9353722e53403a6ce65d.png)
+![オリジナルEN PDF図 22](/assets/localized/figures/en/9353722e53403a6ce65d.webp)
 
 <!-- source: EN PDF p22; unit 100 -->
 
@@ -540,7 +540,7 @@ HDR モードでは、明るい領域には短いフレームの画像が優先�
 
 <!-- source: EN PDF p23; unit 118 -->
 
-![オリジナルEN PDF図 23](/docs/rockchip-isp30-tuning/assets/en-p023-X392.png)
+![オリジナルEN PDF図 23](/docs/rockchip-isp30-tuning/assets/en-p023-X392.webp)
 
 <!-- source: EN PDF p23; unit 119 -->
 
@@ -574,7 +574,7 @@ HDR モードは、長いフレームと短いフレームからそれぞれ合�
 
 <!-- source: EN PDF p24; unit 128 -->
 
-![オリジナルEN PDF図 24](/docs/rockchip-isp30-tuning/assets/en-p024-X396.png)
+![オリジナルEN PDF図 24](/docs/rockchip-isp30-tuning/assets/en-p024-X396.webp)
 
 <!-- source: EN PDF p24; unit 129 -->
 
@@ -594,7 +594,7 @@ HDR モードは、AE の露出比、HDR DRC モジュール、ガンマ モジ�
 
 <!-- source: EN PDF p25; unit 133 -->
 
-![オリジナルEN PDF図25](/docs/rockchip-isp30-tuning/assets/en-p025-X399.png)
+![オリジナルEN PDF図25](/docs/rockchip-isp30-tuning/assets/en-p025-X399.webp)
 
 <!-- source: EN PDF p25; unit 134 -->
 
@@ -660,7 +660,7 @@ AE 制御アルゴリズム モジュールは、入力された輝度統計値�
 
 <!-- source: EN PDF p26; unit 150 -->
 
-![オリジナルEN PDF図 26](/docs/rockchip-isp30-tuning/assets/en-p026-X403.png)
+![オリジナルEN PDF図 26](/docs/rockchip-isp30-tuning/assets/en-p026-X403.webp)
 
 <!-- source: EN PDF p26; unit 151 -->
 
@@ -1229,7 +1229,7 @@ EvBias=100 に設定すると、明るさはデフォルト パラメータの 2
 
 <!-- source: EN PDF p36; unit 278 -->
 
-![オリジナルEN PDF図36](/docs/rockchip-isp30-tuning/assets/en-p036-X449.png)
+![オリジナルEN PDF図36](/docs/rockchip-isp30-tuning/assets/en-p036-X449.webp)
 
 <!-- source: EN PDF p36; unit 279 -->
 
@@ -1653,7 +1653,7 @@ os04a10 などの一部のセンサーには、HDR 露出モードでの初期�
 
 <!-- source: EN PDF p44; unit 372 -->
 
-![オリジナルEN PDF フィギュア 44](/docs/rockchip-isp30-tuning/assets/en-p044-X449.png)
+![オリジナルEN PDF フィギュア 44](/docs/rockchip-isp30-tuning/assets/en-p044-X449.webp)
 
 <!-- source: EN PDF p44; unit 373 -->
 
@@ -2199,7 +2199,7 @@ s5kgm1sp
 
 <!-- source: EN PDF p59; unit 480 -->
 
-![オリジナルEN PDF図 59](/docs/rockchip-isp30-tuning/assets/en-p059-X518.png)
+![オリジナルEN PDF図 59](/docs/rockchip-isp30-tuning/assets/en-p059-X518.webp)
 
 SMIA ゲイン レジスタ インターフェイスは粗く、1/256 単位の分数ゲインをサポートします。 4 つのベイヤー チャンネルのデジタル ゲインは、4 つのパラメーターによって個別に制御されます。デジタル ゲインを適用する場合、結果の LSB にゼロを埋め込みます。表 15: デジタルゲインの例。
 
@@ -2553,7 +2553,7 @@ AEC の測光統計モジュールは、ブロック輝度情報だけでなく�
 
 <!-- source: EN PDF p68; unit 554 -->
 
-![オリジナルEN PDF 数字 68](/docs/rockchip-isp30-tuning/assets/en-p068-X550.png)
+![オリジナルEN PDF 数字 68](/docs/rockchip-isp30-tuning/assets/en-p068-X550.webp)
 
 元の 15×15 AecGridWeight 例の編集可能な転記 (225 値)。
 
@@ -2629,7 +2629,7 @@ ISP シャープニング モジュールには SHARP モジュールが含ま�
 
 <!-- source: EN PDF p69; unit 568 -->
 
-![オリジナルエン PDF フィギュア 69](/docs/rockchip-isp30-tuning/assets/en-p069-X556.png)
+![オリジナルエン PDF フィギュア 69](/docs/rockchip-isp30-tuning/assets/en-p069-X556.webp)
 
 <!-- source: EN PDF p69; unit 569 -->
 
@@ -4735,7 +4735,7 @@ Sharp モジュールはノイズを抑制しながらディテールを向上�
 
 <!-- source: EN PDF p102; unit 1066 -->
 
-![オリジナルEN PDF図102](/docs/rockchip-isp30-tuning/assets/en-p102-X759.png)
+![オリジナルEN PDF図102](/docs/rockchip-isp30-tuning/assets/en-p102-X759.webp)
 
 <!-- source: EN PDF p102; unit 1067 -->
 
@@ -5043,7 +5043,7 @@ MoveCoef: 現在のシーン検出が行われていないため動き量が取�
 
 <!-- source: EN PDF p107; unit 1131 -->
 
-![オリジナルエン PDF 107](/docs/rockchip-isp30-tuning/assets/en-p107-X781.png)
+![オリジナルエン PDF 107](/docs/rockchip-isp30-tuning/assets/en-p107-X781.webp)
 
 <!-- source: EN PDF p107; unit 1132 -->
 
@@ -5074,7 +5074,7 @@ OECurveの模式図
 
 <!-- source: EN PDF p108; unit 1138 -->
 
-![オリジナルEN PDF図108](/docs/rockchip-isp30-tuning/assets/en-p108-X786.png)
+![オリジナルEN PDF図108](/docs/rockchip-isp30-tuning/assets/en-p108-X786.webp)
 
 <!-- source: EN PDF p108; unit 1139 -->
 
@@ -5094,7 +5094,7 @@ OECurve_smoothの回路図
 
 <!-- source: EN PDF p109; unit 1143 -->
 
-![オリジナルEN PDF図109](/docs/rockchip-isp30-tuning/assets/en-p109-X789.png)
+![オリジナルEN PDF図109](/docs/rockchip-isp30-tuning/assets/en-p109-X789.webp)
 
 <!-- source: EN PDF p109; unit 1144 -->
 
@@ -5114,7 +5114,7 @@ OECurve_offsetの回路図
 
 <!-- source: EN PDF p110; unit 1148 -->
 
-![オリジナルEN PDF図110](/docs/rockchip-isp30-tuning/assets/en-p110-X793.png)
+![オリジナルEN PDF図110](/docs/rockchip-isp30-tuning/assets/en-p110-X793.webp)
 
 <!-- source: EN PDF p110; unit 1149 -->
 
@@ -5149,7 +5149,7 @@ MDCurveの模式図
 
 <!-- source: EN PDF p111; unit 1156 -->
 
-![オリジナルEN PDF図111](/docs/rockchip-isp30-tuning/assets/en-p111-X796.png)
+![オリジナルEN PDF図111](/docs/rockchip-isp30-tuning/assets/en-p111-X796.webp)
 
 <!-- source: EN PDF p111; unit 1157 -->
 
@@ -5165,7 +5165,7 @@ MDCurve_smoothの回路図
 
 <!-- source: EN PDF p112; unit 1160 -->
 
-![オリジナルEN PDF図 112](/docs/rockchip-isp30-tuning/assets/en-p112-X799.png)
+![オリジナルEN PDF図 112](/docs/rockchip-isp30-tuning/assets/en-p112-X799.webp)
 
 <!-- source: EN PDF p112; unit 1161 -->
 
@@ -5185,7 +5185,7 @@ MDCurve_offsetの回路図
 
 <!-- source: EN PDF p113; unit 1165 -->
 
-![オリジナルEN PDF図 113](/docs/rockchip-isp30-tuning/assets/en-p113-X793.png)
+![オリジナルEN PDF図 113](/docs/rockchip-isp30-tuning/assets/en-p113-X793.webp)
 
 <!-- source: EN PDF p113; unit 1166 -->
 
@@ -5738,7 +5738,7 @@ DrcGain カーブは、DrcGain、Alpha、Clip の 3 つのパラメータで構�
 
 <!-- source: EN PDF p121; unit 1293 -->
 
-![オリジナルEN PDF図 121](/docs/rockchip-isp30-tuning/assets/en-p121-X844.png)
+![オリジナルEN PDF図 121](/docs/rockchip-isp30-tuning/assets/en-p121-X844.webp)
 
 <!-- source: EN PDF p121; unit 1294 -->
 
@@ -5752,7 +5752,7 @@ DrcGain カーブは、DrcGain、Alpha、Clip の 3 つのパラメータで構�
 
 DrcGain は最大ゲイン倍数を確認します。これは 2 つの条件によって制限されます。
 
-![DRC制約](/docs/rockchip-isp30-tuning/assets/en-p121-vector-drc-constraints.png)
+![DRC制約](/docs/rockchip-isp30-tuning/assets/en-p121-vector-drc-constraints.webp)
 
 `1 <= DrcGain <= 8`
 
@@ -5772,7 +5772,7 @@ DrcGain は最大ゲイン倍数を確認します。これは 2 つの条件に
 
 <!-- source: EN PDF p122; unit 1300 -->
 
-![オリジナルEN PDF図 122](/docs/rockchip-isp30-tuning/assets/en-p122-X847.png)
+![オリジナルEN PDF図 122](/docs/rockchip-isp30-tuning/assets/en-p122-X847.webp)
 
 <!-- source: EN PDF p122; unit 1301 -->
 
@@ -5784,7 +5784,7 @@ DrcGain は最大ゲイン倍数を確認します。これは 2 つの条件に
 
 <!-- source: EN PDF p123; unit 1303 -->
 
-![オリジナルEN PDF図123](/docs/rockchip-isp30-tuning/assets/en-p123-X850.png)
+![オリジナルEN PDF図123](/docs/rockchip-isp30-tuning/assets/en-p123-X850.webp)
 
 <!-- source: EN PDF p123; unit 1304 -->
 
@@ -5798,7 +5798,7 @@ DrcGain は最大ゲイン倍数を確認します。これは 2 つの条件に
 
 <!-- source: EN PDF p124; unit 1307 -->
 
-![オリジナルEN PDF図 124](/docs/rockchip-isp30-tuning/assets/en-p124-X853.png)
+![オリジナルEN PDF図 124](/docs/rockchip-isp30-tuning/assets/en-p124-X853.webp)
 
 <!-- source: EN PDF p124; unit 1308 -->
 
@@ -5832,11 +5832,11 @@ HiLight モジュールを使用すると、出力 RAW のハイライトされ�
 
 <!-- source: EN PDF p125; unit 1315 -->
 
-![オリジナルEN PDF図 125](/docs/rockchip-isp30-tuning/assets/en-p125-X857.png)
+![オリジナルEN PDF図 125](/docs/rockchip-isp30-tuning/assets/en-p125-X857.webp)
 
 <!-- source: EN PDF p125; unit 1316 -->
 
-![オリジナルEN PDF図 125](/docs/rockchip-isp30-tuning/assets/en-p125-X858.png)
+![オリジナルEN PDF図 125](/docs/rockchip-isp30-tuning/assets/en-p125-X858.webp)
 
 <!-- source: EN PDF p125; unit 1317 -->
 
@@ -5890,11 +5890,11 @@ GlobalContrast: 値が高いほど、全体のコントラストが強くなり�
 
 <!-- source: EN PDF p126; unit 1328 -->
 
-![オリジナルEN PDF図 126](/docs/rockchip-isp30-tuning/assets/en-p126-X863.png)
+![オリジナルEN PDF図 126](/docs/rockchip-isp30-tuning/assets/en-p126-X863.webp)
 
 <!-- source: EN PDF p126; unit 1329 -->
 
-![オリジナルEN PDF図 126](/docs/rockchip-isp30-tuning/assets/en-p126-X864.png)
+![オリジナルEN PDF図 126](/docs/rockchip-isp30-tuning/assets/en-p126-X864.webp)
 
 <!-- source: EN PDF p126; unit 1330 -->
 
@@ -5902,11 +5902,11 @@ LoLitContrast: 値が高いほど、暗い領域のコントラストが強く�
 
 <!-- source: EN PDF p127; unit 1331 -->
 
-![オリジナルEN PDF図 127](/docs/rockchip-isp30-tuning/assets/en-p127-X867.png)
+![オリジナルEN PDF図 127](/docs/rockchip-isp30-tuning/assets/en-p127-X867.webp)
 
 <!-- source: EN PDF p127; unit 1332 -->
 
-![オリジナルEN PDF図 127](/docs/rockchip-isp30-tuning/assets/en-p127-X868.png)
+![オリジナルEN PDF図 127](/docs/rockchip-isp30-tuning/assets/en-p127-X868.webp)
 
 <!-- source: EN PDF p127; unit 1333 -->
 
@@ -5930,11 +5930,11 @@ LoLitContrast: 値が高いほど、暗い領域のコントラストが強く�
 
 <!-- source: EN PDF p128; unit 1338 -->
 
-![オリジナルEN PDF図 128](/docs/rockchip-isp30-tuning/assets/en-p128-X872.png)
+![オリジナルEN PDF図 128](/docs/rockchip-isp30-tuning/assets/en-p128-X872.webp)
 
 <!-- source: EN PDF p128; unit 1339 -->
 
-![オリジナルEN PDF図 128](/docs/rockchip-isp30-tuning/assets/en-p128-X873.png)
+![オリジナルEN PDF図 128](/docs/rockchip-isp30-tuning/assets/en-p128-X873.webp)
 
 <!-- source: EN PDF p128; unit 1340 -->
 
@@ -5958,7 +5958,7 @@ LoLitContrast: 値が高いほど、暗い領域のコントラストが強く�
 
 <!-- source: EN PDF p129; unit 1345 -->
 
-![オリジナルEN PDF図 129](/docs/rockchip-isp30-tuning/assets/en-p129-X878.png)
+![オリジナルEN PDF図 129](/docs/rockchip-isp30-tuning/assets/en-p129-X878.webp)
 
 <!-- source: EN PDF p129; unit 1346 -->
 
@@ -6300,7 +6300,7 @@ hist_min: 値が大きいほど、ヒストグラムの統計値が大きいほ�
 
 <!-- source: EN PDF p135; unit 1408 -->
 
-![オリジナルEN PDF図135](/docs/rockchip-isp30-tuning/assets/en-p135-X898.png)
+![オリジナルEN PDF図135](/docs/rockchip-isp30-tuning/assets/en-p135-X898.webp)
 
 <!-- source: EN PDF p135; unit 1409 -->
 
@@ -6316,7 +6316,7 @@ cfg_wtの比較チャート
 
 <!-- source: EN PDF p136; unit 1412 -->
 
-![オリジナルEN PDF図 136](/docs/rockchip-isp30-tuning/assets/en-p136-X903.png)
+![オリジナルEN PDF図 136](/docs/rockchip-isp30-tuning/assets/en-p136-X903.webp)
 
 <!-- source: EN PDF p136; unit 1413 -->
 
@@ -6332,7 +6332,7 @@ cfg_airの比較チャート
 
 <!-- source: EN PDF p136; unit 1416 -->
 
-![オリジナルEN PDF図 136](/docs/rockchip-isp30-tuning/assets/en-p136-X904.png)
+![オリジナルEN PDF図 136](/docs/rockchip-isp30-tuning/assets/en-p136-X904.webp)
 
 <!-- source: EN PDF p136; unit 1417 -->
 
@@ -6372,7 +6372,7 @@ enhance_value による普遍的な対照の強化は調節されます。 enhan
 
 <!-- source: EN PDF p137; unit 1425 -->
 
-![オリジナルEN PDF図 137](/docs/rockchip-isp30-tuning/assets/en-p137-X908.png)
+![オリジナルEN PDF図 137](/docs/rockchip-isp30-tuning/assets/en-p137-X908.webp)
 
 <!-- source: EN PDF p137; unit 1426 -->
 
@@ -6384,7 +6384,7 @@ enhance_valueの比較チャート
 
 <!-- source: EN PDF p137; unit 1428 -->
 
-![オリジナルEN PDF図 137](/docs/rockchip-isp30-tuning/assets/en-p137-X909.png)
+![オリジナルEN PDF図 137](/docs/rockchip-isp30-tuning/assets/en-p137-X909.webp)
 
 <!-- source: EN PDF p137; unit 1429 -->
 
@@ -6426,7 +6426,7 @@ cfg_gratio: WT に関連し、WT Gratio が大きいほど GT が大きく、GRA
 
 <!-- source: EN PDF p138; unit 1438 -->
 
-![オリジナルEN PDF図 138](/docs/rockchip-isp30-tuning/assets/en-p138-X913.png)
+![オリジナルEN PDF図 138](/docs/rockchip-isp30-tuning/assets/en-p138-X913.webp)
 
 <!-- source: EN PDF p138; unit 1439 -->
 
@@ -6446,7 +6446,7 @@ DPCC モジュールには、ISP DPCC とセンサー DPCC が含まれます。
 
 <!-- source: EN PDF p138; unit 1443 -->
 
-![オリジナルEN PDF図 138](/docs/rockchip-isp30-tuning/assets/en-p138-X914.png)
+![オリジナルEN PDF図 138](/docs/rockchip-isp30-tuning/assets/en-p138-X914.webp)
 
 <!-- source: EN PDF p138; unit 1444 -->
 
@@ -6464,7 +6464,7 @@ ISP DPCC ハードウェア モジュールは、デッド ピクセルを検出
 
 <!-- source: EN PDF p139; unit 1448 -->
 
-![オリジナルEN PDF図 139](/docs/rockchip-isp30-tuning/assets/en-p139-X921.png)
+![オリジナルEN PDF図 139](/docs/rockchip-isp30-tuning/assets/en-p139-X921.webp)
 
 <!-- source: EN PDF p139; unit 1449 -->
 
@@ -6472,7 +6472,7 @@ ISP DPCCモジュールは、最大3つの構成可能なデッドピクセル�
 
 <!-- source: EN PDF p139; unit 1450 -->
 
-![オリジナルEN PDF図 139](/assets/localized/figures/en/cd459b250334e8730729.png)
+![オリジナルEN PDF図 139](/assets/localized/figures/en/cd459b250334e8730729.webp)
 
 <!-- source: EN PDF p139; unit 1451 -->
 
@@ -6510,7 +6510,7 @@ Triple_leve: 地区内の3つ以上のピクセル用のデッドピクセルク
 
 <!-- source: EN PDF p140; unit 1460 -->
 
-![オリジナルEN PDF図 140](/docs/rockchip-isp30-tuning/assets/en-p140-X929.png)
+![オリジナルEN PDF図 140](/docs/rockchip-isp30-tuning/assets/en-p140-X929.webp)
 
 <!-- source: EN PDF p140; unit 1461 -->
 
@@ -6685,7 +6685,7 @@ Expert_modeの4つの方式スイッチ。
 
 <!-- source: EN PDF p143; unit 1498 -->
 
-![オリジナルEN PDF図 143](/docs/rockchip-isp30-tuning/assets/en-p143-X944.png)
+![オリジナルEN PDF図 143](/docs/rockchip-isp30-tuning/assets/en-p143-X944.webp)
 
 <!-- source: EN PDF p143; unit 1499 -->
 
@@ -7285,7 +7285,7 @@ level_singleとlevel_multipleの強度はmax_levelを上回ることができま
 
 <!-- source: EN PDF p151; unit 1627 -->
 
-![オリジナルEN PDF図 151](/docs/rockchip-isp30-tuning/assets/en-p151-X977.png)
+![オリジナルEN PDF図 151](/docs/rockchip-isp30-tuning/assets/en-p151-X977.webp)
 
 <!-- source: EN PDF p151; unit 1628 -->
 
@@ -7398,7 +7398,7 @@ level_singleとlevel_multipleの強度はmax_levelを上回ることができま
 
 <!-- source: EN PDF p153; unit 1654 -->
 
-![オリジナルEN PDF図 153](/docs/rockchip-isp30-tuning/assets/en-p153-X991.png)
+![オリジナルEN PDF図 153](/docs/rockchip-isp30-tuning/assets/en-p153-X991.webp)
 
 <!-- source: EN PDF p153; unit 1655 -->
 

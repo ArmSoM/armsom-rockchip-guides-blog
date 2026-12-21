@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/9188ec454aa0b143771d.png
+image: /assets/localized/figures/en/9188ec454aa0b143771d.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,7 +51,7 @@ I2Cプルアップリファレンスは2.2kΩです。実際の値はバスの�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S UART、SPI、CAN、I2C、PWMの割り当て・2-147](/assets/localized/figures/en/9188ec454aa0b143771d.png)](/assets/localized/figures/en/9188ec454aa0b143771d.png)
+[![RK3588S UART、SPI、CAN、I2C、PWMの割り当て・2-147](/assets/localized/figures/en/9188ec454aa0b143771d.webp)](/assets/localized/figures/en/9188ec454aa0b143771d.webp)
 
 中国語オリジナル・PDF 145・2-147
 

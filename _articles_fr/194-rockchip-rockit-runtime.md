@@ -38,7 +38,7 @@ D'après les documents fournis par Rockchip Chinese et English V2.28.0 (2025-04-
 
 Afin de faciliter le portage de Rockit, une nouvelle bibliothèque d'exécution a été développée dans le noyau. Ci-après dénommé RRT. Le diagramme de bloc de RRT dans le noyau est le suivant:
 
-![Rockchip Rockit Guide de développement de la bibliothèque Runtime - RRT](/docs/rockchip-rockit-runtime/assets/en-p004-figure-01.png)
+![Rockchip Rockit Guide de développement de la bibliothèque Runtime - RRT](/docs/rockchip-rockit-runtime/assets/en-p004-figure-01.webp)
 
 
 

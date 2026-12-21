@@ -24,12 +24,12 @@ excerpt: "Полный справочник параметров, регистр
 
 SSCG/SSG модулирует частоту тактового сигнала и распределяет энергию, которая иначе была бы сосредоточена в узкой полосе; это снижает пики основной и нечётных гармоник EMI. Синхронные data/address/control сигналы модулируются вместе с источником, поэтому решение системное.
 
-![Исходная диаграмма: принцип SSG](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p5-X42.png)
+![Исходная диаграмма: принцип SSG](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p5-X42.webp)
 
 - **Modulation rate** — скорость изменения частоты; она должна быть намного ниже исходной частоты, но выше слышимой области 20 Hz–20 kHz. Источник указывает типично 30–120 kHz.
 - **Modulation depth** — процентное отклонение частоты; большая глубина обычно снижает EMI-пик сильнее, но ограничена допустимым диапазоном системы.
 
-![Исходная диаграмма: EMI при разной глубине](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p6-X48.png)
+![Исходная диаграмма: EMI при разной глубине](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p6-X48.webp)
 
 ## 2. Параметры PLL
 

@@ -9,7 +9,7 @@ date: "2026-11-02"
 author: "ArmSoM"
 category: "ai"
 tags: ["RK182X", "RK1820", "RK1828", "RKNN3", "AI"]
-image: "/assets/rk182x/m2-dimensions.png"
+image: "/assets/rk182x/m2-dimensions.webp"
 ---
 
 RM182XMC0 是 RK182X 的 M.2 Key M 算力协处理器模组系列，包括 RM1820MC0 和 RM1828MC0。本文完整整理用户提供的两页 Rev1.0 简介中的规格、性能表、供电、图示和订购信息，供 ArmSoM 平台方案评估；原文测试数据不是 ArmSoM 实测。
@@ -46,13 +46,13 @@ RM182XMC0 是 RK182X 的 M.2 Key M 算力协处理器模组系列，包括 RM182
 
 ## 4. 供电与HOST连接
 
-![模组及HOST连接，M.2简介第2页](/assets/rk182x/m2-host.png)
+![模组及HOST连接，M.2简介第2页](/assets/rk182x/m2-host.webp)
 
 **除了M.2接口的3.3V，还需要额外12V供电。** 图中为PCIe0 EP连接主机PCIe RC，PCIe2.1 x1；同时标出CLKREQ、可选WAKE、RESETN_IN与0Ω连接、可选SMBus/I2C、风扇PWM控制和测速。Key M外形不等于普通NVMe SSD，不能假定任意M.2槽供电和软件即插即用。
 
 ## 5. 尺寸与安装空间
 
-![裸模组与散热组件尺寸，M.2简介第2页](/assets/rk182x/m2-dimensions.png)
+![裸模组与散热组件尺寸，M.2简介第2页](/assets/rk182x/m2-dimensions.webp)
 
 裸模组22×80mm，侧视标注6mm；带散热器图标注长81mm、宽25mm、高21.75mm。不能只按2280裸板尺寸检查机箱空间，还要留出额外电源线、固定结构和风道。图示不是完整制造公差图。
 

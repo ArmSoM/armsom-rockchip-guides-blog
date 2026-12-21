@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p258.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p258.webp"
 ---
 
 
@@ -47,7 +47,7 @@ ESD 器件放在连接器入口侧，信号先经过保护再进入芯片，地�
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 ESD 与 EMI：接口泄放、复位抗扰和量产检查 · 5-1](/assets/rk3576-hardware-series-2/rk3576-en-p258.png)](/assets/rk3576-hardware-series-2/rk3576-en-p258.png)
+[![RK3576 ESD 与 EMI：接口泄放、复位抗扰和量产检查 · 5-1](/assets/rk3576-hardware-series-2/rk3576-en-p258.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p258.webp)
 
 中文原稿 · PDF 235 · 5-1
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p222.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p222.webp"
 ---
 
 
@@ -43,7 +43,7 @@ image: "/assets/rk3588-hardware-series/rk3588-en-p222.png"
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3588 电源 PCB 与 PDN：铜皮、回流和去耦 · 3-60](/assets/rk3588-hardware-series/rk3588-en-p222.png)](/assets/rk3588-hardware-series/rk3588-en-p222.png)
+[![RK3588 电源 PCB 与 PDN：铜皮、回流和去耦 · 3-60](/assets/rk3588-hardware-series/rk3588-en-p222.webp)](/assets/rk3588-hardware-series/rk3588-en-p222.webp)
 
 中文原稿 · PDF 200 · 3-60
 

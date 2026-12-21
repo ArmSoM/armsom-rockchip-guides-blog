@@ -104,7 +104,7 @@ Due to the addition of packaging information after data passes through the Trans
 
 <!-- en PDF p.8 -->
 
-![Original English figure — 8](/docs/rockchip-pcie-performance/assets/en-p008-figure-01.png)
+![Original English figure — 8](/docs/rockchip-pcie-performance/assets/en-p008-figure-01.webp)
 
 *Original English figure — 8*
 
@@ -914,7 +914,7 @@ PCIe supports initiating CPU access behavior from the RC side through the Bar In
 
 <!-- en PDF p.24 -->
 
-![Original English figure — 24](/docs/rockchip-pcie-performance/assets/en-p024-figure-01.png)
+![Original English figure — 24](/docs/rockchip-pcie-performance/assets/en-p024-figure-01.webp)
 
 *Original English figure — 24*
 

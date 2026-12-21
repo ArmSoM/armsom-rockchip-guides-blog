@@ -48,7 +48,7 @@ translation_method: machine-assisted; editorial review pending
 
 カーネル開発者が、チップセットを過熱防止するために、特定の知事に従ってシステム温度を制御するためのフレームワークモデルです。 熱フレームワークは知事、中心、冷却装置およびセンサーのドライバーから成っています。 ソフトウェアアーキテクチャは以下です。
 
-![サーマルソフトウェアアーキテクチャ(英語オリジナル)](/docs/rockchip-thermal/assets/en-p005-figure-01.png)
+![サーマルソフトウェアアーキテクチャ(英語オリジナル)](/docs/rockchip-thermal/assets/en-p005-figure-01.webp)
 
 サーマルソフトウェアアーキテクチャ(英語オリジナル)
 

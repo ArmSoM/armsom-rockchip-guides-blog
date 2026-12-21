@@ -37,7 +37,7 @@ Rockchip I2C は、SDA と SCL を使用して外部デバイス間でデータ�
 
 [編集メモ](/docs/rockchip-i2c/EDITORIAL-NOTES.md) · [ArmSoM ドキュメント](https://docs.armsom.org/) · [Rockchip Linux](https://github.com/rockchip-linux)
 
-![I2C SDA/SCL のプルアップ配線 — ソース EN PDF p.2](/docs/rockchip-i2c/assets/en-p02-bus.png)
+![I2C SDA/SCL のプルアップ配線 — ソース EN PDF p.2](/docs/rockchip-i2c/assets/en-p02-bus.webp)
 
 *I2C SDA/SCL プルアップ配線 — ソース EN PDF p.2.*
 
@@ -55,7 +55,7 @@ I2Cのフローは、カーネル4.4とカーネル3.10に関する両方のド�
 
 <!-- Source EN PDF p.6, unit 3 -->
 
-![I2C 送信専用コントローラフロー — ソース EN PDF p.6](/docs/rockchip-i2c/assets/en-p06-figure1.png)
+![I2C 送信専用コントローラフロー — ソース EN PDF p.6](/docs/rockchip-i2c/assets/en-p06-figure1.webp)
 
 *I2C 送信専用コントローラーのフロー — ソース EN PDF p.6.*
 
@@ -65,7 +65,7 @@ I2Cのフローは、カーネル4.4とカーネル3.10に関する両方のド�
 
 <!-- Source EN PDF p.7, unit 5 -->
 
-![I2C 混合モード コントローラーの流れ — ソース EN PDF p.7](/docs/rockchip-i2c/assets/en-p07-figure1.png)
+![I2C 混合モード コントローラーの流れ — ソース EN PDF p.7](/docs/rockchip-i2c/assets/en-p07-figure1.webp)
 
 *I2C 混合モード コントローラーのフロー — ソース EN PDF p.7.*
 
@@ -75,7 +75,7 @@ I2Cのフローは、カーネル4.4とカーネル3.10に関する両方のド�
 
 <!-- Source EN PDF p.8, unit 7 -->
 
-![I2C 受信専用コントローラフロー — ソース EN PDF p.8](/docs/rockchip-i2c/assets/en-p08-figure1.png)
+![I2C 受信専用コントローラフロー — ソース EN PDF p.8](/docs/rockchip-i2c/assets/en-p08-figure1.webp)
 
 *I2C 受信専用コントローラーのフロー — ソース EN PDF p.8.*
 
@@ -93,7 +93,7 @@ I2C パラメータ設定の主な部分は、I2C 周波数の設定です。 I2
 
 <!-- Source EN PDF p.9, unit 11 -->
 
-![I2C 周波数と上昇/降下限 — ソース EN PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure1.png)
+![I2C 周波数と上昇/降下限 — ソース EN PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure1.webp)
 
 *I2C 周波数と上昇/下降制限 — 出典 EN PDF p.9.*
 
@@ -111,7 +111,7 @@ I2C パラメータ設定の主な部分は、I2C 周波数の設定です。 I2
 
 <!-- Source EN PDF p.9, unit 13 -->
 
-![I2C 上昇/降下視鏡測定 — ソース EN PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure2.png)
+![I2C 上昇/降下視鏡測定 — ソース EN PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure2.webp)
 
 *I2C 立ち上がり/立ち下がりオシロスコープ測定 — ソース EN PDF p.9.*
 

@@ -152,7 +152,7 @@ USB 框架是基于 RT-Thread 提供的 I/O 设备模型框架 实现的,如下�
 
 <!-- cn PDF p.7 -->
 
-![中文原稿配图 (p.7)](/assets/localized/figures/en/3c9f689349e71ed9bdfd.png)
+![中文原稿配图 (p.7)](/assets/localized/figures/en/3c9f689349e71ed9bdfd.webp)
 
 *中文原稿配图 (p.7)*
 
@@ -269,7 +269,7 @@ USB Device 通过 rt_device_register() 接口注册到 RT-Thread I/O 设备管�
 
 <!-- cn PDF p.9 -->
 
-![中文原稿配图 (p.9)](/docs/rockchip-rtthread-usb/assets/cn-p009-figure-01.png)
+![中文原稿配图 (p.9)](/docs/rockchip-rtthread-usb/assets/cn-p009-figure-01.webp)
 
 *中文原稿配图 (p.9)*
 
@@ -314,7 +314,7 @@ USB Host 通过 rt_device_register() 接口注册到 RT-Thread I/O 设备管理�
 
 <!-- cn PDF p.10 -->
 
-![中文原稿配图 (p.10)](/docs/rockchip-rtthread-usb/assets/cn-p010-figure-01.png)
+![中文原稿配图 (p.10)](/docs/rockchip-rtthread-usb/assets/cn-p010-figure-01.webp)
 
 *中文原稿配图 (p.10)*
 
@@ -413,7 +413,7 @@ USB Device HID 的创建和注册流程
 
 <!-- cn PDF p.12 -->
 
-![中文原稿配图 (p.12)](/docs/rockchip-rtthread-usb/assets/cn-p012-figure-01.png)
+![中文原稿配图 (p.12)](/docs/rockchip-rtthread-usb/assets/cn-p012-figure-01.webp)
 
 *中文原稿配图 (p.12)*
 
@@ -441,7 +441,7 @@ usb_pcd_init()
 
 <!-- cn PDF p.13 -->
 
-![中文原稿配图 (p.13)](/docs/rockchip-rtthread-usb/assets/cn-p013-figure-01.png)
+![中文原稿配图 (p.13)](/docs/rockchip-rtthread-usb/assets/cn-p013-figure-01.webp)
 
 *中文原稿配图 (p.13)*
 
@@ -1023,7 +1023,7 @@ Note.
 
 <!-- cn PDF p.23 -->
 
-![中文原稿配图 (p.23)](/assets/localized/figures/en/8be9f0480af8629f726c.png)
+![中文原稿配图 (p.23)](/assets/localized/figures/en/8be9f0480af8629f726c.webp)
 
 *中文原稿配图 (p.23)*
 
@@ -1409,7 +1409,7 @@ USB Host MSC 注册和枚举流程
 
 <!-- cn PDF p.31 -->
 
-![中文原稿配图 (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-01.png)
+![中文原稿配图 (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-01.webp)
 
 *中文原稿配图 (p.31)*
 
@@ -1437,7 +1437,7 @@ rt_usbh_class_driver_enable()
 
 <!-- cn PDF p.31 -->
 
-![中文原稿配图 (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-02.png)
+![中文原稿配图 (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-02.webp)
 
 *中文原稿配图 (p.31)*
 

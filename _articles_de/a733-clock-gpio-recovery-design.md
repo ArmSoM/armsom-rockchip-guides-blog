@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: []
 tags: ["A733", "hardware design", "Allwinner"]
-image: "/assets/localized/figures/en/d44620a8e2216917667f.png"
+image: "/assets/localized/figures/en/d44620a8e2216917667f.webp"
 ---
 
 # A733-Takte und Wiederherstellung: 26MHz, GPIO und FEL
@@ -38,11 +38,11 @@ PL/PM sind dauerhaft versorgte CPUS-Domänen, Referenz PL=3.3V, PM=1.8V. Wake-In
 
 Die Referenzseiten behalten chinesische Bildbeschriftungen. Keine passende englische Ausgabe gefunden; alle vier Sprachen verwenden die chinesischen Originale. Textparameter und Schritte bleiben kopierbar, Bilder dienen dem Abgleich. Nummern bezeichnen physische PDF-Seiten.
 
-[![A733-Takte und Wiederherstellung: 26MHz, GPIO und FEL · A733-design · PDF 49](/assets/localized/figures/en/d44620a8e2216917667f.png)](/assets/localized/figures/en/d44620a8e2216917667f.png)
+[![A733-Takte und Wiederherstellung: 26MHz, GPIO und FEL · A733-design · PDF 49](/assets/localized/figures/en/d44620a8e2216917667f.webp)](/assets/localized/figures/en/d44620a8e2216917667f.webp)
 
-[![A733-Takte und Wiederherstellung: 26MHz, GPIO und FEL · A733-design · PDF 50](/assets/localized/figures/en/43a2de481fc0118ced32.png)](/assets/localized/figures/en/43a2de481fc0118ced32.png)
+[![A733-Takte und Wiederherstellung: 26MHz, GPIO und FEL · A733-design · PDF 50](/assets/localized/figures/en/43a2de481fc0118ced32.webp)](/assets/localized/figures/en/43a2de481fc0118ced32.webp)
 
-[![A733-Takte und Wiederherstellung: 26MHz, GPIO und FEL · A733-design · PDF 81](/assets/localized/figures/en/458f289b012f20839093.png)](/assets/localized/figures/en/458f289b012f20839093.png)
+[![A733-Takte und Wiederherstellung: 26MHz, GPIO und FEL · A733-design · PDF 81](/assets/localized/figures/en/458f289b012f20839093.webp)](/assets/localized/figures/en/458f289b012f20839093.webp)
 
 ## ArmSoM-Plattform auswählen
 

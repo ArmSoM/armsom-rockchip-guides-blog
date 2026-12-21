@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Чтобы увидеть изменение качества звука, сначала проверьте выбранный режим до и после включения микрофона, а затем изучите сервисы кодирования и звука на стороне Orange Pi или ArmSoM. Простое увеличение частоты дискретизации не обязательно приводит к изменению беспроводного канала.
@@ -40,7 +40,7 @@ bluetoothctl show
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Официальная конфигурация уровня платы Orange Pi 5B](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

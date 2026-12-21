@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png
+image: /assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.webp
 social_image_alt: 'C Runtime のライフサイクル: コンテキストの作成 → 読み込み、モデルの初期化 → 実行と同期 → 依存性によるリリースの実行'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ translation_method: machine-assisted; editorial review pending
 
 > 正式な文書に基づくオリジナルの技術解釈と実装ガイドです。 このワークフローはArmSoMハードウェアで検証されていない。 展開前にターゲットチップ、SDK、ランタイム、ドライバー、ファームウェアをマッチング。
 
-[![C Runtime のライフサイクル: コンテキストの作成 → 読み込み、モデルの初期化 → 実行と同期 → 依存性によるリリースの実行](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png)](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.svg)
+[![C Runtime のライフサイクル: コンテキストの作成 → 読み込み、モデルの初期化 → 実行と同期 → 依存性によるリリースの実行](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.webp)](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.svg)
 
 ※原本ArmSoMワークフローイラストはハードウェアテスト結果ではありません。 ベクトル版のイメージを開きます。*
 

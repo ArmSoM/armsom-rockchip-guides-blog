@@ -13,8 +13,8 @@ tags:
 - Android
 - VINTF
 - HAL
-image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png
-social_image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png
+image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp
+social_image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp
 social_image_alt: An instance requirement in the framework matrix compared with a device manifest declaration
 ---
 
@@ -35,7 +35,7 @@ adb shell ls /odm/etc/vintf
 adb shell ls /system/etc/vintf
 ```
 
-![An instance requirement in the framework matrix compared with a device manifest declaration](/assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png)
+![An instance requirement in the framework matrix compared with a device manifest declaration](/assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp)
 
 ## Separate declaration from availability
 

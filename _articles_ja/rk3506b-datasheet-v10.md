@@ -19,12 +19,12 @@ tags:
 - Forge1
 - Rockchip
 - ArmSoM
-image: /assets/rk3506/rk3506b-block.png
+image: /assets/rk3506/rk3506b-block.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![オリジナルイラスト — RK3506B V1.0](/assets/rk3506/rk3506b-block.png)
+![オリジナルイラスト — RK3506B V1.0](/assets/rk3506/rk3506b-block.webp)
 
 この記事は、アップロードされた**RK3506BデータシートV1.0、日付2024-08-16、50ページ**、アーキテクチャ、パッケージ、ピン、電気的条件および熱設計をカバーするエンジニアリング読書ガイドを提供します。 ラインバイラインの翻訳ではありません。 完全なピンマルチプレックスと電気テーブルのためのオリジナルのPDFを参照してください。
 
@@ -54,9 +54,9 @@ CM1 と Forge1 は RK3506J を使用します。 このRK3506B文書は、J-vari
 
 ## パッケージおよびPCBの設計 {#package-and-pcb-design}
 
-![RK3506Bの印およびパッケージの上の眺め、元のページ15](/assets/rk3506/rk3506b-marking-top.png)
+![RK3506Bの印およびパッケージの上の眺め、元のページ15](/assets/rk3506/rk3506b-marking-top.webp)
 
-![RK3506B の底および側面の眺め、元のページ 16](/assets/rk3506/rk3506b-bottom-side.png)
+![RK3506B の底および側面の眺め、元のページ 16](/assets/rk3506/rk3506b-bottom-side.webp)
 
 パッケージはSnAgCuの球材料とFBGA333L、湿気の感受性のレベル3です。 描画を使用して、方向性を理解しますが、寸法表と現在のパッケージファイルからフットプリントを作成すると、Webイメージから撮影した測定値ではありません。
 

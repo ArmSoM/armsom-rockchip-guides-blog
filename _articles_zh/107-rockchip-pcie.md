@@ -163,7 +163,7 @@ RK3588共有5个PCIe的控制器,硬件IP是一样的,配置不一样,其中一�
 
 <!-- cn PDF p.12 -->
 
-![配图（中文稿对应位置） — 12](/docs/rockchip-pcie/assets/en-p014-figure-01.png)
+![配图（中文稿对应位置） — 12](/docs/rockchip-pcie/assets/en-p014-figure-01.webp)
 
 *配图（中文稿对应位置） — 12*
 
@@ -825,7 +825,7 @@ PCIe模块的芯片信号连接,除了数据线和参考时钟差分对,可能�
 
 <!-- cn PDF p.26 -->
 
-![配图（中文稿对应位置） — 26](/docs/rockchip-pcie/assets/en-p030-figure-01.png)
+![配图（中文稿对应位置） — 26](/docs/rockchip-pcie/assets/en-p030-figure-01.webp)
 
 *配图（中文稿对应位置） — 26*
 
@@ -835,7 +835,7 @@ PCIe模块的芯片信号连接,除了数据线和参考时钟差分对,可能�
 
 <!-- cn PDF p.27 -->
 
-![配图（中文稿对应位置） — 27](/docs/rockchip-pcie/assets/en-p031-figure-01.png)
+![配图（中文稿对应位置） — 27](/docs/rockchip-pcie/assets/en-p031-figure-01.webp)
 
 *配图（中文稿对应位置） — 27*
 
@@ -845,7 +845,7 @@ PCIe模块的芯片信号连接,除了数据线和参考时钟差分对,可能�
 
 <!-- cn PDF p.28 -->
 
-![配图（中文稿对应位置） — 28](/docs/rockchip-pcie/assets/en-p032-figure-01.png)
+![配图（中文稿对应位置） — 28](/docs/rockchip-pcie/assets/en-p032-figure-01.webp)
 
 *配图（中文稿对应位置） — 28*
 
@@ -863,7 +863,7 @@ PCIe模块的芯片信号连接,除了数据线和参考时钟差分对,可能�
 
 <!-- cn PDF p.29 -->
 
-![配图（中文稿对应位置） — 29](/docs/rockchip-pcie/assets/en-p033-figure-01.png)
+![配图（中文稿对应位置） — 29](/docs/rockchip-pcie/assets/en-p033-figure-01.webp)
 
 *配图（中文稿对应位置） — 29*
 
@@ -1008,7 +1008,7 @@ RK部分芯片的PCIe控制器支持EP模式,可以将芯片开发为标准PCIe 
 
 <!-- cn PDF p.32 -->
 
-![配图（中文稿对应位置） — 32](/docs/rockchip-pcie/assets/en-p036-figure-01.png)
+![配图（中文稿对应位置） — 32](/docs/rockchip-pcie/assets/en-p036-figure-01.webp)
 
 *配图（中文稿对应位置） — 32*
 
@@ -1578,7 +1578,7 @@ PCIe TX Bandwidth = Tx_PCIe_TLP_Data_Payload / 统计时⻓
 
 <!-- cn PDF p.43 -->
 
-![配图（中文稿对应位置） — 43](/docs/rockchip-pcie/assets/en-p048-figure-01.png)
+![配图（中文稿对应位置） — 43](/docs/rockchip-pcie/assets/en-p048-figure-01.webp)
 
 *配图（中文稿对应位置） — 43*
 
@@ -1616,19 +1616,19 @@ PCIe 3.0 的PHY的输入时钟模式可以是HCSL、LPHCSL或者其他差分信�
 
 <!-- cn PDF p.44 -->
 
-![配图（中文稿对应位置） — 44](/docs/rockchip-pcie/assets/en-p049-figure-01.png)
+![配图（中文稿对应位置） — 44](/docs/rockchip-pcie/assets/en-p049-figure-01.webp)
 
 *配图（中文稿对应位置） — 44*
 
 <!-- cn PDF p.44 -->
 
-![配图（中文稿对应位置） — 44](/docs/rockchip-pcie/assets/en-p049-figure-02.png)
+![配图（中文稿对应位置） — 44](/docs/rockchip-pcie/assets/en-p049-figure-02.webp)
 
 *配图（中文稿对应位置） — 44*
 
 <!-- cn PDF p.44 -->
 
-![配图（中文稿对应位置） — 44](/docs/rockchip-pcie/assets/en-p050-figure-01.png)
+![配图（中文稿对应位置） — 44](/docs/rockchip-pcie/assets/en-p050-figure-01.webp)
 
 *配图（中文稿对应位置） — 44*
 
@@ -4017,7 +4017,7 @@ Key B+M的金手指可以使用key B或者key M的转接板slot,key A+E的金手
 
 <!-- cn PDF p.91 -->
 
-![配图（中文稿对应位置） — 91](/docs/rockchip-pcie/assets/en-p102-figure-01.png)
+![配图（中文稿对应位置） — 91](/docs/rockchip-pcie/assets/en-p102-figure-01.webp)
 
 *配图（中文稿对应位置） — 91*
 
@@ -4027,7 +4027,7 @@ Key B+M的金手指可以使用key B或者key M的转接板slot,key A+E的金手
 
 <!-- cn PDF p.92 -->
 
-![配图（中文稿对应位置） — 92](/docs/rockchip-pcie/assets/en-p102-figure-02.png)
+![配图（中文稿对应位置） — 92](/docs/rockchip-pcie/assets/en-p102-figure-02.webp)
 
 *配图（中文稿对应位置） — 92*
 

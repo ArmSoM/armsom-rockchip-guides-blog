@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 文档列出 SPI、UART 和 PWM，并不代表每组功能都能在同一批物理脚上同时工作。评估 ROCK 5B 排针或替换为 ArmSoM 的载板时，要为整个项目做一次资源分配。
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Radxa ROCK 5B 的 40 针接口验证](https://docs.radxa.com/en/rock5/rock5b/getting-started/interface-usage/pin-40-test)

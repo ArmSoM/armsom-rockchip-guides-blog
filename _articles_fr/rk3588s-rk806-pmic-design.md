@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/beb0e28f882f7793981c.png
+image: /assets/localized/figures/en/beb0e28f882f7793981c.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,11 +51,11 @@ EXT_EN attribue maître/esclave; SYNC/SYNC_CLK synchronise le double design, ave
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S et RK806 : arbres à puissance PMI simple et double · 2-58](/assets/localized/figures/en/beb0e28f882f7793981c.png)](/assets/localized/figures/en/beb0e28f882f7793981c.png)
+[![RK3588S et RK806 : arbres à puissance PMI simple et double · 2-58](/assets/localized/figures/en/beb0e28f882f7793981c.webp)](/assets/localized/figures/en/beb0e28f882f7793981c.webp)
 
 Original chinois · PDF 70 · 2-58
 
-[![RK3588S et RK806 : arbres à puissance PMIC simples et doubles · 2-61](/assets/localized/figures/en/80c5f132a1200296fac2.png)](/assets/localized/figures/en/80c5f132a1200296fac2.png)
+[![RK3588S et RK806 : arbres à puissance PMIC simples et doubles · 2-61](/assets/localized/figures/en/80c5f132a1200296fac2.webp)](/assets/localized/figures/en/80c5f132a1200296fac2.webp)
 
 Original chinois · PDF 73 · 2-61
 

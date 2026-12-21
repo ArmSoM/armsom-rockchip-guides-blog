@@ -58,7 +58,7 @@ Panneau: abstraction des appareils LCD, HDMI et autres dispositifs d'affichage.
 
 RK2108
 
-![pipeline d'affichage RK2108](/docs/rockchip-rtthread-display/assets/cn-p004-figure-01.png)
+![pipeline d'affichage RK2108](/docs/rockchip-rtthread-display/assets/cn-p004-figure-01.webp)
 
 *Compagnie d'affichage RK2108*
 
@@ -66,7 +66,7 @@ Pour les autres plateformes, voir la description de la ligne d'affichage dans Ro
 
 ## 2. Architecture logicielle {#2-software-architecture}
 
-![Architecture du logiciel d'affichage](/docs/rockchip-rtthread-display/assets/cn-p005-figure-01.png)
+![Architecture du logiciel d'affichage](/docs/rockchip-rtthread-display/assets/cn-p005-figure-01.webp)
 
 *Afficher l'architecture logicielle*
 
@@ -203,7 +203,7 @@ Décrit le stade de la couleur-matrice de VOP:
 | uint8_t *colorMatrixCoe | Coefficients de matrice de conversion |
 | uint8_t *colorMatrixOffset | Compensations de matrices de conversion |
 
-![Matrice de conversion de couleur originale](/docs/rockchip-rtthread-display/assets/cn-p010-figure-01.png)
+![Matrice de conversion de couleur originale](/docs/rockchip-rtthread-display/assets/cn-p010-figure-01.webp)
 
 *Matrice de conversion des couleurs originales*
 
@@ -254,7 +254,7 @@ Décrit l'étape de la VOP après le glissement :
 
 RK2108
 
-![alignement des données RK2108](/docs/rockchip-rtthread-display/assets/cn-p011-figure-01.png)
+![alignement des données RK2108](/docs/rockchip-rtthread-display/assets/cn-p011-figure-01.webp)
 
 *Alignement des données RK2108*
 
@@ -304,7 +304,7 @@ cd bsp/rockchip-pisces
 
 4. Ouvrez Kconfig, trouvez --Panel Type et définissez RT_USING_PANEL_NEW_PANEL après les entrées de config RT_USING_PANEL existantes.
 
-![Exemple de nouveau panneau Kconfig](/docs/rockchip-rtthread-display/assets/cn-p012-figure-01.png)
+![Exemple de nouveau panneau Kconfig](/docs/rockchip-rtthread-display/assets/cn-p012-figure-01.webp)
 
 *Kconfig nouvel exemple de panneau*
 
@@ -323,7 +323,7 @@ cd bsp/rockchip-pisces
 
 ### 6.3 Calendrier typique de l'analyse {#63-typical-scan-timing}
 
-![Afficher le calendrier de l'analyse](/docs/rockchip-rtthread-display/assets/cn-p012-figure-02.png)
+![Afficher le calendrier de l'analyse](/docs/rockchip-rtthread-display/assets/cn-p012-figure-02.webp)
 
 *Afficher le calendrier de l'analyse*
 
@@ -369,7 +369,7 @@ cd bsp/rockchip-pisces
 
 1. Exemple de DSI de MIPI :
 
-![Extrait de capture d'écran de la commande Initialisation](/docs/rockchip-rtthread-display/assets/cn-p014-figure-01.png)
+![Extrait de capture d'écran de la commande Initialisation](/docs/rockchip-rtthread-display/assets/cn-p014-figure-01.webp)
 
 *Extrait de capture d'écran de la commande d'initialisation*
 
@@ -394,7 +394,7 @@ Les trois premiers octets hexadécimaux sont le type de données, le délai et l
 
 2. Décodage de la première commande :
 
-![Première commande d'initialisation](/docs/rockchip-rtthread-display/assets/cn-p014-figure-02.png)
+![Première commande d'initialisation](/docs/rockchip-rtthread-display/assets/cn-p014-figure-02.webp)
 
 *Première commande d'initialisation*
 
@@ -413,7 +413,7 @@ Charge utile : 0x11
 
 3. Décodage de la seconde commande :
 
-![Deuxième commande d'initialisation](/docs/rockchip-rtthread-display/assets/cn-p015-figure-01.png)
+![Deuxième commande d'initialisation](/docs/rockchip-rtthread-display/assets/cn-p015-figure-01.webp)
 
 * Deuxième commande d'initialisation*
 
@@ -432,7 +432,7 @@ Charge utile: 0xf0 0x5a 0x5a
 
 4. Définitions des types de données
 
-![Types de paquets fournis par un processeur](/docs/rockchip-rtthread-display/assets/cn-p015-figure-02.png)
+![Types de paquets fournis par un processeur](/docs/rockchip-rtthread-display/assets/cn-p015-figure-02.webp)
 
 *Types de paquets fournis par un processeur*
 
@@ -467,7 +467,7 @@ Charge utile: 0xf0 0x5a 0x5a
 | 0x0D | 00 1101 | Pixel emballé, RGB 30 bits, 10-10-10 Format | Longue |
 | 0x1D | 01 1101 | Fleuve de pixel emballée, RGB 36 bits, 12-12-12 Format | Longue |
 
-![Types de paquets continués](/docs/rockchip-rtthread-display/assets/cn-p016-figure-01.png)
+![Types de paquets continués](/docs/rockchip-rtthread-display/assets/cn-p016-figure-01.webp)
 
 * Types d'emballages poursuivis*
 
@@ -482,7 +482,7 @@ Charge utile: 0xf0 0x5a 0x5a
 
 5. DCS Rédiger
 
-![DCS Écrire les types](/docs/rockchip-rtthread-display/assets/cn-p016-figure-02.png)
+![DCS Écrire les types](/docs/rockchip-rtthread-display/assets/cn-p016-figure-02.webp)
 
 *DSC Écrire les types*
 
@@ -496,7 +496,7 @@ Un paquet DCS contient un octet de commande DCS et des octets de paramètre n. P
 
 6. Écrire générique
 
-![Types génériques d'écriture](/docs/rockchip-rtthread-display/assets/cn-p016-figure-03.png)
+![Types génériques d'écriture](/docs/rockchip-rtthread-display/assets/cn-p016-figure-03.webp)
 
 *Types d'écriture génériques*
 
@@ -517,7 +517,7 @@ Un Packet générique contient des octets de paramètre n. Pour n < 3, utilisez 
 
 10. Exemple
 
-![Paramètres et commandes de réglage](/docs/rockchip-rtthread-display/assets/cn-p017-figure-01.png)
+![Paramètres et commandes de réglage](/docs/rockchip-rtthread-display/assets/cn-p017-figure-01.webp)
 
 *Paramètres et commandes de réglage*
 
@@ -692,7 +692,7 @@ Affichez un cadre en utilisant les étapes 1 à 9. Pour plusieurs cadres, modifi
 
 1. Démo pour les panneaux supportant un rafraîchissement partiel en X et Y.
 
-![Coordonnées XY de rafraîchissement partiel](/docs/rockchip-rtthread-display/assets/cn-p021-figure-01.png)
+![Coordonnées XY de rafraîchissement partiel](/docs/rockchip-rtthread-display/assets/cn-p021-figure-01.webp)
 
 *XY coordonnées de rafraîchissement partiel*
 
@@ -754,7 +754,7 @@ RT_ASSERT(ret == RT_EOK);
 
 2. Démo pour un rafraîchissement partiel Y, sans prise en charge X.
 
-![Coordonnées de rappel partielles uniquement en Y](/docs/rockchip-rtthread-display/assets/cn-p023-figure-01.png)
+![Coordonnées de rappel partielles uniquement en Y](/docs/rockchip-rtthread-display/assets/cn-p023-figure-01.webp)
 
 * Coordonnées de mise à jour partielle uniquement en Y*
 

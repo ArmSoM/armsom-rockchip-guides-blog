@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "interfaces"
 products: ["AIM7"]
 tags: ["AIM7", "RK3588", "V4L2", "camera synchronization"]
-image: "/assets/armsom-aim7-four-camera-preview/demo-still.png"
-social_image: "/assets/armsom-aim7-four-camera-preview/demo-still.png"
+image: "/assets/armsom-aim7-four-camera-preview/demo-still.webp"
+social_image: "/assets/armsom-aim7-four-camera-preview/demo-still.webp"
 social_image_alt: "Four-camera preview on AIM7 and AIM-IO"
 ---
 
 ArmSoM's AIM7 and AIM-IO demonstration displays two IMX219 and two OV13850 cameras at once. For an operator checking four workstations, seeing each view may satisfy the requirement. For a measurement system watching a moving part, the views must represent closely matched exposure times. Each application needs a different acceptance test. [AIM7 documentation](https://docs.armsom.org/armsom-aim7)
 
-![Four-camera preview on AIM7 and AIM-IO](/assets/armsom-aim7-four-camera-preview/demo-still.png)
+![Four-camera preview on AIM7 and AIM-IO](/assets/armsom-aim7-four-camera-preview/demo-still.webp)
 
 ## Put one event in every field of view
 

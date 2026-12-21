@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7S
 - RK3588S
-image: /assets/rk3588s/sige7s.png
+image: /assets/rk3588s/sige7s.webp
 ---
 
 The scanner, camera and USB disk can each be used independently, and it is not expected that all three will work at the same time. Before replacing the board, you should draw the actual ports and uplink topology.
@@ -40,7 +40,7 @@ journalctl -k -b
 
 ## Board documentation and references
 
-![ArmSoM Sige7S](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S](/assets/rk3588s/sige7s.webp)
 
 - [ArmSoM Sige7S · hardware and interface manual](https://docs.armsom.org/armsom-sige7s) · [Sige7S · product page](https://www.armsom.org/sige7s)
 - [Orange Pi 5B official board level configuration](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

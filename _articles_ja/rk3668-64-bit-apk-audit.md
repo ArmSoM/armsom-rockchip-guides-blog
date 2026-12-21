@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "android"
 products: []
 tags: ["RK3668", "Android", "APK", "arm64-v8a"]
-image: "/assets/rk3668-rel02/en/page-4.png"
-social_image: "/assets/rk3668-rel02/en/page-4.png"
+image: "/assets/rk3668-rel02/en/page-4.webp"
+social_image: "/assets/rk3668-rel02/en/page-4.webp"
 social_image_alt: "RK3668 REL02 に記載された CPU 構成とアプリケーション対応"
 ---
 
 Android アプリが非公開のカメラ SDK を使うなら、早めに供給元に `arm64-v8a` 版の有無を確認します。Rockchip の RK3668 Application REL02 は 64 ビット専用のプラットフォームを示しています。Java や Kotlin の画面を再ビルドしても、同梱の 32 ビットライブラリや補助プログラムは変換されません。 [Rockchip RK3668 Application REL02](https://blog.armsom.org/downloads/rk3668/RK3668-SoC-Application-REL02-20261009.pdf)
 
 
-![RK3668 REL02 に記載された CPU 構成とアプリケーション対応](/assets/rk3668-rel02/en/page-4.png)
+![RK3668 REL02 に記載された CPU 構成とアプリケーション対応](/assets/rk3668-rel02/en/page-4.webp)
 
 ## 実際に配布するパッケージを調べる
 

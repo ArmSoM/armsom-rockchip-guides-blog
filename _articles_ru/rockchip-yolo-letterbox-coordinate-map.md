@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Общая причина заключается в том, что при постобработке забывают вычесть дополнительные ребра. При настройке YOLO на плате Rockchip исходный размер изображения, масштабированный размер и фактическое четырехстороннее заполнение должны быть записаны одновременно. Один только входной размер модели не может восстановить все преобразования.
@@ -41,7 +41,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Rockchip RKNN Model Zoo](https://github.com/airockchip/rknn_model_zoo)

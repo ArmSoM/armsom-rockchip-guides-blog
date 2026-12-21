@@ -30,7 +30,7 @@ tags: ["ArmSoM", "Rockchip", "RK3399", "Linux", "Power"]
 
 ### 1.1 Измерения для Buildroot
 
-![Buildroot: исходная таблица измерений (китайский оригинал)](/docs/rockchip-linux-power-load-test/assets/cn-p4-1.png)
+![Buildroot: исходная таблица измерений (китайский оригинал)](/docs/rockchip-linux-power-load-test/assets/cn-p4-1.webp)
 
 Buildroot: исходная таблица измерений (китайский оригинал)
 
@@ -65,7 +65,7 @@ Buildroot: исходная таблица измерений (китайски�
 
 ### 1.2 Измерения для Debian 9
 
-![Debian 9: исходная таблица измерений (китайский оригинал)](/docs/rockchip-linux-power-load-test/assets/cn-p4-2.png)
+![Debian 9: исходная таблица измерений (китайский оригинал)](/docs/rockchip-linux-power-load-test/assets/cn-p4-2.webp)
 
 Debian 9: исходная таблица измерений (китайский оригинал)
 
@@ -110,7 +110,7 @@ Debian 9: исходная таблица измерений (китайский
 
 Изучите дерево питания проекта. На рисунке показана плата RK3399 Excavator. Постройте дерево по схеме, включите резистор последовательно в нужную цепь (источник обычно рекомендует 20mR) и измерьте ток. Выделены VCC3V3_SYS, VDD_CPU_B, VDD_CPU_L, VDD_GPU, VDD_LOG, VDD_0V9, VDD_CENTER, VCC_DDR и VCC_1V8. Сначала сравните потребление больших и малых ядер CPU, GPU, DDR и работу изменения частоты. При повышении напряжения проверьте кратность приращения 12.5mv. Если политика изменения частоты нормальна, исследуйте остальные периферийные устройства.
 
-![Дерево питания RK3399 Excavator (китайский источник)](/docs/rockchip-linux-power-load-test/assets/cn-p5-1.png)
+![Дерево питания RK3399 Excavator (китайский источник)](/docs/rockchip-linux-power-load-test/assets/cn-p5-1.webp)
 
 Дерево питания RK3399 Excavator (китайский источник)
 

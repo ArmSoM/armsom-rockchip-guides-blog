@@ -16,7 +16,7 @@ tags:
 - fiche technique
 - conception matérielle
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-application.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-application.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -24,7 +24,7 @@ translation_method: machine-assisted; editorial review pending
 
 Mis à jour en fonction de la fiche technique V1.2 de RK730. Les paramètres sont des spécifications du fournisseur, pas des mesures matérielles ArmSoM. Révision de silicium de correspondance, connexions de carte, SDK/BSP et pilote. Tous les chiffres proviennent de l'original anglais fourni.
 
-[![Démarrage et arrêt de RK730 : puissance, enregistrement ADC et lecture DAC](/assets/rk3572-hardware-20261119/rk730-v12-application.png)](/assets/rk3572-hardware-20261119/rk730-v12-application.png)
+[![Démarrage et arrêt de RK730 : puissance, enregistrement ADC et lecture DAC](/assets/rk3572-hardware-20261119/rk730-v12-application.webp)](/assets/rk3572-hardware-20261119/rk730-v12-application.webp)
 
 *RK730 démarrage et arrêt : puissance, enregistrement ADC et lecture DAC*
 

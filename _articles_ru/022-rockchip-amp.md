@@ -63,15 +63,15 @@ ID: RK-KF-YF-160
 
 Такая архитектура объединяет две традиционно раздельные системы. Обычно Linux и система реального времени требуют двух процессоров и двух комплектов периферийных цепей. При грамотном распределении ядер, периферии и других ресурсов обе системы могут независимо работать на одном SoC, сохраняя богатые функции Linux и возможности периферии вместе с требованиями реального времени.
 
-![Иллюстрация из руководства Rockchip AMP: 1.1.1 Введение в гетерогенные многоядерные системы — 9](/docs/rockchip-amp/assets/en-p009-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 1.1.1 Введение в гетерогенные многоядерные системы — 9](/docs/rockchip-amp/assets/en-p009-fig01.webp)
 
 На одном SoC можно также независимо запускать несколько систем реального времени одновременно.
 
-![Иллюстрация из руководства Rockchip AMP: 1.1.1 Введение в гетерогенные многоядерные системы — 10](/docs/rockchip-amp/assets/en-p010-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 1.1.1 Введение в гетерогенные многоядерные системы — 10](/docs/rockchip-amp/assets/en-p010-fig01.webp)
 
 Допускается сочетание SMP + AMP в пределах одного SoC.
 
-![Иллюстрация из руководства Rockchip AMP: 1.1.1 Введение в гетерогенные многоядерные системы — 10](/docs/rockchip-amp/assets/en-p010-fig02.png)
+![Иллюстрация из руководства Rockchip AMP: 1.1.1 Введение в гетерогенные многоядерные системы — 10](/docs/rockchip-amp/assets/en-p010-fig02.webp)
 
 При проектировании изделий такая архитектура даёт преимущества по стоимости и габаритам. Она применяется в энергетике, промышленной автоматизации, потребительской и автомобильной электронике.
 
@@ -81,11 +81,11 @@ Rockchip предлагает универсальное решение, доп�
 
 Для Linux предоставляется стандартное ядро Linux, для RTOS — открытая RT-Thread, для bare metal — библиотека на основе аппаратного уровня абстракции RK HAL. Разработчик может адаптировать и другую платформу, например собственную RTOS поверх RK HAL.
 
-![Иллюстрация из руководства Rockchip AMP: 1.1.2 Гетерогенная система Rockchip — 11](/docs/rockchip-amp/assets/en-p011-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 1.1.2 Гетерогенная система Rockchip — 11](/docs/rockchip-amp/assets/en-p011-fig01.webp)
 
 Решение поддерживает независимую работу каждого однородного ядра ARM Cortex-A, а также гетерогенных ядер Cortex-M или RISC-V. Рациональное распределение задач между подходящими ядрами помогает использовать вычислительные ресурсы и энергию SoC эффективнее.
 
-![Иллюстрация из руководства Rockchip AMP: 1.1.2 Гетерогенная система Rockchip — 11](/docs/rockchip-amp/assets/en-p011-fig02.png)
+![Иллюстрация из руководства Rockchip AMP: 1.1.2 Гетерогенная система Rockchip — 11](/docs/rockchip-amp/assets/en-p011-fig02.webp)
 
 Основной вариант, описанный в руководстве, — AMP без гипервизора. Отсутствие управления виртуализацией позволяет сократить задержку обработки прерываний в системе реального времени для приложений энергетики и промышленной автоматизации с жёсткими временными требованиями.
 
@@ -219,7 +219,7 @@ MCU
 
 Устройство релейной защиты должно в реальном времени измерять электрические величины, анализировать данные и реагировать на управляющие сигналы. Одновременно ему нужны дисплей, USB, Ethernet и сложные программные функции. Решение Rockchip позволяет объединить две системы на одной плате, независимо запустив Linux и систему реального времени.
 
-![Иллюстрация из руководства Rockchip AMP: 1.3.1 AP + AP: устройство релейной защиты — 15](/docs/rockchip-amp/assets/en-p015-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 1.3.1 AP + AP: устройство релейной защиты — 15](/docs/rockchip-amp/assets/en-p015-fig01.webp)
 
 Производительность AP полезна и для вычислительно сложных задач системы реального времени.
 
@@ -227,7 +227,7 @@ MCU
 
 Роботу-пылесосу нужен Linux для Wi-Fi, камеры, звука, подключения к сети, хранения карт и алгоритмов. PWM, SPI, UART, ADC и GPIO обслуживают восприятие среды, движение и контроль состояния в системе реального времени. Использование гетерогенной системы Rockchip позволяет выполнять обе роли на одном SoC без внешнего MCU.
 
-![Иллюстрация из руководства Rockchip AMP: 1.3.2 AP + MCU: робот-пылесос — 16](/docs/rockchip-amp/assets/en-p016-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 1.3.2 AP + MCU: робот-пылесос — 16](/docs/rockchip-amp/assets/en-p016-fig01.webp)
 
 Встроенный MCU как процессор реального времени или сопроцессор также освобождает ресурсы Linux для его основных задач.
 
@@ -580,7 +580,7 @@ RK_PARAMETER="parameter.txt"                      # Partition table configuratio
 
 Для настройки SDK рекомендуется make menuconfig: этот способ автоматически учитывает зависимости между параметрами сборки и предотвращает недопустимые комбинации.
 
-![Иллюстрация из руководства Rockchip AMP: 3.1.1 Общая конфигурация сборки — 25](/docs/rockchip-amp/assets/en-p025-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 3.1.1 Общая конфигурация сборки — 25](/docs/rockchip-amp/assets/en-p025-fig01.webp)
 
 #### 3.1.2 Конфигурация упаковки прошивки AMP
 
@@ -982,15 +982,15 @@ make rk3562_defconfig rk-amp.config
 
 Архитектура AP + AP включает Linux + RTOS / bare metal и RTOS + bare metal. В первом случае ведущее ядро выполняет Linux, удалённые ядра — RTOS или bare metal. Во втором ведущим становится первое запущенное ядро. Оно распределяет и управляет общими ресурсами всей системы и выполняет сервис ведущей стороны.
 
-![Иллюстрация из руководства Rockchip AMP: 4.1.1 Архитектура AP + AP — 34](/docs/rockchip-amp/assets/en-p034-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 4.1.1 Архитектура AP + AP — 34](/docs/rockchip-amp/assets/en-p034-fig01.webp)
 
-![Иллюстрация из руководства Rockchip AMP: 4.1.1 Архитектура AP + AP — 35](/docs/rockchip-amp/assets/en-p035-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 4.1.1 Архитектура AP + AP — 35](/docs/rockchip-amp/assets/en-p035-fig01.webp)
 
 #### 4.1.2 Архитектура AP + MCU
 
 В архитектуре AP + MCU AP выполняет Linux и выступает ведущим, а MCU выполняет RTOS или bare metal как удалённая сторона. Ведущий AP распределяет общие ресурсы, управляет ими и выполняет сервис ведущей стороны.
 
-![Иллюстрация из руководства Rockchip AMP: 4.1.2 Архитектура AP + MCU — 36](/docs/rockchip-amp/assets/en-p036-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 4.1.2 Архитектура AP + MCU — 36](/docs/rockchip-amp/assets/en-p036-fig01.webp)
 
 ### 4.2 Ресурсы ядра Linux
 
@@ -1929,7 +1929,7 @@ AP (Application Processor): обычно ядра ARM Cortex-A.
 
 MCU (Micro Controller Unit): обычно ядра ARM Cortex-M или RISC-V.
 
-![Иллюстрация из руководства Rockchip AMP: 5.1 Архитектура процессоров Rockchip SoC — 58](/docs/rockchip-amp/assets/en-p058-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 5.1 Архитектура процессоров Rockchip SoC — 58](/docs/rockchip-amp/assets/en-p058-fig01.webp)
 
 ### 5.2 Загрузка AP + AP
 
@@ -1941,7 +1941,7 @@ MCU (Micro Controller Unit): обычно ядра ARM Cortex-M или RISC-V.
 
 В схеме Kernel + RT-Thread / HAL RTOS по умолчанию работает на CPU3. Загрузчик запускается на CPU0 и передаёт управление U-Boot. U-Boot читает и запускает AMP-прошивку CPU3, затем на CPU0 запускает Linux. Ядро Linux запускает CPU1 и CPU2. Последовательность показана на схеме.
 
-![Иллюстрация из руководства Rockchip AMP: 5.2.1.1 Пример прошивки: Kernel + RT-Thread / HAL — 59](/docs/rockchip-amp/assets/en-p059-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 5.2.1.1 Пример прошивки: Kernel + RT-Thread / HAL — 59](/docs/rockchip-amp/assets/en-p059-fig01.webp)
 
 Конфигурация amp_linux.its для Kernel + RT-Thread / HAL:
 
@@ -2021,7 +2021,7 @@ MCU (Micro Controller Unit): обычно ядра ARM Cortex-M или RISC-V.
 
 В схеме Kernel + 3 × HAL Linux работает на CPU0. U-Boot читает amp.img, загружает bare-metal прошивки в порядке loadables = "amp1", "amp2", "amp3" и запускает CPU1, CPU2, CPU3. Затем U-Boot на CPU0 загружает Linux. Последовательность показана на схеме.
 
-![Иллюстрация из руководства Rockchip AMP: 5.2.1.2 Пример прошивки: Kernel + 3 × HAL — 61](/docs/rockchip-amp/assets/en-p061-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 5.2.1.2 Пример прошивки: Kernel + 3 × HAL — 61](/docs/rockchip-amp/assets/en-p061-fig01.webp)
 
 Конфигурация amp_linux.its для Kernel + 3 × HAL / RT-Thread:
 
@@ -2113,7 +2113,7 @@ configurations {
 
 В схеме HAL + HAL загрузчик работает на CPU0, переходит в U-Boot, читает amp.img и загружает cpu1.bin, cpu2.bin, cpu3.bin, запуская соответствующие ядра. Затем CPU0 загружает собственную bare-metal прошивку cpu0.bin.
 
-![Иллюстрация из руководства Rockchip AMP: 5.2.2.1 Пример прошивки: HAL + HAL — 63](/docs/rockchip-amp/assets/en-p063-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 5.2.2.1 Пример прошивки: HAL + HAL — 63](/docs/rockchip-amp/assets/en-p063-fig01.webp)
 
 Пример ITS-конфигурации для HAL + HAL:
 
@@ -2193,7 +2193,7 @@ description = "FIT source file for Rockchip AMP";
 
 В схеме RTOS + bare metal загрузчик на CPU0 переходит в U-Boot. U-Boot читает amp.img, запускает cpu1.bin с RTOS и две bare-metal прошивки cpu2.bin и cpu3.bin. Последним на CPU0 запускается cpu0.bin.
 
-![Иллюстрация из руководства Rockchip AMP: 5.2.2.2 Пример прошивки: RT-Thread + HAL — 66](/docs/rockchip-amp/assets/en-p066-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 5.2.2.2 Пример прошивки: RT-Thread + HAL — 66](/docs/rockchip-amp/assets/en-p066-fig01.webp)
 
 Пример ITS-конфигурации для RT-Thread + HAL:
 
@@ -2277,7 +2277,7 @@ description = "FIT source file for Rockchip AMP";
 
 В схеме Linux + MCU загрузчик работает на CPU0 и переходит в U-Boot. U-Boot читает и запускает AMP-прошивку MCU, затем запускает Linux на CPU0. Linux запускает CPU1, CPU2 и CPU3.
 
-![Иллюстрация из руководства Rockchip AMP: 5.3.1.1 Пример прошивки: Kernel + MCU RT-Thread / HAL — 68](/docs/rockchip-amp/assets/en-p068-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 5.3.1.1 Пример прошивки: Kernel + MCU RT-Thread / HAL — 68](/docs/rockchip-amp/assets/en-p068-fig01.webp)
 
 Пример ITS-конфигурации для Kernel + MCU RT-Thread / HAL:
 
@@ -2599,13 +2599,13 @@ RPMsg работает поверх VirtIO — общей архитектуры
 
 В целом RPMsg состоит из межъядерных прерываний между Master Core и Remote Core и трёх областей общей памяти: vring0, vring1 и vdev buffer.
 
-![Иллюстрация из руководства Rockchip AMP: 6.3.1 Стандартная инфраструктура — 76](/docs/rockchip-amp/assets/en-p076-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 6.3.1 Стандартная инфраструктура — 76](/docs/rockchip-amp/assets/en-p076-fig01.webp)
 
 #### 6.3.2 Процесс обмена
 
 Master и Remote взаимодействуют через прерывания и общую память. Памятью управляет Master. Для каждого направления обмена используются очереди USED и AVAIL и блоки буферов, организованные в кольца.
 
-![Иллюстрация из руководства Rockchip AMP: 6.3.2 Процесс обмена — 77](/docs/rockchip-amp/assets/en-p077-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 6.3.2 Процесс обмена — 77](/docs/rockchip-amp/assets/en-p077-fig01.webp)
 
 В исходном руководстве обмен от ведущего ядра описан следующей последовательностью:
 
@@ -2615,7 +2615,7 @@ Master и Remote взаимодействуют через прерывания 
 
 3. Прерывание сообщает Remote Core о данных для обработки.
 
-![Иллюстрация из руководства Rockchip AMP: 6.3.2 Процесс обмена — 77](/docs/rockchip-amp/assets/en-p077-fig02.png)
+![Иллюстрация из руководства Rockchip AMP: 6.3.2 Процесс обмена — 77](/docs/rockchip-amp/assets/en-p077-fig02.webp)
 
 Для обратного направления руководство приводит следующие шаги:
 
@@ -2625,13 +2625,13 @@ Master и Remote взаимодействуют через прерывания 
 
 3. Прерывание уведомляет Master Core о данных для обработки.
 
-![Иллюстрация из руководства Rockchip AMP: 6.3.2 Процесс обмена — 78](/docs/rockchip-amp/assets/en-p078-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 6.3.2 Процесс обмена — 78](/docs/rockchip-amp/assets/en-p078-fig01.webp)
 
 После передачи буфер освобождается для следующего обмена. Отправка удалённым ядром выполняется в обратном направлении. Сами общие данные находятся в vdev buffer.
 
 Стандартный размер буфера сообщения в SDK — 512 байт. Заголовок RPMsg занимает 16 байт, поэтому максимум полезных данных за одну передачу — 496 байт. Подробности см. в drivers/rpmsg/virtio_rpmsg_bus.c.
 
-![Иллюстрация из руководства Rockchip AMP: 6.3.2 Процесс обмена — 78](/docs/rockchip-amp/assets/en-p078-fig02.png)
+![Иллюстрация из руководства Rockchip AMP: 6.3.2 Процесс обмена — 78](/docs/rockchip-amp/assets/en-p078-fig02.webp)
 
 #### 6.3.3 Адаптация RPMsg
 
@@ -2639,7 +2639,7 @@ Master и Remote взаимодействуют через прерывания 
 
 Основные файлы Linux RPMsg:
 
-![Иллюстрация из руководства Rockchip AMP: 6.3.3.1 RPMsg в Linux — 79](/docs/rockchip-amp/assets/en-p079-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 6.3.3.1 RPMsg в Linux — 79](/docs/rockchip-amp/assets/en-p079-fig01.webp)
 
 kernel/drivers/rpmsg/rockchip_rpmsg_mbox.c регистрирует драйвер на Platform Bus и устройство на VirtIO Bus. Физический уровень реализован через Mailbox и общую память.
 
@@ -2696,7 +2696,7 @@ RPMsg-Lite — стороннее открытое решение, по стру
 
 Основные файлы RPMsg-Lite:
 
-![Иллюстрация из руководства Rockchip AMP: 6.3.3.2 Адаптация RPMsg-Lite — 81](/docs/rockchip-amp/assets/en-p081-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 6.3.3.2 Адаптация RPMsg-Lite — 81](/docs/rockchip-amp/assets/en-p081-fig01.webp)
 
 RPMsg-Lite состоит из основного компонента rpmsg_lite.c и двух необязательных: rpmsg_queue.c реализует блокирующий приём, rpmsg_ns.c — Name Service для создания и объявления endpoints.
 
@@ -2704,7 +2704,7 @@ RPMsg-Lite состоит из основного компонента rpmsg_lit
 
 Перенос состоит из слоёв environment и platform. Первый адаптирует среду: rpmsg_env_bm.c для bare metal, rpmsg_env_rt_thread.c для RT-Thread; по их примеру можно поддержать другую RTOS. Второй реализован в rpmsg_platform.c и отвечает за настройку и генерацию Mailbox или программных прерываний, а также необходимые операции с кэшем и смещениями адресов.
 
-![Иллюстрация из руководства Rockchip AMP: 6.3.3.2 Адаптация RPMsg-Lite — 82](/docs/rockchip-amp/assets/en-p082-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 6.3.3.2 Адаптация RPMsg-Lite — 82](/docs/rockchip-amp/assets/en-p082-fig01.webp)
 
 ##### 6.3.3.3 RPMsg-Lite на MCU
 
@@ -4558,7 +4558,7 @@ AMP: Brought up cpu[3] with state 0x10, entry 0x01800000 ...OK
 
 FT232H компании Future Technology Devices International Ltd подключается к компьютеру через USB и предоставляет интерфейсы JTAG и SWD.
 
-![Иллюстрация из руководства Rockchip AMP: 9.2.1.2 Подключение оборудования — 125](/docs/rockchip-amp/assets/en-p125-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 9.2.1.2 Подключение оборудования — 125](/docs/rockchip-amp/assets/en-p125-fig01.webp)
 
 Плата FT232H показана на иллюстрации выше.
 
@@ -4594,7 +4594,7 @@ RT_Thread
 -c "adapter speed 15000"               # JTAG TCK rate, unit KHz
 ```
 
-![Иллюстрация из руководства Rockchip AMP: 9.2.2 Пример использования — 126](/docs/rockchip-amp/assets/en-p126-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 9.2.2 Пример использования — 126](/docs/rockchip-amp/assets/en-p126-fig01.webp)
 
 3. В Debug Configurations → Source измените Path Mapping: New Mapping, указав пути проекта RK356x AMP SDK.
 
@@ -4603,13 +4603,13 @@ RT_Thread
 D:<AMP_SDK>\hal        # Project path for source code debugging tracking under Windows
 ```
 
-![Иллюстрация из руководства Rockchip AMP: 9.2.2 Пример использования — 126](/docs/rockchip-amp/assets/en-p126-fig02.png)
+![Иллюстрация из руководства Rockchip AMP: 9.2.2 Пример использования — 126](/docs/rockchip-amp/assets/en-p126-fig02.webp)
 
 Оба пути обозначают один проект: &lt;AMP_SDK&gt;/rk3562/hal/ используется при разрешении символов, D:&lt;AMP_SDK&gt;\hal\ — для исходного кода под Windows. Прошивка на плате должна соответствовать отлаживаемому коду.
 
 4. Нажмите Debug в Debug Configurations. Информация появится в Debugger Console.
 
-![Иллюстрация из руководства Rockchip AMP: 9.2.2 Пример использования — 127](/docs/rockchip-amp/assets/en-p127-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 9.2.2 Пример использования — 127](/docs/rockchip-amp/assets/en-p127-fig01.webp)
 
 В Console добавьте ELF-файлы четырёх CPU следующими командами.
 
@@ -4630,21 +4630,21 @@ D:<AMP_SDK>\hal        # Project path for source code debugging tracking under W
 
 Ozone — графический инструмент отладки встроенных систем. С J-Link он поддерживает трассировку, пошаговое выполнение и несколько точек останова. Сайт: Ozone – The Performance Analyzer (segger.com). Доступны коммерческая и некоммерческая лицензии; выберите подходящую вашему использованию.
 
-![Иллюстрация из руководства Rockchip AMP: 9.3.1 Подготовка среды Windows — 128](/docs/rockchip-amp/assets/en-p128-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 9.3.1 Подготовка среды Windows — 128](/docs/rockchip-amp/assets/en-p128-fig01.webp)
 
 Пример для RK3562:
 
 1. Подключите J-Link и отладочную плату, откройте Ozone. Используйте начальный мастер проекта либо File → New → New Project Wizard.
 
-![Иллюстрация из руководства Rockchip AMP: 9.3.1 Подготовка среды Windows — 129](/docs/rockchip-amp/assets/en-p129-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 9.3.1 Подготовка среды Windows — 129](/docs/rockchip-amp/assets/en-p129-fig01.webp)
 
-![Иллюстрация из руководства Rockchip AMP: 9.3.1 Подготовка среды Windows — 130](/docs/rockchip-amp/assets/en-p130-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 9.3.1 Подготовка среды Windows — 130](/docs/rockchip-amp/assets/en-p130-fig01.webp)
 
 Выберите подключённый J-Link в области, выделенной красной рамкой.
 
-![Иллюстрация из руководства Rockchip AMP: 9.3.1 Подготовка среды Windows — 131](/docs/rockchip-amp/assets/en-p131-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 9.3.1 Подготовка среды Windows — 131](/docs/rockchip-amp/assets/en-p131-fig01.webp)
 
-![Иллюстрация из руководства Rockchip AMP: 9.3.1 Подготовка среды Windows — 132](/docs/rockchip-amp/assets/en-p132-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 9.3.1 Подготовка среды Windows — 132](/docs/rockchip-amp/assets/en-p132-fig01.webp)
 
 2. Загрузите целевой исполняемый файл в отладчик. Если исходный проект RK HAL находится в Linux, а Ozone — в Windows, сначала сопоставьте Linux-путь с сетевым диском Windows, например /home/xxx с Z:. В командной строке нижнего левого угла Ozone задайте замену пути следующей командой; её аргументы — исходный Linux-путь и соответствующий диск Windows.
 
@@ -4654,7 +4654,7 @@ Project.AddPathSubstitute "/home/xxx" "Z:"
 
 После этих шагов появится следующий интерфейс Ozone.
 
-![Иллюстрация из руководства Rockchip AMP: 9.3.1 Подготовка среды Windows — 133](/docs/rockchip-amp/assets/en-p133-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 9.3.1 Подготовка среды Windows — 133](/docs/rockchip-amp/assets/en-p133-fig01.webp)
 
 Элементы в красной рамке управляют пошаговой отладкой. Точки останова можно ставить прямо в окне кода.
 
@@ -4918,7 +4918,7 @@ hal/project/rkxxx/src/test_demo.c
 
 Тест выводит текущую и максимальную задержку каждого цикла. Результаты исходной демонстрации показаны на иллюстрации.
 
-![Иллюстрация из руководства Rockchip AMP: 10.2.3 Результаты исходного теста — 140](/docs/rockchip-amp/assets/en-p140-fig01.png)
+![Иллюстрация из руководства Rockchip AMP: 10.2.3 Результаты исходного теста — 140](/docs/rockchip-amp/assets/en-p140-fig01.webp)
 
 Примеры показателей вывода:
 

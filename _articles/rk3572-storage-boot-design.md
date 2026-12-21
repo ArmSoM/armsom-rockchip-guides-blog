@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-22.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-22.webp
 ---
 
 ## Applicability
@@ -36,7 +36,7 @@ SDK filesystem support does not establish direct BootROM support. A PCIe SSD sys
 
 ## 2. eMMC: CMD, D0, CLK and STRB
 
-[![eMMC reference connection](/assets/rk3572-hardware-20261119/guide-en-2-18.png)](/assets/rk3572-hardware-20261119/guide-en-2-18.png)
+[![eMMC reference connection](/assets/rk3572-hardware-20261119/guide-en-2-18.webp)](/assets/rk3572-hardware-20261119/guide-en-2-18.webp)
 
 *eMMC reference connection*
 
@@ -60,11 +60,11 @@ The guide lists connection options for UFS 2.0/2.1/2.2/3.0/3.1 devices, not UFS 
 | 2.1 / 2.2 | 3.3 V | — | 1.8 V |
 | 3.0 / 3.1 | 2.5 / 3.3 V | 1.2 V | — |
 
-[![UFS I/O and supply domains](/assets/rk3572-hardware-20261119/guide-en-2-20.png)](/assets/rk3572-hardware-20261119/guide-en-2-20.png)
+[![UFS I/O and supply domains](/assets/rk3572-hardware-20261119/guide-en-2-20.webp)](/assets/rk3572-hardware-20261119/guide-en-2-20.webp)
 
 *UFS I/O and supply domains*
 
-[![UFS reference connection](/assets/rk3572-hardware-20261119/guide-en-2-22.png)](/assets/rk3572-hardware-20261119/guide-en-2-22.png)
+[![UFS reference connection](/assets/rk3572-hardware-20261119/guide-en-2-22.webp)](/assets/rk3572-hardware-20261119/guide-en-2-22.webp)
 
 *UFS reference connection*
 
@@ -72,11 +72,11 @@ TX/RX connect directly. REFCLK uses a SoC-side 0 Ω resistor and a reserved devi
 
 ## 4. FSPI: do not omit chip-select pull-ups
 
-[![FSPI0 four-bit reference](/assets/rk3572-hardware-20261119/guide-en-2-24.png)](/assets/rk3572-hardware-20261119/guide-en-2-24.png)
+[![FSPI0 four-bit reference](/assets/rk3572-hardware-20261119/guide-en-2-24.webp)](/assets/rk3572-hardware-20261119/guide-en-2-24.webp)
 
 *FSPI0 four-bit reference*
 
-[![FSPI1 four-bit reference](/assets/rk3572-hardware-20261119/guide-en-2-25.png)](/assets/rk3572-hardware-20261119/guide-en-2-25.png)
+[![FSPI1 four-bit reference](/assets/rk3572-hardware-20261119/guide-en-2-25.webp)](/assets/rk3572-hardware-20261119/guide-en-2-25.webp)
 
 *FSPI1 four-bit reference*
 

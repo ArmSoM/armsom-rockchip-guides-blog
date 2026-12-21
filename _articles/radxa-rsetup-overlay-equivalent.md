@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 A handover sheet that says "check the third item" is difficult to use after changing systems or boards. The controllers, pins, devices and drivers actually enabled by the options should be recorded and mapped to the configuration methods supported by the target board.
@@ -33,7 +33,7 @@ Shut down normally, start after power failure, and recheck equipment and busines
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [rsetup Manual for Radxa OS](https://docs.radxa.com/en/rock5/rock5b/radxa-os/rsetup)

@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 計数、測距、2 視点での検出では、フレームの組み違いが推論時間より結果に響く場合があります。同じ物体を別角度から見ればよいのか、同時露光まで必要なのかを先に決めます。
@@ -42,7 +42,7 @@ image: /assets/rk3588/sige7.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [V4L2 と GStreamer を使用した再現可能なカメラ パイプラインの構築](https://blog.armsom.org/ja/articles/005-v4l2-gstreamer-camera-pipeline/)

@@ -112,7 +112,7 @@ Quellseiten: CN 368–374; EN 378–384.
 
 ## RK3566/RK3568
 
-![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/9e7fce8fd887d17b6d1e.png)
+![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/9e7fce8fd887d17b6d1e.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 
@@ -148,7 +148,7 @@ Für jeden Faltungstyp müssen width/kernel_h/kernel_w beide folgenden Bedingung
 
 ## RK3588
 
-![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/b50420eb03e306bceffd.png)
+![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/b50420eb03e306bceffd.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 
@@ -184,7 +184,7 @@ Für jeden Faltungstyp müssen width/kernel_h/kernel_w beide folgenden Bedingung
 
 ## RV1103/RV1106
 
-![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/55dcc5a81691f0338d42.png)
+![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/55dcc5a81691f0338d42.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 
@@ -206,7 +206,7 @@ Für jeden Faltungstyp müssen width/kernel_h/kernel_w beide folgenden Bedingung
 
 ## RK3562
 
-![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/4e260903742a1124939b.png)
+![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/4e260903742a1124939b.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 
@@ -242,7 +242,7 @@ Für jeden Faltungstyp müssen width/kernel_h/kernel_w beide folgenden Bedingung
 
 ## RK3576/RV1126B
 
-![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/d4f97bf9b07277ebace1.png)
+![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/d4f97bf9b07277ebace1.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 
@@ -278,7 +278,7 @@ Für jeden Faltungstyp müssen width/kernel_h/kernel_w beide folgenden Bedingung
 
 ## RK2118
 
-![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/dde47a6f2a3dcfc0da65.png)
+![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/dde47a6f2a3dcfc0da65.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 
@@ -299,7 +299,7 @@ Für jeden Faltungstyp müssen width/kernel_h/kernel_w beide folgenden Bedingung
 
 ## RV1103B
 
-![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/8b6d874991154778cbf0.png)
+![Modelleingabegrenzen aus dem Original-PDF](/assets/localized/figures/en/8b6d874991154778cbf0.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 

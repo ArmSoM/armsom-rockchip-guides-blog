@@ -86,7 +86,7 @@ vim device/rockchip/rk3326_s/BoardConfig.mk
 
 <!-- source:cn p5 unit:9 -->
 
-![Рисунок китайского источника и редактируемая расшифровка: p5](/docs/rockchip-android-ab-system-upgrading/assets/cn-p005-figure-01.png)
+![Рисунок китайского источника и редактируемая расшифровка: p5](/docs/rockchip-android-ab-system-upgrading/assets/cn-p005-figure-01.webp)
 
 ```text
 # Android fstab file.
@@ -187,7 +187,7 @@ vim device/rockchip/rk3326_s/BoardConfig.mk
 
 <!-- source:cn p6 unit:17 -->
 
-![Рисунок китайского источника и редактируемая расшифровка: p6](/docs/rockchip-android-ab-system-upgrading/assets/cn-p006-figure-01.png)
+![Рисунок китайского источника и редактируемая расшифровка: p6](/docs/rockchip-android-ab-system-upgrading/assets/cn-p006-figure-01.webp)
 
 ```text
 # Android fstab file.
@@ -299,7 +299,7 @@ index e30391c..c7a86ce 100644
 
 <!-- source:cn p7 unit:29 -->
 
-![Рисунок китайского источника и редактируемая расшифровка: p7](/docs/rockchip-android-ab-system-upgrading/assets/cn-p007-figure-01.png)
+![Рисунок китайского источника и редактируемая расшифровка: p7](/docs/rockchip-android-ab-system-upgrading/assets/cn-p007-figure-01.webp)
 
 ```text
 diff --git a/configs/rk3326_defconfig b/configs/rk3326_defconfig
@@ -325,7 +325,7 @@ index 0465f23..d4648c
 
 <!-- source:cn p8 unit:32 -->
 
-![Рисунок китайского источника и редактируемая расшифровка: p8](/docs/rockchip-android-ab-system-upgrading/assets/cn-p008-figure-01.png)
+![Рисунок китайского источника и редактируемая расшифровка: p8](/docs/rockchip-android-ab-system-upgrading/assets/cn-p008-figure-01.webp)
 
 ```text
 RKDevTool v2.63
@@ -413,7 +413,7 @@ system/update_engine/scripts/update_device.py {升级包名字}
 
 <!-- source:cn p9 unit:46 -->
 
-![Рисунок китайского источника и редактируемая расшифровка: p9](/docs/rockchip-android-ab-system-upgrading/assets/cn-p009-figure-01.png)
+![Рисунок китайского источника и редактируемая расшифровка: p9](/docs/rockchip-android-ab-system-upgrading/assets/cn-p009-figure-01.webp)
 
 ```text
 sudo system/update_engine/scripts/update_device.py ~/rk3326_evb-ota-eng.jdy.zip
@@ -457,7 +457,7 @@ INFO:root:Serving request for /payload from /home/jdy/rk3326_evb-ota-eng.jdy.zip
 
 <!-- source:cn p10 unit:47 -->
 
-![Рисунок китайского источника и редактируемая расшифровка: p10](/docs/rockchip-android-ab-system-upgrading/assets/cn-p010-figure-01.png)
+![Рисунок китайского источника и редактируемая расшифровка: p10](/docs/rockchip-android-ab-system-upgrading/assets/cn-p010-figure-01.webp)
 
 ```text
 [INFO:update_engine_client_android.cc(90)] onStatusUpdate(UPDATE_STATUS_DOWNLOADING (3), 0.230193)
@@ -507,7 +507,7 @@ INFO:root:Serving request for /payload from /home/jdy/rk3326_evb-ota-eng.jdy.zip
 
 <!-- source:cn p10 unit:48 -->
 
-![Рисунок китайского источника и редактируемая расшифровка: p10](/docs/rockchip-android-ab-system-upgrading/assets/cn-p010-figure-02.png)
+![Рисунок китайского источника и редактируемая расшифровка: p10](/docs/rockchip-android-ab-system-upgrading/assets/cn-p010-figure-02.webp)
 
 ```text
 [INFO:update_engine_client_android.cc(90)] onStatusUpdate(UPDATE_STATUS_DOWNLOADING (3), 0.780538)
@@ -557,7 +557,7 @@ INFO:root:Serving request for /payload from /home/jdy/rk3326_evb-ota-eng.jdy.zip
 
 <!-- source:cn p11 unit:49 -->
 
-![Рисунок китайского источника и редактируемая расшифровка: p11](/docs/rockchip-android-ab-system-upgrading/assets/cn-p011-figure-01.png)
+![Рисунок китайского источника и редактируемая расшифровка: p11](/docs/rockchip-android-ab-system-upgrading/assets/cn-p011-figure-01.webp)
 
 ```text
 [INFO:update_engine_client_android.cc(90)] onStatusUpdate(UPDATE_STATUS_FINALIZING (5), 0.53)

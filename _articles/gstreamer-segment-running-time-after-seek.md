@@ -14,8 +14,8 @@ tags:
 - GStreamer
 - PTS
 - GstSegment
-image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png
-social_image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png
+image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.webp
+social_image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.webp
 social_image_alt: The same frame is 240 ms past the segment origin on both axes.
 ---
 
@@ -27,7 +27,7 @@ At a single decoder output or sink pad, record the SEGMENT event and the PTS of 
 
 Suppose the format is TIME, rate is 1, offset is zero, start is 12.000 s and base is 3.000 s. A buffer at PTS 12.240 s is 0.240 s into this segment. Its running time is 3.240 s. The first timestamps after a seek can legitimately retain their position on the media timeline.
 
-![The same frame is 240 ms past the segment origin on both axes.](/assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png)
+![The same frame is 240 ms past the segment origin on both axes.](/assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.webp)
 
 *The same frame is 240 ms past the segment origin on both axes.*
 

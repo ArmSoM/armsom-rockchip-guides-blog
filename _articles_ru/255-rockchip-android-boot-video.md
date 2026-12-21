@@ -25,11 +25,11 @@ tags: ["ArmSoM","Rockchip","Android"]
 
 Быстрое использование см.§3. Штатный bootanimation дополнен воспроизведением/управлением bootvideo. Audio service обрабатывает звук загрузочного видео для стабильной громкости. Исходная схема состоит из двух объектов,ниже последовательно.
 
-![Поток bootvideo,верхняя часть](/docs/rockchip-android-boot-video/images/bootvideo-flow.png)
+![Поток bootvideo,верхняя часть](/docs/rockchip-android-boot-video/images/bootvideo-flow.webp)
 
 Поток bootvideo,верхняя часть - Оригинальная иллюстрация;страница PDF 6 (CN).
 
-![Поток bootvideo,продолжение](/docs/rockchip-android-boot-video/images/audio-flow.png)
+![Поток bootvideo,продолжение](/docs/rockchip-android-boot-video/images/audio-flow.webp)
 
 Поток bootvideo,продолжение - Оригинальная иллюстрация;страница PDF 6 (CN).
 
@@ -59,7 +59,7 @@ BOOT_VIDEO_ENABLE ?= false
 out/target/product/rk3328_box/system/media/bootanimation.ts
 ```
 
-![Результат сборки](/docs/rockchip-android-boot-video/images/installed-file.png)
+![Результат сборки](/docs/rockchip-android-boot-video/images/installed-file.webp)
 
 Результат сборки - Оригинальная иллюстрация;страница PDF 7 (CN).
 

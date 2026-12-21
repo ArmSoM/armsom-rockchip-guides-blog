@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 If the preview is accessed midway through the video stream, the decoder may need to wait for the image and related parameters to start decoding independently. First measure the interval between each stage, and then decide to adjust the encoder or player.
@@ -33,7 +33,7 @@ Fixed the same motion scene, and compared the first screen delay, actual bit rat
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Rockchip MPP and codec examples](https://github.com/rockchip-linux/mpp)

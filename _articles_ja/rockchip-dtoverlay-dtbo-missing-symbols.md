@@ -14,8 +14,8 @@ tags:
 - dtoverlay
 - DTBO
 - Rockchip
-image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png
-social_image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png
+image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.webp
+social_image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.webp
 social_image_alt: i2c3 の参照にはベースまたは先行オーバーレイの定義が必要です。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: i2c3 の参照にはベースまたは先行オーバーレイ
 
 `/__symbols__` の `i2c3` を読みます。`i2c2` だけがある場合は、置き換える前に回路図、端子、基板版を照合します。ラベル指定ではベースのビルド時に `dtc -@` でシンボルを生成したかも確認します。
 
-![i2c3 の参照にはベースまたは先行オーバーレイの定義が必要です。](/assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png)
+![i2c3 の参照にはベースまたは先行オーバーレイの定義が必要です。](/assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.webp)
 
 *i2c3 の参照にはベースまたは先行オーバーレイの定義が必要です。*
 

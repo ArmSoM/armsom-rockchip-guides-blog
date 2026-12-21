@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/rk3588s-hardware-series/rk3588s-cn-p72.png"
+image: "/assets/rk3588s-hardware-series/rk3588s-cn-p72.webp"
 ---
 
 
@@ -42,7 +42,7 @@ Fester 1.8V-Pin und wählbare Domänenspannung müssen gemeinsam S0 oder S3 sein
 
 Für diese Reihe liegt kein entsprechendes englisches Designhandbuch vor. Alle vier Fassungen nutzen chinesische Originalausschnitte mit lokalisierten Beschriftungen. Bilder lassen sich in voller Auflösung öffnen; Text und Parametertabellen bleiben kopierbar. Seitenangaben beziehen sich auf physische PDF-Seiten.
 
-[![RK3588S-Einschaltfolge: RESETn und S0/S3 · 2-60](/assets/rk3588s-hardware-series/rk3588s-cn-p72.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p72.png)
+[![RK3588S-Einschaltfolge: RESETn und S0/S3 · 2-60](/assets/rk3588s-hardware-series/rk3588s-cn-p72.webp)](/assets/rk3588s-hardware-series/rk3588s-cn-p72.webp)
 
 Chinesisches Original · PDF 72 · 2-60
 

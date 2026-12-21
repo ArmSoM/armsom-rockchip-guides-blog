@@ -53,25 +53,25 @@ RK808は高性能のPMIC統合4の高現在のDCDCDCs、8 LDOsの2 SWITCH出力�
 
 ### 1.3 ピン機能 {#13-pin-functions}
 
-![中国語PDFオリジナル・p5](/docs/rockchip-rk808-pmic/assets/cn-p005-figure-01.png)
+![中国語PDFオリジナル・p5](/docs/rockchip-rk808-pmic/assets/cn-p005-figure-01.webp)
 
 *中国語PDFオリジナル・p5*
 
 下記の説明でSLEEPとINTピンに特に注意を払ってください。
 
-![中国語PDFオリジナル・p6](/docs/rockchip-rk808-pmic/assets/cn-p006-figure-01.png)
+![中国語PDFオリジナル・p6](/docs/rockchip-rk808-pmic/assets/cn-p006-figure-01.webp)
 
 *中国語PDFオリジナル・p6*
 
-![中国語PDFオリジナル・p7](/docs/rockchip-rk808-pmic/assets/cn-p007-figure-01.png)
+![中国語PDFオリジナル・p7](/docs/rockchip-rk808-pmic/assets/cn-p007-figure-01.webp)
 
 *中国語PDFオリジナル・p7*
 
-![中国語PDFオリジナル・p8](/docs/rockchip-rk808-pmic/assets/cn-p008-figure-01.png)
+![中国語PDFオリジナル・p8](/docs/rockchip-rk808-pmic/assets/cn-p008-figure-01.webp)
 
 *中国語PDFオリジナル・p8*
 
-![中国語PDFオリジナル・p9](/docs/rockchip-rk808-pmic/assets/cn-p009-figure-01.png)
+![中国語PDFオリジナル・p9](/docs/rockchip-rk808-pmic/assets/cn-p009-figure-01.webp)
 
 *中国語PDFオリジナル・p9*
 
@@ -195,7 +195,7 @@ pmic_sleep ピン:
 
 2. 電源シーケンシング: SoCプラットフォームは異なるレールシーケンスを要求できます。 現在のシーケンスは以下に示されています。 特定のデータシートの最新の適用データシートを参照してください。
 
-![中国語PDFオリジナル・p11](/docs/rockchip-rk808-pmic/assets/cn-p011-figure-01.png)
+![中国語PDFオリジナル・p11](/docs/rockchip-rk808-pmic/assets/cn-p011-figure-01.webp)
 
 *中国語PDFオリジナル・p11*
 

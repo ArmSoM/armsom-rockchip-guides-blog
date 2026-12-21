@@ -156,7 +156,7 @@ The following functions are subject to the MaxShape:
 
 一般的なAPIを使用して動的形状のRKNNモデルを展開するプロセスは、以下の図で示します。
 
-![図4-5 動的形状入力インターフェースの一般的なAPI呼び出しプロセス](/assets/images/rknn-v250/sdk-guide/en/p110-figure-01.png)
+![図4-5 動的形状入力インターフェースの一般的なAPI呼び出しプロセス](/assets/images/rknn-v250/sdk-guide/en/p110-figure-01.webp)
 
 図4-5 動的形状入力インターフェースの一般的なAPI呼び出しプロセス
 
@@ -337,7 +337,7 @@ ret = rknn_outputs_release(ctx, io_num.n_output, outputs);
 
 初期化後、ゼロコピーAPIでは、RKNNモデルでサポートされている入力形状のリストはrknn_query()を通し、入力と出力メモリはrknn_create_mem()インタフェースを呼び出すことで割り当てられます。 次に、rknn_set_input_shapes() インターフェイスを呼び出して、各入力の形状情報を含むrknn_tensor_attr配列ポインターに渡ることで、電流推論に使用する形状を設定できます。 入力形状を設定した後、rknn_query() は、入力と出力の形状を成功設定後にクエリするために再び呼び出せます。 最後に、rknn_set_io_mem() インターフェイスを呼び出して、必要な入力と出力メモリを設定します。 入力形状が切り替わるたびに、新しい形状は再び設定する必要があります。新しい形状のサイズの準備とrknn_set_io_mem() インターフェイスが再び呼び出されます。 入出力を差し込み前に切る必要がない場合、繰り返しrknn_set_input_shapes() インターフェイスを呼び出す必要はありません。 典型的な使用プロセスは、以下の図に示されます。
 
-![ソース技術図](/assets/images/rknn-v250/sdk-guide/en/p116-vector-1172.png)
+![ソース技術図](/assets/images/rknn-v250/sdk-guide/en/p116-vector-1172.webp)
 
 図4-6 動的形状入力インターフェースのゼロコピーAPI呼び出しプロセス
 

@@ -27,7 +27,7 @@ Rockchip stellte RK3572 am 8. Mai 2026 für Unterhaltungselektronik, intelligent
 
 RK3572 wird in **8nm** gefertigt und kombiniert **2× Cortex-A73 + 6× Cortex-A53**. Das Blockdiagramm zeigt drei Cluster: zwei A73, zwei A53 und vier A53. Die **Mali-G310-GPU** unterstützt laut Ankündigung **Vulkan 1.4**. Die NPU erreicht **4 TOPS INT8**. Zwei unabhängige Displays sind mit **4K@60fps + 2K@60fps** vorgesehen; Video wird bis 8K decodiert und bis 4K encodiert.
 
-![Offizielles RK3572-Blockdiagramm, Seite 2; Chip-Schnittstellen sind nicht mit den Anschlüssen des ArmSoM-Boards gleichzusetzen.](/assets/rk3572/block-diagram.jpg)
+![Offizielles RK3572-Blockdiagramm, Seite 2; Chip-Schnittstellen sind nicht mit den Anschlüssen des ArmSoM-Boards gleichzusetzen.](/assets/rk3572/block-diagram.webp)
 
 *Offizielles RK3572-Blockdiagramm, Seite 2; Chip-Schnittstellen sind nicht mit den Anschlüssen des ArmSoM-Boards gleichzusetzen.*
 
@@ -49,7 +49,7 @@ Rockchip nennt über 100% mehr Leistung und über 50% weniger Verbrauch in typis
 
 Die eigene NPU unterstützt INT4/INT8/INT16/FP4/FP8/FP16/BF16 sowie asymmetrische W4A16-MAC-Operationen. Genannt werden TensorFlow, Caffe, TFLite, PyTorch, ONNX NN, Android NN und MXNet. Für jedes Modell sind Operatoren, Quantisierungsgenauigkeit und Werkzeugversionen zu prüfen.
 
-![Originale CNN-Leistungstabelle von Rockchip, Seite 2; die Werte sind unten transkribiert.](/assets/localized/figures/en/0b4b3a0a9458b9de8a8a.png)
+![Originale CNN-Leistungstabelle von Rockchip, Seite 2; die Werte sind unten transkribiert.](/assets/localized/figures/en/0b4b3a0a9458b9de8a8a.webp)
 
 *Originale CNN-Leistungstabelle von Rockchip, Seite 2; die Werte sind unten transkribiert.*
 
@@ -77,7 +77,7 @@ Außerdem nennt Rockchip AI-PQ-Bildoptimierung, AI-SR-Superauflösung, Bildsuche
 
 Genannt werden bis zu 8K-Decodierung, 4K-Encoding, fünf Kameraeingänge, ein 12M-ISP und unabhängige Displays mit 4K@60fps + 2K@60fps. Einsatzfelder sind Mehrwinkelaufnahme, Aufzeichnung, Liveübertragung, POS und Digital Signage.
 
-![Originaler RK3572-Multimediapfad, Seite 3; Kamera-, ISP-, VOP- und Ausgangsbezeichnungen bleiben erhalten.](/assets/localized/figures/en/ca93f48c68a8f3772f4e.png)
+![Originaler RK3572-Multimediapfad, Seite 3; Kamera-, ISP-, VOP- und Ausgangsbezeichnungen bleiben erhalten.](/assets/localized/figures/en/ca93f48c68a8f3772f4e.webp)
 
 *Originaler RK3572-Multimediapfad, Seite 3; Kamera-, ISP-, VOP- und Ausgangsbezeichnungen bleiben erhalten.*
 

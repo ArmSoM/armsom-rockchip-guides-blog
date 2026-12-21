@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["CM7S", "Sige7S"]
 tags: ["RK3588S", "CM7S", "Sige7S", "ArmSoM", "Rockchip"]
-image: "/assets/rk3588s/cm7s.jpg"
+image: "/assets/rk3588s/cm7s.webp"
 ---
 
 Bei einer RK3588S-Plattform entscheidet zunächst die Bauform: ein fertiges Board mit Anschlüssen oder ein Rechenmodul im eigenen Gerät? **Sige7S erleichtert den Anwendungsstart; CM7S ermöglicht eine angepasste Trägerplatine.** Das ist keine Rangliste der Rechenleistung.
 
-![ArmSoM CM7S-Rechenmodul](/assets/rk3588s/cm7s.jpg)
+![ArmSoM CM7S-Rechenmodul](/assets/rk3588s/cm7s.webp)
 
 ## Entwicklungsweg wählen
 
@@ -29,7 +29,7 @@ Die CM7S-Dokumentation nennt 55 × 40 × 1.6 mm und drei 100-polige Board-to-Boa
 
 ## Sige7S: zuerst die Anwendung entwickeln
 
-![ArmSoM Sige7S-Einplatinencomputer](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S-Einplatinencomputer](/assets/rk3588s/sige7s.webp)
 
 Die Dokumentation nennt Gigabit Ethernet, Wi-Fi 6, HDMI, USB und eine Erweiterungsleiste. Damit lässt sich ein Inferenzterminal, eine Displaysteuerung oder ein Linux-Prototyp evaluieren. Kameras und Displays müssen zur Boardbelegung und zum Treiber passen, nicht nur zur Maximalleistung des SoC.
 

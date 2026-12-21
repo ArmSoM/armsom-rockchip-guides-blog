@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Si la trame du modèle est transmise directement à RGA, une erreur peut être signalée lorsque la cible est proche du bord. La base de sondage commerciale et la base de sondage réelle doivent être conservées séparément pour faciliter l'explication des différences de position après le recadrage.
@@ -33,7 +33,7 @@ Sélectionnez au moins les rectangles supérieur gauche, inférieur droit et tr�
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Interface et contraintes de la bibliothèque Rockchip](https://github.com/airockchip/librga)

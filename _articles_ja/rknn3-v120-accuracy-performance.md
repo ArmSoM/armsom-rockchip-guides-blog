@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-accuracy-performance-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-accuracy-performance-en.png
+image: /assets/rknn3-v120/rknn3-v120-accuracy-performance-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-accuracy-performance-en.webp
 social_image_alt: '精度とパフォーマンス: 元のモデルベースライン → 変換された出力を比較 → ターゲットの検証 → 実際のワークロードを受け入れる'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ translation_method: machine-assisted; editorial review pending
 
 > 正式な文書に基づくオリジナルの技術解釈と実装ガイドです。 このワークフローはArmSoMハードウェアで検証されていない。 展開前にターゲットチップ、SDK、ランタイム、ドライバー、ファームウェアをマッチング。
 
-[![精度とパフォーマンス: 元のモデルベースライン → 変換された出力を比較 → ターゲットの検証 → 実際のワークロードを受け入れる](/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.png)](/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.svg)
+[![精度とパフォーマンス: 元のモデルベースライン → 変換された出力を比較 → ターゲットの検証 → 実際のワークロードを受け入れる](/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.webp)](/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.svg)
 
 ※原本ArmSoMワークフローイラストはハードウェアテスト結果ではありません。 ベクトル版のイメージを開きます。*
 

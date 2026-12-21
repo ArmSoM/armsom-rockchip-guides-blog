@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Der häufigste Grund ist, dass beim Programmstart keine Grafiksitzung verfügbar ist. Stellen Sie beim Transplantieren des Raspberry Pi-Informationsbildschirms zunächst fest, ob das Zielbild Wayland oder X11 verwendet, und bestimmen Sie dann, wer für die Anmeldung, das Öffnen des Browsers und das Wiederherstellen der Seite verantwortlich ist.
@@ -39,7 +39,7 @@ printf '%s\n' "$XDG_SESSION_TYPE" "$WAYLAND_DISPLAY" "$DISPLAY"
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Raspberry Pi Hardware- und Systemkonfiguration](https://www.raspberrypi.com/documentation/computers/configuration.html)

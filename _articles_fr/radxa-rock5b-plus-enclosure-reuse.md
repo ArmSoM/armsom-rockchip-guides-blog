@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Lors de l'examen de ROCK 5B, 5B+ ou de la conversion du même cas industriel en terminal ArmSoM, déterminez d'abord la révision du PCB, obtenez le schéma mécanique et la disposition de l'interface correspondants, puis décidez d'utiliser ou non le moule.
@@ -33,7 +33,7 @@ Utilisez un gabarit de trous à proportion égale ou la première version du bo�
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Description de la série Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/getting-started/introduction)

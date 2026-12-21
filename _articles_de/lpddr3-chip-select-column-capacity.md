@@ -14,8 +14,8 @@ tags:
 - LPDDR3
 - DDR
 - AVL
-image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.png
-social_image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.png
+image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.webp
+social_image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.webp
 social_image_alt: Mit gemeinsamem Spaltenbereich verringert sich nur die Kapazität von CS0.
 ---
 
@@ -35,7 +35,7 @@ CS0   2 GiB × 2¹⁰ / 2¹¹ = 1 GiB
 CS1   1 GiB × 2¹⁰ / 2¹⁰ = 1 GiB
 ```
 
-![Mit gemeinsamem Spaltenbereich verringert sich nur die Kapazität von CS0.](/assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.png)
+![Mit gemeinsamem Spaltenbereich verringert sich nur die Kapazität von CS0.](/assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.webp)
 
 *Mit gemeinsamem Spaltenbereich verringert sich nur die Kapazität von CS0.*
 

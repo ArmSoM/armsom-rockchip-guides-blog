@@ -36,7 +36,7 @@ Significations de code-comment: S50usbdevice vit dans /etc/init.d/ et utilise .u
 
 USB Gadget est un système fonctionnant à l'intérieur d'un périphérique USB a normalement au moins trois couches à l'intérieur du noyau pour gérer le traitement de protocole USB, et peut avoir des couches supplémentaires dans le code d'espace utilisateur. L'API gadget est utilisée par la couche intermédiaire pour interagir avec le niveau le plus bas (qui gère directement le matériel). Dans Linux, du bas vers le haut, ces couches sont : Contrôleur USB : C'est le niveau le plus bas du logiciel. C'est la seule couche qui parle au matériel. Ce matériel est exposé par des objets de fin de série, qui acceptent des flux de tampons IN/OUT, et par des callbacks qui interagissent avec les pilotes gadget. Gadget USB : La limite inférieure de ce pilote implémente des fonctions USB neutres du matériel, en utilisant les appels au pilote de contrôleur. Par exemple, configurer une fonction en utilisant la réponse du protocole ep0, y compris les fonctionnalités spécifiques à la classe, et gérer les transferts IN et OUT sur tous les paramètres actuellement activés. Niveau supérieur : La plupart des pilotes gadget ont une limite supérieure qui se connecte à un pilote ou un cadre Linux dans Linux. Par cette frontière, les données que le pilote gadget produit et/ou consomme sont transmises par protocole sur USB. Calques supplémentaires : D'autres calques peuvent exister. Ces éléments pourraient inclure des couches de noyau, telles que les piles de protocole réseau, ainsi que des applications en mode utilisateur en se basant sur des API standard d'appel système POSIX telles que open(), close(), read() et write().
 
-![Chiffre source — PDF p5](/docs/rockchip-linux-usb-gadget/assets/en-p005-figure-01.png)
+![Chiffre source — PDF p5](/docs/rockchip-linux-usb-gadget/assets/en-p005-figure-01.webp)
 
 NOTE: Documents de référence: https://www.kernel.org/doc/htmldocs/gadget/intro.html
 
@@ -84,7 +84,7 @@ usbdevice # /usr/bin/
 /tmp/.usb_config # S50usbdevice ⾃动⽣成
 ```
 
-![Chiffre source — PDF p7](/docs/rockchip-linux-usb-gadget/assets/en-p007-figure-01.png)
+![Chiffre source — PDF p7](/docs/rockchip-linux-usb-gadget/assets/en-p007-figure-01.webp)
 
 Vous pouvez modifier directement .usb_config et exécuter le script S50usbdevce pour configurer la fonction USB au besoin. Une fois la fonction USB configurée avec succès, le journal suivant sera affiché pour indiquer que l'USB est prêt :
 
@@ -159,7 +159,7 @@ card 2: rk3xxx [rk3xxx], device 0: USB Audio [USB Audio]
 
 Le processus de test UAC doit construire un retour en boucle de flux de données audio pour tester les fonctions de lecture et de capture UAC en même temps:
 
-![Chiffre source — PDF p9](/docs/rockchip-linux-usb-gadget/assets/en-p009-figure-01.png)
+![Chiffre source — PDF p9](/docs/rockchip-linux-usb-gadget/assets/en-p009-figure-01.webp)
 
 (1) PC lit audio sur le périphérique Linux:
 
@@ -170,7 +170,7 @@ aplay -D "plughw:2,0" -f S16_LE -r 48000 -c 2 /userdata/test.wav
 
 Windows : Faites un clic droit sur l'icône du son en bas à droite-> Ouvrez les paramètres du son -> Sélectionnez l'appareil de sortie et sélectionnez l'appareil (généralement son nom est Source/Sink qui est lié à la version Windows), puis ouvrez le lecteur pour jouer de la musique.
 
-![Chiffre source — PDF p9](/assets/localized/figures/en/1ade6270601b9ba29147.png)
+![Chiffre source — PDF p9](/assets/localized/figures/en/1ade6270601b9ba29147.webp)
 
 (2) Le périphérique redirigera l'audio de la lecture UAC vers Capture
 
@@ -186,11 +186,11 @@ arecord -D "hw:2,0" -f S16_LE -r 44100 -c 2 -t raw -N | aplay -D "hw:1,0" -f S16
 
 Windows : Cliquez-droit sur l'icône du son dans le coin inférieur droit-> "Ouvrir les paramètres du son"-> Sélectionnez l'appareil d'entrée et sélectionnez l'appareil (généralement son nom est Source/Sink qui est lié à la version Windows)
 
-![Chiffre source — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-01.png)
+![Chiffre source — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-01.webp)
 
 Cliquez sur Propriétés de l'appareil->Propriétés supplémentaires de l'appareil , sélectionnez l'élément Écouter et écouter cet appareil , cliquez sur Lire à travers cet appareil pour sélectionner l'appareil de lecture original de PC.
 
-![Chiffre source — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-02.png)
+![Chiffre source — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-02.webp)
 
 De cette façon, vous entendrez l'audio de test de l'enceinte de votre PC.
 
@@ -285,7 +285,7 @@ echo "ums_block_auto_mount=on" >> /tmp/.usb_config
 
 Toutes les opérations ci-dessus peuvent être configurées dans Buildroot dans ce chemin : Paquets cibles-> Paquets Rockchip BSP-> stockage de masse de rockchip USB. Après la configuration, rebâtir RKscript pour générer automatiquement /etc/init.d/.usb_config.
 
-![Chiffre source — PDF p12](/docs/rockchip-linux-usb-gadget/assets/en-p012-figure-01.png)
+![Chiffre source — PDF p12](/docs/rockchip-linux-usb-gadget/assets/en-p012-figure-01.webp)
 
 #### 2.2.6 ACM (CDC - ACM: Classe de dispositif de communication - Modèle de contrôle abstrait) {#226-acm-cdc---acm-communication-device-class---abstract-control-model}
 
@@ -332,7 +332,7 @@ echo usb_uvc_en > /tmp/.usb_config #默认输出640x480格式图像
 
 Outil de vérification sur l'hôte: il recommande d'utiliser guvcview dans Linux et amcap dans Windows, sélectionnez Device-> Caméra UVC / Options-> Aperçu
 
-![Chiffre source — PDF p13](/docs/rockchip-linux-usb-gadget/assets/en-p014-figure-01.png)
+![Chiffre source — PDF p13](/docs/rockchip-linux-usb-gadget/assets/en-p014-figure-01.webp)
 
 Le coin inférieur gauche montre le taux de trame. Remarque : uvc_app n'est qu'une démonstration de test, pas une application formelle. Il affiche 4 bandes de couleur unie. Les utilisateurs peuvent modifier l'application en fonction de cette démo. L'application UVC est nécessaire lorsque vous utilisez la fonction UVC; sinon, le démarrage direct de la fonction UVC causera des fonctions USB anormales. Si votre système est un système de fichiers en lecture seule, S50usbdevice doit être modifié à l'avance avant que le système est emballé UVC n'est pas amical prise en charge hot plug. Une fois USB Gadget terminé l'action sans soudure, UVC ne sera pas utilisé normalement, ce qui est causé par le mécanisme d'enregistrement V4L2.
 

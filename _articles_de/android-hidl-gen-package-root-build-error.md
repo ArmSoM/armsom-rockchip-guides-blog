@@ -13,8 +13,8 @@ tags:
 - Android
 - HIDL
 - Rockchip
-image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png
-social_image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png
+image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.webp
+social_image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.webp
 social_image_alt: Aus Paketstamm und Version ergibt sich der Pfad zu ICapture.hal.
 ---
 
@@ -26,7 +26,7 @@ In Rockchip-Zweigen mit HIDL vermischen sich die Meldungen paralleler Aufträge.
 
 Im Beispiel gehört zu `vendor.demo.camera@1.0::ICapture` die Option `-r vendor.demo:vendor/demo/interfaces`. Ersetzen Sie `vendor.demo` durch das Verzeichnis rechts und hängen Sie camera, 1.0 und `ICapture.hal` an. Prüfen Sie die Deklarationen vom Quellverzeichnis aus mit Ihrem tatsächlichen Paketpfad.
 
-![Aus Paketstamm und Version ergibt sich der Pfad zu ICapture.hal.](/assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png)
+![Aus Paketstamm und Version ergibt sich der Pfad zu ICapture.hal.](/assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.webp)
 
 *Aus Paketstamm und Version ergibt sich der Pfad zu ICapture.hal.*
 

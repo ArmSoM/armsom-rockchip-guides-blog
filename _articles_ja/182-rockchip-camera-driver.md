@@ -1156,15 +1156,15 @@ config VIDEO_SC200AI
 
 RK RV1103、RV1103B/RV1106B、RV1126Bおよび関連ホストは高性能RISC-V MCUの中心を含んでいます。 ISP AE/AWB の部分は、ARM カメラ/ISP の初期化および急速なイメージの convergence を援助します。 パワーアップ後のLinuxブートは、MCUが並列AEをコンバージし、昼/夜モードを決定します。 カーネルISPドライバーが登録すると、センサーはMCUのコンパクティング露出と画像パラメータを使用しており、大抵のコンバージド品質で有効な最初のフレームを生成します。 基本的な流れ:
 
-![中国語のソース技術的な図](/assets/localized/figures/en/e5dc69166c87849421fd.png)
+![中国語のソース技術的な図](/assets/localized/figures/en/e5dc69166c87849421fd.webp)
 
 MCU は急速なイメージの convergence を伴います:
 
-![中国語のソース技術的な図](/assets/localized/figures/en/a24e3a152f92e27a7717.png)
+![中国語のソース技術的な図](/assets/localized/figures/en/a24e3a152f92e27a7717.webp)
 
 ARM段流出力の流れ:
 
-![中国語のソース技術的な図](/assets/localized/figures/en/864bf4211554cc1c5b99.png)
+![中国語のソース技術的な図](/assets/localized/figures/en/864bf4211554cc1c5b99.webp)
 
 ### 4.2 ドライバーの変更 {#42-driver-changes}
 
@@ -1957,11 +1957,11 @@ AOV(ビデオの横)は、連続24時間低フレームレート録画のため�
 
 3つのシナリオ:リモートプレビュー、PIRイベントまたは人検出のための通常のフレームレート、録画/ネットワークを必要とする;十分なバッテリーでアイドルしながらAOV低フレームレート、メインストリームを記録し、Wi-Fi/4Gを生き続ける。 低電力ながら、低電力の持続性は、Wi-Fi / 4Gが生き生き残る間SOCをパワーダウンします。
 
-![中国語のソース技術的な図](/assets/localized/figures/en/0eec9b0e9e4369e29905.png)
+![中国語のソース技術的な図](/assets/localized/figures/en/0eec9b0e9e4369e29905.webp)
 
 #### 5.1.2 ワークフロー {#512-workflow}
 
-![中国語のソース技術的な図](/assets/localized/figures/en/58f57044b8e4bf6bb629.png)
+![中国語のソース技術的な図](/assets/localized/figures/en/58f57044b8e4bf6bb629.webp)
 
 #### 5.1.3 コンセプト {#513-concepts}
 

@@ -30,7 +30,7 @@ RK3399-Testbedingungen: CPU 4xA53+2xA72 mit bis zu 1.8GHz, DDR bis zu 856MHz, GP
 
 ### 1.1 Szenariomessungen unter Buildroot
 
-![Buildroot: Originalmesstabelle (chinesische Quelle)](/docs/rockchip-linux-power-load-test/assets/cn-p4-1.png)
+![Buildroot: Originalmesstabelle (chinesische Quelle)](/docs/rockchip-linux-power-load-test/assets/cn-p4-1.webp)
 
 Buildroot: Originalmesstabelle (chinesische Quelle)
 
@@ -65,7 +65,7 @@ Die Quellenauswertung nennt folgende Werte (Originalrundung beibehalten, nicht a
 
 ### 1.2 Szenariomessungen unter Debian 9
 
-![Debian 9: Originalmesstabelle (chinesische Quelle)](/docs/rockchip-linux-power-load-test/assets/cn-p4-2.png)
+![Debian 9: Originalmesstabelle (chinesische Quelle)](/docs/rockchip-linux-power-load-test/assets/cn-p4-2.webp)
 
 Debian 9: Originalmesstabelle (chinesische Quelle)
 
@@ -110,7 +110,7 @@ Zuerst die Gesamtleistungsaufnahme desselben Szenarios anhand der vorherigen Dat
 
 Den Power Tree des Projekts verstehen. Die Abbildung zeigt die RK3399-Excavator-Platine. Aus dem Schaltplan den Versorgungsbaum ableiten, einen Widerstand in den jeweiligen Zweig einschleifen (die Quelle empfiehlt allgemein 20mR) und den Strom messen. Aufgeteilt werden VCC3V3_SYS, VDD_CPU_B, VDD_CPU_L, VDD_GPU, VDD_LOG, VDD_0V9, VDD_CENTER, VCC_DDR und VCC_1V8. Zuerst Aufnahme und Frequenzregelung der großen/kleinen CPU-Kerne, GPU und DDR vergleichen. Bei Spannungserhöhung prüfen, ob der Schritt ein ganzzahliges Vielfaches von 12.5mv ist. Bei korrekter Regelstrategie weitere Peripherie vergleichen.
 
-![RK3399-Excavator-Versorgungsbaum (chinesische Quelle)](/docs/rockchip-linux-power-load-test/assets/cn-p5-1.png)
+![RK3399-Excavator-Versorgungsbaum (chinesische Quelle)](/docs/rockchip-linux-power-load-test/assets/cn-p5-1.webp)
 
 RK3399-Excavator-Versorgungsbaum (chinesische Quelle)
 

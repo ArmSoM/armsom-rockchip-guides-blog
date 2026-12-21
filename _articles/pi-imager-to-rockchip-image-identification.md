@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 When switching from Raspberry Pi to Sige5, the first thing to confirm is which board the file is for, which boot media is prepared, and what writing method is specified in the release notes. This check can avoid mistaking the failure to start as a damaged SD card.
@@ -33,7 +33,7 @@ After success, write the image source, check value, boot medium and board versio
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Raspberry Pi System Installation Guide](https://www.raspberrypi.com/documentation/computers/getting-started.html)

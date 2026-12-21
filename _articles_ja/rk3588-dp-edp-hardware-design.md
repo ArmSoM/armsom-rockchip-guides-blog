@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p146.png
+image: /assets/rk3588-hardware-series/rk3588-en-p146.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -54,11 +54,11 @@ TYPEC0_DP0 の供給と8.2kΩ、1% REXT を TYPEC0 が未使用であっても�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588 DPとeDP:共有PHY、AUX、カップリング・2-151](/assets/rk3588-hardware-series/rk3588-en-p146.png)](/assets/rk3588-hardware-series/rk3588-en-p146.png)
+[![RK3588 DPとeDP:共有PHY、AUX、カップリング・2-151](/assets/rk3588-hardware-series/rk3588-en-p146.webp)](/assets/rk3588-hardware-series/rk3588-en-p146.webp)
 
 オリジナル・PDF 146・2-151
 
-[![RK3588 DPとeDP:共有PHY、AUX、カップリング・2-160](/assets/rk3588-hardware-series/rk3588-en-p152.png)](/assets/rk3588-hardware-series/rk3588-en-p152.png)
+[![RK3588 DPとeDP:共有PHY、AUX、カップリング・2-160](/assets/rk3588-hardware-series/rk3588-en-p152.webp)](/assets/rk3588-hardware-series/rk3588-en-p152.webp)
 
 オリジナル・PDF 152・2160
 

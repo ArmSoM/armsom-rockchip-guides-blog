@@ -14,7 +14,7 @@ tags:
 - RK3528
 - RK3528A
 - conception matérielle
-image: /assets/localized/figures/en/dba7dcbb4eafdc1fdb96.png
+image: /assets/localized/figures/en/dba7dcbb4eafdc1fdb96.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -133,43 +133,43 @@ Les pages PDF 24–26 contiennent 74 lignes, identiques entre les deux tableaux 
 
 Aucun original anglais correspondant n'a été fourni. Les quatre langues utilisent les chiffres PDF chinois ci-dessous, étiquetés séparément par puce et page physique; les images RK3528 ne sont pas présentées sous forme d'images RK3528A.
 
-[![RK3528 · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 27](/assets/localized/figures/en/dba7dcbb4eafdc1fdb96.png)](/assets/localized/figures/en/dba7dcbb4eafdc1fdb96.png)
+[![RK3528 · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 27](/assets/localized/figures/en/dba7dcbb4eafdc1fdb96.webp)](/assets/localized/figures/en/dba7dcbb4eafdc1fdb96.webp)
 
 RK3528 · CN · PDF 27
 
-[![RK3528 · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 30](/assets/localized/figures/en/2d26c25e25245b6663f9.png)](/assets/localized/figures/en/2d26c25e25245b6663f9.png)
+[![RK3528 · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 30](/assets/localized/figures/en/2d26c25e25245b6663f9.webp)](/assets/localized/figures/en/2d26c25e25245b6663f9.webp)
 
 RK3528 · CN · PDF 30
 
-[![RK3528 · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 28](/assets/localized/figures/en/59b746606d7f9d0949a0.png)](/assets/localized/figures/en/59b746606d7f9d0949a0.png)
+[![RK3528 · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 28](/assets/localized/figures/en/59b746606d7f9d0949a0.webp)](/assets/localized/figures/en/59b746606d7f9d0949a0.webp)
 
 RK3528 · CN · PDF 28
 
-[![RK3528 · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 31](/assets/localized/figures/en/96f65c58022113330e91.png)](/assets/localized/figures/en/96f65c58022113330e91.png)
+[![RK3528 · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 31](/assets/localized/figures/en/96f65c58022113330e91.webp)](/assets/localized/figures/en/96f65c58022113330e91.webp)
 
 RK3528 · CN · PDF 31
 
-[![RK3528 · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 32](/assets/localized/figures/en/08e8f343f86572e5f5c4.png)](/assets/localized/figures/en/08e8f343f86572e5f5c4.png)
+[![RK3528 · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 32](/assets/localized/figures/en/08e8f343f86572e5f5c4.webp)](/assets/localized/figures/en/08e8f343f86572e5f5c4.webp)
 
 RK3528 · CN · PDF 32
 
-[![RK3528A · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 27](/assets/localized/figures/en/17facd0f1a8c86252b10.png)](/assets/localized/figures/en/17facd0f1a8c86252b10.png)
+[![RK3528A · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 27](/assets/localized/figures/en/17facd0f1a8c86252b10.webp)](/assets/localized/figures/en/17facd0f1a8c86252b10.webp)
 
 RK3528A · CN · PDF 27
 
-[![RK3528A · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 30](/assets/localized/figures/en/1b9ef39233f9ecfb5bc6.png)](/assets/localized/figures/en/1b9ef39233f9ecfb5bc6.png)
+[![RK3528A · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 30](/assets/localized/figures/en/1b9ef39233f9ecfb5bc6.webp)](/assets/localized/figures/en/1b9ef39233f9ecfb5bc6.webp)
 
 RK3528A · CN · PDF 30
 
-[![RK3528A · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 28](/assets/localized/figures/en/6d576043db758bc41382.png)](/assets/localized/figures/en/6d576043db758bc41382.png)
+[![RK3528A · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 28](/assets/localized/figures/en/6d576043db758bc41382.webp)](/assets/localized/figures/en/6d576043db758bc41382.webp)
 
 RK3528A · CN · PDF 28
 
-[![RK3528A · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 31](/assets/localized/figures/en/c11332ce23887cfa2620.png)](/assets/localized/figures/en/c11332ce23887cfa2620.png)
+[![RK3528A · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 31](/assets/localized/figures/en/c11332ce23887cfa2620.webp)](/assets/localized/figures/en/c11332ce23887cfa2620.webp)
 
 RK3528A · CN · PDF 31
 
-[![RK3528A · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 32](/assets/localized/figures/en/dd1e8fca90aa10eff9e3.png)](/assets/localized/figures/en/dd1e8fca90aa10eff9e3.png)
+[![RK3528A · RK3528 / RK3528A DDR: topologie, rails, règles de swap et PCB · PDF 32](/assets/localized/figures/en/dd1e8fca90aa10eff9e3.webp)](/assets/localized/figures/en/dd1e8fca90aa10eff9e3.webp)
 
 RK3528A · CN · PDF 32
 

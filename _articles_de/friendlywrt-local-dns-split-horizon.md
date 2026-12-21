@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Bestätigen Sie bei der Fehlerbehebung bei einem NanoPi- oder ArmSoM-Gateway zunächst, an wen der Client die Abfrage sendet, und überprüfen Sie dann die von diesem Resolver bereitgestellten Datensätze. Browser-Caching oder verschlüsseltes DNS können den tatsächlichen Pfad ändern.
@@ -33,7 +33,7 @@ Greifen Sie über das interne Netzwerk bzw. über extern gesteuerte Verbindungen
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [OpenWrt DHCP- und DNS-Konfiguration](https://openwrt.org/docs/guide-user/base-system/dhcp)

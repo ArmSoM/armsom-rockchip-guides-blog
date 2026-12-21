@@ -587,7 +587,7 @@ SPI master/slave utilise normalement un protocole, p. ex. SPI NOR avec SDFP JEDE
 
 <!-- cn PDF p.16 -->
 
-![Figure source en anglais (p.19)](/docs/rockchip-linux-spi/assets/en-p019-figure-01.png)
+![Figure source en anglais (p.19)](/docs/rockchip-linux-spi/assets/en-p019-figure-01.webp)
 
 * Chiffre de source en anglais (p.19)*
 
@@ -686,7 +686,7 @@ Mettre en œuvre les activités
 
 <!-- cn PDF p.18 -->
 
-![Chiffre de source en anglais (p.21)](/docs/rockchip-linux-spi/assets/en-p021-figure-01.png)
+![Chiffre de source en anglais (p.21)](/docs/rockchip-linux-spi/assets/en-p021-figure-01.webp)
 
 * Chiffre de source en anglais (p.21)*
 

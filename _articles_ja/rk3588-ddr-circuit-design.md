@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p40.png
+image: /assets/rk3588-hardware-series/rk3588-en-p40.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ V1.3は、チャネルごとの8GBおよび32GBの合計を形作る4つの16ビ
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588 DDR回路:LPDDR4/4X/5および容量・2-12](/assets/rk3588-hardware-series/rk3588-en-p40.png)](/assets/rk3588-hardware-series/rk3588-en-p40.png)
+[![RK3588 DDR回路:LPDDR4/4X/5および容量・2-12](/assets/rk3588-hardware-series/rk3588-en-p40.webp)](/assets/rk3588-hardware-series/rk3588-en-p40.webp)
 
 オリジナル・PDF 40・2-12
 
-[![RK3588 DDR回路:LPDDR4/4X/5および容量・2-18](/assets/rk3588-hardware-series/rk3588-en-p43.png)](/assets/rk3588-hardware-series/rk3588-en-p43.png)
+[![RK3588 DDR回路:LPDDR4/4X/5および容量・2-18](/assets/rk3588-hardware-series/rk3588-en-p43.webp)](/assets/rk3588-hardware-series/rk3588-en-p43.webp)
 
 オリジナル・PDF 43・2-18
 

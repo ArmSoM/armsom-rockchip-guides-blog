@@ -62,7 +62,7 @@ RGMII/RMII のメイン モード接続図は次のとおりです。
 
 <!-- source: EN PDF p6; unit 5 -->
 
-![元のモード関係図、EN p6](/docs/rockchip-gmac-mode-configuration/assets/en-p6-X116.png)
+![元のモード関係図、EN p6](/docs/rockchip-gmac-mode-configuration/assets/en-p6-X116.webp)
 
 *オリジナルモード接続図：EN PDF p6.*
 
@@ -76,7 +76,7 @@ RGMII/RMII のメイン モード接続図は次のとおりです。
 
 <!-- source: EN PDF p7; unit 8 -->
 
-![元のモード関係図、EN p7](/docs/rockchip-gmac-mode-configuration/assets/en-p7-X121.png)
+![元のモード関係図、EN p7](/docs/rockchip-gmac-mode-configuration/assets/en-p7-X121.webp)
 
 *オリジナルモード接続図：EN PDF p7.*
 
@@ -90,7 +90,7 @@ TXCLK に必要なクロックは PHY によって提供され、PHY の 25M ク
 
 <!-- source: EN PDF p8; unit 11 -->
 
-![元のモード関係図、EN p8](/docs/rockchip-gmac-mode-configuration/assets/en-p8-X125.png)
+![元のモード関係図、EN p8](/docs/rockchip-gmac-mode-configuration/assets/en-p8-X125.webp)
 
 *オリジナルモード接続図：EN PDF p8.*
 
@@ -104,7 +104,7 @@ TXCLK に必要なクロックは PHY によって提供され、PHY 25M クロ�
 
 <!-- source: EN PDF p9; unit 14 -->
 
-![元のモード関係図、EN p9](/docs/rockchip-gmac-mode-configuration/assets/en-p9-X129.png)
+![元のモード関係図、EN p9](/docs/rockchip-gmac-mode-configuration/assets/en-p9-X129.webp)
 
 *オリジナルモード接続図：EN PDF p9.*
 
@@ -122,7 +122,7 @@ TXCLK に必要なクロックは PHY によって提供され、PHY 25M クロ�
 
 <!-- source: EN PDF p10; unit 18 -->
 
-![元のモード関係図、EN p10](/docs/rockchip-gmac-mode-configuration/assets/en-p10-X134.png)
+![元のモード関係図、EN p10](/docs/rockchip-gmac-mode-configuration/assets/en-p10-X134.webp)
 
 *オリジナルモード接続図：EN PDF p10.*
 
@@ -136,7 +136,7 @@ PHY は RMII に必要なクロックを提供します
 
 <!-- source: EN PDF p11; unit 21 -->
 
-![元のモード関係図、EN p11](/docs/rockchip-gmac-mode-configuration/assets/en-p11-X138.png)
+![元のモード関係図、EN p11](/docs/rockchip-gmac-mode-configuration/assets/en-p11-X138.webp)
 
 *オリジナルモード接続図：EN PDF p11.*
 

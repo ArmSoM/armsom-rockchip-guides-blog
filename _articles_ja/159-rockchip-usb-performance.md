@@ -35,7 +35,7 @@ ArmSoMプラットフォーム参照:中国RK-KF-YF-100 V1.1.1は30、32、33、
 
 図1-1 は、レイヤード USB 通信モデルを示します。ホスト/デバイス接続は、複数のレイヤーで接続で構成されます。 バスインターフェイスレイヤーは、物理的な接続を提供し、データを送受信します。 デバイス層は、一般的なデバイス操作のためにそれを使用USBシステムソフトウェアに表示されます。 アプリケーションレイヤーは、クライアントソフトウェアを連携することでホストに追加の機能を提供できます。 デバイスとアプリケーション層の通信は論理的です。バスインターフェイスレイヤーは、その対応する物理的な通信を行います。
 
-![ソースコード — PDF p4](/docs/rockchip-usb-performance/assets/cn-p004-figure-01.png)
+![ソースコード — PDF p4](/docs/rockchip-usb-performance/assets/cn-p004-figure-01.webp)
 
 図1-1. USB通信フロー
 
@@ -502,7 +502,7 @@ blkparse –i /dev/blktrace/ blktrace.blktrace.0 –o /dev/blktrace/blkparse.txt
 
 ソース統計は、cfq を 1024 のセクターに 4k ブロックをマージするか、eMMC が書き込む前に 512K を表示します。
 
-![ソースコード — PDF p14](/docs/rockchip-usb-performance/assets/cn-p014-figure-01.png)
+![ソースコード — PDF p14](/docs/rockchip-usb-performance/assets/cn-p014-figure-01.webp)
 
 図2-1. データのブレース ソースは3399ブロックレイヤーマージが正しく機能することを結論づけます。 詳細はリンクされたblktrace I/O解析を参照してください。
 
@@ -528,7 +528,7 @@ UDP の設定例: Ubuntu PC サーバー、RK3399 USB2/USB3 ホストが UGREEN 
 
 [Source link](https://iperf.fr/iperf-doc.php)
 
-![ソースコード — PDF p16](/assets/localized/figures/en/895c5456d07ea3d60bc7.png)
+![ソースコード — PDF p16](/assets/localized/figures/en/895c5456d07ea3d60bc7.webp)
 
 図2-2. UbuntuのPC IPの設定。 スクリーンショット値: IPv4 メソッド**Manual**、`192.168.1.1`、サブネットマスク `255.255.255.0`、ゲートウェイ `192.168.1.1` 。 これらは、ユニバーサルネットワークの設定ではなく、ソーステストのセットアップです。 それから実行して下さい:
 
@@ -721,7 +721,7 @@ done
 
 USB3.0 の非晶質分析装置(図3-1)とのスループットを、また測定して下さい。
 
-![ソースコード — PDF p22](/docs/rockchip-usb-performance/assets/cn-p022-figure-01.png)
+![ソースコード — PDF p22](/docs/rockchip-usb-performance/assets/cn-p022-figure-01.webp)
 
 図3-1. 豊富なUSB3のスループットの測定。 ソース結果: RK3399周波数スケーリング、250MBps読み取り; 小さなコアは、1.8で固定され、300MBps読み取り。
 

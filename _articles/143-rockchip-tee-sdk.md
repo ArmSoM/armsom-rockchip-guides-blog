@@ -48,7 +48,7 @@ ARM TrustZone technology is a system wide security method for a large number of 
 
 The TrustZone hardware architecture is designed to provide a security framework that enables devices to withstand the many specific threats they will encounter. TrustZone technology provides an infrastructure that allows SoC designers to choose from a large number of components that can implement specific functions in a secure environment, without providing a fixed and unchanging security solution. The main security goal of the architecture is to support the construction of a programmable environment to prevent specific attacks on the confidentiality and integrity of assets. Platforms with these features can be used to build a wide range of security solutions, which are time-consuming and laborious to build using traditional methods.
 
-![Figure 1: English source page 11](/docs/rockchip-tee-sdk/assets/en-p011-figure-01.png)
+![Figure 1: English source page 11](/docs/rockchip-tee-sdk/assets/en-p011-figure-01.webp)
 
 *Figure 1: English source page 11*
 
@@ -56,7 +56,7 @@ System security can be ensured by isolating all SoC hardware and software resour
 
 #### 2.2.2 Software architecture
 
-![Figure 2: English source page 12](/docs/rockchip-tee-sdk/assets/en-p012-figure-01.png)
+![Figure 2: English source page 12](/docs/rockchip-tee-sdk/assets/en-p012-figure-01.webp)
 
 *Figure 2: English source page 12*
 
@@ -862,7 +862,7 @@ Tool parameter description: --key Point to the user's private asymmetric key fil
 
 The developer uses the RKDevInfoWriteTool tool (version no less than 1.2.8) in the RKTools directory of the SDK project to write TA encryption key. Before use, the developer needs to create a new key file, open the file in hexadecimal format, edit the developer's 32-byte encryption key in the file, open the RKDevInfoWriteTool tool, select "TA encryption key", and click the button to select the key file created by the developer. After the device enters the LOADER mode, click the "Write" ("写入") button to write the key. The key will be written to the device OTP (the OTP area cannot be changed once written, so the key can only be written once on device). To prevent TA encryption key disclosure, the tool does not support reading TA encryption key.
 
-![Figure 3: English source page 37](/assets/localized/figures/en/52cfc6aaca203e9b3b39.png)
+![Figure 3: English source page 37](/assets/localized/figures/en/52cfc6aaca203e9b3b39.webp)
 
 *Figure 3: English source page 37*
 

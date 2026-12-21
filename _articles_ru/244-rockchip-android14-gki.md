@@ -22,7 +22,7 @@ tags: ["ArmSoM","Rockchip","Android"]
 
 GKI (Generic Kernel Image) уменьшает фрагментацию: общее ядро, а драйверы SoC/платы — загружаемые модули. Стабильный интерфейс модулей позволяет независимо обновлять ядро и драйверы. Расширения передают upstream. Производители используют определённые интерфейсы; новые интерфейсы ядра требуют подачи Google и длительного согласования, поэтому работу планируют заранее. Источник отмечает обязательный GKI как сложность сертификации Android14 GMS/EDLA.
 
-![Архитектура GKI](/docs/rockchip-android14-gki/images/architecture-en.png)
+![Архитектура GKI](/docs/rockchip-android14-gki/images/architecture-en.webp)
 
 Архитектура GKI - Оригинальная иллюстрация;страница PDF 5 (EN).
 
@@ -136,15 +136,15 @@ make installclean;make vendorbootimage -j12
 
 Прошейте полный rockdev/Image-rk3562_ugo/update.img инструментом Rockchip либо отдельные образы. Правый клик в пустой области → импорт конфигурации → TXT → parameter.txt; выберите образы, одинаковые для A/B. Текст называет rockdev/Image-rk3588_t/, дерево — rk3562_ugo; используйте свой продукт, не смешивайте примеры.
 
-![Прошивка полного образа](/docs/rockchip-android14-gki/images/flash-complete-en.png)
+![Прошивка полного образа](/docs/rockchip-android14-gki/images/flash-complete-en.webp)
 
 Прошивка полного образа - Оригинальная иллюстрация;страница PDF 9 (EN).
 
-![Импорт конфигурации разделов](/docs/rockchip-android14-gki/images/flash-import-en.png)
+![Импорт конфигурации разделов](/docs/rockchip-android14-gki/images/flash-import-en.webp)
 
 Импорт конфигурации разделов - Оригинальная иллюстрация;страница PDF 10 (EN).
 
-![Прошивка отдельных образов](/docs/rockchip-android14-gki/images/flash-parts-en.png)
+![Прошивка отдельных образов](/docs/rockchip-android14-gki/images/flash-parts-en.webp)
 
 Прошивка отдельных образов - Оригинальная иллюстрация;страница PDF 10 (EN).
 
@@ -514,11 +514,11 @@ kernel_kobj
 
 AOSP публикует boot.img и совместимые защищённые KO. На https://source.android.com/docs/core/architecture/kernel/gki-android14-6_1-release-builds выберите нужный выпуск Android14-6.1, загрузите boot-6.1.img в mkcombinedroot/prebuilts/boot-6.1.img. Начиная с Android14 вместе загрузите защищённые модули: они должны соответствовать boot.img. Ссылка kernel даёт system_dlkm_staging_archive.tar.gz; распакуйте и скопируйте KO из flatten/lib/modules/ в kernel/prebuilts/6.1/arm64/. Не обновляйте там modules.load: замена может нарушить загрузку. После копирования проверьте, что он не перезаписан.
 
-![Загрузка AOSP boot](/docs/rockchip-android14-gki/images/aosp-boot-en.png)
+![Загрузка AOSP boot](/docs/rockchip-android14-gki/images/aosp-boot-en.webp)
 
 Загрузка AOSP boot - Оригинальная иллюстрация;страница PDF 19 (EN).
 
-![Совместимые защищённые модули](/docs/rockchip-android14-gki/images/aosp-modules-en.png)
+![Совместимые защищённые модули](/docs/rockchip-android14-gki/images/aosp-modules-en.webp)
 
 Совместимые защищённые модули - Оригинальная иллюстрация;страница PDF 19 (EN).
 

@@ -146,7 +146,7 @@ ret = rknn.accuracy_analysis(inputs=[img_path], target=platform, device_id='515e
 
 Les résultats de l'analyse de précision sont présentés dans la figure ci-dessous.
 
-![Figure 2-8 Résultats de l'analyse de l'exactitude](/assets/images/rknn-v250/sdk-guide/en/p059-figure-01.png)
+![Figure 2-8 Résultats de l'analyse de l'exactitude](/assets/images/rknn-v250/sdk-guide/en/p059-figure-01.webp)
 
 Figure 2-8 Résultats de l'analyse de l'exactitude
 
@@ -194,7 +194,7 @@ DDR Current Frequency List:
 
 Les résultats de l'évaluation du rendement sont les suivants :
 
-![Figure 2-9 Résultats de l'évaluation du rendement](/assets/images/rknn-v250/sdk-guide/en/p060-figure-01.png)
+![Figure 2-9 Résultats de l'évaluation du rendement](/assets/images/rknn-v250/sdk-guide/en/p060-figure-01.webp)
 
 Figure 2-9 Résultats de l'évaluation du rendement
 

@@ -57,13 +57,13 @@ msk ARCH=arm64 rockchip_defconfig rk3576.config rk3576_vehicle.config android-14
 
 车载EVB采用底板加小板以提高扩展性，原稿版本为RK3588M EVB V22和RK3576M EVB V10。RK3588M支持6块SERDES显示小板、1块AHD摄像小板、2块SERDES摄像小板、1块PCIe或SDIO Wi-Fi小板、1块RK3308音频小板、1块PCIe MODEM/以太网小板，以及板载以太网/GNSS/FM；各模块可单独控制电源，后续EVB可能修改硬件和功能。
 
-![RK3588M车载EVB框图](/docs/rockchip-android14-car-sdk/images/hardware-rk3588m.png)
+![RK3588M车载EVB框图](/docs/rockchip-android14-car-sdk/images/hardware-rk3588m.webp)
 
 RK3588M车载EVB框图 - 原稿技术图；PDF页 5 (CN).
 
 原稿下一段仍写“RK3588M”，但配图为RK3576M：3块SERDES显示小板、3块SERDES摄像小板、1块PCIe Wi-Fi小板、1块RK2118音频小板、1块MCU小板、1块PCIe MODEM/以太网小板、板载以太网/GNSS/FM及各模块独立电源控制。注明此型号标签不一致，不静默改写归属。
 
-![RK3576M车载EVB框图](/docs/rockchip-android14-car-sdk/images/hardware-rk3576m.png)
+![RK3576M车载EVB框图](/docs/rockchip-android14-car-sdk/images/hardware-rk3576m.webp)
 
 RK3576M车载EVB框图 - 原稿技术图；PDF页 5 (CN).
 
@@ -153,7 +153,7 @@ android/hardware/rockchip/audio/alsa_hal
 
 新增功能以RK3588M为例，RK3576M同理。平板SDK为AOSP，车载SDK为AAOS，适配Android14车载UI及多用户，区分驾驶员/乘客权限，支持多显示、触摸、背光、音区和仪表；尚需补丁的部分原稿称通过REDMINE提供。驾驶员与乘客可独立操作。上层API按Google标准，原稿参考https://source.android.com/docs/devices/automotive。Car API含CarSensorManager，路径/platform/packages/services/Car/car-lib；CarService位于packages/services/Car/，APK位于packages/apps/Car/，OEM车辆属性接口位于hardware/interfaces/automotive/vehicle/；EVS用于倒车及AVM。
 
-![Vehicle HAL与Android Automotive架构](/docs/rockchip-android14-car-sdk/images/aaos.png)
+![Vehicle HAL与Android Automotive架构](/docs/rockchip-android14-car-sdk/images/aaos.webp)
 
 Vehicle HAL与Android Automotive架构 - 原稿技术图；PDF页 9 (CN).
 
@@ -237,7 +237,7 @@ device/rockchip/rk3588/rk3588m_u/audio/audio_policy_configuration.xml
 
 EVS（增强型视觉系统）是Android Automotive用于快速倒车和环视的框架。原稿提醒Google EVS未实现文档所述全部功能，此源码状态不支持Camera Group和Logical Multi-camera。
 
-![EVS架构](/docs/rockchip-android14-car-sdk/images/evs.png)
+![EVS架构](/docs/rockchip-android14-car-sdk/images/evs.webp)
 
 EVS架构 - 原稿技术图；PDF页 11 (CN).
 

@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png
+image: /assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.webp
 social_image_alt: 'C Cycle de vie d''exécution : Créer le contexte → Charger et initialiser le modèle → Exécuter et synchroniser → Relâcher par dépendance'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ L'intégration C/C++ à long terme nécessite un contrôle explicite des ressour
 
 > Il s'agit d'un guide original d'interprétation et de mise en oeuvre technique basé sur la documentation officielle. Ce workflow n'a pas été vérifié sur le matériel ArmSoM. Correspond à la puce cible, SDK, Runtime, pilote et firmware avant le déploiement.
 
-[![C Cycle de vie d'exécution : Créer le contexte → Charger et initialiser le modèle → Exécuter et synchroniser → Relâcher par dépendance](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png)](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.svg)
+[![C Cycle de vie d'exécution : Créer le contexte → Charger et initialiser le modèle → Exécuter et synchroniser → Relâcher par dépendance](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.webp)](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.svg)
 
 *Exemple de flux de travail original ArmSoM; il ne représente pas les résultats des tests matériels. Ouvrez l'image pour sa version vectorisée.*
 

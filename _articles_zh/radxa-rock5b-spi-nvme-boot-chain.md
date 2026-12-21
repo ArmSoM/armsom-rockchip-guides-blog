@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 给 SSD 写好镜像只完成其中一部分。判断“不能从 NVMe 启动”时，应先找启动链在哪里停下。
@@ -42,7 +42,7 @@ image: /assets/rk3588/sige7.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B 官方常见问题](https://docs.radxa.com/en/rock5/rock5b/faq)

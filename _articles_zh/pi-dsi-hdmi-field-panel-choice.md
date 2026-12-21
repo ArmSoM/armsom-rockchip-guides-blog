@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 设计 Raspberry Pi 或 ArmSoM CM5 载板时，除了面板单价，还要计算驱动适配、触控回传、线束空间和现场换件时间。
@@ -33,7 +33,7 @@ HDMI 显示加 USB 触控通常把图像和触摸分成两条清晰链路，替�
 
 ## 板卡与技术资料
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 硬件与接口手册](https://docs.armsom.org/zh/armsom-cm5) · [CM5 产品页](https://www.armsom.org/cm5)
 - [Raspberry Pi 计算模块与载板文档](https://www.raspberrypi.com/documentation/computers/compute-module.html)

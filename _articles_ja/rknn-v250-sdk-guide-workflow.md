@@ -80,7 +80,7 @@ RKNN2 SDK V2.5.0・3/22**
 
 ユーザーは、RKNN開発の全体的なステップを理解するために、次のフローチャートを参照することができます。 プロセスは、モデル変換、モデル評価、オンボードの展開と実行の3つの部分に主に分けられます。
 
-![図1-5 RKNN開発フローチャート](/assets/images/rknn-v250/sdk-guide/en/p025-figure-01.png)
+![図1-5 RKNN開発フローチャート](/assets/images/rknn-v250/sdk-guide/en/p025-figure-01.webp)
 
 図 1-5 RKNN 開発フローチャート
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p147.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p147.webp"
 ---
 
 
@@ -44,11 +44,11 @@ Match backlight power, enable, reset, touch I2C and interrupt voltages and seque
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 MIPI displays: D-PHY, C-PHY and panel integration · 2-153](/assets/rk3588-hardware-series/rk3588-en-p147.png)](/assets/rk3588-hardware-series/rk3588-en-p147.png)
+[![RK3588 MIPI displays: D-PHY, C-PHY and panel integration · 2-153](/assets/rk3588-hardware-series/rk3588-en-p147.webp)](/assets/rk3588-hardware-series/rk3588-en-p147.webp)
 
 English original · PDF 147 · 2-153
 
-[![RK3588 MIPI displays: D-PHY, C-PHY and panel integration · 3-166](/assets/rk3588-hardware-series/rk3588-en-p285.png)](/assets/rk3588-hardware-series/rk3588-en-p285.png)
+[![RK3588 MIPI displays: D-PHY, C-PHY and panel integration · 3-166](/assets/rk3588-hardware-series/rk3588-en-p285.webp)](/assets/rk3588-hardware-series/rk3588-en-p285.webp)
 
 English original · PDF 285 · 3-166
 

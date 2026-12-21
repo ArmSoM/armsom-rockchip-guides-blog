@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p98.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p98.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -57,11 +57,11 @@ Les paires de données utilisent 85 γ et les horloges de référence 100 Φ; ne
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Conception de RK3576 PCIe : mode racine-complexe, PHYs partagés et puissance de sortie · 2-87](/assets/rk3576-hardware-series-2/rk3576-en-p98.png)](/assets/rk3576-hardware-series-2/rk3576-en-p98.png)
+[![Conception de RK3576 PCIe : mode racine-complexe, PHYs partagés et puissance de sortie · 2-87](/assets/rk3576-hardware-series-2/rk3576-en-p98.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p98.webp)
 
 Original anglais · PDF 98 · 2-87
 
-[![Conception de RK3576 PCIe : mode racine-complexe, PHYs partagés et puissance de sortie · 2-90](/assets/rk3576-hardware-series-2/rk3576-en-p99.png)](/assets/rk3576-hardware-series-2/rk3576-en-p99.png)
+[![Conception de RK3576 PCIe : mode racine-complexe, PHYs partagés et puissance de sortie · 2-90](/assets/rk3576-hardware-series-2/rk3576-en-p99.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p99.webp)
 
 Original anglais · PDF 99 · 2-90
 

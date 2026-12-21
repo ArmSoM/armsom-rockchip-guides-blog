@@ -34,7 +34,7 @@ translation_method: machine-assisted; editorial review pending
 
 Ymodem はシリアルポートを上回るファイルを転送し、Xmodem から進化しました。 通常のデータブロックには128または1024バイトが含まれており、133または1029バイトのパケットを生成します。 ソースは、失敗したチェックでCRC16チェックと終了を記述します。 チャック・フォルスベルクは、Ymodem を設計する際に、オプションのパケットサイズ、チェックサムメソッド、エラーリトランスレーションを検討しました。ソースは、これらの非制限オプションに多くのバリアントを属性します。 ソフトウェアの実装は互換性がない可能性があります。 RT-Thread は、主に SecureCRT との互換性をターゲットとしています。 送金者/受取人交換には、ハンドシェイク、転送、終了の3つのフェーズがあります。
 
-![Ymodemの送信者/受信機の交換](/docs/rockchip-rtthread-ymodem/assets/cn-p006-figure-01.png)
+![Ymodemの送信者/受信機の交換](/docs/rockchip-rtthread-ymodem/assets/cn-p006-figure-01.webp)
 
 Ymodemの送信者/受信機の交換
 
@@ -68,7 +68,7 @@ RT-Thread Components --->
 
 受信は、デフォルトでコンソールを使用します。コマンド引数は別のUARTを選択します。ホストを待っている間に`ry`を入力します。 SecureCRTでは転送→Ymodemを送信し、ファイルを選択します。 進捗は受信中に表示されます。 別のデバイスの場合、たとえば、`ry uart2`を入力します。 ファイル転送中に、すべてのシリアル印刷が一時的に無効になります。
 
-![元の受信ファイル例](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-01.png)
+![元の受信ファイル例](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-01.webp)
 
 元の受信ファイル例
 
@@ -86,7 +86,7 @@ Transferring test.mp3...
 
 また、デフォルトをコンソールに送信する。引数は別のUARTを選択します。 `sy file_path`を入力して、ホストを待ちます。 SecureCRTでは転送→Ymodemを受け取る。 転送中に進捗が表示される。 `sy file_path uart2` for uart2。 ファイル転送中にすべてのシリアル印刷が一時的に無効になります。
 
-![元の send-file の例](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-02.png)
+![元の send-file の例](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-02.webp)
 
 元の send-file の例
 
@@ -112,7 +112,7 @@ Transferring test.mp3...
 
 4. 端末アプリケーションをもっとサポート
 
-![元の RT-Thread のマージ・レコードのスクリーンショット](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-03.png)
+![元の RT-Thread のマージ・レコードのスクリーンショット](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-03.webp)
 
 元の RT-Thread のマージ・レコードのスクリーンショット
 

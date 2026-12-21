@@ -14,7 +14,7 @@ tags:
 - RK3308
 - ハードウェア設計
 - ArmSoM
-image: /assets/localized/figures/en/fd38e082e1b92bb7e1d3.png
+image: /assets/localized/figures/en/fd38e082e1b92bb7e1d3.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -55,23 +55,23 @@ RK3308ハードウェア設計ガイドV1.0(2018-09-14)に基づいて、2023 V1
 
 中国語のみのオリジナルは、このバッチでご利用いただけます。 同じソースイメージを4言語で使用し、図文を保持する。画像ラベルは翻訳されていない。 編集可能。 ページの数字は、物理的なPDFページです。
 
-[![RK3308 パワーと DDR: レール, スタンバイと S のバリエーション · PDF 19](/assets/localized/figures/en/fd38e082e1b92bb7e1d3.png)](/assets/localized/figures/en/fd38e082e1b92bb7e1d3.png)
+[![RK3308 パワーと DDR: レール, スタンバイと S のバリエーション · PDF 19](/assets/localized/figures/en/fd38e082e1b92bb7e1d3.webp)](/assets/localized/figures/en/fd38e082e1b92bb7e1d3.webp)
 
 PDF 19 データシート
 
-[![RK3308 パワーと DDR: レール, スタンバイと S のバリエーション · PDF 22](/assets/localized/figures/en/b7d45fe279bbd4fa9d01.png)](/assets/localized/figures/en/b7d45fe279bbd4fa9d01.png)
+[![RK3308 パワーと DDR: レール, スタンバイと S のバリエーション · PDF 22](/assets/localized/figures/en/b7d45fe279bbd4fa9d01.webp)](/assets/localized/figures/en/b7d45fe279bbd4fa9d01.webp)
 
 PDF 22 データシート
 
-[![RK3308 パワーと DDR: レール, スタンバイと S のバリエーション · PDF 25](/assets/localized/figures/en/f27e8b62b883a0e1fc47.png)](/assets/localized/figures/en/f27e8b62b883a0e1fc47.png)
+[![RK3308 パワーと DDR: レール, スタンバイと S のバリエーション · PDF 25](/assets/localized/figures/en/f27e8b62b883a0e1fc47.webp)](/assets/localized/figures/en/f27e8b62b883a0e1fc47.webp)
 
 PDF 25 データシート
 
-[![RK3308 パワーと DDR: レール, スタンバイと S のバリエーション · PDF 27](/assets/localized/figures/en/a8f7bbe42a5b601e0abc.png)](/assets/localized/figures/en/a8f7bbe42a5b601e0abc.png)
+[![RK3308 パワーと DDR: レール, スタンバイと S のバリエーション · PDF 27](/assets/localized/figures/en/a8f7bbe42a5b601e0abc.webp)](/assets/localized/figures/en/a8f7bbe42a5b601e0abc.webp)
 
 PDF 71 データシート
 
-[![RK3308 パワーと DDR: レール, スタンバイと S のバリエーション · PDF 29](/assets/localized/figures/en/8871130bc5e39bc66653.png)](/assets/localized/figures/en/8871130bc5e39bc66653.png)
+[![RK3308 パワーと DDR: レール, スタンバイと S のバリエーション · PDF 29](/assets/localized/figures/en/8871130bc5e39bc66653.webp)](/assets/localized/figures/en/8871130bc5e39bc66653.webp)
 
 PDF 29 データシート
 

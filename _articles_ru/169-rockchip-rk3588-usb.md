@@ -102,7 +102,7 @@ RK3588 имеет семь независимых USB PHY: четыре USB 2.0 
 
 <!-- en PDF p.7; unit 17 -->
 
-![Рисунок английского оригинала · PDF p.7](/docs/rockchip-rk3588-usb/assets/en-p007-figure-01.png)
+![Рисунок английского оригинала · PDF p.7](/docs/rockchip-rk3588-usb/assets/en-p007-figure-01.webp)
 
 <!-- en PDF p.7; unit 18 -->
 
@@ -146,7 +146,7 @@ RK3588 имеет семь независимых USB PHY: четыре USB 2.0 
 
 <!-- en PDF p.8; unit 31 -->
 
-![Рисунок английского оригинала · PDF p.8](/docs/rockchip-rk3588-usb/assets/en-p008-figure-01.png)
+![Рисунок английского оригинала · PDF p.8](/docs/rockchip-rk3588-usb/assets/en-p008-figure-01.webp)
 
 <!-- en PDF p.8; unit 32 -->
 
@@ -166,7 +166,7 @@ Type-C0/1 поддерживают полную функциональность
 
 <!-- en PDF p.9; unit 36 -->
 
-![Рисунок английского оригинала · PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-01.png)
+![Рисунок английского оригинала · PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-01.webp)
 
 <!-- en PDF p.9; unit 37 -->
 
@@ -174,7 +174,7 @@ Type-C0/1 поддерживают полную функциональность
 
 <!-- en PDF p.9; unit 38 -->
 
-![Рисунок английского оригинала · PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-02.png)
+![Рисунок английского оригинала · PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-02.webp)
 
 <!-- en PDF p.9; unit 39 -->
 
@@ -240,7 +240,7 @@ Type-C0/1 можно упростить до USB2.0 Only, рисунок 5: PD �
 
 <!-- en PDF p.12; unit 49 -->
 
-![Рисунок английского оригинала · PDF p.12](/docs/rockchip-rk3588-usb/assets/en-p012-figure-01.png)
+![Рисунок английского оригинала · PDF p.12](/docs/rockchip-rk3588-usb/assets/en-p012-figure-01.webp)
 
 <!-- en PDF p.12; unit 50 -->
 
@@ -260,7 +260,7 @@ Type-C0/1 можно упростить до USB2.0 Only, рисунок 5: PD �
 
 <!-- en PDF p.13; unit 54 -->
 
-![Рисунок английского оригинала · PDF p.13](/docs/rockchip-rk3588-usb/assets/en-p013-figure-01.png)
+![Рисунок английского оригинала · PDF p.13](/docs/rockchip-rk3588-usb/assets/en-p013-figure-01.webp)
 
 <!-- en PDF p.13; unit 55 -->
 
@@ -276,7 +276,7 @@ Type-C0/1 можно упростить до USB2.0 Only, рисунок 5: PD �
 
 <!-- en PDF p.14; unit 58 -->
 
-![Рисунок английского оригинала · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-01.png)
+![Рисунок английского оригинала · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-01.webp)
 
 <!-- en PDF p.14; unit 59 -->
 
@@ -296,7 +296,7 @@ Type-C0/1 допускают Micro USB3.1. Большая площадь раз�
 
 <!-- en PDF p.14; unit 63 -->
 
-![Рисунок английского оригинала · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-02.png)
+![Рисунок английского оригинала · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-02.webp)
 
 <!-- en PDF p.14; unit 64 -->
 
@@ -316,7 +316,7 @@ Type-C0 допускает Micro USB2.0: схема упрощается, но �
 
 <!-- en PDF p.15; unit 68 -->
 
-![Рисунок английского оригинала · PDF p.15](/docs/rockchip-rk3588-usb/assets/en-p015-figure-01.png)
+![Рисунок английского оригинала · PDF p.15](/docs/rockchip-rk3588-usb/assets/en-p015-figure-01.webp)
 
 <!-- en PDF p.15; unit 69 -->
 
@@ -340,7 +340,7 @@ Type-C0 допускает Micro USB2.0: схема упрощается, но �
 
 <!-- en PDF p.16; unit 72 -->
 
-![Рисунок английского оригинала · PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-01.png)
+![Рисунок английского оригинала · PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-01.webp)
 
 <!-- en PDF p.16; unit 73 -->
 
@@ -348,7 +348,7 @@ Type-C0 допускает Micro USB2.0: схема упрощается, но �
 
 <!-- en PDF p.16; unit 74 -->
 
-![Рисунок английского оригинала · PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-02.png)
+![Рисунок английского оригинала · PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-02.webp)
 
 <!-- en PDF p.16; unit 75 -->
 
@@ -364,7 +364,7 @@ Type-C0 допускает Micro USB2.0: схема упрощается, но �
 
 <!-- en PDF p.17; unit 79 -->
 
-![Рисунок английского оригинала · PDF p.17](/docs/rockchip-rk3588-usb/assets/en-p017-figure-01.png)
+![Рисунок английского оригинала · PDF p.17](/docs/rockchip-rk3588-usb/assets/en-p017-figure-01.webp)
 
 <!-- en PDF p.17; unit 80 -->
 
@@ -438,7 +438,7 @@ RK3588 поддерживает четыре независимых USB2.0 PHY; 
 
 <!-- en PDF p.19; unit 92 -->
 
-![Рисунок английского оригинала · PDF p.19](/docs/rockchip-rk3588-usb/assets/en-p019-figure-01.png)
+![Рисунок английского оригинала · PDF p.19](/docs/rockchip-rk3588-usb/assets/en-p019-figure-01.webp)
 
 <!-- en PDF p.19; unit 93 -->
 
@@ -555,7 +555,7 @@ RK3588 имеет два независимых USB3.1/DP Combo PHY, у RK3588S 
 
 <!-- en PDF p.22; unit 116 -->
 
-![Рисунок английского оригинала · PDF p.22](/docs/rockchip-rk3588-usb/assets/en-p022-figure-01.png)
+![Рисунок английского оригинала · PDF p.22](/docs/rockchip-rk3588-usb/assets/en-p022-figure-01.webp)
 
 <!-- en PDF p.22; unit 117 -->
 
@@ -633,7 +633,7 @@ RK3588 имеет один USB3.1/SATA/PCIe Combo PHY. Внутри он отн�
 
 <!-- en PDF p.24; unit 131 -->
 
-![Рисунок английского оригинала · PDF p.24](/docs/rockchip-rk3588-usb/assets/en-p024-figure-01.png)
+![Рисунок английского оригинала · PDF p.24](/docs/rockchip-rk3588-usb/assets/en-p024-figure-01.webp)
 
 <!-- en PDF p.24; unit 132 -->
 
@@ -707,7 +707,7 @@ Maskrom RK3588 всегда загружает прошивку через Type-
 
 <!-- en PDF p.26; unit 148 -->
 
-![Рисунок английского оригинала · PDF p.26](/docs/rockchip-rk3588-usb/assets/en-p026-figure-01.png)
+![Рисунок английского оригинала · PDF p.26](/docs/rockchip-rk3588-usb/assets/en-p026-figure-01.webp)
 
 <!-- en PDF p.26; unit 149 -->
 
@@ -747,7 +747,7 @@ Maskrom RK3588 всегда загружает прошивку через Type-
 
 <!-- en PDF p.27; unit 160 -->
 
-![Рисунок английского оригинала · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-01.png)
+![Рисунок английского оригинала · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-01.webp)
 
 <!-- en PDF p.27; unit 161 -->
 
@@ -755,7 +755,7 @@ Maskrom RK3588 всегда загружает прошивку через Type-
 
 <!-- en PDF p.27; unit 162 -->
 
-![Рисунок английского оригинала · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-02.png)
+![Рисунок английского оригинала · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-02.webp)
 
 <!-- en PDF p.27; unit 163 -->
 
@@ -763,7 +763,7 @@ Maskrom RK3588 всегда загружает прошивку через Type-
 
 <!-- en PDF p.28; unit 164 -->
 
-![Рисунок английского оригинала · PDF p.28](/docs/rockchip-rk3588-usb/assets/en-p028-figure-01.png)
+![Рисунок английского оригинала · PDF p.28](/docs/rockchip-rk3588-usb/assets/en-p028-figure-01.webp)
 
 <!-- en PDF p.28; unit 165 -->
 
@@ -795,7 +795,7 @@ Type-C0/1 разделяются на независимые Type-A USB3.1 и DP
 
 <!-- en PDF p.29; unit 172 -->
 
-![Рисунок английского оригинала · PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-01.png)
+![Рисунок английского оригинала · PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-01.webp)
 
 <!-- en PDF p.29; unit 173 -->
 
@@ -803,7 +803,7 @@ Type-C0/1 разделяются на независимые Type-A USB3.1 и DP
 
 <!-- en PDF p.29; unit 174 -->
 
-![Рисунок английского оригинала · PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-02.png)
+![Рисунок английского оригинала · PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-02.webp)
 
 <!-- en PDF p.29; unit 175 -->
 
@@ -835,7 +835,7 @@ Type-C0/1 разделяются на USB2.0 и DP с четырьмя лини�
 
 <!-- en PDF p.30; unit 182 -->
 
-![Рисунок английского оригинала · PDF p.30](/docs/rockchip-rk3588-usb/assets/en-p030-figure-01.png)
+![Рисунок английского оригинала · PDF p.30](/docs/rockchip-rk3588-usb/assets/en-p030-figure-01.webp)
 
 <!-- en PDF p.30; unit 183 -->
 
@@ -843,7 +843,7 @@ Type-C0/1 разделяются на USB2.0 и DP с четырьмя лини�
 
 <!-- en PDF p.31; unit 184 -->
 
-![Рисунок английского оригинала · PDF p.31](/docs/rockchip-rk3588-usb/assets/en-p031-figure-01.png)
+![Рисунок английского оригинала · PDF p.31](/docs/rockchip-rk3588-usb/assets/en-p031-figure-01.webp)
 
 <!-- en PDF p.31; unit 185 -->
 
@@ -871,7 +871,7 @@ Type-C0/1 разделяются на USB2.0 и DP с четырьмя лини�
 
 <!-- en PDF p.32; unit 192 -->
 
-![Рисунок английского оригинала · PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-01.png)
+![Рисунок английского оригинала · PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-01.webp)
 
 <!-- en PDF p.32; unit 193 -->
 
@@ -879,7 +879,7 @@ Type-C0/1 разделяются на USB2.0 и DP с четырьмя лини�
 
 <!-- en PDF p.32; unit 194 -->
 
-![Рисунок английского оригинала · PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-02.png)
+![Рисунок английского оригинала · PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-02.webp)
 
 <!-- en PDF p.32; unit 195 -->
 
@@ -903,7 +903,7 @@ Type-C0/1 разделяются на USB2.0 и DP с четырьмя лини�
 
 <!-- en PDF p.33; unit 200 -->
 
-![Рисунок английского оригинала · PDF p.33](/docs/rockchip-rk3588-usb/assets/en-p033-figure-01.png)
+![Рисунок английского оригинала · PDF p.33](/docs/rockchip-rk3588-usb/assets/en-p033-figure-01.webp)
 
 <!-- en PDF p.33; unit 201 -->
 

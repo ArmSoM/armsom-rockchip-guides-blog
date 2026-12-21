@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-first-deployment-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-first-deployment-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-first-deployment-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-first-deployment-en.webp"
 social_image_alt: "Erste Bereitstellung: Umgebung prüfen → Verbindung prüfen → Referenzmodell ausführen → Ein- und Ausgaben sichern"
 ---
 
@@ -20,7 +20,7 @@ Der erste Einsatz braucht ein konkretes Ziel: eine überprüfbare Ausgabe für e
 
 > Dieser eigenständige Fachartikel erläutert offizielle Dokumentation und gibt Umsetzungsempfehlungen. Der Ablauf wurde nicht auf ArmSoM-Hardware geprüft. Zielchip, SDK, Runtime, Treiber und Firmware müssen vor der Bereitstellung zusammenpassen.
 
-[![Erste Bereitstellung: Umgebung prüfen → Verbindung prüfen → Referenzmodell ausführen → Ein- und Ausgaben sichern](/assets/rknn3-v120/rknn3-v120-first-deployment-en.png)](/assets/rknn3-v120/rknn3-v120-first-deployment-en.svg)
+[![Erste Bereitstellung: Umgebung prüfen → Verbindung prüfen → Referenzmodell ausführen → Ein- und Ausgaben sichern](/assets/rknn3-v120/rknn3-v120-first-deployment-en.webp)](/assets/rknn3-v120/rknn3-v120-first-deployment-en.svg)
 
 *Originale Ablaufgrafik von ArmSoM: Arbeitsschritte, keine Hardware-Messergebnisse. Anklicken öffnet die Vektorfassung.*
 

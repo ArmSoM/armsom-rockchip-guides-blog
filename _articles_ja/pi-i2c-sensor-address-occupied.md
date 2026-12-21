@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Raspberry Pi プローブを移行する場合、正確なセンサー モデル、アドレス ジャンパー、ドライバー名を新しいボードに取り込むことで、16 進アドレスのみに基づいて障害を推測する時間を短縮できます。
@@ -40,7 +40,7 @@ ls /sys/bus/i2c/devices/
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Raspberry Pi ハードウェアとシステム構成](https://www.raspberrypi.com/documentation/computers/configuration.html)

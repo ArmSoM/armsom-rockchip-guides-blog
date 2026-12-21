@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 При пересадке между платами сначала запишите исходную проводку в виде физических контактов и названий сигналов, а затем проверьте контроллер и смещение строк на новой плате. В противном случае, даже если программное обеспечение может работать, оно может работать на другой линии.
@@ -41,7 +41,7 @@ gpioinfo --help
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Документация по оборудованию Raspberry Pi и GPIO](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)

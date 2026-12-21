@@ -10,14 +10,14 @@ author: "ArmSoM Editorial"
 category: "projects"
 products: ["Sige7"]
 tags: ["ArmSoMNAS", "Sige7", "RK3588", "NAS", "NVMe", "Armbian", "OpenMediaVault", "User Story"]
-image: "/assets/armsomnas-case/compact-desktop.png"
+image: "/assets/armsomnas-case/compact-desktop.webp"
 ---
 
 Переносное хранилище может быть не только диском, подключённым к ноутбуку. Разработчики сообщества UberNAS хотели создать небольшой NAS, который можно брать с собой, использовать для сетевого обмена файлами и дополнять аккумуляторами и экраном. Основой стала ArmSoM Sige7, а расширение на два NVMe, ИБП и OLED образовали модульный прототип.
 
 Статья подготовлена по предоставленным материалам и использует название **ArmSoMNAS**. В центре внимания — вариант на Sige7. Модули и фотографии относятся к пользовательскому проекту, а не к стандартному комплекту поставки Sige7.
 
-[![Компактный прототип в настольном сценарии; фотография команды проекта.](/assets/armsomnas-case/compact-desktop.png)](/assets/armsomnas-case/compact-desktop.png)
+[![Компактный прототип в настольном сценарии; фотография команды проекта.](/assets/armsomnas-case/compact-desktop.webp)](/assets/armsomnas-case/compact-desktop.webp)
 
 *Компактный прототип в настольном сценарии; фотография команды проекта.*
 
@@ -44,7 +44,7 @@ image: "/assets/armsomnas-case/compact-desktop.png"
 
 Twin NVMe — плата расширения с двумя разъёмами M.2 NVMe, подключаемая к M.2 на обратной стороне Sige7. Такой модульный подход позволяет отдельно дорабатывать выбор SSD, высоту конструкции и охлаждение.
 
-[![Прототип Twin NVMe: установлен один SSD, второй разъём виден на плате.](/assets/armsomnas-case/twin-nvme-module.png)](/assets/armsomnas-case/twin-nvme-module.png)
+[![Прототип Twin NVMe: установлен один SSD, второй разъём виден на плате.](/assets/armsomnas-case/twin-nvme-module.webp)](/assets/armsomnas-case/twin-nvme-module.webp)
 
 *Прототип Twin NVMe: установлен один SSD, второй разъём виден на плате.*
 
@@ -56,7 +56,7 @@ RAID 0 использует чередование данных, но не об�
 
 Модуль ИБП использует два элемента LiFePO4 формата 18650 и интеллектуальный контроллер на RP2040 с обменом по USB HID. В исходнике написано «RPi 2040»; здесь использовано общепринятое обозначение, которое следует сверить с документацией модуля.
 
-[![Модуль ИБП и держатели аккумуляторов из материалов проекта.](/assets/armsomnas-case/ups-module.png)](/assets/armsomnas-case/ups-module.png)
+[![Модуль ИБП и держатели аккумуляторов из материалов проекта.](/assets/armsomnas-case/ups-module.webp)](/assets/armsomnas-case/ups-module.webp)
 
 *Модуль ИБП и держатели аккумуляторов из материалов проекта.*
 
@@ -68,7 +68,7 @@ RAID 0 использует чередование данных, но не об�
 
 Модуль объединяет OLED и две кнопки с программно определяемыми функциями. Для NAS без постоянно подключённого монитора это удобная основа отображения состояния и простых действий.
 
-[![OLED и две кнопки над сетевыми и USB-разъёмами.](/assets/armsomnas-case/oled-buttons.png)](/assets/armsomnas-case/oled-buttons.png)
+[![OLED и две кнопки над сетевыми и USB-разъёмами.](/assets/armsomnas-case/oled-buttons.webp)](/assets/armsomnas-case/oled-buttons.webp)
 
 *OLED и две кнопки над сетевыми и USB-разъёмами.*
 
@@ -78,16 +78,16 @@ RAID 0 использует чередование данных, но не об�
 
 Sige7 вместе с Twin NVMe образует более компактный настольный вариант. ИБП, OLED и кнопки превращают его в более оснащённую мобильную систему. Набор можно подобрать под задачу, не устанавливая каждый модуль постоянно.
 
-[![Сеть, USB и экран полной конфигурации прототипа.](/assets/armsomnas-case/assembled-front.png)](/assets/armsomnas-case/assembled-front.png)
+[![Сеть, USB и экран полной конфигурации прототипа.](/assets/armsomnas-case/assembled-front.webp)](/assets/armsomnas-case/assembled-front.webp)
 
 *Сеть, USB и экран полной конфигурации прототипа.*
-[![Другая панель разъёмов и корпус полной конфигурации.](/assets/armsomnas-case/assembled-rear.png)](/assets/armsomnas-case/assembled-rear.png)
+[![Другая панель разъёмов и корпус полной конфигурации.](/assets/armsomnas-case/assembled-rear.webp)](/assets/armsomnas-case/assembled-rear.webp)
 
 *Другая панель разъёмов и корпус полной конфигурации.*
 
 Прототип использует алюминиевый корпус с рёбрами. В кейсе описано пассивное охлаждение и упомянута возможность активного. Необходимость вентилятора зависит от SSD, длительной нагрузки, температуры среды и конструкции корпуса; соответствующих тепловых испытаний в материале нет.
 
-[![Прототип и кабели в чехле демонстрируют переносной формат.](/assets/armsomnas-case/travel-kit.png)](/assets/armsomnas-case/travel-kit.png)
+[![Прототип и кабели в чехле демонстрируют переносной формат.](/assets/armsomnas-case/travel-kit.webp)](/assets/armsomnas-case/travel-kit.webp)
 
 *Прототип и кабели в чехле демонстрируют переносной формат.*
 
@@ -99,7 +99,7 @@ Sige7 вместе с Twin NVMe образует более компактный
 
 [OpenMediaVault](https://www.openmediavault.org/) предоставляет веб-интерфейс управления хранилищем и общими ресурсами. Диски, службы и состояние системы собраны в одном месте, что помогает превратить Linux-плату в управляемый NAS. RAID, взаимодействие с ИБП и дополнительные функции зависят от версии и настроек.
 
-[![Справочный экран OpenMediaVault из исходного материала. Несколько дисков, ёмкости, температуры и время работы на нём не являются измерениями этого двухдискового прототипа.](/assets/armsomnas-case/omv-reference-dashboard.png)](/assets/armsomnas-case/omv-reference-dashboard.png)
+[![Справочный экран OpenMediaVault из исходного материала. Несколько дисков, ёмкости, температуры и время работы на нём не являются измерениями этого двухдискового прототипа.](/assets/armsomnas-case/omv-reference-dashboard.webp)](/assets/armsomnas-case/omv-reference-dashboard.webp)
 
 *Справочный экран OpenMediaVault из исходного материала. Несколько дисков, ёмкости, температуры и время работы на нём не являются измерениями этого двухдискового прототипа.*
 

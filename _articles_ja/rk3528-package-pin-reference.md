@@ -15,7 +15,7 @@ tags:
 - データシート
 - ハードウェア設計
 - ArmSoM
-image: /assets/datasheet-series-20261110/rk3528-datasheet-p16.png
+image: /assets/datasheet-series-20261110/rk3528-datasheet-p16.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -26,7 +26,7 @@ translation_method: machine-assisted; editorial review pending
 RK3528・RockchipRK3528データシート V1.0-20230522.pdf・PDF 15-22**
 
 
-[![RK3528のパッケージおよびピン:すべての401の球の割り当て](/assets/datasheet-series-20261110/rk3528-datasheet-p16.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p16.png)
+[![RK3528のパッケージおよびピン:すべての401の球の割り当て](/assets/datasheet-series-20261110/rk3528-datasheet-p16.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p16.webp)
 
 ※オリジナル英語図、ソースPDF p 16.* の
 
@@ -506,13 +506,13 @@ PDFページでグループ化 シグナル名の内部で抽出誘発された�
 ## 追加のソース図 {#additional-source-figures}
 
 
-[![RK3528のパッケージおよびピン:すべての401の球の割り当て](/assets/datasheet-series-20261110/rk3528-datasheet-p15.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p15.png)
+[![RK3528のパッケージおよびピン:すべての401の球の割り当て](/assets/datasheet-series-20261110/rk3528-datasheet-p15.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p15.webp)
 
 ※オリジナル英語図、ソースPDF p 日 時 分
 
 
 
-[![RK3528のパッケージおよびピン:すべての401の球の割り当て](/assets/datasheet-series-20261110/rk3528-datasheet-p17.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p17.png)
+[![RK3528のパッケージおよびピン:すべての401の球の割り当て](/assets/datasheet-series-20261110/rk3528-datasheet-p17.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p17.webp)
 
 ※オリジナル英語図、ソースPDF p 日 時 分
 

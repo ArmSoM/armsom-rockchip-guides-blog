@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p27.png
+image: /assets/rk3588-hardware-series/rk3588-en-p27.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ Avant d'arrêter 24MHz, vérifiez les dépendances de wake-source. Le chemin de 
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Horloges RK3588: 24MHz, 32kHz et layout · 2-1](/assets/rk3588-hardware-series/rk3588-en-p27.png)](/assets/rk3588-hardware-series/rk3588-en-p27.png)
+[![Horloges RK3588: 24MHz, 32kHz et layout · 2-1](/assets/rk3588-hardware-series/rk3588-en-p27.webp)](/assets/rk3588-hardware-series/rk3588-en-p27.webp)
 
 Original anglais · PDF 27 · 2-1
 
-[![Horloges RK3588: 24MHz, 32kHz et la disposition · 3-43](/assets/rk3588-hardware-series/rk3588-en-p211.png)](/assets/rk3588-hardware-series/rk3588-en-p211.png)
+[![Horloges RK3588: 24MHz, 32kHz et la disposition · 3-43](/assets/rk3588-hardware-series/rk3588-en-p211.webp)](/assets/rk3588-hardware-series/rk3588-en-p211.webp)
 
 Original anglais · PDF 211 · 3-43
 

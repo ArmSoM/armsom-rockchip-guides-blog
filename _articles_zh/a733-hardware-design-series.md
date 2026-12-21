@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: []
 tags: ["A733", "hardware design", "Allwinner"]
-image: "/assets/allwinner-hardware-series/a733-design-p19.png"
+image: "/assets/allwinner-hardware-series/a733-design-p19.webp"
 ---
 
 # A733 硬件设计系列：从电路到验证

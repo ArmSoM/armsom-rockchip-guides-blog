@@ -13,7 +13,7 @@ tags:
 - A733
 - conception matérielle
 - Allwinner
-image: /assets/localized/figures/en/d44620a8e2216917667f.png
+image: /assets/localized/figures/en/d44620a8e2216917667f.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -44,11 +44,11 @@ PL/PM sont toujours des domaines CPUS, référence PL=3.3V et PM=1.8V. Les inter
 
 Ces captures de pages de référence conservent les étiquettes de figures chinoises originales. Aucune édition correspondante en anglais n'a été trouvée; les quatre langues utilisent les originaux chinois. Les paramètres et les étapes du texte restent copiables; capture la vérification de support. Les numéros de page sont des pages PDF physiques.
 
-[![A733 horloges et récupération: 26MHz, domaines GPIO et FEL · A733-design · PDF 49](/assets/localized/figures/en/d44620a8e2216917667f.png)](/assets/localized/figures/en/d44620a8e2216917667f.png)
+[![A733 horloges et récupération: 26MHz, domaines GPIO et FEL · A733-design · PDF 49](/assets/localized/figures/en/d44620a8e2216917667f.webp)](/assets/localized/figures/en/d44620a8e2216917667f.webp)
 
-[![A733 horloges et récupération: 26MHz, domaines GPIO et FEL · A733-design · PDF 50](/assets/localized/figures/en/43a2de481fc0118ced32.png)](/assets/localized/figures/en/43a2de481fc0118ced32.png)
+[![A733 horloges et récupération: 26MHz, domaines GPIO et FEL · A733-design · PDF 50](/assets/localized/figures/en/43a2de481fc0118ced32.webp)](/assets/localized/figures/en/43a2de481fc0118ced32.webp)
 
-[![A733 horloges et récupération: 26MHz, domaines GPIO et FEL · A733-design · PDF 81](/assets/localized/figures/en/458f289b012f20839093.png)](/assets/localized/figures/en/458f289b012f20839093.png)
+[![A733 horloges et récupération: 26MHz, domaines GPIO et FEL · A733-design · PDF 81](/assets/localized/figures/en/458f289b012f20839093.webp)](/assets/localized/figures/en/458f289b012f20839093.webp)
 
 ## Choisir une plateforme ArmSoM {#choosing-an-armsom-platform}
 

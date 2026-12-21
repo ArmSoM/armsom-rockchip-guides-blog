@@ -59,7 +59,7 @@ Processus de synchronisation commun PTP1588 Mécanisme de demande de délai-rép
 
 <!-- Source EN PDF p.4, unit 4 -->
 
-![Diagramme de chronométrage des demandes de retard-réponse](/assets/localized/figures/en/7119b22d10c59c249e63.png)
+![Diagramme de chronométrage des demandes de retard-réponse](/assets/localized/figures/en/7119b22d10c59c249e63.webp)
 
 *Diagramme de synchronisation des requêtes et des réponses — PDF anglais, p.4.*
 
@@ -91,7 +91,7 @@ L'horloge esclave peut obtenir le décalage d'horloge maître-esclave et le dél
 
 <!-- Source EN PDF p.5, unit 16 -->
 
-![équations de retard et de compensation](/docs/rockchip-gmac-ptp1588/assets/en-p05-figure1.png)
+![équations de retard et de compensation](/docs/rockchip-gmac-ptp1588/assets/en-p05-figure1.webp)
 
 *Équations de retard et de décalage — PDF anglais, p.5.*
 
@@ -174,7 +174,7 @@ Si seule l'heure du système est mise à jour, cette méthode entraîne une erre
 
 <!-- Source EN PDF p.7, unit 32 -->
 
-![Registres d'accumulateur et d'accroissement du temps-système GMAC](/docs/rockchip-gmac-ptp1588/assets/en-p07-figure1.png)
+![Registres d'accumulateur et d'accroissement du temps-système GMAC](/docs/rockchip-gmac-ptp1588/assets/en-p07-figure1.webp)
 
 *Accumulateur de temps système GMAC et registres d'incrémentation — PDF anglais, p.7.*
 
@@ -200,7 +200,7 @@ Du point de vue du processus de transmission et de réception des messages du m�
 
 <!-- Source EN PDF p.8, unit 38 -->
 
-![La disposition des timestamps de descripteur TX](/docs/rockchip-gmac-ptp1588/assets/en-p08-figure1.png)
+![La disposition des timestamps de descripteur TX](/docs/rockchip-gmac-ptp1588/assets/en-p08-figure1.webp)
 
 *Mise en page de l'horodatage du descripteur TX — PDF anglais, p.8.*
 
@@ -503,7 +503,7 @@ PPS : impulsion par seconde ; Par défaut, GMAC fonctionne dans un mode de sor
 
 <!-- Source EN PDF p.13, unit 79 -->
 
-![Capture de l'oscilloscope source du jitter résiduel de la PPS](/docs/rockchip-gmac-ptp1588/assets/en-p13-figure1.png)
+![Capture de l'oscilloscope source du jitter résiduel de la PPS](/docs/rockchip-gmac-ptp1588/assets/en-p13-figure1.webp)
 
 *Capture par oscilloscope source de la gigue résiduelle PPS — PDF anglais, p.13.*
 
@@ -560,7 +560,7 @@ Il est à noter que lorsque `PPSCTRL` >= 1, le signal PPS part ici d'un niveau b
 
 <!-- Source EN PDF p.14, unit 96 -->
 
-![Forme d'onde source montrant un alignement de la PPS à la fin](/docs/rockchip-gmac-ptp1588/assets/en-p14-figure1.png)
+![Forme d'onde source montrant un alignement de la PPS à la fin](/docs/rockchip-gmac-ptp1588/assets/en-p14-figure1.webp)
 
 *Forme d'onde source montrant l'alignement du front descendant PPS — PDF anglais, p.14.*
 

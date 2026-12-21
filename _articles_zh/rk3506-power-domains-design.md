@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/7774ca24073f73b1a7c4.png"
+image: "/assets/localized/figures/en/7774ca24073f73b1a7c4.webp"
 ---
 
 # RK3506 电源域：G2、B/J 与载板供电边界
@@ -69,19 +69,19 @@ image: "/assets/localized/figures/en/7774ca24073f73b1a7c4.png"
 
 本批只有中文原稿，四语使用相同中文原图。以下为保留图表上下文的原稿截图，图片未翻译；正文可复制。页码为 PDF 物理页码。
 
-[![RK3506 电源域：G2、B/J 与载板供电边界 · PDF 36](/assets/localized/figures/en/7774ca24073f73b1a7c4.png)](/assets/localized/figures/en/7774ca24073f73b1a7c4.png)
+[![RK3506 电源域：G2、B/J 与载板供电边界 · PDF 36](/assets/localized/figures/en/7774ca24073f73b1a7c4.webp)](/assets/localized/figures/en/7774ca24073f73b1a7c4.webp)
 
 PDF 36
 
-[![RK3506 电源域：G2、B/J 与载板供电边界 · PDF 42](/assets/localized/figures/en/c2dede1529b50bb4b5d3.png)](/assets/localized/figures/en/c2dede1529b50bb4b5d3.png)
+[![RK3506 电源域：G2、B/J 与载板供电边界 · PDF 42](/assets/localized/figures/en/c2dede1529b50bb4b5d3.webp)](/assets/localized/figures/en/c2dede1529b50bb4b5d3.webp)
 
 PDF 42
 
-[![RK3506 电源域：G2、B/J 与载板供电边界 · PDF 47](/assets/localized/figures/en/8014cca5d2f05952e85f.png)](/assets/localized/figures/en/8014cca5d2f05952e85f.png)
+[![RK3506 电源域：G2、B/J 与载板供电边界 · PDF 47](/assets/localized/figures/en/8014cca5d2f05952e85f.webp)](/assets/localized/figures/en/8014cca5d2f05952e85f.webp)
 
 PDF 47
 
-[![RK3506 电源域：G2、B/J 与载板供电边界 · PDF 49](/assets/localized/figures/en/cd5a9031883008e548cc.png)](/assets/localized/figures/en/cd5a9031883008e548cc.png)
+[![RK3506 电源域：G2、B/J 与载板供电边界 · PDF 49](/assets/localized/figures/en/cd5a9031883008e548cc.webp)](/assets/localized/figures/en/cd5a9031883008e548cc.webp)
 
 PDF 49
 

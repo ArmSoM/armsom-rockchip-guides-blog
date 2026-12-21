@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 When adding storage to NanoPi R5S, first check the board's corresponding revised version of the slot protocol, supported size and fixed position, and then check the disk's material information. Moving to ArmSoM also requires review.
@@ -33,7 +33,7 @@ Run typical read and write loads in the final chassis and record temperatures an
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPi R5S manual](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R5S)

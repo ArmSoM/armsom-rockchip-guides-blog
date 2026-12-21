@@ -385,7 +385,7 @@ hwrng驱动会默认编译进内核，由dts文件决定是否使能。
 
 <!-- Source CN PDF p.11, block 80 -->
 
-![技术图，对应 PDF 11](/docs/rockchip-crypto-hwrng/assets/en-p12-figure1.png)
+![技术图，对应 PDF 11](/docs/rockchip-crypto-hwrng/assets/en-p12-figure1.webp)
 
 <!-- Source CN PDF p.11, block 81 -->
 
@@ -546,7 +546,7 @@ rng: rng@fe378000 {
 
 <!-- Source CN PDF p.13, block 114 -->
 
-![技术图，对应 PDF 13](/docs/rockchip-crypto-hwrng/assets/en-p15-figure1.png)
+![技术图，对应 PDF 13](/docs/rockchip-crypto-hwrng/assets/en-p15-figure1.webp)
 
 <!-- Source CN PDF p.13, block 115 -->
 
@@ -3323,7 +3323,7 @@ export rkcrypto_trace_level=1/2/3/4
 
 <!-- Source CN PDF p.45, block 682 -->
 
-![技术图，对应 PDF 45](/docs/rockchip-crypto-hwrng/assets/en-p48-figure1.png)
+![技术图，对应 PDF 45](/docs/rockchip-crypto-hwrng/assets/en-p48-figure1.webp)
 
 | 分块 (Byte) | virt (kB/s) | dma_fd (kB/s) |
 |---|---|---|
@@ -3412,7 +3412,7 @@ DES/3DES/AES/SM4：总共测试 128M 数据，每次计算 4M 的明文和 4M �
 
 <!-- Source CN PDF p.47, block 701 -->
 
-![技术图，对应 PDF 47](/docs/rockchip-crypto-hwrng/assets/en-p50-figure1.png)
+![技术图，对应 PDF 47](/docs/rockchip-crypto-hwrng/assets/en-p50-figure1.webp)
 
 | 算法 | 模式 | 原文实测 (MBps) | 理论 (MBps) |
 |---|---|---|---|
@@ -3450,7 +3450,7 @@ RSA 测试方法：生成 rsa key，包含 n, e, d，执行加密和解密测试
 
 <!-- Source CN PDF p.47, block 705 -->
 
-![技术图，对应 PDF 47](/docs/rockchip-crypto-hwrng/assets/en-p50-figure2.png)
+![技术图，对应 PDF 47](/docs/rockchip-crypto-hwrng/assets/en-p50-figure2.webp)
 
 | RSA | 操作 | 原文时间 (ms) |
 |---|---|---|

@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Maskrom 与 Loader 是不同阶段，主机工具中的状态比“板上灯亮了”更有判断力。处理自有 ROCK 5B 时，先记录现状和要保留的数据，再选择官方恢复流程。
@@ -33,7 +33,7 @@ Maskrom 与 Loader 是不同阶段，主机工具中的状态比“板上灯亮�
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B 官方 Maskrom 恢复说明](https://docs.radxa.com/en/rock5/rock5b/low-level-dev/install-os/rkdevtool_maskrom)

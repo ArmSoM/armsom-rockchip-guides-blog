@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-first-deployment-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-first-deployment-en.png
+image: /assets/rknn3-v120/rknn3-v120-first-deployment-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-first-deployment-en.webp
 social_image_alt: ファースト展開:環境チェック→接続の確認→ベースラインモデルの実行 → 入力と出力の保存
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ translation_method: machine-assisted; editorial review pending
 
 > 正式な文書に基づくオリジナルの技術解釈と実装ガイドです。 このワークフローはArmSoMハードウェアで検証されていない。 展開前にターゲットチップ、SDK、ランタイム、ドライバー、ファームウェアをマッチング。
 
-[![ファースト展開:環境チェック→接続の確認→ベースラインモデルの実行 → 入力と出力の保存](/assets/rknn3-v120/rknn3-v120-first-deployment-en.png)](/assets/rknn3-v120/rknn3-v120-first-deployment-en.svg)
+[![ファースト展開:環境チェック→接続の確認→ベースラインモデルの実行 → 入力と出力の保存](/assets/rknn3-v120/rknn3-v120-first-deployment-en.webp)](/assets/rknn3-v120/rknn3-v120-first-deployment-en.svg)
 
 ※原本ArmSoMワークフローイラストはハードウェアテスト結果ではありません。 ベクトル版のイメージを開きます。*
 

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Le connecteur à 40 broches semble similaire, ce qui signifie simplement qu'il vaut la peine d'être vérifié. En comparant les dessins du Raspberry Pi et de la carte cible, la vérification réelle peut commencer par une vue de dessus imprimée à l'échelle.
@@ -33,7 +33,7 @@ L'enregistrement "peut être installé directement", "doit étendre l'en-tête d
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Matériel Raspberry Pi et documentation GPIO](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)

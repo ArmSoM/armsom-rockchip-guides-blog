@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "media"
 products: ["Sige3"]
 tags: ["RK3568", "H.265", "GStreamer", "MPP"]
-image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.png"
-social_image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.png"
+image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp"
+social_image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp"
 social_image_alt: "Структурная схема RK3568 с блоками обработки видео"
 ---
 
 **По спецификации Rockchip аппаратный кодировщик H.265 в RK3568 поддерживает 1920 × 1080 при 60 кадрах/с.** Указанные на той же странице 4K60 относятся к декодированию. В готовом видеорегистраторе заданный темп должны одновременно выдерживать захват, кодировщик и накопитель. Ниже приведена методика проверки на своей сборке. [Характеристики RK3568 от Rockchip](https://www.rock-chips.com/a/en/products/RK35_Series/2021/0113/1276.html)
 
-![Структурная схема RK3568 с блоками обработки видео](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)
+![Структурная схема RK3568 с блоками обработки видео](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)
 
 ## Задайте число кадров и пересчитайте результат
 

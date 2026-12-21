@@ -14,8 +14,8 @@ tags:
 - USB Audio
 - UAC
 - ALSA
-image: /assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.png
-social_image: /assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.png
+image: /assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.webp
+social_image: /assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.webp
 social_image_alt: UAC directions refer to the host. Host playback delivers samples to the gadget.
 ---
 
@@ -34,7 +34,7 @@ aplay -D hw:1,0 probe-48k-stereo.wav
 arecord -D hw:1,0 -f S16_LE -r 48000 -c 2 -d 5 -t wav uac-test.wav
 ```
 
-![UAC directions refer to the host. Host playback delivers samples to the gadget.](/assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.png)
+![UAC directions refer to the host. Host playback delivers samples to the gadget.](/assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.webp)
 
 *UAC directions refer to the host. Host playback delivers samples to the gadget.*
 

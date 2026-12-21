@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Если у вас уже есть плата-носитель Raspberry Pi CM4, дисплей и шлейф, проследите линии используемого интерфейса DSI по принципиальной схеме. Сопоставьте их с разъёмом ArmSoM CM5, чтобы обнаружить недостающие сигналы до заказа образца.
@@ -42,7 +42,7 @@ image: /assets/rk3576/cm5.png
 
 ## Документация платы и источники
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-cm5) · [CM5 · Страница продукта](https://www.armsom.org/cm5)
 - [Документация по вычислительному модулю Raspberry Pi и несущей плате](https://www.raspberrypi.com/documentation/computers/compute-module.html)

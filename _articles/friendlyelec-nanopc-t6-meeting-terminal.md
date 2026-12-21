@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 When evaluating NanoPC-T6 and Sige7, divide input, display, audio and network into four paths, and then check the connectors and system support according to the respective board manuals.
@@ -33,7 +33,7 @@ Write the time from accessing the computer to the first screen, audio and video 
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPC-T6 Manual](https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T6)

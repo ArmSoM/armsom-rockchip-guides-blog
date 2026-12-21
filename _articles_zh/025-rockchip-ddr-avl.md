@@ -74,7 +74,7 @@ RK3399 稳定运行需使用 rk3399_ddr_XXXMHz_v1.22.bin 和 rk3399_bl31_v1.28.e
 
 仅可使用周码 1937（2019 年第 37 周）之后的产品；更早批次可能引起系统崩溃或不稳定。
 
-![原文器件丝印照片 [5]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure01.png)
+![原文器件丝印照片 [5]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure01.webp)
 
 *原文器件丝印照片 [5]*
 
@@ -90,7 +90,7 @@ RK3568/RK3566 的 loader 需更新至 rk3568_ddr_xxxMHz_v1.09.bin / rk3566_ddr_x
 
 仅可使用周码 2101（2021 年第 01 周）之后的产品；更早批次可能引起系统崩溃或不稳定。
 
-![原文器件丝印照片 [8]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure02.png)
+![原文器件丝印照片 [8]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure02.webp)
 
 *原文器件丝印照片 [8]*
 
@@ -98,7 +98,7 @@ RK3568/RK3566 的 loader 需更新至 rk3568_ddr_xxxMHz_v1.09.bin / rk3566_ddr_x
 
 仅可使用周码 2118 之后的产品。标记第三行的前四位表示 2021 年第 18 周；更早批次可能引起系统崩溃或不稳定。
 
-![原文器件丝印照片 [9]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure03.png)
+![原文器件丝印照片 [9]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure03.webp)
 
 *原文器件丝印照片 [9]*
 
@@ -106,7 +106,7 @@ RK3568/RK3566 的 loader 需更新至 rk3568_ddr_xxxMHz_v1.09.bin / rk3566_ddr_x
 
 仅可使用周码 022 之后的产品。标记第四行的前三位表示 2020 年第 22 周；更早批次可能引起系统崩溃或不稳定。
 
-![原文器件丝印照片 [10]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure04.png)
+![原文器件丝印照片 [10]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure04.webp)
 
 *原文器件丝印照片 [10]*
 
@@ -122,7 +122,7 @@ RK3568/RK3566 使用 LPDDR4X 模式时，DDR bin 需更新至 V1.13 或更新版
 
 仅可使用周码 201 之后的产品。原文将第四行前三位解释为 2022 年第 2 周；更早批次可能崩溃。周码与日期的对应解释待确认。
 
-![原文器件丝印照片 [13]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure05.png)
+![原文器件丝印照片 [13]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure05.webp)
 
 *原文器件丝印照片 [13]*
 
@@ -146,11 +146,11 @@ RK3588 需更新至 rk3588_ddr_lp4_2112MHz_lp5_2736MHz_v1.10.bin 和 rk3588_bl31
 
 原文样品对比中，左侧样品可能出现启动错误，右侧样品通过了原文所述测试。
 
-![原文器件丝印照片 [18] — FAIL](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure06.png)
+![原文器件丝印照片 [18] — FAIL](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure06.webp)
 
 *原文器件丝印照片 [18] — FAIL*
 
-![原文器件丝印照片 [18] — PASS](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure07.png)
+![原文器件丝印照片 [18] — PASS](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure07.webp)
 
 *原文器件丝印照片 [18] — PASS*
 
@@ -162,7 +162,7 @@ RK3576 的 DDR bin 需更新至 V1.04 或更新版本。
 
 周码 2328 之后的产品标记为 S/A，之前为 N/A，在客户应用中存在不能工作的问题。原文同时将第三行末四位解释为 2024 年第 11 周，另一句又写 2023 年第 28 周；此矛盾保留待核对。
 
-![原文器件丝印照片 [20]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure01.png)
+![原文器件丝印照片 [20]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure01.webp)
 
 *原文器件丝印照片 [20]*
 
@@ -178,7 +178,7 @@ RK3576 的 DDR bin 需更新至 V1.04 或更新版本。
 
 周码 2333、2409、2417、2419、2427、2431 的产品不符合要求。示例读取第三行前四位，其中 2333 表示 2023 年第 33 周。
 
-![原文器件丝印照片 [23]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure02.png)
+![原文器件丝印照片 [23]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure02.webp)
 
 *原文器件丝印照片 [23]*
 
@@ -218,7 +218,7 @@ RK3576 使用 rk3576_ddr_lp4_2112MHz_lp5_2736MHz_v1.10.bin 或更新版本。
 
 BWMYAX32P8A-64G 在周码 2514 之后标记 S/A，更早批次为 N/A，在原文客户应用中无法正常工作。原文把 2514 解释为“2025 年第 4 周”，同时又写“第 14 周”，批次边界需确认。BWMYAX32P8A-32G 在周码 2502 之后为 S/A，更早批次为 N/A；原文说明 2025 年第 2 周之前的产品在客户应用中存在不能工作的问题。
 
-![原文器件丝印照片 [32]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure03.png)
+![原文器件丝印照片 [32]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure03.webp)
 
 *原文器件丝印照片 [32]*
 

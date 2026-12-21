@@ -13,8 +13,8 @@ tags:
 - eMMC
 - EXT_CSD
 - PRE_EOL_INFO
-image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png
-social_image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png
+image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.webp
+social_image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.webp
 social_image_alt: eMMC 的 A、B 寿命区间与备用块预警并列显示，三个值独立解释
 ---
 
@@ -33,7 +33,7 @@ cat /sys/block/mmcblk0/device/cid
 sudo mmc extcsd read /dev/mmcblk0 | grep -Ei 'life.*time|pre.?eol'
 ```
 
-![eMMC 的 A、B 寿命区间与备用块预警并列显示，三个值独立解释](/assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png)
+![eMMC 的 A、B 寿命区间与备用块预警并列显示，三个值独立解释](/assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.webp)
 
 ## 怎样写一份巡检结论？
 

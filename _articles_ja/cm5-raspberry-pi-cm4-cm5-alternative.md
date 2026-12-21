@@ -17,7 +17,7 @@ tags:
 - Sige5
 - Rockchip
 - ArmSoM
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -25,7 +25,7 @@ translation_method: machine-assisted; editorial review pending
 
 Raspberry Pi CM4 や CM5 を想定したプロジェクトでは、ArmSoM CM5 は、RK3576 をベースにした異なるルートを提供しています。8つのCPUコアとNPUがコンパクトなモジュールで、アプリケーション周辺機器に接続されたキャリアを介して接続されています。 現地の推論やシステムアーキテクチャの評価は、実際の製品に対するマイグレーション評価が得られる価値があります。
 
-![ArmSoM CM5の計算モジュール](/assets/rk3576/cm5.png)
+![ArmSoM CM5の計算モジュール](/assets/rk3576/cm5.webp)
 
 ## 代替の2つの意味 {#two-meanings-of-alternative}
 

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Таким образом, модель работает успешно, но постоянно дает странные классификации. Сначала проверив предварительную обработку входными данными, которые можно вычислить вручную, легче найти причину, чем рассматривая реальные фотографии.
@@ -41,7 +41,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

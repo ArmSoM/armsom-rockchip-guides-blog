@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 R6C にはオンボード M.2 NVMe、2.5GbE 1 つ、ギガビット ネットワーク ポート 1 つが搭載されており、R6S には 2.5GbE 2 つとギガビット ネットワーク ポート 1 つが備わっています。データが保存される場所と、それがルーティングとディスク交換の両方を担当するかどうかを説明することによってのみ、どちらかを選択した理由、または ArmSoM Sige7 に切り替えた理由を説明できます。
@@ -41,7 +41,7 @@ R6C にはオンボード M.2 NVMe、2.5GbE 1 つ、ギガビット ネットワ
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPi R6C マニュアル](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6C)

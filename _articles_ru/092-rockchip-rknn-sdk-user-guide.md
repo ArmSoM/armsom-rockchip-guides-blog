@@ -57,7 +57,7 @@ excerpt: "Полный справочник RKNN SDK V2.3.2: RKNN-Toolkit2, Runt
 
 <!-- source: EN PDF p7; unit 4 -->
 
-![Рисунок 1-1. Программный стек RKNN](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-01.png)
+![Рисунок 1-1. Программный стек RKNN](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-01.webp)
 
 <!-- source: EN PDF p7; unit 5 -->
 
@@ -77,7 +77,7 @@ RKNN-Toolkit2 — набор средств разработки для прео
 
 <!-- source: EN PDF p7; unit 9 -->
 
-![Рисунок 1-2. Программная структура RKNN-Toolkit2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-02.png)
+![Рисунок 1-2. Программная структура RKNN-Toolkit2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-02.webp)
 
 <!-- source: EN PDF p7; unit 10 -->
 
@@ -125,7 +125,7 @@ RKNN Runtime главным образом загружает модель RKNN 
 
 <!-- source: EN PDF p8; unit 21 -->
 
-![Рисунок 1-3. Обработка данных обычного API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p008-figure-01.png)
+![Рисунок 1-3. Обработка данных обычного API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p008-figure-01.webp)
 
 <!-- source: EN PDF p8; unit 22 -->
 
@@ -135,7 +135,7 @@ API нулевого копирования: процесс показан на 
 
 <!-- source: EN PDF p9; unit 23 -->
 
-![Рисунок 1-4. Обработка данных API нулевого копирования](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-02.png)
+![Рисунок 1-4. Обработка данных API нулевого копирования](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-02.webp)
 
 <!-- source: EN PDF p9; unit 24 -->
 
@@ -155,7 +155,7 @@ API нулевого копирования: процесс показан на 
 
 <!-- source: EN PDF p9; unit 28 -->
 
-![Рисунок 1-5. Процесс разработки RKNN](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-01.png)
+![Рисунок 1-5. Процесс разработки RKNN](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-01.webp)
 
 <!-- source: EN PDF p9; unit 29 -->
 
@@ -1161,7 +1161,7 @@ RKNN-Toolkit2 предоставляет преобразование модел
 
 <!-- source: EN PDF p21; unit 228 -->
 
-![Рисунок 3-1. Процесс преобразования модели](/docs/rockchip-rknn-sdk-user-guide/assets/en-p021-figure-01.png)
+![Рисунок 3-1. Процесс преобразования модели](/docs/rockchip-rknn-sdk-user-guide/assets/en-p021-figure-01.webp)
 
 <!-- source: EN PDF p21; unit 229 -->
 
@@ -1845,7 +1845,7 @@ ret = rknn.accuracy_analysis(inputs=[img_path], target=platform, device_id='515e
 
 <!-- source: EN PDF p30; unit 374 -->
 
-![Рисунок 3-2. Результаты анализа точности](/docs/rockchip-rknn-sdk-user-guide/assets/en-p030-figure-01.png)
+![Рисунок 3-2. Результаты анализа точности](/docs/rockchip-rknn-sdk-user-guide/assets/en-p030-figure-01.webp)
 
 ```text
 # simulator_error: calculate the output error of each layer of the simulator (compared to the 'golden' value).
@@ -1939,7 +1939,7 @@ DDR Current Frequency List:
 
 <!-- source: EN PDF p32; unit 387 -->
 
-![Рисунок 3-3. Результаты оценки производительности](/docs/rockchip-rknn-sdk-user-guide/assets/en-p032-figure-01.png)
+![Рисунок 3-3. Результаты оценки производительности](/docs/rockchip-rknn-sdk-user-guide/assets/en-p032-figure-01.webp)
 
 ```text
 Network Layer Information Table
@@ -2111,7 +2111,7 @@ the size of model, current model size is: 11.86 MiB
 
 <!-- source: EN PDF p34; unit 412 -->
 
-![Рисунок 3-4. Процесс обычного API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p034-figure-01.png)
+![Рисунок 3-4. Процесс обычного API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p034-figure-01.webp)
 
 <!-- source: EN PDF p34; unit 413 -->
 
@@ -2297,7 +2297,7 @@ pip3 install rknn_toolkit_lite2-x.y.z-cp311-cp311-linux_aarch64.whl
 
 <!-- source: EN PDF p37; unit 439 -->
 
-![Рисунок 3-5. Процесс RKNN-Toolkit Lite2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p037-figure-01.png)
+![Рисунок 3-5. Процесс RKNN-Toolkit Lite2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p037-figure-01.webp)
 
 <!-- source: EN PDF p37; unit 440 -->
 
@@ -2597,7 +2597,7 @@ Matmul API в основном применяется для вычислени�
 
 <!-- source: EN PDF p42; unit 496 -->
 
-![Техническая иллюстрация оригинала (EN PDF p42)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p042-vector-01.png)
+![Техническая иллюстрация оригинала (EN PDF p42)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p042-vector-01.webp)
 
 <!-- source: EN PDF p42; unit 510 -->
 
@@ -2723,7 +2723,7 @@ Per-Group: длина массивов scale и zp равна N\*K/group\_size. 
 
 <!-- source: EN PDF p47; unit 538 -->
 
-![Техническая иллюстрация оригинала (EN PDF p47)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p047-vector-01.png)
+![Техническая иллюстрация оригинала (EN PDF p47)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p047-vector-01.webp)
 
 <!-- source: EN PDF p47; unit 554 -->
 
@@ -2809,7 +2809,7 @@ NPU имеет специализированную аппаратную арх�
 
 <!-- source: EN PDF p50; unit 572 -->
 
-![Техническая иллюстрация оригинала (EN PDF p50)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p050-vector-01.png)
+![Техническая иллюстрация оригинала (EN PDF p50)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p050-vector-01.webp)
 
 <!-- source: EN PDF p50; unit 581 -->
 
@@ -2857,7 +2857,7 @@ void norm_layout_to_perf_layout(Ti *src, To *dst, int32_t M, int32_t K, int32_t 
 
 <!-- source: EN PDF p51; unit 587 -->
 
-![Техническая иллюстрация оригинала (EN PDF p51)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p051-vector-01.png)
+![Техническая иллюстрация оригинала (EN PDF p51)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p051-vector-01.webp)
 
 <!-- source: EN PDF p51; unit 595 -->
 
@@ -3474,7 +3474,7 @@ python yolov5.py --model_path ../model/yolov5.rknn --target rk3588 --img_show
 
 <!-- source: EN PDF p59; unit 699 -->
 
-![Рисунок 4-1. Результат RKNN в демонстрационном примере Python](/docs/rockchip-rknn-sdk-user-guide/assets/en-p059-figure-01.png)
+![Рисунок 4-1. Результат RKNN в демонстрационном примере Python](/docs/rockchip-rknn-sdk-user-guide/assets/en-p059-figure-01.webp)
 
 <!-- source: EN PDF p59; unit 700 -->
 
@@ -3548,7 +3548,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 <!-- source: EN PDF p60; unit 714 -->
 
-![Рисунок 4-2. Результат RKNN в демонстрационном примере C](/docs/rockchip-rknn-sdk-user-guide/assets/en-p060-figure-01.png)
+![Рисунок 4-2. Результат RKNN в демонстрационном примере C](/docs/rockchip-rknn-sdk-user-guide/assets/en-p060-figure-01.webp)
 
 <!-- source: EN PDF p60; unit 715 -->
 
@@ -3568,7 +3568,7 @@ RKNN использует четыре формата данных: NHWC, NCHW, 
 
 <!-- source: EN PDF p61; unit 719 -->
 
-![Рисунок 5-1. Формат и хранение RKNPU NC1HWC2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p061-figure-01.png)
+![Рисунок 5-1. Формат и хранение RKNPU NC1HWC2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p061-figure-01.webp)
 
 <!-- source: EN PDF p61; unit 720 -->
 
@@ -3595,7 +3595,7 @@ RKNN использует четыре формата данных: NHWC, NCHW, 
 
 <!-- source: EN PDF p62; unit 725 -->
 
-![Рисунок 5-2. Развернутое расположение NC1HWC2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-01.png)
+![Рисунок 5-2. Развернутое расположение NC1HWC2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-01.webp)
 
 <!-- source: EN PDF p62; unit 726 -->
 
@@ -3607,7 +3607,7 @@ RKNN использует четыре формата данных: NHWC, NCHW, 
 
 <!-- source: EN PDF p62; unit 728 -->
 
-![Рисунок 5-3. Расположение NCHW](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-02.png)
+![Рисунок 5-3. Расположение NCHW](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-02.webp)
 
 <!-- source: EN PDF p62; unit 729 -->
 
@@ -3619,7 +3619,7 @@ RKNN использует четыре формата данных: NHWC, NCHW, 
 
 <!-- source: EN PDF p63; unit 731 -->
 
-![Рисунок 5-4. Расположение NHWC](/docs/rockchip-rknn-sdk-user-guide/assets/en-p063-figure-01.png)
+![Рисунок 5-4. Расположение NHWC](/docs/rockchip-rknn-sdk-user-guide/assets/en-p063-figure-01.webp)
 
 <!-- source: EN PDF p63; unit 732 -->
 
@@ -3733,7 +3733,7 @@ int NC1HWC2_to_NHWC(const int8_t* src, int8_t* dst, int* dims, int channel, int 
 
 <!-- source: EN PDF p65; unit 744 -->
 
-![Рисунок 5-5. Обработка данных обычного API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-01.png)
+![Рисунок 5-5. Обработка данных обычного API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-01.webp)
 
 <!-- source: EN PDF p65; unit 745 -->
 
@@ -3741,7 +3741,7 @@ int NC1HWC2_to_NHWC(const int8_t* src, int8_t* dst, int* dims, int channel, int 
 
 <!-- source: EN PDF p65; unit 746 -->
 
-![Рисунок 5-6. Обработка данных API нулевого копирования](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-02.png)
+![Рисунок 5-6. Обработка данных API нулевого копирования](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-02.webp)
 
 <!-- source: EN PDF p65; unit 747 -->
 
@@ -3793,7 +3793,7 @@ API нулевого копирования использует rknn\_tensor\_m
 
 <!-- source: EN PDF p66; unit 758 -->
 
-![Рисунок 5-7. Нулевое копирование с внутренним выделением входа и выхода](/docs/rockchip-rknn-sdk-user-guide/assets/en-p066-figure-01.png)
+![Рисунок 5-7. Нулевое копирование с внутренним выделением входа и выхода](/docs/rockchip-rknn-sdk-user-guide/assets/en-p066-figure-01.webp)
 
 <!-- source: EN PDF p66; unit 759 -->
 
@@ -3813,7 +3813,7 @@ API нулевого копирования использует rknn\_tensor\_m
 
 <!-- source: EN PDF p67; unit 763 -->
 
-![Рисунок 5-8. Нулевое копирование с внешним выделением входа и выхода](/docs/rockchip-rknn-sdk-user-guide/assets/en-p067-figure-01.png)
+![Рисунок 5-8. Нулевое копирование с внешним выделением входа и выхода](/docs/rockchip-rknn-sdk-user-guide/assets/en-p067-figure-01.webp)
 
 <!-- source: EN PDF p67; unit 764 -->
 
@@ -3829,7 +3829,7 @@ API нулевого копирования использует rknn\_tensor\_m
 
 <!-- source: EN PDF p68; unit 767 -->
 
-![Рисунок 5-9. Нулевое копирование с внешней памятью входа, выхода, весов и внутренних тензоров](/docs/rockchip-rknn-sdk-user-guide/assets/en-p068-figure-01.png)
+![Рисунок 5-9. Нулевое копирование с внешней памятью входа, выхода, весов и внутренних тензоров](/docs/rockchip-rknn-sdk-user-guide/assets/en-p068-figure-01.webp)
 
 <!-- source: EN PDF p68; unit 768 -->
 
@@ -4407,7 +4407,7 @@ The following functions are subject to the MaxShape:
 
 <!-- source: EN PDF p79; unit 885 -->
 
-![Рисунок 5-10. Вызовы обычного API для динамической формы входа](/docs/rockchip-rknn-sdk-user-guide/assets/en-p079-figure-01.png)
+![Рисунок 5-10. Вызовы обычного API для динамической формы входа](/docs/rockchip-rknn-sdk-user-guide/assets/en-p079-figure-01.webp)
 
 <!-- source: EN PDF p79; unit 886 -->
 
@@ -4653,7 +4653,7 @@ ret = rknn_outputs_release(ctx, io_num.n_output, outputs);
 
 <!-- source: EN PDF p84; unit 917 -->
 
-![Рисунок 5-11. Нулевое копирование для динамической формы входа](/docs/rockchip-rknn-sdk-user-guide/assets/en-p084-figure-01.png)
+![Рисунок 5-11. Нулевое копирование для динамической формы входа](/docs/rockchip-rknn-sdk-user-guide/assets/en-p084-figure-01.webp)
 
 <!-- source: EN PDF p84; unit 918 -->
 
@@ -4850,7 +4850,7 @@ RKNN SDK позволяет определять и выполнять поль�
 
 <!-- source: EN PDF p89; unit 937 -->
 
-![Рисунок 5-12. Полный процесс регистрации пользовательских операторов](/docs/rockchip-rknn-sdk-user-guide/assets/en-p089-figure-01.png)
+![Рисунок 5-12. Полный процесс регистрации пользовательских операторов](/docs/rockchip-rknn-sdk-user-guide/assets/en-p089-figure-01.webp)
 
 <!-- source: EN PDF p89; unit 938 -->
 
@@ -5050,7 +5050,7 @@ rknn.reg\_custom\_op() вызывается между rknn.config() и rknn.loa
 
 <!-- source: EN PDF p93; unit 972 -->
 
-![Рисунок 5-13. Вызовы C API для регистрации пользовательских операторов](/docs/rockchip-rknn-sdk-user-guide/assets/en-p093-figure-01.png)
+![Рисунок 5-13. Вызовы C API для регистрации пользовательских операторов](/docs/rockchip-rknn-sdk-user-guide/assets/en-p093-figure-01.webp)
 
 <!-- source: EN PDF p93; unit 973 -->
 
@@ -5800,7 +5800,7 @@ NPU RK3588 содержит три ядра, RK3576 — два. Для эффе�
 
 <!-- source: EN PDF p104; unit 1073 -->
 
-![Рисунок 5-14. Внутренний принцип Multi-Batch](/docs/rockchip-rknn-sdk-user-guide/assets/en-p104-figure-01.png)
+![Рисунок 5-14. Внутренний принцип Multi-Batch](/docs/rockchip-rknn-sdk-user-guide/assets/en-p104-figure-01.webp)
 
 <!-- source: EN PDF p104; unit 1074 -->
 
@@ -5842,7 +5842,7 @@ ret = rknn.build(do_quantization=True, dataset='./dataset.txt', rknn_batch_size=
 
 <!-- source: EN PDF p105; unit 1083 -->
 
-![Рисунок 5-15. Внутренние смещения входа и выхода Multi-Batch](/docs/rockchip-rknn-sdk-user-guide/assets/en-p105-figure-01.png)
+![Рисунок 5-15. Внутренние смещения входа и выхода Multi-Batch](/docs/rockchip-rknn-sdk-user-guide/assets/en-p105-figure-01.webp)
 
 <!-- source: EN PDF p105; unit 1084 -->
 
@@ -6403,7 +6403,7 @@ int rknn_mem_sync(rknn_context context, rknn_tensor_mem* mem, rknn_mem_sync_mode
 
 <!-- source: EN PDF p113; unit 1175 -->
 
-![Рисунок 5-16. Принцип разреживания 4:2 по входному направлению](/docs/rockchip-rknn-sdk-user-guide/assets/en-p113-figure-01.png)
+![Рисунок 5-16. Принцип разреживания 4:2 по входному направлению](/docs/rockchip-rknn-sdk-user-guide/assets/en-p113-figure-01.webp)
 
 <!-- source: EN PDF p113; unit 1176 -->
 
@@ -6548,7 +6548,7 @@ rknn.config(target_platform=’rk3576’, sparse_infer=True)
 
 <!-- source: EN PDF p116; unit 1200 -->
 
-![Рисунок 5-17. Журнал Python для разреживания 4:2 по входному направлению](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-01.png)
+![Рисунок 5-17. Журнал Python для разреживания 4:2 по входному направлению](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-01.webp)
 
 | Log prefix | ID | OpType | DataType | Target | InputShape | OutputShape | Cycles(DDR/NPU/Total) | SparseRatio | RW(KB) | FullName |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6587,7 +6587,7 @@ rknn.config(target_platform=’rk3576’, sparse_infer=True)
 
 <!-- source: EN PDF p116; unit 1202 -->
 
-![Рисунок 5-18. Журнал C API для разреживания 4:2 по входному направлению](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-02.png)
+![Рисунок 5-18. Журнал C API для разреживания 4:2 по входному направлению](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-02.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | Cycles(DDR/NPU/Total) | Time(us) | MacUsage(%) | WorkLoad(0/1) | SparseRatio | RW(KB) | FullName |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6832,7 +6832,7 @@ Dataset задаёт файл со списком путей входных да
 
 На примере линейного асимметричного квантования преобразование чисел с плавающей точкой в знаковые числа с фиксированной точкой рассчитывается следующим образом:
 
-![Формула (6-1)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-01.png)
+![Формула (6-1)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-01.webp)
 
 ```text
 x_int = clamp(round(x / s) + z; -2^(b-1), 2^(b-1) - 1)
@@ -6842,7 +6842,7 @@ x_int = clamp(round(x / s) + z; -2^(b-1), 2^(b-1) - 1)
 
 Здесь x — число с плавающей точкой, x\_int — квантованное число с фиксированной точкой, round(·) — округление, s — масштаб квантования, z — нулевая точка, b — разрядность квантования, например 8 для INT8. clamp — операция ограничения диапазона, определяемая следующим образом:
 
-![Формула (6-2)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-02.png)
+![Формула (6-2)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-02.webp)
 
 ```text
 clamp(x; a, c) = a, if x < a
@@ -6854,7 +6854,7 @@ clamp(x; a, c) = a, if x < a
 
 Преобразование чисел с фиксированной точкой в числа с плавающей точкой называется деквантованием и определяется следующим образом:
 
-![Формула (6-3)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-03.png)
+![Формула (6-3)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-03.webp)
 
 ```text
 x ≈ x_hat = s (x_int - z)
@@ -6864,13 +6864,13 @@ x ≈ x_hat = s (x_int - z)
 
 Для заданного диапазона квантования (q\_min) и диапазона ограничения (c\_min) параметры s и z рассчитываются по следующим формулам:
 
-![Формула (6-4)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-04.png)
+![Формула (6-4)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-04.webp)
 
 ```text
 s = (q_max - q_min) / (c_max - c_min) = (q_max - q_min) / (2^b - 1)
 ```
 
-![Формула (6-5)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-05.png)
+![Формула (6-5)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-05.webp)
 
 ```text
 z = c_max - round(q_max / s) OR z = c_min - round(q_min / s)
@@ -6902,7 +6902,7 @@ z = c_max - round(q_max / s) OR z = c_min - round(q_min / s)
 
 <!-- source: EN PDF p120; unit 1262 -->
 
-![Рисунок 6-1 Линейное симметричное и асимметричное квантование](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-01.png)
+![Рисунок 6-1 Линейное симметричное и асимметричное квантование](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-01.webp)
 
 <!-- source: EN PDF p120; unit 1263 -->
 
@@ -6918,7 +6918,7 @@ z = c_max - round(q_max / s) OR z = c_min - round(q_min / s)
 
 <!-- source: EN PDF p120; unit 1266 -->
 
-![Рисунок 6-2 Послойное и поканальное квантование](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-02.png)
+![Рисунок 6-2 Послойное и поканальное квантование](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-02.webp)
 
 <!-- source: EN PDF p120; unit 1267 -->
 
@@ -6940,13 +6940,13 @@ z = c_max - round(q_max / s) OR z = c_min - round(q_min / s)
 
 Normal непосредственно задаёт границы диапазона по максимальному и минимальному значениям чисел с плавающей точкой. Из принципа в разделе 6.1.2 следует, что Normal не вносит ошибки ограничения, но чувствителен к выбросам: большие выбросы могут вызвать существенную ошибку округления.
 
-![Формула (6-6)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-06.png)
+![Формула (6-6)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-06.webp)
 
 ```text
 q_min = min V
 ```
 
-![Формула (6-7)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-07.png)
+![Формула (6-7)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-07.webp)
 
 ```text
 q_max = max V
@@ -6960,7 +6960,7 @@ q_max = max V
 
 KL-Divergence вычисляет распределения чисел с плавающей и фиксированной точкой, изменяет их различными порогами и выбирает границы диапазона, минимизируя KL-дивергенцию для максимального сходства распределений. Минимизация различия распределений позволяет лучше учитывать неравномерные данные и ослабляет влияние немногочисленных выбросов.
 
-![Формула (6-8)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-08.png)
+![Формула (6-8)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-08.webp)
 
 ```text
 arg min_(q_min,q_max) H(Ψ(V), Ψ(V_int))
@@ -6974,7 +6974,7 @@ arg min_(q_min,q_max) H(Ψ(V), Ψ(V_int))
 
 MMSE (Minimum Mean Square Error) определяет границы диапазона, минимизируя среднеквадратичную ошибку между исходными числами с плавающей точкой и результатом их квантования с последующим деквантованием. Он частично уменьшает потерю точности от больших выбросов. Приближённое решение ищется переборным итерационным методом, поэтому алгоритм медленнее и требует больше памяти. Однако точность обычно выше, чем у Normal.
 
-![Формула (6-9)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-09.png)
+![Формула (6-9)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-09.webp)
 
 ```text
 arg min_(q_min,q_max) ||V - V_hat(q_min, q_max)||_F^2
@@ -7124,7 +7124,7 @@ b0.jpg b1.jpg
 
 <!-- source: EN PDF p123; unit 1310 -->
 
-![Рисунок 6-3 Шаг 1 смешанного квантования](/docs/rockchip-rknn-sdk-user-guide/assets/en-p123-figure-01.png)
+![Рисунок 6-3 Шаг 1 смешанного квантования](/docs/rockchip-rknn-sdk-user-guide/assets/en-p123-figure-01.webp)
 
 <!-- source: EN PDF p123; unit 1311 -->
 
@@ -7176,7 +7176,7 @@ quantize_parameters:
 
 <!-- source: EN PDF p124; unit 1318 -->
 
-![Рисунок 6-4 Шаг 3 смешанного квантования](/docs/rockchip-rknn-sdk-user-guide/assets/en-p124-figure-01.png)
+![Рисунок 6-4 Шаг 3 смешанного квантования](/docs/rockchip-rknn-sdk-user-guide/assets/en-p124-figure-01.webp)
 
 <!-- source: EN PDF p124; unit 1319 -->
 
@@ -7414,7 +7414,7 @@ Tensorflow: https://www.tensorflow.org/model\_optimization/api\_docs/python/tfmo
 
 <!-- source: EN PDF p129; unit 1365 -->
 
-![Рисунок 6-5 До и после QAT OP находятся квантуемые операторы](/docs/rockchip-rknn-sdk-user-guide/assets/en-p129-figure-01.png)
+![Рисунок 6-5 До и после QAT OP находятся квантуемые операторы](/docs/rockchip-rknn-sdk-user-guide/assets/en-p129-figure-01.webp)
 
 <!-- source: EN PDF p129; unit 1366 -->
 
@@ -7430,7 +7430,7 @@ Tensorflow: https://www.tensorflow.org/model\_optimization/api\_docs/python/tfmo
 
 <!-- source: EN PDF p130; unit 1369 -->
 
-![Рисунок 6-6 До и после QAT OP находятся неквантуемые операторы](/docs/rockchip-rknn-sdk-user-guide/assets/en-p130-figure-01.png)
+![Рисунок 6-6 До и после QAT OP находятся неквантуемые операторы](/docs/rockchip-rknn-sdk-user-guide/assets/en-p130-figure-01.webp)
 
 <!-- source: EN PDF p130; unit 1370 -->
 
@@ -7478,7 +7478,7 @@ Tensorflow: https://www.tensorflow.org/model\_optimization/api\_docs/python/tfmo
 
 <!-- source: EN PDF p131; unit 1381 -->
 
-![Рисунок 7-1 Этапы анализа точности](/docs/rockchip-rknn-sdk-user-guide/assets/en-p131-figure-01.png)
+![Рисунок 7-1 Этапы анализа точности](/docs/rockchip-rknn-sdk-user-guide/assets/en-p131-figure-01.webp)
 
 <!-- source: EN PDF p131; unit 1382 -->
 
@@ -7925,7 +7925,7 @@ rknn.eval_perf()
 
 <!-- source: EN PDF p138; unit 1489 -->
 
-![Рисунок 8-1 Отчёт анализа производительности](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-01.png)
+![Рисунок 8-1 Отчёт анализа производительности](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-01.webp)
 
 | OpType | CallNumber | CPUTime(us) | GPUTime(us) | NPUTime(us) | TotalTime(us) | TimeRatio(%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7944,7 +7944,7 @@ rknn.eval_perf()
 
 <!-- source: EN PDF p138; unit 1491 -->
 
-![Рисунок 8-2 Отчёт анализа производительности](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-02.png)
+![Рисунок 8-2 Отчёт анализа производительности](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-02.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | DDRCycles | NPUCycles | MaxCycles | Time(us) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7979,7 +7979,7 @@ rknn.eval_perf()
 
 <!-- source: EN PDF p139; unit 1496 -->
 
-![Рисунок 8-3 Анализ длительных операторов](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-01.png)
+![Рисунок 8-3 Анализ длительных операторов](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-01.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | DDRCycles | NPUCycles | MaxCycles | Time(us) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8014,7 +8014,7 @@ rknn.eval_perf()
 
 <!-- source: EN PDF p139; unit 1501 -->
 
-![Рисунок 8-4 Анализ производительности операторов CPU](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-02.png)
+![Рисунок 8-4 Анализ производительности операторов CPU](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-02.webp)
 
 | OpType | CallNumber | CPUTime(us) | GPUTime(us) | NPUTime(us) | TotalTime(us) | TimeRatio(%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8069,7 +8069,7 @@ rknn.eval_perf()
 
 <!-- source: EN PDF p140; unit 1510 -->
 
-![Рисунок 8-5 Анализ производительности операторов NPU](/docs/rockchip-rknn-sdk-user-guide/assets/en-p140-figure-01.png)
+![Рисунок 8-5 Анализ производительности операторов NPU](/docs/rockchip-rknn-sdk-user-guide/assets/en-p140-figure-01.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | DDR Cycles | NPU Cycles | Total Cycles | Time(us) | MacUsage(% [clipped] | Task Number | Regcmd Size | RW [clipped] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8149,7 +8149,7 @@ RKNN-Toolkit2 уже частично оптимизирует граф при �
 
 <!-- source: EN PDF p141; unit 1523 -->
 
-![Рисунок 8-6 Перестановка с помощью свёртки](/docs/rockchip-rknn-sdk-user-guide/assets/en-p141-figure-01.png)
+![Рисунок 8-6 Перестановка с помощью свёртки](/docs/rockchip-rknn-sdk-user-guide/assets/en-p141-figure-01.webp)
 
 <!-- source: EN PDF p141; unit 1524 -->
 
@@ -8173,7 +8173,7 @@ NPU поддерживает слияние некоторых оператор�
 
 <!-- source: EN PDF p142; unit 1529 -->
 
-![Рисунок 8-7 Оптимизация и слияние графа операторов](/docs/rockchip-rknn-sdk-user-guide/assets/en-p142-figure-01.png)
+![Рисунок 8-7 Оптимизация и слияние графа операторов](/docs/rockchip-rknn-sdk-user-guide/assets/en-p142-figure-01.webp)
 
 <!-- source: EN PDF p142; unit 1530 -->
 
@@ -8212,7 +8212,7 @@ NPU поддерживает слияние некоторых оператор�
 
 <!-- source: EN PDF p143; unit 1537 -->
 
-![Рисунок 8-8 Эквивалентное преобразование графа](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-01.png)
+![Рисунок 8-8 Эквивалентное преобразование графа](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-01.webp)
 
 <!-- source: EN PDF p143; unit 1538 -->
 
@@ -8232,7 +8232,7 @@ NPU поддерживает слияние некоторых оператор�
 
 <!-- source: EN PDF p143; unit 1542 -->
 
-![Рисунок 8-9 Объединение подобных операторов](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-02.png)
+![Рисунок 8-9 Объединение подобных операторов](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-02.webp)
 
 <!-- source: EN PDF p143; unit 1543 -->
 
@@ -8248,7 +8248,7 @@ NPU поддерживает слияние некоторых оператор�
 
 <!-- source: EN PDF p144; unit 1546 -->
 
-![Рисунок 8-10 Объединение повторяющихся операторов](/docs/rockchip-rknn-sdk-user-guide/assets/en-p144-figure-01.png)
+![Рисунок 8-10 Объединение повторяющихся операторов](/docs/rockchip-rknn-sdk-user-guide/assets/en-p144-figure-01.webp)
 
 <!-- source: EN PDF p144; unit 1547 -->
 
@@ -8344,7 +8344,7 @@ NPU поддерживает слияние некоторых оператор�
 
 <!-- source: EN PDF p146; unit 1564 -->
 
-![Рисунок 8-11 Сравнение свёрток одинакового размера](/docs/rockchip-rknn-sdk-user-guide/assets/en-p146-figure-01.png)
+![Рисунок 8-11 Сравнение свёрток одинакового размера](/docs/rockchip-rknn-sdk-user-guide/assets/en-p146-figure-01.webp)
 
 <!-- source: EN PDF p146; unit 1565 -->
 
@@ -8433,7 +8433,7 @@ RKNN сопоставляет определённые связи графа п�
 
 <!-- source: EN PDF p147; unit 1585 -->
 
-![Рисунок 8-12 Слияние подграфа Glu](/docs/rockchip-rknn-sdk-user-guide/assets/en-p147-figure-01.png)
+![Рисунок 8-12 Слияние подграфа Glu](/docs/rockchip-rknn-sdk-user-guide/assets/en-p147-figure-01.webp)
 
 <!-- source: EN PDF p147; unit 1586 -->
 
@@ -8441,7 +8441,7 @@ RKNN сопоставляет определённые связи графа п�
 
 <!-- source: EN PDF p148; unit 1587 -->
 
-![Рисунок 8-13 Слияние подграфа LayerNorm](/docs/rockchip-rknn-sdk-user-guide/assets/en-p148-figure-01.png)
+![Рисунок 8-13 Слияние подграфа LayerNorm](/docs/rockchip-rknn-sdk-user-guide/assets/en-p148-figure-01.webp)
 
 <!-- source: EN PDF p148; unit 1588 -->
 
@@ -8684,7 +8684,7 @@ RKNN API позволяет управлять NPU-памятью извне. Ф
 
 <!-- source: EN PDF p152; unit 1621 -->
 
-![Рисунок 9-1. Два Internal Tensor разных моделей используют общее адресное пространство](/docs/rockchip-rknn-sdk-user-guide/assets/en-p152-figure-01.png)
+![Рисунок 9-1. Два Internal Tensor разных моделей используют общее адресное пространство](/docs/rockchip-rknn-sdk-user-guide/assets/en-p152-figure-01.webp)
 
 <!-- source: EN PDF p152; unit 1622 -->
 
@@ -8744,7 +8744,7 @@ context\_in — уже инициализированный контекст; co
 
 <!-- source: EN PDF p153; unit 1631 -->
 
-![Рисунок 9-2. Повторное использование контекстов для двух одинаковых моделей](/docs/rockchip-rknn-sdk-user-guide/assets/en-p153-figure-01.png)
+![Рисунок 9-2. Повторное использование контекстов для двух одинаковых моделей](/docs/rockchip-rknn-sdk-user-guide/assets/en-p153-figure-01.webp)
 
 <!-- source: EN PDF p153; unit 1632 -->
 
@@ -8764,7 +8764,7 @@ context\_in — уже инициализированный контекст; co
 
 <!-- source: EN PDF p154; unit 1636 -->
 
-![Рисунок 9-3. Общие веса двух моделей с разными разрешениями](/docs/rockchip-rknn-sdk-user-guide/assets/en-p154-figure-01.png)
+![Рисунок 9-3. Общие веса двух моделей с разными разрешениями](/docs/rockchip-rknn-sdk-user-guide/assets/en-p154-figure-01.webp)
 
 <!-- source: EN PDF p154; unit 1637 -->
 
@@ -8989,7 +8989,7 @@ linux\_x86\_64: тип системы и архитектура CPU.
 
 <!-- source: EN PDF p157; unit 1686 -->
 
-![Рисунок 10-1 Журнал сбоя установки зависимой библиотеки bfloat16](/docs/rockchip-rknn-sdk-user-guide/assets/en-p157-figure-01.png)
+![Рисунок 10-1 Журнал сбоя установки зависимой библиотеки bfloat16](/docs/rockchip-rknn-sdk-user-guide/assets/en-p157-figure-01.webp)
 
 Оригинальный скриншот обрезан; перенесён только видимый текст. Невидимые части не восстановлены предположениями.
 

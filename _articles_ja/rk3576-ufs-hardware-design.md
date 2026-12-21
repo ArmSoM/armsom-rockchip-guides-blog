@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p42.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p42.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -57,11 +57,11 @@ RSTNおよびREFCLKは1.2Vを使用します;UFSが使用されるときVCCIO7�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576 UFSハードウェア:デバイス互換性、シーケンシングと差動ルーティング・2-22](/assets/rk3576-hardware-series-2/rk3576-en-p42.png)](/assets/rk3576-hardware-series-2/rk3576-en-p42.png)
+[![RK3576 UFSハードウェア:デバイス互換性、シーケンシングと差動ルーティング・2-22](/assets/rk3576-hardware-series-2/rk3576-en-p42.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p42.webp)
 
 オリジナル・PDF 42・2-22
 
-[![RK3576 UFSハードウェア:デバイス互換性、シーケンシングと差動ルーティング・2-23](/assets/rk3576-hardware-series-2/rk3576-en-p43.png)](/assets/rk3576-hardware-series-2/rk3576-en-p43.png)
+[![RK3576 UFSハードウェア:デバイス互換性、シーケンシングと差動ルーティング・2-23](/assets/rk3576-hardware-series-2/rk3576-en-p43.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p43.webp)
 
 オリジナル・PDF 43・2-23
 

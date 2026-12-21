@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Lorsque vous choisissez l'extension sans fil ROCK 5A, vous devez également vérifier les points de fixation du bus, du pilote de module, de l'antenne et du châssis réellement disposés dans l'emplacement. La même approche d'approvisionnement s'applique lors de la sélection des extensions pour ArmSoM, mais les capacités des emplacements doivent être vérifiées de manière indépendante.
@@ -41,7 +41,7 @@ rfkill list
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Interface clé PCIe E du Radxa ROCK 5A](https://docs.radxa.com/en/rock5/rock5a/getting-started/interface-usage/pcie-e-key)

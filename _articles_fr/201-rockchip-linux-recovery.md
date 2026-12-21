@@ -90,13 +90,13 @@ Modifier tools/linux/Linux_Pack_Firmware/rockdev/package-file en fonction de la 
 
 Une fois que l'image de partition spécifiée par le fichier de paquets sera réussie, elle sera emballée pour générer le firmware update.img et placée dans le répertoire rockdev/, enfin mis à jour en utilisant ce update.img. Si l'erreur --Error!imageHead.uiTag !=0x57464B52-- se produit lors de la mise à jour, cela signifie qu'il y a des erreurs avec le paquet firmware. Veuillez suivre les étapes ci-dessus pour régénérer update.img et réessayer.
 
-![Registre des erreurs de mise à jour-emballage](/docs/rockchip-linux-recovery/assets/en-p006-figure-01.png)
+![Registre des erreurs de mise à jour-emballage](/docs/rockchip-linux-recovery/assets/en-p006-figure-01.webp)
 
 #### 1.3.2 Amélioration {#132-upgrading}
 
 Placez le firmware de mise à niveau update.img dans le répertoire racine de la carte SD ou du disque U ou dans le répertoire /userdata du périphérique. Exécuter le programme: update ota /xxx/update.img dans le système normal, l'appareil entrera en mode de récupération et commencera à mettre à jour Les chemins utilisables sont comme ci-dessous: U chemin de montage de disque: /udisk chemin de montage de carte SD: /mnt/sdcard/ ou /sdcard chemin de montage Flash: /userdata/` Après avoir mis à niveau avec succès, l'appareil redémarrera vers le système normal. Le diagramme de flux de mise à niveau est le suivant:
 
-![Flux de mise à niveau en OTA](/docs/rockchip-linux-recovery/assets/en-p007-figure-01.png)
+![Flux de mise à niveau en OTA](/docs/rockchip-linux-recovery/assets/en-p007-figure-01.webp)
 
 ### 1.4 Restaurer le mode usine {#14-restore-the-factory-mode}
 
@@ -118,7 +118,7 @@ touch .rkdebug
 
 Il va imprimer le journal de mise à jour du mode récupération via le port série:
 
-![Permettre la tenue de registres de récupération](/docs/rockchip-linux-recovery/assets/en-p009-figure-01.png)
+![Permettre la tenue de registres de récupération](/docs/rockchip-linux-recovery/assets/en-p009-figure-01.webp)
 
 L'autre façon est de vérifier par l'intermédiaire des données utilisateur/recovery/Log fichier. Après avoir mis à niveau avec succès, vérifiez les fichiers journaux dans le répertoire des données utilisateur/récupération sur l'appareil.
 
@@ -145,7 +145,7 @@ vim recovery.mk
 
 Ouvrir le fichier Makefile de buildroot/package/rockchip/recovery comme indiqué ci-dessous:
 
-![Configuration de construction sans tête](/docs/rockchip-linux-recovery/assets/en-p010-figure-01.png)
+![Configuration de construction sans tête](/docs/rockchip-linux-recovery/assets/en-p010-figure-01.webp)
 
 Comme indiqué dans la figure ci-dessus, si BR2_PACKAGE_RECOVERY_NO_UI est configuré, la macro RecoveryNoUi est définie comme true. Sinon, les bibliothèques connexes sont liées et affichées.
 
@@ -199,7 +199,7 @@ Essayez de placer 61-partition-init.rules dans Debian ou Ubuntu /etc/udev/rules.
 
 Ce chapitre décrit principalement comment faire le disque de démarrage de carte SD et les problèmes relatifs de mise à niveau afin de répondre à l'exigence de mise à niveau de puce nue utilisant la carte SD pour démarrer. Utilisez l'outil de création de mise à niveau du disque de démarrage de carte SD dans le répertoire de projet outils\windows\SDDiskTool pour créer un disque de démarrage de carte SD
 
-![Création de la carte de mise à niveau SD](/docs/rockchip-linux-recovery/assets/en-p012-figure-01.png)
+![Création de la carte de mise à niveau SD](/docs/rockchip-linux-recovery/assets/en-p012-figure-01.webp)
 
 Sélectionnez le fichier update.img emballé dans le firmware. Après tout le travail de préparation est fait, cliquez sur commencer à créer, et il sera invité si la création est réussie. Maintenant, il y a deux fichiers dans le répertoire racine de la carte SD, où l'image qui choisit de mettre à jour update.img sera rebaptisée sdupdate.img. Après tout le travail de préparation est fait, insérer la carte SD sur l'appareil et puis allumer à nouveau. Si les informations ci-dessous se trouvent dans Log, cela signifie que l'appareil est démarré avec succès par carte SD.
 
@@ -264,11 +264,11 @@ Misc est en fait les quatre premières lettres de divers, ce qui signifie sèche
 
 2. Récupération: lorsque le périphérique entre en mode récupération, il peut lire le contenu de la partie récupération de la partition misc, puis exécuter différentes actions telles que la mise à jour ou l'effacement des données utilisateur, etc. La structure et le contenu de la partition de misc : La structure de la partition de misc est montrée comme suit :
 
-![Mise en page de la mise en page de la MSG de BootLoader](/docs/rockchip-linux-recovery/assets/en-p014-figure-01.png)
+![Mise en page de la mise en page de la MSG de BootLoader](/docs/rockchip-linux-recovery/assets/en-p014-figure-01.webp)
 
 Il faudra utiliser la partition misc RK3308 comme exemple ci-dessous, utiliser l'outil tel que winhex ou ultraEdit etc. pour ouvrir le fichier misc.img au format binaire, et enregistrer le contenu de la structure BootLoader Msg à partir de 16K (16384 Byte) octet offset de la position de départ du fichier.
 
-![exemple de décalage binaire misc](/docs/rockchip-linux-recovery/assets/en-p014-figure-02.png)
+![exemple de décalage binaire misc](/docs/rockchip-linux-recovery/assets/en-p014-figure-02.webp)
 
 Pour les commandes supportées dans la récupération, veuillez consulter le contenu des OPTIONS de structure dans external/recovery/recovery.c.
 
@@ -292,7 +292,7 @@ cd device/rockchip/rkxxxx
 vim BoardConfig.mk
 ```
 
-![Sélection de misc dans BoardConfig.mk](/docs/rockchip-linux-recovery/assets/en-p015-figure-01.png)
+![Sélection de misc dans BoardConfig.mk](/docs/rockchip-linux-recovery/assets/en-p015-figure-01.webp)
 
 Comme le montre la figure ci-dessus, wipe_all-misc.img est utilisé comme firmware de la partition misc par défaut. Après avoir clignoté ce micrologiciel misc, la partition utilisateur (/userdata ou /data) et la partition personnalisée (/ oem) seront formatées. Si vous voulez démarrer dans le système normal sans entrer en mode récupération, vous pouvez modifier le fichier spécifique de l'image mise dans BoardConfig.mk comme blank-misc.img. Reconstruction ensuite pour générer un nouveau firmware.
 
@@ -418,7 +418,7 @@ choice the update bin of recovery. (rkupdate)  --->
 
 Il ne va pas construire de code lié à l'affichage dans le fichier externe/recovery/Makefile .
 
-![Objets contrôlés par RecoveryNoUi](/docs/rockchip-linux-recovery/assets/en-p018-figure-01.png)
+![Objets contrôlés par RecoveryNoUi](/docs/rockchip-linux-recovery/assets/en-p018-figure-01.webp)
 
 4. Reconstruire le paquet de récupération
 
@@ -442,7 +442,7 @@ make recovery-dirclean && make recovery
 
 Si vous voulez modifier les différentes commandes de récupération emballées dans le firmware misc, ou utiliser un firmware de partition misc vide. Veuillez vous référer à la modification suivante : Modifier le mkfirmware.sh dans le répertoire racine du projet :
 
-![Sélection de misc dans mkfirmware.sh](/docs/rockchip-linux-recovery/assets/en-p019-figure-01.png)
+![Sélection de misc dans mkfirmware.sh](/docs/rockchip-linux-recovery/assets/en-p019-figure-01.webp)
 
 #### 4.3.3 Définir la partition des données utilisateur comme système de fichiers vfat {#433-set-userdata-partition-as-vfat-file-system}
 
@@ -531,7 +531,7 @@ export RK_USERDATA_FS_TYPE=vfat
 
 Le wipe_all-misc.img est configuré dans le BoardConfig.mk , mais parfois les utilisateurs ne veulent pas formater des partitions utilisateur ou personnalisée (userdata ou oem).Dans ce cas, le code de récupération external/recovery/reocvery.c doit être modifié: le code dans la fonction principale comme indiqué ci-dessous, supprimer le code dans la case rouge ci-dessous, reconstruire le firmware de la partition de récupération et flasher le firmware.
 
-![Branche wipe_all](/docs/rockchip-linux-recovery/assets/en-p021-figure-01.png)
+![Branche wipe_all](/docs/rockchip-linux-recovery/assets/en-p021-figure-01.webp)
 
 #### 4.3.5 Mise à jour de la carte SD {#435-sd-card-upgrade}
 
@@ -553,7 +553,7 @@ Le fichier 1808_ ddr_ 933MHz_ Le fichier v1.04.bin est compatible avec le nom du
 
 4. Modifier la configuration du noyau DTS. Modifier le port série de débogage, en plus de la modification ddr.bin, le noyau doit être modifié.
 
-![Configuration UART du débogueur FIQ](/docs/rockchip-linux-recovery/assets/en-p022-figure-01.png)
+![Configuration UART du débogueur FIQ](/docs/rockchip-linux-recovery/assets/en-p022-figure-01.webp)
 
 5. Modifier le paramètre de démarrage cmdline: kernel/arch/arm64/boot/dts/rockchip/rk1808-evb-v10.dts
 
@@ -567,7 +567,7 @@ snd_aloop.index=7";
 
 L'adresse 0xff550000 ici doit être modifiée en fonction du port série réel. Différentes adresses série peuvent être trouvées dans le fichier arch/arm64/boot/dts/rockchip/rk1808.dtsi , similaire à d'autres plateformes, en cherchant le fichier arborescence de périphériques de la plateforme correspondante. Par exemple : RK1808 plate-forme uart2:Serial@ff550000, uart1:Serial@ff540000.
 
-![Adresses des registres UART RK1808](/docs/rockchip-linux-recovery/assets/en-p022-figure-02.png)
+![Adresses des registres UART RK1808](/docs/rockchip-linux-recovery/assets/en-p022-figure-02.webp)
 
 6. Compiler le firmware Uboot compilation: ./build.sh uboot ou entrer dans le répertoire u-boot, exécuter ./make.sh rk1808 Les fichiers générés après la compilation sont dans le répertoire u-boot:
 

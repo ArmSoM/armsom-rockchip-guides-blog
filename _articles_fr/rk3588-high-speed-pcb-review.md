@@ -66,7 +66,7 @@ Un carte porteuse n'est qu'une partie du canal d'un module ArmSoM. De même, les
 
 ## Illustration source {#source-illustration}
 
-[![Graphique des sources — rk3588](/assets/hardware-design-series/rk3588-en.png)](/assets/hardware-design-series/rk3588-en.png)
+[![Graphique des sources — rk3588](/assets/hardware-design-series/rk3588-en.webp)](/assets/hardware-design-series/rk3588-en.webp)
 
 Illustration conservée dans la langue du document anglais d’origine. Elle représente une conception de référence, pas le schéma d’une carte ArmSoM.
 
@@ -120,15 +120,15 @@ Si L2 est enlevé sous un condensateur, L3 doit fournir du sol; si L2/L3 est enl
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3588 PCB à haute vitesse: tampons et vias au-dessus de 8GT/s · 3-36](/assets/rk3588-hardware-series/rk3588-en-p204.png)](/assets/rk3588-hardware-series/rk3588-en-p204.png)
+[![RK3588 PCB à haute vitesse: tampons et vias au-dessus de 8GT/s · 3-36](/assets/rk3588-hardware-series/rk3588-en-p204.webp)](/assets/rk3588-hardware-series/rk3588-en-p204.webp)
 
 Original anglais · PDF 204 · 3-36
 
-[![RK3588 PCB à haute vitesse: tampons et vias au-dessus de 8GT/s · 3-40](/assets/rk3588-hardware-series/rk3588-en-p206.png)](/assets/rk3588-hardware-series/rk3588-en-p206.png)
+[![RK3588 PCB à haute vitesse: tampons et vias au-dessus de 8GT/s · 3-40](/assets/rk3588-hardware-series/rk3588-en-p206.webp)](/assets/rk3588-hardware-series/rk3588-en-p206.webp)
 
 Original anglais · PDF 206 · 3-40
 
-[![RK3588 PCB à haute vitesse: plaquettes et vias au-dessus de 8GT/s · 3-41](/assets/rk3588-hardware-series/rk3588-en-p207.png)](/assets/rk3588-hardware-series/rk3588-en-p207.png)
+[![RK3588 PCB à haute vitesse: plaquettes et vias au-dessus de 8GT/s · 3-41](/assets/rk3588-hardware-series/rk3588-en-p207.webp)](/assets/rk3588-hardware-series/rk3588-en-p207.webp)
 
 Original anglais · PDF 207 · 3-41
 

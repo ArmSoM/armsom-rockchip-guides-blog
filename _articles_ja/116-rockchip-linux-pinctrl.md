@@ -58,7 +58,7 @@ gpio1b7_sel
 
 RK3588 I2C5 IOMUXは以下に示します。
 
-![RK3588 I2C5ルーティング、英語ソース図](/docs/rockchip-linux-pinctrl/assets/en-p006-figure-01.png)
+![RK3588 I2C5ルーティング、英語ソース図](/docs/rockchip-linux-pinctrl/assets/en-p006-figure-01.webp)
 
 ※RK3588 I2C5ルーティング、英語ソース図*
 

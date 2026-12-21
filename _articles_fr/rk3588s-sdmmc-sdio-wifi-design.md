@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/067f59a3622b0f70ffab.png
+image: /assets/localized/figures/en/067f59a3622b0f70ffab.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ Vérifiez le module IO, la direction UART/PCM et l'amplitude 32.768kHz; π corre
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S SDMMC et SDIO Wi-Fi : commutation de tension et protection · 2-66](/assets/localized/figures/en/067f59a3622b0f70ffab.png)](/assets/localized/figures/en/067f59a3622b0f70ffab.png)
+[![RK3588S SDMMC et SDIO Wi-Fi : commutation de tension et protection · 2-66](/assets/localized/figures/en/067f59a3622b0f70ffab.webp)](/assets/localized/figures/en/067f59a3622b0f70ffab.webp)
 
 Original chinois · PDF 78 · 2-66
 

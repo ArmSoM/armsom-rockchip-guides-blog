@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 To see a change in sound quality, first check the mode selected before and after enabling the microphone, and then investigate the encoding and audio services on the Orange Pi or ArmSoM side. Simply increasing the sampling rate does not necessarily change the wireless link.
@@ -40,7 +40,7 @@ bluetoothctl show
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Orange Pi 5B official board level configuration](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

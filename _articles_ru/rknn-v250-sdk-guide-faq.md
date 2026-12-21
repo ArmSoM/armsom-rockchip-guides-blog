@@ -166,7 +166,7 @@ linux_x86_64: тип системы и архитектура CPU.
 
 При установке библиотеки bfloat16 возникает следующая ошибка:
 
-![Рисунок 5-19. Журнал ошибки установки bfloat16 ](/assets/images/rknn-v250/sdk-guide/en/p185-figure-01.png)
+![Рисунок 5-19. Журнал ошибки установки bfloat16 ](/assets/images/rknn-v250/sdk-guide/en/p185-figure-01.webp)
 
 Рисунок 5-19. Журнал ошибки установки bfloat16
 

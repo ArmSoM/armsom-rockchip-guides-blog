@@ -65,7 +65,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## ソースの図 {#source-illustration}
 
-[![ソースイラスト — s2](/assets/localized/figures/en/8730ca95ff6a48827127.png)](/assets/localized/figures/en/8730ca95ff6a48827127.png)
+[![ソースイラスト — s2](/assets/localized/figures/en/8730ca95ff6a48827127.webp)](/assets/localized/figures/en/8730ca95ff6a48827127.webp)
 
 中国語オリジナル、英語の数字が付属の素材にマッチしない 参照設計、ArmSoM板の回路図ではない。
 
@@ -117,11 +117,11 @@ RK3588Sに2つのD/Cのコンボの受信機および1人の熱心なDPHYの受�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S 対 RK3588S2: カメラの PHYs と互換性 · 1-2](/assets/localized/figures/en/20e86657453d343a49fe.png)](/assets/localized/figures/en/20e86657453d343a49fe.png)
+[![RK3588S 対 RK3588S2: カメラの PHYs と互換性 · 1-2](/assets/localized/figures/en/20e86657453d343a49fe.webp)](/assets/localized/figures/en/20e86657453d343a49fe.webp)
 
 中国語オリジナル・PDF 18・1-2
 
-[![RK3588S 対 RK3588S2: カメラの PHYs と互換性 · 1-3](/assets/localized/figures/en/3bb2b80602aff74e6c23.png)](/assets/localized/figures/en/3bb2b80602aff74e6c23.png)
+[![RK3588S 対 RK3588S2: カメラの PHYs と互換性 · 1-3](/assets/localized/figures/en/3bb2b80602aff74e6c23.webp)](/assets/localized/figures/en/3bb2b80602aff74e6c23.webp)
 
 中国語オリジナル・PDF 19・1-3
 

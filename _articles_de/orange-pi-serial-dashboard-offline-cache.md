@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 Die schwierige Sache besteht darin, die historische Kurve wiederherzustellen, nachdem das Netzwerk getrennt wurde. Bestimmen Sie zunächst die eindeutige Kennung jedes Stichprobendatensatzes und entwerfen Sie dann die lokale Warteschlange und die serverseitige Bestätigung, um doppelte Punkte oder fehlende Segmente zu vermeiden.
@@ -33,7 +33,7 @@ Die Kapazität wird basierend auf der tatsächlichen Festplattengröße, der Abt
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-forge1) · [Forge1 · Produktseite](https://www.armsom.org/product-page/forge1)
 - [Offizielles Orange Pi-System-Build-Warehouse](https://github.com/orangepi-xunlong/orangepi-build)

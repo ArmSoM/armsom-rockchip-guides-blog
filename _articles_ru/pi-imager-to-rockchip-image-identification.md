@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 При переходе с Raspberry Pi на Sige5 первое, что нужно подтвердить — для какой платы предназначен файл, какой загрузочный носитель подготовлен и какой метод записи указан в примечаниях к выпуску. Эта проверка позволяет избежать ошибки при запуске за поврежденную SD-карту.
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Руководство по установке системы Raspberry Pi](https://www.raspberrypi.com/documentation/computers/getting-started.html)

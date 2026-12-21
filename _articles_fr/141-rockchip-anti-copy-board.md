@@ -38,7 +38,7 @@ Les puces Rockchip fournissent une technologie anti-copie pour protéger le micr
 
 Rockchip programme un CPUID unique dans chaque puce OTP pendant la fabrication. Lire CPUID et le chiffrer avec une clé symétrique pour obtenir ENC-CPUID, qui peut être stocké dans le stockage du fournisseur. Après le démarrage, lire ENC-CPUID du stockage du fournisseur, le décrypter à DEC-CPUID et le comparer avec CPUID. Un défaut de correspondance indique un périphérique non autorisé, qui est redémarré pour empêcher la copie.
 
-![Figure 1: schéma technique/capture d'écran, page 4 de la source anglaise](/docs/rockchip-anti-copy-board/assets/en-p004-figure-01.png)
+![Figure 1: schéma technique/capture d'écran, page 4 de la source anglaise](/docs/rockchip-anti-copy-board/assets/en-p004-figure-01.webp)
 
 *Figure 1: diagramme technique/capture d'écran, page 4 de la source en anglais*
 
@@ -64,7 +64,7 @@ La source indique que les plateformes avec OTP sur puce supportent cette solutio
 
 Diagramme complet de la solution de bas niveau:
 
-![Figure 2: Schéma technique/capture d'écran, page 6 de la source anglaise](/docs/rockchip-anti-copy-board/assets/en-p006-figure-01.png)
+![Figure 2: Schéma technique/capture d'écran, page 6 de la source anglaise](/docs/rockchip-anti-copy-board/assets/en-p006-figure-01.webp)
 
 *Figure 2: schéma technique/capture d'écran, page 6 de la source en anglais
 
@@ -72,7 +72,7 @@ Diagramme complet de la solution de bas niveau:
 
 1. Programme ENC-CPUID en utilisant BoardProofTool. Reprise de la prise en charge pendant le démarrage pour entrer en mode Chargeur. Créez low.bin, modifiez-le en hexadécimal et insérez une clé de 32 octets. Ouvrez le tableauProofTool.exe, cliquez sur le sélecteur de clé (密钥), choisissez low.bin et cliquez sur Execute (执行).
 
-![Figure 3: Schéma technique/capture d'écran, source anglaise page 7](/docs/rockchip-anti-copy-board/assets/en-p007-figure-01.png)
+![Figure 3: Schéma technique/capture d'écran, source anglaise page 7](/docs/rockchip-anti-copy-board/assets/en-p007-figure-01.webp)
 
 *Figure 3: schéma technique/capture d'écran, page 7 de la source en anglais*
 
@@ -123,7 +123,7 @@ verify success!
 
 OTP réserve de l'espace pour les données anti-copies client. Générer des données privées et MAC et choisir une fonction func telle que MAC = func(DATA). Programmer les données dans le BTP et intégrer le code MAC dans le code d'application fiable (TA). Après le démarrage, invoquez l'AT pour lire les données de OTP et vérifiez si DATA et MAC obéissent à la relation sélectionnée. Un défaut de concordance indique un appareil non autorisé et déclenche un redémarrage.
 
-![Figure 4: schéma technique/capture d'écran, source anglaise page 8](/docs/rockchip-anti-copy-board/assets/en-p008-figure-01.png)
+![Figure 4: schéma technique/capture d'écran, source anglaise page 8](/docs/rockchip-anti-copy-board/assets/en-p008-figure-01.webp)
 
 *Figure 4: schéma technique/capture d'écran, page 8 de la source en anglais*
 
@@ -149,7 +149,7 @@ RV1109, RV1126, RK3566, RK3568, RK3588, RK3528, RK3562, RV1106, RK3576, RV1103B,
 
 Diagramme complet de la solution de niveau intermédiaire:
 
-![Figure 5 : Schéma technique/capture d'écran, source anglaise page 10](/docs/rockchip-anti-copy-board/assets/en-p010-figure-01.png)
+![Figure 5 : Schéma technique/capture d'écran, source anglaise page 10](/docs/rockchip-anti-copy-board/assets/en-p010-figure-01.webp)
 
 *Figure 5 : schéma technique/capture d'écran, page 10 de la source anglaise
 
@@ -157,7 +157,7 @@ Diagramme complet de la solution de niveau intermédiaire:
 
 1. Programmez les données dans le BTP avec BoardProofTool. Maintenez la récupération pendant le démarrage pour entrer dans Chargeur. Créer mid.bin dans un éditeur de hexagones contenant 16 octets de données anti-copies privées. Sélectionnez le fichier de données (数据) dans BoardProofTool.exe et exécutez (执行). OTP est programmable une fois : chaque appareil peut avoir ces données privées écrites une seule fois.
 
-![Figure 6 : Schéma technique/capture d'écran, source anglaise page 11](/docs/rockchip-anti-copy-board/assets/en-p011-figure-01.png)
+![Figure 6 : Schéma technique/capture d'écran, source anglaise page 11](/docs/rockchip-anti-copy-board/assets/en-p011-figure-01.webp)
 
 *Figure 6 : schéma technique/capture d'écran, page 11 de la source anglaise*
 
@@ -215,7 +215,7 @@ I/TA: Goodbye!
 
 OTP réserve de l'espace pour les clés privées du client; voir clé de chiffrement OEM dans Rockchip_Developer_Guide_OTP_CN.md. Cette solution repose sur une clé de chiffrement OEM programmée pendant la production en usine. Pour empêcher la divulgation, le système expose une interface de programmation mais pas d'interface de lecture. Certaines plateformes supportent également le verrouillage de lecture du matériel : après le verrouillage, le processeur ne peut pas lire la clé. Choisissez des données en texte simple et chiffrez-les avec la clé privée de chiffrement OEM en utilisant AES pour obtenir des données enc. Stockez les données enc à un emplacement flash spécifié ou intégrez-les dans le code; configurez les données en texte simple dans l'application. Après le démarrage, décryptez les données enc avec la clé de chiffrement OEM pour les décroître et comparez-les avec les données. Le tapage avec des données/enc-data ou la copie d'un firmware flash vers une puce non autorisée provoque un décalage; l'appareil est alors considéré comme non autorisé et redémarré.
 
-![Figure 7: schéma technique/capture d'écran, source anglaise page 13](/docs/rockchip-anti-copy-board/assets/en-p013-figure-01.png)
+![Figure 7: schéma technique/capture d'écran, source anglaise page 13](/docs/rockchip-anti-copy-board/assets/en-p013-figure-01.webp)
 
 * Figure 7 : schéma technique/capture d'écran, page 13 de la source en anglais*
 
@@ -235,13 +235,13 @@ RV1109, RV1126, RK3566, RK3568, RK3588, RK3528, RK3562, RV1106, RK3576, RV1103B,
 
 3. Dans l'application, chiffrez les données avec la clé de chiffrement OEM pour enc-data et stockez-les à un emplacement flash spécifié ou intégrez-les dans le code.
 
-![Figure 8: diagramme technique/capture d'écran, source anglaise page 14](/docs/rockchip-anti-copy-board/assets/en-p014-figure-01.png)
+![Figure 8: diagramme technique/capture d'écran, source anglaise page 14](/docs/rockchip-anti-copy-board/assets/en-p014-figure-01.webp)
 
 * Figure 8 : schéma technique/capture d'écran, page 14 de la source en anglais*
 
 4. Après le démarrage, l'application déchiffre flash enc-data avec la clé de chiffrement OEM pour décroître les données et les compare avec les données en texte simple dans son code. Continuez normalement ou redémarrez immédiatement selon le résultat.
 
-![Figure 9 : Schéma technique/capture d'écran, source anglaise page 14](/docs/rockchip-anti-copy-board/assets/en-p014-figure-02.png)
+![Figure 9 : Schéma technique/capture d'écran, source anglaise page 14](/docs/rockchip-anti-copy-board/assets/en-p014-figure-02.webp)
 
 * Figure 9 : schéma technique/capture d'écran, source anglaise page 14*
 
@@ -249,7 +249,7 @@ RV1109, RV1126, RK3566, RK3568, RK3588, RK3528, RK3562, RV1106, RK3576, RV1103B,
 
 Schéma de flux complet de la solution de niveau intermédiaire (formulation de la source dans le chapitre de haut niveau) :
 
-![Figure 10: Schéma technique/capture d'écran, source anglaise page 15](/docs/rockchip-anti-copy-board/assets/en-p015-figure-01.png)
+![Figure 10: Schéma technique/capture d'écran, source anglaise page 15](/docs/rockchip-anti-copy-board/assets/en-p015-figure-01.webp)
 
 * Figure 10 : schéma technique/capture d'écran, page 15 de la source anglaise
 
@@ -257,7 +257,7 @@ Schéma de flux complet de la solution de niveau intermédiaire (formulation de 
 
 1. Programme Clé de chiffrement OEM avec BoardProofTool. Maintenez la récupération pendant le démarrage pour entrer dans Chargeur. Créez high.bin dans un éditeur hexagonal avec une clé privée de chiffrement OEM de 16 octets (24 ou 32 octets sont également pris en charge). Dans BoardProofTool.exe, choisissez Key Index, sélectionnez high.bin via le contrôle de la clé (密钥) et exécutez (执行). OTP est programmable une fois : chaque appareil peut programmer une clé privée de chiffrement OEM une seule fois pour le même index de clé.
 
-![Figure 11: schéma technique/capture d'écran, source anglaise page 16](/docs/rockchip-anti-copy-board/assets/en-p016-figure-01.png)
+![Figure 11: schéma technique/capture d'écran, source anglaise page 16](/docs/rockchip-anti-copy-board/assets/en-p016-figure-01.webp)
 
 *Figure 11 : schéma technique/capture d'écran, page 16 de la source en anglais*
 

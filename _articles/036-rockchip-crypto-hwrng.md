@@ -389,7 +389,7 @@ The configuration is shown in the following figure (Red marks indicate the confi
 
 <!-- Source EN PDF p.12, block 73 -->
 
-![Source technical figure — PDF 12](/docs/rockchip-crypto-hwrng/assets/en-p12-figure1.png)
+![Source technical figure — PDF 12](/docs/rockchip-crypto-hwrng/assets/en-p12-figure1.webp)
 
 <!-- Source EN PDF p.12, block 74 -->
 
@@ -554,7 +554,7 @@ You can see the related configuration items of hardware crypto only after ensuri
 
 <!-- Source EN PDF p.15, block 103 -->
 
-![Source technical figure — PDF 15](/docs/rockchip-crypto-hwrng/assets/en-p15-figure1.png)
+![Source technical figure — PDF 15](/docs/rockchip-crypto-hwrng/assets/en-p15-figure1.webp)
 
 <!-- Source EN PDF p.15, block 104 -->
 
@@ -3353,7 +3353,7 @@ In view of the impact of block size on computing performance, the librkcrypto te
 
 <!-- Source EN PDF p.48, block 663 -->
 
-![Source technical figure — PDF 48](/docs/rockchip-crypto-hwrng/assets/en-p48-figure1.png)
+![Source technical figure — PDF 48](/docs/rockchip-crypto-hwrng/assets/en-p48-figure1.webp)
 
 | Block (Byte) | virt (kB/s) | dma_fd (kB/s) |
 |---|---|---|
@@ -3442,7 +3442,7 @@ DES/3DES/AES/SM4: A total of 128M data is tested, 4M plaintext and 4M aad data a
 
 <!-- Source EN PDF p.50, block 679 -->
 
-![Source technical figure — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure1.png)
+![Source technical figure — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure1.webp)
 
 | Algorithm | Mode | Source actual (MBps) | Theoretical (MBps) |
 |---|---|---|---|
@@ -3480,7 +3480,7 @@ Private key decrypt: plaintext = d^d % n
 
 <!-- Source EN PDF p.50, block 683 -->
 
-![Source technical figure — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure2.png)
+![Source technical figure — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure2.webp)
 
 | RSA | Operation | Source time (ms) |
 |---|---|---|

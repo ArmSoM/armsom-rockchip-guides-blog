@@ -14,8 +14,8 @@ tags:
 - MCU
 - RGB888
 - '8080'
-image: /assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.png
-social_image: /assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.png
+image: /assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.webp
+social_image: /assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.webp
 social_image_alt: 同一面板模型下，两种总线格式需要不同的时钟，虚线表示示例上限。
 ---
 
@@ -34,7 +34,7 @@ social_image_alt: 同一面板模型下，两种总线格式需要不同的时�
 24 × 345 × 505 × 9 × 3 = 112 897 800 Hz
 ```
 
-![同一面板模型下，两种总线格式需要不同的时钟，虚线表示示例上限。](/assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.png)
+![同一面板模型下，两种总线格式需要不同的时钟，虚线表示示例上限。](/assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.webp)
 
 *同一面板模型下，两种总线格式需要不同的时钟，虚线表示示例上限。*
 

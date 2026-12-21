@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Lors du passage de Raspberry Pi à Sige5, la première chose à confirmer est à quelle carte le fichier est destiné, quel support de démarrage est préparé et quelle méthode d'écriture est spécifiée dans les notes de version. Cette vérification peut éviter de confondre l'échec de démarrage avec une carte SD endommagée.
@@ -33,7 +33,7 @@ Après succès, écrivez la source de l'image, la valeur de vérification, le su
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Guide d'installation du système Raspberry Pi](https://www.raspberrypi.com/documentation/computers/getting-started.html)

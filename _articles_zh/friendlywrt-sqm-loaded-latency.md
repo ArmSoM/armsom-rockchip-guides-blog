@@ -14,7 +14,7 @@ tags:
 - 友善之臂
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 SQM 的目标之一是控制负载下的排队延时。评估 NanoPi 网关是否值得启用它，需要同时测空载和满载延时，以及整机 CPU 是否还能承担整形工作。
@@ -33,7 +33,7 @@ SQM 的目标之一是控制负载下的排队延时。评估 NanoPi 网关是�
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [OpenWrt 智能队列管理](https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm)

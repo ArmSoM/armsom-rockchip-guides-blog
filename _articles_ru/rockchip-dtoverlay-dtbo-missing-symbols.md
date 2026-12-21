@@ -14,8 +14,8 @@ tags:
 - dtoverlay
 - DTBO
 - Rockchip
-image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png
-social_image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png
+image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.webp
+social_image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.webp
 social_image_alt: Ссылку i2c3 должен разрешить базовый DTB или предыдущий оверлей.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: Ссылку i2c3 должен разрешить базовы
 
 Найдите `i2c3` в `/__symbols__`. Если там только `i2c2`, сверьте выводы, контроллер и ревизию со схемой. Для поиска по метке проверьте, что базовое дерево собрано с генерацией символов через `dtc -@`.
 
-![Ссылку i2c3 должен разрешить базовый DTB или предыдущий оверлей.](/assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png)
+![Ссылку i2c3 должен разрешить базовый DTB или предыдущий оверлей.](/assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.webp)
 
 *Ссылку i2c3 должен разрешить базовый DTB или предыдущий оверлей.*
 

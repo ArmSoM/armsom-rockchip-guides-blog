@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: []
 tags: ["H618", "hardware design", "Allwinner"]
-image: "/assets/localized/figures/en/a2ad81e0496f9ba4775b.png"
+image: "/assets/localized/figures/en/a2ad81e0496f9ba4775b.webp"
 ---
 
 # H618 最小系统设计：AXP313A、24MHz 时钟与启动选择
@@ -42,9 +42,9 @@ DCXO 仅支持 24MHz；给 Wi-Fi 扇出时晶体频差 ≤10ppm，否则 ≤20pp
 
 以下为中文原稿参考页截图，保留原图标注；本批未找到对应英文稿，四语共用中文原图。正文参数与步骤可复制，截图用于核对。页码均为 PDF 物理页码。
 
-[![H618 最小系统设计：AXP313A、24MHz 时钟与启动选择 · H618-design · PDF 6](/assets/localized/figures/en/a2ad81e0496f9ba4775b.png)](/assets/localized/figures/en/a2ad81e0496f9ba4775b.png)
+[![H618 最小系统设计：AXP313A、24MHz 时钟与启动选择 · H618-design · PDF 6](/assets/localized/figures/en/a2ad81e0496f9ba4775b.webp)](/assets/localized/figures/en/a2ad81e0496f9ba4775b.webp)
 
-[![H618 最小系统设计：AXP313A、24MHz 时钟与启动选择 · H618-design · PDF 9](/assets/localized/figures/en/700bf5e96801797b600a.png)](/assets/localized/figures/en/700bf5e96801797b600a.png)
+[![H618 最小系统设计：AXP313A、24MHz 时钟与启动选择 · H618-design · PDF 9](/assets/localized/figures/en/700bf5e96801797b600a.webp)](/assets/localized/figures/en/700bf5e96801797b600a.webp)
 
 ## ArmSoM 平台选择
 

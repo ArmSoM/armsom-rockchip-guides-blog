@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/b61be9491fa540a07f51.png"
+image: "/assets/localized/figures/en/b61be9491fa540a07f51.webp"
 ---
 
 
@@ -44,11 +44,11 @@ Hintergrundlichtversorgung, Enable, Reset, Touch-I2C und Interrupt nach Pegel un
 
 Für diese Reihe liegt kein entsprechendes englisches Designhandbuch vor. Alle vier Fassungen nutzen chinesische Originalausschnitte mit lokalisierten Beschriftungen. Bilder lassen sich in voller Auflösung öffnen; Text und Parametertabellen bleiben kopierbar. Seitenangaben beziehen sich auf physische PDF-Seiten.
 
-[![RK3588S-MIPI-Displays: D-PHY, C-PHY und Panels · 2-124](/assets/localized/figures/en/b61be9491fa540a07f51.png)](/assets/localized/figures/en/b61be9491fa540a07f51.png)
+[![RK3588S-MIPI-Displays: D-PHY, C-PHY und Panels · 2-124](/assets/localized/figures/en/b61be9491fa540a07f51.webp)](/assets/localized/figures/en/b61be9491fa540a07f51.webp)
 
 Chinesisches Original · PDF 115 · 2-124
 
-[![RK3588S-MIPI-Displays: D-PHY, C-PHY und Panels · 3-121](/assets/localized/figures/en/44c7e83c19c217171802.png)](/assets/localized/figures/en/44c7e83c19c217171802.png)
+[![RK3588S-MIPI-Displays: D-PHY, C-PHY und Panels · 3-121](/assets/localized/figures/en/44c7e83c19c217171802.webp)](/assets/localized/figures/en/44c7e83c19c217171802.webp)
 
 Chinesisches Original · PDF 222 · 3-121
 

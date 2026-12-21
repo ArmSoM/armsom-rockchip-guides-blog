@@ -15,7 +15,7 @@ tags:
 - データシート
 - ハードウェア設計
 - ArmSoM
-image: /assets/datasheet-series-20261110/rk3568-datasheet-p21.png
+image: /assets/datasheet-series-20261110/rk3568-datasheet-p21.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -26,7 +26,7 @@ translation_method: machine-assisted; editorial review pending
 RK3568・RockchipRK3568データシートV1.2-20210601.pdf・PDF 20–41**
 
 
-[![RK3568のパッケージおよびピン:すべての636の球の割り当て](/assets/datasheet-series-20261110/rk3568-datasheet-p21.png)](/assets/datasheet-series-20261110/rk3568-datasheet-p21.png)
+[![RK3568のパッケージおよびピン:すべての636の球の割り当て](/assets/datasheet-series-20261110/rk3568-datasheet-p21.webp)](/assets/datasheet-series-20261110/rk3568-datasheet-p21.webp)
 
 ※オリジナル英語図、ソースPDF p 21.* 受付
 
@@ -757,13 +757,13 @@ PDFページでグループ化 シグナル名の内部で抽出誘発された�
 ## 追加のソース図 {#additional-source-figures}
 
 
-[![RK3568のパッケージおよびピン:すべての636の球の割り当て](/assets/datasheet-series-20261110/rk3568-datasheet-p20.png)](/assets/datasheet-series-20261110/rk3568-datasheet-p20.png)
+[![RK3568のパッケージおよびピン:すべての636の球の割り当て](/assets/datasheet-series-20261110/rk3568-datasheet-p20.webp)](/assets/datasheet-series-20261110/rk3568-datasheet-p20.webp)
 
 ※オリジナル英語図、ソースPDF p 日 時 分
 
 
 
-[![RK3568のパッケージおよびピン:すべての636の球の割り当て](/assets/datasheet-series-20261110/rk3568-datasheet-p22.png)](/assets/datasheet-series-20261110/rk3568-datasheet-p22.png)
+[![RK3568のパッケージおよびピン:すべての636の球の割り当て](/assets/datasheet-series-20261110/rk3568-datasheet-p22.webp)](/assets/datasheet-series-20261110/rk3568-datasheet-p22.webp)
 
 ※オリジナル英語図、ソースPDF p 日 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 分 時 分 時 分 時 分 時 分 時 分 分 時 分 時 時 時 時 分 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時
 

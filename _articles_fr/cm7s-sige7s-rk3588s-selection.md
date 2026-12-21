@@ -17,7 +17,7 @@ tags:
 - Sige7S
 - ArmSoM
 - Rockchip
-image: /assets/rk3588s/cm7s.jpg
+image: /assets/rk3588s/cm7s.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -25,7 +25,7 @@ translation_method: machine-assisted; editorial review pending
 
 Choisir une plateforme RK3588S commence par le format produit : avez-vous besoin d'une carte assemblée avec connecteurs externes ou d'un module de calcul à l'intérieur de votre propre matériel ? **Sige7S prend en charge un démarrage rapide de l'application; CM7S prend en charge la personnalisation du support.** Ce n'est pas un classement des performances informatiques.
 
-![Module ArmSoM CM7S](/assets/rk3588s/cm7s.jpg)
+![Module ArmSoM CM7S](/assets/rk3588s/cm7s.webp)
 
 ## Choisissez la voie de développement {#choose-the-development-route}
 
@@ -39,7 +39,7 @@ La documentation CM7S spécifie un module 55 × 40 × 1.6 mm et trois connecteur
 
 ## Sige7S: se concentrer d'abord sur la demande {#sige7s-focus-first-on-the-application}
 
-![ArmSoM Sige7S ordinateur monoboard](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S ordinateur monoboard](/assets/rk3588s/sige7s.webp)
 
 La documentation Sige7S énumère Gigabit Ethernet, Wi-Fi 6, HDMI, USB et un en-tête d'extension. Cela en fait un candidat pour un terminal d'inférence de bord, contrôleur d'affichage ou prototype Linux. Sélectionnez les caméras et les écrans à partir du connecteur de carte et les exigences du pilote, pas le maximum de silicium.
 

@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p31.png
+image: /assets/rk3588-hardware-series/rk3588-en-p31.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ SDMMC_DETは、リセット終了前に安定しなければなりません:SDMM
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588のブートおよび回復: マスクローム、JTAGおよびUART ·2-6](/assets/rk3588-hardware-series/rk3588-en-p31.png)](/assets/rk3588-hardware-series/rk3588-en-p31.png)
+[![RK3588のブートおよび回復: マスクローム、JTAGおよびUART ·2-6](/assets/rk3588-hardware-series/rk3588-en-p31.webp)](/assets/rk3588-hardware-series/rk3588-en-p31.webp)
 
 オリジナル・PDF 31・2-6
 
-[![RK3588ブートと回復:マスクローム、JTAGとUART·2-10](/assets/rk3588-hardware-series/rk3588-en-p34.png)](/assets/rk3588-hardware-series/rk3588-en-p34.png)
+[![RK3588ブートと回復:マスクローム、JTAGとUART·2-10](/assets/rk3588-hardware-series/rk3588-en-p34.webp)](/assets/rk3588-hardware-series/rk3588-en-p34.webp)
 
 英語オリジナル・PDF 34・2-10
 

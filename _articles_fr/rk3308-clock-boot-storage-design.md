@@ -14,7 +14,7 @@ tags:
 - RK3308
 - conception matérielle
 - ArmSoM
-image: /assets/localized/figures/en/96aca57fba4eadca2baf.png
+image: /assets/localized/figures/en/96aca57fba4eadca2baf.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -42,23 +42,23 @@ Par défaut, UART2_M1 partage des pins avec SDMMC. Lorsqu'une carte TF est utili
 
 Seuls les originaux chinois sont disponibles dans ce lot. Les quatre langues utilisent les mêmes images sources, conservant le contexte des figures; les étiquettes d'images ne sont pas traduites. La prose est modifiable. Les numéros de page sont des pages PDF physiques.
 
-[![Boot et stockage RK3308: horloges, FLASH_SEL et récupération · PDF 17](/assets/localized/figures/en/96aca57fba4eadca2baf.png)](/assets/localized/figures/en/96aca57fba4eadca2baf.png)
+[![Boot et stockage RK3308: horloges, FLASH_SEL et récupération · PDF 17](/assets/localized/figures/en/96aca57fba4eadca2baf.webp)](/assets/localized/figures/en/96aca57fba4eadca2baf.webp)
 
 PDF 17
 
-[![Boot et stockage RK3308 : horloges, FLASH_SEL et récupération · PDF 18](/assets/localized/figures/en/10f6bee487be0ad98bae.png)](/assets/localized/figures/en/10f6bee487be0ad98bae.png)
+[![Boot et stockage RK3308 : horloges, FLASH_SEL et récupération · PDF 18](/assets/localized/figures/en/10f6bee487be0ad98bae.webp)](/assets/localized/figures/en/10f6bee487be0ad98bae.webp)
 
 PDF 18
 
-[![Boot et stockage RK3308 : horloges, FLASH_SEL et récupération · PDF 20](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.png)](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.png)
+[![Boot et stockage RK3308 : horloges, FLASH_SEL et récupération · PDF 20](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.webp)](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.webp)
 
 PDF 20
 
-[![Boot et stockage RK3308 : horloges, FLASH_SEL et récupération · PDF 49](/assets/localized/figures/en/3956c0dee2d634fd79fa.png)](/assets/localized/figures/en/3956c0dee2d634fd79fa.png)
+[![Boot et stockage RK3308 : horloges, FLASH_SEL et récupération · PDF 49](/assets/localized/figures/en/3956c0dee2d634fd79fa.webp)](/assets/localized/figures/en/3956c0dee2d634fd79fa.webp)
 
 PDF 49
 
-[![Boot et stockage RK3308 : horloges, FLASH_SEL et récupération · PDF 50](/assets/localized/figures/en/8ce5d565399a957c8778.png)](/assets/localized/figures/en/8ce5d565399a957c8778.png)
+[![Boot et stockage RK3308 : horloges, FLASH_SEL et récupération · PDF 50](/assets/localized/figures/en/8ce5d565399a957c8778.webp)](/assets/localized/figures/en/8ce5d565399a957c8778.webp)
 
 PDF 50
 

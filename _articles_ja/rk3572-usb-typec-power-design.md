@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-68.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-68.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -29,19 +29,19 @@ RK3572 USBの設計はデータおよび力ロールを調節しなければな�
 
 RK3572 には 2 つの USB3 DRD パスがあります。 USB2 と パス内の SuperSpeed は、同じ HOST/DEVICE のロールを、反対のロールではなく使用しなければなりません。 コロンボPHY0はUSB3 DRD0、PCIe0 M0またはSATA0 M0を働かせることができます;PHY1はUSB3 DRD1、PCIe0 M1かSATA0 M1を役立つことができます。 異なるインタフェース名は、1つのPHYの同時使用を許可しません。
 
-[![コロンボ PHY0 の多重交換](/assets/rk3572-hardware-20261119/guide-en-2-63.png)](/assets/rk3572-hardware-20261119/guide-en-2-63.png)
+[![コロンボ PHY0 の多重交換](/assets/rk3572-hardware-20261119/guide-en-2-63.webp)](/assets/rk3572-hardware-20261119/guide-en-2-63.webp)
 
 *Combo PHY0の多重交換*
 
-[![USB3 DRD0の参照の関係](/assets/rk3572-hardware-20261119/guide-en-2-68.png)](/assets/rk3572-hardware-20261119/guide-en-2-68.png)
+[![USB3 DRD0の参照の関係](/assets/rk3572-hardware-20261119/guide-en-2-68.webp)](/assets/rk3572-hardware-20261119/guide-en-2-68.webp)
 
 *USB3 DRD0 参照関係*
 
-[![コロンボ PHY1 の多重交換](/assets/rk3572-hardware-20261119/guide-en-2-69.png)](/assets/rk3572-hardware-20261119/guide-en-2-69.png)
+[![コロンボ PHY1 の多重交換](/assets/rk3572-hardware-20261119/guide-en-2-69.webp)](/assets/rk3572-hardware-20261119/guide-en-2-69.webp)
 
 *Combo PHY1の多重交換*
 
-[![USB3 DRD1の参照の関係](/assets/rk3572-hardware-20261119/guide-en-2-74.png)](/assets/rk3572-hardware-20261119/guide-en-2-74.png)
+[![USB3 DRD1の参照の関係](/assets/rk3572-hardware-20261119/guide-en-2-74.webp)](/assets/rk3572-hardware-20261119/guide-en-2-74.webp)
 
 *USB3 DRD1 参照関係*
 
@@ -49,7 +49,7 @@ RK3572 には 2 つの USB3 DRD パスがあります。 USB2 と パス内の S
 
 USBホスト製品でも、DRD0 DP/DM、VBUSDET、強制的なマスロムへのアクセスが必要です。 参照構成は、PCIe/SATAに割り当てられた高速PHYとUSB2 DRD0をペアリングしますが、選択されたmuxの図は、非アクティブSuperSpeed接続を保持するのではなく従わなければなりません。 スキーマとデバイスツリーの間に整数する DRD0/DRD1 をキープします。
 
-[![USB2 DRD0およびサービス関係](/assets/rk3572-hardware-20261119/guide-en-2-75.png)](/assets/rk3572-hardware-20261119/guide-en-2-75.png)
+[![USB2 DRD0およびサービス関係](/assets/rk3572-hardware-20261119/guide-en-2-75.webp)](/assets/rk3572-hardware-20261119/guide-en-2-75.webp)
 
 ※USB2 DRD0 およびサービス接続*
 
@@ -62,7 +62,7 @@ USBホスト製品でも、DRD0 DP/DM、VBUSDET、強制的なマスロムへの
 | DP / DM | 2.2Ωシリーズ抵抗器 |
 | 超高速TX/RX | TX: 100 nF、0201;RX:0Ω |
 
-[![VBUS 検出の分岐器参照](/assets/rk3572-hardware-20261119/guide-en-2-76.png)](/assets/rk3572-hardware-20261119/guide-en-2-76.png)
+[![VBUS 検出の分岐器参照](/assets/rk3572-hardware-20261119/guide-en-2-76.webp)](/assets/rk3572-hardware-20261119/guide-en-2-76.webp)
 
 *VBUS検出分岐参照*
 
@@ -70,7 +70,7 @@ VBUSDETに直接5 V VBUSを塗布しないでください。 ダイダー解析�
 
 ## 4. . ホスト電流制限とタイプC CC検出 {#4-host-current-limiting-and-type-c-cc-detection}
 
-[![USBホストの現在の限界参照](/assets/rk3572-hardware-20261119/guide-en-2-80.png)](/assets/rk3572-hardware-20261119/guide-en-2-80.png)
+[![USBホストの現在の限界参照](/assets/rk3572-hardware-20261119/guide-en-2-80.webp)](/assets/rk3572-hardware-20261119/guide-en-2-80.webp)
 
 *USBホストの現在の限界参照*
 
@@ -78,7 +78,7 @@ VBUSDETに直接5 V VBUSを塗布しないでください。 ダイダー解析�
 
 ## 5. .. 一緒にESDとPCBの制約を選択します {#5-choose-esd-and-pcb-constraints-together}
 
-[![タイプC保護参照](/assets/rk3572-hardware-20261119/guide-en-2-81.png)](/assets/rk3572-hardware-20261119/guide-en-2-81.png)
+[![タイプC保護参照](/assets/rk3572-hardware-20261119/guide-en-2-81.webp)](/assets/rk3572-hardware-20261119/guide-en-2-81.webp)
 
 *C型保護基準*
 

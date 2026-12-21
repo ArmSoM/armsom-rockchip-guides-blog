@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 Lorsque vous choisissez une petite carte à fixer dans l'armoire ou que vous préparez la fabrication d'un terminal industriel ArmSoM, dessinez d'abord les câbles et les canaux de maintenance qui peuvent être posés sur site, puis tenez compte de la taille de la carte.
@@ -33,7 +33,7 @@ Si les exigences incluent également un bus de terrain en armoire, l'interface �
 
 ## Documentation de la carte et références
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-forge1) · [Forge1 · Fiche produit](https://www.armsom.org/product-page/forge1)
 - [Interface matérielle de la série Radxa ZERO 3](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

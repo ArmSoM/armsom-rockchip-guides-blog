@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7S
 - RK3588S
-image: /assets/rk3588s/sige7s.png
+image: /assets/rk3588s/sige7s.webp
 ---
 
 3 つを同じケースに取り付ける場合は、積み重ねの高さ、留め具、エアダクトも確認する必要があります。 Orange Pi または Sige7S のケースを設計する場合は、正確なボード番号とコンポーネントのバージョンを選択し、断面図で最高点を確認してください。
@@ -33,7 +33,7 @@ PCB の上面に基づいて、チップの厚さ、圧縮後のサーマル パ
 
 ## ボードの技術資料
 
-![ArmSoM Sige7S](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S](/assets/rk3588s/sige7s.webp)
 
 - [ArmSoM Sige7S · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7s) · [Sige7S · 製品ページ](https://www.armsom.org/sige7s)
 - [Orange Pi 5 公式ボードレベル構成](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

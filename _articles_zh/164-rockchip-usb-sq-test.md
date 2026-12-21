@@ -76,17 +76,17 @@ Note:RK3506 OTG1 Device 测试命令:io -4 0xff780804 0x40USB 2.0 Device 测试�
 
 2. 打开测试工具,选择“Device”,然后点击“TEST”按钮,如下图 1 所示
 
-![配图，对应 PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-01.png)
+![配图，对应 PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-01.webp)
 
 图 1 选择测试类型
 
 3. 如图 2 所示,选择要测试的设备和测试命令”TEST PACKET”,然后点击“EXECUTE”按钮所示,执行完上述操作后,USB 控制器就会自动进入 Test Packet Mode,并连续发送周期性的测试包,测试波形如图 3 所示:
 
-![配图，对应 PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-02.png)
+![配图，对应 PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-02.webp)
 
 图 2 选择测试设备和测试命令
 
-![配图，对应 PDF p10](/docs/rockchip-usb-sq-test/assets/cn-p010-figure-01.png)
+![配图，对应 PDF p10](/docs/rockchip-usb-sq-test/assets/cn-p010-figure-01.webp)
 
 图 3 测试波形
 
@@ -162,7 +162,7 @@ USB 2.0 Host SQ 测试,只能使用测试命令,没有专⻔的测试工具。�
 
 1. 搭建测试环境如果使用的是 Agilent 的测试套件,测试环境的搭建和示波器的设置方法,请参考如下的文档:《Agilent N5416A USB 2.0 Compliance Test Option》《Agilent USB2.0 High Speed Device SQ Test》如果使用的是 Tektronix 或 LeCroy 的测试套件,请到 Tektronix 和 LeCroy 的官网上搜索测试说明文档。以 Agilent 示波器测试 USB2.0 Device SQ 为例,搭建好的测试环境如图 4 所示:
 
-![配图，对应 PDF p14](/docs/rockchip-usb-sq-test/assets/cn-p014-figure-01.png)
+![配图，对应 PDF p14](/docs/rockchip-usb-sq-test/assets/cn-p014-figure-01.webp)
 
 图 4 Agilent USB 2.0 SQ 测试环境
 
@@ -172,7 +172,7 @@ USB 2.0 Host SQ 测试,只能使用测试命令,没有专⻔的测试工具。�
 
 先将待测的 Host 口连接到测试夹具的测试接口一端,然后将高速设备(如 U 盘)连接到夹具的另一端接口,如下图5,再执行测试命令,设置 USB 进测试模式。
 
-![配图，对应 PDF p15](/docs/rockchip-usb-sq-test/assets/cn-p015-figure-01.png)
+![配图，对应 PDF p15](/docs/rockchip-usb-sq-test/assets/cn-p015-figure-01.webp)
 
 图 5 Agilent USB 2.0 SQ 测试夹具连接方法
 
@@ -180,7 +180,7 @@ USB 2.0 Host SQ 测试,只能使用测试命令,没有专⻔的测试工具。�
 
 3. USB 自动化测试软件分析波形在 USB 控制器成功进入测试模式后,会产生并发送持续的 Test Packet Pattern,可以从示波器观察到周期性的测试波形,如图 6 所示。示波器的 USB 自动化测试软件,会自动对测试波形进行分析,并生成完成的测试报告。
 
-![配图，对应 PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-01.png)
+![配图，对应 PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-01.webp)
 
 图 6 USB 2.0 信号质量分析界面
 
@@ -190,11 +190,11 @@ USB 2.0 Host SQ 测试,只能使用测试命令,没有专⻔的测试工具。�
 
 USB 2.0 眼图模板有两种不同的标准:近端(Near End)和远端(Far End)。在 High Speed Signal Quality 测试中,若待测 USB 的端口直接通过小于 10cm 的线缆与测试夹具相连,则采用 Near End 眼图模板。若待测的 USB 端口通过大于 10cm 的线缆与测试夹具相连,则采用 Far End 眼图模板。在 Rockchip 平台的 USB 2.0 眼图测试中,为保证 USB 2.0 信号质量的可靠性,建议统一采用更为严格的 Near End 眼图模块作为参考标准。图 7 和图 8 分别是使用 Near End 和 Far End 眼图模板的标准 USB 眼图。
 
-![配图，对应 PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-02.png)
+![配图，对应 PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-02.webp)
 
 图 7 USB 2.0 High-speed Near End SQ Eye Diagram
 
-![配图，对应 PDF p17](/docs/rockchip-usb-sq-test/assets/cn-p017-figure-01.png)
+![配图，对应 PDF p17](/docs/rockchip-usb-sq-test/assets/cn-p017-figure-01.webp)
 
 图 8 USB 2.0 High-speed Far End SQ Eye Diagram从图 1-7 和图 1-8 中,可以看出,标准的 USB 2.0 眼图呈现为一个迹线又细又清晰的“眼睛”,“眼”张开得很大。当有码间串扰时,波形失真,码元不完全重合,眼图的迹线就会不清晰,引起“眼”部分闭合。若再加上噪声的影响,则使眼图的线条变得模糊,“眼”开启得小了,因此,“眼”张开的大小表示了失真的程度,反映了码间串扰的强弱。
 
@@ -204,23 +204,23 @@ USB 2.0 眼图模板有两种不同的标准:近端(Near End)和远端(Far End)�
 
 2. 测试的眼图严重失真测试的眼图严重失真,比如幅度失真、信号塌陷,一般是因为测试的操作方法有误。如图 9 所示,USB 眼图的信号幅度比标准的大一倍,如果使用的是 Agilent 测试套件,一般是因为测试夹具的D+和 D-没有挂上 50 欧的终端 SMA 电阻。如图 10 所示,USB 眼图的信号中间有明显的塌陷,如果使用的是 Agilent 测试套件,一般是因为没有将测试夹具的开关切到 ON 档。
 
-![配图，对应 PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-01.png)
+![配图，对应 PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-01.webp)
 
 图 9 USB 眼图幅度失真
 
-![配图，对应 PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-02.png)
+![配图，对应 PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-02.webp)
 
 图 10 USB 眼图信号塌陷失真
 
 3. USB 眼图没有张开如图 11 所示,USB 眼图没有张开,会压到 USB 眼图的测试模板。检查 USB 的 DP 和 DM 线上是否连接了内部电容较大的 ESD 或者电子开关,如果有,可以去掉这些器件再测试通过软件调整 USB PHY 的驱动强度和上升沿、下降沿,请联系负责 USB 驱动的工程师协助调试。
 
-![配图，对应 PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-03.png)
+![配图，对应 PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-03.webp)
 
 图 11 USB 眼图没有张开
 
 4. USB 眼图模糊甚至布满血丝如图 12 所示,USB 眼图的轮廓线条模糊,说明 USB 的串扰十分严重,还可能存在阻抗不匹配、噪声干扰的问题。首先,检查 USB 的 DP 和 DM 线上是否连接了内部电容较大的 ESD 或者电子开关,如果有,可以去掉这些器件再测试。然后,检查测试使用的 USB 线缆是否存在阻抗不匹配的问题,或者换条 USB 线缆重新测试。最后,检查 USB 的 PCB 走线、USB 的 24MHz 时钟源、USB PHY 的供电电源纹波。
 
-![配图，对应 PDF p19](/docs/rockchip-usb-sq-test/assets/cn-p019-figure-01.png)
+![配图，对应 PDF p19](/docs/rockchip-usb-sq-test/assets/cn-p019-figure-01.webp)
 
 图 12 USB 眼图模糊
 
@@ -267,15 +267,15 @@ USB 2.0 Rx 标准测试方法,请参考测试规范《USB 2.0 Electrical Complia
 
 1. 按照下图 13 所示,将 DUT 通过 Device Sensitivity 夹具与 Tektronix 的信号发生器、示波器连接起来。
 
-![配图，对应 PDF p22](/docs/rockchip-usb-sq-test/assets/cn-p022-figure-01.png)
+![配图，对应 PDF p22](/docs/rockchip-usb-sq-test/assets/cn-p022-figure-01.webp)
 
 图 13 Tektronix USB 2.0 Rx 测试连接
 
-![配图，对应 PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-01.png)
+![配图，对应 PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-01.webp)
 
 图 14 Tektronix 信号发生器
 
-![配图，对应 PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-02.png)
+![配图，对应 PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-02.webp)
 
 图 15 USB2.0 Rx Device Sensitivity 夹具
 
@@ -291,11 +291,11 @@ USB 2.0 Rx 标准测试方法,请参考测试规范《USB 2.0 Electrical Complia
 
 如下图 16 所示,Tektronix 示波器实时采样并测试信号发生器发出的 IN packet 波形以及 DUT 反馈的 NAK packet波形,最后生成图所示的测试报告。
 
-![配图，对应 PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-01.png)
+![配图，对应 PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-01.webp)
 
 图 16 USB 2.0 Rx 测试信号
 
-![配图，对应 PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-02.png)
+![配图，对应 PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-02.webp)
 
 图 17 USB 2.0 Rx 测试报告当发现测试结果 EL_16/EL_17 fail 时,可以尝试通过调整 USB 2.0 PHY 的 Squelch 参数来解决。具体方法请参考章节Rockchip USB SQ Tool。
 
@@ -333,7 +333,7 @@ Type 'q' to stop the test: q (退出测试脚本)
 
 USB 3.0 是双总线架构,在 USB 2.0 的基础上增加了超高速(Super Speed)总线部分。超高速总线的信号速率达到5Gbps, 采用 ANSI 8b/10b 编码,全双工方式工作,最大支持的电缆⻓度达 3 米。如下图 18 是典型的 USB3.0 的总线架构。
 
-![配图，对应 PDF p26](/docs/rockchip-usb-sq-test/assets/cn-p026-figure-01.png)
+![配图，对应 PDF p26](/docs/rockchip-usb-sq-test/assets/cn-p026-figure-01.webp)
 
 图 18 USB 3.0 总线架构
 
@@ -349,11 +349,11 @@ USB 3.0 的电气性能测试分为发送信号测试(Tx)、接收容限测试(R
 
 在进行发送端测试时,要求测试对象发出特定的测试码型,实时示波器对该码型进行眼图分析,测量信号的幅度、抖动、平均数据率及上升∕下降时间。USB3.0 针对超高速部分的信号测试与以前 USB2.0 的测试方法有较大的不同。首先,由于 USB3.0 SuperSpeed 的信号速率达到 5Gbps,同时信号的幅度更小,因此测试中需要12GHz 以上带宽的示波器,同时要示波器的底噪声更低才能保证准确的测量。其次, USB 3.0 发送端测试,不是用夹具直接连接 DUT,其定义的被测点是“一致性通道 ( Compliance Channel)” 的末端。一致性通道模拟 PCB 走线和电缆对信号的影响。对于 HOST 的测试,它模拟的是 3m ⻓电缆+5 英寸 PCB 走线的影响;对于 Device 的测试,它模拟的是 3m ⻓电缆+11 英寸 PCB 走线的影响。USB3.0 的测试规范里会以 S 参数文件的形式提供一致性通道的模型。在真正测试时是用测试夹具直接连接 DUT,然后用示波器的 S 参数嵌入的方式加入通道影响。如图 19 Tx 测试模型,TP1 为示波器的测试点。
 
-![配图，对应 PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-01.png)
+![配图，对应 PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-01.webp)
 
 图 19 USB 3.0 Tx 测试模型
 
-![配图，对应 PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-02.png)
+![配图，对应 PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-02.webp)
 
 图 20 USB 3.0 Tx 测试眼图要求
 
@@ -366,7 +366,7 @@ USB 3.0 的电气性能测试分为发送信号测试(Tx)、接收容限测试(R
 | Rj |  |  | 0.23 | UI | 1, 2, 3, 5 |
 | Tj |  |  | 0.66 | UI | 1, 2, 3 |
 
-![配图，对应 PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-01.png)
+![配图，对应 PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-01.webp)
 
 图 21 USB 3.0 Tx 测试电气参数要求
 
@@ -383,7 +383,7 @@ USB 3.0 的电气性能测试分为发送信号测试(Tx)、接收容限测试(R
 
 LFPS(近端)SSC(近端)Tx(近端/远端):眼图;Tj, Rj, Dj;幅度;
 
-![配图，对应 PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-02.png)
+![配图，对应 PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-02.webp)
 
 图 22 Agilent USB 3.0 Tx 测试选项
 
@@ -391,7 +391,7 @@ LFPS(近端)SSC(近端)Tx(近端/远端):眼图;Tj, Rj, Dj;幅度;
 
 根据 USB 3.0 spec 规定,USB 3.0 控制器要先进入测试模式(Compliance Mode),才能开始 USB 3.0 Tx 的信号完整性测试。如图 23 所示,在 Polling 阶段的第一个 LFPS timeout后,控制器就会从 Polling.LFPS 退出到 ComplianceMode。
 
-![配图，对应 PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-01.png)
+![配图，对应 PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-01.webp)
 
 图 23 USB 3.0 进入 Compliance Mode 的流程
 
@@ -399,21 +399,21 @@ LFPS(近端)SSC(近端)Tx(近端/远端):眼图;Tj, Rj, Dj;幅度;
 
 Agilent USB 3.0 Tx 测试套件对于 USB 3.0 Tx 信号的测试,Agilent 推荐使用 90000 系列示波器(提供高达 13GHz 的带宽), 配上自动的一致性测试软件 U7243A 和测试夹具 U7242A 来完成 USB 3.0 规范要求的发送端测试和验证。
 
-![配图，对应 PDF p29](/assets/localized/figures/en/cf59f9f56625be5d6c61.png)
+![配图，对应 PDF p29](/assets/localized/figures/en/cf59f9f56625be5d6c61.webp)
 
 图 24 Agilent USB 3.0 Tx 测试环境
 
-![配图，对应 PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-03.png)
+![配图，对应 PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-03.webp)
 
 图 25 Agilent USB 3.0 Tx 测试夹具 U7242
 
 此外,Agilent 还提供了 USB 3.1 Gen1 Type-C 测试夹具 N7015A,如下图 26,用于测试 USB 3.0/3.1 Type-C 接口的信号完整性,测试软件与 U7242A 夹具一样。Type-C 测试夹具的具体使用方法,请参考文档《Keysight N7015A-16A Type-C Test Kit》。
 
-![配图，对应 PDF p30](/docs/rockchip-usb-sq-test/assets/cn-p030-figure-01.png)
+![配图，对应 PDF p30](/docs/rockchip-usb-sq-test/assets/cn-p030-figure-01.webp)
 
 图 26 Agilent USB 3.0 Type-C 测试夹具 N7015ATektronix USB 3.0 Tx 测试套件Tektronix 的 Tx 测试连接示意图如图 27 所示,Tektronix USB 3.0 发射机测量(选项 USB-Tx)适用于DPO/MSO70000 系列示波器,提供了自动 USB 3.0 发射机解决方案。具体测试方案请参考:https://www.tek.com.cn/datasheet/usb3-transmitter-and-receiver-solutions-datasheet
 
-![配图，对应 PDF p31](/docs/rockchip-usb-sq-test/assets/cn-p031-figure-01.png)
+![配图，对应 PDF p31](/docs/rockchip-usb-sq-test/assets/cn-p031-figure-01.webp)
 
 图 27 Tektronix USB 3.0 Tx 测试示意图
 
@@ -440,29 +440,29 @@ Note:正常情况下,USB 3.0 Device 不需要输入测试命令,就可以自动�
 
 1. 自动化测试软件设置
 
-![配图，对应 PDF p32](/docs/rockchip-usb-sq-test/assets/cn-p032-figure-01.png)
+![配图，对应 PDF p32](/docs/rockchip-usb-sq-test/assets/cn-p032-figure-01.webp)
 
 图 28 USB 3.0 Device Tx 测试软件设置界面Note:使用的测试软件版本为V2.01,如果使用更新的测试版本(如V3.00.0001),软件设置方法会有所不同Channel Setting 的设置方法如下图所示:
 
-![配图，对应 PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-01.png)
+![配图，对应 PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-01.webp)
 
 图 29 USB 3.0 Device Tx 测试软件中 Channel 的设置方法Channel Settings 默认选择 Normal Channel,即嵌入 S 参数,来模拟 3m ⻓ usb cable + 5’’PCB 走线的影响。因此,要求测试时,用测试夹具直接连接待测试设备(DUT)。如果测试使用的 usb cable 太⻓(大于 10 cm),可能导致 Far End 测试项 fail,建议 Channel Settings 选择 None,或者使用小于 10cm 的短线测试。
 
 2. 选择测试项目勾选 All USB3 Tests,可选择全部 USB 3.0 Tx 一致性测试项目。
 
-![配图，对应 PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-02.png)
+![配图，对应 PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-02.webp)
 
 图 30 USB 3.0 Device Tx 测试项的设置
 
 3. 配置测试条件将 Automate Test Pattern Change 设置为 Auto,其余使用默认配置即可。
 
-![配图，对应 PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-01.png)
+![配图，对应 PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-01.webp)
 
 图 31 USB 3.0 Device Tx 测试条件设置
 
 4. 连接示波器、夹具和待测 USB 设备按照示波器的提示进行连接,如下图所示。VBus 5V 供电也要连接。
 
-![配图，对应 PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-02.png)
+![配图，对应 PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-02.webp)
 
 图 32 USB 3.0 Device Tx 测试连接示意图
 
@@ -470,45 +470,45 @@ Note:正常情况下,USB 3.0 Device 不需要输入测试命令,就可以自动�
 
 5.1. 测试过程中,自动化软件提示测试 LFPS 的操作方法
 
-![配图，对应 PDF p35](/docs/rockchip-usb-sq-test/assets/cn-p035-figure-01.png)
+![配图，对应 PDF p35](/docs/rockchip-usb-sq-test/assets/cn-p035-figure-01.webp)
 
 图 33 LFPS 测试界面Note:进行LFPS 测试前,要先断开USB3.0 夹具和被测件,然后点击“OK”,再重新连接到夹具。
 
-![配图，对应 PDF p35](/assets/localized/figures/en/5285c7fadd7ea460f9b4.png)
+![配图，对应 PDF p35](/assets/localized/figures/en/5285c7fadd7ea460f9b4.webp)
 
 图 34 USB 3.0 Device Tx LFPS 参考波形
 
 5.2. LFPS 测试完成后,开始 SSC 测试,自动化软件提示更改示波器、夹具和被测件的连接
 
-![配图，对应 PDF p36](/assets/localized/figures/en/c1a38e286095c6b2bd1b.png)
+![配图，对应 PDF p36](/assets/localized/figures/en/c1a38e286095c6b2bd1b.webp)
 
 图 35 USB 3.0 Device Tx SSC 测试
 
 5.3. SSC 测试完成后, 开始眼图/抖动测试,自动化软件提示更改示波器、夹具和被测件的连接。
 
-![配图，对应 PDF p36](/docs/rockchip-usb-sq-test/assets/cn-p036-figure-02.png)
+![配图，对应 PDF p36](/docs/rockchip-usb-sq-test/assets/cn-p036-figure-02.webp)
 
 图 36 USB 3.0 Device Tx 眼图及抖动测试
 
 5.4. 测试完成,自动生成测试报告,查看测试报告
 
-![配图，对应 PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-01.png)
+![配图，对应 PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-01.webp)
 
 图 37 USB 3.0 Device Tx 测试报告
 
-![配图，对应 PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-02.png)
+![配图，对应 PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-02.webp)
 
 图 38 USB 3.0 Device Tx LFPS Burst Width
 
-![配图，对应 PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-01.png)
+![配图，对应 PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-01.webp)
 
 图 39 USB 3.0 Device Tx LFPS Repeat Time Interval
 
-![配图，对应 PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-02.png)
+![配图，对应 PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-02.webp)
 
 图 40 USB 3.0 Device Tx Short Channel Eye Diagram
 
-![配图，对应 PDF p39](/docs/rockchip-usb-sq-test/assets/cn-p039-figure-01.png)
+![配图，对应 PDF p39](/docs/rockchip-usb-sq-test/assets/cn-p039-figure-01.webp)
 
 图 41 USB 3.0 Device Tx Far End Eye Diagram
 
@@ -570,7 +570,7 @@ USB 3.0 Rx 的电气性能测试,我们称之为接收抖动容限测试(Receive
 
 进入 Loopback mode 的流程USB 3.0 控制器在 link training 的 Polling.Configuration 阶段,如果检测到测试仪器发送的 T2 pattern 中Loopback bit 位,就会自动配置 USB 3.0 PHY 进入 Loopback mode。如下图 42 所示。
 
-![配图，对应 PDF p42](/docs/rockchip-usb-sq-test/assets/cn-p042-figure-01.png)
+![配图，对应 PDF p42](/docs/rockchip-usb-sq-test/assets/cn-p042-figure-01.webp)
 
 图 42 USB 3.0 进入 Loopback mode 的流程Receiver Jitter Tolerance Test接收抖动容忍度测试的方法,请参考文档 Electrical Compliance Test Specification for SuperSpeed USB Rev.
 

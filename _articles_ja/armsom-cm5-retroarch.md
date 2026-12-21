@@ -18,7 +18,7 @@ tags:
 - デビアン
 - Linux
 - ブリドール
-image: /assets/localized/figures/en/a7bbf7433fb6d2a619ef.png
+image: /assets/localized/figures/en/a7bbf7433fb6d2a619ef.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -26,7 +26,7 @@ translation_method: machine-assisted; editorial review pending
 
 ディスプレイを接続し、RetroArch を開いて方向キーを押すと、ArmSoM CM5 が駆動する画面に懐かしいピクセルグラフィックスが現れます。このプロジェクトでは、ネイティブの Debian 12 デスクトップを動かす CM5 開発キットでレトロゲームのデモを構築しました。Falling、GBAtris、Snake を試し、再現したい開発者に向けてソースからのビルド手順を紹介します。
 
-![フォールディング、GBAtrisとSnakeスクリーンショットがArmSoM CM5で撮影されました](/assets/localized/figures/en/a7bbf7433fb6d2a619ef.png)
+![フォールディング、GBAtrisとSnakeスクリーンショットがArmSoM CM5で撮影されました](/assets/localized/figures/en/a7bbf7433fb6d2a619ef.webp)
 
 *右へ:落下、GBAtris、スネーク。 オリジナルスクリーンショットは、最も近い隣接したスケーリングで拡大し、ピクセルエッジを維持するためにコンポジットに配置されました。 合成寸法は、ゲームのレンダリング解像度ではありません。*
 
@@ -51,7 +51,7 @@ RetroArchは、エミュレータ、ゲームエンジン、メディアプレ�
 
 愛好家にとって、一般的なインターフェイスはゲームライブラリを整理しやすくなります。 開発者にとって、オープンソースとモジュラーコアは、Linuxデバイスに関するカスタマイズされたインタラクティブなエクスペリエンスを構築することができます。 このプロジェクトでは、RetroArch フロントエンドとNestopiaとmGBAコアを使用して、コミュニティソフトウェアをCM5開発キットに持ち込むことができます。
 
-![アップストリームRetroArch READMEのXMBメニューイラスト](/assets/cm5-retroarch/retroarch-xmb-readme.jpg)
+![アップストリームRetroArch READMEのXMBメニューイラスト](/assets/cm5-retroarch/retroarch-xmb-readme.webp)
 
 ※上流READMEのRetroArch XMBメニューイラストは、CM5デモのスクリーンショットではなく、イラストをアップしました。*
 
@@ -59,7 +59,7 @@ RetroArchは、エミュレータ、ゲームエンジン、メディアプレ�
 
 ArmSoM CM5 は、Rockchip RK3576、メモリおよびオンボードストレージを 55 × 40 mm 計算モジュールに統合します。 キャリアボードでは、デスクトップゲーム開発キットとして活用できます。 独自のボタンを追加し、ディスプレイとエンクロージャーもミニチュアアーケードキャビネットや専用のインタラクティブターミナルなどのプロジェクトを開きます。
 
-![ArmSoM CM5の計算モジュール プロダクト イメージ](/assets/cm5-retroarch/armsom-cm5-product.png)
+![ArmSoM CM5の計算モジュール プロダクト イメージ](/assets/cm5-retroarch/armsom-cm5-product.webp)
 
 ※ArmSoMの公式ドキュメントから製品イメージをご覧いただけます。 計算モジュールは、キャリアボード、電源、周辺機器が必要です。*
 

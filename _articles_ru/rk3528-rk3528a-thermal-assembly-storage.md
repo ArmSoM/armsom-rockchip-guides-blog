@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige1"]
 tags: ["RK3528", "RK3528A", "hardware design"]
-image: "/assets/rk3528-hardware-series/rk3528-p161.png"
+image: "/assets/rk3528-hardware-series/rk3528-p161.webp"
 ---
 
 # RK3528 / RK3528A: тепло, оплавление и контроль влажности
@@ -44,27 +44,27 @@ image: "/assets/rk3528-hardware-series/rk3528-p161.png"
 
 Английские оригиналы не предоставлены. Во всех языках используются китайские изображения с указанием микросхемы и физической страницы; изображения RK3528 не выдаются за RK3528A.
 
-[![RK3528 · RK3528 / RK3528A: тепло, оплавление и контроль влажности · PDF 161](/assets/rk3528-hardware-series/rk3528-p161.png)](/assets/rk3528-hardware-series/rk3528-p161.png)
+[![RK3528 · RK3528 / RK3528A: тепло, оплавление и контроль влажности · PDF 161](/assets/rk3528-hardware-series/rk3528-p161.webp)](/assets/rk3528-hardware-series/rk3528-p161.webp)
 
 RK3528 · CN · PDF 161
 
-[![RK3528 · RK3528 / RK3528A: тепло, оплавление и контроль влажности · PDF 163](/assets/rk3528-hardware-series/rk3528-p163.png)](/assets/rk3528-hardware-series/rk3528-p163.png)
+[![RK3528 · RK3528 / RK3528A: тепло, оплавление и контроль влажности · PDF 163](/assets/rk3528-hardware-series/rk3528-p163.webp)](/assets/rk3528-hardware-series/rk3528-p163.webp)
 
 RK3528 · CN · PDF 163
 
-[![RK3528 · RK3528 / RK3528A: тепло, оплавление и контроль влажности · PDF 160](/assets/localized/figures/en/8363324d425f4f899a21.png)](/assets/localized/figures/en/8363324d425f4f899a21.png)
+[![RK3528 · RK3528 / RK3528A: тепло, оплавление и контроль влажности · PDF 160](/assets/localized/figures/en/8363324d425f4f899a21.webp)](/assets/localized/figures/en/8363324d425f4f899a21.webp)
 
 RK3528 · CN · PDF 160
 
-[![RK3528A · RK3528 / RK3528A: тепло, оплавление и контроль влажности · PDF 161](/assets/rk3528-hardware-series/rk3528a-p161.png)](/assets/rk3528-hardware-series/rk3528a-p161.png)
+[![RK3528A · RK3528 / RK3528A: тепло, оплавление и контроль влажности · PDF 161](/assets/rk3528-hardware-series/rk3528a-p161.webp)](/assets/rk3528-hardware-series/rk3528a-p161.webp)
 
 RK3528A · CN · PDF 161
 
-[![RK3528A · RK3528 / RK3528A: тепло, оплавление и контроль влажности · PDF 163](/assets/rk3528-hardware-series/rk3528a-p163.png)](/assets/rk3528-hardware-series/rk3528a-p163.png)
+[![RK3528A · RK3528 / RK3528A: тепло, оплавление и контроль влажности · PDF 163](/assets/rk3528-hardware-series/rk3528a-p163.webp)](/assets/rk3528-hardware-series/rk3528a-p163.webp)
 
 RK3528A · CN · PDF 163
 
-[![RK3528A · RK3528 / RK3528A: тепло, оплавление и контроль влажности · PDF 160](/assets/localized/figures/en/9b5071209ce85dd1ebb6.png)](/assets/localized/figures/en/9b5071209ce85dd1ebb6.png)
+[![RK3528A · RK3528 / RK3528A: тепло, оплавление и контроль влажности · PDF 160](/assets/localized/figures/en/9b5071209ce85dd1ebb6.webp)](/assets/localized/figures/en/9b5071209ce85dd1ebb6.webp)
 
 RK3528A · CN · PDF 160
 

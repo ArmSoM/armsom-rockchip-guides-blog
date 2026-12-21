@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: []
 tags: ["SDDiskTool", "Rockchip", "Firmware", "Werksprüfung"]
-image: "/assets/guides-20261208/sd-upgrade-en.png"
-social_image: "/assets/guides-20261208/sd-upgrade-en.png"
+image: "/assets/guides-20261208/sd-upgrade-en.webp"
+social_image: "/assets/guides-20261208/sd-upgrade-en.webp"
 social_image_alt: "SD-Upgrade-Karte erstellen und Build ohne Karte prüfen"
 ---
 
 Eine Erfolgsmeldung von SDDiskTool bestätigt den Schreibvorgang am PC. Für die Auslieferung zählt, welche Version auf dem Board läuft, nachdem die Karte entfernt und die Versorgung neu eingeschaltet wurde. Legen Sie diesen Test vor dem Versand fest, besonders wenn das Einstecken der Karte den internen Speicher überschreiben kann.
 
-![SD-Upgrade-Karte erstellen und Build ohne Karte prüfen](/assets/guides-20261208/sd-upgrade-en.png)
+![SD-Upgrade-Karte erstellen und Build ohne Karte prüfen](/assets/guides-20261208/sd-upgrade-en.webp)
 
 ## Jede Karte mit ihrem Zweck kennzeichnen
 

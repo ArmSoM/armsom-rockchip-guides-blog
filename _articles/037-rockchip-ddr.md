@@ -452,7 +452,7 @@ You can modify the corresponding 4 frequencies according to the DDR type. For ex
 
 <!-- Source EN PDF p.12, block 74 -->
 
-![Source technical figure — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure1.png)
+![Source technical figure — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure1.webp)
 
 Editable screenshot transcription (original fields and values):
 
@@ -469,7 +469,7 @@ Change serial port
 
 <!-- Source EN PDF p.12, block 76 -->
 
-![Source technical figure — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure2.png)
+![Source technical figure — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure2.webp)
 
 Editable screenshot transcription (original fields and values):
 
@@ -483,7 +483,7 @@ Change serial port baud rate
 
 <!-- Source EN PDF p.13, block 78 -->
 
-![Source technical figure — PDF 13](/docs/rockchip-ddr/assets/en-p13-figure1.png)
+![Source technical figure — PDF 13](/docs/rockchip-ddr/assets/en-p13-figure1.webp)
 
 Editable screenshot transcription (original fields and values):
 
@@ -563,7 +563,7 @@ Through the tool described in "Modify the DDR bin file", find the boot_fsp param
 
 <!-- Source EN PDF p.14, block 91 -->
 
-![Source technical figure — PDF 14](/docs/rockchip-ddr/assets/en-p14-figure1.png)
+![Source technical figure — PDF 14](/docs/rockchip-ddr/assets/en-p14-figure1.webp)
 
 Editable screenshot transcription (original fields and values):
 
@@ -1040,7 +1040,7 @@ As shown in the figure below, there is 1 DRAM space, the base address is 0x0, an
 
 <!-- Source EN PDF p.20, block 176 -->
 
-![Source technical figure — PDF 20](/docs/rockchip-ddr/assets/en-p20-figure1.png)
+![Source technical figure — PDF 20](/docs/rockchip-ddr/assets/en-p20-figure1.webp)
 
 <!-- Source EN PDF p.20, block 177 -->
 
@@ -1068,7 +1068,7 @@ Assume that a piece of DRAM space is added to the system, as shown in the locati
 
 <!-- Source EN PDF p.21, block 181 -->
 
-![Source technical figure — PDF 21](/docs/rockchip-ddr/assets/en-p21-figure1.png)
+![Source technical figure — PDF 21](/docs/rockchip-ddr/assets/en-p21-figure1.webp)
 
 <!-- Source EN PDF p.21, block 182 -->
 
@@ -2436,7 +2436,7 @@ Set the value of sr_idle in the figure below to 0 to disable the function of all
 
 <!-- Source EN PDF p.42, block 366 -->
 
-![Source technical figure — PDF 42](/docs/rockchip-ddr/assets/en-p42-figure1.png)
+![Source technical figure — PDF 42](/docs/rockchip-ddr/assets/en-p42-figure1.webp)
 
 Editable screenshot transcription (original fields and values):
 
@@ -2458,7 +2458,7 @@ power-down according to the DDR idle time.
 
 <!-- Source EN PDF p.43, block 369 -->
 
-![Source technical figure — PDF 43](/docs/rockchip-ddr/assets/en-p43-figure1.png)
+![Source technical figure — PDF 43](/docs/rockchip-ddr/assets/en-p43-figure1.webp)
 
 Editable screenshot transcription (original fields and values):
 
@@ -3098,7 +3098,7 @@ M2 cannot be used as the measurement point, but M3 should be used as the measure
 
 <!-- Source EN PDF p.52, block 490 -->
 
-![Source technical figure — PDF 52](/docs/rockchip-ddr/assets/en-p52-figure1.png)
+![Source technical figure — PDF 52](/docs/rockchip-ddr/assets/en-p52-figure1.webp)
 
 <!-- Source EN PDF p.52, block 491 -->
 
@@ -3146,7 +3146,7 @@ Customers can modify the ext_temp_ref of the DDR bin to double refresh rate
 
 <!-- Source EN PDF p.53, block 502 -->
 
-![Source technical figure — PDF 53](/docs/rockchip-ddr/assets/en-p53-figure1.png)
+![Source technical figure — PDF 53](/docs/rockchip-ddr/assets/en-p53-figure1.webp)
 
 Editable screenshot transcription (original fields and values):
 
@@ -3348,7 +3348,7 @@ As shown in the figure below, the first line is the DDR code version, the third 
 
 <!-- Source EN PDF p.56, block 547 -->
 
-![Source technical figure — PDF 56](/docs/rockchip-ddr/assets/en-p56-figure1.png)
+![Source technical figure — PDF 56](/docs/rockchip-ddr/assets/en-p56-figure1.webp)
 
 Editable screenshot transcription (original fields and values):
 
@@ -3389,7 +3389,7 @@ As shown in the figure below,It may be that the DDR frequency switch process cra
 
 <!-- Source EN PDF p.57, block 554 -->
 
-![Source technical figure — PDF 57](/docs/rockchip-ddr/assets/en-p57-figure1.png)
+![Source technical figure — PDF 57](/docs/rockchip-ddr/assets/en-p57-figure1.webp)
 
 <!-- Source EN PDF p.57, block 555 -->
 
@@ -3397,7 +3397,7 @@ As shown in the figure below. PCB layout defects cause power integrity and signa
 
 <!-- Source EN PDF p.58, block 556 -->
 
-![Source technical figure — PDF 58](/docs/rockchip-ddr/assets/en-p58-figure1.png)
+![Source technical figure — PDF 58](/docs/rockchip-ddr/assets/en-p58-figure1.webp)
 
 <!-- Source EN PDF p.58, block 557 -->
 
@@ -5905,7 +5905,7 @@ Enter maskrom mode and download the loader through RKDevTool. The result will be
 
 <!-- Source EN PDF p.86, block 1076 -->
 
-![Source technical figure — PDF 86](/docs/rockchip-ddr/assets/en-p86-figure1.png)
+![Source technical figure — PDF 86](/docs/rockchip-ddr/assets/en-p86-figure1.webp)
 
 <!-- Source EN PDF p.86, block 1077 -->
 
@@ -5925,7 +5925,7 @@ The second row 'margin: rx:22-8,tx:26-32' which means that the setup/hold time m
 
 <!-- Source EN PDF p.87, block 1081 -->
 
-![Source technical figure — PDF 87](/docs/rockchip-ddr/assets/en-p87-figure1.png)
+![Source technical figure — PDF 87](/docs/rockchip-ddr/assets/en-p87-figure1.webp)
 
 <!-- Source EN PDF p.87, block 1082 -->
 
@@ -5943,7 +5943,7 @@ In the middle, "-" is invalid phase point. "" is valid phase point. "+" is the d
 
 <!-- Source EN PDF p.88, block 1085 -->
 
-![Source technical figure — PDF 88](/docs/rockchip-ddr/assets/en-p88-figure1.png)
+![Source technical figure — PDF 88](/docs/rockchip-ddr/assets/en-p88-figure1.webp)
 
 <!-- Source EN PDF p.88, block 1086 -->
 
@@ -5951,7 +5951,7 @@ In the right, datas in "[]" from left to right are left eye width boundary, midd
 
 <!-- Source EN PDF p.88, block 1087 -->
 
-![Source technical figure — PDF 88](/docs/rockchip-ddr/assets/en-p88-figure2.png)
+![Source technical figure — PDF 88](/docs/rockchip-ddr/assets/en-p88-figure2.webp)
 
 <!-- Source EN PDF p.88, block 1088 -->
 
@@ -5959,7 +5959,7 @@ The figure above shows the eye results for all DQ merged.
 
 <!-- Source EN PDF p.89, block 1089 -->
 
-![Source technical figure — PDF 89](/docs/rockchip-ddr/assets/en-p89-figure1.png)
+![Source technical figure — PDF 89](/docs/rockchip-ddr/assets/en-p89-figure1.webp)
 
 Editable screenshot transcription (original fields and values):
 
@@ -6026,7 +6026,7 @@ RV1109, RV1126, RK3566, RK3568, RK3528, RK3562
 
 <!-- Source EN PDF p.90, block 1102 -->
 
-![Source technical figure — PDF 90](/docs/rockchip-ddr/assets/en-p90-figure1.png)
+![Source technical figure — PDF 90](/docs/rockchip-ddr/assets/en-p90-figure1.webp)
 
 Editable screenshot transcription (original fields and values):
 
@@ -6046,7 +6046,7 @@ Editable screenshot transcription (original fields and values):
 
 <!-- Source EN PDF p.90, block 1105 -->
 
-![Source technical figure — PDF 90](/docs/rockchip-ddr/assets/en-p90-figure2.png)
+![Source technical figure — PDF 90](/docs/rockchip-ddr/assets/en-p90-figure2.webp)
 
 Editable screenshot transcription (original fields and values):
 
@@ -6107,11 +6107,11 @@ ddr_dq_eye
 
 <!-- Source EN PDF p.91, block 1115 -->
 
-![Source technical figure — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure1.png)
+![Source technical figure — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure1.webp)
 
 <!-- Source EN PDF p.91, block 1116 -->
 
-![Source technical figure — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure2.png)
+![Source technical figure — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure2.webp)
 
 <!-- Source EN PDF p.91, block 1117 -->
 
@@ -6450,11 +6450,11 @@ Open resource/config.ini, change "Selected=1" to "Selected=2" to set the languag
 
 <!-- Source EN PDF p.98, block 1178 -->
 
-![Source technical figure — PDF 98](/docs/rockchip-ddr/assets/en-p98-figure1.png)
+![Source technical figure — PDF 98](/docs/rockchip-ddr/assets/en-p98-figure1.webp)
 
 <!-- Source EN PDF p.99, block 1179 -->
 
-![Source technical figure — PDF 99](/docs/rockchip-ddr/assets/en-p99-figure1.png)
+![Source technical figure — PDF 99](/docs/rockchip-ddr/assets/en-p99-figure1.webp)
 
 Editable screenshot transcription (original fields and values):
 
@@ -6492,7 +6492,7 @@ Note: For Windows 7, right-click and select "Run as Administrator."
 
 <!-- Source EN PDF p.100, block 1183 -->
 
-![Source technical figure — PDF 100](/docs/rockchip-ddr/assets/en-p100-figure1.png)
+![Source technical figure — PDF 100](/docs/rockchip-ddr/assets/en-p100-figure1.webp)
 
 <!-- Source EN PDF p.100, block 1184 -->
 
@@ -6524,7 +6524,7 @@ This step is only applicable to secure-boot machines. Machines without secure-bo
 
 <!-- Source EN PDF p.101, block 1191 -->
 
-![Source technical figure — PDF 101](/docs/rockchip-ddr/assets/en-p101-figure1.png)
+![Source technical figure — PDF 101](/docs/rockchip-ddr/assets/en-p101-figure1.webp)
 
 <!-- Source EN PDF p.101, block 1192 -->
 
@@ -6568,7 +6568,7 @@ After the target machine enters the test state, the tool will display "Found one
 
 <!-- Source EN PDF p.102, block 1202 -->
 
-![Source technical figure — PDF 102](/docs/rockchip-ddr/assets/en-p102-figure1.png)
+![Source technical figure — PDF 102](/docs/rockchip-ddr/assets/en-p102-figure1.webp)
 
 <!-- Source EN PDF p.102, block 1203 -->
 
@@ -6576,7 +6576,7 @@ After the target machine enters the test state, the tool will display "Found one
 
 <!-- Source EN PDF p.102, block 1204 -->
 
-![Source technical figure — PDF 102](/docs/rockchip-ddr/assets/en-p102-figure2.png)
+![Source technical figure — PDF 102](/docs/rockchip-ddr/assets/en-p102-figure2.webp)
 
 <!-- Source EN PDF p.103, block 1205 -->
 
@@ -6596,7 +6596,7 @@ If "AutoTest" is selected, the test will be automatically performed when a devic
 
 <!-- Source EN PDF p.103, block 1209 -->
 
-![Source technical figure — PDF 103](/docs/rockchip-ddr/assets/en-p103-figure1.png)
+![Source technical figure — PDF 103](/docs/rockchip-ddr/assets/en-p103-figure1.webp)
 
 <!-- Source EN PDF p.103, block 1210 -->
 
@@ -6612,7 +6612,7 @@ For machines that fail testing, retesting is mandatory after repair and must con
 
 <!-- Source EN PDF p.104, block 1213 -->
 
-![Source technical figure — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure1.png)
+![Source technical figure — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure1.webp)
 
 <!-- Source EN PDF p.104, block 1214 -->
 
@@ -6620,7 +6620,7 @@ For machines that fail testing, retesting is mandatory after repair and must con
 
 <!-- Source EN PDF p.104, block 1215 -->
 
-![Source technical figure — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure2.png)
+![Source technical figure — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure2.webp)
 
 <!-- Source EN PDF p.105, block 1216 -->
 
@@ -6660,7 +6660,7 @@ Generally, soldering issues for DDR DQ and most CA pins can be detected. Solderi
 
 <!-- Source EN PDF p.106, block 1225 -->
 
-![Source technical figure — PDF 106](/docs/rockchip-ddr/assets/en-p106-figure1.png)
+![Source technical figure — PDF 106](/docs/rockchip-ddr/assets/en-p106-figure1.webp)
 
 <!-- Source EN PDF p.106, block 1226 -->
 
@@ -6736,7 +6736,7 @@ If there are errors in DQ in the error messages, they correspond to the pin name
 
 <!-- Source EN PDF p.108, block 1244 -->
 
-![Source technical figure — PDF 108](/docs/rockchip-ddr/assets/en-p108-figure1.png)
+![Source technical figure — PDF 108](/docs/rockchip-ddr/assets/en-p108-figure1.webp)
 
 <!-- Source EN PDF p.108, block 1245 -->
 

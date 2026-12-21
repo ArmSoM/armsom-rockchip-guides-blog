@@ -15,8 +15,8 @@ tags:
 - RK3308
 - ALSA
 - I2S
-image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png
-social_image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png
+image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.webp
+social_image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.webp
 social_image_alt: Die Speicherbreite bestimmt bei zehn Sekunden Stereo-PCM mit 48 kHz die Dateigröße.
 ---
 
@@ -28,7 +28,7 @@ Bei Stereo mit 48 kHz und exakt zehn Sekunden enthält eine verschachtelte PCM-D
 
 Gepackt entstehen 2.880.000 Byte, im Vier-Byte-Format 3.840.000 Byte. Bei zwei physischen 32-Bit-Slots pro Frame entspricht LRCLK mit 48 kHz einem BCLK von 3,072 MHz. Eine andere Packung der Datei belegt für sich keine Änderung am Taktpin.
 
-![Die Speicherbreite bestimmt bei zehn Sekunden Stereo-PCM mit 48 kHz die Dateigröße.](/assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png)
+![Die Speicherbreite bestimmt bei zehn Sekunden Stereo-PCM mit 48 kHz die Dateigröße.](/assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.webp)
 
 *Die Speicherbreite bestimmt bei zehn Sekunden Stereo-PCM mit 48 kHz die Dateigröße.*
 

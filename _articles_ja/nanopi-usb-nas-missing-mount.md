@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 もともとこのパス上にあった USB ディスクが切断されている場合、アプリケーションが失敗するか、再起動時にシステム ディスクの同じ名前の通常のディレクトリに書き込まれる可能性があります。 NanoPi または ArmSoM の小型 NAS の場合、ディレクトリが存在することを確認するだけでは十分ではありません。
@@ -42,7 +42,7 @@ df -h /srv/share
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [systemd ユニットの依存関係と起動シーケンス](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)

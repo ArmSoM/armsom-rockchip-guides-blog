@@ -13,8 +13,8 @@ tags:
 - RK817
 - PMIC
 - regulator
-image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png
-social_image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png
+image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.webp
+social_image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.webp
 social_image_alt: 电压设定、稳压器输出和负载端三个读数对应不同的判断
 ---
 
@@ -36,7 +36,7 @@ done
 cat /sys/kernel/debug/regulator/regulator_summary
 ```
 
-![电压设定、稳压器输出和负载端三个读数对应不同的判断](/assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png)
+![电压设定、稳压器输出和负载端三个读数对应不同的判断](/assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.webp)
 
 ## 用两个测点缩小范围
 

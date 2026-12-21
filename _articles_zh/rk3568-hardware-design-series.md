@@ -9,7 +9,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "PCB"]
-image: "/assets/rk3568-hardware-series/rk3568-cn-p20.png"
+image: "/assets/rk3568-hardware-series/rk3568-cn-p20.webp"
 excerpt: "RK3568 硬件设计系列：10 个电路、PCB 与量产主题 — 依据原稿核对电路、接口约束、PCB 与验证边界。"
 ---
 

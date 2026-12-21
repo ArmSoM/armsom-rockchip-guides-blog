@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 把模型框直接传给 RGA，可能在目标靠近边缘时才报错。应分别保留业务框与实际采样框，方便解释裁剪后的位置差异。
@@ -33,7 +33,7 @@ NV12 的色度在水平和垂直方向按 2×2 亮度像素共享。裁剪起点
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Rockchip librga 接口与约束](https://github.com/airockchip/librga)

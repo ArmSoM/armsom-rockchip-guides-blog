@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/08ed03b27a5705dedf67.png
+image: /assets/localized/figures/en/08ed03b27a5705dedf67.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ RK3588Sは、MSL3で、168時間の床寿命を1時間で1時間で1時間で1�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588Sアセンブリとストレージ:リフロー、MSL3およびベークレコード·6-4](/assets/localized/figures/en/08ed03b27a5705dedf67.png)](/assets/localized/figures/en/08ed03b27a5705dedf67.png)
+[![RK3588Sアセンブリとストレージ:リフロー、MSL3およびベークレコード·6-4](/assets/localized/figures/en/08ed03b27a5705dedf67.webp)](/assets/localized/figures/en/08ed03b27a5705dedf67.webp)
 
 中国語オリジナル・PDF 238・6-4
 
-[![RK3588Sアセンブリとストレージ:リフロー、MSL3およびベークレコード·7-2](/assets/localized/figures/en/4049e952506b2916141d.png)](/assets/localized/figures/en/4049e952506b2916141d.png)
+[![RK3588Sアセンブリとストレージ:リフロー、MSL3およびベークレコード·7-2](/assets/localized/figures/en/4049e952506b2916141d.webp)](/assets/localized/figures/en/4049e952506b2916141d.webp)
 
 中国語オリジナル・PDF 240・7-2
 

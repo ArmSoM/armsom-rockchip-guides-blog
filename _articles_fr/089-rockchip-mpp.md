@@ -95,7 +95,7 @@ Le diagramme hiérarchique de la plate-forme MPP dans l'architecture système es
 
 <!-- source: EN PDF p7; unit 11 -->
 
-![Figure technique originale, anglais PDF page 7](/docs/rockchip-mpp/assets/en-p007-figure-01.png)
+![Figure technique originale, anglais PDF page 7](/docs/rockchip-mpp/assets/en-p007-figure-01.webp)
 
 <!-- source: EN PDF p7; unit 12 -->
 
@@ -219,7 +219,7 @@ La figure suivante montre les principales structures de données utilisées par 
 
 <!-- source: EN PDF p9; unit 42 -->
 
-![Figure technique originale, anglais PDF page 9](/docs/rockchip-mpp/assets/en-p009-figure-01.png)
+![Figure technique originale, anglais PDF page 9](/docs/rockchip-mpp/assets/en-p009-figure-01.webp)
 
 <!-- source: EN PDF p9; unit 43 -->
 
@@ -251,7 +251,7 @@ En prenant le décodage vidéo par exemple, bitstream at entry side assigne l'ad
 
 <!-- source: EN PDF p10; unit 50 -->
 
-![Figure technique originale, anglais PDF page 10](/docs/rockchip-mpp/assets/en-p010-figure-01.png)
+![Figure technique originale, anglais PDF page 10](/docs/rockchip-mpp/assets/en-p010-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -322,7 +322,7 @@ Dans le processus de décodage, le tampon décodé doit généralement être rec
 
 <!-- source: EN PDF p11; unit 58 -->
 
-![Figure technique originale, anglais PDF page 11](/docs/rockchip-mpp/assets/en-p011-figure-01.png)
+![Figure technique originale, anglais PDF page 11](/docs/rockchip-mpp/assets/en-p011-figure-01.webp)
 
 <!-- source: EN PDF p11; unit 59 -->
 
@@ -334,7 +334,7 @@ Le pseudo code de procédure est représenté comme suit:
 
 <!-- source: EN PDF p11; unit 61 -->
 
-![Figure technique originale, anglais PDF page 11](/docs/rockchip-mpp/assets/en-p011-figure-02.png)
+![Figure technique originale, anglais PDF page 11](/docs/rockchip-mpp/assets/en-p011-figure-02.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -385,7 +385,7 @@ Une autre façon d'utiliser MppBufferGroup est de l'utiliser comme gestionnaire 
 
 <!-- source: EN PDF p12; unit 64 -->
 
-![Figure technique originale, anglais PDF page 12](/docs/rockchip-mpp/assets/en-p012-figure-01.png)
+![Figure technique originale, anglais PDF page 12](/docs/rockchip-mpp/assets/en-p012-figure-01.webp)
 
 <!-- source: EN PDF p12; unit 65 -->
 
@@ -397,7 +397,7 @@ Le pseudo code de procédure est représenté comme suit:
 
 <!-- source: EN PDF p13; unit 67 -->
 
-![Figure technique originale, anglais PDF page 13](/docs/rockchip-mpp/assets/en-p013-figure-01.png)
+![Figure technique originale, anglais PDF page 13](/docs/rockchip-mpp/assets/en-p013-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -471,7 +471,7 @@ Leur relation est présentée ci-dessous :
 
 <!-- source: EN PDF p14; unit 73 -->
 
-![Figure technique originale, anglais PDF page 14](/docs/rockchip-mpp/assets/en-p014-figure-01.png)
+![Figure technique originale, anglais PDF page 14](/docs/rockchip-mpp/assets/en-p014-figure-01.webp)
 
 <!-- source: EN PDF p14; unit 74 -->
 
@@ -501,7 +501,7 @@ Si l'adresse malloc externe est configurée à MppPacket, la mémoire ne sera pa
 
 <!-- source: EN PDF p15; unit 79 -->
 
-![Figure technique originale, anglais PDF page 15](/docs/rockchip-mpp/assets/en-p015-figure-01.png)
+![Figure technique originale, anglais PDF page 15](/docs/rockchip-mpp/assets/en-p015-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -521,7 +521,7 @@ Si le package Mpp est généré par copy_init, la mémoire attribuée pendant le
 
 <!-- source: EN PDF p15; unit 81 -->
 
-![Figure technique originale, anglais PDF page 15](/docs/rockchip-mpp/assets/en-p015-figure-02.png)
+![Figure technique originale, anglais PDF page 15](/docs/rockchip-mpp/assets/en-p015-figure-02.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -545,7 +545,7 @@ Si MppPacket est généré à partir de MppBuffer, MppBuffer est référencé au
 
 <!-- source: EN PDF p15; unit 83 -->
 
-![Figure technique originale, anglais PDF page 15](/docs/rockchip-mpp/assets/en-p015-figure-03.png)
+![Figure technique originale, anglais PDF page 15](/docs/rockchip-mpp/assets/en-p015-figure-03.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -580,7 +580,7 @@ Le MppFrame est principalement utilisé pour définir les informations connexes 
 
 <!-- source: EN PDF p16; unit 87 -->
 
-![Figure technique originale, anglais PDF page 16](/docs/rockchip-mpp/assets/en-p016-figure-01.png)
+![Figure technique originale, anglais PDF page 16](/docs/rockchip-mpp/assets/en-p016-figure-01.webp)
 
 <!-- source: EN PDF p16; unit 88 -->
 
@@ -605,7 +605,7 @@ Les autres paramètres de configuration de MppFrame sont énumérés ci-dessous:
 
 <!-- source: EN PDF p17; unit 91 -->
 
-![Figure technique originale, anglais PDF page 17](/docs/rockchip-mpp/assets/en-p017-figure-01.png)
+![Figure technique originale, anglais PDF page 17](/docs/rockchip-mpp/assets/en-p017-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -642,7 +642,7 @@ Transcription du code/log de la figure (texte source conservé; pas une revendic
 
 <!-- source: EN PDF p18; unit 93 -->
 
-![Figure technique originale, anglais PDF page 18](/docs/rockchip-mpp/assets/en-p018-figure-01.png)
+![Figure technique originale, anglais PDF page 18](/docs/rockchip-mpp/assets/en-p018-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -690,7 +690,7 @@ typedef enum {
 
 <!-- source: EN PDF p18; unit 94 -->
 
-![Figure technique originale, anglais PDF page 18](/docs/rockchip-mpp/assets/en-p018-figure-02.png)
+![Figure technique originale, anglais PDF page 18](/docs/rockchip-mpp/assets/en-p018-figure-02.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -724,7 +724,7 @@ Lorsque l'interface entre MppPacket et MppFrame ne peut pas satisfaire aux exige
 
 <!-- source: EN PDF p19; unit 99 -->
 
-![Figure technique originale, anglais PDF page 19](/docs/rockchip-mpp/assets/en-p019-figure-01.png)
+![Figure technique originale, anglais PDF page 19](/docs/rockchip-mpp/assets/en-p019-figure-01.webp)
 
 <!-- source: EN PDF p19; unit 100 -->
 
@@ -736,7 +736,7 @@ MppTask est une structure qui peut être étendue par la valeur de mot-clé (Mpp
 
 <!-- source: EN PDF p19; unit 102 -->
 
-![Figure technique originale, anglais PDF page 19](/docs/rockchip-mpp/assets/en-p019-figure-02.png)
+![Figure technique originale, anglais PDF page 19](/docs/rockchip-mpp/assets/en-p019-figure-02.webp)
 
 <!-- source: EN PDF p19; unit 103 -->
 
@@ -760,7 +760,7 @@ MppCtx est la poignée de contexte d'instance MPP fournie à l'utilisateur en ta
 
 <!-- source: EN PDF p20; unit 108 -->
 
-![Figure technique originale, anglais PDF page 20](/docs/rockchip-mpp/assets/en-p020-figure-01.png)
+![Figure technique originale, anglais PDF page 20](/docs/rockchip-mpp/assets/en-p020-figure-01.webp)
 
 <!-- source: EN PDF p20; unit 109 -->
 
@@ -812,7 +812,7 @@ Ce chapitre décrit le processus spécifique pour l'utilisation de l'interface M
 
 <!-- source: EN PDF p23; unit 117 -->
 
-![Figure technique originale, anglais PDF page 23](/docs/rockchip-mpp/assets/en-p023-figure-01.png)
+![Figure technique originale, anglais PDF page 23](/docs/rockchip-mpp/assets/en-p023-figure-01.webp)
 
 <!-- source: EN PDF p23; unit 118 -->
 
@@ -868,7 +868,7 @@ Les données d'entrée sont segmentées par longueur, et ensuite il ne peut pas 
 
 <!-- source: EN PDF p24; unit 130 -->
 
-![Figure technique originale, anglais PDF page 24](/docs/rockchip-mpp/assets/en-p024-figure-01.png)
+![Figure technique originale, anglais PDF page 24](/docs/rockchip-mpp/assets/en-p024-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -1010,7 +1010,7 @@ Le type d'énumération MpiCmd défini dans rk_mpi_cmd.h définit le mot de comm
 
 <!-- source: EN PDF p27; unit 161 -->
 
-![Figure technique originale, anglais PDF page 27](/docs/rockchip-mpp/assets/en-p027-figure-01.png)
+![Figure technique originale, anglais PDF page 27](/docs/rockchip-mpp/assets/en-p027-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -1165,11 +1165,11 @@ L'interface MPI du décodeur MPP est sans fil et peut être utilisée dans un en
 
 <!-- source: EN PDF p29; unit 195 -->
 
-![Figure technique originale, anglais PDF page 29](/docs/rockchip-mpp/assets/en-p029-figure-01.png)
+![Figure technique originale, anglais PDF page 29](/docs/rockchip-mpp/assets/en-p029-figure-01.webp)
 
 <!-- source: EN PDF p29; unit 196 -->
 
-![Figure technique originale, anglais PDF page 29](/docs/rockchip-mpp/assets/en-p029-figure-02.png)
+![Figure technique originale, anglais PDF page 29](/docs/rockchip-mpp/assets/en-p029-figure-02.webp)
 
 <!-- source: EN PDF p29; unit 197 -->
 
@@ -1193,7 +1193,7 @@ La mémoire d'image est attribuée directement par le décodeur MPP. L'utilisate
 
 <!-- source: EN PDF p30; unit 202 -->
 
-![Figure technique originale, anglais PDF page 30](/docs/rockchip-mpp/assets/en-p030-figure-01.png)
+![Figure technique originale, anglais PDF page 30](/docs/rockchip-mpp/assets/en-p030-figure-01.webp)
 
 <!-- source: EN PDF p30; unit 203 -->
 
@@ -1209,7 +1209,7 @@ l'interface de contrôle lorsque le décodeur signale le changement d'info. Le d
 
 <!-- source: EN PDF p30; unit 206 -->
 
-![Figure technique originale, anglais PDF page 30](/docs/rockchip-mpp/assets/en-p030-figure-02.png)
+![Figure technique originale, anglais PDF page 30](/docs/rockchip-mpp/assets/en-p030-figure-02.webp)
 
 <!-- source: EN PDF p30; unit 207 -->
 
@@ -1245,7 +1245,7 @@ Ce mode est le mode par défaut utilisé par la démo mpi_dec_test. L'utilisateu
 
 <!-- source: EN PDF p31; unit 215 -->
 
-![Figure technique originale, anglais PDF page 31](/docs/rockchip-mpp/assets/en-p031-figure-01.png)
+![Figure technique originale, anglais PDF page 31](/docs/rockchip-mpp/assets/en-p031-figure-01.webp)
 
 <!-- source: EN PDF p31; unit 216 -->
 
@@ -1277,7 +1277,7 @@ Dans ce décodeur de mode, il importe la poignée de fichier mémoire de l'alloc
 
 <!-- source: EN PDF p31; unit 223 -->
 
-![Figure technique originale, anglais PDF page 31](/docs/rockchip-mpp/assets/en-p031-figure-02.png)
+![Figure technique originale, anglais PDF page 31](/docs/rockchip-mpp/assets/en-p031-figure-02.webp)
 
 <!-- source: EN PDF p31; unit 224 -->
 
@@ -1285,7 +1285,7 @@ Figure 16 Schéma du mode d'attribution externe pur
 
 <!-- source: EN PDF p32; unit 225 -->
 
-![Figure technique originale, anglais PDF page 32](/docs/rockchip-mpp/assets/en-p032-figure-01.png)
+![Figure technique originale, anglais PDF page 32](/docs/rockchip-mpp/assets/en-p032-figure-01.webp)
 
 <!-- source: EN PDF p32; unit 226 -->
 
@@ -1476,7 +1476,7 @@ La chaîne de caractères est généralement définie par [type:parameter]. Les 
 
 <!-- source: EN PDF p36; unit 265 -->
 
-![Figure technique originale, anglais PDF page 36](/docs/rockchip-mpp/assets/en-p036-figure-01.png)
+![Figure technique originale, anglais PDF page 36](/docs/rockchip-mpp/assets/en-p036-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -1516,7 +1516,7 @@ typedef enum MppEncRcMode_e {
 
 <!-- source: EN PDF p38; unit 268 -->
 
-![Figure technique originale, anglais PDF page 38](/docs/rockchip-mpp/assets/en-p038-figure-01.png)
+![Figure technique originale, anglais PDF page 38](/docs/rockchip-mpp/assets/en-p038-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -1567,7 +1567,7 @@ typedef enum {
 
 <!-- source: EN PDF p38; unit 269 -->
 
-![Figure technique originale, anglais PDF page 38](/docs/rockchip-mpp/assets/en-p038-figure-02.png)
+![Figure technique originale, anglais PDF page 38](/docs/rockchip-mpp/assets/en-p038-figure-02.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -1585,7 +1585,7 @@ typedef enum {
 
 <!-- source: EN PDF p38; unit 270 -->
 
-![Figure technique originale, anglais PDF page 38](/docs/rockchip-mpp/assets/en-p038-figure-03.png)
+![Figure technique originale, anglais PDF page 38](/docs/rockchip-mpp/assets/en-p038-figure-03.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -1608,7 +1608,7 @@ typedef enum MppEncRotationCfg_t {
 
 <!-- source: EN PDF p38; unit 271 -->
 
-![Figure technique originale, anglais PDF page 38](/docs/rockchip-mpp/assets/en-p038-figure-04.png)
+![Figure technique originale, anglais PDF page 38](/docs/rockchip-mpp/assets/en-p038-figure-04.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -1635,7 +1635,7 @@ Transcription du code/log de la figure (texte source conservé; pas une revendic
 
 <!-- source: EN PDF p39; unit 273 -->
 
-![Figure technique originale, anglais PDF page 39](/docs/rockchip-mpp/assets/en-p039-figure-01.png)
+![Figure technique originale, anglais PDF page 39](/docs/rockchip-mpp/assets/en-p039-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -1669,7 +1669,7 @@ typedef enum {
 
 <!-- source: EN PDF p39; unit 274 -->
 
-![Figure technique originale, anglais PDF page 39](/docs/rockchip-mpp/assets/en-p039-figure-02.png)
+![Figure technique originale, anglais PDF page 39](/docs/rockchip-mpp/assets/en-p039-figure-02.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -1733,7 +1733,7 @@ typedef enum h264_profile_t {
 
 <!-- source: EN PDF p41; unit 277 -->
 
-![Figure technique originale, anglais PDF page 41](/docs/rockchip-mpp/assets/en-p041-figure-01.png)
+![Figure technique originale, anglais PDF page 41](/docs/rockchip-mpp/assets/en-p041-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -1759,7 +1759,7 @@ Le type d'énumération MpiCmd défini dans le fichier rk_mpi_cmd.h définit le 
 
 <!-- source: EN PDF p42; unit 281 -->
 
-![Figure technique originale, anglais PDF page 42](/docs/rockchip-mpp/assets/en-p042-figure-01.png)
+![Figure technique originale, anglais PDF page 42](/docs/rockchip-mpp/assets/en-p042-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -1959,11 +1959,11 @@ La configuration de largeur et de hauteur de l'image d'entrée de l'encodeur doi
 
 <!-- source: EN PDF p44; unit 324 -->
 
-![Figure technique originale, anglais PDF page 44](/docs/rockchip-mpp/assets/en-p044-figure-01.png)
+![Figure technique originale, anglais PDF page 44](/docs/rockchip-mpp/assets/en-p044-figure-01.webp)
 
 <!-- source: EN PDF p45; unit 325 -->
 
-![Figure technique originale, anglais PDF page 45](/docs/rockchip-mpp/assets/en-p045-figure-01.png)
+![Figure technique originale, anglais PDF page 45](/docs/rockchip-mpp/assets/en-p045-figure-01.webp)
 
 <!-- source: EN PDF p45; unit 326 -->
 
@@ -2047,7 +2047,7 @@ Voici un exemple d'utilisation de mpi_dec_test sur la plate-forme Android. Premi
 
 <!-- source: EN PDF p47; unit 346 -->
 
-![Figure technique originale, anglais PDF page 47](/docs/rockchip-mpp/assets/en-p047-figure-01.png)
+![Figure technique originale, anglais PDF page 47](/docs/rockchip-mpp/assets/en-p047-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -2135,7 +2135,7 @@ où -t 7 indique H.264 flux de code, -i indique le fichier d'entrée, et -n 30 i
 
 <!-- source: EN PDF p48; unit 356 -->
 
-![Figure technique originale, anglais PDF page 48](/docs/rockchip-mpp/assets/en-p048-figure-01.png)
+![Figure technique originale, anglais PDF page 48](/docs/rockchip-mpp/assets/en-p048-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -2267,7 +2267,7 @@ Prenez mpi_enc_test sur la plate-forme Android comme exemple. Première sortie m
 
 <!-- source: EN PDF p50; unit 373 -->
 
-![Figure technique originale, anglais PDF page 50](/docs/rockchip-mpp/assets/en-p050-figure-01.png)
+![Figure technique originale, anglais PDF page 50](/docs/rockchip-mpp/assets/en-p050-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 
@@ -2439,7 +2439,7 @@ Si tout est normal, le résultat suivant sera obtenu:
 
 <!-- source: EN PDF p53; unit 393 -->
 
-![Figure technique originale, anglais PDF page 53](/docs/rockchip-mpp/assets/en-p053-figure-01.png)
+![Figure technique originale, anglais PDF page 53](/docs/rockchip-mpp/assets/en-p053-figure-01.webp)
 
 Transcription du code/log de la figure (texte source conservé; pas une revendication de disponibilité exécutable):
 

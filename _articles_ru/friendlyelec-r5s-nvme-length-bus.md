@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 При добавлении хранилища в NanoPi R5S сначала проверьте соответствующую исправленную версию протокола слота платы, поддерживаемый размер и фиксированное положение, а затем проверьте информацию о материале диска. Переход на АрмСоМ также требует рассмотрения.
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Инструкция по эксплуатации FriendlyELEC NanoPi R5S](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R5S)

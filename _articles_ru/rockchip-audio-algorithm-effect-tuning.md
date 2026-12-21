@@ -21,7 +21,7 @@ tags:
 - RV1103
 date: '2026-11-23'
 last_modified_at: '2026-11-23'
-image: /assets/audio-effect-tuning/figure-01.png
+image: /assets/audio-effect-tuning/figure-01.webp
 ---
 
 Настройка звука начинается с акустики и трактов записи и воспроизведения, а затем переходит к алгоритмам. Ограничение входа, неверный опорный сигнал или искажения динамика нельзя надёжно исправить перебором параметров шумоподавления. Разберём требования к изделию, калибровку выхода, запись развёртки, усиление ADC, конфигурацию VQE и диагностические данные.
@@ -45,7 +45,7 @@ image: /assets/audio-effect-tuning/figure-01.png
 
 ## 2. AEC: ближняя сторона, дальняя сторона и опорный сигнал
 
-[![Рисунок 1: обработка акустического эха](/assets/audio-effect-tuning/figure-01.png)](/assets/audio-effect-tuning/figure-01.png)
+[![Рисунок 1: обработка акустического эха](/assets/audio-effect-tuning/figure-01.webp)](/assets/audio-effect-tuning/figure-01.webp)
 
 *Рисунок 1: обработка акустического эха*
 
@@ -94,7 +94,7 @@ tinyplay /data/sine1000_16khz_2ch.wav -D 0 -d 0
 
 ### 3.2 Расчёт мощности по дифференциальному напряжению
 
-[![Рисунок 3: максимальный неискажённый синус после RC-фильтра](/assets/audio-effect-tuning/figure-03.png)](/assets/audio-effect-tuning/figure-03.png)
+[![Рисунок 3: максимальный неискажённый синус после RC-фильтра](/assets/audio-effect-tuning/figure-03.webp)](/assets/audio-effect-tuning/figure-03.webp)
 
 *Рисунок 3: максимальный неискажённый синус после RC-фильтра*
 
@@ -147,11 +147,11 @@ rk_mpi_ao_test -i /data/sweep_16k_20_8000_16b_2ch.wav --sound_card_name=hw:0,0 \
 
 В примере **2ch**: слева запись MIC, справа цифровой возврат. В этой конфигурации опорные PCM-данные совпадают с отправленными на воспроизведение. Для других образов проверьте карту каналов отдельно.
 
-[![Рисунок 5: ограничение в записи развёртки](/assets/audio-effect-tuning/figure-05.png)](/assets/audio-effect-tuning/figure-05.png)
+[![Рисунок 5: ограничение в записи развёртки](/assets/audio-effect-tuning/figure-05.webp)](/assets/audio-effect-tuning/figure-05.webp)
 
 *Рисунок 5: ограничение в записи развёртки*
 
-[![Рисунок 6: увеличенная ограниченная форма сигнала](/assets/audio-effect-tuning/figure-06.png)](/assets/audio-effect-tuning/figure-06.png)
+[![Рисунок 6: увеличенная ограниченная форма сигнала](/assets/audio-effect-tuning/figure-06.webp)](/assets/audio-effect-tuning/figure-06.webp)
 
 *Рисунок 6: увеличенная ограниченная форма сигнала*
 

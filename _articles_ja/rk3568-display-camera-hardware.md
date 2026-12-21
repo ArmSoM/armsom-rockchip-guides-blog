@@ -13,7 +13,7 @@ tags:
 - RK3568
 - ハードウェア設計
 - PCB
-image: /assets/localized/figures/en/1d618f8653d54f5299b2.png
+image: /assets/localized/figures/en/1d618f8653d54f5299b2.webp
 excerpt: RK3568ディスプレイとカメラ:VOP、MIPI、HDMI、電源 — ソースベースの回路、インターフェイスの制約、PCBおよび検証境界。
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -55,15 +55,15 @@ RK3568は、ネイティブVGAを提供していません。 ソースは、RTD2
 
 ソースページスクリーンショットは、回路ラベルとコンテキストを保存します。 記事のテキストとパラメータテーブルは編集可能になります。 中国語ガイドの英語版は付属していませんので、その数字は中国語を4つの言語で残しています。 別々の英語PCBガイドからのイメージはそれに応じて分類されます。 ページの参照は、物理的なPDFページです。
 
-[![RK3568ディスプレイとカメラ:VOP、MIPI、HDMI、パワー - 中国ハードウェアガイド、PDF 91](/assets/localized/figures/en/1d618f8653d54f5299b2.png)](/assets/localized/figures/en/1d618f8653d54f5299b2.png)
+[![RK3568ディスプレイとカメラ:VOP、MIPI、HDMI、パワー - 中国ハードウェアガイド、PDF 91](/assets/localized/figures/en/1d618f8653d54f5299b2.webp)](/assets/localized/figures/en/1d618f8653d54f5299b2.webp)
 
 中国語のハードウェアガイド・PDF 91
 
-[![RK3568ディスプレイとカメラ:VOP、MIPI、HDMI、パワー - 中国ハードウェアガイド、PDF 95](/assets/localized/figures/en/150a613d8cc7cc01aecc.png)](/assets/localized/figures/en/150a613d8cc7cc01aecc.png)
+[![RK3568ディスプレイとカメラ:VOP、MIPI、HDMI、パワー - 中国ハードウェアガイド、PDF 95](/assets/localized/figures/en/150a613d8cc7cc01aecc.webp)](/assets/localized/figures/en/150a613d8cc7cc01aecc.webp)
 
 中国語のハードウェアガイド・PDF 95
 
-[![RK3568ディスプレイとカメラ:VOP、MIPI、HDMI、電源 - 中国ハードウェアガイド、PDF 98](/assets/localized/figures/en/b32dbd3797614bf3b422.png)](/assets/localized/figures/en/b32dbd3797614bf3b422.png)
+[![RK3568ディスプレイとカメラ:VOP、MIPI、HDMI、電源 - 中国ハードウェアガイド、PDF 98](/assets/localized/figures/en/b32dbd3797614bf3b422.webp)](/assets/localized/figures/en/b32dbd3797614bf3b422.webp)
 
 中国語のハードウェアガイド・PDF 98
 

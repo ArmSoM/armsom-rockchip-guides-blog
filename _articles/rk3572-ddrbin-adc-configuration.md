@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/ddrbin-config-6.png
+image: /assets/rk3572-hardware-20261119/ddrbin-config-6.webp
 ---
 
 ## Applicability
@@ -55,7 +55,7 @@ Read `rkbin/tools/ddrbin_tool_user_guide.txt` from the matching version first, t
 
 Check platform rk3572, the actual PCB-template configuration, the intended DRAM type and the ADC Config selected by the hardware resistors. Output location and naming follow the installed tool’s instructions. Inspect its result and modified file before using the matching SDK packaging flow. The source says to omit DRAM-type and ADC arguments on platforms without an ADC table; do not apply this RK3572 example to every platform.
 
-[![DDRBIN tool and configuration fields](/assets/rk3572-hardware-20261119/ddrbin-config-5.png)](/assets/rk3572-hardware-20261119/ddrbin-config-5.png)
+[![DDRBIN tool and configuration fields](/assets/rk3572-hardware-20261119/ddrbin-config-5.webp)](/assets/rk3572-hardware-20261119/ddrbin-config-5.webp)
 
 *DDRBIN tool and configuration fields*
 
@@ -63,7 +63,7 @@ Check platform rk3572, the actual PCB-template configuration, the intended DRAM 
 
 The source uses `rk_ddrBin_tool_windows`. Select the platform, DramType (LPDDR4 in the example) and ADC Config (2 in the example), import the target DDRBIN, then enter the template parameters field by field. Do not infer Linux-to-GUI field mapping solely from a screenshot; use matching tool documentation, the template and output checks. Screenshot capacities and timings are not defaults for different DRAM parts.
 
-[![Windows DDR parameter configuration](/assets/rk3572-hardware-20261119/ddrbin-config-6.png)](/assets/rk3572-hardware-20261119/ddrbin-config-6.png)
+[![Windows DDR parameter configuration](/assets/rk3572-hardware-20261119/ddrbin-config-6.webp)](/assets/rk3572-hardware-20261119/ddrbin-config-6.webp)
 
 *Windows DDR parameter configuration*
 

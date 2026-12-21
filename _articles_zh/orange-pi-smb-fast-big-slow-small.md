@@ -14,7 +14,7 @@ tags:
 - 香橙派
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Orange Pi NAS 若只在浏览照片时慢，先找到等待发生在哪里，再决定升级网络、磁盘还是换主板。
@@ -33,7 +33,7 @@ Orange Pi NAS 若只在浏览照片时慢，先找到等待发生在哪里，再
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Samba 配置手册](https://www.samba.org/samba/docs/current/man-html/smb.conf.5.html)

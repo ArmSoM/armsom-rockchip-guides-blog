@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["P2pro"]
 tags: ["RK3308", "hardware design", "ArmSoM"]
-image: "/assets/rk3308-hardware-series/rk3308-cn-p17.png"
+image: "/assets/rk3308-hardware-series/rk3308-cn-p17.webp"
 ---
 
 # RK3308 hardware design series

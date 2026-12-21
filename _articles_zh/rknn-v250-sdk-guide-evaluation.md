@@ -139,7 +139,7 @@ ret = rknn.accuracy_analysis(inputs=[img_path], target=platform, device_id='515e
 
 精度分析结果如下图
 
-![图2-8 精度分析结果 ](/assets/images/rknn-v250/sdk-guide/en/p059-figure-01.png)
+![图2-8 精度分析结果 ](/assets/images/rknn-v250/sdk-guide/en/p059-figure-01.webp)
 
 图2-8 精度分析结果
 
@@ -187,7 +187,7 @@ DDR Current Frequency List:
 
 性能评估结果如下:
 
-![图2-9 性能评估结果 ](/assets/images/rknn-v250/sdk-guide/en/p060-figure-01.png)
+![图2-9 性能评估结果 ](/assets/images/rknn-v250/sdk-guide/en/p060-figure-01.webp)
 
 图2-9 性能评估结果
 

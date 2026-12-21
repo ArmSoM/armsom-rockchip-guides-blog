@@ -14,7 +14,7 @@ tags:
 - 友善之臂
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 尤其在更换固件或换板时，按经验把 eth0 当 WAN 可能把管理服务放到错误的网络。先在脱离生产网络的样机上建立对应关系。
@@ -40,7 +40,7 @@ ip monitor link
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPi R6S 手册](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

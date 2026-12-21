@@ -44,25 +44,25 @@ Aus Anwendersicht werden die RK808-Funktionen als vier Bereiche beschrieben:
 
 ### 1.3 Pinfunktionen
 
-![Originalabbildung aus dem chinesischen PDF · p5](/docs/rockchip-rk808-pmic/assets/cn-p005-figure-01.png)
+![Originalabbildung aus dem chinesischen PDF · p5](/docs/rockchip-rk808-pmic/assets/cn-p005-figure-01.webp)
 
 *Originalabbildung aus dem chinesischen PDF · p5*
 
 Bei den folgenden Beschreibungen besonders auf die Pins SLEEP und INT achten.
 
-![Originalabbildung aus dem chinesischen PDF · p6](/docs/rockchip-rk808-pmic/assets/cn-p006-figure-01.png)
+![Originalabbildung aus dem chinesischen PDF · p6](/docs/rockchip-rk808-pmic/assets/cn-p006-figure-01.webp)
 
 *Originalabbildung aus dem chinesischen PDF · p6*
 
-![Originalabbildung aus dem chinesischen PDF · p7](/docs/rockchip-rk808-pmic/assets/cn-p007-figure-01.png)
+![Originalabbildung aus dem chinesischen PDF · p7](/docs/rockchip-rk808-pmic/assets/cn-p007-figure-01.webp)
 
 *Originalabbildung aus dem chinesischen PDF · p7*
 
-![Originalabbildung aus dem chinesischen PDF · p8](/docs/rockchip-rk808-pmic/assets/cn-p008-figure-01.png)
+![Originalabbildung aus dem chinesischen PDF · p8](/docs/rockchip-rk808-pmic/assets/cn-p008-figure-01.webp)
 
 *Originalabbildung aus dem chinesischen PDF · p8*
 
-![Originalabbildung aus dem chinesischen PDF · p9](/docs/rockchip-rk808-pmic/assets/cn-p009-figure-01.png)
+![Originalabbildung aus dem chinesischen PDF · p9](/docs/rockchip-rk808-pmic/assets/cn-p009-figure-01.webp)
 
 *Originalabbildung aus dem chinesischen PDF · p9*
 
@@ -186,7 +186,7 @@ Normalerweise Low für den normal-Modus; High schaltet auf sleep oder shutdown u
 
 2. Einschaltsequenz: SoC-Plattformen können unterschiedliche Reihenfolgen der Versorgungsschienen verlangen. Die Sequenzen sind unten dargestellt; Einzelheiten dem aktuellen passenden Datenblatt entnehmen.
 
-![Originalabbildung aus dem chinesischen PDF · p11](/docs/rockchip-rk808-pmic/assets/cn-p011-figure-01.png)
+![Originalabbildung aus dem chinesischen PDF · p11](/docs/rockchip-rk808-pmic/assets/cn-p011-figure-01.webp)
 
 *Originalabbildung aus dem chinesischen PDF · p11*
 

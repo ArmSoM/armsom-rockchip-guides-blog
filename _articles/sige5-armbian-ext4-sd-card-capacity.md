@@ -14,8 +14,8 @@ tags:
 - Sige5
 - Armbian
 - ext4
-image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png
-social_image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png
+image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.webp
+social_image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.webp
 social_image_alt: In this example the large drop is between card and partition. Sizes are approximate.
 ---
 
@@ -29,7 +29,7 @@ A 59.5 GiB card with an 8 GiB partition and a 7.8 GiB filesystem leaves most spa
 
 Normalize units before comparing. A nominal 64 GB is about 59.6 GiB in binary units. This cannot explain an 8 GiB root partition. The commands print bytes, so compare SIZE in `lsblk` with the total column in df.
 
-![In this example the large drop is between card and partition. Sizes are approximate.](/assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png)
+![In this example the large drop is between card and partition. Sizes are approximate.](/assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.webp)
 
 *In this example the large drop is between card and partition. Sizes are approximate.*
 

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 La raison courante est que le post-traitement oublie de soustraire les arêtes supplémentaires. Lors du réglage de YOLO sur la carte Rockchip, la taille de l'image originale, la taille mise à l'échelle et le remplissage réel sur quatre côtés doivent être enregistrés en même temps. La taille d'entrée du modèle à elle seule ne peut pas restaurer toutes les transformations.
@@ -41,7 +41,7 @@ Utilisez une marque près du coin supérieur gauche et une marque près du bas p
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Rockchip RKNN Model Zoo](https://github.com/airockchip/rknn_model_zoo)

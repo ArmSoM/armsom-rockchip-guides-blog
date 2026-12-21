@@ -57,19 +57,19 @@ Exigences de l'outil source : Outil Efuse V1.35 ou ultérieur; SecureBootTool 1.
 
 ### 2.1 Processus de démarrage sécurisé {#21-secure-boot-process}
 
-![Figure source anglaise, page 8](/docs/rockchip-secure-boot/assets/en-p008-figure-01.png)
+![Figure source anglaise, page 8](/docs/rockchip-secure-boot/assets/en-p008-figure-01.webp)
 
 Figure 1-1 Processus de démarrage sécurisé
 
 ### 2.2 Séquence de démarrage sécurisée {#22-secure-boot-sequence}
 
-![Figure source anglaise, page 9](/docs/rockchip-secure-boot/assets/en-p009-figure-01.png)
+![Figure source anglaise, page 9](/docs/rockchip-secure-boot/assets/en-p009-figure-01.webp)
 
 Figure 1-2 Séquence de démarrage sécurisée
 
 ### 2.3 Bouton de MasqueRom au premier chargeur (RKminiLoader/U-Boot) {#23-maskrom-boot-to-the-first-loader-rkminiloaderu-boot}
 
-![Figure source anglaise, page 9](/docs/rockchip-secure-boot/assets/en-p009-figure-02.png)
+![Figure source anglaise, page 9](/docs/rockchip-secure-boot/assets/en-p009-figure-02.webp)
 
 Figure 1-3-1 MasqueRom à la séquence de chargeur Première mise en page de chargeur dans la partition utilisateur de flash Tableau 1-1 Première mise en page des données de chargeur
 
@@ -110,11 +110,11 @@ Clé publique: uint32 RSA_N[64], RSA_E[64], RSA_C[64] ; Signature numérique: ui
 
 ### 2.4 Première démarrage de chargeur vers u-boot (Foot Loader secondaire, option) {#24-first-loader-boot-to-u-bootsecondary-boot-loader-option}
 
-![Figure de source anglaise, page 11](/docs/rockchip-secure-boot/assets/en-p011-figure-01.png)
+![Figure de source anglaise, page 11](/docs/rockchip-secure-boot/assets/en-p011-figure-01.webp)
 
 Figure 1-4-1 Démarrage vers le flux -uboot
 
-![Figure de source anglaise, page 11](/docs/rockchip-secure-boot/assets/en-p011-figure-02.png)
+![Figure de source anglaise, page 11](/docs/rockchip-secure-boot/assets/en-p011-figure-02.webp)
 
 La zone U-Boot est 4MB, avec 4 copies. Gammes de sources et contenu:
 
@@ -152,7 +152,7 @@ Signature numérique: non signée char rsaHash[256]; l Étape 1: Obtenir la clé
 
 ### 2.5 U-Boot Boot pour démarrer l'image avec le noyau Linux {#25-u-boot-boot-to-boot-image-with-linux-kernel}
 
-![Figure de source anglaise, page 12](/docs/rockchip-secure-boot/assets/en-p012-figure-01.png)
+![Figure de source anglaise, page 12](/docs/rockchip-secure-boot/assets/en-p012-figure-01.webp)
 
 Figure 1-5 Séquence U-Boot pour démarrer Tableau 1-2 Mise en page des données de démarrage
 
@@ -252,7 +252,7 @@ Activer le flux de démarrage sécurisé & #160;:
 
 5. Vérifier que le démarrage est sécurisé
 
-![Figure de source anglaise, page 18](/docs/rockchip-secure-boot/assets/en-p018-figure-01.png)
+![Figure de source anglaise, page 18](/docs/rockchip-secure-boot/assets/en-p018-figure-01.webp)
 
 Figure 3-1 Processus de fonctionnement du démarrage sécurisé
 
@@ -262,7 +262,7 @@ Figure 3-1 Processus de fonctionnement du démarrage sécurisé
 
 Après avoir construit Android, utilisez le script suivant pour générer des images: ./mkimage.sh ota
 
-![Figure de source anglaise, page 21](/docs/rockchip-secure-boot/assets/en-p021-figure-01.png)
+![Figure de source anglaise, page 21](/docs/rockchip-secure-boot/assets/en-p021-figure-01.webp)
 
 ```text
 ./mkimage.sh ota
@@ -282,7 +282,7 @@ Figure 4-1 Script pour générer des images
 
 Consultez RKTools/windows/AndroidTool/rockdev/package-file. Ce fichier contrôle quels fichiers seront emballés. Prenez RK3288, par exemple. Changez le chemin de chargement des bootloader, les lignes ressources de commentaires et noyau, définissez la sauvegarde à RESERVED.
 
-![Figure de source anglaise, page 21](/docs/rockchip-secure-boot/assets/en-p021-figure-02.png)
+![Figure de source anglaise, page 21](/docs/rockchip-secure-boot/assets/en-p021-figure-02.webp)
 
 ```text
 # NAME      Relative path
@@ -310,7 +310,7 @@ recover-script  recover-script
 
 Figure 4-2 Fichier de paquets pour contrôler l'emballage Copier les dossiers RKTools/windows vers le système Windows, puis exécutez AndroidTool/rockdev/mkupdate.bat pour générer le update.img.
 
-![Figure de source anglaise, page 22](/docs/rockchip-secure-boot/assets/en-p022-figure-01.png)
+![Figure de source anglaise, page 22](/docs/rockchip-secure-boot/assets/en-p022-figure-01.webp)
 
 Figure 4-3 Imagerie Script-to-generate
 
@@ -320,7 +320,7 @@ Cette instruction est pour les outils Windows, tandis que Linux a ses propres.
 
 ### 6.1 Clé RSA de génération {#61-generating-rsa-key}
 
-![Figure de source anglaise, page 24](/docs/rockchip-secure-boot/assets/en-p024-figure-01.png)
+![Figure de source anglaise, page 24](/docs/rockchip-secure-boot/assets/en-p024-figure-01.webp)
 
 Figure 5-1 SecureBootTool génère la clé RSA
 
@@ -328,35 +328,35 @@ Figure 5-1 SecureBootTool génère la clé RSA
 
 Cette clé sera utilisée pour le firmware signé et pour OTA, veuillez sauvegarder un stockage sécurisé. NOTE: La paire de clés est TRÈS importante! Assurez-vous de la sauvegarder en toute sécurité. Une fois que vous l'avez perdu ou que vous l'avez fui, votre produit sera exposé à un risque élevé, aussi l'ancien appareil ne pourra plus être mis à jour.
 
-![Figure source anglaise, page 25](/docs/rockchip-secure-boot/assets/en-p025-figure-01.png)
+![Figure source anglaise, page 25](/docs/rockchip-secure-boot/assets/en-p025-figure-01.webp)
 
 Figure 5-2 SecureBootTool enregistre la clé RSA
 
 ### 6.3 Chargement de la clé RSA {#63-loading-rsa-key}
 
-![Figure source anglaise, page 25](/docs/rockchip-secure-boot/assets/en-p025-figure-02.png)
+![Figure source anglaise, page 25](/docs/rockchip-secure-boot/assets/en-p025-figure-02.webp)
 
 Figure 5-3 SecureBootTool charge la clé RSA
 
 ### 6.4 Configuration {#64-configuration}
 
-![Figure de source anglaise, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-01.png)
+![Figure de source anglaise, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-01.webp)
 
 Choisissez la plateforme SOC
 
-![Figure de source anglaise, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-02.png)
+![Figure de source anglaise, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-02.webp)
 
 L'option «efuse» signifie utiliser eFuse pour stocker le hachage de la clé publique RSA et permettra de sécuriser le démarrage ROM(recommandé). L'option «soft» est pour certaines applications spéciales, ne permettra pas de sécuriser le démarrage ROM, utilisé RSA1024 et SHA160.
 
-![Figure de source anglaise, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-03.png)
+![Figure de source anglaise, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-03.webp)
 
 Chaque modèle de produit ne générera RSA KEY qu'une seule fois, s'il vous plaît sauvegarde au cas où vous ne pouvez pas mettre à niveau le firmware ou OTA à nouveau.
 
-![Figure de source anglaise, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-04.png)
+![Figure de source anglaise, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-04.webp)
 
 Chargement de la clé RSA de sauvegarde (support ‘.pem=" format de fichier généré par openssl)
 
-![Figure de source anglaise, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-05.png)
+![Figure de source anglaise, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-05.webp)
 
 firmware de signe
 
@@ -364,7 +364,7 @@ firmware de signe
 
 Assurez-vous que les «boot.img» et «recovery.img» sont inclus dans l'image du noyau. Se référer à la commande pack :
 
-![Figure de source anglaise, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-06.png)
+![Figure de source anglaise, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-06.webp)
 
 ```text
 ./mkimage.sh ota
@@ -380,11 +380,11 @@ create system.img... done.
 
 Figure 5-4 Commande de pack Images Ouvrir l'image du firmware :
 
-![Figure de source anglaise, page 27](/docs/rockchip-secure-boot/assets/en-p027-figure-01.png)
+![Figure de source anglaise, page 27](/docs/rockchip-secure-boot/assets/en-p027-figure-01.webp)
 
 Figure 5-5 SecureBootTool sélectionne le micrologiciel firmware signé :
 
-![Figure de source anglaise, page 27](/docs/rockchip-secure-boot/assets/en-p027-figure-02.png)
+![Figure de source anglaise, page 27](/docs/rockchip-secure-boot/assets/en-p027-figure-02.webp)
 
 Figure 5-6 Logiciel de démarrage sécurisé signé firmware
 
@@ -412,7 +412,7 @@ Nous recommandons que la capacité d'alimentation soit 50mA au-dessus, pour une 
 
 Le mode d'alimentation recommandé est indiqué dans le schéma ci-dessous. a) Partie A : eFuse Circuit d'alimentation, veuillez choisir le numéro de pièce LDO approprié selon les exigences de tension ci-dessus, ce circuit de partie peut être placé sur la carte d'essai PCBA et peut également être placé sur la carte d'essai PCBA. b) Partie B : eFuse Pigne d'alimentation avec résistance à la traction R4(47R-10K), maintenir la tension basse pour éviter toute mauvaise utilisation. Attention : a) RK3126C eFuse est réutilisé avec la fonction ADC, de sorte qu'il ne peut pas connecter la résistance à la traction. b) RK3228/RK3229 eFuse alimentation est suggérée pour être ajustée à 1.55-1.6V, pour être plus stable. c) Si l'appareil utilise le mode d'alimentation embarquée, assurez-vous que eFuse_PWREN, qui est dans le diagramme suivant, soit distribué un GPIO indépendant pour contrôler le LDO. Il doit s'assurer qu'il n'y a pas de sortie d'alimentation sur VCC_eFuse PIN en condition normale de travail.
 
-![Figure de source anglaise, page 31](/docs/rockchip-secure-boot/assets/en-p031-figure-01.png)
+![Figure de source anglaise, page 31](/docs/rockchip-secure-boot/assets/en-p031-figure-01.webp)
 
 Figure 6-1 Circuit eFuse
 
@@ -420,25 +420,25 @@ Figure 6-1 Circuit eFuse
 
 Mode de programmation OTP de support RK3328 et RK3228H, ce mode n'est pas nécessaire circuit d'alimentation externe, OTP_VCC18(PIN16) est toujours alimenté par VCC_18. vous devez seulement exécuter la séquence de temps spéciale pour la programmation OTP, pas besoin de modifications supplémentaires matériel.
 
-![Figure de source anglaise, page 31](/docs/rockchip-secure-boot/assets/en-p031-figure-02.png)
+![Figure de source anglaise, page 31](/docs/rockchip-secure-boot/assets/en-p031-figure-02.webp)
 
 Figure 6-2 Circuit OTP
 
 ### 7.2 UI d'outil {#72-tool-ui}
 
-![Figure de source anglaise, page 31](/docs/rockchip-secure-boot/assets/en-p031-figure-03.png)
+![Figure de source anglaise, page 31](/docs/rockchip-secure-boot/assets/en-p031-figure-03.webp)
 
 Figure 6-3 U.I. d'outil eFuse
 
 ### 7.3 Chargez le Firmware signé {#73-load-the-signed-firmware}
 
-![Figure de source anglaise, page 32](/docs/rockchip-secure-boot/assets/en-p032-figure-01.png)
+![Figure de source anglaise, page 32](/docs/rockchip-secure-boot/assets/en-p032-figure-01.webp)
 
 Figure 6-4 Logiciels de chargement signés
 
 ### 7.4 Cliquez sur 'run' Bouton pour démarrer {#74-click-run-button-to-start}
 
-![Figure de source anglaise, page 32](/docs/rockchip-secure-boot/assets/en-p032-figure-02.png)
+![Figure de source anglaise, page 32](/docs/rockchip-secure-boot/assets/en-p032-figure-02.webp)
 
 Figure 6-5 Programmation de la puce
 
@@ -454,11 +454,11 @@ RK3228H, RK3328, RK3326, RK3308 et PX30 supportent la programmation OTP. Le prog
 
 2. L'outil de signature utilise la version de SecureBootTool V1.9 ou plus. Ouvrez le fichier config.ini dans le répertoire des outils. Trouvez "sign_flag,set"sign_flag=0x20"(bit 5 set 1) qui activez l'écriture OTP dans RKMiniLoader. Sauvegardez le fichier config.ini. Réouvrez SecureBootTool.exe pour signer le firmware ou RKMiniLoader.
 
-![Figure source anglaise, page 33](/docs/rockchip-secure-boot/assets/en-p033-figure-01.png)
+![Figure source anglaise, page 33](/docs/rockchip-secure-boot/assets/en-p033-figure-01.webp)
 
 Figure 6-6-1 Outil de coffre sécurisé
 
-![Figure de source anglaise, page 34](/docs/rockchip-secure-boot/assets/en-p034-figure-01.png)
+![Figure de source anglaise, page 34](/docs/rockchip-secure-boot/assets/en-p034-figure-01.webp)
 
 ```text
 [System]
@@ -481,7 +481,7 @@ Figure 6-6-2 config.ini
 
 3. Utilisez le firmware résigné ou le gravure RKMiniLoader. Après le gravure, redémarrez la machine. Le RKMiniLoader sera responsable de générer le hash de la clé publique et de l'écrire à OTP pendant le démarrage et d'activer le démarrage sécurisé.
 
-![Figure de source anglaise, page 35](/docs/rockchip-secure-boot/assets/en-p035-figure-01.png)
+![Figure de source anglaise, page 35](/docs/rockchip-secure-boot/assets/en-p035-figure-01.webp)
 
 Figure 6-6-3 Débit du programme de PAO
 
@@ -493,11 +493,11 @@ Figure 6-6-3 Débit du programme de PAO
 
 Ouvrez le firmware signé et connectez l'appareil qui a programmé eFuse au PC par câble USB:
 
-![Figure de source anglaise, page 37](/docs/rockchip-secure-boot/assets/en-p037-figure-01.png)
+![Figure de source anglaise, page 37](/docs/rockchip-secure-boot/assets/en-p037-figure-01.webp)
 
 Figure 7-1 Outil de mise à jour 1 Sélectionnez l'option «Mise à niveau» et cliquez sur le bouton «Run» pour démarrer la mise à jour du firmware et attendre qu'elle soit terminée:
 
-![Figure de source anglaise, page 38](/docs/rockchip-secure-boot/assets/en-p038-figure-01.png)
+![Figure de source anglaise, page 38](/docs/rockchip-secure-boot/assets/en-p038-figure-01.webp)
 
 Figure 7-2 Outil de mise à niveau 2
 
@@ -507,7 +507,7 @@ Figure 7-2 Outil de mise à niveau 2
 
 Utiliser des outils de port série (p. ex. SecureCRT) pour obtenir le journal de démarrage du système. Ces mots montrent que le démarrage de sécurité est activé : Mode de démarrage sécurisé : 0x1 ou SecureMode = 0x1
 
-![Figure source anglaise, page 40](/docs/rockchip-secure-boot/assets/en-p040-figure-01.png)
+![Figure source anglaise, page 40](/docs/rockchip-secure-boot/assets/en-p040-figure-01.webp)
 
 Figure 8-1 Log de démarrage du système
 
@@ -515,11 +515,11 @@ Figure 8-1 Log de démarrage du système
 
 Le périphérique qui a programmé eFuse permettra de démarrer en toute sécurité, et ne pourrait pas démarrer à partir du firmware non signé. Donc essayez de mettre à niveau le firmware non signé ou la clé non assortie signée firmware échouera; et mise à niveau apparié firmware signé démarrera le succès. SOC RK3128 et RK3126 échoueront à -attendez pour charger -
 
-![Figure de source anglaise, page 41](/docs/rockchip-secure-boot/assets/en-p041-figure-01.png)
+![Figure de source anglaise, page 41](/docs/rockchip-secure-boot/assets/en-p041-figure-01.webp)
 
 Figure 8-2 Défaut de mise à niveau 1 Autre SOC échouera à -Télécharger le démarrage -
 
-![Figure de source anglaise, page 41](/docs/rockchip-secure-boot/assets/en-p041-figure-02.png)
+![Figure de source anglaise, page 41](/docs/rockchip-secure-boot/assets/en-p041-figure-02.webp)
 
 Figure 8-3 Défaut de mise à niveau 2
 
@@ -531,6 +531,6 @@ La fonction de débogage sécurisé ne prend en charge que la vérification séc
 
 ### 10.2 Processus de débogage sécurisé {#102-secure-debug-process}
 
-![Flux de débogage sécurisé (original anglais)](/docs/rockchip-secure-boot/assets/en-p043-secure-debug.png)
+![Flux de débogage sécurisé (original anglais)](/docs/rockchip-secure-boot/assets/en-p043-secure-debug.webp)
 
 {% endraw %}

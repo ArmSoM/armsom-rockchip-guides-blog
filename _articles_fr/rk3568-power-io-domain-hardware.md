@@ -13,7 +13,7 @@ tags:
 - RK3568
 - conception matérielle
 - PCB
-image: /assets/localized/figures/en/3ad031645b7713d9f24a.png
+image: /assets/localized/figures/en/3ad031645b7713d9f24a.webp
 excerpt: 'RK3568 domaines puissance et IO: RK809-5, rails discrets et en attente — circuits basés sur des sources, contraintes d''interface, limites PCB et validation.'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -115,11 +115,11 @@ Exemple de source DTS pour VCCIO4 à moteur physique à 3.3V. Sa référence d'a
 
 Les captures d'écran de la page source conservent les étiquettes et le contexte des circuits; les tableaux de texte et de paramètres des articles restent modifiables. Aucune édition en anglais du guide principal chinois n'a été fournie, de sorte que ses chiffres restent en chinois dans les quatre langues. Les images du guide des PCB anglais sont étiquetées en conséquence. Les références de page sont des pages PDF physiques.
 
-[![RK3568 domaines puissance et IO: RK809-5, rails discrets et veille — Guide matériel chinois, PDF 63](/assets/localized/figures/en/3ad031645b7713d9f24a.png)](/assets/localized/figures/en/3ad031645b7713d9f24a.png)
+[![RK3568 domaines puissance et IO: RK809-5, rails discrets et veille — Guide matériel chinois, PDF 63](/assets/localized/figures/en/3ad031645b7713d9f24a.webp)](/assets/localized/figures/en/3ad031645b7713d9f24a.webp)
 
 Guide du matériel chinois · PDF 63
 
-[![RK3568 domaines puissance et IO: RK809-5, rails discrets et veille — Guide matériel chinois, PDF 65](/assets/localized/figures/en/3931ac2d2fa776ffb863.png)](/assets/localized/figures/en/3931ac2d2fa776ffb863.png)
+[![RK3568 domaines puissance et IO: RK809-5, rails discrets et veille — Guide matériel chinois, PDF 65](/assets/localized/figures/en/3931ac2d2fa776ffb863.webp)](/assets/localized/figures/en/3931ac2d2fa776ffb863.webp)
 
 Guide matériel chinois · PDF 65
 

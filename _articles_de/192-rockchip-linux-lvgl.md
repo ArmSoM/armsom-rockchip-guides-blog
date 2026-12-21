@@ -302,7 +302,7 @@ enum {
 
 In OpenGL-Koordinaten ist die Bildschirmmitte der Ursprung (0, 0), X zeigt nach rechts, Y nach oben und Z senkrecht aus dem Bildschirm heraus. Beim ungedrehten Würfel ist die dem Benutzer zugewandte Seite CUBE_FRONT; die anderen folgen entsprechend. Gestrichelte Linien zeigen unsichtbare Teile.
 
-![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p010-figure-01.png)
+![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p010-figure-01.webp)
 
 ### 6.3 Strukturen
 
@@ -667,11 +667,11 @@ lv_gl löst das Rendering nicht automatisch aus. Der Animationscallback muss den
 
 Zwei Fotos wechseln durch Drehen des Würfels, der dabei etwas verkleinert wird.
 
-![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p019-figure-01.png)
+![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p019-figure-01.webp)
 
 Eine Drehung um die X-Achse um 15 Grad macht den Effekt besser sichtbar.
 
-![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p019-figure-02.png)
+![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p019-figure-02.webp)
 
 Codeerläuterung:
 
@@ -729,7 +729,7 @@ void anim_cube_flip_end(lv_anim_t *a)
 
 Der Würfel dreht sich und zeigt die Bilder aller Seiten.
 
-![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p021-figure-01.png)
+![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p021-figure-01.webp)
 
 Codeerläuterung:
 
@@ -750,7 +750,7 @@ Animationsbeschreibung:
 
 Der Würfel zeigt nacheinander sechs Seiten; auf die aktuelle werden Zeichen gezeichnet. Mit Liedtext und Musikabstimmung entsteht eine 3D-Liedtextanzeige.
 
-![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p022-figure-01.png)
+![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p022-figure-01.webp)
 
 Codeerläuterung:
 
@@ -822,7 +822,7 @@ void anim_cube_lyric_end(lv_anim_t *a)
 
 Das erste Bild faltet sich nach innen und verschwindet; das zweite wird in zwei Teile geteilt, die von außerhalb des Bildschirms hineinwandern.
 
-![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p024-figure-01.png)
+![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p024-figure-01.webp)
 
 Codeerläuterung:
 
@@ -867,7 +867,7 @@ void anim_fold_end(lv_anim_t *a)
 
 Sechs Bilder bilden eine Trommel, deren Drehung jedes Bild zeigt.
 
-![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p025-figure-01.png)
+![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p025-figure-01.webp)
 
 Codeerläuterung:
 
@@ -905,13 +905,13 @@ void anim_roller(void *var, int32_t v)
 void anim_roller_end(lv_anim_t *a)
 ```
 
-![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p026-figure-01.png)
+![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p026-figure-01.webp)
 
 #### 7.3.6 Aufklebertest (Stiker)
 
 Auf dem Hintergrundbild wird jeweils eine kleine Rasterzelle um einen bestimmten Abstand weiterbewegt und ein kleines Bild eingefügt.
 
-![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p026-figure-02.png)
+![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p026-figure-02.webp)
 
 Codeerläuterung:
 
@@ -945,7 +945,7 @@ void anim_stiker_end(lv_anim_t *a)
 
 Einfaches Beispiel: Das erste Bild gleitet links aus dem Bildschirm, das zweite gleitet gleichzeitig nach links hinein.
 
-![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p027-figure-01.png)
+![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p027-figure-01.webp)
 
 Codeerläuterung:
 
@@ -963,7 +963,7 @@ void anim_slide_out_end(lv_anim_t *a)
 
 Überblendbeispiel: Das erste Bild verschwindet allmählich, das zweite erscheint. Die Quelle beschreibt dies als sinkende Transparenz des ersten und steigende Transparenz des zweiten; bei der Implementierung Transparenz und Deckkraft/Alpha unterscheiden.
 
-![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p028-figure-01.png)
+![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p028-figure-01.webp)
 
 Codeerläuterung:
 
@@ -981,7 +981,7 @@ void anim_fade_out_end(lv_anim_t *a)
 
 Kombination beider Effekte: Das erste Bild gleitet mit abnehmender Sichtbarkeit heraus, das zweite hinein. Die Quellformulierung spricht von abnehmender Transparenz des ersten Bildes.
 
-![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p029-figure-01.png)
+![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p029-figure-01.webp)
 
 Codeerläuterung:
 
@@ -1000,7 +1000,7 @@ void anim_fade_slide_out_end(lv_anim_t *a)
 
 Sechs Fotos laufen von oben nach unten. Berühren pausiert die Animation, die Bilder folgen dem Finger; nach dem Loslassen läuft sie weiter.
 
-![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p030-figure-01.png)
+![Technische Abbildung der englischen Quelle](/docs/rockchip-linux-lvgl/assets/en-p030-figure-01.webp)
 
 Codeerläuterung:
 

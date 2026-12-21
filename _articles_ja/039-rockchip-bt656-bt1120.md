@@ -43,11 +43,11 @@ BT.656 と BT.1120 はそれぞれ SDTV インターフェイスと HDTV イン�
 
 ### 1.1 プログレッシブ（P）スキャンのタイミング {#11-progressive-p-scan-timing}
 
-![進歩的なスキャン:フレーム内の活動的なビデオ、blankingおよびEAV/SAVの位置](/docs/rockchip-bt656-bt1120/assets/cn-p04-figure1.png)
+![進歩的なスキャン:フレーム内の活動的なビデオ、blankingおよびEAV/SAVの位置](/docs/rockchip-bt656-bt1120/assets/cn-p04-figure1.webp)
 
 ### 1.2 インターレース (I) スキャンのタイミング {#12-interlaced-i-scan-timing}
 
-![インターレーススキャン:2つの分野のための活動的なビデオ、ブランキングおよび参照コード](/docs/rockchip-bt656-bt1120/assets/cn-p05-figure1.png)
+![インターレーススキャン:2つの分野のための活動的なビデオ、ブランキングおよび参照コード](/docs/rockchip-bt656-bt1120/assets/cn-p05-figure1.webp)
 
 ### 1.3 タイミング基準コード {#13-timing-reference-codes}
 
@@ -60,7 +60,7 @@ Bit3 = F XOR V
 Bit2 = F XOR V XOR H
 ```
 
-![リファレンスコードビットの割り当てとプログレッシブ/インターレース定義](/docs/rockchip-bt656-bt1120/assets/cn-p06-figure1.png)
+![リファレンスコードビットの割り当てとプログレッシブ/インターレース定義](/docs/rockchip-bt656-bt1120/assets/cn-p06-figure1.webp)
 
 | 言葉 | 9 (MSB) | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 (LSB) |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -71,7 +71,7 @@ Bit2 = F XOR V XOR H
 
 ソース図はさらに、インターレース/セグメント化フレーム システムのフィールド/セグメント 2 で F=1 とフィールド/セグメント 1 で F=0 を定義します。フィールド/セグメントのブランキング中は V=1、それ以外の場合は 0。プログレッシブ システムでは F=0。フレームブランキング中は V=1、それ以外の場合は 0。どちらの場合も、EAV の場合は H=1、SAV の場合は H=0 です。各 (F、V、H) の組み合わせの保護ビットは次のとおりです。
 
-![SAV/EAV保護ビットテーブル](/docs/rockchip-bt656-bt1120/assets/cn-p07-figure1.png)
+![SAV/EAV保護ビットテーブル](/docs/rockchip-bt656-bt1120/assets/cn-p07-figure1.webp)
 
 | ビット9 | F | V | H | P3 | P2 | P1 | P0 | ビット1 | ビット0 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -113,7 +113,7 @@ Bit2 = F XOR V XOR H
 
 以下の 3 つの配線配置がサポートされています。実際の配線に合わせて、DTS またはコンバータドライバのマッチング`bus_format` を設定してください。
 
-![bus_format とのBT.656 および 2 つの BT.1120 の配線の整理](/docs/rockchip-bt656-bt1120/assets/cn-p08-figure1.png)
+![bus_format とのBT.656 および 2 つの BT.1120 の配線の整理](/docs/rockchip-bt656-bt1120/assets/cn-p08-figure1.webp)
 
 | インターフェース | 時計 | D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | bus_format |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -267,7 +267,7 @@ RV1126B のデフォルト配線は、以下に示すように、それぞれ `R
 
 以前のRV1126配線に一致させるために、RV1126B-PはBT.1120およびBT.656のための`ROCKCHIP_BT1120_DATA_MAP_DATA_PADLO`にデフォルトでデフォルトで`ROCKCHIP_BT656_DATA_MAP_PADLO`。 接続続きます。
 
-![デフォルト RV1126B-P 配線](/docs/rockchip-bt656-bt1120/assets/cn-p12-figure1.png)
+![デフォルト RV1126B-P 配線](/docs/rockchip-bt656-bt1120/assets/cn-p12-figure1.webp)
 
 | インターフェース | 時計 | D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | bus_format |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

@@ -61,7 +61,7 @@ Homogénéisateur ou boîte à lumière DNP qui satisfait à la source lumineuse
 
 <!-- Source EN PDF p.9, block 5 -->
 
-![Figure technique de la source anglaise, p.9](/docs/rockchip-camera-otp-calibration/assets/en-p09-figure1.png)
+![Figure technique de la source anglaise, p.9](/docs/rockchip-camera-otp-calibration/assets/en-p09-figure1.webp)
 
 * Chiffre technique de la source anglaise, PDF p.9.*
 
@@ -260,7 +260,7 @@ L'étalonnage PDAF est divisé en deux parties : l'étalonnage de la carte de ga
 
 <!-- Source EN PDF p.12, block 53 -->
 
-![Figure technique de la source anglaise, p.12](/docs/rockchip-camera-otp-calibration/assets/en-p12-figure1.png)
+![Figure technique de la source anglaise, p.12](/docs/rockchip-camera-otp-calibration/assets/en-p12-figure1.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.12.*
 
@@ -393,7 +393,7 @@ Boîte à lumière homogénéisante ou DNP qui répond à la source lumineuse ci
 
 <!-- Source EN PDF p.16, block 75 -->
 
-![Figure technique de la source anglaise, p.16](/docs/rockchip-camera-otp-calibration/assets/en-p16-figure1.png)
+![Figure technique de la source anglaise, p.16](/docs/rockchip-camera-otp-calibration/assets/en-p16-figure1.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.16.*
 
@@ -437,13 +437,13 @@ Si la différence entre le pixel gauche de la PD et le pixel droit de la PD corr
 
 DCC (coefficient de conversion décapotable) représente la relation entre la position du moteur et les différences d'image gauche et droite, divise l'image en différentes régions, déplace le moteur en étapes égales, calcule la valeur pd à différentes positions et utilise la régression linéaire pour obtenir la valeur DCC de différentes régions ---DCCMAP
 
-![Formule source, PDF p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-formula1.png)
+![Formule source, PDF p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-formula1.webp)
 
 `DCC = Δlensposition[dac]/Δphasedisparity[pixel]`
 
 <!-- Source EN PDF p.17, block 85 -->
 
-![Figure technique de la source anglaise, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure1.png)
+![Figure technique de la source anglaise, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure1.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.17.*
 
@@ -473,19 +473,19 @@ Plaque standard : La plaque standard est faite de feuille de film translucide pe
 
 <!-- Source EN PDF p.17, block 92 -->
 
-![Figure technique de la source anglaise, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure2.png)
+![Figure technique de la source anglaise, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure2.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.17.*
 
 <!-- Source EN PDF p.18, block 93 -->
 
-![Chiffre technique tiré de la source anglaise, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure2.png)
+![Chiffre technique tiré de la source anglaise, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure2.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.18.*
 
 <!-- Source EN PDF p.18, block 94 -->
 
-![Chiffre technique tiré de la source anglaise, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure1.png)
+![Chiffre technique tiré de la source anglaise, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure1.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.18.*
 
@@ -497,7 +497,7 @@ La distance d ' étalonnage a est déterminée à l ' étape de correction de la
 
 La largeur de la norme dépend de la valeur de l ' orifice de fonctionnement horizontal de la lentille et de la distance d ' étalonnage a, qui est recommandée
 
-![Formule source, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula1.png)
+![Formule source, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula1.webp)
 
 `S >= a * tan(FOV * pi/360) * 2/0.9`
 
@@ -509,11 +509,11 @@ La distance d'étalonnage est déterminée à l'étape de correction de la base 
 
 La largeur de la norme dépend de la valeur de l ' orifice de fonctionnement horizontal de la lentille et de la distance d ' étalonnage a, qui est recommandée
 
-![Formule source, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula2.png)
+![Formule source, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula2.webp)
 
 `λ[mm] = (u[um]/1000) * raw_width/(6 * dccmap_width)`
 
-![Formule source, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula3.png)
+![Formule source, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula3.webp)
 
 `W[mm] = (a[mm] - f[mm])/f[mm] * λ[mm]`
 
@@ -527,7 +527,7 @@ L'étalonnage de la DCC nécessite une personnalisation et un placement corrects
 
 <!-- Source EN PDF p.18, block 101 -->
 
-![Chiffre technique tiré de la source anglaise, p.18](/assets/localized/figures/en/e5902edf7a3856f4578e.png)
+![Chiffre technique tiré de la source anglaise, p.18](/assets/localized/figures/en/e5902edf7a3856f4578e.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.18.*
 
@@ -567,7 +567,7 @@ Cette étape a pour but de vérifier que la carte dccmap étalonnée est correct
 
 <!-- Source EN PDF p.19, block 110 -->
 
-![Figure technique de la source anglaise, p.19](/assets/localized/figures/en/9741ec641a6f47018c06.png)
+![Figure technique de la source anglaise, p.19](/assets/localized/figures/en/9741ec641a6f47018c06.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.19.*
 
@@ -579,7 +579,7 @@ Cette étape a pour but de vérifier que la carte dccmap étalonnée est correct
 
 2\. Allumez la caméra pour s'échauffer pendant 3 minutes, et ajustez le moteur à une position floue d'image DAC0,
 
-![Formule source, PDF p.19](/docs/rockchip-camera-otp-calibration/assets/en-p19-formula1.png)
+![Formule source, PDF p.19](/docs/rockchip-camera-otp-calibration/assets/en-p19-formula1.webp)
 
 `DAC0 ∈ (DACinf + 0.2 * abs(DACinf - DACmacro), DACinf + 0.8 * abs(DACinf - DACmacro)]`
 
@@ -613,7 +613,7 @@ Déplacer le moteur de la position 1 à la position 5 pendant la vérification, 
 
 <!-- Source EN PDF p.20, block 119 -->
 
-![Figure technique de la source anglaise, p.20](/assets/localized/figures/en/41f726579bebc14d6b65.png)
+![Figure technique de la source anglaise, p.20](/assets/localized/figures/en/41f726579bebc14d6b65.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.20.*
 
@@ -1000,7 +1000,7 @@ Prenez la distribution de pd pixel IMX258 comme exemple, comme indiqué dans la 
 
 <!-- Source EN PDF p.30, block 177 -->
 
-![Figure technique de la source anglaise, p.30](/docs/rockchip-camera-otp-calibration/assets/en-p30-figure1.png)
+![Figure technique de la source anglaise, p.30](/docs/rockchip-camera-otp-calibration/assets/en-p30-figure1.webp)
 
 * Chiffre technique de la source anglaise, PDF p.30.*
 

@@ -45,13 +45,13 @@ Die ersten sechs Kennungen sind bei allen Android-Geräten vorhanden und für di
 
 ### 2.2 Programmierablauf
 
-![Typischer Konfigurationsablauf für Keybox und ID Attestation](/assets/localized/figures/en/68a2679e5f62b51854c1.png)
+![Typischer Konfigurationsablauf für Keybox und ID Attestation](/assets/localized/figures/en/68a2679e5f62b51854c1.webp)
 
 *Typischer Konfigurationsablauf für Keybox und ID Attestation — Originalabbildung aus der chinesischen PDF, p. 4.*
 
 Die mit `RKDevInfoWriteTool` geschriebene Seriennummer muss mit der ID-Attestation-Seriennummer desselben Geräts übereinstimmen. Werkzeuge können über die entsprechenden Rockchip-Schnittstellen angepasst werden. Die nächste Abbildung zeigt einen beispielhaften Programmierablauf.
 
-![Referenzablauf der Produktionsprogrammierung](/assets/localized/figures/en/ac76666c3fd4425683dc.png)
+![Referenzablauf der Produktionsprogrammierung](/assets/localized/figures/en/ac76666c3fd4425683dc.webp)
 
 *Referenzablauf der Produktionsprogrammierung — Originalabbildung aus der chinesischen PDF, p. 5.*
 
@@ -66,7 +66,7 @@ Ein RKP CSR wird erzeugt, wenn der zuvor leere Seriennummernspeicher einen Wert 
 
 Verwenden Sie `RKDevInfoTool-for-IDATTE-V1.0.0` oder `rk_vendor_storage`.
 
-![ID-Attestation-Dialog von RKDevInfoTool](/assets/localized/figures/en/4cc10f35d2cb1c59bbe7.png)
+![ID-Attestation-Dialog von RKDevInfoTool](/assets/localized/figures/en/4cc10f35d2cb1c59bbe7.webp)
 
 *ID-Attestation-Dialog von RKDevInfoTool — Originalabbildung aus der chinesischen PDF, p. 6.*
 

@@ -47,7 +47,7 @@ Device Drivers --->
             [*] Rockchip Wireless LAN support --->
 ```
 
-![Technische Abbildung 1, PDF-Seite 6 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p06-1.png)
+![Technische Abbildung 1, PDF-Seite 6 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p06-1.webp)
 
 Technische Abbildung 1, PDF-Seite 6 (zweisprachiges Original)
 
@@ -88,7 +88,7 @@ BOARD_VENDOR_KERNEL_MODULES += \
     $(foreach file, $(WIFI_KO_FILES), $(file))
 ```
 
-![Technische Abbildung 1, PDF-Seite 7 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p07-2.png)
+![Technische Abbildung 1, PDF-Seite 7 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p07-2.webp)
 
 Technische Abbildung 1, PDF-Seite 7 (zweisprachiges Original)
 
@@ -152,7 +152,7 @@ static wifi_device supported_wifi_devices[] = {
 };
 ```
 
-![Technische Abbildung 1, PDF-Seite 9 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p09-3.png)
+![Technische Abbildung 1, PDF-Seite 9 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p09-3.webp)
 
 Technische Abbildung 1, PDF-Seite 9 (zweisprachiges Original)
 
@@ -198,11 +198,11 @@ wifi_ko_file_name module_list[] in wifi_hal_common.cpp enthält Pfade und Argume
 #define DRIVER_MODULE_NAME_UNKNOW ""
 ```
 
-![Technische Abbildung 1, PDF-Seite 10 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p10-4.png)
+![Technische Abbildung 1, PDF-Seite 10 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p10-4.webp)
 
 Technische Abbildung 1, PDF-Seite 10 (zweisprachiges Original)
 
-![Technische Abbildung 2, PDF-Seite 10 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p10-5.png)
+![Technische Abbildung 2, PDF-Seite 10 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p10-5.webp)
 
 Technische Abbildung 2, PDF-Seite 10 (zweisprachiges Original)
 
@@ -234,7 +234,7 @@ wifi_ko_file_name module_list[] =
 };
 ```
 
-![Technische Abbildung 1, PDF-Seite 11 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p11-6.png)
+![Technische Abbildung 1, PDF-Seite 11 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p11-6.webp)
 
 Technische Abbildung 1, PDF-Seite 11 (zweisprachiges Original)
 
@@ -305,15 +305,15 @@ int main(int argc, char *argv[])
 -g@android:wpa_wlan0
 ```
 
-![Technische Abbildung 1, PDF-Seite 12 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p12-7.png)
+![Technische Abbildung 1, PDF-Seite 12 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p12-7.webp)
 
 Technische Abbildung 1, PDF-Seite 12 (zweisprachiges Original)
 
-![Technische Abbildung 2, PDF-Seite 12 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p12-8.png)
+![Technische Abbildung 2, PDF-Seite 12 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p12-8.webp)
 
 Technische Abbildung 2, PDF-Seite 12 (zweisprachiges Original)
 
-![Technische Abbildung 3, PDF-Seite 12 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p12-9.png)
+![Technische Abbildung 3, PDF-Seite 12 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p12-9.webp)
 
 Technische Abbildung 3, PDF-Seite 12 (zweisprachiges Original)
 
@@ -336,7 +336,7 @@ WIFI_BUILD_MODULE = n
 CONFIG_AP6XXX = y
 ```
 
-![Technische Abbildung 1, PDF-Seite 14 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p14-10.png)
+![Technische Abbildung 1, PDF-Seite 14 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p14-10.webp)
 
 Technische Abbildung 1, PDF-Seite 14 (zweisprachiges Original)
 
@@ -361,11 +361,11 @@ SDIO_ID=02D0:A9BF
 MODALIAS=sdio:c02v02D0dA9BF
 ```
 
-![Technische Abbildung 1, PDF-Seite 15 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p15-11.png)
+![Technische Abbildung 1, PDF-Seite 15 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p15-11.webp)
 
 Technische Abbildung 1, PDF-Seite 15 (zweisprachiges Original)
 
-![Technische Abbildung 2, PDF-Seite 15 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p15-12.png)
+![Technische Abbildung 2, PDF-Seite 15 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p15-12.webp)
 
 Technische Abbildung 2, PDF-Seite 15 (zweisprachiges Original)
 
@@ -385,7 +385,7 @@ Nach Erkennung Laden prüfen; die Grafik zeigt not ready→ready. Quellentabelle
 
 Bei falschen/fehlenden Dateien1.1/1.2 prüfen. Alter Screenshot: /vendor/lib/modules/wifi, Text: /vendor/lib/modules/; SDK-Paketierung prüfen. Netzwerkänderungen ohne ko-Neubau können Kernel-Panic auslösen; siehe5.
 
-![Technische Abbildung 1, PDF-Seite 16 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p16-13.png)
+![Technische Abbildung 1, PDF-Seite 16 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p16-13.webp)
 
 Technische Abbildung 1, PDF-Seite 16 (zweisprachiges Original)
 
@@ -395,15 +395,15 @@ Technische Abbildung 1, PDF-Seite 16 (zweisprachiges Original)
 
 Grüne Bereiche prüfen:
 
-![Technische Abbildung 2, PDF-Seite 16 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p16-14.png)
+![Technische Abbildung 2, PDF-Seite 16 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p16-14.webp)
 
 Technische Abbildung 2, PDF-Seite 16 (zweisprachiges Original)
 
-![Technische Abbildung 1, PDF-Seite 17 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p17-15.png)
+![Technische Abbildung 1, PDF-Seite 17 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p17-15.webp)
 
 Technische Abbildung 1, PDF-Seite 17 (zweisprachiges Original)
 
-![Technische Abbildung 2, PDF-Seite 17 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p17-16.png)
+![Technische Abbildung 2, PDF-Seite 17 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p17-16.webp)
 
 Technische Abbildung 2, PDF-Seite 17 (zweisprachiges Original)
 
@@ -416,7 +416,7 @@ Technische Abbildung 2, PDF-Seite 17 (zweisprachiges Original)
 
 Zuerst Spannungen und Oszillatoren prüfen. Gemeinsame VBAT_WL/VCCIO_WL-Versorgung kann einbrechen; VCC_IO versorgt laut Grafik viele Peripheriegeräte.
 
-![Technische Abbildung 1, PDF-Seite 18 (zweisprachiges Original)](/assets/localized/figures/en/a2fd6de6a324e9f9f686.png)
+![Technische Abbildung 1, PDF-Seite 18 (zweisprachiges Original)](/assets/localized/figures/en/a2fd6de6a324e9f9f686.webp)
 
 Technische Abbildung 1, PDF-Seite 18 (zweisprachiges Original)
 
@@ -424,35 +424,35 @@ Technische Abbildung 1, PDF-Seite 18 (zweisprachiges Original)
 
 Befehl/Antwort enthalten Start, Übertragung, Inhalt, CRC und Ende. Lange Antworten und alle Busbreiten bleiben erhalten.
 
-![Technische Abbildung 2, PDF-Seite 18 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p18-18.png)
+![Technische Abbildung 2, PDF-Seite 18 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p18-18.webp)
 
 Technische Abbildung 2, PDF-Seite 18 (zweisprachiges Original)
 
-![Technische Abbildung 3, PDF-Seite 18 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p18-19.png)
+![Technische Abbildung 3, PDF-Seite 18 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p18-19.webp)
 
 Technische Abbildung 3, PDF-Seite 18 (zweisprachiges Original)
 
-![Technische Abbildung 1, PDF-Seite 19 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p19-20.png)
+![Technische Abbildung 1, PDF-Seite 19 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p19-20.webp)
 
 Technische Abbildung 1, PDF-Seite 19 (zweisprachiges Original)
 
-![Technische Abbildung 2, PDF-Seite 19 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p19-21.png)
+![Technische Abbildung 2, PDF-Seite 19 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p19-21.webp)
 
 Technische Abbildung 2, PDF-Seite 19 (zweisprachiges Original)
 
 Quelle nennt48 Takte/48 Bit von Host/Karte; tatsächliche Länge hängt vom Befehl ab, nicht jede Antwort. Oben Erkennung, unten Mehrblock-Lesen/Schreiben.
 
-![Technische Abbildung 1, PDF-Seite 20 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p20-22.png)
+![Technische Abbildung 1, PDF-Seite 20 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p20-22.webp)
 
 Technische Abbildung 1, PDF-Seite 20 (zweisprachiges Original)
 
-![Technische Abbildung 2, PDF-Seite 20 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p20-23.png)
+![Technische Abbildung 2, PDF-Seite 20 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p20-23.webp)
 
 Technische Abbildung 2, PDF-Seite 20 (zweisprachiges Original)
 
 Beispiel: Grün SDMMC_CLK, Gelb SDMMC_CMD, im Leerlauf High. Laut Quelle High/Low-Start Hostbefehl, zweimal Low Kartenantwort; mit Bit-Timing auswerten. Meist48 Bit/Takte; Kartenantwort prüfen. DTS-SDIO muss okay sein, ohne Pin-Mux-Konflikt.
 
-![Technische Abbildung 1, PDF-Seite 21 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p21-24.png)
+![Technische Abbildung 1, PDF-Seite 21 (zweisprachiges Original)](/docs/rockchip-wifi-configuration/images/pdf-p21-24.webp)
 
 Technische Abbildung 1, PDF-Seite 21 (zweisprachiges Original)
 

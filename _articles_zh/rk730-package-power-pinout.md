@@ -16,13 +16,13 @@ tags:
 - datasheet
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-package.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-package.webp
 last_modified_at: '2026-11-19'
 ---
 
 依据 RK730 数据手册 V1.2 更新。文中参数为原厂规格，未进行 ArmSoM 硬件实测；芯片修订、板级连接、SDK/BSP 和驱动应配套核对。所有配图取自本次英文原稿。
 
-[![RK730 封装、引脚与供电：QFN28 音频 Codec 设计入口](/assets/rk3572-hardware-20261119/rk730-v12-package.png)](/assets/rk3572-hardware-20261119/rk730-v12-package.png)
+[![RK730 封装、引脚与供电：QFN28 音频 Codec 设计入口](/assets/rk3572-hardware-20261119/rk730-v12-package.webp)](/assets/rk3572-hardware-20261119/rk730-v12-package.webp)
 
 *RK730 封装、引脚与供电：QFN28 音频 Codec 设计入口*
 
@@ -128,7 +128,7 @@ ADC 动态范围在功能列表为 100 dB，而电气表为 101 dB（A 加权）
 ## 原稿补充图示
 
 
-[![RK730 封装、引脚与供电：QFN28 音频 Codec 设计入口](/assets/rk3572-hardware-20261119/rk730-v12-pinout.png)](/assets/rk3572-hardware-20261119/rk730-v12-pinout.png)
+[![RK730 封装、引脚与供电：QFN28 音频 Codec 设计入口](/assets/rk3572-hardware-20261119/rk730-v12-pinout.webp)](/assets/rk3572-hardware-20261119/rk730-v12-pinout.webp)
 
 
 ## ArmSoM 产品与应用边界

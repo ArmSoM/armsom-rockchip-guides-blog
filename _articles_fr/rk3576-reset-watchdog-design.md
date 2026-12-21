@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series/rk3576-en-p26.png
+image: /assets/rk3576-hardware-series/rk3576-en-p26.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,7 +56,7 @@ TSADC1 a six canaux. À un seuil configuré, il peut signaler CRU à travers TSA
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 référence de conception-guide · 2-4](/assets/rk3576-hardware-series/rk3576-en-p26.png)](/assets/rk3576-hardware-series/rk3576-en-p26.png)
+[![RK3576 référence de conception-guide · 2-4](/assets/rk3576-hardware-series/rk3576-en-p26.webp)](/assets/rk3576-hardware-series/rk3576-en-p26.webp)
 
 Original anglais · PDF 26 · 2-4
 

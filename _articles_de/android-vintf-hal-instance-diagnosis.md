@@ -13,8 +13,8 @@ tags:
 - Android
 - VINTF
 - HAL
-image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png
-social_image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png
+image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp
+social_image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp
 social_image_alt: Instanzanforderung der Framework-Matrix und Deklaration im Gerätemanifest
 ---
 
@@ -35,7 +35,7 @@ adb shell ls /odm/etc/vintf
 adb shell ls /system/etc/vintf
 ```
 
-![Instanzanforderung der Framework-Matrix und Deklaration im Gerätemanifest](/assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png)
+![Instanzanforderung der Framework-Matrix und Deklaration im Gerätemanifest](/assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp)
 
 ## Anschließend den Dienst prüfen
 

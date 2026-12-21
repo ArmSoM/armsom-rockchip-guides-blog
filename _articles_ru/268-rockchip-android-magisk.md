@@ -78,7 +78,7 @@ adb pull /storage/emulated/0/Download/boot_patched.img
 2. Если adb недоступен после установки, отключите **Settings → Settings → Magisk Hide** и перезагрузите устройство.
 3. После установки MagiskManager подключитесь к сети: иначе кнопка установки может отсутствовать, как на рисунке 1.
 
-![Рисунок 1. MagiskManager без кнопки установки; английский PDF, страница 5.](/docs/rockchip-android-magisk/images/magisk-manager.png)
+![Рисунок 1. MagiskManager без кнопки установки; английский PDF, страница 5.](/docs/rockchip-android-magisk/images/magisk-manager.webp)
 
 Рисунок 1. MagiskManager без кнопки установки; английский PDF, страница 5.
 

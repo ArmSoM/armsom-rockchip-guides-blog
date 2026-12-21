@@ -55,7 +55,7 @@ The main controller PLL provides the clock required for TXCLK, while the PHY 25M
 
 <!-- source: EN PDF p6; unit 5 -->
 
-![Original mode connection diagram, EN p6](/docs/rockchip-gmac-mode-configuration/assets/en-p6-X116.png)
+![Original mode connection diagram, EN p6](/docs/rockchip-gmac-mode-configuration/assets/en-p6-X116.webp)
 
 *Original mode connection diagram: EN PDF p6.*
 
@@ -69,7 +69,7 @@ The master PLL provides the clock required for TXCLK, and the PHY 25M clock is s
 
 <!-- source: EN PDF p7; unit 8 -->
 
-![Original mode connection diagram, EN p7](/docs/rockchip-gmac-mode-configuration/assets/en-p7-X121.png)
+![Original mode connection diagram, EN p7](/docs/rockchip-gmac-mode-configuration/assets/en-p7-X121.webp)
 
 *Original mode connection diagram: EN PDF p7.*
 
@@ -83,7 +83,7 @@ The required clock for TXCLK is provided by the PHY, and the 25M clock for the P
 
 <!-- source: EN PDF p8; unit 11 -->
 
-![Original mode connection diagram, EN p8](/docs/rockchip-gmac-mode-configuration/assets/en-p8-X125.png)
+![Original mode connection diagram, EN p8](/docs/rockchip-gmac-mode-configuration/assets/en-p8-X125.webp)
 
 *Original mode connection diagram: EN PDF p8.*
 
@@ -97,7 +97,7 @@ The TXCLK required clock is provided by the PHY, and the PHY 25M clock is suppli
 
 <!-- source: EN PDF p9; unit 14 -->
 
-![Original mode connection diagram, EN p9](/docs/rockchip-gmac-mode-configuration/assets/en-p9-X129.png)
+![Original mode connection diagram, EN p9](/docs/rockchip-gmac-mode-configuration/assets/en-p9-X129.webp)
 
 *Original mode connection diagram: EN PDF p9.*
 
@@ -115,7 +115,7 @@ The controller provides the required clock for RMII
 
 <!-- source: EN PDF p10; unit 18 -->
 
-![Original mode connection diagram, EN p10](/docs/rockchip-gmac-mode-configuration/assets/en-p10-X134.png)
+![Original mode connection diagram, EN p10](/docs/rockchip-gmac-mode-configuration/assets/en-p10-X134.webp)
 
 *Original mode connection diagram: EN PDF p10.*
 
@@ -129,7 +129,7 @@ PHY provides the clock required for RMII
 
 <!-- source: EN PDF p11; unit 21 -->
 
-![Original mode connection diagram, EN p11](/docs/rockchip-gmac-mode-configuration/assets/en-p11-X138.png)
+![Original mode connection diagram, EN p11](/docs/rockchip-gmac-mode-configuration/assets/en-p11-X138.webp)
 
 *Original mode connection diagram: EN PDF p11.*
 

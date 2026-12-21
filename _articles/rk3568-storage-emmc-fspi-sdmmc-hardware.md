@@ -9,7 +9,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "PCB"]
-image: "/assets/localized/figures/en/8ff50f4845dc0ce13337.png"
+image: "/assets/localized/figures/en/8ff50f4845dc0ce13337.webp"
 excerpt: "RK3568 boot storage: eMMC, FSPI, NAND and SDMMC circuits — Source-based circuits, interface constraints, PCB and validation boundaries."
 ---
 
@@ -48,15 +48,15 @@ The English PCB tables specify 50Ω±10% for these single-ended buses. eMMC data
 
 The source-page screenshots preserve circuit labels and context; article text and parameter tables remain editable. No matching English edition of the main Chinese guide was supplied, so its figures remain Chinese in all four languages. Images from the separate English PCB guide are labeled accordingly. Page references are physical PDF pages.
 
-[![RK3568 boot storage: eMMC, FSPI, NAND and SDMMC circuits — Chinese hardware guide, PDF 38](/assets/localized/figures/en/8ff50f4845dc0ce13337.png)](/assets/localized/figures/en/8ff50f4845dc0ce13337.png)
+[![RK3568 boot storage: eMMC, FSPI, NAND and SDMMC circuits — Chinese hardware guide, PDF 38](/assets/localized/figures/en/8ff50f4845dc0ce13337.webp)](/assets/localized/figures/en/8ff50f4845dc0ce13337.webp)
 
 Chinese hardware guide · PDF 38
 
-[![RK3568 boot storage: eMMC, FSPI, NAND and SDMMC circuits — Chinese hardware guide, PDF 41](/assets/localized/figures/en/0cc49a791422ffdfb809.png)](/assets/localized/figures/en/0cc49a791422ffdfb809.png)
+[![RK3568 boot storage: eMMC, FSPI, NAND and SDMMC circuits — Chinese hardware guide, PDF 41](/assets/localized/figures/en/0cc49a791422ffdfb809.webp)](/assets/localized/figures/en/0cc49a791422ffdfb809.webp)
 
 Chinese hardware guide · PDF 41
 
-[![RK3568 boot storage: eMMC, FSPI, NAND and SDMMC circuits — Chinese hardware guide, PDF 68](/assets/localized/figures/en/745be56fb19e5159f21a.png)](/assets/localized/figures/en/745be56fb19e5159f21a.png)
+[![RK3568 boot storage: eMMC, FSPI, NAND and SDMMC circuits — Chinese hardware guide, PDF 68](/assets/localized/figures/en/745be56fb19e5159f21a.webp)](/assets/localized/figures/en/745be56fb19e5159f21a.webp)
 
 Chinese hardware guide · PDF 68
 

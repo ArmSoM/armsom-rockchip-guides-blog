@@ -52,25 +52,25 @@ Aus Anwendersicht werden die RK817-Funktionen als vier Bereiche beschrieben:
 
 ### 1.3 Pinfunktionen
 
-![Original des chinesischen PDFs · p6](/docs/rockchip-rk817-pmic/assets/cn-p006-figure-01.png)
+![Original des chinesischen PDFs · p6](/docs/rockchip-rk817-pmic/assets/cn-p006-figure-01.webp)
 
 *Original des chinesischen PDFs · p6*
 
 Besonders auf SLEEP und INT achten; der sleep-Pin bietet zusätzlich erweiterte GPIO-Funktionalität.
 
-![Original des chinesischen PDFs · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-01.png)
+![Original des chinesischen PDFs · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-01.webp)
 
 *Original des chinesischen PDFs · p7*
 
-![Original des chinesischen PDFs · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-02.png)
+![Original des chinesischen PDFs · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-02.webp)
 
 *Original des chinesischen PDFs · p7*
 
-![Original des chinesischen PDFs · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-01.png)
+![Original des chinesischen PDFs · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-01.webp)
 
 *Original des chinesischen PDFs · p8*
 
-![Original des chinesischen PDFs · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-02.png)
+![Original des chinesischen PDFs · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-02.webp)
 
 *Original des chinesischen PDFs · p8*
 
@@ -200,7 +200,7 @@ I2C-Adresse: 7-Bit-Slaveadresse `0x20`. Der PMIC besitzt drei Betriebsarten.
 
 2. Einschaltsequenz: SoC-Plattformen können unterschiedliche Reihenfolgen der Versorgungsschienen verlangen. Die Sequenzen sind unten dargestellt; Einzelheiten dem aktuellen passenden Datenblatt entnehmen.
 
-![Original des chinesischen PDFs · p10](/docs/rockchip-rk817-pmic/assets/cn-p010-figure-01.png)
+![Original des chinesischen PDFs · p10](/docs/rockchip-rk817-pmic/assets/cn-p010-figure-01.webp)
 
 *Original des chinesischen PDFs · p10*
 

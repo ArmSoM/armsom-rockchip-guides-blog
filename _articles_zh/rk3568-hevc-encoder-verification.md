@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "media"
 products: ["Sige3"]
 tags: ["RK3568", "H.265", "GStreamer", "MPP"]
-image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.png"
-social_image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.png"
+image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp"
+social_image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp"
 social_image_alt: "RK3568 原厂功能框图，包含视频处理单元"
 ---
 
 **Rockchip 给 RK3568 的 H.265 硬编码规格是 1920 × 1080、60 帧/秒。** 同一产品页还列有 4K60，那一栏对应解码。选录像板时要看编码栏；验证某个板卡镜像能否持续录制，还要看相机、编码器和存储能否一起跟上。下面给出一套可复测的方法，文中没有把芯片规格写成 Sige3 的实测成绩。[Rockchip RK3568 产品规格](https://www.rock-chips.com/a/en/products/RK35_Series/2021/0113/1276.html)
 
-![RK3568 原厂功能框图，包含视频处理单元](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)
+![RK3568 原厂功能框图，包含视频处理单元](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)
 
 ## 先单测编码链，再接相机
 

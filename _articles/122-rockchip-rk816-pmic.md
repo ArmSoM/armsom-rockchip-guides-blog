@@ -48,17 +48,17 @@ From the user perspective, RK816 functions are described as four parts:
 
 ### 1.3 Pin functions
 
-![Chinese PDF original · p5](/docs/rockchip-rk816-pmic/assets/cn-p005-figure-01.png)
+![Chinese PDF original · p5](/docs/rockchip-rk816-pmic/assets/cn-p005-figure-01.webp)
 
 *Chinese PDF original · p5*
 
 Pay particular attention to the SLEEP and INT pins in the following descriptions.
 
-![Chinese PDF original · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-01.png)
+![Chinese PDF original · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-01.webp)
 
 *Chinese PDF original · p6*
 
-![Chinese PDF original · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-02.png)
+![Chinese PDF original · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-02.webp)
 
 *Chinese PDF original · p6*
 
@@ -158,7 +158,7 @@ Normally low, keeping the PMIC in normal mode; raising it switches to sleep or s
 
 2. Power-up sequencing: SoC platforms can require different rail sequences. The current sequences are shown below; consult the latest applicable datasheet for specifics.
 
-![Chinese PDF original · p8](/docs/rockchip-rk816-pmic/assets/cn-p008-figure-01.png)
+![Chinese PDF original · p8](/docs/rockchip-rk816-pmic/assets/cn-p008-figure-01.webp)
 
 *Chinese PDF original · p8*
 
@@ -591,13 +591,13 @@ Write: `echo w [addr] [value] > /sys/rk816/rk816_test`
 
 Example: `echo r 0x2f > /sys/rk816/rk816_test` reads register 0x2f; the source result is 0x9b.
 
-![Chinese PDF original · p16](/docs/rockchip-rk816-pmic/assets/cn-p016-figure-01.png)
+![Chinese PDF original · p16](/docs/rockchip-rk816-pmic/assets/cn-p016-figure-01.webp)
 
 *Chinese PDF original · p16*
 
 `echo w 0x2f 0x9c > /sys/rk816/rk816_test` sets register 0x2f to 0x9c. After writing, read back to verify success.
 
-![Chinese PDF original · p17](/docs/rockchip-rk816-pmic/assets/cn-p017-figure-01.png)
+![Chinese PDF original · p17](/docs/rockchip-rk816-pmic/assets/cn-p017-figure-01.webp)
 
 *Chinese PDF original · p17*
 

@@ -452,7 +452,7 @@ rkbin/tools/ddrbin_tool
 
 <!-- Source EN PDF p.12, block 74 -->
 
-![Технический рисунок исходника — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure1.png)
+![Технический рисунок исходника — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure1.webp)
 
 Редактируемая расшифровка снимка (исходные поля и значения):
 
@@ -469,7 +469,7 @@ rkbin/tools/ddrbin_tool
 
 <!-- Source EN PDF p.12, block 76 -->
 
-![Технический рисунок исходника — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure2.png)
+![Технический рисунок исходника — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure2.webp)
 
 Редактируемая расшифровка снимка (исходные поля и значения):
 
@@ -483,7 +483,7 @@ rkbin/tools/ddrbin_tool
 
 <!-- Source EN PDF p.13, block 78 -->
 
-![Технический рисунок исходника — PDF 13](/docs/rockchip-ddr/assets/en-p13-figure1.png)
+![Технический рисунок исходника — PDF 13](/docs/rockchip-ddr/assets/en-p13-figure1.webp)
 
 Редактируемая расшифровка снимка (исходные поля и значения):
 
@@ -563,7 +563,7 @@ out
 
 <!-- Source EN PDF p.14, block 91 -->
 
-![Технический рисунок исходника — PDF 14](/docs/rockchip-ddr/assets/en-p14-figure1.png)
+![Технический рисунок исходника — PDF 14](/docs/rockchip-ddr/assets/en-p14-figure1.webp)
 
 Редактируемая расшифровка снимка (исходные поля и значения):
 
@@ -1040,7 +1040,7 @@ base:0x0, size:0x40000000
 
 <!-- Source EN PDF p.20, block 176 -->
 
-![Технический рисунок исходника — PDF 20](/docs/rockchip-ddr/assets/en-p20-figure1.png)
+![Технический рисунок исходника — PDF 20](/docs/rockchip-ddr/assets/en-p20-figure1.webp)
 
 <!-- Source EN PDF p.20, block 177 -->
 
@@ -1068,7 +1068,7 @@ Starting kernel ...
 
 <!-- Source EN PDF p.21, block 181 -->
 
-![Технический рисунок исходника — PDF 21](/docs/rockchip-ddr/assets/en-p21-figure1.png)
+![Технический рисунок исходника — PDF 21](/docs/rockchip-ddr/assets/en-p21-figure1.webp)
 
 <!-- Source EN PDF p.21, block 182 -->
 
@@ -2436,7 +2436,7 @@ Google stressapptest выполняет более грубую проверку
 
 <!-- Source EN PDF p.42, block 366 -->
 
-![Технический рисунок исходника — PDF 42](/docs/rockchip-ddr/assets/en-p42-figure1.png)
+![Технический рисунок исходника — PDF 42](/docs/rockchip-ddr/assets/en-p42-figure1.webp)
 
 Редактируемая расшифровка снимка (исходные поля и значения):
 
@@ -2458,7 +2458,7 @@ power-down по времени простоя.
 
 <!-- Source EN PDF p.43, block 369 -->
 
-![Технический рисунок исходника — PDF 43](/docs/rockchip-ddr/assets/en-p43-figure1.png)
+![Технический рисунок исходника — PDF 43](/docs/rockchip-ddr/assets/en-p43-figure1.webp)
 
 Редактируемая расшифровка снимка (исходные поля и значения):
 
@@ -3098,7 +3098,7 @@ OUT
 
 <!-- Source EN PDF p.52, block 490 -->
 
-![Технический рисунок исходника — PDF 52](/docs/rockchip-ddr/assets/en-p52-figure1.png)
+![Технический рисунок исходника — PDF 52](/docs/rockchip-ddr/assets/en-p52-figure1.webp)
 
 <!-- Source EN PDF p.52, block 491 -->
 
@@ -3146,7 +3146,7 @@ DDR3 и DDR4 не имеют собственного датчика темпе�
 
 <!-- Source EN PDF p.53, block 502 -->
 
-![Технический рисунок исходника — PDF 53](/docs/rockchip-ddr/assets/en-p53-figure1.png)
+![Технический рисунок исходника — PDF 53](/docs/rockchip-ddr/assets/en-p53-figure1.webp)
 
 Редактируемая расшифровка снимка (исходные поля и значения):
 
@@ -3348,7 +3348,7 @@ DDR3 и DDR4 не имеют собственного датчика темпе�
 
 <!-- Source EN PDF p.56, block 547 -->
 
-![Технический рисунок исходника — PDF 56](/docs/rockchip-ddr/assets/en-p56-figure1.png)
+![Технический рисунок исходника — PDF 56](/docs/rockchip-ddr/assets/en-p56-figure1.webp)
 
 Редактируемая расшифровка снимка (исходные поля и значения):
 
@@ -3389,7 +3389,7 @@ Boot1 Release Time: 2017-06-12, version: 2.37
 
 <!-- Source EN PDF p.57, block 554 -->
 
-![Технический рисунок исходника — PDF 57](/docs/rockchip-ddr/assets/en-p57-figure1.png)
+![Технический рисунок исходника — PDF 57](/docs/rockchip-ddr/assets/en-p57-figure1.webp)
 
 <!-- Source EN PDF p.57, block 555 -->
 
@@ -3397,7 +3397,7 @@ Boot1 Release Time: 2017-06-12, version: 2.37
 
 <!-- Source EN PDF p.58, block 556 -->
 
-![Технический рисунок исходника — PDF 58](/docs/rockchip-ddr/assets/en-p58-figure1.png)
+![Технический рисунок исходника — PDF 58](/docs/rockchip-ddr/assets/en-p58-figure1.webp)
 
 <!-- Source EN PDF p.58, block 557 -->
 
@@ -5905,7 +5905,7 @@ RK3528, RK3562, RK3566, RK3568, RK3588, RK3576
 
 <!-- Source EN PDF p.86, block 1076 -->
 
-![Технический рисунок исходника — PDF 86](/docs/rockchip-ddr/assets/en-p86-figure1.png)
+![Технический рисунок исходника — PDF 86](/docs/rockchip-ddr/assets/en-p86-figure1.webp)
 
 <!-- Source EN PDF p.86, block 1077 -->
 
@@ -5925,7 +5925,7 @@ RK3528, RK3562, RK3566, RK3568, RK3588, RK3576
 
 <!-- Source EN PDF p.87, block 1081 -->
 
-![Технический рисунок исходника — PDF 87](/docs/rockchip-ddr/assets/en-p87-figure1.png)
+![Технический рисунок исходника — PDF 87](/docs/rockchip-ddr/assets/en-p87-figure1.webp)
 
 <!-- Source EN PDF p.87, block 1082 -->
 
@@ -5943,7 +5943,7 @@ RK3528, RK3562, RK3566, RK3568, RK3588, RK3576
 
 <!-- Source EN PDF p.88, block 1085 -->
 
-![Технический рисунок исходника — PDF 88](/docs/rockchip-ddr/assets/en-p88-figure1.png)
+![Технический рисунок исходника — PDF 88](/docs/rockchip-ddr/assets/en-p88-figure1.webp)
 
 <!-- Source EN PDF p.88, block 1086 -->
 
@@ -5951,7 +5951,7 @@ RK3528, RK3562, RK3566, RK3568, RK3588, RK3576
 
 <!-- Source EN PDF p.88, block 1087 -->
 
-![Технический рисунок исходника — PDF 88](/docs/rockchip-ddr/assets/en-p88-figure2.png)
+![Технический рисунок исходника — PDF 88](/docs/rockchip-ddr/assets/en-p88-figure2.webp)
 
 <!-- Source EN PDF p.88, block 1088 -->
 
@@ -5959,7 +5959,7 @@ RK3528, RK3562, RK3566, RK3568, RK3588, RK3576
 
 <!-- Source EN PDF p.89, block 1089 -->
 
-![Технический рисунок исходника — PDF 89](/docs/rockchip-ddr/assets/en-p89-figure1.png)
+![Технический рисунок исходника — PDF 89](/docs/rockchip-ddr/assets/en-p89-figure1.webp)
 
 Редактируемая расшифровка снимка (исходные поля и значения):
 
@@ -6026,7 +6026,7 @@ RV1109, RV1126, RK3566, RK3568, RK3528, RK3562
 
 <!-- Source EN PDF p.90, block 1102 -->
 
-![Технический рисунок исходника — PDF 90](/docs/rockchip-ddr/assets/en-p90-figure1.png)
+![Технический рисунок исходника — PDF 90](/docs/rockchip-ddr/assets/en-p90-figure1.webp)
 
 Редактируемая расшифровка снимка (исходные поля и значения):
 
@@ -6046,7 +6046,7 @@ RV1109, RV1126, RK3566, RK3568, RK3528, RK3562
 
 <!-- Source EN PDF p.90, block 1105 -->
 
-![Технический рисунок исходника — PDF 90](/docs/rockchip-ddr/assets/en-p90-figure2.png)
+![Технический рисунок исходника — PDF 90](/docs/rockchip-ddr/assets/en-p90-figure2.webp)
 
 Редактируемая расшифровка снимка (исходные поля и значения):
 
@@ -6107,11 +6107,11 @@ ddr_dq_eye
 
 <!-- Source EN PDF p.91, block 1115 -->
 
-![Технический рисунок исходника — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure1.png)
+![Технический рисунок исходника — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure1.webp)
 
 <!-- Source EN PDF p.91, block 1116 -->
 
-![Технический рисунок исходника — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure2.png)
+![Технический рисунок исходника — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure2.webp)
 
 <!-- Source EN PDF p.91, block 1117 -->
 
@@ -6450,11 +6450,11 @@ DDR_UserTool предназначен для проверки пайки DDR.
 
 <!-- Source EN PDF p.98, block 1178 -->
 
-![Технический рисунок исходника — PDF 98](/docs/rockchip-ddr/assets/en-p98-figure1.png)
+![Технический рисунок исходника — PDF 98](/docs/rockchip-ddr/assets/en-p98-figure1.webp)
 
 <!-- Source EN PDF p.99, block 1179 -->
 
-![Технический рисунок исходника — PDF 99](/docs/rockchip-ddr/assets/en-p99-figure1.png)
+![Технический рисунок исходника — PDF 99](/docs/rockchip-ddr/assets/en-p99-figure1.webp)
 
 Редактируемая расшифровка снимка (исходные поля и значения):
 
@@ -6492,7 +6492,7 @@ Lang2ENGTitle=English
 
 <!-- Source EN PDF p.100, block 1183 -->
 
-![Технический рисунок исходника — PDF 100](/docs/rockchip-ddr/assets/en-p100-figure1.png)
+![Технический рисунок исходника — PDF 100](/docs/rockchip-ddr/assets/en-p100-figure1.webp)
 
 <!-- Source EN PDF p.100, block 1184 -->
 
@@ -6524,7 +6524,7 @@ TestFile находится в папке TestFile каталога инстру
 
 <!-- Source EN PDF p.101, block 1191 -->
 
-![Технический рисунок исходника — PDF 101](/docs/rockchip-ddr/assets/en-p101-figure1.png)
+![Технический рисунок исходника — PDF 101](/docs/rockchip-ddr/assets/en-p101-figure1.webp)
 
 <!-- Source EN PDF p.101, block 1192 -->
 
@@ -6568,7 +6568,7 @@ TestFile находится в папке TestFile каталога инстру
 
 <!-- Source EN PDF p.102, block 1202 -->
 
-![Технический рисунок исходника — PDF 102](/docs/rockchip-ddr/assets/en-p102-figure1.png)
+![Технический рисунок исходника — PDF 102](/docs/rockchip-ddr/assets/en-p102-figure1.webp)
 
 <!-- Source EN PDF p.102, block 1203 -->
 
@@ -6576,7 +6576,7 @@ TestFile находится в папке TestFile каталога инстру
 
 <!-- Source EN PDF p.102, block 1204 -->
 
-![Технический рисунок исходника — PDF 102](/docs/rockchip-ddr/assets/en-p102-figure2.png)
+![Технический рисунок исходника — PDF 102](/docs/rockchip-ddr/assets/en-p102-figure2.webp)
 
 <!-- Source EN PDF p.103, block 1205 -->
 
@@ -6596,7 +6596,7 @@ TestFile находится в папке TestFile каталога инстру
 
 <!-- Source EN PDF p.103, block 1209 -->
 
-![Технический рисунок исходника — PDF 103](/docs/rockchip-ddr/assets/en-p103-figure1.png)
+![Технический рисунок исходника — PDF 103](/docs/rockchip-ddr/assets/en-p103-figure1.webp)
 
 <!-- Source EN PDF p.103, block 1210 -->
 
@@ -6612,7 +6612,7 @@ TestFile находится в папке TestFile каталога инстру
 
 <!-- Source EN PDF p.104, block 1213 -->
 
-![Технический рисунок исходника — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure1.png)
+![Технический рисунок исходника — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure1.webp)
 
 <!-- Source EN PDF p.104, block 1214 -->
 
@@ -6620,7 +6620,7 @@ TestFile находится в папке TestFile каталога инстру
 
 <!-- Source EN PDF p.104, block 1215 -->
 
-![Технический рисунок исходника — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure2.png)
+![Технический рисунок исходника — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure2.webp)
 
 <!-- Source EN PDF p.105, block 1216 -->
 
@@ -6660,7 +6660,7 @@ TestFile находится в папке TestFile каталога инстру
 
 <!-- Source EN PDF p.106, block 1225 -->
 
-![Технический рисунок исходника — PDF 106](/docs/rockchip-ddr/assets/en-p106-figure1.png)
+![Технический рисунок исходника — PDF 106](/docs/rockchip-ddr/assets/en-p106-figure1.webp)
 
 <!-- Source EN PDF p.106, block 1226 -->
 
@@ -6736,7 +6736,7 @@ TestFile находится в папке TestFile каталога инстру
 
 <!-- Source EN PDF p.108, block 1244 -->
 
-![Технический рисунок исходника — PDF 108](/docs/rockchip-ddr/assets/en-p108-figure1.png)
+![Технический рисунок исходника — PDF 108](/docs/rockchip-ddr/assets/en-p108-figure1.webp)
 
 <!-- Source EN PDF p.108, block 1245 -->
 

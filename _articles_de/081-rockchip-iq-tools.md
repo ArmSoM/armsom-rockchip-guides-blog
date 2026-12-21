@@ -103,7 +103,7 @@ Die Quelle verweist für die Vorinstallation von MCR_R2016a auf Abschnitt 3. Die
 
 <!-- Source EN PDF p.5, unit 18 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 5](/docs/rockchip-iq-tools/assets/en-p005-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 5](/docs/rockchip-iq-tools/assets/en-p005-figure-01.webp)
 
 <!-- Source EN PDF p.5, unit 19 -->
 
@@ -115,7 +115,7 @@ Abbildung 1-4-1
 
 <!-- Source EN PDF p.5, unit 21 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 5](/docs/rockchip-iq-tools/assets/en-p005-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 5](/docs/rockchip-iq-tools/assets/en-p005-figure-02.webp)
 
 <!-- Source EN PDF p.5, unit 22 -->
 
@@ -127,7 +127,7 @@ Abbildung 1-4-2
 
 <!-- Source EN PDF p.6, unit 24 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 6](/assets/localized/figures/en/1586249be68d35cd742a.png)
+![Technische Abbildung aus dem englischen PDF, Seite 6](/assets/localized/figures/en/1586249be68d35cd742a.webp)
 
 <!-- Source EN PDF p.6, unit 25 -->
 
@@ -139,7 +139,7 @@ Abbildung 1-4-3
 
 <!-- Source EN PDF p.6, unit 27 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 6](/assets/localized/figures/en/d23379ededc7d5cb20f6.png)
+![Technische Abbildung aus dem englischen PDF, Seite 6](/assets/localized/figures/en/d23379ededc7d5cb20f6.webp)
 
 <!-- Source EN PDF p.6, unit 28 -->
 
@@ -159,7 +159,7 @@ Bei der Abstimmung den nachfolgend gezeigten Ablauf einhalten:
 
 <!-- Source EN PDF p.7, unit 32 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 7](/docs/rockchip-iq-tools/assets/en-p007-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 7](/docs/rockchip-iq-tools/assets/en-p007-figure-01.webp)
 
 <!-- Source EN PDF p.7, unit 33 -->
 
@@ -179,7 +179,7 @@ Die Kalibrierung folgt diesem Ablauf:
 
 <!-- Source EN PDF p.7, unit 37 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 7](/docs/rockchip-iq-tools/assets/en-p007-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 7](/docs/rockchip-iq-tools/assets/en-p007-figure-02.webp)
 
 <!-- Source EN PDF p.7, unit 38 -->
 
@@ -195,7 +195,7 @@ Da manche Kalibrierungen Ergebnisse vorangehender Module voraussetzen, muss die 
 
 <!-- Source EN PDF p.8, unit 41 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 8](/docs/rockchip-iq-tools/assets/en-p008-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 8](/docs/rockchip-iq-tools/assets/en-p008-figure-01.webp)
 
 <!-- Source EN PDF p.8, unit 42 -->
 
@@ -219,7 +219,7 @@ Die Sensoroberfläche in Abbildung 2-2-1 besteht aus zwei Bereichen:
 
 <!-- Source EN PDF p.9, unit 47 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 9](/docs/rockchip-iq-tools/assets/en-p009-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 9](/docs/rockchip-iq-tools/assets/en-p009-figure-01.webp)
 
 <!-- Source EN PDF p.9, unit 48 -->
 
@@ -251,7 +251,7 @@ Für den gewählten Chip und die Version (Abbildung 2-4-1) wird das passende RKI
 
 <!-- Source EN PDF p.10, unit 55 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 10](/docs/rockchip-iq-tools/assets/en-p010-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 10](/docs/rockchip-iq-tools/assets/en-p010-figure-01.webp)
 
 <!-- Source EN PDF p.10, unit 56 -->
 
@@ -259,7 +259,7 @@ Abbildung 2-4-1
 
 <!-- Source EN PDF p.10, unit 57 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 10](/docs/rockchip-iq-tools/assets/en-p010-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 10](/docs/rockchip-iq-tools/assets/en-p010-figure-02.webp)
 
 <!-- Source EN PDF p.10, unit 58 -->
 
@@ -279,7 +279,7 @@ GIC gleicht die Grünkanäle ab und wird im Bayer-NR-Modul kalibriert. Bayer NR 
 
 <!-- Source EN PDF p.11, unit 62 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 11](/docs/rockchip-iq-tools/assets/en-p011-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 11](/docs/rockchip-iq-tools/assets/en-p011-figure-01.webp)
 
 <!-- Source EN PDF p.11, unit 63 -->
 
@@ -311,7 +311,7 @@ RKRAW Tool (2-5-1) zeigt jpg/bmp/png, raw, RKRawV1 und RKRawV2 an. Die Quelle sp
 
 <!-- Source EN PDF p.12, unit 70 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 12](/docs/rockchip-iq-tools/assets/en-p012-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 12](/docs/rockchip-iq-tools/assets/en-p012-figure-01.webp)
 
 <!-- Source EN PDF p.12, unit 71 -->
 
@@ -319,7 +319,7 @@ Abbildung 2-5-2
 
 <!-- Source EN PDF p.12, unit 72 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 12](/docs/rockchip-iq-tools/assets/en-p012-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 12](/docs/rockchip-iq-tools/assets/en-p012-figure-02.webp)
 
 <!-- Source EN PDF p.12, unit 73 -->
 
@@ -331,7 +331,7 @@ Abbildung 2-5-3
 
 <!-- Source EN PDF p.13, unit 75 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 13](/docs/rockchip-iq-tools/assets/en-p013-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 13](/docs/rockchip-iq-tools/assets/en-p013-figure-01.webp)
 
 <!-- Source EN PDF p.13, unit 76 -->
 
@@ -347,7 +347,7 @@ RKISP 3D-LutTool (2-6-1): links der LUT-Bereich, rechts die Vorschau.
 
 <!-- Source EN PDF p.13, unit 79 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 13](/docs/rockchip-iq-tools/assets/en-p013-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 13](/docs/rockchip-iq-tools/assets/en-p013-figure-02.webp)
 
 <!-- Source EN PDF p.13, unit 80 -->
 
@@ -355,11 +355,11 @@ Abbildung 2-6-2
 
 <!-- Source EN PDF p.14, unit 81 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 14](/docs/rockchip-iq-tools/assets/en-p014-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 14](/docs/rockchip-iq-tools/assets/en-p014-figure-01.webp)
 
 <!-- Source EN PDF p.14, unit 82 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 14](/docs/rockchip-iq-tools/assets/en-p014-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 14](/docs/rockchip-iq-tools/assets/en-p014-figure-02.webp)
 
 <!-- Source EN PDF p.14, unit 83 -->
 
@@ -371,7 +371,7 @@ Save IQ File überschreibt eine vorhandene Tabelle in der IQ-Datei oder erstellt
 
 <!-- Source EN PDF p.14, unit 85 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 14](/docs/rockchip-iq-tools/assets/en-p014-figure-03.png)
+![Technische Abbildung aus dem englischen PDF, Seite 14](/docs/rockchip-iq-tools/assets/en-p014-figure-03.webp)
 
 <!-- Source EN PDF p.14, unit 86 -->
 
@@ -383,7 +383,7 @@ Abbildung 2-6-4
 
 <!-- Source EN PDF p.15, unit 88 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 15](/docs/rockchip-iq-tools/assets/en-p015-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 15](/docs/rockchip-iq-tools/assets/en-p015-figure-01.webp)
 
 <!-- Source EN PDF p.15, unit 89 -->
 
@@ -395,7 +395,7 @@ Abbildung 2-6-5
 
 <!-- Source EN PDF p.15, unit 91 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 15](/docs/rockchip-iq-tools/assets/en-p015-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 15](/docs/rockchip-iq-tools/assets/en-p015-figure-02.webp)
 
 <!-- Source EN PDF p.15, unit 92 -->
 
@@ -403,7 +403,7 @@ Abbildung 2-6-5
 
 <!-- Source EN PDF p.16, unit 93 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 16](/docs/rockchip-iq-tools/assets/en-p016-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 16](/docs/rockchip-iq-tools/assets/en-p016-figure-01.webp)
 
 <!-- Source EN PDF p.16, unit 94 -->
 
@@ -427,7 +427,7 @@ Abbildung 2-6-6
 
 <!-- Source EN PDF p.16, unit 99 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 16](/docs/rockchip-iq-tools/assets/en-p016-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 16](/docs/rockchip-iq-tools/assets/en-p016-figure-02.webp)
 
 <!-- Source EN PDF p.16, unit 100 -->
 
@@ -439,7 +439,7 @@ Abbildung 2-6-7
 
 <!-- Source EN PDF p.16, unit 102 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 16](/docs/rockchip-iq-tools/assets/en-p016-figure-03.png)
+![Technische Abbildung aus dem englischen PDF, Seite 16](/docs/rockchip-iq-tools/assets/en-p016-figure-03.webp)
 
 <!-- Source EN PDF p.16, unit 103 -->
 
@@ -451,7 +451,7 @@ Abbildung 2-6-8
 
 <!-- Source EN PDF p.17, unit 105 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 17](/docs/rockchip-iq-tools/assets/en-p017-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 17](/docs/rockchip-iq-tools/assets/en-p017-figure-01.webp)
 
 <!-- Source EN PDF p.17, unit 106 -->
 
@@ -475,7 +475,7 @@ AE öffnet das Modul mit dynamischem Histogramm in AE Statistics. Die Vorschau w
 
 <!-- Source EN PDF p.18, unit 111 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 18](/docs/rockchip-iq-tools/assets/en-p018-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 18](/docs/rockchip-iq-tools/assets/en-p018-figure-01.webp)
 
 <!-- Source EN PDF p.18, unit 112 -->
 
@@ -487,7 +487,7 @@ AWB gibt den aktuellen Status dynamisch in AWB Statistics aus. Die Vorschau wird
 
 <!-- Source EN PDF p.18, unit 114 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 18](/docs/rockchip-iq-tools/assets/en-p018-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 18](/docs/rockchip-iq-tools/assets/en-p018-figure-02.webp)
 
 <!-- Source EN PDF p.18, unit 115 -->
 
@@ -834,7 +834,7 @@ Parameter und Konfiguration von rkaiq_tool_server:
 
 <!-- Source EN PDF p.23, unit 190 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 23](/docs/rockchip-iq-tools/assets/en-p023-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 23](/docs/rockchip-iq-tools/assets/en-p023-figure-01.webp)
 
 <!-- Source EN PDF p.23, unit 191 -->
 
@@ -850,7 +850,7 @@ Abbildung 3-3-1
 
 <!-- Source EN PDF p.23, unit 194 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 23](/docs/rockchip-iq-tools/assets/en-p023-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 23](/docs/rockchip-iq-tools/assets/en-p023-figure-02.webp)
 
 <!-- Source EN PDF p.23, unit 195 -->
 
@@ -866,7 +866,7 @@ Abbildung 3-3-2
 
 <!-- Source EN PDF p.24, unit 198 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 24](/docs/rockchip-iq-tools/assets/en-p024-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 24](/docs/rockchip-iq-tools/assets/en-p024-figure-01.webp)
 
 <!-- Source EN PDF p.24, unit 199 -->
 
@@ -874,7 +874,7 @@ Abbildung 3-4-1
 
 <!-- Source EN PDF p.24, unit 200 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 24](/docs/rockchip-iq-tools/assets/en-p024-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 24](/docs/rockchip-iq-tools/assets/en-p024-figure-02.webp)
 
 <!-- Source EN PDF p.24, unit 201 -->
 
@@ -886,7 +886,7 @@ Abbildung 3-4-2
 
 <!-- Source EN PDF p.24, unit 203 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 24](/docs/rockchip-iq-tools/assets/en-p024-figure-03.png)
+![Technische Abbildung aus dem englischen PDF, Seite 24](/docs/rockchip-iq-tools/assets/en-p024-figure-03.webp)
 
 <!-- Source EN PDF p.24, unit 204 -->
 
@@ -898,7 +898,7 @@ Abbildung 3-4-3
 
 <!-- Source EN PDF p.25, unit 206 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 25](/docs/rockchip-iq-tools/assets/en-p025-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 25](/docs/rockchip-iq-tools/assets/en-p025-figure-01.webp)
 
 <!-- Source EN PDF p.25, unit 207 -->
 
@@ -910,7 +910,7 @@ Abbildung 3-4-4
 
 <!-- Source EN PDF p.25, unit 209 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 25](/docs/rockchip-iq-tools/assets/en-p025-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 25](/docs/rockchip-iq-tools/assets/en-p025-figure-02.webp)
 
 <!-- Source EN PDF p.25, unit 210 -->
 
@@ -922,7 +922,7 @@ Abbildung 3-4-5
 
 <!-- Source EN PDF p.25, unit 212 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 25](/docs/rockchip-iq-tools/assets/en-p025-figure-03.png)
+![Technische Abbildung aus dem englischen PDF, Seite 25](/docs/rockchip-iq-tools/assets/en-p025-figure-03.webp)
 
 <!-- Source EN PDF p.25, unit 213 -->
 
@@ -942,7 +942,7 @@ Abbildung 3-4-6
 
 <!-- Source EN PDF p.25, unit 217 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 25](/docs/rockchip-iq-tools/assets/en-p025-figure-04.png)
+![Technische Abbildung aus dem englischen PDF, Seite 25](/docs/rockchip-iq-tools/assets/en-p025-figure-04.webp)
 
 <!-- Source EN PDF p.25, unit 218 -->
 
@@ -954,7 +954,7 @@ Abbildung 3-5-1
 
 <!-- Source EN PDF p.26, unit 220 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 26](/docs/rockchip-iq-tools/assets/en-p026-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 26](/docs/rockchip-iq-tools/assets/en-p026-figure-01.webp)
 
 <!-- Source EN PDF p.26, unit 221 -->
 
@@ -966,7 +966,7 @@ Abbildung 3-5-2
 
 <!-- Source EN PDF p.26, unit 223 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 26](/docs/rockchip-iq-tools/assets/en-p026-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 26](/docs/rockchip-iq-tools/assets/en-p026-figure-02.webp)
 
 <!-- Source EN PDF p.26, unit 224 -->
 
@@ -978,7 +978,7 @@ Abbildung 3-5-3
 
 <!-- Source EN PDF p.27, unit 226 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 27](/docs/rockchip-iq-tools/assets/en-p027-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 27](/docs/rockchip-iq-tools/assets/en-p027-figure-01.webp)
 
 <!-- Source EN PDF p.27, unit 227 -->
 
@@ -986,7 +986,7 @@ Abbildung 3-5-4
 
 <!-- Source EN PDF p.27, unit 228 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 27](/docs/rockchip-iq-tools/assets/en-p027-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 27](/docs/rockchip-iq-tools/assets/en-p027-figure-02.webp)
 
 <!-- Source EN PDF p.27, unit 229 -->
 
@@ -1006,7 +1006,7 @@ Abbildung 3-5-5
 
 <!-- Source EN PDF p.27, unit 233 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 27](/docs/rockchip-iq-tools/assets/en-p027-figure-03.png)
+![Technische Abbildung aus dem englischen PDF, Seite 27](/docs/rockchip-iq-tools/assets/en-p027-figure-03.webp)
 
 <!-- Source EN PDF p.27, unit 234 -->
 
@@ -1014,7 +1014,7 @@ Abbildung 3-6-1
 
 <!-- Source EN PDF p.28, unit 235 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 28](/docs/rockchip-iq-tools/assets/en-p028-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 28](/docs/rockchip-iq-tools/assets/en-p028-figure-01.webp)
 
 <!-- Source EN PDF p.28, unit 236 -->
 
@@ -1026,7 +1026,7 @@ Abbildung 3-6-2
 
 <!-- Source EN PDF p.28, unit 238 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 28](/docs/rockchip-iq-tools/assets/en-p028-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 28](/docs/rockchip-iq-tools/assets/en-p028-figure-02.webp)
 
 <!-- Source EN PDF p.28, unit 239 -->
 
@@ -1038,7 +1038,7 @@ Abbildung 3-6-3
 
 <!-- Source EN PDF p.28, unit 241 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 28](/docs/rockchip-iq-tools/assets/en-p028-figure-03.png)
+![Technische Abbildung aus dem englischen PDF, Seite 28](/docs/rockchip-iq-tools/assets/en-p028-figure-03.webp)
 
 <!-- Source EN PDF p.28, unit 242 -->
 
@@ -1070,7 +1070,7 @@ Abbildung 3-6-4
 
 <!-- Source EN PDF p.29, unit 249 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 29](/docs/rockchip-iq-tools/assets/en-p029-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 29](/docs/rockchip-iq-tools/assets/en-p029-figure-01.webp)
 
 <!-- Source EN PDF p.29, unit 250 -->
 
@@ -1082,7 +1082,7 @@ Abbildung 3-7-1-1
 
 <!-- Source EN PDF p.29, unit 252 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 29](/docs/rockchip-iq-tools/assets/en-p029-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 29](/docs/rockchip-iq-tools/assets/en-p029-figure-02.webp)
 
 <!-- Source EN PDF p.29, unit 253 -->
 
@@ -1106,7 +1106,7 @@ Abbildung 3-7-1-2
 
 <!-- Source EN PDF p.30, unit 258 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 30](/docs/rockchip-iq-tools/assets/en-p030-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 30](/docs/rockchip-iq-tools/assets/en-p030-figure-01.webp)
 
 <!-- Source EN PDF p.30, unit 259 -->
 
@@ -1138,7 +1138,7 @@ Abbildung 3-7-1-3
 
 <!-- Source EN PDF p.31, unit 266 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 31](/docs/rockchip-iq-tools/assets/en-p031-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 31](/docs/rockchip-iq-tools/assets/en-p031-figure-01.webp)
 
 <!-- Source EN PDF p.31, unit 267 -->
 
@@ -1170,7 +1170,7 @@ Abbildung 3-7-1-4: einzelne Raw-Aufnahme mit Gain=5x ExpTime=0.01s
 
 <!-- Source EN PDF p.31, unit 274 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 31](/docs/rockchip-iq-tools/assets/en-p031-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 31](/docs/rockchip-iq-tools/assets/en-p031-figure-02.webp)
 
 <!-- Source EN PDF p.31, unit 275 -->
 
@@ -1202,7 +1202,7 @@ Abbildung 3-7-2-1
 
 <!-- Source EN PDF p.32, unit 282 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 32](/docs/rockchip-iq-tools/assets/en-p032-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 32](/docs/rockchip-iq-tools/assets/en-p032-figure-01.webp)
 
 <!-- Source EN PDF p.32, unit 283 -->
 
@@ -1218,7 +1218,7 @@ Die maximale Frameanzahl hängt von den angeforderten Puffern ab und wird über 
 
 <!-- Source EN PDF p.33, unit 286 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 33](/docs/rockchip-iq-tools/assets/en-p033-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 33](/docs/rockchip-iq-tools/assets/en-p033-figure-01.webp)
 
 Das Patchbild ist nachfolgend vollständig abgeschrieben und bleibt zum Vergleich erhalten. Es handelt sich um ein Quellfragment, nicht um einen für beliebige Kernel geprüften Patch.
 
@@ -1352,7 +1352,7 @@ im Datenblatt oder Treibercode nachschlagen. Ist der Wert schwer festzustellen, 
 
 <!-- Source EN PDF p.35, unit 312 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 35](/docs/rockchip-iq-tools/assets/en-p035-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 35](/docs/rockchip-iq-tools/assets/en-p035-figure-01.webp)
 
 <!-- Source EN PDF p.35, unit 313 -->
 
@@ -1364,7 +1364,7 @@ Abbildung 4-2-3-1
 
 <!-- Source EN PDF p.36, unit 315 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 36](/docs/rockchip-iq-tools/assets/en-p036-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 36](/docs/rockchip-iq-tools/assets/en-p036-figure-01.webp)
 
 <!-- Source EN PDF p.36, unit 316 -->
 
@@ -1428,7 +1428,7 @@ Luma Shading entsteht durch die optischen Eigenschaften des Objektivs. Als konve
 
 <!-- Source EN PDF p.37, unit 329 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 37](/docs/rockchip-iq-tools/assets/en-p037-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 37](/docs/rockchip-iq-tools/assets/en-p037-figure-01.webp)
 
 <!-- Source EN PDF p.37, unit 330 -->
 
@@ -1460,7 +1460,7 @@ Luma Shading entsteht durch die optischen Eigenschaften des Objektivs. Als konve
 
 <!-- Source EN PDF p.37, unit 337 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 37](/docs/rockchip-iq-tools/assets/en-p037-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 37](/docs/rockchip-iq-tools/assets/en-p037-figure-02.webp)
 
 <!-- Source EN PDF p.37, unit 338 -->
 
@@ -1492,7 +1492,7 @@ Abbildung 4-3-2-1: Opaldiffusor
 
 <!-- Source EN PDF p.38, unit 345 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 38](/docs/rockchip-iq-tools/assets/en-p038-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 38](/docs/rockchip-iq-tools/assets/en-p038-figure-01.webp)
 
 <!-- Source EN PDF p.38, unit 346 -->
 
@@ -1536,7 +1536,7 @@ Abbildung 4-3-3-1
 
 <!-- Source EN PDF p.39, unit 356 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 39](/docs/rockchip-iq-tools/assets/en-p039-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 39](/docs/rockchip-iq-tools/assets/en-p039-figure-01.webp)
 
 <!-- Source EN PDF p.39, unit 357 -->
 
@@ -1544,7 +1544,7 @@ Abbildung 4-3-4-1
 
 <!-- Source EN PDF p.39, unit 358 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 39](/docs/rockchip-iq-tools/assets/en-p039-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 39](/docs/rockchip-iq-tools/assets/en-p039-figure-02.webp)
 
 <!-- Source EN PDF p.39, unit 359 -->
 
@@ -1630,7 +1630,7 @@ Raw-Aufnahmeverfahren:
 
 <!-- Source EN PDF p.41, unit 379 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 41](/docs/rockchip-iq-tools/assets/en-p041-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 41](/docs/rockchip-iq-tools/assets/en-p041-figure-01.webp)
 
 <!-- Source EN PDF p.41, unit 380 -->
 
@@ -1650,7 +1650,7 @@ Beispiele der Kalibrier-Raw-Bilder nach dem Demosaicing:
 
 <!-- Source EN PDF p.41, unit 384 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 41](/docs/rockchip-iq-tools/assets/en-p041-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 41](/docs/rockchip-iq-tools/assets/en-p041-figure-02.webp)
 
 <!-- Source EN PDF p.41, unit 385 -->
 
@@ -1666,7 +1666,7 @@ Abbildung 4-4-2-2
 
 <!-- Source EN PDF p.42, unit 388 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 42](/docs/rockchip-iq-tools/assets/en-p042-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 42](/docs/rockchip-iq-tools/assets/en-p042-figure-01.webp)
 
 <!-- Source EN PDF p.42, unit 389 -->
 
@@ -1674,7 +1674,7 @@ Abbildung 4-4-3-1
 
 <!-- Source EN PDF p.42, unit 390 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 42](/docs/rockchip-iq-tools/assets/en-p042-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 42](/docs/rockchip-iq-tools/assets/en-p042-figure-02.webp)
 
 <!-- Source EN PDF p.42, unit 391 -->
 
@@ -1706,7 +1706,7 @@ d) Exclude WPC Range legt Nichtweißpunktbereiche und zusätzliche Lichtquellen-
 
 <!-- Source EN PDF p.43, unit 398 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 43](/docs/rockchip-iq-tools/assets/en-p043-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 43](/docs/rockchip-iq-tools/assets/en-p043-figure-01.webp)
 
 <!-- Source EN PDF p.43, unit 399 -->
 
@@ -1718,7 +1718,7 @@ a) Nach dem Raw-Import mit LoadImage erscheinen Weißpunktinformationen. Untersc
 
 <!-- Source EN PDF p.44, unit 401 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 44](/docs/rockchip-iq-tools/assets/en-p044-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 44](/docs/rockchip-iq-tools/assets/en-p044-figure-01.webp)
 
 <!-- Source EN PDF p.44, unit 402 -->
 
@@ -1730,7 +1730,7 @@ b) Ein Klick ins Bild (schwarzer Pfeil) bildet den Punkt als schwarzes Quadrat i
 
 <!-- Source EN PDF p.45, unit 404 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 45](/docs/rockchip-iq-tools/assets/en-p045-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 45](/docs/rockchip-iq-tools/assets/en-p045-figure-01.webp)
 
 <!-- Source EN PDF p.45, unit 405 -->
 
@@ -1738,7 +1738,7 @@ Abbildung 4-4-3-5
 
 <!-- Source EN PDF p.45, unit 406 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 45](/docs/rockchip-iq-tools/assets/en-p045-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 45](/docs/rockchip-iq-tools/assets/en-p045-figure-02.webp)
 
 <!-- Source EN PDF p.45, unit 407 -->
 
@@ -1766,7 +1766,7 @@ Abbildung 4-4-3-6
 
 <!-- Source EN PDF p.46, unit 413 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 46](/docs/rockchip-iq-tools/assets/en-p046-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 46](/docs/rockchip-iq-tools/assets/en-p046-figure-01.webp)
 
 <!-- Source EN PDF p.46, unit 414 -->
 
@@ -1782,7 +1782,7 @@ b) FindChart erkennt die Farbfelder aller Lichtquellen (4-4-4-2).
 
 <!-- Source EN PDF p.47, unit 417 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 47](/docs/rockchip-iq-tools/assets/en-p047-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 47](/docs/rockchip-iq-tools/assets/en-p047-figure-01.webp)
 
 <!-- Source EN PDF p.47, unit 418 -->
 
@@ -1794,7 +1794,7 @@ c) Andere Lichtquellen auswählen und die Erkennung prüfen. 4-4-4-4 zeigt ein k
 
 <!-- Source EN PDF p.47, unit 420 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 47](/docs/rockchip-iq-tools/assets/en-p047-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 47](/docs/rockchip-iq-tools/assets/en-p047-figure-02.webp)
 
 <!-- Source EN PDF p.47, unit 421 -->
 
@@ -1802,7 +1802,7 @@ Abbildung 4-4-4-3
 
 <!-- Source EN PDF p.48, unit 422 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 48](/docs/rockchip-iq-tools/assets/en-p048-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 48](/docs/rockchip-iq-tools/assets/en-p048-figure-01.webp)
 
 <!-- Source EN PDF p.48, unit 423 -->
 
@@ -1818,7 +1818,7 @@ d) Mit save die Erkennung abschließen.
 
 <!-- Source EN PDF p.48, unit 426 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 48](/docs/rockchip-iq-tools/assets/en-p048-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 48](/docs/rockchip-iq-tools/assets/en-p048-figure-02.webp)
 
 <!-- Source EN PDF p.48, unit 427 -->
 
@@ -1826,7 +1826,7 @@ Abbildung 4-4-4-5
 
 <!-- Source EN PDF p.49, unit 428 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 49](/docs/rockchip-iq-tools/assets/en-p049-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 49](/docs/rockchip-iq-tools/assets/en-p049-figure-01.webp)
 
 <!-- Source EN PDF p.49, unit 429 -->
 
@@ -1862,7 +1862,7 @@ Hinweise:
 
 <!-- Source EN PDF p.50, unit 437 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 50](/docs/rockchip-iq-tools/assets/en-p050-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 50](/docs/rockchip-iq-tools/assets/en-p050-figure-01.webp)
 
 <!-- Source EN PDF p.50, unit 438 -->
 
@@ -1870,7 +1870,7 @@ Korrektes Beispiel:
 
 <!-- Source EN PDF p.50, unit 439 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 50](/docs/rockchip-iq-tools/assets/en-p050-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 50](/docs/rockchip-iq-tools/assets/en-p050-figure-02.webp)
 
 <!-- Source EN PDF p.50, unit 440 -->
 
@@ -1898,7 +1898,7 @@ Beispielsweise liegt das markierte siebte D75-Feld im HZ-Bereich und wird fälsc
 
 <!-- Source EN PDF p.51, unit 446 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 51](/docs/rockchip-iq-tools/assets/en-p051-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 51](/docs/rockchip-iq-tools/assets/en-p051-figure-01.webp)
 
 <!-- Source EN PDF p.51, unit 447 -->
 
@@ -1906,7 +1906,7 @@ Nach der Anpassung gehört das siebte D75-Feld in xy und uv nicht mehr zur gleic
 
 <!-- Source EN PDF p.51, unit 448 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 51](/docs/rockchip-iq-tools/assets/en-p051-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 51](/docs/rockchip-iq-tools/assets/en-p051-figure-02.webp)
 
 <!-- Source EN PDF p.51, unit 449 -->
 
@@ -1926,7 +1926,7 @@ Endgültige Weißpunktbedingungen:
 
 <!-- Source EN PDF p.52, unit 453 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 52](/docs/rockchip-iq-tools/assets/en-p052-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 52](/docs/rockchip-iq-tools/assets/en-p052-figure-01.webp)
 
 <!-- Source EN PDF p.52, unit 454 -->
 
@@ -1938,7 +1938,7 @@ Weißpunkterkennung der einzelnen Lichtquellen:
 
 <!-- Source EN PDF p.52, unit 456 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 52](/docs/rockchip-iq-tools/assets/en-p052-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 52](/docs/rockchip-iq-tools/assets/en-p052-figure-02.webp)
 
 <!-- Source EN PDF p.53, unit 457 -->
 
@@ -1946,7 +1946,7 @@ Abbildung 4-4-5-1 A
 
 <!-- Source EN PDF p.53, unit 458 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 53](/docs/rockchip-iq-tools/assets/en-p053-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 53](/docs/rockchip-iq-tools/assets/en-p053-figure-01.webp)
 
 <!-- Source EN PDF p.53, unit 459 -->
 
@@ -1954,7 +1954,7 @@ Abbildung 4-4-5-2 CWF
 
 <!-- Source EN PDF p.53, unit 460 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 53](/docs/rockchip-iq-tools/assets/en-p053-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 53](/docs/rockchip-iq-tools/assets/en-p053-figure-02.webp)
 
 <!-- Source EN PDF p.54, unit 461 -->
 
@@ -1962,7 +1962,7 @@ Abbildung 4-4-5-3 D50
 
 <!-- Source EN PDF p.54, unit 462 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 54](/docs/rockchip-iq-tools/assets/en-p054-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 54](/docs/rockchip-iq-tools/assets/en-p054-figure-01.webp)
 
 <!-- Source EN PDF p.54, unit 463 -->
 
@@ -1970,7 +1970,7 @@ Abbildung 4-4-5-4 D65
 
 <!-- Source EN PDF p.54, unit 464 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 54](/docs/rockchip-iq-tools/assets/en-p054-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 54](/docs/rockchip-iq-tools/assets/en-p054-figure-02.webp)
 
 <!-- Source EN PDF p.55, unit 465 -->
 
@@ -1978,7 +1978,7 @@ Abbildung 4-4-5-5 D75
 
 <!-- Source EN PDF p.55, unit 466 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 55](/docs/rockchip-iq-tools/assets/en-p055-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 55](/docs/rockchip-iq-tools/assets/en-p055-figure-01.webp)
 
 <!-- Source EN PDF p.55, unit 467 -->
 
@@ -1986,7 +1986,7 @@ Abbildung 4-4-5-6 HZ
 
 <!-- Source EN PDF p.55, unit 468 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 55](/docs/rockchip-iq-tools/assets/en-p055-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 55](/docs/rockchip-iq-tools/assets/en-p055-figure-02.webp)
 
 <!-- Source EN PDF p.55, unit 469 -->
 
@@ -2018,7 +2018,7 @@ Raw-Anforderungen siehe 4.4; CCM kann AWB-Raw-Bilder verwenden. Da Gamma das CCM
 
 <!-- Source EN PDF p.56, unit 476 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 56](/docs/rockchip-iq-tools/assets/en-p056-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 56](/docs/rockchip-iq-tools/assets/en-p056-figure-01.webp)
 
 <!-- Source EN PDF p.56, unit 477 -->
 
@@ -2030,7 +2030,7 @@ Abbildung 4-5-2-1
 
 <!-- Source EN PDF p.57, unit 479 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 57](/docs/rockchip-iq-tools/assets/en-p057-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 57](/docs/rockchip-iq-tools/assets/en-p057-figure-01.webp)
 
 <!-- Source EN PDF p.57, unit 480 -->
 
@@ -2050,7 +2050,7 @@ Abbildung 4-5-2-2
 
 <!-- Source EN PDF p.57, unit 484 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 57](/docs/rockchip-iq-tools/assets/en-p057-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 57](/docs/rockchip-iq-tools/assets/en-p057-figure-02.webp)
 
 <!-- Source EN PDF p.57, unit 485 -->
 
@@ -2066,7 +2066,7 @@ Abbildung 4-5-2-3
 
 <!-- Source EN PDF p.58, unit 488 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 58](/docs/rockchip-iq-tools/assets/en-p058-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 58](/docs/rockchip-iq-tools/assets/en-p058-figure-01.webp)
 
 <!-- Source EN PDF p.58, unit 489 -->
 
@@ -2090,7 +2090,7 @@ Abbildung 4-5-2-4
 
 <!-- Source EN PDF p.58, unit 494 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 58](/docs/rockchip-iq-tools/assets/en-p058-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 58](/docs/rockchip-iq-tools/assets/en-p058-figure-02.webp)
 
 <!-- Source EN PDF p.58, unit 495 -->
 
@@ -2134,7 +2134,7 @@ Raw-Aufnahmen für das NR-Modul:
 
 <!-- Source EN PDF p.59, unit 505 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 59](/docs/rockchip-iq-tools/assets/en-p059-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 59](/docs/rockchip-iq-tools/assets/en-p059-figure-01.webp)
 
 <!-- Source EN PDF p.59, unit 506 -->
 
@@ -2206,7 +2206,7 @@ Abbildung 4-6-2-1.
 
 <!-- Source EN PDF p.60, unit 523 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 60](/docs/rockchip-iq-tools/assets/en-p060-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 60](/docs/rockchip-iq-tools/assets/en-p060-figure-01.webp)
 
 <!-- Source EN PDF p.60, unit 524 -->
 
@@ -2222,7 +2222,7 @@ Abbildung 4-6-2-1
 
 <!-- Source EN PDF p.60, unit 527 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 60](/docs/rockchip-iq-tools/assets/en-p060-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 60](/docs/rockchip-iq-tools/assets/en-p060-figure-02.webp)
 
 <!-- Source EN PDF p.60, unit 528 -->
 
@@ -2238,7 +2238,7 @@ b) Verhindert der Schwellwert die Aufnahme (4-6-2-3), das Protokoll prüfen. Die
 
 <!-- Source EN PDF p.61, unit 531 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 61](/docs/rockchip-iq-tools/assets/en-p061-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 61](/docs/rockchip-iq-tools/assets/en-p061-figure-01.webp)
 
 <!-- Source EN PDF p.61, unit 532 -->
 
@@ -2246,7 +2246,7 @@ Abbildung 4-6-2-3
 
 <!-- Source EN PDF p.61, unit 533 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 61](/docs/rockchip-iq-tools/assets/en-p061-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 61](/docs/rockchip-iq-tools/assets/en-p061-figure-02.webp)
 
 <!-- Source EN PDF p.61, unit 534 -->
 
@@ -2258,7 +2258,7 @@ c) Nach Ermitteln passender Schwellen Start YNR Capture erneut starten. Es entst
 
 <!-- Source EN PDF p.62, unit 536 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 62](/docs/rockchip-iq-tools/assets/en-p062-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 62](/docs/rockchip-iq-tools/assets/en-p062-figure-01.webp)
 
 <!-- Source EN PDF p.62, unit 537 -->
 
@@ -2270,7 +2270,7 @@ Abbildung 4-6-2-5
 
 <!-- Source EN PDF p.63, unit 539 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 63](/docs/rockchip-iq-tools/assets/en-p063-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 63](/docs/rockchip-iq-tools/assets/en-p063-figure-01.webp)
 
 <!-- Source EN PDF p.63, unit 540 -->
 
@@ -2286,7 +2286,7 @@ b) Erreicht das hellste Feld trotz maximaler Belichtung und Verstärkung keine 2
 
 <!-- Source EN PDF p.63, unit 543 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 63](/docs/rockchip-iq-tools/assets/en-p063-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 63](/docs/rockchip-iq-tools/assets/en-p063-figure-02.webp)
 
 <!-- Source EN PDF p.63, unit 544 -->
 
@@ -2294,7 +2294,7 @@ Abbildung 4-6-2-7
 
 <!-- Source EN PDF p.64, unit 545 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 64](/docs/rockchip-iq-tools/assets/en-p064-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 64](/docs/rockchip-iq-tools/assets/en-p064-figure-01.webp)
 
 <!-- Source EN PDF p.64, unit 546 -->
 
@@ -2330,7 +2330,7 @@ GIC & BayerNR und YNR & MFNR verwenden denselben Raw-Bildsatz:
 
 <!-- Source EN PDF p.65, unit 554 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 65](/docs/rockchip-iq-tools/assets/en-p065-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 65](/docs/rockchip-iq-tools/assets/en-p065-figure-01.webp)
 
 <!-- Source EN PDF p.65, unit 555 -->
 
@@ -2346,7 +2346,7 @@ Abbildung 4-6-3-1
 
 <!-- Source EN PDF p.65, unit 558 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 65](/docs/rockchip-iq-tools/assets/en-p065-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 65](/docs/rockchip-iq-tools/assets/en-p065-figure-02.webp)
 
 <!-- Source EN PDF p.65, unit 559 -->
 
@@ -2378,7 +2378,7 @@ Abbildung 4-6-3-2
 
 <!-- Source EN PDF p.66, unit 566 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 66](/docs/rockchip-iq-tools/assets/en-p066-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 66](/docs/rockchip-iq-tools/assets/en-p066-figure-01.webp)
 
 <!-- Source EN PDF p.66, unit 567 -->
 
@@ -2434,19 +2434,19 @@ Zwei Verfahren: (1) empfohlenes Verfahren 1 mit vier Bildern, deren Schachbrett 
 
 <!-- Source EN PDF p.68, unit 577 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 68](/docs/rockchip-iq-tools/assets/en-p068-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 68](/docs/rockchip-iq-tools/assets/en-p068-figure-01.webp)
 
 <!-- Source EN PDF p.68, unit 578 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 68](/docs/rockchip-iq-tools/assets/en-p068-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 68](/docs/rockchip-iq-tools/assets/en-p068-figure-02.webp)
 
 <!-- Source EN PDF p.68, unit 579 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 68](/docs/rockchip-iq-tools/assets/en-p068-figure-03.png)
+![Technische Abbildung aus dem englischen PDF, Seite 68](/docs/rockchip-iq-tools/assets/en-p068-figure-03.webp)
 
 <!-- Source EN PDF p.69, unit 580 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 69](/docs/rockchip-iq-tools/assets/en-p069-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 69](/docs/rockchip-iq-tools/assets/en-p069-figure-01.webp)
 
 <!-- Source EN PDF p.69, unit 581 -->
 
@@ -2458,7 +2458,7 @@ Abbildung 4-7-1-1
 
 <!-- Source EN PDF p.69, unit 583 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 69](/docs/rockchip-iq-tools/assets/en-p069-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 69](/docs/rockchip-iq-tools/assets/en-p069-figure-02.webp)
 
 <!-- Source EN PDF p.69, unit 584 -->
 
@@ -2470,7 +2470,7 @@ Abbildung 4-7-1-2
 
 <!-- Source EN PDF p.70, unit 586 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 70](/docs/rockchip-iq-tools/assets/en-p070-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 70](/docs/rockchip-iq-tools/assets/en-p070-figure-01.webp)
 
 <!-- Source EN PDF p.70, unit 587 -->
 
@@ -2522,7 +2522,7 @@ Ecken und innere Ecken zeigt 4-7-2-2. Bei 12 horizontalen und 9 vertikalen Felde
 
 <!-- Source EN PDF p.71, unit 599 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 71](/docs/rockchip-iq-tools/assets/en-p071-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 71](/docs/rockchip-iq-tools/assets/en-p071-figure-01.webp)
 
 <!-- Source EN PDF p.71, unit 600 -->
 
@@ -2578,7 +2578,7 @@ Hinweise:
 
 <!-- Source EN PDF p.72, unit 613 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 72](/docs/rockchip-iq-tools/assets/en-p072-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 72](/docs/rockchip-iq-tools/assets/en-p072-figure-01.webp)
 
 <!-- Source EN PDF p.72, unit 614 -->
 
@@ -2594,7 +2594,7 @@ Abbildung 4-7-3-1
 
 <!-- Source EN PDF p.73, unit 617 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 73](/docs/rockchip-iq-tools/assets/en-p073-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 73](/docs/rockchip-iq-tools/assets/en-p073-figure-01.webp)
 
 <!-- Source EN PDF p.73, unit 618 -->
 
@@ -2650,7 +2650,7 @@ Beim ersten Start oder über Project → Network and Platform Settings das Platt
 
 <!-- Source EN PDF p.74, unit 631 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 74](/docs/rockchip-iq-tools/assets/en-p074-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 74](/docs/rockchip-iq-tools/assets/en-p074-figure-01.webp)
 
 <!-- Source EN PDF p.74, unit 632 -->
 
@@ -2682,7 +2682,7 @@ Jede Abstimmungseinheit enthält Register- oder Algorithmusparameter. Je nach Fo
 
 <!-- Source EN PDF p.75, unit 639 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 75](/docs/rockchip-iq-tools/assets/en-p075-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 75](/docs/rockchip-iq-tools/assets/en-p075-figure-01.webp)
 
 <!-- Source EN PDF p.75, unit 640 -->
 
@@ -2694,7 +2694,7 @@ Abbildung 5-3-1
 
 <!-- Source EN PDF p.75, unit 642 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 75](/docs/rockchip-iq-tools/assets/en-p075-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 75](/docs/rockchip-iq-tools/assets/en-p075-figure-02.webp)
 
 <!-- Source EN PDF p.75, unit 643 -->
 
@@ -2706,7 +2706,7 @@ Abbildung 5-3-2
 
 <!-- Source EN PDF p.75, unit 645 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 75](/docs/rockchip-iq-tools/assets/en-p075-figure-03.png)
+![Technische Abbildung aus dem englischen PDF, Seite 75](/docs/rockchip-iq-tools/assets/en-p075-figure-03.webp)
 
 <!-- Source EN PDF p.75, unit 646 -->
 
@@ -2718,7 +2718,7 @@ Abbildung 5-3-3
 
 <!-- Source EN PDF p.75, unit 648 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 75](/docs/rockchip-iq-tools/assets/en-p075-figure-04.png)
+![Technische Abbildung aus dem englischen PDF, Seite 75](/docs/rockchip-iq-tools/assets/en-p075-figure-04.webp)
 
 <!-- Source EN PDF p.75, unit 649 -->
 
@@ -2738,7 +2738,7 @@ Abbildung 5-3-4
 
 <!-- Source EN PDF p.76, unit 653 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 76](/docs/rockchip-iq-tools/assets/en-p076-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 76](/docs/rockchip-iq-tools/assets/en-p076-figure-01.webp)
 
 <!-- Source EN PDF p.76, unit 654 -->
 
@@ -2774,7 +2774,7 @@ Abbildung 5-4-1-1: Gamma-Oberfläche
 
 <!-- Source EN PDF p.77, unit 662 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 77](/docs/rockchip-iq-tools/assets/en-p077-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 77](/docs/rockchip-iq-tools/assets/en-p077-figure-01.webp)
 
 <!-- Source EN PDF p.77, unit 663 -->
 
@@ -2790,7 +2790,7 @@ Blau zeigt die ursprüngliche, Rot die aktuelle Kurve. Über einem roten Punkt e
 
 <!-- Source EN PDF p.77, unit 666 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 77](/docs/rockchip-iq-tools/assets/en-p077-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 77](/docs/rockchip-iq-tools/assets/en-p077-figure-02.webp)
 
 <!-- Source EN PDF p.77, unit 667 -->
 
@@ -2802,7 +2802,7 @@ Gamma Coeff in Curve Coeff auf 1.5 setzen und Enter drücken. Daraus entsteht ei
 
 <!-- Source EN PDF p.78, unit 669 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 78](/docs/rockchip-iq-tools/assets/en-p078-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 78](/docs/rockchip-iq-tools/assets/en-p078-figure-01.webp)
 
 <!-- Source EN PDF p.78, unit 670 -->
 
@@ -2822,7 +2822,7 @@ File Transfer → Send File To Device wählen, IQ-Datei und Speicherpfad auf dem
 
 <!-- Source EN PDF p.79, unit 674 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 79](/docs/rockchip-iq-tools/assets/en-p079-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 79](/docs/rockchip-iq-tools/assets/en-p079-figure-01.webp)
 
 <!-- Source EN PDF p.79, unit 675 -->
 
@@ -2830,7 +2830,7 @@ Abbildung 6-1-1: Übertragungspfad festlegen
 
 <!-- Source EN PDF p.79, unit 676 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 79](/docs/rockchip-iq-tools/assets/en-p079-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 79](/docs/rockchip-iq-tools/assets/en-p079-figure-02.webp)
 
 <!-- Source EN PDF p.79, unit 677 -->
 
@@ -2850,7 +2850,7 @@ Diese Funktion überträgt Raw-Bilder zurück auf das Board und verarbeitet sie 
 
 <!-- Source EN PDF p.80, unit 681 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 80](/docs/rockchip-iq-tools/assets/en-p080-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 80](/docs/rockchip-iq-tools/assets/en-p080-figure-01.webp)
 
 <!-- Source EN PDF p.80, unit 682 -->
 
@@ -2862,7 +2862,7 @@ Abbildung 6-2-1: Raw-Konfigurationsseite öffnen
 
 <!-- Source EN PDF p.80, unit 684 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 80](/docs/rockchip-iq-tools/assets/en-p080-figure-02.png)
+![Technische Abbildung aus dem englischen PDF, Seite 80](/docs/rockchip-iq-tools/assets/en-p080-figure-02.webp)
 
 <!-- Source EN PDF p.80, unit 685 -->
 
@@ -2878,7 +2878,7 @@ Nur .rkraw mit internen Daten compact+align256 wird unterstützt. Andere Formate
 
 <!-- Source EN PDF p.81, unit 688 -->
 
-![Technische Abbildung aus dem englischen PDF, Seite 81](/docs/rockchip-iq-tools/assets/en-p081-figure-01.png)
+![Technische Abbildung aus dem englischen PDF, Seite 81](/docs/rockchip-iq-tools/assets/en-p081-figure-01.webp)
 
 <!-- Source EN PDF p.81, unit 689 -->
 

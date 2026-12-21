@@ -14,7 +14,7 @@ tags:
 - 香橙派
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 碰到无法挂载根文件系统，先对照启动参数指定的对象和内核实际识别的存储。这个判断也适用于将同一个应用部署到 ArmSoM 时出现的类似故障。
@@ -40,7 +40,7 @@ cat /proc/cmdline
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Orange Pi 官方系统构建仓库](https://github.com/orangepi-xunlong/orangepi-build)

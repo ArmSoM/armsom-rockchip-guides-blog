@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["CM7S", "Sige7S"]
 tags: ["RK3588S", "CM7S", "Sige7S", "ArmSoM", "Rockchip"]
-image: "/assets/rk3588s/cm7s.jpg"
+image: "/assets/rk3588s/cm7s.webp"
 ---
 
 选择 RK3588S 产品时，真正需要先回答的是：你需要一块能直接连接外设的单板计算机，还是一个嵌入自己设备的计算模块？**Sige7S 面向快速搭建，CM7S 面向载板定制**。两者不是算力高低的简单排序。
 
-![ArmSoM CM7S 核心板](/assets/rk3588s/cm7s.jpg)
+![ArmSoM CM7S 核心板](/assets/rk3588s/cm7s.webp)
 
 ## 先选产品形态
 
@@ -29,7 +29,7 @@ CM7S 文档标注 55 × 40 × 1.6 mm、三组 100-pin 板对板连接器。它�
 
 ## Sige7S：把精力先放在应用上
 
-![ArmSoM Sige7S 单板计算机](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S 单板计算机](/assets/rk3588s/sige7s.webp)
 
 Sige7S 官方文档列有千兆以太网、Wi-Fi 6、HDMI、USB 和扩展排针，适合先做边缘推理终端、显示控制或 Linux 应用原型。端口已经固定，选相机、屏幕和外设时要从板级连接器与支持列表出发，而不是从芯片最大规格倒推。
 

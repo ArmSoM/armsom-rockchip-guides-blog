@@ -24,7 +24,7 @@ tags: ["ArmSoM", "Rockchip", "Android"]
 
 重点为红框 CDM 与 OEMCrypto HAL：
 
-![Widevine生态系统（原稿矢量图）](/docs/rockchip-android-widevine-l1/images/pdf-p03-1.png)
+![Widevine生态系统（原稿矢量图）](/docs/rockchip-android-widevine-l1/images/pdf-p03-1.webp)
 
 Widevine生态系统（原稿矢量图）
 
@@ -50,7 +50,7 @@ Widevine生态系统（原稿矢量图）
 
 Widevine 直接支持不含 GMS 的 AOSP 集成，原稿流程图：
 
-![AOSP集成流程（原稿矢量图）](/docs/rockchip-android-widevine-l1/images/pdf-p05-2.png)
+![AOSP集成流程（原稿矢量图）](/docs/rockchip-android-widevine-l1/images/pdf-p05-2.webp)
 
 AOSP集成流程（原稿矢量图）
 
@@ -140,7 +140,7 @@ cp -rf bin/arm64/rockchip_rkp_factory_extraction_tool_lr bin/arm64/rockchip_rkp_
 
 新Android14采用Provisioning4.0，流程如下。
 
-![原稿技术图：PDF 第8页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p08-3.png)
+![原稿技术图：PDF 第8页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p08-3.webp)
 
 原稿技术图：PDF 第8页，图1（中文原稿）
 
@@ -154,33 +154,33 @@ cp -rf bin/arm64/rockchip_rkp_factory_extraction_tool_lr bin/arm64/rockchip_rkp_
 
 先确认步骤2芯片已注册。AOSP向Widevine注册；GMS通常由3pl协助，在APFE已有产品信息。原图步骤：选择设备→Edit→补全红框CPU Make/CPU Model→Register DRM。
 
-![原稿技术图：PDF 第9页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p09-4.png)
+![原稿技术图：PDF 第9页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p09-4.webp)
 
 原稿技术图：PDF 第9页，图1（中文原稿）
 
-![原稿技术图：PDF 第9页，图2（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p09-5.png)
+![原稿技术图：PDF 第9页，图2（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p09-5.webp)
 
 原稿技术图：PDF 第9页，图2（中文原稿）
 
-![原稿技术图：PDF 第10页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p10-6.png)
+![原稿技术图：PDF 第10页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p10-6.webp)
 
 原稿技术图：PDF 第10页，图1（中文原稿）
 
-![原稿技术图：PDF 第10页，图2（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p10-7.png)
+![原稿技术图：PDF 第10页，图2（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p10-7.webp)
 
 原稿技术图：PDF 第10页，图2（中文原稿）
 
-![原稿技术图：PDF 第10页，图3（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p10-8.png)
+![原稿技术图：PDF 第10页，图3（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p10-8.webp)
 
 原稿技术图：PDF 第10页，图3（中文原稿）
 
-![原稿技术图：PDF 第10页，图4（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p10-9.png)
+![原稿技术图：PDF 第10页，图4（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p10-9.webp)
 
 原稿技术图：PDF 第10页，图4（中文原稿）
 
 注册图的示例选Provisioning4.0、Key Upload、DICE No、OEM_CRYPTO_V18_5，TEE/TA可OTA=Yes、按设备单独OTA=Yes、防回滚=Yes、特权调试关闭=Yes、关闭音频输出=No。LR图则选Keybox/Verifier key。5.1数字输出支持（无数字输出或HDCP时unspecified）和5.2是否支持关闭数字视频输出必须按实际设备填写，不照抄图中HDCP_V2_3/Yes。以下为注册成功示例。
 
-![原稿技术图：PDF 第11页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p11-10.png)
+![原稿技术图：PDF 第11页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p11-10.webp)
 
 原稿技术图：PDF 第11页，图1（中文原稿）
 
@@ -199,7 +199,7 @@ rkp_factory_extraction_tool64 --output_format build+csr > /sdcard/csr.json
 #define VENDOR_CSR_ID 67
 ```
 
-![原稿技术图：PDF 第12页，图1（中文原稿）](/assets/localized/figures/en/4947a86e1c97e83c9b59.png)
+![原稿技术图：PDF 第12页，图1（中文原稿）](/assets/localized/figures/en/4947a86e1c97e83c9b59.webp)
 
 原稿技术图：PDF 第12页，图1（中文原稿）
 
@@ -218,11 +218,11 @@ rkp_factory_extraction_tool64 --output_format build+csr > /sdcard/csr.json
 
 安装new Drminfo.apk，System ID应与注册成功值一致，忽略Vendor/Version差别。
 
-![原稿技术图：PDF 第14页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p14-12.png)
+![原稿技术图：PDF 第14页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p14-12.webp)
 
 原稿技术图：PDF 第14页，图1（中文原稿）
 
-![原稿技术图：PDF 第15页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p15-13.png)
+![原稿技术图：PDF 第15页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p15-13.webp)
 
 原稿技术图：PDF 第15页，图1（中文原稿）
 
@@ -232,7 +232,7 @@ Provisioning4.0重点是System ID，不仅Security Level=L1。2147483647说明�
 
 ExoPlayer Demo红框/箭头条目应正常播放超过1分钟。格式由对应SoC的vendor/rockchip/common/vpu/etc/media_codecs_c2_rk***.xml和media_codecs_secure_rk***.xml决定。
 
-![原稿技术图：PDF 第16页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p16-14.png)
+![原稿技术图：PDF 第16页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p16-14.webp)
 
 原稿技术图：PDF 第16页，图1（中文原稿）
 
@@ -246,7 +246,7 @@ ExoPlayer Demo红框/箭头条目应正常播放超过1分钟。格式由对应S
 
 DrmInfo显示L1，查logcat：
 
-![原稿技术图：PDF 第17页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p17-15.png)
+![原稿技术图：PDF 第17页，图1（中文原稿）](/docs/rockchip-android-widevine-l1/images/pdf-p17-15.webp)
 
 原稿技术图：PDF 第17页，图1（中文原稿）
 

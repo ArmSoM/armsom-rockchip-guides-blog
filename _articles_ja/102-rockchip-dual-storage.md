@@ -56,7 +56,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- Chinese baseline PDF p.4 -->
 
-![2.1 一般的なRKデュアルストレージのブートスキーム:英語オリジナル、ページ5](/docs/rockchip-dual-storage/assets/en-p005-figure-01.png)
+![2.1 一般的なRKデュアルストレージのブートスキーム:英語オリジナル、ページ5](/docs/rockchip-dual-storage/assets/en-p005-figure-01.webp)
 
 *2.1 一般的なRKデュアルストレージブート方式:英語オリジナル、ページ5
 
@@ -87,7 +87,7 @@ U-Bootは、前段階から使用されるストレージタイプを初期化�
 
 <!-- Chinese baseline PDF p.5 -->
 
-![2.2 RK PCIe EPのデュアル貯蔵のブートの方式:英語の原物、ページ6](/docs/rockchip-dual-storage/assets/en-p006-figure-01.png)
+![2.2 RK PCIe EPのデュアル貯蔵のブートの方式:英語の原物、ページ6](/docs/rockchip-dual-storage/assets/en-p006-figure-01.webp)
 
 *2.2 RK PCIe EPのデュアル貯蔵のブートの方式:英語の原物、ページ6*
 
@@ -458,7 +458,7 @@ RK ツールは、複数のストレージデバイスをプログラミング�
 
 <!-- Chinese baseline PDF p.12 -->
 
-![5. .. ファームウェアプログラミング:英語オリジナル、13ページ](/docs/rockchip-dual-storage/assets/en-p013-figure-01.png)
+![5. .. ファームウェアプログラミング:英語オリジナル、13ページ](/docs/rockchip-dual-storage/assets/en-p013-figure-01.webp)
 
 *5. . ファームウェアプログラミング:英語オリジナル、13ページ*
 
@@ -603,7 +603,7 @@ CMDLINE: mtdparts=sfc_nor:0x00040000@0x00180000(vnvm),0x00600000@0x00200000(uboo
 
 <!-- Chinese baseline PDF p.15 -->
 
-![8.1 NORファームウェアのパーティションレイアウトをトリム:英語オリジナル、ページ16](/docs/rockchip-dual-storage/assets/en-p016-figure-01.png)
+![8.1 NORファームウェアのパーティションレイアウトをトリム:英語オリジナル、ページ16](/docs/rockchip-dual-storage/assets/en-p016-figure-01.webp)
 
 *8.1 NORファームウェアのパーティションレイアウトをトリム:英語オリジナル、ページ16*
 
@@ -613,7 +613,7 @@ AndroidTool設定ファイルを変更します。
 
 <!-- Chinese baseline PDF p.15 -->
 
-![8.1 NORファームウェアのパーティションレイアウトをトリム:英語オリジナル、ページ17](/docs/rockchip-dual-storage/assets/en-p017-figure-01.png)
+![8.1 NORファームウェアのパーティションレイアウトをトリム:英語オリジナル、ページ17](/docs/rockchip-dual-storage/assets/en-p017-figure-01.webp)
 
 *8.1 NORファームウェアのパーティションレイアウトをトリム:英語オリジナル、ページ17*
 

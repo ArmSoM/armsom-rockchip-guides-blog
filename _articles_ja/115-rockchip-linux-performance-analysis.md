@@ -342,11 +342,11 @@ ls -l /path/to/my_trace.html
 
 ソースで説明したワークフローでは、Chromeを開き、アドレスバーに`chrome://tracing/`を入力します。次のインターフェイスが表示されます。
 
-![中国語のソース・インタフェース、10ページ](/docs/rockchip-linux-performance-analysis/assets/cn-p010-figure-01.png)
+![中国語のソース・インタフェース、10ページ](/docs/rockchip-linux-performance-analysis/assets/cn-p010-figure-01.webp)
 
 ロードをクリックし、以前の変換されたHTMLファイルを選択して、標準的なAndroidのSystraceインターフェイスを表示します。
 
-![中国語のソース・インタフェース、ページ11](/docs/rockchip-linux-performance-analysis/assets/cn-p011-figure-01.png)
+![中国語のソース・インタフェース、ページ11](/docs/rockchip-linux-performance-analysis/assets/cn-p011-figure-01.webp)
 
 ソースは、オンライン上で多くの説明が利用可能であることを示すために、AndroidのSystrace UIを詳細に記述しません。
 

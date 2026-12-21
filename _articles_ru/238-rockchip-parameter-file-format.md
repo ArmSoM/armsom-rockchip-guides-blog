@@ -30,7 +30,7 @@ tags: ["ArmSoM", "Rockchip", "parameter", "GPT", "Android"]
 
 Исходные рисунки показывают GPT и традиционную разметку cmdline. Файлы различаются между проектами и платформами; поля объясняются на примере RK3326. Код рисунков также переписан ниже; переносы CMDLINE объединены в логические строки.
 
-![Рисунок 1: разметка GPT](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-01.png)
+![Рисунок 1: разметка GPT](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-01.webp)
 
 ```text
 FIRMWARE_VER:8.1
@@ -45,7 +45,7 @@ TYPE:GPT
 CMDLINE:mtdparts=rk29xxnand:0x00002000@0x00004000(uboot),0x00002000@0x00006000(trust),0x00002000@0x00008000(misc),0x00008000@0x0000a000(resource),0x00010000@0x00012000(kernel),0x00010000@0x00022000(boot),0x00020000@0x00032000(recovery),0x00038000@0x00052000(backup),0x00002000@0x0008a000(security),0x00100000@0x0008c000(cache),0x00400000@0x0018c000(system),0x00008000@0x0058c000(metadata),0x00080000@0x00594000(vendor),0x00080000@0x00614000(oem),0x00000400@0x00694000(frp),-@0x00694400(userdata:grow)
 ```
 
-![Рисунок 2: традиционная разметка cmdline](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-02.png)
+![Рисунок 2: традиционная разметка cmdline](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-02.webp)
 
 ```text
 FIRMWARE_VER:8.1

@@ -10,10 +10,10 @@ author: "ArmSoM"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506J", "RK3506B", "CM1", "Forge1", "Rockchip", "ArmSoM"]
-image: "/assets/rk3506/rk3506j.png"
+image: "/assets/rk3506/rk3506j.webp"
 ---
 
-![Original illustration — RK3506J](/assets/rk3506/rk3506j.png)
+![Original illustration — RK3506J](/assets/rk3506/rk3506j.webp)
 
 RK3506J brings display, equipment communication and control software into compact embedded terminals. ArmSoM CM1 offers a module route for custom products, while Forge1 provides a complete development board for evaluating displays, protocols and applications. Begin with data flows and interface requirements rather than CPU frequency alone.
 

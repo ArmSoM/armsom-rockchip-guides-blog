@@ -302,7 +302,7 @@ enum {
 
 In OpenGL coordinates, the center of the screen is the origin (0, 0), the X coordinate is positive to the right, the Y coordinate is positive upward, and the Z coordinate is positive perpendicular to the screen and outward. Therefore, when a cube is created without rotation, the direction facing the user is positive (CUBE_FRONT), and the rest of the directions are similar, as shown in the following figure (the dotted line indicates the invisible part):
 
-![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p010-figure-01.png)
+![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p010-figure-01.webp)
 
 ### 6.3 Structure Introduction
 
@@ -675,11 +675,11 @@ Since lv_gl cannot automatically trigger rendering, it is necessary to trigger t
 
 Animation Description The two photos are switched by rotating the cube, and the cube is appropriately reduced during the rotation.
 
-![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p019-figure-01.png)
+![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p019-figure-01.webp)
 
 By rotating the X-axis 15 degrees, you can better observe this animation
 
-![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p019-figure-02.png)
+![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p019-figure-02.webp)
 
 Code Introduction
 
@@ -737,7 +737,7 @@ void anim_cube_flip_end(lv_anim_t *a)
 
 Animation Description Rotating and show image of all surfaces.
 
-![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p021-figure-01.png)
+![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p021-figure-01.webp)
 
 Code Introduction
 
@@ -758,7 +758,7 @@ Animation Description
 
 Rotate the cube and show the six surfaces of the cube in sequence, draw characters on the currently displayed surface. You can replace the characters with lyrics to achieve 3D lyrics display in conjunction with music.
 
-![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p022-figure-01.png)
+![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p022-figure-01.webp)
 
 Code Introduction
 
@@ -830,7 +830,7 @@ void anim_cube_lyric_end(lv_anim_t *a)
 
 Animation Description First image folds inwards and exits, while second image is divided into two parts and moves inwards from outside the screen.
 
-![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p024-figure-01.png)
+![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p024-figure-01.webp)
 
 Code Introduction
 
@@ -875,7 +875,7 @@ void anim_fold_end(lv_anim_t *a)
 
 Animation Description Six pictures form a barrel shape, rotating to display each picture
 
-![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p025-figure-01.png)
+![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p025-figure-01.webp)
 
 Code Introduction
 
@@ -913,13 +913,13 @@ void anim_roller(void *var, int32_t v)
 void anim_roller_end(lv_anim_t *a)
 ```
 
-![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p026-figure-01.png)
+![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p026-figure-01.webp)
 
 #### 7.3.6 Stiker Test
 
 Animation Description On the background image, move one small grid at a time, step a certain distance, and paste a small image.
 
-![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p026-figure-02.png)
+![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p026-figure-02.webp)
 
 Code Introduction
 
@@ -953,7 +953,7 @@ void anim_stiker_end(lv_anim_t *a)
 
 Animation Description A simple slide-out DEMO, as shown in the figure, the first picture gradually slides out of the screen to the left, while the second picture slides into the screen to the left
 
-![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p027-figure-01.png)
+![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p027-figure-01.webp)
 
 Code Introduction
 
@@ -971,7 +971,7 @@ void anim_slide_out_end(lv_anim_t *a)
 
 Animation Description A simple fade-in and fade-out DEMO, as shown in the figure, the transparency of the first picture decreases and gradually fades out of the screen, while the transparency of the second picture increases and gradually fades in the screen
 
-![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p028-figure-01.png)
+![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p028-figure-01.webp)
 
 Code Introduction
 
@@ -989,7 +989,7 @@ void anim_fade_out_end(lv_anim_t *a)
 
 Animation Description Combine the two animations. The first image slides out while reducing its transparency, while second image slides into the screen.
 
-![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p029-figure-01.png)
+![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p029-figure-01.webp)
 
 Code Introduction
 
@@ -1008,7 +1008,7 @@ void anim_fade_slide_out_end(lv_anim_t *a)
 
 Animation Description 6 pictures scroll from top to bottom. When you touch the screen, the animation will pause and move with the finger. When you release it, the animation will continue.
 
-![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p030-figure-01.png)
+![Technical figure from English source](/docs/rockchip-linux-lvgl/assets/en-p030-figure-01.webp)
 
 Code Introduction
 

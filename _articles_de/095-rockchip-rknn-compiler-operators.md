@@ -23056,7 +23056,7 @@ standardmäßig LayerNorm.
 
 
 
-![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.336](/assets/localized/figures/en/85f42851d9d874b5dd37.png)
+![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.336](/assets/localized/figures/en/85f42851d9d874b5dd37.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 
@@ -23098,7 +23098,7 @@ Für jeden Faltungstyp müssen width/kernel_h/kernel_w beide folgenden Bedingung
 
 
 
-![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.336](/assets/localized/figures/en/2a7c1f30c3316aa240d1.png)
+![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.336](/assets/localized/figures/en/2a7c1f30c3316aa240d1.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 
@@ -23140,7 +23140,7 @@ Für jeden Faltungstyp müssen width/kernel_h/kernel_w beide folgenden Bedingung
 
 
 
-![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.337](/assets/localized/figures/en/a61bc1b0f37af0f1f9d3.png)
+![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.337](/assets/localized/figures/en/a61bc1b0f37af0f1f9d3.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 
@@ -23168,7 +23168,7 @@ Für jeden Faltungstyp müssen width/kernel_h/kernel_w beide folgenden Bedingung
 
 
 
-![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.337](/assets/localized/figures/en/394e7c34a5da8203e145.png)
+![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.337](/assets/localized/figures/en/394e7c34a5da8203e145.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 
@@ -23210,7 +23210,7 @@ Für jeden Faltungstyp müssen width/kernel_h/kernel_w beide folgenden Bedingung
 
 
 
-![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.338](/assets/localized/figures/en/f723083815c331ab90c5.png)
+![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.338](/assets/localized/figures/en/f723083815c331ab90c5.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 
@@ -23252,7 +23252,7 @@ Für jeden Faltungstyp müssen width/kernel_h/kernel_w beide folgenden Bedingung
 
 
 
-![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.338](/assets/localized/figures/en/70c5cafa78135d00a04a.png)
+![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.338](/assets/localized/figures/en/70c5cafa78135d00a04a.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 
@@ -23279,7 +23279,7 @@ Für jeden Faltungstyp müssen width/kernel_h/kernel_w beide folgenden Bedingung
 
 
 
-![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.338](/assets/localized/figures/en/f957368a35e3364eb67f.png)
+![Chinesisches Original: Ausrichtungsgrenzen der Modelleingaben — PDF p.338](/assets/localized/figures/en/f957368a35e3364eb67f.webp)
 
 Editierbare Übertragung des Originals (verbundene Zellen aufgelöst):
 

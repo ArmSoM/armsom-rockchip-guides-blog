@@ -13,8 +13,8 @@ tags:
 - RKNN
 - INT8
 - post-processing
-image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.png
-social_image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.png
+image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.webp
+social_image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.webp
 social_image_alt: Trois entiers adjacents du même tenseur donnent des scores autour du seuil
 ---
 
@@ -33,7 +33,7 @@ q = 20     (20 + 5) × 0.02 = 0.50
 q = 21     (21 + 5) × 0.02 = 0.52
 ```
 
-![Trois entiers adjacents du même tenseur donnent des scores autour du seuil](/assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.png)
+![Trois entiers adjacents du même tenseur donnent des scores autour du seuil](/assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.webp)
 
 ## Suivre un seul candidat
 

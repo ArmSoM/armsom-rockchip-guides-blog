@@ -16,7 +16,7 @@ tags:
 - データシート
 - ハードウェア設計
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-package.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-package.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -24,7 +24,7 @@ translation_method: machine-assisted; editorial review pending
 
 RK730データシートV1.2 に更新しました。 パラメーターは、ArmSoMハードウェア測定ではなく、ベンダー仕様です。 シリコンリビジョン、ボード接続、SDK/BSP、ドライバーのマッチング 付属の英語オリジナルから、全ての数字が来ます。
 
-[![RK730のパッケージ、ピンアウトおよび供給:QFN28の可聴周波コーデック](/assets/rk3572-hardware-20261119/rk730-v12-package.png)](/assets/rk3572-hardware-20261119/rk730-v12-package.png)
+[![RK730のパッケージ、ピンアウトおよび供給:QFN28の可聴周波コーデック](/assets/rk3572-hardware-20261119/rk730-v12-package.webp)](/assets/rk3572-hardware-20261119/rk730-v12-package.webp)
 
 *RK730のパッケージ、ピンアウトおよび供給:QFN28の可聴周波コーデック*
 
@@ -130,7 +130,7 @@ ADCダイナミックレンジは、100 dB で、電気テーブルに搭載さ�
 ## 追加のソース図 {#additional-source-figures}
 
 
-[![RK730のパッケージ、ピンアウトおよび供給:QFN28の可聴周波コーデック](/assets/rk3572-hardware-20261119/rk730-v12-pinout.png)](/assets/rk3572-hardware-20261119/rk730-v12-pinout.png)
+[![RK730のパッケージ、ピンアウトおよび供給:QFN28の可聴周波コーデック](/assets/rk3572-hardware-20261119/rk730-v12-pinout.webp)](/assets/rk3572-hardware-20261119/rk730-v12-pinout.webp)
 
 
 ## ArmSoM製品とアプリケーション制限 {#armsom-products-and-application-limits}

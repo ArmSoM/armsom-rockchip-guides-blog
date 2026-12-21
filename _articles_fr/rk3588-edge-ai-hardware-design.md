@@ -62,7 +62,7 @@ Le transfert devrait comprendre la configuration de l'interface, les versions BS
 
 ## Illustration source {#source-illustration}
 
-[![Graphique des sources — rk3588](/assets/hardware-design-series/rk3588-en.png)](/assets/hardware-design-series/rk3588-en.png)
+[![Graphique des sources — rk3588](/assets/hardware-design-series/rk3588-en.webp)](/assets/hardware-design-series/rk3588-en.webp)
 
 Illustration conservée dans la langue du document anglais d’origine. Elle représente une conception de référence, pas le schéma d’une carte ArmSoM.
 
@@ -115,7 +115,7 @@ Vérifiez le démarrage à froid, UART et récupération, puis les périphériqu
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Matériel AI de bord RK3588 : de la charge de travail à la validation · 1-3](/assets/rk3588-hardware-series/rk3588-en-p26.png)](/assets/rk3588-hardware-series/rk3588-en-p26.png)
+[![Matériel AI de bord RK3588 : de la charge de travail à la validation · 1-3](/assets/rk3588-hardware-series/rk3588-en-p26.webp)](/assets/rk3588-hardware-series/rk3588-en-p26.webp)
 
 Original anglais · PDF 26 · 1-3
 

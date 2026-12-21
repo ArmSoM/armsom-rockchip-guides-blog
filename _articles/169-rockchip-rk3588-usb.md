@@ -102,7 +102,7 @@ The internal connection relationship of RK3588 USB controllers and PHYs, as well
 
 <!-- en PDF p.7; unit 17 -->
 
-![English-source technical figure · PDF p.7](/docs/rockchip-rk3588-usb/assets/en-p007-figure-01.png)
+![English-source technical figure · PDF p.7](/docs/rockchip-rk3588-usb/assets/en-p007-figure-01.webp)
 
 <!-- en PDF p.7; unit 18 -->
 
@@ -146,7 +146,7 @@ The RK3588 USB can support the common USB interface types as shown in Figure 2 b
 
 <!-- en PDF p.8; unit 31 -->
 
-![English-source technical figure · PDF p.8](/docs/rockchip-rk3588-usb/assets/en-p008-figure-01.png)
+![English-source technical figure · PDF p.8](/docs/rockchip-rk3588-usb/assets/en-p008-figure-01.webp)
 
 <!-- en PDF p.8; unit 32 -->
 
@@ -166,7 +166,7 @@ RK3588 Type-C0/1 can support the full functionality of Type-C interfaces[1], as 
 
 <!-- en PDF p.9; unit 36 -->
 
-![English-source technical figure · PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-01.png)
+![English-source technical figure · PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-01.webp)
 
 <!-- en PDF p.9; unit 37 -->
 
@@ -174,7 +174,7 @@ Figure 3 Type-C USB 3.1/DP Interface
 
 <!-- en PDF p.9; unit 38 -->
 
-![English-source technical figure · PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-02.png)
+![English-source technical figure · PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-02.webp)
 
 <!-- en PDF p.9; unit 39 -->
 
@@ -240,7 +240,7 @@ RK3588 Type-C0/1 can be simplified to a Type-C USB 2.0 Only Interface. As shown 
 
 <!-- en PDF p.12; unit 49 -->
 
-![English-source technical figure · PDF p.12](/docs/rockchip-rk3588-usb/assets/en-p012-figure-01.png)
+![English-source technical figure · PDF p.12](/docs/rockchip-rk3588-usb/assets/en-p012-figure-01.webp)
 
 <!-- en PDF p.12; unit 50 -->
 
@@ -260,7 +260,7 @@ The RK3588 can support up to 3 Type-A USB 3.1 interfaces, including: Type-C0 to 
 
 <!-- en PDF p.13; unit 54 -->
 
-![English-source technical figure · PDF p.13](/docs/rockchip-rk3588-usb/assets/en-p013-figure-01.png)
+![English-source technical figure · PDF p.13](/docs/rockchip-rk3588-usb/assets/en-p013-figure-01.webp)
 
 <!-- en PDF p.13; unit 55 -->
 
@@ -276,7 +276,7 @@ The RK3588 can support up to 4 Type-A USB 2.0 interfaces, including: Type-C0 to 
 
 <!-- en PDF p.14; unit 58 -->
 
-![English-source technical figure · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-01.png)
+![English-source technical figure · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-01.webp)
 
 <!-- en PDF p.14; unit 59 -->
 
@@ -296,7 +296,7 @@ The RK3588 Type-C0/1 can support the design of Micro USB 3.1 interfaces. However
 
 <!-- en PDF p.14; unit 63 -->
 
-![English-source technical figure · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-02.png)
+![English-source technical figure · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-02.webp)
 
 <!-- en PDF p.14; unit 64 -->
 
@@ -316,7 +316,7 @@ The pin difference between Micro USB 2.0 and Type-A USB 2.0 mainly involves the 
 
 <!-- en PDF p.15; unit 68 -->
 
-![English-source technical figure · PDF p.15](/docs/rockchip-rk3588-usb/assets/en-p015-figure-01.png)
+![English-source technical figure · PDF p.15](/docs/rockchip-rk3588-usb/assets/en-p015-figure-01.webp)
 
 <!-- en PDF p.15; unit 69 -->
 
@@ -332,7 +332,7 @@ The RK3588 features 5 independent USB controllers and 7 independent USB PHYs, wh
 
 <!-- en PDF p.16; unit 72 -->
 
-![English-source technical figure · PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-01.png)
+![English-source technical figure · PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-01.webp)
 
 <!-- en PDF p.16; unit 73 -->
 
@@ -340,7 +340,7 @@ Figure 10 RK3588 USB Config Map For a more detailed USB configuration table, ple
 
 <!-- en PDF p.16; unit 74 -->
 
-![English-source technical figure · PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-02.png)
+![English-source technical figure · PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-02.webp)
 
 <!-- en PDF p.16; unit 75 -->
 
@@ -356,7 +356,7 @@ This section primarily outlines the various hardware circuit design solutions th
 
 <!-- en PDF p.17; unit 79 -->
 
-![English-source technical figure · PDF p.17](/docs/rockchip-rk3588-usb/assets/en-p017-figure-01.png)
+![English-source technical figure · PDF p.17](/docs/rockchip-rk3588-usb/assets/en-p017-figure-01.webp)
 
 <!-- en PDF p.17; unit 80 -->
 
@@ -430,7 +430,7 @@ The RK3588 supports four independent USB 2.0 PHYs. The RK3588S has one less USB 
 
 <!-- en PDF p.19; unit 92 -->
 
-![English-source technical figure · PDF p.19](/docs/rockchip-rk3588-usb/assets/en-p019-figure-01.png)
+![English-source technical figure · PDF p.19](/docs/rockchip-rk3588-usb/assets/en-p019-figure-01.webp)
 
 <!-- en PDF p.19; unit 93 -->
 
@@ -547,7 +547,7 @@ The RK3588 supports two independent USB 3.1/DP Combo PHYs. The RK3588S has one l
 
 <!-- en PDF p.22; unit 116 -->
 
-![English-source technical figure · PDF p.22](/docs/rockchip-rk3588-usb/assets/en-p022-figure-01.png)
+![English-source technical figure · PDF p.22](/docs/rockchip-rk3588-usb/assets/en-p022-figure-01.webp)
 
 <!-- en PDF p.22; unit 117 -->
 
@@ -625,7 +625,7 @@ RK3588 supports 1 USB3.1/SATA/PCIe Combo PHY. Internally within the chip, this P
 
 <!-- en PDF p.24; unit 131 -->
 
-![English-source technical figure · PDF p.24](/docs/rockchip-rk3588-usb/assets/en-p024-figure-01.png)
+![English-source technical figure · PDF p.24](/docs/rockchip-rk3588-usb/assets/en-p024-figure-01.webp)
 
 <!-- en PDF p.24; unit 132 -->
 
@@ -699,7 +699,7 @@ The RK3588 Maskrom consistently utilizes Type-C0 USB 2.0 for firmware downloadin
 
 <!-- en PDF p.26; unit 148 -->
 
-![English-source technical figure · PDF p.26](/docs/rockchip-rk3588-usb/assets/en-p026-figure-01.png)
+![English-source technical figure · PDF p.26](/docs/rockchip-rk3588-usb/assets/en-p026-figure-01.webp)
 
 <!-- en PDF p.26; unit 149 -->
 
@@ -739,7 +739,7 @@ This solution is applicable to RK3588 Type-C0 and Type-C1. Taking the hardware c
 
 <!-- en PDF p.27; unit 160 -->
 
-![English-source technical figure · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-01.png)
+![English-source technical figure · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-01.webp)
 
 <!-- en PDF p.27; unit 161 -->
 
@@ -747,7 +747,7 @@ Figure 17 RK3588 Type-C0 Circuit
 
 <!-- en PDF p.27; unit 162 -->
 
-![English-source technical figure · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-02.png)
+![English-source technical figure · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-02.webp)
 
 <!-- en PDF p.27; unit 163 -->
 
@@ -755,7 +755,7 @@ Figure 18 RK3588 Type-C0 PD Controller Circuit and VBUS Control Circuit
 
 <!-- en PDF p.28; unit 164 -->
 
-![English-source technical figure · PDF p.28](/docs/rockchip-rk3588-usb/assets/en-p028-figure-01.png)
+![English-source technical figure · PDF p.28](/docs/rockchip-rk3588-usb/assets/en-p028-figure-01.webp)
 
 <!-- en PDF p.28; unit 165 -->
 
@@ -787,7 +787,7 @@ This solution is applicable to RK3588 Type-C0 and Type-C1, and can be split into
 
 <!-- en PDF p.29; unit 172 -->
 
-![English-source technical figure · PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-01.png)
+![English-source technical figure · PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-01.webp)
 
 <!-- en PDF p.29; unit 173 -->
 
@@ -795,7 +795,7 @@ Figure 20 RK3588 Type-A USB 3.1/DP Circuit
 
 <!-- en PDF p.29; unit 174 -->
 
-![English-source technical figure · PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-02.png)
+![English-source technical figure · PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-02.webp)
 
 <!-- en PDF p.29; unit 175 -->
 
@@ -827,7 +827,7 @@ This solution is applicable to RK3588 Type-C0 and Type-C1, which can be separate
 
 <!-- en PDF p.30; unit 182 -->
 
-![English-source technical figure · PDF p.30](/docs/rockchip-rk3588-usb/assets/en-p030-figure-01.png)
+![English-source technical figure · PDF p.30](/docs/rockchip-rk3588-usb/assets/en-p030-figure-01.webp)
 
 <!-- en PDF p.30; unit 183 -->
 
@@ -835,7 +835,7 @@ Figure 22 RK3588 Type-A USB 2.0/DP Circuit
 
 <!-- en PDF p.31; unit 184 -->
 
-![English-source technical figure · PDF p.31](/docs/rockchip-rk3588-usb/assets/en-p031-figure-01.png)
+![English-source technical figure · PDF p.31](/docs/rockchip-rk3588-usb/assets/en-p031-figure-01.webp)
 
 <!-- en PDF p.31; unit 185 -->
 
@@ -863,7 +863,7 @@ This solution is applicable to RK3588 Type-C0, Type-C1, and USB 3.1 HOST2. For t
 
 <!-- en PDF p.32; unit 192 -->
 
-![English-source technical figure · PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-01.png)
+![English-source technical figure · PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-01.webp)
 
 <!-- en PDF p.32; unit 193 -->
 
@@ -871,7 +871,7 @@ Figure 24 RK3588 USB 3.1 HOST2 Circuit
 
 <!-- en PDF p.32; unit 194 -->
 
-![English-source technical figure · PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-02.png)
+![English-source technical figure · PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-02.webp)
 
 <!-- en PDF p.32; unit 195 -->
 
@@ -895,7 +895,7 @@ This solution is applicable to RK3588 USB 2.0 HOST0/1. Taking the hardware circu
 
 <!-- en PDF p.33; unit 200 -->
 
-![English-source technical figure · PDF p.33](/docs/rockchip-rk3588-usb/assets/en-p033-figure-01.png)
+![English-source technical figure · PDF p.33](/docs/rockchip-rk3588-usb/assets/en-p033-figure-01.webp)
 
 <!-- en PDF p.33; unit 201 -->
 

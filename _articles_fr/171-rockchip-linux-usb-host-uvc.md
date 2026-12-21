@@ -34,7 +34,7 @@ Contenu technique complet de la Chine RK-PC-YF-493 V1.0.0. Son tableau de vision
 
 La figure 1 montre la communication UVC Linux. Le côté gauche identifie les modules USB Device UVC et les chemins du noyau ; le côté droit montre leurs homologues USB Host. Ce guide diagnostique les pilotes UVC côté hôte, principalement sur Rockchip Linux-5.10; les méthodes ne s'appliquent pas nécessairement à chaque noyau et ne diagnostiquent pas les applications UVC. Les applications hôtes peuvent communiquer via V4L2 avec le pilote UVC ou via libusb avec le pilote Devio USB générique. Rockchip prend en charge les deux; l'application détermine qui est utilisé.
 
-![Figure technique de l'original chinois](/docs/rockchip-linux-usb-host-uvc/assets/cn-p004-figure-01.png)
+![Figure technique de l'original chinois](/docs/rockchip-linux-usb-host-uvc/assets/cn-p004-figure-01.webp)
 
 Graphique 1. Flux de communication UVC Linux
 
@@ -44,7 +44,7 @@ Graphique 1. Flux de communication UVC Linux
 
 Un analyseur de protocole USB capte le trafic de bus en temps réel pour l'analyse des paquets et des protocoles. La figure 2 montre une connexion USB 2.0 typique : insérez l'analyseur entre l'appareil et l'hôte et installez le logiciel d'analyse correspondant sur le PC. C'est la façon la plus directe et efficace de déterminer si la faute est du côté de l'appareil ou de l'hôte.
 
-![Figure technique de l'original chinois](/docs/rockchip-linux-usb-host-uvc/assets/cn-p005-figure-01.png)
+![Figure technique de l'original chinois](/docs/rockchip-linux-usb-host-uvc/assets/cn-p005-figure-01.webp)
 
 Graphique 2. Connexion de l'analyseur USB. Un analyseur aide à étudier ces problèmes courants de UVC:
 
@@ -483,11 +483,11 @@ Objectif: analyser la corruption d'image dans l'aperçu ou l'enregistrement UVC 
 
 4. Passez les informations d'en-tête au script Python uvc-data.py pour analyser le fichier txt; le script enregistre automatiquement les images UVC sous forme de fichiers .jpg.
 
-![Figure technique de l'original chinois](/docs/rockchip-linux-usb-host-uvc/assets/cn-p016-figure-01.png)
+![Figure technique de l'original chinois](/docs/rockchip-linux-usb-host-uvc/assets/cn-p016-figure-01.webp)
 
 Graphique 3. Données de l ' analyseur UVC
 
-![Figure technique de l'original chinois](/docs/rockchip-linux-usb-host-uvc/assets/cn-p016-figure-02.png)
+![Figure technique de l'original chinois](/docs/rockchip-linux-usb-host-uvc/assets/cn-p016-figure-02.webp)
 
 Graphique 4. Données de texte UVC. script de décodage de cadre de Python uvc-data.py:
 
@@ -693,7 +693,7 @@ Réparation : examiner les signaux de poignées de main à grande vitesse avec u
 
 4. Configuration des périphériques format, résolution, bande passante et autres paramètres selon le COMMIT Host.
 
-![Figure technique de l'original chinois](/docs/rockchip-linux-usb-host-uvc/assets/cn-p021-figure-01.png)
+![Figure technique de l'original chinois](/docs/rockchip-linux-usb-host-uvc/assets/cn-p021-figure-01.webp)
 
 Graphique 5. Négociation des paramètres UVC. Réparation : capturez l'ensemble du dénombrement et de l'échange prévisualiser-démarrer à l'aide d'un analyseur ou d'un usbmon et vérifiez les négociations. Si le problème est confirmé par Probe/Commit, modifiez la logique de pilote ou d'application correspondante.
 

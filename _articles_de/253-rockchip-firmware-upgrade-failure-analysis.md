@@ -37,19 +37,19 @@ In Fertigung und Entwicklung treten häufig Firmware-Upgradefehler auf. Dieser L
 
 Meldung im Produktionswerkzeug:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 2, Abbildung 1](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 2, Abbildung 1](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-01.webp)
 
 Meldung im Entwicklungswerkzeug:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 2, Abbildung 2](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 2, Abbildung 2](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-02.webp)
 
 Logdatei im log-Verzeichnis des Produktionswerkzeugs:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 3, Abbildung 3](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 3, Abbildung 3](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-01.webp)
 
 Logdatei im log-Verzeichnis des Entwicklungswerkzeugs:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 3, Abbildung 4](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 3, Abbildung 4](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-02.webp)
 
 Mögliche Ursachen:
 
@@ -85,19 +85,19 @@ Diagnoseschritte:
 
 Meldung im Produktionswerkzeug:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 4, Abbildung 5](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 4, Abbildung 5](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-01.webp)
 
 Meldung im Entwicklungswerkzeug:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 4, Abbildung 6](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 4, Abbildung 6](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-02.webp)
 
 Log des Produktionswerkzeugs:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 5, Abbildung 7](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 5, Abbildung 7](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-01.webp)
 
 Log des Entwicklungswerkzeugs:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 5, Abbildung 8](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 5, Abbildung 8](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-02.webp)
 
 Mögliche Ursachen:
 
@@ -123,15 +123,15 @@ Diagnoseschritte:
 
 Produktionswerkzeug meldet Fehler bei der IDB-Vorbereitung:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 6, Abbildung 9](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 6, Abbildung 9](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-01.webp)
 
 Log des Produktionswerkzeugs:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 6, Abbildung 10](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 6, Abbildung 10](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-02.webp)
 
 Entwicklungswerkzeug meldet fehlgeschlagenes Schreiben von ID_BLOCK:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 7, Abbildung 11](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p007-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 7, Abbildung 11](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p007-figure-01.webp)
 
 Das Entwicklungslog meldet: NAND FLASH nicht gefunden, ID_BLOCK-Schreiben fehlgeschlagen.
 
@@ -159,7 +159,7 @@ Diagnoseschritte:
 
 4. Serielle Logs helfen bei Lötfehlern. Ein normales NAND-Gerät zeigt FLASH-IDs wie unten. EMMC-Geräte zeigen in diesem Quell-Bootpfad normalerweise keine FLASH-ID.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 8, Abbildung 12](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p008-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 8, Abbildung 12](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p008-figure-01.webp)
 
 Das erste FLASH-ID-Byte kennzeichnet den Hersteller:
 
@@ -195,89 +195,89 @@ Diagnosebeispiele:
 
 1. Das folgende Log weist laut Quelle auf schlechte NAND-FLASH-/EMMC-Lötstellen hin.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 9, Abbildung 13](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p009-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 9, Abbildung 13](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p009-figure-01.webp)
 
 2. Zwei NAND-Chips verbaut, vier erkannt: Laut Quelle fehlerhafte Chip-Select-Lötstelle (CS).
 
-![Original-Screenshot oder Diagramm, PDF-Seite 10, Abbildung 14](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 10, Abbildung 14](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-01.webp)
 
 3. Zwei NANDs erkannt, IDs jedoch falsch: Erstes Byte 2c bedeutet Micron, zweites 8C statt des hier erwarteten 88. Die Quelle folgert einen Lötfehler. Nicht jeden ungelisteten ID ohne Prüfung des konkreten Teils als Fehler bewerten.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 10, Abbildung 15](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 10, Abbildung 15](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-02.webp)
 
 ### 2.4. IDB-Schreibfehler
 
 Produktionswerkzeug meldet ID_BLOCK-Schreibfehler:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 11, Abbildung 16](/assets/localized/figures/en/6b83396022819731c41d.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 11, Abbildung 16](/assets/localized/figures/en/6b83396022819731c41d.webp)
 
 ID_BLOCK-Schreibfehler im Entwicklungswerkzeug:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 11, Abbildung 17](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p011-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 11, Abbildung 17](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p011-figure-02.webp)
 
 Das Entwicklungslog meldet einen Vergleichsfehler:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 12, Abbildung 18](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 12, Abbildung 18](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-01.webp)
 
 Log des Produktionswerkzeugs:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 12, Abbildung 19](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 12, Abbildung 19](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-02.webp)
 
 Im LOG-Verzeichnis erscheinen außerdem Binärdateien:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 12, Abbildung 20](/assets/localized/figures/en/125b08234da50d649109.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 12, Abbildung 20](/assets/localized/figures/en/125b08234da50d649109.webp)
 
 Mit einem Binärvergleich Dateien gleichen Präfixes und der Suffixe „flash“ und „file“ vergleichen, etwa:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 13, Abbildung 21](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 13, Abbildung 21](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-01.webp)
 
 Einzelne abweichende Bits deuten im Beispiel auf DDR-Probleme. Abschnitt 2.2 beachten; ein Hinweis, kein alleiniger Beweis.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 13, Abbildung 22](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 13, Abbildung 22](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-02.webp)
 
 Viele unterschiedliche Bits deuten in den Quellbeispielen meist auf NAND. Die Quelle schlägt erneutes Upgraden vor. Hoher Versorgungsripple oder fehlende Filterkondensatoren können dasselbe bewirken. Bei normaler Versorgung und erfolglosen Wiederholungen NAND nach bestätigter Diagnose ersetzen.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 13, Abbildung 23](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-03.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 13, Abbildung 23](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-03.webp)
 
 ### 2.5. Firmware-Download fehlgeschlagen
 
 Produktionswerkzeug meldet Firmware-Downloadfehler:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 14, Abbildung 24](/assets/localized/figures/en/57ce9b4014559971daeb.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 14, Abbildung 24](/assets/localized/figures/en/57ce9b4014559971daeb.webp)
 
 Produktionslog: `WriteLBA failed`, Fehlercode `(-3)`.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 14, Abbildung 25](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 14, Abbildung 25](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-02.webp)
 
 Produktionslog: `ReadLBA failed`, Fehlercode `(-4)`.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 14, Abbildung 26](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-03.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 14, Abbildung 26](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-03.webp)
 
 Die Quelle führt beide Fälle auf unterbrochene USB-Kommunikation zurück. Prüfungen aus 2.1 anwenden.
 
 Produktionslog: `RKA_File_Check failed`.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 15, Abbildung 27](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p015-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 15, Abbildung 27](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p015-figure-01.webp)
 
 Im Log-Verzeichnis liegen zwei Dateien: vorgesehene Firmwaredaten und fehlerhaft zurückgelesene Flashdaten.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 15, Abbildung 28](/assets/localized/figures/en/53f5c7e24e52644f0eda.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 15, Abbildung 28](/assets/localized/figures/en/53f5c7e24e52644f0eda.webp)
 
 Dateien vergleichen. Einzelne unterschiedliche Bits deuten auf DDR; Abschnitt 2.2 beachten.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 16, Abbildung 29](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 16, Abbildung 29](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-01.webp)
 
-![Original-Screenshot oder Diagramm, PDF-Seite 16, Abbildung 30](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 16, Abbildung 30](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-02.webp)
 
 Bei vielen Bitabweichungen vermutet die Quelle NAND und empfiehlt „Repair“ im Produktionswerkzeug oder „Erase IDB“ im Entwicklungswerkzeug vor erneutem Flashen. Dies kann Daten und Bootmetadaten löschen: vorher sichern und Ziel prüfen. Originalschaltflächen bleiben unten erhalten.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 16, Abbildung 31](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-03.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 16, Abbildung 31](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-03.webp)
 
 Erst nach gewähltem Reparatur-/Löschschritt und erforderlichen Prüfungen erneut flashen.
 
 Hoher NAND-Ripple oder fehlende Filterung können ebenfalls ursächlich sein. Helfen Versorgungskontrolle und erneutes Flashen nicht, NAND nach Diagnose ersetzen.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 16, Abbildung 32](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-04.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 16, Abbildung 32](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-04.webp)
 
 Meldungen/Logs des Entwicklungswerkzeugs sind ähnlich; entsprechend analysieren.
 
@@ -285,11 +285,11 @@ Meldungen/Logs des Entwicklungswerkzeugs sind ähnlich; entsprechend analysieren
 
 Chipprüfung scheitert meist bei Firmware für den falschen SoC. In der Entwicklung kann der Packparameter falsch sein. Laut Quelle prüft das Entwicklungswerkzeug den Chip nicht; falsche Firmware bootet nicht oder kehrt in den Upgrademodus zurück. Passende Firmware erneut flashen.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 17, Abbildung 33](/assets/localized/figures/en/4bb112bb7a31b1d3da6f.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 17, Abbildung 33](/assets/localized/figures/en/4bb112bb7a31b1d3da6f.webp)
 
 Die RK30-Beispielfirmware wurde fälschlich als RK29 gepackt. In `mkupdate.bat` das Chipargument korrigieren.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 17, Abbildung 34](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 17, Abbildung 34](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-02.webp)
 
 ```bat
 Afptool -pack ./ Image\update.img
@@ -301,7 +301,7 @@ pause
 
 Für dieses RK30-Beispiel das Chipargument von `RKImageMaker.exe` auf `-RK30` ändern.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 17, Abbildung 35](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-03.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 17, Abbildung 35](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-03.webp)
 
 ```bat
 Afptool -pack ./ Image\update.img
@@ -319,7 +319,7 @@ Weitere Konfiguration in den Unterlagen des Firmware-Erzeugungswerkzeugs nachles
 
 Fall 1: Nach Flashen mit dem Entwicklungswerkzeug kein Boot, über USB Upgrademodus. Serielle Ausgabe unten.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 18, Abbildung 36](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p018-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 18, Abbildung 36](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p018-figure-01.webp)
 
 Lesbare wichtige Zustände der seriellen Ausgabe (Auszug; vollständiges Log im Originalbild):
 
@@ -338,7 +338,7 @@ Start RockUsb...
 
 Laut Quelle entsteht dies durch Flashen von misc.img ohne recovery.img.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 19, Abbildung 37](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p019-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 19, Abbildung 37](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p019-figure-01.webp)
 
 Abhilfe: recovery.img erneut flashen. Die Quelle nennt auch eine andere Datei größer als 32KB in misc zum Löschen der Befehle; destruktiv und nicht ungeprüft auf moderne Layouts übertragbar.
 
@@ -352,15 +352,15 @@ Laut Quelle vor allem RK3188, PX3, PX2, RK3066 und RK3168 nach Loaderupdate oder
 
 2. Einschaltsequenz messen. CMD sollte wie gezeigt zusammen mit EMMC-VCCQ ansteigen. Späteres CMD kann manche EMMC am Booten hindern.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 20, Abbildung 38](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 20, Abbildung 38](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-01.webp)
 
 3. CMD/CLK auf Glitches prüfen. Diese verhindern bei manchen EMMC den Boot. Quelle beobachtete dies bei RK3066 mit TI-PMU und empfiehlt angepasste Einschaltsequenz.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 20, Abbildung 39](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 20, Abbildung 39](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-02.webp)
 
 4. Überschwingen an CMD, CLK und DATA prüfen; Serienterminierung erwägen. Starkes CLK-Ringing kann Logikfehler verursachen.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 21, Abbildung 40](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p021-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 21, Abbildung 40](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p021-figure-01.webp)
 
 5. VCC-Ripple prüfen und geeignete Filterkondensatoren erwägen.
 
@@ -382,17 +382,17 @@ Die Quelle führt die Verzögerung auf BOOTROM-NAND-Erkennung zurück, die einig
 
 1. Schaltplan/Layout, CMD-/DATA0-DATA7-Pull-ups (empfohlen10K) und Lötstellen prüfen. EMMC nicht über NC routen. Das Beispiel verbindet DATA6 über NC und bootet dadurch langsam.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 22, Abbildung 41](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p022-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 22, Abbildung 41](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p022-figure-01.webp)
 
 2. DATA0-DATA7 beim Einschalten messen (Quelle schreibt DATO). DATA-Anstieg im Beispiel unter2us. Abbildung2 vergrößert den roten Bereich aus Abbildung1.
 
 Abbildung1:
 
-![Original-Screenshot oder Diagramm, PDF-Seite 23, Abbildung 42](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 23, Abbildung 42](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-01.webp)
 
 Abbildung2: vergrößerter Signalanstieg.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 23, Abbildung 43](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-02.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 23, Abbildung 43](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-02.webp)
 
 ### 3.5. EMMC-Lese-/Schreibfehler im Android-Betrieb
 
@@ -407,13 +407,13 @@ Abhilfe:
 1. Externe Einflüsse wie Wi-Fi auf die EMMC-Versorgung prüfen; die Quelle empfiehlt eine separate Versorgung.
 2. Bus-Timing mit einem Oszilloskop messen. Beispiel: zu kurze Hold-Zeit an der fallenden CLK-Flanke im DDR-Modus kann Logikfehler verursachen.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 24, Abbildung 44](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p024-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 24, Abbildung 44](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p024-figure-01.webp)
 
 ### 3.6. EMMC-Stromverbrauch
 
 Quelle nennt100-300mA beim Lesen/Schreiben und100-700uA im Standby. Einflussfaktoren: Geschwindigkeitsmodus, EMMC-Takt/-Kapazität, Schnittstellenspannung, Temperatur, Herstellungsprozess und Pull-ups. Folgendes Beispiel betrifft ein ungenanntes Modell, keinen allgemeinen Grenzwert.
 
-![Original-Screenshot oder Diagramm, PDF-Seite 25, Abbildung 45](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p025-figure-01.png)
+![Original-Screenshot oder Diagramm, PDF-Seite 25, Abbildung 45](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p025-figure-01.webp)
 
 Ta=25°C @3.3V
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p72.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p72.webp"
 ---
 
 
@@ -48,11 +48,11 @@ FB versus VOUT selection depends on the specific BUCK and OTP; do not reconnect 
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 design-guide reference · 2-49](/assets/rk3576-hardware-series/rk3576-en-p72.png)](/assets/rk3576-hardware-series/rk3576-en-p72.png)
+[![RK3576 design-guide reference · 2-49](/assets/rk3576-hardware-series/rk3576-en-p72.webp)](/assets/rk3576-hardware-series/rk3576-en-p72.webp)
 
 English original · PDF 72 · 2-49
 
-[![RK3576 design-guide reference · 2-50](/assets/rk3576-hardware-series/rk3576-en-p73.png)](/assets/rk3576-hardware-series/rk3576-en-p73.png)
+[![RK3576 design-guide reference · 2-50](/assets/rk3576-hardware-series/rk3576-en-p73.webp)](/assets/rk3576-hardware-series/rk3576-en-p73.webp)
 
 English original · PDF 73 · 2-50
 

@@ -1165,7 +1165,7 @@ Q2.11:What is the reason for serious color difference (too pink or too green) in
 
 <!-- en PDF p.31 -->
 
-![Original English PDF figure — p.31](/docs/rockchip-rga-faq/assets/en-p031-figure-01.png)
+![Original English PDF figure — p.31](/docs/rockchip-rga-faq/assets/en-p031-figure-01.webp)
 
 *Original English PDF figure — p.31*
 
@@ -1175,7 +1175,7 @@ Actual result:
 
 <!-- en PDF p.32 -->
 
-![Original English PDF figure — p.32](/docs/rockchip-rga-faq/assets/en-p032-figure-01.png)
+![Original English PDF figure — p.32](/docs/rockchip-rga-faq/assets/en-p032-figure-01.webp)
 
 *Original English PDF figure — p.32*
 
@@ -1193,7 +1193,7 @@ Q2.12:How does RGA implement OSD overlay subtitle? Expectations:
 
 <!-- en PDF p.33 -->
 
-![Original English PDF figure — p.33](/docs/rockchip-rga-faq/assets/en-p033-figure-01.png)
+![Original English PDF figure — p.33](/docs/rockchip-rga-faq/assets/en-p033-figure-01.webp)
 
 *Original English PDF figure — p.33*
 
@@ -1246,7 +1246,7 @@ Q2.16:Call RGA to perform alpha overlay. The alpha value of the foreground image
 
 <!-- en PDF p.35 -->
 
-![Original English PDF figure — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-01.png)
+![Original English PDF figure — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-01.webp)
 
 *Original English PDF figure — p.35*
 
@@ -1256,7 +1256,7 @@ Expectations:
 
 <!-- en PDF p.35 -->
 
-![Original English PDF figure — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-02.png)
+![Original English PDF figure — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-02.webp)
 
 *Original English PDF figure — p.35*
 
@@ -1266,7 +1266,7 @@ Actual Results:
 
 <!-- en PDF p.36 -->
 
-![Original English PDF figure — p.36](/docs/rockchip-rga-faq/assets/en-p036-figure-01.png)
+![Original English PDF figure — p.36](/docs/rockchip-rga-faq/assets/en-p036-figure-01.webp)
 
 *Original English PDF figure — p.36*
 
@@ -1284,7 +1284,7 @@ Q2.18:When RGA is called to perform image rotation, the output image is stretche
 
 <!-- en PDF p.37 -->
 
-![Original English PDF figure — p.37](/docs/rockchip-rga-faq/assets/en-p037-figure-01.png)
+![Original English PDF figure — p.37](/docs/rockchip-rga-faq/assets/en-p037-figure-01.webp)
 
 *Original English PDF figure — p.37*
 
@@ -1294,7 +1294,7 @@ Actual Result:
 
 <!-- en PDF p.38 -->
 
-![Original English PDF figure — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-01.png)
+![Original English PDF figure — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-01.webp)
 
 *Original English PDF figure — p.38*
 
@@ -1308,7 +1308,7 @@ Q2.19:RGB888 output scaling results show that the image is slanted and has black
 
 <!-- en PDF p.38 -->
 
-![Original English PDF figure — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-02.png)
+![Original English PDF figure — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-02.webp)
 
 *Original English PDF figure — p.38*
 
@@ -1318,7 +1318,7 @@ Output(1282 × 720):
 
 <!-- en PDF p.39 -->
 
-![Original English PDF figure — p.39](/docs/rockchip-rga-faq/assets/en-p039-figure-01.png)
+![Original English PDF figure — p.39](/docs/rockchip-rga-faq/assets/en-p039-figure-01.webp)
 
 *Original English PDF figure — p.39*
 
@@ -1336,7 +1336,7 @@ Q2.21:Small black or green stripes appear after calling RGA to process the image
 
 <!-- en PDF p.40 -->
 
-![Original English PDF figure — p.40](/docs/rockchip-rga-faq/assets/en-p040-figure-01.png)
+![Original English PDF figure — p.40](/docs/rockchip-rga-faq/assets/en-p040-figure-01.webp)
 
 *Original English PDF figure — p.40*
 

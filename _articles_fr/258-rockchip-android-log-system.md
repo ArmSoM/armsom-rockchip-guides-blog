@@ -44,19 +44,19 @@ RK Log est un système de logage déclenché par des événements conçu pour r�
 
 Étape 1: Ouvrez les paramètres et sélectionnez Stockage.
 
-![Étape 1: Ouvrez les paramètres et sélectionnez Stockage.](/assets/localized/figures/en/b7d1c306bb5e9000b543.png)
+![Étape 1: Ouvrez les paramètres et sélectionnez Stockage.](/assets/localized/figures/en/b7d1c306bb5e9000b543.webp)
 
 Étape 2: Dans Stockage, sélectionnez Documents et autres pour parcourir les documents.
 
-![Étape 2: Dans Stockage, sélectionnez Documents et autres pour parcourir les documents.](/assets/localized/figures/en/80d9fb4d5eead9043c4c.png)
+![Étape 2: Dans Stockage, sélectionnez Documents et autres pour parcourir les documents.](/assets/localized/figures/en/80d9fb4d5eead9043c4c.webp)
 
 Étape 3 : Dans Documents, appuyez sur le bouton de menu supérieur gauche ou glissez de gauche à droite pour ouvrir le menu.
 
-![Étape 3 : Dans Documents, appuyez sur le bouton de menu supérieur gauche ou glissez de gauche à droite pour ouvrir le menu.](/assets/localized/figures/en/0f4a891fcb29fbfe8aa7.png)
+![Étape 3 : Dans Documents, appuyez sur le bouton de menu supérieur gauche ou glissez de gauche à droite pour ouvrir le menu.](/assets/localized/figures/en/0f4a891fcb29fbfe8aa7.webp)
 
 Étape 4: sélectionnez les rapports de bogue pour lister les journaux capturés. Le gestionnaire de fichiers peut les copier ou les supprimer. Vérifier si les journaux nécessaires sont exportés avec succès avant de les supprimer.
 
-![Étape 4: sélectionnez les rapports de bogue pour lister les journaux capturés. Le gestionnaire de fichiers peut les copier ou les supprimer. Vérifier si les journaux nécessaires sont exportés avec succès avant de les supprimer.](/docs/rockchip-android-log-system/assets/unspecified-p006-figure-01.png)
+![Étape 4: sélectionnez les rapports de bogue pour lister les journaux capturés. Le gestionnaire de fichiers peut les copier ou les supprimer. Vérifier si les journaux nécessaires sont exportés avec succès avant de les supprimer.](/docs/rockchip-android-log-system/assets/unspecified-p006-figure-01.webp)
 
 5. Le lien symbolique `bugreports` dans le répertoire racine pointe vers `/data/user_de/0/com.android.shell/files/bugreports`, de sorte que les fichiers peuvent être récupérés directement via `/bugreports/`:
 

@@ -13,8 +13,8 @@ tags:
 - RockUSB
 - Windows
 - PnPUtil
-image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png
-social_image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png
+image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.webp
+social_image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.webp
 social_image_alt: В примере у старого пакета меньше числовой ранг, поэтому выбран он.
 ---
 
@@ -32,7 +32,7 @@ pnputil /enum-devices /instanceid "$id" /drivers
 
 Допустим, в хранилище есть `oem14.inf` и `oem37.inf`. Второй пакет новее, но у первого меньше числовой ранг. Выиграет первый. На рисунке ранги упрощены для наглядности. В журнал запишите полные шестнадцатеричные значения.
 
-![В примере у старого пакета меньше числовой ранг, поэтому выбран он.](/assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png)
+![В примере у старого пакета меньше числовой ранг, поэтому выбран он.](/assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.webp)
 
 *В примере у старого пакета меньше числовой ранг, поэтому выбран он.*
 

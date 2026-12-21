@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p45.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p45.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ Réserve 0.- sur CLK au SoC. Vérifiez 50 Φ routage à une seule extrémité, d
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 Matériel de démarrage FSPI : NOR/NAND, tension et sélection des puces par défaut · 2-24](/assets/rk3576-hardware-series-2/rk3576-en-p45.png)](/assets/rk3576-hardware-series-2/rk3576-en-p45.png)
+[![RK3576 Matériel de démarrage FSPI : NOR/NAND, tension et sélection des puces par défaut · 2-24](/assets/rk3576-hardware-series-2/rk3576-en-p45.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p45.webp)
 
 Original anglais · PDF 45 · 2-24
 
-[![Matériel de démarrage FSPI RK3576 : NOR/NAND, tension et sélection des puces par défaut · 2-25](/assets/rk3576-hardware-series-2/rk3576-en-p47.png)](/assets/rk3576-hardware-series-2/rk3576-en-p47.png)
+[![Matériel de démarrage FSPI RK3576 : NOR/NAND, tension et sélection des puces par défaut · 2-25](/assets/rk3576-hardware-series-2/rk3576-en-p47.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p47.webp)
 
 Original anglais · PDF 47 · 2-25
 

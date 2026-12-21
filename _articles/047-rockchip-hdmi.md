@@ -63,11 +63,11 @@ To enable HDMI, add:
 
 On Rockchip platforms, image data for display interfaces such as HDMI, DP and CVBS comes from the VOP:
 
-![Technical figure from the Chinese source, p. 5](/docs/rockchip-hdmi/assets/cn-p5-1.png)
+![Technical figure from the Chinese source, p. 5](/docs/rockchip-hdmi/assets/cn-p5-1.webp)
 
 Platforms with two VOPs, such as RK3288 and RK3399, provide VOPB (4K) and VOPL (2K only). They can be bound to two display interfaces and their assignments can be swapped. Each display interface can bind to only one VOP:
 
-![Technical figure from the Chinese source, p. 6](/docs/rockchip-hdmi/assets/cn-p6-1.png)
+![Technical figure from the Chinese source, p. 6](/docs/rockchip-hdmi/assets/cn-p6-1.webp)
 
 Enabling the display node in DTS enables both VOPB and VOPL ports for that interface. Disable the unused VOP port. For example, when binding HDMI to VOPB, add:
 
@@ -91,7 +91,7 @@ From VOP2 onward, a platform has one VOP containing multiple VP (Video Port) out
 
 The RK356X VOP-to-HDMI paths are shown below:
 
-![Technical figure from the Chinese source, p. 6](/docs/rockchip-hdmi/assets/cn-p6-2.png)
+![Technical figure from the Chinese source, p. 6](/docs/rockchip-hdmi/assets/cn-p6-2.webp)
 
 HDMI can bind to VP0 or VP1. VP0 is recommended for 4K output:
 
@@ -108,7 +108,7 @@ HDMI can bind to VP0 or VP1. VP0 is recommended for 4K output:
 
 The RK3588 VOP-to-HDMI paths are shown below:
 
-![Technical figure from the Chinese source, p. 7](/docs/rockchip-hdmi/assets/cn-p7-1.png)
+![Technical figure from the Chinese source, p. 7](/docs/rockchip-hdmi/assets/cn-p7-1.webp)
 
 RK3588 has two HDMITX instances with identical performance. Each can bind to VP0, VP1 or VP2.
 
@@ -1124,7 +1124,7 @@ HWC filters the initial list using this configuration file before passing it upw
 
 The timing definitions are illustrated below:
 
-![Technical figure from the Chinese source, p. 31](/docs/rockchip-hdmi/assets/cn-p31-1.png)
+![Technical figure from the Chinese source, p. 31](/docs/rockchip-hdmi/assets/cn-p31-1.webp)
 
 #### 2.2.5 HDMI settings options
 
@@ -1154,7 +1154,7 @@ Inspect VOP status with:
 cat /sys/kenrel/debug/dri/0/summary
 ```
 
-![Technical figure from the Chinese source, p. 32](/docs/rockchip-hdmi/assets/cn-p32-1.png)
+![Technical figure from the Chinese source, p. 32](/docs/rockchip-hdmi/assets/cn-p32-1.webp)
 
 The log above is source output from an RK3399 connected to HDMI. It provides three kinds of information:
 
@@ -1192,7 +1192,7 @@ Layer configuration: win0 and win2 are enabled. win2 uses an ARGB buffer of 29x3
 
 /sys/class/drm lists graphics devices registered by the driver. The RK3399 BOX directory example below contains card0-HDMI-A-1 and card0-DP-1, representing HDMI and DP.
 
-![Technical figure from the Chinese source, p. 33](/docs/rockchip-hdmi/assets/cn-p33-1.png)
+![Technical figure from the Chinese source, p. 33](/docs/rockchip-hdmi/assets/cn-p33-1.webp)
 
 For example, card0-HDMI-A-1 contains:
 
@@ -1227,9 +1227,9 @@ Read current HDMI output status with:
 cat /sys/kernel/debug/dw-hdmi/status
 ```
 
-![Technical figure from the Chinese source, p. 33](/docs/rockchip-hdmi/assets/cn-p33-2.png)
+![Technical figure from the Chinese source, p. 33](/docs/rockchip-hdmi/assets/cn-p33-2.webp)
 
-![Technical figure from the Chinese source, p. 34](/docs/rockchip-hdmi/assets/cn-p34-1.png)
+![Technical figure from the Chinese source, p. 34](/docs/rockchip-hdmi/assets/cn-p34-1.webp)
 
 HDMI Output Status reports PHY state. Further details appear only when the PHY is enabled.
 
@@ -1288,7 +1288,7 @@ Read HDMI CEC status with:
 cat /sys/kernel/debug/cec/cec0/status
 ```
 
-![Technical figure from the Chinese source, p. 35](/docs/rockchip-hdmi/assets/cn-p35-1.png)
+![Technical figure from the Chinese source, p. 35](/docs/rockchip-hdmi/assets/cn-p35-1.webp)
 
 The output above means:
 
@@ -1790,7 +1790,7 @@ With these commits, configure the required resolution and color format directly 
 
 If those commits are absent, apply the following changes:
 
-![Technical figure from the Chinese source, p. 46](/docs/rockchip-hdmi/assets/cn-p46-1.png)
+![Technical figure from the Chinese source, p. 46](/docs/rockchip-hdmi/assets/cn-p46-1.webp)
 
 Transcription of legible source code. The screenshot itself is cropped; this is not a complete applicable patch.
 
@@ -1846,7 +1846,7 @@ When forcing HDMI 2.0 resolutions above 4K30 or higher modes, verify whether the
 
 Recovery supports neither dual displays nor hotplug. For HDMI output, add the change below if absent and boot with HDMI already connected.
 
-![Technical figure from the Chinese source, p. 46](/docs/rockchip-hdmi/assets/cn-p46-2.png)
+![Technical figure from the Chinese source, p. 46](/docs/rockchip-hdmi/assets/cn-p46-2.webp)
 
 Transcription of legible source code. The screenshot itself is cropped; this is not a complete applicable patch.
 
@@ -1873,7 +1873,7 @@ index 03e33b7..f4d5fc7 100644
 
 (3) Android 9.x and later require RkOutputManager. Update RK3399 code to this commit:
 
-![Technical figure from the Chinese source, p. 47](/docs/rockchip-hdmi/assets/cn-p47-1.png)
+![Technical figure from the Chinese source, p. 47](/docs/rockchip-hdmi/assets/cn-p47-1.webp)
 
 Transcription of legible source code. The screenshot itself is cropped; this is not a complete applicable patch.
 
@@ -1961,17 +1961,17 @@ HDMI certification bodies normally provide an application form, usually an Excel
 
 First inspect the worksheet tabs at the bottom, for example:
 
-![Technical figure from the Chinese source, p. 48](/docs/rockchip-hdmi/assets/cn-p48-1.png)
+![Technical figure from the Chinese source, p. 48](/docs/rockchip-hdmi/assets/cn-p48-1.webp)
 
 Each HDMI feature requires information in its respective sheet. Unsupported features need not have their sheets completed. Common sheets are:
 
 General is normally mandatory and contains basic device information: HDMI input/output counts and HDCP/CEC support. These answers determine which later sheets are required. For example, HDMI_input_count=0 means no HDMI input, so Sink CDF is unnecessary.
 
-![Technical figure from the Chinese source, p. 49](/docs/rockchip-hdmi/assets/cn-p49-1.png)
+![Technical figure from the Chinese source, p. 49](/docs/rockchip-hdmi/assets/cn-p49-1.webp)
 
 Source CDF is required for devices with HDMI outputs, whose count is entered in General. It typically asks for supported output resolutions, color formats and related capabilities.
 
-![Technical figure from the Chinese source, p. 49](/docs/rockchip-hdmi/assets/cn-p49-2.png)
+![Technical figure from the Chinese source, p. 49](/docs/rockchip-hdmi/assets/cn-p49-2.webp)
 
 Sink CDF is required for devices with HDMI inputs. It normally asks for supported input resolutions, color formats and EDID information.
 
@@ -1979,7 +1979,7 @@ Repeater CDF is required if the device acts as an HDMI repeater. The source note
 
 Each sheet usually contains several tables, completed like ordinary Excel tables. Example: the Video table in Source CDF:
 
-![Technical figure from the Chinese source, p. 50](/docs/rockchip-hdmi/assets/cn-p50-1.png)
+![Technical figure from the Chinese source, p. 50](/docs/rockchip-hdmi/assets/cn-p50-1.webp)
 
 Complete every field according to the actual device. For Source_HDMI_YCbCr above, columns identify the field, its description, allowed values and the applicant's answer. It asks whether HDMI can output YCbCr. Select Y if supported, otherwise N.
 

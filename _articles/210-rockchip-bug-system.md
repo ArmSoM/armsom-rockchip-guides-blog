@@ -26,7 +26,7 @@ Security note: the source shared FTP password is not published; obtain authorize
 
 Rockchip redmine system accesses website is: https://redmine.rock-chips.com/. Redmine accounts will be created by Rockchip system automatically, and the application process is as follows: SDK Application process
 
-![SDK application process](/docs/rockchip-bug-system/assets/en-p005-flowchart.png)
+![SDK application process](/docs/rockchip-bug-system/assets/en-p005-flowchart.webp)
 
 As a rule, a user can only apply for one redmine account, and multiple redmine accounts can be opened according to special circumstances. For details, please communicate with the corresponding businesses or contacts of Rockchip, ask them to assist in applying and it will be opened after approval. For example: you have multiple Rockchip platform projects, or your department is large and relatively independent, which affects the inconvenient communication between us,etc..
 
@@ -34,7 +34,7 @@ As a rule, a user can only apply for one redmine account, and multiple redmine a
 
 After you complete the above business process, Rockchip system will send an email notification "Rockchip Redmine account creation success" as follows:
 
-![Source interface screenshot — 6](/docs/rockchip-bug-system/assets/en-p006-figure-01.png)
+![Source interface screenshot — 6](/docs/rockchip-bug-system/assets/en-p006-figure-01.webp)
 
 Rockchip will send the created redmine account, initial password and associated email address to you by email, and then you can log in the redmine address directly.
 
@@ -42,7 +42,7 @@ Rockchip will send the created redmine account, initial password and associated 
 
 Once you open the redmine link, use the login name and initial password provided by Rockchip to activate your account.
 
-![Source interface screenshot — 6](/docs/rockchip-bug-system/assets/en-p006-figure-02.png)
+![Source interface screenshot — 6](/docs/rockchip-bug-system/assets/en-p006-figure-02.webp)
 
 You have activated and logged in to your redmine through these steps, and then you can start your redmine journey.
 
@@ -54,23 +54,23 @@ After your account is activated, you can log in to Rockchip's redmine system and
 
 Select "FAE Project" from the drop-down list at the top of the following page, as shown below:
 
-![Source interface screenshot — 7](/docs/rockchip-bug-system/assets/en-p007-figure-01.png)
+![Source interface screenshot — 7](/docs/rockchip-bug-system/assets/en-p007-figure-01.webp)
 
 #### 1.4.2 Create New Issue
 
 a. In the following interface, click "+" in the red box "New question";
 
-![Source interface screenshot — 7](/docs/rockchip-bug-system/assets/en-p007-figure-02.png)
+![Source interface screenshot — 7](/docs/rockchip-bug-system/assets/en-p007-figure-02.webp)
 
 b. Then a text box "Redmine Notification" pops up. Please read the precautions carefully, which can improve your work efficiency; After reading, click the "确认" button to exit the notification text box;
 
-![Source interface screenshot — 8](/docs/rockchip-bug-system/assets/en-p008-figure-01.png)
+![Source interface screenshot — 8](/docs/rockchip-bug-system/assets/en-p008-figure-01.webp)
 
 #### 1.4.3 Fill in the Content of the Issue
 
 When you enter the page of the created issue, you need to fill in the details of the problem, so that the technical personnel to solve the problem can understand the specific requirements of the problem only through this description, which can improve the work efficiency of both sides.
 
-![Source interface screenshot — 9](/docs/rockchip-bug-system/assets/en-p009-figure-01.png)
+![Source interface screenshot — 9](/docs/rockchip-bug-system/assets/en-p009-figure-01.webp)
 
 ### 1.5 Attributes Introduction
 
@@ -94,11 +94,11 @@ If you cannot provide the original documents of schematic diagram and PCB Layout
 
 This paper introduces the personal account Settings of Redmine system, such as setting the basic information of personal account, language, simultaneous use of multiple emails, email notification status, etc. In the upper right corner of any Redmine interface, click on 'My Account';
 
-![Source interface screenshot — 11](/docs/rockchip-bug-system/assets/en-p011-figure-01.png)
+![Source interface screenshot — 11](/docs/rockchip-bug-system/assets/en-p011-figure-01.webp)
 
 Then enter the following "My account" setting page.
 
-![Source interface screenshot — 11](/docs/rockchip-bug-system/assets/en-p011-figure-02.png)
+![Source interface screenshot — 11](/docs/rockchip-bug-system/assets/en-p011-figure-02.webp)
 
 ### 2.2 Usage Method
 
@@ -106,7 +106,7 @@ Then enter the following "My account" setting page.
 
 At the bottom of the "My Account" screen, you can set your first name, last name, and email address.
 
-![Source interface screenshot — 12](/docs/rockchip-bug-system/assets/en-p012-figure-01.png)
+![Source interface screenshot — 12](/docs/rockchip-bug-system/assets/en-p012-figure-01.webp)
 
 Note: Please use your specific company name and work email address to facilitate Rockchip identification and maintenance, so as not to affect the use of your company's account
 
@@ -114,91 +114,91 @@ Note: Please use your specific company name and work email address to facilitate
 
 a. At the bottom of the "My account" screen, click and select the "Language" you want.
 
-![Source interface screenshot — 12](/docs/rockchip-bug-system/assets/en-p012-figure-02.png)
+![Source interface screenshot — 12](/docs/rockchip-bug-system/assets/en-p012-figure-02.webp)
 
 b. Select a specific language from the "Language" drop-down list and click "Save".
 
-![Source interface screenshot — 13](/docs/rockchip-bug-system/assets/en-p013-figure-01.png)
+![Source interface screenshot — 13](/docs/rockchip-bug-system/assets/en-p013-figure-01.webp)
 
 #### 2.2.3 Setting Email Notification
 
 You can set the content of Redmine system push email notification according to your project requirements. a. On the right side of the "My account" interface, click "Email notification" from the drop-down list;
 
-![Source interface screenshot — 14](/docs/rockchip-bug-system/assets/en-p014-figure-01.png)
+![Source interface screenshot — 14](/docs/rockchip-bug-system/assets/en-p014-figure-01.webp)
 
 b. According to your requirements, select the corresponding email notification. The following options are available: For any event on all my projects For any event on the selected projects only Only for things I watch or I'm involved in Only for things I watch or l am assigned to Only for things I watch or I am the owner of No events
 
-![Source interface screenshot — 15](/docs/rockchip-bug-system/assets/en-p015-figure-01.png)
+![Source interface screenshot — 15](/docs/rockchip-bug-system/assets/en-p015-figure-01.webp)
 
 c. If you do not need to be notified of your own submitted changes, select "Do not send notifications of my own submitted changes" as follows.
 
-![Source interface screenshot — 15](/docs/rockchip-bug-system/assets/en-p015-figure-02.png)
+![Source interface screenshot — 15](/docs/rockchip-bug-system/assets/en-p015-figure-02.webp)
 
 #### 2.2.4 Setting Multiple Users
 
 One Redmine account can be used by multiple people at the same time, so that multiple mailboxes can receive an update information of "Issues" at the same time, so that they can know the progress in time and speed up the efficiency of solving problems. a. In the upper right corner of the "My account" interface, click on "Emails".
 
-![Source interface screenshot — 16](/docs/rockchip-bug-system/assets/en-p016-figure-01.png)
+![Source interface screenshot — 16](/docs/rockchip-bug-system/assets/en-p016-figure-01.webp)
 
 b. Then the following interface will pop up, please add email, click "Add" to save.
 
-![Source interface screenshot — 16](/docs/rockchip-bug-system/assets/en-p016-figure-02.png)
+![Source interface screenshot — 16](/docs/rockchip-bug-system/assets/en-p016-figure-02.webp)
 
 c. After the email address is added successfully, the dynamic information of "Issues" can be received in the main email address of "Email address", and the email address in the following "Email" list can obtain this information;
 
-![Source interface screenshot — 17](/docs/rockchip-bug-system/assets/en-p017-figure-01.png)
+![Source interface screenshot — 17](/docs/rockchip-bug-system/assets/en-p017-figure-01.webp)
 
 d After the addition is successful, the email address set in 2.2.1 Setting Basic Information will receive an email notification.
 
-![Source interface screenshot — 17](/docs/rockchip-bug-system/assets/en-p017-figure-02.png)
+![Source interface screenshot — 17](/docs/rockchip-bug-system/assets/en-p017-figure-02.webp)
 
 e. In case of staff changes such as resignation of email users, please delete them from the list in time to avoid occupation of the mailing list and confidentiality of the project.
 
-![Source interface screenshot — 18](/docs/rockchip-bug-system/assets/en-p018-figure-01.png)
+![Source interface screenshot — 18](/docs/rockchip-bug-system/assets/en-p018-figure-01.webp)
 
 f. After the deletion is successful, the email address set in 2.2.1 Setting Basic Information will receive an email notification.
 
-![Source interface screenshot — 18](/docs/rockchip-bug-system/assets/en-p018-figure-02.png)
+![Source interface screenshot — 18](/docs/rockchip-bug-system/assets/en-p018-figure-02.webp)
 
 #### 2.2.5 Change Password
 
 a. On the right side of the "My account" interface, click the button "Change password", and the UI will pop up;
 
-![Source interface screenshot — 18](/docs/rockchip-bug-system/assets/en-p018-figure-03.png)
+![Source interface screenshot — 18](/docs/rockchip-bug-system/assets/en-p018-figure-03.webp)
 
 b. After you enter the current password and new password, click "Apply" button and the following interface will pop up, that is, the change is successful.
 
-![Source interface screenshot — 19](/docs/rockchip-bug-system/assets/en-p019-figure-01.png)
+![Source interface screenshot — 19](/docs/rockchip-bug-system/assets/en-p019-figure-01.webp)
 
 c. At the same time, you will receive the following notification via email.
 
-![Source interface screenshot — 19](/docs/rockchip-bug-system/assets/en-p019-figure-02.png)
+![Source interface screenshot — 19](/docs/rockchip-bug-system/assets/en-p019-figure-02.webp)
 
 #### 2.2.6 Retrieve password
 
 If you forget your password during use, you can set the email retrieval password in 2.2.1 Setting Basic Information. a. Open the official Rockchip address: https://redmine.rock-chips.com/login and click the button "Lost password".
 
-![Source interface screenshot — 20](/docs/rockchip-bug-system/assets/en-p020-figure-01.png)
+![Source interface screenshot — 20](/docs/rockchip-bug-system/assets/en-p020-figure-01.webp)
 
 b. On the following interface, fill in the email of 2.2.1 Setting Basic Information and click the button "Submit".
 
-![Source interface screenshot — 20](/docs/rockchip-bug-system/assets/en-p020-figure-02.png)
+![Source interface screenshot — 20](/docs/rockchip-bug-system/assets/en-p020-figure-02.webp)
 
 c. After submission is successful, the following message is displayed:
 
-![Source interface screenshot — 20](/docs/rockchip-bug-system/assets/en-p020-figure-03.png)
+![Source interface screenshot — 20](/docs/rockchip-bug-system/assets/en-p020-figure-03.webp)
 
 d. If you view the email address of 2.2.1 Setting Basic Information, you will receive the following link with the login name.
 
-![Password-reset email (redacted English-source copy; complete reset URL covered)](/docs/rockchip-bug-system/assets/en-p021-figure-01-redacted.png)
+![Password-reset email (redacted English-source copy; complete reset URL covered)](/docs/rockchip-bug-system/assets/en-p021-figure-01-redacted.webp)
 
 e. After opening the link above, enter a new password for the account.
 
-![Source interface screenshot — 21](/docs/rockchip-bug-system/assets/en-p021-figure-02.png)
+![Source interface screenshot — 21](/docs/rockchip-bug-system/assets/en-p021-figure-02.webp)
 
 g. After the above password is set, go to the login page to log in again, and the email address of 2.2.1 Setting Basic Information will receive the following message:
 
-![Source interface screenshot — 21](/docs/rockchip-bug-system/assets/en-p021-figure-03.png)
+![Source interface screenshot — 21](/docs/rockchip-bug-system/assets/en-p021-figure-03.webp)
 
 ## 3. Introduction to Materials on the System
 

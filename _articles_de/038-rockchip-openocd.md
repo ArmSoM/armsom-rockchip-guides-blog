@@ -60,9 +60,9 @@ Eclipse benötigt JRE; das Installationsprogramm der Quelle lautet `RK\tools\jdk
 
 Telnet ermöglicht den Zugriff auf den OpenOCD-Befehlsmodus. Die Einstellung befindet sich je nach Windows-Version an anderer Stelle; die Bildschirmaufnahmen der Quelle zeigen Windows 10.
 
-![Windows-10-Telnet-Client aktivieren](/docs/rockchip-openocd/assets/cn-p07-figure1.png)
+![Windows-10-Telnet-Client aktivieren](/docs/rockchip-openocd/assets/cn-p07-figure1.webp)
 
-![Windows-10-Telnet-Client aktivieren](/docs/rockchip-openocd/assets/cn-p07-figure2.png)
+![Windows-10-Telnet-Client aktivieren](/docs/rockchip-openocd/assets/cn-p07-figure2.webp)
 
 ### 2.2 Ubuntu mit 64 Bit
 
@@ -112,17 +112,17 @@ Die Oberflächen unter Ubuntu und Windows sind weitgehend identisch; die Quelle 
 
 #### 3.1.1 ARM-Standard-JTAG-Anschluss mit 20 Pins
 
-![ARM-JTAG-Verbindung mit 20 Pins](/docs/rockchip-openocd/assets/cn-p09-figure1.png)
+![ARM-JTAG-Verbindung mit 20 Pins](/docs/rockchip-openocd/assets/cn-p09-figure1.webp)
 
 #### 3.1.2 TF-zu-JTAG-Adapterplatine
 
-![TF-zu-JTAG-Verbindung](/docs/rockchip-openocd/assets/cn-p10-figure1.png)
+![TF-zu-JTAG-Verbindung](/docs/rockchip-openocd/assets/cn-p10-figure1.webp)
 
 Das Verdrahtungsbild der Quelle beschriftet TMS, TCK und GND und nennt SWD für Chips mit RK-Architektur sowie JTAG für RISC-V-Chips. Dies beschreibt den abgebildeten Werkzeug-/Chip-Aufbau und ersetzt nicht die Prüfung des Schaltplans der Zielplatine.
 
 #### 3.1.3 UART2/JTAG-Multiplexing
 
-![Multiplex-Verbindung für UART2/JTAG](/docs/rockchip-openocd/assets/cn-p10-figure2.png)
+![Multiplex-Verbindung für UART2/JTAG](/docs/rockchip-openocd/assets/cn-p10-figure2.webp)
 
 ### 3.2 Softwareverbindung
 
@@ -130,29 +130,29 @@ Das Verdrahtungsbild der Quelle beschriftet TMS, TCK und GND und nennt SWD für 
 
 Führen Sie `Eclipse_for_OpenOCD V1.0.exe` aus.
 
-![Eclipse-Start und Arbeitsbereich](/docs/rockchip-openocd/assets/cn-p11-figure1.png)
+![Eclipse-Start und Arbeitsbereich](/docs/rockchip-openocd/assets/cn-p11-figure1.webp)
 
 #### 3.2.2 Chip-Konfigurationen importieren (optional)
 
 Das normale Paket enthält bereits Chip-Konfigurationen. Importieren Sie diese wie gezeigt, wenn Konfigurationen aktualisiert, geändert oder hinzugefügt werden.
 
-![Einstieg zum Import von Chip-Konfigurationen](/docs/rockchip-openocd/assets/cn-p11-figure2.png)
+![Einstieg zum Import von Chip-Konfigurationen](/docs/rockchip-openocd/assets/cn-p11-figure2.webp)
 
-![Chip-Konfigurationen auswählen und importieren](/docs/rockchip-openocd/assets/cn-p12-figure1.png)
+![Chip-Konfigurationen auswählen und importieren](/docs/rockchip-openocd/assets/cn-p12-figure1.webp)
 
-![Chip-Konfigurationen auswählen und importieren](/docs/rockchip-openocd/assets/cn-p12-figure2.png)
+![Chip-Konfigurationen auswählen und importieren](/docs/rockchip-openocd/assets/cn-p12-figure2.webp)
 
 #### 3.2.3 Zielchip auswählen
 
-![Chip für den Verbindungsaufbau auswählen](/docs/rockchip-openocd/assets/cn-p13-figure1.png)
+![Chip für den Verbindungsaufbau auswählen](/docs/rockchip-openocd/assets/cn-p13-figure1.webp)
 
-![Chip in Debug Configurations auswählen und verbinden](/docs/rockchip-openocd/assets/cn-p13-figure2.png)
+![Chip in Debug Configurations auswählen und verbinden](/docs/rockchip-openocd/assets/cn-p13-figure2.webp)
 
 #### 3.2.4 Erfolgreiche Verbindung
 
 Nachfolgend wird eine erfolgreiche Verbindung nach dem Anhalten der CPU gezeigt.
 
-![Vollständige Debug-Ansicht nach Verbindung und CPU-Stopp](/docs/rockchip-openocd/assets/cn-p14-figure1.png)
+![Vollständige Debug-Ansicht nach Verbindung und CPU-Stopp](/docs/rockchip-openocd/assets/cn-p14-figure1.webp)
 
 #### 3.2.5 Verbindungsfehler
 
@@ -160,7 +160,7 @@ Nachfolgend wird eine erfolgreiche Verbindung nach dem Anhalten der CPU gezeigt.
 
 Prüfen Sie Adaptertreiber und Hardware. Siehe `Rockchip_Developer_Guide_FT232H_USB2JTAG.pdf`. Die OpenOCD-Version der Quelle erkennt FT232H-, FT2232H- und J-Link-Adapter automatisch.
 
-![Protokoll einer fehlgeschlagenen JTAG-Adaptererkennung](/docs/rockchip-openocd/assets/cn-p14-figure2.png)
+![Protokoll einer fehlgeschlagenen JTAG-Adaptererkennung](/docs/rockchip-openocd/assets/cn-p14-figure2.webp)
 
 ##### 3.2.5.2 Chip nicht erkannt
 
@@ -177,7 +177,7 @@ please check hardware, make sure swd/jtag iomux is correct, and the pins connect
 please check hardware, the swdio(tms) pin is low level
 ```
 
-![Verbindungsfehler oder falscher SWDIO/TMS-Pegel](/docs/rockchip-openocd/assets/cn-p15-figure1.png)
+![Verbindungsfehler oder falscher SWDIO/TMS-Pegel](/docs/rockchip-openocd/assets/cn-p15-figure1.webp)
 
 Wenn das folgende Protokoll erscheint, reduzieren Sie die JTAG-Taktrate und versuchen Sie es erneut.
 
@@ -191,13 +191,13 @@ Please, adapter speed 1000 set clk 1MHz to try again
 
 Wenn Hardwarebeschränkungen die Kommunikation verhindern, reduzieren Sie TCK, beispielsweise auf 1000 KHz. Die Quelle nennt als Maximum 30000 KHz und empfiehlt 15000 KHz oder 7500 KHz; die tatsächliche Eignung hängt von der Verbindung zur Platine und vom Adapter ab.
 
-![SWD/JTAG-Geschwindigkeit konfigurieren](/docs/rockchip-openocd/assets/cn-p15-figure2.png)
+![SWD/JTAG-Geschwindigkeit konfigurieren](/docs/rockchip-openocd/assets/cn-p15-figure2.webp)
 
 ### 4.2 Symbole statisch laden
 
 Konfigurieren Sie dies vor dem Verbindungsaufbau; statisch lässt sich nur eine Symboltabelle laden.
 
-![Statische Symboltabelle konfigurieren](/docs/rockchip-openocd/assets/cn-p16-figure1.png)
+![Statische Symboltabelle konfigurieren](/docs/rockchip-openocd/assets/cn-p16-figure1.webp)
 
 ### 4.3 Symbole dynamisch laden
 
@@ -212,55 +212,55 @@ Die Debugger Console nimmt GDB-Befehle entgegen. Laden Sie mit `add-symbol-file`
  加载uboot符号表：add-symbol-file T:/work/uboot/u-boot/u-boot
 ```
 
-![Symbole in der Debugger Console laden](/docs/rockchip-openocd/assets/cn-p16-figure2.png)
+![Symbole in der Debugger Console laden](/docs/rockchip-openocd/assets/cn-p16-figure2.webp)
 
 ### 4.4 Quelltextpfade einstellen
 
 Methode 1 verwendet die Oberfläche zur Quelltextsuche, Methode 2 die Debug Configurations, wie die beiden Bildschirmaufnahmen der Quelle zeigen.
 
-![Zwei Methoden zum Einstellen der Quelltextpfade](/docs/rockchip-openocd/assets/cn-p17-figure1.png)
+![Zwei Methoden zum Einstellen der Quelltextpfade](/docs/rockchip-openocd/assets/cn-p17-figure1.webp)
 
-![Zwei Methoden zum Einstellen der Quelltextpfade](/docs/rockchip-openocd/assets/cn-p17-figure2.png)
+![Zwei Methoden zum Einstellen der Quelltextpfade](/docs/rockchip-openocd/assets/cn-p17-figure2.webp)
 
 ### 4.5 Disassemblierung anzeigen
 
 Disassemblieren Sie eine Funktion aus dem Aufrufstapel, eine ausgewählte Adresse oder eine benannte Funktion. Für die Funktionssuche müssen Symbole importiert sein.
 
-![Disassemblierung nach Adresse oder Funktion](/docs/rockchip-openocd/assets/cn-p18-figure1.png)
+![Disassemblierung nach Adresse oder Funktion](/docs/rockchip-openocd/assets/cn-p18-figure1.webp)
 
-![Disassemblierung nach Adresse oder Funktion](/docs/rockchip-openocd/assets/cn-p18-figure2.png)
+![Disassemblierung nach Adresse oder Funktion](/docs/rockchip-openocd/assets/cn-p18-figure2.webp)
 
 ### 4.6 Lokale Variablen anzeigen
 
-![Lokale Variablen einer Funktion im Aufrufstapel](/docs/rockchip-openocd/assets/cn-p19-figure1.png)
+![Lokale Variablen einer Funktion im Aufrufstapel](/docs/rockchip-openocd/assets/cn-p19-figure1.webp)
 
 ### 4.7 Globale Variablen anzeigen
 
 Wählen Sie unter Expressions den Eintrag Add new expression und geben Sie den Namen einer globalen Variablen ein. Auch Zeigerausdrücke sind zulässig.
 
-![Ausdruck für eine globale Variable hinzufügen](/docs/rockchip-openocd/assets/cn-p19-figure2.png)
+![Ausdruck für eine globale Variable hinzufügen](/docs/rockchip-openocd/assets/cn-p19-figure2.webp)
 
-![Daten über Variablen- oder Zeigerausdrücke anzeigen](/docs/rockchip-openocd/assets/cn-p20-figure1.png)
+![Daten über Variablen- oder Zeigerausdrücke anzeigen](/docs/rockchip-openocd/assets/cn-p20-figure1.webp)
 
-![Daten über Variablen- oder Zeigerausdrücke anzeigen](/docs/rockchip-openocd/assets/cn-p20-figure2.png)
+![Daten über Variablen- oder Zeigerausdrücke anzeigen](/docs/rockchip-openocd/assets/cn-p20-figure2.webp)
 
 ### 4.8 Einzelschritte
 
-![Werkzeugleiste und Steuerelemente für Einzelschritte](/docs/rockchip-openocd/assets/cn-p21-figure1.png)
+![Werkzeugleiste und Steuerelemente für Einzelschritte](/docs/rockchip-openocd/assets/cn-p21-figure1.webp)
 
 ### 4.9 Haltepunkte setzen
 
 Setzen Sie Haltepunkte im Quelltextfenster oder im Fenster Disassembly.
 
-![Haltepunkt im Quelltext setzen](/docs/rockchip-openocd/assets/cn-p21-figure2.png)
+![Haltepunkt im Quelltext setzen](/docs/rockchip-openocd/assets/cn-p21-figure2.webp)
 
-![Haltepunkt in Disassembly setzen](/docs/rockchip-openocd/assets/cn-p22-figure1.png)
+![Haltepunkt in Disassembly setzen](/docs/rockchip-openocd/assets/cn-p22-figure1.webp)
 
 ### 4.10 Speicher anzeigen
 
 Der Memory Browser der Quelle arbeitet nur mit 32-Bit-Adressen korrekt und hat Probleme mit 64-Bit-Adressen. Verwenden Sie für 64-Bit-Adressen den OpenOCD-Befehlsmodus mit `mdw`, `mww`, `smdw`, `smww`, `io` und verwandten Befehlen.
 
-![Speicher im Memory Browser anzeigen](/docs/rockchip-openocd/assets/cn-p22-figure2.png)
+![Speicher im Memory Browser anzeigen](/docs/rockchip-openocd/assets/cn-p22-figure2.webp)
 
 ## 5. Erweiterte Fehlersuche
 
@@ -268,25 +268,25 @@ Der Memory Browser der Quelle arbeitet nur mit 32-Bit-Adressen korrekt und hat P
 
 Durch Gruppierung lassen sich große Registerbestände leichter untersuchen.
 
-![Registergruppen konfigurieren und anzeigen](/docs/rockchip-openocd/assets/cn-p23-figure1.png)
+![Registergruppen konfigurieren und anzeigen](/docs/rockchip-openocd/assets/cn-p23-figure1.webp)
 
-![Registergruppen konfigurieren und anzeigen](/assets/localized/figures/en/c576dbd94528c761d559.png)
+![Registergruppen konfigurieren und anzeigen](/assets/localized/figures/en/c576dbd94528c761d559.webp)
 
 ### 5.2 CPU auswählen
 
-![Ziel-CPU auswählen](/docs/rockchip-openocd/assets/cn-p24-figure1.png)
+![Ziel-CPU auswählen](/docs/rockchip-openocd/assets/cn-p24-figure1.webp)
 
 ### 5.3 Sicheres Debugging
 
 Wenn ein Produkt eine Sicherheitsrichtlinie aktiviert, ist für JTAG-Debugging ein autorisierter Schlüssel erforderlich. Beschrieben wird der Einstiegspunkt zur Authentifizierung, keine Umgehung der Sicherheitsrichtlinie.
 
-![Schlüssel für sicheres Debugging konfigurieren](/docs/rockchip-openocd/assets/cn-p24-figure2.png)
+![Schlüssel für sicheres Debugging konfigurieren](/docs/rockchip-openocd/assets/cn-p24-figure2.webp)
 
 ### 5.4 OpenOCD im Befehlsterminal
 
 Öffnen Sie OpenOCD in cmd, um die Hilfe anzuzeigen. Weitere Befehle finden Sie im [OpenOCD-Benutzerhandbuch](https://openocd.org/doc/html/General-Commands.html#General-Commands). In der Version der Quelle stellt `openocd.exe -r` die Verbindung zum Chip her.
 
-![OpenOCD-Befehlszeilenhilfe](/docs/rockchip-openocd/assets/cn-p25-figure1.png)
+![OpenOCD-Befehlszeilenhilfe](/docs/rockchip-openocd/assets/cn-p25-figure1.webp)
 
 ```text
   http://openocd.org/doc/html/General-Commands.html#General-Commands
@@ -294,39 +294,39 @@ Wenn ein Produkt eine Sicherheitsrichtlinie aktiviert, ist für JTAG-Debugging e
 
 Öffnen Sie ein weiteres cmd-Fenster und führen Sie `telnet localhost 4444` aus. Alternativ stellen Sie wie gezeigt eine Telnet-Sitzung mit SecureCRT her.
 
-![Lokale Telnet-Verbindung über cmd](/docs/rockchip-openocd/assets/cn-p26-figure1.png)
+![Lokale Telnet-Verbindung über cmd](/docs/rockchip-openocd/assets/cn-p26-figure1.webp)
 
-![Lokale Telnet-Verbindung über cmd](/docs/rockchip-openocd/assets/cn-p26-figure2.png)
+![Lokale Telnet-Verbindung über cmd](/docs/rockchip-openocd/assets/cn-p26-figure2.webp)
 
-![Telnet-Verbindung mit SecureCRT](/docs/rockchip-openocd/assets/cn-p27-figure1.png)
+![Telnet-Verbindung mit SecureCRT](/docs/rockchip-openocd/assets/cn-p27-figure1.webp)
 
-![Telnet-Verbindung mit SecureCRT](/assets/localized/figures/en/36c5a5225544cdc8b3aa.png)
+![Telnet-Verbindung mit SecureCRT](/assets/localized/figures/en/36c5a5225544cdc8b3aa.webp)
 
-![CPUs in SecureCRT untersuchen und wechseln](/docs/rockchip-openocd/assets/cn-p28-figure1.png)
+![CPUs in SecureCRT untersuchen und wechseln](/docs/rockchip-openocd/assets/cn-p28-figure1.webp)
 
 ### 5.5 OpenOCD-Befehlsmodus in Eclipse
 
 Für Informationen oder Aktionen, die über die Oberfläche nicht bequem erreichbar sind, öffnen Sie ein lokales Terminal und geben `telnet localhost 4444` ein. Ist der Befehl nicht verfügbar, aktivieren Sie Windows-Telnet wie in §2.1.3.
 
-![Lokales Eclipse-Terminal und OpenOCD-Befehlsmodus](/docs/rockchip-openocd/assets/cn-p28-figure2.png)
+![Lokales Eclipse-Terminal und OpenOCD-Befehlsmodus](/docs/rockchip-openocd/assets/cn-p28-figure2.webp)
 
-![OpenOCD-Befehlsausgabe im Eclipse-Terminal](/docs/rockchip-openocd/assets/cn-p29-figure1.png)
+![OpenOCD-Befehlsausgabe im Eclipse-Terminal](/docs/rockchip-openocd/assets/cn-p29-figure1.webp)
 
 ### 5.6 Grafische Ansicht der Peripherieregister
 
 Wählen Sie vor dem Verbindungsaufbau eine SVD-Datei und untersuchen Sie anschließend die Register wie gezeigt.
 
-![SVD-Datei und grafische Ansicht der Peripherieregister](/docs/rockchip-openocd/assets/cn-p29-figure2.png)
+![SVD-Datei und grafische Ansicht der Peripherieregister](/docs/rockchip-openocd/assets/cn-p29-figure2.webp)
 
-![SVD-Datei und grafische Ansicht der Peripherieregister](/docs/rockchip-openocd/assets/cn-p29-figure3.png)
+![SVD-Datei und grafische Ansicht der Peripherieregister](/docs/rockchip-openocd/assets/cn-p29-figure3.webp)
 
 ### 5.7 Grafische Ansicht der Systemsteuerregister
 
 Wählen Sie auch für diese Ansicht die SVD-Datei vor dem Verbindungsaufbau.
 
-![SVD-Datei und Ansicht der Systemsteuerregister](/docs/rockchip-openocd/assets/cn-p30-figure1.png)
+![SVD-Datei und Ansicht der Systemsteuerregister](/docs/rockchip-openocd/assets/cn-p30-figure1.webp)
 
-![SVD-Datei und Ansicht der Systemsteuerregister](/docs/rockchip-openocd/assets/cn-p30-figure2.png)
+![SVD-Datei und Ansicht der Systemsteuerregister](/docs/rockchip-openocd/assets/cn-p30-figure2.webp)
 
 ### 5.8 Speicher in eine Datei exportieren
 
@@ -634,7 +634,7 @@ Standardmäßig wird nur ein Thread angezeigt. Ergänzen Sie Folgendes, um mehre
  -c "cpu0 configure -rtos RT_Thread"
 ```
 
-![Konfiguration für RT-Thread-Debugging mit mehreren Threads](/docs/rockchip-openocd/assets/cn-p36-figure1.png)
+![Konfiguration für RT-Thread-Debugging mit mehreren Threads](/docs/rockchip-openocd/assets/cn-p36-figure1.webp)
 
 ### 6.3 Linux im Einzelschritt ausführen
 
@@ -656,7 +656,7 @@ Wenn beim Kernel-Start nach Ausschluss serieller Probleme keine Protokolle ersch
   }
 ```
 
-![Schleife b . überspringen und Einzelschritte ausführen](/docs/rockchip-openocd/assets/cn-p37-figure1.png)
+![Schleife b . überspringen und Einzelschritte ausführen](/docs/rockchip-openocd/assets/cn-p37-figure1.webp)
 
 #### 6.3.2 Mehrkernphase des Kernels
 
@@ -679,7 +679,7 @@ Wenn beim Kernel-Start nach Ausschluss serieller Probleme keine Protokolle ersch
  }
 ```
 
-![Mehrkern-Startphase im Einzelschritt ausführen](/docs/rockchip-openocd/assets/cn-p37-figure2.png)
+![Mehrkern-Startphase im Einzelschritt ausführen](/docs/rockchip-openocd/assets/cn-p37-figure2.webp)
 
 ### 6.4 Bare-Metal-Debugging
 
@@ -687,15 +687,15 @@ Wenn beim Kernel-Start nach Ausschluss serieller Probleme keine Protokolle ersch
 
 Erstellen Sie ein Projekt nach dem üblichen Eclipse-Ablauf und konfigurieren Sie anschließend Compileroptionen und Cross-Compiler.
 
-![Compiler und Cross-Compiler für ein Bare-Metal-Projekt einrichten](/docs/rockchip-openocd/assets/cn-p38-figure1.png)
+![Compiler und Cross-Compiler für ein Bare-Metal-Projekt einrichten](/docs/rockchip-openocd/assets/cn-p38-figure1.webp)
 
 #### 6.4.2 Firmware laden und ausführen
 
 Kopieren Sie zunächst die Konfiguration des Zielchips und passen Sie danach die Kopie für das Debugging an.
 
-![Chip-Debug-Konfiguration vor der Bearbeitung kopieren](/docs/rockchip-openocd/assets/cn-p38-figure2.png)
+![Chip-Debug-Konfiguration vor der Bearbeitung kopieren](/docs/rockchip-openocd/assets/cn-p38-figure2.webp)
 
-![Chip-Konfiguration kopieren und Firmware-Ladevorgang einstellen](/docs/rockchip-openocd/assets/cn-p39-figure1.png)
+![Chip-Konfiguration kopieren und Firmware-Ladevorgang einstellen](/docs/rockchip-openocd/assets/cn-p39-figure1.webp)
 
 ### 6.5 KGDB verwenden
 
@@ -770,7 +770,7 @@ Die Quelle prüft die Aktivierung mit `echo g > /proc/sysrq-trigger`; das Protok
 
 #### 6.5.3 KGDB-Konfiguration
 
-![Verbindungseinstellungen für KGDB-Ferndebugging](/docs/rockchip-openocd/assets/cn-p40-figure1.png)
+![Verbindungseinstellungen für KGDB-Ferndebugging](/docs/rockchip-openocd/assets/cn-p40-figure1.webp)
 
 ### 6.6 AArch64 im 32-Bit-Modus debuggen
 
@@ -778,7 +778,7 @@ Die Quelle prüft die Aktivierung mit `echo g > /proc/sysrq-trigger`; das Protok
 -c "cpu0 aarch64_32 "
 ```
 
-![Option für AArch64 im 32-Bit-Modus](/docs/rockchip-openocd/assets/cn-p41-figure1.png)
+![Option für AArch64 im 32-Bit-Modus](/docs/rockchip-openocd/assets/cn-p41-figure1.webp)
 
 ## Redaktionelle Hinweise und Umgebungsbedingungen
 

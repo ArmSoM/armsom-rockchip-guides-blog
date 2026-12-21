@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series/rk3576-en-p23.png
+image: /assets/rk3576-hardware-series/rk3576-en-p23.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -57,7 +57,7 @@ Avant d'arrêter 24MHz, passez à PMU_PVTM ou 32.768kHz externe et vérifiez que
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 référence de conception-guide · 2-1 / 2-2](/assets/rk3576-hardware-series/rk3576-en-p23.png)](/assets/rk3576-hardware-series/rk3576-en-p23.png)
+[![RK3576 référence de conception-guide · 2-1 / 2-2](/assets/rk3576-hardware-series/rk3576-en-p23.webp)](/assets/rk3576-hardware-series/rk3576-en-p23.webp)
 
 Original anglais · PDF 23 · 2-1 / 2-2
 

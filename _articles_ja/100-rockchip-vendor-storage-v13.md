@@ -55,7 +55,7 @@ Vendorの貯蔵はSN、MACおよび他のベンダーデータを貯えるよう
 
 <!-- English PDF p.5 -->
 
-![2. . ベンダーストレージアーキテクチャ:元の英語図、ページ5](/docs/rockchip-vendor-storage-v13/assets/en-p005-figure-01.png)
+![2. . ベンダーストレージアーキテクチャ:元の英語図、ページ5](/docs/rockchip-vendor-storage-v13/assets/en-p005-figure-01.webp)
 
 *2. (※) ベンダーストレージアーキテクチャ:元の英語図、ページ5 -
 
@@ -69,7 +69,7 @@ Vendorの貯蔵はSN、MACおよび他のベンダーデータを貯えるよう
 
 <!-- English PDF p.6 -->
 
-![3.1 SPI NORデータレイアウト: オリジナルの英語図, ページ 6](/docs/rockchip-vendor-storage-v13/assets/en-p006-figure-01.png)
+![3.1 SPI NORデータレイアウト: オリジナルの英語図, ページ 6](/docs/rockchip-vendor-storage-v13/assets/en-p006-figure-01.webp)
 
 *3.1 SPI NORデータレイアウト: オリジナル英語図、ページ 6*
 
@@ -79,7 +79,7 @@ Vendorの貯蔵はSN、MACおよび他のベンダーデータを貯えるよう
 
 <!-- English PDF p.6 -->
 
-![3.2 未加工NANDおよびSPI NANDのデータレイアウト:元の英語図、ページ6](/docs/rockchip-vendor-storage-v13/assets/en-p006-figure-02.png)
+![3.2 未加工NANDおよびSPI NANDのデータレイアウト:元の英語図、ページ6](/docs/rockchip-vendor-storage-v13/assets/en-p006-figure-02.webp)
 
 *3.2 未加工NANDおよびSPI NANDのデータレイアウト:元の英語図、ページ6*
 
@@ -89,7 +89,7 @@ Vendorの貯蔵はSN、MACおよび他のベンダーデータを貯えるよう
 
 <!-- English PDF p.7 -->
 
-![3.3 EMMCデータレイアウト:元の英語図、ページ7](/docs/rockchip-vendor-storage-v13/assets/en-p007-figure-01.png)
+![3.3 EMMCデータレイアウト:元の英語図、ページ7](/docs/rockchip-vendor-storage-v13/assets/en-p007-figure-01.webp)
 
 *3.3 EMMCデータレイアウト:オリジナル英語図、ページ7*
 
@@ -99,7 +99,7 @@ Vendorの貯蔵はSN、MACおよび他のベンダーデータを貯えるよう
 
 <!-- English PDF p.7 -->
 
-![3.4 データ構造:元の英語図、ページ7](/docs/rockchip-vendor-storage-v13/assets/en-p007-figure-02.png)
+![3.4 データ構造:元の英語図、ページ7](/docs/rockchip-vendor-storage-v13/assets/en-p007-figure-02.webp)
 
 *3.4 データの構成:元の英語図、ページ7*
 
@@ -294,7 +294,7 @@ return: 0: write success
 
 <!-- English PDF p.13 -->
 
-![4.1 NON GKIカーネル向けAPI:オリジナル英語図、13ページ](/docs/rockchip-vendor-storage-v13/assets/en-p013-figure-01.png)
+![4.1 NON GKIカーネル向けAPI:オリジナル英語図、13ページ](/docs/rockchip-vendor-storage-v13/assets/en-p013-figure-01.webp)
 
 *4.1 NON GKIカーネル向けAPI:オリジナル英語図、13ページ*
 
@@ -372,7 +372,7 @@ SNオプションを選択し、SN値を入力し、ENTERキーを押してリ�
 
 <!-- English PDF p.14 -->
 
-![5. .. PCデモツール:オリジナル英語図、14ページ](/docs/rockchip-vendor-storage-v13/assets/en-p014-figure-01.png)
+![5. .. PCデモツール:オリジナル英語図、14ページ](/docs/rockchip-vendor-storage-v13/assets/en-p014-figure-01.webp)
 
 *5. . PCデモツール:オリジナル英語図、14ページ*
 
@@ -382,7 +382,7 @@ SNオプションを選択し、SN値を入力し、ENTERキーを押してリ�
 
 <!-- English PDF p.15 -->
 
-![5. .. PCデモツール:オリジナル英語図、ページ15](/docs/rockchip-vendor-storage-v13/assets/en-p015-figure-01.png)
+![5. .. PCデモツール:オリジナル英語図、ページ15](/docs/rockchip-vendor-storage-v13/assets/en-p015-figure-01.webp)
 
 *5. . PCデモツール:オリジナル英語図、15ページ*
 
@@ -392,7 +392,7 @@ SNオプションを選択し、読み取りボタンを押してデータフォ
 
 <!-- English PDF p.15 -->
 
-![5. .. PCデモツール:オリジナル英語図、ページ15](/docs/rockchip-vendor-storage-v13/assets/en-p015-figure-02.png)
+![5. .. PCデモツール:オリジナル英語図、ページ15](/docs/rockchip-vendor-storage-v13/assets/en-p015-figure-02.webp)
 
 *5. . PCデモツール:オリジナル英語図、15ページ*
 

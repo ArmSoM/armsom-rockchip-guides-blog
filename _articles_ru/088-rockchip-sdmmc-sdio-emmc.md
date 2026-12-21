@@ -763,7 +763,7 @@ echo N > /sys/kernel/debug/mmc1/mmc1:aaaa/test
 
 <!-- Source EN PDF p.18; unit 115 -->
 
-![Исходная разводка SD-карты и выводы обнаружения](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p018-X101.png)
+![Исходная разводка SD-карты и выводы обнаружения](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p018-X101.webp)
 
 *Исходная разводка SD-карты и выводы обнаружения — Источник оригинального рисунка: EN PDF p.18.*
 
@@ -825,19 +825,19 @@ DATA2
 
 <!-- Source EN PDF p.19; unit 130 -->
 
-![Исходная схема данных и команд SDIO](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X108.png)
+![Исходная схема данных и команд SDIO](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X108.webp)
 
 *Исходная схема данных и команд SDIO — Источник оригинального рисунка: EN PDF p.19.*
 
 <!-- Source EN PDF p.19; unit 131 -->
 
-![Исходная схема питания IO и управления WiFi](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X109.png)
+![Исходная схема питания IO и управления WiFi](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X109.webp)
 
 *Исходная схема питания IO и управления WiFi — Источник оригинального рисунка: EN PDF p.19.*
 
 <!-- Source EN PDF p.19; unit 132 -->
 
-![Исходная схема генератора и питания WiFi](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X110.png)
+![Исходная схема генератора и питания WiFi](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X110.webp)
 
 *Исходная схема генератора и питания WiFi — Источник оригинального рисунка: EN PDF p.19.*
 
@@ -879,7 +879,7 @@ WIFI_REG_ON: 3.3v при нормальной работе, 0v при выклю
 
 <!-- Source EN PDF p.20; unit 143 -->
 
-![Исходная схема eMMC и питания](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X113.png)
+![Исходная схема eMMC и питания](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X113.webp)
 
 *Исходная схема eMMC и питания — Источник оригинального рисунка: EN PDF p.20.*
 
@@ -889,7 +889,7 @@ WIFI_REG_ON: 3.3v при нормальной работе, 0v при выклю
 
 <!-- Source EN PDF p.20; unit 145 -->
 
-![Исходная таблица сочетаний напряжений eMMC](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X114.png)
+![Исходная таблица сочетаний напряжений eMMC](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X114.webp)
 
 *Исходная таблица сочетаний напряжений eMMC — Источник оригинального рисунка: EN PDF p.20.*
 
@@ -934,13 +934,13 @@ VCC_IO соответствует VCCQ.
 
 <!-- Source EN PDF p.21; unit 154 -->
 
-![Исходная диаграмма команд и ответов](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X118.png)
+![Исходная диаграмма команд и ответов](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X118.webp)
 
 *Исходная диаграмма команд и ответов — Источник оригинального рисунка: EN PDF p.21.*
 
 <!-- Source EN PDF p.21; unit 155 -->
 
-![Исходная осциллограмма команды контроллера и ответа карты](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X119.png)
+![Исходная осциллограмма команды контроллера и ответа карты](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X119.webp)
 
 *Исходная осциллограмма команды контроллера и ответа карты — Источник оригинального рисунка: EN PDF p.21.*
 

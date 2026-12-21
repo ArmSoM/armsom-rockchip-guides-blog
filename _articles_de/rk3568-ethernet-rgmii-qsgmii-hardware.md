@@ -9,7 +9,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "PCB"]
-image: "/assets/localized/figures/en/e0e01aac2112038d5d2f.png"
+image: "/assets/localized/figures/en/e0e01aac2112038d5d2f.webp"
 excerpt: "RK3568-Ethernet: zwei GMACs, RGMII und QSGMII — Schaltungen, Schnittstellenvorgaben, PCB und Prüfgrenzen anhand der Quellen."
 ---
 
@@ -45,15 +45,15 @@ RGMII-TX-Daten/Enable zu TXCLK und RX-Daten/Valid zu RXCLK getrennt abgleichen. 
 
 Die Quellenseiten erhalten Schaltungsbeschriftung und Kontext; Text und Tabellen bleiben editierbar. Eine passende englische Ausgabe des chinesischen Haupthandbuchs liegt nicht vor, daher bleiben dessen Abbildungen in allen Sprachen chinesisch. Bilder des separaten englischen PCB-Handbuchs sind entsprechend markiert. Seitenzahlen beziehen sich auf physische PDF-Seiten.
 
-[![RK3568-Ethernet: zwei GMACs, RGMII und QSGMII — Chinesisches Hardwarehandbuch, PDF 82](/assets/localized/figures/en/e0e01aac2112038d5d2f.png)](/assets/localized/figures/en/e0e01aac2112038d5d2f.png)
+[![RK3568-Ethernet: zwei GMACs, RGMII und QSGMII — Chinesisches Hardwarehandbuch, PDF 82](/assets/localized/figures/en/e0e01aac2112038d5d2f.webp)](/assets/localized/figures/en/e0e01aac2112038d5d2f.webp)
 
 Chinesisches Hardwarehandbuch · PDF 82
 
-[![RK3568-Ethernet: zwei GMACs, RGMII und QSGMII — Chinesisches Hardwarehandbuch, PDF 126](/assets/localized/figures/en/8987acd50c866165f594.png)](/assets/localized/figures/en/8987acd50c866165f594.png)
+[![RK3568-Ethernet: zwei GMACs, RGMII und QSGMII — Chinesisches Hardwarehandbuch, PDF 126](/assets/localized/figures/en/8987acd50c866165f594.webp)](/assets/localized/figures/en/8987acd50c866165f594.webp)
 
 Chinesisches Hardwarehandbuch · PDF 126
 
-[![RK3568-Ethernet: zwei GMACs, RGMII und QSGMII — Chinesisches Hardwarehandbuch, PDF 187](/assets/localized/figures/en/5ebb7808f93295d98311.png)](/assets/localized/figures/en/5ebb7808f93295d98311.png)
+[![RK3568-Ethernet: zwei GMACs, RGMII und QSGMII — Chinesisches Hardwarehandbuch, PDF 187](/assets/localized/figures/en/5ebb7808f93295d98311.webp)](/assets/localized/figures/en/5ebb7808f93295d98311.webp)
 
 Chinesisches Hardwarehandbuch · PDF 187
 

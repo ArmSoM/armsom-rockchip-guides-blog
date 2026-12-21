@@ -30,7 +30,7 @@ PCBA test tool is used to help to identify product features during production qu
 
 Run the PCBA tool installer PCBATool_Setup_xxxx.exe, when successfully, it will generate an executable program and related configuration files and other programs and library files used in the tool in the specified directory.
 
-![Rockchip Linux PCBA Test Developer Guide — en 6](/docs/rockchip-linux-pcba/assets/en-p006-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 6](/docs/rockchip-linux-pcba/assets/en-p006-figure-01.webp)
 
 Figure 1-1 PCBA Tool Installation Note: The “CamData” directory is used to store single-frame images captured at specific moments during camera testing. These images are saved in BMP format. Currently unused. The “Language” directory: stores language configuration file of the tool. The “Log” directory: store various log files during the tool test process to facilitate for troubleshooting later. The “Config.ini”: a tool configuration file that records configuration information, language configuration, and other configuration information of the tool. Note: If you specify a custom installation directory, please make sure the path use full English name to avoid the problem of using ADB tool fail with non-English path.
 
@@ -38,7 +38,7 @@ Figure 1-1 PCBA Tool Installation Note: The “CamData” directory is used to s
 
 Figure 1-2 shows the main interface of the PCBA test tool
 
-![Rockchip Linux PCBA Test Developer Guide — en 7](/assets/localized/figures/en/833cd136afb75f0e1ecf.png)
+![Rockchip Linux PCBA Test Developer Guide — en 7](/assets/localized/figures/en/833cd136afb75f0e1ecf.webp)
 
 Figure 1-2 PCBA Tool Interface As shown in the above figure, the PCBA Tool mainly included four parts. Part 1 displays device information. After testing begins, it retrieves the device name and MAC address. Pre-configured test settings can be loaded by selecting test items. Below are controls for configuring test items, starting/stopping tests, and manually determining pass/fail outcomes. Part 2 shows a list view of test items, displaying test categories and results. Part 3 is the information display list box for each test item's process, showing the test progress and results. Part 4 displays the device connection status and test pass results. If the tool detects the device is available (recognized as an ADB device), a green button icon is shown; otherwise, an orange button icon is displayed. Test results will appear in this area upon completion.
 
@@ -231,11 +231,11 @@ Clicking the “...” button on the main tool interface to load test items or p
 
 The following is an example JSON file, divided into three sections: meta: Basic attributes. The version field contains version information; author contains author information; description contains a detailed description of the test; needreboot indicates whether a reboot is required after the test completes. test_group: Test item attributes. test_item identifies the test item for program recognition; test_bin_name specifies the executable program name running on the test board, paired with the PC tool application to execute the test; name is the test item name; description provides a detailed description of the test item; test_type indicates the test item type, currently manual or auto . manual denotes a manual test item requiring manual pass/fail determination via the test tool's main interface button, while auto denotes an automated test item where the test tool automatically determines and displays the pass/fail status; is_loop_test , is_first , is_last , is_check_sn are customizable test item fields. Set to false for non-use. mes_config: MES server settings. Customizable test item field for uploading test results to the cloud. Set use_mes to false for non-use. Modify as needed for custom development. Currently supported public configuration items include: SD card test, button test, Wi-Fi test, Bluetooth test, audio playback test, audio recording test, USB host test, RTC test, camera test, etc. Additional public tests will be added in future updates. Configuration items supported for the RK3308 platform include: SD card testing, Wi-Fi testing, Bluetooth testing, DDR testing, microphone loopback testing, USB host testing, LED testing, audio playback testing, audio recording testing, button testing, PDM mic testing, audio line-in testing, SPDIF IN/OUT testing, etc. Additional extended test items may be added in the future. Chips on other Rockchip platforms can be configured with corresponding test items based on requirements and hardware development board availability.
 
-![Rockchip Linux PCBA Test Developer Guide — en 12](/assets/localized/figures/en/b4c005ea3cb6937f7f11.png)
+![Rockchip Linux PCBA Test Developer Guide — en 12](/assets/localized/figures/en/b4c005ea3cb6937f7f11.webp)
 
 Figure 1-3 PCBA Test Items Configuration Dialog
 
-![Rockchip Linux PCBA Test Developer Guide — en 13](/assets/localized/figures/en/92de8ba58e8d054e6d3d.png)
+![Rockchip Linux PCBA Test Developer Guide — en 13](/assets/localized/figures/en/92de8ba58e8d054e6d3d.webp)
 
 Figure 1-4 PCBA Configuration is Completed
 
@@ -277,11 +277,11 @@ Step 1: After correctly installing the PCBA testing tool, launch the tool. If a 
 
 Step 3: After clicking the [Start Testing] button, all automated test items and the first manual test item will be tested simultaneously. Automated test items do not require clicking [Pass] or [Fail]. As shown in Figures 1-5 below.
 
-![Rockchip Linux PCBA Test Developer Guide — en 15](/assets/localized/figures/en/6739bd2010eee9603665.png)
+![Rockchip Linux PCBA Test Developer Guide — en 15](/assets/localized/figures/en/6739bd2010eee9603665.webp)
 
 Figure 1-5 PCBA Start Testing Step4: manual test items are single item test. After each test is completed, you have to click [pass] or [not pass] to finish the current test item, and then enter the next test item. Except button test, in which the detailed button name will be displayed in the information prompt window (need to be specified by the program of device). After the test is completed, a window will prompt, and other test items need to be manually judged to pass or not.
 
-![Rockchip Linux PCBA Test Developer Guide — en 16](/assets/localized/figures/en/d24dcc2ed71f1b310eba.png)
+![Rockchip Linux PCBA Test Developer Guide — en 16](/assets/localized/figures/en/d24dcc2ed71f1b310eba.webp)
 
 Figure 1-6 PCBA Button Test
 
@@ -289,7 +289,7 @@ Figure 1-6 PCBA Button Test
 
 Camera test is a special item, so it will be introduced in details here. Due to platform differences, camera testing is supported differently depending on platforms. The PCBA test tool has already judged this item according to platform situation. If the current platform does not support the camera test item, the “Camera Test” button on the right side of the tool interface will be grayed and invalid. This section can be skipped; if supported, the button will display normally.
 
-![Rockchip Linux PCBA Test Developer Guide — en 16](/docs/rockchip-linux-pcba/assets/en-p016-figure-02.png)
+![Rockchip Linux PCBA Test Developer Guide — en 16](/docs/rockchip-linux-pcba/assets/en-p016-figure-02.webp)
 
 The Dev_Plateform variable in the Config.ini file provides the platform definition. If the variable is not assigned, the “camera test” button will be displayed normally, but pressing the button may result in an error due to unsupported platform, and the function is not available. It is going to describe related bin programs are used in the Camera test: V4l2_test: used to capture a frame of data from the camera stream and write to a file. The related source code is in the ./external/rk_pcba_test/camera_api directory. nv12_to_bmp_main: it is used to convert the nv12 data format file saved by V4l2_test bin program into bmp format for PCBA tool display on PC. It needs to co-work with the libyuv.a static library. The related source code is in ./external/libyuv .
 
@@ -316,39 +316,39 @@ It is easier that if the PCBA test tool needs to do further development to expan
 
 Install the software development environment VS2022 (select the default C++ desktop development option, and ensure the C++ MFC tool under v143 build tools is checked), as shown in Figure 1-8.
 
-![Rockchip Linux PCBA Test Developer Guide — en 17](/docs/rockchip-linux-pcba/assets/en-p017-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 17](/docs/rockchip-linux-pcba/assets/en-p017-figure-01.webp)
 
 Figure 1-8 PCBA Desktop Application Tool Development Environment Open the source code project, add a new test item in the IDD_SETTING_DIALOG dialog in the resource views, add a CheckBox control and rename the ID and caption.
 
 Add a test item string variable and whether select a Boolean variable to the SettingBase.h header file. Defined in the CIniSettingBase class:
 
-![Rockchip Linux PCBA Test Developer Guide — en 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-01.webp)
 
-![Rockchip Linux PCBA Test Developer Guide — en 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-02.png)
+![Rockchip Linux PCBA Test Developer Guide — en 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-02.webp)
 
 Figure 1-8 Add a Test Item String Variable and Whether Select a Boolean Variable The initialization assignment of these two variables is added to the LoadToolSetting interface in the SettingBase.cpp source code file. Please refer to the assignment of other test item variables.
 
-![Rockchip Linux PCBA Test Developer Guide — en 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-03.png)
+![Rockchip Linux PCBA Test Developer Guide — en 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-03.webp)
 
-![Rockchip Linux PCBA Test Developer Guide — en 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-04.png)
+![Rockchip Linux PCBA Test Developer Guide — en 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-04.webp)
 
 Figure 1-9 Initialization Assignment of Variables Add the test item name and whether it is configured by default in the Config.ini file. Take the SD card test item as an example, as shown in Figure 1-8. SdcardName is the variable name of the SD card test item, echo_sdcard_test is the name of the bin program running on the board. The SdcardTest variable indicates the default selection state, 0 means not selected by default, and 1 means selected by default. The values of these two variables will be parsed in the code.
 
-![Rockchip Linux PCBA Test Developer Guide — en 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-05.png)
+![Rockchip Linux PCBA Test Developer Guide — en 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-05.webp)
 
 Figure 1-10 PCBA config.ini Variable The Chinese and English characters of the corresponding test items are added to the language configuration file Chinese.ini /English.ini to display in the software interface. Also take the SD card test item as an example: Add Chinese display to the test item according to the ID number of the newly added test item. [DIALOG_129]: 129 indicates the IDD_SETTING_DIALOG dialog resource ID. BUTTON_1010: 1010 indicates the resource ID of the SD card test item, the content after the equal sign is going to display the name “SD card” on the software interface. Note:
 
 The resource ID can be found in the VS project: open resource.h to obtain the ID number of a specific dialog box or check box. The echo_sdcard_test is consistent with the value of the SdcardName variable in config.ini . The content after the equal sign is the string displayed on test item list box of the software interface.
 
-![Rockchip Linux PCBA Test Developer Guide — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-01.webp)
 
-![Rockchip Linux PCBA Test Developer Guide — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-02.png)
+![Rockchip Linux PCBA Test Developer Guide — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-02.webp)
 
 Figure 1-11 PCBA Chinese.ini Variable PcbaTest.cpp source file and PcbaTest.h : add test interfaces for new test items.
 
-![Rockchip Linux PCBA Test Developer Guide — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-03.png)
+![Rockchip Linux PCBA Test Developer Guide — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-03.webp)
 
-![Rockchip Linux PCBA Test Developer Guide — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-04.png)
+![Rockchip Linux PCBA Test Developer Guide — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-04.webp)
 
 Figure 1-12 Add Test Interfaces for the New Test Item IPSearchDlg.cpp source code file: The initTestCase interface adds the code to select the new test item, please refer to other test item codes. For example:
 
@@ -373,7 +373,7 @@ else if (strTestName.compare(m_Configs.strCpuTest) == 0)
 
 Note: The TestCase structure is defined as shown below:
 
-![Rockchip Linux PCBA Test Developer Guide — en 20](/docs/rockchip-linux-pcba/assets/en-p020-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 20](/docs/rockchip-linux-pcba/assets/en-p020-figure-01.webp)
 
 Figure 1-13 Detailed Definition of Test Item Structure In the source code of ConfigDlg.cpp : Add the selected status of getting test item check box in BOOL CConfigDlg::OnInitDialog() . For example:
 
@@ -397,11 +397,11 @@ Install Inno Setup Inno Setup is a free executable software under windows that i
 
 PCBATool_package is the directory where the package tools are stored. The PCBA executable program and the ini configuration file to be released after successful compilation, the supported language configuration files, and the tool dynamic library dll used by the tool are stored in this directory. Open pcbatool_setup.iss which is the configuration file of Inno Setup. After modifying the necessary APP information, execute “Run” (F9 shortcut key). After running correctly, it will generate packaged installation files in the same level output directory of PCBATool_package directory. And it will run the installation process at the same time, if no need to install, click the cancel button; if needed, execute the installation process.
 
-![Rockchip Linux PCBA Test Developer Guide — en 21](/assets/localized/figures/en/05c951919c1442106444.png)
+![Rockchip Linux PCBA Test Developer Guide — en 21](/assets/localized/figures/en/05c951919c1442106444.webp)
 
 Figure 1-14 List of PCBATool_package Directory
 
-![Rockchip Linux PCBA Test Developer Guide — en 21](/docs/rockchip-linux-pcba/assets/en-p021-figure-02.png)
+![Rockchip Linux PCBA Test Developer Guide — en 21](/docs/rockchip-linux-pcba/assets/en-p021-figure-02.webp)
 
 Figure 1-15 Details of Info Setup Compiler Edit the Packable Tool
 
@@ -417,7 +417,7 @@ git clone ssh://10.10.10.29:29418/linux/rk_pcba_tool
 
 ### 2.1 Design Block Diagram
 
-![Rockchip Linux PCBA Test Developer Guide — en 22](/docs/rockchip-linux-pcba/assets/en-p022-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 22](/docs/rockchip-linux-pcba/assets/en-p022-figure-01.webp)
 
 Figure 2-1 Variables of PCBA Design Block Diagram
 
@@ -427,7 +427,7 @@ Figure 2-1 Variables of PCBA Design Block Diagram
 
 ### 2.2 Design Process
 
-![Rockchip Linux PCBA Test Developer Guide — en 23](/docs/rockchip-linux-pcba/assets/en-p023-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 23](/docs/rockchip-linux-pcba/assets/en-p023-figure-01.webp)
 
 Figure 2-2 Variables in the PCBA Test Flow Diagram
 
@@ -698,7 +698,7 @@ The PCBA test code is a binary program of some test items executed on the device
 
 When a device are in PCBA testing, the device is used as a server in TCP, and the PC is used as a client; the interaction between device and PC are mainly showed in the echo_pcbatest_server.c code. The interaction process between device and PC in echo_pcbatest_server.c is shown in the following figure:
 
-![Rockchip Linux PCBA Test Developer Guide — en 30](/docs/rockchip-linux-pcba/assets/en-p030-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 30](/docs/rockchip-linux-pcba/assets/en-p030-figure-01.webp)
 
 Figure 3-1 Test Code Framework on the PCBA Device Side
 
@@ -731,7 +731,7 @@ Configuration Recommendations: Based on actual testing requirements, add corresp
 #include "wifibt/wireless.config"
 ```
 
-![Rockchip Linux PCBA Test Developer Guide — en 32](/docs/rockchip-linux-pcba/assets/en-p032-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 32](/docs/rockchip-linux-pcba/assets/en-p032-figure-01.webp)
 
 Figure 3-2 Specific Configuration of PCBA in Root File System
 
@@ -791,11 +791,11 @@ Similar to other platforms, add rockchip_ rkxxxx_ PCBA is enough.
 
 In order to facilitate PCBA test and finish PCBA test by only flashing firmware once and the machine can be reboot to enter the normal system after the test is completed. The PCBA test program can be integrated into the recovery mode for testing. If you need to update the misc partition for the first time (there is a the special command to enter the PCBA test in the misc partition), start the PCBA test, the detailed commands are shown in Figure 3-7, the misc.img content can be modified by UE or other hex editor. The PCBA test program of RK3308 EVB board is compiled as follows: The detailed PCBA configuration file is shown in Figure 3-3 below. The configuration file is located in: /buildroot/configs/rockchip/pcba_test.config root directory.
 
-![Rockchip Linux PCBA Test Developer Guide — en 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-01.webp)
 
 Figure 3-3 Detailed PCBA Configurations in Recovery Note: Items in this configuration may only be suitable for RK3308 platform project, if it is other platform, some of the configurations may be added or deleted according to the needs of the platform, so as to adapt the hardware and software configuration of the platform. Recovery configuration: (recovery configuration directory: buildroot/configs/rockchip_rk3308_recovery_defconfig )
 
-![Rockchip Linux PCBA Test Developer Guide — en 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-02.png)
+![Rockchip Linux PCBA Test Developer Guide — en 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-02.webp)
 
 Figure 3-4 Detailed Configuration of Recovery As seen from the above figure, the detailed configuration of PCBA is included in the recovery configuration file. Execute in the project root directory:
 
@@ -805,7 +805,7 @@ Figure 3-4 Detailed Configuration of Recovery As seen from the above figure, the
 
 The executable file after compiling are shown below:
 
-![Rockchip Linux PCBA Test Developer Guide — en 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-03.png)
+![Rockchip Linux PCBA Test Developer Guide — en 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-03.webp)
 
 Figure 3-5 Compilation Result of the PCBA Test Item Code
 
@@ -834,7 +834,7 @@ asound.conf  init.d  inittab  profile.d
 
 3. You need to modify buildroot/package/rockchip/pcba/Config.in and pcba.mk as follows:
 
-![Rockchip Linux PCBA Test Developer Guide — en 35](/docs/rockchip-linux-pcba/assets/en-p035-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 35](/docs/rockchip-linux-pcba/assets/en-p035-figure-01.webp)
 
 Figure 3-6 Modification in pcba config and Makefile
 
@@ -844,7 +844,7 @@ The modification removes the soft link of data directory to userdata in the reco
 
 5. As shown in Figure 3-7, the command format of pcba in the misc:
 
-![Rockchip Linux PCBA Test Developer Guide — en 36](/docs/rockchip-linux-pcba/assets/en-p036-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 36](/docs/rockchip-linux-pcba/assets/en-p036-figure-01.webp)
 
 Figure 3-7 Command Format for PCBA Test in misc.img
 
@@ -861,7 +861,7 @@ Figure 3-7 Command Format for PCBA Test in misc.img
 
 6. Modify echo_pcbatest_server.c. When test pass, prepare to reboot the device. The exit_pcba_test_mode interface as shown below, add recovery mode judgment and reset the factory command (write wipe_all command in misc), ready to reboot and then enter the recovery mode to format user partition and enter the normal system.
 
-![Rockchip Linux PCBA Test Developer Guide — en 36](/docs/rockchip-linux-pcba/assets/en-p036-figure-02.png)
+![Rockchip Linux PCBA Test Developer Guide — en 36](/docs/rockchip-linux-pcba/assets/en-p036-figure-02.webp)
 
 Figure 3-9 Modification in the echo_pcbatest_server.c
 
@@ -1027,11 +1027,11 @@ Put RkLunch.sh in the boot initialization script to execute pcba-core and other 
 
 As shown in Figure 5-1, the following error “Initialize RKupdate dll failed” is prompted when the tool is opened.
 
-![Rockchip Linux PCBA Test Developer Guide — en 41](/docs/rockchip-linux-pcba/assets/en-p041-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 41](/docs/rockchip-linux-pcba/assets/en-p041-figure-01.webp)
 
 Figure 5-1 Opening PCBA Tool Error Analysis: This error is caused by a wrong file path configuration when installing the tool. Solution: As shown in the figure below, in the tool installation directory, open config.ini and modify the path LogPath and TestPath as the current tool installation directory. For example, the tool installation path here is in the D:\ROCKCHIP\PCBATool directory. Set LogPath= D:\ROCKCHIP\PCBAToo\Log\ Set TestPath=D:\ROCKCHIP\PCBAToo\test\
 
-![Rockchip Linux PCBA Test Developer Guide — en 41](/docs/rockchip-linux-pcba/assets/en-p041-figure-02.png)
+![Rockchip Linux PCBA Test Developer Guide — en 41](/docs/rockchip-linux-pcba/assets/en-p041-figure-02.webp)
 
 Figure 5-2 pcba config.ini Configuration File
 
@@ -1039,7 +1039,7 @@ Figure 5-2 pcba config.ini Configuration File
 
 As shown in Figure 5-3, the tool prompts “adb forward fail” after opening the tool:
 
-![Rockchip Linux PCBA Test Developer Guide — en 42](/docs/rockchip-linux-pcba/assets/en-p042-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 42](/docs/rockchip-linux-pcba/assets/en-p042-figure-01.webp)
 
 Figure 5-3 adb Forward Fail Analysis: The reason for this problem may be that ADB recognizes multiple devices, causing the tool to fail to properly start the ADB program to start the service. Solution: Open a command window on PC, and cd to the adb tool installation path on the CMD window. Execute “adb devices” command to check whether there are multiple devices connected. If there are multiple devices connected to the PC, unplug other devices to solve this problems. Or kill the adb service and re-open it. Execute the following command in CMD command line:
 
@@ -1054,7 +1054,7 @@ Try again later.
 
 If you run the PCBA test tool under Window 10, you may encounter an ADB device that is not properly connected to device. The reason for this problem is program is incompatibility with the system. The solution is that try to open the test program using win7 compatibility mode. Right-click on the tool icon --&gt; Properties --&gt; Compatibility Tab --&gt; “Run this program in compatibility mode”.
 
-![Rockchip Linux PCBA Test Developer Guide — en 43](/docs/rockchip-linux-pcba/assets/en-p043-figure-01.png)
+![Rockchip Linux PCBA Test Developer Guide — en 43](/docs/rockchip-linux-pcba/assets/en-p043-figure-01.webp)
 
 Figure 5-4 Device Cannot Be Connected Properly under Win 10 System
 

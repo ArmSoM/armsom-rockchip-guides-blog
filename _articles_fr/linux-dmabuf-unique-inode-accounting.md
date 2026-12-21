@@ -14,7 +14,7 @@ tags:
 - DMA-BUF
 - inode
 image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting.webp
-social_image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting-share.png
+social_image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting-share.webp
 social_image_alt: Un tampon de 4 Mio partagé et un objet de 2 Mio donnent un total logique de 6 Mio
 ---
 

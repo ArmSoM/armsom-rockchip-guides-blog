@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 FriendlyELEC または ArmSoM ゲートウェイで「ローカル サービスは正常ですが、特定のネットワーク セグメントに接続できない」という問題が発生した場合、送信元アドレス、ルーティング テーブル、およびポリシー ルールから実際のパスを復元できます。
@@ -43,7 +43,7 @@ The example address belongs to the document network segment and should be replac
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [iproute2 ルーティング クエリ マニュアル](https://github.com/iproute2/iproute2/blob/main/man/man8/ip-route.8.in)

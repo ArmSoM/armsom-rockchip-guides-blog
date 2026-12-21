@@ -29,7 +29,7 @@ PulseAudio (früher Polypaudio) ist ein plattformübergreifender, netzwerkfähig
 
 pavucontrol wählt Geräteein-/ausgänge und steuert Lautstärke sowie weitere Einstellungen.
 
-![Technische Originalabbildung](/assets/localized/figures/en/07fc4d38f44402b3f833.png)
+![Technische Originalabbildung](/assets/localized/figures/en/07fc4d38f44402b3f833.webp)
 
 ## 3. PulseAudio-Konfiguration
 

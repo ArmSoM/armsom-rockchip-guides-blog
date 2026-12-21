@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Нехватка памяти, очереди подкачки и хранения также могут растянуть ту же задачу. Метрики должны записываться с течением времени, что позволяет сопоставлять изменения скорости с температурой, частотой или временем ожидания.
@@ -41,7 +41,7 @@ cat /sys/class/thermal/thermal_zone*/temp
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Интерфейс контроля температуры ядра Linux](https://docs.kernel.org/driver-api/thermal/sysfs-api.html)

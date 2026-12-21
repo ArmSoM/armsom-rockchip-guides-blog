@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Raspberry Pi Zero 2 W 上のプログラムを NPU を備えた ArmSoM に移行するかどうかを評価する場合、まず、イベントを確認するまでにどれくらいの時間がかかるか、およびアクションの見逃しが許容される時間はどれくらいかを書き留めます。
@@ -33,7 +33,7 @@ Sige5 候補ソリューションに対して同じ入力サイズとフレー�
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Raspberry Pi カメラ ソフトウェアと接続手順](https://www.raspberrypi.com/documentation/accessories/camera-software.html)

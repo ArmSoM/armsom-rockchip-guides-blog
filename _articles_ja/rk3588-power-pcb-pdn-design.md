@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p222.png
+image: /assets/rk3588-hardware-series/rk3588-en-p222.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ SoCボードとキャリアのレビューのための中国および英語のRK
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588 力 PCB および PDN: 銅、リターンおよびdecoupling · 3-60](/assets/rk3588-hardware-series/rk3588-en-p222.png)](/assets/rk3588-hardware-series/rk3588-en-p222.png)
+[![RK3588 力 PCB および PDN: 銅、リターンおよびdecoupling · 3-60](/assets/rk3588-hardware-series/rk3588-en-p222.webp)](/assets/rk3588-hardware-series/rk3588-en-p222.webp)
 
 オリジナル・PDF 222・3-60
 

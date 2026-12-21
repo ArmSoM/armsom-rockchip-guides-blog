@@ -64,7 +64,7 @@ Rockchip RGA是一个独立的二维光栅图形加速单元。它加速了二�
 
 LIBDRM是一个跨驱动的中间件,它允许用戶空间应用(例如作为Mesa和2D驱动程序)通过DRI与内核通信协议。参考如下DRM结构图:
 
-![中文原稿技术配图](/docs/rockchip-linux-graphics/assets/en-p005-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-linux-graphics/assets/en-p005-figure-01.webp)
 
 LIBDRM是DRM下沟通驱动和用戶层的库。过去APP可能是直接使用open(fb)这样的方式来和图形驱动沟通,但是在现在的硬件演化下,已经不合适了。有以下一些理由:有多个图层怎么办?有多个屏幕怎么办?怎么处理vsync的问题,怎么同步不撕裂?怎么利用上dmabuf,做到memory zero-copy?LIBDRM的存在就是用来方便用戶层和驱动这些问题,提供API给X11, Wayland这样的display backend使用。如果程序比较简单,比如一个广告机循环播放视频,那是可以直接调用LIBDRM,但是不建议直接使用LIBDRM的API。原因很多:首先,LIBDRM本身是一个比较新的API,而且接触者局限在相关的DRM驱动开发和Wayland/Xserver开发上。
 
@@ -129,7 +129,7 @@ Rockchip Linux 在 Debian/Buildroot 平台上对DP/HDMI/MIPI/eDP/LVDS等显示�
 
 支持命令行和界面下对双屏显示模式进行设置。菜单界面:使用鼠标点击右键,应用程序-&gt;设置-&gt;显示:
 
-![中文原稿技术配图](/assets/localized/figures/en/64517e96edb54d2d58ed.png)
+![中文原稿技术配图](/assets/localized/figures/en/64517e96edb54d2d58ed.webp)
 
 命令行:
 

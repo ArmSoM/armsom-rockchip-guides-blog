@@ -41,13 +41,13 @@ A two-level page-table structure is used:
 
 <!-- Source CN PDF p.4, unit 2 -->
 
-![IOMMU two-level page-table structure — source EN PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure1.png)
+![IOMMU two-level page-table structure — source EN PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure1.webp)
 
 *IOMMU two-level page-table structure — source EN PDF p.6.*
 
 <!-- Source CN PDF p.4, unit 3 -->
 
-![32-bit IOMMU virtual address fields — source EN PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure2.png)
+![32-bit IOMMU virtual address fields — source EN PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure2.webp)
 
 *32-bit IOMMU virtual address fields — source EN PDF p.6.*
 
@@ -61,7 +61,7 @@ DTE structure:
 
 <!-- Source CN PDF p.4, unit 6 -->
 
-![IOMMU V1 DTE layout — source EN PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure3.png)
+![IOMMU V1 DTE layout — source EN PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure3.webp)
 
 *IOMMU V1 DTE layout — source EN PDF p.6.*
 
@@ -71,7 +71,7 @@ V2 DTE structure (Chinese V1.2.0 source):
 
 <!-- Source CN PDF p.4, unit 8 -->
 
-![IOMMU V2 DTE layout — source CN PDF p.4](/docs/rockchip-iommu/assets/cn-p04-figure4.png)
+![IOMMU V2 DTE layout — source CN PDF p.4](/docs/rockchip-iommu/assets/cn-p04-figure4.webp)
 
 *IOMMU V2 DTE layout — source CN PDF p.4.*
 
@@ -85,7 +85,7 @@ PTE structure:
 
 <!-- Source CN PDF p.5, unit 11 -->
 
-![IOMMU V1 PTE layout and permissions — source EN PDF p.7](/docs/rockchip-iommu/assets/en-p07-figure1.png)
+![IOMMU V1 PTE layout and permissions — source EN PDF p.7](/docs/rockchip-iommu/assets/en-p07-figure1.webp)
 
 *IOMMU V1 PTE layout and permissions — source EN PDF p.7.*
 
@@ -107,7 +107,7 @@ V2 PTE structure (Chinese V1.2.0 source):
 
 <!-- Source CN PDF p.5, unit 16 -->
 
-![IOMMU V2 PTE layout — source CN PDF p.5](/docs/rockchip-iommu/assets/cn-p05-figure2.png)
+![IOMMU V2 PTE layout — source CN PDF p.5](/docs/rockchip-iommu/assets/cn-p05-figure2.webp)
 
 *IOMMU V2 PTE layout — source CN PDF p.5.*
 

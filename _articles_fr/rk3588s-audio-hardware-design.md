@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/92c4801a8501333919df.png
+image: /assets/localized/figures/en/92c4801a8501333919df.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,11 +51,11 @@ Utilisez des horloges à chaîne de maisy pour plusieurs appareils I2S/PDM et é
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![Matériel audio RK3588S: tableaux I2S, PDM et microphone · 2-132](/assets/localized/figures/en/92c4801a8501333919df.png)](/assets/localized/figures/en/92c4801a8501333919df.png)
+[![Matériel audio RK3588S: tableaux I2S, PDM et microphone · 2-132](/assets/localized/figures/en/92c4801a8501333919df.webp)](/assets/localized/figures/en/92c4801a8501333919df.webp)
 
 Original chinois · PDF 124 · 2-132
 
-[![Matériel audio RK3588S : tableaux I2S, PDM et microphone · 2-138](/assets/localized/figures/en/8d26d4ab13b9fdb4b9d1.png)](/assets/localized/figures/en/8d26d4ab13b9fdb4b9d1.png)
+[![Matériel audio RK3588S : tableaux I2S, PDM et microphone · 2-138](/assets/localized/figures/en/8d26d4ab13b9fdb4b9d1.webp)](/assets/localized/figures/en/8d26d4ab13b9fdb4b9d1.webp)
 
 Original chinois · PDF 132 · 2-138
 

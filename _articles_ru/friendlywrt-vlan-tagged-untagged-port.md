@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Обычные терминалы обычно подключаются к сети по умолчанию. Один провод между шлюзом и управляемым коммутатором может содержать несколько VLAN. Фактическое меню зависит от целевой версии FriendlyWrt и оборудования.
@@ -41,7 +41,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [OpenWrt DSA и конфигурация VLAN](https://openwrt.org/docs/guide-user/network/dsa/dsa-mini-tutorial)

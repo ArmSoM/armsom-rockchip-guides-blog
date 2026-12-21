@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp"
 social_image_alt: "Modellkonvertierung mit Python: Modell und Konfiguration → Rückgabewerte prüfen → Dateisatz exportieren → Logs und Prüfsummen"
 ---
 
@@ -20,7 +20,7 @@ Ein Konvertierungsskript ist Entwicklungswerkzeug und Liefernachweis zugleich. E
 
 > Dieser eigenständige Fachartikel erläutert offizielle Dokumentation und gibt Umsetzungsempfehlungen. Der Ablauf wurde nicht auf ArmSoM-Hardware geprüft. Zielchip, SDK, Runtime, Treiber und Firmware müssen vor der Bereitstellung zusammenpassen.
 
-[![Modellkonvertierung mit Python: Modell und Konfiguration → Rückgabewerte prüfen → Dateisatz exportieren → Logs und Prüfsummen](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png)](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.svg)
+[![Modellkonvertierung mit Python: Modell und Konfiguration → Rückgabewerte prüfen → Dateisatz exportieren → Logs und Prüfsummen](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp)](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.svg)
 
 *Originale Ablaufgrafik von ArmSoM: Arbeitsschritte, keine Hardware-Messergebnisse. Anklicken öffnet die Vektorfassung.*
 

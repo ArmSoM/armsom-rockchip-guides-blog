@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 ROCK 5B、5B+ をレビューする場合、または同じ産業用ケースを ArmSoM 端末に変換する場合は、まず PCB リビジョンを決定し、対応する機械図とインターフェイス レイアウトを取得してから、モールドを使用するかどうかを決定します。
@@ -33,7 +33,7 @@ SSD、ヒートシンク、ファン、アンテナテール、電源ケーブ�
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B シリーズの説明](https://docs.radxa.com/en/rock5/rock5b/getting-started/introduction)

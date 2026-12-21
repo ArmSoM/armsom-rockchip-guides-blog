@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p116.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p116.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ MIPI TXは、2.5Gbps/lane または 1.7Gsps までの 3 つの CPHY のトリオ
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576の表示ハードウェア: MIPI、RGB、バックライトおよび接触力 · 2-118](/assets/rk3576-hardware-series-2/rk3576-en-p116.png)](/assets/rk3576-hardware-series-2/rk3576-en-p116.png)
+[![RK3576の表示ハードウェア: MIPI、RGB、バックライトおよび接触力 · 2-118](/assets/rk3576-hardware-series-2/rk3576-en-p116.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p116.webp)
 
 オリジナル・PDF 116・2-118
 
-[![RK3576の表示ハードウェア: MIPI、RGB、バックライトおよび接触力 · 2-127](/assets/rk3576-hardware-series-2/rk3576-en-p123.png)](/assets/rk3576-hardware-series-2/rk3576-en-p123.png)
+[![RK3576の表示ハードウェア: MIPI、RGB、バックライトおよび接触力 · 2-127](/assets/rk3576-hardware-series-2/rk3576-en-p123.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p123.webp)
 
 オリジナル・PDF 123・2-127
 

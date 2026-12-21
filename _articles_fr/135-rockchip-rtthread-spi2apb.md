@@ -224,7 +224,7 @@ Les deux pairs doivent mettre en œuvre les informations de flux de données et 
 
 <!-- cn PDF p.7 -->
 
-![Chiffre de la source chinoise (p.7)](/assets/localized/figures/en/06a9e66879ea264e7f54.png)
+![Chiffre de la source chinoise (p.7)](/assets/localized/figures/en/06a9e66879ea264e7f54.webp)
 
 * Chiffre de la source chinoise (p.7)*
 
@@ -281,7 +281,7 @@ Accord d'adresse cible : préréglage est recommandé. Réservez une adresse SRA
 
 <!-- cn PDF p.9 -->
 
-![Chiffre de la source chinoise (p.9)](/docs/rockchip-rtthread-spi2apb/assets/cn-p009-figure-01.png)
+![Chiffre de la source chinoise (p.9)](/docs/rockchip-rtthread-spi2apb/assets/cn-p009-figure-01.webp)
 
 * Chiffre de la source chinoise (p.9)*
 
@@ -308,7 +308,7 @@ Flash Object transporte les requêtes par spi/spi2abb afin que le maître SPI pu
 
 <!-- cn PDF p.9 -->
 
-![Chiffre de la source chinoise (p.9)](/assets/localized/figures/en/9d506de7ee965d31eb66.png)
+![Chiffre de la source chinoise (p.9)](/assets/localized/figures/en/9d506de7ee965d31eb66.webp)
 
 * Chiffre de la source chinoise (p.9)*
 
@@ -326,7 +326,7 @@ NOR séquence de lecture éclair:
 
 <!-- cn PDF p.10 -->
 
-![Chiffre de source chinois (p.10)](/docs/rockchip-rtthread-spi2apb/assets/cn-p010-figure-01.png)
+![Chiffre de source chinois (p.10)](/docs/rockchip-rtthread-spi2apb/assets/cn-p010-figure-01.webp)
 
 * Chiffre de la source chinoise (p.10)*
 
@@ -349,7 +349,7 @@ NOR séquence d'écriture flash:
 
 <!-- cn PDF p.10 -->
 
-![Chiffre de source chinois (p.10)](/docs/rockchip-rtthread-spi2apb/assets/cn-p010-figure-02.png)
+![Chiffre de source chinois (p.10)](/docs/rockchip-rtthread-spi2apb/assets/cn-p010-figure-02.webp)
 
 * Chiffre de la source chinoise (p.10)*
 

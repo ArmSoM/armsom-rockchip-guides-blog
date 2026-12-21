@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 The common reason is that there is no available graphics session when the program starts. When transplanting the Raspberry Pi information screen, first identify whether the target image uses Wayland or X11, and then determine who is responsible for logging in, opening the browser, and restoring the page.
@@ -39,7 +39,7 @@ printf '%s\n' "$XDG_SESSION_TYPE" "$WAYLAND_DISPLAY" "$DISPLAY"
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Raspberry Pi hardware and system configuration](https://www.raspberrypi.com/documentation/computers/configuration.html)

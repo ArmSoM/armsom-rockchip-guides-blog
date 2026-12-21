@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p86.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p86.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -55,7 +55,7 @@ SARADC fournit 12bits, jusqu'à 1MS/s et huit entrées 0–1.8V. IN0 sert la con
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 GPIO et SARADC : domaines de tension, puissance arrière et détection des clés · 2-61](/assets/rk3576-hardware-series-2/rk3576-en-p86.png)](/assets/rk3576-hardware-series-2/rk3576-en-p86.png)
+[![RK3576 GPIO et SARADC : domaines de tension, puissance arrière et détection des clés · 2-61](/assets/rk3576-hardware-series-2/rk3576-en-p86.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p86.webp)
 
 Original anglais · PDF 86 · 2-61
 

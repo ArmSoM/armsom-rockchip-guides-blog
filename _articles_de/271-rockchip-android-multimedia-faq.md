@@ -24,7 +24,7 @@ Vollständiger technischer Inhalt von RK-PC-YF-310 V1.0.2 auf Chinesisch. Übers
 
 MediaInfo unter Windows/Linux zeigt Codec, Auflösung, Bitrate, Scanverfahren und Farbtiefe. Mit Datasheet/Codec Benchmark vergleichen; notwendige Chipreferenzen gegebenenfalls vom Anbieter beziehen.
 
-![Abbildung 1, PDF-Seite 3 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p03-1.png)
+![Abbildung 1, PDF-Seite 3 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p03-1.webp)
 
 Abbildung 1, PDF-Seite 3 (chinesisches PDF)
 
@@ -221,11 +221,11 @@ adb shell busybox top
 top -H -p $(pidof com.quectel.quecencdectester)
 ```
 
-![Abbildung 1, PDF-Seite 9 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p09-2.png)
+![Abbildung 1, PDF-Seite 9 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p09-2.webp)
 
 Abbildung 1, PDF-Seite 9 (chinesisches PDF)
 
-![Abbildung 2, PDF-Seite 9 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p09-3.png)
+![Abbildung 2, PDF-Seite 9 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p09-3.webp)
 
 Abbildung 2, PDF-Seite 9 (chinesisches PDF)
 
@@ -236,7 +236,7 @@ simpleperf record -o /sdcard/perf.data -g -p 1349 --duration 10
 simpleperf report -i /sdcard/perf.data -g caller > /sdcard/perfdata
 ```
 
-![Abbildung 1, PDF-Seite 10 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p10-4.png)
+![Abbildung 1, PDF-Seite 10 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p10-4.webp)
 
 Abbildung 1, PDF-Seite 10 (chinesisches PDF)
 
@@ -253,7 +253,7 @@ showmap $(pidof xxx)
 
 showmap zeigt Zuordnungen,RSS/PSS inK. dmabuf überION/DRM/dmaBufferHeap ermöglicht Zero-Copy; Allokation/Freigabe bei Initialisierung,Abbau,info-change prüfen. malloc ausalloc/malloc mitMalloc Debug prüfen. /dmabuf steht fürDMA,malloc/anon:scudo fürmalloc.
 
-![Abbildung 1, PDF-Seite 11 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p11-5.png)
+![Abbildung 1, PDF-Seite 11 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p11-5.webp)
 
 Abbildung 1, PDF-Seite 11 (chinesisches PDF)
 
@@ -313,7 +313,7 @@ adb shell "logcat -c ;logcat" > hwc
 
 Typografisches Schlusszeichen wurde zuASCII korrigiert.4)Bei error frame Eingangsverluste prüfen. Dump nach1.4(Quelle fälschlich Kapitel4); H264:eseye/Vega,H265:HEVCAnalyzer. Vorschau undPOC prüfen; bei korrektem Eingang Quelle undLogcat einreichen.
 
-![Abbildung 1, PDF-Seite 13 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p13-6.png)
+![Abbildung 1, PDF-Seite 13 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p13-6.webp)
 
 Abbildung 1, PDF-Seite 13 (chinesisches PDF)
 
@@ -324,7 +324,7 @@ Verlustbehaftete Kompression verliert Bilddaten. Lokale Qualität hängt oft von
 1. Frame-QP mit eseye/Vega prüfen,Beispiel16–29. Blöcke>40 können unscharf werden; Bitrate/Strategie anpassen. Bei normalemQP Eingang erfassen.
 2. Keine universelle Bitratentabelle:Ist≥Soll mit hohemQP deutet auf zu kleinesSoll; erhöhen. Ist<Soll:BITRATE_MODE_VBR prüfen. Ist weit überSoll:QP manuell anpassen.
 
-![Abbildung 1, PDF-Seite 14 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p14-7.png)
+![Abbildung 1, PDF-Seite 14 (chinesisches PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p14-7.webp)
 
 Abbildung 1, PDF-Seite 14 (chinesisches PDF)
 

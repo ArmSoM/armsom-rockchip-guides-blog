@@ -58,7 +58,7 @@ Das Mikrofonarray bietet zwei Sprachpfade.
 
 Der Aufweckpfad ermöglicht Geräteantwort und Ortung und liefert Audio aus der Position des Sprechers; siehe Abbildung 1.
 
-![Technische Originalabbildung](/assets/localized/figures/en/c4d0a8ef803334be32d3.png)
+![Technische Originalabbildung](/assets/localized/figures/en/c4d0a8ef803334be32d3.webp)
 
 Abbildung 1. Aufweckpfad
 
@@ -80,7 +80,7 @@ Abbildung 1. Aufweckpfad
 
 Der Gesprächspfad führt kein Aufwecken durch; abgesehen von Wakeup ähneln seine Module dem Aufweckpfad. Siehe Abbildung 2.
 
-![Technische Originalabbildung](/assets/localized/figures/en/c580444d7f45774ba7c4.png)
+![Technische Originalabbildung](/assets/localized/figures/en/c580444d7f45774ba7c4.webp)
 
 Abbildung 2. Gesprächspfad
 
@@ -100,19 +100,19 @@ Es folgen Ergebnisse beider Mehrmikrofonpfade. Verwendet wurden WV2215-Lautsprec
 
 Lineare Echounterdrückung: Die Aufnahme stammt nicht aus einer professionellen Akustikumgebung und enthält Umgebungsrauschen; nur Referenzergebnisse. Abbildung 4 zeigt lineare Echounterdrückung mit durchschnittlich etwa 30dB. Anschließend folgt nichtlineare Unterdrückung.
 
-![Technische Originalabbildung](/assets/localized/figures/en/957256d13b3219ef4e68.png)
+![Technische Originalabbildung](/assets/localized/figures/en/957256d13b3219ef4e68.webp)
 
-![Technische Originalabbildung](/assets/localized/figures/en/fe93493b42e41f09ba43.png)
+![Technische Originalabbildung](/assets/localized/figures/en/fe93493b42e41f09ba43.webp)
 
-![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p008-figure-03.png)
+![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p008-figure-03.webp)
 
-![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p008-figure-04.png)
+![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p008-figure-04.webp)
 
 Nichtlineare Unterdrückung: ebenfalls keine professionelle Akustikumgebung, nur Referenzergebnisse. Abbildung 5 zeigt nichtlineare Echounterdrückung.
 
-![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p008-figure-05.png)
+![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p008-figure-05.webp)
 
-![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p008-figure-06.png)
+![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p008-figure-06.webp)
 
 In diesem Szenario beträgt die mittlere Echounterdrückung etwa 40dB.
 
@@ -120,17 +120,17 @@ In diesem Szenario beträgt die mittlere Echounterdrückung etwa 40dB.
 
 Der Störtest fand im Rockchip-Studio statt. Testquelle: 70dB in 1m, Abstand zum Array 5m. Störquelle: 64dB in 1m, Abstand zum Array 1m. Es folgen Aufweckergebnisse in üblicher Umgebung, nur als Referenz.
 
-![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p009-figure-01.png)
+![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p009-figure-01.webp)
 
-![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p009-figure-02.png)
+![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p009-figure-02.webp)
 
 Abbildung 6. Aufweckpfad: durchschnittlich etwa 28dB Hintergrundrauschunterdrückung.
 
 Hinweis: Aufwecken nutzt nur einen festen Strahl, um Sprachschäden zu vermeiden. Es folgen Referenzergebnisse des Gesprächspfads in üblicher Umgebung.
 
-![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p009-figure-03.png)
+![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p009-figure-03.webp)
 
-![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p009-figure-04.png)
+![Technische Originalabbildung](/docs/rockchip-audio-vqe/assets/en-p009-figure-04.webp)
 
 Abbildung 7. Gesprächspfad: durchschnittlich etwa 36dB Hintergrundrauschunterdrückung.
 

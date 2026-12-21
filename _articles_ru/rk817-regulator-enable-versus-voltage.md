@@ -13,8 +13,8 @@ tags:
 - RK817
 - PMIC
 - regulator
-image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png
-social_image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png
+image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.webp
+social_image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.webp
 social_image_alt: Уставка, напряжение на выходе и на нагрузке дают разные сведения
 ---
 
@@ -36,7 +36,7 @@ done
 cat /sys/kernel/debug/regulator/regulator_summary
 ```
 
-![Уставка, напряжение на выходе и на нагрузке дают разные сведения](/assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png)
+![Уставка, напряжение на выходе и на нагрузке дают разные сведения](/assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.webp)
 
 ## Измерьте по обе стороны ключа
 

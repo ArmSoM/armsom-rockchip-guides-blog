@@ -160,7 +160,7 @@ Support programmable negative volume gain and positive volume gain
 
 <!-- source-page: 5; block: zh-0038 -->
 
-![原文技术配图: 2.2 ACodec Block Diagram (p. 5)](assets/zh-p005-fig01.png)
+![原文技术配图: 2.2 ACodec Block Diagram (p. 5)](assets/en-p006-fig01.webp)
 
 <!-- source-page: 5; block: zh-0039 -->
 
@@ -172,7 +172,7 @@ RV1106/RV1103 ACodec Block Diagram
 
 <!-- source-page: 6; block: zh-0041 -->
 
-![原文技术配图: 2.2 ACodec Block Diagram (p. 6)](assets/zh-p006-fig01.png)
+![原文技术配图: 2.2 ACodec Block Diagram (p. 6)](assets/en-p007-fig01.webp)
 
 <!-- source-page: 6; block: zh-0042 -->
 
@@ -188,7 +188,7 @@ RV1126B/RV1126BP的默认支持两个低功耗高性能的ADC,默认均支持差
 
 <!-- source-page: 7; block: zh-0045 -->
 
-![原文技术配图: 2.2 ACodec Block Diagram (p. 7)](assets/zh-p007-fig01.png)
+![原文技术配图: 2.2 ACodec Block Diagram (p. 7)](assets/en-p008-fig01.webp)
 
 <!-- source-page: 7; block: zh-0046 -->
 
@@ -739,7 +739,7 @@ RV1106B/RV1103B 2通道录音示例,左声道为MIC,右声道为回采:
 
 <!-- source-page: 15; block: zh-0138 -->
 
-![原文技术配图: 3.4 RV1106B/RV1103B ACodec 用户层配置 (p. 15)](assets/zh-p015-fig01.png)
+![原文技术配图: 3.4 RV1106B/RV1103B ACodec 用户层配置 (p. 15)](assets/en-p016-fig01.webp)
 
 <!-- source-page: 15; block: zh-0139 -->
 
@@ -1001,7 +1001,7 @@ rk_mpi_ai_test --sound_card_name=default --device_rate 8000 --device_ch 3 --out_
 
 <!-- source-page: 20; block: zh-0160 -->
 
-![原文技术配图: 3.5 RV1126B/RV1126BP ACodec 用户层配置 (p. 20)](assets/zh-p020-fig01.png)
+![原文技术配图: 3.5 RV1126B/RV1126BP ACodec 用户层配置 (p. 20)](assets/en-p021-fig01.webp)
 
 <!-- source-page: 20; block: zh-0161 -->
 

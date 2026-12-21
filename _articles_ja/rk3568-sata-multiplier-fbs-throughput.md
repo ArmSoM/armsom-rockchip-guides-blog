@@ -14,8 +14,8 @@ tags:
 - RK3568
 - SATA
 - FBS
-image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.png
-social_image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.png
+image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.webp
+social_image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.webp
 social_image_alt: 並列時の同一区間を合計します。個別ピークの合計は参考値です。
 ---
 
@@ -32,7 +32,7 @@ lsblk -d -o NAME,TRAN,MODEL
 dmesg | grep -Ei 'ahci|pmp|fbs|sata link|reset'
 ```
 
-![並列時の同一区間を合計します。個別ピークの合計は参考値です。](/assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.png)
+![並列時の同一区間を合計します。個別ピークの合計は参考値です。](/assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.webp)
 
 *並列時の同一区間を合計します。個別ピークの合計は参考値です。*
 

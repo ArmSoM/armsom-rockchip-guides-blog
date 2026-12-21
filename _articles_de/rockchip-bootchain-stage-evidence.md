@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Wenn das Rockchip-Board nach dem Bildwechsel auf dem Logo-Bildschirm stoppt, speichern Sie zunächst die vollständige Aufzeichnung der seriellen Schnittstelle vom Einschaltvorgang an und markieren Sie die letzten identifizierbaren Informationen. Dies ist effektiver als das Ändern des Bootloaders, wenn Sie ein statisches Foto sehen.
@@ -33,7 +33,7 @@ Im Anhang finden Sie das vollständige Kaltstartprotokoll, den letzten erfolgrei
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-cm5) · [CM5 · Produktseite](https://www.armsom.org/cm5)
 - [Rockchip-Boot-Firmware und -Tools](https://github.com/rockchip-linux/rkbin)

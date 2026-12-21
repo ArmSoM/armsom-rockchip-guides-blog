@@ -49,7 +49,7 @@ Le stockage des fournisseurs est conçu pour stocker les données SN, MAC et aut
 
 ## 2 Architecture de stockage des fournisseurs {#2-vendor-storage-architecture}
 
-![Architecture de stockage des fournisseurs — PDF p.5](/docs/rockchip-vendor-storage/assets/en-original-p005-figure-01.png)
+![Architecture de stockage des fournisseurs — PDF p.5](/docs/rockchip-vendor-storage/assets/en-original-p005-figure-01.webp)
 
 Le diagramme relie PC → USB → UBOOT et Linux Application → IOCTL NODE à l'API de stockage des fournisseurs; le noyau se connecte également à l'API de stockage des fournisseurs. L'API de stockage fournit la couche inférieure pour EMMC, SPI NOR et NAND.
 
@@ -59,7 +59,7 @@ Le diagramme relie PC → USB → UBOOT et Linux Application → IOCTL NODE à l
 
 ### 3.1 SPI NOR et EMMC {#31-spi-nor-and-emmc}
 
-![La disposition des données de l'IPS NOR et de l'EMMC — PDF p.6](/docs/rockchip-vendor-storage/assets/en-original-p006-figure-01.png)
+![La disposition des données de l'IPS NOR et de l'EMMC — PDF p.6](/docs/rockchip-vendor-storage/assets/en-original-p006-figure-01.webp)
 
 La figure originale élargit l'en-tête / Index / Données dans chaque bloc de fournisseurs. Ses étiquettes SPI NOR montrent 4K devant une région de 28K, avec quatre étiquettes de blocs 4K dans la zone de fournisseur élargie. Les étiquettes EMMC montrent 3,5M devant une région de 256K, élargie en quatre blocs 64K. Gardez ces étiquettes sources et vérifiez leur applicabilité par rapport à la configuration réelle de démarrage/stockage; le diagramme n'est pas une commande de partitionnement universelle.
 
@@ -67,7 +67,7 @@ La figure originale élargit l'en-tête / Index / Données dans chaque bloc de f
 
 ### 3.2 NAND SPI/NAND SLC {#32-spi-nand--slc-nand}
 
-![Mise en page des données MTD et FTL NAND — PDF p.7](/docs/rockchip-vendor-storage/assets/en-original-p007-figure-01.png)
+![Mise en page des données MTD et FTL NAND — PDF p.7](/docs/rockchip-vendor-storage/assets/en-original-p007-figure-01.webp)
 
 - MTD : définir une partition `vnvm` de 512KB ou plus grande pour permettre le stockage des fournisseurs. Le diagramme montre quatre blocs 4K et en-tête / Index / Données dans la zone `vnvm`.
 - Avec FTL : le diagramme place quatre blocs 4K dans le secteur réservé de SPI/SLC NAND (FTL). L'API système ne peut pas accéder à ce secteur réservé.
@@ -210,7 +210,7 @@ int rk_vendor_write(u32 id, void *pbuf, u32 size);
 
 ### Fichier de marque {#makefile}
 
-![Configuration originale du fichier Makefile — PDF p.14](/docs/rockchip-vendor-storage/assets/en-original-p014-figure-01.png)
+![Configuration originale du fichier Makefile — PDF p.14](/docs/rockchip-vendor-storage/assets/en-original-p014-figure-01.webp)
 
 ```makefile
 #
@@ -222,7 +222,7 @@ obj-$(CONFIG_ROCKCHIP_VENDOR_STORAGE) += rk_vendor_storage.o
 
 ### Menuconfig {#menuconfig}
 
-![Aide originale pour la configuration du menu — PDF p.14](/docs/rockchip-vendor-storage/assets/en-original-p014-figure-02.png)
+![Aide originale pour la configuration du menu — PDF p.14](/docs/rockchip-vendor-storage/assets/en-original-p014-figure-02.webp)
 
 ```text
 CONFIG_ROCKCHIP_VENDOR_STORAGE:
@@ -248,25 +248,25 @@ Sélectionnez `y` pour activer le support de stockage des fournisseurs pour les 
 
 **1.**Sélectionnez l'option**SN**, entrez la valeur SN et appuyez sur **ENTER** pour ajouter l'élément SN à la liste des requêtes écrites. L'exemple utilise `123SN`; l'état de la capture d'écran est `Not found rockusb`.
 
-![Ajouter SN à la liste des demandes — PDF p.15](/docs/rockchip-vendor-storage/assets/en-original-p015-figure-01.png)
+![Ajouter SN à la liste des demandes — PDF p.15](/docs/rockchip-vendor-storage/assets/en-original-p015-figure-01.webp)
 
 <!-- PDF p.16 -->
 
 **2.**Appuyez sur**Burning** pour écrire les données dans le stockage des fournisseurs. La source affiche `Burning OK.` et `Found one loader`.
 
-![Résultat de l'opération d'écriture dans l'original — PDF p.16](/docs/rockchip-vendor-storage/assets/en-original-p016-figure-01.png)
+![Résultat de l'opération d'écriture dans l'original — PDF p.16](/docs/rockchip-vendor-storage/assets/en-original-p016-figure-01.webp)
 
 <!-- PDF p.17 -->
 
 **3.**Sélectionnez**SN**et appuyez sur**Lire** pour lire les données à partir du stockage du fournisseur. L'exemple montre `123SN`, `Reading OK.` et `Found one loader`.
 
-![Lire le résultat de l'opération dans l'original — PDF p.17](/docs/rockchip-vendor-storage/assets/en-original-p017-figure-01.png)
+![Lire le résultat de l'opération dans l'original — PDF p.17](/docs/rockchip-vendor-storage/assets/en-original-p017-figure-01.webp)
 
 <!-- PDF p.18 -->
 
 ## 9 Code source d'outil PC {#9-pc-tool-source-code}
 
-![Liste originale des fichiers de projets PC — PDF p.18](/docs/rockchip-vendor-storage/assets/en-original-p018-figure-01.png)
+![Liste originale des fichiers de projets PC — PDF p.18](/docs/rockchip-vendor-storage/assets/en-original-p018-figure-01.webp)
 
 La source fournit une capture d'écran de projet-répertoire, et non le contenu de ces fichiers sources. Le nom tronqué ci-dessous reste tronqué; son suffixe caché n'est pas reconstruit.
 

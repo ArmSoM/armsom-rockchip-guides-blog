@@ -81,7 +81,7 @@ Grundlegender Übertragungsablauf von RK SPI Slave:
 
 <!-- cn PDF p.5 -->
 
-![Abbildung des chinesischen Originals (p.5)](/assets/localized/figures/en/30d4be675e78028c3a33.png)
+![Abbildung des chinesischen Originals (p.5)](/assets/localized/figures/en/30d4be675e78028c3a33.webp)
 
 *Abbildung des chinesischen Originals (p.5)*
 
@@ -104,7 +104,7 @@ Master-Seite:
 
 <!-- cn PDF p.6 -->
 
-![Abbildung des chinesischen Originals (p.6)](/docs/rockchip-rtthread-spi/assets/cn-p006-figure-01.png)
+![Abbildung des chinesischen Originals (p.6)](/docs/rockchip-rtthread-spi/assets/cn-p006-figure-01.webp)
 
 *Abbildung des chinesischen Originals (p.6)*
 

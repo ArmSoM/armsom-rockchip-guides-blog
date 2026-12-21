@@ -39,7 +39,7 @@ Dr.G 将日常显示问题调试中的脚本和应用整合为自动诊断工具
 dr-g -h
 ```
 
-![帮助命令（原稿 PDF 6）](/docs/rockchip-dr-g/images/bilingual-p006-1.png)
+![帮助命令（原稿 PDF 6）](/docs/rockchip-dr-g/images/bilingual-p006-1.webp)
 
 帮助命令（原稿 PDF 6）
 
@@ -47,7 +47,7 @@ dr-g -h
 
 为兼容多平台，Dr.G 编译为 32 位 binary，建议放在 `/system/bin`。若提示 `librga.so not found` 等依赖库缺失，将 `/vendor/lib/` 对应 `.so` 拷贝到 `/system/lib/`；原稿的 push 脚本已自动完成此操作。
 
-![librga 依赖错误（原稿 PDF 6）](/docs/rockchip-dr-g/images/bilingual-p006-2.png)
+![librga 依赖错误（原稿 PDF 6）](/docs/rockchip-dr-g/images/bilingual-p006-2.webp)
 
 librga 依赖错误（原稿 PDF 6）
 
@@ -61,7 +61,7 @@ librga 依赖错误（原稿 PDF 6）
 
 解压相应包，确保 ADB 连通且 `adb root`、`adb remount`、`adb shell` 可用，执行 `only_push_dr-g.bat` 安装至目标板，然后在板上排查。
 
-![安装脚本（原稿 PDF 7）](/assets/localized/figures/en/f9759d69d8ccfcf9caf2.png)
+![安装脚本（原稿 PDF 7）](/assets/localized/figures/en/f9759d69d8ccfcf9caf2.webp)
 
 安装脚本（原稿 PDF 7）
 
@@ -77,7 +77,7 @@ dr-g -dump-info
 
 收集 `manifest.xml`、`commit_id.xml`、`build.prop`、`anr_trace`、`logcat`、`dmesg`、io 优先级配置、CPU/GPU/DDR 当前频率电压及最大频率、`vop_clk_summary`、当前 fence 状态、`dumpsys SurfaceFlinger` 和 `ps` 当前进程。输出 `/data/dr-g-file/dumpInfo.tar`。
 
-![系统信息抓取示例（原稿 PDF 8）](/docs/rockchip-dr-g/images/bilingual-p008-1.png)
+![系统信息抓取示例（原稿 PDF 8）](/docs/rockchip-dr-g/images/bilingual-p008-1.webp)
 
 系统信息抓取示例（原稿 PDF 8）
 
@@ -85,7 +85,7 @@ dr-g -dump-info
 
 双击 `push_and_pull_dr-g.bat` 一键收集，在当前路径生成按时间命名的目录保存 `dumpInfo.tar`。只安装以使用其他功能，运行 `only_push_dr-g.bat`；只拉取归档，运行 `only_pull_dr-g.bat`。
 
-![一键抓取（原稿 PDF 9）](/assets/localized/figures/en/478c44fe50a929e49a95.png)
+![一键抓取（原稿 PDF 9）](/assets/localized/figures/en/478c44fe50a929e49a95.webp)
 
 一键抓取（原稿 PDF 9）
 
@@ -99,7 +99,7 @@ dr-g -sys-set perf
 
 将 CPU、GPU、DDR 设为最高频率并关闭温控，回显设置后的频率，用于应用性能调试。原文明确会关闭温控，须在受控调试环境中核对散热条件。
 
-![最高频率（原稿 PDF 9）](/docs/rockchip-dr-g/images/bilingual-p009-2.png)
+![最高频率（原稿 PDF 9）](/docs/rockchip-dr-g/images/bilingual-p009-2.webp)
 
 最高频率（原稿 PDF 9）
 
@@ -111,7 +111,7 @@ dr-g -sys-set info
 
 打印当前 CPU/GPU/DDR 频率与温控状态，用于应用性能调试。
 
-![频率查询（原稿 PDF 10）](/docs/rockchip-dr-g/images/bilingual-p010-1.png)
+![频率查询（原稿 PDF 10）](/docs/rockchip-dr-g/images/bilingual-p010-1.webp)
 
 频率查询（原稿 PDF 10）
 
@@ -125,15 +125,15 @@ dr-g -sys-set gpu high
 
 用于分析 GPU 瓶颈。上述命令将 CPU、DDR 设为最高频率，把 GPU 设为频率表低、中、高档，比较三档下的应用表现。
 
-![GPU 低频（原稿 PDF 11）](/docs/rockchip-dr-g/images/bilingual-p011-1.png)
+![GPU 低频（原稿 PDF 11）](/docs/rockchip-dr-g/images/bilingual-p011-1.webp)
 
 GPU 低频（原稿 PDF 11）
 
-![GPU 中频（原稿 PDF 11）](/docs/rockchip-dr-g/images/bilingual-p011-2.png)
+![GPU 中频（原稿 PDF 11）](/docs/rockchip-dr-g/images/bilingual-p011-2.webp)
 
 GPU 中频（原稿 PDF 11）
 
-![GPU 高频（原稿 PDF 11）](/docs/rockchip-dr-g/images/bilingual-p011-3.png)
+![GPU 高频（原稿 PDF 11）](/docs/rockchip-dr-g/images/bilingual-p011-3.webp)
 
 GPU 高频（原稿 PDF 11）
 
@@ -147,15 +147,15 @@ dr-g -sys-set cpu high
 
 用于分析 CPU 瓶颈。上述命令将 GPU、DDR 设为最高频率，把 CPU 设为频率表低、中、高档，比较三档下的应用表现。
 
-![CPU 低频（原稿 PDF 12）](/docs/rockchip-dr-g/images/bilingual-p012-1.png)
+![CPU 低频（原稿 PDF 12）](/docs/rockchip-dr-g/images/bilingual-p012-1.webp)
 
 CPU 低频（原稿 PDF 12）
 
-![CPU 中频（原稿 PDF 12）](/docs/rockchip-dr-g/images/bilingual-p012-2.png)
+![CPU 中频（原稿 PDF 12）](/docs/rockchip-dr-g/images/bilingual-p012-2.webp)
 
 CPU 中频（原稿 PDF 12）
 
-![CPU 高频（原稿 PDF 12）](/docs/rockchip-dr-g/images/bilingual-p012-3.png)
+![CPU 高频（原稿 PDF 12）](/docs/rockchip-dr-g/images/bilingual-p012-3.webp)
 
 CPU 高频（原稿 PDF 12）
 
@@ -169,15 +169,15 @@ dr-g -sys-set ddr high
 
 用于分析 DDR 瓶颈。上述命令将 CPU、GPU 设为最高频率，把 DDR 设为频率表低、中、高档，比较三档下的应用表现。
 
-![DDR 低频（原稿 PDF 13）](/docs/rockchip-dr-g/images/bilingual-p013-1.png)
+![DDR 低频（原稿 PDF 13）](/docs/rockchip-dr-g/images/bilingual-p013-1.webp)
 
 DDR 低频（原稿 PDF 13）
 
-![DDR 中频（原稿 PDF 13）](/docs/rockchip-dr-g/images/bilingual-p013-2.png)
+![DDR 中频（原稿 PDF 13）](/docs/rockchip-dr-g/images/bilingual-p013-2.webp)
 
 DDR 中频（原稿 PDF 13）
 
-![DDR 高频（原稿 PDF 14）](/docs/rockchip-dr-g/images/bilingual-p014-1.png)
+![DDR 高频（原稿 PDF 14）](/docs/rockchip-dr-g/images/bilingual-p014-1.webp)
 
 DDR 高频（原稿 PDF 14）
 
@@ -189,7 +189,7 @@ dr-g -sys-set reset
 
 恢复 CPU、DDR、GPU 系统调频模式及温控。
 
-![恢复调频（原稿 PDF 14）](/docs/rockchip-dr-g/images/bilingual-p014-2.png)
+![恢复调频（原稿 PDF 14）](/docs/rockchip-dr-g/images/bilingual-p014-2.webp)
 
 恢复调频（原稿 PDF 14）
 
@@ -203,7 +203,7 @@ dr-g -io-qos get
 
 输出总线优先级及带编号的 name 表，可按编号设置。
 
-![io 优先级（原稿 PDF 15）](/docs/rockchip-dr-g/images/bilingual-p015-1.png)
+![io 优先级（原稿 PDF 15）](/docs/rockchip-dr-g/images/bilingual-p015-1.webp)
 
 io 优先级（原稿 PDF 15）
 
@@ -220,7 +220,7 @@ dr-g -io-qos set 0 1
 
 例子分别说明编号 `[4]` 设 1、`[1]` 设 2。第三例命令 `set 0 1` 与原稿中英文注释“编号 [0] 设为 0”矛盾，二者保留，执行前以实际工具帮助核对。
 
-![设置 io 优先级（原稿 PDF 16）](/docs/rockchip-dr-g/images/bilingual-p016-1.png)
+![设置 io 优先级（原稿 PDF 16）](/docs/rockchip-dr-g/images/bilingual-p016-1.webp)
 
 设置 io 优先级（原稿 PDF 16）
 
@@ -234,7 +234,7 @@ dr-g -rga info
 
 打印 RGA 版本、硬件支持的格式、缩放倍数、最大输入/输出分辨率。
 
-![RGA 信息（原稿 PDF 16）](/docs/rockchip-dr-g/images/bilingual-p016-2.png)
+![RGA 信息（原稿 PDF 16）](/docs/rockchip-dr-g/images/bilingual-p016-2.webp)
 
 RGA 信息（原稿 PDF 16）
 
@@ -246,7 +246,7 @@ dr-g -rga test
 
 按支持格式测试转换、缩放、旋转和合成，将结果 CRC 与预存 CRC 比较。不一致时，原稿据此判断系统 RGA 存在问题。
 
-![RGA 自检（原稿 PDF 17）](/docs/rockchip-dr-g/images/bilingual-p017-1.png)
+![RGA 自检（原稿 PDF 17）](/docs/rockchip-dr-g/images/bilingual-p017-1.webp)
 
 RGA 自检（原稿 PDF 17）
 
@@ -258,7 +258,7 @@ dr-g -rga perf
 
 根据 DDR 频率和 RGA aclk 算出 720p、1080p、4k 数据的理论耗时，与实测耗时比较判断是否符合预期。
 
-![RGA 效率（原稿 PDF 17）](/docs/rockchip-dr-g/images/bilingual-p017-2.png)
+![RGA 效率（原稿 PDF 17）](/docs/rockchip-dr-g/images/bilingual-p017-2.webp)
 
 RGA 效率（原稿 PDF 17）
 
@@ -271,11 +271,11 @@ dr-g -rga demo
 dr-g -rga demo sw1280sh720sf0dw1280dh720df0rt2sx0sy0dx0dy0
 ```
 
-![RGA 源数据（原稿 PDF 18）](/docs/rockchip-dr-g/images/bilingual-p018-1.png)
+![RGA 源数据（原稿 PDF 18）](/docs/rockchip-dr-g/images/bilingual-p018-1.webp)
 
 RGA 源数据（原稿 PDF 18）
 
-![RGA 目标数据（原稿 PDF 18）](/docs/rockchip-dr-g/images/bilingual-p018-2.png)
+![RGA 目标数据（原稿 PDF 18）](/docs/rockchip-dr-g/images/bilingual-p018-2.webp)
 
 RGA 目标数据（原稿 PDF 18）
 
@@ -312,11 +312,11 @@ RGA 目标数据（原稿 PDF 18）
 
 示例将 `/data/in0w1280-h720-rgba8888.bin` 旋转 180°，写入 `/data/out0w1280-h720-rgba8888.bin`，可拉取 raw 数据用工具查看。原稿截图路径显示 `out0w1280-h720-rgba8888.bin`，不将它当成新参数。
 
-![RGA 输出日志（原稿 PDF 19）](/docs/rockchip-dr-g/images/bilingual-p019-1.png)
+![RGA 输出日志（原稿 PDF 19）](/docs/rockchip-dr-g/images/bilingual-p019-1.webp)
 
 RGA 输出日志（原稿 PDF 19）
 
-![RGA 旋转结果（原稿 PDF 20）](/assets/localized/figures/en/cbe433a663ba92881fd1.png)
+![RGA 旋转结果（原稿 PDF 20）](/assets/localized/figures/en/cbe433a663ba92881fd1.webp)
 
 RGA 旋转结果（原稿 PDF 20）
 
@@ -332,7 +332,7 @@ dr-g -gpu max-load-bg
 
 可在命令后加秒数，如 100 表示运行 100 秒，负载接近 100%，用于老化或系统负载测试。`max-load-bg` 在后台运行，不改变前端画面，其余同 `max-load`。原稿排版在若干行将 `max-load` 拆成 `max -load`；依据同页连续示例恢复连字符，不改变参数。
 
-![GPU 最大负载（原稿 PDF 20）](/docs/rockchip-dr-g/images/bilingual-p020-2.png)
+![GPU 最大负载（原稿 PDF 20）](/docs/rockchip-dr-g/images/bilingual-p020-2.webp)
 
 GPU 最大负载（原稿 PDF 20）
 
@@ -344,7 +344,7 @@ dr-g -gpu max-fps
 
 shell 打印当前系统 GPU 应用最高帧率，原稿说明其等于屏刷新率，若与 60fps 相差较大应检查屏刷新率配置。这是该原稿测试条件，不应把所有屏幕固定为 60Hz。
 
-![GPU 最高帧率（原稿 PDF 21）](/docs/rockchip-dr-g/images/bilingual-p021-1.png)
+![GPU 最高帧率（原稿 PDF 21）](/docs/rockchip-dr-g/images/bilingual-p021-1.webp)
 
 GPU 最高帧率（原稿 PDF 21）
 
@@ -357,7 +357,7 @@ dr-g -gpu perf
 
 测试前 CPU/DDR/GPU 定最高频。输出本次耗时及该平台参考耗时；原稿将超过参考值 10% 视为 GPU 未充分发挥性能。
 
-![GPU 性能（原稿 PDF 21）](/docs/rockchip-dr-g/images/bilingual-p021-2.png)
+![GPU 性能（原稿 PDF 21）](/docs/rockchip-dr-g/images/bilingual-p021-2.webp)
 
 GPU 性能（原稿 PDF 21）
 
@@ -367,7 +367,7 @@ GPU 性能（原稿 PDF 21）
 dr-g -gpu gles11
 ```
 
-![GLES 1.1（原稿 PDF 22）](/docs/rockchip-dr-g/images/bilingual-p022-1.png)
+![GLES 1.1（原稿 PDF 22）](/docs/rockchip-dr-g/images/bilingual-p022-1.webp)
 
 GLES 1.1（原稿 PDF 22）
 
@@ -375,7 +375,7 @@ GLES 1.1（原稿 PDF 22）
 dr-g -gpu gles20
 ```
 
-![GLES 2.0（原稿 PDF 22）](/docs/rockchip-dr-g/images/bilingual-p022-2.png)
+![GLES 2.0（原稿 PDF 22）](/docs/rockchip-dr-g/images/bilingual-p022-2.webp)
 
 GLES 2.0（原稿 PDF 22）
 
@@ -383,7 +383,7 @@ GLES 2.0（原稿 PDF 22）
 dr-g -gpu gles30
 ```
 
-![GLES 3.0（原稿 PDF 22）](/docs/rockchip-dr-g/images/bilingual-p022-3.png)
+![GLES 3.0（原稿 PDF 22）](/docs/rockchip-dr-g/images/bilingual-p022-3.webp)
 
 GLES 3.0（原稿 PDF 22）
 
@@ -397,7 +397,7 @@ dr-g -cl
 
 原稿 `dr-g –cl` 使用排版长横，按终端截图恢复 ASCII `-cl`。提示 `OpenCL test OK !` 表示该平台通过原稿 OpenCL 支持测试。
 
-![OpenCL 测试（原稿 PDF 23）](/docs/rockchip-dr-g/images/bilingual-p023-1.png)
+![OpenCL 测试（原稿 PDF 23）](/docs/rockchip-dr-g/images/bilingual-p023-1.webp)
 
 OpenCL 测试（原稿 PDF 23）
 
@@ -409,7 +409,7 @@ dr-g -vk info
 
 打印 Vulkan 版本、支持的扩展和功能。
 
-![Vulkan 信息（原稿 PDF 23）](/docs/rockchip-dr-g/images/bilingual-p023-2.png)
+![Vulkan 信息（原稿 PDF 23）](/docs/rockchip-dr-g/images/bilingual-p023-2.webp)
 
 Vulkan 信息（原稿 PDF 23）
 
@@ -419,7 +419,7 @@ dr-g -vk test
 
 绘制简单三角形；屏幕出现三角形且命令行输出 `vulkan test ok`，表示原稿测试的 Vulkan 驱动环境正常。
 
-![Vulkan 测试结果（原稿 PDF 23）](/docs/rockchip-dr-g/images/bilingual-p023-3.png)
+![Vulkan 测试结果（原稿 PDF 23）](/docs/rockchip-dr-g/images/bilingual-p023-3.webp)
 
 Vulkan 测试结果（原稿 PDF 23）
 
@@ -433,7 +433,7 @@ dr-g -vop -c chip-type
 
 配置 VOP 并增加 DDR 负载，检查预设 DDR 条件下能否正确输出图像。`chip-type` 可选 `rk3399`、`rk3326`、`rk3368`、`rk3328`、`rk3288`、`rk3128`、`rk3188`。此参数列表不同于 §2.1 支持平台表，不推断扩展支持范围。
 
-![VOP 最大负载（原稿 PDF 24）](/docs/rockchip-dr-g/images/bilingual-p024-1.png)
+![VOP 最大负载（原稿 PDF 24）](/docs/rockchip-dr-g/images/bilingual-p024-1.webp)
 
 VOP 最大负载（原稿 PDF 24）
 
@@ -446,11 +446,11 @@ dr-g -vop -w <win_id>@<crtc_id>:<src_left>,<src_top>,<src_w>,<src_h>:<dst_left>,
 dr-g -vop -w 0@0:0,0,1536,2048:0,0,1536,2048#1@AR24 -f 1536x2048@AR24
 ```
 
-![VOP 源数据（原稿 PDF 25）](/docs/rockchip-dr-g/images/bilingual-p025-1.png)
+![VOP 源数据（原稿 PDF 25）](/docs/rockchip-dr-g/images/bilingual-p025-1.webp)
 
 VOP 源数据（原稿 PDF 25）
 
-![VOP 目标数据（原稿 PDF 25）](/docs/rockchip-dr-g/images/bilingual-p025-2.png)
+![VOP 目标数据（原稿 PDF 25）](/docs/rockchip-dr-g/images/bilingual-p025-2.webp)
 
 VOP 目标数据（原稿 PDF 25）
 
@@ -464,7 +464,7 @@ dr-g -log-ans
 
 将当前 logcat 日志与预设报错规则匹配，发现匹配时报警并给出修改建议。先整理错误规则，后续便可由工具打印相应行定位，减少人工从复杂日志搜索的工作。
 
-![日志分析结果（原稿 PDF 26）](/docs/rockchip-dr-g/images/bilingual-p026-1.png)
+![日志分析结果（原稿 PDF 26）](/docs/rockchip-dr-g/images/bilingual-p026-1.webp)
 
 日志分析结果（原稿 PDF 26）
 
@@ -472,7 +472,7 @@ dr-g -log-ans
 
 `log_id` 为规则日志 ID；`match_str` 为匹配字符串；`advice` 为建议。
 
-![XML 规则原图（原稿 PDF 26）](/docs/rockchip-dr-g/images/bilingual-p026-2.png)
+![XML 规则原图（原稿 PDF 26）](/docs/rockchip-dr-g/images/bilingual-p026-2.webp)
 
 XML 规则原图（原稿 PDF 26）
 

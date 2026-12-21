@@ -1744,7 +1744,7 @@ Passez si l'appareil fonctionne toujours normalement après 24 heures; sinon éc
 
 Pour les images UBIFS et IDB (Preloader), obtenir les paramètres NAND à partir de son manuel : taille de la page habituellement 2KB/4KB; OOB habituellement 64B/128B/256B; pages/bloc habituellement 64/128. taille de bloc = page_size * page_per_block, habituellement 128KB/256KB; taille de bloc avec OOB = (page_size + oob_size) * page_per_block. Les images de programmeur et UBIFS sont généralement par défaut sur les pages 2KB/blocs 128KB; ajuster pour les autres appareils après avoir vérifié le manuel.
 
-![Figure source en anglais, page 52](/docs/rockchip-flash-open-source/assets/en-p052-figure-01.png)
+![Figure source en anglais, page 52](/docs/rockchip-flash-open-source/assets/en-p052-figure-01.webp)
 
 * Chiffre de source en anglais, page 52*
 
@@ -1880,7 +1880,7 @@ La perte de puissance inattendue omet la désinitialisation normale du système 
 
 Les commandes traitées à une tension instable peuvent causer des défauts aléatoires. La récupération de système de fichiers protège la structure contre les écritures incomplètes, mais les données peuvent être perdues. Le PMIC surveille un rail et affirme que le CPU se réinitialise en dessous d'un seuil, arrêtant les commandes NAND effacer/écrire; la circuit de décharge supporte la tension de fonctionnement pour environ 1ms pour terminer la dernière opération. Réinitialiser IC fonctionne de la même façon. RK NPOR soulève une interruption en dessous du seuil et permet des requêtes en état de tension. Préférez la puissance soutenue par une batterie ou constante. Sinon, surveillez VCC IO avec le PNOR PMIC/Reset IC/RK pour réinitialiser le processeur avant d'écrire à basse tension, et optimisez les condensateurs VCC3V3 en utilisant des dessins RK pour maintenir l'opération finale pour tPROG, de préférence tBERS si possible. Réduire les pannes pendant les accès flash. Protéger les données clés avec des copies firmware doubles et le stockage en lecture seule; partitions en écriture devraient avoir récupération ou OTA. Dans des conditions réelles de production/charge de travail, exécutez power_lost_test et capturez le réglage de puissance de VCC3V3/RESETn :
 
-![Figure source anglaise, page 57](/docs/rockchip-flash-open-source/assets/en-p057-figure-01.png)
+![Figure source anglaise, page 57](/docs/rockchip-flash-open-source/assets/en-p057-figure-01.webp)
 
 * Chiffre de source en anglais, page 57*
 

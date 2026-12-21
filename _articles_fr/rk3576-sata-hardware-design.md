@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p96.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p96.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -57,11 +57,11 @@ Préférez 100 Φ parcours différentiel. Lorsque le cumul empêche cela, le gui
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 Matériel SATA : partage PHY, couplage et puissance d'entraînement · 2-85](/assets/rk3576-hardware-series-2/rk3576-en-p96.png)](/assets/rk3576-hardware-series-2/rk3576-en-p96.png)
+[![RK3576 Matériel SATA : partage PHY, couplage et puissance d'entraînement · 2-85](/assets/rk3576-hardware-series-2/rk3576-en-p96.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p96.webp)
 
 Original anglais · PDF 96 · 2-85
 
-[![RK3576 Matériel SATA : partage PHY, couplage et puissance d'entraînement · 2-86](/assets/rk3576-hardware-series-2/rk3576-en-p97.png)](/assets/rk3576-hardware-series-2/rk3576-en-p97.png)
+[![RK3576 Matériel SATA : partage PHY, couplage et puissance d'entraînement · 2-86](/assets/rk3576-hardware-series-2/rk3576-en-p97.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p97.webp)
 
 Original anglais · PDF 97 · 2-86
 

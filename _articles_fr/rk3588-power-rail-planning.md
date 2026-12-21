@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p68.png
+image: /assets/rk3588-hardware-series/rk3588-en-p68.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ Si l'un ou l'autre des ports PCIe3.0 est utilisé, les deux ports nécessitent 0
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![rails RK3588: exigences de démarrage et PHYs inutilisés · 2-49](/assets/rk3588-hardware-series/rk3588-en-p68.png)](/assets/rk3588-hardware-series/rk3588-en-p68.png)
+[![rails RK3588: exigences de démarrage et PHYs inutilisés · 2-49](/assets/rk3588-hardware-series/rk3588-en-p68.webp)](/assets/rk3588-hardware-series/rk3588-en-p68.webp)
 
 Original anglais · PDF 68 · 2-49
 
-[![rails RK3588: exigences de démarrage et PHYs inutilisés · 2-51](/assets/rk3588-hardware-series/rk3588-en-p70.png)](/assets/rk3588-hardware-series/rk3588-en-p70.png)
+[![rails RK3588: exigences de démarrage et PHYs inutilisés · 2-51](/assets/rk3588-hardware-series/rk3588-en-p70.webp)](/assets/rk3588-hardware-series/rk3588-en-p70.webp)
 
 Original anglais · PDF 70 · 2-51
 

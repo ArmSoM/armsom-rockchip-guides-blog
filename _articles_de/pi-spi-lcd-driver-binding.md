@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Damit ein LCD Bilder anzeigen kann, hängt es auch von der Controller-Initialisierung, dem Reset-Timing, den Daten- und Befehlsauswahl-Pins und der Hintergrundbeleuchtung ab. Wenn Sie einen kleinen Raspberry Pi-Bildschirm portieren, ermitteln Sie zunächst das genaue Modell des Panel-Steuerchips.
@@ -33,7 +33,7 @@ Notieren Sie sich die stabile Busfrequenz, die Aktualisierungsdauer und die CPU-
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Raspberry Pi Hardware- und Systemkonfiguration](https://www.raspberrypi.com/documentation/computers/configuration.html)

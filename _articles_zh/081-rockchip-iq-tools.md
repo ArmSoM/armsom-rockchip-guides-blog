@@ -103,7 +103,7 @@ RKISP2.x Tuner 无须安装，使用解压工具解压到任意目录即可运�
 
 <!-- Source EN PDF p.5, unit 18 -->
 
-![英文原稿技术图，第 5](/docs/rockchip-iq-tools/assets/en-p005-figure-01.png)
+![英文原稿技术图，第 5](/docs/rockchip-iq-tools/assets/en-p005-figure-01.webp)
 
 <!-- Source EN PDF p.5, unit 19 -->
 
@@ -115,7 +115,7 @@ RKISP2.x Tuner 无须安装，使用解压工具解压到任意目录即可运�
 
 <!-- Source EN PDF p.5, unit 21 -->
 
-![英文原稿技术图，第 5](/docs/rockchip-iq-tools/assets/en-p005-figure-02.png)
+![英文原稿技术图，第 5](/docs/rockchip-iq-tools/assets/en-p005-figure-02.webp)
 
 <!-- Source EN PDF p.5, unit 22 -->
 
@@ -127,7 +127,7 @@ RKISP2.x Tuner 无须安装，使用解压工具解压到任意目录即可运�
 
 <!-- Source EN PDF p.6, unit 24 -->
 
-![英文原稿技术图，第 6](/assets/localized/figures/en/1586249be68d35cd742a.png)
+![英文原稿技术图，第 6](/assets/localized/figures/en/1586249be68d35cd742a.webp)
 
 <!-- Source EN PDF p.6, unit 25 -->
 
@@ -139,7 +139,7 @@ RKISP2.x Tuner 无须安装，使用解压工具解压到任意目录即可运�
 
 <!-- Source EN PDF p.6, unit 27 -->
 
-![英文原稿技术图，第 6](/assets/localized/figures/en/d23379ededc7d5cb20f6.png)
+![英文原稿技术图，第 6](/assets/localized/figures/en/d23379ededc7d5cb20f6.webp)
 
 <!-- Source EN PDF p.6, unit 28 -->
 
@@ -159,7 +159,7 @@ RKISP2.x Tuner 无须安装，使用解压工具解压到任意目录即可运�
 
 <!-- Source EN PDF p.7, unit 32 -->
 
-![英文原稿技术图，第 7](/docs/rockchip-iq-tools/assets/en-p007-figure-01.png)
+![英文原稿技术图，第 7](/docs/rockchip-iq-tools/assets/en-p007-figure-01.webp)
 
 <!-- Source EN PDF p.7, unit 33 -->
 
@@ -179,7 +179,7 @@ Raw 采集、在线调试和参数交互均通过网络协议传输，因此准�
 
 <!-- Source EN PDF p.7, unit 37 -->
 
-![英文原稿技术图，第 7](/docs/rockchip-iq-tools/assets/en-p007-figure-02.png)
+![英文原稿技术图，第 7](/docs/rockchip-iq-tools/assets/en-p007-figure-02.webp)
 
 <!-- Source EN PDF p.7, unit 38 -->
 
@@ -195,7 +195,7 @@ Raw 采集、在线调试和参数交互均通过网络协议传输，因此准�
 
 <!-- Source EN PDF p.8, unit 41 -->
 
-![英文原稿技术图，第 8](/docs/rockchip-iq-tools/assets/en-p008-figure-01.png)
+![英文原稿技术图，第 8](/docs/rockchip-iq-tools/assets/en-p008-figure-01.webp)
 
 <!-- Source EN PDF p.8, unit 42 -->
 
@@ -219,7 +219,7 @@ Sensor 配置界面如图 2-2-1，由两部分组成：
 
 <!-- Source EN PDF p.9, unit 47 -->
 
-![英文原稿技术图，第 9](/docs/rockchip-iq-tools/assets/en-p009-figure-01.png)
+![英文原稿技术图，第 9](/docs/rockchip-iq-tools/assets/en-p009-figure-01.webp)
 
 <!-- Source EN PDF p.9, unit 48 -->
 
@@ -251,7 +251,7 @@ RKISP Capture Tool 主界面如图 2-3-1，由三部分组成：
 
 <!-- Source EN PDF p.10, unit 55 -->
 
-![英文原稿技术图，第 10](/docs/rockchip-iq-tools/assets/en-p010-figure-01.png)
+![英文原稿技术图，第 10](/docs/rockchip-iq-tools/assets/en-p010-figure-01.webp)
 
 <!-- Source EN PDF p.10, unit 56 -->
 
@@ -259,7 +259,7 @@ RKISP Capture Tool 主界面如图 2-3-1，由三部分组成：
 
 <!-- Source EN PDF p.10, unit 57 -->
 
-![英文原稿技术图，第 10](/docs/rockchip-iq-tools/assets/en-p010-figure-02.png)
+![英文原稿技术图，第 10](/docs/rockchip-iq-tools/assets/en-p010-figure-02.webp)
 
 <!-- Source EN PDF p.10, unit 58 -->
 
@@ -279,7 +279,7 @@ GIC：绿色通道平衡校正（标定集成于 Bayer NR 模块）；Bayer NR�
 
 <!-- Source EN PDF p.11, unit 62 -->
 
-![英文原稿技术图，第 11](/docs/rockchip-iq-tools/assets/en-p011-figure-01.png)
+![英文原稿技术图，第 11](/docs/rockchip-iq-tools/assets/en-p011-figure-01.webp)
 
 <!-- Source EN PDF p.11, unit 63 -->
 
@@ -311,7 +311,7 @@ RKRAW Tool 主界面如图 2-5-1，支持查看 jpg/bmp/png、raw、RKRawV1、RK
 
 <!-- Source EN PDF p.12, unit 70 -->
 
-![英文原稿技术图，第 12](/docs/rockchip-iq-tools/assets/en-p012-figure-01.png)
+![英文原稿技术图，第 12](/docs/rockchip-iq-tools/assets/en-p012-figure-01.webp)
 
 <!-- Source EN PDF p.12, unit 71 -->
 
@@ -319,7 +319,7 @@ RKRAW Tool 主界面如图 2-5-1，支持查看 jpg/bmp/png、raw、RKRawV1、RK
 
 <!-- Source EN PDF p.12, unit 72 -->
 
-![英文原稿技术图，第 12](/docs/rockchip-iq-tools/assets/en-p012-figure-02.png)
+![英文原稿技术图，第 12](/docs/rockchip-iq-tools/assets/en-p012-figure-02.webp)
 
 <!-- Source EN PDF p.12, unit 73 -->
 
@@ -331,7 +331,7 @@ RKRAW Tool 主界面如图 2-5-1，支持查看 jpg/bmp/png、raw、RKRawV1、RK
 
 <!-- Source EN PDF p.13, unit 75 -->
 
-![英文原稿技术图，第 13](/docs/rockchip-iq-tools/assets/en-p013-figure-01.png)
+![英文原稿技术图，第 13](/docs/rockchip-iq-tools/assets/en-p013-figure-01.webp)
 
 <!-- Source EN PDF p.13, unit 76 -->
 
@@ -347,7 +347,7 @@ RKISP 3D-LutTool 主界面如图 2-6-1：左侧为 LUT 区，右侧为预览区�
 
 <!-- Source EN PDF p.13, unit 79 -->
 
-![英文原稿技术图，第 13](/docs/rockchip-iq-tools/assets/en-p013-figure-02.png)
+![英文原稿技术图，第 13](/docs/rockchip-iq-tools/assets/en-p013-figure-02.webp)
 
 <!-- Source EN PDF p.13, unit 80 -->
 
@@ -355,11 +355,11 @@ RKISP 3D-LutTool 主界面如图 2-6-1：左侧为 LUT 区，右侧为预览区�
 
 <!-- Source EN PDF p.14, unit 81 -->
 
-![英文原稿技术图，第 14](/docs/rockchip-iq-tools/assets/en-p014-figure-01.png)
+![英文原稿技术图，第 14](/docs/rockchip-iq-tools/assets/en-p014-figure-01.webp)
 
 <!-- Source EN PDF p.14, unit 82 -->
 
-![英文原稿技术图，第 14](/docs/rockchip-iq-tools/assets/en-p014-figure-02.png)
+![英文原稿技术图，第 14](/docs/rockchip-iq-tools/assets/en-p014-figure-02.webp)
 
 <!-- Source EN PDF p.14, unit 83 -->
 
@@ -371,7 +371,7 @@ Save IQ File：可覆盖 IQ 文件中的现有表或新建表，见图 2-6-4。
 
 <!-- Source EN PDF p.14, unit 85 -->
 
-![英文原稿技术图，第 14](/docs/rockchip-iq-tools/assets/en-p014-figure-03.png)
+![英文原稿技术图，第 14](/docs/rockchip-iq-tools/assets/en-p014-figure-03.webp)
 
 <!-- Source EN PDF p.14, unit 86 -->
 
@@ -383,7 +383,7 @@ Save IQ File：可覆盖 IQ 文件中的现有表或新建表，见图 2-6-4。
 
 <!-- Source EN PDF p.15, unit 88 -->
 
-![英文原稿技术图，第 15](/docs/rockchip-iq-tools/assets/en-p015-figure-01.png)
+![英文原稿技术图，第 15](/docs/rockchip-iq-tools/assets/en-p015-figure-01.webp)
 
 <!-- Source EN PDF p.15, unit 89 -->
 
@@ -395,7 +395,7 @@ Save IQ File：可覆盖 IQ 文件中的现有表或新建表，见图 2-6-4。
 
 <!-- Source EN PDF p.15, unit 91 -->
 
-![英文原稿技术图，第 15](/docs/rockchip-iq-tools/assets/en-p015-figure-02.png)
+![英文原稿技术图，第 15](/docs/rockchip-iq-tools/assets/en-p015-figure-02.webp)
 
 <!-- Source EN PDF p.15, unit 92 -->
 
@@ -403,7 +403,7 @@ Save IQ File：可覆盖 IQ 文件中的现有表或新建表，见图 2-6-4。
 
 <!-- Source EN PDF p.16, unit 93 -->
 
-![英文原稿技术图，第 16](/docs/rockchip-iq-tools/assets/en-p016-figure-01.png)
+![英文原稿技术图，第 16](/docs/rockchip-iq-tools/assets/en-p016-figure-01.webp)
 
 <!-- Source EN PDF p.16, unit 94 -->
 
@@ -427,7 +427,7 @@ Save IQ File：可覆盖 IQ 文件中的现有表或新建表，见图 2-6-4。
 
 <!-- Source EN PDF p.16, unit 99 -->
 
-![英文原稿技术图，第 16](/docs/rockchip-iq-tools/assets/en-p016-figure-02.png)
+![英文原稿技术图，第 16](/docs/rockchip-iq-tools/assets/en-p016-figure-02.webp)
 
 <!-- Source EN PDF p.16, unit 100 -->
 
@@ -439,7 +439,7 @@ Save IQ File：可覆盖 IQ 文件中的现有表或新建表，见图 2-6-4。
 
 <!-- Source EN PDF p.16, unit 102 -->
 
-![英文原稿技术图，第 16](/docs/rockchip-iq-tools/assets/en-p016-figure-03.png)
+![英文原稿技术图，第 16](/docs/rockchip-iq-tools/assets/en-p016-figure-03.webp)
 
 <!-- Source EN PDF p.16, unit 103 -->
 
@@ -451,7 +451,7 @@ Save IQ File：可覆盖 IQ 文件中的现有表或新建表，见图 2-6-4。
 
 <!-- Source EN PDF p.17, unit 105 -->
 
-![英文原稿技术图，第 17](/docs/rockchip-iq-tools/assets/en-p017-figure-01.png)
+![英文原稿技术图，第 17](/docs/rockchip-iq-tools/assets/en-p017-figure-01.webp)
 
 <!-- Source EN PDF p.17, unit 106 -->
 
@@ -475,7 +475,7 @@ Reverse color：改变预览面板中的数据颜色。
 
 <!-- Source EN PDF p.18, unit 111 -->
 
-![英文原稿技术图，第 18](/docs/rockchip-iq-tools/assets/en-p018-figure-01.png)
+![英文原稿技术图，第 18](/docs/rockchip-iq-tools/assets/en-p018-figure-01.webp)
 
 <!-- Source EN PDF p.18, unit 112 -->
 
@@ -487,7 +487,7 @@ Reverse color：改变预览面板中的数据颜色。
 
 <!-- Source EN PDF p.18, unit 114 -->
 
-![英文原稿技术图，第 18](/docs/rockchip-iq-tools/assets/en-p018-figure-02.png)
+![英文原稿技术图，第 18](/docs/rockchip-iq-tools/assets/en-p018-figure-02.webp)
 
 <!-- Source EN PDF p.18, unit 115 -->
 
@@ -834,7 +834,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.23, unit 190 -->
 
-![英文原稿技术图，第 23](/docs/rockchip-iq-tools/assets/en-p023-figure-01.png)
+![英文原稿技术图，第 23](/docs/rockchip-iq-tools/assets/en-p023-figure-01.webp)
 
 <!-- Source EN PDF p.23, unit 191 -->
 
@@ -850,7 +850,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.23, unit 194 -->
 
-![英文原稿技术图，第 23](/docs/rockchip-iq-tools/assets/en-p023-figure-02.png)
+![英文原稿技术图，第 23](/docs/rockchip-iq-tools/assets/en-p023-figure-02.webp)
 
 <!-- Source EN PDF p.23, unit 195 -->
 
@@ -866,7 +866,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.24, unit 198 -->
 
-![英文原稿技术图，第 24](/docs/rockchip-iq-tools/assets/en-p024-figure-01.png)
+![英文原稿技术图，第 24](/docs/rockchip-iq-tools/assets/en-p024-figure-01.webp)
 
 <!-- Source EN PDF p.24, unit 199 -->
 
@@ -874,7 +874,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.24, unit 200 -->
 
-![英文原稿技术图，第 24](/docs/rockchip-iq-tools/assets/en-p024-figure-02.png)
+![英文原稿技术图，第 24](/docs/rockchip-iq-tools/assets/en-p024-figure-02.webp)
 
 <!-- Source EN PDF p.24, unit 201 -->
 
@@ -886,7 +886,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.24, unit 203 -->
 
-![英文原稿技术图，第 24](/docs/rockchip-iq-tools/assets/en-p024-figure-03.png)
+![英文原稿技术图，第 24](/docs/rockchip-iq-tools/assets/en-p024-figure-03.webp)
 
 <!-- Source EN PDF p.24, unit 204 -->
 
@@ -898,7 +898,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.25, unit 206 -->
 
-![英文原稿技术图，第 25](/docs/rockchip-iq-tools/assets/en-p025-figure-01.png)
+![英文原稿技术图，第 25](/docs/rockchip-iq-tools/assets/en-p025-figure-01.webp)
 
 <!-- Source EN PDF p.25, unit 207 -->
 
@@ -910,7 +910,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.25, unit 209 -->
 
-![英文原稿技术图，第 25](/docs/rockchip-iq-tools/assets/en-p025-figure-02.png)
+![英文原稿技术图，第 25](/docs/rockchip-iq-tools/assets/en-p025-figure-02.webp)
 
 <!-- Source EN PDF p.25, unit 210 -->
 
@@ -922,7 +922,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.25, unit 212 -->
 
-![英文原稿技术图，第 25](/docs/rockchip-iq-tools/assets/en-p025-figure-03.png)
+![英文原稿技术图，第 25](/docs/rockchip-iq-tools/assets/en-p025-figure-03.webp)
 
 <!-- Source EN PDF p.25, unit 213 -->
 
@@ -942,7 +942,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.25, unit 217 -->
 
-![英文原稿技术图，第 25](/docs/rockchip-iq-tools/assets/en-p025-figure-04.png)
+![英文原稿技术图，第 25](/docs/rockchip-iq-tools/assets/en-p025-figure-04.webp)
 
 <!-- Source EN PDF p.25, unit 218 -->
 
@@ -954,7 +954,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.26, unit 220 -->
 
-![英文原稿技术图，第 26](/docs/rockchip-iq-tools/assets/en-p026-figure-01.png)
+![英文原稿技术图，第 26](/docs/rockchip-iq-tools/assets/en-p026-figure-01.webp)
 
 <!-- Source EN PDF p.26, unit 221 -->
 
@@ -966,7 +966,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.26, unit 223 -->
 
-![英文原稿技术图，第 26](/docs/rockchip-iq-tools/assets/en-p026-figure-02.png)
+![英文原稿技术图，第 26](/docs/rockchip-iq-tools/assets/en-p026-figure-02.webp)
 
 <!-- Source EN PDF p.26, unit 224 -->
 
@@ -978,7 +978,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.27, unit 226 -->
 
-![英文原稿技术图，第 27](/docs/rockchip-iq-tools/assets/en-p027-figure-01.png)
+![英文原稿技术图，第 27](/docs/rockchip-iq-tools/assets/en-p027-figure-01.webp)
 
 <!-- Source EN PDF p.27, unit 227 -->
 
@@ -986,7 +986,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.27, unit 228 -->
 
-![英文原稿技术图，第 27](/docs/rockchip-iq-tools/assets/en-p027-figure-02.png)
+![英文原稿技术图，第 27](/docs/rockchip-iq-tools/assets/en-p027-figure-02.webp)
 
 <!-- Source EN PDF p.27, unit 229 -->
 
@@ -1006,7 +1006,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.27, unit 233 -->
 
-![英文原稿技术图，第 27](/docs/rockchip-iq-tools/assets/en-p027-figure-03.png)
+![英文原稿技术图，第 27](/docs/rockchip-iq-tools/assets/en-p027-figure-03.webp)
 
 <!-- Source EN PDF p.27, unit 234 -->
 
@@ -1014,7 +1014,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.28, unit 235 -->
 
-![英文原稿技术图，第 28](/docs/rockchip-iq-tools/assets/en-p028-figure-01.png)
+![英文原稿技术图，第 28](/docs/rockchip-iq-tools/assets/en-p028-figure-01.webp)
 
 <!-- Source EN PDF p.28, unit 236 -->
 
@@ -1026,7 +1026,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.28, unit 238 -->
 
-![英文原稿技术图，第 28](/docs/rockchip-iq-tools/assets/en-p028-figure-02.png)
+![英文原稿技术图，第 28](/docs/rockchip-iq-tools/assets/en-p028-figure-02.webp)
 
 <!-- Source EN PDF p.28, unit 239 -->
 
@@ -1038,7 +1038,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.28, unit 241 -->
 
-![英文原稿技术图，第 28](/docs/rockchip-iq-tools/assets/en-p028-figure-03.png)
+![英文原稿技术图，第 28](/docs/rockchip-iq-tools/assets/en-p028-figure-03.webp)
 
 <!-- Source EN PDF p.28, unit 242 -->
 
@@ -1070,7 +1070,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.29, unit 249 -->
 
-![英文原稿技术图，第 29](/docs/rockchip-iq-tools/assets/en-p029-figure-01.png)
+![英文原稿技术图，第 29](/docs/rockchip-iq-tools/assets/en-p029-figure-01.webp)
 
 <!-- Source EN PDF p.29, unit 250 -->
 
@@ -1082,7 +1082,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.29, unit 252 -->
 
-![英文原稿技术图，第 29](/docs/rockchip-iq-tools/assets/en-p029-figure-02.png)
+![英文原稿技术图，第 29](/docs/rockchip-iq-tools/assets/en-p029-figure-02.webp)
 
 <!-- Source EN PDF p.29, unit 253 -->
 
@@ -1106,7 +1106,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.30, unit 258 -->
 
-![英文原稿技术图，第 30](/docs/rockchip-iq-tools/assets/en-p030-figure-01.png)
+![英文原稿技术图，第 30](/docs/rockchip-iq-tools/assets/en-p030-figure-01.webp)
 
 <!-- Source EN PDF p.30, unit 259 -->
 
@@ -1138,7 +1138,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.31, unit 266 -->
 
-![英文原稿技术图，第 31](/docs/rockchip-iq-tools/assets/en-p031-figure-01.png)
+![英文原稿技术图，第 31](/docs/rockchip-iq-tools/assets/en-p031-figure-01.webp)
 
 <!-- Source EN PDF p.31, unit 267 -->
 
@@ -1170,7 +1170,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.31, unit 274 -->
 
-![英文原稿技术图，第 31](/docs/rockchip-iq-tools/assets/en-p031-figure-02.png)
+![英文原稿技术图，第 31](/docs/rockchip-iq-tools/assets/en-p031-figure-02.webp)
 
 <!-- Source EN PDF p.31, unit 275 -->
 
@@ -1202,7 +1202,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.32, unit 282 -->
 
-![英文原稿技术图，第 32](/docs/rockchip-iq-tools/assets/en-p032-figure-01.png)
+![英文原稿技术图，第 32](/docs/rockchip-iq-tools/assets/en-p032-figure-01.webp)
 
 <!-- Source EN PDF p.32, unit 283 -->
 
@@ -1218,7 +1218,7 @@ rkaiq_tool_server 参数和配置简要说明如下：
 
 <!-- Source EN PDF p.33, unit 286 -->
 
-![英文原稿技术图，第 33](/docs/rockchip-iq-tools/assets/en-p033-figure-01.png)
+![英文原稿技术图，第 33](/docs/rockchip-iq-tools/assets/en-p033-figure-01.webp)
 
 图片中的补丁示例完整转录如下；图像原件保留供对照。此为原稿片段，不保证可直接应用于任意内核。
 
@@ -1352,7 +1352,7 @@ RV1106：为在 Bayer2D/Bayer3D 降噪中保留更多暗部，BLC 新增 Sensor 
 
 <!-- Source EN PDF p.35, unit 312 -->
 
-![英文原稿技术图，第 35](/docs/rockchip-iq-tools/assets/en-p035-figure-01.png)
+![英文原稿技术图，第 35](/docs/rockchip-iq-tools/assets/en-p035-figure-01.webp)
 
 <!-- Source EN PDF p.35, unit 313 -->
 
@@ -1364,7 +1364,7 @@ RV1106：为在 Bayer2D/Bayer3D 降噪中保留更多暗部，BLC 新增 Sensor 
 
 <!-- Source EN PDF p.36, unit 315 -->
 
-![英文原稿技术图，第 36](/docs/rockchip-iq-tools/assets/en-p036-figure-01.png)
+![英文原稿技术图，第 36](/docs/rockchip-iq-tools/assets/en-p036-figure-01.webp)
 
 <!-- Source EN PDF p.36, unit 316 -->
 
@@ -1428,7 +1428,7 @@ Luma Shading 来自镜头光学特性。将整体视作凸透镜，其中心聚�
 
 <!-- Source EN PDF p.37, unit 329 -->
 
-![英文原稿技术图，第 37](/docs/rockchip-iq-tools/assets/en-p037-figure-01.png)
+![英文原稿技术图，第 37](/docs/rockchip-iq-tools/assets/en-p037-figure-01.webp)
 
 <!-- Source EN PDF p.37, unit 330 -->
 
@@ -1460,7 +1460,7 @@ Luma Shading 来自镜头光学特性。将整体视作凸透镜，其中心聚�
 
 <!-- Source EN PDF p.37, unit 337 -->
 
-![英文原稿技术图，第 37](/docs/rockchip-iq-tools/assets/en-p037-figure-02.png)
+![英文原稿技术图，第 37](/docs/rockchip-iq-tools/assets/en-p037-figure-02.webp)
 
 <!-- Source EN PDF p.37, unit 338 -->
 
@@ -1492,7 +1492,7 @@ Luma Shading 来自镜头光学特性。将整体视作凸透镜，其中心聚�
 
 <!-- Source EN PDF p.38, unit 345 -->
 
-![英文原稿技术图，第 38](/docs/rockchip-iq-tools/assets/en-p038-figure-01.png)
+![英文原稿技术图，第 38](/docs/rockchip-iq-tools/assets/en-p038-figure-01.webp)
 
 <!-- Source EN PDF p.38, unit 346 -->
 
@@ -1536,7 +1536,7 @@ Luma Shading 来自镜头光学特性。将整体视作凸透镜，其中心聚�
 
 <!-- Source EN PDF p.39, unit 356 -->
 
-![英文原稿技术图，第 39](/docs/rockchip-iq-tools/assets/en-p039-figure-01.png)
+![英文原稿技术图，第 39](/docs/rockchip-iq-tools/assets/en-p039-figure-01.webp)
 
 <!-- Source EN PDF p.39, unit 357 -->
 
@@ -1544,7 +1544,7 @@ Luma Shading 来自镜头光学特性。将整体视作凸透镜，其中心聚�
 
 <!-- Source EN PDF p.39, unit 358 -->
 
-![英文原稿技术图，第 39](/docs/rockchip-iq-tools/assets/en-p039-figure-02.png)
+![英文原稿技术图，第 39](/docs/rockchip-iq-tools/assets/en-p039-figure-02.webp)
 
 <!-- Source EN PDF p.39, unit 359 -->
 
@@ -1630,7 +1630,7 @@ Raw 采集方法：
 
 <!-- Source EN PDF p.41, unit 379 -->
 
-![英文原稿技术图，第 41](/docs/rockchip-iq-tools/assets/en-p041-figure-01.png)
+![英文原稿技术图，第 41](/docs/rockchip-iq-tools/assets/en-p041-figure-01.webp)
 
 <!-- Source EN PDF p.41, unit 380 -->
 
@@ -1650,7 +1650,7 @@ Raw 采集方法：
 
 <!-- Source EN PDF p.41, unit 384 -->
 
-![英文原稿技术图，第 41](/docs/rockchip-iq-tools/assets/en-p041-figure-02.png)
+![英文原稿技术图，第 41](/docs/rockchip-iq-tools/assets/en-p041-figure-02.webp)
 
 <!-- Source EN PDF p.41, unit 385 -->
 
@@ -1666,7 +1666,7 @@ Raw 采集方法：
 
 <!-- Source EN PDF p.42, unit 388 -->
 
-![英文原稿技术图，第 42](/docs/rockchip-iq-tools/assets/en-p042-figure-01.png)
+![英文原稿技术图，第 42](/docs/rockchip-iq-tools/assets/en-p042-figure-01.webp)
 
 <!-- Source EN PDF p.42, unit 389 -->
 
@@ -1674,7 +1674,7 @@ Raw 采集方法：
 
 <!-- Source EN PDF p.42, unit 390 -->
 
-![英文原稿技术图，第 42](/docs/rockchip-iq-tools/assets/en-p042-figure-02.png)
+![英文原稿技术图，第 42](/docs/rockchip-iq-tools/assets/en-p042-figure-02.webp)
 
 <!-- Source EN PDF p.42, unit 391 -->
 
@@ -1706,7 +1706,7 @@ d) Exclude WPC Range 可设置非白点区域和额外光源白点区域。
 
 <!-- Source EN PDF p.43, unit 398 -->
 
-![英文原稿技术图，第 43](/docs/rockchip-iq-tools/assets/en-p043-figure-01.png)
+![英文原稿技术图，第 43](/docs/rockchip-iq-tools/assets/en-p043-figure-01.webp)
 
 <!-- Source EN PDF p.43, unit 399 -->
 
@@ -1718,7 +1718,7 @@ a) LoadImage 导入 Raw 后打印白点信息。不同光源的白点以不同�
 
 <!-- Source EN PDF p.44, unit 401 -->
 
-![英文原稿技术图，第 44](/docs/rockchip-iq-tools/assets/en-p044-figure-01.png)
+![英文原稿技术图，第 44](/docs/rockchip-iq-tools/assets/en-p044-figure-01.webp)
 
 <!-- Source EN PDF p.44, unit 402 -->
 
@@ -1730,7 +1730,7 @@ b) 点击图中任意位置（黑箭头），会映射为 UV、XY 域的小黑�
 
 <!-- Source EN PDF p.45, unit 404 -->
 
-![英文原稿技术图，第 45](/docs/rockchip-iq-tools/assets/en-p045-figure-01.png)
+![英文原稿技术图，第 45](/docs/rockchip-iq-tools/assets/en-p045-figure-01.webp)
 
 <!-- Source EN PDF p.45, unit 405 -->
 
@@ -1738,7 +1738,7 @@ b) 点击图中任意位置（黑箭头），会映射为 UV、XY 域的小黑�
 
 <!-- Source EN PDF p.45, unit 406 -->
 
-![英文原稿技术图，第 45](/docs/rockchip-iq-tools/assets/en-p045-figure-02.png)
+![英文原稿技术图，第 45](/docs/rockchip-iq-tools/assets/en-p045-figure-02.webp)
 
 <!-- Source EN PDF p.45, unit 407 -->
 
@@ -1766,7 +1766,7 @@ b) 点击图中任意位置（黑箭头），会映射为 UV、XY 域的小黑�
 
 <!-- Source EN PDF p.46, unit 413 -->
 
-![英文原稿技术图，第 46](/docs/rockchip-iq-tools/assets/en-p046-figure-01.png)
+![英文原稿技术图，第 46](/docs/rockchip-iq-tools/assets/en-p046-figure-01.webp)
 
 <!-- Source EN PDF p.46, unit 414 -->
 
@@ -1782,7 +1782,7 @@ b) 点击 FindChart，识别所有光源色块，见图 4-4-4-2。
 
 <!-- Source EN PDF p.47, unit 417 -->
 
-![英文原稿技术图，第 47](/docs/rockchip-iq-tools/assets/en-p047-figure-01.png)
+![英文原稿技术图，第 47](/docs/rockchip-iq-tools/assets/en-p047-figure-01.webp)
 
 <!-- Source EN PDF p.47, unit 418 -->
 
@@ -1794,7 +1794,7 @@ c) 菜单选择其他光源，确认色块检测。正确见图 4-4-4-4，错误
 
 <!-- Source EN PDF p.47, unit 420 -->
 
-![英文原稿技术图，第 47](/docs/rockchip-iq-tools/assets/en-p047-figure-02.png)
+![英文原稿技术图，第 47](/docs/rockchip-iq-tools/assets/en-p047-figure-02.webp)
 
 <!-- Source EN PDF p.47, unit 421 -->
 
@@ -1802,7 +1802,7 @@ c) 菜单选择其他光源，确认色块检测。正确见图 4-4-4-4，错误
 
 <!-- Source EN PDF p.48, unit 422 -->
 
-![英文原稿技术图，第 48](/docs/rockchip-iq-tools/assets/en-p048-figure-01.png)
+![英文原稿技术图，第 48](/docs/rockchip-iq-tools/assets/en-p048-figure-01.webp)
 
 <!-- Source EN PDF p.48, unit 423 -->
 
@@ -1818,7 +1818,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.48, unit 426 -->
 
-![英文原稿技术图，第 48](/docs/rockchip-iq-tools/assets/en-p048-figure-02.png)
+![英文原稿技术图，第 48](/docs/rockchip-iq-tools/assets/en-p048-figure-02.webp)
 
 <!-- Source EN PDF p.48, unit 427 -->
 
@@ -1826,7 +1826,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.49, unit 428 -->
 
-![英文原稿技术图，第 49](/docs/rockchip-iq-tools/assets/en-p049-figure-01.png)
+![英文原稿技术图，第 49](/docs/rockchip-iq-tools/assets/en-p049-figure-01.webp)
 
 <!-- Source EN PDF p.49, unit 429 -->
 
@@ -1862,7 +1862,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.50, unit 437 -->
 
-![英文原稿技术图，第 50](/docs/rockchip-iq-tools/assets/en-p050-figure-01.png)
+![英文原稿技术图，第 50](/docs/rockchip-iq-tools/assets/en-p050-figure-01.webp)
 
 <!-- Source EN PDF p.50, unit 438 -->
 
@@ -1870,7 +1870,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.50, unit 439 -->
 
-![英文原稿技术图，第 50](/docs/rockchip-iq-tools/assets/en-p050-figure-02.png)
+![英文原稿技术图，第 50](/docs/rockchip-iq-tools/assets/en-p050-figure-02.webp)
 
 <!-- Source EN PDF p.50, unit 440 -->
 
@@ -1898,7 +1898,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.51, unit 446 -->
 
-![英文原稿技术图，第 51](/docs/rockchip-iq-tools/assets/en-p051-figure-01.png)
+![英文原稿技术图，第 51](/docs/rockchip-iq-tools/assets/en-p051-figure-01.webp)
 
 <!-- Source EN PDF p.51, unit 447 -->
 
@@ -1906,7 +1906,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.51, unit 448 -->
 
-![英文原稿技术图，第 51](/docs/rockchip-iq-tools/assets/en-p051-figure-02.png)
+![英文原稿技术图，第 51](/docs/rockchip-iq-tools/assets/en-p051-figure-02.webp)
 
 <!-- Source EN PDF p.51, unit 449 -->
 
@@ -1926,7 +1926,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.52, unit 453 -->
 
-![英文原稿技术图，第 52](/docs/rockchip-iq-tools/assets/en-p052-figure-01.png)
+![英文原稿技术图，第 52](/docs/rockchip-iq-tools/assets/en-p052-figure-01.webp)
 
 <!-- Source EN PDF p.52, unit 454 -->
 
@@ -1938,7 +1938,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.52, unit 456 -->
 
-![英文原稿技术图，第 52](/docs/rockchip-iq-tools/assets/en-p052-figure-02.png)
+![英文原稿技术图，第 52](/docs/rockchip-iq-tools/assets/en-p052-figure-02.webp)
 
 <!-- Source EN PDF p.53, unit 457 -->
 
@@ -1946,7 +1946,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.53, unit 458 -->
 
-![英文原稿技术图，第 53](/docs/rockchip-iq-tools/assets/en-p053-figure-01.png)
+![英文原稿技术图，第 53](/docs/rockchip-iq-tools/assets/en-p053-figure-01.webp)
 
 <!-- Source EN PDF p.53, unit 459 -->
 
@@ -1954,7 +1954,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.53, unit 460 -->
 
-![英文原稿技术图，第 53](/docs/rockchip-iq-tools/assets/en-p053-figure-02.png)
+![英文原稿技术图，第 53](/docs/rockchip-iq-tools/assets/en-p053-figure-02.webp)
 
 <!-- Source EN PDF p.54, unit 461 -->
 
@@ -1962,7 +1962,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.54, unit 462 -->
 
-![英文原稿技术图，第 54](/docs/rockchip-iq-tools/assets/en-p054-figure-01.png)
+![英文原稿技术图，第 54](/docs/rockchip-iq-tools/assets/en-p054-figure-01.webp)
 
 <!-- Source EN PDF p.54, unit 463 -->
 
@@ -1970,7 +1970,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.54, unit 464 -->
 
-![英文原稿技术图，第 54](/docs/rockchip-iq-tools/assets/en-p054-figure-02.png)
+![英文原稿技术图，第 54](/docs/rockchip-iq-tools/assets/en-p054-figure-02.webp)
 
 <!-- Source EN PDF p.55, unit 465 -->
 
@@ -1978,7 +1978,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.55, unit 466 -->
 
-![英文原稿技术图，第 55](/docs/rockchip-iq-tools/assets/en-p055-figure-01.png)
+![英文原稿技术图，第 55](/docs/rockchip-iq-tools/assets/en-p055-figure-01.webp)
 
 <!-- Source EN PDF p.55, unit 467 -->
 
@@ -1986,7 +1986,7 @@ d) 点击 save，完成检测。
 
 <!-- Source EN PDF p.55, unit 468 -->
 
-![英文原稿技术图，第 55](/docs/rockchip-iq-tools/assets/en-p055-figure-02.png)
+![英文原稿技术图，第 55](/docs/rockchip-iq-tools/assets/en-p055-figure-02.webp)
 
 <!-- Source EN PDF p.55, unit 469 -->
 
@@ -2018,7 +2018,7 @@ Raw 要求见 4.4，CCM 可复用 AWB Raw。Gamma 曲线影响 CCM 结果，修�
 
 <!-- Source EN PDF p.56, unit 476 -->
 
-![英文原稿技术图，第 56](/docs/rockchip-iq-tools/assets/en-p056-figure-01.png)
+![英文原稿技术图，第 56](/docs/rockchip-iq-tools/assets/en-p056-figure-01.webp)
 
 <!-- Source EN PDF p.56, unit 477 -->
 
@@ -2030,7 +2030,7 @@ Raw 要求见 4.4，CCM 可复用 AWB Raw。Gamma 曲线影响 CCM 结果，修�
 
 <!-- Source EN PDF p.57, unit 479 -->
 
-![英文原稿技术图，第 57](/docs/rockchip-iq-tools/assets/en-p057-figure-01.png)
+![英文原稿技术图，第 57](/docs/rockchip-iq-tools/assets/en-p057-figure-01.webp)
 
 <!-- Source EN PDF p.57, unit 480 -->
 
@@ -2050,7 +2050,7 @@ Raw 要求见 4.4，CCM 可复用 AWB Raw。Gamma 曲线影响 CCM 结果，修�
 
 <!-- Source EN PDF p.57, unit 484 -->
 
-![英文原稿技术图，第 57](/docs/rockchip-iq-tools/assets/en-p057-figure-02.png)
+![英文原稿技术图，第 57](/docs/rockchip-iq-tools/assets/en-p057-figure-02.webp)
 
 <!-- Source EN PDF p.57, unit 485 -->
 
@@ -2066,7 +2066,7 @@ Raw 要求见 4.4，CCM 可复用 AWB Raw。Gamma 曲线影响 CCM 结果，修�
 
 <!-- Source EN PDF p.58, unit 488 -->
 
-![英文原稿技术图，第 58](/docs/rockchip-iq-tools/assets/en-p058-figure-01.png)
+![英文原稿技术图，第 58](/docs/rockchip-iq-tools/assets/en-p058-figure-01.webp)
 
 <!-- Source EN PDF p.58, unit 489 -->
 
@@ -2090,7 +2090,7 @@ Raw 要求见 4.4，CCM 可复用 AWB Raw。Gamma 曲线影响 CCM 结果，修�
 
 <!-- Source EN PDF p.58, unit 494 -->
 
-![英文原稿技术图，第 58](/docs/rockchip-iq-tools/assets/en-p058-figure-02.png)
+![英文原稿技术图，第 58](/docs/rockchip-iq-tools/assets/en-p058-figure-02.webp)
 
 <!-- Source EN PDF p.58, unit 495 -->
 
@@ -2134,7 +2134,7 @@ NR 模块 Raw 采集说明：
 
 <!-- Source EN PDF p.59, unit 505 -->
 
-![英文原稿技术图，第 59](/docs/rockchip-iq-tools/assets/en-p059-figure-01.png)
+![英文原稿技术图，第 59](/docs/rockchip-iq-tools/assets/en-p059-figure-01.webp)
 
 <!-- Source EN PDF p.59, unit 506 -->
 
@@ -2206,7 +2206,7 @@ NR 模块 Raw 采集说明：
 
 <!-- Source EN PDF p.60, unit 523 -->
 
-![英文原稿技术图，第 60](/docs/rockchip-iq-tools/assets/en-p060-figure-01.png)
+![英文原稿技术图，第 60](/docs/rockchip-iq-tools/assets/en-p060-figure-01.webp)
 
 <!-- Source EN PDF p.60, unit 524 -->
 
@@ -2222,7 +2222,7 @@ NR 模块 Raw 采集说明：
 
 <!-- Source EN PDF p.60, unit 527 -->
 
-![英文原稿技术图，第 60](/docs/rockchip-iq-tools/assets/en-p060-figure-02.png)
+![英文原稿技术图，第 60](/docs/rockchip-iq-tools/assets/en-p060-figure-02.webp)
 
 <!-- Source EN PDF p.60, unit 528 -->
 
@@ -2238,7 +2238,7 @@ b) 若阈值导致无法采集（图 4-6-2-3），查看日志。原文表述为
 
 <!-- Source EN PDF p.61, unit 531 -->
 
-![英文原稿技术图，第 61](/docs/rockchip-iq-tools/assets/en-p061-figure-01.png)
+![英文原稿技术图，第 61](/docs/rockchip-iq-tools/assets/en-p061-figure-01.webp)
 
 <!-- Source EN PDF p.61, unit 532 -->
 
@@ -2246,7 +2246,7 @@ b) 若阈值导致无法采集（图 4-6-2-3），查看日志。原文表述为
 
 <!-- Source EN PDF p.61, unit 533 -->
 
-![英文原稿技术图，第 61](/docs/rockchip-iq-tools/assets/en-p061-figure-02.png)
+![英文原稿技术图，第 61](/docs/rockchip-iq-tools/assets/en-p061-figure-02.webp)
 
 <!-- Source EN PDF p.61, unit 534 -->
 
@@ -2258,7 +2258,7 @@ c) 找到满足条件的阈值后，再点 Start YNR Capture。完成后得到�
 
 <!-- Source EN PDF p.62, unit 536 -->
 
-![英文原稿技术图，第 62](/docs/rockchip-iq-tools/assets/en-p062-figure-01.png)
+![英文原稿技术图，第 62](/docs/rockchip-iq-tools/assets/en-p062-figure-01.webp)
 
 <!-- Source EN PDF p.62, unit 537 -->
 
@@ -2270,7 +2270,7 @@ c) 找到满足条件的阈值后，再点 Start YNR Capture。完成后得到�
 
 <!-- Source EN PDF p.63, unit 539 -->
 
-![英文原稿技术图，第 63](/docs/rockchip-iq-tools/assets/en-p063-figure-01.png)
+![英文原稿技术图，第 63](/docs/rockchip-iq-tools/assets/en-p063-figure-01.webp)
 
 <!-- Source EN PDF p.63, unit 540 -->
 
@@ -2286,7 +2286,7 @@ b) 曝光与增益已到最大、最亮块仍不到 255（图 4-6-2-7）时，�
 
 <!-- Source EN PDF p.63, unit 543 -->
 
-![英文原稿技术图，第 63](/docs/rockchip-iq-tools/assets/en-p063-figure-02.png)
+![英文原稿技术图，第 63](/docs/rockchip-iq-tools/assets/en-p063-figure-02.webp)
 
 <!-- Source EN PDF p.63, unit 544 -->
 
@@ -2294,7 +2294,7 @@ b) 曝光与增益已到最大、最亮块仍不到 255（图 4-6-2-7）时，�
 
 <!-- Source EN PDF p.64, unit 545 -->
 
-![英文原稿技术图，第 64](/docs/rockchip-iq-tools/assets/en-p064-figure-01.png)
+![英文原稿技术图，第 64](/docs/rockchip-iq-tools/assets/en-p064-figure-01.webp)
 
 <!-- Source EN PDF p.64, unit 546 -->
 
@@ -2330,7 +2330,7 @@ GIC & BayerNR、YNR & MFNR 共用同组 Raw：
 
 <!-- Source EN PDF p.65, unit 554 -->
 
-![英文原稿技术图，第 65](/docs/rockchip-iq-tools/assets/en-p065-figure-01.png)
+![英文原稿技术图，第 65](/docs/rockchip-iq-tools/assets/en-p065-figure-01.webp)
 
 <!-- Source EN PDF p.65, unit 555 -->
 
@@ -2346,7 +2346,7 @@ GIC & BayerNR、YNR & MFNR 共用同组 Raw：
 
 <!-- Source EN PDF p.65, unit 558 -->
 
-![英文原稿技术图，第 65](/docs/rockchip-iq-tools/assets/en-p065-figure-02.png)
+![英文原稿技术图，第 65](/docs/rockchip-iq-tools/assets/en-p065-figure-02.webp)
 
 <!-- Source EN PDF p.65, unit 559 -->
 
@@ -2378,7 +2378,7 @@ GIC & BayerNR、YNR & MFNR 共用同组 Raw：
 
 <!-- Source EN PDF p.66, unit 566 -->
 
-![英文原稿技术图，第 66](/docs/rockchip-iq-tools/assets/en-p066-figure-01.png)
+![英文原稿技术图，第 66](/docs/rockchip-iq-tools/assets/en-p066-figure-01.webp)
 
 <!-- Source EN PDF p.66, unit 567 -->
 
@@ -2434,19 +2434,19 @@ FEC/LDCH 需要 map table，记录图像水平 x/y 坐标，是降采样后的�
 
 <!-- Source EN PDF p.68, unit 577 -->
 
-![英文原稿技术图，第 68](/docs/rockchip-iq-tools/assets/en-p068-figure-01.png)
+![英文原稿技术图，第 68](/docs/rockchip-iq-tools/assets/en-p068-figure-01.webp)
 
 <!-- Source EN PDF p.68, unit 578 -->
 
-![英文原稿技术图，第 68](/docs/rockchip-iq-tools/assets/en-p068-figure-02.png)
+![英文原稿技术图，第 68](/docs/rockchip-iq-tools/assets/en-p068-figure-02.webp)
 
 <!-- Source EN PDF p.68, unit 579 -->
 
-![英文原稿技术图，第 68](/docs/rockchip-iq-tools/assets/en-p068-figure-03.png)
+![英文原稿技术图，第 68](/docs/rockchip-iq-tools/assets/en-p068-figure-03.webp)
 
 <!-- Source EN PDF p.69, unit 580 -->
 
-![英文原稿技术图，第 69](/docs/rockchip-iq-tools/assets/en-p069-figure-01.png)
+![英文原稿技术图，第 69](/docs/rockchip-iq-tools/assets/en-p069-figure-01.webp)
 
 <!-- Source EN PDF p.69, unit 581 -->
 
@@ -2458,7 +2458,7 @@ FEC/LDCH 需要 map table，记录图像水平 x/y 坐标，是降采样后的�
 
 <!-- Source EN PDF p.69, unit 583 -->
 
-![英文原稿技术图，第 69](/docs/rockchip-iq-tools/assets/en-p069-figure-02.png)
+![英文原稿技术图，第 69](/docs/rockchip-iq-tools/assets/en-p069-figure-02.webp)
 
 <!-- Source EN PDF p.69, unit 584 -->
 
@@ -2470,7 +2470,7 @@ FEC/LDCH 需要 map table，记录图像水平 x/y 坐标，是降采样后的�
 
 <!-- Source EN PDF p.70, unit 586 -->
 
-![英文原稿技术图，第 70](/docs/rockchip-iq-tools/assets/en-p070-figure-01.png)
+![英文原稿技术图，第 70](/docs/rockchip-iq-tools/assets/en-p070-figure-01.webp)
 
 <!-- Source EN PDF p.70, unit 587 -->
 
@@ -2522,7 +2522,7 @@ e) Correct Direction：FEC 可选择方向。i. 仅 Correct X：只校正水平�
 
 <!-- Source EN PDF p.71, unit 599 -->
 
-![英文原稿技术图，第 71](/docs/rockchip-iq-tools/assets/en-p071-figure-01.png)
+![英文原稿技术图，第 71](/docs/rockchip-iq-tools/assets/en-p071-figure-01.webp)
 
 <!-- Source EN PDF p.71, unit 600 -->
 
@@ -2578,7 +2578,7 @@ e) Correct Direction：FEC 可选择方向。i. 仅 Correct X：只校正水平�
 
 <!-- Source EN PDF p.72, unit 613 -->
 
-![英文原稿技术图，第 72](/docs/rockchip-iq-tools/assets/en-p072-figure-01.png)
+![英文原稿技术图，第 72](/docs/rockchip-iq-tools/assets/en-p072-figure-01.webp)
 
 <!-- Source EN PDF p.72, unit 614 -->
 
@@ -2594,7 +2594,7 @@ e) Correct Direction：FEC 可选择方向。i. 仅 Correct X：只校正水平�
 
 <!-- Source EN PDF p.73, unit 617 -->
 
-![英文原稿技术图，第 73](/docs/rockchip-iq-tools/assets/en-p073-figure-01.png)
+![英文原稿技术图，第 73](/docs/rockchip-iq-tools/assets/en-p073-figure-01.webp)
 
 <!-- Source EN PDF p.73, unit 618 -->
 
@@ -2650,7 +2650,7 @@ e) Correct Direction：FEC 可选择方向。i. 仅 Correct X：只校正水平�
 
 <!-- Source EN PDF p.74, unit 631 -->
 
-![英文原稿技术图，第 74](/docs/rockchip-iq-tools/assets/en-p074-figure-01.png)
+![英文原稿技术图，第 74](/docs/rockchip-iq-tools/assets/en-p074-figure-01.webp)
 
 <!-- Source EN PDF p.74, unit 632 -->
 
@@ -2682,7 +2682,7 @@ e) Correct Direction：FEC 可选择方向。i. 仅 Correct X：只校正水平�
 
 <!-- Source EN PDF p.75, unit 639 -->
 
-![英文原稿技术图，第 75](/docs/rockchip-iq-tools/assets/en-p075-figure-01.png)
+![英文原稿技术图，第 75](/docs/rockchip-iq-tools/assets/en-p075-figure-01.webp)
 
 <!-- Source EN PDF p.75, unit 640 -->
 
@@ -2694,7 +2694,7 @@ e) Correct Direction：FEC 可选择方向。i. 仅 Correct X：只校正水平�
 
 <!-- Source EN PDF p.75, unit 642 -->
 
-![英文原稿技术图，第 75](/docs/rockchip-iq-tools/assets/en-p075-figure-02.png)
+![英文原稿技术图，第 75](/docs/rockchip-iq-tools/assets/en-p075-figure-02.webp)
 
 <!-- Source EN PDF p.75, unit 643 -->
 
@@ -2706,7 +2706,7 @@ e) Correct Direction：FEC 可选择方向。i. 仅 Correct X：只校正水平�
 
 <!-- Source EN PDF p.75, unit 645 -->
 
-![英文原稿技术图，第 75](/docs/rockchip-iq-tools/assets/en-p075-figure-03.png)
+![英文原稿技术图，第 75](/docs/rockchip-iq-tools/assets/en-p075-figure-03.webp)
 
 <!-- Source EN PDF p.75, unit 646 -->
 
@@ -2718,7 +2718,7 @@ e) Correct Direction：FEC 可选择方向。i. 仅 Correct X：只校正水平�
 
 <!-- Source EN PDF p.75, unit 648 -->
 
-![英文原稿技术图，第 75](/docs/rockchip-iq-tools/assets/en-p075-figure-04.png)
+![英文原稿技术图，第 75](/docs/rockchip-iq-tools/assets/en-p075-figure-04.webp)
 
 <!-- Source EN PDF p.75, unit 649 -->
 
@@ -2738,7 +2738,7 @@ e) Correct Direction：FEC 可选择方向。i. 仅 Correct X：只校正水平�
 
 <!-- Source EN PDF p.76, unit 653 -->
 
-![英文原稿技术图，第 76](/docs/rockchip-iq-tools/assets/en-p076-figure-01.png)
+![英文原稿技术图，第 76](/docs/rockchip-iq-tools/assets/en-p076-figure-01.webp)
 
 <!-- Source EN PDF p.76, unit 654 -->
 
@@ -2774,7 +2774,7 @@ e) Correct Direction：FEC 可选择方向。i. 仅 Correct X：只校正水平�
 
 <!-- Source EN PDF p.77, unit 662 -->
 
-![英文原稿技术图，第 77](/docs/rockchip-iq-tools/assets/en-p077-figure-01.png)
+![英文原稿技术图，第 77](/docs/rockchip-iq-tools/assets/en-p077-figure-01.webp)
 
 <!-- Source EN PDF p.77, unit 663 -->
 
@@ -2790,7 +2790,7 @@ e) Correct Direction：FEC 可选择方向。i. 仅 Correct X：只校正水平�
 
 <!-- Source EN PDF p.77, unit 666 -->
 
-![英文原稿技术图，第 77](/docs/rockchip-iq-tools/assets/en-p077-figure-02.png)
+![英文原稿技术图，第 77](/docs/rockchip-iq-tools/assets/en-p077-figure-02.webp)
 
 <!-- Source EN PDF p.77, unit 667 -->
 
@@ -2802,7 +2802,7 @@ Curve Coeff 中 Gamma Coeff 改 1.5，按 Enter，按系数生成新曲线，见
 
 <!-- Source EN PDF p.78, unit 669 -->
 
-![英文原稿技术图，第 78](/docs/rockchip-iq-tools/assets/en-p078-figure-01.png)
+![英文原稿技术图，第 78](/docs/rockchip-iq-tools/assets/en-p078-figure-01.webp)
 
 <!-- Source EN PDF p.78, unit 670 -->
 
@@ -2822,7 +2822,7 @@ Curve Coeff 中 Gamma Coeff 改 1.5，按 Enter，按系数生成新曲线，见
 
 <!-- Source EN PDF p.79, unit 674 -->
 
-![英文原稿技术图，第 79](/docs/rockchip-iq-tools/assets/en-p079-figure-01.png)
+![英文原稿技术图，第 79](/docs/rockchip-iq-tools/assets/en-p079-figure-01.webp)
 
 <!-- Source EN PDF p.79, unit 675 -->
 
@@ -2830,7 +2830,7 @@ Curve Coeff 中 Gamma Coeff 改 1.5，按 Enter，按系数生成新曲线，见
 
 <!-- Source EN PDF p.79, unit 676 -->
 
-![英文原稿技术图，第 79](/docs/rockchip-iq-tools/assets/en-p079-figure-02.png)
+![英文原稿技术图，第 79](/docs/rockchip-iq-tools/assets/en-p079-figure-02.webp)
 
 <!-- Source EN PDF p.79, unit 677 -->
 
@@ -2850,7 +2850,7 @@ Curve Coeff 中 Gamma Coeff 改 1.5，按 Enter，按系数生成新曲线，见
 
 <!-- Source EN PDF p.80, unit 681 -->
 
-![英文原稿技术图，第 80](/docs/rockchip-iq-tools/assets/en-p080-figure-01.png)
+![英文原稿技术图，第 80](/docs/rockchip-iq-tools/assets/en-p080-figure-01.webp)
 
 <!-- Source EN PDF p.80, unit 682 -->
 
@@ -2862,7 +2862,7 @@ Curve Coeff 中 Gamma Coeff 改 1.5，按 Enter，按系数生成新曲线，见
 
 <!-- Source EN PDF p.80, unit 684 -->
 
-![英文原稿技术图，第 80](/docs/rockchip-iq-tools/assets/en-p080-figure-02.png)
+![英文原稿技术图，第 80](/docs/rockchip-iq-tools/assets/en-p080-figure-02.webp)
 
 <!-- Source EN PDF p.80, unit 685 -->
 
@@ -2878,7 +2878,7 @@ Curve Coeff 中 Gamma Coeff 改 1.5，按 Enter，按系数生成新曲线，见
 
 <!-- Source EN PDF p.81, unit 688 -->
 
-![英文原稿技术图，第 81](/docs/rockchip-iq-tools/assets/en-p081-figure-01.png)
+![英文原稿技术图，第 81](/docs/rockchip-iq-tools/assets/en-p081-figure-01.webp)
 
 <!-- Source EN PDF p.81, unit 689 -->
 

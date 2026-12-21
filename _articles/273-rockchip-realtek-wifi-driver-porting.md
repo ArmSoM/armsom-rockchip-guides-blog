@@ -63,11 +63,11 @@ The common Realtek entry is `rtw_drv_entry`: USB uses `os_dep/linux/usb_intf.c`,
 3. Comment out `module_init(rtw_drv_entry);` and `module_exit(rtw_drv_halt);`.
 4. Add the Rockchip entry wrappers.
 
-![Entry functions before modification (bilingual source)](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p07-1.png)
+![Entry functions before modification (bilingual source)](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p07-1.webp)
 
 Entry functions before modification (bilingual source)
 
-![Entry wrappers after modification (log lines are already clipped at the right in the source)](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p08-2.png)
+![Entry wrappers after modification (log lines are already clipped at the right in the source)](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p08-2.webp)
 
 Entry wrappers after modification (log lines are already clipped at the right in the source)
 
@@ -130,7 +130,7 @@ EXPORT_SYMBOL(rockchip_wifi_exit_module_rtkwifi);
 
 If required by the project, modify `rtl8723cs/core/rtw_ieee80211.c`: add `#include <linux/rfkill-wlan.h>` and support for `rockchip_wifi_mac_addr(mac)` in `void rtw_macaddr_cfg(u8 *out, const u8 *hw_mac_addr)`.
 
-![MAC address changes](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p09-3.png)
+![MAC address changes](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p09-3.webp)
 
 MAC address changes
 
@@ -149,7 +149,7 @@ if (!rockchip_wifi_mac_addr(mac)) {
 
 As required by the project, change both `CONFIG_WOWLAN = n` and `CONFIG_GPIO_WAKEUP = n` to `y` in the driver `Makefile`. Add `rockchip_wifi_get_oob_irq()` support in `platform/platform_ops.c`:
 
-![Wake interrupt changes](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p10-4.png)
+![Wake interrupt changes](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p10-4.webp)
 
 Wake interrupt changes
 

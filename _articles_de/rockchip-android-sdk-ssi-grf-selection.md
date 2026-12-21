@@ -27,8 +27,8 @@ tags:
 - RK3572
 content_type: platform-reference
 evidence_label: Plattformreferenz
-image: /assets/engineering-guides-20261117/android-sdk-en.png
-social_image: /assets/engineering-guides-20261117/android-sdk-en.png
+image: /assets/engineering-guides-20261117/android-sdk-en.webp
+social_image: /assets/engineering-guides-20261117/android-sdk-en.webp
 social_image_alt: 'Android: zuerst die SDK-Auslieferung klären'
 ---
 

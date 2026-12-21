@@ -1744,7 +1744,7 @@ NAND製品、特に電池レス機器は、予期しない電力損失を繰り�
 
 UBIFSおよびIDB(プレローダー)画像は、NANDパラメータをマニュアルから取得します。ページサイズは通常、2KB / 4KB; OOB通常64B / 128B / 256B; ページ/ブロックは通常64 / 128。ブロックサイズ= page_size * page_per_block、通常128KB / 256KB; OOBとブロックサイズ= OOB = XQ = XQ (page_size + oob_size) * page_per_block。 プログラマーと UBIFS イメージは、一般的に2KB ページ/128KB ブロックにデフォルトで設定されています。マニュアルをチェックした後、他のデバイスに調整します。
 
-![英語のソース図、ページ52](/docs/rockchip-flash-open-source/assets/en-p052-figure-01.png)
+![英語のソース図、ページ52](/docs/rockchip-flash-open-source/assets/en-p052-figure-01.webp)
 
 *英語のソース図、ページ52*
 
@@ -1880,7 +1880,7 @@ cat /sys/module/mtd/parameters/r_count
 
 不安定な電圧で処理されるコマンドは、ランダムな欠陥を引き起こす可能性があります。 ファイルシステム回復は、不完全な書き込みに対して構造を保護しますが、データは失われる可能性があります。 PMICは、レールを監視し、閾値の下にあるCPUのリセットを主張し、NAND消去/書き込みコマンドを停止します。 排出回路は、最後の操作を完了するために、約1msの動作電圧を維持します。 リセットICは同様に動作します。 RK NPORは、しきい値の下の中断を上げ、電圧状態のクエリを可能にします。 バッテリーをバックアップまたは一定の電力を優先します。 それ以外の場合は、VCC IOをPMIC / Reset IC / RK NPORと監視し、低電圧書き込み前にCPUをリセットし、RK図面を使用してVCC3V3コンデンサを最適化して、tPROGの最終動作を維持し、できればtBERSは、可能な場合。 フラッシュアクセス中に発生を減らす。 デュアルファームウェアのコピーと読み取り専用ストレージでキーデータを保護します。書き込み可能なパーティションは、リカバリまたはOTAを持っている必要があります。実際の製品/ワークロード条件では、power_lost_testを実行し、VCC3V3 / RESETnパワーダウン時間をキャプチャします。
 
-![英語のソース図、ページ 57](/docs/rockchip-flash-open-source/assets/en-p057-figure-01.png)
+![英語のソース図、ページ 57](/docs/rockchip-flash-open-source/assets/en-p057-figure-01.webp)
 
 *英語のソース図、ページ 57*
 

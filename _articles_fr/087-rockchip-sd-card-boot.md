@@ -54,7 +54,7 @@ Rockchip distingue les cartes SD ordinaires, les cartes de mise à niveau SD, le
 
 Rockchip fournit un outil dédié à la création de `update.img`. Dans le Rockchip SDK, ouvrez `RKTools/linux/Linux_Pack_Firmware/rockdev/`, comme indiqué ci-dessous.
 
-![Répertoire d'emballages firmware — Original chinois, PDF p. 4](/assets/localized/figures/en/d19dee7a517df074199d.png)
+![Répertoire d'emballages firmware — Original chinois, PDF p. 4](/assets/localized/figures/en/d19dee7a517df074199d.webp)
 
 * Répertoire d'emballage de logiciels — original chinois, PDF p. 4*
 
@@ -115,7 +115,7 @@ Une carte SD ordinaire est utilisée comme sur un PC. Elle sert de stockage ordi
 
 Un outil RK crée une carte de mise à jour SD pour mettre à jour le système dans le stockage local, comme eMMC ou Flash NAND, sans PC ou réseau. Le code de démarrage est écrit dans la zone réservée de la carte et le firmware est copié sur sa partition visible. Lorsque le contrôleur démarre à partir de la carte, le code de démarrage et de mise à niveau écrit le firmware au stockage principal local. Les cartes de mise à niveau prennent également en charge les tests PCBA et copient les fichiers démo, permettant des mises à jour indépendantes du PC et améliorant l'efficacité de production. La procédure de création suit.
 
-![Boîte de dialogue de création de cartes de mise à niveau — original chinois, PDF p. 6](/docs/rockchip-sd-card-boot/assets/cn-p06.png)
+![Boîte de dialogue de création de cartes de mise à niveau — original chinois, PDF p. 6](/docs/rockchip-sd-card-boot/assets/cn-p06.webp)
 
 * Boîte de dialogue de création de cartes de qualité supérieure — original chinois, PDF p. 6*
 
@@ -170,7 +170,7 @@ Utilisez la capture d'écran comme référence de configuration. Si une carte de
 
 Un outil RK crée une carte de démarrage SD pour que l'appareil démarre directement à partir de la carte. Cela rend le micrologiciel nouvellement compilé facile à mettre à jour sans flashing de stockage de périphérique; la carte peut également servir de stockage principal. Ses principales utilisations sont le démarrage SD et les tests PCBA. Les tests PCBA sont simplement une fonction de récupération et sont disponibles avec des cartes de mise à niveau et de démarrage. La procédure de création suit.
 
-![Boîte de dialogue de création de cartes de démarrage — original chinois, PDF p. 8](/docs/rockchip-sd-card-boot/assets/cn-p08.png)
+![Boîte de dialogue de création de cartes de démarrage — original chinois, PDF p. 8](/docs/rockchip-sd-card-boot/assets/cn-p08.webp)
 
 * Boîte de dialogue de création de cartes à bottes — original chinois, PDF p. 8*
 
@@ -225,7 +225,7 @@ Reportez-vous à la capture d'écran pour la configuration.
 
 Une carte de réparation fonctionne de la même façon qu'une carte de mise à niveau, mais la mise à jour du firmware se fait dans le code de mise à jour SD du pré-chargeur (minichargeur). L'outil écrit d'abord le code de démarrage dans la zone réservée, puis copie le firmware à la partition visible. Lorsque le contrôleur démarre à partir de SD, le code de mise à jour met à jour le stockage principal local. Cela répare principalement les appareils avec un firmware endommagé. La procédure de création suit.
 
-![Boîte de dialogue de création de cartes de réparation — original chinois, PDF p. 10](/docs/rockchip-sd-card-boot/assets/cn-p10.png)
+![Boîte de dialogue de création de cartes de réparation — original chinois, PDF p. 10](/docs/rockchip-sd-card-boot/assets/cn-p10.webp)
 
 * boîte de dialogue de création de cartes-répair — original chinois, PDF p. 10*
 
@@ -321,7 +321,7 @@ Le démarrage SD se compose de la phase pré-chargeur/SPL et de la phase U-Boot.
 
 ### 5.1 Débit de démarrage du préchargeur {#51-pre-loader-boot-flow}
 
-![Flux de préchargeur original — original chinois, PDF p. 13](/assets/localized/figures/en/a8e55ee227fc3d36dad6.png)
+![Flux de préchargeur original — original chinois, PDF p. 13](/assets/localized/figures/en/a8e55ee227fc3d36dad6.webp)
 
 *Flux original de préchargeur — original chinois, PDF p. 13*
 
@@ -329,7 +329,7 @@ Explication modifiable du diagramme: maskrom → pre-loader → trouver des pér
 
 ### 5.2 Débit de démarrage SPL {#52-spl-boot-flow}
 
-![Flux SPL extrait du diagramme vectoriel original — original chinois, PDF p. 14](/assets/localized/figures/en/66cb5fc743393af77de5.png)
+![Flux SPL extrait du diagramme vectoriel original — original chinois, PDF p. 14](/assets/localized/figures/en/66cb5fc743393af77de5.webp)
 
 * Flux SPL extrait du diagramme vectoriel original — original chinois, PDF p. 14*
 
@@ -337,11 +337,11 @@ Démarrer → SPL → trouver des périphériques de stockage. Si aucune carte S
 
 ### 5.3 Débit de démarrage U-Boot {#53-u-boot-boot-flow}
 
-![Flux U-Boot, première partie — original chinois, PDF p. 16](/assets/localized/figures/en/35afd9142cf27bd3e13a.png)
+![Flux U-Boot, première partie — original chinois, PDF p. 16](/assets/localized/figures/en/35afd9142cf27bd3e13a.webp)
 
 *Couloir U-Boot, première partie — original chinois, PDF p. 16*
 
-![Flux U-Boot, suite sur la page suivante PDF — Original chinois, PDF p. 17](/assets/localized/figures/en/04aba36daf1f84840448.png)
+![Flux U-Boot, suite sur la page suivante PDF — Original chinois, PDF p. 17](/assets/localized/figures/en/04aba36daf1f84840448.webp)
 
 *Couloir en U, suite sur la page suivante PDF — original chinois, PDF p. 17*
 

@@ -69,27 +69,27 @@ Note: In the following sections, the RK_EVB1_RK2118G_V20 development board is ab
 
 **1. Development board**
 
-![Figure 2-1 RK_EVB1_RK2118G_V20 development board](/assets/images/rknn-v250/rk2118/en/p005-figure-01.png)
+![Figure 2-1 RK_EVB1_RK2118G_V20 development board](/assets/images/rknn-v250/rk2118/en/p005-figure-01.webp)
 
 Figure 2-1 RK_EVB1_RK2118G_V20 development board
 
-![Figure 2-2 RK_EVB1_RK2118G_V20 development board](/assets/images/rknn-v250/rk2118/en/p005-figure-02.png)
+![Figure 2-2 RK_EVB1_RK2118G_V20 development board](/assets/images/rknn-v250/rk2118/en/p005-figure-02.webp)
 
 Figure 2-2 RK_EVB1_RK2118G_V20 development board
 
 **2. Data cable for connecting development board and computer**
 
-![Figure2-3 USB-C USB data cable](/assets/images/rknn-v250/rk2118/en/p006-figure-01.png)
+![Figure2-3 USB-C USB data cable](/assets/images/rknn-v250/rk2118/en/p006-figure-01.webp)
 
 Figure2-3 USB-C USB data cable
 
-![Figure 2-4 USB-A USB data cable](/assets/images/rknn-v250/rk2118/en/p006-figure-02.png)
+![Figure 2-4 USB-A USB data cable](/assets/images/rknn-v250/rk2118/en/p006-figure-02.webp)
 
 Figure 2-4 USB-A USB data cable
 
 **3. Power adapter**
 
-![Figure 2-5 Power adapter with 12V-2A output](/assets/images/rknn-v250/rk2118/en/p006-figure-03.png)
+![Figure 2-5 Power adapter with 12V-2A output](/assets/images/rknn-v250/rk2118/en/p006-figure-03.webp)
 
 Figure 2-5 Power adapter with 12V-2A output
 

@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p208.png
+image: /assets/rk3588-hardware-series/rk3588-en-p208.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ Vérifiez les retours cassés, les longues goujons, la conversion en mode commun
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3588 ESD et EMI: protection des interfaces et chemins de retour · 3-42](/assets/rk3588-hardware-series/rk3588-en-p208.png)](/assets/rk3588-hardware-series/rk3588-en-p208.png)
+[![RK3588 ESD et EMI: protection des interfaces et chemins de retour · 3-42](/assets/rk3588-hardware-series/rk3588-en-p208.webp)](/assets/rk3588-hardware-series/rk3588-en-p208.webp)
 
 Original anglais · PDF 208 · 3-42
 

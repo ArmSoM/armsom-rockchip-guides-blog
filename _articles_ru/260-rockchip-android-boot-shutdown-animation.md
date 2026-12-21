@@ -52,7 +52,7 @@ BOOT_SHUTDOWN_ANIMATION_RINGING := true
 
 Анимация — последовательность PNG-кадров,не один GIF. Архив bootanimation.zip использует ZIP Store без сжатия. desc.txt в ANSI задаёт размер,частоту кадров,повторы и каталоги. part0 — кадры первого этапа,part1 — второго. На снимке также есть part2,хотя пример описывает только part0/part1.
 
-![Содержимое архива:китайский UI двуязычного источника](/assets/localized/figures/en/59ec24ec427c389cfaac.png)
+![Содержимое архива:китайский UI двуязычного источника](/assets/localized/figures/en/59ec24ec427c389cfaac.webp)
 
 Содержимое архива:китайский UI двуязычного источника - Оригинальная иллюстрация;страница PDF 7 (BILINGUAL).
 
@@ -66,7 +66,7 @@ p 0 10 part1
 
 Подготовьте непрерывную последовательность,пакетно измените размер под экран,экспортируйте PNG с именами0000.png,0001.png и т.д. Разложите по part0/part1,настройте desc.txt. Снимок показывает нумерованные PNG.
 
-![Последовательные PNG (не диалог ZIP)](/docs/rockchip-android-boot-shutdown-animation/images/zip-store.png)
+![Последовательные PNG (не диалог ZIP)](/docs/rockchip-android-boot-shutdown-animation/images/zip-store.webp)
 
 Последовательные PNG (не диалог ZIP) - Оригинальная иллюстрация;страница PDF 9 (BILINGUAL).
 

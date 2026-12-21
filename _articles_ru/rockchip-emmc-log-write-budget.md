@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Журналы, транзакции базы данных, временные файлы и кэши загрузки могут быть основными источниками записи. Сначала произведите выборку целевой платы в соответствии с типичными сдвигами, а затем сравните ее с информацией о сроке службы конкретного устройства памяти.
@@ -33,7 +33,7 @@ image: /assets/rk3576/cm5.png
 
 ## Документация платы и источники
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-cm5) · [CM5 · Страница продукта](https://www.armsom.org/cm5)
 - [Носитель ArmSoM CM5: от прототипа Raspberry Pi к продукту](https://blog.armsom.org/ru/articles/019-cm5-carrier-production/)

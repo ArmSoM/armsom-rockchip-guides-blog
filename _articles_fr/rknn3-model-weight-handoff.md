@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "ai"
 products: []
 tags: ["RKNN3", "RK3572", "YOLOv6", "déploiement"]
-image: "/assets/guides-20261208/rknn3-model-manifest.png"
-social_image: "/assets/guides-20261208/rknn3-model-manifest.png"
+image: "/assets/guides-20261208/rknn3-model-manifest.webp"
+social_image: "/assets/guides-20261208/rknn3-model-manifest.webp"
 social_image_alt: "Modèle RKNN3, poids et image de référence dans un manifeste commun"
 ---
 
 La démo YOLOv6 fonctionne sur le banc. Un collègue copie le fichier `.rknn` sur un second RK3572 et l’application échoue avant la première image. L’exemple RKNN3 de Rockchip attend aussi un fichier `.weight` issu de la même conversion. Des fichiers portant le bon nom peuvent appartenir à deux compilations différentes. [Exemple YOLOv6 de Rockchip](https://github.com/airockchip/rknn3-model-zoo/blob/main/examples/yolov6/README.md)
 
-![Modèle RKNN3, poids et image de référence dans un manifeste commun](/assets/guides-20261208/rknn3-model-manifest.png)
+![Modèle RKNN3, poids et image de référence dans un manifeste commun](/assets/guides-20261208/rknn3-model-manifest.webp)
 
 ## Calculer les empreintes là où le résultat de référence a été obtenu
 

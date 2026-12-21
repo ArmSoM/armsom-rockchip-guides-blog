@@ -16,7 +16,7 @@ tags:
 - データシート
 - ハードウェア設計
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-block.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-block.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -24,7 +24,7 @@ translation_method: machine-assisted; editorial review pending
 
 RK730データシートV1.2 に更新しました。 パラメーターは、ArmSoMハードウェア測定ではなく、ベンダー仕様です。 シリコンリビジョン、ボード接続、SDK/BSP、ドライバーのマッチング 付属の英語オリジナルから、全ての数字が来ます。
 
-[![RK730時計とオーディオパス:PLL、I2S、サイドトーン、I2C](/assets/rk3572-hardware-20261119/rk730-v12-block.png)](/assets/rk3572-hardware-20261119/rk730-v12-block.png)
+[![RK730時計とオーディオパス:PLL、I2S、サイドトーン、I2C](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)
 
 *RK730クロックとオーディオパス:PLA、I2S、サイドトーン、I2C*
 
@@ -86,7 +86,7 @@ V1.2表4-2は、`1001–1011` から**MCLK** へ 24 MHz の入力を明示的に
 
 ## サイドトーン信号パス {#sidetone-signal-path}
 
-[![ADCとI2Sのデジタル混合](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.png)](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.png)
+[![ADCとI2Sのデジタル混合](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.webp)](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.webp)
 
 ※ADCとI2Sのデジタル混合
 
@@ -101,7 +101,7 @@ V1.2表4-2は、`1001–1011` から**MCLK** へ 24 MHz の入力を明示的に
 
 
 
-[![I2Cデータ転送タイミング](/assets/rk3572-hardware-20261119/rk730-v12-i2c.png)](/assets/rk3572-hardware-20261119/rk730-v12-i2c.png)
+[![I2Cデータ転送タイミング](/assets/rk3572-hardware-20261119/rk730-v12-i2c.webp)](/assets/rk3572-hardware-20261119/rk730-v12-i2c.webp)
 
 *I2Cデータ転送タイミング*
 
@@ -109,27 +109,27 @@ V1.2表4-2は、`1001–1011` から**MCLK** へ 24 MHz の入力を明示的に
 
 V1.2 は SPI スレーブ制御回路の説明を追加します。低 SPI_CSn はインターフェイスを選択し、ホストは SPI_CLK を生成し、SPI_DIN は上昇端にサンプルされます。 書き込みには、7ビットのチップアドレスとR / Wビット、アドレスを登録し、データを登録する3つの8ビットの単語が含まれています。 28ピンテーブルへのSPIのmuxマッピングは提供されていません。そのため、インターフェイス名だけで配線を妨げる必要はありません。 実際の装置および参照回路を最初に確認して下さい。 音声フォーマットは、PCM A/Bのタイミングで、I2S、正当化、右正当化、DSP/PCM、です。 図を使用して、フレームエッジ、LRCLKと有効なデータ幅の相対的な最初のビット遅延をチェックします。
 
-[![SPI](/assets/rk3572-hardware-20261119/rk730-v12-spi.png)](/assets/rk3572-hardware-20261119/rk730-v12-spi.png)
+[![SPI](/assets/rk3572-hardware-20261119/rk730-v12-spi.webp)](/assets/rk3572-hardware-20261119/rk730-v12-spi.webp)
 
 *SPI*(SPI)*
 
-[![I2S](/assets/rk3572-hardware-20261119/rk730-v12-i2s.png)](/assets/rk3572-hardware-20261119/rk730-v12-i2s.png)
+[![I2S](/assets/rk3572-hardware-20261119/rk730-v12-i2s.webp)](/assets/rk3572-hardware-20261119/rk730-v12-i2s.webp)
 
 *I2S*
 
-[![左の正当化](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.png)](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.png)
+[![左の正当化](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.webp)](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.webp)
 
 *左記*
 
-[![権利正当化](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.png)](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.png)
+[![権利正当化](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.webp)](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.webp)
 
 *右記*
 
-[![DSP/PCM A の](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.png)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.png)
+[![DSP/PCM A の](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.webp)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.webp)
 
 *DSP/PCM A*
 
-[![DSP/PCM B の特長](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.png)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.png)
+[![DSP/PCM B の特長](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.webp)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.webp)
 
 *DSP/PCM B* は、
 

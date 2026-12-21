@@ -204,7 +204,7 @@ Requirements for ddr and partition size at the board end, No requirement for DDR
 
 Create a differential package by unpacking, differentiating the new and old OTA images, and packaging.
 
-![Rockchip Linux updateEngine Upgrade Guide — diff](/docs/rockchip-linux-upgrade/assets/en-differential-flow.png)
+![Rockchip Linux updateEngine Upgrade Guide — diff](/docs/rockchip-linux-upgrade/assets/en-differential-flow.webp)
 
 Differential flow: unpack old and new update.img, compute uboot/trust/boot/rootfs differences, then package those differences together with partitions from the new image that are not differentiated into diff_img.
 
@@ -282,7 +282,7 @@ According to the configuration method of the upper bootcontrol program, there ar
 
 #### 4.2.3 Boot Process Flow Chart
 
-![Rockchip Linux updateEngine Upgrade Guide — en 14](/docs/rockchip-linux-upgrade/assets/en-p014-figure-01.png)
+![Rockchip Linux updateEngine Upgrade Guide — en 14](/docs/rockchip-linux-upgrade/assets/en-p014-figure-01.webp)
 
 ### 4.3 Compilation Configuration
 
@@ -494,7 +494,7 @@ Process introduction:
 
 Creating an upgrade disk refers to inserting the SD card created by the SDDiskTool card-making tool to the machine to upgrade, this section will introduce how to create a upgrade disk and some upgrade issues in details. Create an Upgrade Disk As shown in the figure below, use the tool in the project directory "tools\windows\SDDiskTool" to create a upgrade disk.
 
-![Rockchip Linux updateEngine Upgrade Guide — en 20](/docs/rockchip-linux-upgrade/assets/en-p020-figure-01.png)
+![Rockchip Linux updateEngine Upgrade Guide — en 20](/docs/rockchip-linux-upgrade/assets/en-p020-figure-01.webp)
 
 Choose the packaged update.img file by the "Firmware" button. After that, click the "Create" button. If the creation is successful, a prompt will appear. At this point, there will be two files in the root directory of the SD card, and the upgraded firmware update.img will be named sdupdate.img. After all the preparations are completed, insert the SD card into the device and power on.
 

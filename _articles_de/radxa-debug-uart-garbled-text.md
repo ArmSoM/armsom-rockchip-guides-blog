@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Bevor Sie den ROCK 5B- oder ArmSoM-Debug-Port verwenden, überprüfen Sie die Pins, Logikpegel und die empfohlene Baudrate anhand der entsprechenden Versionsdokumentation. Gängige Standardeinstellungen für serielle Ports sind möglicherweise nicht auf die aktuelle Platine und Startphase anwendbar.
@@ -42,7 +42,7 @@ Speichern Sie die lesbare Identifikation, die Klemmenparameter, die Verdrahtungs
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Hardware-Schnittstelle der Radxa ROCK 5B-Serie](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

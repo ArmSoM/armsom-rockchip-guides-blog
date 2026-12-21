@@ -10,8 +10,8 @@ author: "ArmSoM"
 category: "storage"
 products: []
 tags: ["RK3576", "UFS", "YMTC", "AVL"]
-image: "/assets/guides-20261208/ymtc-ufs-rails.png"
-social_image: "/assets/guides-20261208/ymtc-ufs-rails.png"
+image: "/assets/guides-20261208/ymtc-ufs-rails.webp"
+social_image: "/assets/guides-20261208/ymtc-ufs-rails.webp"
 social_image_alt: "Сравнение VCC, VCCQ и VCCQ2 для двух микросхем UFS YMTC"
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: "Сравнение VCC, VCCQ и VCCQ2 для двух мик�
 
 Прочерк воспроизводит незаполненную графу напряжения. Назначение шариковых выводов и требования к подключению линий питания уточняйте в полном описании микросхемы. T/A отражает оценку Rockchip для платформы. Совместимость с разводкой и питанием конкретной платы требует отдельной проверки. [Таблица UFS и обозначения статусов](/ru/articles/030-rockchip-ufs-avl/)
 
-![Сравнение VCC, VCCQ и VCCQ2 для двух микросхем UFS YMTC](/assets/guides-20261208/ymtc-ufs-rails.png)
+![Сравнение VCC, VCCQ и VCCQ2 для двух микросхем UFS YMTC](/assets/guides-20261208/ymtc-ufs-rails.webp)
 
 ## От спецификации к принципиальной схеме
 

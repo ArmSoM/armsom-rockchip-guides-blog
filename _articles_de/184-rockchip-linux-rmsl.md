@@ -218,7 +218,7 @@ UVC IR: /dev/video9: draw in (640, 480)[640 x 480]
 
 <!-- en PDF p.7; unit 31 -->
 
-![RMSL · en PDF p.7](/docs/rockchip-linux-rmsl/assets/en-p007-figure-01.png)
+![RMSL · en PDF p.7](/docs/rockchip-linux-rmsl/assets/en-p007-figure-01.webp)
 
 <!-- en PDF p.7; unit 32 -->
 
@@ -407,7 +407,7 @@ Zur effizienten Verarbeitung unter Berücksichtigung verschiedener SoCs verwende
 
 MJPG-Frame der RGB-Kamera; MJPG-Frame der IR-Kamera.
 
-![RMSL · en PDF p.11](/docs/rockchip-linux-rmsl/assets/en-p011-vector-01.png)
+![RMSL · en PDF p.11](/docs/rockchip-linux-rmsl/assets/en-p011-vector-01.webp)
 
 <!-- en PDF p.11; unit 66 -->
 

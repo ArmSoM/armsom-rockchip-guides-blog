@@ -47,7 +47,7 @@ tags: [ArmSoM, Rockchip, FactoryTool, firmware, production]
 
 ### 2.1 FactoryTool批量烧录工具
 
-![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p004-figure-01.png)
+![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p004-figure-01.webp)
 
 *英文版工具截图*
 
@@ -55,7 +55,7 @@ tags: [ArmSoM, Rockchip, FactoryTool, firmware, production]
 
 ### 2.2 OemTool(制作Demo镜像工具)
 
-![英文版工具截图](/assets/localized/figures/en/eb6f90a9ee6f0790ed28.png)
+![英文版工具截图](/assets/localized/figures/en/eb6f90a9ee6f0790ed28.webp)
 
 *英文版工具截图*
 
@@ -71,7 +71,7 @@ tags: [ArmSoM, Rockchip, FactoryTool, firmware, production]
 
 ### 2.3 SD_Firmware_Tool(SD升级卡制作工具)
 
-![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p006-figure-01.png)
+![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p006-figure-01.webp)
 
 *英文版工具截图*
 
@@ -87,7 +87,7 @@ SD升级卡制作步骤:
 
 ### 2.4 SpiImageTool(烧录器镜像制作工具)
 
-![英文版工具截图](/assets/localized/figures/en/983578382c2aab2e5af9.png)
+![英文版工具截图](/assets/localized/figures/en/983578382c2aab2e5af9.webp)
 
 *英文版工具截图*
 
@@ -109,7 +109,7 @@ SD升级卡制作步骤:
 
 2. 在AndroidTool的rockdev目录下,执行mkupdate.bat批处理,生成update.img升级固件.ubuntu下执行mkupdate.sh脚本生成。下图为mkupdate.bat内容:
 
-![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p007-figure-01.png)
+![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p007-figure-01.webp)
 
 *英文版工具截图*
 
@@ -120,13 +120,13 @@ RKImageMaker.exe -RK31 RK3188Loader(L)_V2.10.bin Image\update.img update.img -os
 
 重点关注-RK31这个参数,它需要跟设备匹配。如果不清楚这个值,可以通过下面方法获得:打开androidtool工具,进入高级功能,选择这个方案的loader文件,点击”下载”
 
-![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p007-figure-02.png)
+![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p007-figure-02.webp)
 
 *英文版工具截图*
 
 点击下方的”读取Chip信息”,右方会打印出以下信息,Image Chip Flag就是那个参数
 
-![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p007-figure-03.png)
+![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p007-figure-03.webp)
 
 *英文版工具截图*
 
@@ -156,13 +156,13 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.1 下载Boot失败一
 
-![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p008-figure-01.png)
+![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p008-figure-01.webp)
 
 *英文版工具截图*
 
 日志提示:
 
-![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p009-figure-01.png)
+![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p009-figure-01.webp)
 
 *英文版工具截图*
 
@@ -174,7 +174,7 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.2 下载Boot失败二
 
-![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p009-figure-02.png)
+![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p009-figure-02.webp)
 
 *英文版工具截图*
 
@@ -182,7 +182,7 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.3 准备IDB失败
 
-![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p009-figure-03.png)
+![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p009-figure-03.webp)
 
 *英文版工具截图*
 
@@ -192,7 +192,7 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.4 下载IDB失败
 
-![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p010-figure-01.png)
+![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p010-figure-01.webp)
 
 *英文版工具截图*
 
@@ -204,7 +204,7 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.5 下载固件失败
 
-![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p010-figure-02.png)
+![英文版工具截图](/docs/rockchip-firmware-production/assets/en-p010-figure-02.webp)
 
 *英文版工具截图*
 

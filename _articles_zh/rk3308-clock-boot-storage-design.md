@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["P2pro"]
 tags: ["RK3308", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/96aca57fba4eadca2baf.png"
+image: "/assets/localized/figures/en/96aca57fba4eadca2baf.webp"
 ---
 
 # RK3308 启动与存储：时钟、FLASH_SEL 和恢复调试
@@ -35,23 +35,23 @@ image: "/assets/localized/figures/en/96aca57fba4eadca2baf.png"
 
 本批只有中文原稿，四语使用相同中文原图。以下为保留图表上下文的原稿截图，图片未翻译；正文可复制。页码为 PDF 物理页码。
 
-[![RK3308 启动与存储：时钟、FLASH_SEL 和恢复调试 · PDF 17](/assets/localized/figures/en/96aca57fba4eadca2baf.png)](/assets/localized/figures/en/96aca57fba4eadca2baf.png)
+[![RK3308 启动与存储：时钟、FLASH_SEL 和恢复调试 · PDF 17](/assets/localized/figures/en/96aca57fba4eadca2baf.webp)](/assets/localized/figures/en/96aca57fba4eadca2baf.webp)
 
 PDF 17
 
-[![RK3308 启动与存储：时钟、FLASH_SEL 和恢复调试 · PDF 18](/assets/localized/figures/en/10f6bee487be0ad98bae.png)](/assets/localized/figures/en/10f6bee487be0ad98bae.png)
+[![RK3308 启动与存储：时钟、FLASH_SEL 和恢复调试 · PDF 18](/assets/localized/figures/en/10f6bee487be0ad98bae.webp)](/assets/localized/figures/en/10f6bee487be0ad98bae.webp)
 
 PDF 18
 
-[![RK3308 启动与存储：时钟、FLASH_SEL 和恢复调试 · PDF 20](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.png)](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.png)
+[![RK3308 启动与存储：时钟、FLASH_SEL 和恢复调试 · PDF 20](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.webp)](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.webp)
 
 PDF 20
 
-[![RK3308 启动与存储：时钟、FLASH_SEL 和恢复调试 · PDF 49](/assets/localized/figures/en/3956c0dee2d634fd79fa.png)](/assets/localized/figures/en/3956c0dee2d634fd79fa.png)
+[![RK3308 启动与存储：时钟、FLASH_SEL 和恢复调试 · PDF 49](/assets/localized/figures/en/3956c0dee2d634fd79fa.webp)](/assets/localized/figures/en/3956c0dee2d634fd79fa.webp)
 
 PDF 49
 
-[![RK3308 启动与存储：时钟、FLASH_SEL 和恢复调试 · PDF 50](/assets/localized/figures/en/8ce5d565399a957c8778.png)](/assets/localized/figures/en/8ce5d565399a957c8778.png)
+[![RK3308 启动与存储：时钟、FLASH_SEL 和恢复调试 · PDF 50](/assets/localized/figures/en/8ce5d565399a957c8778.webp)](/assets/localized/figures/en/8ce5d565399a957c8778.webp)
 
 PDF 50
 

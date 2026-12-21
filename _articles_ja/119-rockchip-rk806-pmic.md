@@ -76,7 +76,7 @@ RK806 は 3 つのグループに分類します。
 
 <!-- cn PDF p.5 -->
 
-![中国語PDFからオリジナルフィギュア - p.5](/docs/rockchip-rk806-pmic/assets/cn-p005-figure-01.png)
+![中国語PDFからオリジナルフィギュア - p.5](/docs/rockchip-rk806-pmic/assets/cn-p005-figure-01.webp)
 
 *中国PDFのオリジナル図 — p.5*
 
@@ -86,13 +86,13 @@ RK806 は 3 つのグループに分類します。
 
 <!-- cn PDF p.6 -->
 
-![中国語PDFからオリジナルフィギュア - p.6](/docs/rockchip-rk806-pmic/assets/cn-p006-figure-01.png)
+![中国語PDFからオリジナルフィギュア - p.6](/docs/rockchip-rk806-pmic/assets/cn-p006-figure-01.webp)
 
 *中国PDFのオリジナル図 — p.6*
 
 <!-- cn PDF p.7 -->
 
-![中国語PDFからオリジナルフィギュア - p.7](/docs/rockchip-rk806-pmic/assets/cn-p007-figure-01.png)
+![中国語PDFからオリジナルフィギュア - p.7](/docs/rockchip-rk806-pmic/assets/cn-p007-figure-01.webp)
 
 *中国PDFのオリジナル図 — p.7*
 
@@ -613,7 +613,7 @@ PMIC ドライバーロジックはシンプルで、最終レジスタ設定は
 
 <!-- cn PDF p.15 -->
 
-![中国語PDFからオリジナルフィギュア - p.15](/docs/rockchip-rk806-pmic/assets/cn-p015-figure-01.png)
+![中国語PDFからオリジナルフィギュア - p.15](/docs/rockchip-rk806-pmic/assets/cn-p015-figure-01.webp)
 
 正当なソース画像コンテンツ(ソース例; 読みやすいクリップされたエッジの断片は推測されません):
 
@@ -649,7 +649,7 @@ vcc5v0_host               vdd_0v75_pll_s0        vddq_ddr_s0
 
 <!-- cn PDF p.16 -->
 
-![中国語PDFからオリジナルフィギュア - p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-01.png)
+![中国語PDFからオリジナルフィギュア - p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-01.webp)
 
 正当なソース画像コンテンツ(ソース例; 読みやすいクリップされたエッジの断片は推測されません):
 
@@ -720,7 +720,7 @@ vcc5v0_host               vdd_0v75_pll_s0        vddq_ddr_s0
 
 <!-- cn PDF p.16 -->
 
-![中国語PDFからオリジナルフィギュア - p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-02.png)
+![中国語PDFからオリジナルフィギュア - p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-02.webp)
 
 正当なソース画像コンテンツ(ソース例; 読みやすいクリップされたエッジの断片は推測されません):
 

@@ -48,17 +48,17 @@ RK816 — высокопроизводительный PMIC с 4 сильнот�
 
 ### 1.3 Функции выводов
 
-![Оригинальный рисунок китайского PDF · p5](/docs/rockchip-rk816-pmic/assets/cn-p005-figure-01.png)
+![Оригинальный рисунок китайского PDF · p5](/docs/rockchip-rk816-pmic/assets/cn-p005-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p5*
 
 В следующих описаниях особое внимание уделите выводам SLEEP и INT.
 
-![Оригинальный рисунок китайского PDF · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-01.png)
+![Оригинальный рисунок китайского PDF · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p6*
 
-![Оригинальный рисунок китайского PDF · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-02.png)
+![Оригинальный рисунок китайского PDF · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-02.webp)
 
 *Оригинальный рисунок китайского PDF · p6*
 
@@ -158,7 +158,7 @@ RK816 — высокопроизводительный PMIC с 4 сильнот�
 
 2. Последовательность включения: требования к порядку включения линий могут различаться между SoC. Ниже приведены последовательности; конкретные требования уточняйте по актуальному datasheet.
 
-![Оригинальный рисунок китайского PDF · p8](/docs/rockchip-rk816-pmic/assets/cn-p008-figure-01.png)
+![Оригинальный рисунок китайского PDF · p8](/docs/rockchip-rk816-pmic/assets/cn-p008-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p8*
 
@@ -591,13 +591,13 @@ regulator_put(rdev_logic);                              // 释放vdd_logic
 
 Пример: `echo r 0x2f > /sys/rk816/rk816_test` читает регистр 0x2f; результат оригинала — 0x9b.
 
-![Оригинальный рисунок китайского PDF · p16](/docs/rockchip-rk816-pmic/assets/cn-p016-figure-01.png)
+![Оригинальный рисунок китайского PDF · p16](/docs/rockchip-rk816-pmic/assets/cn-p016-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p16*
 
 `echo w 0x2f 0x9c > /sys/rk816/rk816_test` задаёт регистру 0x2f значение 0x9c. После записи прочитайте значение повторно для проверки.
 
-![Оригинальный рисунок китайского PDF · p17](/docs/rockchip-rk816-pmic/assets/cn-p017-figure-01.png)
+![Оригинальный рисунок китайского PDF · p17](/docs/rockchip-rk816-pmic/assets/cn-p017-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p17*
 

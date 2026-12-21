@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige1"]
 tags: ["RK3528", "RK3528A", "hardware design"]
-image: "/assets/localized/figures/en/705dedf565baedc15edb.png"
+image: "/assets/localized/figures/en/705dedf565baedc15edb.webp"
 ---
 
 # RK3528 / RK3528A USB 与 PCIe：共享 PHY 和高速通道审查
@@ -44,27 +44,27 @@ PCIe 数据为差分 90Ω±10%，对内差 <6mil，长度 <6in，REFCLK 为 100�
 
 未提供对应英文原稿，四语均使用下列中文 PDF 原图，分别标注芯片和物理页码；不把 RK3528 原图冒充 RK3528A 图。
 
-[![RK3528 · RK3528 / RK3528A USB 与 PCIe：共享 PHY 和高速通道审查 · PDF 56](/assets/localized/figures/en/705dedf565baedc15edb.png)](/assets/localized/figures/en/705dedf565baedc15edb.png)
+[![RK3528 · RK3528 / RK3528A USB 与 PCIe：共享 PHY 和高速通道审查 · PDF 56](/assets/localized/figures/en/705dedf565baedc15edb.webp)](/assets/localized/figures/en/705dedf565baedc15edb.webp)
 
 RK3528 · CN · PDF 56
 
-[![RK3528 · RK3528 / RK3528A USB 与 PCIe：共享 PHY 和高速通道审查 · PDF 60](/assets/localized/figures/en/3eccde420c5e5a12613c.png)](/assets/localized/figures/en/3eccde420c5e5a12613c.png)
+[![RK3528 · RK3528 / RK3528A USB 与 PCIe：共享 PHY 和高速通道审查 · PDF 60](/assets/localized/figures/en/3eccde420c5e5a12613c.webp)](/assets/localized/figures/en/3eccde420c5e5a12613c.webp)
 
 RK3528 · CN · PDF 60
 
-[![RK3528 · RK3528 / RK3528A USB 与 PCIe：共享 PHY 和高速通道审查 · PDF 58](/assets/localized/figures/en/10806f723504e3bf6ea6.png)](/assets/localized/figures/en/10806f723504e3bf6ea6.png)
+[![RK3528 · RK3528 / RK3528A USB 与 PCIe：共享 PHY 和高速通道审查 · PDF 58](/assets/localized/figures/en/10806f723504e3bf6ea6.webp)](/assets/localized/figures/en/10806f723504e3bf6ea6.webp)
 
 RK3528 · CN · PDF 58
 
-[![RK3528A · RK3528 / RK3528A USB 与 PCIe：共享 PHY 和高速通道审查 · PDF 56](/assets/localized/figures/en/697d73f83dc5d69536f6.png)](/assets/localized/figures/en/697d73f83dc5d69536f6.png)
+[![RK3528A · RK3528 / RK3528A USB 与 PCIe：共享 PHY 和高速通道审查 · PDF 56](/assets/localized/figures/en/697d73f83dc5d69536f6.webp)](/assets/localized/figures/en/697d73f83dc5d69536f6.webp)
 
 RK3528A · CN · PDF 56
 
-[![RK3528A · RK3528 / RK3528A USB 与 PCIe：共享 PHY 和高速通道审查 · PDF 60](/assets/localized/figures/en/1f3e78347b2a74881ea8.png)](/assets/localized/figures/en/1f3e78347b2a74881ea8.png)
+[![RK3528A · RK3528 / RK3528A USB 与 PCIe：共享 PHY 和高速通道审查 · PDF 60](/assets/localized/figures/en/1f3e78347b2a74881ea8.webp)](/assets/localized/figures/en/1f3e78347b2a74881ea8.webp)
 
 RK3528A · CN · PDF 60
 
-[![RK3528A · RK3528 / RK3528A USB 与 PCIe：共享 PHY 和高速通道审查 · PDF 58](/assets/localized/figures/en/35fa0d9a3552acdd8fe6.png)](/assets/localized/figures/en/35fa0d9a3552acdd8fe6.png)
+[![RK3528A · RK3528 / RK3528A USB 与 PCIe：共享 PHY 和高速通道审查 · PDF 58](/assets/localized/figures/en/35fa0d9a3552acdd8fe6.webp)](/assets/localized/figures/en/35fa0d9a3552acdd8fe6.webp)
 
 RK3528A · CN · PDF 58
 

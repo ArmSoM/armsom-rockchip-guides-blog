@@ -38,7 +38,7 @@ ArmSoM 開発者向けプラットフォームリファレンス ソース: カ�
 | L2 | はい | 工場所在地 | はい | キーは、ホストCPUにクリアに露出しません | レンダリング者に配信されたビデオストリームをクリア |
 | L3 | はい | フィールド | いいえ | ホストCPUに露出したクリアキー | デコダーに配信されたビデオストリームをクリア |
 
-![元のセキュリティレベルの比較](/docs/rockchip-widevine-project-preparation/images/p004-01.png)
+![元のセキュリティレベルの比較](/docs/rockchip-widevine-project-preparation/images/p004-01.webp)
 
 *元のセキュリティレベル比較 — 中国ソースPDF、元の図、p。 郵便番号
 
@@ -46,7 +46,7 @@ L2の要求が限られているため、ガイドは主にL1とL3を提供し�
 
 ### 1.2 ワイドバンブワークフロー {#12-widevine-workflow}
 
-![暫定、コンテンツ、ライセンスのワークフロー](/docs/rockchip-widevine-project-preparation/images/p005-01.png)
+![暫定、コンテンツ、ライセンスのワークフロー](/docs/rockchip-widevine-project-preparation/images/p005-01.webp)
 
 *中国語のソースPDF、オリジナル図、pの提案、コンテンツ、ライセンスのワークフロー .* .*
 
@@ -58,7 +58,7 @@ L2の要求が限られているため、ガイドは主にL1とL3を提供し�
 
 ### 2.1 プロジェクト関係 {#21-project-relationships}
 
-![Google、Rockchip、デバイスメーカーの関係](/docs/rockchip-widevine-project-preparation/images/p006-01.png)
+![Google、Rockchip、デバイスメーカーの関係](/docs/rockchip-widevine-project-preparation/images/p006-01.webp)
 
 ※Google、Rockchip、デバイスメーカー関係 — 中国原図、原図、p 必須項目
 
@@ -66,7 +66,7 @@ L2の要求が限られているため、ガイドは主にL1とL3を提供し�
 
 ### 2.2 プロジェクト開発シーケンス {#22-project-development-sequence}
 
-![L1プロジェクト開発フロー](/assets/localized/figures/en/ddb8177d7bc2e40bc234.png)
+![L1プロジェクト開発フロー](/assets/localized/figures/en/ddb8177d7bc2e40bc234.webp)
 
 ※L1プロジェクト開発フロー — 中国原発PDF、原図、p. 郵便番号
 
@@ -81,7 +81,7 @@ L2の要求が限られているため、ガイドは主にL1とL3を提供し�
 
 ### 2.3 Keybox アプリケーション手順 {#23-keybox-application-steps}
 
-![Keybox アプリケーションと生産ワークフロー](/docs/rockchip-widevine-project-preparation/images/p008-01.png)
+![Keybox アプリケーションと生産ワークフロー](/docs/rockchip-widevine-project-preparation/images/p008-01.webp)
 
 *Keyboxアプリケーションと生産ワークフロー — 中国ソースPDF、元の図、p。 日 時
 
@@ -120,7 +120,7 @@ Googleは、メーカーがWidevine L1に適用されるときに、そのGet St
 3. [統合プラットフォーム](https://integration.widevine.com/) にサインインします。
 4. デバイス → 管理で、デバイスを追加したり、既存のデバイスレコードを編集したり、既存のデバイス用の Keyboxes を生成したりする3つのアクションを使用します。 ソースは対応するボタン`GENERATEKEYBOXS`をスペルします。
 
-![デバイス管理インターフェイス](/docs/rockchip-widevine-project-preparation/images/p011-01.png)
+![デバイス管理インターフェイス](/docs/rockchip-widevine-project-preparation/images/p011-01.webp)
 
 *デバイス管理インターフェイス — 中国ソースPDF、元の図、p。 お電話でのお問い合わせ
 

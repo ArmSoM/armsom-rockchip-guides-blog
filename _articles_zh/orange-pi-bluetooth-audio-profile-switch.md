@@ -14,7 +14,7 @@ tags:
 - 香橙派
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 看到音质变化，先检查启用麦克风前后选择的模式，再研究 Orange Pi 或 ArmSoM 端的编码和音频服务。单纯调大采样率未必改变无线链路。
@@ -40,7 +40,7 @@ bluetoothctl show
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Orange Pi 5B 官方板级配置](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

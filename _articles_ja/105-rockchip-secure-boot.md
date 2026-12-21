@@ -57,19 +57,19 @@ translation_method: machine-assisted; editorial review pending
 
 ### 2.1 セキュアブートプロセス {#21-secure-boot-process}
 
-![英語のソース図、ページ8](/docs/rockchip-secure-boot/assets/en-p008-figure-01.png)
+![英語のソース図、ページ8](/docs/rockchip-secure-boot/assets/en-p008-figure-01.webp)
 
 図1-1 セキュアブートプロセス
 
 ### 2.2 セキュアブートシーケンス {#22-secure-boot-sequence}
 
-![英語のソース図、ページ9](/docs/rockchip-secure-boot/assets/en-p009-figure-01.png)
+![英語のソース図、ページ9](/docs/rockchip-secure-boot/assets/en-p009-figure-01.webp)
 
 図1-2 セキュアブートシーケンス
 
 ### 2.3 MaskRom ブートを最初のローダー (RKminiLoader/U-Boot) へ {#23-maskrom-boot-to-the-first-loader-rkminiloaderu-boot}
 
-![英語のソース図、ページ9](/docs/rockchip-secure-boot/assets/en-p009-figure-02.png)
+![英語のソース図、ページ9](/docs/rockchip-secure-boot/assets/en-p009-figure-02.webp)
 
 図1-3-1 MaskRom to loader 順序 フラッシュテーブル1〜1の最初のローダーデータレイアウト
 
@@ -110,11 +110,11 @@ typedef struct tagBOOT_HEADER
 
 ### 2.4 最初に u-boot に loader ブートを最初に起動します(二次ブートローダー、オプション) {#24-first-loader-boot-to-u-bootsecondary-boot-loader-option}
 
-![英語のソース図、ページ11](/docs/rockchip-secure-boot/assets/en-p011-figure-01.png)
+![英語のソース図、ページ11](/docs/rockchip-secure-boot/assets/en-p011-figure-01.webp)
 
 図1-4-1は-ubootフローへ起動します
 
-![英語のソース図、ページ11](/docs/rockchip-secure-boot/assets/en-p011-figure-02.png)
+![英語のソース図、ページ11](/docs/rockchip-secure-boot/assets/en-p011-figure-02.webp)
 
 U-Bootエリアは4MBで、4つのコピーです。 ソース範囲と内容:
 
@@ -152,7 +152,7 @@ typedef struct tag_second_loader_hdr
 
 ### 2.5 U-Boot Boot へ ブート イメージ と Linux カーネル {#25-u-boot-boot-to-boot-image-with-linux-kernel}
 
-![英語のソース図、ページ12](/docs/rockchip-secure-boot/assets/en-p012-figure-01.png)
+![英語のソース図、ページ12](/docs/rockchip-secure-boot/assets/en-p012-figure-01.webp)
 
 図1-5 U-Boot で起動シーケンステーブル 1-2 ブートデータレイアウト
 
@@ -252,7 +252,7 @@ RK3326、PX30およびRK3308は安全なブートのための4096ビットOTP、
 
 5. セキュアなブートを有効にチェック
 
-![英語のソース図、ページ 18](/docs/rockchip-secure-boot/assets/en-p018-figure-01.png)
+![英語のソース図、ページ 18](/docs/rockchip-secure-boot/assets/en-p018-figure-01.webp)
 
 図3-1 セキュアブート操作プロセス
 
@@ -262,7 +262,7 @@ RK3326、PX30およびRK3308は安全なブートのための4096ビットOTP、
 
 Android をビルドした後、次のスクリプトを使用して、./mkimage.sh オタオを生成します。
 
-![英語のソース図、21ページ](/docs/rockchip-secure-boot/assets/en-p021-figure-01.png)
+![英語のソース図、21ページ](/docs/rockchip-secure-boot/assets/en-p021-figure-01.webp)
 
 ```text
 ./mkimage.sh ota
@@ -282,7 +282,7 @@ create system.img... done.
 
 RKTools/windows/AndroidTool/rockdev/package-file を参照してください。 ファイルがパッケージ化されるファイルを制御するファイルです。 たとえば、RK3288 を、例えば取ります。 ブートローダパス、コメントリソース、カーネルラインの変更、バックアップのセットアップ
 
-![英語のソース図、21ページ](/docs/rockchip-secure-boot/assets/en-p021-figure-02.png)
+![英語のソース図、21ページ](/docs/rockchip-secure-boot/assets/en-p021-figure-02.webp)
 
 ```text
 # NAME      Relative path
@@ -310,7 +310,7 @@ recover-script  recover-script
 
 図4-2 パッケージのコピーRKTools/windowsフォルダをWindowsシステムに制御するためのパッケージファイル、その後、AndroidTool / rockdev / mkupdate.batを実行してupdate.imgを生成します。
 
-![英語のソース図、ページ 22](/docs/rockchip-secure-boot/assets/en-p022-figure-01.png)
+![英語のソース図、ページ 22](/docs/rockchip-secure-boot/assets/en-p022-figure-01.webp)
 
 図4-3 スクリプト・ツー・生成・画像
 
@@ -320,7 +320,7 @@ Linux はそれ自身のものを持っている間、この命令は Windows �
 
 ### 6.1 RSAキーの生成 {#61-generating-rsa-key}
 
-![英語版の英文図、24ページ](/docs/rockchip-secure-boot/assets/en-p024-figure-01.png)
+![英語版の英文図、24ページ](/docs/rockchip-secure-boot/assets/en-p024-figure-01.webp)
 
 図5-1 SecureBootTool はRSAキーを生成します
 
@@ -328,35 +328,35 @@ Linux はそれ自身のものを持っている間、この命令は Windows �
 
 このキーは、署名されたファームウェアとOTAのために使用されます。安全なストレージに戻してください。注記: キーペアは非常に重要です! 安全に保存してください。 紛失または漏洩したら、製品がリスクが高いで露出されるだけでなく、古いデバイスはもう更新できません。それは、製品ライフサイクル全体を通して維持されるべきです
 
-![英語版の英文図、25ページ](/docs/rockchip-secure-boot/assets/en-p025-figure-01.png)
+![英語版の英文図、25ページ](/docs/rockchip-secure-boot/assets/en-p025-figure-01.webp)
 
 図 5-2 SecureBootTool は RSA キーを保存します
 
 ### 6.3 ローディング RSA のキー {#63-loading-rsa-key}
 
-![英語版の英文図、25ページ](/docs/rockchip-secure-boot/assets/en-p025-figure-02.png)
+![英語版の英文図、25ページ](/docs/rockchip-secure-boot/assets/en-p025-figure-02.webp)
 
 図5-3 SecureBootToolはRSAキーを読み込む
 
 ### 6.4 構成 {#64-configuration}
 
-![英語のソース図、ページ 26](/docs/rockchip-secure-boot/assets/en-p026-figure-01.png)
+![英語のソース図、ページ 26](/docs/rockchip-secure-boot/assets/en-p026-figure-01.webp)
 
 SOCプラットフォームを選択
 
-![英語のソース図、ページ 26](/docs/rockchip-secure-boot/assets/en-p026-figure-02.png)
+![英語のソース図、ページ 26](/docs/rockchip-secure-boot/assets/en-p026-figure-02.webp)
 
 オプションの「ヒューズ」は、RSA の公開鍵のハッシュを保存するために eFuse を使用して意味し、安全なブート ROM(推奨)を有効にします。オプションの「ソフト」は、いくつかの特別なアプリケーションでは、安全なブート ROM を有効にしません。RSA1024 と SHA160 を使用しました。
 
-![英語のソース図、ページ 26](/docs/rockchip-secure-boot/assets/en-p026-figure-03.png)
+![英語のソース図、ページ 26](/docs/rockchip-secure-boot/assets/en-p026-figure-03.webp)
 
 ファームウェアやOTAを再度アップグレードできない場合は、必ずRSAキーを1回だけ生成します。
 
-![英語のソース図、ページ 26](/docs/rockchip-secure-boot/assets/en-p026-figure-04.png)
+![英語のソース図、ページ 26](/docs/rockchip-secure-boot/assets/en-p026-figure-04.webp)
 
 バックアップ RSA キーを読み込みます(opensl で生成される .pem ファイル形式をサポート)
 
-![英語のソース図、ページ 26](/docs/rockchip-secure-boot/assets/en-p026-figure-05.png)
+![英語のソース図、ページ 26](/docs/rockchip-secure-boot/assets/en-p026-figure-05.webp)
 
 ファームウェアの署名
 
@@ -364,7 +364,7 @@ SOCプラットフォームを選択
 
 カーネルイメージに「boot.img」と「recovery.img」が含まれていることを確認してください。 パックコマンドを参照してください。
 
-![英語のソース図、ページ 26](/docs/rockchip-secure-boot/assets/en-p026-figure-06.png)
+![英語のソース図、ページ 26](/docs/rockchip-secure-boot/assets/en-p026-figure-06.webp)
 
 ```text
 ./mkimage.sh ota
@@ -380,11 +380,11 @@ create system.img... done.
 
 図 5-4 Images'pack コマンド Open ファームウェアイメージ:
 
-![英語のソース図、27ページ](/docs/rockchip-secure-boot/assets/en-p027-figure-01.png)
+![英語のソース図、27ページ](/docs/rockchip-secure-boot/assets/en-p027-figure-01.webp)
 
 図 5-5 SecureBootTool は、ファームウェアの署名されたファームウェアを選択します。
 
-![英語のソース図、27ページ](/docs/rockchip-secure-boot/assets/en-p027-figure-02.png)
+![英語のソース図、27ページ](/docs/rockchip-secure-boot/assets/en-p027-figure-02.webp)
 
 図5-6 セキュアブートツール署名ファームウェア
 
@@ -412,7 +412,7 @@ RK3126、RK3128、RK3228、RK3229、RK3288、RK3368およびRK3399サポートeF
 
 推奨電源モードは、以下の図のように示されます。 a) PartA:eFuse電源回路、上の電圧要件に応じて適切なLDO部品番号を選択してください、この部品回路は、メインボードに配置することができ、またPCBAテストボードに置くことができます。 b)PartB:プルダウン抵抗R4(47R-10K)のeFuseパワーピン、誤動作を避けるために電圧低レベルを維持します。 PCBAテストボードに電源回路を配置する場合、SOCのメインボードは、フィクスチャーピンタッチを容易にするために、応答テストポイントを追加する必要があります。 注意: a) RK3126CのeFuseの力はADC機能と再使用されるので、それはプルダウン抵抗を接続できません。 b) RK3228/RK3229のeFuseの電源はより安定させるために1.55-1.6Vに調節されることを提案します。 c)装置がオンボードの電源モードを使用している場合は、必ず必ずオンボードの電源モードをご使用ください 以下の図にあるeFuse_PWRENは、LDOを制御する独立したGPIOを配布しています。 通常の作業条件では、VCC_eFuse PINに出力がない場合、必ず電源出力がないことを確認してください。GPIOが配布されていない場合は、RKがリリースした参照回路を参照するか、外部電源モードにお問い合わせください。
 
-![英語のソース図、31ページ](/docs/rockchip-secure-boot/assets/en-p031-figure-01.png)
+![英語のソース図、31ページ](/docs/rockchip-secure-boot/assets/en-p031-figure-01.webp)
 
 図6-1 eFuse回路
 
@@ -420,25 +420,25 @@ RK3126、RK3128、RK3228、RK3229、RK3288、RK3368およびRK3399サポートeF
 
 RK3328およびRK3228HサポートOTPプログラミング モード、このモードは必要性の外的な電源回路、OTP_VCC18 (PIN16)です常にVCC_18によって動力を与えられるです。OTPのプログラミングのための特別な時間の順序を動かすだけ必要は付加的な変更のabooutハードウェアを必要としません。
 
-![英語のソース図、31ページ](/docs/rockchip-secure-boot/assets/en-p031-figure-02.png)
+![英語のソース図、31ページ](/docs/rockchip-secure-boot/assets/en-p031-figure-02.webp)
 
 図6-2 OTP回路
 
 ### 7.2 ツール UI {#72-tool-ui}
 
-![英語のソース図、31ページ](/docs/rockchip-secure-boot/assets/en-p031-figure-03.png)
+![英語のソース図、31ページ](/docs/rockchip-secure-boot/assets/en-p031-figure-03.webp)
 
 図6-3 eFuseツールUI
 
 ### 7.3 署名されたファームウェアをロードする {#73-load-the-signed-firmware}
 
-![英語版の英文図、32ページ](/docs/rockchip-secure-boot/assets/en-p032-figure-01.png)
+![英語版の英文図、32ページ](/docs/rockchip-secure-boot/assets/en-p032-figure-01.webp)
 
 図6-4 署名されたファームウェアをロードする
 
 ### 7.4 'run' ボタンをクリックすると、 {#74-click-run-button-to-start}
 
-![英語版の英文図、32ページ](/docs/rockchip-secure-boot/assets/en-p032-figure-02.png)
+![英語版の英文図、32ページ](/docs/rockchip-secure-boot/assets/en-p032-figure-02.webp)
 
 図6-5 チップのプログラミング
 
@@ -454,11 +454,11 @@ RK3228H、RK3328、RK3326、RK3308およびPX30サポートOTPプログラミン
 
 2. 署名ツールは、SecureBootTool V1.9以上のバージョンを使用しています。 config.iniファイルを開き、ツールディレクトリーで開きます。 「sign_flag="、セット」sign_flag = 0x20」(ビット5セット1)を見つけて、RKMiniLoaderでOTPを書き込むことができます。 config.iniファイルを保存します。 SecureBootTool.exeをファームウェアまたはRKMiniLoaderに署名します。
 
-![英語のソース図、33ページ](/docs/rockchip-secure-boot/assets/en-p033-figure-01.png)
+![英語のソース図、33ページ](/docs/rockchip-secure-boot/assets/en-p033-figure-01.webp)
 
 図6-6-1 SecureBootTool
 
-![英語版の英文図、34ページ](/docs/rockchip-secure-boot/assets/en-p034-figure-01.png)
+![英語版の英文図、34ページ](/docs/rockchip-secure-boot/assets/en-p034-figure-01.webp)
 
 ```text
 [System]
@@ -481,7 +481,7 @@ sign_nonce=
 
 3. 再署名されたファームウェアまたはRKMiniLoaderバーンニングを使用します。 バーンニング後、マシンを再起動します。 RKMiniLoaderは、公開鍵のハッシュを生成し、起動時にOTPに書き込む責任があり、安全な起動を有効にします。
 
-![英語版の英文図、ページ35](/docs/rockchip-secure-boot/assets/en-p035-figure-01.png)
+![英語版の英文図、ページ35](/docs/rockchip-secure-boot/assets/en-p035-figure-01.webp)
 
 図6-6-3 OTPプログラムフロー
 
@@ -493,11 +493,11 @@ sign_nonce=
 
 署名されたファームウェアを開き、eFuseをUSBケーブルでPCにプログラムしたデバイスを接続します。
 
-![英語版の英文図、ページ 37](/docs/rockchip-secure-boot/assets/en-p037-figure-01.png)
+![英語版の英文図、ページ 37](/docs/rockchip-secure-boot/assets/en-p037-figure-01.webp)
 
 図 7-1 アップグレードツール 1 「アップグレード」オプションを選択し、「実行」ボタンをクリックし、ファームウェアのアップグレードを開始し、完了するまで待ちます。
 
-![英語版の英文図、38ページ](/docs/rockchip-secure-boot/assets/en-p038-figure-01.png)
+![英語版の英文図、38ページ](/docs/rockchip-secure-boot/assets/en-p038-figure-01.webp)
 
 図7-2 アップグレードツール2
 
@@ -507,7 +507,7 @@ sign_nonce=
 
 シリアルポートツール(例:シリアルポートツール) SecureCRT) システム起動のログを取得する。 これらの単語は、セキュリティブートがオンであることを示しています: セキュアブートモード: 0x1 または SecureMode = 0x1
 
-![英語版の英文図、40ページ](/docs/rockchip-secure-boot/assets/en-p040-figure-01.png)
+![英語版の英文図、40ページ](/docs/rockchip-secure-boot/assets/en-p040-figure-01.webp)
 
 図8-1 システム起動のログ
 
@@ -515,11 +515,11 @@ sign_nonce=
 
 プログラムはeFuseをプログラムしたデバイスは、安全なブートROMを有効にし、署名されていないファームウェアから起動できませんでした。 そのため、署名されていないファームウェアや一致しないキーの署名されたファームウェアをアップグレードしようとすると、失敗します。 そして、一致する署名されたファームウェアをアップグレードすると、成功が起動します。 SOC RK3128とRK3126は、「ローダーを待ちます」で失敗します。
 
-![英語版の英文の数字、41ページ](/docs/rockchip-secure-boot/assets/en-p041-figure-01.png)
+![英語版の英文の数字、41ページ](/docs/rockchip-secure-boot/assets/en-p041-figure-01.webp)
 
 図8-2 アップグレードが失敗します 1 その他 SOC は「ブートをダウンロード」で失敗します:
 
-![英語版の英文の数字、41ページ](/docs/rockchip-secure-boot/assets/en-p041-figure-02.png)
+![英語版の英文の数字、41ページ](/docs/rockchip-secure-boot/assets/en-p041-figure-02.webp)
 
 図8-3 アップグレード失敗2
 
@@ -531,6 +531,6 @@ sign_nonce=
 
 ### 10.2 セキュアデバッグプロセス {#102-secure-debug-process}
 
-![セキュアなデバッグフロー(英語オリジナル)](/docs/rockchip-secure-boot/assets/en-p043-secure-debug.png)
+![セキュアなデバッグフロー(英語オリジナル)](/docs/rockchip-secure-boot/assets/en-p043-secure-debug.webp)
 
 {% endraw %}

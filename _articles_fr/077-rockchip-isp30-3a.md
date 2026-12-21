@@ -66,7 +66,7 @@ L'idée de conception de base est présentée dans la figure suivante:
 
 <!-- Source EN PDF p.5, block 5 -->
 
-![Chiffre technique de la source anglaise, PDF p.5](/docs/rockchip-isp30-3a/assets/en-p05-figure1.png)
+![Chiffre technique de la source anglaise, PDF p.5](/docs/rockchip-isp30-3a/assets/en-p05-figure1.webp)
 
 * Chiffre technique de la source anglaise, PDF p.5.*
 
@@ -88,7 +88,7 @@ L'organisation de fichier est représentée dans la figure suivante :
 
 <!-- Source EN PDF p.6, block 10 -->
 
-![Chiffre technique de la source anglaise, PDF p.6](/docs/rockchip-isp30-3a/assets/en-p06-figure1.png)
+![Chiffre technique de la source anglaise, PDF p.6](/docs/rockchip-isp30-3a/assets/en-p06-figure1.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.6.*
 
@@ -215,7 +215,7 @@ Le fonctionnement interne de l'AIQ est représenté par la figure suivante:
 
 <!-- Source EN PDF p.9, block 26 -->
 
-![Chiffre technique de la source anglaise, PDF p.9](/assets/localized/figures/en/e2c197fe395106ff4da0.png)
+![Chiffre technique de la source anglaise, PDF p.9](/assets/localized/figures/en/e2c197fe395106ff4da0.webp)
 
 * Chiffre technique de la source anglaise, PDF p.9.*
 
@@ -1295,7 +1295,7 @@ Membre
 
 <!-- Source EN PDF p.30, block 225 -->
 
-![Chiffre technique de la source anglaise, PDF p.30](/docs/rockchip-isp30-3a/assets/en-p30-figure1.png)
+![Chiffre technique de la source anglaise, PDF p.30](/docs/rockchip-isp30-3a/assets/en-p30-figure1.webp)
 
 * Chiffre technique de la source anglaise, PDF p.30.*
 
@@ -1391,7 +1391,7 @@ En ce qui concerne le module, lorsque xyDetectionEnable est réglé à ture, il 
 
 <!-- Source EN PDF p.31, block 244 -->
 
-![Figure technique de la source anglaise, PDF p.31](/docs/rockchip-isp30-3a/assets/en-p31-figure1.png)
+![Figure technique de la source anglaise, PDF p.31](/docs/rockchip-isp30-3a/assets/en-p31-figure1.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.31.*
 
@@ -1483,7 +1483,7 @@ Remarques
 
 <!-- Source EN PDF p.33, block 259 -->
 
-![Figure technique de la source anglaise, PDF p.33](/docs/rockchip-isp30-3a/assets/en-p33-figure1.png)
+![Figure technique de la source anglaise, PDF p.33](/docs/rockchip-isp30-3a/assets/en-p33-figure1.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.33.*
 
@@ -1575,7 +1575,7 @@ Le débit global de l'algorithme est représenté dans la figure suivante.
 
 <!-- Source EN PDF p.35, block 278 -->
 
-![Chiffre technique de la source anglaise, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure1.png)
+![Chiffre technique de la source anglaise, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure1.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.35.*
 
@@ -1585,7 +1585,7 @@ Le débit global de l'algorithme est représenté dans la figure suivante.
 
 <!-- Source EN PDF p.35, block 280 -->
 
-![Chiffre technique de la source anglaise, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure2.png)
+![Chiffre technique de la source anglaise, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure2.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.35.*
 
@@ -1619,7 +1619,7 @@ Fenêtre principale A et Fenêtre indépendante B supportent les configurations 
 
 <!-- Source EN PDF p.36, block 288 -->
 
-![Figure technique de la source anglaise, PDF p.36](/assets/localized/figures/en/3f02f164fb8d4a83893a.png)
+![Figure technique de la source anglaise, PDF p.36](/assets/localized/figures/en/3f02f164fb8d4a83893a.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.36.*
 
@@ -1633,7 +1633,7 @@ Gamma convertit l'image RAW de l'entrée du capteur en la mesure dans laquelle l
 
 <!-- Source EN PDF p.36, block 291 -->
 
-![Figure technique de la source anglaise, PDF p.36](/docs/rockchip-isp30-3a/assets/en-p36-figure2.png)
+![Figure technique de la source anglaise, PDF p.36](/docs/rockchip-isp30-3a/assets/en-p36-figure2.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.36.*
 
@@ -1651,7 +1651,7 @@ Les bandes de fréquence des filtres V1/V2/H1/H2 peuvent être ajustées et les 
 
 <!-- Source EN PDF p.37, block 295 -->
 
-![Figure technique de la source anglaise, PDF p.37](/docs/rockchip-isp30-3a/assets/en-p37-figure1.png)
+![Figure technique de la source anglaise, PDF p.37](/docs/rockchip-isp30-3a/assets/en-p37-figure1.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.37.*
 
@@ -1681,7 +1681,7 @@ L'effet de la source lumineuse peut également être supprimé par la fonction L
 
 <!-- Source EN PDF p.38, block 302 -->
 
-![Figure technique de la source anglaise, PDF p.38](/docs/rockchip-isp30-3a/assets/en-p38-figure1.png)
+![Figure technique de la source anglaise, PDF p.38](/docs/rockchip-isp30-3a/assets/en-p38-figure1.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.38.*
 
@@ -1719,7 +1719,7 @@ Lorsque la valeur Fv est inférieure à l'information du seuil Fv, la sortie fin
 
 <!-- Source EN PDF p.39, block 311 -->
 
-![Figure technique de la source anglaise, PDF p.39](/docs/rockchip-isp30-3a/assets/en-p39-figure1.png)
+![Figure technique de la source anglaise, PDF p.39](/docs/rockchip-isp30-3a/assets/en-p39-figure1.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.39.*
 
@@ -1757,7 +1757,7 @@ La sortie de la fenêtre B de Standalone contient un message Fv, un message de l
 
 <!-- Source EN PDF p.40, block 321 -->
 
-![Figure technique de la source anglaise, PDF p.40](/docs/rockchip-isp30-3a/assets/en-p40-figure1.png)
+![Figure technique de la source anglaise, PDF p.40](/docs/rockchip-isp30-3a/assets/en-p40-figure1.webp)
 
 * Chiffre technique tiré de la source anglaise, PDF p.40.*
 

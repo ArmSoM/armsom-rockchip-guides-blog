@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Lors de la création d'une signalisation à double écran avec ROCK 5B ou Sige7, vous devez d'abord décider si le rôle est déterminé par le port physique ou suit un certain moniteur, puis laisser l'application utiliser la même règle.
@@ -33,7 +33,7 @@ L'autotest à la mise sous tension affiche « l'écran client » et « l'écran 
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Interface matérielle de la série Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

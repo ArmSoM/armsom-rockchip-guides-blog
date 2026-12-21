@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/37be56fd631aa0732179.png"
+image: "/assets/localized/figures/en/37be56fd631aa0732179.webp"
 ---
 
 
@@ -44,11 +44,11 @@ DP0 делят PHY с USB Type-C, eDP — с HDMI TX. Основной DP исп
 
 Соответствующее английское руководство для этой партии не найдено. Все четыре версии используют снимки китайского оригинала с локализованными подписями. Откройте изображение в полном разрешении; текст и таблицы можно копировать. Номера относятся к физическим страницам PDF.
 
-[![DP и eDP RK3588S: PHY, AUX и развязка · 2-122](/assets/localized/figures/en/37be56fd631aa0732179.png)](/assets/localized/figures/en/37be56fd631aa0732179.png)
+[![DP и eDP RK3588S: PHY, AUX и развязка · 2-122](/assets/localized/figures/en/37be56fd631aa0732179.webp)](/assets/localized/figures/en/37be56fd631aa0732179.webp)
 
 Китайский оригинал · PDF 114 · 2-122
 
-[![DP и eDP RK3588S: PHY, AUX и развязка · 2-129](/assets/rk3588s-hardware-series/rk3588s-cn-p119.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p119.png)
+[![DP и eDP RK3588S: PHY, AUX и развязка · 2-129](/assets/rk3588s-hardware-series/rk3588s-cn-p119.webp)](/assets/rk3588s-hardware-series/rk3588s-cn-p119.webp)
 
 Китайский оригинал · PDF 119 · 2-129
 

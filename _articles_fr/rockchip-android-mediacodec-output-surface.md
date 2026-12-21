@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Lors du portage de lecteurs sur des appareils Rockchip Android, vous devez commencer par les composants du codec et les cibles de sortie réellement sélectionnés par l'application.
@@ -33,7 +33,7 @@ Poursuite de la pause de test, reprise avant et arrière, commutation d'écran h
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Android MediaCodec API](https://developer.android.com/reference/android/media/MediaCodec)

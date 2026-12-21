@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Speed ​​control also depends on fan type, interface definition, drive strategy and airflow direction. When purchasing a ROCK 5B or Sige7 fan, you should check the voltage, socket pin sequence, and whether the fan supports speed measurement or speed adjustment based on the exact board type.
@@ -33,7 +33,7 @@ In controlled testing, check how the system reports fan failure and pay attentio
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B series hardware interface](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Verwenden Sie ONNX, Kalibrierungsbeispiele und Konvertierungsskripte als Quellressourcen, um eindeutige Konvertierungsergebnisse für jedes Ziel zu speichern. Auf diese Weise kann das von Sige7 weitergegebene Erkennungsmodell auf geordnete Weise auf Sige5 übertragen werden.
@@ -33,7 +33,7 @@ Speichern Sie die Zielplatinenidentifikation und die Modellzusammenfassung in de
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

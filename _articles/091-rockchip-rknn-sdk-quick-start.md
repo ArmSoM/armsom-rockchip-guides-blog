@@ -65,7 +65,7 @@ Connect the Development Board to the Computer
 
 <!-- source: EN PDF p4; unit 9 -->
 
-![Technical figure from English source, page 4](/docs/rockchip-rknn-sdk-quick-start/assets/en-p004-figure-01.png)
+![Technical figure from English source, page 4](/docs/rockchip-rknn-sdk-quick-start/assets/en-p004-figure-01.webp)
 
 <!-- source: EN PDF p4; unit 10 -->
 
@@ -73,7 +73,7 @@ Figure 2-1 RK3562 development board
 
 <!-- source: EN PDF p4; unit 11 -->
 
-![Technical figure from English source, page 4](/docs/rockchip-rknn-sdk-quick-start/assets/en-p004-figure-02.png)
+![Technical figure from English source, page 4](/docs/rockchip-rknn-sdk-quick-start/assets/en-p004-figure-02.webp)
 
 <!-- source: EN PDF p4; unit 12 -->
 
@@ -81,7 +81,7 @@ Figure 2-2 RK3566 development board
 
 <!-- source: EN PDF p5; unit 13 -->
 
-![Technical figure from English source, page 5](/docs/rockchip-rknn-sdk-quick-start/assets/en-p005-figure-01.png)
+![Technical figure from English source, page 5](/docs/rockchip-rknn-sdk-quick-start/assets/en-p005-figure-01.webp)
 
 <!-- source: EN PDF p5; unit 14 -->
 
@@ -89,7 +89,7 @@ Figure 2-3 RK3568 development board
 
 <!-- source: EN PDF p5; unit 15 -->
 
-![Technical figure from English source, page 5](/docs/rockchip-rknn-sdk-quick-start/assets/en-p005-figure-02.png)
+![Technical figure from English source, page 5](/docs/rockchip-rknn-sdk-quick-start/assets/en-p005-figure-02.webp)
 
 <!-- source: EN PDF p5; unit 16 -->
 
@@ -97,7 +97,7 @@ Figure 2-4 RK3588 development board
 
 <!-- source: EN PDF p6; unit 17 -->
 
-![Technical figure from English source, page 6](/docs/rockchip-rknn-sdk-quick-start/assets/en-p006-figure-01.png)
+![Technical figure from English source, page 6](/docs/rockchip-rknn-sdk-quick-start/assets/en-p006-figure-01.webp)
 
 <!-- source: EN PDF p6; unit 18 -->
 
@@ -105,7 +105,7 @@ Figure 2-5 RK3576 development board
 
 <!-- source: EN PDF p6; unit 19 -->
 
-![Technical figure from English source, page 6](/docs/rockchip-rknn-sdk-quick-start/assets/en-p006-figure-02.png)
+![Technical figure from English source, page 6](/docs/rockchip-rknn-sdk-quick-start/assets/en-p006-figure-02.webp)
 
 <!-- source: EN PDF p6; unit 20 -->
 
@@ -113,7 +113,7 @@ Figure 2-6 RV1126B development board
 
 <!-- source: EN PDF p7; unit 21 -->
 
-![Technical figure from English source, page 7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-01.png)
+![Technical figure from English source, page 7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-01.webp)
 
 <!-- source: EN PDF p7; unit 22 -->
 
@@ -125,7 +125,7 @@ Figure 2-7 RV1126B development board (side view)
 
 <!-- source: EN PDF p7; unit 24 -->
 
-![Technical figure from English source, page 7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-02.png)
+![Technical figure from English source, page 7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-02.webp)
 
 <!-- source: EN PDF p7; unit 25 -->
 
@@ -133,7 +133,7 @@ Figure 2-8 USB-A data cable (for RK3562/RK3568 development board)
 
 <!-- source: EN PDF p7; unit 26 -->
 
-![Technical figure from English source, page 7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-03.png)
+![Technical figure from English source, page 7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-03.webp)
 
 <!-- source: EN PDF p7; unit 27 -->
 
@@ -141,7 +141,7 @@ Figure 2-9 Micro USB data cable (for RK3566 development board)）
 
 <!-- source: EN PDF p8; unit 28 -->
 
-![Technical figure from English source, page 8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-01.png)
+![Technical figure from English source, page 8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-01.webp)
 
 <!-- source: EN PDF p8; unit 29 -->
 
@@ -153,7 +153,7 @@ Figure 2-10 USB-C data cable (for RK3576/RK3588 development board)
 
 <!-- source: EN PDF p8; unit 31 -->
 
-![Technical figure from English source, page 8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-02.png)
+![Technical figure from English source, page 8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-02.webp)
 
 <!-- source: EN PDF p8; unit 32 -->
 
@@ -161,7 +161,7 @@ Figure 2-11 Power adapter with 12V-2A output (for RK3562/RK3566/RK3568 developme
 
 <!-- source: EN PDF p8; unit 33 -->
 
-![Technical figure from English source, page 8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-03.png)
+![Technical figure from English source, page 8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-03.webp)
 
 <!-- source: EN PDF p8; unit 34 -->
 
@@ -193,7 +193,7 @@ Taking RK3568 as an example to illustrate how to connect the development board t
 
 <!-- source: EN PDF p9; unit 41 -->
 
-![Technical figure from English source, page 9](/docs/rockchip-rknn-sdk-quick-start/assets/en-p009-figure-01.png)
+![Technical figure from English source, page 9](/docs/rockchip-rknn-sdk-quick-start/assets/en-p009-figure-01.webp)
 
 <!-- source: EN PDF p9; unit 42 -->
 
@@ -672,7 +672,7 @@ As shown in the following figure, the current RKNPU2 driver version is 0.8.8.
 
 <!-- source: EN PDF p14; unit 131 -->
 
-![Technical figure from English source, page 14](/docs/rockchip-rknn-sdk-quick-start/assets/en-p014-figure-01.png)
+![Technical figure from English source, page 14](/docs/rockchip-rknn-sdk-quick-start/assets/en-p014-figure-01.webp)
 
 Copyable source log transcription (including source error messages; not an ArmSoM test):
 
@@ -1075,7 +1075,7 @@ The default input image is model/bus.jpg and the output image is as shown below:
 
 <!-- source: EN PDF p20; unit 194 -->
 
-![Technical figure from English source, page 20](/docs/rockchip-rknn-sdk-quick-start/assets/en-p020-figure-01.png)
+![Technical figure from English source, page 20](/docs/rockchip-rknn-sdk-quick-start/assets/en-p020-figure-01.webp)
 
 <!-- source: EN PDF p20; unit 195 -->
 
@@ -1369,7 +1369,7 @@ The output image is as follows:
 
 <!-- source: EN PDF p25; unit 241 -->
 
-![Technical figure from English source, page 25](/docs/rockchip-rknn-sdk-quick-start/assets/en-p025-figure-01.png)
+![Technical figure from English source, page 25](/docs/rockchip-rknn-sdk-quick-start/assets/en-p025-figure-01.webp)
 
 <!-- source: EN PDF p25; unit 242 -->
 

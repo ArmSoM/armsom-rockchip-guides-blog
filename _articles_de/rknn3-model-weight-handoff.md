@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "ai"
 products: []
 tags: ["RKNN3", "RK3572", "YOLOv6", "Bereitstellung"]
-image: "/assets/guides-20261208/rknn3-model-manifest.png"
-social_image: "/assets/guides-20261208/rknn3-model-manifest.png"
+image: "/assets/guides-20261208/rknn3-model-manifest.webp"
+social_image: "/assets/guides-20261208/rknn3-model-manifest.webp"
 social_image_alt: "RKNN3-Modell, Gewichte und Referenzbild im gemeinsamen Prüfsummenverzeichnis"
 ---
 
 Die YOLOv6-Demo läuft am Arbeitsplatz. Ein Kollege kopiert die Datei `.rknn` auf einen zweiten RK3572, doch die Anwendung scheitert vor dem ersten Bild. Rockchips RKNN3-Beispiel braucht auch die Datei `.weight` aus derselben Konvertierung. Identische Dateinamen aus zwei Builds können ein unpassendes Paar verbergen. [YOLOv6-Beispiel von Rockchip](https://github.com/airockchip/rknn3-model-zoo/blob/main/examples/yolov6/README.md)
 
-![RKNN3-Modell, Gewichte und Referenzbild im gemeinsamen Prüfsummenverzeichnis](/assets/guides-20261208/rknn3-model-manifest.png)
+![RKNN3-Modell, Gewichte und Referenzbild im gemeinsamen Prüfsummenverzeichnis](/assets/guides-20261208/rknn3-model-manifest.webp)
 
 ## Prüfsummen im funktionierenden Referenzverzeichnis erzeugen
 

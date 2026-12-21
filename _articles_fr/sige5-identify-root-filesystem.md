@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "linux"
 products: ["Sige5"]
 tags: ["Armbian", "Sige5", "eMMC", "NVMe"]
-image: "/assets/rk3576/sige5.png"
-social_image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
+social_image: "/assets/rk3576/sige5.webp"
 social_image_alt: "Ordinateur monocarte ArmSoM Sige5"
 ---
 
 Vous insérez une microSD fraîchement écrite dans le Sige5 et retrouvez vos anciennes applications au démarrage. Commencez par le périphérique monté sur `/`. La présence de la carte ou du SSD dans le gestionnaire de fichiers indique simplement que Linux le détecte.
 
 
-![Ordinateur monocarte ArmSoM Sige5](/assets/rk3576/sige5.png)
+![Ordinateur monocarte ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 ## Remonter de la racine au disque
 

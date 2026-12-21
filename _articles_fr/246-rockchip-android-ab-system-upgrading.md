@@ -94,7 +94,7 @@ Note : Pour activer le A/B virtuel (non recommandé), définissez à la fois BOA
 
 <!-- source:cn p5 unit:9 -->
 
-![Figure source chinoise et transcription modifiable: p5](/docs/rockchip-android-ab-system-upgrading/assets/cn-p005-figure-01.png)
+![Figure source chinoise et transcription modifiable: p5](/docs/rockchip-android-ab-system-upgrading/assets/cn-p005-figure-01.webp)
 
 ```text
 # Android fstab file.
@@ -195,7 +195,7 @@ Notes : (1) Pour activer virtuel A/B (non recommandé car il affecte les perform
 
 <!-- source:cn p6 unit:17 -->
 
-![Figure source chinoise et transcription modifiable: p6](/docs/rockchip-android-ab-system-upgrading/assets/cn-p006-figure-01.png)
+![Figure source chinoise et transcription modifiable: p6](/docs/rockchip-android-ab-system-upgrading/assets/cn-p006-figure-01.webp)
 
 ```text
 # Android fstab file.
@@ -307,7 +307,7 @@ Ajouter CONFIG_ANDROID_AB=y au fichier de configuration U-Boot spécifique à la
 
 <!-- source:cn p7 unit:29 -->
 
-![Chiffre source chinoise et transcription modifiable: p7](/docs/rockchip-android-ab-system-upgrading/assets/cn-p007-figure-01.png)
+![Chiffre source chinoise et transcription modifiable: p7](/docs/rockchip-android-ab-system-upgrading/assets/cn-p007-figure-01.webp)
 
 ```text
 diff --git a/configs/rk3326_defconfig b/configs/rk3326_defconfig
@@ -333,7 +333,7 @@ Ajouter des entrées de téléchargement de partition B et flasher le même firm
 
 <!-- source:cn p8 unit:32 -->
 
-![Chiffre source chinoise et transcription modifiable: p8](/docs/rockchip-android-ab-system-upgrading/assets/cn-p008-figure-01.png)
+![Chiffre source chinoise et transcription modifiable: p8](/docs/rockchip-android-ab-system-upgrading/assets/cn-p008-figure-01.webp)
 
 ```text
 RKDevTool v2.63
@@ -421,7 +421,7 @@ Exemple :
 
 <!-- source:cn p9 unit:46 -->
 
-![Figure source chinoise et transcription modifiable: p9](/docs/rockchip-android-ab-system-upgrading/assets/cn-p009-figure-01.png)
+![Figure source chinoise et transcription modifiable: p9](/docs/rockchip-android-ab-system-upgrading/assets/cn-p009-figure-01.webp)
 
 ```text
 sudo system/update_engine/scripts/update_device.py ~/rk3326_evb-ota-eng.jdy.zip
@@ -465,7 +465,7 @@ INFO:root:Serving request for /payload from /home/jdy/rk3326_evb-ota-eng.jdy.zip
 
 <!-- source:cn p10 unit:47 -->
 
-![Chiffre source chinoise et transcription modifiable: p10](/docs/rockchip-android-ab-system-upgrading/assets/cn-p010-figure-01.png)
+![Chiffre source chinoise et transcription modifiable: p10](/docs/rockchip-android-ab-system-upgrading/assets/cn-p010-figure-01.webp)
 
 ```text
 [INFO:update_engine_client_android.cc(90)] onStatusUpdate(UPDATE_STATUS_DOWNLOADING (3), 0.230193)
@@ -515,7 +515,7 @@ INFO:root:Serving request for /payload from /home/jdy/rk3326_evb-ota-eng.jdy.zip
 
 <!-- source:cn p10 unit:48 -->
 
-![Chiffre source chinoise et transcription modifiable: p10](/docs/rockchip-android-ab-system-upgrading/assets/cn-p010-figure-02.png)
+![Chiffre source chinoise et transcription modifiable: p10](/docs/rockchip-android-ab-system-upgrading/assets/cn-p010-figure-02.webp)
 
 ```text
 [INFO:update_engine_client_android.cc(90)] onStatusUpdate(UPDATE_STATUS_DOWNLOADING (3), 0.780538)
@@ -565,7 +565,7 @@ INFO:root:Serving request for /payload from /home/jdy/rk3326_evb-ota-eng.jdy.zip
 
 <!-- source:cn p11 unit:49 -->
 
-![Figure source chinoise et transcription modifiable: p11](/docs/rockchip-android-ab-system-upgrading/assets/cn-p011-figure-01.png)
+![Figure source chinoise et transcription modifiable: p11](/docs/rockchip-android-ab-system-upgrading/assets/cn-p011-figure-01.webp)
 
 ```text
 [INFO:update_engine_client_android.cc(90)] onStatusUpdate(UPDATE_STATUS_FINALIZING (5), 0.53)

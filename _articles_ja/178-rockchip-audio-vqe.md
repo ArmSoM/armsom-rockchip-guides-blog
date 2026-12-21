@@ -62,7 +62,7 @@ Beamforming (以下BF) モジュールには、FAST_AECモジュール、WAKEUP�
 
 ウェイクアップによる機械応答と位置決めを行い、ウェイクアップの人物の位置を音声で出力します。 図1に特定のプロセスが示されます。
 
-![元の技術的な図](/assets/localized/figures/en/c4d0a8ef803334be32d3.png)
+![元の技術的な図](/assets/localized/figures/en/c4d0a8ef803334be32d3.webp)
 
 図1 ウェイクアッププロセスシステムブロック図
 
@@ -84,7 +84,7 @@ Beamforming (以下BF) モジュールには、FAST_AECモジュール、WAKEUP�
 
 目覚めさせない工程です。 ウェイクアップモジュールを除き、他のモジュールはウェイクアッププロセスと似ています。 図2に特定のプロセスが示されます。
 
-![元の技術的な図](/assets/localized/figures/en/c580444d7f45774ba7c4.png)
+![元の技術的な図](/assets/localized/figures/en/c580444d7f45774ba7c4.webp)
 
 図2 プロセスシステムブロック図の呼び出し
 
@@ -102,21 +102,21 @@ Beamforming (以下BF) モジュールには、FAST_AECモジュール、WAKEUP�
 
 マルチマイクコールアルゴリズムは、2つの異なるボイスチャネルを提供します。 以下は2つの異なるチャネルによって生成された効果です。 音声テストでは、WV2215スピーカーを使用し、マイクはMSM261D4030H1CPMを使用し、テスト環境はRockchipスタジオです。 スピーカーの周波数応答と歪み曲線は次のとおりです。 図3 WV2215周波数応答と歪み曲線
 
-![元の技術的な図](/assets/localized/figures/en/957256d13b3219ef4e68.png)
+![元の技術的な図](/assets/localized/figures/en/957256d13b3219ef4e68.webp)
 
-![元の技術的な図](/assets/localized/figures/en/fe93493b42e41f09ba43.png)
+![元の技術的な図](/assets/localized/figures/en/fe93493b42e41f09ba43.webp)
 
 ウェイクアップとノイズ方式でアルゴリズム効果統計が実行されます。 左チャンネルは元の入力であり、アルゴリズム処理後の右チャンネルは出力です。 それらの中で、左図は周波数ドメインの数値であり、右図は純粋なノイズ範囲における時間ドメイン統計結果です。 リニアエコー解除効果 リニアエコー処理の結果は以下のとおりです。 音声は、プロの音響環境で測定されていないことに注意し、環境騒音があることに注意する必要があります。 結果は参考にのみです。
 
-![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p008-figure-03.png)
+![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p008-figure-03.webp)
 
-![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p008-figure-04.png)
+![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p008-figure-04.webp)
 
 図4 リニアエコー解除システムのブロック図 このシナリオでは、エコーキャンセルは平均で30dB前後です。 非線形エコー解除効果 以下は非線形エコー処理の結果です。 音声は、プロの音響環境で測定されていないことに注意する必要があります。結果は参考にのみ表示されます。
 
-![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p008-figure-05.png)
+![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p008-figure-05.webp)
 
-![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p008-figure-06.png)
+![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p008-figure-06.webp)
 
 図5 非線形エコー解除システムブロック図 このシナリオでは、エコーのキャンセルは平均で40dB前後です。
 
@@ -124,15 +124,15 @@ Beamforming (以下BF) モジュールには、FAST_AECモジュール、WAKEUP�
 
 干渉試験は、以下のとおりです。 試験場はRockchipスタジオです。 音の音源から1mでデシベル値が70dBです。 マイク配列から5m先の音音源を試聴できます。 干渉音源から1mのデシベル値が64dBです。 干渉音源は、マイク配列から1m先です。Wake-upプロセス効果 一般的な環境でのウェイクアップテストです。 結果は参考にのみあります。
 
-![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p009-figure-01.png)
+![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p009-figure-01.webp)
 
-![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p009-figure-02.png)
+![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p009-figure-02.webp)
 
 図6 ウェイクアッププロセス効果図 このシナリオでは、背景ノイズ除去は平均28dB前後です。 注意: 音声ウェイクアップは、音声の損傷を避けるために固定ビームのみを使用します。 呼び出しプロセス効果 一般的な環境でのコールテストでは、結果は参考にのみ行われます。
 
-![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p009-figure-03.png)
+![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p009-figure-03.webp)
 
-![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p009-figure-04.png)
+![元の技術的な図](/docs/rockchip-audio-vqe/assets/en-p009-figure-04.webp)
 
 図7 このシナリオでは、平均的な背景ノイズ除去が約36dBであるコールプロセス効果図。
 

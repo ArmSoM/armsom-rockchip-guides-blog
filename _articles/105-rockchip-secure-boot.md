@@ -49,19 +49,19 @@ Source tool requirements: Efuse tool V1.35 or later; SecureBootTool 1.79 or late
 
 ### 2.1 Secure Boot Process
 
-![English-source figure, page 8](/docs/rockchip-secure-boot/assets/en-p008-figure-01.png)
+![English-source figure, page 8](/docs/rockchip-secure-boot/assets/en-p008-figure-01.webp)
 
 Figure 1-1 Secure boot process
 
 ### 2.2 Secure Boot Sequence
 
-![English-source figure, page 9](/docs/rockchip-secure-boot/assets/en-p009-figure-01.png)
+![English-source figure, page 9](/docs/rockchip-secure-boot/assets/en-p009-figure-01.webp)
 
 Figure 1-2 Secure boot sequence
 
 ### 2.3 MaskRom Boot to the First Loader (RKminiLoader/U-Boot)
 
-![English-source figure, page 9](/docs/rockchip-secure-boot/assets/en-p009-figure-02.png)
+![English-source figure, page 9](/docs/rockchip-secure-boot/assets/en-p009-figure-02.webp)
 
 Figure 1-3-1 MaskRom to loader sequence First loader layout in user partition of flash Table 1-1 First loader data layout
 
@@ -102,11 +102,11 @@ Public key: uint32 RSA_N[64], RSA_E[64], RSA_C[64] ; Digital signature: uint32 s
 
 ### 2.4 First Loader boot to u-boot(Secondary Boot Loader, option)
 
-![English-source figure, page 11](/docs/rockchip-secure-boot/assets/en-p011-figure-01.png)
+![English-source figure, page 11](/docs/rockchip-secure-boot/assets/en-p011-figure-01.webp)
 
 Figure 1-4-1 boot to -uboot flow
 
-![English-source figure, page 11](/docs/rockchip-secure-boot/assets/en-p011-figure-02.png)
+![English-source figure, page 11](/docs/rockchip-secure-boot/assets/en-p011-figure-02.webp)
 
 The U-Boot area is 4MB, with 4 copies. Source ranges and contents:
 
@@ -144,7 +144,7 @@ Digital signature: unsigned char rsaHash[256]; l Step 1: Get public key from fir
 
 ### 2.5 U-Boot Boot to Boot Image with Linux kernel
 
-![English-source figure, page 12](/docs/rockchip-secure-boot/assets/en-p012-figure-01.png)
+![English-source figure, page 12](/docs/rockchip-secure-boot/assets/en-p012-figure-01.webp)
 
 Figure 1-5 U-Boot to boot sequence Table 1-2 Boot data layout
 
@@ -244,7 +244,7 @@ Enable secure boot flow:
 
 5. Check secure boot enable
 
-![English-source figure, page 18](/docs/rockchip-secure-boot/assets/en-p018-figure-01.png)
+![English-source figure, page 18](/docs/rockchip-secure-boot/assets/en-p018-figure-01.webp)
 
 Figure 3-1 Secure boot operation process
 
@@ -254,7 +254,7 @@ Figure 3-1 Secure boot operation process
 
 After build Android,use the following script to generate images: ./mkimage.sh ota
 
-![English-source figure, page 21](/docs/rockchip-secure-boot/assets/en-p021-figure-01.png)
+![English-source figure, page 21](/docs/rockchip-secure-boot/assets/en-p021-figure-01.webp)
 
 ```text
 ./mkimage.sh ota
@@ -274,7 +274,7 @@ Figure 4-1 Script to generate images
 
 Refer to RKTools/windows/AndroidTool/rockdev/package-file. This file controls which files will be packaged. Take RK3288, for example. Change bootloader path, commentaries resource and kernel lines, set backup to RESERVED.
 
-![English-source figure, page 21](/docs/rockchip-secure-boot/assets/en-p021-figure-02.png)
+![English-source figure, page 21](/docs/rockchip-secure-boot/assets/en-p021-figure-02.webp)
 
 ```text
 # NAME      Relative path
@@ -302,7 +302,7 @@ recover-script  recover-script
 
 Figure 4-2 Package-file to control the packaging Copy RKTools/windows folders to windows system, then run AndroidTool/rockdev/mkupdate.bat to generate the update.img.
 
-![English-source figure, page 22](/docs/rockchip-secure-boot/assets/en-p022-figure-01.png)
+![English-source figure, page 22](/docs/rockchip-secure-boot/assets/en-p022-figure-01.webp)
 
 Figure 4-3 Script-to-generate-images
 
@@ -312,7 +312,7 @@ This instruction is for Windows tools, while Linux has its own.
 
 ### 6.1 Generating RSA key
 
-![English-source figure, page 24](/docs/rockchip-secure-boot/assets/en-p024-figure-01.png)
+![English-source figure, page 24](/docs/rockchip-secure-boot/assets/en-p024-figure-01.webp)
 
 Figure 5-1 SecureBootTool generates RSA key
 
@@ -320,35 +320,35 @@ Figure 5-1 SecureBootTool generates RSA key
 
 This key will be used for signed firmware and for OTA, please back up to a secure storage. NOTE: The keypair is VERY important! Make sure to save it securely. Once you lost it or leak it, your product will be exposed in high risk, also the old device will be unable to be updated anymore.It should be maintained through the whole product life cycle
 
-![English-source figure, page 25](/docs/rockchip-secure-boot/assets/en-p025-figure-01.png)
+![English-source figure, page 25](/docs/rockchip-secure-boot/assets/en-p025-figure-01.webp)
 
 Figure 5-2 SecureBootTool saves RSA key
 
 ### 6.3 Loading RSA key
 
-![English-source figure, page 25](/docs/rockchip-secure-boot/assets/en-p025-figure-02.png)
+![English-source figure, page 25](/docs/rockchip-secure-boot/assets/en-p025-figure-02.webp)
 
 Figure 5-3 SecureBootTool loads RSA key
 
 ### 6.4 Configuration
 
-![English-source figure, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-01.png)
+![English-source figure, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-01.webp)
 
 Choose SOC platform
 
-![English-source figure, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-02.png)
+![English-source figure, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-02.webp)
 
 Option ‘efuse’ means using eFuse to store the hash of the RSA public key, and will enable secure boot ROM(recommended). Option ‘soft’ is for some special applications, will not enable secure boot ROM, used RSA1024 and SHA160.
 
-![English-source figure, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-03.png)
+![English-source figure, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-03.webp)
 
 Every product model will generate RSA KEY only once, please backup in case that you cannot upgrade firmware or OTA again.
 
-![English-source figure, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-04.png)
+![English-source figure, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-04.webp)
 
 Loading backup RSA key (support ‘.pem’ file format generated by openssl)
 
-![English-source figure, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-05.png)
+![English-source figure, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-05.webp)
 
 Sign firmware
 
@@ -356,7 +356,7 @@ Sign firmware
 
 Make sure the ‘boot.img’ and the ‘recovery.img’ are included in the kernel image. Refer to the pack command:
 
-![English-source figure, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-06.png)
+![English-source figure, page 26](/docs/rockchip-secure-boot/assets/en-p026-figure-06.webp)
 
 ```text
 ./mkimage.sh ota
@@ -372,11 +372,11 @@ create system.img... done.
 
 Figure 5-4 Images’pack command Open firmware image:
 
-![English-source figure, page 27](/docs/rockchip-secure-boot/assets/en-p027-figure-01.png)
+![English-source figure, page 27](/docs/rockchip-secure-boot/assets/en-p027-figure-01.webp)
 
 Figure 5-5 SecureBootTool selects firmware Signed firmware:
 
-![English-source figure, page 27](/docs/rockchip-secure-boot/assets/en-p027-figure-02.png)
+![English-source figure, page 27](/docs/rockchip-secure-boot/assets/en-p027-figure-02.webp)
 
 Figure 5-6 Secure Boot Tool-signed firmware
 
@@ -404,7 +404,7 @@ we recommend that power supply capacity should be 50mA above, for detailed volta
 
 Recommended power supply mode is shown as below diagram. a) PartA: eFuse power supply circuit, please choose suitable LDO part number according to the voltage requirement above, this part circuit can be placed on mainboard, and also can be placed on the PCBA test board. b) PartB: eFuse power pin with pull down resistance R4(47R-10K), keep the voltage low level to avoid misoperation. If power supply circuit is placed on the PCBA test board, the SOC mainboard needs to add responding testing points, to facilitate fixture pin touch. Attention: a) RK3126C's eFuse power is reused with ADC function, so it can't connect pull-down resistance. b) RK3228/RK3229's eFuse power supply is suggest to be adjusted to 1.55-1.6V, to be more stabled. c) If the device uses onboard power supply mode, please make sure eFuse_PWREN, which is in the following diagram be distributed an independent GPIO to control the LDO. It must make sure there is no power output on VCC_eFuse PIN in normal work condition. Details refer to reference schematic that RK released, if there is no GPIO distributed, contact us or use external power supply mode.
 
-![English-source figure, page 31](/docs/rockchip-secure-boot/assets/en-p031-figure-01.png)
+![English-source figure, page 31](/docs/rockchip-secure-boot/assets/en-p031-figure-01.webp)
 
 Figure 6-1 eFuse circuit
 
@@ -412,25 +412,25 @@ Figure 6-1 eFuse circuit
 
 RK3328 and RK3228H support OTP programming mode, this mode is no need external power supply circuit, OTP_VCC18(PIN16) is always powered by VCC_18. you only need to run the special time sequence for OTP programming, not need the additional changes aboout hardware.
 
-![English-source figure, page 31](/docs/rockchip-secure-boot/assets/en-p031-figure-02.png)
+![English-source figure, page 31](/docs/rockchip-secure-boot/assets/en-p031-figure-02.webp)
 
 Figure 6-2 OTP circuit
 
 ### 7.2 Tool UI
 
-![English-source figure, page 31](/docs/rockchip-secure-boot/assets/en-p031-figure-03.png)
+![English-source figure, page 31](/docs/rockchip-secure-boot/assets/en-p031-figure-03.webp)
 
 Figure 6-3 eFuse tool UI
 
 ### 7.3 Load the Signed Firmware
 
-![English-source figure, page 32](/docs/rockchip-secure-boot/assets/en-p032-figure-01.png)
+![English-source figure, page 32](/docs/rockchip-secure-boot/assets/en-p032-figure-01.webp)
 
 Figure 6-4 Load signed firmware
 
 ### 7.4 Click 'run' Button to Start
 
-![English-source figure, page 32](/docs/rockchip-secure-boot/assets/en-p032-figure-02.png)
+![English-source figure, page 32](/docs/rockchip-secure-boot/assets/en-p032-figure-02.webp)
 
 Figure 6-5 Programming the chip
 
@@ -446,11 +446,11 @@ RK3228H,RK3328,RK3326,RK3308 and PX30 support OTP programming. Public key hash n
 
 2. The signature tool uses version of SecureBootTool V1.9 or more. Open the config.ini file in the tools directory. Find "sign_flag=",set"sign_flag=0x20"(bit 5 set 1) which enable write OTP in RKMiniLoader. Save config.ini file. Reopen SecureBootTool.exe to sign firmware or RKMiniLoader.
 
-![English-source figure, page 33](/docs/rockchip-secure-boot/assets/en-p033-figure-01.png)
+![English-source figure, page 33](/docs/rockchip-secure-boot/assets/en-p033-figure-01.webp)
 
 Figure 6-6-1 SecureBootTool
 
-![English-source figure, page 34](/docs/rockchip-secure-boot/assets/en-p034-figure-01.png)
+![English-source figure, page 34](/docs/rockchip-secure-boot/assets/en-p034-figure-01.webp)
 
 ```text
 [System]
@@ -473,7 +473,7 @@ Figure 6-6-2 config.ini
 
 3. Use re-signed firmware or RKMiniLoader burnning. After burnning, restart the machine. The RKMiniLoader will be responsible for generating hash of public key and writing it to OTP during startup and enable secure boot.
 
-![English-source figure, page 35](/docs/rockchip-secure-boot/assets/en-p035-figure-01.png)
+![English-source figure, page 35](/docs/rockchip-secure-boot/assets/en-p035-figure-01.webp)
 
 Figure 6-6-3 OTP program flow
 
@@ -485,11 +485,11 @@ Figure 6-6-3 OTP program flow
 
 Open the signed firmware and connect the device which has programmed eFuse to the PC by USB cable:
 
-![English-source figure, page 37](/docs/rockchip-secure-boot/assets/en-p037-figure-01.png)
+![English-source figure, page 37](/docs/rockchip-secure-boot/assets/en-p037-figure-01.webp)
 
 Figure 7-1 Upgrade tool 1 Select ‘Upgrade’ option and Click "Run" button to start firmware upgrade and wait it to be completed:
 
-![English-source figure, page 38](/docs/rockchip-secure-boot/assets/en-p038-figure-01.png)
+![English-source figure, page 38](/docs/rockchip-secure-boot/assets/en-p038-figure-01.webp)
 
 Figure 7-2 Upgrade tool 2
 
@@ -499,7 +499,7 @@ Figure 7-2 Upgrade tool 2
 
 Use serial port tools (e.g. SecureCRT) to get the log of system boot. These words show that the security boot is on: Secure Boot Mode: 0x1 or SecureMode = 0x1
 
-![English-source figure, page 40](/docs/rockchip-secure-boot/assets/en-p040-figure-01.png)
+![English-source figure, page 40](/docs/rockchip-secure-boot/assets/en-p040-figure-01.webp)
 
 Figure 8-1 Log of system boot
 
@@ -507,11 +507,11 @@ Figure 8-1 Log of system boot
 
 The device which had programmed eFuse will enable secure boot rom, and could not boot from the un-signed firmware. So try to upgrade un-signed firmware or unmatched key signed firmware will fail; And upgrade matched signed firmware will boot success. SOC RK3128 and RK3126 will fail at “wait for loader”:
 
-![English-source figure, page 41](/docs/rockchip-secure-boot/assets/en-p041-figure-01.png)
+![English-source figure, page 41](/docs/rockchip-secure-boot/assets/en-p041-figure-01.webp)
 
 Figure 8-2 Upgrade fail 1 Other SOC will fail at “Download Boot”:
 
-![English-source figure, page 41](/docs/rockchip-secure-boot/assets/en-p041-figure-02.png)
+![English-source figure, page 41](/docs/rockchip-secure-boot/assets/en-p041-figure-02.webp)
 
 Figure 8-3 Upgrade fail 2
 
@@ -523,6 +523,6 @@ The secure debug only support disabled secure boot verification feature for upgr
 
 ### 10.2 Secure Debug Process
 
-![Secure debug flow (English original)](/docs/rockchip-secure-boot/assets/en-p043-secure-debug.png)
+![Secure debug flow (English original)](/docs/rockchip-secure-boot/assets/en-p043-secure-debug.webp)
 
 {% endraw %}

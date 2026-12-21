@@ -27,7 +27,7 @@ excerpt: "完整保留 RK3588 Vsync 时序、VFP/HFP/dclk 方案、120/60fps 示
 
 要输出一帧图像到屏幕时，一般有扫描时序如下图：
 
-![扫描时序与有效显示区域](/docs/rockchip-vsync-adjust/assets/cn-p4-1.png)
+![扫描时序与有效显示区域](/docs/rockchip-vsync-adjust/assets/cn-p4-1.webp)
 
 *扫描时序与有效显示区域*
 
@@ -63,7 +63,7 @@ hactive 和 vactive 是不变，htotal 中只能调整 hbank(hsync + hback porch
 
 RK3588 的显示通路如下图：
 
-![RK3588 显示通路与可选 DSC](/docs/rockchip-vsync-adjust/assets/cn-p5-1.png)
+![RK3588 显示通路与可选 DSC](/docs/rockchip-vsync-adjust/assets/cn-p5-1.webp)
 
 *RK3588 显示通路与可选 DSC*
 
@@ -79,7 +79,7 @@ RK3588 的显示通路如下图：
 
 2\. VP0 可以在 dclk0 和 dclk1 之间切换 dclk 源，VP2 可以在 dclk2 和 dclk1 之前切换 dclk 源。
 
-![VP0/VP2 的 dclk 源切换](/docs/rockchip-vsync-adjust/assets/cn-p5-2.png)
+![VP0/VP2 的 dclk 源切换](/docs/rockchip-vsync-adjust/assets/cn-p5-2.webp)
 
 *VP0/VP2 的 dclk 源切换*
 
@@ -150,7 +150,7 @@ DSI 接口可以通过调整 VFP  来改变 Vsync 的周期。
 
 如果为了获取更大的 VFP ，可以只调整VOP、DSC(如果有用到 DSC 压缩)的 VFP 寄存器，不过不改动DSI 的 VFP 寄存器会影响 VFP 的发包配置，会出现下图情形：
 
-![不调整 DSI VFP 时缺少同步包的原文波形](/docs/rockchip-vsync-adjust/assets/cn-p7-1.png)
+![不调整 DSI VFP 时缺少同步包的原文波形](/docs/rockchip-vsync-adjust/assets/cn-p7-1.webp)
 
 *不调整 DSI VFP 时缺少同步包的原文波形*
 
@@ -166,13 +166,13 @@ DSC 时序相关寄存器是立即生效，与 VOP 按帧生效机制不同，�
 
 如下是当 DSC 出错后，在 MIPI DPHY 上异常波形体现（无数据下发）：
 
-![DSC 出错时 MIPI DPHY 无数据下发](/docs/rockchip-vsync-adjust/assets/cn-p8-1.png)
+![DSC 出错时 MIPI DPHY 无数据下发](/docs/rockchip-vsync-adjust/assets/cn-p8-1.webp)
 
 *DSC 出错时 MIPI DPHY 无数据下发*
 
 在 Manual 模式下，RK3588 的 DSI 接口目前不支持通过调整 HFP 改变 Vsync。原文作者的本地测试（非 ArmSoM 实测） DSC 模式下调整 HFP 会显示异常，如下：
 
-![原文 DSC 模式 HFP 调整显示异常照片](/docs/rockchip-vsync-adjust/assets/cn-p8-2.png)
+![原文 DSC 模式 HFP 调整显示异常照片](/docs/rockchip-vsync-adjust/assets/cn-p8-2.webp)
 
 *原文 DSC 模式 HFP 调整显示异常照片*
 
@@ -186,7 +186,7 @@ DSC 时序相关寄存器是立即生效，与 VOP 按帧生效机制不同，�
 
 以如下红框 A/B 两组 120/60 帧 timing 作为变帧说明：
 
-![120/60fps 两组时序，红框为 10 bit 3.75x A/B](/assets/localized/figures/en/e0cbcf9e1830503be9a4.png)
+![120/60fps 两组时序，红框为 10 bit 3.75x A/B](/assets/localized/figures/en/e0cbcf9e1830503be9a4.webp)
 
 *120/60fps 两组时序，红框为 10 bit 3.75x A/B*
 
@@ -209,19 +209,19 @@ DSC 时序相关寄存器是立即生效，与 VOP 按帧生效机制不同，�
 
 如下图，红色信号表示屏端 IC 内部解析到 HSYNC 资讯，dclk 变帧调整为帧生效，在变帧瞬间，屏端统计上一帧的26行 VFP后，预计收到 VSYNC，并且预期 VSYNC 到 DATA 会有 140+2 个 VBP+VSA，屏端IC 会取 VSYNC 后的头4 line 平均宽度跟变帧时间作为变帧切换判断。
 
-![原文 60→120fps 波形；绿字依次标示内部 HSYNC、一次 toggle 为一个 hsync、前帧 26 行、距 DATA 142 行及每 4 行平均线宽](/docs/rockchip-vsync-adjust/assets/cn-p9-2.png)
+![原文 60→120fps 波形；绿字依次标示内部 HSYNC、一次 toggle 为一个 hsync、前帧 26 行、距 DATA 142 行及每 4 行平均线宽](/docs/rockchip-vsync-adjust/assets/cn-p9-2.webp)
 
 *原文 60→120fps 波形；绿字依次标示内部 HSYNC、一次 toggle 为一个 hsync、前帧 26 行、距 DATA 142 行及每 4 行平均线宽*
 
 #### 5.3.2   120帧转60帧
 
-![120→60fps：实际外频切换点与内部 IC 判断切换点](/docs/rockchip-vsync-adjust/assets/cn-p10-1.png)
+![120→60fps：实际外频切换点与内部 IC 判断切换点](/docs/rockchip-vsync-adjust/assets/cn-p10-1.webp)
 
 *120→60fps：实际外频切换点与内部 IC 判断切换点*
 
 #### 5.3.3   60帧转120帧
 
-![60→120fps：实际外频切换点与内部 IC 判断切换点](/docs/rockchip-vsync-adjust/assets/cn-p10-2.png)
+![60→120fps：实际外频切换点与内部 IC 判断切换点](/docs/rockchip-vsync-adjust/assets/cn-p10-2.webp)
 
 *60→120fps：实际外频切换点与内部 IC 判断切换点*
 
@@ -235,7 +235,7 @@ MSA 数据包中包含 timing 信息用于 Sink 端重建视频流的时序。MS
 
 Source 端需要使用此功能，Source 端需要向DOWNSPREAD_CTRL  寄存器的MSA_TIMING_PAR_IGNORE_EN位(DPCD Address 00107h, bit7), Sink 端忽略如下的 MSA 参数。（原句缺少具体写入动作及值，保留疑点，不补猜。）
 
-![可忽略的 MSA 时序参数原表](/docs/rockchip-vsync-adjust/assets/cn-p11-1.png)
+![可忽略的 MSA 时序参数原表](/docs/rockchip-vsync-adjust/assets/cn-p11-1.webp)
 
 *可忽略的 MSA 时序参数原表*
 
@@ -247,7 +247,7 @@ Source 端需要使用此功能，Source 端需要向DOWNSPREAD_CTRL  寄存器�
 
 在 EDID  有定义一个 Descriptor 描述对 VRR 的支持, 即  Display Range Limit Descriptor， 如下：
 
-![Display Range Limits 描述符原表摘图，原稿底部未完整显示后续字节](/docs/rockchip-vsync-adjust/assets/cn-p11-2.png)
+![Display Range Limits 描述符原表摘图，原稿底部未完整显示后续字节](/docs/rockchip-vsync-adjust/assets/cn-p11-2.webp)
 
 *Display Range Limits 描述符原表摘图，原稿底部未完整显示后续字节*
 

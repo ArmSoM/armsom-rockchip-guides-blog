@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.webp"
 social_image_alt: "Python on the target: Load matching artifacts → Inspect tensor attributes → Submit and await completion → Read results and release"
 ---
 
@@ -20,7 +20,7 @@ Python can connect inference to cameras, queues and prototypes, but a higher-lev
 
 > This is an original technical interpretation and implementation guide based on official documentation. This workflow has not been verified on ArmSoM hardware. Match the target chip, SDK, Runtime, driver and firmware before deployment.
 
-[![Python on the target: Load matching artifacts → Inspect tensor attributes → Submit and await completion → Read results and release](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png)](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.svg)
+[![Python on the target: Load matching artifacts → Inspect tensor attributes → Submit and await completion → Read results and release](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.webp)](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.svg)
 
 *Original ArmSoM workflow illustration; it does not represent hardware test results. Open the image for its vector version.*
 

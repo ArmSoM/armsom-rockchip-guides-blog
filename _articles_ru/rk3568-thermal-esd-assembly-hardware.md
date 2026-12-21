@@ -9,7 +9,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "PCB"]
-image: "/assets/localized/figures/en/cf26b76c5584278ee111.png"
+image: "/assets/localized/figures/en/cf26b76c5584278ee111.webp"
 excerpt: "RK3568 перед производством: охлаждение, ESD, монтаж и хранение — Схемы, ограничения интерфейсов, PCB и условия проверки по источникам."
 ---
 
@@ -49,15 +49,15 @@ excerpt: "RK3568 перед производством: охлаждение, ES
 
 Снимки страниц сохраняют подписи схем и контекст; текст и таблицы статьи редактируемые. Соответствующего английского издания основного руководства нет, поэтому его рисунки остаются китайскими во всех версиях. Материалы отдельного английского PCB-гайда отмечены отдельно. Номера относятся к физическим страницам PDF.
 
-[![RK3568 перед производством: охлаждение, ESD, монтаж и хранение — Китайское руководство, PDF 190](/assets/localized/figures/en/cf26b76c5584278ee111.png)](/assets/localized/figures/en/cf26b76c5584278ee111.png)
+[![RK3568 перед производством: охлаждение, ESD, монтаж и хранение — Китайское руководство, PDF 190](/assets/localized/figures/en/cf26b76c5584278ee111.webp)](/assets/localized/figures/en/cf26b76c5584278ee111.webp)
 
 Китайское руководство · PDF 190
 
-[![RK3568 перед производством: охлаждение, ESD, монтаж и хранение — Китайское руководство, PDF 195](/assets/localized/figures/en/47267b7be6084de8cb64.png)](/assets/localized/figures/en/47267b7be6084de8cb64.png)
+[![RK3568 перед производством: охлаждение, ESD, монтаж и хранение — Китайское руководство, PDF 195](/assets/localized/figures/en/47267b7be6084de8cb64.webp)](/assets/localized/figures/en/47267b7be6084de8cb64.webp)
 
 Китайское руководство · PDF 195
 
-[![RK3568 перед производством: охлаждение, ESD, монтаж и хранение — Китайское руководство, PDF 198](/assets/localized/figures/en/ee0c81b8ca11f6ca0b89.png)](/assets/localized/figures/en/ee0c81b8ca11f6ca0b89.png)
+[![RK3568 перед производством: охлаждение, ESD, монтаж и хранение — Китайское руководство, PDF 198](/assets/localized/figures/en/ee0c81b8ca11f6ca0b89.webp)](/assets/localized/figures/en/ee0c81b8ca11f6ca0b89.webp)
 
 Китайское руководство · PDF 198
 

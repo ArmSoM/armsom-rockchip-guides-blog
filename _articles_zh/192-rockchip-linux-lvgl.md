@@ -302,7 +302,7 @@ enum {
 
 在OpenGL的坐标中,屏幕中间为原点(0, 0),X坐标向右为正,Y坐标向上为正,Z坐标垂直于屏幕向外为正,因此,当一个立方体被创建,无旋转的情况下,面向用戶的方向为正(CUBE_FRONT),其余方向类推,如下图所示(虚线表示不可⻅部分):
 
-![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p010-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p010-figure-01.webp)
 
 ### 6.3 结构体说明
 
@@ -664,11 +664,11 @@ typedef struct {
 
 效果说明动画效果如图所示,通过立方体的旋转,实现两张照片的切换,旋转过程中立方体适当缩小
 
-![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p019-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p019-figure-01.webp)
 
 通过X轴旋转15度视⻆可以更好的观察这个动画
 
-![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p019-figure-02.png)
+![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p019-figure-02.webp)
 
 代码说明
 
@@ -714,7 +714,7 @@ void anim_cube_flip_end(lv_anim_t *a)
 
 效果说明通过简单的360度旋转展示不同面上的照片
 
-![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p021-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p021-figure-01.webp)
 
 代码说明
 
@@ -732,7 +732,7 @@ void anim_cube_rotate_end(lv_anim_t *a)
 
 效果说明依次旋转立方体6个面,并在当前显示的面上绘制字符,将字符替换为歌词即可配合音乐实现3D歌词展示
 
-![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p022-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p022-figure-01.webp)
 
 代码说明
 
@@ -785,7 +785,7 @@ void anim_cube_lyric_end(lv_anim_t *a)
 
 效果说明图一向内折叠退出,图二分两部分从画面外向内位移
 
-![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p024-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p024-figure-01.webp)
 
 代码说明
 
@@ -818,7 +818,7 @@ void anim_fold_end(lv_anim_t *a)
 
 效果说明六张图片构成一个桶形,旋转展示每张图片
 
-![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p025-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p025-figure-01.webp)
 
 代码说明
 
@@ -843,13 +843,13 @@ void anim_roller(void *var, int32_t v)
 void anim_roller_end(lv_anim_t *a)
 ```
 
-![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p026-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p026-figure-01.webp)
 
 #### 7.3.6 贴图测试
 
 在一个背景图上,每次按一小格步进一段距离,贴上一张小图
 
-![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p026-figure-02.png)
+![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p026-figure-02.webp)
 
 代码说明
 
@@ -878,7 +878,7 @@ void anim_stiker_end(lv_anim_t *a)
 
 效果说明一个简单的滑动退出的DEMO,如图所示,图一向左逐渐滑出画面,同时图二向左滑入画面
 
-![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p027-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p027-figure-01.webp)
 
 代码说明
 
@@ -896,7 +896,7 @@ void anim_slide_out_end(lv_anim_t *a)
 
 效果说明一个简单的淡入淡出DEMO,如图所示,图一透明度降低逐渐淡出画面,同时图二增加透明度逐渐淡入画面
 
-![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p028-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p028-figure-01.webp)
 
 代码说明
 
@@ -914,7 +914,7 @@ void anim_fade_out_end(lv_anim_t *a)
 
 效果说明将前两种动画结合,图一滑出的同时降低透明度,同时图二滑入画面
 
-![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p029-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p029-figure-01.webp)
 
 代码说明
 
@@ -932,7 +932,7 @@ void anim_fade_slide_out_end(lv_anim_t *a)
 
 效果说明6张图片由上往下滚动播放,触摸或鼠标点按时暂停动画并随鼠标移动,放开后继续动画
 
-![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p030-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-linux-lvgl/assets/en-p030-figure-01.webp)
 
 代码说明
 

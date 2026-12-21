@@ -15,8 +15,8 @@ tags:
 - RK3588
 - AV1
 - HEVC
-image: /assets/fae-engineering-20261218/rk3588-av1-8k-frame-size-vs-4k60-en.png
-social_image: /assets/fae-engineering-20261218/rk3588-av1-8k-frame-size-vs-4k60-en.png
+image: /assets/fae-engineering-20261218/rk3588-av1-8k-frame-size-vs-4k60-en.webp
+social_image: /assets/fae-engineering-20261218/rk3588-av1-8k-frame-size-vs-4k60-en.webp
 social_image_alt: AV1 dimensions and the frame rates for AV1 and HEVC describe different limits.
 ---
 
@@ -34,7 +34,7 @@ ffprobe -v error -select_streams v:0 \
   -of default=noprint_wrappers=1 sample.mkv
 ```
 
-![AV1 dimensions and the frame rates for AV1 and HEVC describe different limits.](/assets/fae-engineering-20261218/rk3588-av1-8k-frame-size-vs-4k60-en.png)
+![AV1 dimensions and the frame rates for AV1 and HEVC describe different limits.](/assets/fae-engineering-20261218/rk3588-av1-8k-frame-size-vs-4k60-en.webp)
 
 *AV1 dimensions and the frame rates for AV1 and HEVC describe different limits.*
 

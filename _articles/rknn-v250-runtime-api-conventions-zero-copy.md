@@ -233,7 +233,7 @@ General API call flow (as shown in Figure 3-1):
 
 <!-- source EN p11 unit 73 -->
 
-![Figure from the source PDF — 11](/assets/images/rknn-v250/apis/runtime/en/p011-figure-01.png)
+![Figure from the source PDF — 11](/assets/images/rknn-v250/apis/runtime/en/p011-figure-01.webp)
 
 <!-- source EN p11 unit 74 -->
 
@@ -281,7 +281,7 @@ Zero-copy API call flow (taking input/output memory allocated by the runtime as 
 
 <!-- source EN p12 unit 85 -->
 
-![Figure from the source PDF — 12](/assets/images/rknn-v250/apis/runtime/en/p012-figure-01.png)
+![Figure from the source PDF — 12](/assets/images/rknn-v250/apis/runtime/en/p012-figure-01.webp)
 
 <!-- source EN p12 unit 86 -->
 

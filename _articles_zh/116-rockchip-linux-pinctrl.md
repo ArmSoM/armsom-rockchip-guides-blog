@@ -49,7 +49,7 @@ gpio1b7_sel
 
 下面是 RK3588 I2C5 的 IOMUX。
 
-![RK3588 I2C5 复用路径，配图（中文稿对应位置）](/docs/rockchip-linux-pinctrl/assets/en-p006-figure-01.png)
+![RK3588 I2C5 复用路径，配图（中文稿对应位置）](/docs/rockchip-linux-pinctrl/assets/en-p006-figure-01.webp)
 
 *RK3588 I2C5 复用路径，配图（中文稿对应位置）*
 

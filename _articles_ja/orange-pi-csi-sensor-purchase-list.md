@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 カメラ モジュールは、センサー、レンズ、ケーブル、ボード インターフェイス、ドライバーに及びます。 Orange Pi と ArmSoM をモジュールでカバーしたい場合は、プラットフォームごとに独立した組み合わせをリストし、サンプルを出荷するために観察可能な結果を​​設定する必要があります。
@@ -42,7 +42,7 @@ image: /assets/rk3588/sige7.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Orange Pi 5 公式ボードレベル構成](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

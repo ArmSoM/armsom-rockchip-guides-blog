@@ -14,8 +14,8 @@ tags:
 - PDM
 - P2 Pro
 - SDI
-image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png
-social_image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png
+image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.webp
+social_image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.webp
 social_image_alt: The microphones take turns driving DATA. Z denotes high impedance.
 ---
 
@@ -42,7 +42,7 @@ print("L == R", sum(a == b for a, b in active), "/", len(active))
 
 Two microphones sharing DATA use opposite L/R selections and drive alternate slots according to their timing diagrams. With one part missing or poorly soldered, the released high-impedance line can retain the last level. The receiver may sample the same bit again.
 
-![The microphones take turns driving DATA. Z denotes high impedance.](/assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png)
+![The microphones take turns driving DATA. Z denotes high impedance.](/assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.webp)
 
 *The microphones take turns driving DATA. Z denotes high impedance.*
 

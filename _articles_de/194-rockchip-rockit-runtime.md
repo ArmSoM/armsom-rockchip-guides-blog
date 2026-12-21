@@ -30,7 +30,7 @@ Grundlage sind die bereitgestellten chinesischen und englischen Rockchip-Dokumen
 
 Zur einfacheren Portierung von Rockit wurde eine neue Laufzeitbibliothek im Kernel entwickelt, im Folgenden RRT. Ihre Architektur ist unten dargestellt.
 
-![Entwicklerhandbuch zur Rockchip Rockit Runtime - RRT](/docs/rockchip-rockit-runtime/assets/en-p004-figure-01.png)
+![Entwicklerhandbuch zur Rockchip Rockit Runtime - RRT](/docs/rockchip-rockit-runtime/assets/en-p004-figure-01.webp)
 
 
 

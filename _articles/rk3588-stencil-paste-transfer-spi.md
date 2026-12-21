@@ -14,8 +14,8 @@ tags:
 - RK3588
 - BGA
 - SMT
-image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.png
-social_image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.png
+image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.webp
+social_image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.webp
 social_image_alt: Dimension width, corner radius and thickness separately.
 ---
 
@@ -33,7 +33,7 @@ V = A × t
 V(0.12) / V(0.10) = 1.20
 ```
 
-![Dimension width, corner radius and thickness separately.](/assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.png)
+![Dimension width, corner radius and thickness separately.](/assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.webp)
 
 *Dimension width, corner radius and thickness separately.*
 

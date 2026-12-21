@@ -541,7 +541,7 @@ ARCH=arm64 BOOT_IMG=../rockdev/Image-rk3576_u/boot.img rk3576-evb1-v10.img -j32
 RKTools/windows/AndroidTool/AndroidTool_Release_v3.28
 ```
 
-![Исходный технический рисунок 1](/docs/rockchip-rk3576-android14-sdk/assets/en-p014-figure-01.png)
+![Исходный технический рисунок 1](/docs/rockchip-rk3576-android14-sdk/assets/en-p014-figure-01.webp)
 
 Инструмент прошивки Linux: для RK3576 требуется Linux Upgrade Tool версии 2.30 или новее. Путь: `RKTools/linux/Linux_Upgrade_Tool/Linux_Upgrade_Tool_v2.30`.
 
@@ -631,7 +631,7 @@ fastboot flash odm odm.img
 
 После входа в fastbootd на экране отображаются сведения об устройстве:
 
-![Исходный технический рисунок 2](/docs/rockchip-rk3576-android14-sdk/assets/en-p016-figure-01.png)
+![Исходный технический рисунок 2](/docs/rockchip-rk3576-android14-sdk/assets/en-p016-figure-01.webp)
 
 Для обычных, нединамических разделов fastboot используется в bootloader:
 
@@ -851,15 +851,15 @@ https://redmine.rock-chips.com/projects/rockchip_patch/issues
 
 Шаг 2 — откройте свой профиль.
 
-![Исходный технический рисунок 3](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-01.png)
+![Исходный технический рисунок 3](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-01.webp)
 
 Шаг 3 — выберите тип уведомлений. В раскрывающемся списке на рисунке задайте все уведомления для выбранных проектов.
 
-![Исходный технический рисунок 4](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-02.png)
+![Исходный технический рисунок 4](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-02.webp)
 
 Шаг 4 — выберите проект выпуска исправлений, как показано на рисунке, и сохраните.
 
-![Исходный технический рисунок 5](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-03.png)
+![Исходный технический рисунок 5](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-03.webp)
 
 После успешной подписки уведомления о публикации исправлений Rockchip приходят на адрес, зарегистрированный в Redmine.
 
@@ -1322,7 +1322,7 @@ df。
 
 DeviceTest проверяет готовое устройство на заводе, прежде всего периферию после сборки. В SDK запускается кодом 000.= в калькуляторе, как показано ниже.
 
-![Исходный технический рисунок 6](/docs/rockchip-rk3576-android14-sdk/assets/en-p030-figure-01.png)
+![Исходный технический рисунок 6](/docs/rockchip-rk3576-android14-sdk/assets/en-p030-figure-01.webp)
 
 В интерфейсе выберите периферию и нажмите TEST CHECKED для последовательных проверок. При успехе нажмите pass, при неудаче failed; итог отображается на экране. Красным обозначаются неудачные пункты, остальные успешны. Завод может ремонтировать устройство по результатам. Для собственной настройки инструмента запросите исходники у FAE.
 
@@ -1340,7 +1340,7 @@ RKTools\windows\DriverAssitant_v5.1.1.zip
 
 RKTools/windows/AndroidTool/AndroidTool_Release_v3.28.zip. Версия инструмента периодически обновляется; синхронизируйте нужные обновления.
 
-![Исходный технический рисунок 7](/docs/rockchip-rk3576-android14-sdk/assets/en-p031-figure-01.png)
+![Исходный технический рисунок 7](/docs/rockchip-rk3576-android14-sdk/assets/en-p031-figure-01.webp)
 
 ##### Версия Linux
 
@@ -2279,7 +2279,7 @@ SN должен начинаться с буквы и занимать не бо
 
 Пример журнала ошибки:
 
-![Исходный технический рисунок 8](/docs/rockchip-rk3576-android14-sdk/assets/en-p050-figure-01.png)
+![Исходный технический рисунок 8](/docs/rockchip-rk3576-android14-sdk/assets/en-p050-figure-01.webp)
 
 Причина: слишком старая системная LZ4; требуется версия 1.8.3 или новее.
 
@@ -2444,11 +2444,11 @@ ssh-keygen -t rsa -C "user@host"
 
 Замените user@host своим адресом электронной почты.
 
-![Исходный технический рисунок 9](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-01.png)
+![Исходный технический рисунок 9](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-01.webp)
 
 После успешного выполнения в вашем каталоге появятся файлы ключей.
 
-![Исходный технический рисунок 10](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-02.png)
+![Исходный технический рисунок 10](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-02.webp)
 
 Берегите закрытый id_rsa и пароль; администратору сервера SDK отправляется только открытый id_rsa.pub.
 
@@ -2482,7 +2482,7 @@ id_rsa — имя закрытого ключа. После настройки �
 
 Исторический способ источника — скопировать закрытый id_rsa в ~/.ssh/id_rsa другого доверенного устройства. Это увеличивает область риска; защищайте передачу и права. При неверном закрытом ключе появляется следующая ошибка; замените его правильным.
 
-![Исходный технический рисунок 11](/docs/rockchip-rk3576-android14-sdk/assets/en-p055-figure-01.png)
+![Исходный технический рисунок 11](/docs/rockchip-rk3576-android14-sdk/assets/en-p055-figure-01.webp)
 
 После добавления правильного ключа git может клонировать исходники:
 
@@ -2508,7 +2508,7 @@ ssh-add ~/.ssh/id_rsa
 ~$ man ssh_config
 ```
 
-![Исходный технический рисунок 13](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-01.png)
+![Исходный технический рисунок 13](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-01.webp)
 
 Следующие команды настраивают SSH текущего пользователя.
 
@@ -2519,7 +2519,7 @@ ssh-add ~/.ssh/id_rsa
 
 Пример задаёт альтернативный закрытый ключ ~/.ssh1/id_rsa, позволяя выбирать разные ключи.
 
-![Исходный технический рисунок 14](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-02.png)
+![Исходный технический рисунок 14](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-02.webp)
 
 ### B-5. Управление правами ключей
 

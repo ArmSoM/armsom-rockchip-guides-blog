@@ -112,7 +112,7 @@ RK3588 USB コントローラーと PHY の内部接続関係、および対応�
 
 <!-- en PDF p.7; unit 17 -->
 
-![英語版テクニカルフィギュア・PDF p.7](/docs/rockchip-rk3588-usb/assets/en-p007-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.7](/docs/rockchip-rk3588-usb/assets/en-p007-figure-01.webp)
 
 <!-- en PDF p.7; unit 18 -->
 
@@ -156,7 +156,7 @@ RK3588 USBは、以下の図2に示すように一般的なUSBインタフェー
 
 <!-- en PDF p.8; unit 31 -->
 
-![英語版テクニカルフィギュア・PDF p.8](/docs/rockchip-rk3588-usb/assets/en-p008-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.8](/docs/rockchip-rk3588-usb/assets/en-p008-figure-01.webp)
 
 <!-- en PDF p.8; unit 32 -->
 
@@ -176,7 +176,7 @@ RK3588 Type-C0/1は、特定のハードウェア回路設計のために、図3
 
 <!-- en PDF p.9; unit 36 -->
 
-![英語版テクニカルフィギュア・PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-01.webp)
 
 <!-- en PDF p.9; unit 37 -->
 
@@ -184,7 +184,7 @@ RK3588 Type-C0/1は、特定のハードウェア回路設計のために、図3
 
 <!-- en PDF p.9; unit 38 -->
 
-![英語版テクニカルフィギュア・PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-02.png)
+![英語版テクニカルフィギュア・PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-02.webp)
 
 <!-- en PDF p.9; unit 39 -->
 
@@ -250,7 +250,7 @@ RK3588 Type-C0/1は、Type-C USB 2.0 のみインターフェイスに簡略化�
 
 <!-- en PDF p.12; unit 49 -->
 
-![英語版テクニカルフィギュア・PDF p.12](/docs/rockchip-rk3588-usb/assets/en-p012-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.12](/docs/rockchip-rk3588-usb/assets/en-p012-figure-01.webp)
 
 <!-- en PDF p.12; unit 50 -->
 
@@ -270,7 +270,7 @@ RK3588は、タイプC0からタイプA USB 3.1 Type-C1へタイプA USB 3.1 Typ
 
 <!-- en PDF p.13; unit 54 -->
 
-![英語版テクニカルフィギュア・PDF p.13](/docs/rockchip-rk3588-usb/assets/en-p013-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.13](/docs/rockchip-rk3588-usb/assets/en-p013-figure-01.webp)
 
 <!-- en PDF p.13; unit 55 -->
 
@@ -286,7 +286,7 @@ RK3588は、タイプC0からタイプA USB 2.0 Type-C1にType-A USB 2.0 Type-C1
 
 <!-- en PDF p.14; unit 58 -->
 
-![英語版テクニカルフィギュア・PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-01.webp)
 
 <!-- en PDF p.14; unit 59 -->
 
@@ -306,7 +306,7 @@ RK3588 Type-C0/1は、マイクロUSB 3.1インターフェイスの設計をサ
 
 <!-- en PDF p.14; unit 63 -->
 
-![英語版テクニカルフィギュア・PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-02.png)
+![英語版テクニカルフィギュア・PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-02.webp)
 
 <!-- en PDF p.14; unit 64 -->
 
@@ -326,7 +326,7 @@ RK3588 Type-C0はマイクロUSB 2.0のインターフェイス設計を支え�
 
 <!-- en PDF p.15; unit 68 -->
 
-![英語版テクニカルフィギュア・PDF p.15](/docs/rockchip-rk3588-usb/assets/en-p015-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.15](/docs/rockchip-rk3588-usb/assets/en-p015-figure-01.webp)
 
 <!-- en PDF p.15; unit 69 -->
 
@@ -342,7 +342,7 @@ RK3588 Type-C0はマイクロUSB 2.0のインターフェイス設計を支え�
 
 <!-- en PDF p.16; unit 72 -->
 
-![英語版テクニカルフィギュア・PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-01.webp)
 
 <!-- en PDF p.16; unit 73 -->
 
@@ -350,7 +350,7 @@ RK3588 Type-C0はマイクロUSB 2.0のインターフェイス設計を支え�
 
 <!-- en PDF p.16; unit 74 -->
 
-![英語版テクニカルフィギュア・PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-02.png)
+![英語版テクニカルフィギュア・PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-02.webp)
 
 <!-- en PDF p.16; unit 75 -->
 
@@ -366,7 +366,7 @@ RK3588 Type-C0はマイクロUSB 2.0のインターフェイス設計を支え�
 
 <!-- en PDF p.17; unit 79 -->
 
-![英語版テクニカルフィギュア・PDF p.17](/docs/rockchip-rk3588-usb/assets/en-p017-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.17](/docs/rockchip-rk3588-usb/assets/en-p017-figure-01.webp)
 
 <!-- en PDF p.17; unit 80 -->
 
@@ -440,7 +440,7 @@ RK3588は4つの独立したUSB 2.0 PHYsを支えます。 RK3588Sは、RK3588�
 
 <!-- en PDF p.19; unit 92 -->
 
-![英語版テクニカルフィギュア・PDF p.19](/docs/rockchip-rk3588-usb/assets/en-p019-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.19](/docs/rockchip-rk3588-usb/assets/en-p019-figure-01.webp)
 
 <!-- en PDF p.19; unit 93 -->
 
@@ -557,7 +557,7 @@ RK3588は2つの独立したUSB 3.1/DPのコンボPHYsを支えます。 RK3588S
 
 <!-- en PDF p.22; unit 116 -->
 
-![英語版テクニカルフィギュア・PDF p.22](/docs/rockchip-rk3588-usb/assets/en-p022-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.22](/docs/rockchip-rk3588-usb/assets/en-p022-figure-01.webp)
 
 <!-- en PDF p.22; unit 117 -->
 
@@ -635,7 +635,7 @@ RK3588は1 USB3.1/SATA/PCIeのコンボPHYを支えます。 内部的にチッ�
 
 <!-- en PDF p.24; unit 131 -->
 
-![英語版テクニカルフィギュア・PDF p.24](/docs/rockchip-rk3588-usb/assets/en-p024-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.24](/docs/rockchip-rk3588-usb/assets/en-p024-figure-01.webp)
 
 <!-- en PDF p.24; unit 132 -->
 
@@ -709,7 +709,7 @@ RK3588のSmomromはファームウェアのダウンロードの機能のため�
 
 <!-- en PDF p.26; unit 148 -->
 
-![英語版テクニカルフィギュア・PDF p.26](/docs/rockchip-rk3588-usb/assets/en-p026-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.26](/docs/rockchip-rk3588-usb/assets/en-p026-figure-01.webp)
 
 <!-- en PDF p.26; unit 149 -->
 
@@ -749,7 +749,7 @@ RK3588のSmomromはファームウェアのダウンロードの機能のため�
 
 <!-- en PDF p.27; unit 160 -->
 
-![英語版テクニカルフィギュア・PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-01.webp)
 
 <!-- en PDF p.27; unit 161 -->
 
@@ -757,7 +757,7 @@ RK3588のSmomromはファームウェアのダウンロードの機能のため�
 
 <!-- en PDF p.27; unit 162 -->
 
-![英語版テクニカルフィギュア・PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-02.png)
+![英語版テクニカルフィギュア・PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-02.webp)
 
 <!-- en PDF p.27; unit 163 -->
 
@@ -765,7 +765,7 @@ RK3588のSmomromはファームウェアのダウンロードの機能のため�
 
 <!-- en PDF p.28; unit 164 -->
 
-![英語版テクニカルフィギュア・PDF p.28](/docs/rockchip-rk3588-usb/assets/en-p028-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.28](/docs/rockchip-rk3588-usb/assets/en-p028-figure-01.webp)
 
 <!-- en PDF p.28; unit 165 -->
 
@@ -797,7 +797,7 @@ RK3588のSmomromはファームウェアのダウンロードの機能のため�
 
 <!-- en PDF p.29; unit 172 -->
 
-![英語版テクニカルフィギュア・PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-01.webp)
 
 <!-- en PDF p.29; unit 173 -->
 
@@ -805,7 +805,7 @@ RK3588のSmomromはファームウェアのダウンロードの機能のため�
 
 <!-- en PDF p.29; unit 174 -->
 
-![英語版テクニカルフィギュア・PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-02.png)
+![英語版テクニカルフィギュア・PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-02.webp)
 
 <!-- en PDF p.29; unit 175 -->
 
@@ -837,7 +837,7 @@ RK3588のSmomromはファームウェアのダウンロードの機能のため�
 
 <!-- en PDF p.30; unit 182 -->
 
-![英語版のテクニカルフィギュア・PDF p.30](/docs/rockchip-rk3588-usb/assets/en-p030-figure-01.png)
+![英語版のテクニカルフィギュア・PDF p.30](/docs/rockchip-rk3588-usb/assets/en-p030-figure-01.webp)
 
 <!-- en PDF p.30; unit 183 -->
 
@@ -845,7 +845,7 @@ RK3588のSmomromはファームウェアのダウンロードの機能のため�
 
 <!-- en PDF p.31; unit 184 -->
 
-![英語版テクニカルフィギュア・PDF p.31](/docs/rockchip-rk3588-usb/assets/en-p031-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.31](/docs/rockchip-rk3588-usb/assets/en-p031-figure-01.webp)
 
 <!-- en PDF p.31; unit 185 -->
 
@@ -873,7 +873,7 @@ RK3588のSmomromはファームウェアのダウンロードの機能のため�
 
 <!-- en PDF p.32; unit 192 -->
 
-![英語版テクニカルフィギュア・PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-01.webp)
 
 <!-- en PDF p.32; unit 193 -->
 
@@ -881,7 +881,7 @@ RK3588のSmomromはファームウェアのダウンロードの機能のため�
 
 <!-- en PDF p.32; unit 194 -->
 
-![英語版テクニカルフィギュア・PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-02.png)
+![英語版テクニカルフィギュア・PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-02.webp)
 
 <!-- en PDF p.32; unit 195 -->
 
@@ -905,7 +905,7 @@ RK3588のSmomromはファームウェアのダウンロードの機能のため�
 
 <!-- en PDF p.33; unit 200 -->
 
-![英語版テクニカルフィギュア・PDF p.33](/docs/rockchip-rk3588-usb/assets/en-p033-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.33](/docs/rockchip-rk3588-usb/assets/en-p033-figure-01.webp)
 
 <!-- en PDF p.33; unit 201 -->
 

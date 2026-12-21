@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp"
 social_image_alt: "Платформы и внедрение: Определить чип → Выбрать роль → Зафиксировать версии → Измерить базовый результат"
 ---
 
@@ -20,7 +20,7 @@ RKNN3 нужно оценивать как часть системы: где р�
 
 > Это авторское техническое объяснение и рекомендации по внедрению на основе официальной документации. Этот процесс не проверялся на оборудовании ArmSoM. Перед внедрением согласуйте целевой чип, SDK, Runtime, драйвер и прошивку.
 
-[![Платформы и внедрение: Определить чип → Выбрать роль → Зафиксировать версии → Измерить базовый результат](/assets/rknn3-v120/rknn3-v120-platform-guide-en.png)](/assets/rknn3-v120/rknn3-v120-platform-guide-en.svg)
+[![Платформы и внедрение: Определить чип → Выбрать роль → Зафиксировать версии → Измерить базовый результат](/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp)](/assets/rknn3-v120/rknn3-v120-platform-guide-en.svg)
 
 *Оригинальная схема ArmSoM: порядок работы, а не результаты аппаратных испытаний. Нажмите для открытия векторной версии.*
 

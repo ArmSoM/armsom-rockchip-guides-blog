@@ -165,7 +165,7 @@ dmesg | grep -i rknpu
 
 下記の図のように、現行のRKNPU2ドライババージョンは0.8.8となります。
 
-![英語版のソースコード・PDF 16](/assets/images/rknn-v250/sdkquick/en/p016-figure-01.png)
+![英語版のソースコード・PDF 16](/assets/images/rknn-v250/sdkquick/en/p016-figure-01.webp)
 
 *英語のソース図・PDF 16*
 

@@ -16,7 +16,7 @@ tags:
 - fiche technique
 - conception matérielle
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-block.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-block.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -24,7 +24,7 @@ translation_method: machine-assisted; editorial review pending
 
 Mis à jour en fonction de la fiche technique V1.2 de RK730. Les paramètres sont des spécifications du fournisseur, pas des mesures matérielles ArmSoM. Révision de silicium de correspondance, connexions de carte, SDK/BSP et pilote. Tous les chiffres proviennent de l'original anglais fourni.
 
-[![Horloges et chemins audio RK730: PLL, I2S, sidetone et I2C](/assets/rk3572-hardware-20261119/rk730-v12-block.png)](/assets/rk3572-hardware-20261119/rk730-v12-block.png)
+[![Horloges et chemins audio RK730: PLL, I2S, sidetone et I2C](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)
 
 *RK730 horloges et pistes audio: PLL, I2S, sidetone et I2C*
 
@@ -86,7 +86,7 @@ V1.2 Le tableau 4-2 attribue explicitement les entrées 24 MHz pour `1001–1011
 
 ## Trajectoire du signal latéral {#sidetone-signal-path}
 
-[![Mélange numérique d'ADC et d'I2S](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.png)](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.png)
+[![Mélange numérique d'ADC et d'I2S](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.webp)](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.webp)
 
 *Mêlage numérique de l'ADC et de l'I2S*
 
@@ -101,7 +101,7 @@ Les adresses utilisent la notation 7 bits avec le bit R/W séparé. CE sélectio
 
 
 
-[![Calendrier de transfert des données I2C](/assets/rk3572-hardware-20261119/rk730-v12-i2c.png)](/assets/rk3572-hardware-20261119/rk730-v12-i2c.png)
+[![Calendrier de transfert des données I2C](/assets/rk3572-hardware-20261119/rk730-v12-i2c.webp)](/assets/rk3572-hardware-20261119/rk730-v12-i2c.webp)
 
 *Temps de transfert des données I2C*
 
@@ -109,27 +109,27 @@ Les adresses utilisent la notation 7 bits avec le bit R/W séparé. CE sélectio
 
 V1.2 ajoute une description de l'esclave-contrôleur SPI : SPI_CSn sélectionne l'interface, l'hôte génère SPI_CLK et SPI_DIN est échantillonné sur le bord montant. Un écriture contient trois mots 8 bits : l'adresse de puce 7 bits plus le bits R/W, l'adresse de registre et les données de registre. Aucune correspondance complète SPI mux à la table 28-pin n'est fournie, de sorte que les noms d'interface seuls ne doivent pas être utilisés pour déduire le câblage. Confirmez d'abord le dispositif et le circuit de référence. Les formats audio sont I2S, gauche justifié, droit justifié et DSP/PCM, avec le calendrier A/B de PCM. Utilisez les diagrammes pour vérifier les bords du cadre, le délai de première bit par rapport à LRCLK et la largeur des données valide.
 
-[![SPI](/assets/rk3572-hardware-20261119/rk730-v12-spi.png)](/assets/rk3572-hardware-20261119/rk730-v12-spi.png)
+[![SPI](/assets/rk3572-hardware-20261119/rk730-v12-spi.webp)](/assets/rk3572-hardware-20261119/rk730-v12-spi.webp)
 
 *SPI*
 
-[![I2S](/assets/rk3572-hardware-20261119/rk730-v12-i2s.png)](/assets/rk3572-hardware-20261119/rk730-v12-i2s.png)
+[![I2S](/assets/rk3572-hardware-20261119/rk730-v12-i2s.webp)](/assets/rk3572-hardware-20261119/rk730-v12-i2s.webp)
 
 *I2S*
 
-[![Gauche justifiée](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.png)](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.png)
+[![Gauche justifiée](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.webp)](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.webp)
 
 *Caisse justifiée*
 
-[![Droit justifié](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.png)](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.png)
+[![Droit justifié](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.webp)](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.webp)
 
 *Droit justifié*
 
-[![DSP/PCM A](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.png)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.png)
+[![DSP/PCM A](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.webp)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.webp)
 
 *DSP/PCM A*
 
-[![DSP/PCM B](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.png)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.png)
+[![DSP/PCM B](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.webp)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.webp)
 
 *DSP/PCM B*
 

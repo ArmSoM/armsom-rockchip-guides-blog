@@ -80,7 +80,7 @@ Sources et correction: le chinois suit le chinois V2.5.0 (182 pages); l'anglais,
 
 Les utilisateurs peuvent consulter le diagramme de flux suivant pour comprendre les étapes de développement du RKNN. Le processus est principalement divisé en 3 parties : conversion de modèle, évaluation de modèle, déploiement et fonctionnement à bord.
 
-![Figure 1-5 Diagramme de flux de développement du RKNN](/assets/images/rknn-v250/sdk-guide/en/p025-figure-01.png)
+![Figure 1-5 Diagramme de flux de développement du RKNN](/assets/images/rknn-v250/sdk-guide/en/p025-figure-01.webp)
 
 Figure 1-5 Diagramme de flux de développement du RKNN
 

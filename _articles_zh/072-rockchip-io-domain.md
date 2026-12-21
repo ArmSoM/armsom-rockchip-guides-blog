@@ -150,7 +150,7 @@ io-domains {
 
 <!-- Source CN PDF p.6, unit 18 -->
 
-![技术图 — 072, 来源 CN PDF p.6, cn-p06-initialization-flow.png](/assets/localized/figures/en/698df68ba451aabc04bd.png)
+![技术图 — 072, 来源 CN PDF p.6, cn-p06-initialization-flow.png](/assets/localized/figures/en/698df68ba451aabc04bd.webp)
 
 *技术图 — 072, 来源 CN PDF p.6, cn-p06-initialization-flow.png.*
 
@@ -222,13 +222,13 @@ pmu1830-supply:The supply connected to PMUIO2_VDD.
 
 <!-- Source CN PDF p.7, unit 41 -->
 
-![技术图 — 072, 来源 CN PDF p.7, cn-p07-figure1.png](/docs/rockchip-io-domain/assets/cn-p07-figure1.png)
+![技术图 — 072, 来源 CN PDF p.7, cn-p07-figure1.png](/docs/rockchip-io-domain/assets/cn-p07-figure1.webp)
 
 *技术图 — 072, 来源 CN PDF p.7, cn-p07-figure1.png.*
 
 <!-- Source CN PDF p.8, unit 42 -->
 
-![技术图 — 072, 来源 CN PDF p.8, cn-p08-figure1.png](/docs/rockchip-io-domain/assets/cn-p08-figure1.png)
+![技术图 — 072, 来源 CN PDF p.8, cn-p08-figure1.png](/docs/rockchip-io-domain/assets/cn-p08-figure1.webp)
 
 *技术图 — 072, 来源 CN PDF p.8, cn-p08-figure1.png.*
 
@@ -262,7 +262,7 @@ TRM 寄存器描述：
 
 <!-- Source CN PDF p.8, unit 50 -->
 
-![技术图 — 072, 来源 CN PDF p.8, cn-p08-figure2.png](/docs/rockchip-io-domain/assets/cn-p08-figure2.png)
+![技术图 — 072, 来源 CN PDF p.8, cn-p08-figure2.png](/docs/rockchip-io-domain/assets/cn-p08-figure2.webp)
 
 *技术图 — 072, 来源 CN PDF p.8, cn-p08-figure2.png.*
 
@@ -274,7 +274,7 @@ TRM 寄存器描述：
 
 <!-- Source CN PDF p.8, unit 51 -->
 
-![技术图 — 072, 来源 CN PDF p.8, cn-p08-figure3.png](/docs/rockchip-io-domain/assets/cn-p08-figure3.png)
+![技术图 — 072, 来源 CN PDF p.8, cn-p08-figure3.png](/docs/rockchip-io-domain/assets/cn-p08-figure3.webp)
 
 *技术图 — 072, 来源 CN PDF p.8, cn-p08-figure3.png.*
 
@@ -290,13 +290,13 @@ TRM 寄存器描述：
 
 <!-- Source CN PDF p.9, unit 53 -->
 
-![技术图 — 072, 来源 CN PDF p.9, cn-p09-figure1.png](/docs/rockchip-io-domain/assets/cn-p09-figure1.png)
+![技术图 — 072, 来源 CN PDF p.9, cn-p09-figure1.png](/docs/rockchip-io-domain/assets/cn-p09-figure1.webp)
 
 *技术图 — 072, 来源 CN PDF p.9, cn-p09-figure1.png.*
 
 <!-- Source CN PDF p.9, unit 54 -->
 
-![技术图 — 072, 来源 CN PDF p.9, cn-p09-figure2.png](/docs/rockchip-io-domain/assets/cn-p09-figure2.png)
+![技术图 — 072, 来源 CN PDF p.9, cn-p09-figure2.png](/docs/rockchip-io-domain/assets/cn-p09-figure2.webp)
 
 *技术图 — 072, 来源 CN PDF p.9, cn-p09-figure2.png.*
 
@@ -369,13 +369,13 @@ TRM 寄存器描述：
 
 <!-- Source CN PDF p.10, unit 64 -->
 
-![技术图 — 072, 来源 CN PDF p.10, cn-p10-figure1.png](/docs/rockchip-io-domain/assets/cn-p10-figure1.png)
+![技术图 — 072, 来源 CN PDF p.10, cn-p10-figure1.png](/docs/rockchip-io-domain/assets/cn-p10-figure1.webp)
 
 *技术图 — 072, 来源 CN PDF p.10, cn-p10-figure1.png.*
 
 <!-- Source CN PDF p.11, unit 65 -->
 
-![技术图 — 072, 来源 CN PDF p.11, cn-p11-figure1.png](/docs/rockchip-io-domain/assets/cn-p11-figure1.png)
+![技术图 — 072, 来源 CN PDF p.11, cn-p11-figure1.png](/docs/rockchip-io-domain/assets/cn-p11-figure1.webp)
 
 *技术图 — 072, 来源 CN PDF p.11, cn-p11-figure1.png.*
 
@@ -385,7 +385,7 @@ TRM 寄存器描述：
 
 <!-- Source CN PDF p.11, unit 67 -->
 
-![技术图 — 072, 来源 CN PDF p.11, cn-p11-figure2.png](/docs/rockchip-io-domain/assets/cn-p11-figure2.png)
+![技术图 — 072, 来源 CN PDF p.11, cn-p11-figure2.png](/docs/rockchip-io-domain/assets/cn-p11-figure2.webp)
 
 *技术图 — 072, 来源 CN PDF p.11, cn-p11-figure2.png.*
 
@@ -414,7 +414,7 @@ RK3368 PMU 域的 pmu/vop 分别连接 PMUIO_VDD/LCDC_VDD；RK3399 的 bt656/aud
 
 <!-- Source CN PDF p.11, unit 69 -->
 
-![技术图 — 072, 来源 CN PDF p.11, cn-p11-figure3.png](/docs/rockchip-io-domain/assets/cn-p11-figure3.png)
+![技术图 — 072, 来源 CN PDF p.11, cn-p11-figure3.png](/docs/rockchip-io-domain/assets/cn-p11-figure3.webp)
 
 *技术图 — 072, 来源 CN PDF p.11, cn-p11-figure3.png.*
 

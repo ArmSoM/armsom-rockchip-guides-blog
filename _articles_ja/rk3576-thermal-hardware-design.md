@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p254.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p254.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,7 +56,7 @@ CPU、NPU、ビデオおよび現実的な結合されたワークロードの�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576熱設計:熱抵抗、PCBの伝導および支えられた負荷・4-1](/assets/rk3576-hardware-series-2/rk3576-en-p254.png)](/assets/rk3576-hardware-series-2/rk3576-en-p254.png)
+[![RK3576熱設計:熱抵抗、PCBの伝導および支えられた負荷・4-1](/assets/rk3576-hardware-series-2/rk3576-en-p254.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p254.webp)
 
 オリジナル・PDF 254・4-1
 

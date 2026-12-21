@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "CM5", "Sige5", "Rockchip", "ArmSoM"]
-image: "/assets/rk3576/cm5.png"
+image: "/assets/rk3576/cm5.webp"
 ---
 
 For projects considering Raspberry Pi CM4 or CM5, ArmSoM CM5 offers a different route based on RK3576: eight CPU cores and an NPU in a compact module, connected to application peripherals through a carrier. It is worth evaluating for local inference or a revised system architecture, with migration assessed for the actual product.
 
-![ArmSoM CM5 compute module](/assets/rk3576/cm5.png)
+![ArmSoM CM5 compute module](/assets/rk3576/cm5.webp)
 
 ## Two meanings of alternative
 

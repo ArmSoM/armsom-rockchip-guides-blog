@@ -353,7 +353,7 @@ msk ARCH=arm64 rockchip_defconfig android-14.config rk356x.config && msk ARCH=ar
 
 ## Flashing tools and output files
 
-![Source flashing-tool interface](/docs/rockchip-android14-sdk/images/flash-tool-en.png)
+![Source flashing-tool interface](/docs/rockchip-android14-sdk/images/flash-tool-en.webp)
 
 Source flashing-tool interface - Original source figure; PDF page 18 (EN).
 
@@ -430,7 +430,7 @@ fastboot flash odm odm.img
 adb reboot bootloader
 ```
 
-![fastbootd device screen](/docs/rockchip-android14-sdk/images/fastbootd-en.png)
+![fastbootd device screen](/docs/rockchip-android14-sdk/images/fastbootd-en.webp)
 
 fastbootd device screen - Original source figure; PDF page 20 (EN).
 
@@ -570,15 +570,15 @@ Choose a DTS reference according to chip, PMIC and hardware topology. This refer
 
 Important patches are published at https://redmine.rock-chips.com/projects/rockchip_patch/issues. To subscribe, sign in using a Rockchip-registered Redmine account, open My account, set email notifications to all notifications for selected projects, select the patch-release project and Save. Notifications then arrive at the registered email when patches are published. No subscription or external account change was performed here.
 
-![Open My account](/docs/rockchip-android14-sdk/images/redmine-account-en.png)
+![Open My account](/docs/rockchip-android14-sdk/images/redmine-account-en.webp)
 
 Open My account - Original source figure; PDF page 26 (EN).
 
-![Select notification scope](/docs/rockchip-android14-sdk/images/redmine-notifications-en.png)
+![Select notification scope](/docs/rockchip-android14-sdk/images/redmine-notifications-en.webp)
 
 Select notification scope - Original source figure; PDF page 26 (EN).
 
-![Select patch project and save](/docs/rockchip-android14-sdk/images/redmine-project-en.png)
+![Select patch project and save](/docs/rockchip-android14-sdk/images/redmine-project-en.webp)
 
 Select patch project and save - Original source figure; PDF page 27 (EN).
 
@@ -987,13 +987,13 @@ PCBA quickly identifies manufacturing faults. Listed items are LCD, Wi-Fi, Bluet
 
 DeviceTest checks peripherals after complete assembly. Enter000.= in the calculator. On the production line select TEST CHECKED to test selected items sequentially; mark pass or failed. Red items indicate failures; repair based on results. For customization ask the FAE contact for source code.
 
-![DeviceTest selection/results](/docs/rockchip-android14-sdk/images/devicetest-start-en.png)
+![DeviceTest selection/results](/docs/rockchip-android14-sdk/images/devicetest-start-en.webp)
 
 DeviceTest selection/results - Original source figure; PDF page 36 (EN).
 
 ## Host tools
 
-![Windows flashing tool](/docs/rockchip-android14-sdk/images/windows-tool-en.png)
+![Windows flashing tool](/docs/rockchip-android14-sdk/images/windows-tool-en.webp)
 
 Windows flashing tool - Original source figure; PDF page 37 (EN).
 
@@ -1473,7 +1473,7 @@ index 29b9e98..c1b21cf 100644
 
 SN must start with a letter and be at most14bytes. A kernel-build LZ4 error can mean the host LZ4 is too old; source requires1.8.3+. Check lz4 -v. It proposes overwriting /usr/bin/lz4 with the Android-built binary; this changes a system-managed tool, so review compatibility and preserve recovery options before applying. The source version output also says “refusing to read from a console”.
 
-![LZ4 build error](/docs/rockchip-android14-sdk/images/lz4-error-en.png)
+![LZ4 build error](/docs/rockchip-android14-sdk/images/lz4-error-en.webp)
 
 LZ4 build error - Original source figure; PDF page 56 (EN).
 
@@ -1560,11 +1560,11 @@ B-1: generate an RSA key, replacing user@host with your email. Keep id_rsa and i
 ssh-keygen -t rsa -C "user@host"
 ```
 
-![RSA key-generation example](/docs/rockchip-android14-sdk/images/keygen-en.png)
+![RSA key-generation example](/docs/rockchip-android14-sdk/images/keygen-en.webp)
 
 RSA key-generation example - Original source figure; PDF page 60 (EN).
 
-![Generated key filenames](/docs/rockchip-android14-sdk/images/public-key-en.png)
+![Generated key filenames](/docs/rockchip-android14-sdk/images/public-key-en.webp)
 
 Generated key filenames - Original source figure; PDF page 60 (EN).
 
@@ -1579,11 +1579,11 @@ eval `keychain --eval ~/.ssh/id_rsa`
 
 B-3: the source describes using the same identity on multiple authorized machines by securely copying id_rsa to ~/.ssh/id_rsa on the target. This spreads the same private credential; never send it to third parties or untrusted machines. A wrong private key produces the shown authentication failure; the correct identity permits cloning. For the source error “Agent admitted failture to sign using the key” (source spelling), run ssh-add ~/.ssh/id_rsa.
 
-![Wrong identity/authentication error](/docs/rockchip-android14-sdk/images/wrong-key-en.png)
+![Wrong identity/authentication error](/docs/rockchip-android14-sdk/images/wrong-key-en.webp)
 
 Wrong identity/authentication error - Original source figure; PDF page 61 (EN).
 
-![Clone with the correct identity](/docs/rockchip-android14-sdk/images/clone-success-en.png)
+![Clone with the correct identity](/docs/rockchip-android14-sdk/images/clone-success-en.webp)
 
 Clone with the correct identity - Original source figure; PDF page 61 (EN).
 
@@ -1601,11 +1601,11 @@ vi .ssh/config
 IdentityFile ~/.ssh1/id_rsa
 ```
 
-![ssh_config manual](/docs/rockchip-android14-sdk/images/ssh-manual-en.png)
+![ssh_config manual](/docs/rockchip-android14-sdk/images/ssh-manual-en.webp)
 
 ssh_config manual - Original source figure; PDF page 62 (EN).
 
-![Alternate IdentityFile](/docs/rockchip-android14-sdk/images/ssh-config-en.png)
+![Alternate IdentityFile](/docs/rockchip-android14-sdk/images/ssh-config-en.webp)
 
 Alternate IdentityFile - Original source figure; PDF page 62 (EN).
 

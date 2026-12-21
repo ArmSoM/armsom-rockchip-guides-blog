@@ -150,7 +150,7 @@ io-domains {
 
 <!-- Source CN PDF p.6, unit 18 -->
 
-![Технический рисунок — 072, источник CN PDF p.6, cn-p06-initialization-flow.png](/assets/localized/figures/en/698df68ba451aabc04bd.png)
+![Технический рисунок — 072, источник CN PDF p.6, cn-p06-initialization-flow.png](/assets/localized/figures/en/698df68ba451aabc04bd.webp)
 
 *Технический рисунок — 072, источник CN PDF p.6, cn-p06-initialization-flow.png.*
 
@@ -222,13 +222,13 @@ io-domains {
 
 <!-- Source CN PDF p.7, unit 41 -->
 
-![Технический рисунок — 072, источник CN PDF p.7, cn-p07-figure1.png](/docs/rockchip-io-domain/assets/cn-p07-figure1.png)
+![Технический рисунок — 072, источник CN PDF p.7, cn-p07-figure1.png](/docs/rockchip-io-domain/assets/cn-p07-figure1.webp)
 
 *Технический рисунок — 072, источник CN PDF p.7, cn-p07-figure1.png.*
 
 <!-- Source CN PDF p.8, unit 42 -->
 
-![Технический рисунок — 072, источник CN PDF p.8, cn-p08-figure1.png](/docs/rockchip-io-domain/assets/cn-p08-figure1.png)
+![Технический рисунок — 072, источник CN PDF p.8, cn-p08-figure1.png](/docs/rockchip-io-domain/assets/cn-p08-figure1.webp)
 
 *Технический рисунок — 072, источник CN PDF p.8, cn-p08-figure1.png.*
 
@@ -262,7 +262,7 @@ io-domains {
 
 <!-- Source CN PDF p.8, unit 50 -->
 
-![Технический рисунок — 072, источник CN PDF p.8, cn-p08-figure2.png](/docs/rockchip-io-domain/assets/cn-p08-figure2.png)
+![Технический рисунок — 072, источник CN PDF p.8, cn-p08-figure2.png](/docs/rockchip-io-domain/assets/cn-p08-figure2.webp)
 
 *Технический рисунок — 072, источник CN PDF p.8, cn-p08-figure2.png.*
 
@@ -274,7 +274,7 @@ io-domains {
 
 <!-- Source CN PDF p.8, unit 51 -->
 
-![Технический рисунок — 072, источник CN PDF p.8, cn-p08-figure3.png](/docs/rockchip-io-domain/assets/cn-p08-figure3.png)
+![Технический рисунок — 072, источник CN PDF p.8, cn-p08-figure3.png](/docs/rockchip-io-domain/assets/cn-p08-figure3.webp)
 
 *Технический рисунок — 072, источник CN PDF p.8, cn-p08-figure3.png.*
 
@@ -290,13 +290,13 @@ io-domains {
 
 <!-- Source CN PDF p.9, unit 53 -->
 
-![Технический рисунок — 072, источник CN PDF p.9, cn-p09-figure1.png](/docs/rockchip-io-domain/assets/cn-p09-figure1.png)
+![Технический рисунок — 072, источник CN PDF p.9, cn-p09-figure1.png](/docs/rockchip-io-domain/assets/cn-p09-figure1.webp)
 
 *Технический рисунок — 072, источник CN PDF p.9, cn-p09-figure1.png.*
 
 <!-- Source CN PDF p.9, unit 54 -->
 
-![Технический рисунок — 072, источник CN PDF p.9, cn-p09-figure2.png](/docs/rockchip-io-domain/assets/cn-p09-figure2.png)
+![Технический рисунок — 072, источник CN PDF p.9, cn-p09-figure2.png](/docs/rockchip-io-domain/assets/cn-p09-figure2.webp)
 
 *Технический рисунок — 072, источник CN PDF p.9, cn-p09-figure2.png.*
 
@@ -369,13 +369,13 @@ io-domains {
 
 <!-- Source CN PDF p.10, unit 64 -->
 
-![Технический рисунок — 072, источник CN PDF p.10, cn-p10-figure1.png](/docs/rockchip-io-domain/assets/cn-p10-figure1.png)
+![Технический рисунок — 072, источник CN PDF p.10, cn-p10-figure1.png](/docs/rockchip-io-domain/assets/cn-p10-figure1.webp)
 
 *Технический рисунок — 072, источник CN PDF p.10, cn-p10-figure1.png.*
 
 <!-- Source CN PDF p.11, unit 65 -->
 
-![Технический рисунок — 072, источник CN PDF p.11, cn-p11-figure1.png](/docs/rockchip-io-domain/assets/cn-p11-figure1.png)
+![Технический рисунок — 072, источник CN PDF p.11, cn-p11-figure1.png](/docs/rockchip-io-domain/assets/cn-p11-figure1.webp)
 
 *Технический рисунок — 072, источник CN PDF p.11, cn-p11-figure1.png.*
 
@@ -385,7 +385,7 @@ io-domains {
 
 <!-- Source CN PDF p.11, unit 67 -->
 
-![Технический рисунок — 072, источник CN PDF p.11, cn-p11-figure2.png](/docs/rockchip-io-domain/assets/cn-p11-figure2.png)
+![Технический рисунок — 072, источник CN PDF p.11, cn-p11-figure2.png](/docs/rockchip-io-domain/assets/cn-p11-figure2.webp)
 
 *Технический рисунок — 072, источник CN PDF p.11, cn-p11-figure2.png.*
 
@@ -414,7 +414,7 @@ Possible supplies for rk3399 pmu-domains:
 
 <!-- Source CN PDF p.11, unit 69 -->
 
-![Технический рисунок — 072, источник CN PDF p.11, cn-p11-figure3.png](/docs/rockchip-io-domain/assets/cn-p11-figure3.png)
+![Технический рисунок — 072, источник CN PDF p.11, cn-p11-figure3.png](/docs/rockchip-io-domain/assets/cn-p11-figure3.webp)
 
 *Технический рисунок — 072, источник CN PDF p.11, cn-p11-figure3.png.*
 

@@ -18,7 +18,7 @@ tags:
 - Communauté
 - NAS
 - Bord AI
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -28,7 +28,7 @@ Choisir un ordinateur à carte unique peut-il éventuellement répondre à des q
 
 ArmSoM Sige7 réunit sur une carte compacte les connexions de calcul, de réseau et de stockage RK3588. Cet article utilise la discussion communautaire comme point de départ pour planifier un projet Linux, avec l'histoire utilisateur ArmSoMNAS existante comme exemple concret.
 
-![Illustration de produit officielle ArmSoM Sige7](/assets/rk3588/sige7.png)
+![Illustration de produit officielle ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 *Image officielle de produit Sige7. Vérifiez la documentation pour la révision et la configuration du matériel.*
 
@@ -54,7 +54,7 @@ Les taux d'interface et les spécifications de calcul aident les plateformes de 
 
 Notre article **ArmSoMNAS user story** présente un projet de développement combinant Sige7 avec une double extension NVMe, un UPS, un OLED et un boîtier modulaire pour construire un prototype de stockage réseau portable.
 
-![Prototype utilisateur ArmSoMNAS connecté à un écran et clavier](/assets/armsomnas-case/compact-desktop.png)
+![Prototype utilisateur ArmSoMNAS connecté à un écran et clavier](/assets/armsomnas-case/compact-desktop.webp)
 
 *Photo tirée de l'histoire de l'utilisateur ArmSoMNAS publiée. Les modules d'extension et l'enceinte appartiennent à ce projet; ils ne sont pas des accessoires standard Sige7 ou la configuration de test de Jeff.*
 

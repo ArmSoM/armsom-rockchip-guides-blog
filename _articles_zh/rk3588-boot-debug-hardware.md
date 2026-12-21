@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p31.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p31.webp"
 ---
 
 
@@ -43,11 +43,11 @@ SDMMC_DET 在复位前稳定：低为 SDMMC，高为 ARM JTAG。日志默认 UAR
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3588 启动与恢复：Maskrom、JTAG 和 UART · 2-6](/assets/rk3588-hardware-series/rk3588-en-p31.png)](/assets/rk3588-hardware-series/rk3588-en-p31.png)
+[![RK3588 启动与恢复：Maskrom、JTAG 和 UART · 2-6](/assets/rk3588-hardware-series/rk3588-en-p31.webp)](/assets/rk3588-hardware-series/rk3588-en-p31.webp)
 
 中文原稿 · PDF 26 · 2-6
 
-[![RK3588 启动与恢复：Maskrom、JTAG 和 UART · 2-10](/assets/rk3588-hardware-series/rk3588-en-p34.png)](/assets/rk3588-hardware-series/rk3588-en-p34.png)
+[![RK3588 启动与恢复：Maskrom、JTAG 和 UART · 2-10](/assets/rk3588-hardware-series/rk3588-en-p34.webp)](/assets/rk3588-hardware-series/rk3588-en-p34.webp)
 
 中文原稿 · PDF 29 · 2-10
 

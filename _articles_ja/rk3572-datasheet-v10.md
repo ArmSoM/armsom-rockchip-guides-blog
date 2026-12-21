@@ -13,7 +13,7 @@ tags:
 - RK3572
 - ハードウェア設計
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk3572-v11-block.png
+image: /assets/rk3572-hardware-20261119/rk3572-v11-block.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -35,7 +35,7 @@ RK3572 選択は CPU、NPU、マルチメディアおよびインターフェイ
 
 ソースは47ページ`Rockchip RK3572 Datasheet V1.1-20260413.pdf`です。 前回の記事ではV1.0(2026-03-24、51ページ)が使われていました。 ページのカウント変更はチップ機能の比例した変化を阻害しません。 新規の値と条件は優先されます。URLのv10はリンクの継続のみ保持されます。
 
-[![RK3572機能ブロック図](/assets/rk3572-hardware-20261119/rk3572-v11-block.png)](/assets/rk3572-hardware-20261119/rk3572-v11-block.png)
+[![RK3572機能ブロック図](/assets/rk3572-hardware-20261119/rk3572-v11-block.webp)](/assets/rk3572-hardware-20261119/rk3572-v11-block.webp)
 
 *RK3572機能ブロック図*
 

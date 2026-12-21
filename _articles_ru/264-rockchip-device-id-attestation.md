@@ -45,13 +45,13 @@ ID attestation позволяет устройству подтверждать 
 
 ### 2.2 Последовательность записи
 
-![Типовая последовательность настройки keybox и ID attestation](/assets/localized/figures/en/68a2679e5f62b51854c1.png)
+![Типовая последовательность настройки keybox и ID attestation](/assets/localized/figures/en/68a2679e5f62b51854c1.webp)
 
 *Типовая последовательность настройки keybox и ID attestation — Исходный рисунок из китайского PDF, p. 4.*
 
 Серийный номер, записанный через `RKDevInfoWriteTool`, должен совпадать с номером в ID attestation того же устройства. Инструменты можно адаптировать через соответствующие интерфейсы Rockchip. Следующий рисунок показывает пример последовательности записи.
 
-![Пример производственного процесса записи](/assets/localized/figures/en/ac76666c3fd4425683dc.png)
+![Пример производственного процесса записи](/assets/localized/figures/en/ac76666c3fd4425683dc.webp)
 
 *Пример производственного процесса записи — Исходный рисунок из китайского PDF, p. 5.*
 
@@ -66,7 +66,7 @@ CSR создается, когда пустое хранилище серийн�
 
 Используйте `RKDevInfoTool-for-IDATTE-V1.0.0` или `rk_vendor_storage`.
 
-![Диалог ID attestation в RKDevInfoTool](/assets/localized/figures/en/4cc10f35d2cb1c59bbe7.png)
+![Диалог ID attestation в RKDevInfoTool](/assets/localized/figures/en/4cc10f35d2cb1c59bbe7.webp)
 
 *Диалог ID attestation в RKDevInfoTool — Исходный рисунок из китайского PDF, p. 6.*
 

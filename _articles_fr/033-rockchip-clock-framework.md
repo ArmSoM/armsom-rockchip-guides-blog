@@ -38,7 +38,7 @@ Le sous-système d'horloge n'est pas l'horloge de chronométrage Linux. Il s'agi
 
 Le flux de travail habituel est le suivant : activer ou désactiver une horloge, définir sa fréquence et choisir son parent. La source situe l'implémentation en `drivers/clk/rockchip/clk-rk3xxx.c` ; liaison des identifiants dans `include/dt-bindings/clock/rk3xxx-cru.h` ou `include/dt-bindings/clock/rockchip,rk3xxx-cru.h` ; Gestion spécifique au SoC dans `drivers/clk/rockchip/clk-xxx.c` ; et les API génériques sous `drivers/clk/`.
 
-![Figure de la source des arbres horlogers](/docs/rockchip-clock/assets/Rockchip_Developer_Guide_Clock_EN-p6-X67.png)
+![Figure de la source des arbres horlogers](/docs/rockchip-clock/assets/Rockchip_Developer_Guide_Clock_EN-p6-X67.webp)
 
 ## 2. PLL, bus et portes {#2-pll-buses-and-gates}
 

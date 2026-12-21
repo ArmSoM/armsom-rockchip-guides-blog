@@ -167,7 +167,7 @@ Le RK3588 dispose de cinq contrôleurs PCIe, qui partagent la même IP matériel
 
 <!-- en PDF p.14 -->
 
-![Chiffre original en anglais — 14](/docs/rockchip-pcie/assets/en-p014-figure-01.png)
+![Chiffre original en anglais — 14](/docs/rockchip-pcie/assets/en-p014-figure-01.webp)
 
 * Figure originale anglaise — 14*
 
@@ -849,7 +849,7 @@ Les diagrammes schématiques décrivent le matériel sous l'angle des signaux d'
 
 <!-- en PDF p.30 -->
 
-![Chiffre original en anglais — 30](/docs/rockchip-pcie/assets/en-p030-figure-01.png)
+![Chiffre original en anglais — 30](/docs/rockchip-pcie/assets/en-p030-figure-01.webp)
 
 * Figure originale anglaise — 30*
 
@@ -859,7 +859,7 @@ La figure suivante est la RK3588 comboPHY et ses contrôleurs possibles, avec la
 
 <!-- en PDF p.31 -->
 
-![Chiffre original en anglais — 31](/docs/rockchip-pcie/assets/en-p031-figure-01.png)
+![Chiffre original en anglais — 31](/docs/rockchip-pcie/assets/en-p031-figure-01.webp)
 
 * Chiffre original en anglais — 31*
 
@@ -869,7 +869,7 @@ La figure suivante montre l'alimentation d'interface PCIe3.0 de RK3588 evb1, qui
 
 <!-- en PDF p.32 -->
 
-![Chiffre original en anglais — 32](/docs/rockchip-pcie/assets/en-p032-figure-01.png)
+![Chiffre original en anglais — 32](/docs/rockchip-pcie/assets/en-p032-figure-01.webp)
 
 * Figure originale anglaise — 32*
 
@@ -887,7 +887,7 @@ Grâce au module Wi-Fi qui se connecte généralement à l'interface PCIe2.0, se
 
 <!-- en PDF p.33 -->
 
-![Chiffre original en anglais — 33](/docs/rockchip-pcie/assets/en-p033-figure-01.png)
+![Chiffre original en anglais — 33](/docs/rockchip-pcie/assets/en-p033-figure-01.webp)
 
 * Figure originale anglaise — 33*
 
@@ -1036,7 +1036,7 @@ Remarque La fonction RK PCIe L1SS a un timing Tpower_on inférieur à 10us, qui 
 
 <!-- en PDF p.36 -->
 
-![Chiffre original en anglais — 36](/docs/rockchip-pcie/assets/en-p036-figure-01.png)
+![Chiffre original en anglais — 36](/docs/rockchip-pcie/assets/en-p036-figure-01.webp)
 
 * Figure originale anglaise — 36*
 
@@ -1610,7 +1610,7 @@ Since each Lane has the same events, to avoid generating a large amount of redun
 
 <!-- en PDF p.48 -->
 
-![Chiffre original en anglais — 48](/docs/rockchip-pcie/assets/en-p048-figure-01.png)
+![Chiffre original en anglais — 48](/docs/rockchip-pcie/assets/en-p048-figure-01.webp)
 
 * Chiffre original en anglais — 48*
 
@@ -1648,19 +1648,19 @@ Les modes d'horloge d'entrée pour le PHY de PCIe 3.0 peuvent être HCSL, LPHCSL
 
 <!-- en PDF p.49 -->
 
-![Chiffre original en anglais — 49](/docs/rockchip-pcie/assets/en-p049-figure-01.png)
+![Chiffre original en anglais — 49](/docs/rockchip-pcie/assets/en-p049-figure-01.webp)
 
 * Figure originale anglaise — 49*
 
 <!-- en PDF p.49 -->
 
-![Chiffre original en anglais — 49](/docs/rockchip-pcie/assets/en-p049-figure-02.png)
+![Chiffre original en anglais — 49](/docs/rockchip-pcie/assets/en-p049-figure-02.webp)
 
 * Figure originale anglaise — 49*
 
 <!-- en PDF p.50 -->
 
-![Chiffre original en anglais — 50](/docs/rockchip-pcie/assets/en-p050-figure-01.png)
+![Chiffre original en anglais — 50](/docs/rockchip-pcie/assets/en-p050-figure-01.webp)
 
 * Figure originale anglaise — 50*
 
@@ -4035,7 +4035,7 @@ Les doigts dorés de la clé B+M peuvent utiliser la fente de la carte d'adaptat
 
 <!-- en PDF p.102 -->
 
-![Chiffre original en anglais — 102](/docs/rockchip-pcie/assets/en-p102-figure-01.png)
+![Chiffre original en anglais — 102](/docs/rockchip-pcie/assets/en-p102-figure-01.webp)
 
 * Figure originale anglaise — 102*
 
@@ -4045,7 +4045,7 @@ Les doigts dorés de la clé B+M peuvent utiliser la fente de la carte d'adaptat
 
 <!-- en PDF p.102 -->
 
-![Chiffre original en anglais — 102](/docs/rockchip-pcie/assets/en-p102-figure-02.png)
+![Chiffre original en anglais — 102](/docs/rockchip-pcie/assets/en-p102-figure-02.webp)
 
 * Figure originale anglaise — 102*
 

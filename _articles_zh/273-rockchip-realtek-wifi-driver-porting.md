@@ -63,11 +63,11 @@ Realtek 的统一入口为 `rtw_drv_entry`：USB 在 `os_dep/linux/usb_intf.c`�
 3. 注释掉 `module_init(rtw_drv_entry);` 和 `module_exit(rtw_drv_halt);`。
 4. 添加 Rockchip 入口包装函数。
 
-![修改前的入口函数（双语原图）](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p07-1.png)
+![修改前的入口函数（双语原图）](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p07-1.webp)
 
 修改前的入口函数（双语原图）
 
-![修改后的入口包装函数（原图右侧日志行已截断）](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p08-2.png)
+![修改后的入口包装函数（原图右侧日志行已截断）](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p08-2.webp)
 
 修改后的入口包装函数（原图右侧日志行已截断）
 
@@ -130,7 +130,7 @@ EXPORT_SYMBOL(rockchip_wifi_exit_module_rtkwifi);
 
 按项目需要修改 `rtl8723cs/core/rtw_ieee80211.c`：增加 `#include <linux/rfkill-wlan.h>`，并在 `void rtw_macaddr_cfg(u8 *out, const u8 *hw_mac_addr)` 添加 `rockchip_wifi_mac_addr(mac)` 支持。
 
-![MAC 地址修改对比](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p09-3.png)
+![MAC 地址修改对比](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p09-3.webp)
 
 MAC 地址修改对比
 
@@ -149,7 +149,7 @@ if (!rockchip_wifi_mac_addr(mac)) {
 
 按项目需要，在驱动 `Makefile` 将 `CONFIG_WOWLAN = n` 与 `CONFIG_GPIO_WAKEUP = n` 都改为 `y`。在 `platform/platform_ops.c` 增加 `rockchip_wifi_get_oob_irq()` 支持：
 
-![唤醒中断修改对比](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p10-4.png)
+![唤醒中断修改对比](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p10-4.webp)
 
 唤醒中断修改对比
 

@@ -15,13 +15,13 @@ tags:
 - RK730
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-block.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-block.webp
 last_modified_at: '2026-11-19'
 ---
 
 依据 RK730 数据手册 V1.2 更新。文中参数为原厂规格，未进行 ArmSoM 硬件实测；芯片修订、板级连接、SDK/BSP 和驱动应配套核对。所有配图取自本次英文原稿。
 
-[![RK730 音频 Codec 设计解读：麦克风、I2S 时钟与差分输出](/assets/rk3572-hardware-20261119/rk730-v12-block.png)](/assets/rk3572-hardware-20261119/rk730-v12-block.png)
+[![RK730 音频 Codec 设计解读：麦克风、I2S 时钟与差分输出](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)
 
 *RK730 音频 Codec 设计解读：麦克风、I2S 时钟与差分输出*
 
@@ -31,7 +31,7 @@ RK730 是带双通道 ADC、双通道 DAC、麦克风放大和耳机驱动的音
 
 
 
-[![RK730 功能框图与普通输出应用](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)
+[![RK730 功能框图与普通输出应用](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)
 
 
 ## 从规格表理解音频链路
@@ -63,7 +63,7 @@ V1.2 表 4-2 将 `1001–1011` 的 24 MHz 输入明确列为 **MCLK**，已同�
 
 
 
-[![RK730 差分输出参考电路](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)
+[![RK730 差分输出参考电路](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)
 
 
 ## 参考电路与版本核对

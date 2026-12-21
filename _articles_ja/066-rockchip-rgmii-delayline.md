@@ -71,7 +71,7 @@ Kernel-3.10パッチ:Rockchip_RGMII_Delayline_Kernel3.10.tar.gz
 
 <!-- Source EN PDF p.5, unit 8 -->
 
-![RGMII の遅延 sysfs ノード — ソース EN PDF p.5](/docs/rockchip-rgmii-delayline/assets/en-p05-figure1.png)
+![RGMII の遅延 sysfs ノード — ソース EN PDF p.5](/docs/rockchip-rgmii-delayline/assets/en-p05-figure1.webp)
 
 *RGMII 遅延線 sysfs ノード — ソース EN PDF p.5.*
 
@@ -123,7 +123,7 @@ echo 1000 > phy_lb_scan
 
 <!-- Source EN PDF p.6, unit 15 -->
 
-![TX/RX ループバックスキャンウィンドウ — ソース EN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure1.png)
+![TX/RX ループバックスキャンウィンドウ — ソース EN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure1.webp)
 
 *TX/RX ループバック スキャン ウィンドウ — 出典 JP PDF p.6.*
 
@@ -133,7 +133,7 @@ echo 1000 > phy_lb_scan
 
 <!-- Source EN PDF p.6, unit 17 -->
 
-![遅延スキャンセンターの座標 — ソース EN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure2.png)
+![遅延スキャンセンターの座標 — ソース EN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure2.webp)
 
 *ディレイラインのスキャン中心座標 — ソース EN PDF p.6.*
 
@@ -169,7 +169,7 @@ echo 1000 > phy_lb
 
 <!-- Source EN PDF p.7, unit 22 -->
 
-![設定された遅延とPHYループバック結果 — ソースEN PDF p.7](/docs/rockchip-rgmii-delayline/assets/en-p07-figure1.png)
+![設定された遅延とPHYループバック結果 — ソースEN PDF p.7](/docs/rockchip-rgmii-delayline/assets/en-p07-figure1.webp)
 
 *設定された遅延線と PHY ループバックの結果 — ソース EN PDF p.7.*
 
@@ -260,7 +260,7 @@ Device Drivers →
 
 <!-- Source EN PDF p.8, unit 35 -->
 
-![PHY内部RX / TX遅延選択 — ソースEN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure1.png)
+![PHY内部RX / TX遅延選択 — ソースEN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure1.webp)
 
 *PHY 内部 RX/TX 遅延選択 — ソース JP PDF p.8.*
 
@@ -285,7 +285,7 @@ GMAC の RX 遅延をオフにする必要があり、dts コンフィギュレ�
 
 <!-- Source EN PDF p.8, unit 39 -->
 
-![rgmii-rxidモードのTXのみスキャン — ソースEN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure2.png)
+![rgmii-rxidモードのTXのみスキャン — ソースEN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure2.webp)
 
 *rgmii-rxid モードでの TX のみのスキャン — ソース EN PDF p.8.*
 
@@ -336,7 +336,7 @@ GMAC の RX 遅延をオフにする必要があり、dts コンフィギュレ�
 
 <!-- Source EN PDF p.9, unit 45 -->
 
-![RGMIIのタイミングの要件とノート — ソースEN PDF p.9](/docs/rockchip-rgmii-delayline/assets/en-p09-figure1.png)
+![RGMIIのタイミングの要件とノート — ソースEN PDF p.9](/docs/rockchip-rgmii-delayline/assets/en-p09-figure1.webp)
 
 *RGMII のタイミング要件と注意事項 — 出典 EN PDF p.9.*
 
@@ -423,7 +423,7 @@ TXC&TXD位相波形図：
 
 <!-- Source EN PDF p.11, unit 61 -->
 
-![TXC/TXD 相測定波形 — ソース EN PDF p.11](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png)
+![TXC/TXD 相測定波形 — ソース EN PDF p.11](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp)
 
 *TXC/TXD 位相測定波形 — ソース EN PDF p.11.*
 

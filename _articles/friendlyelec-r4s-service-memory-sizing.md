@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 When evaluating hybrid services on NanoPi R4S or ArmSoM, first note the device's specific memory configuration, log retention period, and connection size, and then discuss "how many plug-ins can be installed."
@@ -33,7 +33,7 @@ Once the gateway's memory is tight, it will affect the entire site. If the obser
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [FriendlyELEC NanoPi R4S Manual](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R4S)

@@ -1007,7 +1007,7 @@ each module log has following ascending levels:
 
 <!-- en PDF p.24; unit 167 -->
 
-![出典技術図・EN PDF p.24](/docs/rockchip-linux44-camera/assets/en-p024-vector-01.png)
+![出典技術図・EN PDF p.24](/docs/rockchip-linux44-camera/assets/en-p024-vector-01.webp)
 
 ### 4.3 XMLローディング加速機能 {#43-xml-loading-acceleration-function}
 
@@ -1375,7 +1375,7 @@ Mipi Dphy のコードは drivers/phy/rockchip/phy-rockchip-mipi-rx.c にあり�
 
 <!-- en PDF p.31; unit 216 -->
 
-![出典技術図・EN PDF p.31](/docs/rockchip-linux44-camera/assets/en-p031-vector-01.png)
+![出典技術図・EN PDF p.31](/docs/rockchip-linux44-camera/assets/en-p031-vector-01.webp)
 
 Userspace アプリケーション
 

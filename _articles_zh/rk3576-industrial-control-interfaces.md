@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p160.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p160.webp"
 ---
 
 
@@ -48,11 +48,11 @@ CAN TX 参考外接 4.7kΩ 上拉。PWM 总计 16 通道，但 LOGIC 断电后�
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 工业控制接口：UART、I2C/I3C、SPI、CAN 与 PWM · 2-155](/assets/rk3576-hardware-series-2/rk3576-en-p160.png)](/assets/rk3576-hardware-series-2/rk3576-en-p160.png)
+[![RK3576 工业控制接口：UART、I2C/I3C、SPI、CAN 与 PWM · 2-155](/assets/rk3576-hardware-series-2/rk3576-en-p160.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p160.webp)
 
 中文原稿 · PDF 147 · 2-155
 
-[![RK3576 工业控制接口：UART、I2C/I3C、SPI、CAN 与 PWM · 2-156](/assets/rk3576-hardware-series-2/rk3576-en-p168.png)](/assets/rk3576-hardware-series-2/rk3576-en-p168.png)
+[![RK3576 工业控制接口：UART、I2C/I3C、SPI、CAN 与 PWM · 2-156](/assets/rk3576-hardware-series-2/rk3576-en-p168.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p168.webp)
 
 中文原稿 · PDF 154 · 2-156
 

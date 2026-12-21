@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Ce qui est plus courant sur les lieux, c'est que le modem optique et le port réseau sont activés, mais que le service commercial en amont n'est pas accessible. Lors de l'acceptation de la passerelle multi-WAN NanoPi, vérifiez l'échec de la liaison, l'échec en amont et l'état après la restauration de la ligne principale.
@@ -33,7 +33,7 @@ Après avoir rétabli la ligne principale, observez si elle est rétablie imméd
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [OpenWrt Multi-WAN et routage de politique](https://openwrt.org/docs/guide-user/network/wan/multiwan/mwan3)

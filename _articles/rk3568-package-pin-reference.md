@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "datasheet", "hardware design", "ArmSoM"]
-image: "/assets/datasheet-series-20261110/rk3568-datasheet-p21.png"
+image: "/assets/datasheet-series-20261110/rk3568-datasheet-p21.webp"
 ---
 
 This article uses the specified datasheet revision. Values are vendor specifications, not ArmSoM measurements; no new hardware validation was performed. Check the actual silicon revision, board schematic, SDK/BSP, kernel and drivers. The explanations and editable tables assist reading; consult the original PDF for the complete specification and bit definitions not expanded here.
@@ -18,7 +18,7 @@ This article uses the specified datasheet revision. Values are vendor specificat
 **RK3568 · Rockchip RK3568 Datasheet V1.2-20210601.pdf · PDF 20–41.**
 
 
-[![RK3568 package and pins: all 636 ball assignments](/assets/datasheet-series-20261110/rk3568-datasheet-p21.png)](/assets/datasheet-series-20261110/rk3568-datasheet-p21.png)
+[![RK3568 package and pins: all 636 ball assignments](/assets/datasheet-series-20261110/rk3568-datasheet-p21.webp)](/assets/datasheet-series-20261110/rk3568-datasheet-p21.webp)
 
 *Original English figure, source PDF p. 21.*
 
@@ -749,13 +749,13 @@ Grouped by PDF page. Only extraction-induced line breaks inside signal names wer
 ## Additional source figures
 
 
-[![RK3568 package and pins: all 636 ball assignments](/assets/datasheet-series-20261110/rk3568-datasheet-p20.png)](/assets/datasheet-series-20261110/rk3568-datasheet-p20.png)
+[![RK3568 package and pins: all 636 ball assignments](/assets/datasheet-series-20261110/rk3568-datasheet-p20.webp)](/assets/datasheet-series-20261110/rk3568-datasheet-p20.webp)
 
 *Original English figure, source PDF p. 20.*
 
 
 
-[![RK3568 package and pins: all 636 ball assignments](/assets/datasheet-series-20261110/rk3568-datasheet-p22.png)](/assets/datasheet-series-20261110/rk3568-datasheet-p22.png)
+[![RK3568 package and pins: all 636 ball assignments](/assets/datasheet-series-20261110/rk3568-datasheet-p22.webp)](/assets/datasheet-series-20261110/rk3568-datasheet-p22.webp)
 
 *Original English figure, source PDF p. 22.*
 

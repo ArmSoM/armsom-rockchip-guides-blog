@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "linux"
 products: ["Sige5"]
 tags: ["Armbian", "Sige5", "eMMC", "NVMe"]
-image: "/assets/rk3576/sige5.png"
-social_image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
+social_image: "/assets/rk3576/sige5.webp"
 social_image_alt: "Одноплатный компьютер ArmSoM Sige5"
 ---
 
 Вы вставили только что записанную microSD, включили Sige5, а на рабочем столе остались прежние приложения. Сначала узнайте, какое устройство смонтировано в `/`. Наличие карты или SSD в файловом менеджере подтверждает лишь то, что Linux видит накопитель.
 
 
-![Одноплатный компьютер ArmSoM Sige5](/assets/rk3576/sige5.png)
+![Одноплатный компьютер ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 ## От корневого раздела к физическому устройству
 

@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Для коллекторов ZERO 3W или ArmSoM, оснащенных беспроводными модулями, уровень приложений заботится о том, как долго нет доступных данных и будут ли они загружены снова после восстановления.
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Аппаратный интерфейс серии Radxa ZERO 3](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

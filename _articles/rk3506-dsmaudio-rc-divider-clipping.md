@@ -14,8 +14,8 @@ tags:
 - RK3506G
 - DSMAudio
 - RC
-image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png
-social_image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png
+image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.webp
+social_image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.webp
 social_image_alt: In this single-leg model R2 sets both attenuation and the filter time constant.
 ---
 
@@ -33,7 +33,7 @@ R_eq = (R1 × R2) / (R1 + R2) ≈ 848 Ω
 f_c = 1 / (2π × R_eq × C) ≈ 33.5 kHz
 ```
 
-![In this single-leg model R2 sets both attenuation and the filter time constant.](/assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png)
+![In this single-leg model R2 sets both attenuation and the filter time constant.](/assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.webp)
 
 *In this single-leg model R2 sets both attenuation and the filter time constant.*
 

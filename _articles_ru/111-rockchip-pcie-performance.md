@@ -100,7 +100,7 @@ Linux PCIe поддерживает интерфейс sysfs, предостав
 
 <!-- en PDF p.8 -->
 
-![Английский оригинал — 8](/docs/rockchip-pcie-performance/assets/en-p008-figure-01.png)
+![Английский оригинал — 8](/docs/rockchip-pcie-performance/assets/en-p008-figure-01.webp)
 
 *Английский оригинал — 8*
 
@@ -910,7 +910,7 @@ PCIe позволяет CPU на стороне RC читать/писать д�
 
 <!-- en PDF p.24 -->
 
-![Английский оригинал — 24](/docs/rockchip-pcie-performance/assets/en-p024-figure-01.png)
+![Английский оригинал — 24](/docs/rockchip-pcie-performance/assets/en-p024-figure-01.webp)
 
 *Английский оригинал — 24*
 

@@ -94,7 +94,7 @@ Other features. Multiple GPIO groups support interrupts on every GPIO, level/edg
 
 ## 1.3 Block diagram
 
-![1-1. Block diagram (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-1-1.png)
+![1-1. Block diagram (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-1-1.webp)
 
 1-1. Block diagram (English original).
 
@@ -110,11 +110,11 @@ RK3588S2 and RK3588S2-DV are RoHS-compliant FCCSP1253L application processors, 9
 
 Rockchip identifies the brand; RKXXXX the chip; ABC the subcontractor; XXXXXX the die lot; DEFG the date code; NXXXXXX FXX the OSAT sub-lot. The dot identifies pin1. Photographs show YYWW in the date position, while the legend calls it DEFG.
 
-![2-1. Package markings (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-1.png)
+![2-1. Package markings (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-1.webp)
 
 2-1. Package markings (English original).
 
-![2-2. Package markings (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-2.png)
+![2-2. Package markings (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-2.webp)
 
 2-2. Package markings (English original).
 
@@ -122,19 +122,19 @@ Rockchip identifies the brand; RKXXXX the chip; ABC the subcontractor; XXXXXX th
 
 Source figure2-4 is used twice, for bottom and side views; filenames distinguish them. Values are preserved in mm and inches.
 
-![2-3. Package top view (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-3.png)
+![2-3. Package top view (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-3.webp)
 
 2-3. Package top view (English original).
 
-![2-4-bottom. Package bottom view (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-4-bottom.png)
+![2-4-bottom. Package bottom view (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-4-bottom.webp)
 
 2-4-bottom. Package bottom view (English original).
 
-![2-4-side. Package side view (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-4-side.png)
+![2-4-side. Package side view (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-4-side.webp)
 
 2-4-side. Package side view (English original).
 
-![2-5. Package dimensions (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-5.png)
+![2-5. Package dimensions (English original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-5.webp)
 
 2-5. Package dimensions (English original).
 

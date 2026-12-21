@@ -10,11 +10,11 @@ author: "ArmSoM"
 category: "production"
 products: ["P2pro"]
 tags: ["RK3308B-S", "RK3308", "P2pro", "Audio", "IoT", "ArmSoM"]
-image: "/assets/rk3308bs/p2pro-layout.png"
+image: "/assets/rk3308bs/p2pro-layout.webp"
 last_modified_at: '2026-11-23'
 ---
 
-![Исходная иллюстрация — ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.png)
+![Исходная иллюстрация — ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.webp)
 
 Голосовая плата полезна, когда можно объединить микрофоны, выход, сеть и Linux. ArmSoM P2 Pro на RK3308B-S подходит для голосовых прототипов, сетевого аудио и многоканальной записи. Сначала стабилизировать сигнальный тракт, затем добавлять сложные алгоритмы.
 

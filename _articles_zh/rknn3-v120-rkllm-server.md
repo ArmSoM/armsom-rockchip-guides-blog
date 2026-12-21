@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp"
 social_image_alt: "模型服务部署: 验证模型包 → 启动本地服务 → 验证单次请求 → 接入业务与监控"
 ---
 
@@ -20,7 +20,7 @@ social_image_alt: "模型服务部署: 验证模型包 → 启动本地服务 �
 
 > 本文为基于官方文档的原创技术解读与实施建议。尚未在 ArmSoM 硬件上验证本流程；具体支持范围需匹配目标芯片、SDK、Runtime、驱动和固件。
 
-[![模型服务部署: 验证模型包 → 启动本地服务 → 验证单次请求 → 接入业务与监控](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.png)](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.svg)
+[![模型服务部署: 验证模型包 → 启动本地服务 → 验证单次请求 → 接入业务与监控](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp)](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.svg)
 
 *ArmSoM 原创流程图：实施步骤示意，不代表硬件测试结果。点击可查看矢量图。*
 

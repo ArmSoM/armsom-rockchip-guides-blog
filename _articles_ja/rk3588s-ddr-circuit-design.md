@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/4da722179a66770027d1.png
+image: /assets/localized/figures/en/4da722179a66770027d1.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -50,11 +50,11 @@ V1.2は、チャネルごとの8GBおよび32GBの合計を形作る4つの16ビ
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S DDR回路:LPDDR4/4X/5および容量・2-12](/assets/localized/figures/en/4da722179a66770027d1.png)](/assets/localized/figures/en/4da722179a66770027d1.png)
+[![RK3588S DDR回路:LPDDR4/4X/5および容量・2-12](/assets/localized/figures/en/4da722179a66770027d1.webp)](/assets/localized/figures/en/4da722179a66770027d1.webp)
 
 中国語オリジナル・PDF 35・2-12
 
-[![RK3588S DDR回路:LPDDR4/4X/5および容量・2-18](/assets/localized/figures/en/161a0f5879d29f5f9bf3.png)](/assets/localized/figures/en/161a0f5879d29f5f9bf3.png)
+[![RK3588S DDR回路:LPDDR4/4X/5および容量・2-18](/assets/localized/figures/en/161a0f5879d29f5f9bf3.webp)](/assets/localized/figures/en/161a0f5879d29f5f9bf3.webp)
 
 中国語オリジナル・PDF 38・2-18
 

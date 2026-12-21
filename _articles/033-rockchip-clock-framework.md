@@ -25,7 +25,7 @@ The clock subsystem is not the Linux timekeeping clock. It is the hierarchical f
 
 The usual work flow is: enable or disable a clock, set its rate, and choose its parent. The source locates the implementation in `drivers/clk/rockchip/clk-rk3xxx.c`; binding IDs in `include/dt-bindings/clock/rk3xxx-cru.h` or `include/dt-bindings/clock/rockchip,rk3xxx-cru.h`; SoC-specific handling in `drivers/clk/rockchip/clk-xxx.c`; and generic APIs under `drivers/clk/`.
 
-![Clock-tree source figure](/docs/rockchip-clock/assets/Rockchip_Developer_Guide_Clock_EN-p6-X67.png)
+![Clock-tree source figure](/docs/rockchip-clock/assets/Rockchip_Developer_Guide_Clock_EN-p6-X67.webp)
 
 ## 2. PLL, buses and gates
 

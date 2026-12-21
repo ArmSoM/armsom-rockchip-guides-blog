@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p102.png
+image: /assets/rk3588-hardware-series/rk3588-en-p102.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ SATA0/1/2はPCIeと共有されるPIPE_PHY0/1/2を使用します;PHY2はまたU
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588 SATA: 3つのコントローラーおよび共有PHYs · 2-94](/assets/rk3588-hardware-series/rk3588-en-p102.png)](/assets/rk3588-hardware-series/rk3588-en-p102.png)
+[![RK3588 SATA: 3つのコントローラーおよび共有PHYs · 2-94](/assets/rk3588-hardware-series/rk3588-en-p102.webp)](/assets/rk3588-hardware-series/rk3588-en-p102.webp)
 
 オリジナル・PDF 102・2-94
 

@@ -34,7 +34,7 @@ Note de sécurité : le mot de passe FTP partagé par la source n'est pas publi�
 
 Le site Web d'accès au système de puces de roche est : Les comptes de puces de roche de https://redmine.rock-chips.com/. seront créés automatiquement par le système de puces de roche, et le processus d'application est le suivant : Processus d'application SDK
 
-![Processus de demande SDK](/docs/rockchip-bug-system/assets/en-p005-flowchart.png)
+![Processus de demande SDK](/docs/rockchip-bug-system/assets/en-p005-flowchart.webp)
 
 En règle générale, un utilisateur ne peut demander qu'un seul compte redmine et plusieurs comptes redmine peuvent être ouverts selon des circonstances particulières. Pour plus de détails, veuillez communiquer avec les entreprises ou les contacts correspondants de Rockchip, demandez-leur de vous aider à présenter votre demande et elle sera ouverte après approbation. Par exemple : vous avez plusieurs projets de plateforme Rockchip, ou votre département est grand et relativement indépendant, ce qui affecte la communication incommode entre nous,etc..
 
@@ -42,7 +42,7 @@ En règle générale, un utilisateur ne peut demander qu'un seul compte redmine 
 
 Après avoir terminé le processus d'affaires ci-dessus, Rockchip system enverra une notification par courriel "Rockchip Redmine création de compte succès" comme suit:
 
-![Capture d'écran de l'interface source — 6](/docs/rockchip-bug-system/assets/en-p006-figure-01.png)
+![Capture d'écran de l'interface source — 6](/docs/rockchip-bug-system/assets/en-p006-figure-01.webp)
 
 Rockchip vous enverra le compte redmine créé, le mot de passe initial et l'adresse e-mail associée par email, puis vous pourrez vous connecter directement à l'adresse redmine.
 
@@ -50,7 +50,7 @@ Rockchip vous enverra le compte redmine créé, le mot de passe initial et l'adr
 
 Une fois que vous ouvrez le lien redmine, utilisez le nom de connexion et le mot de passe initial fourni par Rockchip pour activer votre compte.
 
-![Capture d'écran de l'interface source — 6](/docs/rockchip-bug-system/assets/en-p006-figure-02.png)
+![Capture d'écran de l'interface source — 6](/docs/rockchip-bug-system/assets/en-p006-figure-02.webp)
 
 Vous avez activé et connecté à votre redmine à travers ces étapes, et ensuite vous pouvez commencer votre voyage de redmine.
 
@@ -62,23 +62,23 @@ Une fois votre compte activé, vous pouvez vous connecter au système de redmine
 
 Sélectionnez « Projet FAE » dans la liste déroulante en haut de la page suivante, comme indiqué ci-dessous :
 
-![Capture d'écran de l'interface source — 7](/docs/rockchip-bug-system/assets/en-p007-figure-01.png)
+![Capture d'écran de l'interface source — 7](/docs/rockchip-bug-system/assets/en-p007-figure-01.webp)
 
 #### 1.4.2 Créer un nouveau numéro {#142-create-new-issue}
 
 a. Dans l'interface suivante, cliquez sur "+" dans la case rouge "Nouvelle question";
 
-![Capture d'écran de l'interface source — 7](/docs/rockchip-bug-system/assets/en-p007-figure-02.png)
+![Capture d'écran de l'interface source — 7](/docs/rockchip-bug-system/assets/en-p007-figure-02.webp)
 
 b. Puis une zone de texte "Redmine Notification" apparaît. Veuillez lire attentivement les précautions, qui peuvent améliorer votre efficacité de travail; Après avoir lu, cliquez sur le bouton "确认" pour quitter la zone de texte de notification;
 
-![Capture d'écran de l'interface source — 8](/docs/rockchip-bug-system/assets/en-p008-figure-01.png)
+![Capture d'écran de l'interface source — 8](/docs/rockchip-bug-system/assets/en-p008-figure-01.webp)
 
 #### 1.4.3 Remplir le contenu de la question {#143-fill-in-the-content-of-the-issue}
 
 Lorsque vous entrez la page du problème créé, vous devez remplir les détails du problème, afin que le personnel technique pour résoudre le problème ne puisse comprendre les exigences spécifiques du problème que par cette description, qui peut améliorer l'efficacité de travail des deux côtés.
 
-![Capture d'écran de l'interface source — 9](/docs/rockchip-bug-system/assets/en-p009-figure-01.png)
+![Capture d'écran de l'interface source — 9](/docs/rockchip-bug-system/assets/en-p009-figure-01.webp)
 
 ### 1.5 Attributs Introduction {#15-attributes-introduction}
 
@@ -102,11 +102,11 @@ Si vous ne pouvez pas fournir les documents originaux du schéma et de la mise e
 
 Cet article présente les paramètres du compte personnel du système Redmine, comme la définition des informations de base du compte personnel, la langue, l'utilisation simultanée de plusieurs courriels, le statut de notification par courriel, etc. Dans le coin supérieur droit de toute interface Redmine, cliquez sur « Mon compte » ;
 
-![Capture d'écran de l'interface source — 11](/docs/rockchip-bug-system/assets/en-p011-figure-01.png)
+![Capture d'écran de l'interface source — 11](/docs/rockchip-bug-system/assets/en-p011-figure-01.webp)
 
 Puis entrez la page de configuration suivante "Mon compte".
 
-![Capture d'écran de l'interface source — 11](/docs/rockchip-bug-system/assets/en-p011-figure-02.png)
+![Capture d'écran de l'interface source — 11](/docs/rockchip-bug-system/assets/en-p011-figure-02.webp)
 
 ### 2.2 Méthode d'utilisation {#22-usage-method}
 
@@ -114,7 +114,7 @@ Puis entrez la page de configuration suivante "Mon compte".
 
 Au bas de l'écran « Mon compte », vous pouvez définir votre prénom, votre nom de famille et votre adresse électronique.
 
-![Capture d'écran de l'interface source — 12](/docs/rockchip-bug-system/assets/en-p012-figure-01.png)
+![Capture d'écran de l'interface source — 12](/docs/rockchip-bug-system/assets/en-p012-figure-01.webp)
 
 Remarque : Veuillez utiliser votre nom d'entreprise et votre adresse courriel de travail pour faciliter l'identification et la maintenance de Rockchip, afin de ne pas affecter l'utilisation du compte de votre entreprise
 
@@ -122,91 +122,91 @@ Remarque : Veuillez utiliser votre nom d'entreprise et votre adresse courriel de
 
 a. Au bas de l'écran "Mon compte", cliquez et sélectionnez la "Langue" que vous voulez.
 
-![Capture d'écran de l'interface source — 12](/docs/rockchip-bug-system/assets/en-p012-figure-02.png)
+![Capture d'écran de l'interface source — 12](/docs/rockchip-bug-system/assets/en-p012-figure-02.webp)
 
 b. Sélectionnez une langue spécifique dans la liste déroulante « Langue » et cliquez sur « Enregistrer ».
 
-![Capture d'écran de l'interface source — 13](/docs/rockchip-bug-system/assets/en-p013-figure-01.png)
+![Capture d'écran de l'interface source — 13](/docs/rockchip-bug-system/assets/en-p013-figure-01.webp)
 
 #### 2.2.3 Établissement de la notification par courriel {#223-setting-email-notification}
 
 Vous pouvez définir le contenu du système Redmine pousser notification de courriel selon vos exigences de projet. a. Sur le côté droit de l'interface "Mon compte", cliquez sur "Avis par courriel" dans la liste déroulante;
 
-![Capture d'écran de l'interface source — 14](/docs/rockchip-bug-system/assets/en-p014-figure-01.png)
+![Capture d'écran de l'interface source — 14](/docs/rockchip-bug-system/assets/en-p014-figure-01.webp)
 
 b. Selon vos exigences, sélectionnez la notification de courriel correspondante. Les options suivantes sont disponibles : Pour tout événement sur tous mes projets Pour tout événement sur les projets sélectionnés seulement pour les choses que je regarde ou je suis impliqué Seulement pour les choses que je regarde ou je suis affecté à Seulement pour les choses que je regarde ou je suis le propriétaire de Pas d'événements
 
-![Capture d'écran de l'interface source — 15](/docs/rockchip-bug-system/assets/en-p015-figure-01.png)
+![Capture d'écran de l'interface source — 15](/docs/rockchip-bug-system/assets/en-p015-figure-01.webp)
 
 c. Si vous n'avez pas besoin d'être informé de vos propres modifications soumises, sélectionnez « N'envoyez pas de notifications de mes propres modifications soumises » comme suit.
 
-![Capture d'écran de l'interface source — 15](/docs/rockchip-bug-system/assets/en-p015-figure-02.png)
+![Capture d'écran de l'interface source — 15](/docs/rockchip-bug-system/assets/en-p015-figure-02.webp)
 
 #### 2.2.4 Configuration de plusieurs utilisateurs {#224-setting-multiple-users}
 
 Un compte Redmine peut être utilisé par plusieurs personnes en même temps, de sorte que plusieurs boîtes aux lettres peuvent recevoir une mise à jour des informations de "Émissions" en même temps, afin qu'ils puissent connaître les progrès dans le temps et accélérer l'efficacité de la résolution des problèmes. a. Dans le coin supérieur droit de l'interface "Mon compte", cliquez sur "Emails".
 
-![Capture d'écran de l'interface source — 16](/docs/rockchip-bug-system/assets/en-p016-figure-01.png)
+![Capture d'écran de l'interface source — 16](/docs/rockchip-bug-system/assets/en-p016-figure-01.webp)
 
 b. Ensuite, l'interface suivante apparaîtra, s'il vous plaît ajouter un courriel, cliquez sur "Ajouter" pour enregistrer.
 
-![Capture d'écran de l'interface source — 16](/docs/rockchip-bug-system/assets/en-p016-figure-02.png)
+![Capture d'écran de l'interface source — 16](/docs/rockchip-bug-system/assets/en-p016-figure-02.webp)
 
 c. Après avoir ajouté l'adresse électronique avec succès, les informations dynamiques de « Issues » peuvent être reçues dans l'adresse email principale de « Adresse courriel », et l'adresse électronique dans la liste suivante de « Email » peut obtenir ces informations;
 
-![Capture d'écran de l'interface source — 17](/docs/rockchip-bug-system/assets/en-p017-figure-01.png)
+![Capture d'écran de l'interface source — 17](/docs/rockchip-bug-system/assets/en-p017-figure-01.webp)
 
 d Une fois l'ajout réussi, l'adresse électronique définie à la section 2.2.1 Réglage des informations de base recevra une notification par courriel.
 
-![Capture d'écran de l'interface source — 17](/docs/rockchip-bug-system/assets/en-p017-figure-02.png)
+![Capture d'écran de l'interface source — 17](/docs/rockchip-bug-system/assets/en-p017-figure-02.webp)
 
 e) La Commission européenne a décidé de ne pas modifier le règlement (CE) no 798/2008. En cas de changement de personnel, comme la démission des utilisateurs de courriels, veuillez les supprimer de la liste à temps pour éviter l'occupation de la liste de diffusion et la confidentialité du projet.
 
-![Capture d'écran de l'interface source — 18](/docs/rockchip-bug-system/assets/en-p018-figure-01.png)
+![Capture d'écran de l'interface source — 18](/docs/rockchip-bug-system/assets/en-p018-figure-01.webp)
 
 F. Une fois la suppression réussie, l'adresse électronique définie en 2.2.1 Définir les informations de base recevra une notification par courriel.
 
-![Capture d'écran de l'interface source — 18](/docs/rockchip-bug-system/assets/en-p018-figure-02.png)
+![Capture d'écran de l'interface source — 18](/docs/rockchip-bug-system/assets/en-p018-figure-02.webp)
 
 #### 2.2.5 Modifier le mot de passe {#225-change-password}
 
 a. Sur le côté droit de l'interface "Mon compte", cliquez sur le bouton "Modifier le mot de passe", et l'interface utilisateur apparaîtra;
 
-![Capture d'écran de l'interface source — 18](/docs/rockchip-bug-system/assets/en-p018-figure-03.png)
+![Capture d'écran de l'interface source — 18](/docs/rockchip-bug-system/assets/en-p018-figure-03.webp)
 
 b. Après avoir entré le mot de passe actuel et le nouveau mot de passe, cliquez sur le bouton "Appliquer" et l'interface suivante apparaîtra, c'est-à-dire que le changement est réussi.
 
-![Capture d'écran de l'interface source — 19](/docs/rockchip-bug-system/assets/en-p019-figure-01.png)
+![Capture d'écran de l'interface source — 19](/docs/rockchip-bug-system/assets/en-p019-figure-01.webp)
 
 c. En même temps, vous recevrez la notification suivante par courriel.
 
-![Capture d'écran de l'interface source — 19](/docs/rockchip-bug-system/assets/en-p019-figure-02.png)
+![Capture d'écran de l'interface source — 19](/docs/rockchip-bug-system/assets/en-p019-figure-02.webp)
 
 #### 2.2.6 Récupérer le mot de passe {#226-retrieve-password}
 
 Si vous oubliez votre mot de passe pendant l'utilisation, vous pouvez définir le mot de passe de récupération d'e-mail dans 2.2.1 Définir les informations de base. a. Ouvrez l'adresse officielle Rockchip : https://redmine.rock-chips.com/login et cliquez sur le bouton "Lost password".
 
-![Capture d'écran de l'interface source — 20](/docs/rockchip-bug-system/assets/en-p020-figure-01.png)
+![Capture d'écran de l'interface source — 20](/docs/rockchip-bug-system/assets/en-p020-figure-01.webp)
 
 b. Sur l'interface suivante, remplissez le courriel de 2.2.1 Définir les informations de base et cliquez sur le bouton « Soumettre ».
 
-![Capture d'écran de l'interface source — 20](/docs/rockchip-bug-system/assets/en-p020-figure-02.png)
+![Capture d'écran de l'interface source — 20](/docs/rockchip-bug-system/assets/en-p020-figure-02.webp)
 
 c. Une fois la soumission réussie, le message suivant s'affiche :
 
-![Capture d'écran de l'interface source — 20](/docs/rockchip-bug-system/assets/en-p020-figure-03.png)
+![Capture d'écran de l'interface source — 20](/docs/rockchip-bug-system/assets/en-p020-figure-03.webp)
 
 d. Si vous visualisez l'adresse e-mail de 2.2.1 Définir les informations de base, vous recevrez le lien suivant avec le nom de connexion.
 
-![Message électronique réinitialisé par mot de passe (copie de source anglaise effacée; URL de réinitialisation complète couverte)](/docs/rockchip-bug-system/assets/en-p021-figure-01-redacted.png)
+![Message électronique réinitialisé par mot de passe (copie de source anglaise effacée; URL de réinitialisation complète couverte)](/docs/rockchip-bug-system/assets/en-p021-figure-01-redacted.webp)
 
 e) La Commission européenne a décidé de ne pas modifier le règlement (CE) no 798/2008. Après avoir ouvert le lien ci-dessus, entrez un nouveau mot de passe pour le compte.
 
-![Capture d'écran de l'interface source — 21](/docs/rockchip-bug-system/assets/en-p021-figure-02.png)
+![Capture d'écran de l'interface source — 21](/docs/rockchip-bug-system/assets/en-p021-figure-02.webp)
 
 g. Après avoir défini le mot de passe ci-dessus, allez à la page de connexion pour vous connecter à nouveau, et l'adresse e-mail de 2.2.1 Définir les informations de base recevra le message suivant:
 
-![Capture d'écran de l'interface source — 21](/docs/rockchip-bug-system/assets/en-p021-figure-03.png)
+![Capture d'écran de l'interface source — 21](/docs/rockchip-bug-system/assets/en-p021-figure-03.webp)
 
 ## 3. Introduction aux matériaux du système {#3-introduction-to-materials-on-the-system}
 

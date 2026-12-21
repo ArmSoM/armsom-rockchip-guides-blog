@@ -205,7 +205,7 @@ Modes 1/2 prioritize quality/bitrate for ordinary motion; modes 3/4 prioritize q
 
 ### 2.8 Microsoft MVCT protocol certification
 
-![MVCT extension architecture (English figure in the Chinese PDF)](/docs/rockchip-mediacodec-vendor-parameters/images/pdf-p08-1.png)
+![MVCT extension architecture (English figure in the Chinese PDF)](/docs/rockchip-mediacodec-vendor-parameters/images/pdf-p08-1.webp)
 
 MVCT extension architecture (English figure in the Chinese PDF)
 

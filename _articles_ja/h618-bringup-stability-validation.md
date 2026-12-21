@@ -13,7 +13,7 @@ tags:
 - H618
 - ハードウェア設計
 - オールウィンター
-image: /assets/localized/figures/en/61f64d99e36d50511c40.png
+image: /assets/localized/figures/en/61f64d99e36d50511c40.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -57,9 +57,9 @@ cat /sys/kernel/debug/cpufreq_table
 
 これらは、元の中国図ラベルを保持するページキャプチャです。 マッチング英語のエディションが見つかりませんでした。中国語のオリジナルを4言語で使用しています。 テキストパラメータと手順はコピー可能であり、サポートチェックをキャプチャします。 ページの数字は、物理的なPDFページです。
 
-[![H618 持ち上がり、安定性: 書き込み、DDRおよび欠陥の分離・H618-18・PDF 8](/assets/localized/figures/en/61f64d99e36d50511c40.png)](/assets/localized/figures/en/61f64d99e36d50511c40.png)
+[![H618 持ち上がり、安定性: 書き込み、DDRおよび欠陥の分離・H618-18・PDF 8](/assets/localized/figures/en/61f64d99e36d50511c40.webp)](/assets/localized/figures/en/61f64d99e36d50511c40.webp)
 
-[![H618 持ち上がり、安定性: 書き込み、DDRおよび欠陥の分離・H618-12・PDF 10](/assets/localized/figures/en/7c47a206885029fb7a4d.png)](/assets/localized/figures/en/7c47a206885029fb7a4d.png)
+[![H618 持ち上がり、安定性: 書き込み、DDRおよび欠陥の分離・H618-12・PDF 10](/assets/localized/figures/en/7c47a206885029fb7a4d.webp)](/assets/localized/figures/en/7c47a206885029fb7a4d.webp)
 
 ## ArmSoMプラットフォームの選択 {#choosing-an-armsom-platform}
 

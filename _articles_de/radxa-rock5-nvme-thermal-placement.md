@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Die Wärmequelle kann das SoC oder die NVMe-SSD in der Nähe der Platine sein. Beim Speichertest von ROCK 5 oder Sige7 sollten Temperatur- und Durchsatzänderungen des Festplattencontrollers bzw. des SoC beobachtet werden. Der bloße Austausch des CPU-Kühlers löst das anhaltende Schreibproblem nicht unbedingt.
@@ -41,7 +41,7 @@ Unter Berücksichtigung des hohen Quantilzeitverbrauchs der Transaktionsübermit
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Offizielle FAQ zu Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/faq)

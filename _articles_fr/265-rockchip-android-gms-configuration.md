@@ -166,7 +166,7 @@ index 7be1f37..01ccba9 100644
 
 Android 12+ préconstruits doit correspondre à la ligne principale ou compilation échoue. Exemple : les deux utilisent `T1003604/mainline_m_2022_feb_preload_5`.
 
-![Exemple de construction-erreur pour les lignes principales/préconstruits mal appariés, PDF chinois p.9; pas de contre-cohérence en anglais.](/docs/rockchip-android-gms-configuration/images/cn-p009-1.png)
+![Exemple de construction-erreur pour les lignes principales/préconstruits mal appariés, PDF chinois p.9; pas de contre-cohérence en anglais.](/docs/rockchip-android-gms-configuration/images/cn-p009-1.webp)
 
 Exemple de construction-erreur pour les lignes principales/préconstruits mal appariés, PDF chinois p.9; pas de contre-cohérence en anglais.
 

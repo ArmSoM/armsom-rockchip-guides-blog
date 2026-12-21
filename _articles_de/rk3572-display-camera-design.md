@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-98.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-98.webp
 ---
 
 ## Geltungsbereich
@@ -34,11 +34,11 @@ RK3572 besitzt zwei MIPI-D-PHY-CSI-RX-Gruppen gemäß D-PHY 1.2 mit bis zu 2.5 G
 | CSI2 D0/D1 | CSI2 D0/D1 + CLK2 |
 | CSI2 D2/D3 | CSI3 D0/D1 + CLK3 |
 
-[![CSI0/CSI1-Lane-Zuordnung](/assets/rk3572-hardware-20261119/guide-en-2-95.png)](/assets/rk3572-hardware-20261119/guide-en-2-95.png)
+[![CSI0/CSI1-Lane-Zuordnung](/assets/rk3572-hardware-20261119/guide-en-2-95.webp)](/assets/rk3572-hardware-20261119/guide-en-2-95.webp)
 
 *CSI0/CSI1-Lane-Zuordnung*
 
-[![CSI2/CSI3-Lane-Zuordnung](/assets/rk3572-hardware-20261119/guide-en-2-96.png)](/assets/rk3572-hardware-20261119/guide-en-2-96.png)
+[![CSI2/CSI3-Lane-Zuordnung](/assets/rk3572-hardware-20261119/guide-en-2-96.webp)](/assets/rk3572-hardware-20261119/guide-en-2-96.webp)
 
 *CSI2/CSI3-Lane-Zuordnung*
 
@@ -54,7 +54,7 @@ CIF unterstützt BT.601 RAW mit 8/10/12 Bit und 8-Bit-YCbCr422, BT.656 mit 8 Bit
 
 ## 4. VOP-Ausgänge und HDMI/eDP-Multiplexing
 
-[![VOP- und Display-Zuordnung](/assets/rk3572-hardware-20261119/guide-en-2-98.png)](/assets/rk3572-hardware-20261119/guide-en-2-98.png)
+[![VOP- und Display-Zuordnung](/assets/rk3572-hardware-20261119/guide-en-2-98.webp)](/assets/rk3572-hardware-20261119/guide-en-2-98.webp)
 
 *VOP- und Display-Zuordnung*
 
@@ -62,15 +62,15 @@ HDMI und eDP teilen einen Combo PHY und sind keine zwei unabhängigen parallelen
 
 ## 5. HDMI: REXT, Kopplung und TMDS-Bias
 
-[![HDMI-REXT-Referenzwiderstand](/assets/rk3572-hardware-20261119/guide-en-2-100.png)](/assets/rk3572-hardware-20261119/guide-en-2-100.png)
+[![HDMI-REXT-Referenzwiderstand](/assets/rk3572-hardware-20261119/guide-en-2-100.webp)](/assets/rk3572-hardware-20261119/guide-en-2-100.webp)
 
 *HDMI-REXT-Referenzwiderstand*
 
-[![HDMI-Differenzkopplung](/assets/rk3572-hardware-20261119/guide-en-2-101.png)](/assets/rk3572-hardware-20261119/guide-en-2-101.png)
+[![HDMI-Differenzkopplung](/assets/rk3572-hardware-20261119/guide-en-2-101.webp)](/assets/rk3572-hardware-20261119/guide-en-2-101.webp)
 
 *HDMI-Differenzkopplung*
 
-[![TMDS-Bias und Schaltstufe](/assets/rk3572-hardware-20261119/guide-en-2-102.png)](/assets/rk3572-hardware-20261119/guide-en-2-102.png)
+[![TMDS-Bias und Schaltstufe](/assets/rk3572-hardware-20261119/guide-en-2-102.webp)](/assets/rk3572-hardware-20261119/guide-en-2-102.webp)
 
 *TMDS-Bias und Schaltstufe*
 
@@ -78,11 +78,11 @@ REXT mit 8.2 kΩ, 1% nahe am SoC nach Masse legen; Differenzkanäle mit 220 nF, 
 
 ## 6. Pegelanpassung der HDMI-Steuersignale
 
-[![CEC-Isolationsreferenz](/assets/rk3572-hardware-20261119/guide-en-2-107.png)](/assets/rk3572-hardware-20261119/guide-en-2-107.png)
+[![CEC-Isolationsreferenz](/assets/rk3572-hardware-20261119/guide-en-2-107.webp)](/assets/rk3572-hardware-20261119/guide-en-2-107.webp)
 
 *CEC-Isolationsreferenz*
 
-[![DDC-Pegelwandlung](/assets/rk3572-hardware-20261119/guide-en-2-108.png)](/assets/rk3572-hardware-20261119/guide-en-2-108.png)
+[![DDC-Pegelwandlung](/assets/rk3572-hardware-20261119/guide-en-2-108.webp)](/assets/rk3572-hardware-20261119/guide-en-2-108.webp)
 
 *DDC-Pegelwandlung*
 
@@ -90,11 +90,11 @@ HPD an VCCIO6 beziehungsweise PMUIO1 anpassen. CEC nutzt 3.3 V und 27 kΩ; MOS-L
 
 ## 7. eDP, DSI und Panelsteuerung
 
-[![AC-Kopplung des eDP-Hauptlinks](/assets/rk3572-hardware-20261119/guide-en-2-110.png)](/assets/rk3572-hardware-20261119/guide-en-2-110.png)
+[![AC-Kopplung des eDP-Hauptlinks](/assets/rk3572-hardware-20261119/guide-en-2-110.webp)](/assets/rk3572-hardware-20261119/guide-en-2-110.webp)
 
 *AC-Kopplung des eDP-Hauptlinks*
 
-[![eDP-AUX-Referenzbeschaltung](/assets/rk3572-hardware-20261119/guide-en-2-111.png)](/assets/rk3572-hardware-20261119/guide-en-2-111.png)
+[![eDP-AUX-Referenzbeschaltung](/assets/rk3572-hardware-20261119/guide-en-2-111.webp)](/assets/rk3572-hardware-20261119/guide-en-2-111.webp)
 
 *eDP-AUX-Referenzbeschaltung*
 

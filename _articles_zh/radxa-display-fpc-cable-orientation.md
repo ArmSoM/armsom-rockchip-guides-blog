@@ -14,7 +14,7 @@ tags:
 - Radxa
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 ROCK 5 系列和 ArmSoM 载板各有接口定义。采购替代屏前，先从连接器与排线两端的触点方向推导一号脚如何到达面板。
@@ -33,7 +33,7 @@ ROCK 5 系列和 ArmSoM 载板各有接口定义。采购替代屏前，先从�
 
 ## 板卡与技术资料
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 硬件与接口手册](https://docs.armsom.org/zh/armsom-cm5) · [CM5 产品页](https://www.armsom.org/cm5)
 - [Radxa ROCK 5B 系列硬件接口](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

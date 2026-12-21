@@ -25,11 +25,11 @@ tags: ["ArmSoM","Rockchip","Android"]
 
 快速使用见第3节。在原生bootanimation中加入bootvideo播放控制，并在audio服务处理开机视频阶段音频，保证音量稳定。原流程图分为两个图像对象，以下连续保留。
 
-![开机视频流程上半部](/docs/rockchip-android-boot-video/images/bootvideo-flow.png)
+![开机视频流程上半部](/docs/rockchip-android-boot-video/images/bootvideo-flow.webp)
 
 开机视频流程上半部 - 原稿技术图；PDF页 6 (CN).
 
-![开机视频流程续图](/docs/rockchip-android-boot-video/images/audio-flow.png)
+![开机视频流程续图](/docs/rockchip-android-boot-video/images/audio-flow.webp)
 
 开机视频流程续图 - 原稿技术图；PDF页 6 (CN).
 
@@ -59,7 +59,7 @@ BOOT_VIDEO_ENABLE ?= false
 out/target/product/rk3328_box/system/media/bootanimation.ts
 ```
 
-![编译输出](/docs/rockchip-android-boot-video/images/installed-file.png)
+![编译输出](/docs/rockchip-android-boot-video/images/installed-file.webp)
 
 编译输出 - 原稿技术图；PDF页 7 (CN).
 

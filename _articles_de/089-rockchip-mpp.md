@@ -73,7 +73,7 @@ Die Einordnung der MPP-Plattform in die Systemarchitektur zeigt die folgende Abb
 
 <!-- source: EN PDF p7; unit 11 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 7](/docs/rockchip-mpp/assets/en-p007-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 7](/docs/rockchip-mpp/assets/en-p007-figure-01.webp)
 
 <!-- source: EN PDF p7; unit 12 -->
 
@@ -197,7 +197,7 @@ Die folgende Abbildung zeigt die wichtigsten Datenstrukturen der MPI:
 
 <!-- source: EN PDF p9; unit 42 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 9](/docs/rockchip-mpp/assets/en-p009-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 9](/docs/rockchip-mpp/assets/en-p009-figure-01.webp)
 
 <!-- source: EN PDF p9; unit 43 -->
 
@@ -229,7 +229,7 @@ Beim Dekodieren werden beispielsweise Adresse und Größe des Eingangsbitstroms 
 
 <!-- source: EN PDF p10; unit 50 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 10](/docs/rockchip-mpp/assets/en-p010-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 10](/docs/rockchip-mpp/assets/en-p010-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -300,7 +300,7 @@ Beim Dekodieren werden Bildpuffer üblicherweise in einem festen Pufferpool wied
 
 <!-- source: EN PDF p11; unit 58 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 11](/docs/rockchip-mpp/assets/en-p011-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 11](/docs/rockchip-mpp/assets/en-p011-figure-01.webp)
 
 <!-- source: EN PDF p11; unit 59 -->
 
@@ -312,7 +312,7 @@ Pseudocode des Ablaufs:
 
 <!-- source: EN PDF p11; unit 61 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 11](/docs/rockchip-mpp/assets/en-p011-figure-02.png)
+![Original-Technikabbildung, englisches PDF, Seite 11](/docs/rockchip-mpp/assets/en-p011-figure-02.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -363,7 +363,7 @@ Eine weitere Möglichkeit besteht darin, MppBufferGroup ausschließlich als Verw
 
 <!-- source: EN PDF p12; unit 64 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 12](/docs/rockchip-mpp/assets/en-p012-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 12](/docs/rockchip-mpp/assets/en-p012-figure-01.webp)
 
 <!-- source: EN PDF p12; unit 65 -->
 
@@ -375,7 +375,7 @@ Der Pseudocode des Ablaufs folgt:
 
 <!-- source: EN PDF p13; unit 67 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 13](/docs/rockchip-mpp/assets/en-p013-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 13](/docs/rockchip-mpp/assets/en-p013-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -449,7 +449,7 @@ Der Zusammenhang der Parameter ist nachfolgend dargestellt:
 
 <!-- source: EN PDF p14; unit 73 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 14](/docs/rockchip-mpp/assets/en-p014-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 14](/docs/rockchip-mpp/assets/en-p014-figure-01.webp)
 
 <!-- source: EN PDF p14; unit 74 -->
 
@@ -479,7 +479,7 @@ Wird MppPacket mit einer externen malloc-Adresse konfiguriert, wird dieser Speic
 
 <!-- source: EN PDF p15; unit 79 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 15](/docs/rockchip-mpp/assets/en-p015-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 15](/docs/rockchip-mpp/assets/en-p015-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -499,7 +499,7 @@ Wird MppPacket durch copy_init erzeugt, wird der während des Kopierens zugewies
 
 <!-- source: EN PDF p15; unit 81 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 15](/docs/rockchip-mpp/assets/en-p015-figure-02.png)
+![Original-Technikabbildung, englisches PDF, Seite 15](/docs/rockchip-mpp/assets/en-p015-figure-02.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -523,7 +523,7 @@ Wird MppPacket aus MppBuffer erzeugt, erhält MppBuffer beim Erzeugen eine zusä
 
 <!-- source: EN PDF p15; unit 83 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 15](/docs/rockchip-mpp/assets/en-p015-figure-03.png)
+![Original-Technikabbildung, englisches PDF, Seite 15](/docs/rockchip-mpp/assets/en-p015-figure-03.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -558,7 +558,7 @@ MppFrame beschreibt einen zweidimensionalen Bildpuffer sowie Position und Länge
 
 <!-- source: EN PDF p16; unit 87 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 16](/docs/rockchip-mpp/assets/en-p016-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 16](/docs/rockchip-mpp/assets/en-p016-figure-01.webp)
 
 <!-- source: EN PDF p16; unit 88 -->
 
@@ -583,7 +583,7 @@ Weitere Konfigurationsparameter von MppFrame:
 
 <!-- source: EN PDF p17; unit 91 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 17](/docs/rockchip-mpp/assets/en-p017-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 17](/docs/rockchip-mpp/assets/en-p017-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -620,7 +620,7 @@ Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibeh
 
 <!-- source: EN PDF p18; unit 93 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 18](/docs/rockchip-mpp/assets/en-p018-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 18](/docs/rockchip-mpp/assets/en-p018-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -668,7 +668,7 @@ typedef enum {
 
 <!-- source: EN PDF p18; unit 94 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 18](/docs/rockchip-mpp/assets/en-p018-figure-02.png)
+![Original-Technikabbildung, englisches PDF, Seite 18](/docs/rockchip-mpp/assets/en-p018-figure-02.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -702,7 +702,7 @@ Reichen MppPacket und MppFrame nicht aus, dient MppTask als Datencontainer für 
 
 <!-- source: EN PDF p19; unit 99 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 19](/docs/rockchip-mpp/assets/en-p019-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 19](/docs/rockchip-mpp/assets/en-p019-figure-01.webp)
 
 <!-- source: EN PDF p19; unit 100 -->
 
@@ -714,7 +714,7 @@ MppTask lässt sich durch Schlüsselwerte vom Typ MppMetaKey erweitern. Zusätzl
 
 <!-- source: EN PDF p19; unit 102 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 19](/docs/rockchip-mpp/assets/en-p019-figure-02.png)
+![Original-Technikabbildung, englisches PDF, Seite 19](/docs/rockchip-mpp/assets/en-p019-figure-02.webp)
 
 <!-- source: EN PDF p19; unit 103 -->
 
@@ -738,7 +738,7 @@ MppCtx ist das Kontexthandle einer MPP-Instanz als Dekoder oder Encoder. mpp_cre
 
 <!-- source: EN PDF p20; unit 108 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 20](/docs/rockchip-mpp/assets/en-p020-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 20](/docs/rockchip-mpp/assets/en-p020-figure-01.webp)
 
 <!-- source: EN PDF p20; unit 109 -->
 
@@ -790,7 +790,7 @@ Dieses Kapitel beschreibt den konkreten MPI-Ablauf und wichtige Nutzungshinweise
 
 <!-- source: EN PDF p23; unit 117 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 23](/docs/rockchip-mpp/assets/en-p023-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 23](/docs/rockchip-mpp/assets/en-p023-figure-01.webp)
 
 <!-- source: EN PDF p23; unit 118 -->
 
@@ -846,7 +846,7 @@ Die Daten sind nach Länge aufgeteilt, sodass ein MppPacket nicht zwingend genau
 
 <!-- source: EN PDF p24; unit 130 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 24](/docs/rockchip-mpp/assets/en-p024-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 24](/docs/rockchip-mpp/assets/en-p024-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -988,7 +988,7 @@ Die Enumeration MpiCmd in rk_mpi_cmd.h definiert die Befehle der control-Schnitt
 
 <!-- source: EN PDF p27; unit 161 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 27](/docs/rockchip-mpp/assets/en-p027-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 27](/docs/rockchip-mpp/assets/en-p027-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -1143,11 +1143,11 @@ Die MPI des MPP-Dekoders ist threadsicher und kann in mehreren Threads verwendet
 
 <!-- source: EN PDF p29; unit 195 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 29](/docs/rockchip-mpp/assets/en-p029-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 29](/docs/rockchip-mpp/assets/en-p029-figure-01.webp)
 
 <!-- source: EN PDF p29; unit 196 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 29](/docs/rockchip-mpp/assets/en-p029-figure-02.png)
+![Original-Technikabbildung, englisches PDF, Seite 29](/docs/rockchip-mpp/assets/en-p029-figure-02.webp)
 
 <!-- source: EN PDF p29; unit 197 -->
 
@@ -1171,7 +1171,7 @@ Der Bildspeicher wird direkt vom MPP-Decoder zugewiesen. Der Benutzer erhält da
 
 <!-- source: EN PDF p30; unit 202 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 30](/docs/rockchip-mpp/assets/en-p030-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 30](/docs/rockchip-mpp/assets/en-p030-figure-01.webp)
 
 <!-- source: EN PDF p30; unit 203 -->
 
@@ -1187,7 +1187,7 @@ Der Decoder weist den Speicher automatisch intern zu; der Benutzer muss die erha
 
 <!-- source: EN PDF p30; unit 206 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 30](/docs/rockchip-mpp/assets/en-p030-figure-02.png)
+![Original-Technikabbildung, englisches PDF, Seite 30](/docs/rockchip-mpp/assets/en-p030-figure-02.webp)
 
 <!-- source: EN PDF p30; unit 207 -->
 
@@ -1223,7 +1223,7 @@ Dies ist der Standardmodus des Demonstrationsprogramms mpi_dec_test. Der Benutze
 
 <!-- source: EN PDF p31; unit 215 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 31](/docs/rockchip-mpp/assets/en-p031-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 31](/docs/rockchip-mpp/assets/en-p031-figure-01.webp)
 
 <!-- source: EN PDF p31; unit 216 -->
 
@@ -1255,7 +1255,7 @@ In diesem Modus wird eine leere MppBufferGroup im externen Modus erstellt, über
 
 <!-- source: EN PDF p31; unit 223 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 31](/docs/rockchip-mpp/assets/en-p031-figure-02.png)
+![Original-Technikabbildung, englisches PDF, Seite 31](/docs/rockchip-mpp/assets/en-p031-figure-02.webp)
 
 <!-- source: EN PDF p31; unit 224 -->
 
@@ -1263,7 +1263,7 @@ Abbildung 16: Schema der vollständig externen Speicherzuweisung
 
 <!-- source: EN PDF p32; unit 225 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 32](/docs/rockchip-mpp/assets/en-p032-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 32](/docs/rockchip-mpp/assets/en-p032-figure-01.webp)
 
 <!-- source: EN PDF p32; unit 226 -->
 
@@ -1454,7 +1454,7 @@ Die Zeichenfolge wird üblicherweise als [type:parameter] definiert. Die unterst
 
 <!-- source: EN PDF p36; unit 265 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 36](/docs/rockchip-mpp/assets/en-p036-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 36](/docs/rockchip-mpp/assets/en-p036-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -1494,7 +1494,7 @@ typedef enum MppEncRcMode_e {
 
 <!-- source: EN PDF p38; unit 268 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 38](/docs/rockchip-mpp/assets/en-p038-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 38](/docs/rockchip-mpp/assets/en-p038-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -1545,7 +1545,7 @@ typedef enum {
 
 <!-- source: EN PDF p38; unit 269 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 38](/docs/rockchip-mpp/assets/en-p038-figure-02.png)
+![Original-Technikabbildung, englisches PDF, Seite 38](/docs/rockchip-mpp/assets/en-p038-figure-02.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -1563,7 +1563,7 @@ typedef enum {
 
 <!-- source: EN PDF p38; unit 270 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 38](/docs/rockchip-mpp/assets/en-p038-figure-03.png)
+![Original-Technikabbildung, englisches PDF, Seite 38](/docs/rockchip-mpp/assets/en-p038-figure-03.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -1586,7 +1586,7 @@ typedef enum MppEncRotationCfg_t {
 
 <!-- source: EN PDF p38; unit 271 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 38](/docs/rockchip-mpp/assets/en-p038-figure-04.png)
+![Original-Technikabbildung, englisches PDF, Seite 38](/docs/rockchip-mpp/assets/en-p038-figure-04.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -1613,7 +1613,7 @@ Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibeh
 
 <!-- source: EN PDF p39; unit 273 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 39](/docs/rockchip-mpp/assets/en-p039-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 39](/docs/rockchip-mpp/assets/en-p039-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -1647,7 +1647,7 @@ typedef enum {
 
 <!-- source: EN PDF p39; unit 274 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 39](/docs/rockchip-mpp/assets/en-p039-figure-02.png)
+![Original-Technikabbildung, englisches PDF, Seite 39](/docs/rockchip-mpp/assets/en-p039-figure-02.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -1711,7 +1711,7 @@ typedef enum h264_profile_t {
 
 <!-- source: EN PDF p41; unit 277 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 41](/docs/rockchip-mpp/assets/en-p041-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 41](/docs/rockchip-mpp/assets/en-p041-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -1737,7 +1737,7 @@ Der Aufzählungstyp MpiCmd in rk_mpi_cmd.h definiert die Befehlskennungen der St
 
 <!-- source: EN PDF p42; unit 281 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 42](/docs/rockchip-mpp/assets/en-p042-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 42](/docs/rockchip-mpp/assets/en-p042-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -1937,11 +1937,11 @@ Breiten- und Höheneinstellungen müssen der Speicheranordnung der Bilddaten ent
 
 <!-- source: EN PDF p44; unit 324 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 44](/docs/rockchip-mpp/assets/en-p044-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 44](/docs/rockchip-mpp/assets/en-p044-figure-01.webp)
 
 <!-- source: EN PDF p45; unit 325 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 45](/docs/rockchip-mpp/assets/en-p045-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 45](/docs/rockchip-mpp/assets/en-p045-figure-01.webp)
 
 <!-- source: EN PDF p45; unit 326 -->
 
@@ -2025,7 +2025,7 @@ Android-Beispiel: Zunächst mpi_dec_test direkt ausführen; die Hilfe erscheint 
 
 <!-- source: EN PDF p47; unit 346 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 47](/docs/rockchip-mpp/assets/en-p047-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 47](/docs/rockchip-mpp/assets/en-p047-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -2113,7 +2113,7 @@ Dabei bedeutet -t 7 einen H.264-Bitstream, -i die Eingangsdatei und -n 30 das De
 
 <!-- source: EN PDF p48; unit 356 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 48](/docs/rockchip-mpp/assets/en-p048-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 48](/docs/rockchip-mpp/assets/en-p048-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -2245,7 +2245,7 @@ Im Android-Beispiel zunächst mpi_enc_test direkt ausführen; die Ausgabe folgt.
 
 <!-- source: EN PDF p50; unit 373 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 50](/docs/rockchip-mpp/assets/en-p050-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 50](/docs/rockchip-mpp/assets/en-p050-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 
@@ -2417,7 +2417,7 @@ Bei regulärer Ausführung folgt dieses Ergebnis.
 
 <!-- source: EN PDF p53; unit 393 -->
 
-![Original-Technikabbildung, englisches PDF, Seite 53](/docs/rockchip-mpp/assets/en-p053-figure-01.png)
+![Original-Technikabbildung, englisches PDF, Seite 53](/docs/rockchip-mpp/assets/en-p053-figure-01.webp)
 
 Kopierbare Transkription des Codes/Protokolls in der Abbildung (Quelltext beibehalten; keine Zusicherung unmittelbarer Ausführbarkeit):
 

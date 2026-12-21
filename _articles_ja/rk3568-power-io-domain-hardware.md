@@ -13,7 +13,7 @@ tags:
 - RK3568
 - ハードウェア設計
 - PCB
-image: /assets/localized/figures/en/3ad031645b7713d9f24a.png
+image: /assets/localized/figures/en/3ad031645b7713d9f24a.webp
 excerpt: 'RK3568 パワーと IO ドメイン: RK809-5、ディスクリートレールとスタンバイ — ソースベースの回路、インターフェイスの制約、PCB および検証境界。'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -115,11 +115,11 @@ VCCIO4のソースコードは、3.3Vの仕組みです。 供給の参照は一
 
 ソースページスクリーンショットは、回路ラベルとコンテキストを保存します。 記事のテキストとパラメータテーブルは編集可能になります。 中国語ガイドの英語版は付属していませんので、その数字は中国語を4つの言語で残しています。 別々の英語PCBガイドからのイメージはそれに応じて分類されます。 ページの参照は、物理的なPDFページです。
 
-[![RK3568 パワーとIOドメイン: RK809-5、離散レールとスタンバイ - 中国ハードウェアガイド、PDF 63](/assets/localized/figures/en/3ad031645b7713d9f24a.png)](/assets/localized/figures/en/3ad031645b7713d9f24a.png)
+[![RK3568 パワーとIOドメイン: RK809-5、離散レールとスタンバイ - 中国ハードウェアガイド、PDF 63](/assets/localized/figures/en/3ad031645b7713d9f24a.webp)](/assets/localized/figures/en/3ad031645b7713d9f24a.webp)
 
 中国語のハードウェアガイド・PDF 63
 
-[![RK3568 パワーとIOドメイン: RK809-5、離散レールとスタンバイ - 中国ハードウェアガイド、PDF 65](/assets/localized/figures/en/3931ac2d2fa776ffb863.png)](/assets/localized/figures/en/3931ac2d2fa776ffb863.png)
+[![RK3568 パワーとIOドメイン: RK809-5、離散レールとスタンバイ - 中国ハードウェアガイド、PDF 65](/assets/localized/figures/en/3931ac2d2fa776ffb863.webp)](/assets/localized/figures/en/3931ac2d2fa776ffb863.webp)
 
 中国語のハードウェアガイド・PDF 65
 

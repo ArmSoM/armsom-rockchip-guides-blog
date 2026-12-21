@@ -13,7 +13,7 @@ tags:
 - H618
 - ハードウェア設計
 - オールウィンター
-image: /assets/allwinner-hardware-series/h618-design-p6.png
+image: /assets/allwinner-hardware-series/h618-design-p6.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending

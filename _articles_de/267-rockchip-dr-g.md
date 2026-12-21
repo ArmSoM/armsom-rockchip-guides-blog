@@ -39,7 +39,7 @@ Die Quelle zielt auf Kernel 4.4. Plattformen und Android-Versionen stehen unten;
 dr-g -h
 ```
 
-![Hilfebefehl (PDF 6)](/docs/rockchip-dr-g/images/bilingual-p006-1.png)
+![Hilfebefehl (PDF 6)](/docs/rockchip-dr-g/images/bilingual-p006-1.webp)
 
 Hilfebefehl (PDF 6)
 
@@ -47,7 +47,7 @@ Hilfebefehl (PDF 6)
 
 Zur Plattformkompatibilität ist Dr.G eine 32-Bit-Binary, empfohlen unter `/system/bin`. Fehlt eine Bibliothek, etwa bei `librga.so not found`, die passende `.so` aus `/vendor/lib/` nach `/system/lib/` kopieren; das Push-Skript der Quelle erledigt dies automatisch.
 
-![librga-Abhängigkeitsfehler (PDF 6)](/docs/rockchip-dr-g/images/bilingual-p006-2.png)
+![librga-Abhängigkeitsfehler (PDF 6)](/docs/rockchip-dr-g/images/bilingual-p006-2.webp)
 
 librga-Abhängigkeitsfehler (PDF 6)
 
@@ -61,7 +61,7 @@ librga-Abhängigkeitsfehler (PDF 6)
 
 Passendes Archiv entpacken, ADB-Verbindung und `adb root`, `adb remount`, `adb shell` prüfen; anschließend `only_push_dr-g.bat` zur Installation und Diagnose auf dem Zielboard ausführen.
 
-![Installationsskript (PDF 7)](/assets/localized/figures/en/f9759d69d8ccfcf9caf2.png)
+![Installationsskript (PDF 7)](/assets/localized/figures/en/f9759d69d8ccfcf9caf2.webp)
 
 Installationsskript (PDF 7)
 
@@ -77,7 +77,7 @@ dr-g -dump-info
 
 Erfasst `manifest.xml`, `commit_id.xml`, `build.prop`, `anr_trace`, `logcat`, `dmesg`, I/O-Prioritäten, aktuelle Frequenzen/Spannungen und Maximalfrequenzen von CPU/GPU/DDR, `vop_clk_summary`, Fence-Zustand, `dumpsys SurfaceFlinger` und Prozesse aus `ps`. Erzeugt `/data/dr-g-file/dumpInfo.tar`.
 
-![Beispiel Systeminformationen (PDF 8)](/docs/rockchip-dr-g/images/bilingual-p008-1.png)
+![Beispiel Systeminformationen (PDF 8)](/docs/rockchip-dr-g/images/bilingual-p008-1.webp)
 
 Beispiel Systeminformationen (PDF 8)
 
@@ -85,7 +85,7 @@ Beispiel Systeminformationen (PDF 8)
 
 Doppelklick auf `push_and_pull_dr-g.bat` erfasst Informationen und speichert `dumpInfo.tar` in einem zeitbenannten Verzeichnis im aktuellen Pfad. Nur installieren: `only_push_dr-g.bat`; nur Archiv abholen: `only_pull_dr-g.bat`.
 
-![Erfassung mit einem Schritt (PDF 9)](/assets/localized/figures/en/478c44fe50a929e49a95.png)
+![Erfassung mit einem Schritt (PDF 9)](/assets/localized/figures/en/478c44fe50a929e49a95.webp)
 
 Erfassung mit einem Schritt (PDF 9)
 
@@ -99,7 +99,7 @@ dr-g -sys-set perf
 
 Setzt CPU, GPU und DDR auf Maximalfrequenz, deaktiviert die Temperaturregelung und zeigt Frequenzen zur Leistungsdiagnose. Da die Temperaturregelung abgeschaltet wird, Kühlung in kontrollierter Testumgebung prüfen.
 
-![Maximalfrequenzen (PDF 9)](/docs/rockchip-dr-g/images/bilingual-p009-2.png)
+![Maximalfrequenzen (PDF 9)](/docs/rockchip-dr-g/images/bilingual-p009-2.webp)
 
 Maximalfrequenzen (PDF 9)
 
@@ -111,7 +111,7 @@ dr-g -sys-set info
 
 Zeigt aktuelle CPU/GPU/DDR-Frequenzen und Temperaturregelungszustand zur Diagnose.
 
-![Frequenzabfrage (PDF 10)](/docs/rockchip-dr-g/images/bilingual-p010-1.png)
+![Frequenzabfrage (PDF 10)](/docs/rockchip-dr-g/images/bilingual-p010-1.webp)
 
 Frequenzabfrage (PDF 10)
 
@@ -125,15 +125,15 @@ dr-g -sys-set gpu high
 
 Zur Untersuchung eines GPU-Engpasses setzen die Befehle CPU und DDR auf Maximalfrequenz und wählen den niedrigen, mittleren oder hohen GPU-Tabelleneintrag zum Vergleich des Anwendungsverhaltens.
 
-![GPU niedrig (PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-1.png)
+![GPU niedrig (PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-1.webp)
 
 GPU niedrig (PDF 11)
 
-![GPU mittel (PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-2.png)
+![GPU mittel (PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-2.webp)
 
 GPU mittel (PDF 11)
 
-![GPU hoch (PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-3.png)
+![GPU hoch (PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-3.webp)
 
 GPU hoch (PDF 11)
 
@@ -147,15 +147,15 @@ dr-g -sys-set cpu high
 
 Zur Untersuchung eines CPU-Engpasses setzen die Befehle GPU und DDR auf Maximalfrequenz und wählen den niedrigen, mittleren oder hohen CPU-Tabelleneintrag zum Vergleich des Anwendungsverhaltens.
 
-![CPU niedrig (PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-1.png)
+![CPU niedrig (PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-1.webp)
 
 CPU niedrig (PDF 12)
 
-![CPU mittel (PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-2.png)
+![CPU mittel (PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-2.webp)
 
 CPU mittel (PDF 12)
 
-![CPU hoch (PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-3.png)
+![CPU hoch (PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-3.webp)
 
 CPU hoch (PDF 12)
 
@@ -169,15 +169,15 @@ dr-g -sys-set ddr high
 
 Zur Untersuchung eines DDR-Engpasses setzen die Befehle CPU und GPU auf Maximalfrequenz und wählen den niedrigen, mittleren oder hohen DDR-Tabelleneintrag zum Vergleich des Anwendungsverhaltens.
 
-![DDR niedrig (PDF 13)](/docs/rockchip-dr-g/images/bilingual-p013-1.png)
+![DDR niedrig (PDF 13)](/docs/rockchip-dr-g/images/bilingual-p013-1.webp)
 
 DDR niedrig (PDF 13)
 
-![DDR mittel (PDF 13)](/docs/rockchip-dr-g/images/bilingual-p013-2.png)
+![DDR mittel (PDF 13)](/docs/rockchip-dr-g/images/bilingual-p013-2.webp)
 
 DDR mittel (PDF 13)
 
-![DDR hoch (PDF 14)](/docs/rockchip-dr-g/images/bilingual-p014-1.png)
+![DDR hoch (PDF 14)](/docs/rockchip-dr-g/images/bilingual-p014-1.webp)
 
 DDR hoch (PDF 14)
 
@@ -189,7 +189,7 @@ dr-g -sys-set reset
 
 Stellt die systemseitige CPU/DDR/GPU-Frequenzregelung und Temperaturregelung wieder her.
 
-![Regelung wiederherstellen (PDF 14)](/docs/rockchip-dr-g/images/bilingual-p014-2.png)
+![Regelung wiederherstellen (PDF 14)](/docs/rockchip-dr-g/images/bilingual-p014-2.webp)
 
 Regelung wiederherstellen (PDF 14)
 
@@ -203,7 +203,7 @@ dr-g -io-qos get
 
 Zeigt Busprioritäten und eine nummerierte name-Tabelle für spätere Einstellungen.
 
-![I/O-Prioritäten (PDF 15)](/docs/rockchip-dr-g/images/bilingual-p015-1.png)
+![I/O-Prioritäten (PDF 15)](/docs/rockchip-dr-g/images/bilingual-p015-1.webp)
 
 I/O-Prioritäten (PDF 15)
 
@@ -220,7 +220,7 @@ dr-g -io-qos set 0 1
 
 Die ersten Beispiele setzen `[4]` auf 1 und `[1]` auf 2. Der dritte Befehl `set 0 1` widerspricht beiden Originalkommentaren „[0] auf 0 setzen“. Beides bleibt erhalten; vor Ausführung mit der Werkzeughilfe abgleichen.
 
-![I/O einstellen (PDF 16)](/docs/rockchip-dr-g/images/bilingual-p016-1.png)
+![I/O einstellen (PDF 16)](/docs/rockchip-dr-g/images/bilingual-p016-1.webp)
 
 I/O einstellen (PDF 16)
 
@@ -234,7 +234,7 @@ dr-g -rga info
 
 Zeigt RGA-Version, Hardwareformate, Skalierungsfaktoren und maximale Ein-/Ausgabeauflösung.
 
-![RGA-Informationen (PDF 16)](/docs/rockchip-dr-g/images/bilingual-p016-2.png)
+![RGA-Informationen (PDF 16)](/docs/rockchip-dr-g/images/bilingual-p016-2.webp)
 
 RGA-Informationen (PDF 16)
 
@@ -246,7 +246,7 @@ dr-g -rga test
 
 Prüft Konvertierung, Skalierung, Rotation und Komposition unterstützter Formate und vergleicht CRCs mit gespeicherten Werten. Abweichungen wertet die Quelle als Hinweis auf ein RGA-Problem.
 
-![RGA-Selbsttest (PDF 17)](/docs/rockchip-dr-g/images/bilingual-p017-1.png)
+![RGA-Selbsttest (PDF 17)](/docs/rockchip-dr-g/images/bilingual-p017-1.webp)
 
 RGA-Selbsttest (PDF 17)
 
@@ -258,7 +258,7 @@ dr-g -rga perf
 
 Berechnet anhand von DDR-Frequenz und RGA aclk theoretische Zeiten für 720p, 1080p und 4k und vergleicht sie mit Messzeiten.
 
-![RGA-Effizienz (PDF 17)](/docs/rockchip-dr-g/images/bilingual-p017-2.png)
+![RGA-Effizienz (PDF 17)](/docs/rockchip-dr-g/images/bilingual-p017-2.webp)
 
 RGA-Effizienz (PDF 17)
 
@@ -271,11 +271,11 @@ dr-g -rga demo
 dr-g -rga demo sw1280sh720sf0dw1280dh720df0rt2sx0sy0dx0dy0
 ```
 
-![RGA-Quelldaten (PDF 18)](/docs/rockchip-dr-g/images/bilingual-p018-1.png)
+![RGA-Quelldaten (PDF 18)](/docs/rockchip-dr-g/images/bilingual-p018-1.webp)
 
 RGA-Quelldaten (PDF 18)
 
-![RGA-Zieldaten (PDF 18)](/docs/rockchip-dr-g/images/bilingual-p018-2.png)
+![RGA-Zieldaten (PDF 18)](/docs/rockchip-dr-g/images/bilingual-p018-2.webp)
 
 RGA-Zieldaten (PDF 18)
 
@@ -312,11 +312,11 @@ Parametertabellen (Originalschreibweise `alpah` und blit-Werte 105/405 bleiben u
 
 Das Beispiel dreht `/data/in0w1280-h720-rgba8888.bin` um 180° nach `/data/out0w1280-h720-rgba8888.bin`. Raw-Daten zur Ansicht abholen. Der Screenshot zeigt den entsprechenden Pfad `out0w1280-h720-rgba8888.bin`.
 
-![RGA-Ausgabeprotokoll (PDF 19)](/docs/rockchip-dr-g/images/bilingual-p019-1.png)
+![RGA-Ausgabeprotokoll (PDF 19)](/docs/rockchip-dr-g/images/bilingual-p019-1.webp)
 
 RGA-Ausgabeprotokoll (PDF 19)
 
-![RGA-Rotationsergebnis (PDF 20)](/assets/localized/figures/en/cbe433a663ba92881fd1.png)
+![RGA-Rotationsergebnis (PDF 20)](/assets/localized/figures/en/cbe433a663ba92881fd1.webp)
 
 RGA-Rotationsergebnis (PDF 20)
 
@@ -332,7 +332,7 @@ dr-g -gpu max-load-bg
 
 Dauer in Sekunden anhängen: 100 bedeutet 100 Sekunden bei etwa 100% Last für Dauer- oder Systemlasttests. `max-load-bg` läuft im Hintergrund ohne Änderung des Vordergrundbilds; sonst wie `max-load`. Manche Quellzeilen trennen `max-load` zu `max -load`; anhand des zusammenhängenden Beispiels derselben Seite wieder verbunden.
 
-![GPU-Maximallast (PDF 20)](/docs/rockchip-dr-g/images/bilingual-p020-2.png)
+![GPU-Maximallast (PDF 20)](/docs/rockchip-dr-g/images/bilingual-p020-2.webp)
 
 GPU-Maximallast (PDF 20)
 
@@ -344,7 +344,7 @@ dr-g -gpu max-fps
 
 Die Shell zeigt die maximale GPU-Anwendungsbildrate. Die Quelle setzt sie mit der Displayfrequenz gleich und empfiehlt bei deutlicher Abweichung von 60fps eine Konfigurationsprüfung. Das ist der Testkontext der Quelle, keine allgemeine 60Hz-Vorgabe.
 
-![GPU-Maximalbildrate (PDF 21)](/docs/rockchip-dr-g/images/bilingual-p021-1.png)
+![GPU-Maximalbildrate (PDF 21)](/docs/rockchip-dr-g/images/bilingual-p021-1.webp)
 
 GPU-Maximalbildrate (PDF 21)
 
@@ -357,7 +357,7 @@ dr-g -gpu perf
 
 Vor dem Test CPU/DDR/GPU auf Maximalfrequenz setzen. Test- und Referenzzeit der Plattform werden angezeigt; mehr als 10% Überschreitung deutet laut Quelle auf nicht ausgeschöpfte GPU-Leistung.
 
-![GPU-Leistung (PDF 21)](/docs/rockchip-dr-g/images/bilingual-p021-2.png)
+![GPU-Leistung (PDF 21)](/docs/rockchip-dr-g/images/bilingual-p021-2.webp)
 
 GPU-Leistung (PDF 21)
 
@@ -367,7 +367,7 @@ GPU-Leistung (PDF 21)
 dr-g -gpu gles11
 ```
 
-![GLES 1.1 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-1.png)
+![GLES 1.1 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-1.webp)
 
 GLES 1.1 (PDF 22)
 
@@ -375,7 +375,7 @@ GLES 1.1 (PDF 22)
 dr-g -gpu gles20
 ```
 
-![GLES 2.0 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-2.png)
+![GLES 2.0 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-2.webp)
 
 GLES 2.0 (PDF 22)
 
@@ -383,7 +383,7 @@ GLES 2.0 (PDF 22)
 dr-g -gpu gles30
 ```
 
-![GLES 3.0 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-3.png)
+![GLES 3.0 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-3.webp)
 
 GLES 3.0 (PDF 22)
 
@@ -397,7 +397,7 @@ dr-g -cl
 
 Die Quelle setzt `dr-g –cl` mit typografischem Strich; anhand des Terminalbilds zu ASCII `-cl` normalisiert. `OpenCL test OK !` bestätigt den OpenCL-Unterstützungstest der Quelle.
 
-![OpenCL-Test (PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-1.png)
+![OpenCL-Test (PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-1.webp)
 
 OpenCL-Test (PDF 23)
 
@@ -409,7 +409,7 @@ dr-g -vk info
 
 Zeigt Vulkan-Version, unterstützte Erweiterungen und Funktionen.
 
-![Vulkan-Informationen (PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-2.png)
+![Vulkan-Informationen (PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-2.webp)
 
 Vulkan-Informationen (PDF 23)
 
@@ -419,7 +419,7 @@ dr-g -vk test
 
 Zeichnet ein Dreieck. Sichtbares Dreieck und `vulkan test ok` bestätigen die Treiberumgebung für diesen Test.
 
-![Vulkan-Testergebnis (PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-3.png)
+![Vulkan-Testergebnis (PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-3.webp)
 
 Vulkan-Testergebnis (PDF 23)
 
@@ -433,7 +433,7 @@ dr-g -vop -c chip-type
 
 Konfiguriert VOP und erhöht DDR-Last zur Bildausgabeprüfung unter voreingestellten Bedingungen. `chip-type`: `rk3399`, `rk3326`, `rk3368`, `rk3328`, `rk3288`, `rk3128`, `rk3188`. Diese Liste weicht von §2.1 ab und belegt keine erweiterte Plattformunterstützung.
 
-![VOP-Maximallast (PDF 24)](/docs/rockchip-dr-g/images/bilingual-p024-1.png)
+![VOP-Maximallast (PDF 24)](/docs/rockchip-dr-g/images/bilingual-p024-1.webp)
 
 VOP-Maximallast (PDF 24)
 
@@ -446,11 +446,11 @@ dr-g -vop -w <win_id>@<crtc_id>:<src_left>,<src_top>,<src_w>,<src_h>:<dst_left>,
 dr-g -vop -w 0@0:0,0,1536,2048:0,0,1536,2048#1@AR24 -f 1536x2048@AR24
 ```
 
-![VOP-Quelle (PDF 25)](/docs/rockchip-dr-g/images/bilingual-p025-1.png)
+![VOP-Quelle (PDF 25)](/docs/rockchip-dr-g/images/bilingual-p025-1.webp)
 
 VOP-Quelle (PDF 25)
 
-![VOP-Ziel (PDF 25)](/docs/rockchip-dr-g/images/bilingual-p025-2.png)
+![VOP-Ziel (PDF 25)](/docs/rockchip-dr-g/images/bilingual-p025-2.webp)
 
 VOP-Ziel (PDF 25)
 
@@ -464,7 +464,7 @@ dr-g -log-ans
 
 Vergleicht logcat mit vorbereiteten Fehlerregeln, warnt bei Treffern und schlägt Änderungen vor. Vorbereitete Regeln ermöglichen direkte Zeilenausgabe und verringern manuelle Suche in komplexen Protokollen.
 
-![Protokollanalyse (PDF 26)](/docs/rockchip-dr-g/images/bilingual-p026-1.png)
+![Protokollanalyse (PDF 26)](/docs/rockchip-dr-g/images/bilingual-p026-1.webp)
 
 Protokollanalyse (PDF 26)
 
@@ -472,7 +472,7 @@ Protokollanalyse (PDF 26)
 
 `log_id` ist die Regelprotokoll-ID; `match_str` die Vergleichszeichenfolge; `advice` die Empfehlung.
 
-![Originale XML-Regeln (PDF 26)](/docs/rockchip-dr-g/images/bilingual-p026-2.png)
+![Originale XML-Regeln (PDF 26)](/docs/rockchip-dr-g/images/bilingual-p026-2.webp)
 
 Originale XML-Regeln (PDF 26)
 

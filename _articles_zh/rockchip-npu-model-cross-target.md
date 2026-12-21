@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 把 ONNX、校准样本和转换脚本作为源资产，为各目标保存明确的转换结果。这样 Sige7 上通过的检测模型，才能有条理地移植到 Sige5。
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

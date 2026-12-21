@@ -25,11 +25,11 @@ Diese Anleitung erklärt Funktionsweise, Anpassung und Verwendung des Android-Bo
 
 Schnelle Nutzung siehe §3. Native bootanimation erhält Bootvideo-Wiedergabe/Steuerung. Audiodienst behandelt Bootvideo-Audio für stabile Lautstärke. Originaldiagramm besteht aus zwei Bildobjekten,unten nacheinander.
 
-![Bootvideo-Ablauf,oberer Teil](/docs/rockchip-android-boot-video/images/bootvideo-flow.png)
+![Bootvideo-Ablauf,oberer Teil](/docs/rockchip-android-boot-video/images/bootvideo-flow.webp)
 
 Bootvideo-Ablauf,oberer Teil - Originalabbildung;PDF-Seite 6 (CN).
 
-![Bootvideo-Ablauf,Fortsetzung](/docs/rockchip-android-boot-video/images/audio-flow.png)
+![Bootvideo-Ablauf,Fortsetzung](/docs/rockchip-android-boot-video/images/audio-flow.webp)
 
 Bootvideo-Ablauf,Fortsetzung - Originalabbildung;PDF-Seite 6 (CN).
 
@@ -59,7 +59,7 @@ Nach erfolgreichem Build wird bootanimation.ts ins media-Verzeichnis der system-
 out/target/product/rk3328_box/system/media/bootanimation.ts
 ```
 
-![Build-Ausgabe](/docs/rockchip-android-boot-video/images/installed-file.png)
+![Build-Ausgabe](/docs/rockchip-android-boot-video/images/installed-file.webp)
 
 Build-Ausgabe - Originalabbildung;PDF-Seite 7 (CN).
 

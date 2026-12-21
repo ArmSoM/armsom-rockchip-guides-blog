@@ -157,7 +157,7 @@ sh /rockchip-test/video/test_gst_multivideo.sh
 
 SD-Karte in den PC einsetzen, SD_Firmware_Tool.exe starten, Firmware-Aktualisierung/SD-Start und update.img auswählen und die Karte erstellen. Laut Quelle das Gerät in maskrom versetzen, Flash löschen und ausschalten. Vorbereitete Karte einsetzen und einschalten: Die Firmware wird automatisch geschrieben. Löschen vernichtet Daten; zuvor Platine und Sicherungen prüfen.
 
-![Leitfaden für Software- und Systemtests unter Rockchip Linux — en 6](/docs/rockchip-linux-software-test/assets/en-p006-figure-01.png)
+![Leitfaden für Software- und Systemtests unter Rockchip Linux — en 6](/docs/rockchip-linux-software-test/assets/en-p006-figure-01.webp)
 
 #### 1.1.9 Datei suchen
 
@@ -233,7 +233,7 @@ Statt --above nennt die Quelle right-of, left-of, below, same-as, preferred und 
 
 Methode 1: links unten Sound&amp;Video → PulseAudio Volume Control öffnen; die chinesische Quelle nennt zusätzlich den Reiter Playback.
 
-![Leitfaden für Software- und Systemtests unter Rockchip Linux — en 7](/assets/localized/figures/en/d8716d33a4874489035d.png)
+![Leitfaden für Software- und Systemtests unter Rockchip Linux — en 7](/assets/localized/figures/en/d8716d33a4874489035d.webp)
 
 Methode 2: mit aplay die Soundkarte ermitteln und für die Wiedergabe auswählen.
 

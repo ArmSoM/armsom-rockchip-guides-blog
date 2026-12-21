@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p126.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p126.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ Utilisez des résistances d'horloge de référence 22-.Six-en-tête près de la 
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Matériel audio RK3576 : SAI, PDM, ASRC et la disposition du microphone · 2-129.](/assets/rk3576-hardware-series-2/rk3576-en-p126.png)](/assets/rk3576-hardware-series-2/rk3576-en-p126.png)
+[![Matériel audio RK3576 : SAI, PDM, ASRC et la disposition du microphone · 2-129.](/assets/rk3576-hardware-series-2/rk3576-en-p126.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p126.webp)
 
 Original anglais · PDF 126 · 2-129
 
-[![Matériel audio RK3576 : SAI, PDM, ASRC et microphone · 2-133](/assets/rk3576-hardware-series-2/rk3576-en-p143.png)](/assets/rk3576-hardware-series-2/rk3576-en-p143.png)
+[![Matériel audio RK3576 : SAI, PDM, ASRC et microphone · 2-133](/assets/rk3576-hardware-series-2/rk3576-en-p143.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p143.webp)
 
 Original anglais · PDF 143 · 2-137
 

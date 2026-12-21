@@ -15,7 +15,7 @@ tags:
 - RK3506
 - ハードウェア設計
 - ArmSoM
-image: /assets/rk3506-hardware-series/rk3506-cn-p20.png
+image: /assets/rk3506-hardware-series/rk3506-cn-p20.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending

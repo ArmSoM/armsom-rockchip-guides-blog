@@ -38,7 +38,7 @@ RK3399テスト条件:1.8GHzまでのCPU 4xA53+2xA72;856MHzまでのDDR;800MHz�
 
 ### 1.1 ビルドルートのシナリオ測定 {#11-buildroot-scenario-measurements}
 
-![ビルドルートのソース測定テーブル(中国語オリジナル)](/docs/rockchip-linux-power-load-test/assets/cn-p4-1.png)
+![ビルドルートのソース測定テーブル(中国語オリジナル)](/docs/rockchip-linux-power-load-test/assets/cn-p4-1.webp)
 
 ビルドルートのソース測定テーブル(中国語オリジナル)
 
@@ -73,7 +73,7 @@ RK3399テスト条件:1.8GHzまでのCPU 4xA53+2xA72;856MHzまでのDDR;800MHz�
 
 ### 1.2 Debian 9シナリオ測定 {#12-debian-9-scenario-measurements}
 
-![Debian 9 ソース測定テーブル (中国語オリジナル)](/docs/rockchip-linux-power-load-test/assets/cn-p4-2.png)
+![Debian 9 ソース測定テーブル (中国語オリジナル)](/docs/rockchip-linux-power-load-test/assets/cn-p4-2.webp)
 
 Debian 9 ソース測定テーブル (中国語オリジナル)
 
@@ -118,7 +118,7 @@ Debian 9 ソース測定テーブル (中国語オリジナル)
 
 プロジェクトの力木を理解する。 数字はRK3399の掘削機板を示します。 回路からツリーを導出し、各関連回路(ソースは一般的に20mRを推奨)のシリーズ抵抗器を差し込み、電流を測定します。 ソースは、VCC3V3_SYS、VDD_CPU_B、VDD_CPU_L、VDD_GPU、VDD_LOG、VDD_0V9、VDD_CENTER、VCC_DDRおよびVCC_1V8を分けます。 まずは、大/小CPU、GPU、DDRの消費量と周波数スケーリングを比較します。 電圧が上昇した場合は、増分が12.5mvの整数であるかどうかを確認してください。 スケールポリシーが正常である場合、他の周辺機器を比較します。
 
-![RK3399の掘削機の力木(中国の源)](/docs/rockchip-linux-power-load-test/assets/cn-p5-1.png)
+![RK3399の掘削機の力木(中国の源)](/docs/rockchip-linux-power-load-test/assets/cn-p5-1.webp)
 
 RK3399の掘削機の力木(中国の源)
 

@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "interfaces"
 products: ["P2pro"]
 tags: ["P2 Pro", "RK3308B-S", "ALSA", "audio"]
-image: "/assets/rk3308bs/p2pro-layout.png"
-social_image: "/assets/rk3308bs/p2pro-layout.png"
+image: "/assets/rk3308bs/p2pro-layout.webp"
+social_image: "/assets/rk3308bs/p2pro-layout.webp"
 social_image_alt: "ArmSoM P2 Pro board and connector layout"
 ---
 
 Before beamforming or estimating direction of arrival, determine which microphone feeds each channel of the captured WAV. All the meters can move while the channel order is wrong. On the P2 Pro, keep the board revision, connector pinout and wiring harness with your result. The audio header offers microphone inputs; the actual array depends on what you connect. [P2 Pro audio interface documentation](https://docs.armsom.org/armsom-p2pro)
 
-![ArmSoM P2 Pro board and connector layout](/assets/rk3308bs/p2pro-layout.png)
+![ArmSoM P2 Pro board and connector layout](/assets/rk3308bs/p2pro-layout.webp)
 
 ## Ask the capture device what it accepts
 

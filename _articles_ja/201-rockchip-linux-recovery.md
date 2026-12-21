@@ -90,13 +90,13 @@ Target packages  --->
 
 成功すると、パッケージファイルで指定されたパーティションイメージがupdate.imgファームウェアを生成し、ロックデ/ディレクトリに設置され、このupdate.imgを使用して更新されます。 アップグレード中にエラー「エラー!imageHead.uiTag !=0x57464B52」が発生した場合、ファームウェアパッケージにエラーがあることがわかります。 上記手順に従って、update.imgおよび再生成を行います。
 
-![アップグレードパッケージエラーログ](/docs/rockchip-linux-recovery/assets/en-p006-figure-01.png)
+![アップグレードパッケージエラーログ](/docs/rockchip-linux-recovery/assets/en-p006-figure-01.webp)
 
 #### 1.3.2 アップグレード {#132-upgrading}
 
 SDカードまたはUディスクのルートディレクトリにあるファームウェアupdate.imgをアップグレードするか、デバイスの/userdataディレクトリに置く。 プログラムを実行します。: 通常のシステムでota /xxx/update.imgを更新し、デバイスは回復モードに入り、使用可能なパスをアップグレードする起動します。 Uディスクマウントパス: /udisk SDカードマウントパス: /mnt/sdcard/または/sdcardフラッシュマウントパス: /userdata/`アップグレードが正常に行われると、デバイスは正常なシステムに再起動します。 フローチャートのアップグレードは以下の通りです。
 
-![OTAアップグレードフロー](/docs/rockchip-linux-recovery/assets/en-p007-figure-01.png)
+![OTAアップグレードフロー](/docs/rockchip-linux-recovery/assets/en-p007-figure-01.webp)
 
 ### 1.4 工場モードを復元 {#14-restore-the-factory-mode}
 
@@ -118,7 +118,7 @@ touch .rkdebug
 
 シリアルポートを介してリカバリモードのアップグレードログを印刷するつもりです。
 
-![回復ログの有効化](/docs/rockchip-linux-recovery/assets/en-p009-figure-01.png)
+![回復ログの有効化](/docs/rockchip-linux-recovery/assets/en-p009-figure-01.webp)
 
 それ以外の方法は、userdata/recovery/Log ファイルから確認できます。 正常にアップグレードした後、デバイス上のuserdata/recoveryのディレクトリにあるログファイルを確認してください。
 
@@ -145,7 +145,7 @@ vim recovery.mk
 
 以下に示すように、ビルドルート/パッケージ/ロックチップ/回復の回復 Makefile を開きます。
 
-![Headless ビルド構成](/docs/rockchip-linux-recovery/assets/en-p010-figure-01.png)
+![Headless ビルド構成](/docs/rockchip-linux-recovery/assets/en-p010-figure-01.webp)
 
 上記図に示すように、BR2_PACKAGE_RECOVERY_NO_UIが構成されている場合は、マクロRecoveryNoUiは真と定義されます。 関係ライブラリがリンクされ、表示されていない場合。
 
@@ -199,7 +199,7 @@ Debian や Ubuntu /etc/udev/rules.d/ または /lib/udev/rules.d/ に 61-partiti
 
 この章は、SDカードの起動ディスクとSDカードを使用して、ベールチップのアップグレード要件を満たすために、相対的なアップグレードの問題を作成する方法を中心に説明します。 プロジェクトディレクトリのSDカードブートディスクアップグレード作成ツール\windows\SDDiskToolを使用してSDカードブートディスクを作成する
 
-![SDアップグレードカードの作成](/docs/rockchip-linux-recovery/assets/en-p012-figure-01.png)
+![SDアップグレードカードの作成](/docs/rockchip-linux-recovery/assets/en-p012-figure-01.webp)
 
 ファームウェアにupdate.imgファイルを選択します。 準備作業が完了したら、作成開始をクリックして作成し、作成が成功するとプロンプトが表示されます。 今度はSDカードのルートディレクトリに2つのファイルがあります。update.imgをアップグレードする画像はsdupdate.imgとして名前を変更します。 準備作業が終わったら、SDカードをデバイスに差し込み、再び電源を入れます。 ログに以下の情報が発生した場合、デバイスがSDカードで正常に起動されることを意味します。
 
@@ -264,11 +264,11 @@ start with main.
 
 2. 回復:デバイスが回復モードに入ると、それは誤ったパーティションの回復部分の内容を読み込み、そして、ユーザーデータをアップグレードまたは消去するなどのさまざまなアクションを実行することができます。 ミスクパーティションの構造と内容:誤ったパーティションの構造は、以下に示す。
 
-![ミスックブートローダーMsgレイアウト](/docs/rockchip-linux-recovery/assets/en-p014-figure-01.png)
+![ミスックブートローダーMsgレイアウト](/docs/rockchip-linux-recovery/assets/en-p014-figure-01.webp)
 
 以下にRK3308の誤ったパーティションを例として取り、winhexやultraEditなどのツールを使用して、misc.imgファイルをバイナリ形式で開くと、ファイルの開始位置から16K(16384バイト)バイトオフセットで始まるstruct BootLoader Msgのコンテンツを保存します。
 
-![バイナリオフセット例](/docs/rockchip-linux-recovery/assets/en-p014-figure-02.png)
+![バイナリオフセット例](/docs/rockchip-linux-recovery/assets/en-p014-figure-02.webp)
 
 回復中のサポートされているコマンドについては、external/recovery/recovery.cのstruct OPTIONSの内容を参照してください。
 
@@ -292,7 +292,7 @@ cd device/rockchip/rkxxxx
 vim BoardConfig.mk
 ```
 
-![BoardConfig.mkで誤りを選択](/docs/rockchip-linux-recovery/assets/en-p015-figure-01.png)
+![BoardConfig.mkで誤りを選択](/docs/rockchip-linux-recovery/assets/en-p015-figure-01.webp)
 
 上記の図のように、wipe_all-misc.imgはデフォルトで誤ったパーティションのファームウェアとして使用されます。 このミスクファームウェアをフラッシュした後、ユーザ(/userdata または /data)のパーティションとカスタマイズ(/ oem)のパーティションがフォーマットされます。 回復モードに行かないで正常なシステムに起動したい場合は、BoardConfig.mkの誤った画像の特定のファイルをblank-misc.imgとして変更することができます。 それから新しいファームウェアを生成するために再構築します。
 
@@ -418,7 +418,7 @@ choice the update bin of recovery. (rkupdate)  --->
 
 外部/回復/Makefile に表示関連コードをビルドするつもりはない。
 
-![RecoveryNoUi で制御されるオブジェクト](/docs/rockchip-linux-recovery/assets/en-p018-figure-01.png)
+![RecoveryNoUi で制御されるオブジェクト](/docs/rockchip-linux-recovery/assets/en-p018-figure-01.webp)
 
 4. 回復パッケージを再構築
 
@@ -442,7 +442,7 @@ make recovery-dirclean && make recovery
 
 異なる回復コマンドを誤ったファームウェアにパッケージ化したり、空の誤ったパーティションファームウェアを使用したい場合は。 プロジェクトのルートディレクトリのmkfirmware.shを変更してください:
 
-![mkfirmware.shで誤りを選択](/docs/rockchip-linux-recovery/assets/en-p019-figure-01.png)
+![mkfirmware.shで誤りを選択](/docs/rockchip-linux-recovery/assets/en-p019-figure-01.webp)
 
 #### 4.3.3 ユーザデータパーティションをvfatファイルシステムとして設定する {#433-set-userdata-partition-as-vfat-file-system}
 
@@ -531,7 +531,7 @@ export RK_USERDATA_FS_TYPE=vfat
 
 wipe_all-misc.imgはBoardConfig.mkで構成されていますが、時々ユーザーはユーザーまたはカスタム(userdataまたはoem)のパーティションをフォーマットしたくない。この場合、回復コードexternal/recovery/reocvery.cは修正する必要があります:主な機能のコードは、下の赤いボックスにコードを削除し、回復パーティションファームウェアを再構築し、ファームウェアをフラッシュします。
 
-![wipe_all ブランチ](/docs/rockchip-linux-recovery/assets/en-p021-figure-01.png)
+![wipe_all ブランチ](/docs/rockchip-linux-recovery/assets/en-p021-figure-01.webp)
 
 #### 4.3.5 SDカードのアップグレード {#435-sd-card-upgrade}
 
@@ -553,7 +553,7 @@ rkbin/tools$./ddrbin_tool ddrbin_param.txt
 
 4. カーネル DTS の設定を変更します。 ddr.bin変更に加えて、デバッグシリアルポートを修正し、カーネルは修正する必要があります。
 
-![FIQデバッガ UART 設定](/docs/rockchip-linux-recovery/assets/en-p022-figure-01.png)
+![FIQデバッガ UART 設定](/docs/rockchip-linux-recovery/assets/en-p022-figure-01.webp)
 
 5. 起動パラメータのcmdlineを修正:kernel/arch/arm64/boot/dts/rockchip/rk1808-evb-v10.dts
 
@@ -567,7 +567,7 @@ snd_aloop.index=7";
 
 アドレス 0xff550000 は、実際のシリアルポートに従って変更されます。 異なるシリアルアドレスは、対応するプラットフォームのデバイスツリーファイルを検索することで、他のプラットフォームと同様に、arch/arm64/boot/dts/rockchip/rk1808.dtsiファイルで見つけることができます。 例えば、RK1808プラットフォームuart2:Serial@ff550000、uart1:Serial@ff540000。
 
-![RK1808 UARTのレジスタアドレス](/docs/rockchip-linux-recovery/assets/en-p022-figure-02.png)
+![RK1808 UARTのレジスタアドレス](/docs/rockchip-linux-recovery/assets/en-p022-figure-02.webp)
 
 6. コンパイルファームウェア Uboot コンパイル: ./build.sh uboot または u-boot ディレクトリに入力し、 ./make.sh rk1808 コンパイル後の生成されたファイルは u-boot ディレクトリにあります。
 

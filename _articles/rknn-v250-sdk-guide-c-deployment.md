@@ -75,7 +75,7 @@ This chapter describes the deployment process of the general C API, covering the
 
 The typical calling sequence for deploying a general model with the C API is: model initialization → query input/output attributes → prepare and set inputs → run inference → get outputs → post- processing → release resources. The overall flow is shown in the figure below:
 
-![Figure 3-10 General API calling process ](/assets/images/rknn-v250/sdk-guide/en/p080-figure-01.png)
+![Figure 3-10 General API calling process ](/assets/images/rknn-v250/sdk-guide/en/p080-figure-01.webp)
 
 Figure 3-10 General API calling process
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "ArmSoM"]
-image: "/assets/hardware-reference-20261110/rk3568-evb-p11.png"
+image: "/assets/hardware-reference-20261110/rk3568-evb-p11.webp"
 ---
 
 This task-focused guide explains the source with key specifications, limitations and original figures. It is not a page-by-page translation or a complete pin/register manual. Vendor examples are not ArmSoM measurements. Check the actual board revision, schematic, SDK/BSP, kernel and drivers before applying them; no new hardware validation was performed for this article.
@@ -23,7 +23,7 @@ The manual targets `RK_EVB1_RK3568_DDR4P216SD6_V10_20200908`: RK809-5 power mana
 
 
 
-[![RK3568 EVB system connections](/assets/hardware-reference-20261110/rk3568-evb-p11.png)](/assets/hardware-reference-20261110/rk3568-evb-p11.png)
+[![RK3568 EVB system connections](/assets/hardware-reference-20261110/rk3568-evb-p11.webp)](/assets/hardware-reference-20261110/rk3568-evb-p11.webp)
 
 *RK3568 EVB system connections — Original Chinese figure; no corresponding English figure was found in this batch. `Rockchip_RK3568_EVB_User_Guide_V1.0_CN.pdf`, PDF p. 11.*
 
@@ -35,7 +35,7 @@ Photograph board revision and connections; record supply, image and download too
 
 
 
-[![RK3568 EVB front interface layout](/assets/hardware-reference-20261110/rk3568-evb-p13.png)](/assets/hardware-reference-20261110/rk3568-evb-p13.png)
+[![RK3568 EVB front interface layout](/assets/hardware-reference-20261110/rk3568-evb-p13.webp)](/assets/hardware-reference-20261110/rk3568-evb-p13.webp)
 
 *RK3568 EVB front interface layout — Original Chinese figure; no corresponding English figure was found in this batch. `Rockchip_RK3568_EVB_User_Guide_V1.0_CN.pdf`, PDF p. 13.*
 

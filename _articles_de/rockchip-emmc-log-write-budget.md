@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Protokolle, Datenbanktransaktionen, temporäre Dateien und Upload-Caches können allesamt primäre Schreibquellen sein. Testen Sie zunächst die Zielplatine anhand typischer Verschiebungen und vergleichen Sie sie dann mit den Lebensdauerinformationen des jeweiligen Speichergeräts.
@@ -33,7 +33,7 @@ Behalten Sie Startausnahmen, wichtige Konfigurationsänderungen und den neuesten
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-cm5) · [CM5 · Produktseite](https://www.armsom.org/cm5)
 - [Carrier-Board-Design für ArmSoM CM5: Vom Raspberry-Pi-Prototyp zum Produkt](https://blog.armsom.org/de/articles/019-cm5-carrier-production/)

@@ -14,8 +14,8 @@ tags:
 - VICAP
 - V4L2
 - Camera
-image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png
+image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.webp
 social_image_alt: One camera can acquire a new node after reboot. A physical marker identifies the stream.
 ---
 
@@ -36,7 +36,7 @@ v4l2-ctl -d /dev/video3 --all
 v4l2-ctl -d /dev/video3 --list-formats-ext
 ```
 
-![One camera can acquire a new node after reboot. A physical marker identifies the stream.](/assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png)
+![One camera can acquire a new node after reboot. A physical marker identifies the stream.](/assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.webp)
 
 *One camera can acquire a new node after reboot. A physical marker identifies the stream.*
 

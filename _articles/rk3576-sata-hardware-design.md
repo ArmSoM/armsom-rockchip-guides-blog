@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p96.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p96.webp"
 ---
 
 
@@ -49,11 +49,11 @@ Prefer 100Ω differential routing. Where stackup prevents this, the guide gives 
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 SATA hardware: PHY sharing, coupling and drive power · 2-85](/assets/rk3576-hardware-series-2/rk3576-en-p96.png)](/assets/rk3576-hardware-series-2/rk3576-en-p96.png)
+[![RK3576 SATA hardware: PHY sharing, coupling and drive power · 2-85](/assets/rk3576-hardware-series-2/rk3576-en-p96.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p96.webp)
 
 English original · PDF 96 · 2-85
 
-[![RK3576 SATA hardware: PHY sharing, coupling and drive power · 2-86](/assets/rk3576-hardware-series-2/rk3576-en-p97.png)](/assets/rk3576-hardware-series-2/rk3576-en-p97.png)
+[![RK3576 SATA hardware: PHY sharing, coupling and drive power · 2-86](/assets/rk3576-hardware-series-2/rk3576-en-p97.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p97.webp)
 
 English original · PDF 97 · 2-86
 

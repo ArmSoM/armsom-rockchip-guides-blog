@@ -14,8 +14,8 @@ tags:
 - SocketCAN
 - CAN FD
 - Linux
-image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png
-social_image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png
+image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.webp
+social_image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.webp
 social_image_alt: 送信側には三つ見えますが、相手アプリの記録では 42 が欠けています。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 送信側には三つ見えますが、相手アプリの記�
 
 BRS は CAN FD のデータフェーズでビットレートを切り替える指定です。ローカルでこのフラグが見えても特定の相手が受けたとは分かりません。通常のバスにおける ACK はあるノードによる確認で、相手アプリの読み取りまでは示しません。仮想 CAN や内部ループバックでは実配線を検証できません。
 
-![送信側には三つ見えますが、相手アプリの記録では 42 が欠けています。](/assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png)
+![送信側には三つ見えますが、相手アプリの記録では 42 が欠けています。](/assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.webp)
 
 *送信側には三つ見えますが、相手アプリの記録では 42 が欠けています。*
 

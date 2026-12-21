@@ -37,19 +37,19 @@ tags: ["ArmSoM", "Rockchip", "firmware", "NAND", "EMMC"]
 
 Сообщение производственного инструмента:
 
-![Исходный снимок или диаграмма, страница PDF 2, рисунок 1](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 2, рисунок 1](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-01.webp)
 
 Сообщение инструмента разработки:
 
-![Исходный снимок или диаграмма, страница PDF 2, рисунок 2](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 2, рисунок 2](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-02.webp)
 
 Файл журнала в каталоге log производственного инструмента:
 
-![Исходный снимок или диаграмма, страница PDF 3, рисунок 3](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 3, рисунок 3](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-01.webp)
 
 Файл журнала в каталоге log инструмента разработки:
 
-![Исходный снимок или диаграмма, страница PDF 3, рисунок 4](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 3, рисунок 4](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-02.webp)
 
 Возможные причины:
 
@@ -85,19 +85,19 @@ tags: ["ArmSoM", "Rockchip", "firmware", "NAND", "EMMC"]
 
 Сообщение производственного инструмента:
 
-![Исходный снимок или диаграмма, страница PDF 4, рисунок 5](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 4, рисунок 5](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-01.webp)
 
 Сообщение инструмента разработки:
 
-![Исходный снимок или диаграмма, страница PDF 4, рисунок 6](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 4, рисунок 6](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-02.webp)
 
 Журнал производственного инструмента:
 
-![Исходный снимок или диаграмма, страница PDF 5, рисунок 7](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 5, рисунок 7](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-01.webp)
 
 Журнал инструмента разработки:
 
-![Исходный снимок или диаграмма, страница PDF 5, рисунок 8](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 5, рисунок 8](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-02.webp)
 
 Возможные причины:
 
@@ -123,15 +123,15 @@ tags: ["ArmSoM", "Rockchip", "firmware", "NAND", "EMMC"]
 
 Производственный инструмент сообщает об ошибке подготовки IDB:
 
-![Исходный снимок или диаграмма, страница PDF 6, рисунок 9](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 6, рисунок 9](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-01.webp)
 
 Журнал производственного инструмента:
 
-![Исходный снимок или диаграмма, страница PDF 6, рисунок 10](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 6, рисунок 10](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-02.webp)
 
 Инструмент разработки сообщает об ошибке записи ID_BLOCK:
 
-![Исходный снимок или диаграмма, страница PDF 7, рисунок 11](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p007-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 7, рисунок 11](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p007-figure-01.webp)
 
 Журнал сообщает, что NAND FLASH не найдена и запись ID_BLOCK не удалась.
 
@@ -159,7 +159,7 @@ tags: ["ArmSoM", "Rockchip", "firmware", "NAND", "EMMC"]
 
 4. UART-журнал помогает проверить пайку. Исправная NAND выводит FLASH ID, как ниже. В описанном пути загрузки EMMC обычно не выводит FLASH ID.
 
-![Исходный снимок или диаграмма, страница PDF 8, рисунок 12](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p008-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 8, рисунок 12](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p008-figure-01.webp)
 
 Первый байт FLASH ID определяет изготовителя:
 
@@ -195,89 +195,89 @@ tags: ["ArmSoM", "Rockchip", "firmware", "NAND", "EMMC"]
 
 1. Следующий журнал источник связывает с плохой пайкой NAND FLASH или EMMC.
 
-![Исходный снимок или диаграмма, страница PDF 9, рисунок 13](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p009-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 9, рисунок 13](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p009-figure-01.webp)
 
 2. Установлены две NAND, но система видит четыре. Источник указывает на плохую пайку CS.
 
-![Исходный снимок или диаграмма, страница PDF 10, рисунок 14](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 10, рисунок 14](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-01.webp)
 
 3. Две NAND установлены и найдены, но ID неверны: первый байт 2c — Micron, второй 8C вместо ожидаемого здесь 88. Источник делает вывод о пайке. Не считайте любой отсутствующий в таблице ID неисправным без datasheet.
 
-![Исходный снимок или диаграмма, страница PDF 10, рисунок 15](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 10, рисунок 15](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-02.webp)
 
 ### 2.4. Ошибка записи IDB
 
 Производственный инструмент сообщает об ошибке записи ID_BLOCK:
 
-![Исходный снимок или диаграмма, страница PDF 11, рисунок 16](/assets/localized/figures/en/6b83396022819731c41d.png)
+![Исходный снимок или диаграмма, страница PDF 11, рисунок 16](/assets/localized/figures/en/6b83396022819731c41d.webp)
 
 Ошибка ID_BLOCK в инструменте разработки:
 
-![Исходный снимок или диаграмма, страница PDF 11, рисунок 17](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p011-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 11, рисунок 17](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p011-figure-02.webp)
 
 Журнал разработки сообщает об ошибке сравнения:
 
-![Исходный снимок или диаграмма, страница PDF 12, рисунок 18](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 12, рисунок 18](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-01.webp)
 
 Журнал производственного инструмента:
 
-![Исходный снимок или диаграмма, страница PDF 12, рисунок 19](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 12, рисунок 19](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-02.webp)
 
 В каталоге LOG также появляются бинарные файлы:
 
-![Исходный снимок или диаграмма, страница PDF 12, рисунок 20](/assets/localized/figures/en/125b08234da50d649109.png)
+![Исходный снимок или диаграмма, страница PDF 12, рисунок 20](/assets/localized/figures/en/125b08234da50d649109.webp)
 
 Сравните бинарным инструментом файлы с одинаковым префиксом и суффиксами «flash» и «file», например:
 
-![Исходный снимок или диаграмма, страница PDF 13, рисунок 21](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 13, рисунок 21](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-01.webp)
 
 В примере один или несколько отличающихся битов указывают на DDR. См. 2.2; это диагностический признак, не самостоятельное доказательство.
 
-![Исходный снимок или диаграмма, страница PDF 13, рисунок 22](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 13, рисунок 22](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-02.webp)
 
 Много отличающихся битов в примерах обычно указывает на NAND. Источник предлагает повторить обновление. Сильные пульсации питания или отсутствие фильтрующих конденсаторов дают тот же симптом. Если питание нормально, а повторения не помогают, после подтверждения диагноза замените NAND.
 
-![Исходный снимок или диаграмма, страница PDF 13, рисунок 23](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-03.png)
+![Исходный снимок или диаграмма, страница PDF 13, рисунок 23](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-03.webp)
 
 ### 2.5. Ошибка загрузки прошивки
 
 Производственный инструмент сообщает об ошибке загрузки прошивки:
 
-![Исходный снимок или диаграмма, страница PDF 14, рисунок 24](/assets/localized/figures/en/57ce9b4014559971daeb.png)
+![Исходный снимок или диаграмма, страница PDF 14, рисунок 24](/assets/localized/figures/en/57ce9b4014559971daeb.webp)
 
 Журнал: `WriteLBA failed`, код `(-3)`.
 
-![Исходный снимок или диаграмма, страница PDF 14, рисунок 25](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 14, рисунок 25](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-02.webp)
 
 Журнал: `ReadLBA failed`, код `(-4)`.
 
-![Исходный снимок или диаграмма, страница PDF 14, рисунок 26](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-03.png)
+![Исходный снимок или диаграмма, страница PDF 14, рисунок 26](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-03.webp)
 
 Источник связывает оба случая с прерыванием USB. Проверки — в 2.1.
 
 Журнал: `RKA_File_Check failed`.
 
-![Исходный снимок или диаграмма, страница PDF 15, рисунок 27](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p015-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 15, рисунок 27](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p015-figure-01.webp)
 
 В каталоге журнала два файла: предназначенные для записи данные и ошибочно прочитанные из flash.
 
-![Исходный снимок или диаграмма, страница PDF 15, рисунок 28](/assets/localized/figures/en/53f5c7e24e52644f0eda.png)
+![Исходный снимок или диаграмма, страница PDF 15, рисунок 28](/assets/localized/figures/en/53f5c7e24e52644f0eda.webp)
 
 Сравните файлы. Один или несколько отличающихся битов указывают на DDR; см. 2.2.
 
-![Исходный снимок или диаграмма, страница PDF 16, рисунок 29](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 16, рисунок 29](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-01.webp)
 
-![Исходный снимок или диаграмма, страница PDF 16, рисунок 30](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 16, рисунок 30](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-02.webp)
 
 При множестве отличающихся битов источник подозревает NAND и предлагает «Repair» производственного инструмента либо «Erase IDB» инструмента разработки перед прошивкой. Это может уничтожить данные и загрузочные метаданные: сначала резервная копия и проверка устройства. Исходные кнопки сохранены ниже.
 
-![Исходный снимок или диаграмма, страница PDF 16, рисунок 31](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-03.png)
+![Исходный снимок или диаграмма, страница PDF 16, рисунок 31](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-03.webp)
 
 Повторно прошивайте только после выбранного восстановления/стирания и проверок.
 
 Причиной также бывают пульсации или отсутствие фильтрации NAND. Если проверка питания и повторная прошивка не помогают, замените NAND после диагностики.
 
-![Исходный снимок или диаграмма, страница PDF 16, рисунок 32](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-04.png)
+![Исходный снимок или диаграмма, страница PDF 16, рисунок 32](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-04.webp)
 
 Сообщения и журналы разработки аналогичны производственным; анализ тот же.
 
@@ -285,11 +285,11 @@ tags: ["ArmSoM", "Rockchip", "firmware", "NAND", "EMMC"]
 
 Проверка чипа обычно не проходит, когда прошивка не соответствует SoC. При разработке возможен неверный параметр упаковки. По источнику, инструмент разработки не проверяет чип: неверная прошивка не загрузится либо вернётся в режим обновления. Нужна корректная прошивка.
 
-![Исходный снимок или диаграмма, страница PDF 17, рисунок 33](/assets/localized/figures/en/4bb112bb7a31b1d3da6f.png)
+![Исходный снимок или диаграмма, страница PDF 17, рисунок 33](/assets/localized/figures/en/4bb112bb7a31b1d3da6f.webp)
 
 Пример для RK30 ошибочно упакован как RK29. Откройте `mkupdate.bat` и исправьте параметр чипа.
 
-![Исходный снимок или диаграмма, страница PDF 17, рисунок 34](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 17, рисунок 34](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-02.webp)
 
 ```bat
 Afptool -pack ./ Image\update.img
@@ -301,7 +301,7 @@ pause
 
 В данном примере RK30 измените параметр `RKImageMaker.exe` на `-RK30`.
 
-![Исходный снимок или диаграмма, страница PDF 17, рисунок 35](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-03.png)
+![Исходный снимок или диаграмма, страница PDF 17, рисунок 35](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-03.webp)
 
 ```bat
 Afptool -pack ./ Image\update.img
@@ -319,7 +319,7 @@ pause
 
 Случай 1: после инструмента разработки устройство не запускается, по USB видно обновление. Ниже UART-журнал.
 
-![Исходный снимок или диаграмма, страница PDF 18, рисунок 36](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p018-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 18, рисунок 36](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p018-figure-01.webp)
 
 Читаемые ключевые состояния последовательного порта (фрагмент; полный журнал остаётся на оригинальном снимке):
 
@@ -338,7 +338,7 @@ Start RockUsb...
 
 Источник объясняет это записью misc.img без recovery.img.
 
-![Исходный снимок или диаграмма, страница PDF 19, рисунок 37](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p019-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 19, рисунок 37](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p019-figure-01.webp)
 
 Решение: повторно запишите recovery.img. Источник также описывает запись файла больше 32KB в misc для удаления команд; это разрушительная операция, неприменимая вслепую к новым разметкам.
 
@@ -352,15 +352,15 @@ Start RockUsb...
 
 2. Измерьте осциллографом включение. CMD должен подниматься одновременно с VCCQ EMMC. При более позднем CMD часть EMMC не загружается.
 
-![Исходный снимок или диаграмма, страница PDF 20, рисунок 38](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 20, рисунок 38](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-01.webp)
 
 3. Проверьте выбросы CMD/CLK. Они мешают запуску части EMMC. Источник наблюдал это у RK3066 с PMU TI и предлагает изменить последовательность питания.
 
-![Исходный снимок или диаграмма, страница PDF 20, рисунок 39](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 20, рисунок 39](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-02.webp)
 
 4. Проверьте выбросы CMD, CLK, DATA; возможно последовательное согласование. Сильный звон CLK в примере может вызвать логические ошибки.
 
-![Исходный снимок или диаграмма, страница PDF 21, рисунок 40](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p021-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 21, рисунок 40](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p021-figure-01.webp)
 
 5. Проверьте пульсации VCC и подходящие фильтрующие конденсаторы.
 
@@ -382,17 +382,17 @@ EXT CSD источника: байт179 = 0x08 (boot1 без ACK); байт167 =
 
 1. Проверьте схему/разводку, подтяжки CMD и DATA0-DATA7 (рекомендовано10K), пайку. Не используйте NC для трассировки EMMC. В примере DATA6 проходит через NC, что замедляет запуск.
 
-![Исходный снимок или диаграмма, страница PDF 22, рисунок 41](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p022-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 22, рисунок 41](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p022-figure-01.webp)
 
 2. Измерьте DATA0-DATA7 при включении (источник пишет DATO). В этом примере фронт DATA должен быть короче2us. Рисунок2 увеличивает красный овал рисунка1 для измерения.
 
 Рисунок1:
 
-![Исходный снимок или диаграмма, страница PDF 23, рисунок 42](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 23, рисунок 42](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-01.webp)
 
 Рисунок2: увеличенный фронт сигнала.
 
-![Исходный снимок или диаграмма, страница PDF 23, рисунок 43](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-02.png)
+![Исходный снимок или диаграмма, страница PDF 23, рисунок 43](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-02.webp)
 
 ### 3.5. Ошибки чтения/записи EMMC в Android
 
@@ -407,13 +407,13 @@ EXT CSD источника: байт179 = 0x08 (boot1 без ACK); байт167 =
 1. Проверьте влияние внешней активности, например Wi-Fi, на питание EMMC; источник рекомендует отдельное питание.
 2. Измерьте bus timing осциллографом. В примере недостаточный hold time на спаде CLK в режиме DDR может вызвать логическую ошибку.
 
-![Исходный снимок или диаграмма, страница PDF 24, рисунок 44](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p024-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 24, рисунок 44](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p024-figure-01.webp)
 
 ### 3.6. Потребление EMMC
 
 Источник указывает100-300mA при чтении/записи и100-700uA в ожидании. Влияют режим скорости, частота/ёмкость EMMC, напряжение интерфейса, температура, технология изготовителя и подтяжки. Ниже пример одного неуказанного EMMC, не универсальный предел.
 
-![Исходный снимок или диаграмма, страница PDF 25, рисунок 45](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p025-figure-01.png)
+![Исходный снимок или диаграмма, страница PDF 25, рисунок 45](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p025-figure-01.webp)
 
 Ta=25°C @3.3V
 

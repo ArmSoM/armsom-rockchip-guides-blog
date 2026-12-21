@@ -15,7 +15,7 @@ tags:
 - データシート
 - ハードウェア設計
 - ArmSoM
-image: /assets/datasheet-series-20261110/rk3528-datasheet-p14.png
+image: /assets/datasheet-series-20261110/rk3528-datasheet-p14.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -26,7 +26,7 @@ translation_method: machine-assisted; editorial review pending
 RK3528・RockchipRK3528データシート V1.0-20230522.pdf・PDF 6–14.**
 
 
-[![RK3528アーキテクチャ:メモリ、4Kビデオと共有PHY](/assets/datasheet-series-20261110/rk3528-datasheet-p14.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p14.png)
+[![RK3528アーキテクチャ:メモリ、4Kビデオと共有PHY](/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp)
 
 ※オリジナル英語図、ソースPDF p 日 時
 

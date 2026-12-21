@@ -14,8 +14,8 @@ tags:
 - Rockchip ISP
 - Bayer
 - RAW
-image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png
-social_image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png
+image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp
+social_image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp
 social_image_alt: Moving one pixel right or down from RGGB produces two different Bayer patterns.
 ---
 
@@ -27,7 +27,7 @@ Fix the sensor, exposure and light source. Compare small RAW frames at two crop 
 
 Assume the original two rows begin RG and GB. Removing the first column makes the new rows begin GR and BG, giving GRBG. Removing only the first row gives GBRG. Moving both axes by one gives BGGR. Two images with identical dimensions can therefore require different interpretations.
 
-![Moving one pixel right or down from RGGB produces two different Bayer patterns.](/assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png)
+![Moving one pixel right or down from RGGB produces two different Bayer patterns.](/assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp)
 
 *Moving one pixel right or down from RGGB produces two different Bayer patterns.*
 

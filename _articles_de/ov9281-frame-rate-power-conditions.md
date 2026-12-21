@@ -14,7 +14,7 @@ tags:
 - CSI-2
 - RAW10
 image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions.webp
-social_image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions-share.png
+social_image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions-share.webp
 social_image_alt: RAW10-Nutzdaten des OV9281 bei voller Auflösung auf zwei CSI-2-Datenspuren
 ---
 

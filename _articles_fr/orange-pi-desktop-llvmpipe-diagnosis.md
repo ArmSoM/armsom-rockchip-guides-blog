@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Le llvmpipe de Mesa est un rastériseur logiciel. Si l'application cible nécessite à l'origine un GPU, vous devez d'abord confirmer à quelle session et à quelle API graphique appartient le moteur de rendu de lecture. La fenêtre de transfert SSH et le bureau local peuvent emprunter des chemins différents.
@@ -41,7 +41,7 @@ Cette commande est destinée au contexte GLX ; L'EGL ou Vulkan natif de Wayland 
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Document du pilote Mesa llvmpipe](https://docs.mesa3d.org/drivers/llvmpipe.html)

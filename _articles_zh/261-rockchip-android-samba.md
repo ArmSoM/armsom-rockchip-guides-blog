@@ -26,13 +26,13 @@ V1.0.0 原稿介绍 Rockchip Android 10/11 的 Samba 使用，芯片范围写为
 
 Google 为 Android 提供开源 Samba 客户端，源码见 [samba-documents-provider](https://github.com/google/samba-documents-provider/)。原稿说明官方未提供编译好的 APK，可自行编译，也可寻找他人编译的 APK；此处保留原稿说明，不代表已经核验当前发行状态。
 
-![Android Samba Client 连接界面](/docs/rockchip-android-samba/images/p002-01.png)
+![Android Samba Client 连接界面](/docs/rockchip-android-samba/images/p002-01.webp)
 
 *Android Samba Client 连接界面 — 中文原稿图, p. 2.*
 
 填写 Samba 服务器共享文件夹及账户信息，点击 `MOUNT` 挂载。挂载成功后，应用自动启动 Google Files 浏览该共享文件夹。
 
-![Google Files 中已挂载的共享目录](/docs/rockchip-android-samba/images/p003-01.png)
+![Google Files 中已挂载的共享目录](/docs/rockchip-android-samba/images/p003-01.webp)
 
 *Google Files 中已挂载的共享目录 — 中文原稿图, p. 3.*
 

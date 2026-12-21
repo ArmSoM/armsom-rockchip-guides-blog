@@ -23,8 +23,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: 平台参考
-image: /assets/engineering-guides-20261117/android-trust-en.png
-social_image: /assets/engineering-guides-20261117/android-trust-en.png
+image: /assets/engineering-guides-20261117/android-trust-en.webp
+social_image: /assets/engineering-guides-20261117/android-trust-en.webp
 social_image_alt: Android TLS：分别检查四条信任路径
 ---
 

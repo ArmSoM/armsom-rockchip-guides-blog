@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-11.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-11.webp
 ---
 
 ## Applicability
@@ -34,11 +34,11 @@ RK3572 DDR design requires a coordinated choice of DRAM organization, wiring, PC
 
 Limits do not validate every capacity, package and rank combination. “64-bit DRAM” in a reference drawing describes the memory package organization and connection scheme; it does not make the RK3572 controller 64-bit. The two-device reference requires equal capacities. Match part, package and CS organization to the template and DDRBIN.
 
-[![Point-to-point connection with 32-bit DRAM](/assets/rk3572-hardware-20261119/guide-en-2-11.png)](/assets/rk3572-hardware-20261119/guide-en-2-11.png)
+[![Point-to-point connection with 32-bit DRAM](/assets/rk3572-hardware-20261119/guide-en-2-11.webp)](/assets/rk3572-hardware-20261119/guide-en-2-11.webp)
 
 *Point-to-point connection with 32-bit DRAM*
 
-[![Alternative DRAM package topology](/assets/rk3572-hardware-20261119/guide-en-2-12.png)](/assets/rk3572-hardware-20261119/guide-en-2-12.png)
+[![Alternative DRAM package topology](/assets/rk3572-hardware-20261119/guide-en-2-12.webp)](/assets/rk3572-hardware-20261119/guide-en-2-12.webp)
 
 *Alternative DRAM package topology*
 
@@ -65,11 +65,11 @@ Limits do not validate every capacity, package and rank combination. “64-bit D
 
 The table reflects the guide’s supply examples; the selected DRAM datasheet remains authoritative for that device. SoC ZQ uses 120 Ω, 1% to DDRPHY_VDDQ_S0. DRAM ZQ uses 240 Ω, 1%: to VDD2 for LPDDR4 and VDDQ for LPDDR4X/LPDDR5. LPDDR4 ODT_CA connects to VDD2. Check both resistance and destination net; the two ZQ circuits are not identical.
 
-[![RK3572 DDR ZQ pin](/assets/rk3572-hardware-20261119/guide-en-2-9.png)](/assets/rk3572-hardware-20261119/guide-en-2-9.png)
+[![RK3572 DDR ZQ pin](/assets/rk3572-hardware-20261119/guide-en-2-9.webp)](/assets/rk3572-hardware-20261119/guide-en-2-9.webp)
 
 *RK3572 DDR ZQ pin*
 
-[![DRAM ZQ and ODT references](/assets/rk3572-hardware-20261119/guide-en-2-10.png)](/assets/rk3572-hardware-20261119/guide-en-2-10.png)
+[![DRAM ZQ and ODT references](/assets/rk3572-hardware-20261119/guide-en-2-10.webp)](/assets/rk3572-hardware-20261119/guide-en-2-10.webp)
 
 *DRAM ZQ and ODT references*
 
@@ -91,17 +91,17 @@ LPDDR5 separates command clock CK from data clock WCK, which can run at two or f
 
 The guide lists ps and mil constraints; they do not establish a universal conversion factor. Delay depends on stack-up, dielectric and vias. Check flight time first, including vias. Ordinary spacing is at least 2W; clocks or strobes versus other traces should preferably use at least 3W, with 2W as the minimum. Serpentine spacing S is at least 3W; tightly packed meanders are not a substitute for timing analysis.
 
-[![Serpentine spacing constraints](/assets/rk3572-hardware-20261119/guide-en-3-113.png)](/assets/rk3572-hardware-20261119/guide-en-3-113.png)
+[![Serpentine spacing constraints](/assets/rk3572-hardware-20261119/guide-en-3-113.webp)](/assets/rk3572-hardware-20261119/guide-en-3-113.webp)
 
 *Serpentine spacing constraints*
 
 ## 6. Reference planes, return vias and power integrity
 
-[![Return vias near layer transitions](/assets/rk3572-hardware-20261119/guide-en-3-109.png)](/assets/rk3572-hardware-20261119/guide-en-3-109.png)
+[![Return vias near layer transitions](/assets/rk3572-hardware-20261119/guide-en-3-109.webp)](/assets/rk3572-hardware-20261119/guide-en-3-109.webp)
 
 *Return vias near layer transitions*
 
-[![Signal and return-via arrangement](/assets/rk3572-hardware-20261119/guide-en-3-110.png)](/assets/rk3572-hardware-20261119/guide-en-3-110.png)
+[![Signal and return-via arrangement](/assets/rk3572-hardware-20261119/guide-en-3-110.webp)](/assets/rk3572-hardware-20261119/guide-en-3-110.webp)
 
 *Signal and return-via arrangement*
 

@@ -87,7 +87,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- source: EN PDF p4; unit 9 -->
 
-![英語版のソースからの技術図、ページ4](/docs/rockchip-rknn-sdk-quick-start/assets/en-p004-figure-01.png)
+![英語版のソースからの技術図、ページ4](/docs/rockchip-rknn-sdk-quick-start/assets/en-p004-figure-01.webp)
 
 <!-- source: EN PDF p4; unit 10 -->
 
@@ -95,7 +95,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- source: EN PDF p4; unit 11 -->
 
-![英語版のソースからの技術図、ページ4](/docs/rockchip-rknn-sdk-quick-start/assets/en-p004-figure-02.png)
+![英語版のソースからの技術図、ページ4](/docs/rockchip-rknn-sdk-quick-start/assets/en-p004-figure-02.webp)
 
 <!-- source: EN PDF p4; unit 12 -->
 
@@ -103,7 +103,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- source: EN PDF p5; unit 13 -->
 
-![英語版のソースからの技術図、5ページ目](/docs/rockchip-rknn-sdk-quick-start/assets/en-p005-figure-01.png)
+![英語版のソースからの技術図、5ページ目](/docs/rockchip-rknn-sdk-quick-start/assets/en-p005-figure-01.webp)
 
 <!-- source: EN PDF p5; unit 14 -->
 
@@ -111,7 +111,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- source: EN PDF p5; unit 15 -->
 
-![英語版のソースからの技術図、5ページ目](/docs/rockchip-rknn-sdk-quick-start/assets/en-p005-figure-02.png)
+![英語版のソースからの技術図、5ページ目](/docs/rockchip-rknn-sdk-quick-start/assets/en-p005-figure-02.webp)
 
 <!-- source: EN PDF p5; unit 16 -->
 
@@ -119,7 +119,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- source: EN PDF p6; unit 17 -->
 
-![英語版のソースからの技術図、ページ6](/docs/rockchip-rknn-sdk-quick-start/assets/en-p006-figure-01.png)
+![英語版のソースからの技術図、ページ6](/docs/rockchip-rknn-sdk-quick-start/assets/en-p006-figure-01.webp)
 
 <!-- source: EN PDF p6; unit 18 -->
 
@@ -127,7 +127,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- source: EN PDF p6; unit 19 -->
 
-![英語版のソースからの技術図、ページ6](/docs/rockchip-rknn-sdk-quick-start/assets/en-p006-figure-02.png)
+![英語版のソースからの技術図、ページ6](/docs/rockchip-rknn-sdk-quick-start/assets/en-p006-figure-02.webp)
 
 <!-- source: EN PDF p6; unit 20 -->
 
@@ -135,7 +135,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- source: EN PDF p7; unit 21 -->
 
-![英語のソースからの技術図, ページ 7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-01.png)
+![英語のソースからの技術図, ページ 7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-01.webp)
 
 <!-- source: EN PDF p7; unit 22 -->
 
@@ -147,7 +147,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- source: EN PDF p7; unit 24 -->
 
-![英語のソースからの技術図, ページ 7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-02.png)
+![英語のソースからの技術図, ページ 7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-02.webp)
 
 <!-- source: EN PDF p7; unit 25 -->
 
@@ -155,7 +155,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- source: EN PDF p7; unit 26 -->
 
-![英語のソースからの技術図, ページ 7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-03.png)
+![英語のソースからの技術図, ページ 7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-03.webp)
 
 <!-- source: EN PDF p7; unit 27 -->
 
@@ -163,7 +163,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- source: EN PDF p8; unit 28 -->
 
-![英語のソースからの技術図、ページ8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-01.png)
+![英語のソースからの技術図、ページ8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-01.webp)
 
 <!-- source: EN PDF p8; unit 29 -->
 
@@ -175,7 +175,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- source: EN PDF p8; unit 31 -->
 
-![英語のソースからの技術図、ページ8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-02.png)
+![英語のソースからの技術図、ページ8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-02.webp)
 
 <!-- source: EN PDF p8; unit 32 -->
 
@@ -183,7 +183,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- source: EN PDF p8; unit 33 -->
 
-![英語のソースからの技術図、ページ8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-03.png)
+![英語のソースからの技術図、ページ8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-03.webp)
 
 <!-- source: EN PDF p8; unit 34 -->
 
@@ -215,7 +215,7 @@ RK3568をコンピュータに開発ボードを接続する方法を説明す�
 
 <!-- source: EN PDF p9; unit 41 -->
 
-![英語のソースからの技術図, ページ 9](/docs/rockchip-rknn-sdk-quick-start/assets/en-p009-figure-01.png)
+![英語のソースからの技術図, ページ 9](/docs/rockchip-rknn-sdk-quick-start/assets/en-p009-figure-01.webp)
 
 <!-- source: EN PDF p9; unit 42 -->
 
@@ -694,7 +694,7 @@ dmesg | grep -i rknpu
 
 <!-- source: EN PDF p14; unit 131 -->
 
-![英語のソースからの技術図, ページ 14](/docs/rockchip-rknn-sdk-quick-start/assets/en-p014-figure-01.png)
+![英語のソースからの技術図, ページ 14](/docs/rockchip-rknn-sdk-quick-start/assets/en-p014-figure-01.webp)
 
 コピー可能なソース ログの転写 (ソース エラー メッセージを含む。ArmSoM テストではない):
 
@@ -1097,7 +1097,7 @@ python yolov5.py --model_path ../model/yolov5s_relu.onnx --img_show
 
 <!-- source: EN PDF p20; unit 194 -->
 
-![英語版のソースからの技術図、ページ20](/docs/rockchip-rknn-sdk-quick-start/assets/en-p020-figure-01.png)
+![英語版のソースからの技術図、ページ20](/docs/rockchip-rknn-sdk-quick-start/assets/en-p020-figure-01.webp)
 
 <!-- source: EN PDF p20; unit 195 -->
 
@@ -1391,7 +1391,7 @@ adb pull /data/rknn_yolov5_demo/out.png .
 
 <!-- source: EN PDF p25; unit 241 -->
 
-![英語のソースからの技術図, ページ 25](/docs/rockchip-rknn-sdk-quick-start/assets/en-p025-figure-01.png)
+![英語のソースからの技術図, ページ 25](/docs/rockchip-rknn-sdk-quick-start/assets/en-p025-figure-01.webp)
 
 <!-- source: EN PDF p25; unit 242 -->
 

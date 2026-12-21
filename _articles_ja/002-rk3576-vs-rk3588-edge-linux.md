@@ -29,7 +29,7 @@ tags:
 - LM7
 keywords: RK3576 対 RK3588、ArmSoM、Sige5、Sige7、CM5、AIM7、LM7、Linux
 image: /assets/002-rk3576-vs-rk3588-edge-linux-flow.svg
-social_image: /assets/social/002-rk3576-vs-rk3588-edge-linux-en.png
+social_image: /assets/social/002-rk3576-vs-rk3588-edge-linux-en.webp
 social_image_alt: RK3576 と RK3588：まずボードの仕様から選ぶ
 translation_status: draft
 translation_method: machine-assisted; editorial review pending

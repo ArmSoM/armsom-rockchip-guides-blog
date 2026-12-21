@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Ein gutes Image für die SSD zu schreiben ist nur ein Teil der Geschichte. Bei der Beurteilung „Booten von NVMe nicht möglich“ sollten Sie zunächst herausfinden, wo die Boot-Kette stoppt.
@@ -42,7 +42,7 @@ Das gleiche Boot-Chain-Diagramm kann auch auf anderen RK3588-Boards gezeichnet w
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Offizielle FAQ zu Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/faq)

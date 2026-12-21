@@ -14,8 +14,8 @@ tags:
 - P2 Pro
 - RK3308
 - ALSA
-image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png
-social_image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png
+image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp
+social_image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp
 social_image_alt: After aligning the first markers, B counts 144 more frames by the second marker.
 ---
 
@@ -27,7 +27,7 @@ Call the P2 Pro capture path A and an independent USB recorder B. Set both to 48
 
 In the example, A marks frames 4,800 and 2,884,800. B marks 7,200 and 2,887,344. The initial difference is 2,400 frames. Subtracting each pair leaves B with 144 more frames over the interval. At 48 kHz that is 3 ms, or +50 ppm relative to A.
 
-![After aligning the first markers, B counts 144 more frames by the second marker.](/assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png)
+![After aligning the first markers, B counts 144 more frames by the second marker.](/assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp)
 
 *After aligning the first markers, B counts 144 more frames by the second marker.*
 

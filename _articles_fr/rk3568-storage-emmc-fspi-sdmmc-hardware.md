@@ -13,7 +13,7 @@ tags:
 - RK3568
 - conception matérielle
 - PCB
-image: /assets/localized/figures/en/8ff50f4845dc0ce13337.png
+image: /assets/localized/figures/en/8ff50f4845dc0ce13337.webp
 excerpt: 'Stockage de démarrage RK3568: circuits eMMC, FSPI, NAND et SDMMC — Circuits basés sur des sources, contraintes d''interface, limites PCB et validation.'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -55,15 +55,15 @@ Les tableaux anglais des PCB précisent 50-±10% pour ces bus à une extrémité
 
 Les captures d'écran de la page source conservent les étiquettes et le contexte des circuits; les tableaux de texte et de paramètres des articles restent modifiables. Aucune édition en anglais du guide principal chinois n'a été fournie, de sorte que ses chiffres restent en chinois dans les quatre langues. Les images du guide des PCB anglais sont étiquetées en conséquence. Les références de page sont des pages PDF physiques.
 
-[![Stockage de démarrage RK3568: circuits eMMC, FSPI, NAND et SDMMC — Guide matériel chinois, PDF 38](/assets/localized/figures/en/8ff50f4845dc0ce13337.png)](/assets/localized/figures/en/8ff50f4845dc0ce13337.png)
+[![Stockage de démarrage RK3568: circuits eMMC, FSPI, NAND et SDMMC — Guide matériel chinois, PDF 38](/assets/localized/figures/en/8ff50f4845dc0ce13337.webp)](/assets/localized/figures/en/8ff50f4845dc0ce13337.webp)
 
 Guide matériel chinois · PDF 38
 
-[![Stockage de démarrage RK3568: circuits eMMC, FSPI, NAND et SDMMC — Guide matériel chinois, PDF 41](/assets/localized/figures/en/0cc49a791422ffdfb809.png)](/assets/localized/figures/en/0cc49a791422ffdfb809.png)
+[![Stockage de démarrage RK3568: circuits eMMC, FSPI, NAND et SDMMC — Guide matériel chinois, PDF 41](/assets/localized/figures/en/0cc49a791422ffdfb809.webp)](/assets/localized/figures/en/0cc49a791422ffdfb809.webp)
 
 Guide matériel chinois · PDF 41
 
-[![Stockage de démarrage RK3568: circuits eMMC, FSPI, NAND et SDMMC — Guide matériel chinois, PDF 68](/assets/localized/figures/en/745be56fb19e5159f21a.png)](/assets/localized/figures/en/745be56fb19e5159f21a.png)
+[![Stockage de démarrage RK3568: circuits eMMC, FSPI, NAND et SDMMC — Guide matériel chinois, PDF 68](/assets/localized/figures/en/745be56fb19e5159f21a.webp)](/assets/localized/figures/en/745be56fb19e5159f21a.webp)
 
 Guide matériel chinois · PDF 68
 

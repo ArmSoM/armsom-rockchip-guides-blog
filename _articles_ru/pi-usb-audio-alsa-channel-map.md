@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Для конференц-терминалов и локализации источника звука порядок каналов, частота дискретизации и усиление будут влиять на последующие алгоритмы. При портировании проекта Raspberry Pi вам следует сохранить исходные многоканальные сэмплы, прежде чем включать шумоподавление или автоматическое усиление.
@@ -40,7 +40,7 @@ arecord -L
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Аудио инструмент командной строки проекта ALSA](https://github.com/alsa-project/alsa-utils)

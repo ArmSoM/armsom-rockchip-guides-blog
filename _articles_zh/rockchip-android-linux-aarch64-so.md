@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Android 的 C 库、动态链接器、NDK API 级别和 APK 打包规则，与桌面 Linux 发行版存在差异。给 RKNN 或其他原生库做跨端集成时，要分别选择官方提供的目标构建。
@@ -42,7 +42,7 @@ readelf -d ./libexample.so
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Android NDK 支持的 ABI](https://developer.android.com/ndk/guides/abis)

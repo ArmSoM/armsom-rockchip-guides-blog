@@ -88,7 +88,7 @@ JPEG-кодек. Кодирование использует базовый по
 
 ## 1.3 Блок-схема
 
-![1-1. Блок-схема (английский оригинал).](/docs/rockchip-rk3588c-datasheet/images/figure-1-1.png)
+![1-1. Блок-схема (английский оригинал).](/docs/rockchip-rk3588c-datasheet/images/figure-1-1.webp)
 
 1-1. Блок-схема (английский оригинал).
 
@@ -104,25 +104,25 @@ RK3588C: RoHS, ED-FCCSP 17x19 766L, 840PCS в лотке, процессор п�
 
 Rockchip — бренд; RKXXXX — чип; ABC — подрядчик; XXXXXX — партия кристаллов; YYWW — дата; NXXXXXX FXX — подпартия OSAT. Угловая метка обозначает первый вывод.
 
-![2-1. Маркировка корпуса (английский оригинал).](/docs/rockchip-rk3588c-datasheet/images/figure-2-1.png)
+![2-1. Маркировка корпуса (английский оригинал).](/docs/rockchip-rk3588c-datasheet/images/figure-2-1.webp)
 
 2-1. Маркировка корпуса (английский оригинал).
 
-![2-2. Вид корпуса сверху (английский оригинал).](/docs/rockchip-rk3588c-datasheet/images/figure-2-2.png)
+![2-2. Вид корпуса сверху (английский оригинал).](/docs/rockchip-rk3588c-datasheet/images/figure-2-2.webp)
 
 2-2. Вид корпуса сверху (английский оригинал).
 
 ### 2.3 Размеры
 
-![2-3. Вид корпуса снизу (английский оригинал).](/docs/rockchip-rk3588c-datasheet/images/figure-2-3.png)
+![2-3. Вид корпуса снизу (английский оригинал).](/docs/rockchip-rk3588c-datasheet/images/figure-2-3.webp)
 
 2-3. Вид корпуса снизу (английский оригинал).
 
-![2-4. Вид корпуса сбоку (английский оригинал).](/docs/rockchip-rk3588c-datasheet/images/figure-2-4.png)
+![2-4. Вид корпуса сбоку (английский оригинал).](/docs/rockchip-rk3588c-datasheet/images/figure-2-4.webp)
 
 2-4. Вид корпуса сбоку (английский оригинал).
 
-![2-5. Размеры корпуса (английский оригинал).](/docs/rockchip-rk3588c-datasheet/images/figure-2-5.png)
+![2-5. Размеры корпуса (английский оригинал).](/docs/rockchip-rk3588c-datasheet/images/figure-2-5.webp)
 
 2-5. Размеры корпуса (английский оригинал).
 

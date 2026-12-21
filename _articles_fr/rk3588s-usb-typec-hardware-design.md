@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/566ee6e0b8c26ed6a786.png
+image: /assets/localized/figures/en/566ee6e0b8c26ed6a786.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -55,11 +55,11 @@ Le texte du circuit à la page 90 spécifie ≤0.3pF, tandis que PCB page 221 sp
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S USB et Type-C: contrôleurs, PHYs et récupération · 2-72](/assets/localized/figures/en/566ee6e0b8c26ed6a786.png)](/assets/localized/figures/en/566ee6e0b8c26ed6a786.png)
+[![RK3588S USB et Type-C: contrôleurs, PHYs et récupération · 2-72](/assets/localized/figures/en/566ee6e0b8c26ed6a786.webp)](/assets/localized/figures/en/566ee6e0b8c26ed6a786.webp)
 
 Original chinois · PDF 83 · 2-72
 
-[![RK3588S USB et Type-C: contrôleurs, PHYs et récupération · 2-80](/assets/localized/figures/en/1ff5caab5b1bcd075086.png)](/assets/localized/figures/en/1ff5caab5b1bcd075086.png)
+[![RK3588S USB et Type-C: contrôleurs, PHYs et récupération · 2-80](/assets/localized/figures/en/1ff5caab5b1bcd075086.webp)](/assets/localized/figures/en/1ff5caab5b1bcd075086.webp)
 
 Original chinois · PDF 86 · 2-80
 

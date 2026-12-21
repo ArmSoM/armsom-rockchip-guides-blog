@@ -15,8 +15,8 @@ tags:
 - RK3576
 - UFS
 - Vendor Storage
-image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.png
-social_image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.png
+image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.webp
+social_image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.webp
 social_image_alt: La valeur B reste visible pendant la session. Au redémarrage à froid, la première lecture renvoie A.
 ---
 
@@ -34,7 +34,7 @@ Boot 1   UFS → RAM     read = A
 Boot 2   UFS → RAM     read = A
 ```
 
-![La valeur B reste visible pendant la session. Au redémarrage à froid, la première lecture renvoie A.](/assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.png)
+![La valeur B reste visible pendant la session. Au redémarrage à froid, la première lecture renvoie A.](/assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.webp)
 
 *La valeur B reste visible pendant la session. Au redémarrage à froid, la première lecture renvoie A.*
 

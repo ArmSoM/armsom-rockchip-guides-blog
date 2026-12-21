@@ -29,7 +29,7 @@ Android Automotive is an Android platform running preinstalled IVI applications 
 
 Tablet SDK uses AOSP; automotive SDK uses AAOS with Google automotive UI, differentiated driver/passenger permissions, multiple displays/touch/backlights, audio zones and cluster support. Some cluster patches were supplied through Redmine. This permits a driver and multiple passengers to operate independently. Upper interfaces are standard Google APIs; reference:https://source.android.com/docs/devices/automotive. Car API includes CarSensorManager; supported APIs live in packages/services/Car/car-lib. CarService:packages/services/Car/; Car APKs:packages/apps/Car/; Vehicle HAL OEM-property interfaces:hardware/interfaces/automotive/vehicle/.
 
-![Vehicle HAL and AAOS architecture](/docs/rockchip-android-automotive/images/aaos-architecture.png)
+![Vehicle HAL and AAOS architecture](/docs/rockchip-android-automotive/images/aaos-architecture.webp)
 
 Vehicle HAL and AAOS architecture - Original source figure; PDF page 4 (CN).
 

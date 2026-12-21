@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp"
 social_image_alt: "Plattformen und Bereitstellung: Zielchip bestimmen → Systemrolle wählen → Versionen festlegen → Ausgangswerte messen"
 ---
 
@@ -20,7 +20,7 @@ RKNN3 sollte als Teil eines Gesamtsystems bewertet werden: Wo läuft die Anwendu
 
 > Dieser eigenständige Fachartikel erläutert offizielle Dokumentation und gibt Umsetzungsempfehlungen. Der Ablauf wurde nicht auf ArmSoM-Hardware geprüft. Zielchip, SDK, Runtime, Treiber und Firmware müssen vor der Bereitstellung zusammenpassen.
 
-[![Plattformen und Bereitstellung: Zielchip bestimmen → Systemrolle wählen → Versionen festlegen → Ausgangswerte messen](/assets/rknn3-v120/rknn3-v120-platform-guide-en.png)](/assets/rknn3-v120/rknn3-v120-platform-guide-en.svg)
+[![Plattformen und Bereitstellung: Zielchip bestimmen → Systemrolle wählen → Versionen festlegen → Ausgangswerte messen](/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp)](/assets/rknn3-v120/rknn3-v120-platform-guide-en.svg)
 
 *Originale Ablaufgrafik von ArmSoM: Arbeitsschritte, keine Hardware-Messergebnisse. Anklicken öffnet die Vektorfassung.*
 

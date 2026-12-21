@@ -63,13 +63,13 @@ msk ARCH=arm64 rockchip_defconfig rk3576.config rk3576_vehicle.config android-14
 
 自動車EVBは、ベースボードと娘カードを使って、拡張性を発揮します。 ソースバージョンは、RK3588M EVB V22とRK3576M EVB V10です。 RK3588Mは6つのSERDESの表示カード、1つのAHDのカメラ カード、2つのSERDESのカメラ カード、1つのPCIeかSDIO Wi-Fiカード、1つのRK3308の可聴周波カード、1 PCIeモデム/イーサネット/GNSS/FMを、および機内で支えます。 各モジュールは別々に動力を与えられることができます。 将来のEVBリビジョンは、これらの機能を変更することがあります。
 
-![RK3588M自動車EVBブロック図](/docs/rockchip-android14-car-sdk/images/hardware-rk3588m.png)
+![RK3588M自動車EVBブロック図](/docs/rockchip-android14-car-sdk/images/hardware-rk3588m.webp)
 
 RK3588M自動車EVBブロック図 - 元のソース図、PDFページ5(CN)。
 
 次の段落は、ソースのRK3588Mをラベル付けされていますが、RK3576M図を伴います。 3つのSERDESディスプレイカード、3つのSERDESカメラカード、1 PCIe Wi-Fiカード、1 RK2118オーディオカード、1つのMCUカード、1つのPCIeモデム/イーサネットカード、オンボードイーサネット/GNSS / FMおよび個々のモジュール電源制御。 ラベルの不透明度は、別のチップにそれをサイレントに帰属するのではなく保存されます。
 
-![RK3576M自動車EVBブロック図](/docs/rockchip-android14-car-sdk/images/hardware-rk3576m.png)
+![RK3576M自動車EVBブロック図](/docs/rockchip-android14-car-sdk/images/hardware-rk3576m.webp)
 
 RK3576M自動車EVBブロック図 - 元のソース図、PDFページ5(CN)。
 
@@ -159,7 +159,7 @@ android/hardware/rockchip/audio/alsa_hal
 
 新機能例では、RK3588M を使用し、RK3576M にアナログで適用します。 タブレットSDKは、AOSPを使用しています。自動車SDKは、AAOSをAndroid14自動車UIとマルチユーザーサポートで使用し、ドライバー/パッセンジャー権限を分離します。 複数のディスプレイ、タッチパネル、バックライト、オーディオゾーン、クラスタがサポートされています。 パッチはREDMINEを通じて供給されました。 運転席・乗客は、独立して操作できます。 上部の API は Google の標準に従います。 ソース参照: https://source.android.com/docs/devices/automotive. 車の API には、 /platform/packages/services/Car/car-lib で CarSensorManager が含まれます。 CarServiceはパッケージ/サービス/車/、APKsのパッケージ/アプリ/車/、OEMの車両-プロパティインターフェイスはハードウェア/インターフェイス/自動車/車/です。 EVSは、リバースとAVMを融合。
 
-![車両HALとAndroid自動車アーキテクチャ](/docs/rockchip-android14-car-sdk/images/aaos.png)
+![車両HALとAndroid自動車アーキテクチャ](/docs/rockchip-android14-car-sdk/images/aaos.webp)
 
 車両HALとAndroid自動車アーキテクチャ - 元のソース図、PDFページ9(CN)。
 
@@ -243,7 +243,7 @@ device/rockchip/rk3588/rk3588m_u/audio/audio_policy_configuration.xml
 
 EVS(Enhanced View System)は、初期のリバースとサラウンドビューのためのAndroid Automotiveフレームワークです。 ソースは、Google EVSがすべての文書化された機能を実行していないことを警告します。: カメラグループとロジカルマルチカメラはこのソーススナップショットでサポートされていない。
 
-![EVSアーキテクチャ](/docs/rockchip-android14-car-sdk/images/evs.png)
+![EVSアーキテクチャ](/docs/rockchip-android14-car-sdk/images/evs.webp)
 
 EVSアーキテクチャ - 元のソース図、PDFページ11(CN)。
 

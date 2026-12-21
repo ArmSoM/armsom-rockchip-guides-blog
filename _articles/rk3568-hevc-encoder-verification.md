@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "media"
 products: ["Sige3"]
 tags: ["RK3568", "H.265", "GStreamer", "MPP"]
-image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.png"
-social_image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.png"
+image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp"
+social_image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp"
 social_image_alt: "Rockchip RK3568 block diagram with video processing engines"
 ---
 
 **Rockchip specifies H.265 hardware encoding at 1920 × 1080 and 60 frames per second on RK3568.** The 4K60 entry on the same product page refers to decoding. A recording product also needs its input, encoder and storage to sustain the target together. The following procedure lets you test your own build; the specification is the reference point for the test. [Rockchip RK3568 product specifications](https://www.rock-chips.com/a/en/products/RK35_Series/2021/0113/1276.html)
 
-![Rockchip RK3568 block diagram with video processing engines](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)
+![Rockchip RK3568 block diagram with video processing engines](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)
 
 ## Count a known number of frames
 

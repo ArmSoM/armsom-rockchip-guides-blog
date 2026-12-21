@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-rkllm-server-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-rkllm-server-en.png
+image: /assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp
 social_image_alt: モデルサービング:モデルバンドルを検証 → ローカルサービスを開始 → 1つのリクエスト → 統合およびモニターを検証
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ translation_method: machine-assisted; editorial review pending
 
 > 正式な文書に基づくオリジナルの技術解釈と実装ガイドです。 このワークフローはArmSoMハードウェアで検証されていない。 展開前にターゲットチップ、SDK、ランタイム、ドライバー、ファームウェアをマッチング。
 
-[![モデルサービング:モデルバンドルを検証 → ローカルサービスを開始 → 1つのリクエスト → 統合およびモニターを検証](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.png)](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.svg)
+[![モデルサービング:モデルバンドルを検証 → ローカルサービスを開始 → 1つのリクエスト → 統合およびモニターを検証](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp)](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.svg)
 
 ※原本ArmSoMワークフローイラストはハードウェアテスト結果ではありません。 ベクトル版のイメージを開きます。*
 

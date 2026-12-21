@@ -75,7 +75,7 @@ RK3588 是一颗高性能、低功耗的应用处理器芯片,专为 ARM PC、�
 
 ### 1.2 RK3588 芯片框图
 
-![RK3588 EVB1 原图 — 1](/docs/rockchip-rk3588-evb1/assets/en-p012-figure-01.png)
+![RK3588 EVB1 原图 — 1](/docs/rockchip-rk3588-evb1/assets/en-p012-figure-01.webp)
 
 图 1-1 RK3588 芯片框图
 
@@ -85,7 +85,7 @@ RK3588 是一颗高性能、低功耗的应用处理器芯片,专为 ARM PC、�
 
 RK3588 EVB1 系统采用 RK3588 的芯片,RK806-2 双 PMIC 的供电方案;存储采用 LPDDR4X、eMMC;有 2xHDMI TX 、1xHDMI RX、MIPI TX、VGA、SATA、PCIe30x4、TYPEC、2xRJ45 等外设接口,集成了一个稳定的可量产化的方案。详细的系统框图如下:
 
-![RK3588 EVB1 原图 — 2](/docs/rockchip-rk3588-evb1/assets/en-p013-system-block.png)
+![RK3588 EVB1 原图 — 2](/docs/rockchip-rk3588-evb1/assets/en-p013-system-block.webp)
 
 图 1-2 RK3588 EVB1 系统框图
 
@@ -161,11 +161,11 @@ RK3588 EVB1 包含的功能如下:
 
 RK3588 EVB1 功能接口分布图:
 
-![RK3588 EVB1 原图 — 3](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-01.png)
+![RK3588 EVB1 原图 — 3](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-01.webp)
 
 图 1-3 RK3588 EVB1 功能接口分布图(正面)
 
-![RK3588 EVB1 原图 — 4](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-02.png)
+![RK3588 EVB1 原图 — 4](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-02.webp)
 
 图 1-4 RK3588 EVB1 功能接口分布图(背面)
 
@@ -199,7 +199,7 @@ RK3588 EVB1 开机、关机以及待机方法介绍如下:
 
 EVB1 驱动升级前需要先安装驱动,以下介绍 Windows 系统驱动安装流程在提供的工具文件夹里面找到 DriverAssitant_v5.1.1,点击 DriverInstall.exe 文件跳出如下界面。点击“驱动安装”,等待提示安装驱动成功即可。如果已安装旧驱动,请点击“驱动卸载”,并重新安装驱动。
 
-![RK3588 EVB1 原图 — 5](/assets/localized/figures/en/4517bf2bb55ded10b633.png)
+![RK3588 EVB1 原图 — 5](/assets/localized/figures/en/4517bf2bb55ded10b633.webp)
 
 图 1-5 驱动安装成功示意图
 
@@ -219,9 +219,9 @@ RK3588 EVB1 固件升级方式有两种:
 
 5. 点击执行,即进入升级状态,工具的右侧为进度显示栏,显示下载进度与校验情况。
 
-![RK3588 EVB1 原图 — 6](/assets/localized/figures/en/5299183841e28e860a94.png)
+![RK3588 EVB1 原图 — 6](/assets/localized/figures/en/5299183841e28e860a94.webp)
 
-![RK3588 EVB1 原图 — 7](/docs/rockchip-rk3588-evb1/assets/en-p017-figure-02.png)
+![RK3588 EVB1 原图 — 7](/docs/rockchip-rk3588-evb1/assets/en-p017-figure-02.webp)
 
 图 1-6 进入 Loader 烧写模式示意图
 
@@ -237,9 +237,9 @@ RK3588 EVB1 固件升级方式有两种:
 
 5. 点击执行,即进入升级状态,工具的右侧为进度显示栏,显示下载进度与校验情况。
 
-![RK3588 EVB1 原图 — 8](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-01.png)
+![RK3588 EVB1 原图 — 8](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-01.webp)
 
-![RK3588 EVB1 原图 — 9](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-02.png)
+![RK3588 EVB1 原图 — 9](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-02.webp)
 
 图 1-7 进入 MASKROM 烧写模式示意图
 
@@ -249,19 +249,19 @@ RK3588 EVB1 固件升级方式有两种:
 
 连接开发板的 MINI USB Debug 调试接口到电脑 PC 端,在 PC 端设备管理器中得到当前端口 COM号。
 
-![RK3588 EVB1 原图 — 10](/docs/rockchip-rk3588-evb1/assets/en-p019-figure-01.png)
+![RK3588 EVB1 原图 — 10](/docs/rockchip-rk3588-evb1/assets/en-p019-figure-01.webp)
 
 图 1-8 获取当前端口 COM 号
 
 打开串口工具,在“快速连接”界面下,先选择串口,再选择对应的串口号,将波特率改为 1.5M(RK3588默认支持 1.5M 波特率),并且在 Serial 处关闭流控,最后点击“打开”按钮,即可进入串口调试界面。
 
-![RK3588 EVB1 原图 — 11](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-01.png)
+![RK3588 EVB1 原图 — 11](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-01.webp)
 
-![RK3588 EVB1 原图 — 12](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-02.png)
+![RK3588 EVB1 原图 — 12](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-02.webp)
 
 图 1-9 串口工具配置界面
 
-![RK3588 EVB1 原图 — 13](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-01.png)
+![RK3588 EVB1 原图 — 13](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-01.webp)
 
 图 1-10 串口工具调试界面
 
@@ -275,7 +275,7 @@ RK3588 EVB1 固件升级方式有两种:
 
 4. 输入“`adb shell`”,进入 adb 调试。
 
-![RK3588 EVB1 原图 — 14](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-02.png)
+![RK3588 EVB1 原图 — 14](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-02.webp)
 
 图 1-11 ADB 连接正常
 
@@ -283,13 +283,13 @@ RK3588 EVB1 固件升级方式有两种:
 
 ### 2.1 实物图
 
-![RK3588 EVB1 原图 — 15](/docs/rockchip-rk3588-evb1/assets/en-p022-figure-01.png)
+![RK3588 EVB1 原图 — 15](/docs/rockchip-rk3588-evb1/assets/en-p022-figure-01.webp)
 
 图 2-1 RK3588 EVB1 实物图
 
 ### 2.2 电源框图
 
-![RK3588 EVB1 原图 — 16](/docs/rockchip-rk3588-evb1/assets/en-p023-figure-01.png)
+![RK3588 EVB1 原图 — 16](/docs/rockchip-rk3588-evb1/assets/en-p023-figure-01.webp)
 
 图 2-2 RK3588 EVB1 电源框图
 
@@ -319,11 +319,11 @@ RK3588 EVB1 固件升级方式有两种:
 
 在实际使用过程中,用户可能会制作扩展板,开发板连接座型号如下:U4600、U4700 为引脚 0.3mm,间距 0.8mm 的立式双排 80PIN 卡座,尺寸如下:
 
-![RK3588 EVB1 原图 — 17](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-01.png)
+![RK3588 EVB1 原图 — 17](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-01.webp)
 
-![RK3588 EVB1 原图 — 18](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-02.png)
+![RK3588 EVB1 原图 — 18](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-02.webp)
 
-![RK3588 EVB1 原图 — 19](/docs/rockchip-rk3588-evb1/assets/en-p025-figure-01.png)
+![RK3588 EVB1 原图 — 19](/docs/rockchip-rk3588-evb1/assets/en-p025-figure-01.webp)
 
 图 2-3 间距 0.8mm 立式双排 80 PIN PCB 封装
 
@@ -341,9 +341,9 @@ EVB1 对应的参考图、PCB 版本信息如下:
 
 电源适配器输入 12V/3A 电源,通过前端降压变换器(buck)电源后,得到系统电源 VCC5V0_SYS,然后系统电压提供给 PMIC 电源管理芯片,输出不同电压供系统使用。电源适配器输入口、前端 Buck 变换器以及 PMIC 芯片:
 
-![RK3588 EVB1 原图 — 20](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-01.png)
+![RK3588 EVB1 原图 — 20](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-01.webp)
 
-![RK3588 EVB1 原图 — 21](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-02.png)
+![RK3588 EVB1 原图 — 21](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-02.webp)
 
 图 3-1 DC12V 输入、前端 buck 变换器以及 PMIC 芯片
 
@@ -355,17 +355,17 @@ EVB1 对应的参考图、PCB 版本信息如下:
 
 - DDR:开发板 DDR 采用两片 4GB LPDDR4x,总容量 8GB
 
-![RK3588 EVB1 原图 — 22](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-01.png)
+![RK3588 EVB1 原图 — 22](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-01.webp)
 
 图 3-2 LPDDR4x、eMMC 位置
 
-![RK3588 EVB1 原图 — 23](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-02.png)
+![RK3588 EVB1 原图 — 23](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-02.webp)
 
 图 3-3 预留 SPI Flash 位置
 
 EVB1 进 MASKROM 烧写的按键位置:
 
-![RK3588 EVB1 原图 — 24](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-03.png)
+![RK3588 EVB1 原图 — 24](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-03.webp)
 
 图 3-4 进 MASKROM 烧写的按键位置
 
@@ -373,7 +373,7 @@ EVB1 进 MASKROM 烧写的按键位置:
 
 RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认不带,需要自行购买 CR1220-3V纽扣电池)供电,保证在板子断电情况下也能继续提供准确的时间,通过 I2C 信号与主控通信。
 
-![RK3588 EVB1 原图 — 25](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-01.png)
+![RK3588 EVB1 原图 — 25](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-01.webp)
 
 图 3-5 RTC 电路
 
@@ -381,7 +381,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 开发板使用 SARADC_IN1 作为进 RECOVER 检测口,支持 12 位分辨率,可以通过 V+/REC 按键,进入LOADER 烧写模式;另外板子还留了 RESET 按键,方便通过硬件复位,重启机器;以及其它常用的几个按键:V+、V-、ESC、MENU、PWRON。按键位置如下:
 
-![RK3588 EVB1 原图 — 26](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-02.png)
+![RK3588 EVB1 原图 — 26](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-02.webp)
 
 图 3-6 按键位置
 
@@ -389,7 +389,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 开发板所用的 SATA 设备供电口,分别输出 12V/5V。
 
-![RK3588 EVB1 原图 — 27](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-01.png)
+![RK3588 EVB1 原图 — 27](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-01.webp)
 
 图 3-7 SATA 电源 12V/5V 输出
 
@@ -403,7 +403,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 - 100MHz 时钟是由外挂时钟芯片 PI6C557-05BLE 提供。
 
-![RK3588 EVB1 原图 — 28](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-02.png)
+![RK3588 EVB1 原图 — 28](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-02.webp)
 
 图 3-8 PCIex4 座子
 
@@ -417,7 +417,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 - 接口采用带隔离变压器和指示灯的 RJ45 接口组合。
 
-![RK3588 EVB1 原图 — 29](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-01.png)
+![RK3588 EVB1 原图 — 29](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-01.webp)
 
 图 3-9 千兆网络接口
 
@@ -425,7 +425,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 - 开发板提供 2 个 7P SATA 接口,其中 J8302 默认为预留;用到时,需要焊上 C8310-C8313 电容,C1820/C1821/C6800/C6801 电容断开不焊。
 
-![RK3588 EVB1 原图 — 30](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-02.png)
+![RK3588 EVB1 原图 — 30](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-02.webp)
 
 图 3-10 SATA 接口
 
@@ -433,7 +433,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 开发板支持标准 VGA 接口视频输出,开发板默认贴 RTD2166 芯片。
 
-![RK3588 EVB1 原图 — 31](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-01.png)
+![RK3588 EVB1 原图 — 31](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-01.webp)
 
 图 3-11 VGA 视频输出接口
 
@@ -449,7 +449,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 - WIFI 数据采用 PCIe 数据总线。RK3588 EVB1 默认配备一根 2.4GHz/5GHz 双模天线。
 
-![RK3588 EVB1 原图 — 32](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-02.png)
+![RK3588 EVB1 原图 — 32](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-02.webp)
 
 图 3-12 BT/WIFI 天线接口
 
@@ -457,7 +457,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 开发板支持 TYPEC 以及 MINI USB 调试接口。
 
-![RK3588 EVB1 原图 — 33](/docs/rockchip-rk3588-evb1/assets/en-p032-figure-01.png)
+![RK3588 EVB1 原图 — 33](/docs/rockchip-rk3588-evb1/assets/en-p032-figure-01.webp)
 
 图 3-13 Debug 接口
 
@@ -465,11 +465,11 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 开发板预留了 2 个 JTAG 接口,下图排针预留接口为 ARM JTAG。标准 JTAG 插座支持 ARM/MCU JTAG,可通过拨码开关切换;当开关 1/2 打开、3/4 关闭支持 ARM JTAG,当开关 1/2 关闭,3/4 打开支持 MCU JTAG。
 
-![RK3588 EVB1 原图 — 34](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-01.png)
+![RK3588 EVB1 原图 — 34](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-01.webp)
 
 图 3-14 JTAG 座子
 
-![RK3588 EVB1 原图 — 35](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-02.png)
+![RK3588 EVB1 原图 — 35](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-02.webp)
 
 图 3-15 拨码开关
 
@@ -477,7 +477,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 MIPI D/CPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-081402LF,规格见章节 2.4),支持双路 MIPI D/CPHY 接口输入。可以支持两路 4Lane DPHY 模组输入或者两路 3Lane CPHY 模组输入。MIPI DPHY/CPHY 最大分别支持 4.5Gbps/Lane 和 5.7Gbps/Trio。与该 80pin 插座配套座子型号为 61083-081402LF,封装尺寸规格可参考章节 2.4;客户可根据需求制作扩展板卡。
 
-![RK3588 EVB1 原图 — 36](/docs/rockchip-rk3588-evb1/assets/en-p034-figure-01.png)
+![RK3588 EVB1 原图 — 36](/docs/rockchip-rk3588-evb1/assets/en-p034-figure-01.webp)
 
 图 3-16 MIPI D/CPHY RX 输入接口MIPID/CPHY_RX 接口信号顺序如下:表 3-1 MIPI D/CPHY_RX 信号定义表
 
@@ -528,7 +528,7 @@ MIPI D/CPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 6108
 
 MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-081402LF,规格见章节 2.4)。可以支持两路 4Lane MIPI DPHY 模组输入或者四路 2Lane MIPI DPHY 信号输入。MIPI DPHY 最大分别支持2.5Gbps/Lane。与 MIPI D/CPHY 一起可以组成最大 6 路模组输入。与该 80pin 插座配套座子型号为 61083-081402LF,封装尺寸规格可参考章节 2.4;客户可根据需求制作扩展板卡。
 
-![RK3588 EVB1 原图 — 37](/docs/rockchip-rk3588-evb1/assets/en-p036-figure-01.png)
+![RK3588 EVB1 原图 — 37](/docs/rockchip-rk3588-evb1/assets/en-p036-figure-01.webp)
 
 图 3-17 MIPI DPHY 视频输入接口
 
@@ -587,7 +587,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 - 支持 DP1.4 输出
 
-![RK3588 EVB1 原图 — 38](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-01.png)
+![RK3588 EVB1 原图 — 38](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-01.webp)
 
 图 3-18 TYPEC 接口
 
@@ -595,7 +595,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 开发板支持一路 USB3.0 OTG 接口;接口为标准的 A 口,方便开发者接入 USB3.0 U 盘以及其他 USB3.0设备
 
-![RK3588 EVB1 原图 — 39](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-02.png)
+![RK3588 EVB1 原图 — 39](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-02.webp)
 
 图 3-19 USB3.0 OTG 接口
 
@@ -603,7 +603,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 开发板支持两路 USB2.0;集成在双层 USB 器件上,可支持连接如鼠标、U 盘、蓝牙等 USB 设备。
 
-![RK3588 EVB1 原图 — 40](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-01.png)
+![RK3588 EVB1 原图 — 40](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-01.webp)
 
 图 3-20 USB2.0 Host 接口
 
@@ -611,7 +611,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 开发板支持两路 HDMI 标准 A 输出接口,最大支持 HDMI2.1,最大可支持 8K60 视频输出。
 
-![RK3588 EVB1 原图 — 41](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-02.png)
+![RK3588 EVB1 原图 — 41](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-02.webp)
 
 图 3-21 HDMI TX 接口
 
@@ -619,7 +619,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 开发板支持一路 HDMI 输入接口,最大可支持 HDMI2.0 视频输入。
 
-![RK3588 EVB1 原图 — 42](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-01.png)
+![RK3588 EVB1 原图 — 42](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-01.webp)
 
 图 3-22 HDMI RX 接口
 
@@ -627,7 +627,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 开发板预留一个风扇接口,支持 12V/5V 风扇、支持转速可调;开发板默认标配 12V 风扇。接口线序从左往右依次是 GND、12V、SENSOR、CONTROL
 
-![RK3588 EVB1 原图 — 43](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-02.png)
+![RK3588 EVB1 原图 — 43](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-02.webp)
 
 图 3-23 风扇电源接口
 
@@ -643,7 +643,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 - 模组上预留了 1 组 24pin MIPI 接口,可根据需要扩展为双目应用
 
-![RK3588 EVB1 原图 — 44](/docs/rockchip-rk3588-evb1/assets/en-p041-figure-01.png)
+![RK3588 EVB1 原图 — 44](/docs/rockchip-rk3588-evb1/assets/en-p041-figure-01.webp)
 
 图 3-24 IMX415 模组小板IMX415 模组扩展接口信号顺序如下:表 3-3 IMX415 模组扩展接口信号定义表
 
@@ -678,7 +678,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 开发预留 2 个 Speaker 接口
 
-![RK3588 EVB1 原图 — 45](/docs/rockchip-rk3588-evb1/assets/en-p042-figure-01.png)
+![RK3588 EVB1 原图 — 45](/docs/rockchip-rk3588-evb1/assets/en-p042-figure-01.webp)
 
 图 3-25 SPK 座子
 

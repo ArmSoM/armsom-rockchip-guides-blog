@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 NanoPi R4S または ArmSoM でハイブリッド サービスを評価する場合は、まずデバイスの特定のメモリ構成、ログ保持期間、接続サイズに注目し、次に「インストールできるプラグインの数」について検討します。
@@ -33,7 +33,7 @@ NanoPi R4S または ArmSoM でハイブリッド サービスを評価する場
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [FriendlyELEC NanoPi R4S マニュアル](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R4S)

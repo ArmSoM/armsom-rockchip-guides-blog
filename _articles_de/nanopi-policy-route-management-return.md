@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Wenn auf dem FriendlyELEC- oder ArmSoM-Gateway die Meldung „Der lokale Dienst ist normal, aber das spezifische Netzwerksegment kann nicht verbunden werden“ auftritt, können Sie den tatsächlichen Pfad aus der Quelladresse, der Routing-Tabelle und den Richtlinienregeln wiederherstellen.
@@ -43,7 +43,7 @@ Die Beispieladresse gehört zum Dokumentennetzwerksegment und sollte durch die t
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [iproute2-Routing-Abfragehandbuch](https://github.com/iproute2/iproute2/blob/main/man/man8/ip-route.8.in)

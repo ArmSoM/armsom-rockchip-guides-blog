@@ -58,7 +58,7 @@ CRTC: SoC VOPモジュール(一部文書のLCDCとも呼ばれる)の表示制�
 
 RK2108
 
-![RK2108の表示パイプライン](/docs/rockchip-rtthread-display/assets/cn-p004-figure-01.png)
+![RK2108の表示パイプライン](/docs/rockchip-rtthread-display/assets/cn-p004-figure-01.webp)
 
 *RK2108の表示パイプライン*
 
@@ -66,7 +66,7 @@ RK2108
 
 ## 2. . ソフトウェアアーキテクチャ {#2-software-architecture}
 
-![ソフトウェアアーキテクチャの表示](/docs/rockchip-rtthread-display/assets/cn-p005-figure-01.png)
+![ソフトウェアアーキテクチャの表示](/docs/rockchip-rtthread-display/assets/cn-p005-figure-01.webp)
 
 *ディスプレイソフトウェアアーキテクチャ*
 
@@ -203,7 +203,7 @@ VOP ポストのカラーマトリックスステージを記述します。
 | uint8_t *colorMatrixCoe | 変換行列係数 |
 | uint8_t *colorMatrixOffset | 変換行列オフセット |
 
-![元の色の転換のマトリックス](/docs/rockchip-rtthread-display/assets/cn-p010-figure-01.png)
+![元の色の転換のマトリックス](/docs/rockchip-rtthread-display/assets/cn-p010-figure-01.webp)
 
 *オリジナルカラーコンバージョンマトリックス*
 
@@ -254,7 +254,7 @@ VOP のポストクリップ段階を記述します:
 
 RK2108
 
-![RK2108のデータ整列](/docs/rockchip-rtthread-display/assets/cn-p011-figure-01.png)
+![RK2108のデータ整列](/docs/rockchip-rtthread-display/assets/cn-p011-figure-01.webp)
 
 *RK2108のデータアライメント*
 
@@ -304,7 +304,7 @@ cd bsp/rockchip-pisces
 
 4. Kconfig を開き、既存の config RT_USING_PANEL エントリの後に「パネルタイプ」を見つけて RT_USING_PANEL_NEW_PANEL を定義します。
 
-![Kconfig 新規パネル例](/docs/rockchip-rtthread-display/assets/cn-p012-figure-01.png)
+![Kconfig 新規パネル例](/docs/rockchip-rtthread-display/assets/cn-p012-figure-01.webp)
 
 *Kconfig 新規パネル例*
 
@@ -323,7 +323,7 @@ cd bsp/rockchip-pisces
 
 ### 6.3典型的なスキャンのタイミング {#63-typical-scan-timing}
 
-![スキャンタイミングの表示](/docs/rockchip-rtthread-display/assets/cn-p012-figure-02.png)
+![スキャンタイミングの表示](/docs/rockchip-rtthread-display/assets/cn-p012-figure-02.webp)
 
 *表示スキャンのタイミング*
 
@@ -369,7 +369,7 @@ cd bsp/rockchip-pisces
 
 1. MIPI DSI CMD の事例:
 
-![初期化コマンドスクリーンショット excerpt](/docs/rockchip-rtthread-display/assets/cn-p014-figure-01.png)
+![初期化コマンドスクリーンショット excerpt](/docs/rockchip-rtthread-display/assets/cn-p014-figure-01.webp)
 
 *初期化コマンドスクリーンショット excerpt*
 
@@ -394,7 +394,7 @@ struct rockchip_cmd cmd_on[] =
 
 2. ファーストコマンドデコード:
 
-![初期化コマンド](/docs/rockchip-rtthread-display/assets/cn-p014-figure-02.png)
+![初期化コマンド](/docs/rockchip-rtthread-display/assets/cn-p014-figure-02.webp)
 
 *初期化コマンドの先頭*
 
@@ -413,7 +413,7 @@ struct rockchip_cmd cmd_on[] =
 
 3. 第二コマンドデコード:
 
-![第二初期化コマンド](/docs/rockchip-rtthread-display/assets/cn-p015-figure-01.png)
+![第二初期化コマンド](/docs/rockchip-rtthread-display/assets/cn-p015-figure-01.webp)
 
 *2次初期化コマンド*
 
@@ -432,7 +432,7 @@ struct rockchip_cmd cmd_on[] =
 
 4. データ型定義
 
-![プロセッサーソースのパケットタイプ](/docs/rockchip-rtthread-display/assets/cn-p015-figure-02.png)
+![プロセッサーソースのパケットタイプ](/docs/rockchip-rtthread-display/assets/cn-p015-figure-02.webp)
 
 *プロセッサーソースのパケットタイプ*
 
@@ -467,7 +467,7 @@ struct rockchip_cmd cmd_on[] =
 | 0x0D | 00 1101 | パックされたピクセル ストリーム、30ビットRGB、10-10のフォーマット | ロング |
 | 0x1D | 01 1101 | パックされたピクセル ストリーム、36ビットRGB、12-12-12のフォーマット | ロング |
 
-![パケットの種類 続行](/docs/rockchip-rtthread-display/assets/cn-p016-figure-01.png)
+![パケットの種類 続行](/docs/rockchip-rtthread-display/assets/cn-p016-figure-01.webp)
 
 ※パケットタイプは続行*
 
@@ -482,7 +482,7 @@ struct rockchip_cmd cmd_on[] =
 
 5. DCS 書き込み
 
-![DCS はタイプを書きます](/docs/rockchip-rtthread-display/assets/cn-p016-figure-02.png)
+![DCS はタイプを書きます](/docs/rockchip-rtthread-display/assets/cn-p016-figure-02.webp)
 
 *DCS 書式*
 
@@ -496,7 +496,7 @@ DCS パケットには 1 つの DCS コマンドバイトと n パラメータ�
 
 6. ジェネリック・ライティング
 
-![汎用書式](/docs/rockchip-rtthread-display/assets/cn-p016-figure-03.png)
+![汎用書式](/docs/rockchip-rtthread-display/assets/cn-p016-figure-03.webp)
 
 *一般的な書き込みタイプ*
 
@@ -517,7 +517,7 @@ DCS パケットには 1 つの DCS コマンドバイトと n パラメータ�
 
 10. 例
 
-![設定とコマンドの調光](/docs/rockchip-rtthread-display/assets/cn-p017-figure-01.png)
+![設定とコマンドの調光](/docs/rockchip-rtthread-display/assets/cn-p017-figure-01.webp)
 
 *設定とコマンドの分割*
 
@@ -692,7 +692,7 @@ RT_ASSERT(ret == RT_EOK);
 
 1. XとYの部分的なリフレッシュをサポートするパネルのデモ。
 
-![XY 部分リフレッシュ座標](/docs/rockchip-rtthread-display/assets/cn-p021-figure-01.png)
+![XY 部分リフレッシュ座標](/docs/rockchip-rtthread-display/assets/cn-p021-figure-01.webp)
 
 *XY 部分リフレッシュ座標*
 
@@ -754,7 +754,7 @@ RT_ASSERT(ret == RT_EOK);
 
 2. X 対応なしで Y のみ部分リフレッシュのデモ。
 
-![Y-only 部分リフレッシュ座標](/docs/rockchip-rtthread-display/assets/cn-p023-figure-01.png)
+![Y-only 部分リフレッシュ座標](/docs/rockchip-rtthread-display/assets/cn-p023-figure-01.webp)
 
 *Y-only 部分リフレッシュ座標*
 

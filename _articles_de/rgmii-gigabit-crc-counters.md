@@ -10,8 +10,8 @@ author: "ArmSoM"
 category: "interfaces"
 products: []
 tags: ["RK3568", "RGMII", "Ethernet", "PHY"]
-image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png"
-social_image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png"
+image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp"
+social_image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp"
 social_image_alt: "TXC/TXD-Zeitverlauf im RGMII-Leitfaden von Rockchip"
 ---
 
@@ -40,6 +40,6 @@ Welche Zähler vorhanden sind und wie sie heißen, hängt vom Treiber ab. Fehlt 
 
 ## Wer fügt die RGMII-Verzögerung ein?
 
-![TXC/TXD-Zeitverlauf im RGMII-Leitfaden von Rockchip](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png)
+![TXC/TXD-Zeitverlauf im RGMII-Leitfaden von Rockchip](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp)
 
 Zeichnen Sie die Taktpfade zwischen MAC, PHY und Leiterplatte für beide Richtungen nach. Prüfen Sie PHY-Straps und Register, den Linux-Eintrag `phy-mode` und die Verzögerungseinstellungen des Rockchip-MAC. `rgmii-id`, `rgmii-rxid` und `rgmii-txid` sehen unterschiedliche Verzögerungen auf PHY-Seite vor. Kontrollieren Sie die Umsetzung im installierten Treiber. Sichern Sie die ursprünglichen Werte, ermitteln Sie das Timingfenster nach Boardanleitung und wiederholen Sie den Test bei identischer Last und Temperatur. [PHY-Dokumentation des Linux-Kernels](https://docs.kernel.org/networking/phy.html) · [Rockchip-Beispiel zum RGMII-Timingfenster](/de/articles/066-rockchip-rgmii-delayline/)

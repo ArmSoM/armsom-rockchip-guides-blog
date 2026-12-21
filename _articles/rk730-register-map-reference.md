@@ -16,13 +16,13 @@ tags:
 - datasheet
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-block.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-block.webp
 last_modified_at: '2026-11-19'
 ---
 
 Updated against RK730 Datasheet V1.2. Parameters are vendor specifications, not ArmSoM hardware measurements. Match silicon revision, board connections, SDK/BSP and driver. All figures come from the supplied English original.
 
-[![RK730 register reference: 65 addresses, resets and control groups](/assets/rk3572-hardware-20261119/rk730-v12-block.png)](/assets/rk3572-hardware-20261119/rk730-v12-block.png)
+[![RK730 register reference: 65 addresses, resets and control groups](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)
 
 *RK730 register reference: 65 addresses, resets and control groups*
 

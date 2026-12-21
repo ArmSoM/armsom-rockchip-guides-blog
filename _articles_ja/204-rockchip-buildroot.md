@@ -324,7 +324,7 @@ configs/rockchip/
 
 Buildroot は、Wayland プロトコルに基づいて、デフォルトで表示バックエンドとして Weston DRM を使用します。 下記の図に示すように:
 
-![英文の技術的な図](/docs/rockchip-buildroot/assets/en-p013-figure-01.png)
+![英文の技術的な図](/docs/rockchip-buildroot/assets/en-p013-figure-01.webp)
 
 これらのWestonアプリケーションは、Chromiumブラウザ、ターミナル、ランチャー設定、カメラプレビュー、マルチチャンネルビデオ、GPU、マウス、およびその他のデモなどのステータスバー、背景の基本的な構成オプションを提供しています。 デモをもっと見ると、 /etc/xdg/weston/weston.ini.d/* の設定で追加できます。 ウェストンパラメータの設定と使用方法の詳細については、ウェストン開発を参照してください。 注:第三者のUIフレームワークは、商用許可なしに侵害の危険性を伴う可能性があります。 ビルドルートQT/Enlightenment/Minigui/LVGL、またはRockchipプラットフォーム上のその他のUIフレームワークを使用する場合、サードパーティの認可とテクニカルサポートが必要です。Rockchipは関連する技術サポートやメンテナンスを正式に提供していません。
 
@@ -380,7 +380,7 @@ BR2_PACKAGE_EFL_WAYLAND=y
 
 実際の実行インターフェースは、次のイメージで表示されます。
 
-![英文の技術的な図](/docs/rockchip-buildroot/assets/en-p014-figure-01.png)
+![英文の技術的な図](/docs/rockchip-buildroot/assets/en-p014-figure-01.webp)
 
 ### 11.3 LVGLデスクトップアプリケーション {#113-lvgl-desktop-application}
 
@@ -397,7 +397,7 @@ BR2_PACKAGE_LVGL_DEMO_USE_DRM=y
 BR2_PACKAGE_FREETYPE=y
 ```
 
-![英文の技術的な図](/docs/rockchip-buildroot/assets/en-p015-figure-01.png)
+![英文の技術的な図](/docs/rockchip-buildroot/assets/en-p015-figure-01.webp)
 
 ## 日 時 ユーザーとパスワード {#12-user-and-password}
 

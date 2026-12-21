@@ -31,11 +31,11 @@ translation_method: machine-assisted; editorial review pending
 
 素早く使うためには、§3を参照してください。 ネイティブブートアニメーションは、bootvideoの再生/コントロールで拡張されます。 もう一つの重要な変更は、オーディオサービスでブートビデオオーディオを処理し、安定したボリュームを維持します。 元のフローチャートは、次の2つの画像オブジェクトに分割され、連続して表示されます。
 
-![bootvideo フロー,上部](/docs/rockchip-android-boot-video/images/bootvideo-flow.png)
+![bootvideo フロー,上部](/docs/rockchip-android-boot-video/images/bootvideo-flow.webp)
 
 Bootvideo の流れ,上部 - 元のソース図; PDF ページ 6 (CN).
 
-![Bootvideo の流れ,継続](/docs/rockchip-android-boot-video/images/audio-flow.png)
+![Bootvideo の流れ,継続](/docs/rockchip-android-boot-video/images/audio-flow.webp)
 
 Bootvideo の流れ,継続 - 元のソース図; PDF ページ 6 (CN).
 
@@ -65,7 +65,7 @@ BOOT_VIDEO_ENABLE ?= false
 out/target/product/rk3328_box/system/media/bootanimation.ts
 ```
 
-![出力を造ります](/docs/rockchip-android-boot-video/images/installed-file.png)
+![出力を造ります](/docs/rockchip-android-boot-video/images/installed-file.webp)
 
 出力をビルド - 元のソース図、PDFページ7(CN)。
 

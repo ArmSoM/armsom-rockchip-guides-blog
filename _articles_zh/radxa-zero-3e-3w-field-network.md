@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 选择固定在机柜里的小板，或准备做 ArmSoM 工业终端时，先画现场允许铺设的线缆和维护通道，再考虑板子有多小。
@@ -33,7 +33,7 @@ image: /assets/rk3506/forge1.jpg
 
 ## 板卡与技术资料
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 硬件与接口手册](https://docs.armsom.org/zh/armsom-forge1) · [Forge1 产品页](https://www.armsom.org/product-page/forge1)
 - [Radxa ZERO 3 系列硬件接口](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

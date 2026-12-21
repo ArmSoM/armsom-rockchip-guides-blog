@@ -1734,7 +1734,7 @@ programmer_image_tool 输出的镜像烧录到 SPI Nor 0 地址。
 
 在制作 UBIFS 镜像、IDB 镜像(Pre loader)时需要通过存储颗粒手册来确认 Nand flash 相关信息,并根据选择镜像制作参数,主要包括以下:page size,SLC Nand 通常为 2KB 或 4KB page size;oob size,SLC Nand 通常为 64B,128B 或 256B。page per block,SLC Nand 通常为 64 或 128;block size = page_size * page_per_block,SLC Nand 通常为 128KB,256KB;block size with oob = (page_size + oob_size) * page_per_block;在以下操作时,默认通常为 2KB page size,128KB block size 配置,如用其他颗粒,应做相应调整:制作烧录器镜像制作使用 UBIFS 文件系统的镜像;可以通过通过查看颗粒手册来确认 flash 信息。
 
-![技术图（中文稿对应位置），第 48](/docs/rockchip-flash-open-source/assets/en-p052-figure-01.png)
+![技术图（中文稿对应位置），第 48](/docs/rockchip-flash-open-source/assets/en-p052-figure-01.webp)
 
 *技术图（中文稿对应位置），第 48*
 
@@ -1870,7 +1870,7 @@ cat /sys/module/mtd/parameters/r_count
 
 掉电过程,flash 正在处理命令,如果工作在不稳定电压,可能会造成随机异常保护机制正在写入的数据不完整:文件系统有掉电修复机制保证文件系统不受不完整数据影响,可能会丢数据不稳定低电平导致的随机异常:PMIC 方案:PMIC 检测一路电压,当电平低于一定值时,触发 CPU 复位信号,Host 不再发起 Nand 擦写命令,flash 外围电路进入放电过程,维持 1ms 左右的工作电平保证 Nand 最后一笔数据操作正常Reset IC 方案:原理同 PMIC 方案,当检测电压低于阈值电平时触发 CPU 复位信号RK NPOR 方案:原理类似 PMIC 方案,当检测电压低于阈值电平时触发中断信号并支持查询电平状态如何避免异常掉电问题建议 Nand 产品设计为带电池或常供电方案,以避免异常掉电行为如无法避免异常掉电行为,建议优化硬件设计,保护 Nand 下电过程的工作电压符合:PMIC/Reset IC/RK NPOR 方案检测 VCC IO 电平,监测掉电行为,触发 CPU 复位,避免低电环境下发起 Nand 擦写命令基于 RK 提供的图纸进一步优化 VCC3V3 电容选型,以维持 Nand 掉电过程最后一笔 flash 擦写操作的工作电平,时⻓通常为 tPROG,即⻚编程时⻓,如有能力可进一步优化到 tBERS,即块擦除时⻓减少 flash 读写过程中的掉电行为关键数据做备份和恢复的机制:固件双备份关键数据存放在只读文件系统中可读写分区如果出现掉电异常,建议有恢复机制,保证设备能够正常运行,或者实现 OTA如何确定异常掉电时序是否合理在实际产品、实际业务环境下,搭建 “power_lost_test” 测试环境,然后抓取掉电时的 VCC3V3/RESETn 信号的时序:
 
-![技术图（中文稿对应位置），第 53](/docs/rockchip-flash-open-source/assets/en-p057-figure-01.png)
+![技术图（中文稿对应位置），第 53](/docs/rockchip-flash-open-source/assets/en-p057-figure-01.webp)
 
 *技术图（中文稿对应位置），第 53*
 

@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Написать хороший образ для SSD — это только часть дела. При оценке «невозможно загрузиться с NVMe» вам следует сначала найти, где заканчивается цепочка загрузки.
@@ -42,7 +42,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Официальный FAQ по Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/faq)

@@ -14,7 +14,7 @@ tags:
 - RK3308
 - conception matérielle
 - ArmSoM
-image: /assets/localized/figures/en/3d9001ca97cd457f6636.png
+image: /assets/localized/figures/en/3d9001ca97cd457f6636.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -42,19 +42,19 @@ Le LLCM expose 18 signaux de données; sélectionnez la cartographie RGB/MCU à 
 
 Seuls les originaux chinois sont disponibles dans ce lot. Les quatre langues utilisent les mêmes images sources, conservant le contexte des figures; les étiquettes d'images ne sont pas traduites. La prose est modifiable. Les numéros de page sont des pages PDF physiques.
 
-[![Périphériques RK3308 : USB, RMII, affichage et débogage · PDF 43](/assets/localized/figures/en/3d9001ca97cd457f6636.png)](/assets/localized/figures/en/3d9001ca97cd457f6636.png)
+[![Périphériques RK3308 : USB, RMII, affichage et débogage · PDF 43](/assets/localized/figures/en/3d9001ca97cd457f6636.webp)](/assets/localized/figures/en/3d9001ca97cd457f6636.webp)
 
 PDF 43
 
-[![Périphériques RK3308 : USB, RMII, affichage et débogage · PDF 45](/assets/localized/figures/en/37f94e9feee9320af30c.png)](/assets/localized/figures/en/37f94e9feee9320af30c.png)
+[![Périphériques RK3308 : USB, RMII, affichage et débogage · PDF 45](/assets/localized/figures/en/37f94e9feee9320af30c.webp)](/assets/localized/figures/en/37f94e9feee9320af30c.webp)
 
 PDF 45
 
-[![Périphériques RK3308 : USB, RMII, affichage et débogage · PDF 47](/assets/localized/figures/en/3b50987428b350a07072.png)](/assets/localized/figures/en/3b50987428b350a07072.png)
+[![Périphériques RK3308 : USB, RMII, affichage et débogage · PDF 47](/assets/localized/figures/en/3b50987428b350a07072.webp)](/assets/localized/figures/en/3b50987428b350a07072.webp)
 
 PDF 47
 
-[![Périphériques RK3308 : USB, RMII, affichage et débogage · PDF 48](/assets/localized/figures/en/6e33410ee69b68584a4a.png)](/assets/localized/figures/en/6e33410ee69b68584a4a.png)
+[![Périphériques RK3308 : USB, RMII, affichage et débogage · PDF 48](/assets/localized/figures/en/6e33410ee69b68584a4a.webp)](/assets/localized/figures/en/6e33410ee69b68584a4a.webp)
 
 PDF 48
 

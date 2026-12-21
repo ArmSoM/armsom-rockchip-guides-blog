@@ -43,7 +43,7 @@ Die oberen Fenster zeigen die IMX219-Kameras, die unteren die OV13850-Kameras. W
 
 AIM7 kombiniert vier Cortex-A76- mit vier Cortex-A55-Kernen und einer NPU mit bis zu 6 TOPS (INT8). Die Anschlüsse werden über das Trägerboard herausgeführt. Hier geht es um die **Kombination aus AIM7 und AIM-IO**; Verkabelung und Image-Konfiguration gelten nicht automatisch für jedes andere Trägerboard. [AIM7-Produktspezifikationen](https://www.armsom.org/aim7)
 
-[![Realer AIM7- und AIM-IO-Aufbau mit vier Kamerafenstern](/assets/armsom-aim7-four-camera-preview/demo-still.png)](/assets/armsom-aim7-four-camera-preview/demo-still.png)
+[![Realer AIM7- und AIM-IO-Aufbau mit vier Kamerafenstern](/assets/armsom-aim7-four-camera-preview/demo-still.webp)](/assets/armsom-aim7-four-camera-preview/demo-still.webp)
 
 *Der reale Aufbau mit vier Vorschaufenstern aus dem bereitgestellten Material. Verkabelung und Bildschirminhalt wurden unverändert übernommen.*
 

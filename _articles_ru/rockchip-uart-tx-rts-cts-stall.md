@@ -14,8 +14,8 @@ tags:
 - UART
 - RTS
 - CTS
-image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png
+image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.webp
 social_image_alt: Для управления передачей соедините линии подтверждения крест-накрест.
 ---
 
@@ -34,7 +34,7 @@ cat /proc/cmdline
 cat /proc/tty/driver/serial
 ```
 
-![Для управления передачей соедините линии подтверждения крест-накрест.](/assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png)
+![Для управления передачей соедините линии подтверждения крест-накрест.](/assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.webp)
 
 *Для управления передачей соедините линии подтверждения крест-накрест.*
 

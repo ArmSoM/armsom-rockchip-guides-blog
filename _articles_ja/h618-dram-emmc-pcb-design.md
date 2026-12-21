@@ -13,7 +13,7 @@ tags:
 - H618
 - ハードウェア設計
 - オールウィンター
-image: /assets/localized/figures/en/06e838e3ca268dff118d.png
+image: /assets/localized/figures/en/06e838e3ca268dff118d.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -42,9 +42,9 @@ CMDからVCC-PCへのCLKおよび10kΩの33Ωを使用して下さい。 同じ�
 
 これらは、元の中国図ラベルを保持するページキャプチャです。 マッチング英語のエディションが見つかりませんでした。中国語のオリジナルを4言語で使用しています。 テキストパラメータと手順はコピー可能であり、サポートチェックをキャプチャします。 ページの数字は、物理的なPDFページです。
 
-[![H618 DDRとeMMC:テンプレート、インピーダンス、PCBレビュー・H618-デザイン・PDF 14](/assets/localized/figures/en/06e838e3ca268dff118d.png)](/assets/localized/figures/en/06e838e3ca268dff118d.png)
+[![H618 DDRとeMMC:テンプレート、インピーダンス、PCBレビュー・H618-デザイン・PDF 14](/assets/localized/figures/en/06e838e3ca268dff118d.webp)](/assets/localized/figures/en/06e838e3ca268dff118d.webp)
 
-[![H618 DDRとeMMC:テンプレート、インピーダンス、PCBレビュー・H618-デザイン・PDF 15](/assets/localized/figures/en/0558d80da1c681e75540.png)](/assets/localized/figures/en/0558d80da1c681e75540.png)
+[![H618 DDRとeMMC:テンプレート、インピーダンス、PCBレビュー・H618-デザイン・PDF 15](/assets/localized/figures/en/0558d80da1c681e75540.webp)](/assets/localized/figures/en/0558d80da1c681e75540.webp)
 
 ## ArmSoMプラットフォームの選択 {#choosing-an-armsom-platform}
 

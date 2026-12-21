@@ -35,7 +35,7 @@ Mises en garde : noms USB historiques, -400MBps?- Webcam 648×480 / UYV et bande
 
 La figure 1-1 montre un modèle de communication USB en couches : la connexion hôte/appareil est constituée de connexions à plusieurs couches. La couche bus-interface fournit la connexion physique et envoie/reçoit des données. La couche de l'appareil est visible par le logiciel du système USB, qui l'utilise pour les opérations générales de l'appareil. La couche d'application peut fournir des fonctions supplémentaires à l'hôte par le biais de logiciels clients coopérants. La communication entre les appareils et les couches d'application est logique; la couche d'interface bus effectue sa communication physique correspondante.
 
-![Chiffre source — PDF p4](/docs/rockchip-usb-performance/assets/cn-p004-figure-01.png)
+![Chiffre source — PDF p4](/docs/rockchip-usb-performance/assets/cn-p004-figure-01.webp)
 
 Graphique 1-1. Flux de communication USB
 
@@ -502,7 +502,7 @@ blkparse –i /dev/blktrace/ blktrace.blktrace.0 –o /dev/blktrace/blkparse.txt
 
 Les statistiques sources montrent que cfq fusionne des blocs 4k en 1024 secteurs, soit 512K, avant que eMMC ne rédige (figure 2-1).
 
-![Chiffre source — PDF p14](/docs/rockchip-usb-performance/assets/cn-p014-figure-01.png)
+![Chiffre source — PDF p14](/docs/rockchip-usb-performance/assets/cn-p014-figure-01.webp)
 
 Figure 2-1. données de blktrace. La source conclut que la fusion de 3399 couches de blocs fonctionne correctement. Voir l'analyse des E/S liée à blktrace pour plus de détails.
 
@@ -528,7 +528,7 @@ Exemple de configuration UDP : serveur PC Ubuntu ; RK3399 USB2/USB3 Hôte connec
 
 [Lien source](https://iperf.fr/iperf-doc.php)
 
-![Chiffre source — PDF p16](/assets/localized/figures/en/895c5456d07ea3d60bc7.png)
+![Chiffre source — PDF p16](/assets/localized/figures/en/895c5456d07ea3d60bc7.webp)
 
 Graphique 2-2. Configuration IP PC Ubuntu. Valeurs de capture d'écran : méthode IPv4 **Manuel**, adresse `192.168.1.1`, masque sous-net `255.255.255.0`, passerelle `192.168.1.1`. Ce sont les paramètres de test source, pas les paramètres réseau universels. Puis lancez :
 
@@ -721,7 +721,7 @@ done
 
 Mesurer le débit avec un analyseur d'agilent USB3.0 (figure 3-1).
 
-![Chiffre source — PDF p22](/docs/rockchip-usb-performance/assets/cn-p022-figure-01.png)
+![Chiffre source — PDF p22](/docs/rockchip-usb-performance/assets/cn-p022-figure-01.webp)
 
 Graphique 3-1. Mesure du débit de USB3 agile. Résultats de la source : Écaillage RK3399, lecture de 250MBps; petites carottes désactivées et grosses carottes fixées à 1,8, 300MBps lus.
 

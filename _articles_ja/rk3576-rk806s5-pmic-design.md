@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series/rk3576-en-p72.png
+image: /assets/rk3576-hardware-series/rk3576-en-p72.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ FB 対 VOUT 選択は特定の BUCK および OTP に依存します。全ての
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576の設計ガイドの参照・-49](/assets/rk3576-hardware-series/rk3576-en-p72.png)](/assets/rk3576-hardware-series/rk3576-en-p72.png)
+[![RK3576の設計ガイドの参照・-49](/assets/rk3576-hardware-series/rk3576-en-p72.webp)](/assets/rk3576-hardware-series/rk3576-en-p72.webp)
 
 英語オリジナル・PDF 72・2-49
 
-[![RK3576の設計ガイドの参照・2-50](/assets/rk3576-hardware-series/rk3576-en-p73.png)](/assets/rk3576-hardware-series/rk3576-en-p73.png)
+[![RK3576の設計ガイドの参照・2-50](/assets/rk3576-hardware-series/rk3576-en-p73.webp)](/assets/rk3576-hardware-series/rk3576-en-p73.webp)
 
 オリジナル・PDF 73・2-50
 

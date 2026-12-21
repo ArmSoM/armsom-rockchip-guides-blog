@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-1.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-1.webp
 ---
 
 ## Geltungsbereich
@@ -25,7 +25,7 @@ Bleibt die UART-Ausgabe der ersten RK3572-Platine aus, sind zunächst Versorgung
 
 ## 1. 24-MHz-Haupttakt und Lastkondensatoren
 
-[![Referenzschaltung des 24-MHz-Quarzes](/assets/rk3572-hardware-20261119/guide-en-2-1.png)](/assets/rk3572-hardware-20261119/guide-en-2-1.png)
+[![Referenzschaltung des 24-MHz-Quarzes](/assets/rk3572-hardware-20261119/guide-en-2-1.webp)](/assets/rk3572-hardware-20261119/guide-en-2-1.webp)
 
 *Referenzschaltung des 24-MHz-Quarzes*
 
@@ -51,7 +51,7 @@ Für den externen RTC-Takt gelten 32.768 kHz, ±30 ppm und 45%–55% Tastgrad; d
 
 ## 3. Resetpuls und Einschwingzeit der Versorgung unterscheiden sich
 
-[![RK3572-Resetschaltung](/assets/rk3572-hardware-20261119/guide-en-2-3.png)](/assets/rk3572-hardware-20261119/guide-en-2-3.png)
+[![RK3572-Resetschaltung](/assets/rk3572-hardware-20261119/guide-en-2-3.webp)](/assets/rk3572-hardware-20261119/guide-en-2-3.webp)
 
 *RK3572-Resetschaltung*
 
@@ -59,7 +59,7 @@ NPOR_u liegt an P32 und ist aktiv low. Gefordert sind mindestens 100 Perioden de
 
 RESET_L nach PMUIO0_VCC1V8 ziehen; der Referenzkondensator beträgt 100 nF. Ein externer Watchdog sollte Open Drain nutzen, um Konflikte mit dem bidirektionalen RESETB des PMIC zu vermeiden. Der Übertemperaturschutz kann über TSADC, RST_OUT und die Resetkette wirken; diesen Pfad nicht als gewöhnlichen Debug-GPIO verwenden.
 
-[![Reset- und Übertemperaturpfade](/assets/rk3572-hardware-20261119/guide-en-2-4.png)](/assets/rk3572-hardware-20261119/guide-en-2-4.png)
+[![Reset- und Übertemperaturpfade](/assets/rk3572-hardware-20261119/guide-en-2-4.webp)](/assets/rk3572-hardware-20261119/guide-en-2-4.webp)
 
 *Reset- und Übertemperaturpfade*
 
@@ -81,7 +81,7 @@ SARADC_IN0_BOOT wählt die Bootreihenfolge; low aktiviert USB Maskrom. Die Taste
 | 10 | 10 kΩ | 88.7 kΩ | 3680 | EMMC → SDMMC0_m0 → USB |
 | 11 | 10 kΩ | NC | 4095 | EMMC → USB |
 
-[![Widerstandskonfiguration des Boot-ADC](/assets/rk3572-hardware-20261119/guide-en-2-5.png)](/assets/rk3572-hardware-20261119/guide-en-2-5.png)
+[![Widerstandskonfiguration des Boot-ADC](/assets/rk3572-hardware-20261119/guide-en-2-5.webp)](/assets/rk3572-hardware-20261119/guide-en-2-5.webp)
 
 *Widerstandskonfiguration des Boot-ADC*
 

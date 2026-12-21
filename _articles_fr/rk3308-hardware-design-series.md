@@ -14,7 +14,7 @@ tags:
 - RK3308
 - conception matérielle
 - ArmSoM
-image: /assets/rk3308-hardware-series/rk3308-cn-p17.png
+image: /assets/rk3308-hardware-series/rk3308-cn-p17.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending

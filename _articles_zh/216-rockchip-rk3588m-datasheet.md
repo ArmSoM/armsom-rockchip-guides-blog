@@ -94,7 +94,7 @@ JPEG编解码。编码采用基线顺序DCT，尺寸96x96–8192x8192（6700万�
 
 ## 1.3 框图
 
-![1-1. 框图 (英文原图).](/docs/rockchip-rk3588m-datasheet/images/figure-1-1.png)
+![1-1. 框图 (英文原图).](/docs/rockchip-rk3588m-datasheet/images/figure-1-1.webp)
 
 1-1. 框图 (英文原图).
 
@@ -110,25 +110,25 @@ RK3588M：RoHS，FCBGA1088L，托盘600PCS，应用处理器。
 
 Rockchip为品牌，RKXXXX为芯片名，ABC为分包商代码，XXXXXX为晶粒批号，DEFG为日期码，NXXXXXX FXX为OSAT子批次信息；角标识别第一个引脚。
 
-![2-1. 封装标记 (英文原图).](/docs/rockchip-rk3588m-datasheet/images/figure-2-1.png)
+![2-1. 封装标记 (英文原图).](/docs/rockchip-rk3588m-datasheet/images/figure-2-1.webp)
 
 2-1. 封装标记 (英文原图).
 
-![2-2. 封装顶视图 (英文原图).](/docs/rockchip-rk3588m-datasheet/images/figure-2-2.png)
+![2-2. 封装顶视图 (英文原图).](/docs/rockchip-rk3588m-datasheet/images/figure-2-2.webp)
 
 2-2. 封装顶视图 (英文原图).
 
 ### 2.3 尺寸
 
-![2-3. 封装底视图 (英文原图).](/docs/rockchip-rk3588m-datasheet/images/figure-2-3.png)
+![2-3. 封装底视图 (英文原图).](/docs/rockchip-rk3588m-datasheet/images/figure-2-3.webp)
 
 2-3. 封装底视图 (英文原图).
 
-![2-4. 封装侧视图 (英文原图).](/docs/rockchip-rk3588m-datasheet/images/figure-2-4.png)
+![2-4. 封装侧视图 (英文原图).](/docs/rockchip-rk3588m-datasheet/images/figure-2-4.webp)
 
 2-4. 封装侧视图 (英文原图).
 
-![2-5. 封装尺寸 (英文原图).](/docs/rockchip-rk3588m-datasheet/images/figure-2-5.png)
+![2-5. 封装尺寸 (英文原图).](/docs/rockchip-rk3588m-datasheet/images/figure-2-5.webp)
 
 2-5. 封装尺寸 (英文原图).
 

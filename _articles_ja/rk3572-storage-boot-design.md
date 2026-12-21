@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-22.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-22.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -38,7 +38,7 @@ SDKファイルシステムサポートは、直接BootROMサポートを確立�
 
 ## 2. . eMMC:CMD、D0、CLKおよびストロボ {#2-emmc-cmd-d0-clk-and-strb}
 
-[![eMMC 参照の関係](/assets/rk3572-hardware-20261119/guide-en-2-18.png)](/assets/rk3572-hardware-20261119/guide-en-2-18.png)
+[![eMMC 参照の関係](/assets/rk3572-hardware-20261119/guide-en-2-18.webp)](/assets/rk3572-hardware-20261119/guide-en-2-18.webp)
 
 *eMMC 参照関係*
 
@@ -62,11 +62,11 @@ eMMCおよびFSPI0は電圧ドメインを共有します。 3.3 V対応フラ�
 | 2.1 / 2.2 | 3.3 V | — | 1.8 V |
 | 3.0 / 3.1 | 2.5 / 3.3 V | 1.2 V | — |
 
-[![UFS I/O および供給ドメイン](/assets/rk3572-hardware-20261119/guide-en-2-20.png)](/assets/rk3572-hardware-20261119/guide-en-2-20.png)
+[![UFS I/O および供給ドメイン](/assets/rk3572-hardware-20261119/guide-en-2-20.webp)](/assets/rk3572-hardware-20261119/guide-en-2-20.webp)
 
 ※UFS I/O および供給ドメイン*
 
-[![UFS 参照接続](/assets/rk3572-hardware-20261119/guide-en-2-22.png)](/assets/rk3572-hardware-20261119/guide-en-2-22.png)
+[![UFS 参照接続](/assets/rk3572-hardware-20261119/guide-en-2-22.webp)](/assets/rk3572-hardware-20261119/guide-en-2-22.webp)
 
 *UFS参照接続*
 
@@ -74,11 +74,11 @@ TX/RXは直接接続します。 REFCLK は SoC 側 0 Ω抵抗器と予約済み
 
 ## 4. . FSPI:チップ選択のプルアップを省略しないでください {#4-fspi-do-not-omit-chip-select-pull-ups}
 
-[![FSPI0 4ビット参照](/assets/rk3572-hardware-20261119/guide-en-2-24.png)](/assets/rk3572-hardware-20261119/guide-en-2-24.png)
+[![FSPI0 4ビット参照](/assets/rk3572-hardware-20261119/guide-en-2-24.webp)](/assets/rk3572-hardware-20261119/guide-en-2-24.webp)
 
 ※FSPI0 4ビット参照*
 
-[![FSPI1 4ビット参照](/assets/rk3572-hardware-20261119/guide-en-2-25.png)](/assets/rk3572-hardware-20261119/guide-en-2-25.png)
+[![FSPI1 4ビット参照](/assets/rk3572-hardware-20261119/guide-en-2-25.webp)](/assets/rk3572-hardware-20261119/guide-en-2-25.webp)
 
 ※FSPI1 4ビット参照*
 

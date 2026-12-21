@@ -13,8 +13,8 @@ tags:
 - RK3576
 - UFS
 - YMUS9B2TE3A2C1
-image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png
-social_image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png
+image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.webp
+social_image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.webp
 social_image_alt: Les deux unités de comptage conduisent au même nombre d’octets.
 ---
 
@@ -26,7 +26,7 @@ Rockchip indique 256 Go pour cette référence. Vérifiez la nomenclature de mon
 
 Supposons que `--getsz` donne 500 000 000 et `--getss` 4096. Le premier compte des unités fixes de 512 octets, le second indique la taille du secteur logique. On obtient 256 000 000 000 octets, soit environ 238,42 Gio ou 62 500 000 blocs de 4 Kio.
 
-![Les deux unités de comptage conduisent au même nombre d’octets.](/assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png)
+![Les deux unités de comptage conduisent au même nombre d’octets.](/assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.webp)
 
 *Les deux unités de comptage conduisent au même nombre d’octets.*
 

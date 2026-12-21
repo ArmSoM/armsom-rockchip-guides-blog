@@ -23078,7 +23078,7 @@ utilise LayerNorm par défaut.
 
 
 
-![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.336](/assets/localized/figures/en/85f42851d9d874b5dd37.png)
+![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.336](/assets/localized/figures/en/85f42851d9d874b5dd37.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 
@@ -23120,7 +23120,7 @@ Pour chaque type de convolution, la largeur/kernel_h/kernel_w doit satisfaire au
 
 
 
-![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.336](/assets/localized/figures/en/2a7c1f30c3316aa240d1.png)
+![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.336](/assets/localized/figures/en/2a7c1f30c3316aa240d1.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 
@@ -23162,7 +23162,7 @@ Pour chaque type de convolution, la largeur/kernel_h/kernel_w doit satisfaire au
 
 
 
-![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.337](/assets/localized/figures/en/a61bc1b0f37af0f1f9d3.png)
+![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.337](/assets/localized/figures/en/a61bc1b0f37af0f1f9d3.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 
@@ -23190,7 +23190,7 @@ Pour chaque type de convolution, la largeur/kernel_h/kernel_w doit satisfaire au
 
 
 
-![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.337](/assets/localized/figures/en/394e7c34a5da8203e145.png)
+![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.337](/assets/localized/figures/en/394e7c34a5da8203e145.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 
@@ -23232,7 +23232,7 @@ Pour chaque type de convolution, la largeur/kernel_h/kernel_w doit satisfaire au
 
 
 
-![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.338](/assets/localized/figures/en/f723083815c331ab90c5.png)
+![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.338](/assets/localized/figures/en/f723083815c331ab90c5.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 
@@ -23274,7 +23274,7 @@ Pour chaque type de convolution, la largeur/kernel_h/kernel_w doit satisfaire au
 
 
 
-![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.338](/assets/localized/figures/en/70c5cafa78135d00a04a.png)
+![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.338](/assets/localized/figures/en/70c5cafa78135d00a04a.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 
@@ -23301,7 +23301,7 @@ Pour chaque type de convolution, la largeur/kernel_h/kernel_w doit satisfaire au
 
 
 
-![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.338](/assets/localized/figures/en/f957368a35e3364eb67f.png)
+![Original chinois: restrictions d'alignement des entrées de modèles — PDF p.338](/assets/localized/figures/en/f957368a35e3364eb67f.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 

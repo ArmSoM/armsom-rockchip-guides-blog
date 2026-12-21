@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p301.png
+image: /assets/rk3588-hardware-series/rk3588-en-p301.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -54,11 +54,11 @@ RK3588 est MSL3 avec une durée de vie de 168 heures à ≤30°C/60%RH. Enregist
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Montage et stockage RK3588 : reflow, MSL3 et enregistrements de cuisson · 6-4](/assets/rk3588-hardware-series/rk3588-en-p301.png)](/assets/rk3588-hardware-series/rk3588-en-p301.png)
+[![Montage et stockage RK3588 : reflow, MSL3 et enregistrements de cuisson · 6-4](/assets/rk3588-hardware-series/rk3588-en-p301.webp)](/assets/rk3588-hardware-series/rk3588-en-p301.webp)
 
 Original anglais · PDF 301 · 6-4
 
-[![Montage et stockage RK3588 : reflow, MSL3 et enregistrements de cuisson · 7-2](/assets/rk3588-hardware-series/rk3588-en-p303.png)](/assets/rk3588-hardware-series/rk3588-en-p303.png)
+[![Montage et stockage RK3588 : reflow, MSL3 et enregistrements de cuisson · 7-2](/assets/rk3588-hardware-series/rk3588-en-p303.webp)](/assets/rk3588-hardware-series/rk3588-en-p303.webp)
 
 Original anglais · PDF 303 · 7-2
 

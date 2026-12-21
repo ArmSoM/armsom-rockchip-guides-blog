@@ -452,7 +452,7 @@ Die vier Frequenzen können entsprechend dem DDR-Typ geändert werden. Das folge
 
 <!-- Source EN PDF p.12, block 74 -->
 
-![Technische Originalabbildung — PDF S. 12](/docs/rockchip-ddr/assets/en-p12-figure1.png)
+![Technische Originalabbildung — PDF S. 12](/docs/rockchip-ddr/assets/en-p12-figure1.webp)
 
 Editierbare Screenshot-Abschrift mit Originalfeldern und -werten:
 
@@ -469,7 +469,7 @@ Seriellen Anschluss ändern
 
 <!-- Source EN PDF p.12, block 76 -->
 
-![Technische Originalabbildung — PDF S. 12](/docs/rockchip-ddr/assets/en-p12-figure2.png)
+![Technische Originalabbildung — PDF S. 12](/docs/rockchip-ddr/assets/en-p12-figure2.webp)
 
 Editierbare Screenshot-Abschrift mit Originalfeldern und -werten:
 
@@ -483,7 +483,7 @@ Serielle Baudrate ändern
 
 <!-- Source EN PDF p.13, block 78 -->
 
-![Technische Originalabbildung — PDF S. 13](/docs/rockchip-ddr/assets/en-p13-figure1.png)
+![Technische Originalabbildung — PDF S. 13](/docs/rockchip-ddr/assets/en-p13-figure1.webp)
 
 Editierbare Screenshot-Abschrift mit Originalfeldern und -werten:
 
@@ -563,7 +563,7 @@ Suchen Sie im Werkzeug aus dem Abschnitt zur Bearbeitung der DDR-Binärdatei den
 
 <!-- Source EN PDF p.14, block 91 -->
 
-![Technische Originalabbildung — PDF S. 14](/docs/rockchip-ddr/assets/en-p14-figure1.png)
+![Technische Originalabbildung — PDF S. 14](/docs/rockchip-ddr/assets/en-p14-figure1.webp)
 
 Editierbare Screenshot-Abschrift mit Originalfeldern und -werten:
 
@@ -1040,7 +1040,7 @@ Wie unten dargestellt, gibt es einen DRAM-Bereich mit Basisadresse 0x0 und Grö�
 
 <!-- Source EN PDF p.20, block 176 -->
 
-![Technische Originalabbildung — PDF S. 20](/docs/rockchip-ddr/assets/en-p20-figure1.png)
+![Technische Originalabbildung — PDF S. 20](/docs/rockchip-ddr/assets/en-p20-figure1.webp)
 
 <!-- Source EN PDF p.20, block 177 -->
 
@@ -1068,7 +1068,7 @@ Angenommen, ein weiterer DRAM-Bereich wird an der in der folgenden Abbildung als
 
 <!-- Source EN PDF p.21, block 181 -->
 
-![Technische Originalabbildung — PDF S. 21](/docs/rockchip-ddr/assets/en-p21-figure1.png)
+![Technische Originalabbildung — PDF S. 21](/docs/rockchip-ddr/assets/en-p21-figure1.webp)
 
 <!-- Source EN PDF p.21, block 182 -->
 
@@ -2436,7 +2436,7 @@ Setzen Sie sr_idle in der folgenden Abbildung auf 0, um den leerlaufabhängigen 
 
 <!-- Source EN PDF p.42, block 366 -->
 
-![Technische Originalabbildung — PDF S. 42](/docs/rockchip-ddr/assets/en-p42-figure1.png)
+![Technische Originalabbildung — PDF S. 42](/docs/rockchip-ddr/assets/en-p42-figure1.webp)
 
 Editierbare Screenshot-Abschrift mit Originalfeldern und -werten:
 
@@ -2458,7 +2458,7 @@ in Power-Down zu deaktivieren.
 
 <!-- Source EN PDF p.43, block 369 -->
 
-![Technische Originalabbildung — PDF S. 43](/docs/rockchip-ddr/assets/en-p43-figure1.png)
+![Technische Originalabbildung — PDF S. 43](/docs/rockchip-ddr/assets/en-p43-figure1.webp)
 
 Editierbare Screenshot-Abschrift mit Originalfeldern und -werten:
 
@@ -3098,7 +3098,7 @@ Verwenden Sie nicht M2, sondern M3 als Messpunkt.
 
 <!-- Source EN PDF p.52, block 490 -->
 
-![Technische Originalabbildung — PDF S. 52](/docs/rockchip-ddr/assets/en-p52-figure1.png)
+![Technische Originalabbildung — PDF S. 52](/docs/rockchip-ddr/assets/en-p52-figure1.webp)
 
 <!-- Source EN PDF p.52, block 491 -->
 
@@ -3146,7 +3146,7 @@ DDR3 und DDR4 besitzen weder Temperatursensoren noch die MR4-Meldung der erforde
 
 <!-- Source EN PDF p.53, block 502 -->
 
-![Technische Originalabbildung — PDF S. 53](/docs/rockchip-ddr/assets/en-p53-figure1.png)
+![Technische Originalabbildung — PDF S. 53](/docs/rockchip-ddr/assets/en-p53-figure1.webp)
 
 Editierbare Screenshot-Abschrift mit Originalfeldern und -werten:
 
@@ -3348,7 +3348,7 @@ Im folgenden Beispiel enthält die erste Zeile die DDR-Codeversion, die dritte d
 
 <!-- Source EN PDF p.56, block 547 -->
 
-![Technische Originalabbildung — PDF S. 56](/docs/rockchip-ddr/assets/en-p56-figure1.png)
+![Technische Originalabbildung — PDF S. 56](/docs/rockchip-ddr/assets/en-p56-figure1.webp)
 
 Editierbare Screenshot-Abschrift mit Originalfeldern und -werten:
 
@@ -3389,7 +3389,7 @@ Das folgende Beispiel kann durch einen Absturz während des DDR-Frequenzwechsels
 
 <!-- Source EN PDF p.57, block 554 -->
 
-![Technische Originalabbildung — PDF S. 57](/docs/rockchip-ddr/assets/en-p57-figure1.png)
+![Technische Originalabbildung — PDF S. 57](/docs/rockchip-ddr/assets/en-p57-figure1.webp)
 
 <!-- Source EN PDF p.57, block 555 -->
 
@@ -3397,7 +3397,7 @@ Im folgenden Beispiel führen PCB-Layoutfehler zu Problemen der Versorgungs- und
 
 <!-- Source EN PDF p.58, block 556 -->
 
-![Technische Originalabbildung — PDF S. 58](/docs/rockchip-ddr/assets/en-p58-figure1.png)
+![Technische Originalabbildung — PDF S. 58](/docs/rockchip-ddr/assets/en-p58-figure1.webp)
 
 <!-- Source EN PDF p.58, block 557 -->
 
@@ -5905,7 +5905,7 @@ Wechseln Sie in Maskrom-Modus und laden Sie den Loader mit RKDevTool. Ergebnisse
 
 <!-- Source EN PDF p.86, block 1076 -->
 
-![Technische Originalabbildung — PDF S. 86](/docs/rockchip-ddr/assets/en-p86-figure1.png)
+![Technische Originalabbildung — PDF S. 86](/docs/rockchip-ddr/assets/en-p86-figure1.webp)
 
 <!-- Source EN PDF p.86, block 1077 -->
 
@@ -5925,7 +5925,7 @@ Die zweite Zeile 'margin: rx:22-8,tx:26-32' bedeutet, dass beim Lesen mindestens
 
 <!-- Source EN PDF p.87, block 1081 -->
 
-![Technische Originalabbildung — PDF S. 87](/docs/rockchip-ddr/assets/en-p87-figure1.png)
+![Technische Originalabbildung — PDF S. 87](/docs/rockchip-ddr/assets/en-p87-figure1.webp)
 
 <!-- Source EN PDF p.87, block 1082 -->
 
@@ -5943,7 +5943,7 @@ In der Mitte bezeichnet "-" einen ungültigen Phasenpunkt, "" einen gültigen Ph
 
 <!-- Source EN PDF p.88, block 1085 -->
 
-![Technische Originalabbildung — PDF S. 88](/docs/rockchip-ddr/assets/en-p88-figure1.png)
+![Technische Originalabbildung — PDF S. 88](/docs/rockchip-ddr/assets/en-p88-figure1.webp)
 
 <!-- Source EN PDF p.88, block 1086 -->
 
@@ -5951,7 +5951,7 @@ Rechts stehen in "[]" von links nach rechts die linke Augengrenze, der Mittelwer
 
 <!-- Source EN PDF p.88, block 1087 -->
 
-![Technische Originalabbildung — PDF S. 88](/docs/rockchip-ddr/assets/en-p88-figure2.png)
+![Technische Originalabbildung — PDF S. 88](/docs/rockchip-ddr/assets/en-p88-figure2.webp)
 
 <!-- Source EN PDF p.88, block 1088 -->
 
@@ -5959,7 +5959,7 @@ Die obige Abbildung zeigt das zusammengefasste Auge aller DQ-Leitungen.
 
 <!-- Source EN PDF p.89, block 1089 -->
 
-![Technische Originalabbildung — PDF S. 89](/docs/rockchip-ddr/assets/en-p89-figure1.png)
+![Technische Originalabbildung — PDF S. 89](/docs/rockchip-ddr/assets/en-p89-figure1.webp)
 
 Editierbare Screenshot-Abschrift mit Originalfeldern und -werten:
 
@@ -6026,7 +6026,7 @@ RV1109, RV1126, RK3566, RK3568, RK3528, RK3562
 
 <!-- Source EN PDF p.90, block 1102 -->
 
-![Technische Originalabbildung — PDF S. 90](/docs/rockchip-ddr/assets/en-p90-figure1.png)
+![Technische Originalabbildung — PDF S. 90](/docs/rockchip-ddr/assets/en-p90-figure1.webp)
 
 Editierbare Screenshot-Abschrift mit Originalfeldern und -werten:
 
@@ -6046,7 +6046,7 @@ Editierbare Screenshot-Abschrift mit Originalfeldern und -werten:
 
 <!-- Source EN PDF p.90, block 1105 -->
 
-![Technische Originalabbildung — PDF S. 90](/docs/rockchip-ddr/assets/en-p90-figure2.png)
+![Technische Originalabbildung — PDF S. 90](/docs/rockchip-ddr/assets/en-p90-figure2.webp)
 
 Editierbare Screenshot-Abschrift mit Originalfeldern und -werten:
 
@@ -6107,11 +6107,11 @@ ddr_dq_eye
 
 <!-- Source EN PDF p.91, block 1115 -->
 
-![Technische Originalabbildung — PDF S. 91](/docs/rockchip-ddr/assets/en-p91-figure1.png)
+![Technische Originalabbildung — PDF S. 91](/docs/rockchip-ddr/assets/en-p91-figure1.webp)
 
 <!-- Source EN PDF p.91, block 1116 -->
 
-![Technische Originalabbildung — PDF S. 91](/docs/rockchip-ddr/assets/en-p91-figure2.png)
+![Technische Originalabbildung — PDF S. 91](/docs/rockchip-ddr/assets/en-p91-figure2.webp)
 
 <!-- Source EN PDF p.91, block 1117 -->
 
@@ -6450,11 +6450,11 @@ Die Versionsnummer von DDR_UserTool kann lange unverändert bleiben, während in
 
 <!-- Source EN PDF p.98, block 1178 -->
 
-![Technische Originalabbildung — PDF S. 98](/docs/rockchip-ddr/assets/en-p98-figure1.png)
+![Technische Originalabbildung — PDF S. 98](/docs/rockchip-ddr/assets/en-p98-figure1.webp)
 
 <!-- Source EN PDF p.99, block 1179 -->
 
-![Technische Originalabbildung — PDF S. 99](/docs/rockchip-ddr/assets/en-p99-figure1.png)
+![Technische Originalabbildung — PDF S. 99](/docs/rockchip-ddr/assets/en-p99-figure1.webp)
 
 Editierbare Screenshot-Abschrift mit Originalfeldern und -werten:
 
@@ -6492,7 +6492,7 @@ Hinweis für Windows 7: Rechtsklick und „Als Administrator ausführen“ wähl
 
 <!-- Source EN PDF p.100, block 1183 -->
 
-![Technische Originalabbildung — PDF S. 100](/docs/rockchip-ddr/assets/en-p100-figure1.png)
+![Technische Originalabbildung — PDF S. 100](/docs/rockchip-ddr/assets/en-p100-figure1.webp)
 
 <!-- Source EN PDF p.100, block 1184 -->
 
@@ -6524,7 +6524,7 @@ Nur für Geräte mit Secure Boot erforderlich; andere Geräte überspringen dies
 
 <!-- Source EN PDF p.101, block 1191 -->
 
-![Technische Originalabbildung — PDF S. 101](/docs/rockchip-ddr/assets/en-p101-figure1.png)
+![Technische Originalabbildung — PDF S. 101](/docs/rockchip-ddr/assets/en-p101-figure1.webp)
 
 <!-- Source EN PDF p.101, block 1192 -->
 
@@ -6568,7 +6568,7 @@ Nach Eintritt in den Testzustand zeigt das Werkzeug "Found one device".
 
 <!-- Source EN PDF p.102, block 1202 -->
 
-![Technische Originalabbildung — PDF S. 102](/docs/rockchip-ddr/assets/en-p102-figure1.png)
+![Technische Originalabbildung — PDF S. 102](/docs/rockchip-ddr/assets/en-p102-figure1.webp)
 
 <!-- Source EN PDF p.102, block 1203 -->
 
@@ -6576,7 +6576,7 @@ Nach Eintritt in den Testzustand zeigt das Werkzeug "Found one device".
 
 <!-- Source EN PDF p.102, block 1204 -->
 
-![Technische Originalabbildung — PDF S. 102](/docs/rockchip-ddr/assets/en-p102-figure2.png)
+![Technische Originalabbildung — PDF S. 102](/docs/rockchip-ddr/assets/en-p102-figure2.webp)
 
 <!-- Source EN PDF p.103, block 1205 -->
 
@@ -6596,7 +6596,7 @@ Bei aktivierter Option "AutoTest" startet der Test automatisch beim Anschluss ei
 
 <!-- Source EN PDF p.103, block 1209 -->
 
-![Technische Originalabbildung — PDF S. 103](/docs/rockchip-ddr/assets/en-p103-figure1.png)
+![Technische Originalabbildung — PDF S. 103](/docs/rockchip-ddr/assets/en-p103-figure1.webp)
 
 <!-- Source EN PDF p.103, block 1210 -->
 
@@ -6612,7 +6612,7 @@ Nach Reparatur eines fehlgeschlagenen Geräts muss erneut getestet werden, bis e
 
 <!-- Source EN PDF p.104, block 1213 -->
 
-![Technische Originalabbildung — PDF S. 104](/docs/rockchip-ddr/assets/en-p104-figure1.png)
+![Technische Originalabbildung — PDF S. 104](/docs/rockchip-ddr/assets/en-p104-figure1.webp)
 
 <!-- Source EN PDF p.104, block 1214 -->
 
@@ -6620,7 +6620,7 @@ Nach Reparatur eines fehlgeschlagenen Geräts muss erneut getestet werden, bis e
 
 <!-- Source EN PDF p.104, block 1215 -->
 
-![Technische Originalabbildung — PDF S. 104](/docs/rockchip-ddr/assets/en-p104-figure2.png)
+![Technische Originalabbildung — PDF S. 104](/docs/rockchip-ddr/assets/en-p104-figure2.webp)
 
 <!-- Source EN PDF p.105, block 1216 -->
 
@@ -6660,7 +6660,7 @@ Nein. Die softwarebasierte Prüfung ist schnell und bequem, hat aber Grenzen. Si
 
 <!-- Source EN PDF p.106, block 1225 -->
 
-![Technische Originalabbildung — PDF S. 106](/docs/rockchip-ddr/assets/en-p106-figure1.png)
+![Technische Originalabbildung — PDF S. 106](/docs/rockchip-ddr/assets/en-p106-figure1.webp)
 
 <!-- Source EN PDF p.106, block 1226 -->
 
@@ -6736,7 +6736,7 @@ DQ-Fehler beziehen sich auf die Pinnamen der SoC-Seite. Maßgeblich ist der geme
 
 <!-- Source EN PDF p.108, block 1244 -->
 
-![Technische Originalabbildung — PDF S. 108](/docs/rockchip-ddr/assets/en-p108-figure1.png)
+![Technische Originalabbildung — PDF S. 108](/docs/rockchip-ddr/assets/en-p108-figure1.webp)
 
 <!-- Source EN PDF p.108, block 1245 -->
 

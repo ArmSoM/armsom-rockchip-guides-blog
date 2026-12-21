@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/f9cb32cffa6eda5d5014.png"
+image: "/assets/localized/figures/en/f9cb32cffa6eda5d5014.webp"
 ---
 
 # RK3506 thermal, ESD and production review
@@ -45,27 +45,27 @@ Only for the source conditions: MSL3, package body thickness ≤1.4mm. Times are
 
 Only Chinese originals are available in this batch. All four languages use the same source images, retaining figure context; image labels are not translated. Prose is editable. Page numbers are physical PDF pages.
 
-[![RK3506 thermal, ESD and production review · PDF 91](/assets/localized/figures/en/f9cb32cffa6eda5d5014.png)](/assets/localized/figures/en/f9cb32cffa6eda5d5014.png)
+[![RK3506 thermal, ESD and production review · PDF 91](/assets/localized/figures/en/f9cb32cffa6eda5d5014.webp)](/assets/localized/figures/en/f9cb32cffa6eda5d5014.webp)
 
 PDF 91
 
-[![RK3506 thermal, ESD and production review · PDF 95](/assets/localized/figures/en/4fdc1df707e8c66ab30f.png)](/assets/localized/figures/en/4fdc1df707e8c66ab30f.png)
+[![RK3506 thermal, ESD and production review · PDF 95](/assets/localized/figures/en/4fdc1df707e8c66ab30f.webp)](/assets/localized/figures/en/4fdc1df707e8c66ab30f.webp)
 
 PDF 95
 
-[![RK3506 thermal, ESD and production review · PDF 135](/assets/localized/figures/en/32bcc0952615d0f8dc3b.png)](/assets/localized/figures/en/32bcc0952615d0f8dc3b.png)
+[![RK3506 thermal, ESD and production review · PDF 135](/assets/localized/figures/en/32bcc0952615d0f8dc3b.webp)](/assets/localized/figures/en/32bcc0952615d0f8dc3b.webp)
 
 PDF 135
 
-[![RK3506 thermal, ESD and production review · PDF 143](/assets/localized/figures/en/92caea8d636655afc35f.png)](/assets/localized/figures/en/92caea8d636655afc35f.png)
+[![RK3506 thermal, ESD and production review · PDF 143](/assets/localized/figures/en/92caea8d636655afc35f.webp)](/assets/localized/figures/en/92caea8d636655afc35f.webp)
 
 PDF 143
 
-[![RK3506 thermal, ESD and production review · PDF 145](/assets/localized/figures/en/afc977d9f13f0b903195.png)](/assets/localized/figures/en/afc977d9f13f0b903195.png)
+[![RK3506 thermal, ESD and production review · PDF 145](/assets/localized/figures/en/afc977d9f13f0b903195.webp)](/assets/localized/figures/en/afc977d9f13f0b903195.webp)
 
 PDF 145
 
-[![RK3506 thermal, ESD and production review · PDF 146](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.png)](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.png)
+[![RK3506 thermal, ESD and production review · PDF 146](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.webp)](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.webp)
 
 PDF 146
 

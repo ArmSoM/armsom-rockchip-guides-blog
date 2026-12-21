@@ -155,7 +155,7 @@ RK3588 enthält fünf PCIe-Controller mit gleichem Hardware-IP, aber unterschied
 
 <!-- en PDF p.14 -->
 
-![Englische Originalabbildung — 14](/docs/rockchip-pcie/assets/en-p014-figure-01.png)
+![Englische Originalabbildung — 14](/docs/rockchip-pcie/assets/en-p014-figure-01.webp)
 
 *Englische Originalabbildung — 14*
 
@@ -829,7 +829,7 @@ Schaltpläne beschreiben Hardware über IO-Signale, die eng mit dem PHY-Index zu
 
 <!-- en PDF p.30 -->
 
-![Englische Originalabbildung — 30](/docs/rockchip-pcie/assets/en-p030-figure-01.png)
+![Englische Originalabbildung — 30](/docs/rockchip-pcie/assets/en-p030-figure-01.webp)
 
 *Englische Originalabbildung — 30*
 
@@ -839,7 +839,7 @@ Abbildung des RK3588 comboPHY: Rot steht für Controller, Rosa für PHY, Grün f
 
 <!-- en PDF p.31 -->
 
-![Englische Originalabbildung — 31](/docs/rockchip-pcie/assets/en-p031-figure-01.png)
+![Englische Originalabbildung — 31](/docs/rockchip-pcie/assets/en-p031-figure-01.webp)
 
 *Englische Originalabbildung — 31*
 
@@ -849,7 +849,7 @@ PCIe3.0-Versorgung des RK3588 evb1: Über PCIE30X4_PWREN_H das RK3588-GPIO ermit
 
 <!-- en PDF p.32 -->
 
-![Englische Originalabbildung — 32](/docs/rockchip-pcie/assets/en-p032-figure-01.png)
+![Englische Originalabbildung — 32](/docs/rockchip-pcie/assets/en-p032-figure-01.webp)
 
 *Englische Originalabbildung — 32*
 
@@ -867,7 +867,7 @@ Wi-Fi wird meist über PCIe2.0 angeschlossen. Dessen combphy-Multiplexing ist ko
 
 <!-- en PDF p.33 -->
 
-![Englische Originalabbildung — 33](/docs/rockchip-pcie/assets/en-p033-figure-01.png)
+![Englische Originalabbildung — 33](/docs/rockchip-pcie/assets/en-p033-figure-01.webp)
 
 *Englische Originalabbildung — 33*
 
@@ -1016,7 +1016,7 @@ Tpower_on von RK PCIe L1SS ist kleiner als 10us und nicht einstellbar; theoretis
 
 <!-- en PDF p.36 -->
 
-![Englische Originalabbildung — 36](/docs/rockchip-pcie/assets/en-p036-figure-01.png)
+![Englische Originalabbildung — 36](/docs/rockchip-pcie/assets/en-p036-figure-01.webp)
 
 *Englische Originalabbildung — 36*
 
@@ -1588,7 +1588,7 @@ Since each Lane has the same events, to avoid generating a large amount of redun
 
 <!-- en PDF p.48 -->
 
-![Englische Originalabbildung — 48](/docs/rockchip-pcie/assets/en-p048-figure-01.png)
+![Englische Originalabbildung — 48](/docs/rockchip-pcie/assets/en-p048-figure-01.webp)
 
 *Englische Originalabbildung — 48*
 
@@ -1626,19 +1626,19 @@ Als Eingangstakt des PCIe-3.0-PHYs sind HCSL, LPHCSL oder andere differentielle 
 
 <!-- en PDF p.49 -->
 
-![Englische Originalabbildung — 49](/docs/rockchip-pcie/assets/en-p049-figure-01.png)
+![Englische Originalabbildung — 49](/docs/rockchip-pcie/assets/en-p049-figure-01.webp)
 
 *Englische Originalabbildung — 49*
 
 <!-- en PDF p.49 -->
 
-![Englische Originalabbildung — 49](/docs/rockchip-pcie/assets/en-p049-figure-02.png)
+![Englische Originalabbildung — 49](/docs/rockchip-pcie/assets/en-p049-figure-02.webp)
 
 *Englische Originalabbildung — 49*
 
 <!-- en PDF p.50 -->
 
-![Englische Originalabbildung — 50](/docs/rockchip-pcie/assets/en-p050-figure-01.png)
+![Englische Originalabbildung — 50](/docs/rockchip-pcie/assets/en-p050-figure-01.webp)
 
 *Englische Originalabbildung — 50*
 
@@ -4005,7 +4005,7 @@ Key B+M passt in Key-B- oder Key-M-Adapter; Key A+E in Key-A- oder Key-E-Adapter
 
 <!-- en PDF p.102 -->
 
-![Englische Originalabbildung — 102](/docs/rockchip-pcie/assets/en-p102-figure-01.png)
+![Englische Originalabbildung — 102](/docs/rockchip-pcie/assets/en-p102-figure-01.webp)
 
 *Englische Originalabbildung — 102*
 
@@ -4015,7 +4015,7 @@ Key B+M passt in Key-B- oder Key-M-Adapter; Key A+E in Key-A- oder Key-E-Adapter
 
 <!-- en PDF p.102 -->
 
-![Englische Originalabbildung — 102](/docs/rockchip-pcie/assets/en-p102-figure-02.png)
+![Englische Originalabbildung — 102](/docs/rockchip-pcie/assets/en-p102-figure-02.webp)
 
 *Englische Originalabbildung — 102*
 

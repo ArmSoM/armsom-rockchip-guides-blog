@@ -15,8 +15,8 @@ tags:
 - RK3576
 - UFS
 - Vendor Storage
-image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.png
-social_image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.png
+image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.webp
+social_image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.webp
 social_image_alt: 実行中に見えた B が再起動後の最初の読み取りで A に戻る例です。
 ---
 
@@ -34,7 +34,7 @@ Boot 1   UFS → RAM     read = A
 Boot 2   UFS → RAM     read = A
 ```
 
-![実行中に見えた B が再起動後の最初の読み取りで A に戻る例です。](/assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.png)
+![実行中に見えた B が再起動後の最初の読み取りで A に戻る例です。](/assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.webp)
 
 *実行中に見えた B が再起動後の最初の読み取りで A に戻る例です。*
 

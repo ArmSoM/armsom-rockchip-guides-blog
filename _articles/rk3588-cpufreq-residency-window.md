@@ -15,8 +15,8 @@ tags:
 - RK3588
 - CPUFreq
 - Linux
-image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png
-social_image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png
+image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.webp
+social_image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.webp
 social_image_alt: The example spends one part in five at 600 MHz, giving a weighted mean of 1.56 GHz.
 ---
 
@@ -28,7 +28,7 @@ On an RK3588 board such as Sige7, read related_cpus under each policy to find th
 
 When the kernel exposes time_in_state, save it immediately before and after the workload. Match rows by frequency and subtract their counters. Suppose 600 MHz gains 200 ticks and 1.8 GHz gains 800. In this two-state example the shares are 20% and 80%. Their residency-weighted mean is 1.56 GHz. The tick unit cancels in the ratio.
 
-![The example spends one part in five at 600 MHz, giving a weighted mean of 1.56 GHz.](/assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png)
+![The example spends one part in five at 600 MHz, giving a weighted mean of 1.56 GHz.](/assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.webp)
 
 *The example spends one part in five at 600 MHz, giving a weighted mean of 1.56 GHz.*
 

@@ -76,7 +76,7 @@ RK805 は 4 つの部分に分けることができます:
 
 <!-- cn PDF p.5 -->
 
-![中国語PDFからオリジナルフィギュア - p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-01.png)
+![中国語PDFからオリジナルフィギュア - p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-01.webp)
 
 *中国PDFのオリジナル図 — p.5*
 
@@ -86,13 +86,13 @@ RK805 は 4 つの部分に分けることができます:
 
 <!-- cn PDF p.5 -->
 
-![中国語PDFからオリジナルフィギュア - p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-02.png)
+![中国語PDFからオリジナルフィギュア - p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-02.webp)
 
 *中国PDFのオリジナル図 — p.5*
 
 <!-- cn PDF p.6 -->
 
-![中国語PDFからオリジナルフィギュア - p.6](/docs/rockchip-rk805-pmic/assets/cn-p006-figure-01.png)
+![中国語PDFからオリジナルフィギュア - p.6](/docs/rockchip-rk805-pmic/assets/cn-p006-figure-01.webp)
 
 *中国PDFのオリジナル図 — p.6*
 
@@ -201,7 +201,7 @@ DCDC3の電圧は、外部ディバイダー抵抗器を介してのみ、レジ
 
 <!-- cn PDF p.7 -->
 
-![中国語PDFからオリジナルフィギュア - p.7](/docs/rockchip-rk805-pmic/assets/cn-p007-figure-01.png)
+![中国語PDFからオリジナルフィギュア - p.7](/docs/rockchip-rk805-pmic/assets/cn-p007-figure-01.webp)
 
 *中国PDFのオリジナル図 — p.7*
 
@@ -620,7 +620,7 @@ PMIC ドライバーの使用ロジックはシンプルで、最終登録構成
 
 <!-- cn PDF p.14 -->
 
-![中国語PDFからオリジナルフィギュア - p.14](/docs/rockchip-rk805-pmic/assets/cn-p014-figure-01.png)
+![中国語PDFからオリジナルフィギュア - p.14](/docs/rockchip-rk805-pmic/assets/cn-p014-figure-01.webp)
 
 正当なソース画像コンテンツ(ソース例; 読みやすいクリップされたエッジの断片は推測されません):
 
@@ -644,7 +644,7 @@ PMIC ドライバーの使用ロジックはシンプルで、最終登録構成
 
 <!-- cn PDF p.15 -->
 
-![中国語PDFからオリジナルフィギュア - p.15](/docs/rockchip-rk805-pmic/assets/cn-p015-figure-01.png)
+![中国語PDFからオリジナルフィギュア - p.15](/docs/rockchip-rk805-pmic/assets/cn-p015-figure-01.webp)
 
 正当なソース画像コンテンツ(ソース例; 読みやすいクリップされたエッジの断片は推測されません):
 

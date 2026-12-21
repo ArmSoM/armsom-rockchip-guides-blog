@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 一块 LCD 要显示图像，还取决于控制器初始化、复位时序、数据与命令选择脚以及背光。移植 Raspberry Pi 小屏时，先找到面板控制芯片的准确型号。
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Raspberry Pi 硬件与系统配置](https://www.raspberrypi.com/documentation/computers/configuration.html)

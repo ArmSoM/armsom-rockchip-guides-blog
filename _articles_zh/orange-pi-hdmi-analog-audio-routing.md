@@ -14,7 +14,7 @@ tags:
 - 香橙派
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 播放器能发出声音，不代表声音正送往耳机插孔。排查 Orange Pi 或 ArmSoM 的现场终端时，应先确认目标板有对应模拟输出，再记录默认播放路径。
@@ -42,7 +42,7 @@ wpctl 适用于使用 PipeWire 与 WirePlumber 的系统。
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [ALSA 项目命令行音频工具](https://github.com/alsa-project/alsa-utils)

@@ -146,7 +146,7 @@ ret = rknn.accuracy_analysis(inputs=[img_path], target=platform, device_id='515e
 
 精度分析結果は、以下の図に示します。
 
-![図2-8精度解析結果](/assets/images/rknn-v250/sdk-guide/en/p059-figure-01.png)
+![図2-8精度解析結果](/assets/images/rknn-v250/sdk-guide/en/p059-figure-01.webp)
 
 図2-8精度解析結果
 
@@ -194,7 +194,7 @@ DDR Current Frequency List:
 
 性能評価結果は以下の通りです。
 
-![図2-9 性能評価結果](/assets/images/rknn-v250/sdk-guide/en/p060-figure-01.png)
+![図2-9 性能評価結果](/assets/images/rknn-v250/sdk-guide/en/p060-figure-01.webp)
 
 図2-9 性能評価結果
 

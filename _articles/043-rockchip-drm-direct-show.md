@@ -109,7 +109,7 @@ int rockchip_drm_direct_show_commit(struct drm_device *drm,
 | src_x/src_y/src_w/src_h | Offset and size of the buffer region used for display; see the figure below |
 | dst_x/dst_y/dst_w/dst_h | Position and size of the current plane on the screen; see the figure below |
 
-![Original Chinese-PDF figure: source framebuffer region and destination screen offsets and dimensions](/docs/rockchip-drm-direct-show/assets/cn-p6-X55.png)
+![Original Chinese-PDF figure: source framebuffer region and destination screen offsets and dimensions](/docs/rockchip-drm-direct-show/assets/cn-p6-X55.webp)
 
 #### 1.1.6 Disable the plane
 

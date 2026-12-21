@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/ddrbin-config-6.png
+image: /assets/rk3572-hardware-20261119/ddrbin-config-6.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -57,7 +57,7 @@ DDRBIN の設定は、すべてのメモリに 1 つのパラメーターが設�
 
 プラットフォーム rk3572、実際のPCBテンプレート構成、意図したDRAMタイプ、およびハードウェア抵抗器によって選択したADC Configを確認してください。 出力場所と命名は、インストールされたツールの指示に従います。 マッチングSDKパッケージフローを使用する前に、結果と修正ファイルを調べます。 ソースは、ADCテーブルなしでプラットフォーム上でDRAM-typeとADC引数を省略するように言います。このRK3572の例をすべてのプラットフォームに適用しないでください。
 
-[![DDRBINツールと構成フィールド](/assets/rk3572-hardware-20261119/ddrbin-config-5.png)](/assets/rk3572-hardware-20261119/ddrbin-config-5.png)
+[![DDRBINツールと構成フィールド](/assets/rk3572-hardware-20261119/ddrbin-config-5.webp)](/assets/rk3572-hardware-20261119/ddrbin-config-5.webp)
 
 *DDRBINツールと構成フィールド*
 
@@ -65,7 +65,7 @@ DDRBIN の設定は、すべてのメモリに 1 つのパラメーターが設�
 
 ソースは、`rk_ddrBin_tool_windows`を使用します。 プラットフォーム、DramType(LPDDR4)、ADC Config(2例)を選択し、対象のDDRBINをインポートし、フィールドでテンプレートパラメータフィールドを入力します。 Linux-to-GUI フィールドマッピングをスクリーンショットからのみ推し出さない。マッチングツールのドキュメント、テンプレート、出力チェックを使用してください。 スクリーンショットの容量とタイミングは異なるDRAM部品ではデフォルトではありません。
 
-[![Windows DDR パラメータの設定](/assets/rk3572-hardware-20261119/ddrbin-config-6.png)](/assets/rk3572-hardware-20261119/ddrbin-config-6.png)
+[![Windows DDR パラメータの設定](/assets/rk3572-hardware-20261119/ddrbin-config-6.webp)](/assets/rk3572-hardware-20261119/ddrbin-config-6.webp)
 
 *Windows DDRパラメータ設定*
 

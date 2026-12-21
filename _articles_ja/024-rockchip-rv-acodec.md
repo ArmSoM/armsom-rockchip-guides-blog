@@ -189,7 +189,7 @@ MSB または LSB ファーストのシリアルオーディオデータ転送�
 
 <!-- source-page: 6; block: en-0038 -->
 
-![ソース技術イラスト: 2.2 ACodecブロック図(p) 6) 6) 6) 6)](/docs/rockchip-rv-acodec/assets/en-p006-fig01.png)
+![ソース技術イラスト: 2.2 ACodecブロック図(p) 6) 6) 6) 6)](/docs/rockchip-rv-acodec/assets/en-p006-fig01.webp)
 
 <!-- source-page: 6; block: en-0039 -->
 
@@ -201,7 +201,7 @@ RV1106/RV1103 ACodecのブロック図
 
 <!-- source-page: 7; block: en-0041 -->
 
-![ソース技術イラスト: 2.2 ACodecブロック図(p) 7) の](/docs/rockchip-rv-acodec/assets/en-p007-fig01.png)
+![ソース技術イラスト: 2.2 ACodecブロック図(p) 7) の](/docs/rockchip-rv-acodec/assets/en-p007-fig01.webp)
 
 <!-- source-page: 7; block: en-0042 -->
 
@@ -217,7 +217,7 @@ RV1126B/RV1126BPは、デフォルトで2つの低電力、高性能ADCsをサ�
 
 <!-- source-page: 8; block: en-0045 -->
 
-![ソース技術イラスト: 2.2 ACodecブロック図(p) 8) の](/docs/rockchip-rv-acodec/assets/en-p008-fig01.png)
+![ソース技術イラスト: 2.2 ACodecブロック図(p) 8) の](/docs/rockchip-rv-acodec/assets/en-p008-fig01.webp)
 
 <!-- source-page: 8; block: en-0046 -->
 
@@ -812,7 +812,7 @@ RV1106B/RV1103B 2チャンネルキャプチャ例、左チャンネルはMICで
 
 <!-- source-page: 16; block: en-0150 -->
 
-![ソース技術イラスト:3.4 RV1106B/RV1103B ACodecユーザーレベル構成(p) 16) の](/docs/rockchip-rv-acodec/assets/en-p016-fig01.png)
+![ソース技術イラスト:3.4 RV1106B/RV1103B ACodecユーザーレベル構成(p) 16) の](/docs/rockchip-rv-acodec/assets/en-p016-fig01.webp)
 
 <!-- source-page: 16; block: en-0151 -->
 
@@ -1074,7 +1074,7 @@ MIC0/MIC1/Loopback0 データの予想される配列は以下の通りです。
 
 <!-- source-page: 21; block: en-0173 -->
 
-![ソース技術イラスト: 3.5 RV1126B/RV1126BP ACodec ユーザーレベル構成(p) 21)](/docs/rockchip-rv-acodec/assets/en-p021-fig01.png)
+![ソース技術イラスト: 3.5 RV1126B/RV1126BP ACodec ユーザーレベル構成(p) 21)](/docs/rockchip-rv-acodec/assets/en-p021-fig01.webp)
 
 <!-- source-page: 22; block: en-0174 -->
 

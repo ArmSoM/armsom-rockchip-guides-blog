@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Wenn Sie ROCK 5B, 5B+ überprüfen oder dasselbe Industriegehäuse in ein ArmSoM-Terminal umwandeln, bestimmen Sie zunächst die PCB-Revision, besorgen Sie sich das entsprechende mechanische Diagramm und Schnittstellenlayout und entscheiden Sie dann, ob Sie die Form verwenden möchten.
@@ -33,7 +33,7 @@ Verwenden Sie für die Testinstallation eine Lochschablone mit gleichen Proporti
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Beschreibung der Radxa ROCK 5B-Serie](https://docs.radxa.com/en/rock5/rock5b/getting-started/introduction)

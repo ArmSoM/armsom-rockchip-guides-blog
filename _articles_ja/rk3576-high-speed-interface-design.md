@@ -58,7 +58,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## ソースの図 {#source-illustration}
 
-[![ソースイラスト — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
+[![ソースイラスト — rk3576](/assets/hardware-design-series/rk3576-en.webp)](/assets/hardware-design-series/rk3576-en.webp)
 
 英語の原資料に掲載された図です。リファレンス設計を示すもので、ArmSoM ボードの回路図ではありません。
 
@@ -115,11 +115,11 @@ SoC ボード設計については、中国語および英語の RK3576 ハー�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576高速インターフェース:インピーダンス、パス、スタブ、チャンネルレビュー・3-18](/assets/rk3576-hardware-series-2/rk3576-en-p180.png)](/assets/rk3576-hardware-series-2/rk3576-en-p180.png)
+[![RK3576高速インターフェース:インピーダンス、パス、スタブ、チャンネルレビュー・3-18](/assets/rk3576-hardware-series-2/rk3576-en-p180.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p180.webp)
 
 オリジナル・PDF 180・3-18
 
-[![RK3576高速インターフェース:インピーダンス、パス、スタブ、チャンネルレビュー・3-29](/assets/rk3576-hardware-series-2/rk3576-en-p184.png)](/assets/rk3576-hardware-series-2/rk3576-en-p184.png)
+[![RK3576高速インターフェース:インピーダンス、パス、スタブ、チャンネルレビュー・3-29](/assets/rk3576-hardware-series-2/rk3576-en-p184.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p184.webp)
 
 オリジナル・PDF 184・3-29
 

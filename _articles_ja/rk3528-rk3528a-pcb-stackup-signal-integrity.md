@@ -14,7 +14,7 @@ tags:
 - RK3528
 - RK3528A
 - ハードウェア設計
-image: /assets/localized/figures/en/568370375255c495ad75.png
+image: /assets/localized/figures/en/568370375255c495ad75.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,19 +52,19 @@ translation_method: machine-assisted; editorial review pending
 
 対応する英語の原本は供給されません。 中国語PDFは、以下の4つの言語で、チップと物理的なページごとにラベルを付けて使用しています。 RK3528の画像はRK3528Aイメージとして提示されていません。
 
-[![RK3528 · RK3528 / RK3528A PCBレビュー: スタックアップ、ファンアウト、パスと保護を返し· PDF 88](/assets/localized/figures/en/568370375255c495ad75.png)](/assets/localized/figures/en/568370375255c495ad75.png)
+[![RK3528 · RK3528 / RK3528A PCBレビュー: スタックアップ、ファンアウト、パスと保護を返し· PDF 88](/assets/localized/figures/en/568370375255c495ad75.webp)](/assets/localized/figures/en/568370375255c495ad75.webp)
 
 RK3528・CN・PDF 88
 
-[![RK3528 · RK3528 / RK3528A PCBレビュー: スタックアップ、ファンアウト、パスと保護を返し· PDF 89](/assets/localized/figures/en/20a6fa5aa0c34d20fe39.png)](/assets/localized/figures/en/20a6fa5aa0c34d20fe39.png)
+[![RK3528 · RK3528 / RK3528A PCBレビュー: スタックアップ、ファンアウト、パスと保護を返し· PDF 89](/assets/localized/figures/en/20a6fa5aa0c34d20fe39.webp)](/assets/localized/figures/en/20a6fa5aa0c34d20fe39.webp)
 
 RK3528・CN・PDF 89
 
-[![RK3528A · RK3528 / RK3528A PCBレビュー: スタックアップ、ファンアウト、パスと保護を返し· PDF 88](/assets/localized/figures/en/8aa5397895ff874853b8.png)](/assets/localized/figures/en/8aa5397895ff874853b8.png)
+[![RK3528A · RK3528 / RK3528A PCBレビュー: スタックアップ、ファンアウト、パスと保護を返し· PDF 88](/assets/localized/figures/en/8aa5397895ff874853b8.webp)](/assets/localized/figures/en/8aa5397895ff874853b8.webp)
 
 RK3528A・CN・PDF 88
 
-[![RK3528A · RK3528 / RK3528A PCBレビュー: スタックアップ、ファンアウト、パスと保護を返し· PDF 89](/assets/localized/figures/en/ec98317b8dbba4f16126.png)](/assets/localized/figures/en/ec98317b8dbba4f16126.png)
+[![RK3528A · RK3528 / RK3528A PCBレビュー: スタックアップ、ファンアウト、パスと保護を返し· PDF 89](/assets/localized/figures/en/ec98317b8dbba4f16126.webp)](/assets/localized/figures/en/ec98317b8dbba4f16126.webp)
 
 RK3528A・CN・PDF 89
 

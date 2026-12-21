@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Wenn Sie mit ROCK 5B oder Sige7 eine Dual-Screen-Beschilderung erstellen, sollten Sie zunächst entscheiden, ob die Rolle durch den physischen Port bestimmt wird oder einem bestimmten Monitor folgt, und dann die Anwendung dieselbe Regel verwenden lassen.
@@ -33,7 +33,7 @@ Der Einschalt-Selbsttest zeigt „Kundenbildschirm“ und „Betriebsbildschirm�
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Hardware-Schnittstelle der Radxa ROCK 5B-Serie](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

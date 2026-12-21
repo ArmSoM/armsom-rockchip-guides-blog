@@ -16,7 +16,7 @@ tags:
 - RK3588
 - conception matérielle
 - ArmSoM
-image: /assets/localized/figures/en/61b2f9c8eb7249aa504e.png
+image: /assets/localized/figures/en/61b2f9c8eb7249aa504e.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -48,7 +48,7 @@ Commencez par la puissance et le démarrage, puis la stabilité de la mémoire, 
 
 
 
-[![Essai et conditions de livraison du fournisseur](/assets/localized/figures/en/61b2f9c8eb7249aa504e.png)](/assets/localized/figures/en/61b2f9c8eb7249aa504e.png)
+[![Essai et conditions de livraison du fournisseur](/assets/localized/figures/en/61b2f9c8eb7249aa504e.webp)](/assets/localized/figures/en/61b2f9c8eb7249aa504e.webp)
 
 *Vendeur - test et conditions de livraison — chiffre original chinois; aucun chiffre correspondant anglais n'a été trouvé dans ce lot. `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`, PDF p. 6.*
 
@@ -62,7 +62,7 @@ Enregistrez la longueur du plomb au sol, le point d'essai, la bande passante, l'
 
 
 
-[![Exemple de séquence de puissance de la NVR DEMO RK3588](/assets/hardware-reference-20261110/rk3588-test-p07.png)](/assets/hardware-reference-20261110/rk3588-test-p07.png)
+[![Exemple de séquence de puissance de la NVR DEMO RK3588](/assets/hardware-reference-20261110/rk3588-test-p07.webp)](/assets/hardware-reference-20261110/rk3588-test-p07.webp)
 
 *RK3588 NVR DEMO exemple de séquence de puissance — Chiffre chinois original; aucune figure anglaise correspondante n'a été trouvée dans ce lot. `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`, PDF p. 7.*
 
@@ -82,7 +82,7 @@ Les appareils et les modes d'interface LPDDR4/LPDDR5 testés n'impliquent pas de
 
 
 
-[![Tableau d'essai et note de la MRII originale](/assets/hardware-reference-20261110/rk3588-test-p44.png)](/assets/hardware-reference-20261110/rk3588-test-p44.png)
+[![Tableau d'essai et note de la MRII originale](/assets/hardware-reference-20261110/rk3588-test-p44.webp)](/assets/hardware-reference-20261110/rk3588-test-p44.webp)
 
 *Tableau d'essai original RGMII et note - Figure originale chinoise; aucun chiffre correspondant en anglais n'a été trouvé dans ce lot. `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`, PDF p. 44.*
 

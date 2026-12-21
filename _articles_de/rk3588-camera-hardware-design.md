@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p118.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p118.webp"
 ---
 
 
@@ -42,11 +42,11 @@ CIF liegt in VCCIO5/VCCIO6; beide Versorgungen samt I2C-Pull-ups müssen zum Sen
 
 Die Referenzseiten enthalten die zugehörigen Schalt- oder Zeitdiagramme; für volle Auflösung anklicken. Bezeichner und Werte gehören zum Referenzentwurf, nicht zum Schaltplan eines ArmSoM-Produkts.
 
-[![RK3588-Kameras: CSI, D/C-PHY und CIF planen · 2-110](/assets/rk3588-hardware-series/rk3588-en-p118.png)](/assets/rk3588-hardware-series/rk3588-en-p118.png)
+[![RK3588-Kameras: CSI, D/C-PHY und CIF planen · 2-110](/assets/rk3588-hardware-series/rk3588-en-p118.webp)](/assets/rk3588-hardware-series/rk3588-en-p118.webp)
 
 Englisches Original · PDF 118 · 2-110
 
-[![RK3588-Kameras: CSI, D/C-PHY und CIF planen · 2-117](/assets/rk3588-hardware-series/rk3588-en-p124.png)](/assets/rk3588-hardware-series/rk3588-en-p124.png)
+[![RK3588-Kameras: CSI, D/C-PHY und CIF planen · 2-117](/assets/rk3588-hardware-series/rk3588-en-p124.webp)](/assets/rk3588-hardware-series/rk3588-en-p124.webp)
 
 Englisches Original · PDF 124 · 2-117
 

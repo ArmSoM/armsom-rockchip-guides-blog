@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 При оценке гибридных сервисов на NanoPi R4S или ArmSoM сначала обратите внимание на конкретную конфигурацию памяти устройства, период хранения журнала и размер соединения, а затем обсудите, «сколько плагинов можно установить».
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Руководство FriendlyELEC NanoPi R4S](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R4S)

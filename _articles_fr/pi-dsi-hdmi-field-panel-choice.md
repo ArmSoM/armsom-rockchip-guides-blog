@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Lors de la conception d'une carte support Raspberry Pi ou ArmSoM CM5, en plus du prix unitaire du panneau, vous devez également calculer l'adaptation du pilote, le raccordement tactile, l'espace du faisceau de câbles et le temps de remplacement sur site.
@@ -33,7 +33,7 @@ Lorsque la production d'essai est réalisée en petits lots et que les panneaux 
 
 ## Documentation de la carte et références
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-cm5) · [CM5 · Fiche produit](https://www.armsom.org/cm5)
 - [Documentation du module informatique Raspberry Pi et de la carte support](https://www.raspberrypi.com/documentation/computers/compute-module.html)

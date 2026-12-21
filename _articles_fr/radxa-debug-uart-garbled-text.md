@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Avant d'utiliser le port de débogage ROCK 5B ou ArmSoM, confirmez les broches, les niveaux logiques et la vitesse de transmission recommandée dans la documentation de la version correspondante. Les valeurs par défaut courantes du port série peuvent ne pas s'appliquer à la carte actuelle et à la phase de démarrage.
@@ -42,7 +42,7 @@ Enregistrez l'identification lisible, les paramètres des bornes, les photos de 
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Interface matérielle de la série Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

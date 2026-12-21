@@ -48,7 +48,7 @@ Hinweise:
 
 5. USB 3.1/DP Combo PHY besitzt vier Lanes und unterstützt gleichzeitig USB 3.1 + zweispuriges DP. Abbildung 1-1 zeigt interne Controller-/PHY-Verbindungen des RK3399 ohne HSIC und übliche physische Anschlüsse.
 
-![Originalabbildung 1, englisches PDF, Seite 6](/docs/rockchip-rk3399-usb/assets/en-p006-figure-01.png)
+![Originalabbildung 1, englisches PDF, Seite 6](/docs/rockchip-rk3399-usb/assets/en-p006-figure-01.webp)
 
 *Originalabbildung 1, englisches PDF, Seite 6*
 
@@ -68,7 +68,7 @@ Abbildung 1-1. USB-Controller-/PHY-Verbindungen des RK3399. Hinweise:
 
 RK3399 unterstützt die USB-Typen aus Abbildung 2-1; die Schaltung kann nach Produktanforderung gewählt werden.
 
-![Originalabbildung 2, englisches PDF, Seite 7](/docs/rockchip-rk3399-usb/assets/en-p007-figure-01.png)
+![Originalabbildung 2, englisches PDF, Seite 7](/docs/rockchip-rk3399-usb/assets/en-p007-figure-01.webp)
 
 *Originalabbildung 2, englisches PDF, Seite 7*
 
@@ -80,13 +80,13 @@ Abbildung 2-1. Unterstützte RK3399-USB-Schnittstellen.
 
 Die Vorlage nennt RK3588 Type-C0/1 (im RK3399-Dokument, zu prüfen). Vollwertiges Type-C in Abbildung 2-2 unterstützt PD mit externem Type-C-Controller, USB 3.1 Gen1 5Gbps und DP Alternate Mode.
 
-![Originalabbildung 3, englisches PDF, Seite 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-01.png)
+![Originalabbildung 3, englisches PDF, Seite 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-01.webp)
 
 *Originalabbildung 3, englisches PDF, Seite 8*
 
 Abbildung 2-2. Type-C USB 3.1/DP. Vollständige Stecker-/Buchsenbelegung in Abbildung 2-3.
 
-![Originalabbildung 4, englisches PDF, Seite 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-02.png)
+![Originalabbildung 4, englisches PDF, Seite 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-02.webp)
 
 *Originalabbildung 4, englisches PDF, Seite 8*
 
@@ -158,7 +158,7 @@ RK3399-Type-C0 kann in getrenntes Type-A USB 3.1 und DP aufgeteilt werden, etwa:
 
 Type-C USB 2.0 only vereinfacht die RK3399-Schaltung: PD mit externem Controller, USB 2.0 480Mbps, kein DP Alternate Mode (Abbildung 2-4). Die maximale Geschwindigkeit sinkt; Linux-USB-DTS benötigt größere Änderungen, siehe Type-C-USB-2.0-only-Konfiguration.
 
-![Originalabbildung 5, englisches PDF, Seite 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-01.png)
+![Originalabbildung 5, englisches PDF, Seite 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-01.webp)
 
 *Originalabbildung 5, englisches PDF, Seite 12*
 
@@ -170,7 +170,7 @@ Abbildung 2-4. Type-C USB 2.0 only.
 
 Bis zu zwei Type-A USB 3.1: Type-C0 to Type-A USB 3.1 und Type-C1 to Type-A USB 3.1.
 
-![Originalabbildung 6, englisches PDF, Seite 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-02.png)
+![Originalabbildung 6, englisches PDF, Seite 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-02.webp)
 
 *Originalabbildung 6, englisches PDF, Seite 12*
 
@@ -180,7 +180,7 @@ Abbildung 2-5. Type-A USB 3.1.
 
 Bis zu vier Type-A USB 2.0: Type-C0 to Type-A USB 2.0, Type-C1 to Type-A USB 2.0, USB 2.0 HOST0 und HOST1.
 
-![Originalabbildung 7, englisches PDF, Seite 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-01.png)
+![Originalabbildung 7, englisches PDF, Seite 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-01.webp)
 
 *Originalabbildung 7, englisches PDF, Seite 13*
 
@@ -192,7 +192,7 @@ Abbildung 2-6. Type-A USB 2.0.
 
 Type-C0/1 unterstützt Micro USB 3.1, das wegen des PCB-Platzbedarfs selten eingesetzt wird. Gegenüber Type-A kommt OTG ID zur automatischen Pegelerkennung und Device/Host-Umschaltung hinzu. ID an TYPEC0_ID beziehungsweise TYPEC1_ID anschließen. Interner Pull-up auf 1.8V ist vorhanden; extern keiner nötig.
 
-![Originalabbildung 8, englisches PDF, Seite 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-02.png)
+![Originalabbildung 8, englisches PDF, Seite 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-02.webp)
 
 *Originalabbildung 8, englisches PDF, Seite 13*
 
@@ -202,7 +202,7 @@ Abbildung 2-7. Micro USB 3.1.
 
 Type-C0 unterstützt Micro USB 2.0 mit einfacherer Schaltung, aber geringerer Maximalgeschwindigkeit. Gegenüber Type-A kommt OTG ID zur automatischen Device/Host-Umschaltung hinzu. An TYPEC0_ID anschließen; der interne 1.8V-Pull-up genügt.
 
-![Originalabbildung 9, englisches PDF, Seite 14](/docs/rockchip-rk3399-usb/assets/en-p014-figure-01.png)
+![Originalabbildung 9, englisches PDF, Seite 14](/docs/rockchip-rk3399-usb/assets/en-p014-figure-01.webp)
 
 *Originalabbildung 9, englisches PDF, Seite 14*
 

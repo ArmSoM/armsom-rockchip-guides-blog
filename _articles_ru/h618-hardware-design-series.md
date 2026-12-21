@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: []
 tags: ["H618", "hardware design", "Allwinner"]
-image: "/assets/allwinner-hardware-series/h618-design-p6.png"
+image: "/assets/allwinner-hardware-series/h618-design-p6.webp"
 ---
 
 # H618 — аппаратное проектирование: от схемы к проверке

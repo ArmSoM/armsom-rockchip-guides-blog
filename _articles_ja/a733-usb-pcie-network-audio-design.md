@@ -13,7 +13,7 @@ tags:
 - A733
 - ハードウェア設計
 - オールウィンター
-image: /assets/localized/figures/en/ea8c8a90d1dce0f70cdd.png
+image: /assets/localized/figures/en/ea8c8a90d1dce0f70cdd.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -44,13 +44,13 @@ AC101に2つのADCs/two DACsがあります;AC101Bに3つのADCs/two DACsおよ�
 
 これらは、元の中国図ラベルを保持するページキャプチャです。 マッチング英語のエディションが見つかりませんでした。中国語のオリジナルを4言語で使用しています。 テキストパラメータと手順はコピー可能であり、サポートチェックをキャプチャします。 ページの数字は、物理的なPDFページです。
 
-[![A733周辺機器:USB、PCIe、Wi-Fi、イーサネット、音声、A733設計・PDF 67](/assets/localized/figures/en/ea8c8a90d1dce0f70cdd.png)](/assets/localized/figures/en/ea8c8a90d1dce0f70cdd.png)
+[![A733周辺機器:USB、PCIe、Wi-Fi、イーサネット、音声、A733設計・PDF 67](/assets/localized/figures/en/ea8c8a90d1dce0f70cdd.webp)](/assets/localized/figures/en/ea8c8a90d1dce0f70cdd.webp)
 
-[![A733周辺機器:USB、PCIe、Wi-Fi、イーサネット、音声・A733設計・PDF 75](/assets/allwinner-hardware-series/a733-design-p75.png)](/assets/allwinner-hardware-series/a733-design-p75.png)
+[![A733周辺機器:USB、PCIe、Wi-Fi、イーサネット、音声・A733設計・PDF 75](/assets/allwinner-hardware-series/a733-design-p75.webp)](/assets/allwinner-hardware-series/a733-design-p75.webp)
 
-[![A733周辺機器:USB、PCIe、Wi-Fi、イーサネット、音声・A733設計・PDF 106](/assets/localized/figures/en/350bc526da2f43936be3.png)](/assets/localized/figures/en/350bc526da2f43936be3.png)
+[![A733周辺機器:USB、PCIe、Wi-Fi、イーサネット、音声・A733設計・PDF 106](/assets/localized/figures/en/350bc526da2f43936be3.webp)](/assets/localized/figures/en/350bc526da2f43936be3.webp)
 
-[![A733周辺機器:USB、PCIe、Wi-Fi、イーサネット、音声・A733設計・PDF 108](/assets/allwinner-hardware-series/a733-design-p108.png)](/assets/allwinner-hardware-series/a733-design-p108.png)
+[![A733周辺機器:USB、PCIe、Wi-Fi、イーサネット、音声・A733設計・PDF 108](/assets/allwinner-hardware-series/a733-design-p108.webp)](/assets/allwinner-hardware-series/a733-design-p108.webp)
 
 ## ArmSoMプラットフォームの選択 {#choosing-an-armsom-platform}
 

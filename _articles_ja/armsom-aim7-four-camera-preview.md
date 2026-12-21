@@ -54,7 +54,7 @@ translation_method: machine-assisted; editorial review pending
 
 AIM7は、Cortex-A76と4つのCortex-A55 CPUコアを4つと組み合わせ、6 TOPS(INT8)までのNPU定格のNPUで動作します。 キャリアボードを通して接続が露出されます。 この記事では、**AIM7とAIM-IOの組み合わせに懸念しています。配線と画像の設定は、すべてのキャリアに適用することを想定できません。 [AIM7製品仕様](https://www.armsom.org/aim7)
 
-[![AIM7と4つのカメラプレビューウィンドウでAIM-IO物理的セットアップ](/assets/armsom-aim7-four-camera-preview/demo-still.png)](/assets/armsom-aim7-four-camera-preview/demo-still.png)
+[![AIM7と4つのカメラプレビューウィンドウでAIM-IO物理的セットアップ](/assets/armsom-aim7-four-camera-preview/demo-still.webp)](/assets/armsom-aim7-four-camera-preview/demo-still.webp)
 
 ※付属の素材から4つのプレビューウィンドウと、元の配線と画面コンテンツを保持します。*
 

@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 The problem may be in the power-off timing or the time reading on startup. When looking at ROCK series or ArmSoM industrial targets, hardware clocking, system clocking, and network timing should be evaluated separately.
@@ -41,7 +41,7 @@ cat /sys/class/rtc/rtc0/name
 
 ## Board documentation and references
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · hardware and interface manual](https://docs.armsom.org/armsom-forge1) · [Forge1 · product page](https://www.armsom.org/product-page/forge1)
 - [Radxa ROCK 5B series hardware interface](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

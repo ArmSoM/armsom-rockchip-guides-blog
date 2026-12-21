@@ -52,7 +52,7 @@ D50（5000K±100K），避免其他环境杂散光干扰。
 
 <!-- Source EN PDF p.9, block 5 -->
 
-![英文原稿技术图, p.9](/docs/rockchip-camera-otp-calibration/assets/en-p09-figure1.png)
+![英文原稿技术图, p.9](/docs/rockchip-camera-otp-calibration/assets/en-p09-figure1.webp)
 
 *英文原稿技术图, PDF p.9.*
 
@@ -253,7 +253,7 @@ PDAF 校准分为 Gain Map 校准和 DCC Map 校准两部分，流程如下：
 
 <!-- Source EN PDF p.12, block 53 -->
 
-![英文原稿技术图, p.12](/docs/rockchip-camera-otp-calibration/assets/en-p12-figure1.png)
+![英文原稿技术图, p.12](/docs/rockchip-camera-otp-calibration/assets/en-p12-figure1.webp)
 
 *英文原稿技术图, PDF p.12.*
 
@@ -386,7 +386,7 @@ D50（5000K±100K），避免其他环境杂散光干扰。
 
 <!-- Source EN PDF p.16, block 75 -->
 
-![英文原稿技术图, p.16](/docs/rockchip-camera-otp-calibration/assets/en-p16-figure1.png)
+![英文原稿技术图, p.16](/docs/rockchip-camera-otp-calibration/assets/en-p16-figure1.webp)
 
 *英文原稿技术图, PDF p.16.*
 
@@ -430,13 +430,13 @@ gainmap 校正后的左右 PD 像素差异小于 5%，则验证成功。
 
 DCC（离焦转换系数）表示马达位置与左右图像差异之间的关系。将图像分区，等步长移动马达，计算不同位置的 pd 值，通过线性回归获得各区域 DCC 值，即 DCCMAP。
 
-![原文公式, PDF p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-formula1.png)
+![原文公式, PDF p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-formula1.webp)
 
 `DCC = Δlensposition[dac]/Δphasedisparity[pixel]`
 
 <!-- Source EN PDF p.17, block 85 -->
 
-![英文原稿技术图, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure1.png)
+![英文原稿技术图, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure1.webp)
 
 *英文原稿技术图, PDF p.17.*
 
@@ -466,19 +466,19 @@ D50（5000K±100K），避免其他环境杂散光干扰。
 
 <!-- Source EN PDF p.17, block 92 -->
 
-![英文原稿技术图, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure2.png)
+![英文原稿技术图, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure2.webp)
 
 *英文原稿技术图, PDF p.17.*
 
 <!-- Source EN PDF p.18, block 93 -->
 
-![英文原稿技术图, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure2.png)
+![英文原稿技术图, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure2.webp)
 
 *英文原稿技术图, PDF p.18.*
 
 <!-- Source EN PDF p.18, block 94 -->
 
-![英文原稿技术图, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure1.png)
+![英文原稿技术图, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure1.webp)
 
 *英文原稿技术图, PDF p.18.*
 
@@ -490,7 +490,7 @@ D50（5000K±100K），避免其他环境杂散光干扰。
 
 标准板宽度取决于镜头水平 FOV 和校准距离 a，建议：
 
-![原文公式, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula1.png)
+![原文公式, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula1.webp)
 
 `S >= a * tan(FOV * pi/360) * 2/0.9`
 
@@ -502,11 +502,11 @@ D50（5000K±100K），避免其他环境杂散光干扰。
 
 标准板宽度取决于镜头水平 FOV 和校准距离 a，建议：
 
-![原文公式, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula2.png)
+![原文公式, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula2.webp)
 
 `λ[mm] = (u[um]/1000) * raw_width/(6 * dccmap_width)`
 
-![原文公式, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula3.png)
+![原文公式, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula3.webp)
 
 `W[mm] = (a[mm] - f[mm])/f[mm] * λ[mm]`
 
@@ -520,7 +520,7 @@ DCC 校准要求正确制作、放置标准板。条纹尺寸不当、摆放旋�
 
 <!-- Source EN PDF p.18, block 101 -->
 
-![英文原稿技术图, p.18](/assets/localized/figures/en/e5902edf7a3856f4578e.png)
+![英文原稿技术图, p.18](/assets/localized/figures/en/e5902edf7a3856f4578e.webp)
 
 *英文原稿技术图, PDF p.18.*
 
@@ -560,7 +560,7 @@ DCC 校准要求正确制作、放置标准板。条纹尺寸不当、摆放旋�
 
 <!-- Source EN PDF p.19, block 110 -->
 
-![英文原稿技术图, p.19](/assets/localized/figures/en/9741ec641a6f47018c06.png)
+![英文原稿技术图, p.19](/assets/localized/figures/en/9741ec641a6f47018c06.webp)
 
 *英文原稿技术图, PDF p.19.*
 
@@ -572,7 +572,7 @@ DCC 校准要求正确制作、放置标准板。条纹尺寸不当、摆放旋�
 
 2\. 相机预热 3 分钟，将马达移到失焦位置 DAC0。
 
-![原文公式, PDF p.19](/docs/rockchip-camera-otp-calibration/assets/en-p19-formula1.png)
+![原文公式, PDF p.19](/docs/rockchip-camera-otp-calibration/assets/en-p19-formula1.webp)
 
 `DAC0 ∈ (DACinf + 0.2 * abs(DACinf - DACmacro), DACinf + 0.8 * abs(DACinf - DACmacro)]`
 
@@ -606,7 +606,7 @@ DCC 校准要求正确制作、放置标准板。条纹尺寸不当、摆放旋�
 
 <!-- Source EN PDF p.20, block 119 -->
 
-![英文原稿技术图, p.20](/assets/localized/figures/en/41f726579bebc14d6b65.png)
+![英文原稿技术图, p.20](/assets/localized/figures/en/41f726579bebc14d6b65.webp)
 
 *英文原稿技术图, PDF p.20.*
 
@@ -993,7 +993,7 @@ dual 类型
 
 <!-- Source EN PDF p.30, block 177 -->
 
-![英文原稿技术图, p.30](/docs/rockchip-camera-otp-calibration/assets/en-p30-figure1.png)
+![英文原稿技术图, p.30](/docs/rockchip-camera-otp-calibration/assets/en-p30-figure1.webp)
 
 *英文原稿技术图, PDF p.30.*
 

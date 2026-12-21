@@ -53,7 +53,7 @@ Device Drivers --->
             [*] Rockchip Wireless LAN support --->
 ```
 
-![テクニカル図1、ソースコードPDFページ6(原本)](/docs/rockchip-wifi-configuration/images/pdf-p06-1.png)
+![テクニカル図1、ソースコードPDFページ6(原本)](/docs/rockchip-wifi-configuration/images/pdf-p06-1.webp)
 
 テクニカル図1、ソースコードPDFページ6(原本)
 
@@ -94,7 +94,7 @@ BOARD_VENDOR_KERNEL_MODULES += \
     $(foreach file, $(WIFI_KO_FILES), $(file))
 ```
 
-![テクニカル図1、ソースコードPDFページ7(原本)](/docs/rockchip-wifi-configuration/images/pdf-p07-2.png)
+![テクニカル図1、ソースコードPDFページ7(原本)](/docs/rockchip-wifi-configuration/images/pdf-p07-2.webp)
 
 テクニカル図1、ソースコードPDFページ7(原本)
 
@@ -158,7 +158,7 @@ static wifi_device supported_wifi_devices[] = {
 };
 ```
 
-![テクニカル図1、ソースコードPDFページ9(原本)](/docs/rockchip-wifi-configuration/images/pdf-p09-3.png)
+![テクニカル図1、ソースコードPDFページ9(原本)](/docs/rockchip-wifi-configuration/images/pdf-p09-3.webp)
 
 テクニカル図1、ソースコードPDFページ9(原本)
 
@@ -204,11 +204,11 @@ wifi_ko_file_name module_list[] は、wifi_hal_common.cpp の格納パスと引�
 #define DRIVER_MODULE_NAME_UNKNOW ""
 ```
 
-![テクニカル図1、ソースコードPDFページ10(原本)](/docs/rockchip-wifi-configuration/images/pdf-p10-4.png)
+![テクニカル図1、ソースコードPDFページ10(原本)](/docs/rockchip-wifi-configuration/images/pdf-p10-4.webp)
 
 テクニカル図1、ソースコードPDFページ10(原本)
 
-![テクニカル図2、ソースコードPDFページ10(原本)](/docs/rockchip-wifi-configuration/images/pdf-p10-5.png)
+![テクニカル図2、ソースコードPDFページ10(原本)](/docs/rockchip-wifi-configuration/images/pdf-p10-5.webp)
 
 テクニカル図2、ソースコードPDFページ10(原本)
 
@@ -240,7 +240,7 @@ wifi_ko_file_name module_list[] =
 };
 ```
 
-![テクニカル図1、ソースコードPDFページ11(原本)](/docs/rockchip-wifi-configuration/images/pdf-p11-6.png)
+![テクニカル図1、ソースコードPDFページ11(原本)](/docs/rockchip-wifi-configuration/images/pdf-p11-6.webp)
 
 テクニカル図1、ソースコードPDFページ11(原本)
 
@@ -311,15 +311,15 @@ int main(int argc, char *argv[])
 -g@android:wpa_wlan0
 ```
 
-![テクニカル図1、ソースコードPDFページ12(原本)](/docs/rockchip-wifi-configuration/images/pdf-p12-7.png)
+![テクニカル図1、ソースコードPDFページ12(原本)](/docs/rockchip-wifi-configuration/images/pdf-p12-7.webp)
 
 テクニカル図1、ソースコードPDFページ12(原本)
 
-![テクニカル図2、ソースコードPDFページ12(原本)](/docs/rockchip-wifi-configuration/images/pdf-p12-8.png)
+![テクニカル図2、ソースコードPDFページ12(原本)](/docs/rockchip-wifi-configuration/images/pdf-p12-8.webp)
 
 テクニカル図2、ソースコードPDFページ12(原本)
 
-![テクニカル図3、ソースコードPDFページ12(原本)](/docs/rockchip-wifi-configuration/images/pdf-p12-9.png)
+![テクニカル図3、ソースコードPDFページ12(原本)](/docs/rockchip-wifi-configuration/images/pdf-p12-9.webp)
 
 テクニカル図3、ソースコードPDFページ12(原本)
 
@@ -342,7 +342,7 @@ WIFI_BUILD_MODULE = n
 CONFIG_AP6XXX = y
 ```
 
-![テクニカル図1、ソースコードPDFページ14(原本)](/docs/rockchip-wifi-configuration/images/pdf-p14-10.png)
+![テクニカル図1、ソースコードPDFページ14(原本)](/docs/rockchip-wifi-configuration/images/pdf-p14-10.webp)
 
 テクニカル図1、ソースコードPDFページ14(原本)
 
@@ -367,11 +367,11 @@ SDIO_ID=02D0:A9BF
 MODALIAS=sdio:c02v02D0dA9BF
 ```
 
-![テクニカル図1、ソースコードPDFページ15(原本)](/docs/rockchip-wifi-configuration/images/pdf-p15-11.png)
+![テクニカル図1、ソースコードPDFページ15(原本)](/docs/rockchip-wifi-configuration/images/pdf-p15-11.webp)
 
 テクニカル図1、ソースコードPDFページ15(原本)
 
-![テクニカル図2、ソースコードPDFページ15(原本)](/docs/rockchip-wifi-configuration/images/pdf-p15-12.png)
+![テクニカル図2、ソースコードPDFページ15(原本)](/docs/rockchip-wifi-configuration/images/pdf-p15-12.webp)
 
 テクニカル図2、ソースコードPDFページ15(原本)
 
@@ -391,7 +391,7 @@ MODALIAS=sdio:c02v02D0dA9BF
 
 ファイルのrevisit1.1/1.2を誤って/終了させるため。 古いスクリーンショットは、/vendor/lib/modules/wifi と /vendor/lib/modules/ を prose で使用しています。実際の SDK パッケージを確認してください。 再構築せずにネットワーク変更は、カーネルパニックを引き起こす可能性があります。See5.
 
-![テクニカル図1、ソースコードPDFページ16(原本)](/docs/rockchip-wifi-configuration/images/pdf-p16-13.png)
+![テクニカル図1、ソースコードPDFページ16(原本)](/docs/rockchip-wifi-configuration/images/pdf-p16-13.webp)
 
 テクニカル図1、ソースコードPDFページ16(原本)
 
@@ -401,15 +401,15 @@ MODALIAS=sdio:c02v02D0dA9BF
 
 緑の箱に焦点を合わせて下さい:
 
-![テクニカル図2、ソースコードPDFページ16(原本)](/docs/rockchip-wifi-configuration/images/pdf-p16-14.png)
+![テクニカル図2、ソースコードPDFページ16(原本)](/docs/rockchip-wifi-configuration/images/pdf-p16-14.webp)
 
 テクニカル図2、ソースコードPDFページ16(原本)
 
-![テクニカル図1、ソースコードPDF 17ページ(原本)](/docs/rockchip-wifi-configuration/images/pdf-p17-15.png)
+![テクニカル図1、ソースコードPDF 17ページ(原本)](/docs/rockchip-wifi-configuration/images/pdf-p17-15.webp)
 
 テクニカル図1、ソースコードPDF 17ページ(原本)
 
-![テクニカル図2、ソースコードPDFページ17(原本)](/docs/rockchip-wifi-configuration/images/pdf-p17-16.png)
+![テクニカル図2、ソースコードPDFページ17(原本)](/docs/rockchip-wifi-configuration/images/pdf-p17-16.webp)
 
 テクニカル図2、ソースコードPDFページ17(原本)
 
@@ -422,7 +422,7 @@ MODALIAS=sdio:c02v02D0dA9BF
 
 電圧および発振器を最初に点検して下さい。 常に共有時にVBAT_WL/VCCIO_WLは、障害を引き起こします。 VCC_IOは、図内の複数の周辺機器に供給します。
 
-![テクニカル図1、ソースコードPDFページ18(原本)](/assets/localized/figures/en/a2fd6de6a324e9f9f686.png)
+![テクニカル図1、ソースコードPDFページ18(原本)](/assets/localized/figures/en/a2fd6de6a324e9f9f686.webp)
 
 テクニカル図1、ソースコードPDFページ18(原本)
 
@@ -430,35 +430,35 @@ MODALIAS=sdio:c02v02D0dA9BF
 
 コマンド/応答形式には、開始、送信、コンテンツ、CRC、エンドビットが含まれます。 長応答と全幅の図が保持されます。
 
-![テクニカル図2、ソースコードPDFページ18(原本)](/docs/rockchip-wifi-configuration/images/pdf-p18-18.png)
+![テクニカル図2、ソースコードPDFページ18(原本)](/docs/rockchip-wifi-configuration/images/pdf-p18-18.webp)
 
 テクニカル図2、ソースコードPDFページ18(原本)
 
-![テクニカル図3、ソースコードPDFページ18(原本)](/docs/rockchip-wifi-configuration/images/pdf-p18-19.png)
+![テクニカル図3、ソースコードPDFページ18(原本)](/docs/rockchip-wifi-configuration/images/pdf-p18-19.webp)
 
 テクニカル図3、ソースコードPDFページ18(原本)
 
-![テクニカル図1、ソースコードPDFページ19(原本)](/docs/rockchip-wifi-configuration/images/pdf-p19-20.png)
+![テクニカル図1、ソースコードPDFページ19(原本)](/docs/rockchip-wifi-configuration/images/pdf-p19-20.webp)
 
 テクニカル図1、ソースコードPDFページ19(原本)
 
-![テクニカル図2、ソースコードPDFページ19(原本)](/docs/rockchip-wifi-configuration/images/pdf-p19-21.png)
+![テクニカル図2、ソースコードPDFページ19(原本)](/docs/rockchip-wifi-configuration/images/pdf-p19-21.webp)
 
 テクニカル図2、ソースコードPDFページ19(原本)
 
 ソースは、ホストとカードから48個のクロック/ 48ビットを要約します。実際の長さは、すべての応答ではなく、コマンドに依存します。 上記はマルチブロックの読み込み/書き込み下にある。
 
-![テクニカル図1、ソースコードPDFページ20(原本)](/docs/rockchip-wifi-configuration/images/pdf-p20-22.png)
+![テクニカル図1、ソースコードPDFページ20(原本)](/docs/rockchip-wifi-configuration/images/pdf-p20-22.webp)
 
 テクニカル図1、ソースコードPDFページ20(原本)
 
-![テクニカル図2、ソースコードPDFページ20(原本)](/docs/rockchip-wifi-configuration/images/pdf-p20-23.png)
+![テクニカル図2、ソースコードPDFページ20(原本)](/docs/rockchip-wifi-configuration/images/pdf-p20-23.webp)
 
 テクニカル図2、ソースコードPDFページ20(原本)
 
 例:緑SDMMC_CLK、黄色SDMMC_CMD、アイドル高。 ソースはホストコマンドとしてハイ/ロースタートを識別し、カード応答として2つの低値が低い。ビットタイミングで解釈します。 パケットの表示は一般的に48ビット/クロックです。カードの応答を確認します。 DTS SDIOはピン・ミュークスの衝突無しで大丈夫です。
 
-![テクニカル図1、ソースコードPDFページ21(原本)](/docs/rockchip-wifi-configuration/images/pdf-p21-24.png)
+![テクニカル図1、ソースコードPDFページ21(原本)](/docs/rockchip-wifi-configuration/images/pdf-p21-24.webp)
 
 テクニカル図1、ソースコードPDFページ21(原本)
 

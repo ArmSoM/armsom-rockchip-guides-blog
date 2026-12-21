@@ -460,7 +460,7 @@ Vous pouvez modifier les 4 fréquences correspondantes selon le type de DDR. Par
 
 <!-- Source EN PDF p.12, block 74 -->
 
-![Chiffre technique source — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure1.png)
+![Chiffre technique source — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure1.webp)
 
 Transcription de capture d'écran modifiable (champs et valeurs d'origine) :
 
@@ -477,7 +477,7 @@ Changer le port série
 
 <!-- Source EN PDF p.12, block 76 -->
 
-![Chiffre technique source — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure2.png)
+![Chiffre technique source — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure2.webp)
 
 Transcription de capture d'écran modifiable (champs et valeurs d'origine) :
 
@@ -491,7 +491,7 @@ Changer le débit en bauds du port série
 
 <!-- Source EN PDF p.13, block 78 -->
 
-![Chiffre technique source — PDF 13](/docs/rockchip-ddr/assets/en-p13-figure1.png)
+![Chiffre technique source — PDF 13](/docs/rockchip-ddr/assets/en-p13-figure1.webp)
 
 Transcription de capture d'écran modifiable (champs et valeurs d'origine) :
 
@@ -571,7 +571,7 @@ Grâce à l'outil décrit dans "Modifier le fichier de bin DDR", trouvez le para
 
 <!-- Source EN PDF p.14, block 91 -->
 
-![Chiffre technique source — PDF 14](/docs/rockchip-ddr/assets/en-p14-figure1.png)
+![Chiffre technique source — PDF 14](/docs/rockchip-ddr/assets/en-p14-figure1.webp)
 
 Transcription de capture d'écran modifiable (champs et valeurs d'origine) :
 
@@ -1048,7 +1048,7 @@ Comme le montre la figure ci-dessous, il y a 1 espace DRAM, l'adresse de base es
 
 <!-- Source EN PDF p.20, block 176 -->
 
-![Chiffre technique source — PDF 20](/docs/rockchip-ddr/assets/en-p20-figure1.png)
+![Chiffre technique source — PDF 20](/docs/rockchip-ddr/assets/en-p20-figure1.webp)
 
 <!-- Source EN PDF p.20, block 177 -->
 
@@ -1076,7 +1076,7 @@ Supposons qu'un morceau d'espace DRAM soit ajouté au système, comme indiqué d
 
 <!-- Source EN PDF p.21, block 181 -->
 
-![Chiffre technique source — PDF 21](/docs/rockchip-ddr/assets/en-p21-figure1.png)
+![Chiffre technique source — PDF 21](/docs/rockchip-ddr/assets/en-p21-figure1.webp)
 
 <!-- Source EN PDF p.21, block 182 -->
 
@@ -2444,7 +2444,7 @@ Définissez la valeur de sr_idle dans la figure ci-dessous à 0 pour désactiver
 
 <!-- Source EN PDF p.42, block 366 -->
 
-![Chiffre technique source — PDF 42](/docs/rockchip-ddr/assets/en-p42-figure1.png)
+![Chiffre technique source — PDF 42](/docs/rockchip-ddr/assets/en-p42-figure1.webp)
 
 Transcription de capture d'écran modifiable (champs et valeurs d'origine) :
 
@@ -2466,7 +2466,7 @@ mise hors tension en fonction du temps d'inactivité du DDR.
 
 <!-- Source EN PDF p.43, block 369 -->
 
-![Chiffre technique source — PDF 43](/docs/rockchip-ddr/assets/en-p43-figure1.png)
+![Chiffre technique source — PDF 43](/docs/rockchip-ddr/assets/en-p43-figure1.webp)
 
 Transcription de capture d'écran modifiable (champs et valeurs d'origine) :
 
@@ -3106,7 +3106,7 @@ M2 ne peut pas être utilisé comme point de mesure, mais M3 doit être utilisé
 
 <!-- Source EN PDF p.52, block 490 -->
 
-![Chiffre technique source — PDF 52](/docs/rockchip-ddr/assets/en-p52-figure1.png)
+![Chiffre technique source — PDF 52](/docs/rockchip-ddr/assets/en-p52-figure1.webp)
 
 <!-- Source EN PDF p.52, block 491 -->
 
@@ -3154,7 +3154,7 @@ Les clients peuvent modifier le ext_temp_ref du bac DDR pour doubler le taux de 
 
 <!-- Source EN PDF p.53, block 502 -->
 
-![Chiffre technique source — PDF 53](/docs/rockchip-ddr/assets/en-p53-figure1.png)
+![Chiffre technique source — PDF 53](/docs/rockchip-ddr/assets/en-p53-figure1.webp)
 
 Transcription de capture d'écran modifiable (champs et valeurs d'origine) :
 
@@ -3356,7 +3356,7 @@ Comme le montre la figure ci-dessous, la première ligne est la version du code 
 
 <!-- Source EN PDF p.56, block 547 -->
 
-![Chiffre technique source — PDF 56](/docs/rockchip-ddr/assets/en-p56-figure1.png)
+![Chiffre technique source — PDF 56](/docs/rockchip-ddr/assets/en-p56-figure1.webp)
 
 Transcription de capture d'écran modifiable (champs et valeurs d'origine) :
 
@@ -3397,7 +3397,7 @@ Comme le montre la figure ci-dessous, il se peut que le processus de changement 
 
 <!-- Source EN PDF p.57, block 554 -->
 
-![Chiffre technique source — PDF 57](/docs/rockchip-ddr/assets/en-p57-figure1.png)
+![Chiffre technique source — PDF 57](/docs/rockchip-ddr/assets/en-p57-figure1.webp)
 
 <!-- Source EN PDF p.57, block 555 -->
 
@@ -3405,7 +3405,7 @@ Comme le montre la figure ci-dessous. Les défauts de configuration des PCB caus
 
 <!-- Source EN PDF p.58, block 556 -->
 
-![Chiffre technique source — PDF 58](/docs/rockchip-ddr/assets/en-p58-figure1.png)
+![Chiffre technique source — PDF 58](/docs/rockchip-ddr/assets/en-p58-figure1.webp)
 
 <!-- Source EN PDF p.58, block 557 -->
 
@@ -5913,7 +5913,7 @@ Entrez en mode maskrom et téléchargez le chargeur via RKDevTool. Le résultat 
 
 <!-- Source EN PDF p.86, block 1076 -->
 
-![Figure technique source — PDF 86](/docs/rockchip-ddr/assets/en-p86-figure1.png)
+![Figure technique source — PDF 86](/docs/rockchip-ddr/assets/en-p86-figure1.webp)
 
 <!-- Source EN PDF p.86, block 1077 -->
 
@@ -5933,7 +5933,7 @@ La deuxième ligne « marge : rx : 22-8, tx : 26-32 », ce qui signifie qu
 
 <!-- Source EN PDF p.87, block 1081 -->
 
-![Chiffre technique source — PDF 87](/docs/rockchip-ddr/assets/en-p87-figure1.png)
+![Chiffre technique source — PDF 87](/docs/rockchip-ddr/assets/en-p87-figure1.webp)
 
 <!-- Source EN PDF p.87, block 1082 -->
 
@@ -5951,7 +5951,7 @@ Au milieu, "-" est un point de phase invalide. "" est un point de phase valide. 
 
 <!-- Source EN PDF p.88, block 1085 -->
 
-![Chiffre technique source — PDF 88](/docs/rockchip-ddr/assets/en-p88-figure1.png)
+![Chiffre technique source — PDF 88](/docs/rockchip-ddr/assets/en-p88-figure1.webp)
 
 <!-- Source EN PDF p.88, block 1086 -->
 
@@ -5959,7 +5959,7 @@ Au milieu, "-" est un point de phase invalide. "" est un point de phase valide. 
 
 <!-- Source EN PDF p.88, block 1087 -->
 
-![Chiffre technique source — PDF 88](/docs/rockchip-ddr/assets/en-p88-figure2.png)
+![Chiffre technique source — PDF 88](/docs/rockchip-ddr/assets/en-p88-figure2.webp)
 
 <!-- Source EN PDF p.88, block 1088 -->
 
@@ -5967,7 +5967,7 @@ La figure ci-dessus montre les résultats oculaires pour tous les DQ fusionnés.
 
 <!-- Source EN PDF p.89, block 1089 -->
 
-![Chiffre technique source — PDF 89](/docs/rockchip-ddr/assets/en-p89-figure1.png)
+![Chiffre technique source — PDF 89](/docs/rockchip-ddr/assets/en-p89-figure1.webp)
 
 Transcription de capture d'écran modifiable (champs et valeurs d'origine) :
 
@@ -6034,7 +6034,7 @@ RV1109, RV1126, RK3566, RK3568, RK3528, RK3562
 
 <!-- Source EN PDF p.90, block 1102 -->
 
-![Chiffre technique source — PDF 90](/docs/rockchip-ddr/assets/en-p90-figure1.png)
+![Chiffre technique source — PDF 90](/docs/rockchip-ddr/assets/en-p90-figure1.webp)
 
 Transcription de capture d'écran modifiable (champs et valeurs d'origine) :
 
@@ -6054,7 +6054,7 @@ Transcription de capture d'écran modifiable (champs et valeurs d'origine) :
 
 <!-- Source EN PDF p.90, block 1105 -->
 
-![Chiffre technique source — PDF 90](/docs/rockchip-ddr/assets/en-p90-figure2.png)
+![Chiffre technique source — PDF 90](/docs/rockchip-ddr/assets/en-p90-figure2.webp)
 
 Transcription de capture d'écran modifiable (champs et valeurs d'origine) :
 
@@ -6115,11 +6115,11 @@ ddr_dq_eye
 
 <!-- Source EN PDF p.91, block 1115 -->
 
-![Chiffre technique source — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure1.png)
+![Chiffre technique source — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure1.webp)
 
 <!-- Source EN PDF p.91, block 1116 -->
 
-![Chiffre technique source — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure2.png)
+![Chiffre technique source — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure2.webp)
 
 <!-- Source EN PDF p.91, block 1117 -->
 
@@ -6458,11 +6458,11 @@ Ouvrez resource/config.ini, changez "Selecté=1" en "Selecté=2" pour définir l
 
 <!-- Source EN PDF p.98, block 1178 -->
 
-![Chiffre technique source — PDF 98](/docs/rockchip-ddr/assets/en-p98-figure1.png)
+![Chiffre technique source — PDF 98](/docs/rockchip-ddr/assets/en-p98-figure1.webp)
 
 <!-- Source EN PDF p.99, block 1179 -->
 
-![Chiffre technique source — PDF 99](/docs/rockchip-ddr/assets/en-p99-figure1.png)
+![Chiffre technique source — PDF 99](/docs/rockchip-ddr/assets/en-p99-figure1.webp)
 
 Transcription de capture d'écran modifiable (champs et valeurs d'origine) :
 
@@ -6500,7 +6500,7 @@ Remarque : Pour Windows 7, cliquez avec le bouton droit et sélectionnez « Ex
 
 <!-- Source EN PDF p.100, block 1183 -->
 
-![Chiffre technique source — PDF 100](/docs/rockchip-ddr/assets/en-p100-figure1.png)
+![Chiffre technique source — PDF 100](/docs/rockchip-ddr/assets/en-p100-figure1.webp)
 
 <!-- Source EN PDF p.100, block 1184 -->
 
@@ -6532,7 +6532,7 @@ Cette étape s'applique uniquement aux machines à démarrage sécurisé. Les ma
 
 <!-- Source EN PDF p.101, block 1191 -->
 
-![Chiffre technique source — PDF 101](/docs/rockchip-ddr/assets/en-p101-figure1.png)
+![Chiffre technique source — PDF 101](/docs/rockchip-ddr/assets/en-p101-figure1.webp)
 
 <!-- Source EN PDF p.101, block 1192 -->
 
@@ -6576,7 +6576,7 @@ Une fois que la machine cible est entrée dans l'état de test, l'outil afficher
 
 <!-- Source EN PDF p.102, block 1202 -->
 
-![Chiffre technique source — PDF 102](/docs/rockchip-ddr/assets/en-p102-figure1.png)
+![Chiffre technique source — PDF 102](/docs/rockchip-ddr/assets/en-p102-figure1.webp)
 
 <!-- Source EN PDF p.102, block 1203 -->
 
@@ -6584,7 +6584,7 @@ Une fois que la machine cible est entrée dans l'état de test, l'outil afficher
 
 <!-- Source EN PDF p.102, block 1204 -->
 
-![Chiffre technique source — PDF 102](/docs/rockchip-ddr/assets/en-p102-figure2.png)
+![Chiffre technique source — PDF 102](/docs/rockchip-ddr/assets/en-p102-figure2.webp)
 
 <!-- Source EN PDF p.103, block 1205 -->
 
@@ -6604,7 +6604,7 @@ Si « AutoTest » est sélectionné, le test sera automatiquement effectué lors
 
 <!-- Source EN PDF p.103, block 1209 -->
 
-![Chiffre technique source — PDF 103](/docs/rockchip-ddr/assets/en-p103-figure1.png)
+![Chiffre technique source — PDF 103](/docs/rockchip-ddr/assets/en-p103-figure1.webp)
 
 <!-- Source EN PDF p.103, block 1210 -->
 
@@ -6620,7 +6620,7 @@ Pour les machines qui échouent aux tests, un nouveau test est obligatoire aprè
 
 <!-- Source EN PDF p.104, block 1213 -->
 
-![Chiffre technique source — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure1.png)
+![Chiffre technique source — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure1.webp)
 
 <!-- Source EN PDF p.104, block 1214 -->
 
@@ -6628,7 +6628,7 @@ Pour les machines qui échouent aux tests, un nouveau test est obligatoire aprè
 
 <!-- Source EN PDF p.104, block 1215 -->
 
-![Chiffre technique source — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure2.png)
+![Chiffre technique source — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure2.webp)
 
 <!-- Source EN PDF p.105, block 1216 -->
 
@@ -6668,7 +6668,7 @@ Généralement, des problèmes de soudure pour la DDR DQ et la plupart des broch
 
 <!-- Source EN PDF p.106, block 1225 -->
 
-![Chiffre technique source — PDF 106](/docs/rockchip-ddr/assets/en-p106-figure1.png)
+![Chiffre technique source — PDF 106](/docs/rockchip-ddr/assets/en-p106-figure1.webp)
 
 <!-- Source EN PDF p.106, block 1226 -->
 
@@ -6744,7 +6744,7 @@ S'il y a des erreurs dans le DQ dans les messages d'erreur, elles correspondent 
 
 <!-- Source EN PDF p.108, block 1244 -->
 
-![Chiffre technique source — PDF 108](/docs/rockchip-ddr/assets/en-p108-figure1.png)
+![Chiffre technique source — PDF 108](/docs/rockchip-ddr/assets/en-p108-figure1.webp)
 
 <!-- Source EN PDF p.108, block 1245 -->
 

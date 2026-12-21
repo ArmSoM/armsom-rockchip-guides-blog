@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/37be56fd631aa0732179.png
+image: /assets/localized/figures/en/37be56fd631aa0732179.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ DP0はUSB Type-CでPHYを共有します。 eDPはHDMI TXと共有します。 D
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S DPとeDP:共有PHY、AUXおよびカップリング・2-122](/assets/localized/figures/en/37be56fd631aa0732179.png)](/assets/localized/figures/en/37be56fd631aa0732179.png)
+[![RK3588S DPとeDP:共有PHY、AUXおよびカップリング・2-122](/assets/localized/figures/en/37be56fd631aa0732179.webp)](/assets/localized/figures/en/37be56fd631aa0732179.webp)
 
 中国語オリジナル・PDF 114・2-122
 
-[![RK3588S DPとeDP:共有PHY、AUX、カップリング・2-129](/assets/rk3588s-hardware-series/rk3588s-cn-p119.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p119.png)
+[![RK3588S DPとeDP:共有PHY、AUX、カップリング・2-129](/assets/rk3588s-hardware-series/rk3588s-cn-p119.webp)](/assets/rk3588s-hardware-series/rk3588s-cn-p119.webp)
 
 中国語オリジナル・PDF 119・2-129
 

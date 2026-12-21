@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "interfaces"
 products: ["P2pro"]
 tags: ["P2 Pro", "RK3308B-S", "ALSA", "Audio"]
-image: "/assets/rk3308bs/p2pro-layout.png"
-social_image: "/assets/rk3308bs/p2pro-layout.png"
+image: "/assets/rk3308bs/p2pro-layout.webp"
+social_image: "/assets/rk3308bs/p2pro-layout.webp"
 social_image_alt: "Platinenlayout und Anschlüsse des ArmSoM P2 Pro"
 ---
 
 Vor Beamforming oder Richtungsschätzung sollten Sie wissen, welches Mikrofon jeden Kanal der WAV-Datei speist. Alle Pegelanzeigen können ausschlagen, obwohl die Reihenfolge falsch ist. Erfassen Sie beim P2 Pro die Boardrevision, Steckerbelegung und den Kabelbaum. Die Audio-Stiftleiste führt Mikrofoneingänge heraus; das tatsächliche Array hängt von der Beschaltung ab. [Audioanschlüsse des P2 Pro](https://docs.armsom.org/armsom-p2pro)
 
 
-![Platinenlayout und Anschlüsse des ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.png)
+![Platinenlayout und Anschlüsse des ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.webp)
 
 ## Unterstützte Aufnahmeparameter ermitteln
 

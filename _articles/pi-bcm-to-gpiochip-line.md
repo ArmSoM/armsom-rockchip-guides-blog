@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 When transplanting across boards, first write the original wiring as physical pins and signal names, and then check the controller and row offset of the new board. Otherwise, even if the software can run, it may operate on another line.
@@ -41,7 +41,7 @@ gpioinfo --help
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Raspberry Pi Hardware and GPIO Documentation](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)

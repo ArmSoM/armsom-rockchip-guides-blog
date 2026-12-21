@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Raspberry Pi コンテナーの移行をチェックするときは、イメージ アーキテクチャ、ホスト デバイス、およびビジネス データのボリュームを個別にチェックして、問題の境界を明確に特定します。
@@ -33,7 +33,7 @@ docker buildx imagetools inspect を使用してイメージ タグに含まれ�
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Docker マルチプラットフォーム イメージの手順](https://docs.docker.com/build/building/multi-platform/)

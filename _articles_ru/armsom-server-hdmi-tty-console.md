@@ -44,7 +44,7 @@ image: "/assets/armsom-server-hdmi-tty-console/cover.jpg"
 
 Для локального выполнения команд рабочий стол не обязателен. Но TTY сама по себе не предоставляет браузер или графические окна. Для оконной программы просмотра камер нужен образ с соответствующей графической средой.
 
-[![Локальный терминал Debian 12 и сведения ArmSoM в исходном видео](/assets/armsom-server-hdmi-tty-console/demo-still.png)](/assets/armsom-server-hdmi-tty-console/demo-still.png)
+[![Локальный терминал Debian 12 и сведения ArmSoM в исходном видео](/assets/armsom-server-hdmi-tty-console/demo-still.webp)](/assets/armsom-server-hdmi-tty-console/demo-still.webp)
 
 *Локальная консоль Debian 12 в исходной записи. Ядро, учётная запись и показатели относятся к этой демонстрации, а не ко всем платам и образам.*
 

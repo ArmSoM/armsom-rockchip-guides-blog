@@ -95,7 +95,7 @@ JPEGコード エンコーダは、ベースラインシーケンシャルDCT、
 
 ## 1.3 ブロック図 {#13-block-diagram}
 
-![1-1. . ブロック図(英語オリジナル)](/docs/rockchip-rk3588c-datasheet/images/figure-1-1.png)
+![1-1. . ブロック図(英語オリジナル)](/docs/rockchip-rk3588c-datasheet/images/figure-1-1.webp)
 
 1-1. . ブロック図(英語オリジナル)
 
@@ -111,25 +111,25 @@ RK3588C: RoHS、ED-FCCSP 17x19 766L、トレイ、アプリケーションプロ
 
 Rockchipはブランドです。 RKXXXX チップ名。 ABC サブコントラクターコード。 XXXXXXXXX はダイロットです。 YYWW 日付コード; NXXXXXX FXX OSAT サブロット。 コーナーマークは、最初のピンを識別します。
 
-![2-1. インフォメーション パッケージマーク(英語オリジナル)](/docs/rockchip-rk3588c-datasheet/images/figure-2-1.png)
+![2-1. インフォメーション パッケージマーク(英語オリジナル)](/docs/rockchip-rk3588c-datasheet/images/figure-2-1.webp)
 
 2-1. インフォメーション パッケージマーク(英語オリジナル)
 
-![2-2. . パッケージトップビュー(英語オリジナル)](/docs/rockchip-rk3588c-datasheet/images/figure-2-2.png)
+![2-2. . パッケージトップビュー(英語オリジナル)](/docs/rockchip-rk3588c-datasheet/images/figure-2-2.webp)
 
 2-2. . パッケージトップビュー(英語オリジナル)
 
 ### 2.3 寸法 {#23-dimensions}
 
-![2-3. . パッケージの最下図(英語オリジナル)。](/docs/rockchip-rk3588c-datasheet/images/figure-2-3.png)
+![2-3. . パッケージの最下図(英語オリジナル)。](/docs/rockchip-rk3588c-datasheet/images/figure-2-3.webp)
 
 2-3. . パッケージの最下図(英語オリジナル)。
 
-![2-4. . パッケージ側ビュー(英語オリジナル)](/docs/rockchip-rk3588c-datasheet/images/figure-2-4.png)
+![2-4. . パッケージ側ビュー(英語オリジナル)](/docs/rockchip-rk3588c-datasheet/images/figure-2-4.webp)
 
 2-4. . パッケージ側ビュー(英語オリジナル)
 
-![2-5. . パッケージ寸法(英語オリジナル)](/docs/rockchip-rk3588c-datasheet/images/figure-2-5.png)
+![2-5. . パッケージ寸法(英語オリジナル)](/docs/rockchip-rk3588c-datasheet/images/figure-2-5.webp)
 
 2-5. . パッケージ寸法(英語オリジナル)
 

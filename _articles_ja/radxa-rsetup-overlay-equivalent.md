@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 「3番目の事項を確認してください」という引継ぎシートは、システムや基板を変更すると使いにくい。オプションによって実際に有効になっているコントローラー、ピン、デバイス、およびドライバーを記録し、ターゲット ボードでサポートされている構成方法にマッピングする必要があります。
@@ -33,7 +33,7 @@ Sige5 に対応するピン多重化およびミラー起動設定をクエリ�
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [rsetup Radxa OS マニュアル](https://docs.radxa.com/en/rock5/rock5b/radxa-os/rsetup)

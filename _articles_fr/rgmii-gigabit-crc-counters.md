@@ -10,8 +10,8 @@ author: "ArmSoM"
 category: "interfaces"
 products: []
 tags: ["RK3568", "RGMII", "Ethernet", "PHY"]
-image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png"
-social_image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png"
+image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp"
+social_image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp"
 social_image_alt: "Chronogramme TXC/TXD du guide RGMII de Rockchip"
 ---
 
@@ -40,6 +40,6 @@ Les noms et les compteurs disponibles dépendent du pilote. Si `rx_crc_errors` m
 
 ## Identifier qui introduit le délai RGMII
 
-![Chronogramme TXC/TXD du guide RGMII de Rockchip](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png)
+![Chronogramme TXC/TXD du guide RGMII de Rockchip](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp)
 
 Retracez les chemins d’horloge du MAC, du PHY et du circuit imprimé dans chaque sens. Vérifiez les broches de configuration et les registres du PHY, le paramètre Linux `phy-mode` et les délais du MAC Rockchip. Les variantes `rgmii-id`, `rgmii-rxid` et `rgmii-txid` confient au PHY des délais différents. Vérifiez l’implémentation du pilote installé. Conservez la configuration initiale et appliquez la procédure de mesure de la fenêtre de délai propre à la carte avant de répéter le trafic dans les mêmes conditions thermiques. [Documentation PHY du noyau Linux](https://docs.kernel.org/networking/phy.html) · [Exemple Rockchip de fenêtre de délai RGMII](/fr/articles/066-rockchip-rgmii-delayline/)

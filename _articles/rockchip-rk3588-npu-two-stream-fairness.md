@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Baseline with two fixed videos and the same target frame rate before considering concurrency context or core allocation. The value of the core settings depends on the current runtime library and chip support range.
@@ -33,7 +33,7 @@ Record the worst performance of one channel when two channels are started at the
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

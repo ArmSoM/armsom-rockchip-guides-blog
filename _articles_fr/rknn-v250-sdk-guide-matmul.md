@@ -92,7 +92,7 @@ Flexible : Pas besoin de charger un modèle RKNN. Il prend en charge int4, int8 
 
 #### 4.1.1.2 CHART DE FLUX DE L'API MATUL {#4112-matmul-api-flow-chart}
 
-![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p090-vector-929.png)
+![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p090-vector-929.webp)
 
 Figure 4-1 Le diagramme de flux de l'API Matmul de base
 
@@ -172,7 +172,7 @@ Chaque méthode de quantification peut être soit la quantisation symétrique, s
 
 ##### 4.1.1.3.2 Multiplication matricielle de l'entrée dynamique de forme {#41132-matrix-multiplication-of-dynamic-shape-input}
 
-![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p095-vector-973.png)
+![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p095-vector-973.webp)
 
 Figure 4-2 Processus d'appel de l'API Matmul pour l'entrée de forme dynamique
 
@@ -216,7 +216,7 @@ Les schémas de données du tableau ci-dessus sont les formes à haute performan
 
 Prendre les RK3566/RK3568 La correspondance des éléments de la matrice A, qui est passée de [M,K] à [K/8,M,8], est présentée dans la figure ci-dessous:
 
-![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p097-vector-1012.png)
+![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p097-vector-1012.webp)
 
 Figure 4-3 Diagramme de correspondance des éléments de la matrice de type int8 A transformée de [M,K] à [K/8,M,8]
 
@@ -252,7 +252,7 @@ subK){
 
 En prenant comme exemple la plate-forme RK3566/RK3568 et le type de données int8, la correspondance des éléments de la matrice B transformée de [K,N] à [N/16,K/32,16,32] est indiquée dans la figure ci-dessous:
 
-![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p099-vector-1026.png)
+![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p099-vector-1026.webp)
 
 Figure 4-4 Diagramme de correspondance des éléments de la matrice de type int8 B transformée de [K, N] à [N/16, K/32, 16, 32]
 

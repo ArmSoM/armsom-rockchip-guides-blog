@@ -73,7 +73,7 @@ The ISP30 module supports standard sensor image data processing, including basic
 
 <!-- source: EN PDF p10; unit 10 -->
 
-![Original EN PDF figure 10](/assets/localized/figures/en/adddb2080ded32a8611d.png)
+![Original EN PDF figure 10](/assets/localized/figures/en/adddb2080ded32a8611d.webp)
 
 <!-- source: EN PDF p10; unit 11 -->
 
@@ -149,7 +149,7 @@ The entire frame diagram of linear mode image tuning for the IPC application sce
 
 <!-- source: EN PDF p13; unit 21 -->
 
-![Original EN PDF figure 13](/assets/localized/figures/en/a30b1c246b781e7e4dcc.png)
+![Original EN PDF figure 13](/assets/localized/figures/en/a30b1c246b781e7e4dcc.webp)
 
 <!-- source: EN PDF p13; unit 22 -->
 
@@ -177,7 +177,7 @@ Completion standard: The docking mode path is normal, the AE basic working energ
 
 <!-- source: EN PDF p13; unit 29 -->
 
-![Original EN PDF figure 13](/assets/localized/figures/en/50110fdb465cedb7aef5.png)
+![Original EN PDF figure 13](/assets/localized/figures/en/50110fdb465cedb7aef5.webp)
 
 <!-- source: EN PDF p14; unit 30 -->
 
@@ -199,7 +199,7 @@ The scenarios of linear mode debugging mainly include laboratory static scenes a
 
 <!-- source: EN PDF p14; unit 35 -->
 
-![Original EN PDF figure 14](/assets/localized/figures/en/76f0b847552671d61be2.png)
+![Original EN PDF figure 14](/assets/localized/figures/en/76f0b847552671d61be2.webp)
 
 <!-- source: EN PDF p14; unit 36 -->
 
@@ -211,7 +211,7 @@ The basic flow of linear mode ISP image quality attention dimension debugging is
 
 <!-- source: EN PDF p15; unit 38 -->
 
-![Original EN PDF figure 15](/assets/localized/figures/en/6cd861594816fd908f64.png)
+![Original EN PDF figure 15](/assets/localized/figures/en/6cd861594816fd908f64.webp)
 
 <!-- source: EN PDF p15; unit 39 -->
 
@@ -231,7 +231,7 @@ Step 1: The first step in AE tuning is to determine the weight table for AE. AE 
 
 <!-- source: EN PDF p15; unit 43 -->
 
-![Original EN PDF figure 15](/docs/rockchip-isp30-tuning/assets/en-p015-X365.png)
+![Original EN PDF figure 15](/docs/rockchip-isp30-tuning/assets/en-p015-X365.webp)
 
 Editable transcription of the source screenshot: AecGridWeight, GridWeightMode: NightGridWeight.
 
@@ -257,7 +257,7 @@ Step 3: On the basis of determining the AE weight and AE route, the next step is
 
 <!-- source: EN PDF p16; unit 47 -->
 
-![Original EN PDF figure 16](/docs/rockchip-isp30-tuning/assets/en-p016-X368.png)
+![Original EN PDF figure 16](/docs/rockchip-isp30-tuning/assets/en-p016-X368.webp)
 
 <!-- source: EN PDF p16; unit 48 -->
 
@@ -297,7 +297,7 @@ Before that, you need to confirm the gamma curve used, generally default gamma 2
 
 <!-- source: EN PDF p17; unit 57 -->
 
-![Original EN PDF figure 17](/docs/rockchip-isp30-tuning/assets/en-p017-X371.png)
+![Original EN PDF figure 17](/docs/rockchip-isp30-tuning/assets/en-p017-X371.webp)
 
 <!-- source: EN PDF p17; unit 58 -->
 
@@ -337,7 +337,7 @@ Step 1: Adjust gamma parameters, which are the basic modules of image image cont
 
 <!-- source: EN PDF p18; unit 67 -->
 
-![Original EN PDF figure 18](/docs/rockchip-isp30-tuning/assets/en-p018-X374.png)
+![Original EN PDF figure 18](/docs/rockchip-isp30-tuning/assets/en-p018-X374.webp)
 
 <!-- source: EN PDF p18; unit 68 -->
 
@@ -349,7 +349,7 @@ Step 2: On the basis of adjusting the Gamma parameters, if you have higher requi
 
 <!-- source: EN PDF p19; unit 70 -->
 
-![Original EN PDF figure 19](/docs/rockchip-isp30-tuning/assets/en-p019-X377.png)
+![Original EN PDF figure 19](/docs/rockchip-isp30-tuning/assets/en-p019-X377.webp)
 
 <!-- source: EN PDF p19; unit 71 -->
 
@@ -395,7 +395,7 @@ First of all, we need to debug the Demosaic parameter against the resolution car
 
 <!-- source: EN PDF p20; unit 82 -->
 
-![Original EN PDF figure 20](/docs/rockchip-isp30-tuning/assets/en-p020-X380.png)
+![Original EN PDF figure 20](/docs/rockchip-isp30-tuning/assets/en-p020-X380.webp)
 
 <!-- source: EN PDF p20; unit 83 -->
 
@@ -423,7 +423,7 @@ Step 4: The debugging criteria of sharpen and Edgefilter mainly adjust the textu
 
 <!-- source: EN PDF p21; unit 89 -->
 
-![Original EN PDF figure 21](/docs/rockchip-isp30-tuning/assets/en-p021-X383.png)
+![Original EN PDF figure 21](/docs/rockchip-isp30-tuning/assets/en-p021-X383.webp)
 
 <!-- source: EN PDF p21; unit 90 -->
 
@@ -439,7 +439,7 @@ Step 6: 3DNR is the key point in the overall balance between noise and sharpness
 
 <!-- source: EN PDF p21; unit 93 -->
 
-![Original EN PDF figure 21](/docs/rockchip-isp30-tuning/assets/en-p021-X384.png)
+![Original EN PDF figure 21](/docs/rockchip-isp30-tuning/assets/en-p021-X384.webp)
 
 <!-- source: EN PDF p21; unit 94 -->
 
@@ -463,7 +463,7 @@ For HDR mode, image quality mainly focuses on the following dimensions: dynamic 
 
 <!-- source: EN PDF p22; unit 99 -->
 
-![Original EN PDF figure 22](/assets/localized/figures/en/9353722e53403a6ce65d.png)
+![Original EN PDF figure 22](/assets/localized/figures/en/9353722e53403a6ce65d.webp)
 
 <!-- source: EN PDF p22; unit 100 -->
 
@@ -531,7 +531,7 @@ In HDR mode, short-frame images are preferred for bright areas and long-frame im
 
 <!-- source: EN PDF p23; unit 118 -->
 
-![Original EN PDF figure 23](/docs/rockchip-isp30-tuning/assets/en-p023-X392.png)
+![Original EN PDF figure 23](/docs/rockchip-isp30-tuning/assets/en-p023-X392.webp)
 
 <!-- source: EN PDF p23; unit 119 -->
 
@@ -565,7 +565,7 @@ HDR mode affects images in the compositing area from long and short frames, resp
 
 <!-- source: EN PDF p24; unit 128 -->
 
-![Original EN PDF figure 24](/docs/rockchip-isp30-tuning/assets/en-p024-X396.png)
+![Original EN PDF figure 24](/docs/rockchip-isp30-tuning/assets/en-p024-X396.webp)
 
 <!-- source: EN PDF p24; unit 129 -->
 
@@ -585,7 +585,7 @@ As shown in Figure 3-14, a similar scene is arranged in a separate box, a lux me
 
 <!-- source: EN PDF p25; unit 133 -->
 
-![Original EN PDF figure 25](/docs/rockchip-isp30-tuning/assets/en-p025-X399.png)
+![Original EN PDF figure 25](/docs/rockchip-isp30-tuning/assets/en-p025-X399.webp)
 
 <!-- source: EN PDF p25; unit 134 -->
 
@@ -651,7 +651,7 @@ The AE control algorithm module compares the input luminance statistics value wi
 
 <!-- source: EN PDF p26; unit 150 -->
 
-![Original EN PDF figure 26](/docs/rockchip-isp30-tuning/assets/en-p026-X403.png)
+![Original EN PDF figure 26](/docs/rockchip-isp30-tuning/assets/en-p026-X403.webp)
 
 <!-- source: EN PDF p26; unit 151 -->
 
@@ -1220,7 +1220,7 @@ LinearAE
 
 <!-- source: EN PDF p36; unit 278 -->
 
-![Original EN PDF figure 36](/docs/rockchip-isp30-tuning/assets/en-p036-X449.png)
+![Original EN PDF figure 36](/docs/rockchip-isp30-tuning/assets/en-p036-X449.webp)
 
 <!-- source: EN PDF p36; unit 279 -->
 
@@ -1644,7 +1644,7 @@ Auto Exposure Decomposition strategy properties. Used to set the AE exposure dec
 
 <!-- source: EN PDF p44; unit 372 -->
 
-![Original EN PDF figure 44](/docs/rockchip-isp30-tuning/assets/en-p044-X449.png)
+![Original EN PDF figure 44](/docs/rockchip-isp30-tuning/assets/en-p044-X449.webp)
 
 <!-- source: EN PDF p44; unit 373 -->
 
@@ -2190,7 +2190,7 @@ Figure 4-3 Example of analog gain-to-register value
 
 <!-- source: EN PDF p59; unit 480 -->
 
-![Original EN PDF figure 59](/docs/rockchip-isp30-tuning/assets/en-p059-X518.png)
+![Original EN PDF figure 59](/docs/rockchip-isp30-tuning/assets/en-p059-X518.webp)
 
 The SMIA gain register interface is coarse and supports fractional gain in units of 1/256. Digital gain of the four Bayer channels is controlled separately by the four parameters. When applying digital gain, pad the resulting LSB(s) with zeros. Table 15: digital gain examples.
 
@@ -2544,7 +2544,7 @@ AEC's metering statistics module can count histogram information as well as bloc
 
 <!-- source: EN PDF p68; unit 554 -->
 
-![Original EN PDF figure 68](/docs/rockchip-isp30-tuning/assets/en-p068-X550.png)
+![Original EN PDF figure 68](/docs/rockchip-isp30-tuning/assets/en-p068-X550.webp)
 
 Editable transcription of the original 15×15 AecGridWeight example (225 values).
 
@@ -2620,7 +2620,7 @@ The ISP sharpening module contains a SHARP module.
 
 <!-- source: EN PDF p69; unit 568 -->
 
-![Original EN PDF figure 69](/docs/rockchip-isp30-tuning/assets/en-p069-X556.png)
+![Original EN PDF figure 69](/docs/rockchip-isp30-tuning/assets/en-p069-X556.webp)
 
 <!-- source: EN PDF p69; unit 569 -->
 
@@ -4726,7 +4726,7 @@ In the long frame mode, there are long frame and medium frame motion curves (det
 
 <!-- source: EN PDF p102; unit 1066 -->
 
-![Original EN PDF figure 102](/docs/rockchip-isp30-tuning/assets/en-p102-X759.png)
+![Original EN PDF figure 102](/docs/rockchip-isp30-tuning/assets/en-p102-X759.webp)
 
 <!-- source: EN PDF p102; unit 1067 -->
 
@@ -5034,7 +5034,7 @@ The overexposure curve OECurve is determined by the OECurve_smooth and OECurve_o
 
 <!-- source: EN PDF p107; unit 1131 -->
 
-![Original EN PDF figure 107](/docs/rockchip-isp30-tuning/assets/en-p107-X781.png)
+![Original EN PDF figure 107](/docs/rockchip-isp30-tuning/assets/en-p107-X781.webp)
 
 <!-- source: EN PDF p107; unit 1132 -->
 
@@ -5065,7 +5065,7 @@ Image-wise, this value represents smoothing of areas of long and short frame tra
 
 <!-- source: EN PDF p108; unit 1138 -->
 
-![Original EN PDF figure 108](/docs/rockchip-isp30-tuning/assets/en-p108-X786.png)
+![Original EN PDF figure 108](/docs/rockchip-isp30-tuning/assets/en-p108-X786.webp)
 
 <!-- source: EN PDF p108; unit 1139 -->
 
@@ -5085,7 +5085,7 @@ Several special points: where 108 represents, the value of the overexposure curv
 
 <!-- source: EN PDF p109; unit 1143 -->
 
-![Original EN PDF figure 109](/docs/rockchip-isp30-tuning/assets/en-p109-X789.png)
+![Original EN PDF figure 109](/docs/rockchip-isp30-tuning/assets/en-p109-X789.webp)
 
 <!-- source: EN PDF p109; unit 1144 -->
 
@@ -5105,7 +5105,7 @@ The actual curve of the motion curve (MS_smooth and MS_offset, determined by two
 
 <!-- source: EN PDF p110; unit 1148 -->
 
-![Original EN PDF figure 110](/docs/rockchip-isp30-tuning/assets/en-p110-X793.png)
+![Original EN PDF figure 110](/docs/rockchip-isp30-tuning/assets/en-p110-X793.webp)
 
 <!-- source: EN PDF p110; unit 1149 -->
 
@@ -5140,7 +5140,7 @@ This value indicates the smoothing of the transition area of short and medium fr
 
 <!-- source: EN PDF p111; unit 1156 -->
 
-![Original EN PDF figure 111](/docs/rockchip-isp30-tuning/assets/en-p111-X796.png)
+![Original EN PDF figure 111](/docs/rockchip-isp30-tuning/assets/en-p111-X796.webp)
 
 <!-- source: EN PDF p111; unit 1157 -->
 
@@ -5156,7 +5156,7 @@ Image-wise, this value represents the initial value of using short frames at ove
 
 <!-- source: EN PDF p112; unit 1160 -->
 
-![Original EN PDF figure 112](/docs/rockchip-isp30-tuning/assets/en-p112-X799.png)
+![Original EN PDF figure 112](/docs/rockchip-isp30-tuning/assets/en-p112-X799.webp)
 
 <!-- source: EN PDF p112; unit 1161 -->
 
@@ -5176,7 +5176,7 @@ The actual curve of the motion curve (determined by Coef, ms_thd0, and lm_thd0 t
 
 <!-- source: EN PDF p113; unit 1165 -->
 
-![Original EN PDF figure 113](/docs/rockchip-isp30-tuning/assets/en-p113-X793.png)
+![Original EN PDF figure 113](/docs/rockchip-isp30-tuning/assets/en-p113-X793.webp)
 
 <!-- source: EN PDF p113; unit 1166 -->
 
@@ -5729,7 +5729,7 @@ The DrcGain curve is composed of DrcGain, Alpha and Clip three parameters, and i
 
 <!-- source: EN PDF p121; unit 1293 -->
 
-![Original EN PDF figure 121](/docs/rockchip-isp30-tuning/assets/en-p121-X844.png)
+![Original EN PDF figure 121](/docs/rockchip-isp30-tuning/assets/en-p121-X844.webp)
 
 <!-- source: EN PDF p121; unit 1294 -->
 
@@ -5743,7 +5743,7 @@ DrcGain：
 
 DrcGain confirms the maximum gain multiple, which is limited by two conditions:
 
-![DRC constraints](/docs/rockchip-isp30-tuning/assets/en-p121-vector-drc-constraints.png)
+![DRC constraints](/docs/rockchip-isp30-tuning/assets/en-p121-vector-drc-constraints.webp)
 
 `1 <= DrcGain <= 8`
 
@@ -5763,7 +5763,7 @@ The following figure shows the approximate curve of DrcGain when equal to 1x (re
 
 <!-- source: EN PDF p122; unit 1300 -->
 
-![Original EN PDF figure 122](/docs/rockchip-isp30-tuning/assets/en-p122-X847.png)
+![Original EN PDF figure 122](/docs/rockchip-isp30-tuning/assets/en-p122-X847.webp)
 
 <!-- source: EN PDF p122; unit 1301 -->
 
@@ -5775,7 +5775,7 @@ Alpha confirms the slope of the DrcGain curve, as shown in the figure below for 
 
 <!-- source: EN PDF p123; unit 1303 -->
 
-![Original EN PDF figure 123](/docs/rockchip-isp30-tuning/assets/en-p123-X850.png)
+![Original EN PDF figure 123](/docs/rockchip-isp30-tuning/assets/en-p123-X850.webp)
 
 <!-- source: EN PDF p123; unit 1304 -->
 
@@ -5789,7 +5789,7 @@ Clip：
 
 <!-- source: EN PDF p124; unit 1307 -->
 
-![Original EN PDF figure 124](/docs/rockchip-isp30-tuning/assets/en-p124-X853.png)
+![Original EN PDF figure 124](/docs/rockchip-isp30-tuning/assets/en-p124-X853.webp)
 
 <!-- source: EN PDF p124; unit 1308 -->
 
@@ -5823,11 +5823,11 @@ The higher the Stength value, the better detail will be pressed in the highlight
 
 <!-- source: EN PDF p125; unit 1315 -->
 
-![Original EN PDF figure 125](/docs/rockchip-isp30-tuning/assets/en-p125-X857.png)
+![Original EN PDF figure 125](/docs/rockchip-isp30-tuning/assets/en-p125-X857.webp)
 
 <!-- source: EN PDF p125; unit 1316 -->
 
-![Original EN PDF figure 125](/docs/rockchip-isp30-tuning/assets/en-p125-X858.png)
+![Original EN PDF figure 125](/docs/rockchip-isp30-tuning/assets/en-p125-X858.webp)
 
 <!-- source: EN PDF p125; unit 1317 -->
 
@@ -5881,11 +5881,11 @@ GlobalContrast: The higher the value, the stronger the overall contrast (excludi
 
 <!-- source: EN PDF p126; unit 1328 -->
 
-![Original EN PDF figure 126](/docs/rockchip-isp30-tuning/assets/en-p126-X863.png)
+![Original EN PDF figure 126](/docs/rockchip-isp30-tuning/assets/en-p126-X863.webp)
 
 <!-- source: EN PDF p126; unit 1329 -->
 
-![Original EN PDF figure 126](/docs/rockchip-isp30-tuning/assets/en-p126-X864.png)
+![Original EN PDF figure 126](/docs/rockchip-isp30-tuning/assets/en-p126-X864.webp)
 
 <!-- source: EN PDF p126; unit 1330 -->
 
@@ -5893,11 +5893,11 @@ LoLitContrast: The higher the value, the stronger the contrast in the dark areas
 
 <!-- source: EN PDF p127; unit 1331 -->
 
-![Original EN PDF figure 127](/docs/rockchip-isp30-tuning/assets/en-p127-X867.png)
+![Original EN PDF figure 127](/docs/rockchip-isp30-tuning/assets/en-p127-X867.webp)
 
 <!-- source: EN PDF p127; unit 1332 -->
 
-![Original EN PDF figure 127](/docs/rockchip-isp30-tuning/assets/en-p127-X868.png)
+![Original EN PDF figure 127](/docs/rockchip-isp30-tuning/assets/en-p127-X868.webp)
 
 <!-- source: EN PDF p127; unit 1333 -->
 
@@ -5921,11 +5921,11 @@ Reduce the high-contrast edge Artifact by varying this value.
 
 <!-- source: EN PDF p128; unit 1338 -->
 
-![Original EN PDF figure 128](/docs/rockchip-isp30-tuning/assets/en-p128-X872.png)
+![Original EN PDF figure 128](/docs/rockchip-isp30-tuning/assets/en-p128-X872.webp)
 
 <!-- source: EN PDF p128; unit 1339 -->
 
-![Original EN PDF figure 128](/docs/rockchip-isp30-tuning/assets/en-p128-X873.png)
+![Original EN PDF figure 128](/docs/rockchip-isp30-tuning/assets/en-p128-X873.webp)
 
 <!-- source: EN PDF p128; unit 1340 -->
 
@@ -5949,7 +5949,7 @@ This module consists of three modules, Dehaze, Enhance, and Hist. Dehaze is main
 
 <!-- source: EN PDF p129; unit 1345 -->
 
-![Original EN PDF figure 129](/docs/rockchip-isp30-tuning/assets/en-p129-X878.png)
+![Original EN PDF figure 129](/docs/rockchip-isp30-tuning/assets/en-p129-X878.webp)
 
 <!-- source: EN PDF p129; unit 1346 -->
 
@@ -6291,7 +6291,7 @@ The defogging intensity is recommended to be adjusted by the following three par
 
 <!-- source: EN PDF p135; unit 1408 -->
 
-![Original EN PDF figure 135](/docs/rockchip-isp30-tuning/assets/en-p135-X898.png)
+![Original EN PDF figure 135](/docs/rockchip-isp30-tuning/assets/en-p135-X898.webp)
 
 <!-- source: EN PDF p135; unit 1409 -->
 
@@ -6307,7 +6307,7 @@ As can be seen as shown in the figure below, for the following input image, the 
 
 <!-- source: EN PDF p136; unit 1412 -->
 
-![Original EN PDF figure 136](/docs/rockchip-isp30-tuning/assets/en-p136-X903.png)
+![Original EN PDF figure 136](/docs/rockchip-isp30-tuning/assets/en-p136-X903.webp)
 
 <!-- source: EN PDF p136; unit 1413 -->
 
@@ -6323,7 +6323,7 @@ As can be seen as shown in the figure below, when the cfg_tmax is 0.1, the fog i
 
 <!-- source: EN PDF p136; unit 1416 -->
 
-![Original EN PDF figure 136](/docs/rockchip-isp30-tuning/assets/en-p136-X904.png)
+![Original EN PDF figure 136](/docs/rockchip-isp30-tuning/assets/en-p136-X904.webp)
 
 <!-- source: EN PDF p136; unit 1417 -->
 
@@ -6363,7 +6363,7 @@ Universal Contrast Enhancement is adjusted by enhance_value. enhance_value varie
 
 <!-- source: EN PDF p137; unit 1425 -->
 
-![Original EN PDF figure 137](/docs/rockchip-isp30-tuning/assets/en-p137-X908.png)
+![Original EN PDF figure 137](/docs/rockchip-isp30-tuning/assets/en-p137-X908.webp)
 
 <!-- source: EN PDF p137; unit 1426 -->
 
@@ -6375,7 +6375,7 @@ enhance_value comparison chart
 
 <!-- source: EN PDF p137; unit 1428 -->
 
-![Original EN PDF figure 137](/docs/rockchip-isp30-tuning/assets/en-p137-X909.png)
+![Original EN PDF figure 137](/docs/rockchip-isp30-tuning/assets/en-p137-X909.webp)
 
 <!-- source: EN PDF p137; unit 1429 -->
 
@@ -6417,7 +6417,7 @@ cfg_gratio: Related to WT, the larger WT Gratio, the larger the GT, the smaller 
 
 <!-- source: EN PDF p138; unit 1438 -->
 
-![Original EN PDF figure 138](/docs/rockchip-isp30-tuning/assets/en-p138-X913.png)
+![Original EN PDF figure 138](/docs/rockchip-isp30-tuning/assets/en-p138-X913.webp)
 
 <!-- source: EN PDF p138; unit 1439 -->
 
@@ -6437,7 +6437,7 @@ The DPCC module includes ISP DPCC and Sensor DPCC.
 
 <!-- source: EN PDF p138; unit 1443 -->
 
-![Original EN PDF figure 138](/docs/rockchip-isp30-tuning/assets/en-p138-X914.png)
+![Original EN PDF figure 138](/docs/rockchip-isp30-tuning/assets/en-p138-X914.webp)
 
 <!-- source: EN PDF p138; unit 1444 -->
 
@@ -6455,7 +6455,7 @@ Support six dead pixel determination algorithms, select several algorithm enable
 
 <!-- source: EN PDF p139; unit 1448 -->
 
-![Original EN PDF figure 139](/docs/rockchip-isp30-tuning/assets/en-p139-X921.png)
+![Original EN PDF figure 139](/docs/rockchip-isp30-tuning/assets/en-p139-X921.webp)
 
 <!-- source: EN PDF p139; unit 1449 -->
 
@@ -6463,7 +6463,7 @@ The ISP DPCC module supports up to three configurable dead pixel determination s
 
 <!-- source: EN PDF p139; unit 1450 -->
 
-![Original EN PDF figure 139](/assets/localized/figures/en/cd459b250334e8730729.png)
+![Original EN PDF figure 139](/assets/localized/figures/en/cd459b250334e8730729.webp)
 
 <!-- source: EN PDF p139; unit 1451 -->
 
@@ -6501,7 +6501,7 @@ Since the above three modes are not duplicated in the hardware dead pixel determ
 
 <!-- source: EN PDF p140; unit 1460 -->
 
-![Original EN PDF figure 140](/docs/rockchip-isp30-tuning/assets/en-p140-X929.png)
+![Original EN PDF figure 140](/docs/rockchip-isp30-tuning/assets/en-p140-X929.webp)
 
 <!-- source: EN PDF p140; unit 1461 -->
 
@@ -6676,7 +6676,7 @@ Through this part, the threshold of dead pixel conditions can be adjusted, mainl
 
 <!-- source: EN PDF p143; unit 1498 -->
 
-![Original EN PDF figure 143](/docs/rockchip-isp30-tuning/assets/en-p143-X944.png)
+![Original EN PDF figure 143](/docs/rockchip-isp30-tuning/assets/en-p143-X944.webp)
 
 <!-- source: EN PDF p143; unit 1499 -->
 
@@ -7276,7 +7276,7 @@ The Gamma curves are adjusted with this module, including three Gamma curves, cu
 
 <!-- source: EN PDF p151; unit 1627 -->
 
-![Original EN PDF figure 151](/docs/rockchip-isp30-tuning/assets/en-p151-X977.png)
+![Original EN PDF figure 151](/docs/rockchip-isp30-tuning/assets/en-p151-X977.webp)
 
 <!-- source: EN PDF p151; unit 1628 -->
 
@@ -7389,7 +7389,7 @@ Since most color cameras use a single sensor to obtain image information, and ea
 
 <!-- source: EN PDF p153; unit 1654 -->
 
-![Original EN PDF figure 153](/docs/rockchip-isp30-tuning/assets/en-p153-X991.png)
+![Original EN PDF figure 153](/docs/rockchip-isp30-tuning/assets/en-p153-X991.webp)
 
 <!-- source: EN PDF p153; unit 1655 -->
 

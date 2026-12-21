@@ -15,7 +15,7 @@ tags:
 - RK3506
 - conception matérielle
 - ArmSoM
-image: /assets/localized/figures/en/afab3e8a30201a13f20f.png
+image: /assets/localized/figures/en/afab3e8a30201a13f20f.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -43,27 +43,27 @@ RM_IO0–31 peut sélectionner la fonction ID0–98, mais une fonction donnée n
 
 Seuls les originaux chinois sont disponibles dans ce lot. Les quatre langues utilisent les mêmes images sources, conservant le contexte des figures; les étiquettes d'images ne sont pas traduites. La prose est modifiable. Les numéros de page sont des pages PDF physiques.
 
-[![Affichage RK3506, attribution USB et RM_IO · PDF 56](/assets/localized/figures/en/afab3e8a30201a13f20f.png)](/assets/localized/figures/en/afab3e8a30201a13f20f.png)
+[![Affichage RK3506, attribution USB et RM_IO · PDF 56](/assets/localized/figures/en/afab3e8a30201a13f20f.webp)](/assets/localized/figures/en/afab3e8a30201a13f20f.webp)
 
 Les données sont disponibles dans le format PDF 56
 
-[![Affichage RK3506, attribution USB et RM_IO · PDF 60](/assets/localized/figures/en/30a821c00eb65a90a38d.png)](/assets/localized/figures/en/30a821c00eb65a90a38d.png)
+[![Affichage RK3506, attribution USB et RM_IO · PDF 60](/assets/localized/figures/en/30a821c00eb65a90a38d.webp)](/assets/localized/figures/en/30a821c00eb65a90a38d.webp)
 
 PDF 60
 
-[![Affichage RK3506, attribution USB et RM_IO · PDF 62](/assets/localized/figures/en/2a179311b4b2f4c9cf0e.png)](/assets/localized/figures/en/2a179311b4b2f4c9cf0e.png)
+[![Affichage RK3506, attribution USB et RM_IO · PDF 62](/assets/localized/figures/en/2a179311b4b2f4c9cf0e.webp)](/assets/localized/figures/en/2a179311b4b2f4c9cf0e.webp)
 
 PDF 62
 
-[![Affichage RK3506, attribution USB et RM_IO · PDF 64](/assets/localized/figures/en/8901a1ce89aed113b4f7.png)](/assets/localized/figures/en/8901a1ce89aed113b4f7.png)
+[![Affichage RK3506, attribution USB et RM_IO · PDF 64](/assets/localized/figures/en/8901a1ce89aed113b4f7.webp)](/assets/localized/figures/en/8901a1ce89aed113b4f7.webp)
 
 PDF 64
 
-[![Affichage RK3506, USB et RM_IO - L'allocation · PDF 121](/assets/localized/figures/en/4d08103334eccd577975.png)](/assets/localized/figures/en/4d08103334eccd577975.png)
+[![Affichage RK3506, USB et RM_IO - L'allocation · PDF 121](/assets/localized/figures/en/4d08103334eccd577975.webp)](/assets/localized/figures/en/4d08103334eccd577975.webp)
 
 PDF 121
 
-[![RK3506 affichage, USB et RM_IO allocation · PDF 122](/assets/localized/figures/en/2a26e94a35ce9050ca4a.png)](/assets/localized/figures/en/2a26e94a35ce9050ca4a.png)
+[![RK3506 affichage, USB et RM_IO allocation · PDF 122](/assets/localized/figures/en/2a26e94a35ce9050ca4a.webp)](/assets/localized/figures/en/2a26e94a35ce9050ca4a.webp)
 
 PDF 122
 

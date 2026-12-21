@@ -58,7 +58,7 @@ Le son de démarrage doit être WAV; le son de bas en bas doit être WAV ou OGG.
 
 L'animation de démarrage est une séquence de cadres PNG individuels, pas un seul GIF. Cadres de paquet comme bootanimation.zip en utilisant ZIP Store (pas de compression). desc.txt est enregistré au format ANSI et spécifie la taille de l'image, le taux d'images, le nombre de répétitions et les noms de dossiers. part0 détient des cadres PNG de première étape;part1 détient des cadres de deuxième étape. La capture d'écran d'archive contient également la partie2, bien que l'exemple décrit ne définisse que la partie0/part1.
 
-![Contenu de l'archive: UI chinois en source bilingue](/assets/localized/figures/en/59ec24ec427c389cfaac.png)
+![Contenu de l'archive: UI chinois en source bilingue](/assets/localized/figures/en/59ec24ec427c389cfaac.webp)
 
 Contenu de l'archive : UI chinois en source bilingue - figure source originale; page 7 (BILINGUAL) en format PDF.
 
@@ -72,7 +72,7 @@ Ligne1 signifie largeur480, hauteur427,30 cadres/s. Chaque ligne suivante est ma
 
 Préparer une séquence d'animation continue, redimensionner les cadres en lot pour convenir au panneau cible et exporter PNG avec des noms séquentiels tels que0000.png,0001.png. Placer les cadres dans la partie0/part1 et adapter desc.txt. La capture d'écran source illustre les fichiers PNG numérotés.
 
-![Cadres PNG séquentiels (pas une boîte de dialogue de paramètres ZIP)](/docs/rockchip-android-boot-shutdown-animation/images/zip-store.png)
+![Cadres PNG séquentiels (pas une boîte de dialogue de paramètres ZIP)](/docs/rockchip-android-boot-shutdown-animation/images/zip-store.webp)
 
 Cadres PNG séquentiels (pas une boîte de dialogue de paramètres ZIP) - Figure source originale; page 9 (BILINGUAL).
 

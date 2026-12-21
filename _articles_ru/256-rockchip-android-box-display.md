@@ -23,7 +23,7 @@ tags: ["ArmSoM","Rockchip","Android"]
 
 Описанная RK-платформа Android8.1+ использует DRM (Direct Rendering Manager). Верхний интерфейс задаёт параметры,HWC применяет их через libdrm. Схема:TVSetting → rkdisplay → HWC → libdrm → kernel.
 
-![Поток настроек](/docs/rockchip-android-box-display/images/display-flow.png)
+![Поток настроек](/docs/rockchip-android-box-display/images/display-flow.webp)
 
 Поток настроек - Оригинальная иллюстрация;страница PDF 5 (CN).
 
@@ -56,7 +56,7 @@ DRM_MODE_FLAG_NVSYNC (1<<3)
 DRM_MODE_FLAG_INTERLACE (1<<4)
 ```
 
-![Определения временных параметров](/docs/rockchip-android-box-display/images/mode-timing.png)
+![Определения временных параметров](/docs/rockchip-android-box-display/images/mode-timing.webp)
 
 Определения временных параметров - Оригинальная иллюстрация;страница PDF 6 (CN).
 
@@ -85,11 +85,11 @@ TARGET_BASE_PARAMETER_IMAGE := device/rockchip/rk3328/baseparameter.img
 | -b | BCSH50,50,50,50 |
 | -R | 1 сброс пользовательских настроек;2 раздел вместе с резервом |
 
-![Справка saveBaseParameter](/docs/rockchip-android-box-display/images/tool-help.png)
+![Справка saveBaseParameter](/docs/rockchip-android-box-display/images/tool-help.webp)
 
 Справка saveBaseParameter - Оригинальная иллюстрация;страница PDF 7 (CN).
 
-![Пример данных раздела](/docs/rockchip-android-box-display/images/partition-dump.png)
+![Пример данных раздела](/docs/rockchip-android-box-display/images/partition-dump.webp)
 
 Пример данных раздела - Оригинальная иллюстрация;страница PDF 8 (CN).
 
@@ -120,7 +120,7 @@ struct disp_info aux;
 
 main в первом диапазоне8КБ,aux со смещением8КБ. sizeof(disp_info) не8КБ:читайте/пишите отдельно,перед aux lseek8КБ. Подписи схемы:drm_display_mode52Б,overscan12Б,format4Б,depth4Б,feature4Б,hwc_inital_info140Б,bcsh8Б,reserve512Б,lut_data6КБ+4. Это подписи,не проверенный ABI:ниже lut_data содержит16-битный size и три массива1024×16бит;выравнивание сверяйте с SDK.
 
-![Структура main/aux](/docs/rockchip-android-box-display/images/partition-layout.png)
+![Структура main/aux](/docs/rockchip-android-box-display/images/partition-layout.webp)
 
 Структура main/aux - Оригинальная иллюстрация;страница PDF 9 (CN).
 
@@ -225,7 +225,7 @@ uint16_t lblue[1024];
 
 Вторая половина с512КБ хранит начальные значения для сброса. main_backup/AUX_backup занимают первые16КБ этой половины с шагом8КБ.
 
-![Резервная структура](/docs/rockchip-android-box-display/images/backup-layout.png)
+![Резервная структура](/docs/rockchip-android-box-display/images/backup-layout.webp)
 
 Резервная структура - Оригинальная иллюстрация;страница PDF 11 (CN).
 

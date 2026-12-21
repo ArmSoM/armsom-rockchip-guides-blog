@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige1"]
 tags: ["RK3528", "RK3528A", "hardware design"]
-image: "/assets/rk3528-hardware-series/rk3528-p18.png"
+image: "/assets/rk3528-hardware-series/rk3528-p18.webp"
 ---
 
 # RK3528 / RK3528A hardware design: nine engineering topics

@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 NanoPC-T6 および Sige7 を評価する場合は、入力、ディスプレイ、オーディオ、ネットワークを 4 つのパスに分割し、それぞれのボードのマニュアルに従ってコネクタとシステム サポートを確認します。
@@ -33,7 +33,7 @@ NanoPC-T6 および Sige7 を評価する場合は、入力、ディスプレイ
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPC-T6 マニュアル](https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T6)

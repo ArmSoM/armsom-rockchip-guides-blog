@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Si les deux sont manqués, les données d’entraînement, l’exposition ou les conditions optiques méritent davantage d’être prioritaires. Si l'erreur se produit principalement après la quantification, passez au jeu d'étalonnage. Cela évite les problèmes de masquage en ajustant le seuil à plusieurs reprises.
@@ -41,7 +41,7 @@ Tout d'abord, remplacez uniquement l'échantillon d'étalonnage, en conservant l
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

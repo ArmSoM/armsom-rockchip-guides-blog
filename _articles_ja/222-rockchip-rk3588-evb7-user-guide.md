@@ -102,7 +102,7 @@ RK3588は高性能、低電力の塗布プロセッサの破片です。 4つの
 
 <!-- source:en p12 unit:11 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p012-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p012-figure-01.webp)
 
 <!-- source:en p12 unit:12 -->
 
@@ -122,7 +122,7 @@ RK3588 EVB7システムはRK3588の破片をRK806-1単一のPMICの電源機構�
 
 <!-- source:en p13 unit:17 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p013-system-block.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p013-system-block.webp)
 
 <!-- source:en p13 unit:18 -->
 
@@ -267,7 +267,7 @@ EVB7の機能インターフェイス配分図:
 
 <!-- source:en p15 unit:50 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p015-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p015-figure-01.webp)
 
 <!-- source:en p15 unit:51 -->
 
@@ -275,7 +275,7 @@ EVB7の機能インターフェイス配分図:
 
 <!-- source:en p16 unit:53 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p016-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p016-figure-01.webp)
 
 <!-- source:en p16 unit:54 -->
 
@@ -343,7 +343,7 @@ EVBドライバのアップグレード前にドライバをインストール�
 
 <!-- source:en p17 unit:71 -->
 
-![RK3588 EVB7](/assets/localized/figures/en/4517bf2bb55ded10b633.png)
+![RK3588 EVB7](/assets/localized/figures/en/4517bf2bb55ded10b633.webp)
 
 <!-- source:en p17 unit:72 -->
 
@@ -383,11 +383,11 @@ RK3588 EVB7ファームウェアをアップグレードする方法は2つあ�
 
 <!-- source:en p18 unit:82 -->
 
-![RK3588 EVB7](/assets/localized/figures/en/5299183841e28e860a94.png)
+![RK3588 EVB7](/assets/localized/figures/en/5299183841e28e860a94.webp)
 
 <!-- source:en p18 unit:83 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p018-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p018-figure-02.webp)
 
 <!-- source:en p18 unit:84 -->
 
@@ -419,11 +419,11 @@ RK3588 EVB7ファームウェアをアップグレードする方法は2つあ�
 
 <!-- source:en p19 unit:92 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p019-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p019-figure-01.webp)
 
 <!-- source:en p19 unit:93 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p019-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p019-figure-02.webp)
 
 <!-- source:en p19 unit:94 -->
 
@@ -443,7 +443,7 @@ RK3588 EVB7ファームウェアをアップグレードする方法は2つあ�
 
 <!-- source:en p20 unit:99 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p020-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p020-figure-01.webp)
 
 <!-- source:en p20 unit:100 -->
 
@@ -455,11 +455,11 @@ RK3588 EVB7ファームウェアをアップグレードする方法は2つあ�
 
 <!-- source:en p21 unit:103 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p021-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p021-figure-01.webp)
 
 <!-- source:en p21 unit:104 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p021-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p021-figure-02.webp)
 
 <!-- source:en p21 unit:105 -->
 
@@ -467,7 +467,7 @@ RK3588 EVB7ファームウェアをアップグレードする方法は2つあ�
 
 <!-- source:en p22 unit:107 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p022-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p022-figure-01.webp)
 
 <!-- source:en p22 unit:108 -->
 
@@ -495,7 +495,7 @@ RK3588 EVB7ファームウェアをアップグレードする方法は2つあ�
 
 <!-- source:en p22 unit:114 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p022-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p022-figure-02.webp)
 
 <!-- source:en p22 unit:115 -->
 
@@ -511,7 +511,7 @@ RK3588 EVB7ファームウェアをアップグレードする方法は2つあ�
 
 <!-- source:en p23 unit:118 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p023-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p023-figure-01.webp)
 
 <!-- source:en p23 unit:119 -->
 
@@ -523,7 +523,7 @@ RK3588 EVB7ファームウェアをアップグレードする方法は2つあ�
 
 <!-- source:en p24 unit:121 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p024-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p024-figure-01.webp)
 
 <!-- source:en p24 unit:122 -->
 
@@ -569,15 +569,15 @@ RK3588 EVB7ファームウェアをアップグレードする方法は2つあ�
 
 <!-- source:en p25 unit:129 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p025-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p025-figure-01.webp)
 
 <!-- source:en p25 unit:130 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p025-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p025-figure-02.webp)
 
 <!-- source:en p26 unit:131 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p026-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p026-figure-01.webp)
 
 <!-- source:en p26 unit:132 -->
 
@@ -613,11 +613,11 @@ EVB7に対応した参考図とPCB設計情報は以下の通りです。
 
 <!-- source:en p27 unit:140 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p027-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p027-figure-01.webp)
 
 <!-- source:en p27 unit:141 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p027-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p027-figure-02.webp)
 
 <!-- source:en p27 unit:142 -->
 
@@ -637,7 +637,7 @@ EVB7に対応した参考図とPCB設計情報は以下の通りです。
 
 <!-- source:en p28 unit:146 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-01.webp)
 
 <!-- source:en p28 unit:147 -->
 
@@ -645,7 +645,7 @@ EVB7に対応した参考図とPCB設計情報は以下の通りです。
 
 <!-- source:en p28 unit:148 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-02.webp)
 
 <!-- source:en p28 unit:149 -->
 
@@ -653,7 +653,7 @@ EVB7に対応した参考図とPCB設計情報は以下の通りです。
 
 <!-- source:en p28 unit:150 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-03.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-03.webp)
 
 <!-- source:en p28 unit:151 -->
 
@@ -669,7 +669,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 <!-- source:en p29 unit:154 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p029-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p029-figure-01.webp)
 
 <!-- source:en p29 unit:155 -->
 
@@ -685,7 +685,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 <!-- source:en p29 unit:158 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p029-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p029-figure-02.webp)
 
 <!-- source:en p29 unit:159 -->
 
@@ -701,7 +701,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 <!-- source:en p30 unit:162 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p030-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p030-figure-01.webp)
 
 <!-- source:en p30 unit:163 -->
 
@@ -729,7 +729,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 <!-- source:en p30 unit:169 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p030-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p030-figure-02.webp)
 
 <!-- source:en p30 unit:170 -->
 
@@ -761,7 +761,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 <!-- source:en p31 unit:177 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p031-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p031-figure-01.webp)
 
 <!-- source:en p31 unit:178 -->
 
@@ -777,7 +777,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 <!-- source:en p31 unit:181 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p031-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p031-figure-02.webp)
 
 <!-- source:en p31 unit:182 -->
 
@@ -793,7 +793,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 <!-- source:en p32 unit:185 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p032-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p032-figure-01.webp)
 
 <!-- source:en p32 unit:186 -->
 
@@ -825,7 +825,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 <!-- source:en p32 unit:193 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p032-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p032-figure-02.webp)
 
 <!-- source:en p32 unit:194 -->
 
@@ -841,7 +841,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 <!-- source:en p33 unit:197 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p033-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p033-figure-01.webp)
 
 <!-- source:en p33 unit:198 -->
 
@@ -857,7 +857,7 @@ EVBボードは、RS485と1つのRS232インターフェイスを予約しまし
 
 <!-- source:en p33 unit:201 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p033-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p033-figure-02.webp)
 
 <!-- source:en p33 unit:202 -->
 
@@ -865,7 +865,7 @@ EVBボードは、RS485と1つのRS232インターフェイスを予約しまし
 
 <!-- source:en p34 unit:203 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p034-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p034-figure-01.webp)
 
 <!-- source:en p34 unit:204 -->
 
@@ -881,7 +881,7 @@ MIPI D/CPHY の入力インターフェイスは 0.8mm のピッチが付いて�
 
 <!-- source:en p34 unit:208 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p034-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p034-figure-02.webp)
 
 <!-- source:en p34 unit:209 -->
 
@@ -946,7 +946,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 <!-- source:en p36 unit:214 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p036-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p036-figure-01.webp)
 
 <!-- source:en p36 unit:215 -->
 
@@ -1019,7 +1019,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 <!-- source:en p38 unit:222 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p038-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p038-figure-01.webp)
 
 <!-- source:en p38 unit:223 -->
 
@@ -1035,7 +1035,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 <!-- source:en p38 unit:226 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p038-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p038-figure-02.webp)
 
 <!-- source:en p38 unit:227 -->
 
@@ -1051,7 +1051,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 <!-- source:en p39 unit:230 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p039-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p039-figure-01.webp)
 
 <!-- source:en p39 unit:231 -->
 
@@ -1067,7 +1067,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 <!-- source:en p39 unit:234 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p039-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p039-figure-02.webp)
 
 <!-- source:en p39 unit:235 -->
 
@@ -1083,7 +1083,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 <!-- source:en p40 unit:238 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p040-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p040-figure-01.webp)
 
 <!-- source:en p40 unit:239 -->
 
@@ -1099,7 +1099,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 <!-- source:en p40 unit:242 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p040-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p040-figure-02.webp)
 
 <!-- source:en p40 unit:243 -->
 
@@ -1131,7 +1131,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 <!-- source:en p41 unit:250 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p041-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p041-figure-01.webp)
 
 <!-- source:en p41 unit:251 -->
 
@@ -1176,7 +1176,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 <!-- source:en p42 unit:255 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p042-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p042-figure-01.webp)
 
 <!-- source:en p42 unit:256 -->
 

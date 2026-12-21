@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "CM5", "Sige5", "Rockchip", "ArmSoM"]
-image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
 ---
 
 Sige5 представляет RK3576 в виде одноплатного компьютера с прямым подключением периферии. Шесть сценариев ниже описывают поток данных, интеграцию и измерения, необходимые для перехода от прототипа к изделию.
 
-![Одноплатный компьютер ArmSoM Sige5](/assets/rk3576/sige5.png)
+![Одноплатный компьютер ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 ## 1. Визуальный контроль и помощь оператору
 

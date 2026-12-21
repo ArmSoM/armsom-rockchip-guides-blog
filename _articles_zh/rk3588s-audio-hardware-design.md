@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/92c4801a8501333919df.png"
+image: "/assets/localized/figures/en/92c4801a8501333919df.webp"
 ---
 
 
@@ -43,11 +43,11 @@ image: "/assets/localized/figures/en/92c4801a8501333919df.png"
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S 音频硬件：I2S、PDM 与多麦克风 · 2-132](/assets/localized/figures/en/92c4801a8501333919df.png)](/assets/localized/figures/en/92c4801a8501333919df.png)
+[![RK3588S 音频硬件：I2S、PDM 与多麦克风 · 2-132](/assets/localized/figures/en/92c4801a8501333919df.webp)](/assets/localized/figures/en/92c4801a8501333919df.webp)
 
 中文原稿 · PDF 124 · 2-132
 
-[![RK3588S 音频硬件：I2S、PDM 与多麦克风 · 2-138](/assets/localized/figures/en/8d26d4ab13b9fdb4b9d1.png)](/assets/localized/figures/en/8d26d4ab13b9fdb4b9d1.png)
+[![RK3588S 音频硬件：I2S、PDM 与多麦克风 · 2-138](/assets/localized/figures/en/8d26d4ab13b9fdb4b9d1.webp)](/assets/localized/figures/en/8d26d4ab13b9fdb4b9d1.webp)
 
 中文原稿 · PDF 132 · 2-138
 

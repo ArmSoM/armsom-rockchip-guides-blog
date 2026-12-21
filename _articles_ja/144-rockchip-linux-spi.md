@@ -587,7 +587,7 @@ SPI マスター/スレーブは、通常プロトコルを使用するなど JE
 
 <!-- cn PDF p.16 -->
 
-![英訳帳票(p.19)](/docs/rockchip-linux-spi/assets/en-p019-figure-01.png)
+![英訳帳票(p.19)](/docs/rockchip-linux-spi/assets/en-p019-figure-01.webp)
 
 *英語のソース図(p.19)*
 
@@ -686,7 +686,7 @@ static const struct file_operations spidev_rkmst_misc_fops = {}          //注�
 
 <!-- cn PDF p.18 -->
 
-![英語版のソース図(p.21)](/docs/rockchip-linux-spi/assets/en-p021-figure-01.png)
+![英語版のソース図(p.21)](/docs/rockchip-linux-spi/assets/en-p021-figure-01.webp)
 
 *英語のソース図(p.21)*
 

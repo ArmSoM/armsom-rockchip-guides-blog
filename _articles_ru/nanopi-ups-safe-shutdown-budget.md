@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Позвольте системе обнаружить сбой в электросети, завершить новые записи, завершить работу с базой данных и файловой системой и выключиться до того, как разрядится батарея. Между паспортной табличкой аккумулятора и реальной нагрузкой машины также возникают потери преобразования и старение.
@@ -42,7 +42,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Руководство пользователя инструментов сетевого ИБП](https://networkupstools.org/docs/user-manual.chunked/index.html)

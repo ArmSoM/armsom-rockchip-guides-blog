@@ -56,7 +56,7 @@ excerpt: "完整整理 RK3588 Linux 5.10 的自定义 3A 注册、AE/AWB 回调�
 
 <!-- Source EN PDF p.5, block 5 -->
 
-![英文原稿技术图, PDF p.5](/docs/rockchip-isp30-3a/assets/en-p05-figure1.png)
+![英文原稿技术图, PDF p.5](/docs/rockchip-isp30-3a/assets/en-p05-figure1.webp)
 
 *英文原稿技术图, PDF p.5.*
 
@@ -78,7 +78,7 @@ excerpt: "完整整理 RK3588 Linux 5.10 的自定义 3A 注册、AE/AWB 回调�
 
 <!-- Source EN PDF p.6, block 10 -->
 
-![英文原稿技术图, PDF p.6](/docs/rockchip-isp30-3a/assets/en-p06-figure1.png)
+![英文原稿技术图, PDF p.6](/docs/rockchip-isp30-3a/assets/en-p06-figure1.webp)
 
 *英文原稿技术图, PDF p.6.*
 
@@ -205,7 +205,7 @@ AIQ 内部运行如下图：
 
 <!-- Source EN PDF p.9, block 26 -->
 
-![英文原稿技术图, PDF p.9](/assets/localized/figures/en/e2c197fe395106ff4da0.png)
+![英文原稿技术图, PDF p.9](/assets/localized/figures/en/e2c197fe395106ff4da0.webp)
 
 *英文原稿技术图, PDF p.9.*
 
@@ -1285,7 +1285,7 @@ typedef struct rk_aiq_customAwb_single_hw_cfg_t {
 
 <!-- Source EN PDF p.30, block 225 -->
 
-![英文原稿技术图, PDF p.30](/docs/rockchip-isp30-3a/assets/en-p30-figure1.png)
+![英文原稿技术图, PDF p.30](/docs/rockchip-isp30-3a/assets/en-p30-figure1.webp)
 
 *英文原稿技术图, PDF p.30.*
 
@@ -1381,7 +1381,7 @@ typedef struct rk_aiq_rgb2xy_para_s {
 
 <!-- Source EN PDF p.31, block 244 -->
 
-![英文原稿技术图, PDF p.31](/docs/rockchip-isp30-3a/assets/en-p31-figure1.png)
+![英文原稿技术图, PDF p.31](/docs/rockchip-isp30-3a/assets/en-p31-figure1.webp)
 
 *英文原稿技术图, PDF p.31.*
 
@@ -1473,7 +1473,7 @@ typedef struct rk_aiq_awb_rt3dyuv_range_para_s {
 
 <!-- Source EN PDF p.33, block 259 -->
 
-![英文原稿技术图, PDF p.33](/docs/rockchip-isp30-3a/assets/en-p33-figure1.png)
+![英文原稿技术图, PDF p.33](/docs/rockchip-isp30-3a/assets/en-p33-figure1.webp)
 
 *英文原稿技术图, PDF p.33.*
 
@@ -1565,7 +1565,7 @@ typedef struct rk_aiq_awb_exc_range_v201_s {
 
 <!-- Source EN PDF p.35, block 278 -->
 
-![英文原稿技术图, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure1.png)
+![英文原稿技术图, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure1.webp)
 
 *英文原稿技术图, PDF p.35.*
 
@@ -1575,7 +1575,7 @@ typedef struct rk_aiq_awb_exc_range_v201_s {
 
 <!-- Source EN PDF p.35, block 280 -->
 
-![英文原稿技术图, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure2.png)
+![英文原稿技术图, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure2.webp)
 
 *英文原稿技术图, PDF p.35.*
 
@@ -1609,7 +1609,7 @@ Sensor 输入 Normal 图像时，可选择 Sensor 输入图像或 debayer 后图
 
 <!-- Source EN PDF p.36, block 288 -->
 
-![英文原稿技术图, PDF p.36](/assets/localized/figures/en/3f02f164fb8d4a83893a.png)
+![英文原稿技术图, PDF p.36](/assets/localized/figures/en/3f02f164fb8d4a83893a.webp)
 
 *英文原稿技术图, PDF p.36.*
 
@@ -1623,7 +1623,7 @@ Gamma 将 Sensor 输入的 RAW 图像转换为人眼感知自然亮度的形式�
 
 <!-- Source EN PDF p.36, block 291 -->
 
-![英文原稿技术图, PDF p.36](/docs/rockchip-isp30-3a/assets/en-p36-figure2.png)
+![英文原稿技术图, PDF p.36](/docs/rockchip-isp30-3a/assets/en-p36-figure2.webp)
 
 *英文原稿技术图, PDF p.36.*
 
@@ -1641,7 +1641,7 @@ V1/V2/H1/H2 滤波器频段可调整，滤波器寄存器值由滤波器设计�
 
 <!-- Source EN PDF p.37, block 295 -->
 
-![英文原稿技术图, PDF p.37](/docs/rockchip-isp30-3a/assets/en-p37-figure1.png)
+![英文原稿技术图, PDF p.37](/docs/rockchip-isp30-3a/assets/en-p37-figure1.webp)
 
 *英文原稿技术图, PDF p.37.*
 
@@ -1671,7 +1671,7 @@ FV 容易受光源影响。失焦时光晕扩散，使图像低频分量增加�
 
 <!-- Source EN PDF p.38, block 302 -->
 
-![英文原稿技术图, PDF p.38](/docs/rockchip-isp30-3a/assets/en-p38-figure1.png)
+![英文原稿技术图, PDF p.38](/docs/rockchip-isp30-3a/assets/en-p38-figure1.webp)
 
 *英文原稿技术图, PDF p.38.*
 
@@ -1709,7 +1709,7 @@ FV 容易受光源影响。失焦时光晕扩散，使图像低频分量增加�
 
 <!-- Source EN PDF p.39, block 311 -->
 
-![英文原稿技术图, PDF p.39](/docs/rockchip-isp30-3a/assets/en-p39-figure1.png)
+![英文原稿技术图, PDF p.39](/docs/rockchip-isp30-3a/assets/en-p39-figure1.webp)
 
 *英文原稿技术图, PDF p.39.*
 
@@ -1747,7 +1747,7 @@ FV 支持绝对值与平方模式。平方模式对 FV 求平方，可增加清�
 
 <!-- Source EN PDF p.40, block 321 -->
 
-![英文原稿技术图, PDF p.40](/docs/rockchip-isp30-3a/assets/en-p40-figure1.png)
+![英文原稿技术图, PDF p.40](/docs/rockchip-isp30-3a/assets/en-p40-figure1.webp)
 
 *英文原稿技术图, PDF p.40.*
 

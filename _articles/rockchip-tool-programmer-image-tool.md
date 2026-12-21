@@ -57,7 +57,7 @@ Generates partition images in `rockdev`. The source heading additionally says `2
 The Windows source screenshot confirms that `-2` means 2k data in one page, not changing `-p 4` into a 2 KB physical page. A copyable transcription follows. SYNOPSIS lists fewer options than OPTIONS; that source difference is retained.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/454e7646c90d/p01-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/454e7646c90d/p01-f01.png" alt="programmer_image_tool command help" width="894" height="422" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/454e7646c90d/p01-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/454e7646c90d/p01-f01.webp" alt="programmer_image_tool command help" width="894" height="422" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 1: programmer_image_tool command help</strong></figcaption>
 </figure>
 
@@ -85,7 +85,7 @@ OPTIONS:
 ```
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/47ce51e919d3/p01-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/47ce51e919d3/p01-f01.png" alt="Input-format and idblock options" width="1026" height="526" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/47ce51e919d3/p01-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/47ce51e919d3/p01-f01.webp" alt="Input-format and idblock options" width="1026" height="526" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 2: Input-format and idblock options</strong></figcaption>
 </figure>
 

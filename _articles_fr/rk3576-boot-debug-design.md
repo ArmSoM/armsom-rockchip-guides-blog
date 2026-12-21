@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series/rk3576-en-p28.png
+image: /assets/rk3576-hardware-series/rk3576-en-p28.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,7 +56,7 @@ Tenez stable SDMMC0_DETN (Pin 1U21) avant l'alimentation : haute valeur par déf
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 référence de conception-guide · 2-6](/assets/rk3576-hardware-series/rk3576-en-p28.png)](/assets/rk3576-hardware-series/rk3576-en-p28.png)
+[![RK3576 référence de conception-guide · 2-6](/assets/rk3576-hardware-series/rk3576-en-p28.webp)](/assets/rk3576-hardware-series/rk3576-en-p28.webp)
 
 Original anglais · PDF 28 · 2-6
 

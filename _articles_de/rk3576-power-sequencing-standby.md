@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p78.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p78.webp"
 ---
 
 
@@ -48,11 +48,11 @@ Im Wi-Fi-Beispiel zuerst WIFI_REG_ON_H/BT_REG_ON_H auf High setzen und GPIO-Rete
 
 Die Referenzseiten enthalten die zugehörigen Schalt- oder Zeitdiagramme; für volle Auflösung anklicken. Bezeichner und Werte gehören zum Referenzentwurf, nicht zum Schaltplan eines ArmSoM-Produkts.
 
-[![RK3576-Referenzabbildung · 2-54](/assets/rk3576-hardware-series/rk3576-en-p78.png)](/assets/rk3576-hardware-series/rk3576-en-p78.png)
+[![RK3576-Referenzabbildung · 2-54](/assets/rk3576-hardware-series/rk3576-en-p78.webp)](/assets/rk3576-hardware-series/rk3576-en-p78.webp)
 
 Englisches Original · PDF 78 · 2-54
 
-[![RK3576-Referenzabbildung · 2-26 / 2-27](/assets/rk3576-hardware-series/rk3576-en-p58.png)](/assets/rk3576-hardware-series/rk3576-en-p58.png)
+[![RK3576-Referenzabbildung · 2-26 / 2-27](/assets/rk3576-hardware-series/rk3576-en-p58.webp)](/assets/rk3576-hardware-series/rk3576-en-p58.webp)
 
 Englisches Original · PDF 58 · 2-26 / 2-27
 

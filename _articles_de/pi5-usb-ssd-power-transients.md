@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Die Stromversorgungsanforderungen von Raspberry Pi 5 und Sige7 müssen jeweils in den Handbüchern überprüft werden, und beim Debuggen können dieselben Steuerungsexperimente verwendet werden. Unterscheiden Sie zunächst zwischen Maschinenneustart, USB-Bus-Reset und Dateisystemfehler.
@@ -41,7 +41,7 @@ Verwenden Sie die ursprüngliche Arbeitslast, um vom Kaltstart bis zur Heißstab
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Raspberry Pi 5 Produktspezifikationen](https://www.raspberrypi.com/products/raspberry-pi-5/)

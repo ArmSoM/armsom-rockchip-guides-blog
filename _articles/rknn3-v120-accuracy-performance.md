@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.webp"
 social_image_alt: "Accuracy and performance: Original-model baseline → Compare converted output → Validate on target → Accept real workloads"
 ---
 
@@ -20,7 +20,7 @@ Successful conversion proves that artifacts were produced. It does not establish
 
 > This is an original technical interpretation and implementation guide based on official documentation. This workflow has not been verified on ArmSoM hardware. Match the target chip, SDK, Runtime, driver and firmware before deployment.
 
-[![Accuracy and performance: Original-model baseline → Compare converted output → Validate on target → Accept real workloads](/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.png)](/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.svg)
+[![Accuracy and performance: Original-model baseline → Compare converted output → Validate on target → Accept real workloads](/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.webp)](/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.svg)
 
 *Original ArmSoM workflow illustration; it does not represent hardware test results. Open the image for its vector version.*
 

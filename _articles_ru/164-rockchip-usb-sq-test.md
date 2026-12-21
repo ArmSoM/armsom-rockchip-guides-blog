@@ -83,17 +83,17 @@ USB 2.0 Tx SQ задаёт регистр Test Control для перехода �
 
 2. Откройте инструмент, выберите Device и нажмите TEST (рис. 1).
 
-![Рисунок источника — PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-01.png)
+![Рисунок источника — PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-01.webp)
 
 Рисунок 1. Выбор типа теста.
 
 3. Выберите устройство и TEST PACKET, нажмите EXECUTE (рис. 2). Контроллер входит в Test Packet Mode и передаёт периодические пакеты с формой сигнала рис. 3.
 
-![Рисунок источника — PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-02.png)
+![Рисунок источника — PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-02.webp)
 
 Рисунок 2. Выбор устройства и команды.
 
-![Рисунок источника — PDF p10](/docs/rockchip-usb-sq-test/assets/cn-p010-figure-01.png)
+![Рисунок источника — PDF p10](/docs/rockchip-usb-sq-test/assets/cn-p010-figure-01.webp)
 
 Рисунок 3. Тестовая форма сигнала.
 
@@ -169,7 +169,7 @@ USB 2.0 Host SQ требует команд, отдельного инструм
 
 1. Соберите стенд. Для Agilent см. Agilent N5416A USB 2.0 Compliance Test Option и Agilent USB2.0 High Speed Device SQ Test. Для Tektronix/LeCroy найдите инструкции на официальных сайтах. Рис. 4 показывает Agilent USB2 Device SQ.
 
-![Рисунок источника — PDF p14](/docs/rockchip-usb-sq-test/assets/cn-p014-figure-01.png)
+![Рисунок источника — PDF p14](/docs/rockchip-usb-sq-test/assets/cn-p014-figure-01.webp)
 
 Рисунок 4. Стенд Agilent USB2 SQ.
 
@@ -179,7 +179,7 @@ USB 2.0 Host SQ требует команд, отдельного инструм
 
 Подключите Host к одному концу оснастки, High-Speed устройство, например флешку, к другому (рис. 5), затем выполните команду.
 
-![Рисунок источника — PDF p15](/docs/rockchip-usb-sq-test/assets/cn-p015-figure-01.png)
+![Рисунок источника — PDF p15](/docs/rockchip-usb-sq-test/assets/cn-p015-figure-01.webp)
 
 Рисунок 5. Подключение оснастки Agilent USB2.
 
@@ -187,7 +187,7 @@ USB 2.0 Host SQ требует команд, отдельного инструм
 
 3. Анализ автоматическим USB-ПО. В тестовом режиме осциллограф показывает непрерывные периодические Test Packet Patterns (рис. 6). ПО анализирует их и формирует полный отчёт.
 
-![Рисунок источника — PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-01.png)
+![Рисунок источника — PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-01.webp)
 
 Рисунок 6. Анализ качества USB2.
 
@@ -197,11 +197,11 @@ USB 2.0 Host SQ требует команд, отдельного инструм
 
 USB2 использует маски Near End и Far End. Для High-Speed SQ кабель до 10 см между портом и оснасткой требует Near End, свыше 10 см — Far End. Для надёжности Rockchip источник рекомендует более строгую Near End как единый ориентир. Стандартные диаграммы показаны на рис. 7/8.
 
-![Рисунок источника — PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-02.png)
+![Рисунок источника — PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-02.webp)
 
 Рисунок 7. Глазковая диаграмма USB2 High-Speed Near End.
 
-![Рисунок источника — PDF p17](/docs/rockchip-usb-sq-test/assets/cn-p017-figure-01.png)
+![Рисунок источника — PDF p17](/docs/rockchip-usb-sq-test/assets/cn-p017-figure-01.webp)
 
 Рисунок 8. USB2 High-Speed Far End. Нормальный глаз имеет тонкие чёткие трассы и широкое раскрытие. Межсимвольная интерференция искажает сигнал, мешает совпадению символов, размывает и закрывает глаз. Шум дополнительно размывает линии и сужает раскрытие. Оно характеризует искажения и межсимвольную интерференцию.
 
@@ -211,23 +211,23 @@ USB2 использует маски Near End и Far End. Для High-Speed SQ �
 
 2. Сильное искажение амплитуды или провал обычно означает ошибку методики. На рис. 9 амплитуда вдвое выше нормы: для Agilent обычно отсутствуют оконечные SMA 50 Ом на D+/D-. Провал рис. 10 обычно означает, что переключатель оснастки Agilent не в ON.
 
-![Рисунок источника — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-01.png)
+![Рисунок источника — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-01.webp)
 
 Рисунок 9. Искажение амплитуды глаза.
 
-![Рисунок источника — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-02.png)
+![Рисунок источника — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-02.webp)
 
 Рисунок 10. Провал сигнала глаза.
 
 3. Закрытый глаз рис. 11 пересекает маску. Проверьте DP/DM на ESD или электронные переключатели с большой ёмкостью; при наличии удалите для повторного теста. Программно настройте силу драйвера PHY и фронты с помощью инженера USB.
 
-![Рисунок источника — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-03.png)
+![Рисунок источника — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-03.webp)
 
 Рисунок 11. Закрытый глаз USB.
 
 4. Размытый глаз с множеством трасс (рис. 12) указывает на сильные перекрёстные помехи, возможные рассогласование импеданса и шум. Сначала проверьте/удалите ёмкостные ESD и переключатели DP/DM. Затем проверьте импеданс или замените кабель. Наконец проверьте разводку PCB, источник 24 MHz и пульсации питания PHY.
 
-![Рисунок источника — PDF p19](/docs/rockchip-usb-sq-test/assets/cn-p019-figure-01.png)
+![Рисунок источника — PDF p19](/docs/rockchip-usb-sq-test/assets/cn-p019-figure-01.webp)
 
 Рисунок 12. Размытый глаз USB.
 
@@ -274,15 +274,15 @@ USB 2.0 Electrical Compliance Test Specification 1.07 определяет EL_16
 
 1. Подключите DUT через Device Sensitivity к генератору и осциллографу Tektronix, как на рис. 13.
 
-![Рисунок источника — PDF p22](/docs/rockchip-usb-sq-test/assets/cn-p022-figure-01.png)
+![Рисунок источника — PDF p22](/docs/rockchip-usb-sq-test/assets/cn-p022-figure-01.webp)
 
 Рисунок 13. Соединения Tektronix USB2 Rx.
 
-![Рисунок источника — PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-01.png)
+![Рисунок источника — PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-01.webp)
 
 Рисунок 14. Генератор Tektronix.
 
-![Рисунок источника — PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-02.png)
+![Рисунок источника — PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-02.webp)
 
 Рисунок 15. Оснастка USB2 Rx Device Sensitivity.
 
@@ -298,11 +298,11 @@ USB 2.0 Electrical Compliance Test Specification 1.07 определяет EL_16
 
 На рис. 16 осциллограф в реальном времени измеряет IN генератора и NAK DUT и формирует показанный отчёт.
 
-![Рисунок источника — PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-01.png)
+![Рисунок источника — PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-01.webp)
 
 Рисунок 16. Сигналы USB2 Rx.
 
-![Рисунок источника — PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-02.png)
+![Рисунок источника — PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-02.webp)
 
 Рисунок 17. Отчёт USB2 Rx. При отказе EL_16/EL_17 попробуйте настройку Squelch PHY USB2; см. Rockchip USB SQ Tool.
 
@@ -340,7 +340,7 @@ Type 'q' to stop the test: q (退出测试脚本)
 
 USB3 имеет две шины, добавляя SuperSpeed к USB2. SuperSpeed: 5 Gbps, ANSI 8b/10b, полный дуплекс, кабель до 3 м. Рис. 18 показывает архитектуру.
 
-![Рисунок источника — PDF p26](/docs/rockchip-usb-sq-test/assets/cn-p026-figure-01.png)
+![Рисунок источника — PDF p26](/docs/rockchip-usb-sq-test/assets/cn-p026-figure-01.webp)
 
 Рисунок 18. Архитектура шины USB3.
 
@@ -356,11 +356,11 @@ USB3 имеет две шины, добавляя SuperSpeed к USB2. SuperSpeed
 
 Передатчик выдаёт заданные шаблоны. Осциллограф реального времени измеряет глаз, амплитуду, джиттер, среднюю скорость и фронты. Для USB3 5 Gbps с меньшей амплитудой нужен осциллограф свыше 12 GHz и низкий шум. Точка измерения — конец compliance channel, а не прямой контакт оснастки. Канал моделирует Host: 3 м + 5 дюймов PCB; Device: 3 м + 11 дюймов. USB3 даёт S-модели. На практике DUT подключают непосредственно через оснастку, а канал внедряют S-параметрами осциллографа. TP1 рис. 19 — точка измерения.
 
-![Рисунок источника — PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-01.png)
+![Рисунок источника — PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-01.webp)
 
 Рисунок 19. Модель теста USB3 Tx.
 
-![Рисунок источника — PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-02.png)
+![Рисунок источника — PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-02.webp)
 
 Рисунок 20. Требования глаза USB3 Tx.
 
@@ -373,7 +373,7 @@ USB3 имеет две шины, добавляя SuperSpeed к USB2. SuperSpeed
 | Rj |  |  | 0.23 | UI | 1, 2, 3, 5 |
 | Tj |  |  | 0.66 | UI | 1, 2, 3 |
 
-![Рисунок источника — PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-01.png)
+![Рисунок источника — PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-01.webp)
 
 Рисунок 21. Электрические требования USB3 Tx.
 
@@ -390,7 +390,7 @@ USB3 имеет две шины, добавляя SuperSpeed к USB2. SuperSpeed
 
 LFPS (Near End); SSC (Near End); Tx (Near/Far End): глаз, Tj/Rj/Dj, амплитуда.
 
-![Рисунок источника — PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-02.png)
+![Рисунок источника — PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-02.webp)
 
 Рисунок 22. Параметры Agilent USB3 Tx.
 
@@ -398,7 +398,7 @@ LFPS (Near End); SSC (Near End); Tx (Near/Far End): глаз, Tj/Rj/Dj, ампл
 
 USB3 требует Compliance Mode до проверки Tx. После первого тайм-аута LFPS в Polling контроллер переходит из Polling.LFPS в Compliance Mode (рис. 23).
 
-![Рисунок источника — PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-01.png)
+![Рисунок источника — PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-01.webp)
 
 Рисунок 23. Вход в USB3 Compliance Mode.
 
@@ -406,21 +406,21 @@ USB3 требует Compliance Mode до проверки Tx. После пер�
 
 Agilent рекомендует серию 90000 (до 13 GHz), автоматическое ПО U7243A и оснастку U7242A для теста передатчика USB3.
 
-![Рисунок источника — PDF p29](/assets/localized/figures/en/cf59f9f56625be5d6c61.png)
+![Рисунок источника — PDF p29](/assets/localized/figures/en/cf59f9f56625be5d6c61.webp)
 
 Рисунок 24. Стенд Agilent USB3 Tx.
 
-![Рисунок источника — PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-03.png)
+![Рисунок источника — PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-03.webp)
 
 Рисунок 25. Оснастка Agilent USB3 Tx U7242.
 
 Agilent предлагает N7015A для USB3.1 Gen1 Type-C (рис. 26) с тем же ПО, что U7242A. См. Keysight N7015A-16A Type-C Test Kit.
 
-![Рисунок источника — PDF p30](/docs/rockchip-usb-sq-test/assets/cn-p030-figure-01.png)
+![Рисунок источника — PDF p30](/docs/rockchip-usb-sq-test/assets/cn-p030-figure-01.webp)
 
 Рисунок 26. Agilent N7015A Type-C. Стенд Tektronix показан на рис. 27. Опция USB-Tx DPO/MSO70000 автоматизирует измерения передатчика USB3: https://www.tek.com.cn/datasheet/usb3-transmitter-and-receiver-solutions-datasheet .
 
-![Рисунок источника — PDF p31](/docs/rockchip-usb-sq-test/assets/cn-p031-figure-01.png)
+![Рисунок источника — PDF p31](/docs/rockchip-usb-sq-test/assets/cn-p031-figure-01.webp)
 
 Рисунок 27. Соединения Tektronix USB3 Tx.
 
@@ -447,29 +447,29 @@ Agilent предлагает N7015A для USB3.1 Gen1 Type-C (рис. 26) с т
 
 Шаг 1: настройте автоматическое испытательное ПО.
 
-![Рисунок источника — PDF p32](/docs/rockchip-usb-sq-test/assets/cn-p032-figure-01.png)
+![Рисунок источника — PDF p32](/docs/rockchip-usb-sq-test/assets/cn-p032-figure-01.webp)
 
 На рисунке 28 показано ПО V2.01. У V3.00.0001 другой интерфейс; настройте канал, как показано ниже.
 
-![Рисунок источника — PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-01.png)
+![Рисунок источника — PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-01.webp)
 
 Рисунок 29. По умолчанию Normal Channel добавляет модель кабеля 3 m и платы 5 дюймов. Подключите оснастку прямо к DUT. Реальный кабель длиннее 10 cm может вызвать отказ Far End; выберите None либо кабель короче 10 cm.
 
 Шаг 2: выберите All USB3 Tests.
 
-![Рисунок источника — PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-02.png)
+![Рисунок источника — PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-02.webp)
 
 Рисунок 30. Выбор испытаний.
 
 Шаг 3: установите Automate Test Pattern Change = Auto; остальные настройки оставьте по умолчанию.
 
-![Рисунок источника — PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-01.png)
+![Рисунок источника — PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-01.webp)
 
 Рисунок 31. Настройка испытаний.
 
 Шаг 4: соедините осциллограф, оснастку и Device по подсказке, включая питание VBUS 5 V.
 
-![Рисунок источника — PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-02.png)
+![Рисунок источника — PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-02.webp)
 
 Рисунок 32. Соединения Device Tx.
 
@@ -477,45 +477,45 @@ Agilent предлагает N7015A для USB3.1 Gen1 Type-C (рис. 26) с т
 
 5.1 Указания для испытания LFPS.
 
-![Рисунок источника — PDF p35](/docs/rockchip-usb-sq-test/assets/cn-p035-figure-01.png)
+![Рисунок источника — PDF p35](/docs/rockchip-usb-sq-test/assets/cn-p035-figure-01.webp)
 
 Рисунок 33. До теста LFPS отсоедините USB3-оснастку от DUT, нажмите OK, затем подключите снова.
 
-![Рисунок источника — PDF p35](/assets/localized/figures/en/5285c7fadd7ea460f9b4.png)
+![Рисунок источника — PDF p35](/assets/localized/figures/en/5285c7fadd7ea460f9b4.webp)
 
 Рисунок 34. Эталонная форма LFPS.
 
 5.2 После LFPS измените соединения по подсказке для теста SSC.
 
-![Рисунок источника — PDF p36](/assets/localized/figures/en/c1a38e286095c6b2bd1b.png)
+![Рисунок источника — PDF p36](/assets/localized/figures/en/c1a38e286095c6b2bd1b.webp)
 
 Рисунок 35. Соединения SSC.
 
 5.3 После SSC измените соединения для глазковой диаграммы и джиттера.
 
-![Рисунок источника — PDF p36](/docs/rockchip-usb-sq-test/assets/cn-p036-figure-02.png)
+![Рисунок источника — PDF p36](/docs/rockchip-usb-sq-test/assets/cn-p036-figure-02.webp)
 
 Рисунок 36. Соединения для глазковой диаграммы и джиттера.
 
 5.4 Просмотрите автоматически созданный отчёт.
 
-![Рисунок источника — PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-01.png)
+![Рисунок источника — PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-01.webp)
 
 Рисунок 37. Отчёт.
 
-![Рисунок источника — PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-02.png)
+![Рисунок источника — PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-02.webp)
 
 Рисунок 38. LFPS Burst Width.
 
-![Рисунок источника — PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-01.png)
+![Рисунок источника — PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-01.webp)
 
 Рисунок 39. LFPS Repeat Time Interval.
 
-![Рисунок источника — PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-02.png)
+![Рисунок источника — PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-02.webp)
 
 Рисунок 40. Short Channel Eye.
 
-![Рисунок источника — PDF p39](/docs/rockchip-usb-sq-test/assets/cn-p039-figure-01.png)
+![Рисунок источника — PDF p39](/docs/rockchip-usb-sq-test/assets/cn-p039-figure-01.webp)
 
 Рисунок 41. Far End Eye.
 
@@ -577,7 +577,7 @@ Agilent предлагает N7015A для USB3.1 Gen1 Type-C (рис. 26) с т
 
 Вход в Loopback: на стадии Polling.Configuration обучения линии обнаружение бита Loopback в T2 pattern прибора автоматически переводит USB3 PHY в Loopback (рис. 42).
 
-![Рисунок источника — PDF p42](/docs/rockchip-usb-sq-test/assets/cn-p042-figure-01.png)
+![Рисунок источника — PDF p42](/docs/rockchip-usb-sq-test/assets/cn-p042-figure-01.webp)
 
 Рисунок 42. Вход USB3 в Loopback. Процедуры Receiver Jitter Tolerance Test см. в Electrical Compliance Test Specification for SuperSpeed USB Rev.
 

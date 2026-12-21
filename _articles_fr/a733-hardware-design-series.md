@@ -13,7 +13,7 @@ tags:
 - A733
 - conception matérielle
 - Allwinner
-image: /assets/allwinner-hardware-series/a733-design-p19.png
+image: /assets/allwinner-hardware-series/a733-design-p19.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 При проектировании несущей платы Raspberry Pi или ArmSoM CM5, помимо цены за единицу панели, вам также необходимо рассчитать адаптацию драйвера, транзитную связь сенсорного управления, пространство для жгута проводов и время замены на месте.
@@ -33,7 +33,7 @@ image: /assets/rk3576/cm5.png
 
 ## Документация платы и источники
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-cm5) · [CM5 · Страница продукта](https://www.armsom.org/cm5)
 - [Документация по вычислительному модулю Raspberry Pi и несущей плате](https://www.raspberrypi.com/documentation/computers/compute-module.html)

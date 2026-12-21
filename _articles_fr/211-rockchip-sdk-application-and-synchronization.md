@@ -58,7 +58,7 @@ Le processus de demande pour le SDK Rockchip, y compris tous les matériaux logi
 
 <!-- source:en p5 unit:43f -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p005-application-flow.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p005-application-flow.webp)
 
 <!-- source:en p5 unit:44 -->
 
@@ -70,7 +70,7 @@ Si vous êtes un nouvel utilisateur qui établit pour la première fois une coop
 
 <!-- source:en p6 unit:46 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p006-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p006-figure-01.webp)
 
 <!-- source:en p6 unit:47 -->
 
@@ -78,15 +78,15 @@ Après avoir cliqué sur le lien « Remplir le formulaire d'information », les 
 
 <!-- source:en p7 unit:48 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p007-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p007-figure-01.webp)
 
 <!-- source:en p7 unit:49 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p007-figure-02.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p007-figure-02.webp)
 
 <!-- source:en p8 unit:50 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p008-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p008-figure-01.webp)
 
 <!-- source:en p8 unit:51 -->
 
@@ -159,7 +159,7 @@ Une fois que le contact d'affaires Rockchip désigné a terminé les procédures
 
 <!-- source:en p10 unit:64 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p010-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p010-figure-01.webp)
 
 <!-- source:en p10 unit:65 -->
 
@@ -167,7 +167,7 @@ Lorsque vous cliquez sur « Soumission de kit SDK », la page suivante apparaît
 
 <!-- source:en p11 unit:66 -->
 
-![SDK](/assets/localized/figures/en/b01373c8a99501c979da.png)
+![SDK](/assets/localized/figures/en/b01373c8a99501c979da.webp)
 
 <!-- source:en p11 unit:67 -->
 
@@ -175,7 +175,7 @@ Veuillez copier et coller le contenu du fichier à clé publique de votre entrep
 
 <!-- source:en p12 unit:68 -->
 
-![SDK](/assets/localized/figures/en/372deb2e5daaea81227c.png)
+![SDK](/assets/localized/figures/en/372deb2e5daaea81227c.webp)
 
 <!-- source:en p12 unit:69 -->
 
@@ -201,7 +201,7 @@ Veuillez garder la paire de clés publique-privée générée en toute sécurit�
 
 <!-- source:en p13 unit:74 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p013-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p013-figure-01.webp)
 
 <!-- source:en p13 unit:75 -->
 
@@ -209,7 +209,7 @@ Ce lien est valable 7 jours, si la date limite est dépassée, le lien expirera 
 
 <!-- source:en p14 unit:76 -->
 
-![SDK](/assets/localized/figures/en/5cb7fba3a36dbf336a27.png)
+![SDK](/assets/localized/figures/en/5cb7fba3a36dbf336a27.webp)
 
 <!-- source:en p14 unit:77 -->
 
@@ -217,7 +217,7 @@ Une fois que le processus de mise à jour de la clé publique a été archivé e
 
 <!-- source:en p15 unit:78 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p015-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p015-figure-01.webp)
 
 <!-- source:en p15 unit:79 -->
 
@@ -229,11 +229,11 @@ Lorsque le processus interne de Rockchip continue à l'étape suivante, vous rec
 
 <!-- source:en p16 unit:81 -->
 
-![SDK](/assets/localized/figures/en/2e32e201be1483826052.png)
+![SDK](/assets/localized/figures/en/2e32e201be1483826052.webp)
 
 <!-- source:en p16 unit:82 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p016-figure-02.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p016-figure-02.webp)
 
 <!-- source:en p17 unit:83 -->
 
@@ -338,7 +338,7 @@ Dans le « SDK Notification Email », vous trouverez le document de notes de sor
 
 <!-- source:en p19 unit:102 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p019-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p019-figure-01.webp)
 
 <!-- source:en p19 unit:103 -->
 
@@ -358,7 +358,7 @@ Le lien de réservation sur place est valable 7 jours. Après l'expiration, vous
 
 <!-- source:en p20 unit:107 -->
 
-![SDK](/assets/localized/figures/en/f993d702b6785c81b4d5.png)
+![SDK](/assets/localized/figures/en/f993d702b6785c81b4d5.webp)
 
 <!-- source:en p20 unit:108 -->
 
@@ -366,7 +366,7 @@ Veuillez indiquer le nom, le numéro de téléphone, l'adresse électronique de 
 
 <!-- source:en p21 unit:109 -->
 
-![SDK](/assets/localized/figures/en/5cb7fba3a36dbf336a27.png)
+![SDK](/assets/localized/figures/en/5cb7fba3a36dbf336a27.webp)
 
 <!-- source:en p21 unit:110 -->
 
@@ -374,7 +374,7 @@ Après une réservation réussie, la personne-ressource recevra un courriel du s
 
 <!-- source:en p22 unit:111 -->
 
-![SDK](/assets/localized/figures/en/3bc3cdd8c0109fbcad5b.png)
+![SDK](/assets/localized/figures/en/3bc3cdd8c0109fbcad5b.webp)
 
 <!-- source:en p23 unit:113 -->
 
@@ -439,7 +439,7 @@ La documentation matérielle Rockchip et SDK KIT sont fournies séparément. Le 
 
 <!-- source:en p24 unit:123f -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p024-hardware-flow.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p024-hardware-flow.webp)
 
 <!-- source:en p24 unit:125 -->
 
@@ -715,7 +715,7 @@ Rockchip a publié la gestion de code SDK dans la manière de Google repo , ne v
 
 <!-- source:en p35 unit:169 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p035-version-control.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p035-version-control.webp)
 
 <!-- source:en p35 unit:170 -->
 

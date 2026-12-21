@@ -94,7 +94,7 @@ Weitere Funktionen. Mehrere GPIO-Gruppen bieten Interrupts an jedem GPIO, Pegel-
 
 ## 1.3 Blockdiagramm
 
-![1-1. Blockdiagramm (englisches Original).](/docs/rockchip-rk3588m-datasheet/images/figure-1-1.png)
+![1-1. Blockdiagramm (englisches Original).](/docs/rockchip-rk3588m-datasheet/images/figure-1-1.webp)
 
 1-1. Blockdiagramm (englisches Original).
 
@@ -110,25 +110,25 @@ RK3588M: RoHS, FCBGA1088L, 600PCS je Tray, Anwendungsprozessor.
 
 Rockchip = Marke; RKXXXX = Chipname; ABC = Auftragnehmercode; XXXXXX = Die-Charge; DEFG = Datumscode; NXXXXXX FXX = OSAT-Untercharge. Die Eckmarkierung kennzeichnet den ersten Pin.
 
-![2-1. Gehäusemarkierung (englisches Original).](/docs/rockchip-rk3588m-datasheet/images/figure-2-1.png)
+![2-1. Gehäusemarkierung (englisches Original).](/docs/rockchip-rk3588m-datasheet/images/figure-2-1.webp)
 
 2-1. Gehäusemarkierung (englisches Original).
 
-![2-2. Gehäuseoberansicht (englisches Original).](/docs/rockchip-rk3588m-datasheet/images/figure-2-2.png)
+![2-2. Gehäuseoberansicht (englisches Original).](/docs/rockchip-rk3588m-datasheet/images/figure-2-2.webp)
 
 2-2. Gehäuseoberansicht (englisches Original).
 
 ### 2.3 Abmessungen
 
-![2-3. Gehäuseunteransicht (englisches Original).](/docs/rockchip-rk3588m-datasheet/images/figure-2-3.png)
+![2-3. Gehäuseunteransicht (englisches Original).](/docs/rockchip-rk3588m-datasheet/images/figure-2-3.webp)
 
 2-3. Gehäuseunteransicht (englisches Original).
 
-![2-4. Gehäuseseitenansicht (englisches Original).](/docs/rockchip-rk3588m-datasheet/images/figure-2-4.png)
+![2-4. Gehäuseseitenansicht (englisches Original).](/docs/rockchip-rk3588m-datasheet/images/figure-2-4.webp)
 
 2-4. Gehäuseseitenansicht (englisches Original).
 
-![2-5. Gehäuseabmessungen (englisches Original).](/docs/rockchip-rk3588m-datasheet/images/figure-2-5.png)
+![2-5. Gehäuseabmessungen (englisches Original).](/docs/rockchip-rk3588m-datasheet/images/figure-2-5.webp)
 
 2-5. Gehäuseabmessungen (englisches Original).
 

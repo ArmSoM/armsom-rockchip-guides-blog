@@ -161,7 +161,7 @@ Construit sur le modèle de périphérique d'E/S RT-Thread. Haut en bas: gestion
 
 <!-- cn PDF p.7 -->
 
-![Chiffre de la source chinoise (p.7)](/assets/localized/figures/en/3c9f689349e71ed9bdfd.png)
+![Chiffre de la source chinoise (p.7)](/assets/localized/figures/en/3c9f689349e71ed9bdfd.webp)
 
 * Chiffre de la source chinoise (p.7)*
 
@@ -278,7 +278,7 @@ rt_device_register() enregistre le contrôleur dans la gestion RT-Thread I/O. Se
 
 <!-- cn PDF p.9 -->
 
-![Chiffre de la source chinoise (p.9)](/docs/rockchip-rtthread-usb/assets/cn-p009-figure-01.png)
+![Chiffre de la source chinoise (p.9)](/docs/rockchip-rtthread-usb/assets/cn-p009-figure-01.webp)
 
 * Chiffre de la source chinoise (p.9)*
 
@@ -323,7 +323,7 @@ L'hôte enregistre par l'intermédiaire de rt_device_register(). Un fil USBHub s
 
 <!-- cn PDF p.10 -->
 
-![Chiffre de source chinois (p.10)](/docs/rockchip-rtthread-usb/assets/cn-p010-figure-01.png)
+![Chiffre de source chinois (p.10)](/docs/rockchip-rtthread-usb/assets/cn-p010-figure-01.webp)
 
 * Chiffre de la source chinoise (p.10)*
 
@@ -422,7 +422,7 @@ Séquence de création/enregistrement de l'IDH:
 
 <!-- cn PDF p.12 -->
 
-![Chiffre de source chinois (p.12)](/docs/rockchip-rtthread-usb/assets/cn-p012-figure-01.png)
+![Chiffre de source chinois (p.12)](/docs/rockchip-rtthread-usb/assets/cn-p012-figure-01.webp)
 
 * Chiffre de la source chinoise (p.12)*
 
@@ -450,7 +450,7 @@ Graphique 4. Séquence d'accès HID de l'application :
 
 <!-- cn PDF p.13 -->
 
-![Chiffre de la source chinoise (p.13)](/docs/rockchip-rtthread-usb/assets/cn-p013-figure-01.png)
+![Chiffre de la source chinoise (p.13)](/docs/rockchip-rtthread-usb/assets/cn-p013-figure-01.webp)
 
 * Chiffre de la source chinoise (p.13)*
 
@@ -1033,7 +1033,7 @@ Remarque :
 
 <!-- cn PDF p.23 -->
 
-![Chiffre de la source chinoise (p.23)](/assets/localized/figures/en/8be9f0480af8629f726c.png)
+![Chiffre de la source chinoise (p.23)](/assets/localized/figures/en/8be9f0480af8629f726c.webp)
 
 * Chiffre de la source chinoise (p.23)*
 
@@ -1422,7 +1422,7 @@ Séquençage d'enregistrement/d'énumération du SMC hôte :
 
 <!-- cn PDF p.31 -->
 
-![Chiffre de la source chinoise (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-01.png)
+![Chiffre de la source chinoise (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-01.webp)
 
 * Chiffre de la source chinoise (p.31)*
 
@@ -1450,7 +1450,7 @@ Graphique 7. Application Scène d'accès du SMC :
 
 <!-- cn PDF p.31 -->
 
-![Chiffre de la source chinoise (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-02.png)
+![Chiffre de la source chinoise (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-02.webp)
 
 * Chiffre de la source chinoise (p.31)*
 

@@ -68,7 +68,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## ソースの図 {#source-illustration}
 
-[![ソースイラスト — 制作](/assets/localized/figures/en/c970b520b90854bb7042.png)](/assets/localized/figures/en/c970b520b90854bb7042.png)
+[![ソースイラスト — 制作](/assets/localized/figures/en/c970b520b90854bb7042.webp)](/assets/localized/figures/en/c970b520b90854bb7042.webp)
 
 中国語オリジナル、英語の数字が付属の素材にマッチしない 参照設計、ArmSoM板の回路図ではない。
 
@@ -92,7 +92,7 @@ translation_method: machine-assisted; editorial review pending
 
 
 
-[![RK3588ベンダーリフロープロファイルイラスト](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.png)](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.png)
+[![RK3588ベンダーリフロープロファイルイラスト](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.webp)](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.webp)
 
 ※RK3588 ベンダー再フロープロファイル図 — 元の中国図; 対応する英語図は、このバッチで見つかりませんでした。 `RK3588 Production Process Requirements V1.0_20230215.pdf`、PDF p。 必須項目
 
@@ -108,7 +108,7 @@ RK3588のソースは2〜10°Cでペースト冷凍を与え、3〜4hのため�
 
 
 
-[![RK3588オリジナルステンシルアパーチャーイラスト](/assets/localized/figures/en/17fbb0e2adb1f2f05738.png)](/assets/localized/figures/en/17fbb0e2adb1f2f05738.png)
+[![RK3588オリジナルステンシルアパーチャーイラスト](/assets/localized/figures/en/17fbb0e2adb1f2f05738.webp)](/assets/localized/figures/en/17fbb0e2adb1f2f05738.webp)
 
 ※RK3588オリジナルステンシル・アパーチャーイラスト — 原作図、対応する英数字はこのバッチに見つかりませんでした。 `RK3588 Production Process Requirements V1.0_20230215.pdf`、PDF p。 日 時
 

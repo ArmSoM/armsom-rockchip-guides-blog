@@ -13,8 +13,8 @@ tags:
 - RKNN
 - INT8
 - post-processing
-image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.png
-social_image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.png
+image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.webp
+social_image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.webp
 social_image_alt: 同一量化张量的三个整数映射到阈值两侧的三个分数
 ---
 
@@ -33,7 +33,7 @@ q = 20     (20 + 5) × 0.02 = 0.50
 q = 21     (21 + 5) × 0.02 = 0.52
 ```
 
-![同一量化张量的三个整数映射到阈值两侧的三个分数](/assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.png)
+![同一量化张量的三个整数映射到阈值两侧的三个分数](/assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.webp)
 
 ## 从一个候选开始追
 

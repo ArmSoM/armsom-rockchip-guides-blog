@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["P2pro"]
 tags: ["RK3308", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/2d04bfe2230db6369bd5.png"
+image: "/assets/localized/figures/en/2d04bfe2230db6369bd5.webp"
 ---
 
 # RK3308 麦克风阵列：模拟输入、I2S、PDM 与回采
@@ -50,27 +50,27 @@ I2S0_2CH、I2S0_8CH、I2S1_8CH 是三个独立接口，支持主从模式，原�
 
 本批只有中文原稿，四语使用相同中文原图。以下为保留图表上下文的原稿截图，图片未翻译；正文可复制。页码为 PDF 物理页码。
 
-[![RK3308 麦克风阵列：模拟输入、I2S、PDM 与回采 · PDF 33](/assets/localized/figures/en/2d04bfe2230db6369bd5.png)](/assets/localized/figures/en/2d04bfe2230db6369bd5.png)
+[![RK3308 麦克风阵列：模拟输入、I2S、PDM 与回采 · PDF 33](/assets/localized/figures/en/2d04bfe2230db6369bd5.webp)](/assets/localized/figures/en/2d04bfe2230db6369bd5.webp)
 
 PDF 33
 
-[![RK3308 麦克风阵列：模拟输入、I2S、PDM 与回采 · PDF 34](/assets/localized/figures/en/56220819769743100bfb.png)](/assets/localized/figures/en/56220819769743100bfb.png)
+[![RK3308 麦克风阵列：模拟输入、I2S、PDM 与回采 · PDF 34](/assets/localized/figures/en/56220819769743100bfb.webp)](/assets/localized/figures/en/56220819769743100bfb.webp)
 
 PDF 34
 
-[![RK3308 麦克风阵列：模拟输入、I2S、PDM 与回采 · PDF 39](/assets/localized/figures/en/854f1f4f509cbfc355b7.png)](/assets/localized/figures/en/854f1f4f509cbfc355b7.png)
+[![RK3308 麦克风阵列：模拟输入、I2S、PDM 与回采 · PDF 39](/assets/localized/figures/en/854f1f4f509cbfc355b7.webp)](/assets/localized/figures/en/854f1f4f509cbfc355b7.webp)
 
 PDF 39
 
-[![RK3308 麦克风阵列：模拟输入、I2S、PDM 与回采 · PDF 40](/assets/localized/figures/en/e060588d491b7ebf9b92.png)](/assets/localized/figures/en/e060588d491b7ebf9b92.png)
+[![RK3308 麦克风阵列：模拟输入、I2S、PDM 与回采 · PDF 40](/assets/localized/figures/en/e060588d491b7ebf9b92.webp)](/assets/localized/figures/en/e060588d491b7ebf9b92.webp)
 
 PDF 40
 
-[![RK3308 麦克风阵列：模拟输入、I2S、PDM 与回采 · PDF 41](/assets/localized/figures/en/3632dc592f524faeaf56.png)](/assets/localized/figures/en/3632dc592f524faeaf56.png)
+[![RK3308 麦克风阵列：模拟输入、I2S、PDM 与回采 · PDF 41](/assets/localized/figures/en/3632dc592f524faeaf56.webp)](/assets/localized/figures/en/3632dc592f524faeaf56.webp)
 
 PDF 41
 
-[![RK3308 麦克风阵列：模拟输入、I2S、PDM 与回采 · PDF 42](/assets/localized/figures/en/52c0765a78d905888a7b.png)](/assets/localized/figures/en/52c0765a78d905888a7b.png)
+[![RK3308 麦克风阵列：模拟输入、I2S、PDM 与回采 · PDF 42](/assets/localized/figures/en/52c0765a78d905888a7b.webp)](/assets/localized/figures/en/52c0765a78d905888a7b.webp)
 
 PDF 42
 

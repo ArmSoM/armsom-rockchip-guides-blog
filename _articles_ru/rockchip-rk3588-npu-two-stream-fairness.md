@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Базовый уровень с двумя фиксированными видео и одинаковой целевой частотой кадров, прежде чем рассматривать контекст параллелизма или выделение ядра. Значение основных настроек зависит от текущей библиотеки времени выполнения и диапазона поддержки чипа.
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

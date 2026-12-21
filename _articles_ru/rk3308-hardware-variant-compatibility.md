@@ -53,7 +53,7 @@ image: "/assets/hardware-design-series/rk3308-hardware-variant-compatibility-en.
 
 ## Иллюстрация из источника
 
-[![Иллюстрация из источника — rk3308](/assets/hardware-design-series/rk3308-en.png)](/assets/hardware-design-series/rk3308-en.png)
+[![Иллюстрация из источника — rk3308](/assets/hardware-design-series/rk3308-en.webp)](/assets/hardware-design-series/rk3308-en.webp)
 
 Оригинал английского документа, общий для EN/RU/DE. Эталонный проект, а не схема платы ArmSoM.
 

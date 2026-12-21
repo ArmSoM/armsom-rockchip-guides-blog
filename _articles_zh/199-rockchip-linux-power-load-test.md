@@ -30,7 +30,7 @@ RK3399 测试条件：CPU 为 4xA53+2xA72，最高 1.8GHz；DDR 最高 856MHz；
 
 ### 1.1 Buildroot 系统场景功耗
 
-![Buildroot 原始测量表（中文原图）](/docs/rockchip-linux-power-load-test/assets/cn-p4-1.png)
+![Buildroot 原始测量表（中文原图）](/docs/rockchip-linux-power-load-test/assets/cn-p4-1.webp)
 
 Buildroot 原始测量表（中文原图）
 
@@ -65,7 +65,7 @@ Buildroot 原始测量表（中文原图）
 
 ### 1.2 Debian 9 系统场景功耗
 
-![Debian 9 原始测量表（中文原图）](/docs/rockchip-linux-power-load-test/assets/cn-p4-2.png)
+![Debian 9 原始测量表（中文原图）](/docs/rockchip-linux-power-load-test/assets/cn-p4-2.webp)
 
 Debian 9 原始测量表（中文原图）
 
@@ -110,7 +110,7 @@ Debian 9 原始测量表（中文原图）
 
 熟悉项目 Power Tree。下图为 RK3399 挖掘机板 Power Tree。优化时按原理图列出电源树，在对应电路串入电阻（原稿一般推荐 20mR），测量电流。原稿分解 VCC3V3_SYS、VDD_CPU_B、VDD_CPU_L、VDD_GPU、VDD_LOG、VDD_0V9、VDD_CENTER、VCC_DDR、VCC_1V8。先比较 CPU 大小核、GPU、DDR 的功耗及变频是否正常；若抬电压，确认增量是否为 12.5mv 的整数倍。变频策略正常后，再比较其他外设功耗。
 
-![RK3399 挖掘机电源树（中文原图）](/docs/rockchip-linux-power-load-test/assets/cn-p5-1.png)
+![RK3399 挖掘机电源树（中文原图）](/docs/rockchip-linux-power-load-test/assets/cn-p5-1.webp)
 
 RK3399 挖掘机电源树（中文原图）
 

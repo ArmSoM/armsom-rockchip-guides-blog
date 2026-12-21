@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Wenn das Root-Dateisystem nicht gemountet werden kann, vergleichen Sie zunächst das durch die Startparameter angegebene Objekt mit dem vom Kernel tatsächlich erkannten Speicher. Dieses Urteil gilt auch für ähnliche Fehler bei der Bereitstellung derselben Anwendung auf ArmSoM.
@@ -40,7 +40,7 @@ cat /proc/cmdline
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Offizielles Orange Pi-System-Build-Warehouse](https://github.com/orangepi-xunlong/orangepi-build)

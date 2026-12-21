@@ -14,7 +14,7 @@ tags:
 - 友善之臂
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 若原本挂在该路径上的 USB 盘掉线，应用可能失败，也可能在重新启动时向同名的普通目录写入系统盘。对 NanoPi 或 ArmSoM 小型 NAS，检查目录存在远远不够。
@@ -42,7 +42,7 @@ df -h /srv/share
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [systemd 单元依赖与启动顺序](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)

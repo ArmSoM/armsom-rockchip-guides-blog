@@ -346,7 +346,7 @@ Si la version du noyau NPU est inférieure à v0.9.8, veuillez vous rendre à l'
 
 <!-- PDF p.13; extraction unit 58 -->
 
-![Figure technique originale de RKLLM — PDF p.13](/docs/rockchip-rkllm-sdk/assets/en-p013-figure-02.png)
+![Figure technique originale de RKLLM — PDF p.13](/docs/rockchip-rkllm-sdk/assets/en-p013-figure-02.webp)
 
 transcription copieuse du journal original (pas une mesure ArmSoM; compte flou non reconstruit):
 
@@ -1832,7 +1832,7 @@ export RKLLM_LOG_LEVEL=2
 
 <!-- PDF p.56; extraction unit 262 -->
 
-![Figure technique originale de RKLLM — PDF p.56](/docs/rockchip-rkllm-sdk/assets/en-p056-figure-02.png)
+![Figure technique originale de RKLLM — PDF p.56](/docs/rockchip-rkllm-sdk/assets/en-p056-figure-02.webp)
 
 transcription copieuse du journal original (pas une mesure ArmSoM; compte flou non reconstruit):
 
@@ -2038,7 +2038,7 @@ Après l'exécution de la commande ci-dessus, le script de déploiement en un cl
 
 <!-- PDF p.60; extraction unit 292 -->
 
-![Figure technique originale de RKLLM — PDF p.60](/docs/rockchip-rkllm-sdk/assets/en-p060-figure-02.png)
+![Figure technique originale de RKLLM — PDF p.60](/docs/rockchip-rkllm-sdk/assets/en-p060-figure-02.webp)
 
 transcription copieuse du journal original (pas une mesure ArmSoM; compte flou non reconstruit):
 
@@ -2072,7 +2072,7 @@ Dans cette section, nous allons décrire et introduire l'approche de mise en œu
 
 <!-- PDF p.61; extraction unit 296 -->
 
-![Figure technique originale de RKLLM — PDF p.61](/docs/rockchip-rkllm-sdk/assets/en-p061-figure-02.png)
+![Figure technique originale de RKLLM — PDF p.61](/docs/rockchip-rkllm-sdk/assets/en-p061-figure-02.webp)
 
 <!-- PDF p.61; extraction unit 297 -->
 
@@ -2548,7 +2548,7 @@ Gradio est une bibliothèque Python simple et facile à utiliser utilisée pour 
 
 <!-- PDF p.72; extraction unit 345 -->
 
-![Figure technique originale de RKLLM — PDF p.72](/docs/rockchip-rkllm-sdk/assets/en-p072-figure-02.png)
+![Figure technique originale de RKLLM — PDF p.72](/docs/rockchip-rkllm-sdk/assets/en-p072-figure-02.webp)
 
 <!-- PDF p.72; extraction unit 346 -->
 
@@ -2619,7 +2619,7 @@ Après l'exécution de la commande ci-dessus, le script de déploiement en un cl
 
 <!-- PDF p.74; extraction unit 360 -->
 
-![Figure technique originale de RKLLM — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-02.png)
+![Figure technique originale de RKLLM — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-02.webp)
 
 transcription copieuse du journal original (pas une mesure ArmSoM; compte flou non reconstruit):
 
@@ -2649,7 +2649,7 @@ La mise en œuvre du déploiement de RKLLM-Server-Gradio est similaire à celle 
 
 <!-- PDF p.74; extraction unit 364 -->
 
-![Figure technique originale de RKLLM — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-03.png)
+![Figure technique originale de RKLLM — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-03.webp)
 
 <!-- PDF p.74; extraction unit 365 -->
 
@@ -2692,7 +2692,7 @@ client = Client("http://172.16.10.xx:8080/")
 
 <!-- PDF p.76; extraction unit 373 -->
 
-![Figure technique originale de RKLLM — PDF p.76](/assets/localized/figures/en/0593f27d5a192716617a.png)
+![Figure technique originale de RKLLM — PDF p.76](/assets/localized/figures/en/0593f27d5a192716617a.webp)
 
 transcription copieuse du journal original (pas une mesure ArmSoM; compte flou non reconstruit):
 

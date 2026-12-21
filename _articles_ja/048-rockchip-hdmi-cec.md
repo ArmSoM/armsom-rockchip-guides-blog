@@ -36,7 +36,7 @@ translation_method: machine-assisted; editorial review pending
 
 CEC は Consumer Electronics Control の略です。 HDMI で接続された家庭用オーディオビジュアル機器の高度な制御を提供し、ユーザーは 1 つのリモコンで相互接続されたデバイスを制御できます。
 
-![中国産の原料、p.の技術的な図。 日 時](/assets/localized/figures/en/4c7735dafa07fb598492.png)
+![中国産の原料、p.の技術的な図。 日 時](/assets/localized/figures/en/4c7735dafa07fb598492.webp)
 
 図に示すように、テレビのリモコンまたはセットトップ ボックスのリモコンのいずれかで、テレビとボックスの両方を制御できます。
 
@@ -44,11 +44,11 @@ CEC は Consumer Electronics Control の略です。 HDMI で接続された家�
 
 CEC は、すべてのオーディオビジュアル ソースが直接的または間接的にルート ディスプレイに接続していることを前提としています。 HDMI 接続はトップダウン ツリーを形成します。ディスプレイがルート、スイッチング デバイスがブランチ、ソースがリーフです。 CEC がアドレス指定して制御できるように、すべてのデバイスに 1 つの物理アドレスが必要です。ソフトウェアは、EDID を使用して CEC ネットワーク全体に物理アドレスを割り当てます。
 
-![中国産の原料、p.の技術的な図。 日 時](/assets/localized/figures/en/11793de7a0a49289f119.png)
+![中国産の原料、p.の技術的な図。 日 時](/assets/localized/figures/en/11793de7a0a49289f119.webp)
 
 CEC バス上のすべてのデバイスは、そのタイプを識別する論理アドレスをバインドする必要があります。各論理アドレスは、アドレス 15 を除き、1 つのデバイスのみに属することができます。ほとんどのデバイスは 1 つの論理アドレスを使用します。いくつかは最大 2 つまで使用できます。
 
-![中国産の原料、p.の技術的な図。 5月5日](/docs/rockchip-hdmi-cec/assets/cn-p5-1.png)
+![中国産の原料、p.の技術的な図。 5月5日](/docs/rockchip-hdmi-cec/assets/cn-p5-1.webp)
 
 | 住所 | デバイス |
 | --- | --- |
@@ -71,15 +71,15 @@ CEC バス上のすべてのデバイスは、そのタイプを識別する論�
 
 論理アドレスの割り当てを以下に示します。同一の SRC アドレスと DST アドレスを持つ POLL MSG は、別のデバイスがそのアドレスをすでに占有しているかどうかをチェックします。
 
-![中国産の原料、p.の技術的な図。 6 の 6](/docs/rockchip-hdmi-cec/assets/cn-p6-1.png)
+![中国産の原料、p.の技術的な図。 6 の 6](/docs/rockchip-hdmi-cec/assets/cn-p6-1.webp)
 
 CEC デバイスは、CEC メッセージを送信することによって通信します。
 
-![中国産の原料、p.の技術的な図。 6 の 6](/docs/rockchip-hdmi-cec/assets/cn-p6-2.png)
+![中国産の原料、p.の技術的な図。 6 の 6](/docs/rockchip-hdmi-cec/assets/cn-p6-2.webp)
 
 CEC メッセージには 1 つ以上のブロックが含まれます。各ブロックには 8 つのヘッダー/データ ビット、EOM ビット、および ACK ビットがあります。 EOM=1 は、それ以上データのない最終ブロックをマークします。送信者は ACK を 1 に設定します。メッセージを正常に受信した受信者は、メッセージを肯定応答として 0 に設定します。
 
-![中国産の原料、p.の技術的な図。 6 の 6](/docs/rockchip-hdmi-cec/assets/cn-p6-3.png)
+![中国産の原料、p.の技術的な図。 6 の 6](/docs/rockchip-hdmi-cec/assets/cn-p6-3.webp)
 
 ヘッダー ブロックは最初のブロックです。上位 4 つの情報ビットには送信者の論理アドレスが含まれ、下位 4 つの情報ビットには宛先アドレスが含まれます。データ ブロックには、その情報ビットにオペコードまたはパラメータが含まれています。
 
@@ -113,9 +113,9 @@ frameworks/base/services/core/java/com/android/server/hdmi
 
 HDMI-CEC は、HAL を介してハードウェアにアクセスし、プロトコルとシグナリングにおけるデバイスの違いを抽象化します。ベンダーは、既存のインターフェイス定義を使用して独自の HAL を実装できます。
 
-![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi-cec/assets/cn-p8-1.png)
+![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi-cec/assets/cn-p8-1.webp)
 
-![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi-cec/assets/cn-p8-2.png)
+![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi-cec/assets/cn-p8-2.webp)
 
 ##### 2.1.1.2 HDMI-CEC HAL {#2112-hdmi-cec-hal}
 
@@ -460,7 +460,7 @@ One Touch Play Feature:
 
 ##### 2.3.1.1 CECドライバーの登録 {#2311-cec-driver-registration}
 
-![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi-cec/assets/cn-p15-1.png)
+![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi-cec/assets/cn-p15-1.webp)
 
 上図は CEC ドライバーの登録を示しています。
 
@@ -588,7 +588,7 @@ CEC 通知機能を登録し、アダプターにバインドします。
 
 CEC には正しい初期化が必要です。関連するスイッチを有効にし、論理アドレスをバインドして保存し、ドライバー構成を完了します。 FRAMEWORK、JNI、および HAL のフローを以下に示します。
 
-![中国産の原料、p.の技術的な図。 日 時](/docs/rockchip-hdmi-cec/assets/cn-p19-1.png)
+![中国産の原料、p.の技術的な図。 日 時](/docs/rockchip-hdmi-cec/assets/cn-p19-1.webp)
 
 重要な段階:
 
@@ -628,7 +628,7 @@ HAL はこれらの異なるフローを適応させます。 FRAMEWORK が hdmi
 
 カーネル CEC 初期化フロー:
 
-![中国産の原料、p.の技術的な図。 日 時 時](/docs/rockchip-hdmi-cec/assets/cn-p21-1.png)
+![中国産の原料、p.の技術的な図。 日 時 時](/docs/rockchip-hdmi-cec/assets/cn-p21-1.webp)
 
 HAL は、IOCTL CEC_ADAP_S_LOG_ADDRS を通じて cec_adap_s_log_addrs を呼び出します。
 
@@ -671,7 +671,7 @@ complete(&adap->config_completion) は、構成を待機しているスレッド
 
 上位層の送信は簡単です。図に示すように、sendCecCommand を呼び出します。
 
-![中国産の原料、p.の技術的な図。 日 時 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 分 時 分 時 時 分 時 分 時 分 時 分 時 分 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時](/docs/rockchip-hdmi-cec/assets/cn-p22-1.png)
+![中国産の原料、p.の技術的な図。 日 時 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 分 時 分 時 時 分 時 分 時 分 時 分 時 分 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時](/docs/rockchip-hdmi-cec/assets/cn-p22-1.webp)
 
 sendCecCommand の HdmiCecMessage パラメータについては、次を参照してください。
 
@@ -681,7 +681,7 @@ frameworks/base/services/core/java/com/android/server/hdmi/HdmiCecMessageBuilder
 
 カーネルフロー:
 
-![中国産の原料、p.の技術的な図。 日 時 時 分](/docs/rockchip-hdmi-cec/assets/cn-p23-1.png)
+![中国産の原料、p.の技術的な図。 日 時 時 分](/docs/rockchip-hdmi-cec/assets/cn-p23-1.webp)
 
 HAL は最終的に、IOCTL CEC_TRANSMIT を通じてドライバーの cec_transmit を呼び出します。
 
@@ -826,7 +826,7 @@ cec_transmit_done_ts はエラーを収集し、必要に応じて試行に応�
 
 #### 2.3.3 CEC メッセージの受信 {#233-receiving-cec-messages}
 
-![中国産の原料、p.の技術的な図。 27 日](/docs/rockchip-hdmi-cec/assets/cn-p27-1.png)
+![中国産の原料、p.の技術的な図。 27 日](/docs/rockchip-hdmi-cec/assets/cn-p27-1.webp)
 
 CEC メッセージが受信されると、割り込みがトリガーされます。 dw_hdmi_cec_hardirq は、CEC RX DATA レジスタを読み取って取得します。
 
@@ -882,7 +882,7 @@ static void cec_queue_msg_fh(struct cec_fh *fh, const struct cec_msg *msg)
 
 HAL のイベント監視スレッド uevent_loop がメッセージ イベントを受信すると、IOCTL CEC_RECEIVE を通じてキューに入れられたメッセージをフェッチします。
 
-![中国産の原料、p.の技術的な図。 日 時 間 時](/docs/rockchip-hdmi-cec/assets/cn-p28-1.png)
+![中国産の原料、p.の技術的な図。 日 時 間 時](/docs/rockchip-hdmi-cec/assets/cn-p28-1.webp)
 
 FRAMEWORK は受信したメッセージをレイヤーを介して上方に渡します。図に示すように、onMessage は最終的に各オペコードを対応するハンドラーにディスパッチします。
 
@@ -901,7 +901,7 @@ FRAMEWORK は受信したメッセージをレイヤーを介して上方に渡�
 
 HDMI ホットプラグの例:
 
-![中国産の原料、p.の技術的な図。 日 時 時 分](/docs/rockchip-hdmi-cec/assets/cn-p29-1.png)
+![中国産の原料、p.の技術的な図。 日 時 時 分](/docs/rockchip-hdmi-cec/assets/cn-p29-1.webp)
 
 HDMI のプラグ/アンプラグは HDMI 割り込みをトリガーし、cec_queue_pin_hpd_event を呼び出して HPD CEC イベントを作成します。
 
@@ -909,7 +909,7 @@ cec_queue_event_fh はイベントをキューに入れ、poll_wait を起動し
 
 HAL は、IOCTL CEC_DQEVENT を通じて cec_dqevent を呼び出して、イベントを取得し、通知を完了します。
 
-![中国産の原料、p.の技術的な図。 日 時 時](/docs/rockchip-hdmi-cec/assets/cn-p30-1.png)
+![中国産の原料、p.の技術的な図。 日 時 時](/docs/rockchip-hdmi-cec/assets/cn-p30-1.webp)
 
 HAL はさまざまなイベント タイプを個別に処理します。 HPDは上昇を続けています。
 
@@ -1200,7 +1200,7 @@ CEC ステータスのデバッグ ノード パス:
 
 cat で読むと次のようになります。
 
-![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi-cec/assets/cn-p35-1.png)
+![中国産の原料、p.の技術的な図。 日 時 分](/docs/rockchip-hdmi-cec/assets/cn-p35-1.webp)
 
 ```text
 configured: 0

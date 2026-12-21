@@ -13,7 +13,7 @@ tags:
 - RK3568
 - conception matérielle
 - PCB
-image: /assets/rk3568-hardware-series/rk3568-cn-p20.png
+image: /assets/rk3568-hardware-series/rk3568-cn-p20.webp
 excerpt: 'Conception matérielle RK3568: 10 circuits, PCB et sujets de production — Circuits basés sur la source, contraintes d''interface, limites de PCB et de validation.'
 last_modified_at: '2026-12-01'
 translation_status: draft

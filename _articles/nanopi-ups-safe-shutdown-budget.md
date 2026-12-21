@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Let the system detect a mains power failure, end new writes, complete database and file system wrap-up, and shut down before the battery dies. There is also conversion loss and aging between the battery nameplate and the real machine load.
@@ -42,7 +42,7 @@ After a complete shutdown, restore the mains power, and observe whether the devi
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Network UPS Tools User Manual](https://networkupstools.org/docs/user-manual.chunked/index.html)

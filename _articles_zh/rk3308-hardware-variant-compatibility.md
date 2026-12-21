@@ -53,7 +53,7 @@ image: "/assets/hardware-design-series/rk3308-hardware-variant-compatibility-en.
 
 ## 原文配图
 
-[![原文配图 — rk3308](/assets/hardware-design-series/rk3308-en.png)](/assets/hardware-design-series/rk3308-en.png)
+[![原文配图 — rk3308](/assets/hardware-design-series/rk3308-en.webp)](/assets/hardware-design-series/rk3308-en.webp)
 
 中文稿原图。 参考设计，不是 ArmSoM 板卡原理图。
 

@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 Le premier se concentre sur le nombre de liens et le transfert, tandis que le second vérifie également les bus physiques, le câblage, l'arrêt et la récupération en toute sécurité. Commencez par rédiger les tâches de livraison en actions démontrables.
@@ -42,7 +42,7 @@ Répertorier les cartes, les alimentations, les châssis, les terminaux, les mod
 
 ## Documentation de la carte et références
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-forge1) · [Forge1 · Fiche produit](https://www.armsom.org/product-page/forge1)
 - [Manuel FriendlyELEC NanoPi R6S](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

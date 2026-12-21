@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Wenn Sie einen Wiederherstellungsprozess für Orange Pi oder ArmSoM einrichten, sollten Sie zunächst angeben, ob das Ziel darin besteht, Anwendungsdateien wiederherzustellen, die gesamte Maschine desselben Modells wiederherzustellen oder auf Speicher mit einer anderen Kapazität zu migrieren.
@@ -33,7 +33,7 @@ Messen Sie den Zeitaufwand für die Vorbereitung der Medien, das Schreiben, die 
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Offizielles Orange Pi-System-Build-Warehouse](https://github.com/orangepi-xunlong/orangepi-build)

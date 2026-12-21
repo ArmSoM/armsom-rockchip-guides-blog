@@ -56,7 +56,7 @@ The basic design idea is shown in the following figure:
 
 <!-- Source EN PDF p.5, block 5 -->
 
-![Technical figure from the English source, PDF p.5](/docs/rockchip-isp30-3a/assets/en-p05-figure1.png)
+![Technical figure from the English source, PDF p.5](/docs/rockchip-isp30-3a/assets/en-p05-figure1.webp)
 
 *Technical figure from the English source, PDF p.5.*
 
@@ -78,7 +78,7 @@ The file organization is shown in the following figure:
 
 <!-- Source EN PDF p.6, block 10 -->
 
-![Technical figure from the English source, PDF p.6](/docs/rockchip-isp30-3a/assets/en-p06-figure1.png)
+![Technical figure from the English source, PDF p.6](/docs/rockchip-isp30-3a/assets/en-p06-figure1.webp)
 
 *Technical figure from the English source, PDF p.6.*
 
@@ -205,7 +205,7 @@ The internal operation of AIQ is shown in the following figure:
 
 <!-- Source EN PDF p.9, block 26 -->
 
-![Technical figure from the English source, PDF p.9](/assets/localized/figures/en/e2c197fe395106ff4da0.png)
+![Technical figure from the English source, PDF p.9](/assets/localized/figures/en/e2c197fe395106ff4da0.webp)
 
 *Technical figure from the English source, PDF p.9.*
 
@@ -1285,7 +1285,7 @@ typedef struct rk_aiq_customAwb_single_hw_cfg_t {
 
 <!-- Source EN PDF p.30, block 225 -->
 
-![Technical figure from the English source, PDF p.30](/docs/rockchip-isp30-3a/assets/en-p30-figure1.png)
+![Technical figure from the English source, PDF p.30](/docs/rockchip-isp30-3a/assets/en-p30-figure1.webp)
 
 *Technical figure from the English source, PDF p.30.*
 
@@ -1381,7 +1381,7 @@ In relation to the module, when xyDetectionEnable is set to ture, it must be con
 
 <!-- Source EN PDF p.31, block 244 -->
 
-![Technical figure from the English source, PDF p.31](/docs/rockchip-isp30-3a/assets/en-p31-figure1.png)
+![Technical figure from the English source, PDF p.31](/docs/rockchip-isp30-3a/assets/en-p31-figure1.webp)
 
 *Technical figure from the English source, PDF p.31.*
 
@@ -1473,7 +1473,7 @@ typedef struct rk_aiq_awb_rt3dyuv_range_para_s {
 
 <!-- Source EN PDF p.33, block 259 -->
 
-![Technical figure from the English source, PDF p.33](/docs/rockchip-isp30-3a/assets/en-p33-figure1.png)
+![Technical figure from the English source, PDF p.33](/docs/rockchip-isp30-3a/assets/en-p33-figure1.webp)
 
 *Technical figure from the English source, PDF p.33.*
 
@@ -1565,7 +1565,7 @@ The overall flow of the algorithm is shown in the following figure.
 
 <!-- Source EN PDF p.35, block 278 -->
 
-![Technical figure from the English source, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure1.png)
+![Technical figure from the English source, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure1.webp)
 
 *Technical figure from the English source, PDF p.35.*
 
@@ -1575,7 +1575,7 @@ The overall flow of the algorithm is shown in the following figure.
 
 <!-- Source EN PDF p.35, block 280 -->
 
-![Technical figure from the English source, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure2.png)
+![Technical figure from the English source, PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure2.webp)
 
 *Technical figure from the English source, PDF p.35.*
 
@@ -1609,7 +1609,7 @@ Main Window A and Independent Window B support rectangular window configurations
 
 <!-- Source EN PDF p.36, block 288 -->
 
-![Technical figure from the English source, PDF p.36](/assets/localized/figures/en/3f02f164fb8d4a83893a.png)
+![Technical figure from the English source, PDF p.36](/assets/localized/figures/en/3f02f164fb8d4a83893a.webp)
 
 *Technical figure from the English source, PDF p.36.*
 
@@ -1623,7 +1623,7 @@ Gamma converts the RAW image of the sensor input into the degree to which the hu
 
 <!-- Source EN PDF p.36, block 291 -->
 
-![Technical figure from the English source, PDF p.36](/docs/rockchip-isp30-3a/assets/en-p36-figure2.png)
+![Technical figure from the English source, PDF p.36](/docs/rockchip-isp30-3a/assets/en-p36-figure2.webp)
 
 *Technical figure from the English source, PDF p.36.*
 
@@ -1641,7 +1641,7 @@ The frequency bands of the V1/V2/H1/H2 filters can be adjusted, and filter regis
 
 <!-- Source EN PDF p.37, block 295 -->
 
-![Technical figure from the English source, PDF p.37](/docs/rockchip-isp30-3a/assets/en-p37-figure1.png)
+![Technical figure from the English source, PDF p.37](/docs/rockchip-isp30-3a/assets/en-p37-figure1.webp)
 
 *Technical figure from the English source, PDF p.37.*
 
@@ -1671,7 +1671,7 @@ The effect of the light source can also be removed by the LDG function, which at
 
 <!-- Source EN PDF p.38, block 302 -->
 
-![Technical figure from the English source, PDF p.38](/docs/rockchip-isp30-3a/assets/en-p38-figure1.png)
+![Technical figure from the English source, PDF p.38](/docs/rockchip-isp30-3a/assets/en-p38-figure1.webp)
 
 *Technical figure from the English source, PDF p.38.*
 
@@ -1709,7 +1709,7 @@ When calculating the Fv value, when the Fv value is less than the Fv threshold i
 
 <!-- Source EN PDF p.39, block 311 -->
 
-![Technical figure from the English source, PDF p.39](/docs/rockchip-isp30-3a/assets/en-p39-figure1.png)
+![Technical figure from the English source, PDF p.39](/docs/rockchip-isp30-3a/assets/en-p39-figure1.webp)
 
 *Technical figure from the English source, PDF p.39.*
 
@@ -1747,7 +1747,7 @@ The output of Standalone Window B contains an Fv message, a luminance message, a
 
 <!-- Source EN PDF p.40, block 321 -->
 
-![Technical figure from the English source, PDF p.40](/docs/rockchip-isp30-3a/assets/en-p40-figure1.png)
+![Technical figure from the English source, PDF p.40](/docs/rockchip-isp30-3a/assets/en-p40-figure1.webp)
 
 *Technical figure from the English source, PDF p.40.*
 

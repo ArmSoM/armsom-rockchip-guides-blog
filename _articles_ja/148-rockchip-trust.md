@@ -40,11 +40,11 @@ ARM TrustZone [1]は、ARM Security Extensions で導入したCortex-Aプロセ�
 
 ARM TrustZone は、以下の 64 ビットアーキテクチャーで、以下の 64 ビットアーキテクチャーを使用します。 左と右にある安全な世界にシステムが分けられます。 安全な世界は、非安全な世界が非安全なリソースにアクセスできる両方のリソースにアクセスすることができます。 安全でない世界から安全なリソースへのアクセスは、ハードウェアバスの障害や同様の例外を引き起こし、リソースを取得しません。 ARMは、ファームウェアが2つの世界を橋渡しする。 安全な世界に入るためには、非安全なCPUが最初にARM SMC命令を使用してARMの信頼されたファームウェアに入ります; セキュアモニターコードは、そのアイデンティティを安全に変更し、安全な世界に入ります。 逆転は同様に動作します。 アイデンティティスイッチはハードウェアレベルのものです。 Rockchip・トラストは、ARM Trusted FirmwareとOP-TEE OSを組み合わせ、世界転換の核となる、必要なセキュア・ワールド・サービスおよびSecure Monitorを実行しています。
 
-![英国TrustZoneアーキテクチャ図](/docs/rockchip-trust/assets/en-p006-figure-01.png)
+![英国TrustZoneアーキテクチャ図](/docs/rockchip-trust/assets/en-p006-figure-01.webp)
 
 *英語のTrustZoneアーキテクチャ図*
 
-![英国TrustZoneアーキテクチャ図](/docs/rockchip-trust/assets/en-p006-figure-02.png)
+![英国TrustZoneアーキテクチャ図](/docs/rockchip-trust/assets/en-p006-figure-02.webp)
 
 *英語のTrustZoneアーキテクチャ図*
 
@@ -52,11 +52,11 @@ ARM TrustZone は、以下の 64 ビットアーキテクチャーで、以下�
 
 次の図は、TrustZone で CPU の特権モードを示します。 64ビットCPUにはEL0、EL1、EL2、EL3があります。 世界中で、EL0/EL1は安全または非安全です。 32ビットCPUは、Mon、Hyp、SVC、ABT、IRQ、FIQ、UND、SYS、USERモードを持っています。 SVC、ABT、IRQ、FIQ、UND、SYS、USERは同様に安全でないバリアントを持っています。 Rockchip信託は、EL3とセキュアEL1として理解することができます。
 
-![英国TrustZoneアーキテクチャ図](/docs/rockchip-trust/assets/en-p007-figure-01.png)
+![英国TrustZoneアーキテクチャ図](/docs/rockchip-trust/assets/en-p007-figure-01.webp)
 
 *英語のTrustZoneアーキテクチャ図*
 
-![英国TrustZoneアーキテクチャ図](/docs/rockchip-trust/assets/en-p007-figure-02.png)
+![英国TrustZoneアーキテクチャ図](/docs/rockchip-trust/assets/en-p007-figure-02.webp)
 
 *英語のTrustZoneアーキテクチャ図*
 
@@ -74,7 +74,7 @@ ARMはファームウェアがEL0、EL1、EL2およびEL3およびブートの�
 Maskrom -> Loader -> Trust -> U-Boot -> kernel -> Android
 ```
 
-![英国TrustZoneアーキテクチャ図](/docs/rockchip-trust/assets/en-p008-figure-01.png)
+![英国TrustZoneアーキテクチャ図](/docs/rockchip-trust/assets/en-p008-figure-01.webp)
 
 *英語のTrustZoneアーキテクチャ図*
 

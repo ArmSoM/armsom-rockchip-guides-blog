@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-1-2.png
+image: /assets/rk3572-hardware-20261119/guide-en-1-2.webp
 ---
 
 ## Applicability
@@ -23,11 +23,11 @@ This guide supports RK3572 board design and evaluation for the ArmSoM Zero5 proj
 
 The RK3572 package contains datasheets, a hardware guide, EVB manuals, DDR templates, reference schematics and test reports. Rework often comes from combining revisions and reference designs intended for different purposes. This series follows engineering decisions and keeps each interface topic tied to its hardware context.
 
-[![RK3572 EVB reference application](/assets/rk3572-hardware-20261119/guide-en-1-2.png)](/assets/rk3572-hardware-20261119/guide-en-1-2.png)
+[![RK3572 EVB reference application](/assets/rk3572-hardware-20261119/guide-en-1-2.webp)](/assets/rk3572-hardware-20261119/guide-en-1-2.webp)
 
 *RK3572 EVB reference application*
 
-[![RK3572 function and interface diagram](/assets/rk3572-hardware-20261119/guide-en-1-1.png)](/assets/rk3572-hardware-20261119/guide-en-1-1.png)
+[![RK3572 function and interface diagram](/assets/rk3572-hardware-20261119/guide-en-1-1.webp)](/assets/rk3572-hardware-20261119/guide-en-1-1.webp)
 
 *RK3572 function and interface diagram*
 

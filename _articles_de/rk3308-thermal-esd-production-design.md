@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["P2pro"]
 tags: ["RK3308", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/7ba8e5527b097870542e.png"
+image: "/assets/localized/figures/en/7ba8e5527b097870542e.webp"
 ---
 
 # RK3308: Thermik, ESD und Fertigungsprüfung
@@ -45,23 +45,23 @@ Nur für die Quellenbedingungen: MSL3, Gehäusedicke ≥1.6mm. Angegeben sind Mi
 
 Für diese Auswahl liegen nur chinesische Originale vor. Alle vier Sprachen verwenden dieselben Quellenbilder mit Abbildungskontext; Bildbeschriftungen wurden nicht übersetzt. Der Text ist editierbar. Seitenzahlen bezeichnen physische PDF-Seiten.
 
-[![RK3308: Thermik, ESD und Fertigungsprüfung · PDF 51](/assets/localized/figures/en/7ba8e5527b097870542e.png)](/assets/localized/figures/en/7ba8e5527b097870542e.png)
+[![RK3308: Thermik, ESD und Fertigungsprüfung · PDF 51](/assets/localized/figures/en/7ba8e5527b097870542e.webp)](/assets/localized/figures/en/7ba8e5527b097870542e.webp)
 
 PDF 51
 
-[![RK3308: Thermik, ESD und Fertigungsprüfung · PDF 54](/assets/localized/figures/en/1e3e29363043f6364a1b.png)](/assets/localized/figures/en/1e3e29363043f6364a1b.png)
+[![RK3308: Thermik, ESD und Fertigungsprüfung · PDF 54](/assets/localized/figures/en/1e3e29363043f6364a1b.webp)](/assets/localized/figures/en/1e3e29363043f6364a1b.webp)
 
 PDF 54
 
-[![RK3308: Thermik, ESD und Fertigungsprüfung · PDF 56](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.png)](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.png)
+[![RK3308: Thermik, ESD und Fertigungsprüfung · PDF 56](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.webp)](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.webp)
 
 PDF 56
 
-[![RK3308: Thermik, ESD und Fertigungsprüfung · PDF 58](/assets/localized/figures/en/00f8191074d7a65b8b88.png)](/assets/localized/figures/en/00f8191074d7a65b8b88.png)
+[![RK3308: Thermik, ESD und Fertigungsprüfung · PDF 58](/assets/localized/figures/en/00f8191074d7a65b8b88.webp)](/assets/localized/figures/en/00f8191074d7a65b8b88.webp)
 
 PDF 58
 
-[![RK3308: Thermik, ESD und Fertigungsprüfung · PDF 59](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.png)](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.png)
+[![RK3308: Thermik, ESD und Fertigungsprüfung · PDF 59](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.webp)](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.webp)
 
 PDF 59
 

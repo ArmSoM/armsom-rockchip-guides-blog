@@ -15,8 +15,8 @@ tags:
 - RK3308
 - ALSA
 - I2S
-image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png
-social_image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png
+image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.webp
+social_image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.webp
 social_image_alt: La largeur de stockage détermine la taille de dix secondes de PCM stéréo à 48 kHz.
 ---
 
@@ -28,7 +28,7 @@ Prenons du PCM stéréo entrelacé sans en-tête, à 48 kHz pendant exactement d
 
 Le premier fichier occupe 2 880 000 octets et le second 3 840 000. Avec deux créneaux physiques de 32 bits par trame, un LRCLK de 48 kHz correspond à un BCLK de 3,072 MHz. Une différence de rangement côté application ne suffit pas pour déduire un changement sur la broche.
 
-![La largeur de stockage détermine la taille de dix secondes de PCM stéréo à 48 kHz.](/assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png)
+![La largeur de stockage détermine la taille de dix secondes de PCM stéréo à 48 kHz.](/assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.webp)
 
 *La largeur de stockage détermine la taille de dix secondes de PCM stéréo à 48 kHz.*
 

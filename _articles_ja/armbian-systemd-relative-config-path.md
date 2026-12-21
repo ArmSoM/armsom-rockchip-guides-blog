@@ -14,8 +14,8 @@ tags:
 - Armbian
 - systemd
 - CM5
-image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png
-social_image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png
+image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.webp
+social_image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.webp
 social_image_alt: 同じ相対パスでも起動位置によって参照先が変わります。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 同じ相対パスでも起動位置によって参照先が�
 
 `vision.service` を実際のサービス名に替え、元のユニットと追加設定を確認します。通常のルートで作業ディレクトリの指定がなければ、システムサービスは / で起動し、`/config/cam.ini` を探します。末尾のコマンドで稼働中の主プロセスを確認できます。
 
-![同じ相対パスでも起動位置によって参照先が変わります。](/assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png)
+![同じ相対パスでも起動位置によって参照先が変わります。](/assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.webp)
 
 *同じ相対パスでも起動位置によって参照先が変わります。*
 

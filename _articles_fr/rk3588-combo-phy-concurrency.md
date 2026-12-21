@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Les canaux physiques à grande vitesse du SoC Rockchip peuvent être réutilisés, et les traces, les cavaliers et l'arborescence des périphériques sur la carte déterminent conjointement ce qui peut être activé au final. Le schéma fonctionnel de la puce ne peut répondre qu'au premier niveau.
@@ -41,7 +41,7 @@ Fournissez une combinaison de connecteurs vérifiée au monde extérieur, telle 
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [RK3576 ou RK3588 : choisir une carte ArmSoM pour Linux en périphérie](https://blog.armsom.org/fr/articles/002-rk3576-vs-rk3588-edge-linux/)

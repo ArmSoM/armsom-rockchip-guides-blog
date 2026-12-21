@@ -48,7 +48,7 @@ RK3399 содержит пять USB PHY: два USB 2.0 Combo PHY, два USB 3
 
 5. USB 3.1/DP Combo PHY имеет четыре линии и одновременно поддерживает USB 3.1 + DP с двумя линиями. Внутренние связи контроллеров/PHY RK3399 без HSIC и распространённые физические разъёмы показаны на рис. 1-1.
 
-![Рисунок 1, английский PDF, с. 6](/docs/rockchip-rk3399-usb/assets/en-p006-figure-01.png)
+![Рисунок 1, английский PDF, с. 6](/docs/rockchip-rk3399-usb/assets/en-p006-figure-01.webp)
 
 *Рисунок 1, английский PDF, с. 6*
 
@@ -68,7 +68,7 @@ RK3399 содержит пять USB PHY: два USB 2.0 Combo PHY, два USB 3
 
 RK3399 поддерживает типы USB на рис. 2-1; аппаратную схему можно выбирать по требованиям продукта.
 
-![Рисунок 2, английский PDF, с. 7](/docs/rockchip-rk3399-usb/assets/en-p007-figure-01.png)
+![Рисунок 2, английский PDF, с. 7](/docs/rockchip-rk3399-usb/assets/en-p007-figure-01.webp)
 
 *Рисунок 2, английский PDF, с. 7*
 
@@ -80,13 +80,13 @@ RK3399 поддерживает типы USB на рис. 2-1; аппаратн�
 
 В оригинале указано RK3588 Type-C0/1 (в документе RK3399, требует проверки). Полноценный Type-C на рис. 2-2 поддерживает PD с внешним Type-C-контроллером, USB 3.1 Gen1 5Gbps и DP Alternate Mode.
 
-![Рисунок 3, английский PDF, с. 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-01.png)
+![Рисунок 3, английский PDF, с. 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-01.webp)
 
 *Рисунок 3, английский PDF, с. 8*
 
 Рисунок 2-2. Type-C USB 3.1/DP. Полная распиновка штекера и гнезда приведена на рис. 2-3.
 
-![Рисунок 4, английский PDF, с. 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-02.png)
+![Рисунок 4, английский PDF, с. 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-02.webp)
 
 *Рисунок 4, английский PDF, с. 8*
 
@@ -158,7 +158,7 @@ Type-C0 RK3399 можно разделить на отдельные Type-A USB 
 
 Type-C USB 2.0 only RK3399 упрощает схему: PD с внешним контроллером, USB 2.0 480Mbps, без DP Alternate Mode (рис. 2-4). Максимальная скорость снижается; Linux USB DTS требует существенных изменений, см. конфигурацию Type-C USB 2.0 only.
 
-![Рисунок 5, английский PDF, с. 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-01.png)
+![Рисунок 5, английский PDF, с. 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-01.webp)
 
 *Рисунок 5, английский PDF, с. 12*
 
@@ -170,7 +170,7 @@ Type-C USB 2.0 only RK3399 упрощает схему: PD с внешним к�
 
 До двух Type-A USB 3.1: Type-C0 to Type-A USB 3.1 и Type-C1 to Type-A USB 3.1.
 
-![Рисунок 6, английский PDF, с. 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-02.png)
+![Рисунок 6, английский PDF, с. 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-02.webp)
 
 *Рисунок 6, английский PDF, с. 12*
 
@@ -180,7 +180,7 @@ Type-C USB 2.0 only RK3399 упрощает схему: PD с внешним к�
 
 До четырёх Type-A USB 2.0: Type-C0 to Type-A USB 2.0, Type-C1 to Type-A USB 2.0, USB 2.0 HOST0 и HOST1.
 
-![Рисунок 7, английский PDF, с. 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-01.png)
+![Рисунок 7, английский PDF, с. 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-01.webp)
 
 *Рисунок 7, английский PDF, с. 13*
 
@@ -192,7 +192,7 @@ Type-C USB 2.0 only RK3399 упрощает схему: PD с внешним к�
 
 Type-C0/1 поддерживает Micro USB 3.1, редко используемый из-за площади PCB. По сравнению с Type-A добавлен OTG ID для автоматического определения уровня и переключения Device/Host. Подключите ID к TYPEC0_ID (для Type-C1 — TYPEC1_ID). Встроенная подтяжка к 1.8V уже есть, внешняя не нужна.
 
-![Рисунок 8, английский PDF, с. 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-02.png)
+![Рисунок 8, английский PDF, с. 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-02.webp)
 
 *Рисунок 8, английский PDF, с. 13*
 
@@ -202,7 +202,7 @@ Type-C0/1 поддерживает Micro USB 3.1, редко используе�
 
 Type-C0 поддерживает Micro USB 2.0: схема проще, но максимальная скорость ниже. По сравнению с Type-A добавлен OTG ID для автоматической Device/Host-переключения. Подключите его к TYPEC0_ID; встроенной подтяжки к 1.8V достаточно.
 
-![Рисунок 9, английский PDF, с. 14](/docs/rockchip-rk3399-usb/assets/en-p014-figure-01.png)
+![Рисунок 9, английский PDF, с. 14](/docs/rockchip-rk3399-usb/assets/en-p014-figure-01.webp)
 
 *Рисунок 9, английский PDF, с. 14*
 

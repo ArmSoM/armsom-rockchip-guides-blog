@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 При выборе беспроводного расширения ROCK 5A следует также проверить точки крепления шины, драйвера модуля, антенны и шасси, фактически расположенные в слоте. Тот же подход к закупкам применяется при выборе расширений для ArmSoM, но возможности слотов необходимо проверять независимо.
@@ -41,7 +41,7 @@ rfkill list
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Интерфейс PCIe E Key Radxa ROCK 5A](https://docs.radxa.com/en/rock5/rock5a/getting-started/interface-usage/pcie-e-key)

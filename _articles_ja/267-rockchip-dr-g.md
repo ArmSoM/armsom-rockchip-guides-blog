@@ -45,7 +45,7 @@ Dr.G は、ルーチン表示のデバッグから自動診断ツールにスク
 dr-g -h
 ```
 
-![ヘルプコマンド(PDF6)](/docs/rockchip-dr-g/images/bilingual-p006-1.png)
+![ヘルプコマンド(PDF6)](/docs/rockchip-dr-g/images/bilingual-p006-1.webp)
 
 ヘルプコマンド(PDF6)
 
@@ -53,7 +53,7 @@ dr-g -h
 
 プラットフォーム全体での互換性のために、Dr.Gは32ビットのバイナリで、`/system/bin`で推奨されています。 `librga.so not found` などのライブラリが欠落している場合、対応する `.so` を `/vendor/lib/` から `/system/lib/` にコピーします。 ソースのプッシュスクリプトはこれを自動的に実行します。
 
-![空白の依存エラー(PDF6)](/docs/rockchip-dr-g/images/bilingual-p006-2.png)
+![空白の依存エラー(PDF6)](/docs/rockchip-dr-g/images/bilingual-p006-2.webp)
 
 空白の依存エラー(PDF6)
 
@@ -67,7 +67,7 @@ dr-g -h
 
 マッチングアーカイブを抽出し、ADB接続と作業の`adb root`、`adb remount`、`adb shell`を確保し、`only_push_dr-g.bat`を実行して、ターゲットボードにインストールし、そこで診断します。
 
-![インストールスクリプト(PDF 7)](/assets/localized/figures/en/f9759d69d8ccfcf9caf2.png)
+![インストールスクリプト(PDF 7)](/assets/localized/figures/en/f9759d69d8ccfcf9caf2.webp)
 
 インストールスクリプト(PDF 7)
 
@@ -83,7 +83,7 @@ dr-g -dump-info
 
 `manifest.xml`、`commit_id.xml`、`build.prop`、`anr_trace`、`logcat`、`dmesg`、I/Oの優先順位、CPU/GPU/DDR現在の周波数/電圧および最高の周波数、`vop_clk_summary`、現在の塀の状態、`dumpsys SurfaceFlinger`、 `ps`の現在のプロセス。 `/data/dr-g-file/dumpInfo.tar`を生成します。
 
-![システム情報例(PDF 8)](/docs/rockchip-dr-g/images/bilingual-p008-1.png)
+![システム情報例(PDF 8)](/docs/rockchip-dr-g/images/bilingual-p008-1.webp)
 
 システム情報例(PDF 8)
 
@@ -91,7 +91,7 @@ dr-g -dump-info
 
 `push_and_pull_dr-g.bat`をダブルクリックして、情報を収集し、現在のパスのタイムネームディレクトリに`dumpInfo.tar`を保存します。 `only_push_dr-g.bat` は、他の関数のツールをインストールするだけ、または `only_pull_dr-g.bat` はアーカイブのみを取得できます。
 
-![ワンステップキャプチャ(PDF 9)](/assets/localized/figures/en/478c44fe50a929e49a95.png)
+![ワンステップキャプチャ(PDF 9)](/assets/localized/figures/en/478c44fe50a929e49a95.webp)
 
 ワンステップキャプチャ(PDF 9)
 
@@ -105,7 +105,7 @@ dr-g -sys-set perf
 
 CPU、GPU、DDRを最高周波数に設定し、熱制御を無効にし、アプリケーションパフォーマンスデバッグ用の新しい周波数を印刷します。 ソースは、熱制御を明示的に無効にします。 制御されたデバッグ環境で冷却を確認してください。
 
-![頻度の上限(PDF 9)](/docs/rockchip-dr-g/images/bilingual-p009-2.png)
+![頻度の上限(PDF 9)](/docs/rockchip-dr-g/images/bilingual-p009-2.webp)
 
 頻度の上限(PDF 9)
 
@@ -117,7 +117,7 @@ dr-g -sys-set info
 
 アプリケーションのデバッグのために現在のCPU/GPU/DDRの周波数および熱制御の状態を印刷して下さい。
 
-![頻度照会(PDF 10)](/docs/rockchip-dr-g/images/bilingual-p010-1.png)
+![頻度照会(PDF 10)](/docs/rockchip-dr-g/images/bilingual-p010-1.webp)
 
 頻度照会(PDF 10)
 
@@ -131,15 +131,15 @@ dr-g -sys-set gpu high
 
 GPUネック診断では、CPUとDDRを最大周波数に設定し、アプリケーション動作を比較するために、周波数テーブルの低域、中または高GPUエントリを選択します。
 
-![GPU の低(PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-1.png)
+![GPU の低(PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-1.webp)
 
 GPU の低(PDF 11)
 
-![GPUミドル(PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-2.png)
+![GPUミドル(PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-2.webp)
 
 GPUミドル(PDF 11)
 
-![GPU ハイ(PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-3.png)
+![GPU ハイ(PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-3.webp)
 
 GPU ハイ(PDF 11)
 
@@ -153,15 +153,15 @@ dr-g -sys-set cpu high
 
 CPUボトルネック診断では、これらのコマンドはGPUとDDRを最大周波数に設定し、アプリケーション動作を比較するために、周波数テーブルの低、中または高CPUエントリを選択します。
 
-![CPU の低い(PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-1.png)
+![CPU の低い(PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-1.webp)
 
 CPU の低い(PDF 12)
 
-![CPUミドル(PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-2.png)
+![CPUミドル(PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-2.webp)
 
 CPUミドル(PDF 12)
 
-![CPU 高(PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-3.png)
+![CPU 高(PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-3.webp)
 
 CPU 高(PDF 12)
 
@@ -175,15 +175,15 @@ dr-g -sys-set ddr high
 
 DDRネック診断では、CPUとGPUを最大周波数に設定し、アプリケーション動作を比較するために、周波数テーブルの低域、中または高DDRエントリを選択します。
 
-![DDR の低(PDF 13)](/docs/rockchip-dr-g/images/bilingual-p013-1.png)
+![DDR の低(PDF 13)](/docs/rockchip-dr-g/images/bilingual-p013-1.webp)
 
 DDR の低(PDF 13)
 
-![DDRミドル(PDF 13)](/docs/rockchip-dr-g/images/bilingual-p013-2.png)
+![DDRミドル(PDF 13)](/docs/rockchip-dr-g/images/bilingual-p013-2.webp)
 
 DDRミドル(PDF 13)
 
-![DDR ハイ(PDF 14)](/docs/rockchip-dr-g/images/bilingual-p014-1.png)
+![DDR ハイ(PDF 14)](/docs/rockchip-dr-g/images/bilingual-p014-1.webp)
 
 DDR ハイ(PDF 14)
 
@@ -195,7 +195,7 @@ dr-g -sys-set reset
 
 CPU、DDR、GPU のシステム周波数スケーリングを復元し、熱制御を再有効化します。
 
-![再ストアスケーリング(PDF 14)](/docs/rockchip-dr-g/images/bilingual-p014-2.png)
+![再ストアスケーリング(PDF 14)](/docs/rockchip-dr-g/images/bilingual-p014-2.webp)
 
 再ストアスケーリング(PDF 14)
 
@@ -209,7 +209,7 @@ dr-g -io-qos get
 
 バス優先度と、その後の設定のための番号付きの名前テーブルを印刷します。
 
-![重要度(PDF 15)](/docs/rockchip-dr-g/images/bilingual-p015-1.png)
+![重要度(PDF 15)](/docs/rockchip-dr-g/images/bilingual-p015-1.webp)
 
 重要度(PDF 15)
 
@@ -226,7 +226,7 @@ dr-g -io-qos set 0 1
 
 第一号の項目は1および`[1]`に2.に`[4]`を置きました 第3コマンド`set 0 1`は、`[0]`が0に設定されているというソースコメントと競合します。 両方とも保持されます。実行前に実際のツールヘルプに対して検証します。
 
-![優先順位(PDF 16)](/docs/rockchip-dr-g/images/bilingual-p016-1.png)
+![優先順位(PDF 16)](/docs/rockchip-dr-g/images/bilingual-p016-1.webp)
 
 優先順位(PDF 16)
 
@@ -240,7 +240,7 @@ dr-g -rga info
 
 RGAバージョン、サポートされているハードウェアフォーマット、スケーリング係数、および最大入力/出力解像度を印刷します。
 
-![RGA情報(PDF 16)](/docs/rockchip-dr-g/images/bilingual-p016-2.png)
+![RGA情報(PDF 16)](/docs/rockchip-dr-g/images/bilingual-p016-2.webp)
 
 RGA情報(PDF 16)
 
@@ -252,7 +252,7 @@ dr-g -rga test
 
 変換、スケーリング、回転、および構成をサポートされているフォーマットでテストし、結果CRCsを保存したCRCを比較します。 ソースは、システムRGAの問題の徴候として不一致を扱います。
 
-![RGA 自己テスト(PDF 17)](/docs/rockchip-dr-g/images/bilingual-p017-1.png)
+![RGA 自己テスト(PDF 17)](/docs/rockchip-dr-g/images/bilingual-p017-1.webp)
 
 RGA 自己テスト(PDF 17)
 
@@ -264,7 +264,7 @@ dr-g -rga perf
 
 DDR周波数とRGAのアークを使用して、720p、1080p、および4kの理論的な時間を計算し、測定された時間を期待に対して比較します。
 
-![RGAの効率性(PDF 17)](/docs/rockchip-dr-g/images/bilingual-p017-2.png)
+![RGAの効率性(PDF 17)](/docs/rockchip-dr-g/images/bilingual-p017-2.webp)
 
 RGAの効率性(PDF 17)
 
@@ -277,11 +277,11 @@ dr-g -rga demo
 dr-g -rga demo sw1280sh720sf0dw1280dh720df0rt2sx0sy0dx0dy0
 ```
 
-![RGA ソースデータ(PDF 18)](/docs/rockchip-dr-g/images/bilingual-p018-1.png)
+![RGA ソースデータ(PDF 18)](/docs/rockchip-dr-g/images/bilingual-p018-1.webp)
 
 RGA ソースデータ(PDF 18)
 
-![RGA 宛先データ (PDF 18)](/docs/rockchip-dr-g/images/bilingual-p018-2.png)
+![RGA 宛先データ (PDF 18)](/docs/rockchip-dr-g/images/bilingual-p018-2.webp)
 
 RGA 宛先データ (PDF 18)
 
@@ -318,11 +318,11 @@ RGA 宛先データ (PDF 18)
 
 180°回転する`/data/in0w1280-h720-rgba8888.bin`を`/data/out0w1280-h720-rgba8888.bin`に回転させる例です。 検査用データをビューアで引き出す。 スクリーンショットは、対応する`out0w1280-h720-rgba8888.bin`パスを表示します。
 
-![RGA出力ログ(PDF 19)](/docs/rockchip-dr-g/images/bilingual-p019-1.png)
+![RGA出力ログ(PDF 19)](/docs/rockchip-dr-g/images/bilingual-p019-1.webp)
 
 RGA出力ログ(PDF 19)
 
-![RGA回転結果(PDF 20)](/assets/localized/figures/en/cbe433a663ba92881fd1.png)
+![RGA回転結果(PDF 20)](/assets/localized/figures/en/cbe433a663ba92881fd1.webp)
 
 RGA回転結果(PDF 20)
 
@@ -338,7 +338,7 @@ dr-g -gpu max-load-bg
 
 秒単位で時間:100はおよそ100%の負荷、老化するか、またはシステム負荷テストのために100秒間動かします。 `max-load-bg`は、フォアグラウンドイメージを変更することなくバックグラウンドで実行されます。他の動作は`max-load`と一致します。 一部のソースコードは、`max-load` を `max -load` に分割します。同じページの連続例では、結合されたパラメータが確立されます。
 
-![GPU最大負荷(PDF 20)](/docs/rockchip-dr-g/images/bilingual-p020-2.png)
+![GPU最大負荷(PDF 20)](/docs/rockchip-dr-g/images/bilingual-p020-2.webp)
 
 GPU最大負荷(PDF 20)
 
@@ -350,7 +350,7 @@ dr-g -gpu max-fps
 
 シェルは、現在のシステムでGPUアプリケーションの最大フレームレートを表示します。 ソースは、60fpsから大きく異なる場合は、設定を更新してチェックするように装備しています。 これは、すべての表示が60Hzを使用する要件ではなく、ソースのテストコンテキストです。
 
-![GPU最大フレームレート(PDF 21)](/docs/rockchip-dr-g/images/bilingual-p021-1.png)
+![GPU最大フレームレート(PDF 21)](/docs/rockchip-dr-g/images/bilingual-p021-1.webp)
 
 GPU最大フレームレート(PDF 21)
 
@@ -363,7 +363,7 @@ dr-g -gpu perf
 
 設定された CPU/DDR/GPU を最大周波数にテストする前に。 試験は、経過したプラットフォームの参照時間と、ソースは、GPUのパフォーマンスを過小評価した上で、上記の基準よりも10%以上時間を占めています。
 
-![GPU のパフォーマンス(PDF 21)](/docs/rockchip-dr-g/images/bilingual-p021-2.png)
+![GPU のパフォーマンス(PDF 21)](/docs/rockchip-dr-g/images/bilingual-p021-2.webp)
 
 GPU のパフォーマンス(PDF 21)
 
@@ -373,7 +373,7 @@ GPU のパフォーマンス(PDF 21)
 dr-g -gpu gles11
 ```
 
-![GLES 1.1 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-1.png)
+![GLES 1.1 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-1.webp)
 
 GLES 1.1 (PDF 22)
 
@@ -381,7 +381,7 @@ GLES 1.1 (PDF 22)
 dr-g -gpu gles20
 ```
 
-![GLES 2.0 (PDF 22) の](/docs/rockchip-dr-g/images/bilingual-p022-2.png)
+![GLES 2.0 (PDF 22) の](/docs/rockchip-dr-g/images/bilingual-p022-2.webp)
 
 GLES 2.0 (PDF 22) の
 
@@ -389,7 +389,7 @@ GLES 2.0 (PDF 22) の
 dr-g -gpu gles30
 ```
 
-![GLES 3.0(PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-3.png)
+![GLES 3.0(PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-3.webp)
 
 GLES 3.0(PDF 22)
 
@@ -403,7 +403,7 @@ dr-g -cl
 
 ソースは、長いダッシュで`dr-g –cl`をタイプします。ターミナルスクリーンショットは、ASCII `-cl`を確立します。 `OpenCL test OK !`は、プラットフォームがオープンソースのOpenCLサポートテストを通過していることを示しています。
 
-![試験(PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-1.png)
+![試験(PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-1.webp)
 
 試験(PDF 23)
 
@@ -415,7 +415,7 @@ dr-g -vk info
 
 Vulkanバージョンを印刷し、拡張機能と機能をサポートしました。
 
-![ヴァルカン情報(PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-2.png)
+![ヴァルカン情報(PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-2.webp)
 
 ヴァルカン情報(PDF 23)
 
@@ -425,7 +425,7 @@ dr-g -vk test
 
 シンプルな三角形を引く。 可視三角形と`vulkan test ok`は、Vulkanドライバ環境がこのテストを通過していることを示しています。
 
-![脆弱性試験結果(PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-3.png)
+![脆弱性試験結果(PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-3.webp)
 
 脆弱性試験結果(PDF 23)
 
@@ -439,7 +439,7 @@ dr-g -vop -c chip-type
 
 VOP の設定と DDR の読み込みを増加させ、プリセット DDR 条件下で正しい画像出力をテストします。 `chip-type`:`rk3399`、`rk3326`、`rk3368`、`rk3328`、`rk3288`、`rk3128`、`rk3188`。 このパラメータリストは §2.1 と異なる。それはより広いプラットフォームのサポートを確立しません。
 
-![VOP最大負荷(PDF 24)](/docs/rockchip-dr-g/images/bilingual-p024-1.png)
+![VOP最大負荷(PDF 24)](/docs/rockchip-dr-g/images/bilingual-p024-1.webp)
 
 VOP最大負荷(PDF 24)
 
@@ -452,11 +452,11 @@ dr-g -vop -w <win_id>@<crtc_id>:<src_left>,<src_top>,<src_w>,<src_h>:<dst_left>,
 dr-g -vop -w 0@0:0,0,1536,2048:0,0,1536,2048#1@AR24 -f 1536x2048@AR24
 ```
 
-![VOPソース(PDF 25)](/docs/rockchip-dr-g/images/bilingual-p025-1.png)
+![VOPソース(PDF 25)](/docs/rockchip-dr-g/images/bilingual-p025-1.webp)
 
 VOPソース(PDF 25)
 
-![VOP の宛先 (PDF 25)](/docs/rockchip-dr-g/images/bilingual-p025-2.png)
+![VOP の宛先 (PDF 25)](/docs/rockchip-dr-g/images/bilingual-p025-2.webp)
 
 VOP の宛先 (PDF 25)
 
@@ -470,7 +470,7 @@ dr-g -log-ans
 
 定義済みのエラールールに対して現在のログカットデータを一致させ、警告を上げ、マッチの変更を提案します。 ルールを事前に準備することで、ツールは関連する行を直接印刷し、複雑なログから検索するマニュアルを削減することができます。
 
-![ログ解析(PDF 26)](/docs/rockchip-dr-g/images/bilingual-p026-1.png)
+![ログ解析(PDF 26)](/docs/rockchip-dr-g/images/bilingual-p026-1.webp)
 
 ログ解析(PDF 26)
 
@@ -478,7 +478,7 @@ dr-g -log-ans
 
 `log_id`は、ルールログIDです。 `match_str`は、マッチング文字列です。 `advice`は推奨アクションです。
 
-![オリジナルXMLルール(PDF 26)](/docs/rockchip-dr-g/images/bilingual-p026-2.png)
+![オリジナルXMLルール(PDF 26)](/docs/rockchip-dr-g/images/bilingual-p026-2.webp)
 
 オリジナルXMLルール(PDF 26)
 

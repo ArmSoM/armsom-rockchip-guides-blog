@@ -13,7 +13,7 @@ tags:
 - A733
 - conception matérielle
 - Allwinner
-image: /assets/localized/figures/en/e7434ad6bbc713df60e2.png
+image: /assets/localized/figures/en/e7434ad6bbc713df60e2.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -54,11 +54,11 @@ L'interface a deux voies, jusqu'à 11.6Gbps/lane dans le brouillon; UFS3.1 est l
 
 Ces captures de pages de référence conservent les étiquettes de figures chinoises originales. Aucune édition correspondante en anglais n'a été trouvée; les quatre langues utilisent les originaux chinois. Les paramètres et les étapes du texte restent copiables; capture la vérification de support. Les numéros de page sont des pages PDF physiques.
 
-[![Conception de mémoire A733 : LPDDR4/4X/5, eMMC et UFS · A733-design · PDF 43](/assets/localized/figures/en/e7434ad6bbc713df60e2.png)](/assets/localized/figures/en/e7434ad6bbc713df60e2.png)
+[![Conception de mémoire A733 : LPDDR4/4X/5, eMMC et UFS · A733-design · PDF 43](/assets/localized/figures/en/e7434ad6bbc713df60e2.webp)](/assets/localized/figures/en/e7434ad6bbc713df60e2.webp)
 
-[![A733 conception de mémoire: LPDDR4/4X/5, eMMC et UFS · A733 conception · PDF 44](/assets/localized/figures/en/c46c547d0cd0aa3949b9.png)](/assets/localized/figures/en/c46c547d0cd0aa3949b9.png)
+[![A733 conception de mémoire: LPDDR4/4X/5, eMMC et UFS · A733 conception · PDF 44](/assets/localized/figures/en/c46c547d0cd0aa3949b9.webp)](/assets/localized/figures/en/c46c547d0cd0aa3949b9.webp)
 
-[![A733 conception de mémoire: LPDDR4/4X/5, eMMC et UFS · A733 conception · PDF 64](/assets/allwinner-hardware-series/a733-design-p64.png)](/assets/allwinner-hardware-series/a733-design-p64.png)
+[![A733 conception de mémoire: LPDDR4/4X/5, eMMC et UFS · A733 conception · PDF 64](/assets/allwinner-hardware-series/a733-design-p64.webp)](/assets/allwinner-hardware-series/a733-design-p64.webp)
 
 ## Choisir une plateforme ArmSoM {#choosing-an-armsom-platform}
 

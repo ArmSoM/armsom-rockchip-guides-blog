@@ -41,7 +41,7 @@ Le seul diagramme de cadre provient de la page 4 du PDF chinois; aucun original 
 
 <!-- Source CN PDF p.4, unit 1 -->
 
-![Cadre de pilotage CMA (PDF original chinois, page 4)](/docs/rockchip-linux-cma/assets/cn-p004-X37.png)
+![Cadre de pilotage CMA (PDF original chinois, page 4)](/docs/rockchip-linux-cma/assets/cn-p004-X37.webp)
 
 *CMA driver framework (PDF original chinois, page 4)*
 

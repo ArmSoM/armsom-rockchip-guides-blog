@@ -18,14 +18,14 @@ tags:
 - Sige7S
 - ArmSoM
 - Rockchip
-image: /assets/rk3588s/block-diagram.png
+image: /assets/rk3588s/block-diagram.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
 RK3588S apporte le traitement d'applications, graphiques, inférence réseau neuronal, codecs vidéo et le traitement de la caméra dans un SoC. ArmSoM propose deux façons de construire autour d'elle : un ordinateur mono-board **Sige7S**pour le prototypage d'application, ou un système sur module**CM7S** pour une carte porteuse personnalisé.
 
-![Diagramme de bloc original RK3588S](/assets/rk3588s/block-diagram.png)
+![Diagramme de bloc original RK3588S](/assets/rk3588s/block-diagram.webp)
 
 ## Séparer les rôles du CPU, du GPU et du NPU {#separate-the-roles-of-cpu-gpu-and-npu}
 

@@ -16,8 +16,8 @@ tags:
 - PMIC
 - RK3576
 - RK3588
-image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png
-social_image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png
+image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.webp
+social_image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.webp
 social_image_alt: Jede Zeile ist ein einzelnes Beispiel für die Bauteilprüfung.
 ---
 
@@ -29,7 +29,7 @@ Das Dokument trägt V1.14, die Tabelle V4.26. Eine Zeile für RK3576/J/S nennt R
 
 Eine RK3588-Variante verwendet zwei RK806-2. Eine weitere Zeile für RK3588/J/S kombiniert RK806-1 mit externen RK860. Wer nur die Stückzahl halbiert, übersieht die Versorgung einzelner Schienen durch externe Regler.
 
-![Jede Zeile ist ein einzelnes Beispiel für die Bauteilprüfung.](/assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png)
+![Jede Zeile ist ein einzelnes Beispiel für die Bauteilprüfung.](/assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.webp)
 
 *Jede Zeile ist ein einzelnes Beispiel für die Bauteilprüfung.*
 

@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Terminals with cameras rely on kernel drivers, device trees, firmware, and user space tools. When upgrading ROCK 5B or ArmSoM devices, first run a complete business regression on a prototype of the same hardware.
@@ -33,7 +33,7 @@ Let the pilot equipment experience power-off startup, long-term acquisition and 
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [rsetup Manual for Radxa OS](https://docs.radxa.com/en/rock5/rock5b/radxa-os/rsetup)

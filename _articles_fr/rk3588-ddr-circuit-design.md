@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p40.png
+image: /assets/rk3588-hardware-series/rk3588-en-p40.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ Deux appareils 32 bits utilisent le DQ/CA point à point. Le modèle compatible 
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Circuits de DDR RK3588: LPDDR4/4X/5 et capacité · 2-12](/assets/rk3588-hardware-series/rk3588-en-p40.png)](/assets/rk3588-hardware-series/rk3588-en-p40.png)
+[![Circuits de DDR RK3588: LPDDR4/4X/5 et capacité · 2-12](/assets/rk3588-hardware-series/rk3588-en-p40.webp)](/assets/rk3588-hardware-series/rk3588-en-p40.webp)
 
 Original anglais · PDF 40 · 2-12
 
-[![Circuits DDR RK3588: LPDDR4/4X/5 et capacité · 2-18](/assets/rk3588-hardware-series/rk3588-en-p43.png)](/assets/rk3588-hardware-series/rk3588-en-p43.png)
+[![Circuits DDR RK3588: LPDDR4/4X/5 et capacité · 2-18](/assets/rk3588-hardware-series/rk3588-en-p43.webp)](/assets/rk3588-hardware-series/rk3588-en-p43.webp)
 
 Original anglais · PDF 43 · 2-18
 

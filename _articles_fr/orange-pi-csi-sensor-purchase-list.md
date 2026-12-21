@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 La disponibilité des modules de caméra couvre les capteurs, les objectifs, les câbles, les interfaces de carte et les pilotes. Si vous souhaitez qu'un module couvre Orange Pi et ArmSoM, vous devez répertorier des combinaisons indépendantes pour chaque plate-forme et définir des résultats observables pour l'expédition des échantillons.
@@ -42,7 +42,7 @@ Enregistrez l'exemple d'étiquette, la version du pilote, la distance focale de 
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Configuration officielle au niveau de la carte Orange Pi 5](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

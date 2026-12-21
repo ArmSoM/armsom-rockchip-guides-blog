@@ -13,7 +13,7 @@ tags:
 - H618
 - ハードウェア設計
 - オールウィンター
-image: /assets/localized/figures/en/a2ad81e0496f9ba4775b.png
+image: /assets/localized/figures/en/a2ad81e0496f9ba4775b.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -48,9 +48,9 @@ DCXOは24MHzだけを支えます。 水晶許容差は他のWi-Fiのfanoutお�
 
 これらは、元の中国図ラベルを保持するページキャプチャです。 マッチング英語のエディションが見つかりませんでした。中国語のオリジナルを4言語で使用しています。 テキストパラメータと手順はコピー可能であり、サポートチェックをキャプチャします。 ページの数字は、物理的なPDFページです。
 
-[![H618 最小システム: AXP313A、24MHz クロックとブートの選択・H618-デザイン・PDF 6](/assets/localized/figures/en/a2ad81e0496f9ba4775b.png)](/assets/localized/figures/en/a2ad81e0496f9ba4775b.png)
+[![H618 最小システム: AXP313A、24MHz クロックとブートの選択・H618-デザイン・PDF 6](/assets/localized/figures/en/a2ad81e0496f9ba4775b.webp)](/assets/localized/figures/en/a2ad81e0496f9ba4775b.webp)
 
-[![H618 最小システム: AXP313A、24MHz クロックとブートの選択・H618-デザイン・PDF 9](/assets/localized/figures/en/700bf5e96801797b600a.png)](/assets/localized/figures/en/700bf5e96801797b600a.png)
+[![H618 最小システム: AXP313A、24MHz クロックとブートの選択・H618-デザイン・PDF 9](/assets/localized/figures/en/700bf5e96801797b600a.webp)](/assets/localized/figures/en/700bf5e96801797b600a.webp)
 
 ## ArmSoMプラットフォームの選択 {#choosing-an-armsom-platform}
 

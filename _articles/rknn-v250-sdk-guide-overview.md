@@ -77,7 +77,7 @@ Sources and proofreading: Chinese follows Chinese V2.5.0 (182 pages); English, R
 
 The RKNN software stack enables users to quickly deploy AI models to Rockchip chips. The overall framework is as follows:
 
-![Figure 1-1 RKNN Software Stack ](/assets/images/rknn-v250/sdk-guide/en/p010-figure-01.png)
+![Figure 1-1 RKNN Software Stack ](/assets/images/rknn-v250/sdk-guide/en/p010-figure-01.webp)
 
 Figure 1-1 RKNN Software Stack
 
@@ -87,7 +87,7 @@ In order to use RKNPU, users need to first run the RKNN-Toolkit2 tool on the com
 
 RKNN-Toolkit2 is a development suite that allows users to convert, infer, and evaluate models on computer. The main diagram of RKNN-Toolkit2 is as follows:
 
-![Figure 1-2 RKNN-Toolkit2 Software Diagram ](/assets/images/rknn-v250/sdk-guide/en/p011-figure-01.png)
+![Figure 1-2 RKNN-Toolkit2 Software Diagram ](/assets/images/rknn-v250/sdk-guide/en/p011-figure-01.webp)
 
 Figure 1-2 RKNN-Toolkit2 Software Diagram
 
@@ -111,13 +111,13 @@ RKNN Runtime is responsible for loading the RKNN model and calling the NPU drive
 
 General API inference: Provides a simple, low-barrier set of inference APIs that are easy to use. The process is shown in Figure 1-3. Data normalization, quantization, data layout format conversion, and dequantization are all performed on the CPU, while the model inference itself is executed on the NPU.
 
-![Figure 1-3 Data Processing Flow of the General API ](/assets/images/rknn-v250/sdk-guide/en/p012-figure-01.png)
+![Figure 1-3 Data Processing Flow of the General API ](/assets/images/rknn-v250/sdk-guide/en/p012-figure-01.webp)
 
 Figure 1-3 Data Processing Flow of the General API
 
 Zero-copy API inference: The process is shown in Figure 1-4. It optimizes the data processing flow of the general API. Normalization, quantization, and model inference are all performed on the NPU, while the data layout format conversion of the NPU output and the dequantization process are executed on the CPU or NPU. The zero-copy API is more efficient than the general API in handling the input data flow. It supports data flowing between different IP cores without any data copying, reducing CPU and DDR bandwidth consumption. For example, data obtained through a camera or from decoding can be imported into the NPU by zero-copy.
 
-![Figure 1-4 Data Processing Flow of the Zero-copy API ](/assets/images/rknn-v250/sdk-guide/en/p012-figure-02.png)
+![Figure 1-4 Data Processing Flow of the Zero-copy API ](/assets/images/rknn-v250/sdk-guide/en/p012-figure-02.webp)
 
 Figure 1-4 Data Processing Flow of the Zero-copy API
 

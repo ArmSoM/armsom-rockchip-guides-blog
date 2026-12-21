@@ -74,11 +74,11 @@ RK3576 n'a qu'une interface DP physique, mais accepte en interne trois flux d'af
 
 RK3576 dispose de trois ports vidéo VOP et d'un contrôleur DP. En mode MST, le contrôleur DP peut recevoir jusqu'à trois flux d'affichage de VOP. Chaque Stream-0/1/2 peut recevoir des données de Video Port0/1/2. Le mode SST utilise seulement Stream-0; le mode MST peut utiliser Stream-0/1/2.
 
-![Connexions VOP et DP de RK3576](/docs/rockchip-displayport/assets/en-p6-1.png)
+![Connexions VOP et DP de RK3576](/docs/rockchip-displayport/assets/en-p6-1.webp)
 
 RK3588 dispose de quatre ports vidéo VOP et de deux contrôleurs DP. Seul le port vidéo 0/1/2 peut être placé sur DP0/1, comme indiqué ci-dessous.
 
-![Connexions VOP et double-DP RK3588](/docs/rockchip-displayport/assets/en-p7-1.png)
+![Connexions VOP et double-DP RK3588](/docs/rockchip-displayport/assets/en-p7-1.webp)
 
 Les deux interfaces RK3588 DP ne prennent pas en charge MST et n'acceptent que Stream-0 en interne. Sur les plateformes sans MST, un port vidéo sort donc par défaut vers le Stream-0 de l'interface DP.
 
@@ -86,17 +86,17 @@ Les deux interfaces RK3588 DP ne prennent pas en charge MST et n'acceptent que S
 
 Selon l'application, la sortie DP peut utiliser un connecteur Type-C, un connecteur DP standard ou une autre puce pont/convertisseur.
 
-![Options d'interface sortie DP](/docs/rockchip-displayport/assets/en-p8-1.png)
+![Options d'interface sortie DP](/docs/rockchip-displayport/assets/en-p8-1.webp)
 
 En mode MST RK3576 peut connecter jusqu'à trois moniteurs, en utilisant une chaîne de moniteurs MST :
 
-![Chaîne de surveillance MST](/docs/rockchip-displayport/assets/en-p8-2.png)
+![Chaîne de surveillance MST](/docs/rockchip-displayport/assets/en-p8-2.webp)
 
 Seul le dernier moniteur de la connexion en série peut être un moniteur SST ; tous les moniteurs précédents doivent prendre en charge MST.
 
 Vous pouvez également vous connecter via un HUB MST :
 
-![Connexions MST HUB](/docs/rockchip-displayport/assets/en-p9-1.png)
+![Connexions MST HUB](/docs/rockchip-displayport/assets/en-p9-1.webp)
 
 Lorsqu'un HUB MST est utilisé, les moniteurs DP connectés peuvent être des moniteurs SST ou MST.
 
@@ -324,7 +324,7 @@ DP et USB3.0 partagent un PHY. La configuration de la voie PHY dépend du type d
 
 Le mode Alt DisplayPort communique avec le moniteur via la machine d'état PD (Power Delivery) pour cartographier les voies et transmettre les informations HPD. Le diagramme suivant montre l'entrée en mode DP via PD et le transfert des informations HPD avec les commandes d'attention.
 
-![Entrée de la DP dans le mode Alt DP et la notification HPD](/docs/rockchip-displayport/assets/en-p14-1.png)
+![Entrée de la DP dans le mode Alt DP et la notification HPD](/docs/rockchip-displayport/assets/en-p14-1.webp)
 
 2.3.1.1 Configuration du contrôleur SST
 
@@ -404,7 +404,7 @@ La configuration PHY est la même pour les plates-formes avec et sans MST. L'exe
 
 Les SBU1 et SBU2 de type C sont multiplexés avec DP AUX_CH. En orientation normale, AUX_CH_P utilise SBU1 et AUX_CH_N utilise SBU2 (la source épelle ce SUB2). En orientation inverse, AUX_CH_P utilise SBU2 et AUX_CH_N utilise SBU1. DP nécessite que AUX_CH_P soit tiré vers le bas et AUX_CH_N vers le haut. Le mappage change avec l'orientation du connecteur. Rockchip utilise deux GPIO pour contrôler les états pull-up/pull-down de SBU1 et SBU2 : sbu1-dc-gpios et sbu2-dc-gpios dans DTS. Configurez ces GPIO selon le schéma, tel que TYPEC0_SBU1_DC et TYPEC0_SBU2_DC indiqué ci-dessous. Le pilote PHY ajuste leurs niveaux de sortie pour correspondre à l'orientation actuelle.
 
-![Circuit de traction et de traction SBU1/SBU2](/docs/rockchip-displayport/assets/en-p16-1.png)
+![Circuit de traction et de traction SBU1/SBU2](/docs/rockchip-displayport/assets/en-p16-1.webp)
 
 `svid`:
 
@@ -623,7 +623,7 @@ L'index désigne la voie DP et la valeur désigne la voie PHY.
 
 Pour les matériels à deux ou quatre voies, la conception utilise normalement OPTION1 ou OPTION2 ci-dessous.
 
-![Cartographie de la voie de PHY OPTION1/OPTION2](/docs/rockchip-displayport/assets/en-p20-1.png)
+![Cartographie de la voie de PHY OPTION1/OPTION2](/docs/rockchip-displayport/assets/en-p20-1.webp)
 
 Transcription modifiable du tableau de mappage des broches ci-dessus :
 
@@ -907,7 +907,7 @@ Remarques :
 
 En mode de partage de connecteurs, une image est divisée en moitiés égales gauche et droite, transmises par DP0 et DP1 respectivement. Dans ce diagramme DP0 est la moitié gauche et DP1 la moitié droite.
 
-![Affichage du connecteur DP fractionné](/docs/rockchip-displayport/assets/en-p26-1.png)
+![Affichage du connecteur DP fractionné](/docs/rockchip-displayport/assets/en-p26-1.webp)
 
 Configuration :
 
@@ -962,7 +962,7 @@ HDCP2.2 utilise un contrôleur HDCP2 séparé pour l'authentification. Pour acti
 
 Sur RK3588, DP0/DP1 se connecte à HDCP0 :
 
-![RK3588 HDCP0 et DP0/DP1](/docs/rockchip-displayport/assets/en-p27-1.png)
+![RK3588 HDCP0 et DP0/DP1](/docs/rockchip-displayport/assets/en-p27-1.webp)
 
 Activer ces nœuds pour DP HDCP2.2 :
 
@@ -975,7 +975,7 @@ Activer ces nœuds pour DP HDCP2.2 :
 
 Sur RK3576, DP se connecte à HDCP1 :
 
-![RK3576 DP et HDCP1](/docs/rockchip-displayport/assets/en-p28-1.png)
+![RK3576 DP et HDCP1](/docs/rockchip-displayport/assets/en-p28-1.webp)
 
 Activer ces nœuds pour DP HDCP2.2 :
 
@@ -1322,7 +1322,7 @@ cat /sys/kernel/debug/dri/0/summary
 
 Le statut VOP résultant est indiqué ci-dessous :
 
-![Exemple de statut VOP source](/docs/rockchip-displayport/assets/en-p33-1.png)
+![Exemple de statut VOP source](/docs/rockchip-displayport/assets/en-p33-1.webp)
 
 Port vidéo : état actuel du port vidéo.
 
@@ -1818,7 +1818,7 @@ conn: 0000000000000000
 
 Comme décrit dans la section sortie DP (la source cite la section 1.1.3), RK3576 MST nécessite un moniteur MST HUB ou MST. Chaque port d'entrée et de sortie a un numéro indépendant. Le HUB suivant a une entrée et trois sorties; la source appelle par erreur les sorties des deux groupes.
 
-![Numérotation du port physique de MST HUB](/docs/rockchip-displayport/assets/en-p39-1.png)
+![Numérotation du port physique de MST HUB](/docs/rockchip-displayport/assets/en-p39-1.webp)
 
 Ce sont des ports physiques qui se connectent à des appareils externes. DP attribue les numéros de ports physiques 0 à 7 avec des numéros de port d'entrée inférieurs aux numéros de port de sortie. Un HUB MST commence normalement à numéroter à 0. Ce HUB a quatre ports: Port0 est en entrée, Port1/2/3 sont des sorties. Port2 se connecte à un moniteur SST, produisant cette topologie:
 
@@ -1837,7 +1837,7 @@ conn: 0000000000000000
 
 Un moniteur MST possède normalement une entrée DP et une sortie DP, comme indiqué ci-dessous ; la source répète « entrée » pour les deux.
 
-![Ports MST de moniteur physique et logique](/docs/rockchip-displayport/assets/en-p40-1.png)
+![Ports MST de moniteur physique et logique](/docs/rockchip-displayport/assets/en-p40-1.webp)
 
 Ici Port0 est l'entrée, Port1 la sortie, et Port8 une sortie de moniteur interne. Ces ports internes sont des ports logiques, numérotés 8-15. Sans moniteur supplémentaire en chaîne de maisy, la topologie est:
 
@@ -1856,7 +1856,7 @@ conn: 0000000000000000
 
 En mode MST, le paquet DP de base est le paquet de transport multi-flux (MTP). Il contient 64 symboles de lien, également appelés plages horaires, numérotés de 0 à 63. Le créneau horaire 0 est MTPH ; les emplacements restants transportent des données de flux d'affichage. Le format MTP est indiqué ci-dessous.
 
-![MTP paquets et créneaux horaires](/docs/rockchip-displayport/assets/en-p41-1.png)
+![MTP paquets et créneaux horaires](/docs/rockchip-displayport/assets/en-p41-1.webp)
 
 Dans les informations de charge utile ci-dessous, le port est le numéro de port du périphérique MST, vcpi le numéro du flux d'affichage, les créneaux horaires occupés par ce flux, pbn son allocation de bande passante et le nom du récepteur est le nom du moniteur.
 
@@ -2202,7 +2202,7 @@ Vérifiez d'abord le chemin matériel, la transmission différentielle de signal
 
 RK3588 VOP ACLK par défaut à 500M. La sortie haute pixel-clock telle que 4K 120Hz peut dépasser ses performances et produire l'erreur d'affichage suivante:
 
-![Photo source d'une erreur d'affichage à haute pixel-horloge](/docs/rockchip-displayport/assets/en-p48-1.png)
+![Photo source d'une erreur d'affichage à haute pixel-horloge](/docs/rockchip-displayport/assets/en-p48-1.webp)
 
 Pour ce problème, la source augmente VOP ACLK à 800 M :
 
@@ -2419,7 +2419,7 @@ Pour trois affichages miroirs à travers RK3576 MST, le maximum est 1920x1080@60
 
 Dans Linux DRM, les connecteurs MST sont enregistrés dynamiquement, tandis que DP Stream-0/1/2 sont enregistrés comme trois Encodeurs. Lorsqu'un connecteur est attaché, on ne sait pas encore quel Encoder il utilisera. Dans la configuration d'affichage indépendant ci-dessus, une résolution est filtrée seulement si aucun des trois flux ne la supporte :
 
-![Schéma de filtrage de résolution MST](/docs/rockchip-displayport/assets/en-p53-1.png)
+![Schéma de filtrage de résolution MST](/docs/rockchip-displayport/assets/en-p53-1.webp)
 
 Étant donné que les flux DP et les ports vidéo VOP ont des capacités différentes, certaines résolutions ne peuvent pas être émises sur des chemins particuliers. Par exemple, 3840x2160@60Hz ne peut pas s'afficher normalement sur Video Port2 -> DP Stream-2.
 

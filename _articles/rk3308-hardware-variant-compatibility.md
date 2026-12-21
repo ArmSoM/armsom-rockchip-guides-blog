@@ -53,7 +53,7 @@ Use P2 Pro to establish capture, playback, storage and networking software. Afte
 
 ## Source illustration
 
-[![Source illustration — rk3308](/assets/hardware-design-series/rk3308-en.png)](/assets/hardware-design-series/rk3308-en.png)
+[![Source illustration — rk3308](/assets/hardware-design-series/rk3308-en.webp)](/assets/hardware-design-series/rk3308-en.webp)
 
 Original from the English document, shared by EN/RU/DE. Reference design, not an ArmSoM board schematic.
 

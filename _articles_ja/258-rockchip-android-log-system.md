@@ -44,19 +44,19 @@ RK Logは、以下のニーズに対応できるよう設計したイベント�
 
 ステップ1: [設定]を開き、ストレージを選択します。
 
-![ステップ1: \[設定\]を開き、ストレージを選択します。](/assets/localized/figures/en/b7d1c306bb5e9000b543.png)
+![ステップ1: \[設定\]を開き、ストレージを選択します。](/assets/localized/figures/en/b7d1c306bb5e9000b543.webp)
 
 ステップ2:ストレージで、ドキュメントとその他のドキュメントを参照するを選択します。
 
-![ステップ2:ストレージで、ドキュメントとその他のドキュメントを参照するを選択します。](/assets/localized/figures/en/80d9fb4d5eead9043c4c.png)
+![ステップ2:ストレージで、ドキュメントとその他のドキュメントを参照するを選択します。](/assets/localized/figures/en/80d9fb4d5eead9043c4c.webp)
 
 ステップ3: Documents で、左から左上のメニューボタンまたはスワイプをタップしてメニューを開きます。
 
-![ステップ3: Documents で、左から左上のメニューボタンまたはスワイプをタップしてメニューを開きます。](/assets/localized/figures/en/0f4a891fcb29fbfe8aa7.png)
+![ステップ3: Documents で、左から左上のメニューボタンまたはスワイプをタップしてメニューを開きます。](/assets/localized/figures/en/0f4a891fcb29fbfe8aa7.webp)
 
 ステップ4: キャプチャされたログをリストするためにバグレポートを選択します。 ファイルの管理者は、それらをコピーまたは削除することができます。 削除する前に必要なログのエクスポートを検証します。
 
-![ステップ4: キャプチャされたログをリストするためにバグレポートを選択します。 ファイルの管理者は、それらをコピーまたは削除することができます。 削除する前に必要なログのエクスポートを検証します。](/docs/rockchip-android-log-system/assets/unspecified-p006-figure-01.png)
+![ステップ4: キャプチャされたログをリストするためにバグレポートを選択します。 ファイルの管理者は、それらをコピーまたは削除することができます。 削除する前に必要なログのエクスポートを検証します。](/docs/rockchip-android-log-system/assets/unspecified-p006-figure-01.webp)
 
 5. ルートディレクトリの`bugreports`シンボルリンクは`/data/user_de/0/com.android.shell/files/bugreports`に点在しているので、`/bugreports/`を経由して直接ファイルを取得できます。
 

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Bei der Migration einer Raspberry Pi-Sonde kann das Einbringen des genauen Sensormodells, der Adress-Jumper und des Treibernamens in die neue Platine die Zeit reduzieren, die für das Erraten von Fehlern nur anhand einer Hexadezimaladresse aufgewendet wird.
@@ -40,7 +40,7 @@ ls /sys/bus/i2c/devices/
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Raspberry Pi Hardware- und Systemkonfiguration](https://www.raspberrypi.com/documentation/computers/configuration.html)

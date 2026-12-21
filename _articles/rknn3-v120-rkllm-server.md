@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp"
 social_image_alt: "Model serving: Validate model bundle → Start a local service → Verify one request → Integrate and monitor"
 ---
 
@@ -20,7 +20,7 @@ After a model runs locally, applications often need an API. Serving adds queues,
 
 > This is an original technical interpretation and implementation guide based on official documentation. This workflow has not been verified on ArmSoM hardware. Match the target chip, SDK, Runtime, driver and firmware before deployment.
 
-[![Model serving: Validate model bundle → Start a local service → Verify one request → Integrate and monitor](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.png)](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.svg)
+[![Model serving: Validate model bundle → Start a local service → Verify one request → Integrate and monitor](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp)](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.svg)
 
 *Original ArmSoM workflow illustration; it does not represent hardware test results. Open the image for its vector version.*
 

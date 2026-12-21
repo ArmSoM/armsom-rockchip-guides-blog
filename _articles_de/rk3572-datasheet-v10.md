@@ -13,7 +13,7 @@ tags:
 - RK3572
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk3572-v11-block.png
+image: /assets/rk3572-hardware-20261119/rk3572-v11-block.webp
 last_modified_at: '2026-11-19'
 ---
 
@@ -33,7 +33,7 @@ Beim RK3572 entscheidet das Zusammenspiel von CPU, NPU, Multimedia und Schnittst
 
 Grundlage ist das 47-seitige `Rockchip RK3572 Datasheet V1.1-20260413.pdf`. Zuvor wurde V1.0 vom 2026-03-24 mit 51 Seiten verwendet. Die veränderte Seitenzahl ist kein Maß für geänderte Chipfunktionen. Neue Werte und Bedingungen haben Vorrang; v10 bleibt nur zur Linkstabilität in der URL.
 
-[![RK3572-Funktionsblockdiagramm](/assets/rk3572-hardware-20261119/rk3572-v11-block.png)](/assets/rk3572-hardware-20261119/rk3572-v11-block.png)
+[![RK3572-Funktionsblockdiagramm](/assets/rk3572-hardware-20261119/rk3572-v11-block.webp)](/assets/rk3572-hardware-20261119/rk3572-v11-block.webp)
 
 *RK3572-Funktionsblockdiagramm*
 

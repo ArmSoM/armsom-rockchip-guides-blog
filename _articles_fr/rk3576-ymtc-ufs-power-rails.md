@@ -10,8 +10,8 @@ author: "ArmSoM"
 category: "storage"
 products: []
 tags: ["RK3576", "UFS", "YMTC", "AVL"]
-image: "/assets/guides-20261208/ymtc-ufs-rails.png"
-social_image: "/assets/guides-20261208/ymtc-ufs-rails.png"
+image: "/assets/guides-20261208/ymtc-ufs-rails.webp"
+social_image: "/assets/guides-20261208/ymtc-ufs-rails.webp"
 social_image_alt: "VCC, VCCQ et VCCQ2 des deux composants UFS YMTC"
 ---
 
@@ -27,7 +27,7 @@ La désignation « UFS YMTC 256 Go » ne suffit pas pour valider un remplacement
 
 Le tiret conserve une case de tension vide dans la source. Consultez la fiche complète du composant pour le rôle des billes et le raccordement des alimentations. T/A correspond à l’évaluation de Rockchip sur sa plateforme. Le routage et les tensions de votre propre carte restent à vérifier. [Tableau UFS et légende des statuts](/fr/articles/030-rockchip-ufs-avl/)
 
-![VCC, VCCQ et VCCQ2 des deux composants UFS YMTC](/assets/guides-20261208/ymtc-ufs-rails.png)
+![VCC, VCCQ et VCCQ2 des deux composants UFS YMTC](/assets/guides-20261208/ymtc-ufs-rails.webp)
 
 ## Passer de la nomenclature au schéma
 

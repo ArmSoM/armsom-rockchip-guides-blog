@@ -36,7 +36,7 @@ translation_method: machine-assisted; editorial review pending
 
 IgH EtherCATは、Linuxシステム上で動作するように設計されたオープンソースのEtherCATマスターステーションです。 IgH EtherCAT マスターは、Linux のキャラクターデバイスを構築することで、EtherCAT スレーブデバイスと通信し、アプリケーションが EtherCAT マスターモジュールを文字デバイスからアクセスできるようにします。 IgH EtherCAT開発パッケージには、Linuxアプリケーションレベルで実行できるさまざまなコマンドを提供するEtherCATツールが含まれています。 これらのコマンドは、スレーブアドレスの設定、バス構成の表示、PDOデータの表示、SDOパラメータの読み書きなど、スレーブデバイスの直接アクセスと設定を可能にします。
 
-![ソース図](/docs/rockchip-linux-ethercat-igh/assets/en-p005-figure-01.png)
+![ソース図](/docs/rockchip-linux-ethercat-igh/assets/en-p005-figure-01.webp)
 
 詳細は、IgHの公式サイト:IgH EtherCATドキュメントをご覧ください。
 
@@ -386,11 +386,11 @@ ethercat cstruct
 
 上記で取得した基本情報では、コードを参照できるシンプルなEtherCAT IgHアプリケーションを記述することができます。 ethercat_igh \例\ dc_user\main.c . . . エーテルキャットの指示書で得られたPDO情報を交換します。 el3102_pdo_entries とりあえず el4102_pdos シンプルな初期化を行うための公式例 主工程は以下の通りです。
 
-![ソース図](/docs/rockchip-linux-ethercat-igh/assets/en-p015-figure-01.png)
+![ソース図](/docs/rockchip-linux-ethercat-igh/assets/en-p015-figure-01.webp)
 
 以下はRKによる自己開発デモの例です。RKの自己開発デモのトポロジー図は以下です。
 
-![ソース図](/docs/rockchip-linux-ethercat-igh/assets/en-p016-figure-02.png)
+![ソース図](/docs/rockchip-linux-ethercat-igh/assets/en-p016-figure-02.webp)
 
 マスターステーションは、イーサネットケーブルを介して1つのMADHT1505BA1に接続され、MADHT1505BA1は、電源ケーブルとエンコーダケーブルを使用してドライブMADHT1505BA1に接続されたモーターで、別のMADHT1505BA1に接続されています。 RK自己開発デモのアプリケーションは、次の場所から入手できます。
 

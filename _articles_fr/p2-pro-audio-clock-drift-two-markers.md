@@ -14,8 +14,8 @@ tags:
 - P2 Pro
 - RK3308
 - ALSA
-image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png
-social_image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png
+image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp
+social_image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp
 social_image_alt: Une fois les premiers repères alignés, B compte 144 trames supplémentaires au second repère.
 ---
 
@@ -27,7 +27,7 @@ A désigne l’entrée du P2 Pro et B un enregistreur USB indépendant. Réglez 
 
 Dans l’exemple, les repères de A sont aux trames 4 800 et 2 884 800, ceux de B aux trames 7 200 et 2 887 344. L’écart initial vaut 2 400 trames. Sur l’intervalle, B compte 144 trames de plus, soit 3 ms à 48 kHz ou +50 ppm par rapport à A.
 
-![Une fois les premiers repères alignés, B compte 144 trames supplémentaires au second repère.](/assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png)
+![Une fois les premiers repères alignés, B compte 144 trames supplémentaires au second repère.](/assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp)
 
 *Une fois les premiers repères alignés, B compte 144 trames supplémentaires au second repère.*
 

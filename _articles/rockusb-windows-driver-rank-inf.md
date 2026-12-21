@@ -13,8 +13,8 @@ tags:
 - RockUSB
 - Windows
 - PnPUtil
-image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png
-social_image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png
+image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.webp
+social_image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.webp
 social_image_alt: The older package wins this example because its numerical rank is lower.
 ---
 
@@ -32,7 +32,7 @@ pnputil /enum-devices /instanceid "$id" /drivers
 
 Suppose the store contains `oem14.inf` and `oem37.inf`. The second package is newer, but the first has the lower numerical rank. The first wins. The diagram uses simplified ranks to illustrate the ordering. Keep the full hexadecimal values in your report.
 
-![The older package wins this example because its numerical rank is lower.](/assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png)
+![The older package wins this example because its numerical rank is lower.](/assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.webp)
 
 *The older package wins this example because its numerical rank is lower.*
 

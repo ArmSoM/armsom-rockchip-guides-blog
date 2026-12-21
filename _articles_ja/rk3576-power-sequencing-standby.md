@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series/rk3576-en-p78.png
+image: /assets/rk3576-hardware-series/rk3576-en-p78.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ Wi-Fi の例では、まず WIFI_REG_ON_H/BT_REG_ON_H を駆動し、周辺電�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576の設計ガイドの参照・ 2-54](/assets/rk3576-hardware-series/rk3576-en-p78.png)](/assets/rk3576-hardware-series/rk3576-en-p78.png)
+[![RK3576の設計ガイドの参照・ 2-54](/assets/rk3576-hardware-series/rk3576-en-p78.webp)](/assets/rk3576-hardware-series/rk3576-en-p78.webp)
 
 オリジナル・PDF 78・2-54
 
-[![RK3576の設計ガイドの参照・2-26/2-27](/assets/rk3576-hardware-series/rk3576-en-p58.png)](/assets/rk3576-hardware-series/rk3576-en-p58.png)
+[![RK3576の設計ガイドの参照・2-26/2-27](/assets/rk3576-hardware-series/rk3576-en-p58.webp)](/assets/rk3576-hardware-series/rk3576-en-p58.webp)
 
 オリジナル・PDF 58・2-26・2-27
 

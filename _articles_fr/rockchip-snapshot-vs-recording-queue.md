@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Lorsque le réseau ralentit, tout le lien de collecte sera arrêté. L'enregistrement doit être continu et le téléchargement peut être retardé. Différentes stratégies de mise en mémoire tampon et de défaillance doivent être adoptées pour les deux. Lors de la conception, notez d’abord combien de temps chaque type de données peut attendre.
@@ -33,7 +33,7 @@ Mettez en pause la réception du téléchargement dans l'environnement de test e
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Exemples de MPP et de codecs Rockchip](https://github.com/rockchip-linux/mpp)

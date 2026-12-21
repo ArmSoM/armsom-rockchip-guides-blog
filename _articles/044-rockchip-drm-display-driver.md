@@ -56,11 +56,11 @@ The display sub-system is a general term for the software and hardware systems r
 
 The hardware framework of the entire display system is shown in the following figure:
 
-![Source figure: 1. Overview of Rockchip Platform Display Sub-system (DSS); PDF p. 7](/docs/rockchip-drm-display-driver/assets/en-p7-X148.png)
+![Source figure: 1. Overview of Rockchip Platform Display Sub-system (DSS); PDF p. 7](/docs/rockchip-drm-display-driver/assets/en-p7-X148.webp)
 
 VOP 1.0 Display Sub-system Architecture
 
-![Source figure: 1. Overview of Rockchip Platform Display Sub-system (DSS); PDF p. 7](/docs/rockchip-drm-display-driver/assets/en-p7-X150.png)
+![Source figure: 1. Overview of Rockchip Platform Display Sub-system (DSS); PDF p. 7](/docs/rockchip-drm-display-driver/assets/en-p7-X150.webp)
 
 VOP 2.0 Display Sub-system Architecture
 
@@ -106,11 +106,11 @@ To facilitate the management of various hardware modules on the display path, DR
 
 ### 2.2 Display Path
 
-![Source figure: 2.2 Display Path; PDF p. 9](/docs/rockchip-drm-display-driver/assets/en-p9-X162.png)
+![Source figure: 2.2 Display Path; PDF p. 9](/docs/rockchip-drm-display-driver/assets/en-p9-X162.webp)
 
 ### 2.3 Interaction Process between DRM Driver and libdrm
 
-![Source figure: 2.3 Interaction Process between DRM Driver and libdrm; PDF p. 10](/docs/rockchip-drm-display-driver/assets/en-p10-X166.png)
+![Source figure: 2.3 Interaction Process between DRM Driver and libdrm; PDF p. 10](/docs/rockchip-drm-display-driver/assets/en-p10-X166.webp)
 
 ## 3. Software Drivers
 
@@ -120,11 +120,11 @@ The display driver in U-Boot mainly provides two functions: booting logo display
 
 On the Rockchip platform, the booting logo is generally divided into two stages: displaying the U-Boot logo and displaying the Kernel logo.
 
-![Source figure: 3.1 U-Boot Driver; PDF p. 10](/docs/rockchip-drm-display-driver/assets/en-p10-X167.png)
+![Source figure: 3.1 U-Boot Driver; PDF p. 10](/docs/rockchip-drm-display-driver/assets/en-p10-X167.webp)
 
 Default U-Boot logo
 
-![Source figure: 3.1 U-Boot Driver; PDF p. 11](/docs/rockchip-drm-display-driver/assets/en-p11-X173.png)
+![Source figure: 3.1 U-Boot Driver; PDF p. 11](/docs/rockchip-drm-display-driver/assets/en-p11-X173.webp)
 
 Default Kernel logo
 
@@ -199,7 +199,7 @@ The logo is centered by default. If full-screen display is required, modify the 
 
 For example, if you need to display the logo output on DSI0 full-screen, modify the logo,mode attribute of route_dis0 to “fullscreen”.
 
-![Source figure: 3.1.4 Logo Display Application Description; PDF p. 13](/docs/rockchip-drm-display-driver/assets/en-p13-X187.png)
+![Source figure: 3.1.4 Logo Display Application Description; PDF p. 13](/docs/rockchip-drm-display-driver/assets/en-p13-X187.webp)
 
 3\. Logo picture requirements
 
@@ -474,13 +474,13 @@ There may be some problems in the process or software bugs that cause some neces
 
 In the dts file, find the chosen node and add clk_ignore_unused at the end of bootargs, for example: bootargs = "xxxx clk_ignore_unused”;
 
-![Source figure: 3.1.6 Analyze the Screen Flickering or No-Display Problem during the Transition from U-Boot Logo to Linux Kernel Logo; PDF p. 18](/docs/rockchip-drm-display-driver/assets/en-p18-X212.png)
+![Source figure: 3.1.6 Analyze the Screen Flickering or No-Display Problem during the Transition from U-Boot Logo to Linux Kernel Logo; PDF p. 18](/docs/rockchip-drm-display-driver/assets/en-p18-X212.webp)
 
 5\. Different Sizes of U-Boot Logo and Kernel Logo Pictures
 
 The Rockchip platform requires that the U-Boot logo and the kernel logo pictures have the same resolution size. If the U- Boot logo is displayed normally but there is an abnormal display in the kernel stage, you can confirm whether the resolutions of logo.bmp and logo_kernel.bmp in the kernel directory are consistent;
 
-![Source figure: 3.1.6 Analyze the Screen Flickering or No-Display Problem during the Transition from U-Boot Logo to Linux Kernel Logo; PDF p. 18](/docs/rockchip-drm-display-driver/assets/en-p18-X213.png)
+![Source figure: 3.1.6 Analyze the Screen Flickering or No-Display Problem during the Transition from U-Boot Logo to Linux Kernel Logo; PDF p. 18](/docs/rockchip-drm-display-driver/assets/en-p18-X213.webp)
 
 6\. Some Power GPIOs Re-initialized during Kernel Initialization
 
@@ -525,7 +525,7 @@ The above driver files may be slightly adjusted in different kernel versions, bu
 
 #### 3.2.3 Driver Loading Process
 
-![Source figure: 3.2.3 Driver Loading Process; PDF p. 20](/docs/rockchip-drm-display-driver/assets/en-p20-X221.png)
+![Source figure: 3.2.3 Driver Loading Process; PDF p. 20](/docs/rockchip-drm-display-driver/assets/en-p20-X221.webp)
 
 It should be noted that the DRM driver is a combination of drivers for a series of display-related modules. It includes dependent modules on the display path such as backlight, panel, rgb, lvds, dsi, edp, lvds, hdmi, vop, etc. Only when these mutually-dependent modules are all loaded can the entire drm system start successfully.
 
@@ -741,7 +741,7 @@ vop: vop@fe040000 {
 
 This node describes the VOP hardware resources and controls the loading of the vop driver rockchip_drm_vop.c/rockchip_drm_vop2.c . It describes the following display path connection relationships:
 
-![Source figure: 3.2.4.1 Basic Configuration; PDF p. 25](/docs/rockchip-drm-display-driver/assets/en-p25-X236.png)
+![Source figure: 3.2.4.1 Basic Configuration; PDF p. 25](/docs/rockchip-drm-display-driver/assets/en-p25-X236.webp)
 
 The vop_out: ports node describes the output channels of the VOP. vp0/1/2 correspond to the three independent output paths of Video Port0/1/2 on the VOP.
 
@@ -1202,31 +1202,31 @@ Note:
 
 #### 4.3.1 Connection Relationship between RK3528 VP and Each Display Interface
 
-![Source figure: 4.3.1 Connection Relationship between RK3528 VP and Each Display Interface; PDF p. 36](/docs/rockchip-drm-display-driver/assets/en-p36-X280.png)
+![Source figure: 4.3.1 Connection Relationship between RK3528 VP and Each Display Interface; PDF p. 36](/docs/rockchip-drm-display-driver/assets/en-p36-X280.webp)
 
 Among them, the 4K resolution of VP0 is 4096x2304, and the 576i resolution of VP1 is 720x576. For more detailed content, please refer to the Display Interface and Video Output Processor chapters of 《Rockchip RK3528 datasheet》.
 
 #### 4.3.2 Connection Relationship between RK3562 VP and Each Display Interface
 
-![Source figure: 4.3.2 Connection Relationship between RK3562 VP and Each Display Interface; PDF p. 37](/docs/rockchip-drm-display-driver/assets/en-p37-X285.png)
+![Source figure: 4.3.2 Connection Relationship between RK3562 VP and Each Display Interface; PDF p. 37](/docs/rockchip-drm-display-driver/assets/en-p37-X285.webp)
 
 Among them, the 2K resolution of VP0 is 2048x1080. For more detailed content, please refer to the Display Interface and Video Output Processor chapters of 《Rockchip RK3562 datasheet》.
 
 #### 4.3.3 Connection Relationship between RK3568 VP and Each Display Interface
 
-![Source figure: 4.3.3 Connection Relationship between RK3568 VP and Each Display Interface; PDF p. 37](/docs/rockchip-drm-display-driver/assets/en-p37-X236.png)
+![Source figure: 4.3.3 Connection Relationship between RK3568 VP and Each Display Interface; PDF p. 37](/docs/rockchip-drm-display-driver/assets/en-p37-X236.webp)
 
 For more detailed content, please refer to the Display Interface and Video Output Processor chapters of 《Rockchip RK3568 datasheet》.
 
 #### 4.3.4 Connection Relationship between RK3576 VP and Each Display Interface
 
-![Source figure: 4.3.4 Connection Relationship between RK3576 VP and Each Display Interface; PDF p. 38](/docs/rockchip-drm-display-driver/assets/en-p38-X290.png)
+![Source figure: 4.3.4 Connection Relationship between RK3576 VP and Each Display Interface; PDF p. 38](/docs/rockchip-drm-display-driver/assets/en-p38-X290.webp)
 
 It should be noted that the 2K resolution corresponding to VP1 in the above figure is 2560x1600. For more detailed content, please refer to the Display Interface and Video Output Processor chapters of 《Rockchip RK3576 datasheet》.
 
 #### 4.3.5 Connection Relationship between RK3588 VP and Each Display Interface
 
-![Source figure: 4.3.5 Connection Relationship between RK3588 VP and Each Display Interface; PDF p. 38](/docs/rockchip-drm-display-driver/assets/en-p38-X291.png)
+![Source figure: 4.3.5 Connection Relationship between RK3588 VP and Each Display Interface; PDF p. 38](/docs/rockchip-drm-display-driver/assets/en-p38-X291.webp)
 
 It should be noted that the HDMI and DP of RK3588 support 8K output. However, in the 8K output mode, one display interface needs to occupy both VP0 and VP1 simultaneously. Therefore, if 8K display output is required in the product, attention should be paid not to connect other display interfaces to VP1. For more detailed content, please refer to the Display Interface and Video Output Processor chapters of 《Rockchip RK3588 datasheet》.
 
@@ -1289,7 +1289,7 @@ RK3399 has two VOPs, namely VOPB[VOP0] and VOPL[VOP1]. The PLLs that can be used
 
 RK3528 has 2 Video Ports. The dclk tree of the Video Port is shown in the following figure:
 
-![Source figure: 4.5.2.1 RK3528 DCLK Overview; PDF p. 40](/docs/rockchip-drm-display-driver/assets/en-p40-X305.png)
+![Source figure: 4.5.2.1 RK3528 DCLK Overview; PDF p. 40](/docs/rockchip-drm-display-driver/assets/en-p40-X305.webp)
 
 For the dclk on Video Port0, either hdmi_phy_pll or dclk_vp0_src can be specified as its parent clock. For dclk_vp0_src, either CPLL or GPLL can be specified as its parent clock.
 
@@ -1313,7 +1313,7 @@ By default, HDMI uses hdmi_phy_pll as the parent clock of dclk, which can meet v
 
 RK3562 has only 1 Video Port. The dclk tree of the Video Port is shown in the following figure:
 
-![Source figure: 4.5.3.1 RK3562 DCLK Overview; PDF p. 41](/docs/rockchip-drm-display-driver/assets/en-p41-X310.png)
+![Source figure: 4.5.3.1 RK3562 DCLK Overview; PDF p. 41](/docs/rockchip-drm-display-driver/assets/en-p41-X310.webp)
 
 The dclk can specify one of VPLL, GPLL, and APLL as its parent clock. HPLL is currently allocated to audio for exclusive use and cannot be used by VOP.
 
@@ -1339,7 +1339,7 @@ By default, using VPLL as the parent clock of VP0 can meet various frequency req
 
 RK3568 has 3 Video Ports. The dclk tree of each Video Port is shown in the following figure:
 
-![Source figure: 4.5.4.1 RK3568 DCLK Overview; PDF p. 41](/docs/rockchip-drm-display-driver/assets/en-p41-X311.png)
+![Source figure: 4.5.4.1 RK3568 DCLK Overview; PDF p. 41](/docs/rockchip-drm-display-driver/assets/en-p41-X311.webp)
 
 For the dclk on all Video Ports, any one of VPLL, GPLL, CPLL, and HPLL can be specified as its parent clock.
 
@@ -1368,7 +1368,7 @@ Do not support arbitrary frequency division, and the output frequency is an inte
 
 RK3576 has 3 Video Ports. The dclk tree of each Video Port is shown in the following figure:
 
-![Source figure: 4.5.5.1 RK3576 DCLK Overview; PDF p. 42](/docs/rockchip-drm-display-driver/assets/en-p42-X318.png)
+![Source figure: 4.5.5.1 RK3576 DCLK Overview; PDF p. 42](/docs/rockchip-drm-display-driver/assets/en-p42-X318.webp)
 
 For the dclk on all Video Ports, either hdmi_phy_pll or dclk_vpx_src0/1/2 can be specified as its parent clock. For dclk_vpx_src0/1/2, one of VPLL, CPLL, GPLL, BPLL, and LPLL can be specified as its parent clock.
 
@@ -1401,7 +1401,7 @@ Among them, BPLL and LPLL are less used. BPLL is used by the CPU by default. If 
 
 The binding relationships of the default parent clocks of each Video Port are as follows:
 
-![Source figure: 4.5.5.1 RK3576 DCLK Overview; PDF p. 43](/docs/rockchip-drm-display-driver/assets/en-p43-X323.png)
+![Source figure: 4.5.5.1 RK3576 DCLK Overview; PDF p. 43](/docs/rockchip-drm-display-driver/assets/en-p43-X323.webp)
 
 The characteristics of hdmi_phy_pll are as follows:
 
@@ -1689,7 +1689,7 @@ In the dynamic allocation strategy of this scenario, when the HDMI interface use
 
 RK3588 has 4 Video Ports. The dclk tree of each Video Port is shown in the following figure:
 
-![Source figure: 4.5.6.1 RK3588 DCLK Overview; PDF p. 48](/docs/rockchip-drm-display-driver/assets/en-p48-X338.png)
+![Source figure: 4.5.6.1 RK3588 DCLK Overview; PDF p. 48](/docs/rockchip-drm-display-driver/assets/en-p48-X338.webp)
 
 For dclk_vp0/1/2, one of hdmi_phy0_pll, hdmi_phy1_pll, dclk_vpx_src0/1/2 can be specified as its parent clock. For dclk_vpx_src0/1/2, V0PLL, CPLL, GPLL, AUPLL can be specified as its parent clock.
 
@@ -1722,7 +1722,7 @@ The characteristics of CPLL, GPLL, AUPLL are as follows:
 
 The binding relationships of the default parent clocks of each Video Port are as follows:
 
-![Source figure: 4.5.6.1 RK3588 DCLK Overview; PDF p. 49](/docs/rockchip-drm-display-driver/assets/en-p49-X343.png)
+![Source figure: 4.5.6.1 RK3588 DCLK Overview; PDF p. 49](/docs/rockchip-drm-display-driver/assets/en-p49-X343.webp)
 
 The characteristics of hdmi_phy0_pll and hdmi_phy1_pll are as follows:
 
@@ -2191,7 +2191,7 @@ For chips with the VOP 2.0 architecture, due to the adoption of a unified displa
 
 The Connector-mirror technology of VOP2 enables one Video Port to drive multiple display interfaces simultaneously, output the same display timing, and display the same content.
 
-![Source figure: 5.1 Connector-mirror; PDF p. 58](/docs/rockchip-drm-display-driver/assets/en-p58-X366.png)
+![Source figure: 5.1 Connector-mirror; PDF p. 58](/docs/rockchip-drm-display-driver/assets/en-p58-X366.webp)
 
 As shown in the figure, on RK3588, through the Connector-mirror technology, two HDMI/eDPs are connected to VP0, two DPs are connected to VP1, and two MIPI DSIs are connected to VP2. VP3 can output 7 channels simultaneously through BT656 and BT1120, with four groups of independent display outputs. The display timings of each group (two display interfaces on the same Video Port) are the same, and the displayed content is also the same.
 
@@ -2239,7 +2239,7 @@ Currently, the NVR SDK supports this function, and Android needs to update to an
 
 The Connector-split function provided by VOP2 is a technology similar to the mipi dual-channel mode. It allows the output of one Video Port to be divided horizontally into two paths, simultaneously driving two display interfaces to display the same display timing but independent content.
 
-![Source figure: 5.2 Connector-split; PDF p. 60](/docs/rockchip-drm-display-driver/assets/en-p60-X374.png)
+![Source figure: 5.2 Connector-split; PDF p. 60](/docs/rockchip-drm-display-driver/assets/en-p60-X374.webp)
 
 As shown in the above figure, if the split mode is enabled on VP0, the output of VP0 can simultaneously drive two display interfaces (HDMI0/1, eDP0/1, or other display interfaces that can be connected to VP0). The content displayed on the two display interfaces is the content of VP0's output horizontally divided into left and right parts. For example, if VP0 outputs at a resolution of 3840x1080, each of the two display interfaces displays 1920x1080.
 
@@ -2345,27 +2345,27 @@ For example, to turn on the split function of HDMI0 and DP0 on VP0 according to 
 
 2\. For the hardware connection method of SOC supporting 24-bit RGB output
 
-![Source figure: 6.1.1 Hardware Connection Method of VOP 1.0 RGB Interface; PDF p. 62](/docs/rockchip-drm-display-driver/assets/en-p62-X379.png)
+![Source figure: 6.1.1 Hardware Connection Method of VOP 1.0 RGB Interface; PDF p. 62](/docs/rockchip-drm-display-driver/assets/en-p62-X379.webp)
 
 3\. For the hardware connection method of SOC supporting 18-bit RGB output
 
-![Source figure: 6.1.1 Hardware Connection Method of VOP 1.0 RGB Interface; PDF p. 63](/docs/rockchip-drm-display-driver/assets/en-p63-X385.png)
+![Source figure: 6.1.1 Hardware Connection Method of VOP 1.0 RGB Interface; PDF p. 63](/docs/rockchip-drm-display-driver/assets/en-p63-X385.webp)
 
 4\. For the MCU interface in VOP 1.0, the connection method of the DATA line is the same as that of the RGB parallel connection. It should be noted that the 4 clock signals in the RGB parallel connection are multiplexed into the control signals of the MCU interface. The following is the specific correspondence:
 
-![Source figure: 6.1.1 Hardware Connection Method of VOP 1.0 RGB Interface; PDF p. 63](/docs/rockchip-drm-display-driver/assets/en-p63-X386.png)
+![Source figure: 6.1.1 Hardware Connection Method of VOP 1.0 RGB Interface; PDF p. 63](/docs/rockchip-drm-display-driver/assets/en-p63-X386.webp)
 
 #### 6.1.2 Hardware Connection Method of RGB Interface in VOP 2.0 and Later Versions
 
-![Source figure: 6.1.2 Hardware Connection Method of RGB Interface in VOP 2.0 and Later Versions; PDF p. 64](/docs/rockchip-drm-display-driver/assets/en-p64-X389.png)
+![Source figure: 6.1.2 Hardware Connection Method of RGB Interface in VOP 2.0 and Later Versions; PDF p. 64](/docs/rockchip-drm-display-driver/assets/en-p64-X389.webp)
 
 #### 6.1.3 Software Configuration Corresponding to Different display mode index
 
-![Source figure: 6.1.3 Software Configuration Corresponding to Different display mode index; PDF p. 64](/docs/rockchip-drm-display-driver/assets/en-p64-X390.png)
+![Source figure: 6.1.3 Software Configuration Corresponding to Different display mode index; PDF p. 64](/docs/rockchip-drm-display-driver/assets/en-p64-X390.webp)
 
 #### 6.1.4 Hardware Connection Method of BT.656 and BT.1120
 
-![Source figure: 6.1.4 Hardware Connection Method of BT.656 and BT.1120; PDF p. 64](/docs/rockchip-drm-display-driver/assets/en-p64-X391.png)
+![Source figure: 6.1.4 Hardware Connection Method of BT.656 and BT.1120; PDF p. 64](/docs/rockchip-drm-display-driver/assets/en-p64-X391.webp)
 
 According to the different processing orders of Y/U/V at the receiving end, if the display color is incorrect, different bus_formats can be adjusted in the DTS for adaptation. BT.656 and BT.1120 have the following four configurations respectively:
 
@@ -2395,27 +2395,27 @@ The definition of MEDIA_BUS_FMT can be referred to:
 
 ### 6.2 LVDS Data Mapping
 
-![Source figure: 6.2 LVDS Data Mapping; PDF p. 65](/docs/rockchip-drm-display-driver/assets/en-p65-X397.png)
+![Source figure: 6.2 LVDS Data Mapping; PDF p. 65](/docs/rockchip-drm-display-driver/assets/en-p65-X397.webp)
 
 ## 7. Scan Timing Instructions
 
 ### 7.1 Common Scan Timing Diagram
 
-![Source figure: 7.1 Common Scan Timing Diagram; PDF p. 66](/docs/rockchip-drm-display-driver/assets/en-p66-X403.png)
+![Source figure: 7.1 Common Scan Timing Diagram; PDF p. 66](/docs/rockchip-drm-display-driver/assets/en-p66-X403.webp)
 
 ### 7.2 DRM's Definition of Scan Timing
 
-![Source figure: 7.2 DRM's Definition of Scan Timing; PDF p. 66](/docs/rockchip-drm-display-driver/assets/en-p66-X405.png)
+![Source figure: 7.2 DRM's Definition of Scan Timing; PDF p. 66](/docs/rockchip-drm-display-driver/assets/en-p66-X405.webp)
 
 ### 7.3 Corresponding Relationship and Conversion of Software Configuration
 
-![Source figure: 7.3 Corresponding Relationship and Conversion of Software Configuration; PDF p. 67](/docs/rockchip-drm-display-driver/assets/en-p67-X409.png)
+![Source figure: 7.3 Corresponding Relationship and Conversion of Software Configuration; PDF p. 67](/docs/rockchip-drm-display-driver/assets/en-p67-X409.webp)
 
-![Source figure: 7.3 Corresponding Relationship and Conversion of Software Configuration; PDF p. 67](/docs/rockchip-drm-display-driver/assets/en-p67-X411.png)
+![Source figure: 7.3 Corresponding Relationship and Conversion of Software Configuration; PDF p. 67](/docs/rockchip-drm-display-driver/assets/en-p67-X411.webp)
 
 ### 7.4 Viewing the Currently Configured Timing
 
-![Source figure: 7.4 Viewing the Currently Configured Timing; PDF p. 67](/docs/rockchip-drm-display-driver/assets/en-p67-X412.png)
+![Source figure: 7.4 Viewing the Currently Configured Timing; PDF p. 67](/docs/rockchip-drm-display-driver/assets/en-p67-X412.webp)
 
 ## 8. Bandwidth Calculation Method
 
@@ -2423,7 +2423,7 @@ The definition of MEDIA_BUS_FMT can be referred to:
 
 Taking 1080P ARGB-format image data as an example:
 
-![Source figure: 8.1 Bandwidth of the Image; PDF p. 68](/docs/rockchip-drm-display-driver/assets/en-p68-X418.png)
+![Source figure: 8.1 Bandwidth of the Image; PDF p. 68](/docs/rockchip-drm-display-driver/assets/en-p68-X418.webp)
 
 The memory size occupied by one pixel in ARGB format: 4 Byte
 
@@ -2433,7 +2433,7 @@ If refreshed at 60fps, the occupied bandwidth is: 8,100 x 60fps = 474.6 Mbyte/s
 
 If the data format is changed to YUV420SP(NV12):
 
-![Source figure: 8.1 Bandwidth of the Image; PDF p. 68](/docs/rockchip-drm-display-driver/assets/en-p68-X419.png)
+![Source figure: 8.1 Bandwidth of the Image; PDF p. 68](/docs/rockchip-drm-display-driver/assets/en-p68-X419.webp)
 
 The memory size occupied by one pixel in NV12 format: 1.5 Byte
 
@@ -2443,7 +2443,7 @@ If refreshed at 60fps, the occupied bandwidth is: 3,037.5 x 60fps = 178 Mbyte/s
 
 ### 8.2 Bandwidth of the Display Interface
 
-![Source figure: 8.2 Bandwidth of the Display Interface; PDF p. 68](/docs/rockchip-drm-display-driver/assets/en-p68-X420.png)
+![Source figure: 8.2 Bandwidth of the Display Interface; PDF p. 68](/docs/rockchip-drm-display-driver/assets/en-p68-X420.webp)
 
 Taking the timing configured in the above figure as an example, the dclk required for 60-frame refresh under the current timing is: 131994240 hz, and the dts is actually configured as 132000000 hz after rounding:
 
@@ -2479,7 +2479,7 @@ x8(bpc) : means the bit-depth of each component is 8bit;
 cat /sys/kernel/debug/dri/0/summary
 ```
 
-![Source figure: 9.1.1 Using the Command; PDF p. 70](/docs/rockchip-drm-display-driver/assets/en-p70-X431.png)
+![Source figure: 9.1.1 Using the Command; PDF p. 70](/docs/rockchip-drm-display-driver/assets/en-p70-X431.webp)
 
 It should be noted that this command depends on the kernel's debugfs function. If the kernel does not enable the debugfs function or the system does not mount the debugfs node, it is necessary to ensure that the kernel enables the CONFIG_DEBUG_FS option and manually mount it through the following command:
 
@@ -2497,13 +2497,13 @@ mount -t debugfs none /sys/kernel/debug
 
 4\. The blue part is the VOP layer information. The first display device turns on the win0 layer, with a size of 1536x2048 and a format of XRGB. The second display device turns on the win0 layer, with a size of 1280x720 and a format of XRGB. src and dst represent the size and position of the source data and the display. If the sizes of src and dst are inconsistent, the VOP will perform scaling processing, as shown in the following figure:
 
-![Source figure: 9.1.2 Parameter Explanation; PDF p. 71](/docs/rockchip-drm-display-driver/assets/en-p71-X437.png)
+![Source figure: 9.1.2 Parameter Explanation; PDF p. 71](/docs/rockchip-drm-display-driver/assets/en-p71-X437.webp)
 
 5\. The orange part is some status information of VOP HDR and CSC. SDR indicates that the data sent by the application is in SDR format. If it is HDR-format data, the keyword HDR will be seen.
 
 6\. The summary information of the VOP2 platform is basically the same as that of the previous platforms, except that the previous VOP is changed to Video Port, and the layer names are changed from the original winx to Cluster-winx or Esmart-winx :
 
-![Source figure: 9.1.2 Parameter Explanation; PDF p. 71](/docs/rockchip-drm-display-driver/assets/en-p71-X438.png)
+![Source figure: 9.1.2 Parameter Explanation; PDF p. 71](/docs/rockchip-drm-display-driver/assets/en-p71-X438.webp)
 
 7\. Each layer has a format attribute below it. It may be a standard fourcc value such as AB24 , XR24 , NV12 , etc., indicating the format of the data in the framebuffer displayed by this layer. The specific meaning can be referred to [drm fourcc](https://elixir.bootlin.com/linux/latest/source/include/uapi/drm/drm_fourcc.h).
 
@@ -2545,7 +2545,7 @@ Sometimes, we find that the content displayed on the screen is abnormal. This ab
 
 First, it is necessary to ensure that the Linux kernel make menuconfig enables the CONFIG_ROCKCHIP_DRM_DEBUG option.
 
-![Source figure: 9.2.1 Usage Instructions; PDF p. 72](/docs/rockchip-drm-display-driver/assets/en-p72-X443.png)
+![Source figure: 9.2.1 Usage Instructions; PDF p. 72](/docs/rockchip-drm-display-driver/assets/en-p72-X443.webp)
 
 1\. Dump one frame of the currently displayed buffer
 
@@ -2578,11 +2578,11 @@ Disable color bar:
 
 1\. Display effect when color_bar is set to 1
 
-![Source figure: 9.3 Use the VP Self-test Mode to Display Color Bars; PDF p. 73](/docs/rockchip-drm-display-driver/assets/en-p73-X451.png)
+![Source figure: 9.3 Use the VP Self-test Mode to Display Color Bars; PDF p. 73](/docs/rockchip-drm-display-driver/assets/en-p73-X451.webp)
 
 2\. Display effect when color_bar is set to 2
 
-![Source figure: 9.3 Use the VP Self-test Mode to Display Color Bars; PDF p. 73](/docs/rockchip-drm-display-driver/assets/en-p73-X452.png)
+![Source figure: 9.3 Use the VP Self-test Mode to Display Color Bars; PDF p. 73](/docs/rockchip-drm-display-driver/assets/en-p73-X452.webp)
 
 For scenarios where the screen cannot be displayed or the display is abnormal in products, the VP self-test mode can be used for debugging according to the following process:
 
@@ -2666,7 +2666,7 @@ The usage of the buffer applied through DRM GEM can be known through the followi
 cat /sys/kernel/debug/dri/0/mm_dump
 ```
 
-![Source figure: 9.7 View the Usage of DRM Buffer; PDF p. 75](/docs/rockchip-drm-display-driver/assets/en-p75-X460.png)
+![Source figure: 9.7 View the Usage of DRM Buffer; PDF p. 75](/docs/rockchip-drm-display-driver/assets/en-p75-X460.webp)
 
 ### 9.8 View the GPIO State
 
@@ -2676,7 +2676,7 @@ During the initial bring-up and screen-lighting stage of the project, it is ofte
 cat /sys/kernel/debug/gpio
 ```
 
-![Source figure: 9.8 View the GPIO State; PDF p. 75](/docs/rockchip-drm-display-driver/assets/en-p75-X461.png)
+![Source figure: 9.8 View the GPIO State; PDF p. 75](/docs/rockchip-drm-display-driver/assets/en-p75-X461.webp)
 
 ### 9.9 Usage of modetest
 
@@ -2877,13 +2877,13 @@ modetest -M rockchip -s 156@71:1920x1080
 
 Through the above command, smpte color bars similar to the following can be displayed on HDMI-A-1, where 156 is the id of HDMI-A-1 and 71 is the id of VP0.
 
-![Source figure: 9.9 Usage of modetest; PDF p. 79](/docs/rockchip-drm-display-driver/assets/en-p79-X475.jpg)
+![Source figure: 9.9 Usage of modetest; PDF p. 79](/docs/rockchip-drm-display-driver/assets/en-p79-X475.webp)
 
 3\. Temporarily modify the values of some drm attributes manually
 
 For more usage methods, you can refer to the following usage instructions:
 
-![Source figure: 9.9 Usage of modetest; PDF p. 80](/docs/rockchip-drm-display-driver/assets/en-p80-X478.png)
+![Source figure: 9.9 Usage of modetest; PDF p. 80](/docs/rockchip-drm-display-driver/assets/en-p80-X478.webp)
 
 It should be noted that modetest specifies Drm resources such as plane, crtc, and connector by id. These ids can be queried through modetest or through the following command:
 
@@ -2981,7 +2981,7 @@ cat /sys/class/drm/card0-HDMI-A-1/edid > /data/edid.bin
 cat /sys/kernel/debug/dw-hdmi/status
 ```
 
-![Source figure: 9.13 View HDMI Status; PDF p. 81](/docs/rockchip-drm-display-driver/assets/en-p81-X484.png)
+![Source figure: 9.13 View HDMI Status; PDF p. 81](/docs/rockchip-drm-display-driver/assets/en-p81-X484.webp)
 
 ## 10. FAQ
 
@@ -2989,7 +2989,7 @@ cat /sys/kernel/debug/dw-hdmi/status
 
 There may be a log similar to the following:
 
-![Source figure: 10.1 VOP POST_BUF_EMPTY; PDF p. 82](/docs/rockchip-drm-display-driver/assets/en-p82-X490.png)
+![Source figure: 10.1 VOP POST_BUF_EMPTY; PDF p. 82](/docs/rockchip-drm-display-driver/assets/en-p82-X490.webp)
 
 Possible reasons are as follows:
 
@@ -3003,7 +3003,7 @@ If the system bandwidth is insufficient, the VOP cannot obtain data in a timely 
 
 Confirm whether there is an iommu pagefault error as shown in the following figure. If so, try updating to the latest code for testing first. If the problem still exists in the latest code, please submit a remine system and attach the relevant log;
 
-![Source figure: 10.1 VOP POST_BUF_EMPTY; PDF p. 82](/docs/rockchip-drm-display-driver/assets/en-p82-X492.png)
+![Source figure: 10.1 VOP POST_BUF_EMPTY; PDF p. 82](/docs/rockchip-drm-display-driver/assets/en-p82-X492.webp)
 
 3\. Logic voltage is too low
 
@@ -3125,7 +3125,7 @@ make ARCH=arm rv1106_defconfig rv1106-evb.config
 
 After turning off the vop iommu, the memory applied through DRM will be allocated from the CMA memory. The system's default CMA memory size is 16M. It needs to be adjusted to the corresponding size according to the scene requirements; otherwise, memory allocation may fail.
 
-![Source figure: 10.5 Method to Turn off iommu; PDF p. 84](/docs/rockchip-drm-display-driver/assets/en-p84-X502.png)
+![Source figure: 10.5 Method to Turn off iommu; PDF p. 84](/docs/rockchip-drm-display-driver/assets/en-p84-X502.webp)
 
 ### 10.6 Application Reference Documents for Various Interfaces
 
@@ -3202,7 +3202,7 @@ The default Y-direction mirror display is not supported. The default X-direction
 
 For the RV1106 and RV1103 platforms, the clock source of dclk_vop can be GPLL or CPLL. Their default frequencies are 1188000 KHz and 1000000 KHz respectively. The CRU module is designed such that the maximum frequency-division coefficient of dclk_vop supported is 32:
 
-![Source figure: 10.12 Problem of Small-resolution Screens on RV1106/RV1103 Failing to Light Up /; PDF p. 86](/docs/rockchip-drm-display-driver/assets/en-p86-X513.png)
+![Source figure: 10.12 Problem of Small-resolution Screens on RV1106/RV1103 Failing to Light Up /; PDF p. 86](/docs/rockchip-drm-display-driver/assets/en-p86-X513.webp)
 
 Therefore, the minimum frequencies of dclk_vop under the two PLLs are 37125 KHz and 31250 KHz by default. If the pixel clock of the resolution supported by the screen is less than the above frequencies, it may lead to problems such as failure to light up or abnormal display. If it is necessary to support a display device with a smaller resolution (for example, a resolution of 720x480p60/720x576p60 with a pixel clock of 27000 KHz), only by modifying the frequency of the clock source GPLL or CPLL can the minimum frequency supported by dclk_vop be reduced:
 

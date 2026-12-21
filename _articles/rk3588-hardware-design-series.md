@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p26.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p26.webp"
 ---
 # RK3588 hardware design: 30 circuit, PCB and validation topics
 

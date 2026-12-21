@@ -30,7 +30,7 @@ translation_method: machine-assisted; editorial review pending
 
 ### 2.1 インターフェイスプレビュー {#21-interface-preview}
 
-![機能テストインターフェイス、中国のソースp。 6. ..](/assets/localized/figures/en/73324c48a2f225386c22.png)
+![機能テストインターフェイス、中国のソースp。 6. ..](/assets/localized/figures/en/73324c48a2f225386c22.webp)
 
 機能テストインターフェイス、中国のソースp。 6. ..
 
@@ -75,7 +75,7 @@ WIFI パラメータ: `wifi_ap` は AP 名で、`password` はパスワードで
 
 `EncryptTool` ディレクトリーで `EncryptTool` を実行し、暗号化をクリックして `Factory_Test.ini` を選択します。 ツールは同じディレクトリに `Factory_Test_Signed.bin` を作成します。それを `Factory_Test.bin` に名前を変更します。
 
-![暗号化ツール、中国ソースp。 8. .](/assets/localized/figures/en/013e1d85290c0491827e.png)
+![暗号化ツール、中国ソースp。 8. .](/assets/localized/figures/en/013e1d85290c0491827e.webp)
 
 暗号化ツール、中国ソースp。 8. .
 
@@ -104,7 +104,7 @@ WIFI パラメータ: `wifi_ap` は AP 名で、`password` はパスワードで
 
 ### 3.1インターフェイスプレビュー {#31-interface-preview}
 
-![老化テストインターフェイス、中国の源p。 11.11.11](/docs/rockchip-box-factory-test-tool/images/cn-p011-1.png)
+![老化テストインターフェイス、中国の源p。 11.11.11](/docs/rockchip-box-factory-test-tool/images/cn-p011-1.webp)
 
 老化テストインターフェイス、中国の源p。 11.11.11
 

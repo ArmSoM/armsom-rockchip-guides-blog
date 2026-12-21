@@ -19,12 +19,12 @@ tags:
 - Forge1
 - Rockchip
 - ArmSoM
-image: /assets/rk3506/rk3506b-block.png
+image: /assets/rk3506/rk3506b-block.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![Illustration originale — RK3506B V1.0](/assets/rk3506/rk3506b-block.png)
+![Illustration originale — RK3506B V1.0](/assets/rk3506/rk3506b-block.webp)
 
 Cet article fournit la fiche technique V1.0 de RK3506B, datée du 2024-08-16, 50 pages**, ainsi qu'un guide de lecture technique couvrant l'architecture, le paquetage, les broches, les conditions électriques et la conception thermique. Ce n'est pas une traduction ligne par ligne; consultez le PDF original pour des tables complètes multiplexes et électriques.
 
@@ -54,9 +54,9 @@ Les capacités d'affichage comprennent jusqu'à 1280×1280@60fps, deux voies MIP
 
 ## Conception de l'emballage et des PCB {#package-and-pcb-design}
 
-![Marquage RK3506B et vue supérieure du paquet, page d'origine 15](/assets/rk3506/rk3506b-marking-top.png)
+![Marquage RK3506B et vue supérieure du paquet, page d'origine 15](/assets/rk3506/rk3506b-marking-top.webp)
 
-![RK3506B vues en bas et en côté, page d'origine 16](/assets/rk3506/rk3506b-bottom-side.png)
+![RK3506B vues en bas et en côté, page d'origine 16](/assets/rk3506/rk3506b-bottom-side.webp)
 
 Le paquet est FBGA333L, niveau de sensibilité à l'humidité 3, avec le matériau de la balle SnAgCu. Utilisez des dessins pour comprendre l'orientation, mais créez des empreintes de pas à partir de la table des dimensions et des fichiers de paquets actuels, et non des mesures prises à partir d'une image web.
 

@@ -20,7 +20,7 @@ tags:
 - LM7
 - Rockchip
 - ArmSoM
-image: /assets/rk3588/block-diagram.png
+image: /assets/rk3588/block-diagram.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -43,7 +43,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## Architecture et calcul {#architecture-and-compute}
 
-![Schéma de bloc RK3588 V1.4](/assets/rk3588/block-diagram.png)
+![Schéma de bloc RK3588 V1.4](/assets/rk3588/block-diagram.webp)
 
 Quatre cœurs A76 et quatre A55 partagent 3MB L3 ; chacun des A76 a 512KB L2 et chacun des A55 128KB L2. Quatre canaux 16 bits supportent LPDDR4/4X/5 avec un espace d'adresse jusqu'à 32GB. Le NPU à trois cœurs est évalué jusqu'à 6 TOPS, avec INT4/INT8/INT16, FP16, BF16 et TF32 énumérés. Les formats de puce ne garantissent pas chaque combinaison d'opérateur dans chaque version d'outil.
 
@@ -55,11 +55,11 @@ La sous-section JPEG Decoder à la page 9 se termine par -Embed quatre unités d
 
 ## Emballage et dimensions {#package-and-dimensions}
 
-![Marquage et vue en haut, page 17](/assets/rk3588/marking-top.png)
+![Marquage et vue en haut, page 17](/assets/rk3588/marking-top.webp)
 
-![Vue du bas et du côté, page 18](/assets/rk3588/package-bottom-side.png)
+![Vue du bas et du côté, page 18](/assets/rk3588/package-bottom-side.webp)
 
-![Tableau des dimensions de l'emballage, page 19](/assets/rk3588/package-dimensions.png)
+![Tableau des dimensions de l'emballage, page 19](/assets/rk3588/package-dimensions.webp)
 
 FCBGA1088L a un corps 23×23mm, un diamètre nominal de la boule 0.36mm et un pitch 0.65mm, MSL3 et un matériau de la boule SnAgCu. Les révisions techniques de V1.4 comprennent les dimensions des paquets et le diagramme. Construisez une empreinte PCB à partir de tolérances complètes et de fichiers de conception officiels, pas seulement des dimensions nominales.
 

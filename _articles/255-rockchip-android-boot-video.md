@@ -25,11 +25,11 @@ This guide explains the operating principle, customization and use of Android bo
 
 For quick use see §3. Native bootanimation is extended with bootvideo playback/control. Another important change processes boot-video audio in the audio service to maintain stable volume. The original flowchart is split into two image objects,shown consecutively below.
 
-![Bootvideo flow,upper part](/docs/rockchip-android-boot-video/images/bootvideo-flow.png)
+![Bootvideo flow,upper part](/docs/rockchip-android-boot-video/images/bootvideo-flow.webp)
 
 Bootvideo flow,upper part - Original source figure; PDF page 6 (CN).
 
-![Bootvideo flow,continuation](/docs/rockchip-android-boot-video/images/audio-flow.png)
+![Bootvideo flow,continuation](/docs/rockchip-android-boot-video/images/audio-flow.webp)
 
 Bootvideo flow,continuation - Original source figure; PDF page 6 (CN).
 
@@ -59,7 +59,7 @@ A successful build copies bootanimation.ts into the media directory of the syste
 out/target/product/rk3328_box/system/media/bootanimation.ts
 ```
 
-![Build output](/docs/rockchip-android-boot-video/images/installed-file.png)
+![Build output](/docs/rockchip-android-boot-video/images/installed-file.webp)
 
 Build output - Original source figure; PDF page 7 (CN).
 

@@ -21,7 +21,7 @@ tags:
 - RV1103
 date: '2026-11-23'
 last_modified_at: '2026-12-01'
-image: /assets/audio-effect-tuning/figure-01.png
+image: /assets/audio-effect-tuning/figure-01.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -47,7 +47,7 @@ La préférence de la source pour les microphones analogiques dans le travail su
 
 ## 2. Comprendre l'AEC : fin proche, fin lointaine et référence {#2-understand-aec-near-end-far-end-and-reference}
 
-[![Figure 1: flux de travail d'annulation d'écho acoustique](/assets/audio-effect-tuning/figure-01.png)](/assets/audio-effect-tuning/figure-01.png)
+[![Figure 1: flux de travail d'annulation d'écho acoustique](/assets/audio-effect-tuning/figure-01.webp)](/assets/audio-effect-tuning/figure-01.webp)
 
 *Figure 1: flux de travail acoustique d'annulation d'écho*
 
@@ -96,7 +96,7 @@ tinyplay /data/sine1000_16khz_2ch.wav -D 0 -d 0
 
 ### 3.2 Calculer la puissance à partir de la tension différentielle {#32-calculate-power-from-differential-voltage}
 
-[![Figure 3: Onde sinusoïdale maximale propre après filtrage RC](/assets/audio-effect-tuning/figure-03.png)](/assets/audio-effect-tuning/figure-03.png)
+[![Figure 3: Onde sinusoïdale maximale propre après filtrage RC](/assets/audio-effect-tuning/figure-03.webp)](/assets/audio-effect-tuning/figure-03.webp)
 
 *Figure 3: onde sinusoïdale maximale après filtrage RC*
 
@@ -149,11 +149,11 @@ rk_mpi_ao_test -i /data/sweep_16k_20_8000_16b_2ch.wav --sound_card_name=hw:0,0 \
 
 L'exemple d'enregistrement a **2ch**: gauche est la capture MIC et droite est le retour numérique. Dans cette configuration, le PCM de référence correspond au PCM envoyé pour lecture. Cet ordre appartient à l'exemple; vérifier à nouveau la cartographie sur d'autres images.
 
-[![Figure 5: Découpage dans l'enregistrement de balayage](/assets/audio-effect-tuning/figure-05.png)](/assets/audio-effect-tuning/figure-05.png)
+[![Figure 5: Découpage dans l'enregistrement de balayage](/assets/audio-effect-tuning/figure-05.webp)](/assets/audio-effect-tuning/figure-05.webp)
 
 *Figure 5 : coupure dans l'enregistrement de balayage*
 
-[![Figure 6: forme d'onde clippée amplifiée](/assets/audio-effect-tuning/figure-06.png)](/assets/audio-effect-tuning/figure-06.png)
+[![Figure 6: forme d'onde clippée amplifiée](/assets/audio-effect-tuning/figure-06.webp)](/assets/audio-effect-tuning/figure-06.webp)
 
 *Figure 6 : forme d'onde découpée agrandie*
 

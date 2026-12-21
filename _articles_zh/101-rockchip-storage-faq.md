@@ -32,7 +32,7 @@ excerpt: "Rockchip 存储 FAQ 全文：烧录、UBIFS、eMMC、NAND、SPI NOR �
 
 <!-- Chinese PDF p.6 -->
 
-![1.1 烧录过程中 Loader 的作用：配图（中文稿对应位置），第 6 页](/docs/rockchip-storage-faq/assets/cn-p006-figure-01.png)
+![1.1 烧录过程中 Loader 的作用：配图（中文稿对应位置），第 6 页](/docs/rockchip-storage-faq/assets/cn-p006-figure-01.webp)
 
 *1.1 烧录过程中 Loader 的作用：配图（中文稿对应位置），第 6 页*
 
@@ -46,7 +46,7 @@ excerpt: "Rockchip 存储 FAQ 全文：烧录、UBIFS、eMMC、NAND、SPI NOR �
 
 <!-- Chinese PDF p.6 -->
 
-![1.2 烧录 Flash 工具报错：配图（中文稿对应位置），第 6 页](/docs/rockchip-storage-faq/assets/cn-p006-figure-02.png)
+![1.2 烧录 Flash 工具报错：配图（中文稿对应位置），第 6 页](/docs/rockchip-storage-faq/assets/cn-p006-figure-02.webp)
 
 *1.2 烧录 Flash 工具报错：配图（中文稿对应位置），第 6 页*
 
@@ -230,7 +230,7 @@ Android toolMaskrom mode 下导出固件:
 
 <!-- Chinese PDF p.9 -->
 
-![1.7.1 Export Image：配图（中文稿对应位置），第 9 页](/docs/rockchip-storage-faq/assets/cn-p009-figure-01.png)
+![1.7.1 Export Image：配图（中文稿对应位置），第 9 页](/docs/rockchip-storage-faq/assets/cn-p009-figure-01.webp)
 
 *1.7.1 Export Image：配图（中文稿对应位置），第 9 页*
 
@@ -261,7 +261,7 @@ rl 0x0 0x10000 Exportimage.bin
 
 <!-- Chinese PDF p.10 -->
 
-![1.7.1 Export Image：配图（中文稿对应位置），第 10 页](/assets/localized/figures/en/3007267b7d3b037cd7ae.png)
+![1.7.1 Export Image：配图（中文稿对应位置），第 10 页](/assets/localized/figures/en/3007267b7d3b037cd7ae.webp)
 
 *1.7.1 Export Image：配图（中文稿对应位置），第 10 页*
 
@@ -275,7 +275,7 @@ rl 0x0 0x10000 Exportimage.bin
 
 <!-- Chinese PDF p.11 -->
 
-![1.7.2 Dump All：配图（中文稿对应位置），第 11 页](/docs/rockchip-storage-faq/assets/cn-p011-figure-01.png)
+![1.7.2 Dump All：配图（中文稿对应位置），第 11 页](/docs/rockchip-storage-faq/assets/cn-p011-figure-01.webp)
 
 *1.7.2 Dump All：配图（中文稿对应位置），第 11 页*
 
@@ -289,7 +289,7 @@ rl 0x0 0x10000 Exportimage.bin
 
 <!-- Chinese PDF p.11 -->
 
-![1.7.3 Flash Stress Test：配图（中文稿对应位置），第 11 页](/docs/rockchip-storage-faq/assets/cn-p011-figure-02.png)
+![1.7.3 Flash Stress Test：配图（中文稿对应位置），第 11 页](/docs/rockchip-storage-faq/assets/cn-p011-figure-02.webp)
 
 *1.7.3 Flash Stress Test：配图（中文稿对应位置），第 11 页*
 
@@ -303,7 +303,7 @@ rl 0x0 0x10000 Exportimage.bin
 
 <!-- Chinese PDF p.12 -->
 
-![1.7.4 Flash Erase All：配图（中文稿对应位置），第 12 页](/docs/rockchip-storage-faq/assets/cn-p012-figure-01.png)
+![1.7.4 Flash Erase All：配图（中文稿对应位置），第 12 页](/docs/rockchip-storage-faq/assets/cn-p012-figure-01.webp)
 
 *1.7.4 Flash Erase All：配图（中文稿对应位置），第 12 页*
 
@@ -1059,7 +1059,7 @@ Android tool
 
 <!-- Chinese PDF p.25 -->
 
-![3.3 EMMC 使用一段时候后损坏或固件丢失：配图（中文稿对应位置），第 25 页](/docs/rockchip-storage-faq/assets/cn-p025-figure-01.png)
+![3.3 EMMC 使用一段时候后损坏或固件丢失：配图（中文稿对应位置），第 25 页](/docs/rockchip-storage-faq/assets/cn-p025-figure-01.webp)
 
 *3.3 EMMC 使用一段时候后损坏或固件丢失：配图（中文稿对应位置），第 25 页*
 
@@ -1121,7 +1121,7 @@ EMMC没有焊接好或者PCB有问题BOOTROM启动会用8线模式,如果EMMC D1
 
 <!-- Chinese PDF p.27 -->
 
-![3.4 EMMC 升级固件后启动停留在maskrom模式：配图（中文稿对应位置），第 27 页](/docs/rockchip-storage-faq/assets/cn-p027-figure-01.png)
+![3.4 EMMC 升级固件后启动停留在maskrom模式：配图（中文稿对应位置），第 27 页](/docs/rockchip-storage-faq/assets/cn-p027-figure-01.webp)
 
 *3.4 EMMC 升级固件后启动停留在maskrom模式：配图（中文稿对应位置），第 27 页*
 
@@ -1238,7 +1238,7 @@ fopen 添加 O_SYNC 或者 O_DIRECT 符号,或者写数据后添加 fsync,如果
 
 <!-- Chinese PDF p.30 -->
 
-![4.8 Flash uboot 阶段 mtd 接口对比 mtd_block 接口：配图（中文稿对应位置），第 30 页](/assets/localized/figures/en/e198efb8bae5d31e1463.png)
+![4.8 Flash uboot 阶段 mtd 接口对比 mtd_block 接口：配图（中文稿对应位置），第 30 页](/assets/localized/figures/en/e198efb8bae5d31e1463.webp)
 
 *4.8 Flash uboot 阶段 mtd 接口对比 mtd_block 接口：配图（中文稿对应位置），第 30 页*
 
@@ -1296,7 +1296,7 @@ uboot 和 kernel 阶段 FSPI 读数据默认都是配置为四线传输,如果�
 
 <!-- Chinese PDF p.31 -->
 
-![5.3 Controller FSPI 建立保持指标不做测量：配图（中文稿对应位置），第 31 页](/docs/rockchip-storage-faq/assets/cn-p031-figure-01.png)
+![5.3 Controller FSPI 建立保持指标不做测量：配图（中文稿对应位置），第 31 页](/docs/rockchip-storage-faq/assets/cn-p031-figure-01.webp)
 
 *5.3 Controller FSPI 建立保持指标不做测量：配图（中文稿对应位置），第 31 页*
 
@@ -1493,7 +1493,7 @@ drivers/rkflash/sfc_nand_mtd_bbt.c
 
 <!-- Chinese PDF p.35 -->
 
-![7.3 SLC Nand 烧录器烧录不支持母片镜像：配图（中文稿对应位置），第 35 页](/docs/rockchip-storage-faq/assets/cn-p035-figure-01.png)
+![7.3 SLC Nand 烧录器烧录不支持母片镜像：配图（中文稿对应位置），第 35 页](/docs/rockchip-storage-faq/assets/cn-p035-figure-01.webp)
 
 *7.3 SLC Nand 烧录器烧录不支持母片镜像：配图（中文稿对应位置），第 35 页*
 
@@ -1511,7 +1511,7 @@ oob 数据(meta data 和 BCH)在制作镜像时这一层添加,烧录烧录镜�
 
 <!-- Chinese PDF p.36 -->
 
-![7.4 SLC Nand 烧录器烧录镜像为有效数据及冗余 oob 数据：配图（中文稿对应位置），第 36 页](/assets/localized/figures/en/04fe51724e6183e4d7bc.png)
+![7.4 SLC Nand 烧录器烧录镜像为有效数据及冗余 oob 数据：配图（中文稿对应位置），第 36 页](/assets/localized/figures/en/04fe51724e6183e4d7bc.webp)
 
 *7.4 SLC Nand 烧录器烧录镜像为有效数据及冗余 oob 数据：配图（中文稿对应位置），第 36 页*
 
@@ -1525,7 +1525,7 @@ oob 数据(meta data 和 BCH)在控制器这一层添加,用戶用来烧录的�
 
 <!-- Chinese PDF p.37 -->
 
-![7.5 SLC Nand SDK 输出镜像为有效数据(不包含冗余 oob 数据)：配图（中文稿对应位置），第 37 页](/assets/localized/figures/en/371bfa6a27194ec1ba0f.png)
+![7.5 SLC Nand SDK 输出镜像为有效数据(不包含冗余 oob 数据)：配图（中文稿对应位置），第 37 页](/assets/localized/figures/en/371bfa6a27194ec1ba0f.webp)
 
 *7.5 SLC Nand SDK 输出镜像为有效数据(不包含冗余 oob 数据)：配图（中文稿对应位置），第 37 页*
 
@@ -1539,7 +1539,7 @@ RK SDK slc nand(并口)使用的是 host controller 集成的 bch 模块做 ECC,
 
 <!-- Chinese PDF p.37 -->
 
-![7.6 SLC Nand 软件中 ECC Layout：配图（中文稿对应位置），第 37 页](/docs/rockchip-storage-faq/assets/cn-p037-figure-02.png)
+![7.6 SLC Nand 软件中 ECC Layout：配图（中文稿对应位置），第 37 页](/docs/rockchip-storage-faq/assets/cn-p037-figure-02.webp)
 
 *7.6 SLC Nand 软件中 ECC Layout：配图（中文稿对应位置），第 37 页*
 
@@ -1832,7 +1832,7 @@ Date:   Thu Dec 17 16:05:27 2020 +0800
 
 <!-- Chinese PDF p.43 -->
 
-![8.5 SPI Nand 软件 BBT store in flash 保护机制：配图（中文稿对应位置），第 43 页](/docs/rockchip-storage-faq/assets/cn-p043-figure-01.png)
+![8.5 SPI Nand 软件 BBT store in flash 保护机制：配图（中文稿对应位置），第 43 页](/docs/rockchip-storage-faq/assets/cn-p043-figure-01.webp)
 
 *8.5 SPI Nand 软件 BBT store in flash 保护机制：配图（中文稿对应位置），第 43 页*
 
@@ -1911,7 +1911,7 @@ Date:   Sun Sep 24 20:24:00 2023 +0800
 
 <!-- Chinese PDF p.45 -->
 
-![8.7 SPI Nand SDK 输出镜像为有效数据(不包含冗余 oob 数据)：配图（中文稿对应位置），第 45 页](/assets/localized/figures/en/4c460ba5971c7f506519.png)
+![8.7 SPI Nand SDK 输出镜像为有效数据(不包含冗余 oob 数据)：配图（中文稿对应位置），第 45 页](/assets/localized/figures/en/4c460ba5971c7f506519.webp)
 
 *8.7 SPI Nand SDK 输出镜像为有效数据(不包含冗余 oob 数据)：配图（中文稿对应位置），第 45 页*
 

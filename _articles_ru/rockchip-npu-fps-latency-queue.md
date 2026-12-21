@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Визуальная программа Rockchip, непрерывно выдающая 30 FPS, вполне способна отобразить сцену на сотни миллисекунд назад. Сигналы тревоги или элементы взаимодействия человека с компьютером следует учитывать с момента сбора данных до момента отображения результатов или отправки сообщения.
@@ -42,7 +42,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Rockchip RKNN Model Zoo](https://github.com/airockchip/rknn_model_zoo)

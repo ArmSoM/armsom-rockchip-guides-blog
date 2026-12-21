@@ -47,7 +47,7 @@ tags: [ArmSoM, Rockchip, FactoryTool, firmware, production]
 
 ### 2.1 Групповая прошивка FactoryTool
 
-![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p004-figure-01.png)
+![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p004-figure-01.webp)
 
 *Снимок инструмента из английского оригинала*
 
@@ -59,7 +59,7 @@ tags: [ArmSoM, Rockchip, FactoryTool, firmware, production]
 
 ### 2.2 OemTool: создание образа Demo
 
-![Снимок инструмента из английского оригинала](/assets/localized/figures/en/eb6f90a9ee6f0790ed28.png)
+![Снимок инструмента из английского оригинала](/assets/localized/figures/en/eb6f90a9ee6f0790ed28.webp)
 
 *Снимок инструмента из английского оригинала*
 
@@ -75,7 +75,7 @@ tags: [ArmSoM, Rockchip, FactoryTool, firmware, production]
 
 ### 2.3 SD_Firmware_Tool: SD-карты обновления
 
-![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p006-figure-01.png)
+![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p006-figure-01.webp)
 
 *Снимок инструмента из английского оригинала*
 
@@ -91,7 +91,7 @@ tags: [ArmSoM, Rockchip, FactoryTool, firmware, production]
 
 ### 2.4 SpiImageTool: образы программатора
 
-![Снимок инструмента из английского оригинала](/assets/localized/figures/en/983578382c2aab2e5af9.png)
+![Снимок инструмента из английского оригинала](/assets/localized/figures/en/983578382c2aab2e5af9.webp)
 
 *Снимок инструмента из английского оригинала*
 
@@ -113,7 +113,7 @@ tags: [ArmSoM, Rockchip, FactoryTool, firmware, production]
 
 2. В AndroidTool/rockdev выполните mkupdate.bat для создания update.img; в Ubuntu — mkupdate.sh. На снимке содержимое mkupdate.bat:
 
-![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p007-figure-01.png)
+![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p007-figure-01.webp)
 
 *Снимок инструмента из английского оригинала*
 
@@ -124,13 +124,13 @@ RKImageMaker.exe -RK31 RK3188Loader(L)_V2.10.bin Image\update.img update.img -os
 
 Обратите внимание на -RK31: значение должно соответствовать устройству. Если оно неизвестно, откройте AndroidTool, Advanced Functions, выберите loader платформы и нажмите Download.
 
-![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p007-figure-02.png)
+![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p007-figure-02.webp)
 
 *Снимок инструмента из английского оригинала*
 
 Нажмите Read Chip Info внизу. Справа появятся сведения; Image Chip Flag — нужный параметр.
 
-![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p007-figure-03.png)
+![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p007-figure-03.webp)
 
 *Снимок инструмента из английского оригинала*
 
@@ -160,13 +160,13 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.1 Ошибка загрузки Boot: случай 1
 
-![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p008-figure-01.png)
+![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p008-figure-01.webp)
 
 *Снимок инструмента из английского оригинала*
 
 Сообщение журнала:
 
-![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p009-figure-01.png)
+![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p009-figure-01.webp)
 
 *Снимок инструмента из английского оригинала*
 
@@ -178,7 +178,7 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.2 Ошибка загрузки Boot: случай 2
 
-![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p009-figure-02.png)
+![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p009-figure-02.webp)
 
 *Снимок инструмента из английского оригинала*
 
@@ -186,7 +186,7 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.3 Ошибка подготовки IDB
 
-![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p009-figure-03.png)
+![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p009-figure-03.webp)
 
 *Снимок инструмента из английского оригинала*
 
@@ -194,7 +194,7 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.4 Ошибка загрузки IDB
 
-![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p010-figure-01.png)
+![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p010-figure-01.webp)
 
 *Снимок инструмента из английского оригинала*
 
@@ -206,7 +206,7 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.5 Ошибка загрузки прошивки
 
-![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p010-figure-02.png)
+![Снимок инструмента из английского оригинала](/docs/rockchip-firmware-production/assets/en-p010-figure-02.webp)
 
 *Снимок инструмента из английского оригинала*
 

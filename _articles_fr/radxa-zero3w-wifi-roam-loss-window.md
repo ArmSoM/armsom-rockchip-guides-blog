@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Pour les collecteurs ZERO 3W ou ArmSoM équipés de modules sans fil, la couche application se préoccupe de la durée pendant laquelle les données ne sont pas disponibles et si elles seront à nouveau téléchargées après la récupération.
@@ -33,7 +33,7 @@ Par exemple, si 10 enregistrements sont collectés par seconde, une interruption
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Interface matérielle de la série Radxa ZERO 3](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

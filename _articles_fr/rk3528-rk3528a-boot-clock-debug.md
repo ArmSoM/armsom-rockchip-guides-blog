@@ -14,7 +14,7 @@ tags:
 - RK3528
 - RK3528A
 - conception matérielle
-image: /assets/localized/figures/en/e08c4db7ca03d1f4b835.png
+image: /assets/localized/figures/en/e08c4db7ca03d1f4b835.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,27 +52,27 @@ NPOR est actif bas et son arrachement externe doit utiliser le PMUIO_VCC3V3 doma
 
 Aucun original anglais correspondant n'a été fourni. Les quatre langues utilisent les chiffres PDF chinois ci-dessous, étiquetés séparément par puce et page physique; les images RK3528 ne sont pas présentées sous forme d'images RK3528A.
 
-[![RK3528 · RK3528 / RK3528A démarrage et débogage: horloges, réinitialisation, Maskrom et UART · PDF 18](/assets/localized/figures/en/e08c4db7ca03d1f4b835.png)](/assets/localized/figures/en/e08c4db7ca03d1f4b835.png)
+[![RK3528 · RK3528 / RK3528A démarrage et débogage: horloges, réinitialisation, Maskrom et UART · PDF 18](/assets/localized/figures/en/e08c4db7ca03d1f4b835.webp)](/assets/localized/figures/en/e08c4db7ca03d1f4b835.webp)
 
 RK3528 · CN · PDF 18
 
-[![RK3528 · RK3528 / RK3528A démarrage et débogage: horloges, réinitialisation, Maskrom et UART · PDF 20](/assets/localized/figures/en/3d6a4abb8685dd006751.png)](/assets/localized/figures/en/3d6a4abb8685dd006751.png)
+[![RK3528 · RK3528 / RK3528A démarrage et débogage: horloges, réinitialisation, Maskrom et UART · PDF 20](/assets/localized/figures/en/3d6a4abb8685dd006751.webp)](/assets/localized/figures/en/3d6a4abb8685dd006751.webp)
 
 RK3528 · CN · PDF 20
 
-[![RK3528 · RK3528 / RK3528A démarrage et débogage: horloges, réinitialisation, Maskrom et UART · PDF 19](/assets/localized/figures/en/cc0b81223ea3698544db.png)](/assets/localized/figures/en/cc0b81223ea3698544db.png)
+[![RK3528 · RK3528 / RK3528A démarrage et débogage: horloges, réinitialisation, Maskrom et UART · PDF 19](/assets/localized/figures/en/cc0b81223ea3698544db.webp)](/assets/localized/figures/en/cc0b81223ea3698544db.webp)
 
 RK3528 · CN · PDF 19
 
-[![RK3528A · RK3528 / RK3528A démarrage et débogage: horloges, réinitialisation, Maskrom et UART · PDF 18](/assets/localized/figures/en/9e4c17f6536f255085d6.png)](/assets/localized/figures/en/9e4c17f6536f255085d6.png)
+[![RK3528A · RK3528 / RK3528A démarrage et débogage: horloges, réinitialisation, Maskrom et UART · PDF 18](/assets/localized/figures/en/9e4c17f6536f255085d6.webp)](/assets/localized/figures/en/9e4c17f6536f255085d6.webp)
 
 RK3528A · CN · PDF 18
 
-[![RK3528A · RK3528 / RK3528A démarrage et débogage: horloges, réinitialisation, Maskrom et UART · PDF 20](/assets/localized/figures/en/955db56ab7d87f16e415.png)](/assets/localized/figures/en/955db56ab7d87f16e415.png)
+[![RK3528A · RK3528 / RK3528A démarrage et débogage: horloges, réinitialisation, Maskrom et UART · PDF 20](/assets/localized/figures/en/955db56ab7d87f16e415.webp)](/assets/localized/figures/en/955db56ab7d87f16e415.webp)
 
 RK3528A · CN · PDF 20
 
-[![RK3528A · RK3528 / RK3528A démarrage et débogage: horloges, réinitialisation, Maskrom et UART · PDF 19](/assets/localized/figures/en/3ed939ce07fb691be03f.png)](/assets/localized/figures/en/3ed939ce07fb691be03f.png)
+[![RK3528A · RK3528 / RK3528A démarrage et débogage: horloges, réinitialisation, Maskrom et UART · PDF 19](/assets/localized/figures/en/3ed939ce07fb691be03f.webp)](/assets/localized/figures/en/3ed939ce07fb691be03f.webp)
 
 RK3528A · CN · PDF 19
 

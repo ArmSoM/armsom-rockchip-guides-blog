@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 The signal is very good when placed at the workstation, and it cannot replace the acceptance of the whole machine. When designing a chassis for Orange Pi 5B or ArmSoM with wireless expansion, first confirm the antenna connection method of the specific wireless module, and then consider the antenna position as part of the overall design.
@@ -33,7 +33,7 @@ Write the antenna fixing position, cable direction and cover photos into the ass
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Orange Pi 5B official board level configuration](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

@@ -81,7 +81,7 @@ Basic RK SPI slave transfer sequence:
 
 <!-- cn PDF p.5 -->
 
-![Chinese source figure (p.5)](/assets/localized/figures/en/30d4be675e78028c3a33.png)
+![Chinese source figure (p.5)](/assets/localized/figures/en/30d4be675e78028c3a33.webp)
 
 *Chinese source figure (p.5)*
 
@@ -104,7 +104,7 @@ Master side:
 
 <!-- cn PDF p.6 -->
 
-![Chinese source figure (p.6)](/docs/rockchip-rtthread-spi/assets/cn-p006-figure-01.png)
+![Chinese source figure (p.6)](/docs/rockchip-rtthread-spi/assets/cn-p006-figure-01.webp)
 
 *Chinese source figure (p.6)*
 

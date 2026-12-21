@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p80.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p80.webp"
 ---
 
 
@@ -43,11 +43,11 @@ EXT_EN assigns master/slave; SYNC/SYNC_CLK synchronize the dual design, with VDC
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 and RK806: single and dual PMIC power trees · 2-60](/assets/rk3588-hardware-series/rk3588-en-p80.png)](/assets/rk3588-hardware-series/rk3588-en-p80.png)
+[![RK3588 and RK806: single and dual PMIC power trees · 2-60](/assets/rk3588-hardware-series/rk3588-en-p80.webp)](/assets/rk3588-hardware-series/rk3588-en-p80.webp)
 
 English original · PDF 80 · 2-60
 
-[![RK3588 and RK806: single and dual PMIC power trees · 2-63](/assets/rk3588-hardware-series/rk3588-en-p83.png)](/assets/rk3588-hardware-series/rk3588-en-p83.png)
+[![RK3588 and RK806: single and dual PMIC power trees · 2-63](/assets/rk3588-hardware-series/rk3588-en-p83.webp)](/assets/rk3588-hardware-series/rk3588-en-p83.webp)
 
 English original · PDF 83 · 2-63
 

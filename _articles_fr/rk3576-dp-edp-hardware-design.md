@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p115.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p115.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ L'impédance de référence est 100. pour DP dédié, 95. pour USB et 90. pour e
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Conception RK3576 DP/eDP: répartition PHY, AUX et écarts de couplage · 2-116](/assets/rk3576-hardware-series-2/rk3576-en-p115.png)](/assets/rk3576-hardware-series-2/rk3576-en-p115.png)
+[![Conception RK3576 DP/eDP: répartition PHY, AUX et écarts de couplage · 2-116](/assets/rk3576-hardware-series-2/rk3576-en-p115.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p115.webp)
 
 Original anglais · PDF 115 · 2-116
 
-[![RK3576 DP/eDP conception: PHY répartition, AUX et accouplements des écarts · 2-121](/assets/rk3576-hardware-series-2/rk3576-en-p118.png)](/assets/rk3576-hardware-series-2/rk3576-en-p118.png)
+[![RK3576 DP/eDP conception: PHY répartition, AUX et accouplements des écarts · 2-121](/assets/rk3576-hardware-series-2/rk3576-en-p118.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p118.webp)
 
 Original anglais · PDF 118 · 2-121
 

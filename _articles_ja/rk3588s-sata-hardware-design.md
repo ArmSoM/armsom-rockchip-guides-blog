@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/2809a71298102cb343df.png
+image: /assets/localized/figures/en/2809a71298102cb343df.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,11 +51,11 @@ translation_method: machine-assisted; editorial review pending
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S SATA: 3つのコントローラーおよび共有PHYs · 2-92](/assets/localized/figures/en/2809a71298102cb343df.png)](/assets/localized/figures/en/2809a71298102cb343df.png)
+[![RK3588S SATA: 3つのコントローラーおよび共有PHYs · 2-92](/assets/localized/figures/en/2809a71298102cb343df.webp)](/assets/localized/figures/en/2809a71298102cb343df.webp)
 
 中国語オリジナル・PDF 91・2-92
 
-[![RK3588S SATA: 3つのコントローラーおよび共有PHYsの2-93](/assets/localized/figures/en/d37c9fd2b88dbb4ee76b.png)](/assets/localized/figures/en/d37c9fd2b88dbb4ee76b.png)
+[![RK3588S SATA: 3つのコントローラーおよび共有PHYsの2-93](/assets/localized/figures/en/d37c9fd2b88dbb4ee76b.webp)](/assets/localized/figures/en/d37c9fd2b88dbb4ee76b.webp)
 
 中国語オリジナル・PDF 93・2-93
 

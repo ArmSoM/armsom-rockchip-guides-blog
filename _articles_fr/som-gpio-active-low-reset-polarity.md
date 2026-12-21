@@ -13,8 +13,8 @@ tags:
 - GPIO
 - SoM
 - RESET_N
-image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png
-social_image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png
+image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.webp
+social_image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.webp
 social_image_alt: Niveaux physiques pour les deux états d’un reset actif à l’état bas
 ---
 
@@ -32,7 +32,7 @@ gpioinfo --help
 gpioinfo
 ```
 
-![Niveaux physiques pour les deux états d’un reset actif à l’état bas](/assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png)
+![Niveaux physiques pour les deux états d’un reset actif à l’état bas](/assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.webp)
 
 ## Observer un démarrage normal
 

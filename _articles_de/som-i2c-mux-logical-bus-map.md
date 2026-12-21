@@ -14,7 +14,7 @@ tags:
 - sysfs
 - SoM
 image: /assets/engineering-notes-20261208/som-i2c-mux-logical-bus-map.webp
-social_image: /assets/engineering-notes-20261208/som-i2c-mux-logical-bus-map-share.png
+social_image: /assets/engineering-notes-20261208/som-i2c-mux-logical-bus-map-share.webp
 social_image_alt: Elternadapter, Multiplexer bei 0x71 und logischer Adapter hinter Kanal 1
 ---
 

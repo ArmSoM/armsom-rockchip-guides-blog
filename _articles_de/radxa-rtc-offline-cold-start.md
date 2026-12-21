@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 Das Problem kann im Ausschaltzeitpunkt oder in der Zeitanzeige beim Start liegen. Bei der Betrachtung industrieller Ziele der ROCK-Serie oder ArmSoM sollten Hardware-Taktung, System-Taktung und Netzwerk-Taktung separat bewertet werden.
@@ -41,7 +41,7 @@ cat /sys/class/rtc/rtc0/name
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-forge1) · [Forge1 · Produktseite](https://www.armsom.org/product-page/forge1)
 - [Hardware-Schnittstelle der Radxa ROCK 5B-Serie](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

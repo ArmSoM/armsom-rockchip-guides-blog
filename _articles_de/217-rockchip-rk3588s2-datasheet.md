@@ -94,7 +94,7 @@ Weitere Funktionen. Mehrere GPIO-Gruppen bieten Interrupts an jedem GPIO, Pegel-
 
 ## 1.3 Blockdiagramm
 
-![1-1. Blockdiagramm (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-1-1.png)
+![1-1. Blockdiagramm (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-1-1.webp)
 
 1-1. Blockdiagramm (englisches Original).
 
@@ -110,11 +110,11 @@ RK3588S2 und RK3588S2-DV sind RoHS-konforme FCCSP1253L-Anwendungsprozessoren, 90
 
 Rockchip bezeichnet die Marke, RKXXXX den Chip, ABC den Unterauftragnehmer, XXXXXX das Die-Los, DEFG das Datum und NXXXXXX FXX das OSAT-Unterlos. Der Punkt markiert Pin1. Das Bild zeigt YYWW, die Legende DEFG; beide Angaben bleiben erhalten.
 
-![2-1. Gehäusemarkierung (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-1.png)
+![2-1. Gehäusemarkierung (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-1.webp)
 
 2-1. Gehäusemarkierung (englisches Original).
 
-![2-2. Gehäusemarkierung (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-2.png)
+![2-2. Gehäusemarkierung (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-2.webp)
 
 2-2. Gehäusemarkierung (englisches Original).
 
@@ -122,19 +122,19 @@ Rockchip bezeichnet die Marke, RKXXXX den Chip, ABC den Unterauftragnehmer, XXXX
 
 Die Quelle vergibt2-4 doppelt für Unter-/Seitenansicht; Dateinamen unterscheiden sie. Maße bleiben in mm/Zoll.
 
-![2-3. Gehäuseoberansicht (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-3.png)
+![2-3. Gehäuseoberansicht (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-3.webp)
 
 2-3. Gehäuseoberansicht (englisches Original).
 
-![2-4-bottom. Gehäuseunteransicht (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-4-bottom.png)
+![2-4-bottom. Gehäuseunteransicht (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-4-bottom.webp)
 
 2-4-bottom. Gehäuseunteransicht (englisches Original).
 
-![2-4-side. Gehäuseseitenansicht (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-4-side.png)
+![2-4-side. Gehäuseseitenansicht (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-4-side.webp)
 
 2-4-side. Gehäuseseitenansicht (englisches Original).
 
-![2-5. Gehäuseabmessungen (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-5.png)
+![2-5. Gehäuseabmessungen (englisches Original).](/docs/rockchip-rk3588s2-datasheet/images/figure-2-5.webp)
 
 2-5. Gehäuseabmessungen (englisches Original).
 

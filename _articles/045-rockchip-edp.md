@@ -33,13 +33,13 @@ This document primarily introduces the basic features, workflow, and analysis gu
 
 The interaction process between applications and the DRM driver through libdrm is as follows:
 
-![Source technical figure (EN, 6)](/docs/rockchip-edp/assets/en-p6-1.png)
+![Source technical figure (EN, 6)](/docs/rockchip-edp/assets/en-p6-1.webp)
 
 ### 2.2 eDP Interface System Framework
 
 The following figure is a typical application block diagram of eDP:
 
-![Source technical figure (EN, 7)](/docs/rockchip-edp/assets/en-p7-1.png)
+![Source technical figure (EN, 7)](/docs/rockchip-edp/assets/en-p7-1.webp)
 
 The eDP protocol is an expansion of the DP (Display Port) protocol in the direction of embedded applications and has been widely used in product fields such as laptops, tablet computers, and mobile phones.
 
@@ -59,7 +59,7 @@ HPD can reflect the working status of the Sink device. When HPD is high, it usua
 
 ### 2.3 eDP Link Training
 
-![Source technical figure (EN, 8)](/docs/rockchip-edp/assets/en-p8-1.png)
+![Source technical figure (EN, 8)](/docs/rockchip-edp/assets/en-p8-1.webp)
 
 As shown in the figure above, the process of Link Training is as follows:
 
@@ -721,7 +721,7 @@ Refers to the current color format in use, details are in include/uapi/linux/med
 
 The following figure is excerpted from the example DTS Panel "lg,lp079qx1-sp0v" corresponding Datasheet:
 
-![Source technical figure (EN, 22)](/docs/rockchip-edp/assets/en-p22-1.png)
+![Source technical figure (EN, 22)](/docs/rockchip-edp/assets/en-p22-1.webp)
 
 Editable transcription of the timing table above (blank notes remain blank):
 
@@ -768,9 +768,9 @@ index 8c1d0f37b8a3..e58dd8aae2ee 100644
 
 For the "lg,lp079qx1-sp0v" panel, the Panel Self-Test mode is a dynamic switch between the following two images:
 
-![Source technical figure (EN, 23)](/docs/rockchip-edp/assets/en-p23-1.png)
+![Source technical figure (EN, 23)](/docs/rockchip-edp/assets/en-p23-1.webp)
 
-![Source technical figure (EN, 24)](/docs/rockchip-edp/assets/en-p24-1.png)
+![Source technical figure (EN, 24)](/docs/rockchip-edp/assets/en-p24-1.webp)
 
 #### 4.2.2 Controller Self-Test Mode
 
@@ -795,7 +795,7 @@ index 8c1d0f37b8a3..07a9de32f910 100644
 
 The eDP Controller Self-Test mode displays the following image by default:
 
-![Source technical figure (EN, 25)](/docs/rockchip-edp/assets/en-p25-1.png)
+![Source technical figure (EN, 25)](/docs/rockchip-edp/assets/en-p25-1.webp)
 
 #### 4.2.3 PSR Mode
 
@@ -863,7 +863,7 @@ Taking the dual eDP Connector-split scenario as an example, the application scen
 
 3. The DRM framework only registers one Connector, and the application layer can only query the eDP0 device.
 
-![Source technical figure (EN, 27)](/docs/rockchip-edp/assets/en-p27-1.png)
+![Source technical figure (EN, 27)](/docs/rockchip-edp/assets/en-p27-1.webp)
 
 The example DTS configuration is Kernel-6.1 arch/arm64/boot/dts/rockchip/rk3588-vehicle-serdes-display-v20.dtsi, with key configurations as follows:
 
@@ -937,7 +937,7 @@ The interface displaying on the left in the Connector-split function needs to ad
 
 The Connector-split function typically maps a single VP-driven interface to two screens/monitors, whereas for scenarios where two identical interfaces drive a single screen/monitor, the rockchip,dual-channel property of the left display interface must be enabled.
 
-![Source technical figure (EN, 28)](/docs/rockchip-edp/assets/en-p28-1.png)
+![Source technical figure (EN, 28)](/docs/rockchip-edp/assets/en-p28-1.webp)
 
 The Dual-channel mode can be understood as a subset of the Connector-split function, sharing the same implementation mechanism. The difference lies in the fact that when the left connector is mapped, the timing must be configured to match the actual output timing of the VP, whereas when the split-mode property is enabled, it is configured to be 1/2 of the actual VP timing.
 
@@ -1563,7 +1563,7 @@ In Force HPD mode, since there is no HPD signal to notify the Sink end's ready s
 
 Timing configuration should refer to the Panel DTS Configuration section to confirm the enable-delay- ms/reset-delay-ms/prepare-delay-ms/unprepare-delay-ms/disable-delay-ms settings using an oscilloscope.
 
-![Source technical figure (EN, 41)](/docs/rockchip-edp/assets/en-p41-1.png)
+![Source technical figure (EN, 41)](/docs/rockchip-edp/assets/en-p41-1.webp)
 
 For cases where all timing requirements are met according to the Datasheet but there are still AUX errors, you can appropriately extend T3 (as shown in the figure, even exceeding the required ≤ 200), i.e., prepare-delay- ms, to ensure the Sink end is ready before the Source initiates AUX communication, such as:
 

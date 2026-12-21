@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 对 ZERO 3W 或配无线模块的 ArmSoM 采集器，应用层关心的是有多久没有可用数据，以及恢复后会不会重复上传。
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Radxa ZERO 3 系列硬件接口](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

@@ -1253,7 +1253,7 @@ Q2.11: Почему RGB↔YUV даёт сильный розовый/зелён�
 
 <!-- en PDF p.31 -->
 
-![Оригинальный рисунок английского PDF — p.31](/docs/rockchip-rga-faq/assets/en-p031-figure-01.png)
+![Оригинальный рисунок английского PDF — p.31](/docs/rockchip-rga-faq/assets/en-p031-figure-01.webp)
 
 *Оригинальный рисунок английского PDF — p.31*
 
@@ -1263,7 +1263,7 @@ Q2.11: Почему RGB↔YUV даёт сильный розовый/зелён�
 
 <!-- en PDF p.32 -->
 
-![Оригинальный рисунок английского PDF — p.32](/docs/rockchip-rga-faq/assets/en-p032-figure-01.png)
+![Оригинальный рисунок английского PDF — p.32](/docs/rockchip-rga-faq/assets/en-p032-figure-01.webp)
 
 *Оригинальный рисунок английского PDF — p.32*
 
@@ -1281,7 +1281,7 @@ Q2.12: Как наложить OSD-субтитры? Ожидаемый резу
 
 <!-- en PDF p.33 -->
 
-![Оригинальный рисунок английского PDF — p.33](/docs/rockchip-rga-faq/assets/en-p033-figure-01.png)
+![Оригинальный рисунок английского PDF — p.33](/docs/rockchip-rga-faq/assets/en-p033-figure-01.webp)
 
 *Оригинальный рисунок английского PDF — p.33*
 
@@ -1344,7 +1344,7 @@ Q2.16: Почему при alpha переднего изображения 0x0 �
 
 <!-- en PDF p.35 -->
 
-![Оригинальный рисунок английского PDF — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-01.png)
+![Оригинальный рисунок английского PDF — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-01.webp)
 
 *Оригинальный рисунок английского PDF — p.35*
 
@@ -1354,7 +1354,7 @@ Q2.16: Почему при alpha переднего изображения 0x0 �
 
 <!-- en PDF p.35 -->
 
-![Оригинальный рисунок английского PDF — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-02.png)
+![Оригинальный рисунок английского PDF — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-02.webp)
 
 *Оригинальный рисунок английского PDF — p.35*
 
@@ -1364,7 +1364,7 @@ Q2.16: Почему при alpha переднего изображения 0x0 �
 
 <!-- en PDF p.36 -->
 
-![Оригинальный рисунок английского PDF — p.36](/docs/rockchip-rga-faq/assets/en-p036-figure-01.png)
+![Оригинальный рисунок английского PDF — p.36](/docs/rockchip-rga-faq/assets/en-p036-figure-01.webp)
 
 *Оригинальный рисунок английского PDF — p.36*
 
@@ -1384,7 +1384,7 @@ Q2.18: Почему повёрнутое изображение растянут
 
 <!-- en PDF p.37 -->
 
-![Оригинальный рисунок английского PDF — p.37](/docs/rockchip-rga-faq/assets/en-p037-figure-01.png)
+![Оригинальный рисунок английского PDF — p.37](/docs/rockchip-rga-faq/assets/en-p037-figure-01.webp)
 
 *Оригинальный рисунок английского PDF — p.37*
 
@@ -1394,7 +1394,7 @@ Q2.18: Почему повёрнутое изображение растянут
 
 <!-- en PDF p.38 -->
 
-![Оригинальный рисунок английского PDF — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-01.png)
+![Оригинальный рисунок английского PDF — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-01.webp)
 
 *Оригинальный рисунок английского PDF — p.38*
 
@@ -1408,7 +1408,7 @@ Q2.19: Почему RGB888 после масштабирования накло�
 
 <!-- en PDF p.38 -->
 
-![Оригинальный рисунок английского PDF — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-02.png)
+![Оригинальный рисунок английского PDF — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-02.webp)
 
 *Оригинальный рисунок английского PDF — p.38*
 
@@ -1418,7 +1418,7 @@ Q2.19: Почему RGB888 после масштабирования накло�
 
 <!-- en PDF p.39 -->
 
-![Оригинальный рисунок английского PDF — p.39](/docs/rockchip-rga-faq/assets/en-p039-figure-01.png)
+![Оригинальный рисунок английского PDF — p.39](/docs/rockchip-rga-faq/assets/en-p039-figure-01.webp)
 
 *Оригинальный рисунок английского PDF — p.39*
 
@@ -1438,7 +1438,7 @@ Q2.21: Почему после обработки появляются коро�
 
 <!-- en PDF p.40 -->
 
-![Оригинальный рисунок английского PDF — p.40](/docs/rockchip-rga-faq/assets/en-p040-figure-01.png)
+![Оригинальный рисунок английского PDF — p.40](/docs/rockchip-rga-faq/assets/en-p040-figure-01.webp)
 
 *Оригинальный рисунок английского PDF — p.40*
 

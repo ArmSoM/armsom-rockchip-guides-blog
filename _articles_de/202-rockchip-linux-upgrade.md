@@ -204,7 +204,7 @@ Die Quelle nennt keine von der Patchgröße abhängige DDR-Anforderung. Freier S
 
 Alte und neue OTA-Firmware entpacken, Unterschiede bilden und das Ergebnis verpacken.
 
-![Leitfaden für Rockchip Linux updateEngine-Updates — diff](/docs/rockchip-linux-upgrade/assets/en-differential-flow.png)
+![Leitfaden für Rockchip Linux updateEngine-Updates — diff](/docs/rockchip-linux-upgrade/assets/en-differential-flow.webp)
 
 Differenzablauf: altes und neues update.img entpacken, Unterschiede von uboot/trust/boot/rootfs bilden und diese zusammen mit nicht differenzierten Partitionen des neuen Abbilds zu diff_img packen.
 
@@ -282,7 +282,7 @@ Die bootcontrol-Einstellung bestimmt successful_boot oder reset retry. Vergleich
 
 #### 4.2.3 Ablaufdiagramm des Starts
 
-![Leitfaden für Rockchip Linux updateEngine-Updates — en 14](/docs/rockchip-linux-upgrade/assets/en-p014-figure-01.png)
+![Leitfaden für Rockchip Linux updateEngine-Updates — en 14](/docs/rockchip-linux-upgrade/assets/en-p014-figure-01.webp)
 
 ### 4.3 Kompilierung konfigurieren
 
@@ -494,7 +494,7 @@ Ablauf:
 
 Eine mit SDDiskTool erstellte Karte wird für das Update eingesetzt. Das Projektwerkzeug tools\windows\SDDiskTool wie abgebildet verwenden.
 
-![Leitfaden für Rockchip Linux updateEngine-Updates — en 20](/docs/rockchip-linux-upgrade/assets/en-p020-figure-01.png)
+![Leitfaden für Rockchip Linux updateEngine-Updates — en 20](/docs/rockchip-linux-upgrade/assets/en-p020-figure-01.webp)
 
 Gepacktes update.img über Firmware wählen und Create anklicken. Bei Erfolg erscheint eine Meldung. Im Karten-Hauptverzeichnis liegen zwei Dateien; update.img heißt danach sdupdate.img. Karte einsetzen und Gerät einschalten.
 

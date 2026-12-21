@@ -31,7 +31,7 @@ ArmSoM 平台参考：完整整理中文技术原稿《Rockchip Android Remote k
 
 远程密钥配置(Remote Key Provisioning, RKP)包括一种新型的密钥管理,它将密钥配置过程从工 厂内转移到空中配置。这是通过将工厂内的公钥提取和无线证书配置与短期证书相结合来实现的。作为 Android认证基础设施的一部分,RKP加强了Android信任链的安全性,增加了设备信任在出现漏洞时的 可恢复性。
 
-![RKP 2](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p002-figure-01.png)
+![RKP 2](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p002-figure-01.webp)
 
 图 1. RKP工作流程图
 
@@ -137,19 +137,19 @@ Date:   Sat May 6 15:48:30 2023 +0800
 
 2. 打开KeyboxWriter工具(KeyboxWriter-v1.55版本,工具位置:RKTools\windows\KeyboxWriter- v1.55.7z),选取要烧写的google key
 
-![RKP 5](/assets/localized/figures/en/7c63755cdfab75b11bd3.png)
+![RKP 5](/assets/localized/figures/en/7c63755cdfab75b11bd3.webp)
 
 3. 点击配置,选择要将RKP CSR存储在PC上的路径:
 
-![RKP 5](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p005-figure-02.png)
+![RKP 5](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p005-figure-02.webp)
 
 4. 待操作设备进入loader烧写模式: 然后点击开始:
 
-![RKP 6](/assets/localized/figures/en/2d5e93bf177e61640859.png)
+![RKP 6](/assets/localized/figures/en/2d5e93bf177e61640859.webp)
 
 此设备对应的RKP CSR文件,会保存在所配置的文件夹中,如下:
 
-![RKP 6](/assets/localized/figures/en/0a85456cd6642ac0c980.png)
+![RKP 6](/assets/localized/figures/en/0a85456cd6642ac0c980.webp)
 
 CSR命名格式:
 
@@ -159,7 +159,7 @@ CSR命名格式:
 
 1. 如果设备未烧入系列号,就进行google key的写入,将会因无法读取RKP CSR而报如下错误:
 
-![RKP 7](/assets/localized/figures/en/ce5f34abc47bf28a85ba.png)
+![RKP 7](/assets/localized/figures/en/ce5f34abc47bf28a85ba.webp)
 
 2. 设备烧完系列号后,必须重启正常开机后,再重新进入loader模式,然后使用KeyboxWriter 获取RKP CSR.
 
@@ -179,7 +179,7 @@ pip3 install google-auth==2.13.0 requests==2.28
 
 3. 找到您需要在上传命令中使用的 COMPANY_ID 。要找到此 ID,请登录到 Android Partner Approvals 门户并查看公司元数据( Builds > Metadata )。一个例子如下所示:
 
-![RKP 7](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p007-figure-02.png)
+![RKP 7](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p007-figure-02.webp)
 
 图 2. Partner Approvals 门户中的公司 ID
 
@@ -207,13 +207,13 @@ pip3 install google-auth==2.13.0 requests==2.28
 
 3. 复制脚本输出中显示的登录 URL 并将其粘贴到新的浏览器选项卡中(这将打开 Google 登录屏 幕)。选择您的公司帐户(格式为 android-partner-api@company.com )。一个例子如下所 示:
 
-![RKP 8](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p008-figure-01.png)
+![RKP 8](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p008-figure-01.webp)
 
 图 3.选择一个帐户
 
 4. 选择“允许”以授予对您帐户的测试访问权限,使其能够查看和管理合作伙伴设备信息。一个例子如 下所示:
 
-![RKP 9](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p009-figure-01.png)
+![RKP 9](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p009-figure-01.webp)
 
 图 4.允许访问 Google 帐户 选项 2:将 device_info_uploader.py 与 GCP 服务帐户一起使用
 

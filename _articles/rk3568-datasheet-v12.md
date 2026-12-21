@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "ArmSoM"]
-image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.png"
+image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp"
 ---
 
 This task-focused guide explains the source with key specifications, limitations and original figures. It is not a page-by-page translation or a complete pin/register manual. Vendor examples are not ArmSoM measurements. Check the actual board revision, schematic, SDK/BSP, kernel and drivers before applying them; no new hardware validation was performed for this article.
@@ -23,7 +23,7 @@ RK3568 combines four Cortex-A55 cores, dedicated media engines and a broad set o
 
 
 
-[![RK3568 vendor block diagram](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)
+[![RK3568 vendor block diagram](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)
 
 *RK3568 vendor block diagram — Original English figure. `Rockchip RK3568 Datasheet V1.2-20210601.pdf`, PDF p. 19.*
 

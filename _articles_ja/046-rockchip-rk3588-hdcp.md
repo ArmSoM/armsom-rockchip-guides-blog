@@ -56,7 +56,7 @@ hdcp1:HDMIRX、HDMITX0、およびHDMITX1
 
 <!-- Source EN PDF p.4, block 5 -->
 
-![ソース技術図 — PDF 4](/docs/rockchip-rk3588-hdcp/assets/en-p04-figure1.png)
+![ソース技術図 — PDF 4](/docs/rockchip-rk3588-hdcp/assets/en-p04-figure1.webp)
 
 図の編集可能な転記:
 
@@ -461,7 +461,7 @@ RK が提供するフラッシュ/書き込みツールを使用しない場合�
 
 <!-- Source EN PDF p.10, block 71 -->
 
-![ソース技術図 — PDF 10](/assets/localized/figures/en/8df7dc1554493cc4c6fe.png)
+![ソース技術図 — PDF 10](/assets/localized/figures/en/8df7dc1554493cc4c6fe.webp)
 
 <!-- Source EN PDF p.10, block 72 -->
 
@@ -473,7 +473,7 @@ RK が提供するフラッシュ/書き込みツールを使用しない場合�
 
 <!-- Source EN PDF p.11, block 74 -->
 
-![ソース技術図 — PDF 11](/assets/localized/figures/en/428d270705a34aa20939.png)
+![ソース技術図 — PDF 11](/assets/localized/figures/en/428d270705a34aa20939.webp)
 
 <!-- Source EN PDF p.11, block 75 -->
 
@@ -497,7 +497,7 @@ HDMI TX HDCP 1.4 では、dts 用の特別な設定は必要なく、ドライ�
 
 <!-- Source EN PDF p.12, block 80 -->
 
-![ソース技術図 — PDF 12](/assets/localized/figures/en/8562a086d7825d64208e.png)
+![ソース技術図 — PDF 12](/assets/localized/figures/en/8562a086d7825d64208e.webp)
 
 <!-- Source EN PDF p.12, block 81 -->
 
@@ -533,7 +533,7 @@ KEYをフラッシュするために使用されるツールは、HDMI RXのも�
 
 <!-- Source EN PDF p.13, block 89 -->
 
-![ソース技術図 — PDF 13](/assets/localized/figures/en/74bed926fbb6a86b7ef5.png)
+![ソース技術図 — PDF 13](/assets/localized/figures/en/74bed926fbb6a86b7ef5.webp)
 
 <!-- Source EN PDF p.13, block 90 -->
 
@@ -649,7 +649,7 @@ HDCP2.3受信機のキーの書き込み
 
 <!-- Source EN PDF p.15, block 111 -->
 
-![ソース技術図 - PDF 15](/assets/localized/figures/en/08d6daa794734ae41ae1.png)
+![ソース技術図 - PDF 15](/assets/localized/figures/en/08d6daa794734ae41ae1.webp)
 
 <!-- Source EN PDF p.15, block 112 -->
 

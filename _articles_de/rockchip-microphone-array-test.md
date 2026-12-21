@@ -19,7 +19,7 @@ tags:
 - RK3308
 date: '2026-11-23'
 last_modified_at: '2026-11-23'
-image: /assets/microphone-array-test/figure-01.png
+image: /assets/microphone-array-test/figure-01.webp
 ---
 
 Ton aufzunehmen ist erst der Anfang bei der Entwicklung eines Mikrofonarrays. Sprachterminals, Konferenzgeräte und Produkte mit Lautsprecher müssen weitere Fragen beantworten: Übersteuert die Aufnahme bei maximaler Wiedergabelautstärke? Stimmen Verstärkung und Verzögerung der Mikrofonkanäle überein? Entfernt die Verarbeitung das Wiedergabeecho, während die Sprache des Nutzers erhalten bleibt?
@@ -68,13 +68,13 @@ Bei maximaler Lautsprecherleistung dürfen die Mikrofondaten nicht clippen. Der 
 3. Spielen Sie bei 100% Lautstärke `white_noise.wav` ab und bestätigen Sie höchstens 90 dB am Mikrofon.
 4. Bei Clipping ermitteln Sie den Pegel, ab dem es auftritt, und reduzieren die Lautsprecherleistung bis zu einer unverzerrten Wellenform. Auch bei mehr als 90 dB ist die Leistung zu reduzieren und erneut zu messen.
 
-[![Abbildung 1: übersteuerte Wellenform links und normale Wellenform rechts](/assets/microphone-array-test/figure-01.png)](/assets/microphone-array-test/figure-01.png)
+[![Abbildung 1: übersteuerte Wellenform links und normale Wellenform rechts](/assets/microphone-array-test/figure-01.webp)](/assets/microphone-array-test/figure-01.webp)
 
 *Abbildung 1: übersteuerte Wellenform links und normale Wellenform rechts*
 
 Ein einzelner Prüfton oder eine reine Hörprobe kann eine frequenzabhängige Überlastung übersehen. Die Sweep-Abbildung zeigt die Amplitudenänderung bei verschiedenen Signalpegeln.
 
-[![Abbildung 2: Sweep-Signale mit unterschiedlichen Pegeln](/assets/microphone-array-test/figure-02.png)](/assets/microphone-array-test/figure-02.png)
+[![Abbildung 2: Sweep-Signale mit unterschiedlichen Pegeln](/assets/microphone-array-test/figure-02.webp)](/assets/microphone-array-test/figure-02.webp)
 
 *Abbildung 2: Sweep-Signale mit unterschiedlichen Pegeln*
 
@@ -109,7 +109,7 @@ THD = sqrt(10^((-64 − (-30))/10) + 10^((-46 − (-30))/10))
 
 Das ist ein Rechenbeispiel und kein bestandener Test. Wiederholen Sie die Berechnung für mehrere Frequenzen und verbinden Sie die Werte zu einer THD-Kurve, um kritische Bereiche zu erkennen.
 
-[![Abbildung 3: Spektrum und Harmonische eines Sweeps](/assets/microphone-array-test/figure-03.png)](/assets/microphone-array-test/figure-03.png)
+[![Abbildung 3: Spektrum und Harmonische eines Sweeps](/assets/microphone-array-test/figure-03.webp)](/assets/microphone-array-test/figure-03.webp)
 
 *Abbildung 3: Spektrum und Harmonische eines Sweeps*
 
@@ -139,7 +139,7 @@ Dieser Test bewertet die Aufnahmebedingungen des Gesamtsystems. Sein Ergebnis is
 3. Stoppen Sie die Quelle und zeichnen Sie weitere **10 s** auf.
 4. Vergleichen Sie in Audition die Energie des aktiven und stillen Abschnitts. Die Quelle verlangt ein breitbandiges SNR **über 20 dB**.
 
-[![Abbildung 4: SNR-Analyse von aktivem und stillem Abschnitt](/assets/microphone-array-test/figure-04.png)](/assets/microphone-array-test/figure-04.png)
+[![Abbildung 4: SNR-Analyse von aktivem und stillem Abschnitt](/assets/microphone-array-test/figure-04.webp)](/assets/microphone-array-test/figure-04.webp)
 
 *Abbildung 4: SNR-Analyse von aktivem und stillem Abschnitt*
 
@@ -154,7 +154,7 @@ Gemessen wird, wie stark das Empfangssignal beim Verschließen der Mikrofonöffn
 
 Ordnen Sie jede Öffnung dem zugehörigen Aufnahmekanal zu. Das Verschließen des gesamten Gehäuses mit nur einem Gesamtergebnis ersetzt keine Prüfung der einzelnen Mikrofone.
 
-[![Abbildung 5: Abdichtungsprüfung mit nacheinander verschlossenen Mikrofonöffnungen](/assets/microphone-array-test/figure-05.png)](/assets/microphone-array-test/figure-05.png)
+[![Abbildung 5: Abdichtungsprüfung mit nacheinander verschlossenen Mikrofonöffnungen](/assets/microphone-array-test/figure-05.webp)](/assets/microphone-array-test/figure-05.webp)
 
 *Abbildung 5: Abdichtungsprüfung mit nacheinander verschlossenen Mikrofonöffnungen*
 
@@ -164,13 +164,13 @@ Ordnen Sie jede Öffnung dem zugehörigen Aufnahmekanal zu. Das Verschließen de
 
 Mikrofone, die dasselbe Signal empfangen, sollten ungefähr gleiche Amplituden liefern. Spielen Sie `swp_48k_16b.wav` mit **100%** Lautstärke ab und vergleichen Sie alle MIC-Kanäle gleichzeitig. Abbildung 6 zeigt ein nicht bestandenes Beispiel.
 
-[![Abbildung 6: Beispiel einer nicht bestandenen Amplitudenprüfung](/assets/microphone-array-test/figure-06.png)](/assets/microphone-array-test/figure-06.png)
+[![Abbildung 6: Beispiel einer nicht bestandenen Amplitudenprüfung](/assets/microphone-array-test/figure-06.webp)](/assets/microphone-array-test/figure-06.webp)
 
 *Abbildung 6: Beispiel einer nicht bestandenen Amplitudenprüfung*
 
 Bei Unterschieden in bestimmten Frequenzbändern messen Sie den Frequenzgang jedes Mikrofons. Die Quelle fordert Unterschiede innerhalb von **±1 dB**. Gemeint ist die Übereinstimmung zwischen den Kanälen; die Beispielkurve unten definiert keinen vollständigen Sollfrequenzgang für jedes Produkt.
 
-[![Abbildung 7: beispielhafter Mikrofonfrequenzgang](/assets/microphone-array-test/figure-07.png)](/assets/microphone-array-test/figure-07.png)
+[![Abbildung 7: beispielhafter Mikrofonfrequenzgang](/assets/microphone-array-test/figure-07.webp)](/assets/microphone-array-test/figure-07.webp)
 
 *Abbildung 7: beispielhafter Mikrofonfrequenzgang*
 
@@ -187,7 +187,7 @@ Die Quelle betrachtet ein lineares Array mit zwei Mikrofonen und **3.5 cm** Abst
 
 Positionieren Sie die Quelle jeweils **1 m** entfernt vor der Mitte beziehungsweise seitlich. Spielen Sie einen **1-kHz**-Sinus ab und berechnen Sie die Verzögerung zwischen den MIC-Kanälen. Abbildung 8 zeigt die Ablesemethode; ihre Markierung von **4 Abtastintervallen** ist ein eigenes Beispiel und ersetzt nicht die Geometriewerte der Tabelle.
 
-[![Abbildung 8: Phasenkonsistenz und Wellenformverzögerung](/assets/microphone-array-test/figure-08.png)](/assets/microphone-array-test/figure-08.png)
+[![Abbildung 8: Phasenkonsistenz und Wellenformverzögerung](/assets/microphone-array-test/figure-08.webp)](/assets/microphone-array-test/figure-08.webp)
 
 *Abbildung 8: Phasenkonsistenz und Wellenformverzögerung*
 

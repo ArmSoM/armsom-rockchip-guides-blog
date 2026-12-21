@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/4da722179a66770027d1.png
+image: /assets/localized/figures/en/4da722179a66770027d1.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -50,11 +50,11 @@ Deux appareils 32 bits utilisent le DQ/CA point à point. Le modèle compatible 
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![Circuits de DDR RK3588S: LPDDR4/4X/5 et capacité · 2-12](/assets/localized/figures/en/4da722179a66770027d1.png)](/assets/localized/figures/en/4da722179a66770027d1.png)
+[![Circuits de DDR RK3588S: LPDDR4/4X/5 et capacité · 2-12](/assets/localized/figures/en/4da722179a66770027d1.webp)](/assets/localized/figures/en/4da722179a66770027d1.webp)
 
 Original chinois · PDF 35 · 2-12
 
-[![Circuits DDR RK3588S: LPDDR4/4X/5 et capacité · 2-18](/assets/localized/figures/en/161a0f5879d29f5f9bf3.png)](/assets/localized/figures/en/161a0f5879d29f5f9bf3.png)
+[![Circuits DDR RK3588S: LPDDR4/4X/5 et capacité · 2-18](/assets/localized/figures/en/161a0f5879d29f5f9bf3.webp)](/assets/localized/figures/en/161a0f5879d29f5f9bf3.webp)
 
 Original chinois · PDF 38 · 2-18
 

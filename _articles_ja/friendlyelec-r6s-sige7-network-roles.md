@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Sige7 のデュアル 2.5GbE では、別のレイアウトが可能です。モデルを選択するときは、まず WAN、業務 LAN、保守ネットワークに応じて役割を割り当て、その後 3 番目の物理ポートが価値があるかどうかを判断します。
@@ -41,7 +41,7 @@ Sige7 のデュアル 2.5GbE では、別のレイアウトが可能です。モ
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPi R6S マニュアル](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

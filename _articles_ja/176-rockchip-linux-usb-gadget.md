@@ -36,7 +36,7 @@ USB の再起動は、ADB/network を切断する可能性があります。 UMS
 
 USB Gadgetは、USB周辺機器内で動作するシステムで、通常はUSBプロトコル処理を処理するためにカーネル内の少なくとも3層のレイヤーを持ち、ユーザースペースコードに追加のレイヤーを持つことができます。 ガジェットAPIは、ミドルレイヤーで、最も低いレベル(ハードウェアを直接処理する)とやり取りします。 Linux では、下から下まで、これらのレイヤーは USB コントローラーです。これは最も低いソフトウェアレベルです。 ハードウェアに話せる唯一のレイヤーです。 エンドポイントオブジェクトを介してハードウェアが露出し、イン/アウトバッファのストリームを受け付け、ガジェットドライバとやり取りするコールバックを通して。 USB Gadget: このドライバーの低境界は、コントローラードライバへの呼び出しを使用して、ハードウェアニュートラルUSB機能を実行します。 例えば、クラス固有の機能を含むEP0プロトコル応答を使用して関数をセットアップし、現在有効なエンドポイントでINおよびOut転送を管理します。 レベル:ほとんどのガジェットドライバは、LinuxのいくつかのLinuxドライバやフレームワークに接続する上位境界を持っています。 その境界線は、ガジェットドライバーがUSB経由でプロトコル転送を介して生成および/または消費するデータが流れます。 追加のレイヤー:他のレイヤーが存在する可能性があります。 これらには、ネットワークプロトコルスタックや、オープン()、クローズ()、 read()、 write() などの標準POSIXシステムコールAPI上に構築するユーザーモードアプリケーションなど、カーネルレイヤーも含まれます。
 
-![ソースコード — PDF p5](/docs/rockchip-linux-usb-gadget/assets/en-p005-figure-01.png)
+![ソースコード — PDF p5](/docs/rockchip-linux-usb-gadget/assets/en-p005-figure-01.webp)
 
 注意: 参照文書: https://www.kernel.org/doc/htmldocs/gadget/intro.html
 
@@ -84,7 +84,7 @@ usbdevice # /usr/bin/
 /tmp/.usb_config # S50usbdevice ⾃动⽣成
 ```
 
-![ソースコード — PDF p7](/docs/rockchip-linux-usb-gadget/assets/en-p007-figure-01.png)
+![ソースコード — PDF p7](/docs/rockchip-linux-usb-gadget/assets/en-p007-figure-01.webp)
 
 .usb_config を直接変更し、必要に応じて S50usbdevce スクリプトを実行して、USB 機能を設定できます。 USB機能が正常に設定された後、USBが準備されるように、次のログが表示されます。
 
@@ -159,7 +159,7 @@ card 2: rk3xxx [rk3xxx], device 0: USB Audio [USB Audio]
 
 UAC テスト プロセスは、オーディオ データストリームのループバックをビルドし、UAC プレイバックとキャプチャ機能を同時にテストする必要があります。
 
-![ソースコード — PDF p9](/docs/rockchip-linux-usb-gadget/assets/en-p009-figure-01.png)
+![ソースコード — PDF p9](/docs/rockchip-linux-usb-gadget/assets/en-p009-figure-01.webp)
 
 (1) PC は、デバイス Linux にオーディオを再生します。
 
@@ -170,7 +170,7 @@ aplay -D "plughw:2,0" -f S16_LE -r 48000 -c 2 /userdata/test.wav
 
 Windows: 右下隅にあるサウンドアイコンを右クリック→ [サウンド設定を開く] - > [出力デバイスを選択]を選択し、デバイスを選択します(通常、その名前はWindowsバージョンに関連するソース/シンクです)。そして、プレーヤーを開いて音楽を再生します。
 
-![ソースコード — PDF p9](/assets/localized/figures/en/1ade6270601b9ba29147.png)
+![ソースコード — PDF p9](/assets/localized/figures/en/1ade6270601b9ba29147.webp)
 
 (2) デバイスは、UAC Playbackからキャプチャにオーディオをリダイレクトします
 
@@ -186,11 +186,11 @@ arecord -D "hw:2,0" -f S16_LE -r 44100 -c 2 -t raw -N | aplay -D "hw:1,0" -f S16
 
 Windows: 右下隅にあるサウンドアイコンを右クリック→「サウンド設定を開く」->入力デバイスを選択し、デバイスを選択します(一般的に、その名前はWindowsバージョンに関連するソース/シンクです)
 
-![ソースコード — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-01.png)
+![ソースコード — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-01.webp)
 
 デバイスプロパティ→デバイスプロパティーをクリックし、アイテムを選択してこのデバイスを聞いて、再生をクリックしてPCの元の再生デバイスを選択します。
 
-![ソースコード — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-02.png)
+![ソースコード — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-02.webp)
 
 このようにして、PCのスピーカーからテストオーディオを聴くことができます。
 
@@ -285,7 +285,7 @@ echo "ums_block_auto_mount=on" >> /tmp/.usb_config
 
 上記の操作は、このパスでBuildroot で設定できます。対象パッケージ-> Rockchip BSP パッケージ-> lockchip usb の大量保存。 設定後、RKscriptを再ビルドして /etc/init.d/.usb_configを自動的に生成します。
 
-![ソースコード — PDF p12](/docs/rockchip-linux-usb-gadget/assets/en-p012-figure-01.png)
+![ソースコード — PDF p12](/docs/rockchip-linux-usb-gadget/assets/en-p012-figure-01.webp)
 
 #### 2.2.6 ACM(CDC-ACM:通信機器クラス - 抽象的な制御モデル) {#226-acm-cdc---acm-communication-device-class---abstract-control-model}
 
@@ -332,7 +332,7 @@ echo usb_uvc_en > /tmp/.usb_config #默认输出640x480格式图像
 
 ホストのツールをチェック: Linux で guvcview を使用することをお勧めします。Windows では、デバイス-> UVC カメラ/オプション-> プレビュー
 
-![ソースコード — PDF p13](/docs/rockchip-linux-usb-gadget/assets/en-p014-figure-01.png)
+![ソースコード — PDF p13](/docs/rockchip-linux-usb-gadget/assets/en-p014-figure-01.webp)
 
 左下隅にフレームレートが表示される。 注:uvc_appは正式なアプリケーションではなく、テストデモです。 それは4つの固体色のストリップを表示します。 ユーザーは、このデモに従ってアプリケーションを変更することができます。 UVC機能を利用する際のUVCアプリケーションが必要です。UVC機能を始めて、異常なUSB機能が発生します。 システムが読み取り専用ファイルシステムの場合、システムがパッケージ化される前にS50usbdeviceは事前に変更されるべきですUVCはフレンドリーなサポートホットプラグではありません。 USB Gadget がアンバインド動作を完了すると、V4L2 の登録機構によって発生する UVC は正常に使用されません。
 

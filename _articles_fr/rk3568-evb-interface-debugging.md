@@ -14,7 +14,7 @@ tags:
 - RK3568
 - conception matérielle
 - ArmSoM
-image: /assets/hardware-reference-20261110/rk3568-evb-p11.png
+image: /assets/hardware-reference-20261110/rk3568-evb-p11.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -30,7 +30,7 @@ Le manuel cible `RK_EVB1_RK3568_DDR4P216SD6_V10_20200908`: RK809-5 gestion de l'
 
 
 
-[![Connexions du système EVB RK3568](/assets/hardware-reference-20261110/rk3568-evb-p11.png)](/assets/hardware-reference-20261110/rk3568-evb-p11.png)
+[![Connexions du système EVB RK3568](/assets/hardware-reference-20261110/rk3568-evb-p11.webp)](/assets/hardware-reference-20261110/rk3568-evb-p11.webp)
 
 *RK3568 Connexions système EVB — Chiffre original chinois; aucun chiffre correspondant en anglais n'a été trouvé dans ce lot. `Rockchip_RK3568_EVB_User_Guide_V1.0_CN.pdf`, PDF p. 11.*
 
@@ -42,7 +42,7 @@ Révision et connexions du tableau de photographie; outil d'enregistrement, d'im
 
 
 
-[![Mise en page de l'interface avant de RK3568 EVB](/assets/hardware-reference-20261110/rk3568-evb-p13.png)](/assets/hardware-reference-20261110/rk3568-evb-p13.png)
+[![Mise en page de l'interface avant de RK3568 EVB](/assets/hardware-reference-20261110/rk3568-evb-p13.webp)](/assets/hardware-reference-20261110/rk3568-evb-p13.webp)
 
 *RK3568 EVB avant la disposition de l'interface — Figure originale chinoise; aucune figure anglaise correspondante n'a été trouvée dans ce lot. `Rockchip_RK3568_EVB_User_Guide_V1.0_CN.pdf`, PDF p. 13.*
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p156.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p156.webp"
 ---
 
 
@@ -48,7 +48,7 @@ DSMC 不只是总长限制：L2/L3 小于 500mil，L4 小于 1inch，L5 小于 1
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 FlexBus 与 DSMC：FPGA、PSRAM 和并行接口布线 · 2-153](/assets/rk3576-hardware-series-2/rk3576-en-p156.png)](/assets/rk3576-hardware-series-2/rk3576-en-p156.png)
+[![RK3576 FlexBus 与 DSMC：FPGA、PSRAM 和并行接口布线 · 2-153](/assets/rk3576-hardware-series-2/rk3576-en-p156.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p156.webp)
 
 中文原稿 · PDF 143 · 2-153
 

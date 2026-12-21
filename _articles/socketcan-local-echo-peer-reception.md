@@ -14,8 +14,8 @@ tags:
 - SocketCAN
 - CAN FD
 - Linux
-image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png
-social_image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png
+image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.webp
+social_image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.webp
 social_image_alt: Three frames appear locally. The peer log has no entry for sequence 42.
 ---
 
@@ -27,7 +27,7 @@ On one Linux host, one CAN_RAW socket sends while another listens on the interfa
 
 BRS requests a data-phase bitrate switch in CAN FD. Seeing that flag locally does not establish reception by a specific peer. In normal bus operation an ACK indicates that a node acknowledged the frame. It does not identify an application that read it. A virtual CAN interface or internal controller loopback cannot validate a physical two-board path.
 
-![Three frames appear locally. The peer log has no entry for sequence 42.](/assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png)
+![Three frames appear locally. The peer log has no entry for sequence 42.](/assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.webp)
 
 *Three frames appear locally. The peer log has no entry for sequence 42.*
 

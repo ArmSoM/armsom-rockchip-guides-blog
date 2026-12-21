@@ -14,7 +14,7 @@ tags:
 - 香橙派
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Mesa 的 llvmpipe 是软件光栅化器，若目标应用本来需要 GPU，首先要确认读到的渲染器属于哪个会话和图形 API。SSH 转发窗口与本地桌面可能走不同路径。
@@ -41,7 +41,7 @@ glxinfo -B
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Mesa llvmpipe 驱动文档](https://docs.mesa3d.org/drivers/llvmpipe.html)

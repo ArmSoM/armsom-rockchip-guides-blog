@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 R6C is equipped with on-board M.2 NVMe, one 2.5GbE and one Gigabit network port, and R6S provides two 2.5GbE and one Gigabit network port. Only by explaining the location where the data is saved and whether it is responsible for both routing and disk replacement can we explain why we chose one of them or switched to ArmSoM Sige7.
@@ -41,7 +41,7 @@ Check whether the motherboard needs to be removed to remove the disk, whether th
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPi R6C manual](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6C)

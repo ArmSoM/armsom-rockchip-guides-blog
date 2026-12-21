@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p23.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p23.webp"
 ---
 
 
@@ -49,7 +49,7 @@ XOUT_24M 串联 22Ω 用于限制过驱动，XOUT/XIN 间 510kΩ 电阻不可随
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 设计指南参考图 · 2-1 / 2-2](/assets/rk3576-hardware-series/rk3576-en-p23.png)](/assets/rk3576-hardware-series/rk3576-en-p23.png)
+[![RK3576 设计指南参考图 · 2-1 / 2-2](/assets/rk3576-hardware-series/rk3576-en-p23.webp)](/assets/rk3576-hardware-series/rk3576-en-p23.webp)
 
 中文原稿 · PDF 24 · 2-1 / 2-2
 

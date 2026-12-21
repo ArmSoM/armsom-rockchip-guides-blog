@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Leave a startup timeline on each of the Raspberry Pi and Sige5 to see whether the system has created the corresponding device when the collection service opens the serial port or camera.
@@ -42,7 +42,7 @@ Replace your-collector.service with the actual service name.
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [systemd unit dependency and startup sequence](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)

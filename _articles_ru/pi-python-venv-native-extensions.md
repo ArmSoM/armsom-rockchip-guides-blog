@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Сначала запишите дополнительную версию Python, системные биты и источники зависимостей на исходной плате, а затем создайте новую виртуальную среду в целевом образе. Исходный код и тестовые данные можно перенести вместе с проектом.
@@ -42,7 +42,7 @@ python3 -m pip debug --verbose
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Документация по программному обеспечению Raspberry Pi OS](https://www.raspberrypi.com/documentation/computers/os.html)

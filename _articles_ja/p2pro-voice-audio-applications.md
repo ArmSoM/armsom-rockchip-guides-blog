@@ -17,13 +17,13 @@ tags:
 - オーディオ
 - クラウド
 - ArmSoM
-image: /assets/rk3308bs/p2pro-layout.png
+image: /assets/rk3308bs/p2pro-layout.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![オリジナルイラスト — ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.png)
+![オリジナルイラスト — ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.webp)
 
 マイク、出力、ネットワーク、Linuxソフトウェアを組み込むときに音声開発ボードが便利です。 RK3308B-SベースのArmSoM P2 Proは、音声のプロトタイプ、ネットワークオーディオノード、マルチチャネルキャプチャ実験に適しています。 複雑なアルゴリズムを加える前に安定した信号鎖を確立して下さい。
 

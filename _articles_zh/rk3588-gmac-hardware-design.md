@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p171.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p171.webp"
 ---
 
 
@@ -43,7 +43,7 @@ TX 预留 SoC 端 0Ω，RX 在 PHY 端串 22Ω，MDIO 上拉 1.5–1.8kΩ。PHY 
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3588 以太网硬件：GMAC、PHY 与时钟方向 · 2-175](/assets/rk3588-hardware-series/rk3588-en-p171.png)](/assets/rk3588-hardware-series/rk3588-en-p171.png)
+[![RK3588 以太网硬件：GMAC、PHY 与时钟方向 · 2-175](/assets/rk3588-hardware-series/rk3588-en-p171.webp)](/assets/rk3588-hardware-series/rk3588-en-p171.webp)
 
 中文原稿 · PDF 155 · 2-175
 

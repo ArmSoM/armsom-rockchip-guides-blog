@@ -81,7 +81,7 @@ SPI (Serial Peripheral Interface).
 
 <!-- cn PDF p.5 -->
 
-![Рисунок китайского оригинала (p.5)](/assets/localized/figures/en/30d4be675e78028c3a33.png)
+![Рисунок китайского оригинала (p.5)](/assets/localized/figures/en/30d4be675e78028c3a33.webp)
 
 *Рисунок китайского оригинала (p.5)*
 
@@ -104,7 +104,7 @@ SPI (Serial Peripheral Interface).
 
 <!-- cn PDF p.6 -->
 
-![Рисунок китайского оригинала (p.6)](/docs/rockchip-rtthread-spi/assets/cn-p006-figure-01.png)
+![Рисунок китайского оригинала (p.6)](/docs/rockchip-rtthread-spi/assets/cn-p006-figure-01.webp)
 
 *Рисунок китайского оригинала (p.6)*
 

@@ -10,14 +10,14 @@ author: "ArmSoM Editorial"
 category: "projects"
 products: ["Sige7"]
 tags: ["ArmSoMNAS", "Sige7", "RK3588", "NAS", "NVMe", "Armbian", "OpenMediaVault", "User Story"]
-image: "/assets/armsomnas-case/compact-desktop.png"
+image: "/assets/armsomnas-case/compact-desktop.webp"
 ---
 
 Mobiler Speicher muss nicht nur eine an den Laptop angeschlossene Festplatte sein. Entwickler der UberNAS-Community wollten einen kleinen NAS zum Mitnehmen, der Dateien im Netzwerk bereitstellt und sich bei Bedarf um Akku und Anzeige erweitern lässt. Als Rechenplattform wählten sie ArmSoM Sige7. Ein Twin-NVMe-Modul, eine USV und ein OLED ergänzen den modularen Prototyp.
 
 Dieser Anwenderbericht basiert auf den bereitgestellten Unterlagen und verwendet **ArmSoMNAS** als Projektnamen. Er behandelt die Sige7-Variante. Module und Fotos stammen aus dem Anwenderprojekt und gehören nicht zum standardmäßigen Lieferumfang von Sige7.
 
-[![Kompakter Prototyp im Desktop-Einsatz, fotografiert vom Projektteam.](/assets/armsomnas-case/compact-desktop.png)](/assets/armsomnas-case/compact-desktop.png)
+[![Kompakter Prototyp im Desktop-Einsatz, fotografiert vom Projektteam.](/assets/armsomnas-case/compact-desktop.webp)](/assets/armsomnas-case/compact-desktop.webp)
 
 *Kompakter Prototyp im Desktop-Einsatz, fotografiert vom Projektteam.*
 
@@ -44,7 +44,7 @@ Schnittstellendaten sind keine Kopier-Benchmarks. Die Unterlagen enthalten keine
 
 Twin NVMe ist eine Erweiterungsplatine mit zwei M.2-NVMe-Steckplätzen für den M.2-Anschluss auf der Sige7-Rückseite. Die Trennung als Modul erleichtert weitere Anpassungen an SSD-Auswahl, Bauhöhe und Kühlung.
 
-[![Twin-NVMe-Prototyp mit einer eingebauten SSD und einem sichtbaren zweiten Steckplatz.](/assets/armsomnas-case/twin-nvme-module.png)](/assets/armsomnas-case/twin-nvme-module.png)
+[![Twin-NVMe-Prototyp mit einer eingebauten SSD und einem sichtbaren zweiten Steckplatz.](/assets/armsomnas-case/twin-nvme-module.webp)](/assets/armsomnas-case/twin-nvme-module.webp)
 
 *Twin-NVMe-Prototyp mit einer eingebauten SSD und einem sichtbaren zweiten Steckplatz.*
 
@@ -56,7 +56,7 @@ RAID 0 verteilt Daten über Laufwerke, bietet aber keine Redundanz bei einem Lau
 
 Das USV-Modul verwendet zwei LiFePO4-Zellen im 18650-Format und einen intelligenten Akkucontroller auf RP2040-Basis mit USB-HID-Kommunikation. In der Quelle steht „RPi 2040“; hier wird die übliche Chipbezeichnung verwendet, die anhand der Modulunterlagen zu prüfen bleibt.
 
-[![USV-Modul und Akkuhalter aus dem bereitgestellten Projektmaterial.](/assets/armsomnas-case/ups-module.png)](/assets/armsomnas-case/ups-module.png)
+[![USV-Modul und Akkuhalter aus dem bereitgestellten Projektmaterial.](/assets/armsomnas-case/ups-module.webp)](/assets/armsomnas-case/ups-module.webp)
 
 *USV-Modul und Akkuhalter aus dem bereitgestellten Projektmaterial.*
 
@@ -68,7 +68,7 @@ Für eine weitere Revision sollten Versorgungsumschaltung, Ladezustandsmeldung u
 
 Das Anzeigemodul kombiniert ein OLED mit zwei softwareseitig belegbaren Tasten. Bei einem NAS ohne dauerhaft angeschlossenen Monitor entsteht so ein lokaler Zugang zu Statusinformationen und einfachen Aktionen.
 
-[![OLED und zwei Tasten oberhalb der Netzwerk- und USB-Anschlüsse.](/assets/armsomnas-case/oled-buttons.png)](/assets/armsomnas-case/oled-buttons.png)
+[![OLED und zwei Tasten oberhalb der Netzwerk- und USB-Anschlüsse.](/assets/armsomnas-case/oled-buttons.webp)](/assets/armsomnas-case/oled-buttons.webp)
 
 *OLED und zwei Tasten oberhalb der Netzwerk- und USB-Anschlüsse.*
 
@@ -78,16 +78,16 @@ Netzwerkadresse, Akkustand oder Speicherstatus wären sinnvolle Oberflächenfunk
 
 Sige7 mit Twin NVMe ergibt den kompakteren Desktop-Prototyp. USV, OLED und Tasten ergänzen ihn zu einem umfangreicher ausgestatteten mobilen System. Anwender können die Module nach Einsatz auswählen, statt immer alle Komponenten mitzuführen.
 
-[![Netzwerk-, USB- und Anzeigeseite des vollständig ausgestatteten Prototyps.](/assets/armsomnas-case/assembled-front.png)](/assets/armsomnas-case/assembled-front.png)
+[![Netzwerk-, USB- und Anzeigeseite des vollständig ausgestatteten Prototyps.](/assets/armsomnas-case/assembled-front.webp)](/assets/armsomnas-case/assembled-front.webp)
 
 *Netzwerk-, USB- und Anzeigeseite des vollständig ausgestatteten Prototyps.*
-[![Weitere Anschlussseite und Gehäuse der vollständigen Konfiguration.](/assets/armsomnas-case/assembled-rear.png)](/assets/armsomnas-case/assembled-rear.png)
+[![Weitere Anschlussseite und Gehäuse der vollständigen Konfiguration.](/assets/armsomnas-case/assembled-rear.webp)](/assets/armsomnas-case/assembled-rear.webp)
 
 *Weitere Anschlussseite und Gehäuse der vollständigen Konfiguration.*
 
 Der Prototyp besitzt ein Aluminiumgehäuse mit Kühlrippen. Der Bericht beschreibt passive Kühlung und erwähnt aktive Kühlung als mögliche Variante. Ob ein Lüfter erforderlich ist, hängt von SSDs, Dauerlast, Umgebungstemperatur und Gehäuse ab; entsprechende Temperaturtests liegen nicht bei.
 
-[![Prototyp und Kabel in einer Transporttasche veranschaulichen das mobile Format.](/assets/armsomnas-case/travel-kit.png)](/assets/armsomnas-case/travel-kit.png)
+[![Prototyp und Kabel in einer Transporttasche veranschaulichen das mobile Format.](/assets/armsomnas-case/travel-kit.webp)](/assets/armsomnas-case/travel-kit.webp)
 
 *Prototyp und Kabel in einer Transporttasche veranschaulichen das mobile Format.*
 
@@ -99,7 +99,7 @@ Das Projekt verwendet Armbian und OpenMediaVault. Die aktuelle [Armbian-Seite f�
 
 [OpenMediaVault](https://www.openmediavault.org/) stellt eine Weboberfläche zur Verwaltung von Speicher und Freigaben bereit. Laufwerke, Dienste und Statusinformationen an einer Stelle helfen, aus einer Linux-Platine einen verwaltbaren NAS zu machen. RAID, USV-Anbindung und Erweiterungen hängen weiterhin von Version und Konfiguration ab.
 
-[![OpenMediaVault-Referenzansicht aus der Quelle. Die mehreren Laufwerke, Kapazitäten, Temperaturen und Laufzeiten sind keine Messwerte dieses Zwei-Laufwerk-Prototyps.](/assets/armsomnas-case/omv-reference-dashboard.png)](/assets/armsomnas-case/omv-reference-dashboard.png)
+[![OpenMediaVault-Referenzansicht aus der Quelle. Die mehreren Laufwerke, Kapazitäten, Temperaturen und Laufzeiten sind keine Messwerte dieses Zwei-Laufwerk-Prototyps.](/assets/armsomnas-case/omv-reference-dashboard.webp)](/assets/armsomnas-case/omv-reference-dashboard.webp)
 
 *OpenMediaVault-Referenzansicht aus der Quelle. Die mehreren Laufwerke, Kapazitäten, Temperaturen und Laufzeiten sind keine Messwerte dieses Zwei-Laufwerk-Prototyps.*
 

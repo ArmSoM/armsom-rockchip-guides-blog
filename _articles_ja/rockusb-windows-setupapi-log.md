@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: []
 tags: ["Rockusb", "Windows", "RKDevTool", "SetupAPI"]
-image: "/assets/guides-20261208/rockusb-en.png"
-social_image: "/assets/guides-20261208/rockusb-en.png"
+image: "/assets/guides-20261208/rockusb-en.webp"
+social_image: "/assets/guides-20261208/rockusb-en.webp"
 social_image_alt: "ドライバーのインストールとボード検出の流れ"
 ---
 
 RKDevTool の一覧が空なら、書き込みを始める前に三つ確認できます。Windows は新しい USB デバイスを検出したか、どのドライバーを割り当てたか、ボードはダウンロードモードに入っているか、の三点です。ボードを一台だけ接続し、その時刻を控えます。
 
-![ドライバーのインストールとボード検出の流れ](/assets/guides-20261208/rockusb-en.png)
+![ドライバーのインストールとボード検出の流れ](/assets/guides-20261208/rockusb-en.webp)
 
 ## デバイス マネージャーで接続時の変化を見る
 

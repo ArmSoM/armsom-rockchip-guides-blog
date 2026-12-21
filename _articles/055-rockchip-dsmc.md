@@ -320,7 +320,7 @@ For the Local bus device, memory space is as follows:
 
 <!-- Source EN PDF p.9, block 23 -->
 
-![Source technical figure — PDF 9](/docs/rockchip-dsmc/assets/en-p09-figure1.png)
+![Source technical figure — PDF 9](/docs/rockchip-dsmc/assets/en-p09-figure1.webp)
 
 Editable transcription of the figure:
 
@@ -345,7 +345,7 @@ If the slave is PSRAM, the rockchip,ranges property configures the size of the m
 
 <!-- Source EN PDF p.10, block 27 -->
 
-![Source technical figure — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure1.png)
+![Source technical figure — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure1.webp)
 
 Editable transcription of the figure:
 
@@ -362,7 +362,7 @@ If the slave is Local Bus, the rockchip,ranges property configures the size of t
 
 <!-- Source EN PDF p.10, block 29 -->
 
-![Source technical figure — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure2.png)
+![Source technical figure — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure2.webp)
 
 Editable transcription of the figure:
 
@@ -560,7 +560,7 @@ For example, if configuring map, ranges = `<0x0 0x10000000 0x0 0x2000000>`; and 
 
 <!-- Source EN PDF p.14, block 56 -->
 
-![Source technical figure — PDF 14](/docs/rockchip-dsmc/assets/en-p14-figure1.png)
+![Source technical figure — PDF 14](/docs/rockchip-dsmc/assets/en-p14-figure1.webp)
 
 Editable transcription of the figure:
 
@@ -585,7 +585,7 @@ If the slave is the Local Bus, each slave has the same capacity for the DSMC con
 
 <!-- Source EN PDF p.15, block 60 -->
 
-![Source technical figure — PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure1.png)
+![Source technical figure — PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure1.webp)
 
 Editable transcription of the figure:
 
@@ -606,7 +606,7 @@ If the slave has 2 regions enabled, the size of each region is determined by the
 
 <!-- Source EN PDF p.15, block 63 -->
 
-![Source technical figure — PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure2.png)
+![Source technical figure — PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure2.webp)
 
 Editable transcription of the figure:
 
@@ -647,7 +647,7 @@ The registers available for information exchange:
 
 <!-- Source EN PDF p.16, block 70 -->
 
-![Source technical figure — PDF 16](/docs/rockchip-dsmc/assets/en-p16-figure1.png)
+![Source technical figure — PDF 16](/docs/rockchip-dsmc/assets/en-p16-figure1.webp)
 
 Editable transcription of the figure:
 

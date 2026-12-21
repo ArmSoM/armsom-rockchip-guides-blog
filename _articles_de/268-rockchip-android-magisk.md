@@ -78,7 +78,7 @@ Hinweise der Quelle:
 2. Ist adb nach der Installation nicht verfügbar, deaktivieren Sie **Settings → Settings → Magisk Hide** und starten Sie das Gerät neu.
 3. Stellen Sie nach der MagiskManager-Installation eine Netzwerkverbindung her. Andernfalls kann die Installationsschaltfläche fehlen, wie in Abbildung 1.
 
-![Abbildung 1. MagiskManager ohne Installationsschaltfläche; englischer PDF-Text, Seite 5.](/docs/rockchip-android-magisk/images/magisk-manager.png)
+![Abbildung 1. MagiskManager ohne Installationsschaltfläche; englischer PDF-Text, Seite 5.](/docs/rockchip-android-magisk/images/magisk-manager.webp)
 
 Abbildung 1. MagiskManager ohne Installationsschaltfläche; englischer PDF-Text, Seite 5.
 

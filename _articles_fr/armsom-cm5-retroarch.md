@@ -18,7 +18,7 @@ tags:
 - Debian
 - Linux
 - libretro
-image: /assets/localized/figures/en/a7bbf7433fb6d2a619ef.png
+image: /assets/localized/figures/en/a7bbf7433fb6d2a619ef.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -26,7 +26,7 @@ translation_method: machine-assisted; editorial review pending
 
 Branchez un écran, ouvrez RetroArch et appuyez sur une touche de direction : les graphismes en pixels s’affichent sur le système ArmSoM CM5. Pour ce projet, nous avons réalisé une démonstration de jeu rétro sur un kit CM5 avec un bureau Debian 12 natif. Nous avons essayé Falling, GBAtris et Snake et présentons la compilation depuis les sources pour les développeurs souhaitant reproduire cette configuration.
 
-![Captures d'écran de Falling, GBAtris et Snake capturées sur ArmSoM CM5](/assets/localized/figures/en/a7bbf7433fb6d2a619ef.png)
+![Captures d'écran de Falling, GBAtris et Snake capturées sur ArmSoM CM5](/assets/localized/figures/en/a7bbf7433fb6d2a619ef.webp)
 
 *De gauche à droite : chute, GBAtris et serpent. Les captures d'écran originales ont été agrandies en utilisant une échelle de voisinage la plus proche et disposées en un composite pour préserver les bords des pixel. Les dimensions composites ne sont pas la résolution de rendu de jeux.*
 
@@ -51,7 +51,7 @@ RetroArch est une interface multiplateforme ouverte qui fournit une interface pa
 
 Pour les passionnés, une interface commune facilite l'organisation d'une bibliothèque de jeux. Pour les développeurs, les cœurs open source et modulaire permettent de créer des expériences interactives sur mesure autour des appareils Linux. Ce projet utilise le frontend RetroArch et les noyaux Nestopia et mGBA pour apporter le logiciel communautaire au kit de développement CM5.
 
-![Illustration du menu XMB depuis le RETRAArchime en amont](/assets/cm5-retroarch/retroarch-xmb-readme.jpg)
+![Illustration du menu XMB depuis le RETRAArchime en amont](/assets/cm5-retroarch/retroarch-xmb-readme.webp)
 
 *RetroArchim XMB illustration de menu depuis le README en amont, pas une capture d'écran de cette démonstration CM5.*
 
@@ -59,7 +59,7 @@ Pour les passionnés, une interface commune facilite l'organisation d'une biblio
 
 ArmSoM CM5 intègre le Rockchip RK3576, mémoire et stockage embarqué sur un module de calcul 55 × 40 mm. Avec un support, il peut devenir un kit de développement de jeux de bureau. L'ajout de vos propres boutons, affichage et boîtier ouvre également des projets tels qu'une armoire miniature ou un terminal interactif dédié.
 
-![ArmSoM CM5 module de calcul image produit](/assets/cm5-retroarch/armsom-cm5-product.png)
+![ArmSoM CM5 module de calcul image produit](/assets/cm5-retroarch/armsom-cm5-product.webp)
 
 *Image de produit de la documentation officielle ArmSoM. Le module de calcul nécessite une carte porteuse, une alimentation électrique et des périphériques.*
 

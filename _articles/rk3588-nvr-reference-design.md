@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "ArmSoM"]
-image: "/assets/hardware-reference-20261110/rk3588-nvr-p12.png"
+image: "/assets/hardware-reference-20261110/rk3588-nvr-p12.webp"
 ---
 
 This task-focused guide explains the source with key specifications, limitations and original figures. It is not a page-by-page translation or a complete pin/register manual. Vendor examples are not ArmSoM measurements. Check the actual board revision, schematic, SDK/BSP, kernel and drivers before applying them; no new hardware validation was performed for this article.
@@ -23,7 +23,7 @@ The source targets `RK_NVR_DEMO1_RK3588_LP4XD200P232SD8_V21_20211228.DSN`, with 
 
 
 
-[![RK3588 NVR system diagram](/assets/hardware-reference-20261110/rk3588-nvr-p12.png)](/assets/hardware-reference-20261110/rk3588-nvr-p12.png)
+[![RK3588 NVR system diagram](/assets/hardware-reference-20261110/rk3588-nvr-p12.webp)](/assets/hardware-reference-20261110/rk3588-nvr-p12.webp)
 
 *RK3588 NVR system diagram — Original Chinese figure; no corresponding English figure was found in this batch. `Rockchip_RK3588_NVR_User_Guide_V1.0_CN_20220421.pdf`, PDF p. 12.*
 
@@ -43,7 +43,7 @@ Ten SATA ports are created by expansion. They are not ten independent native RK3
 
 
 
-[![RK3588 NVR reference-board layout](/assets/localized/figures/en/814b19053a185327150b.png)](/assets/localized/figures/en/814b19053a185327150b.png)
+[![RK3588 NVR reference-board layout](/assets/localized/figures/en/814b19053a185327150b.webp)](/assets/localized/figures/en/814b19053a185327150b.webp)
 
 *RK3588 NVR reference-board layout — Original Chinese figure; no corresponding English figure was found in this batch. `Rockchip_RK3588_NVR_User_Guide_V1.0_CN_20220421.pdf`, PDF p. 14.*
 

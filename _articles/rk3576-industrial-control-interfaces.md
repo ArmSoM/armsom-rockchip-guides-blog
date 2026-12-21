@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p160.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p160.webp"
 ---
 
 
@@ -48,11 +48,11 @@ CAN TX uses a reference external 4.7kΩ pull-up. There are 16 PWM channels, but 
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 control interfaces: UART, I2C/I3C, SPI, CAN and PWM · 2-155](/assets/rk3576-hardware-series-2/rk3576-en-p160.png)](/assets/rk3576-hardware-series-2/rk3576-en-p160.png)
+[![RK3576 control interfaces: UART, I2C/I3C, SPI, CAN and PWM · 2-155](/assets/rk3576-hardware-series-2/rk3576-en-p160.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p160.webp)
 
 English original · PDF 160 · 2-155
 
-[![RK3576 control interfaces: UART, I2C/I3C, SPI, CAN and PWM · 2-156](/assets/rk3576-hardware-series-2/rk3576-en-p168.png)](/assets/rk3576-hardware-series-2/rk3576-en-p168.png)
+[![RK3576 control interfaces: UART, I2C/I3C, SPI, CAN and PWM · 2-156](/assets/rk3576-hardware-series-2/rk3576-en-p168.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p168.webp)
 
 English original · PDF 168 · 2-156
 

@@ -213,7 +213,7 @@ Exigences pour la taille de ddr et de partition à la fin du tableau, Aucune exi
 
 Créez un paquet différentiel en déballant, en différenciant les images nouvelles et anciennes de l'OTA, et en les emballer.
 
-![Guide de mise à niveau de la puce de roche Linux updateEngine — diff](/docs/rockchip-linux-upgrade/assets/en-differential-flow.png)
+![Guide de mise à niveau de la puce de roche Linux updateEngine — diff](/docs/rockchip-linux-upgrade/assets/en-differential-flow.webp)
 
 Débit différentiel : décompresser les anciennes et nouvelles différences update.img, calculer les différences uboot/trust/boot/rootfs, puis emballer ces différences avec les partitions de la nouvelle image qui ne sont pas différenciées en diff_img.
 
@@ -291,7 +291,7 @@ Selon la méthode de configuration du programme de contrôle de démarrage supé
 
 #### 4.2.3 Diagramme de flux du processus de démarrage {#423-boot-process-flow-chart}
 
-![Guide de mise à niveau de la puce de Rockchip Linux updateEngine — fr 14](/docs/rockchip-linux-upgrade/assets/en-p014-figure-01.png)
+![Guide de mise à niveau de la puce de Rockchip Linux updateEngine — fr 14](/docs/rockchip-linux-upgrade/assets/en-p014-figure-01.webp)
 
 ### 4.3 Configuration de compilation {#43-compilation-configuration}
 
@@ -503,7 +503,7 @@ Introduction au processus :
 
 Créer un disque de mise à niveau signifie insérer la carte SD créée par l'outil de création de carte SDDiskTool à la machine pour mettre à niveau, cette section va introduire comment créer un disque de mise à niveau et quelques problèmes de mise à jour dans les détails. Créer un disque de mise à jour Comme indiqué dans la figure ci-dessous, utilisez l'outil du répertoire du projet « tools\windows\SDDiskTool » pour créer un disque de mise à niveau.
 
-![Guide de mise à niveau de Rockchip Linux updateEngine — fr 20](/docs/rockchip-linux-upgrade/assets/en-p020-figure-01.png)
+![Guide de mise à niveau de Rockchip Linux updateEngine — fr 20](/docs/rockchip-linux-upgrade/assets/en-p020-figure-01.webp)
 
 Choisissez le fichier update.img emballé par le bouton "Firmware". Après cela, cliquez sur le bouton "Créer". Si la création est réussie, une prompte apparaîtra. À ce stade, il y aura deux fichiers dans le répertoire racine de la carte SD, et le firmware amélioré update.img sera nommé sdupdate.img. Après toutes les préparations sont terminées, insérer la carte SD dans l'appareil et allumer.
 

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Hinterlassen Sie auf jedem Raspberry Pi und Sige5 eine Startzeitleiste, um zu sehen, ob das System das entsprechende Gerät erstellt hat, wenn der Erfassungsdienst den seriellen Port oder die Kamera öffnet.
@@ -42,7 +42,7 @@ Ersetzen Sie your-collector.service durch den tatsächlichen Dienstnamen.
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [systemd-Einheitsabhängigkeit und Startsequenz](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)

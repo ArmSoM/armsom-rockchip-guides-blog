@@ -117,7 +117,7 @@ Die Funktion dünnt Torch-Modellgewichte beim Training automatisch aus und nutzt
 
 Gewichte werden während des Trainings benutzerdefiniert auf null gesetzt: 4:2 in Eingaberichtung, 4:2 in Ausgaberichtung, 16:4 Eingabe/Ausgabe oder 16:4 Ausgabe/Eingabe. Das 4:2-Prinzip in Eingaberichtung zeigt Abbildung 4-9: Je zwei von vier aufeinanderfolgenden Gewichten werden auf null gesetzt. Ist die gewählte Richtung nicht auf 4 ausgerichtet, wird aufgefüllt.
 
-![Abbildung 4-9. 4:2-Sparsität in Eingaberichtung ](/assets/images/rknn-v250/sdk-guide/en/p130-figure-01.png)
+![Abbildung 4-9. 4:2-Sparsität in Eingaberichtung ](/assets/images/rknn-v250/sdk-guide/en/p130-figure-01.webp)
 
 Abbildung 4-9. 4:2-Sparsität in Eingaberichtung
 
@@ -220,11 +220,11 @@ Für die C-API zuerst mit sparse_infer=True in RKNN-Toolkit2 config() ein Sparse
 
 In Python aktiviert verbose=True beim Erstellen des RKNN-Objekts das Sparsitätsprotokoll jeder Schicht; für die C-API RKNN_LOG_LEVEL=4 setzen. Beispielprotokoll:
 
-![Abbildung 4-10. Python-Protokoll für 4:2-Eingabesparsität ](/assets/images/rknn-v250/sdk-guide/en/p132-figure-01.png)
+![Abbildung 4-10. Python-Protokoll für 4:2-Eingabesparsität ](/assets/images/rknn-v250/sdk-guide/en/p132-figure-01.webp)
 
 Abbildung 4-10. Python-Protokoll für 4:2-Eingabesparsität
 
-![Abbildung 4-11. C-API-Protokoll für 4:2-Eingabesparsität ](/assets/images/rknn-v250/sdk-guide/en/p133-figure-01.png)
+![Abbildung 4-11. C-API-Protokoll für 4:2-Eingabesparsität ](/assets/images/rknn-v250/sdk-guide/en/p133-figure-01.webp)
 
 Abbildung 4-11. C-API-Protokoll für 4:2-Eingabesparsität
 

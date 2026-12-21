@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p149.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p149.webp"
 ---
 
 
@@ -48,11 +48,11 @@ The guide specifies 3.3V for RTL8211F/FI reset with nearby 100nF; do not infer r
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 Ethernet hardware: RGMII delay, PHY clocks and protection · 2-144](/assets/rk3576-hardware-series-2/rk3576-en-p149.png)](/assets/rk3576-hardware-series-2/rk3576-en-p149.png)
+[![RK3576 Ethernet hardware: RGMII delay, PHY clocks and protection · 2-144](/assets/rk3576-hardware-series-2/rk3576-en-p149.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p149.webp)
 
 English original · PDF 149 · 2-144
 
-[![RK3576 Ethernet hardware: RGMII delay, PHY clocks and protection · 2-149](/assets/rk3576-hardware-series-2/rk3576-en-p151.png)](/assets/rk3576-hardware-series-2/rk3576-en-p151.png)
+[![RK3576 Ethernet hardware: RGMII delay, PHY clocks and protection · 2-149](/assets/rk3576-hardware-series-2/rk3576-en-p151.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p151.webp)
 
 English original · PDF 151 · 2-149
 

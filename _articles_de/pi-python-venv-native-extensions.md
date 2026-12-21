@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Zeichnen Sie zunächst die Python-Nebenversion, Systembits und Abhängigkeitsquellen auf dem Quellboard auf und erstellen Sie dann eine neue virtuelle Umgebung im Ziel-Image. Quellcode und Testeingaben können mit dem Projekt migriert werden.
@@ -42,7 +42,7 @@ python3 -m pip debug --verbose
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Raspberry Pi OS-Softwaredokumentation](https://www.raspberrypi.com/documentation/computers/os.html)

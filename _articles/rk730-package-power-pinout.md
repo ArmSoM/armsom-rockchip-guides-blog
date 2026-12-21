@@ -16,13 +16,13 @@ tags:
 - datasheet
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-package.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-package.webp
 last_modified_at: '2026-11-19'
 ---
 
 Updated against RK730 Datasheet V1.2. Parameters are vendor specifications, not ArmSoM hardware measurements. Match silicon revision, board connections, SDK/BSP and driver. All figures come from the supplied English original.
 
-[![RK730 package, pinout and supplies: a QFN28 audio Codec](/assets/rk3572-hardware-20261119/rk730-v12-package.png)](/assets/rk3572-hardware-20261119/rk730-v12-package.png)
+[![RK730 package, pinout and supplies: a QFN28 audio Codec](/assets/rk3572-hardware-20261119/rk730-v12-package.webp)](/assets/rk3572-hardware-20261119/rk730-v12-package.webp)
 
 *RK730 package, pinout and supplies: a QFN28 audio Codec*
 
@@ -128,7 +128,7 @@ ADC dynamic range is 100 dB in the feature list and 101 dB A-weighted in the ele
 ## Additional source figures
 
 
-[![RK730 package, pinout and supplies: a QFN28 audio Codec](/assets/rk3572-hardware-20261119/rk730-v12-pinout.png)](/assets/rk3572-hardware-20261119/rk730-v12-pinout.png)
+[![RK730 package, pinout and supplies: a QFN28 audio Codec](/assets/rk3572-hardware-20261119/rk730-v12-pinout.webp)](/assets/rk3572-hardware-20261119/rk730-v12-pinout.webp)
 
 
 ## ArmSoM products and application limits

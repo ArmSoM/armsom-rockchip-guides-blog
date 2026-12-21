@@ -13,8 +13,8 @@ tags:
 - RK3576
 - UFS
 - YMUS9B2TE3A2C1
-image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png
-social_image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png
+image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.webp
+social_image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.webp
 social_image_alt: 两组数量采用不同单位，换算出的字节数相同。
 ---
 
@@ -26,7 +26,7 @@ Rockchip 的器件清单将 YMUS9B2TE3A2C1 列为 256 GB。验收时先按 BOM �
 
 假设 `--getsz` 返回 500,000,000，`--getss` 返回 4096。前者固定按 512 字节计数，后者报告逻辑扇区大小。正确结果是 256,000,000,000 字节，约 238.42 GiB。折成 4 KiB 逻辑块，数量应为 62,500,000。
 
-![两组数量采用不同单位，换算出的字节数相同。](/assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png)
+![两组数量采用不同单位，换算出的字节数相同。](/assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.webp)
 
 *两组数量采用不同单位，换算出的字节数相同。*
 

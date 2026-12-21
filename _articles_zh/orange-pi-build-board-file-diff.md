@@ -14,7 +14,7 @@ tags:
 - 香橙派
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 准备从 Orange Pi 移到 ArmSoM 时，先找到修改发生的位置。用户、服务、业务包和默认配置往往可以复用，启动链、设备树和内核补丁需要按目标板单独处理。
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Orange Pi 官方系统构建仓库](https://github.com/orangepi-xunlong/orangepi-build)

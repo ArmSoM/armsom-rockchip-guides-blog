@@ -14,7 +14,7 @@ tags:
 - Radxa
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Les cartes porteuses de la série ROCK 5 et ArmSoM ont chacune des définitions d'interface. Avant d'acheter un écran de remplacement, déduisez d'abord comment la broche 1 atteint le panneau à partir des directions de contact aux deux extrémités du connecteur et du câble.
@@ -33,7 +33,7 @@ Photographiez la direction des deux extrémités après l'assemblage et notez le
 
 ## Documentation de la carte et références
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-cm5) · [CM5 · Fiche produit](https://www.armsom.org/cm5)
 - [Interface matérielle de la série Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

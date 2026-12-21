@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/12ba923d8ee01f719762.png"
+image: "/assets/localized/figures/en/12ba923d8ee01f719762.webp"
 ---
 
 # RK3506-Audiodesign: SAI, PDM, ASRC und DSM
@@ -35,19 +35,19 @@ Günstige HMI-Hinweistöne können DSM mit RC-Filter und Verstärker nutzen; hö
 
 Für diese Auswahl liegen nur chinesische Originale vor. Alle vier Sprachen verwenden dieselben Quellenbilder mit Abbildungskontext; Bildbeschriftungen wurden nicht übersetzt. Der Text ist editierbar. Seitenzahlen bezeichnen physische PDF-Seiten.
 
-[![RK3506-Audiodesign: SAI, PDM, ASRC und DSM · PDF 66](/assets/localized/figures/en/12ba923d8ee01f719762.png)](/assets/localized/figures/en/12ba923d8ee01f719762.png)
+[![RK3506-Audiodesign: SAI, PDM, ASRC und DSM · PDF 66](/assets/localized/figures/en/12ba923d8ee01f719762.webp)](/assets/localized/figures/en/12ba923d8ee01f719762.webp)
 
 PDF 66
 
-[![RK3506-Audiodesign: SAI, PDM, ASRC und DSM · PDF 71](/assets/localized/figures/en/22070cf75306415ef478.png)](/assets/localized/figures/en/22070cf75306415ef478.png)
+[![RK3506-Audiodesign: SAI, PDM, ASRC und DSM · PDF 71](/assets/localized/figures/en/22070cf75306415ef478.webp)](/assets/localized/figures/en/22070cf75306415ef478.webp)
 
 PDF 71
 
-[![RK3506-Audiodesign: SAI, PDM, ASRC und DSM · PDF 73](/assets/localized/figures/en/917b9361a188a0ad600f.png)](/assets/localized/figures/en/917b9361a188a0ad600f.png)
+[![RK3506-Audiodesign: SAI, PDM, ASRC und DSM · PDF 73](/assets/localized/figures/en/917b9361a188a0ad600f.webp)](/assets/localized/figures/en/917b9361a188a0ad600f.webp)
 
 PDF 73
 
-[![RK3506-Audiodesign: SAI, PDM, ASRC und DSM · PDF 74](/assets/localized/figures/en/0d88f175b9e04a94a93c.png)](/assets/localized/figures/en/0d88f175b9e04a94a93c.png)
+[![RK3506-Audiodesign: SAI, PDM, ASRC und DSM · PDF 74](/assets/localized/figures/en/0d88f175b9e04a94a93c.webp)](/assets/localized/figures/en/0d88f175b9e04a94a93c.webp)
 
 PDF 74
 

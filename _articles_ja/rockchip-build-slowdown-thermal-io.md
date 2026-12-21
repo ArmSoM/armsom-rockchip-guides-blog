@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 これは、ラジエーターが小さすぎると直接判断するには十分ではありません。メモリ負荷、スワッピング、ストレージ キューによっても、同じタスクが拡張される可能性があります。速度の変化を温度、周波数、または待ち時間にマッピングできるように、メトリクスを経時的に記録する必要があります。
@@ -41,7 +41,7 @@ cat /sys/class/thermal/thermal_zone*/temp
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Linux カーネル温度制御インターフェイス](https://docs.kernel.org/driver-api/thermal/sysfs-api.html)

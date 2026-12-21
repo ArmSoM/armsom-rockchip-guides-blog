@@ -14,7 +14,7 @@ tags:
 - RK3308
 - ハードウェア設計
 - ArmSoM
-image: /assets/localized/figures/en/3d9001ca97cd457f6636.png
+image: /assets/localized/figures/en/3d9001ca97cd457f6636.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -42,19 +42,19 @@ LCDC は 18 のデータ信号を露出します。 ソース図から RGB/MCU �
 
 中国語のみのオリジナルは、このバッチでご利用いただけます。 同じソースイメージを4言語で使用し、図文を保持する。画像ラベルは翻訳されていない。 編集可能。 ページの数字は、物理的なPDFページです。
 
-[![RK3308周辺機器:USB、RMII、ディスプレイ、デバッグ・PDF 43](/assets/localized/figures/en/3d9001ca97cd457f6636.png)](/assets/localized/figures/en/3d9001ca97cd457f6636.png)
+[![RK3308周辺機器:USB、RMII、ディスプレイ、デバッグ・PDF 43](/assets/localized/figures/en/3d9001ca97cd457f6636.webp)](/assets/localized/figures/en/3d9001ca97cd457f6636.webp)
 
 PDF 43 データシート
 
-[![RK3308周辺機器:USB、RMII、ディスプレイ、デバッグ・PDF 45](/assets/localized/figures/en/37f94e9feee9320af30c.png)](/assets/localized/figures/en/37f94e9feee9320af30c.png)
+[![RK3308周辺機器:USB、RMII、ディスプレイ、デバッグ・PDF 45](/assets/localized/figures/en/37f94e9feee9320af30c.webp)](/assets/localized/figures/en/37f94e9feee9320af30c.webp)
 
 PDF 45 データシート
 
-[![RK3308周辺機器:USB、RMII、ディスプレイ、デバッグ・PDF 47](/assets/localized/figures/en/3b50987428b350a07072.png)](/assets/localized/figures/en/3b50987428b350a07072.png)
+[![RK3308周辺機器:USB、RMII、ディスプレイ、デバッグ・PDF 47](/assets/localized/figures/en/3b50987428b350a07072.webp)](/assets/localized/figures/en/3b50987428b350a07072.webp)
 
 PDF 74 データシート
 
-[![RK3308周辺機器:USB、RMII、ディスプレイ、デバッグ・PDF 48](/assets/localized/figures/en/6e33410ee69b68584a4a.png)](/assets/localized/figures/en/6e33410ee69b68584a4a.png)
+[![RK3308周辺機器:USB、RMII、ディスプレイ、デバッグ・PDF 48](/assets/localized/figures/en/6e33410ee69b68584a4a.webp)](/assets/localized/figures/en/6e33410ee69b68584a4a.webp)
 
 PDF 48 データシート
 

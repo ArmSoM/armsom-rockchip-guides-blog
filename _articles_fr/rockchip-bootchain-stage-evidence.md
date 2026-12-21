@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Lorsque la carte Rockchip s'arrête sur l'écran du logo après avoir modifié l'image, enregistrez d'abord l'enregistrement complet du port série dès la mise sous tension et marquez les dernières informations identifiables. C'est plus efficace que de changer le chargeur de démarrage lorsque vous voyez une photo statique.
@@ -33,7 +33,7 @@ Vous trouverez ci-joint le journal complet des démarrages à froid, le jalon fi
 
 ## Documentation de la carte et références
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-cm5) · [CM5 · Fiche produit](https://www.armsom.org/cm5)
 - [Micrologiciel et outils de démarrage Rockchip](https://github.com/rockchip-linux/rkbin)

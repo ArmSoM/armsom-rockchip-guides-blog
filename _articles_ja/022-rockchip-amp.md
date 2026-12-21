@@ -77,15 +77,15 @@ ID：RK-KF-YF-160
 
 ヘテロジニアス マルチコア システムでは、従来のプラットフォームの 2 つのシステムが 1 つに統合されます。従来のプラットフォームでは、Linux システムとリアルタイム システムは通常、2 つの完全に別個のシステムであり、2 つの完全なプロセッサと 2 セットの周辺回路が必要です。ただし、ヘテロジニアス マルチコア システムでは、プロセッサ コア、周辺機器、その他のリソースを適切に割り当てることで、同じ SoC チップで Linux とリアルタイム システムの両方を独立して実行できます。これにより、システムのリアルタイム要件を満たしながら、豊富なシステム ソフトウェア機能とハードウェア周辺機器の要件が満たされます。
 
-![オリジナルRockchipAMPイラスト: 1.1.1 ヘテロジェンシーマルチコアシステム入門 — 9](/docs/rockchip-amp/assets/en-p009-fig01.png)
+![オリジナルRockchipAMPイラスト: 1.1.1 ヘテロジェンシーマルチコアシステム入門 — 9](/docs/rockchip-amp/assets/en-p009-fig01.webp)
 
 ヘテロジニアス マルチコア システムは、同じ SoC チップ上の複数のリアルタイム システムの同時独立動作もサポートします。
 
-![元のRockchipAMPの実例: 1.1.1 ヘテルゲン系マルチコアシステム入門 — 10](/docs/rockchip-amp/assets/en-p010-fig01.png)
+![元のRockchipAMPの実例: 1.1.1 ヘテルゲン系マルチコアシステム入門 — 10](/docs/rockchip-amp/assets/en-p010-fig01.webp)
 
 さらに、ヘテロジニアス マルチコア システムは、SMP + AMP モードの両方で同じ SoC チップの動作をサポートします。
 
-![元のRockchipAMPの実例: 1.1.1 ヘテルゲン系マルチコアシステム入門 — 10](/docs/rockchip-amp/assets/en-p010-fig02.png)
+![元のRockchipAMPの実例: 1.1.1 ヘテルゲン系マルチコアシステム入門 — 10](/docs/rockchip-amp/assets/en-p010-fig02.webp)
 
 ヘテロジニアス マルチコア システムを製品設計に適用すると、費用対効果と製品サイズの点で大きな利点が得られます。これらは現在、電力、産業用制御、家庭用電化製品、自動車用電子機器など、さまざまな業界の製品に広く使用されています。
 
@@ -95,11 +95,11 @@ Rockchip ヘテロジニアス マルチコア システムは、Rockchip が提
 
 オペレーティング プラットフォームに関しては、Linux は標準 Linux カーネルを提供し、RTOS はオープンソースの RT-Thread を提供し、Bare-metal は RK HAL ハードウェア抽象化レイヤーに基づくベアメタル開発ライブラリを提供します。同時に、Rockchip ヘテロジニアス マルチコア システムは、RK HAL ハードウェア抽象化レイヤーに基づいて指定された RTOS を適応させるなど、顧客がより多くのオペレーティング プラットフォームに独自に適応できるようにサポートします。
 
-![元のRockchipAMPの実例: 1.1.2 Rockchip Heterogeneous マルチコア システム — 11](/docs/rockchip-amp/assets/en-p011-fig01.png)
+![元のRockchipAMPの実例: 1.1.2 Rockchip Heterogeneous マルチコア システム — 11](/docs/rockchip-amp/assets/en-p011-fig01.webp)
 
 プロセッサ コアに関しては、Rockchip ヘテロジニアス マルチコア システムは、SoC 内の各同種 ARM Cortex-A プロセッサ コアが独立して動作することをサポートしています。また、SoC 内の異種 ARM Cortex-M または RISC-V プロセッサ コアの独立実行もサポートしています。 Rockchip マルチコア ヘテロジニアス システムは、プロセッサ コア リソースを合理的に割り当てることにより、特定のタスクを処理に最適なプロセッサ コアに割り当て、それによって SoC が優れたパフォーマンスとエネルギー効率を発揮できるようにします。
 
-![元のRockchipAMPの実例: 1.1.2 Rockchip Heterogeneous マルチコア システム — 11](/docs/rockchip-amp/assets/en-p011-fig02.png)
+![元のRockchipAMPの実例: 1.1.2 Rockchip Heterogeneous マルチコア システム — 11](/docs/rockchip-amp/assets/en-p011-fig02.webp)
 
 現在、Rockchip マルチコア ヘテロジニアス システムは主に教師なし AMP 方式を採用しています。仮想化管理を使用しないため、リアルタイム システムの実行時により高速な割り込み応答が実現され、電力や産業用制御などの産業アプリケーションにおける厳しいハード リアルタイム要件を満たすことができます。
 
@@ -233,7 +233,7 @@ MCU
 
 パワーリレー保護デバイスには、さまざまな電気量のリアルタイム収集およびデータ分析などのシステムのリアルタイム機能と、保護制御信号へのリアルタイム応答の両方に対する要件があります。また、システムの豊富さに対する需要もあり、複雑なソフトウェア機能や、ディスプレイ デバイス、USB デバイス、イーサネット デバイスなどのハードウェア周辺機器の使用が必要になります。Rockchip のマルチコア ヘテロジニアス システムを使用することにより、従来のプラットフォームの 2 つのシステムが 1 つに統合され、単一のボードで Linux システムとリアルタイム システムを同時に独立して実行でき、前述のすべての機能を実現できます。
 
-![元のRockchipAMPの実例: 1.3.1 AP + APの場合: パワーリレー保護装置 — 15](/docs/rockchip-amp/assets/en-p015-fig01.png)
+![元のRockchipAMPの実例: 1.3.1 AP + APの場合: パワーリレー保護装置 — 15](/docs/rockchip-amp/assets/en-p015-fig01.webp)
 
 さらに、AP の高性能特性のおかげで、リアルタイム システム処理タスクに使用すると、より効率的な操作と強力な計算能力を得ることができます。
 
@@ -241,7 +241,7 @@ MCU
 
 ロボット掃除機の場合、Linux システムを操作し、WiFi、カメラ、オーディオなどの複雑な周辺機器を利用して、ネットワーク接続、マップ ストレージ、アルゴリズム処理などの機能を実現する必要があります。さらに、リアルタイム システムは、環境認識、動作制御、および状態監視を実装するために、PWM、SPI、UART、ADC、GPIO などの単純な周辺機器で動作する必要があります。 Rockchip マルチコアヘテロジニアスシステムを採用することで、従来のプラットフォームの 2 つのシステムが 1 つに統合され、外部 MCU の必要性がなくなり、前述のすべての機能が実現されます。
 
-![元のRockchipAMPの実例: 1.3.2 AP + MCUの場合: ロボット掃除機 — 16](/docs/rockchip-amp/assets/en-p016-fig01.png)
+![元のRockchipAMPの実例: 1.3.2 AP + MCUの場合: ロボット掃除機 — 16](/docs/rockchip-amp/assets/en-p016-fig01.webp)
 
 さらに、SoC の内部 MCU をリアルタイム プロセッサまたはコプロセッサとして使用することにより、Linux システムのより完全なパフォーマンス リリースを実現することもできます。
 
@@ -594,7 +594,7 @@ RK_PARAMETER="parameter.txt"                      # Partition table configuratio
 
 AMP SDK の設定には make menuconfig メソッドを使用することをお勧めします。この方法を使用すると、コンパイル マクロ間の依存関係が自動的に整理され、無効なコンパイル設定の生成が防止されます。
 
-![元のRockchipAMPのイラスト: 3.1.1 一般的なコンパイル構成ファイル — 25](/docs/rockchip-amp/assets/en-p025-fig01.png)
+![元のRockchipAMPのイラスト: 3.1.1 一般的なコンパイル構成ファイル — 25](/docs/rockchip-amp/assets/en-p025-fig01.webp)
 
 #### 3.1.2 AMP ファームウェアのパッケージ化設定ファイル {#312-amp-firmware-packaging-configuration-file}
 
@@ -996,15 +996,15 @@ make rk3562_defconfig rk-amp.config
 
 Rockchip マルチコア ヘテロジニアス システムでは、AP + AP システム アーキテクチャは Linux + RTOS / ベアメタルと RTOS + ベアメタルの 2 つのタイプに分けられます。 Linux + RTOS / ベアメタル システム アーキテクチャでは、Linux を実行するプロセッサ コアがマスター コアとして機能します。 RTOS / ベアメタルを実行するプロセッサ コアはリモート コアとして機能します。 RTOS + ベアメタル システム アーキテクチャでは、最初に起動するプロセッサ コアがマスター コアとして機能します。他のプロセッサ コアはリモート コアとして機能します。マスターコアは、マルチコアヘテロジニアスシステム全体における共有リソースの分割と管理を担当し、マスターステーションサービスプログラムを実行します。
 
-![オリジナルRockchipAMPイラスト: 4.1.1 AP + APシステムアーキテクチャ — 34](/docs/rockchip-amp/assets/en-p034-fig01.png)
+![オリジナルRockchipAMPイラスト: 4.1.1 AP + APシステムアーキテクチャ — 34](/docs/rockchip-amp/assets/en-p034-fig01.webp)
 
-![オリジナルRockchipAMPイラスト:4.1.1 AP + APシステムアーキテクチャ — 35](/docs/rockchip-amp/assets/en-p035-fig01.png)
+![オリジナルRockchipAMPイラスト:4.1.1 AP + APシステムアーキテクチャ — 35](/docs/rockchip-amp/assets/en-p035-fig01.webp)
 
 #### 4.1.2 AP + MCU システムアーキテクチャ {#412-ap--mcu-system-architecture}
 
 Rockchip マルチコア ヘテロジニアス システムでは、AP + MCU システム アーキテクチャは Linux + MCU RTOS / ベアメタルです。 Linux を実行する AP プロセッサ コアはマスター コアとして機能します。 RTOS / ベアメタルを実行する MCU プロセッサ コアは、リモート コアとして機能します。マスター コアは、マルチコア ヘテロジニアス システム全体における共有リソースの割り当てと管理を担当し、マスター ステーション サービス プログラムを実行します。
 
-![オリジナルRockchipAMPイラスト:4.1.2 AP + MCUシステムアーキテクチャ — 36](/docs/rockchip-amp/assets/en-p036-fig01.png)
+![オリジナルRockchipAMPイラスト:4.1.2 AP + MCUシステムアーキテクチャ — 36](/docs/rockchip-amp/assets/en-p036-fig01.webp)
 
 ### 4.2 Linuxカーネルのリソース構成 {#42-resource-configuration-of-the-linux-kernel}
 
@@ -1943,7 +1943,7 @@ AP コア (アプリケーション プロセッサ)、通常は ARM Cortex-A �
 
 MCU コア (マイクロ コントローラー ユニット)、通常は ARM Cortex-M または RISC-V プロセッサ コア。
 
-![元のRockchipAMPの実例:5.1 RockchipSoCプロセッサーアーキテクチャー — 58](/docs/rockchip-amp/assets/en-p058-fig01.png)
+![元のRockchipAMPの実例:5.1 RockchipSoCプロセッサーアーキテクチャー — 58](/docs/rockchip-amp/assets/en-p058-fig01.webp)
 
 ### 5.2 デュアル AP ブート ソリューション {#52-dual-ap-boot-solution}
 
@@ -1955,7 +1955,7 @@ RK3562 を例にとると、RK3562 はクアッドコア ARM Cortex-A53 プロ�
 
 カーネル+ RT-Thread / HALブートソリューションを使用する場合、デフォルトのRTOSはCPU3で動作します。 起動中に、BootloaderはCPU0で稼働し、最初にU-Bootにロードします。 U-Bootでは、CPU3で実行されているAMPファームウェアを読み、開始します。 U-BootはCPU0で実行し、Linuxカーネルをロードして起動し、オンにCPU1とCPU2が起動します。 フローは次のとおりです。
 
-![オリジナルRockchipAMPイラスト:5.2.1.1例ファームウェア:カーネル+ RTスレッド/HAL — 59](/docs/rockchip-amp/assets/en-p059-fig01.png)
+![オリジナルRockchipAMPイラスト:5.2.1.1例ファームウェア:カーネル+ RTスレッド/HAL — 59](/docs/rockchip-amp/assets/en-p059-fig01.webp)
 
 カーネル+ RTスレッド/ HALのamp_linux.itパッケージファイルは、次のように設定します。
 
@@ -2035,7 +2035,7 @@ RK3562 を例にとると、RK3562 はクアッドコア ARM Cortex-A53 プロ�
 
 カーネル + 3 * HAL ブート ソリューションを使用する場合、デフォルトの Linux は CPU0 で実行されます。起動中、ブートローダーは CPU0 で実行され、最初に U-Boot にロードされます。 U-Boot では、amp.img ファームウェアを読み取り、ロード可能 = "amp1"、"amp2"、"amp3" の順序でベアメタル ファームウェアをロードします。 、対応する CPU1、CPU2、および CPU3 コアを開始します。 U-Boot は引き続き CPU0 で実行され、Linux カーネルのロードを続けます。プロセスのフローチャートは次のとおりです。
 
-![オリジナルRockchipAMPイラスト:5.2.1.2例ファームウェア:Kernel + 3 HAL — 61](/docs/rockchip-amp/assets/en-p061-fig01.png)
+![オリジナルRockchipAMPイラスト:5.2.1.2例ファームウェア:Kernel + 3 HAL — 61](/docs/rockchip-amp/assets/en-p061-fig01.webp)
 
 カーネルのamp_linux.its + 3 * HAL / RT-Threadのパッケージファイルの設定は次のとおりです。
 
@@ -2127,7 +2127,7 @@ configurations {
 
 HAL + HAL ブート ソリューションを使用する場合、プライマリ ブートローダーは CPU0 で動作し、最初に U-Boot にロードされ、amp.img ファームウェアを読み取り、ベアメタル ファームウェア cpu1.bin、cpu2.bin、cpu3.bin をロードして、対応するコア CPU1、CPU2、および CPU3 コアを開始します。 U-Boot は引き続き CPU0 で実行され、残りのベアメタル cpu0.bin ファームウェアをロードします。プロセスのフローチャートは次のとおりです。
 
-![オリジナルRockchipAMPイラスト:5.2.2.1例ファームウェア:HAL + HAL — 63](/docs/rockchip-amp/assets/en-p063-fig01.png)
+![オリジナルRockchipAMPイラスト:5.2.2.1例ファームウェア:HAL + HAL — 63](/docs/rockchip-amp/assets/en-p063-fig01.webp)
 
 HAL + HAL のパッケージングファイル amp_linux.its は、次のように構成されます。
 
@@ -2207,7 +2207,7 @@ description = "FIT source file for Rockchip AMP";
 
 RTOS + ベアメタル ブート ソリューションを使用する場合、予備ブートローダーは CPU0 で実行され、最初に U-Boot にロードされ、amp.img ファームウェアを読み取り、次に cpu1.bin (RTOS ファームウェア) と cpu2.bin、cpu3.bin 2 つのベアメタル ファームウェアをロードし、対応する CPU1、CPU2、CPU3 コアを起動します。 U-Boot は引き続き CPU0 で実行され、ベアメタル ファームウェア、つまり cpu0.bin のロードと起動を続けます。フローチャートは次のとおりです。
 
-![オリジナルRockchipAMPイラスト:5.2.2.2例ファームウェア:RTスレッド+HAL — 66](/docs/rockchip-amp/assets/en-p066-fig01.png)
+![オリジナルRockchipAMPイラスト:5.2.2.2例ファームウェア:RTスレッド+HAL — 66](/docs/rockchip-amp/assets/en-p066-fig01.webp)
 
 RT-Thread + HAL、amp_linux.it のパッケージングファイルは以下のとおりです。
 
@@ -2291,7 +2291,7 @@ description = "FIT source file for Rockchip AMP";
 
 Linux + 1 MCU ブート ソリューションを使用して、起動時に、ブートローダは、CPU0 で実行され、最初に U ボットにロードします。 U ボットでは、AMP ファームウェアを実行している MCU を読み込み、開始します。 U ボットは CPU0 で実行し続け、Linux カーネルの読み込みと起動を続けます。その後、CPU1、CPU2、および CPU3 を起動します。 プロセスフローチャートは次のとおりです。
 
-![オリジナルRockchipAMPイラスト:5.3.1.1例ファームウェア:Kernel + MCU RT-Thread or HAL — 68](/docs/rockchip-amp/assets/en-p068-fig01.png)
+![オリジナルRockchipAMPイラスト:5.3.1.1例ファームウェア:Kernel + MCU RT-Thread or HAL — 68](/docs/rockchip-amp/assets/en-p068-fig01.webp)
 
 Kernel + MCU RT-Thread / HAL、amp_linux.itsのパッケージファイルは、次のように設定します。
 
@@ -2613,13 +2613,13 @@ RPMsg は、VirtIO 上に実装されたメッセージング メカニズムで
 
 したがって、フレームワーク全体の観点から見ると、RPMsg は、マスター コアとリモート コアの間のコア間割り込みと、共有メモリの 3 つのセグメント (vring0、vring1、および vdev バッファ) で構成されます。
 
-![オリジナルRockchipAMPイラスト: 6.3.1 標準フレームワーク — 76](/docs/rockchip-amp/assets/en-p076-fig01.png)
+![オリジナルRockchipAMPイラスト: 6.3.1 標準フレームワーク — 76](/docs/rockchip-amp/assets/en-p076-fig01.webp)
 
 #### 6.3.2 通信プロセス {#632-communication-process}
 
 RPMsg では、マスター コアとリモート コアは割り込みと共有メモリを通じて通信し、マスター コアがメモリ管理を担当します。通信方向ごとに USED と AVAIL の 2 つのバッファがあり、RPMsg メッセージ フォーマットに応じてセグメントに分割でき、これらのメモリ ブロックをリンクしてリングを形成できます。
 
-![オリジナルRockchipAMPイラスト: 6.3.2 通信プロセス — 77](/docs/rockchip-amp/assets/en-p077-fig01.png)
+![オリジナルRockchipAMPイラスト: 6.3.2 通信プロセス — 77](/docs/rockchip-amp/assets/en-p077-fig01.webp)
 
 したがって、マスター コアとリモート コアが通信するときは次のようになります。
 
@@ -2629,7 +2629,7 @@ RPMsg では、マスター コアとリモート コアは割り込みと共有
 
 3. 処理すべきデータがあることをリモート コアに通知するために、割り込みがトリガーされます。
 
-![オリジナルRockchipAMPイラスト: 6.3.2 通信プロセス — 77](/docs/rockchip-amp/assets/en-p077-fig02.png)
+![オリジナルRockchipAMPイラスト: 6.3.2 通信プロセス — 77](/docs/rockchip-amp/assets/en-p077-fig02.webp)
 
 同様に、リモート コアがマスター コアと通信する必要がある場合は、次のようになります。
 
@@ -2639,13 +2639,13 @@ RPMsg では、マスター コアとリモート コアは割り込みと共有
 
 3. 処理すべきデータがあることをマスター コアに通知するために、割り込みがトリガーされます。
 
-![オリジナルRockchipAMPイラスト: 6.3.2 通信プロセス — 78](/docs/rockchip-amp/assets/en-p078-fig01.png)
+![オリジナルRockchipAMPイラスト: 6.3.2 通信プロセス — 78](/docs/rockchip-amp/assets/en-p078-fig01.webp)
 
 メッセージの転送が完了すると、使用されていたバッファが解放され、次のデータの送信を待ちます。リモート コアが送信する場合、プロセスはマスター コアの送信プロセスの逆になります。通信中の共有データは vdev バッファに置かれます。
 
 RPMsg が一度に送信できる最大データ長はペイロード長によって異なります。SDK のデフォルトでは 512 バイトです。 RPMsg も 16 バイトのデータヘッダを持っているため、一度に転送できる最大データ量は 496 バイトです。詳細はdrivers/rpmsg/virtio_rpmsg_bus.cをご参照ください。
 
-![オリジナルRockchipAMPイラスト: 6.3.2 通信プロセス — 78](/docs/rockchip-amp/assets/en-p078-fig02.png)
+![オリジナルRockchipAMPイラスト: 6.3.2 通信プロセス — 78](/docs/rockchip-amp/assets/en-p078-fig02.webp)
 
 #### 6.3.3 RPMsg の適応 {#633-rpmsg-adaptation}
 
@@ -2653,7 +2653,7 @@ RPMsg が一度に送信できる最大データ長はペイロード長によ�
 
 Linux Kernel RPMsg の主なコード構造は次のとおりです。
 
-![オリジナルRockchipAMPイラスト:6.3.3.1 LinuxカーネルRPMsg適応 — 79](/docs/rockchip-amp/assets/en-p079-fig01.png)
+![オリジナルRockchipAMPイラスト:6.3.3.1 LinuxカーネルRPMsg適応 — 79](/docs/rockchip-amp/assets/en-p079-fig01.webp)
 
 kernel/drivers/rpmsg/rockchip_rpmsg_mbox.c はプラットフォーム バスに登録されているドライバーであり、デバイスを VirtIO バスに登録しています。これは、メールボックスのコア間割り込みと共有メモリの基盤となるドライバー インターフェイスに基づいて物理層を実装します。
 
@@ -2710,7 +2710,7 @@ RPMsg-Lite は、Linux RPMsg に似た構造を持つサードパーティのオ
 
 RPMsg-Lite の主なコード構造は次のとおりです。
 
-![オリジナルRockchipAMPイラスト:6.3.3.2 RPMsg-Lite適応 — 81](/docs/rockchip-amp/assets/en-p081-fig01.png)
+![オリジナルRockchipAMPイラスト:6.3.3.2 RPMsg-Lite適応 — 81](/docs/rockchip-amp/assets/en-p081-fig01.webp)
 
 RPMsg-Lite の実装は 3 つのコンポーネントに分割でき、そのうち 2 つはオプションです。コアコンポーネントはrpmsg_lite.cにあります。 2 つのオプションのコンポーネントは、受信ブロッキング API (rpmsg_queue.c) と、エンドポイント ノードの作成と宣言に使用されるネーム サービス エンドポイント (rpmsg_ns.c) を実装するために使用されます。
 
@@ -2718,7 +2718,7 @@ RPMsg-Lite の実装は 3 つのコンポーネントに分割でき、そのう
 
 移植部分は、環境とプラットフォームの 2 つの層で構成されます。 rpmsg_env_bm.cはベアメタル環境、rpmsg_env_rt_thread.cはRT-Thread環境というように環境ごとに分けて実装します。もちろん、開発者はコードのこの部分を参照して、指定された RTOS のサポートを実装することもできます。プラットフォームは、主に割り込み構成とトリガーのために rpmsg_platform.c に実装されています。上で紹介したように、この段階ではさまざまな割り込み (メールボックスまたはソフト割り込み) を使用できます。キャッシュまたは共有メモリのアドレス オフセットがある場合は、プラットフォームで特定の操作を実行する必要もあります。 RPMsg-Lite は以下を参照できます。
 
-![オリジナルRockchipAMPイラスト:6.3.3.2 RPMsg-Lite適応 — 82](/docs/rockchip-amp/assets/en-p082-fig01.png)
+![オリジナルRockchipAMPイラスト:6.3.3.2 RPMsg-Lite適応 — 82](/docs/rockchip-amp/assets/en-p082-fig01.webp)
 
 ##### 6.3.3.3 MCU RPMsg-Lite の適応 {#6333-mcu-rpmsg-lite-adaptation}
 
@@ -4572,7 +4572,7 @@ JTAG ドライバーは、ダウンロードしたマテリアル パッケー�
 
 FT232HはUSBインターフェイスを通してコンピュータと通信し、JTAGおよびSWDのための拡張機能を提供することができる「未来の技術装置インターナショナル株式会社」からのSoCです。
 
-![オリジナルRockchipAMPイラスト:9.2.1.2ハードウェア接続 — 125](/docs/rockchip-amp/assets/en-p125-fig01.png)
+![オリジナルRockchipAMPイラスト:9.2.1.2ハードウェア接続 — 125](/docs/rockchip-amp/assets/en-p125-fig01.webp)
 
 FT232Hミニボードは、上の図に示されています。
 
@@ -4608,7 +4608,7 @@ RT_Thread
 -c "adapter speed 15000"               # JTAG TCK rate, unit KHz
 ```
 
-![オリジナルRockchipAMPイラスト: 9.2.2 使用例 — 126](/docs/rockchip-amp/assets/en-p126-fig01.png)
+![オリジナルRockchipAMPイラスト: 9.2.2 使用例 — 126](/docs/rockchip-amp/assets/en-p126-fig01.webp)
 
 3. 「デバッグ構成」設定項目を入力し、ソースタブを開き、「パスマッピング:新規マッピング」項目を編集し、RK356x AMP SDKのプロジェクトパスを追加または変更します。
 
@@ -4617,13 +4617,13 @@ RT_Thread
 D:<AMP_SDK>\hal        # Project path for source code debugging tracking under Windows
 ```
 
-![オリジナルRockchipAMPイラスト: 9.2.2 使用例 — 126](/docs/rockchip-amp/assets/en-p126-fig02.png)
+![オリジナルRockchipAMPイラスト: 9.2.2 使用例 — 126](/docs/rockchip-amp/assets/en-p126-fig02.webp)
 
 上記の2つのパスは、実際には同じです, &lt;AMP_SDK&gt;/rk3562/hal/は、シンボルテーブル解像度に必要なパス情報です. D:&lt;AMP_SDK&gt;\hal\は、Windows下プロジェクトソースコードをロードするためのパスです. また、開発ボードにダウンロードしたファームウェアがデバッグコードと一致していることを保証する必要があります.
 
 4. 上記の設定が完了したら、「デバッグ設定」の「デバッグ」ボタンをクリックしてデバッグを開始します。この時点で、デバッグ情報が「デバッガー コンソール」ウィンドウに表示されます。
 
-![オリジナルRockchipAMPイラスト: 9.2.2 使用例 — 127](/docs/rockchip-amp/assets/en-p127-fig01.png)
+![オリジナルRockchipAMPイラスト: 9.2.2 使用例 — 127](/docs/rockchip-amp/assets/en-p127-fig01.webp)
 
 コンソール ウィンドウで、次のコマンドを使用して 4 つの CPU の *.elf ファイルをそれぞれ追加します。
 
@@ -4644,21 +4644,21 @@ D:<AMP_SDK>\hal        # Project path for source code debugging tracking under W
 
 Ozone ツールは、便利なグラフィカル インターフェイスを備えた一般的に使用される組み込みデバッグ ツールです。 J-Link ハードウェアの助けを借りて、コードのリアルタイム追跡、ステップバイステップ実行、およびマルチブレークポイントトリガー機能を実現できます。公式ウェブサイト: Ozone – パフォーマンス アナライザー (segger.com)。公式では商用利用ライセンスと非商用利用ライセンスの2つのモードを提供しています。ユーザーは合法的な使用を保証するために、実際のニーズに応じて適切なライセンス モードを選択する必要があります。
 
-![オリジナルRockchipAMPイラスト: 9.3.1 Windows環境の設定 — 128](/docs/rockchip-amp/assets/en-p128-fig01.png)
+![オリジナルRockchipAMPイラスト: 9.3.1 Windows環境の設定 — 128](/docs/rockchip-amp/assets/en-p128-fig01.webp)
 
 RK3562を例に挙げる:
 
 1. J-Linkデバイスとデバッグボードを接続し、Ozoneソフトウェアを開きます。デフォルトでは、プロジェクト構成オプションがポップアップ表示されます。または、「ファイル」->「新規」->「新規プロジェクトウィザード」をクリックします。
 
-![元のRockchipAMPイラスト: 9.3.1 Windows環境の設定 — 129](/docs/rockchip-amp/assets/en-p129-fig01.png)
+![元のRockchipAMPイラスト: 9.3.1 Windows環境の設定 — 129](/docs/rockchip-amp/assets/en-p129-fig01.webp)
 
-![オリジナルRockchipAMPイラスト: 9.3.1 Windows環境の設定 — 130](/docs/rockchip-amp/assets/en-p130-fig01.png)
+![オリジナルRockchipAMPイラスト: 9.3.1 Windows環境の設定 — 130](/docs/rockchip-amp/assets/en-p130-fig01.webp)
 
 赤いボックスで接続されている J-Link デバイスを選択します。
 
-![オリジナルRockchipAMPイラスト: 9.3.1 Windows環境の設定 — 131](/docs/rockchip-amp/assets/en-p131-fig01.png)
+![オリジナルRockchipAMPイラスト: 9.3.1 Windows環境の設定 — 131](/docs/rockchip-amp/assets/en-p131-fig01.webp)
 
-![オリジナルRockchipAMPイラスト: 9.3.1 Windows環境の設定 — 132](/docs/rockchip-amp/assets/en-p132-fig01.png)
+![オリジナルRockchipAMPイラスト: 9.3.1 Windows環境の設定 — 132](/docs/rockchip-amp/assets/en-p132-fig01.webp)
 
 2. ターゲット ファイルをロードする: Ozone のロード機能を使用して、ターゲット ファイル (通常は生成された実行可能ファイル) をデバッガーにロードします。 RK HAL コード リポジトリが Linux 環境にあり、Ozone デバッグ ツールが Windows 環境にインストールされている場合は、最初に Linux パスを Windows システムのネットワーク ディスクにマッピングする必要があります。たとえば、Linux システムの「/home/xxx」を Windows システムの「Z:」にマッピングします。次に、Ozone ソフトウェア インターフェイスの左下隅で、コマンド ラインで次のコマンドを使用してプロジェクト パスをマッピングします。パラメータ「/home/xxx」は Windows にマウントされた Linux パス、「Z:」は対応する Windows パスです。
 
@@ -4668,7 +4668,7 @@ Project.AddPathSubstitute "/home/xxx" "Z:"
 
 この一連の操作を完了すると、次のような Ozone インターフェースが得られます。
 
-![オリジナルRockchipAMPイラスト: 9.3.1 Windows環境の設定 — 133](/docs/rockchip-amp/assets/en-p133-fig01.png)
+![オリジナルRockchipAMPイラスト: 9.3.1 Windows環境の設定 — 133](/docs/rockchip-amp/assets/en-p133-fig01.webp)
 
 赤いボックス内のボタンはデバッグ スイッチで、段階的なデバッグ機能を実現したり、デバッグ用にコード ウィンドウにブレークポイントを直接追加したりできます。
 
@@ -4932,7 +4932,7 @@ RTOS は、システム応答時間とレイテンシを評価するために、
 
 テストでは、各サイクルの現在の遅延時間と最大遅延時間などを含む結果が出力されます。テスト結果は次の図に示されています。
 
-![オリジナルRockchipAMPイラスト: 10.2.3 試験結果 — 140](/docs/rockchip-amp/assets/en-p140-fig01.png)
+![オリジナルRockchipAMPイラスト: 10.2.3 試験結果 — 140](/docs/rockchip-amp/assets/en-p140-fig01.webp)
 
 テストの出力には、次の例のようないくつかの重要な指標が含まれています。
 

@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-11.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-11.webp
 ---
 
 ## Geltungsbereich
@@ -34,11 +34,11 @@ Beim RK3572 sind DRAM-Organisation, Schaltung, PCB-Vorlage und DDRBIN gemeinsam 
 
 Grenzwerte bestätigen nicht jede Kombination aus Kapazität, Gehäuse und Ranks. „64-bit DRAM“ beschreibt im Referenzbild die Speicherorganisation und Beschaltung, keinen 64-Bit-RK3572-Controller. Die Referenz mit zwei Bausteinen verlangt gleiche Kapazitäten. Bauteil, Gehäuse und CS-Organisation müssen zu Vorlage und DDRBIN passen.
 
-[![Punkt-zu-Punkt-Verbindung mit 32-Bit-DRAM](/assets/rk3572-hardware-20261119/guide-en-2-11.png)](/assets/rk3572-hardware-20261119/guide-en-2-11.png)
+[![Punkt-zu-Punkt-Verbindung mit 32-Bit-DRAM](/assets/rk3572-hardware-20261119/guide-en-2-11.webp)](/assets/rk3572-hardware-20261119/guide-en-2-11.webp)
 
 *Punkt-zu-Punkt-Verbindung mit 32-Bit-DRAM*
 
-[![Alternative DRAM-Gehäusetopologie](/assets/rk3572-hardware-20261119/guide-en-2-12.png)](/assets/rk3572-hardware-20261119/guide-en-2-12.png)
+[![Alternative DRAM-Gehäusetopologie](/assets/rk3572-hardware-20261119/guide-en-2-12.webp)](/assets/rk3572-hardware-20261119/guide-en-2-12.webp)
 
 *Alternative DRAM-Gehäusetopologie*
 
@@ -65,11 +65,11 @@ Grenzwerte bestätigen nicht jede Kombination aus Kapazität, Gehäuse und Ranks
 
 Die Tabelle zeigt Versorgungsbeispiele des Leitfadens; für den konkreten Speicher gilt dessen Datenblatt. SoC-ZQ erhält 120 Ω, 1% nach DDRPHY_VDDQ_S0. DRAM-ZQ erhält 240 Ω, 1%: bei LPDDR4 nach VDD2, bei LPDDR4X/LPDDR5 nach VDDQ. LPDDR4-ODT_CA liegt an VDD2. Widerstand und Zielnetz getrennt prüfen; beide ZQ-Schaltungen sind verschieden.
 
-[![RK3572-DDR-ZQ-Pin](/assets/rk3572-hardware-20261119/guide-en-2-9.png)](/assets/rk3572-hardware-20261119/guide-en-2-9.png)
+[![RK3572-DDR-ZQ-Pin](/assets/rk3572-hardware-20261119/guide-en-2-9.webp)](/assets/rk3572-hardware-20261119/guide-en-2-9.webp)
 
 *RK3572-DDR-ZQ-Pin*
 
-[![DRAM-ZQ- und ODT-Referenzanschlüsse](/assets/rk3572-hardware-20261119/guide-en-2-10.png)](/assets/rk3572-hardware-20261119/guide-en-2-10.png)
+[![DRAM-ZQ- und ODT-Referenzanschlüsse](/assets/rk3572-hardware-20261119/guide-en-2-10.webp)](/assets/rk3572-hardware-20261119/guide-en-2-10.webp)
 
 *DRAM-ZQ- und ODT-Referenzanschlüsse*
 
@@ -91,17 +91,17 @@ LPDDR5 trennt Befehlstakt CK und Datentakt WCK mit dem Zwei- oder Vierfachen von
 
 Die ps- und mil-Angaben ergeben keinen allgemeinen Umrechnungsfaktor. Laufzeit hängt von Lagenaufbau, Material und Vias ab. Laufzeiten einschließlich Vias prüfen. Gewöhnliche Abstände betragen mindestens 2W, bei Takten/Strobes zu anderen Leitungen vorzugsweise 3W, mindestens 2W. Mäanderabstand S mindestens 3W; enge Mäander ersetzen keine Timinganalyse.
 
-[![Abstandsregeln für Mäander](/assets/rk3572-hardware-20261119/guide-en-3-113.png)](/assets/rk3572-hardware-20261119/guide-en-3-113.png)
+[![Abstandsregeln für Mäander](/assets/rk3572-hardware-20261119/guide-en-3-113.webp)](/assets/rk3572-hardware-20261119/guide-en-3-113.webp)
 
 *Abstandsregeln für Mäander*
 
 ## 6. Referenzflächen, Rückstromvias und Versorgungsintegrität
 
-[![Rückstromvias bei Lagenwechseln](/assets/rk3572-hardware-20261119/guide-en-3-109.png)](/assets/rk3572-hardware-20261119/guide-en-3-109.png)
+[![Rückstromvias bei Lagenwechseln](/assets/rk3572-hardware-20261119/guide-en-3-109.webp)](/assets/rk3572-hardware-20261119/guide-en-3-109.webp)
 
 *Rückstromvias bei Lagenwechseln*
 
-[![Anordnung von Signal- und Rückstromvias](/assets/rk3572-hardware-20261119/guide-en-3-110.png)](/assets/rk3572-hardware-20261119/guide-en-3-110.png)
+[![Anordnung von Signal- und Rückstromvias](/assets/rk3572-hardware-20261119/guide-en-3-110.webp)](/assets/rk3572-hardware-20261119/guide-en-3-110.webp)
 
 *Anordnung von Signal- und Rückstromvias*
 

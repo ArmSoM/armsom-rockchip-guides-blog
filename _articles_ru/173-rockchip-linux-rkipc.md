@@ -24,7 +24,7 @@ tags: [ArmSoM, Rockchip, RKIPC, Linux, ISP]
 
 ## 1. Общая архитектура
 
-![Общая архитектура источника](/docs/rockchip-linux-rkipc/assets/en-p007-figure-01.png)
+![Общая архитектура источника](/docs/rockchip-linux-rkipc/assets/en-p007-figure-01.webp)
 
 ## 2. Типы продуктов
 
@@ -56,85 +56,85 @@ tags: [ArmSoM, Rockchip, RKIPC, Linux, ISP]
 
 ### 2.1 RV1103 IPC
 
-![2.1 RV1103 IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-1.png)
+![2.1 RV1103 IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-1.webp)
 
 ### 2.2 RV1106 IPC
 
-![2.2 RV1106 IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-2.png)
+![2.2 RV1106 IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-2.webp)
 
 ### 2.3 RV1106 Battery IPC Client
 
-![2.3 RV1106 Battery IPC Client — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-3.png)
+![2.3 RV1106 Battery IPC Client — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-3.webp)
 
 ### 2.4 RV1106 Battery IPC Tuya
 
-![2.4 RV1106 Battery IPC Tuya — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-4.png)
+![2.4 RV1106 Battery IPC Tuya — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-4.webp)
 
 ### 2.5 RV1106 Dual-IPC
 
-![2.5 RV1106 Dual-IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-5.png)
+![2.5 RV1106 Dual-IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-5.webp)
 
 ### 2.6 RV1106 AIISP
 
-![2.6 RV1106 AIISP — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-6.png)
+![2.6 RV1106 AIISP — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-6.webp)
 
 ### 2.7 RK3588 IPC
 
-![2.7 RK3588 IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-7.png)
+![2.7 RK3588 IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-7.webp)
 
 ### 2.8 RK3588 Multi-IPC
 
-![2.8 RK3588 Multi-IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-8.png)
+![2.8 RK3588 Multi-IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-8.webp)
 
 ### 2.9 RV1126 IPC Rkmedia
 
-![2.9 RV1126 IPC Rkmedia — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-9.png)
+![2.9 RV1126 IPC Rkmedia — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-9.webp)
 
 ### 2.10 RV1126 IPC Rockit
 
-![2.10 RV1126 IPC Rockit — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-10.png)
+![2.10 RV1126 IPC Rockit — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-10.webp)
 
 ### 2.11 RV1126 Battery IPC
 
-![2.11 RV1126 Battery IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-11.png)
+![2.11 RV1126 Battery IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-11.webp)
 
 ### 2.12 RV1126 Dual-IPC
 
-![2.12 RV1126 Dual-IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-12.png)
+![2.12 RV1126 Dual-IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-12.webp)
 
 ### 2.13 RV1126 Snapshot
 
-![2.13 RV1126 Snapshot — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-13.png)
+![2.13 RV1126 Snapshot — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-13.webp)
 
 ### 2.14 RV1126 AIISP
 
-![2.14 RV1126 AIISP — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-14.png)
+![2.14 RV1126 AIISP — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-14.webp)
 
 ### 2.15 RK3576 IPC
 
-![2.15 RK3576 IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-15.png)
+![2.15 RK3576 IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-15.webp)
 
 ### 2.16 RK3576 Multi-IPC
 
-![2.16 RK3576 Multi-IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-16.png)
+![2.16 RK3576 Multi-IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-16.webp)
 
 ### 2.17 RK3576 DV
 
-![2.17 RK3576 DV — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-17.png)
+![2.17 RK3576 DV — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-17.webp)
 
 ### 2.18 RV1126B IPC
 
-![2.18 RV1126B IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-18.png)
+![2.18 RV1126B IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-18.webp)
 
 FEC по умолчанию выключен. При isp.0.enhancement:distortion_correction=FEC используется другой поток данных.
 
 ### 2.19 RV1126B Dual-IPC
 
-![2.19 RV1126B Dual-IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-19.png)
+![2.19 RV1126B Dual-IPC — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-19.webp)
 
 ### 2.20 RV1126B DV
 
-![2.20 RV1126B DV — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-20.png)
+![2.20 RV1126B DV — Поток данных источника](/docs/rockchip-linux-rkipc/assets/en-flow-2-20.webp)
 
 ## 3. Структура кода
 

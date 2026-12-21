@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 制作 Raspberry Pi 或 ArmSoM 的交付镜像时，先区分操作系统共用的配置与每台设备独有的身份。
@@ -33,7 +33,7 @@ image: /assets/rk3576/cm5.png
 
 ## 板卡与技术资料
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 硬件与接口手册](https://docs.armsom.org/zh/armsom-cm5) · [CM5 产品页](https://www.armsom.org/cm5)
 - [systemd 的 machine-id 与镜像初始化](https://www.freedesktop.org/software/systemd/man/latest/machine-id.html)

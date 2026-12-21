@@ -391,15 +391,15 @@ Für UAC2 unter Windows Lautstärkeregelung durch c_feature_unit=0 und p_feature
 
 UAC1 und UAC2 werden identisch getestet; das Beispiel verwendet UAC1. Nach erfolgreicher Konfiguration USB mit dem PC verbinden. Er erkennt USB Audio wie in Abbildung 2-1 (Windows), 2-2 (Ubuntu-Ausgang) und 2-3 (Ubuntu-Eingang).
 
-![Quellenabbildung — PDF p16](/docs/rockchip-usb-gadget-uac/assets/cn-p016-figure-01.png)
+![Quellenabbildung — PDF p16](/docs/rockchip-usb-gadget-uac/assets/cn-p016-figure-01.webp)
 
 Abbildung 2-1. Windows USB Audio Class 1.
 
-![Quellenabbildung — PDF p17](/assets/localized/figures/en/8903b8389a72e376f41b.png)
+![Quellenabbildung — PDF p17](/assets/localized/figures/en/8903b8389a72e376f41b.webp)
 
 Abbildung 2-2. Ubuntu USB Audio Class 1, Ausgang.
 
-![Quellenabbildung — PDF p17](/assets/localized/figures/en/9b5367fec920c54b5cf8.png)
+![Quellenabbildung — PDF p17](/assets/localized/figures/en/9b5367fec920c54b5cf8.webp)
 
 Abbildung 2-3. Ubuntu USB Audio Class 1, Eingang. RK3308 meldet über UART folgende erfolgreiche UAC1-Enumeration:
 
@@ -439,7 +439,7 @@ controlC2  pcmC0D0p   pcmC2D0c   pcmC7D0p   timer
 
 Windows-Soundeinstellungen öffnen und USB Audio als Ausgabe sowie Eingang/Mikrofon auswählen, siehe Abbildung 2-4.
 
-![Quellenabbildung — PDF p19](/assets/localized/figures/en/4a960f1f9c8be3d48c89.png)
+![Quellenabbildung — PDF p19](/assets/localized/figures/en/4a960f1f9c8be3d48c89.webp)
 
 Abbildung 2-4. Windows-Audioeinstellungen. Für UAC1-Wiedergabe folgenden Befehl über RK3308-UART ausführen:
 
@@ -463,15 +463,15 @@ aplay /tmp/test.wav -c 2 -r 48000 -D hw:2,0
 
 Danach die Aufnahme mit dem integrierten Windows Voice Recorder speichern, siehe Abbildung 2-5.
 
-![Quellenabbildung — PDF p20](/assets/localized/figures/en/97b25989ff7244d475c7.png)
+![Quellenabbildung — PDF p20](/assets/localized/figures/en/97b25989ff7244d475c7.webp)
 
 Abbildung 2-5. Windows Voice Recorder. Alternativ die Aufnahme live abhören: Soundeinstellungen → Sound-Systemsteuerung → Aufnahme → Eigenschaften → Abhören; Dieses Gerät als Wiedergabequelle verwenden aktivieren und Lautsprecher auswählen. Siehe Abbildungen 2-6 und 2-7.
 
-![Quellenabbildung — PDF p21](/docs/rockchip-usb-gadget-uac/assets/cn-p021-figure-01.png)
+![Quellenabbildung — PDF p21](/docs/rockchip-usb-gadget-uac/assets/cn-p021-figure-01.webp)
 
 Abbildung 2-6. Windows-Aufnahmeabhören, Schritt 1.
 
-![Quellenabbildung — PDF p22](/docs/rockchip-usb-gadget-uac/assets/cn-p022-figure-01.png)
+![Quellenabbildung — PDF p22](/docs/rockchip-usb-gadget-uac/assets/cn-p022-figure-01.webp)
 
 Abbildung 2-7. Windows-Aufnahmeabhören, Schritt 2.
 
@@ -479,11 +479,11 @@ Abbildung 2-7. Windows-Aufnahmeabhören, Schritt 2.
 
 Ubuntu-Soundeinstellungen öffnen und USB Audio als Ausgang sowie Eingang/Mikrofon auswählen; siehe Abbildungen 2-8 und 2-9.
 
-![Quellenabbildung — PDF p23](/assets/localized/figures/en/8903b8389a72e376f41b.png)
+![Quellenabbildung — PDF p23](/assets/localized/figures/en/8903b8389a72e376f41b.webp)
 
 Abbildung 2-8. Ubuntu-Audioausgabe.
 
-![Quellenabbildung — PDF p23](/assets/localized/figures/en/9b5367fec920c54b5cf8.png)
+![Quellenabbildung — PDF p23](/assets/localized/figures/en/9b5367fec920c54b5cf8.webp)
 
 Abbildung 2-9. Ubuntu-Audioeingang. Für UAC1-Wiedergabe folgenden Befehl über RK3308-UART ausführen:
 
@@ -511,7 +511,7 @@ sudo apt install audacity
 
 Abbildung 2-10 zeigt die audacity-Aufnahmeoberfläche.
 
-![Quellenabbildung — PDF p24](/docs/rockchip-usb-gadget-uac/assets/cn-p024-figure-01.png)
+![Quellenabbildung — PDF p24](/docs/rockchip-usb-gadget-uac/assets/cn-p024-figure-01.webp)
 
 Abbildung 2-10. Ubuntu audacity.
 
@@ -561,7 +561,7 @@ echo ff400000.usb > ../../UDC
 
 idProduct darf produktspezifisch sein, aber nicht mit anderen USB-Funktionen kollidieren. UDC ist der Controllername unter /sys/class/udc/. Windows speichert Treiber; nach Änderungen zur Neuerkennung deinstallieren. Nach erfolgreicher Konfiguration USB anschließen; der PC erkennt USB Audio wie in Abbildung 3-1.
 
-![Quellenabbildung — PDF p26](/assets/localized/figures/en/933f41a67e7fbefdd890.png)
+![Quellenabbildung — PDF p26](/assets/localized/figures/en/933f41a67e7fbefdd890.webp)
 
 Abbildung 3-1. Windows USB Audio Class 1 Legacy. Erfolgreiche Enumeration im RK3308-UART-Log:
 
@@ -655,11 +655,11 @@ echo ff400000.usb > ../../UDC
 
 idProduct produktspezifisch ohne Konflikte mit anderen USB-Funktionen wählen. UDC ist der Controllername unter /sys/class/udc/. Nach Änderungen zwischengespeicherte Windows-Treiber zur Neuerkennung deinstallieren. Nach Konfiguration USB anschließen: Erkennung wie in Abbildungen 4-1 und 4-2.
 
-![Quellenabbildung — PDF p29](/assets/localized/figures/en/10c0cbab7993c3feab93.png)
+![Quellenabbildung — PDF p29](/assets/localized/figures/en/10c0cbab7993c3feab93.webp)
 
 Abbildung 4-1. Windows USB Audio Source.
 
-![Quellenabbildung — PDF p29](/assets/localized/figures/en/bf61213d8eeb72db6d65.png)
+![Quellenabbildung — PDF p29](/assets/localized/figures/en/bf61213d8eeb72db6d65.webp)
 
 Abbildung 4-2. Ubuntu USB Audio Source. Reguläre Audio-Source-Enumeration im RK3308-UART-Log:
 
@@ -703,7 +703,7 @@ aplay /tmp/test.wav -r 44100 -c 2 -D hw:2,0
 
 test.wav muss dieselbe Abtastrate wie die Aufnahme haben, sonst drohen Rauschen oder Stille. Der PC kann dynamisch zwischen 15 Raten wählen: Soundeinstellungen → Sound-Systemsteuerung → Aufnahme → Eigenschaften → Erweitert; Rate auswählen (Abbildung 4-3).
 
-![Quellenabbildung — PDF p31](/docs/rockchip-usb-gadget-uac/assets/cn-p031-figure-01.png)
+![Quellenabbildung — PDF p31](/docs/rockchip-usb-gadget-uac/assets/cn-p031-figure-01.webp)
 
 Abbildung 4-3. Windows-USB-Audio-Source-Einstellungen.
 

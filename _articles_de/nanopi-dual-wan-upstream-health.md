@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Vor Ort kommt es häufiger vor, dass sowohl das optische Modem als auch der Netzwerkport eingeschaltet sind, der Upstream-Geschäftsdienst jedoch nicht erreichbar ist. Überprüfen Sie bei der Annahme des NanoPi-Multi-WAN-Gateways den Verbindungsfehler, den Upstream-Fehler und den Status nach der Wiederherstellung der Hauptleitung.
@@ -33,7 +33,7 @@ Beobachten Sie nach der Wiederherstellung der Hauptleitung, ob diese sofort wied
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [OpenWrt Multi-WAN und Richtlinienrouting](https://openwrt.org/docs/guide-user/network/wan/multiwan/mwan3)

@@ -14,7 +14,7 @@ tags:
 - DMA-BUF
 - inode
 image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting.webp
-social_image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting-share.png
+social_image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting-share.webp
 social_image_alt: Two references to a 4 MiB buffer and one 2 MiB object yield 6 MiB after deduplication
 ---
 

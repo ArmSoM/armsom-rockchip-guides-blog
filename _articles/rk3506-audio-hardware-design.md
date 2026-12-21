@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/12ba923d8ee01f719762.png"
+image: "/assets/localized/figures/en/12ba923d8ee01f719762.webp"
 ---
 
 # RK3506 audio design: SAI, PDM, ASRC and DSM
@@ -35,19 +35,19 @@ Low-cost HMI prompts can use DSM through an RC filter and amplifier; higher fide
 
 Only Chinese originals are available in this batch. All four languages use the same source images, retaining figure context; image labels are not translated. Prose is editable. Page numbers are physical PDF pages.
 
-[![RK3506 audio design: SAI, PDM, ASRC and DSM · PDF 66](/assets/localized/figures/en/12ba923d8ee01f719762.png)](/assets/localized/figures/en/12ba923d8ee01f719762.png)
+[![RK3506 audio design: SAI, PDM, ASRC and DSM · PDF 66](/assets/localized/figures/en/12ba923d8ee01f719762.webp)](/assets/localized/figures/en/12ba923d8ee01f719762.webp)
 
 PDF 66
 
-[![RK3506 audio design: SAI, PDM, ASRC and DSM · PDF 71](/assets/localized/figures/en/22070cf75306415ef478.png)](/assets/localized/figures/en/22070cf75306415ef478.png)
+[![RK3506 audio design: SAI, PDM, ASRC and DSM · PDF 71](/assets/localized/figures/en/22070cf75306415ef478.webp)](/assets/localized/figures/en/22070cf75306415ef478.webp)
 
 PDF 71
 
-[![RK3506 audio design: SAI, PDM, ASRC and DSM · PDF 73](/assets/localized/figures/en/917b9361a188a0ad600f.png)](/assets/localized/figures/en/917b9361a188a0ad600f.png)
+[![RK3506 audio design: SAI, PDM, ASRC and DSM · PDF 73](/assets/localized/figures/en/917b9361a188a0ad600f.webp)](/assets/localized/figures/en/917b9361a188a0ad600f.webp)
 
 PDF 73
 
-[![RK3506 audio design: SAI, PDM, ASRC and DSM · PDF 74](/assets/localized/figures/en/0d88f175b9e04a94a93c.png)](/assets/localized/figures/en/0d88f175b9e04a94a93c.png)
+[![RK3506 audio design: SAI, PDM, ASRC and DSM · PDF 74](/assets/localized/figures/en/0d88f175b9e04a94a93c.webp)](/assets/localized/figures/en/0d88f175b9e04a94a93c.webp)
 
 PDF 74
 

@@ -53,11 +53,11 @@ Avant de procéder, consultez la version produit pour connaître la classificati
 
 ### 1.1 Processus de démarrage sécurisé Linux {#11-linux-secure-boot-process}
 
-![Guide du développeur de démarrage sécurisé de Linux Rockchip — fr 6](/docs/rockchip-linux-secure-boot/assets/en-p006-figure-01.png)
+![Guide du développeur de démarrage sécurisé de Linux Rockchip — fr 6](/docs/rockchip-linux-secure-boot/assets/en-p006-figure-01.webp)
 
 Le diagramme ci-dessus illustre le processus de vérification de Bootrom du chargeur, et le processus de vérification pour d'autres firmware est similaire. En résumé, un paquet de firmware signé est composé de firmware (Code OBM) + Signature numérique + Clé publique. La signature numérique et la clé publique sont ajoutées par l'outil de signature. En termes de stockage, le firmware signé est placé sur eMMC ou Flash, tandis que le Hash à clé publique est stocké dans OTP (eFuse) de la puce. Pendant le démarrage, la clé publique du firmware est vérifiée en utilisant le hachage en OTP, puis la signature numérique est vérifiée en utilisant la clé publique. Ce processus assure la liaison de la puce avec le code signé. Pour plus de détails, veuillez consulter la rubrique « Rockchip-Secure-Boot-Application-Note-V1.9.pdf ».
 
-![Guide de développement de démarrage sécurisé de Rockchip Linux — fr 7](/docs/rockchip-linux-secure-boot/assets/en-p007-figure-01.png)
+![Guide de développement de démarrage sécurisé de Rockchip Linux — fr 7](/docs/rockchip-linux-secure-boot/assets/en-p007-figure-01.webp)
 
 Note : Le firmware Trust est au même niveau que le firmware Uboot, tous deux vérifiés par SPL ou Loader, suivant le même processus de vérification qu'Uboot. Sur les nouvelles plateformes de puces, le firmware Trust a été intégré au firmware Uboot. Selon les règles ci-dessus, chaque firmware utilise le même ensemble de clés pour la signature, Il n'exige que l'écriture d'un Hash à clé publique à OTP/eFuse. Ensuite, chaque firmware vérifie le firmware suivant en cascade à l'aide de la Hash à clé publique, formant une chaîne de confiance pour s'assurer que le firmware dans la chaîne est à la fois intact et légitime. Le code principal pour Secure Boot est fourni par U-boot, assurant la sécurité du firmware derrière U-boot. La vérification ou le chiffrement du système est géré par Ramdisk (se reporter à la section Sécurité du système).
 
@@ -307,7 +307,7 @@ AVB (Android Verified Boot) est principalement utilisé dans le système Android
 
 La vérification de Loader à U-Boot est complétée par la solution propriétaire de RK, qui nécessite de générer un ensemble de paires de clés RSA, la même sa la solution FIT, s'il vous plaît se référer à la génération de clés FIT. En outre, AVB comprend les quatre clés suivantes: Product RootKey (PRK): La clé racine d'AVB, vérifiée par la clé de base Secure Boot dans les appareils eFuse. Dans les périphériques OTP, il est directement lu à partir des informations PRK-Hash pré-stockées dans OTP. Clé intermédiaire du produit (PIK): Une clé intermédiaire avec des rôles intermédiaires. Clé de signature du produit (PSK): Utilisé pour signer le firmware. Clé de déverrouillage du produit (PUK): Utilisé pour déverrouiller l'appareil.
 
-![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 15](/docs/rockchip-linux-secure-boot/assets/en-p015-figure-01.png)
+![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 15](/docs/rockchip-linux-secure-boot/assets/en-p015-figure-01.webp)
 
 AVB dérive une série de fichiers basés sur ces quatre touches, comme montré dans l'image ci-dessus. Pour plus de détails, consultez la documentation open source de Google AVB :https://android.googlesource.com/platform/ext ernal/avb/+/master/README.md. Par rapport à l'AVB original, sur Linux, nous nous sommes surtout concentrés sur l'extraction de la fonctionnalité de vérification du firmware de base d'AVB. Pour l'adapter à la plateforme Rockchip sur les appareils eFuse, nous avons en outre généré permanent_attributes_cer.bin . Cela nous permet d'économiser de l'espace dans eFuse en vérifiant directement les informations permanent_attributes.bin en utilisant la clé publique du chargeur, sans avoir à les stocker dans eFuse. Un ensemble de certificats et de clés de test est déjà disponible sous tools/linux/Linux_SecurityAVB/avb_keys . Vous pouvez les utiliser pendant la phase de débogage pour plus de commodité. Cependant, pour le produit final, veuillez les remplacer par vos propres clés privées. Vous pouvez les générer en suivant les étapes ci-dessous.
 
@@ -732,7 +732,7 @@ Après la configuration de démarrage en U AVB, et compiler le démarrage en U s
 
 ## 3. Sécurité du système {#3-system-security}
 
-![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 24](/docs/rockchip-linux-secure-boot/assets/en-p024-figure-01.png)
+![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 24](/docs/rockchip-linux-secure-boot/assets/en-p024-figure-01.webp)
 
 Le diagramme ci-dessus illustre à peu près comment boot.img vérifie ou déchiffre le système :
 
@@ -748,7 +748,7 @@ Le diagramme ci-dessus illustre à peu près comment boot.img vérifie ou déchi
 
 Les partitions système sont généralement beaucoup plus grandes en volume. Calculer un hachage pour toute la partition pendant le démarrage consommerait beaucoup de temps. Par conséquent, la vérification de la partition système doit être effectuée dans le noyau en permettant la fonctionnalité Device-Mapper, qui peut réduire considérablement le temps de démarrage. Combiner la technologie Device-Mapper avec Crypt peut atteindre une vérification rapide ou le chiffrement/décryptage de gros firmware. Prenons la vérification rapide comme exemple à présenter. Le mécanisme Device-Mapper-Verity divise le firmware de vérification en morceaux 4K, calcule un hachage pour chaque morceau de données 4K, itère à travers plusieurs couches, et génère un Hash-Map et Root-Hash correspondants.
 
-![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 25](/docs/rockchip-linux-secure-boot/assets/en-p025-figure-01.png)
+![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 25](/docs/rockchip-linux-secure-boot/assets/en-p025-figure-01.webp)
 
 Root-Hash vérifie d'abord la Hash-Map pour en assurer la précision, puis une partition virtuelle est créée par Device-Mapper-Verity et montée. Lors de l'utilisation de la partition, Kernel effectue la vérification du hachage séparément pour la partition 4K où l'entrée/sortie d'accès se produit et la compare avec la Hash-Map. Lorsqu'une erreur est détectée lors de la vérification, elle renvoie une erreur d'E/S, similaire aux symptômes de corruption du système de fichiers. De même, le chiffrement et le déchiffrement doivent changer l'algorithme Hash en un algorithme de chiffrement symétrique. Les avantages de Device-Mapper incluent une vérification rapide, et plus le firmware est grand, plus l'effet est visible. Les inconvénients sont que la vitesse de lecture de stockage peut être légèrement affectée. Pour plus de détails, vous pouvez consulter la documentation du noyau sous Documentation/dispositif- mapper/ ou https://source.android.google.cn/security/verifiedboot/dm-verity.
 
@@ -846,7 +846,7 @@ dd if="$MISC" of=security-misc.img seek=$skip skip=$skip bs=1
 
 Dans le Ramdisk, le processus de manipulation des clés est représenté dans le diagramme:
 
-![Guide du développeur de démarrage sécurisé de Linux Rockchip — fr 28](/docs/rockchip-linux-secure-boot/assets/en-p028-figure-01.png)
+![Guide du développeur de démarrage sécurisé de Linux Rockchip — fr 28](/docs/rockchip-linux-secure-boot/assets/en-p028-figure-01.webp)
 
 Dans le diagramme, les opérations de lecture et d'écriture des clés RPMB sont toutes effectuées par le logiciel KeyBox. De plus, certaines restrictions relatives au temps d'exécution ont été mises en place pour empêcher l'extraction de KeyBox du Ramdisk pour une utilisation non autorisée. Par exemple, il doit fonctionner dans un programme avec PID=1 et doit être exécuté dans le Ramdisk. Pour plus de détails sur KeyBox, vous pouvez consulter la section KeyBox.
 
@@ -858,7 +858,7 @@ Dans le SDK Linux, le Ramdisk est un petit système généré par Buildroot, emb
 
 Dans le Ramdisk, toutes les tâches sont effectuées dans le script /init (buildroot/output/rockchip_${chip}_ramboot/target/init). Le script init déchiffre ou vérifie le système en fonction du type d'emballage du système et génère uniformément le périphérique vroot. Le processus général est indiqué dans le diagramme ci-dessous, qui comprend les systèmes A/B, la vérification du système et le chiffrement du système.
 
-![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 29](/docs/rockchip-linux-secure-boot/assets/en-p029-figure-01.png)
+![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 29](/docs/rockchip-linux-secure-boot/assets/en-p029-figure-01.webp)
 
 [1] Dans le système chiffré, l'espace du système sera élargi en fonction de la taille réelle de la partition du système.
 
@@ -1046,17 +1046,17 @@ Différentes puces utilisent différents médias pour un stockage sécurisé. Co
 
 Si la puce utilise OTP pour activer la fonctionnalité Secure Boot, assurez-vous que les broches OTP de la puce sont alimentées pendant la phase Loader. Télécharger le firmware en utilisant AndroidTool (Windows) / upgrade_tool (Linux). Lors du premier redémarrage, le Loader sera responsable de l'écriture de la clé Hash dans OTP, activant Secure Boot. Lors du prochain redémarrage, le firmware sera en mode protection.
 
-![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 35](/docs/rockchip-linux-secure-boot/assets/en-p035-figure-01.png)
+![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 35](/docs/rockchip-linux-secure-boot/assets/en-p035-figure-01.webp)
 
 #### 5.1.2 eFuse {#512-efuse}
 
 Si la puce utilise eFuse pour activer la fonctionnalité Secure Boot, assurez-vous que VCC_IO a de la puissance dans l'état MaskRom (état matériel par défaut), et VCC_EFUSE nécessite le circuit de contrôle d'alimentation suivant.
 
-![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 35](/docs/rockchip-linux-secure-boot/assets/en-p035-figure-02.png)
+![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 35](/docs/rockchip-linux-secure-boot/assets/en-p035-figure-02.webp)
 
 Utilisez les outils/fenêtres/eFusetool_vXX.zip pour mettre la carte dans l'état MaskRom. Cliquez sur « Firmware », sélectionnez update.img ou Miniloader.bin signé, cliquez sur « Démarrer » pour commencer à graver eFuse.
 
-![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 36](/docs/rockchip-linux-secure-boot/assets/en-p036-figure-01.png)
+![Guide de développement de démarrage sécurisé de Linux Rockchip — fr 36](/docs/rockchip-linux-secure-boot/assets/en-p036-figure-01.webp)
 
 Après avoir réussi à graver eFuse, allumez et redémarrez le tableau, entrez en mode MaskRom et téléchargez un autre firmware signé sur le tableau.
 
@@ -1074,7 +1074,7 @@ En raison de la sensibilité de la sécurité du firmware, et parce que cette so
 
 Dans le répertoire racine SDK, vous pouvez utiliser make menuconfig pour la configuration de compilation SDK. Les configurations liées à la sécurité sont centralisées sous RK_SECURITY :
 
-![Guide de développement de démarrage sécurisé de Rockchip Linux — fr 37](/docs/rockchip-linux-secure-boot/assets/en-p037-figure-01.png)
+![Guide de développement de démarrage sécurisé de Rockchip Linux — fr 37](/docs/rockchip-linux-secure-boot/assets/en-p037-figure-01.webp)
 
 La configuration détaillée est la suivante:
 

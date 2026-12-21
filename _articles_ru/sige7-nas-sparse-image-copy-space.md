@@ -14,8 +14,8 @@ tags:
 - Sige7
 - NAS
 - Linux
-image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png
-social_image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png
+image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.webp
+social_image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.webp
 social_image_alt: Длина обоих образов равна 8 ГиБ. Для копии выделено на 6 ГиБ больше.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: Длина обоих образов равна 8 ГиБ. Дл
 
 Пропуски в разреженном файле читаются как нули и обычно не занимают блоков данных. Пусть образ длиной 8 ГиБ занимает 2 ГиБ. Если при копировании записать пропуски обычными нулями, копия может занять все 8 ГиБ при той же сумме SHA-256.
 
-![Длина обоих образов равна 8 ГиБ. Для копии выделено на 6 ГиБ больше.](/assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png)
+![Длина обоих образов равна 8 ГиБ. Для копии выделено на 6 ГиБ больше.](/assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.webp)
 
 *Длина обоих образов равна 8 ГиБ. Для копии выделено на 6 ГиБ больше.*
 

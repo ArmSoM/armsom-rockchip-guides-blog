@@ -580,7 +580,7 @@ SPI master/slave normally use a protocol, e.g. SPI NOR with JEDEC SDFP (source s
 
 <!-- cn PDF p.16 -->
 
-![English source figure (p.19)](/docs/rockchip-linux-spi/assets/en-p019-figure-01.png)
+![English source figure (p.19)](/docs/rockchip-linux-spi/assets/en-p019-figure-01.webp)
 
 *English source figure (p.19)*
 
@@ -679,7 +679,7 @@ Implement business
 
 <!-- cn PDF p.18 -->
 
-![English source figure (p.21)](/docs/rockchip-linux-spi/assets/en-p021-figure-01.png)
+![English source figure (p.21)](/docs/rockchip-linux-spi/assets/en-p021-figure-01.webp)
 
 *English source figure (p.21)*
 

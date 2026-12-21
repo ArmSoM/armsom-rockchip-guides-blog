@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Управление скоростью также зависит от типа вентилятора, определения интерфейса, стратегии привода и направления воздушного потока. При покупке вентилятора ROCK 5B или Sige7 вам следует проверить напряжение, последовательность контактов разъема, а также поддерживает ли вентилятор измерение скорости или регулировку скорости в зависимости от конкретного типа платы.
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Аппаратный интерфейс серии Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

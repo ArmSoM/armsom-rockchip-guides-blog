@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/61b2f9c8eb7249aa504e.png"
+image: "/assets/localized/figures/en/61b2f9c8eb7249aa504e.webp"
 ---
 
 This task-focused guide explains the source with key specifications, limitations and original figures. It is not a page-by-page translation or a complete pin/register manual. Vendor examples are not ArmSoM measurements. Check the actual board revision, schematic, SDK/BSP, kernel and drivers before applying them; no new hardware validation was performed for this article.
@@ -39,7 +39,7 @@ Start with power and boot, then memory stability, individual interfaces and fina
 
 
 
-[![Vendor supply-ripple test and conditions](/assets/localized/figures/en/61b2f9c8eb7249aa504e.png)](/assets/localized/figures/en/61b2f9c8eb7249aa504e.png)
+[![Vendor supply-ripple test and conditions](/assets/localized/figures/en/61b2f9c8eb7249aa504e.webp)](/assets/localized/figures/en/61b2f9c8eb7249aa504e.webp)
 
 *Vendor supply-ripple test and conditions — Original Chinese figure; no corresponding English figure was found in this batch. `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`, PDF p. 6.*
 
@@ -53,7 +53,7 @@ Record ground-lead length, test point, bandwidth, peak-to-peak ripple, average v
 
 
 
-[![RK3588 NVR DEMO power-sequence example](/assets/hardware-reference-20261110/rk3588-test-p07.png)](/assets/hardware-reference-20261110/rk3588-test-p07.png)
+[![RK3588 NVR DEMO power-sequence example](/assets/hardware-reference-20261110/rk3588-test-p07.webp)](/assets/hardware-reference-20261110/rk3588-test-p07.webp)
 
 *RK3588 NVR DEMO power-sequence example — Original Chinese figure; no corresponding English figure was found in this batch. `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`, PDF p. 7.*
 
@@ -73,7 +73,7 @@ Tested LPDDR4/LPDDR5 devices and interface modes do not imply identical parts in
 
 
 
-[![Original RGMII test table and note](/assets/hardware-reference-20261110/rk3588-test-p44.png)](/assets/hardware-reference-20261110/rk3588-test-p44.png)
+[![Original RGMII test table and note](/assets/hardware-reference-20261110/rk3588-test-p44.webp)](/assets/hardware-reference-20261110/rk3588-test-p44.webp)
 
 *Original RGMII test table and note — Original Chinese figure; no corresponding English figure was found in this batch. `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`, PDF p. 44.*
 

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 When porting players to Rockchip Android devices, you should start with the codec components and output targets actually selected by the application.
@@ -33,7 +33,7 @@ Test pause continuation, front and back resumption, horizontal and vertical scre
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Android MediaCodec API](https://developer.android.com/reference/android/media/MediaCodec)

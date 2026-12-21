@@ -68,7 +68,7 @@ RK806 bietet drei Funktionsgruppen:
 
 <!-- cn PDF p.5 -->
 
-![Originalabbildung aus chinesischem PDF — p.5](/docs/rockchip-rk806-pmic/assets/cn-p005-figure-01.png)
+![Originalabbildung aus chinesischem PDF — p.5](/docs/rockchip-rk806-pmic/assets/cn-p005-figure-01.webp)
 
 *Originalabbildung aus chinesischem PDF — p.5*
 
@@ -78,13 +78,13 @@ Besonders auf SLEEP und INT achten.
 
 <!-- cn PDF p.6 -->
 
-![Originalabbildung aus chinesischem PDF — p.6](/docs/rockchip-rk806-pmic/assets/cn-p006-figure-01.png)
+![Originalabbildung aus chinesischem PDF — p.6](/docs/rockchip-rk806-pmic/assets/cn-p006-figure-01.webp)
 
 *Originalabbildung aus chinesischem PDF — p.6*
 
 <!-- cn PDF p.7 -->
 
-![Originalabbildung aus chinesischem PDF — p.7](/docs/rockchip-rk806-pmic/assets/cn-p007-figure-01.png)
+![Originalabbildung aus chinesischem PDF — p.7](/docs/rockchip-rk806-pmic/assets/cn-p007-figure-01.webp)
 
 *Originalabbildung aus chinesischem PDF — p.7*
 
@@ -605,7 +605,7 @@ Die PMIC-Treiberlogik ist einfach; entscheidend sind endgültige Registereinstel
 
 <!-- cn PDF p.15 -->
 
-![Originalabbildung aus chinesischem PDF — p.15](/docs/rockchip-rk806-pmic/assets/cn-p015-figure-01.png)
+![Originalabbildung aus chinesischem PDF — p.15](/docs/rockchip-rk806-pmic/assets/cn-p015-figure-01.webp)
 
 Transkription lesbarer Bildinhalte (Quellbeispiel; unlesbare abgeschnittene Randfragmente werden nicht geraten):
 
@@ -641,7 +641,7 @@ vcc5v0_host               vdd_0v75_pll_s0        vddq_ddr_s0
 
 <!-- cn PDF p.16 -->
 
-![Originalabbildung aus chinesischem PDF — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-01.png)
+![Originalabbildung aus chinesischem PDF — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-01.webp)
 
 Transkription lesbarer Bildinhalte (Quellbeispiel; unlesbare abgeschnittene Randfragmente werden nicht geraten):
 
@@ -712,7 +712,7 @@ Eigenschaften und Spannungswerte jeder Versorgung sind über folgenden Knoten zu
 
 <!-- cn PDF p.16 -->
 
-![Originalabbildung aus chinesischem PDF — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-02.png)
+![Originalabbildung aus chinesischem PDF — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-02.webp)
 
 Transkription lesbarer Bildinhalte (Quellbeispiel; unlesbare abgeschnittene Randfragmente werden nicht geraten):
 

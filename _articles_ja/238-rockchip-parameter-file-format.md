@@ -38,7 +38,7 @@ Rockchip Androidプラットフォームは、ファームウェアバージョ�
 
 元の図は、GPTとレガシーのcmdlineの分割を示しています。 ファイルはプロジェクトとプラットフォーム間で異なります。このガイドでは、RK3326リファレンス定義を使用してフィールドについて説明します。 スクリーンショットコードも下書きし、C++LINEテキストを論理行に結合します。
 
-![図1:GPTの分割](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-01.png)
+![図1:GPTの分割](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-01.webp)
 
 ```text
 FIRMWARE_VER:8.1
@@ -53,7 +53,7 @@ TYPE:GPT
 CMDLINE:mtdparts=rk29xxnand:0x00002000@0x00004000(uboot),0x00002000@0x00006000(trust),0x00002000@0x00008000(misc),0x00008000@0x0000a000(resource),0x00010000@0x00012000(kernel),0x00010000@0x00022000(boot),0x00020000@0x00032000(recovery),0x00038000@0x00052000(backup),0x00002000@0x0008a000(security),0x00100000@0x0008c000(cache),0x00400000@0x0018c000(system),0x00008000@0x0058c000(metadata),0x00080000@0x00594000(vendor),0x00080000@0x00614000(oem),0x00000400@0x00694000(frp),-@0x00694400(userdata:grow)
 ```
 
-![図2: 従来のcmdlineの分割](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-02.png)
+![図2: 従来のcmdlineの分割](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-02.webp)
 
 ```text
 FIRMWARE_VER:8.1

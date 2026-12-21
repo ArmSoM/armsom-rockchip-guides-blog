@@ -75,7 +75,7 @@ RK3588 is a high-performance, low-power application processor chip. It integrate
 
 ### 1.2 RK3588 Chip Block Diagram
 
-![RK3588 EVB1 original figure — 1](/docs/rockchip-rk3588-evb1/assets/en-p012-figure-01.png)
+![RK3588 EVB1 original figure — 1](/docs/rockchip-rk3588-evb1/assets/en-p012-figure-01.webp)
 
 Figure 1-1 RK3588 Chip Block Diagram
 
@@ -85,7 +85,7 @@ Figure 1-1 RK3588 Chip Block Diagram
 
 RK3588 EVB1 system uses RK3588 as the core chip of the system, and two power supply schemes, RK806-2 dual PMIC or RK806-1 single PMIC can be selected. Use LPDDR4X, eMMC, MIPI TX, and SATA/PCIe and other functional external device interfaces to integrate a stable and mass-produced solution. The detailed system block diagram is as follows:
 
-![RK3588 EVB1 original figure — 2](/docs/rockchip-rk3588-evb1/assets/en-p013-system-block.png)
+![RK3588 EVB1 original figure — 2](/docs/rockchip-rk3588-evb1/assets/en-p013-system-block.webp)
 
 Figure 1-2 RK3588 EVB1 System Block Diagram
 
@@ -161,11 +161,11 @@ Table 1-1 PCB Functional Interface Introduction Table
 
 EVB1 functional interface distribution diagram:
 
-![RK3588 EVB1 original figure — 3](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-01.png)
+![RK3588 EVB1 original figure — 3](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-01.webp)
 
 Figure 1-3 EVB1 Functional Interface Distribution Diagram (front)
 
-![RK3588 EVB1 original figure — 4](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-02.png)
+![RK3588 EVB1 original figure — 4](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-02.webp)
 
 Figure 1-4 EVB1 Functional Interface Distribution Diagram (back)
 
@@ -199,7 +199,7 @@ The EVB1 power on, power off and standby methods are introduced as follows:
 
 The driver needs to be installed before the EVB1 driver is upgraded. The following describes the driver installation process under Windows system. Find DriverAssitant_v5.1.1 in the provided tool folder, and click DriverInstall.exe to pop up the following interface. Click "Install Driver" and wait for the prompt to install the driver successfully. If the old driver has been installed, please click "Uninstall Driver " and reinstall the driver.
 
-![RK3588 EVB1 original figure — 5](/assets/localized/figures/en/4517bf2bb55ded10b633.png)
+![RK3588 EVB1 original figure — 5](/assets/localized/figures/en/4517bf2bb55ded10b633.webp)
 
 Figure 1-5. Successful driver installation
 
@@ -219,9 +219,9 @@ There are two ways to upgrade RK3588 EVB1 firmware:
 
 5. Click Execute to enter the upgrade state. The right side of the tool is the progress display bar, which displays the download progress and verification status.
 
-![RK3588 EVB1 original figure — 6](/assets/localized/figures/en/5299183841e28e860a94.png)
+![RK3588 EVB1 original figure — 6](/assets/localized/figures/en/5299183841e28e860a94.webp)
 
-![RK3588 EVB1 original figure — 7](/docs/rockchip-rk3588-evb1/assets/en-p017-figure-02.png)
+![RK3588 EVB1 original figure — 7](/docs/rockchip-rk3588-evb1/assets/en-p017-figure-02.webp)
 
 Figure 1-6 Schematic Diagram of Entering Loader Programming Mode
 
@@ -239,9 +239,9 @@ Before the system is powered on, SARADC_IN0 is low and enters the MASKROM state.
 
 5. Click Execute to enter the upgrade state. The right side of the tool is the progress display bar, which displays the download progress and verification status.
 
-![RK3588 EVB1 original figure — 8](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-01.png)
+![RK3588 EVB1 original figure — 8](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-01.webp)
 
-![RK3588 EVB1 original figure — 9](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-02.png)
+![RK3588 EVB1 original figure — 9](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-02.webp)
 
 Figure 1-7 Schematic Diagram of Entering MASKROM Programming Mode
 
@@ -251,19 +251,19 @@ Figure 1-7 Schematic Diagram of Entering MASKROM Programming Mode
 
 Connect the MINI USB Debug debugging interface of the development board to the the computer, and get the current port COM number in the device manager of the PC end.
 
-![RK3588 EVB1 original figure — 10](/docs/rockchip-rk3588-evb1/assets/en-p019-figure-01.png)
+![RK3588 EVB1 original figure — 10](/docs/rockchip-rk3588-evb1/assets/en-p019-figure-01.webp)
 
 Figure 1-8 Get the Current Port COM Number
 
 Open the serial port tool, under the "Quick Connect" interface, first select the serial port, then select the corresponding serial port number, change the baud rate to 1.5M (RK3588 supports 1.5M baud rate by default), and close the flow control at Serial, Finally, click the "Open" button to enter the serial port debugging interface.
 
-![RK3588 EVB1 original figure — 11](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-01.png)
+![RK3588 EVB1 original figure — 11](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-01.webp)
 
-![RK3588 EVB1 original figure — 12](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-02.png)
+![RK3588 EVB1 original figure — 12](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-02.webp)
 
 Figure 1-9 Serial Port Tool Configuration Interface
 
-![RK3588 EVB1 original figure — 13](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-01.png)
+![RK3588 EVB1 original figure — 13](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-01.webp)
 
 Figure 1-10 Serial Port Tool Debug Interface
 
@@ -277,7 +277,7 @@ Figure 1-10 Serial Port Tool Debug Interface
 
 4. Type "`adb shell`" to enter adb debugging.
 
-![RK3588 EVB1 original figure — 14](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-02.png)
+![RK3588 EVB1 original figure — 14](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-02.webp)
 
 Figure 1-11 ADB Connection is Normal
 
@@ -285,13 +285,13 @@ Figure 1-11 ADB Connection is Normal
 
 ### 2.1 The Pictures
 
-![RK3588 EVB1 original figure — 15](/docs/rockchip-rk3588-evb1/assets/en-p022-figure-01.png)
+![RK3588 EVB1 original figure — 15](/docs/rockchip-rk3588-evb1/assets/en-p022-figure-01.webp)
 
 Figure 2-1 RK3588 EVB 1Picture
 
 ### 2.2 Power Block Diagram
 
-![RK3588 EVB1 original figure — 16](/docs/rockchip-rk3588-evb1/assets/en-p023-figure-01.png)
+![RK3588 EVB1 original figure — 16](/docs/rockchip-rk3588-evb1/assets/en-p023-figure-01.webp)
 
 Figure 2-2 RK3588 EVB1 Block Diagram
 
@@ -321,11 +321,11 @@ Note: When using the expansion board, make sure that the I2C address on the boar
 
 In actual use, the user may make an expansion board. The model of the development board connector is as follows: U4600 and U4700 are vertical double-row 80PIN card sockets with 0.3mm pins and 0.8mm spacing. The dimensions are as follows:
 
-![RK3588 EVB1 original figure — 17](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-01.png)
+![RK3588 EVB1 original figure — 17](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-01.webp)
 
-![RK3588 EVB1 original figure — 18](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-02.png)
+![RK3588 EVB1 original figure — 18](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-02.webp)
 
-![RK3588 EVB1 original figure — 19](/docs/rockchip-rk3588-evb1/assets/en-p025-figure-01.png)
+![RK3588 EVB1 original figure — 19](/docs/rockchip-rk3588-evb1/assets/en-p025-figure-01.webp)
 
 Figure 2-3 Pitch 0.8mm Vertical Double Row 80 PIN PCB Package
 
@@ -343,9 +343,9 @@ The reference diagram and PCB design information corresponding to the EVB1 are a
 
 The power adapter inputs 12V/3A power, after passing the front-end buck converter power supply, the system power VCC5V0_SYS is obtained, and then the system voltage is provided to the PMIC power management chip, and different voltages are output for system use. Power adapter input port, front-end Buck converter and PMIC chip:
 
-![RK3588 EVB1 original figure — 20](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-01.png)
+![RK3588 EVB1 original figure — 20](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-01.webp)
 
-![RK3588 EVB1 original figure — 21](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-02.png)
+![RK3588 EVB1 original figure — 21](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-02.webp)
 
 Figure 3-1 DC12V Input, Front-end Buck Converter and PMIC Chip
 
@@ -357,15 +357,15 @@ Figure 3-1 DC12V Input, Front-end Buck Converter and PMIC Chip
 
 - DDR: The development board DDR adopts two pieces of 4GB LPDDR4x, with a total capacity of 8GB.
 
-![RK3588 EVB1 original figure — 22](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-01.png)
+![RK3588 EVB1 original figure — 22](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-01.webp)
 
 Figure 3-2 Location of LPDDR4x and eMMC
 
-![RK3588 EVB1 original figure — 23](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-02.png)
+![RK3588 EVB1 original figure — 23](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-02.webp)
 
 Figure 3-3 Reserve Location of SPI Flash The key position of EVB1 into MASKROM programming:
 
-![RK3588 EVB1 original figure — 24](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-03.png)
+![RK3588 EVB1 original figure — 24](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-03.webp)
 
 Figure 3-4 Key Position of EVB1 into MASKROM Programming
 
@@ -373,7 +373,7 @@ Figure 3-4 Key Position of EVB1 into MASKROM Programming
 
 The RTC circuit adopts the HYM8563TS chip, which can be powered by the development board or its own button battery (not included by default, you need to purchase a CR1220-3V button battery by yourself), to ensure that it can continue to provide accurate time even when the board is powered off, and communicate with master through the I2C signal.
 
-![RK3588 EVB1 original figure — 25](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-01.png)
+![RK3588 EVB1 original figure — 25](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-01.webp)
 
 Figure 3-5 RTC Circuit
 
@@ -381,7 +381,7 @@ Figure 3-5 RTC Circuit
 
 The development board uses SARADC_IN1 as the RECOVER detection port, supports 12-bit resolution, and can enter the LOADER programming mode through the V+/REC button. In addition, the board also has a RESET button, which is convenient to reset and restart the machine through hardware; and other commonly used several Buttons: V+, V-, ESC, MENU, PWRON. The key positions are as follows:
 
-![RK3588 EVB1 original figure — 26](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-02.png)
+![RK3588 EVB1 original figure — 26](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-02.webp)
 
 Figure 3-6 Key Position
 
@@ -389,7 +389,7 @@ Figure 3-6 Key Position
 
 The SATA device power supply ports used by the development board output 12V/5V respectively.
 
-![RK3588 EVB1 original figure — 27](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-01.png)
+![RK3588 EVB1 original figure — 27](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-01.webp)
 
 Figure 3-7 SATA Power 12V/5V Output
 
@@ -403,7 +403,7 @@ The development board uses a standard PCIe3.0 connector, which can be connected 
 
 - The 100MHz clock is provided by the external clock chip PI6C557-05BLE.
 
-![RK3588 EVB1 original figure — 28](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-02.png)
+![RK3588 EVB1 original figure — 28](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-02.webp)
 
 Figure 3-8 PCIex4 Socket
 
@@ -417,7 +417,7 @@ The development board supports two RJ45 ports, which can provide dual Gigabit Et
 
 - The interface adopts the combination of RJ45 interface with isolation transformer and indicator light.
 
-![RK3588 EVB1 original figure — 29](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-01.png)
+![RK3588 EVB1 original figure — 29](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-01.webp)
 
 Figure 3-9 Gigabit Network Interface
 
@@ -425,7 +425,7 @@ Figure 3-9 Gigabit Network Interface
 
 The development board provides two 7P SATA ports.
 
-![RK3588 EVB1 original figure — 30](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-02.png)
+![RK3588 EVB1 original figure — 30](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-02.webp)
 
 Figure 3-10 UART Debug Interface
 
@@ -433,7 +433,7 @@ Figure 3-10 UART Debug Interface
 
 The development board supports standard VGA interface video output, and is pasted with the RTD2166 chip by default.
 
-![RK3588 EVB1 original figure — 31](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-01.png)
+![RK3588 EVB1 original figure — 31](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-01.webp)
 
 Figure 3-11 VGA Video Output Interface
 
@@ -449,7 +449,7 @@ The WIFI+BT module on the board adopts AMPAK AP6275P, and the characteristics ar
 
 - WIFI data adopts PCIe data bus. RK3588 EVB1 is equipped with two 2.4GHz/5GHz dual-mode antennas by default.
 
-![RK3588 EVB1 original figure — 32](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-02.png)
+![RK3588 EVB1 original figure — 32](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-02.webp)
 
 Figure 3-12 BT/WIFI Antenna Interface
 
@@ -457,7 +457,7 @@ Figure 3-12 BT/WIFI Antenna Interface
 
 The development board supports TYPEC and MINI USB debugging interfaces.
 
-![RK3588 EVB1 original figure — 33](/docs/rockchip-rk3588-evb1/assets/en-p032-figure-01.png)
+![RK3588 EVB1 original figure — 33](/docs/rockchip-rk3588-evb1/assets/en-p032-figure-01.webp)
 
 Figure 3-13 Debug Interface
 
@@ -465,11 +465,11 @@ Figure 3-13 Debug Interface
 
 The development board reserves 2xJTAG interfaces, and the reserved interface in the figure below is ARM JTAG. The standard JTAG socket supports ARM/MCU JTAG, which can be switched by the DIP switch; when the switch 1/2 is turned on and 3/4 is turned off, it supports ARM JTAG, and when the switch 1/2 is turned off and 3/4 is turned on, it supports MCU JTAG.
 
-![RK3588 EVB1 original figure — 34](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-01.png)
+![RK3588 EVB1 original figure — 34](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-01.webp)
 
 Figure 3-14 JTAG Socket
 
-![RK3588 EVB1 original figure — 35](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-02.png)
+![RK3588 EVB1 original figure — 35](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-02.webp)
 
 Figure 3-15 DIP Switch
 
@@ -477,7 +477,7 @@ Figure 3-15 DIP Switch
 
 The MIPI D/CPHY input interface adopts a vertical 80pin socket (61082-081402LF, see section 2.4 for specifications) with a pitch of 0.8mm, and supports dual MIPI D/CPHY interface input. It can support two-way 4Lane DPHY module input or two-way 3trio CPHY module input. MIPI DPHY/CPHY supports up to 4.5Gbps/Lane and 5.7Gbps/Trio respectively. The socket model for this 80pin socket is 61083-081402LF. Please refer to Chapter 2.4 for the package size specification. Expansion boards can be made as required.
 
-![RK3588 EVB1 original figure — 36](/docs/rockchip-rk3588-evb1/assets/en-p034-figure-01.png)
+![RK3588 EVB1 original figure — 36](/docs/rockchip-rk3588-evb1/assets/en-p034-figure-01.webp)
 
 Figure 3-16 MIPI D/CPHY RX Input Interface The MIPI D/CPHY_RX interface signal sequence is as follows: Table 3-1 MIPID/CPHY_RX Signal Definition Table
 
@@ -528,7 +528,7 @@ Figure 3-16 MIPI D/CPHY RX Input Interface The MIPI D/CPHY_RX interface signal s
 
 The MIPI DPHY input interface adopts a vertical 80pin socket with a pitch of 0.8mm (61082-081402LF, see section 2.4 for specifications). It can support two-way 4Lane MIPI DPHY module inputs or four 2Lane MIPI DPHY signal inputs. MIPI DPHY supports up to 2.5Gbps/Lane respectively. Together with MIPI D/CPHY, it can form a maximum of 6 module inputs. The socket model for this 80pin socket is 61083-081402LF. Please refer to Chapter 2.4 for the package size specification.
 
-![RK3588 EVB1 original figure — 37](/docs/rockchip-rk3588-evb1/assets/en-p036-figure-01.png)
+![RK3588 EVB1 original figure — 37](/docs/rockchip-rk3588-evb1/assets/en-p036-figure-01.webp)
 
 Figure 3-17 MIPI DPHY Video Input Interface
 
@@ -587,7 +587,7 @@ The development board supports a complete TYPEC interface and supports the follo
 
 - Support DP1.4 output
 
-![RK3588 EVB1 original figure — 38](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-01.png)
+![RK3588 EVB1 original figure — 38](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-01.webp)
 
 Figure 3-18 TYPEC Interface
 
@@ -595,7 +595,7 @@ Figure 3-18 TYPEC Interface
 
 The development board supports one USB3.0 OTG interface; the interface is a standard A port, which is convenient for developers to access USB3.0 U disk and other USB3.0 devices.
 
-![RK3588 EVB1 original figure — 39](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-02.png)
+![RK3588 EVB1 original figure — 39](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-02.webp)
 
 Figure 3-19 USB3.0 OTG Interface
 
@@ -603,7 +603,7 @@ Figure 3-19 USB3.0 OTG Interface
 
 The development board supports two channels of USB2.0; it is integrated on a double-layer USB device and can support the connection of USB devices, such as mouse, U disk, and Bluetooth.
 
-![RK3588 EVB1 original figure — 40](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-01.png)
+![RK3588 EVB1 original figure — 40](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-01.webp)
 
 Figure 3-20 USB2.0 Host Interface
 
@@ -611,7 +611,7 @@ Figure 3-20 USB2.0 Host Interface
 
 The development board supports two HDMI standard A output interfaces, up to HDMI2.1, and up to 8K@60fps video output.
 
-![RK3588 EVB1 original figure — 41](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-02.png)
+![RK3588 EVB1 original figure — 41](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-02.webp)
 
 Figure 3-21 HDMI TX Interface
 
@@ -619,7 +619,7 @@ Figure 3-21 HDMI TX Interface
 
 The development board supports one HDMI input interface, up to HDMI2.0 video input.
 
-![RK3588 EVB1 original figure — 42](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-01.png)
+![RK3588 EVB1 original figure — 42](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-01.webp)
 
 Figure 3-22 HDMI RX Interface
 
@@ -627,7 +627,7 @@ Figure 3-22 HDMI RX Interface
 
 The development board reserves a fan interface, supports 12V/5V fans, and supports adjustable speed. The development board equip with a 12V fan by default. The interface line sequence from left to right is GND, 12V, SENSOR, CONTROL.
 
-![RK3588 EVB1 original figure — 43](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-02.png)
+![RK3588 EVB1 original figure — 43](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-02.webp)
 
 Figure 3-23 Fan Power Interface
 
@@ -643,7 +643,7 @@ The development board is equipped with an IMX415 module, which can support up to
 
 - One set of 24pin MIPI interface is reserved on the module, which can be extended to stereo vision application as needed.
 
-![RK3588 EVB1 original figure — 44](/docs/rockchip-rk3588-evb1/assets/en-p041-figure-01.png)
+![RK3588 EVB1 original figure — 44](/docs/rockchip-rk3588-evb1/assets/en-p041-figure-01.webp)
 
 Figure 3-24 IMX415 Module Board The IMX415 module expansion interface signal sequence is as follows: Table 3-3 IMX415 Module Expansion Interface Signal Definition Table
 
@@ -678,7 +678,7 @@ Figure 3-24 IMX415 Module Board The IMX415 module expansion interface signal seq
 
 The development board reserves 2 speaker ports.
 
-![RK3588 EVB1 original figure — 45](/docs/rockchip-rk3588-evb1/assets/en-p042-figure-01.png)
+![RK3588 EVB1 original figure — 45](/docs/rockchip-rk3588-evb1/assets/en-p042-figure-01.webp)
 
 Figure 3-25 SPK Socket
 

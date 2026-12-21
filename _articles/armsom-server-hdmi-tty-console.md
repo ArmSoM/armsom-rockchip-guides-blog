@@ -44,7 +44,7 @@ Here, TTY means a local text console from which you can run Linux commands after
 
 A desktop is not required to execute local commands. Conversely, a TTY does not automatically provide a browser or graphical windows. For a windowed camera preview, select an image with the required graphical environment.
 
-[![Debian 12 local terminal and ArmSoM system information in the recording](/assets/armsom-server-hdmi-tty-console/demo-still.png)](/assets/armsom-server-hdmi-tty-console/demo-still.png)
+[![Debian 12 local terminal and ArmSoM system information in the recording](/assets/armsom-server-hdmi-tty-console/demo-still.webp)](/assets/armsom-server-hdmi-tty-console/demo-still.webp)
 
 *Debian 12 local console in the original recording. The kernel, account and status values belong to this demonstration, rather than every board or image.*
 

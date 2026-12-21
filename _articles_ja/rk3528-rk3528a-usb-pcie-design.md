@@ -14,7 +14,7 @@ tags:
 - RK3528
 - RK3528A
 - ハードウェア設計
-image: /assets/localized/figures/en/705dedf565baedc15edb.png
+image: /assets/localized/figures/en/705dedf565baedc15edb.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,27 +51,27 @@ PCIe データは、差動 90Ω±10%、対向ミスマッチ <6mil、長さ <6in
 
 対応する英語の原本は供給されません。 中国語PDFは、以下の4つの言語で、チップと物理的なページごとにラベルを付けて使用しています。 RK3528の画像はRK3528Aイメージとして提示されていません。
 
-[![RK3528・RK3528 / RK3528A USBとPCIe:共有PHYとチャンネルレビュー・PDF 56](/assets/localized/figures/en/705dedf565baedc15edb.png)](/assets/localized/figures/en/705dedf565baedc15edb.png)
+[![RK3528・RK3528 / RK3528A USBとPCIe:共有PHYとチャンネルレビュー・PDF 56](/assets/localized/figures/en/705dedf565baedc15edb.webp)](/assets/localized/figures/en/705dedf565baedc15edb.webp)
 
 RK3528・CN・PDF 56
 
-[![RK3528 · RK3528 / RK3528A USBとPCIe:共有PHYとチャネルレビュー·PDF 60](/assets/localized/figures/en/3eccde420c5e5a12613c.png)](/assets/localized/figures/en/3eccde420c5e5a12613c.png)
+[![RK3528 · RK3528 / RK3528A USBとPCIe:共有PHYとチャネルレビュー·PDF 60](/assets/localized/figures/en/3eccde420c5e5a12613c.webp)](/assets/localized/figures/en/3eccde420c5e5a12613c.webp)
 
 RK3528・CN・PDF 60
 
-[![RK3528・RK3528 / RK3528A USBとPCIe:共有PHYとチャンネルレビュー・PDF 58](/assets/localized/figures/en/10806f723504e3bf6ea6.png)](/assets/localized/figures/en/10806f723504e3bf6ea6.png)
+[![RK3528・RK3528 / RK3528A USBとPCIe:共有PHYとチャンネルレビュー・PDF 58](/assets/localized/figures/en/10806f723504e3bf6ea6.webp)](/assets/localized/figures/en/10806f723504e3bf6ea6.webp)
 
 RK3528・CN・PDF 58
 
-[![RK3528A・RK3528 / RK3528A USBとPCIe:共有PHYとチャンネルレビュー・PDF 56](/assets/localized/figures/en/697d73f83dc5d69536f6.png)](/assets/localized/figures/en/697d73f83dc5d69536f6.png)
+[![RK3528A・RK3528 / RK3528A USBとPCIe:共有PHYとチャンネルレビュー・PDF 56](/assets/localized/figures/en/697d73f83dc5d69536f6.webp)](/assets/localized/figures/en/697d73f83dc5d69536f6.webp)
 
 RK3528A・CN・PDF 56
 
-[![RK3528A · RK3528 / RK3528A USBとPCIe:共有PHYとチャネルレビュー·PDF 60](/assets/localized/figures/en/1f3e78347b2a74881ea8.png)](/assets/localized/figures/en/1f3e78347b2a74881ea8.png)
+[![RK3528A · RK3528 / RK3528A USBとPCIe:共有PHYとチャネルレビュー·PDF 60](/assets/localized/figures/en/1f3e78347b2a74881ea8.webp)](/assets/localized/figures/en/1f3e78347b2a74881ea8.webp)
 
 RK3528A・CN・PDF 60
 
-[![RK3528A・RK3528 / RK3528A USBとPCIe:共有PHYとチャンネルレビュー・PDF 58](/assets/localized/figures/en/35fa0d9a3552acdd8fe6.png)](/assets/localized/figures/en/35fa0d9a3552acdd8fe6.png)
+[![RK3528A・RK3528 / RK3528A USBとPCIe:共有PHYとチャンネルレビュー・PDF 58](/assets/localized/figures/en/35fa0d9a3552acdd8fe6.webp)](/assets/localized/figures/en/35fa0d9a3552acdd8fe6.webp)
 
 RK3528A・CN・PDF 58
 

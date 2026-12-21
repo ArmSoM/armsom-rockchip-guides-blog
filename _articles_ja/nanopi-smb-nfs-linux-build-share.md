@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 NanoPi または ArmSoM NAS の場合は SMB または NFS を選択し、最初にファイルの作成者、プログラムの実行者、シンボリック リンクと大文字化に依存するかどうかを指定します。
@@ -33,7 +33,7 @@ NanoPi または ArmSoM NAS の場合は SMB または NFS を選択し、最初
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Samba 設定マニュアル](https://www.samba.org/samba/docs/current/man-html/smb.conf.5.html)

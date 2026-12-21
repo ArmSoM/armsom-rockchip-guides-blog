@@ -14,8 +14,8 @@ tags:
 - SocketCAN
 - CAN FD
 - Linux
-image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png
-social_image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png
+image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.webp
+social_image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.webp
 social_image_alt: 发端记录了三帧，对端日志缺少序号 42；空格表示缺少读回证据。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 发端记录了三帧，对端日志缺少序号 42；空格�
 
 CAN FD 帧置 BRS 位表示请求在数据阶段切换速率，本地日志里有这个标记，不能确认特定对端收到了该帧。在正常总线模式下，链路 ACK 表明有节点确认该帧，也不能指出目标应用已读取。虚拟 can 接口和控制器内部环回都不能开展两块实板之间的交付验证。
 
-![发端记录了三帧，对端日志缺少序号 42；空格表示缺少读回证据。](/assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png)
+![发端记录了三帧，对端日志缺少序号 42；空格表示缺少读回证据。](/assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.webp)
 
 *发端记录了三帧，对端日志缺少序号 42；空格表示缺少读回证据。*
 

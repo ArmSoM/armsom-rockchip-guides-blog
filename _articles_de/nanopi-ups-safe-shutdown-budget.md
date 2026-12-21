@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Lassen Sie das System einen Stromausfall erkennen, neue Schreibvorgänge beenden, die Datenbank- und Dateisystemüberprüfung abschließen und herunterfahren, bevor der Akku leer ist. Außerdem kommt es zu Umwandlungsverlusten und Alterung zwischen dem Typenschild der Batterie und der realen Maschinenlast.
@@ -42,7 +42,7 @@ Stellen Sie nach einem vollständigen Herunterfahren die Netzstromversorgung wie
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Network UPS Tools-Benutzerhandbuch](https://networkupstools.org/docs/user-manual.chunked/index.html)

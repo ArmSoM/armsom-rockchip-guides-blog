@@ -47,7 +47,7 @@ The functional parameters of the RK3399 DP interface are as follows:
 
 The connection relationship between DP, VOP, and PHY is as follows:
 
-![Source technical figure (EN, 6)](/docs/rockchip-rk3399-displayport/assets/en-p6-1.png)
+![Source technical figure (EN, 6)](/docs/rockchip-rk3399-displayport/assets/en-p6-1.webp)
 
 The RK3399 has 2 VOPs: VOPB and VOPL. DP can choose one of these VOPs as the input source. When VOPB is selected as the input source for DP, the maximum supported resolution is 4096x2160@60Hz. When VOPL is selected as the input source, the maximum supported resolution is 2650x1600@60Hz. The output of DP has 2 options: UPHY0 and UPHY1. However, only one of them can be used at a time; they cannot be used simultaneously.
 
@@ -1026,11 +1026,11 @@ CONFIG_EXTCON_PD_VIRTUAL=y
 
 Taking the use of only UPHY0 as an example, if the hardware design is as follows, the DP lane mapping is shown in the following figure:
 
-![Source technical figure (EN, 24)](/docs/rockchip-rk3399-displayport/assets/en-p24-1.png)
+![Source technical figure (EN, 24)](/docs/rockchip-rk3399-displayport/assets/en-p24-1.webp)
 
-![Source technical figure (EN, 25)](/docs/rockchip-rk3399-displayport/assets/en-p25-1.png)
+![Source technical figure (EN, 25)](/docs/rockchip-rk3399-displayport/assets/en-p25-1.webp)
 
-![Source technical figure (EN, 25)](/docs/rockchip-rk3399-displayport/assets/en-p25-2.png)
+![Source technical figure (EN, 25)](/docs/rockchip-rk3399-displayport/assets/en-p25-2.webp)
 
 2.2.3.1 Kernel 5.10 and Later Versions
 

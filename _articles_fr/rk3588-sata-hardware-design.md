@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p102.png
+image: /assets/rk3588-hardware-series/rk3588-en-p102.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ La référence utilise 10nF dans TX et RX, de préférence 0201; ne pas copier l
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3588 SATA: trois contrôleurs et PHYs partagés · 2-94](/assets/rk3588-hardware-series/rk3588-en-p102.png)](/assets/rk3588-hardware-series/rk3588-en-p102.png)
+[![RK3588 SATA: trois contrôleurs et PHYs partagés · 2-94](/assets/rk3588-hardware-series/rk3588-en-p102.webp)](/assets/rk3588-hardware-series/rk3588-en-p102.webp)
 
 Original anglais · PDF 102 · 2-94
 

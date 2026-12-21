@@ -12,7 +12,7 @@ Device Tree separates hardware descriptions from Linux driver code. It describes
 
 ## 2. DTS, DTSI, DTB, and DTBO
 
-![RK3576 Linux device tree and overlay architecture](assets/device-tree-overlay-architecture.png)
+![RK3576 Linux device tree and overlay architecture](assets/device-tree-overlay-architecture.webp)
 
 *Figure 1: Device Tree and overlay relationships. This original ArmSoM illustration is conceptual, not a boot sequence diagram.*
 
@@ -29,7 +29,7 @@ sudo dtc -I fs -O dts -o rk3576-running.dts /proc/device-tree
 
 According to the [ArmSoM I2C documentation](https://docs.armsom.org/interface-usage/i2c), the CM5-IO 40-pin connector exposes I2C3_SDA_M0 on physical pin 3 and I2C3_SCL_M0 on physical pin 5. I2C7 M1 uses pins 19/23, and I2C4 M3 uses pins 27/29. The documentation also lists pins 89/88 for I2C6; these must not be interpreted as pin numbers on the 40-pin header. Verify which connector they belong to before publishing. The CM5-IO pin assignments must not be assumed to apply to Sige5.
 
-![I2C SDA SCL bus connection diagram](assets/i2c-sda-scl-bus.png)
+![I2C SDA SCL bus connection diagram](assets/i2c-sda-scl-bus.webp)
 
 *Figure 2: Conceptual SDA/SCL connections for multiple I2C devices. This is an original illustration, not a CM5-IO schematic; a real circuit requires pull-up resistors.*
 
@@ -123,7 +123,7 @@ The GPIO controller and pin identifiers in this example are placeholders and mus
 
 ## 8. Troubleshoot i2c-rk3x
 
-![Rockchip RK3576 I2C debugging workflow](assets/rk3576-i2c-debugging-workflow.png)
+![Rockchip RK3576 I2C debugging workflow](assets/rk3576-i2c-debugging-workflow.webp)
 
 *Figure 3: A debugging path from Device Tree configuration to bus waveforms. Original workflow illustration.*
 

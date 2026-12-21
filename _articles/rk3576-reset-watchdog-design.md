@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p26.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p26.webp"
 ---
 
 
@@ -48,7 +48,7 @@ TSADC1 has six channels. At a configured threshold it can signal CRU through int
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 design-guide reference · 2-4](/assets/rk3576-hardware-series/rk3576-en-p26.png)](/assets/rk3576-hardware-series/rk3576-en-p26.png)
+[![RK3576 design-guide reference · 2-4](/assets/rk3576-hardware-series/rk3576-en-p26.webp)](/assets/rk3576-hardware-series/rk3576-en-p26.webp)
 
 English original · PDF 26 · 2-4
 

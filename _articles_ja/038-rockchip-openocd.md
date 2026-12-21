@@ -69,9 +69,9 @@ Eclipse には JRE が必要です。ソースインストーラーは`RK\tools\
 
 Telnet は OpenOCD コマンド モードへのアクセスを提供します。場所は Windows のバージョンによって異なります。ソースのスクリーンショットは Windows 10 を示しています。
 
-![Windows 10のTelnetの顧客をEnabling](/docs/rockchip-openocd/assets/cn-p07-figure1.png)
+![Windows 10のTelnetの顧客をEnabling](/docs/rockchip-openocd/assets/cn-p07-figure1.webp)
 
-![Windows 10のTelnetの顧客をEnabling](/docs/rockchip-openocd/assets/cn-p07-figure2.png)
+![Windows 10のTelnetの顧客をEnabling](/docs/rockchip-openocd/assets/cn-p07-figure2.webp)
 
 ### 2.2 64 ビット Ubuntu {#22-64-bit-ubuntu}
 
@@ -121,17 +121,17 @@ Ubuntu と Windows の UI は本質的に同じです。ソースは主に Windo
 
 #### 3.1.1 標準 ARM 20 ピン JTAG ヘッダー {#311-standard-arm-20-pin-jtag-header}
 
-![ARM 20ピンJTAG接続](/docs/rockchip-openocd/assets/cn-p09-figure1.png)
+![ARM 20ピンJTAG接続](/docs/rockchip-openocd/assets/cn-p09-figure1.webp)
 
 #### 3.1.2 TF-to-JTAG アダプターボード {#312-tf-to-jtag-adapter-board}
 
-![TF-to-JTAG接続](/docs/rockchip-openocd/assets/cn-p10-figure1.png)
+![TF-to-JTAG接続](/docs/rockchip-openocd/assets/cn-p10-figure1.webp)
 
 ソース配線イメージには TMS、TCK、および GND というラベルが付けられ、RK アーキテクチャ チップの場合は SWD、RISC-V チップの場合は JTAG が示されています。これは、図に示されているツール/チップのセットアップを説明するものであり、ターゲット ボードの回路図の確認に代わるものではありません。
 
 #### 3.1.3 UART2/JTAGの多重化 {#313-uart2jtag-multiplexing}
 
-![UART2/JTAG 多重接続](/docs/rockchip-openocd/assets/cn-p10-figure2.png)
+![UART2/JTAG 多重接続](/docs/rockchip-openocd/assets/cn-p10-figure2.webp)
 
 ### 3.2 ソフトウェア接続 {#32-software-connection}
 
@@ -139,29 +139,29 @@ Ubuntu と Windows の UI は本質的に同じです。ソースは主に Windo
 
 `Eclipse_for_OpenOCD V1.0.exe` を実行します。
 
-![Eclipse スタートアップとワークスペース](/docs/rockchip-openocd/assets/cn-p11-figure1.png)
+![Eclipse スタートアップとワークスペース](/docs/rockchip-openocd/assets/cn-p11-figure1.webp)
 
 #### 3.2.2 チップ構成のインポート (オプション) {#322-importing-chip-configurations-optional}
 
 通常のパッケージにはすでにチップ構成が含まれています。構成が更新、変更、または追加されたときに、示されているようにそれらをインポートします。
 
-![チップ構成インポートエントリ](/docs/rockchip-openocd/assets/cn-p11-figure2.png)
+![チップ構成インポートエントリ](/docs/rockchip-openocd/assets/cn-p11-figure2.webp)
 
-![チップ構成の選択とインポート](/docs/rockchip-openocd/assets/cn-p12-figure1.png)
+![チップ構成の選択とインポート](/docs/rockchip-openocd/assets/cn-p12-figure1.webp)
 
-![チップ構成の選択とインポート](/docs/rockchip-openocd/assets/cn-p12-figure2.png)
+![チップ構成の選択とインポート](/docs/rockchip-openocd/assets/cn-p12-figure2.webp)
 
 #### 3.2.3 対象チップの選択 {#323-selecting-the-target-chip}
 
-![接続するチップを選択](/docs/rockchip-openocd/assets/cn-p13-figure1.png)
+![接続するチップを選択](/docs/rockchip-openocd/assets/cn-p13-figure1.webp)
 
-![デバッグ構成のチップを選択し、接続](/docs/rockchip-openocd/assets/cn-p13-figure2.png)
+![デバッグ構成のチップを選択し、接続](/docs/rockchip-openocd/assets/cn-p13-figure2.webp)
 
 #### 3.2.4 接続成功 {#324-successful-connection}
 
 以下は、CPU を停止した後の接続の成功を示しています。
 
-![接続とCPU停止後のデバッグビューを完了](/docs/rockchip-openocd/assets/cn-p14-figure1.png)
+![接続とCPU停止後のデバッグビューを完了](/docs/rockchip-openocd/assets/cn-p14-figure1.webp)
 
 #### 3.2.5 接続の失敗 {#325-connection-failures}
 
@@ -169,7 +169,7 @@ Ubuntu と Windows の UI は本質的に同じです。ソースは主に Windo
 
 アダプタードライバとハードウェアを確認します。 `Rockchip_Developer_Guide_FT232H_USB2JTAG.pdf`を参照してください。 ソースOpenOCDビルドは、自動的にFT232H、FT2232HおよびJ-Linkアダプタを検出します。
 
-![JTAGアダプター検出失敗ログ](/docs/rockchip-openocd/assets/cn-p14-figure2.png)
+![JTAGアダプター検出失敗ログ](/docs/rockchip-openocd/assets/cn-p14-figure2.webp)
 
 ##### 3.2.5.2 チップが検出されない {#3252-chip-not-detected}
 
@@ -186,7 +186,7 @@ please check hardware, make sure swd/jtag iomux is correct, and the pins connect
 please check hardware, the swdio(tms) pin is low level
 ```
 
-![接続またはSWDIO/TMSレベルのエラー](/docs/rockchip-openocd/assets/cn-p15-figure1.png)
+![接続またはSWDIO/TMSレベルのエラー](/docs/rockchip-openocd/assets/cn-p15-figure1.webp)
 
 以下のログが表示された場合は、JTAG レートを下げて再試行してください。
 
@@ -200,13 +200,13 @@ Please, adapter speed 1000 set clk 1MHz to try again
 
 ハードウェアの制限によって通信が妨げられる場合は、TCK をたとえば 1000 KHz に下げます。ソースの最大値は 30000 KHz で、推奨値は 15000 KHz または 7500 KHz です。実際の適合性はボードの接続とアダプターによって異なります。
 
-![SWD/JTAG速度の設定](/docs/rockchip-openocd/assets/cn-p15-figure2.png)
+![SWD/JTAG速度の設定](/docs/rockchip-openocd/assets/cn-p15-figure2.webp)
 
 ### 4.2 静的シンボルのロード {#42-static-symbol-loading}
 
 接続する前にこれを設定します。静的にロードできるシンボル テーブルは 1 つだけです。
 
-![静的シンボルテーブル構成](/docs/rockchip-openocd/assets/cn-p16-figure1.png)
+![静的シンボルテーブル構成](/docs/rockchip-openocd/assets/cn-p16-figure1.webp)
 
 ### 4.3 動的シンボルのロード {#43-dynamic-symbol-loading}
 
@@ -221,55 +221,55 @@ Debugger Console は GDB コマンドを受け入れます。 `add-symbol-file` 
  加载uboot符号表：add-symbol-file T:/work/uboot/u-boot/u-boot
 ```
 
-![Debugger Console でシンボルをロードする](/docs/rockchip-openocd/assets/cn-p16-figure2.png)
+![Debugger Console でシンボルをロードする](/docs/rockchip-openocd/assets/cn-p16-figure2.webp)
 
 ### 4.4 ソースパスの設定 {#44-setting-source-paths}
 
 方法 1 では、ソース ルックアップ インターフェイスを使用します。方法 2 では、2 つのソース スクリーンショットに示されているように、デバッグ構成を使用します。
 
-![ソースパスの設定方法2つ](/docs/rockchip-openocd/assets/cn-p17-figure1.png)
+![ソースパスの設定方法2つ](/docs/rockchip-openocd/assets/cn-p17-figure1.webp)
 
-![ソースパスの設定方法2つ](/docs/rockchip-openocd/assets/cn-p17-figure2.png)
+![ソースパスの設定方法2つ](/docs/rockchip-openocd/assets/cn-p17-figure2.webp)
 
 ### 4.5 逆アセンブリの表示 {#45-viewing-disassembly}
 
 コールスタック関数、選択したアドレス、または名前付き関数を逆アセンブルします。関数を検索するには、インポートされたシンボルが必要です。
 
-![アドレスや機能による分解](/docs/rockchip-openocd/assets/cn-p18-figure1.png)
+![アドレスや機能による分解](/docs/rockchip-openocd/assets/cn-p18-figure1.webp)
 
-![アドレスや機能による分解](/docs/rockchip-openocd/assets/cn-p18-figure2.png)
+![アドレスや機能による分解](/docs/rockchip-openocd/assets/cn-p18-figure2.webp)
 
 ### 4.6 ローカル変数の表示 {#46-viewing-local-variables}
 
-![コールスタック関数のローカル変数](/docs/rockchip-openocd/assets/cn-p19-figure1.png)
+![コールスタック関数のローカル変数](/docs/rockchip-openocd/assets/cn-p19-figure1.webp)
 
 ### 4.7 グローバル変数の表示 {#47-viewing-global-variables}
 
 [式] で、[新しい式の追加] を選択し、グローバル変数名を入力します。ポインタ式も入力できます。
 
-![グローバルな表現力を追加する](/docs/rockchip-openocd/assets/cn-p19-figure2.png)
+![グローバルな表現力を追加する](/docs/rockchip-openocd/assets/cn-p19-figure2.webp)
 
-![変数やポインター式でデータを閲覧する](/docs/rockchip-openocd/assets/cn-p20-figure1.png)
+![変数やポインター式でデータを閲覧する](/docs/rockchip-openocd/assets/cn-p20-figure1.webp)
 
-![変数やポインター式でデータを閲覧する](/docs/rockchip-openocd/assets/cn-p20-figure2.png)
+![変数やポインター式でデータを閲覧する](/docs/rockchip-openocd/assets/cn-p20-figure2.webp)
 
 ### 4.8 シングルステップ {#48-single-stepping}
 
-![単一ステップのツールバーおよび制御](/docs/rockchip-openocd/assets/cn-p21-figure1.png)
+![単一ステップのツールバーおよび制御](/docs/rockchip-openocd/assets/cn-p21-figure1.webp)
 
 ### 4.9 ブレークポイントの設定 {#49-setting-breakpoints}
 
 ソースコードまたは逆アセンブリウィンドウにブレークポイントを設定します。
 
-![ソースコードのブレイクポイントの設定](/docs/rockchip-openocd/assets/cn-p21-figure2.png)
+![ソースコードのブレイクポイントの設定](/docs/rockchip-openocd/assets/cn-p21-figure2.webp)
 
-![Disassembly でブレイクポイントを設定する](/docs/rockchip-openocd/assets/cn-p22-figure1.png)
+![Disassembly でブレイクポイントを設定する](/docs/rockchip-openocd/assets/cn-p22-figure1.webp)
 
 ### 4.10 メモリの表示 {#410-viewing-memory}
 
 ソース メモリ ブラウザは 32 ビット アドレスでのみ正しく動作し、64 ビット アドレスでは問題が発生します。 64 ビット アドレスの場合は、`mdw`、`mww`、`smdw`、`smww`、`io` および関連コマンドで OpenOCD コマンド モードを使用します。
 
-![メモリブラウザでメモリを表示](/docs/rockchip-openocd/assets/cn-p22-figure2.png)
+![メモリブラウザでメモリを表示](/docs/rockchip-openocd/assets/cn-p22-figure2.webp)
 
 ## 5. .. 高度なデバッグ {#5-advanced-debugging}
 
@@ -277,25 +277,25 @@ Debugger Console は GDB コマンドを受け入れます。 `add-symbol-file` 
 
 グループ化すると、大規模なレジスタ セットの検査が容易になります。
 
-![会員登録グループ構成と表示](/docs/rockchip-openocd/assets/cn-p23-figure1.png)
+![会員登録グループ構成と表示](/docs/rockchip-openocd/assets/cn-p23-figure1.webp)
 
-![会員登録グループ構成と表示](/assets/localized/figures/en/c576dbd94528c761d559.png)
+![会員登録グループ構成と表示](/assets/localized/figures/en/c576dbd94528c761d559.webp)
 
 ### 5.2 CPUの選択 {#52-selecting-a-cpu}
 
-![ターゲットCPUの選択](/docs/rockchip-openocd/assets/cn-p24-figure1.png)
+![ターゲットCPUの選択](/docs/rockchip-openocd/assets/cn-p24-figure1.webp)
 
 ### 5.3 安全なデバッグ {#53-secure-debugging}
 
 製品でセキュリティ ポリシーが有効になっている場合、JTAG デバッグには認証されたキーが必要です。これは、セキュリティ ポリシーのバイパスではなく、認証エントリ ポイントについて説明します。
 
-![セキュアなデバッグキー構成](/docs/rockchip-openocd/assets/cn-p24-figure2.png)
+![セキュアなデバッグキー構成](/docs/rockchip-openocd/assets/cn-p24-figure2.webp)
 
 ### 5.4 コマンドターミナルでの OpenOCD {#54-openocd-in-a-command-terminal}
 
 cmd で OpenOCD を開いてヘルプを表示します。その他のコマンドについては、[OpenOCD ユーザーズガイド](https://openocd.org/doc/html/General-Commands.html#General-Commands) を参照してください。ソース ビルドでは、`openocd.exe -r` がチップに接続されます。
 
-![OpenOCD コマンドラインヘルプ](/docs/rockchip-openocd/assets/cn-p25-figure1.png)
+![OpenOCD コマンドラインヘルプ](/docs/rockchip-openocd/assets/cn-p25-figure1.webp)
 
 ```text
   http://openocd.org/doc/html/General-Commands.html#General-Commands
@@ -303,39 +303,39 @@ cmd で OpenOCD を開いてヘルプを表示します。その他のコマン�
 
 別の cmd ウィンドウを開いて、`telnet localhost 4444` を実行します。あるいは、図に示すように SecureCRT を使用して Telnet セッションを確立します。
 
-![ローカルテルネット接続からcmd](/docs/rockchip-openocd/assets/cn-p26-figure1.png)
+![ローカルテルネット接続からcmd](/docs/rockchip-openocd/assets/cn-p26-figure1.webp)
 
-![ローカルテルネット接続からcmd](/docs/rockchip-openocd/assets/cn-p26-figure2.png)
+![ローカルテルネット接続からcmd](/docs/rockchip-openocd/assets/cn-p26-figure2.webp)
 
-![SecureCRT を使用した Telnet 接続](/docs/rockchip-openocd/assets/cn-p27-figure1.png)
+![SecureCRT を使用した Telnet 接続](/docs/rockchip-openocd/assets/cn-p27-figure1.webp)
 
-![SecureCRT を使用した Telnet 接続](/assets/localized/figures/en/36c5a5225544cdc8b3aa.png)
+![SecureCRT を使用した Telnet 接続](/assets/localized/figures/en/36c5a5225544cdc8b3aa.webp)
 
-![SecureCRT で CPU を点検・切り替え](/docs/rockchip-openocd/assets/cn-p28-figure1.png)
+![SecureCRT で CPU を点検・切り替え](/docs/rockchip-openocd/assets/cn-p28-figure1.webp)
 
 ### 5.5 Eclipse の OpenOCD コマンド モード {#55-openocd-command-mode-in-eclipse}
 
 UI では公開されにくい情報や操作については、ローカル端末を開いて「`telnet localhost 4444`」と入力してください。コマンドが使用できない場合は、§2.1.3 に従って Windows Telnet を有効にします。
 
-![Eclipse ローカル端末と OpenOCD コマンドモード](/docs/rockchip-openocd/assets/cn-p28-figure2.png)
+![Eclipse ローカル端末と OpenOCD コマンドモード](/docs/rockchip-openocd/assets/cn-p28-figure2.webp)
 
-![Eclipseターミナルで出力されるOpenOCDコマンド](/docs/rockchip-openocd/assets/cn-p29-figure1.png)
+![Eclipseターミナルで出力されるOpenOCDコマンド](/docs/rockchip-openocd/assets/cn-p29-figure1.webp)
 
 ### 5.6 視覚的なペリフェラルレジスタビュー {#56-visual-peripheral-register-view}
 
 接続する前に SVD ファイルを選択し、次に示すようにレジスタを検査します。
 
-![SVD周辺登録ファイルとビジュアルビュー](/docs/rockchip-openocd/assets/cn-p29-figure2.png)
+![SVD周辺登録ファイルとビジュアルビュー](/docs/rockchip-openocd/assets/cn-p29-figure2.webp)
 
-![SVD周辺登録ファイルとビジュアルビュー](/docs/rockchip-openocd/assets/cn-p29-figure3.png)
+![SVD周辺登録ファイルとビジュアルビュー](/docs/rockchip-openocd/assets/cn-p29-figure3.webp)
 
 ### 5.7 視覚的なシステム制御レジスタビュー {#57-visual-system-control-register-view}
 
 このビューでも、接続する前に SVD ファイルを選択してください。
 
-![システム制御レジスタSVDとビュー](/docs/rockchip-openocd/assets/cn-p30-figure1.png)
+![システム制御レジスタSVDとビュー](/docs/rockchip-openocd/assets/cn-p30-figure1.webp)
 
-![システム制御レジスタSVDとビュー](/docs/rockchip-openocd/assets/cn-p30-figure2.png)
+![システム制御レジスタSVDとビュー](/docs/rockchip-openocd/assets/cn-p30-figure2.webp)
 
 ### 5.8 メモリをファイルにエクスポートする {#58-exporting-memory-to-a-file}
 
@@ -643,7 +643,7 @@ verify_image filename [offset [type]]
  -c "cpu0 configure -rtos RT_Thread"
 ```
 
-![RT-Thread のマルチスレッド・デバッグ構成](/docs/rockchip-openocd/assets/cn-p36-figure1.png)
+![RT-Thread のマルチスレッド・デバッグ構成](/docs/rockchip-openocd/assets/cn-p36-figure1.webp)
 
 ### 6.3 シングルステップ Linux {#63-single-stepping-linux}
 
@@ -665,7 +665,7 @@ verify_image filename [offset [type]]
   }
 ```
 
-![b . ループを単一ステップにスキップする](/docs/rockchip-openocd/assets/cn-p37-figure1.png)
+![b . ループを単一ステップにスキップする](/docs/rockchip-openocd/assets/cn-p37-figure1.webp)
 
 #### 6.3.2 マルチコアカーネルステージ {#632-multicore-kernel-stage}
 
@@ -688,7 +688,7 @@ verify_image filename [offset [type]]
  }
 ```
 
-![マルチコアのブートステージをシングルステップ](/docs/rockchip-openocd/assets/cn-p37-figure2.png)
+![マルチコアのブートステージをシングルステップ](/docs/rockchip-openocd/assets/cn-p37-figure2.webp)
 
 ### 6.4 ベアメタルのデバッグ {#64-bare-metal-debugging}
 
@@ -696,15 +696,15 @@ verify_image filename [offset [type]]
 
 標準の Eclipse ワークフローを使用してプロジェクトを作成し、コンパイラ オプションとクロスコンパイラを構成します。
 
-![ベアメタルプロジェクト用のコンパイラとクロスコンピラーのセットアップ](/docs/rockchip-openocd/assets/cn-p38-figure1.png)
+![ベアメタルプロジェクト用のコンパイラとクロスコンピラーのセットアップ](/docs/rockchip-openocd/assets/cn-p38-figure1.webp)
 
 #### 6.4.2 ファームウェアのロードと実行 {#642-loading-and-running-firmware}
 
 まずターゲット チップの構成をコピーし、次にデバッグ用にコピーを変更します。
 
-![編集前のチップデバッグ設定をコピーする](/docs/rockchip-openocd/assets/cn-p38-figure2.png)
+![編集前のチップデバッグ設定をコピーする](/docs/rockchip-openocd/assets/cn-p38-figure2.webp)
 
-![チップ構成のコピーとファームウェアの読み込み設定](/docs/rockchip-openocd/assets/cn-p39-figure1.png)
+![チップ構成のコピーとファームウェアの読み込み設定](/docs/rockchip-openocd/assets/cn-p39-figure1.webp)
 
 ### 6.5 KGDBの使用 {#65-using-kgdb}
 
@@ -779,7 +779,7 @@ verify_image filename [offset [type]]
 
 #### 6.5.3 KGDBの設定 {#653-kgdb-configuration}
 
-![KGDBリモートデバッグ接続設定](/docs/rockchip-openocd/assets/cn-p40-figure1.png)
+![KGDBリモートデバッグ接続設定](/docs/rockchip-openocd/assets/cn-p40-figure1.webp)
 
 ### 6.6 32 ビット モードでの AArch64 のデバッグ {#66-debugging-aarch64-in-32-bit-mode}
 
@@ -787,7 +787,7 @@ verify_image filename [offset [type]]
 -c "cpu0 aarch64_32 "
 ```
 
-![AArch64 32ビットモードオプション](/docs/rockchip-openocd/assets/cn-p41-figure1.png)
+![AArch64 32ビットモードオプション](/docs/rockchip-openocd/assets/cn-p41-figure1.webp)
 
 ## 編集および環境に関するメモ {#editorial-and-environment-notes}
 

@@ -167,7 +167,7 @@ dmesg | grep -i rknpu
 
 以下図のように、この例のRKNPU2ドライババージョンは0.8.5です。
 
-![英語版のソースコード・PDF 16](/assets/images/rknn-v250/rv1106/en/p016-figure-01.png)
+![英語版のソースコード・PDF 16](/assets/images/rknn-v250/rv1106/en/p016-figure-01.webp)
 
 *英語のソース図・PDF 16*
 

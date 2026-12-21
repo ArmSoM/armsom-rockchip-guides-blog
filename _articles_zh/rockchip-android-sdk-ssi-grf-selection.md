@@ -25,8 +25,8 @@ tags:
 - RK3572
 content_type: platform-reference
 evidence_label: 平台参考
-image: /assets/engineering-guides-20261117/android-sdk-en.png
-social_image: /assets/engineering-guides-20261117/android-sdk-en.png
+image: /assets/engineering-guides-20261117/android-sdk-en.webp
+social_image: /assets/engineering-guides-20261117/android-sdk-en.webp
 social_image_alt: Android 升级：先确认交付形态
 ---
 

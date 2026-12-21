@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-1-2.png
+image: /assets/rk3572-hardware-20261119/guide-en-1-2.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -25,11 +25,11 @@ translation_method: machine-assisted; editorial review pending
 
 RK3572パッケージには、データシート、ハードウェアガイド、EVBマニュアル、DDRテンプレート、リファレンススキーマ、テストレポートが含まれています。 異なる目的のために意図された修正と参照のデザインを組み合わせることから、多くの場合、リワークが来ます。 このシリーズは、エンジニアリングの決定に従い、各インターフェイスのトピックをハードウェアのコンテキストに縛ら続けます。
 
-[![RK3572 EVBの参照の塗布](/assets/rk3572-hardware-20261119/guide-en-1-2.png)](/assets/rk3572-hardware-20261119/guide-en-1-2.png)
+[![RK3572 EVBの参照の塗布](/assets/rk3572-hardware-20261119/guide-en-1-2.webp)](/assets/rk3572-hardware-20261119/guide-en-1-2.webp)
 
 ※RK3572 EVB リファレンスアプリケーション*
 
-[![RK3572機能とインターフェイス図](/assets/rk3572-hardware-20261119/guide-en-1-1.png)](/assets/rk3572-hardware-20261119/guide-en-1-1.png)
+[![RK3572機能とインターフェイス図](/assets/rk3572-hardware-20261119/guide-en-1-1.webp)](/assets/rk3572-hardware-20261119/guide-en-1-1.webp)
 
 *RK3572機能とインターフェイス図*
 

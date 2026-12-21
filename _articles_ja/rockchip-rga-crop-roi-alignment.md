@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 モデル フレームが RGA に直接渡される場合、ターゲットがエッジに近い場合にエラーが報告されることがあります。クロップ後の位置の違いを説明しやすくするために、ビジネス フレームと実際のサンプリング フレームを別々に保持する必要があります。
@@ -33,7 +33,7 @@ NV12 のクロマは、水平および垂直の 2×2 ルマ ピクセルによ�
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Rockchip librga インターフェイスと制約](https://github.com/airockchip/librga)

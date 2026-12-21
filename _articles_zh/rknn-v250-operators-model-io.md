@@ -112,7 +112,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RK3566/RK3568
 
-![原 PDF 的模型输入约束图](/assets/localized/figures/en/9e7fce8fd887d17b6d1e.png)
+![原 PDF 的模型输入约束图](/assets/localized/figures/en/9e7fce8fd887d17b6d1e.webp)
 
 原图可编辑转录（合并单元格展开）：
 
@@ -148,7 +148,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RK3588
 
-![原 PDF 的模型输入约束图](/assets/localized/figures/en/b50420eb03e306bceffd.png)
+![原 PDF 的模型输入约束图](/assets/localized/figures/en/b50420eb03e306bceffd.webp)
 
 原图可编辑转录（合并单元格展开）：
 
@@ -184,7 +184,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RV1103/RV1106
 
-![原 PDF 的模型输入约束图](/assets/localized/figures/en/55dcc5a81691f0338d42.png)
+![原 PDF 的模型输入约束图](/assets/localized/figures/en/55dcc5a81691f0338d42.webp)
 
 原图可编辑转录（合并单元格展开）：
 
@@ -206,7 +206,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RK3562
 
-![原 PDF 的模型输入约束图](/assets/localized/figures/en/4e260903742a1124939b.png)
+![原 PDF 的模型输入约束图](/assets/localized/figures/en/4e260903742a1124939b.webp)
 
 原图可编辑转录（合并单元格展开）：
 
@@ -242,7 +242,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RK3576/RV1126B
 
-![原 PDF 的模型输入约束图](/assets/localized/figures/en/d4f97bf9b07277ebace1.png)
+![原 PDF 的模型输入约束图](/assets/localized/figures/en/d4f97bf9b07277ebace1.webp)
 
 原图可编辑转录（合并单元格展开）：
 
@@ -278,7 +278,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RK2118
 
-![原 PDF 的模型输入约束图](/assets/localized/figures/en/dde47a6f2a3dcfc0da65.png)
+![原 PDF 的模型输入约束图](/assets/localized/figures/en/dde47a6f2a3dcfc0da65.webp)
 
 原图可编辑转录（合并单元格展开）：
 
@@ -299,7 +299,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RV1103B
 
-![原 PDF 的模型输入约束图](/assets/localized/figures/en/8b6d874991154778cbf0.png)
+![原 PDF 的模型输入约束图](/assets/localized/figures/en/8b6d874991154778cbf0.webp)
 
 原图可编辑转录（合并单元格展开）：
 

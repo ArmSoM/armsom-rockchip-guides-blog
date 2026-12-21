@@ -70,7 +70,7 @@ Pour adapter FSPI/SFC/SPI, le cadre absorbe une couche de contrôleur. NOR a qua
 
 <!-- cn PDF p.6 -->
 
-![Chiffre de source chinois (p.6)](/assets/localized/figures/en/a38f485f1af22e0febf2.png)
+![Chiffre de source chinois (p.6)](/assets/localized/figures/en/a38f485f1af22e0febf2.webp)
 
 * Chiffre de la source chinoise (p.6)*
 
@@ -541,7 +541,7 @@ Les partitions peuvent-elles être montées sans table de partition flash ? Non 
 
 <!-- cn PDF p.15 -->
 
-![Chiffre de source chinois (p.15)](/docs/rockchip-rtthread-spiflash/assets/cn-p015-figure-01.png)
+![Chiffre de source chinois (p.15)](/docs/rockchip-rtthread-spiflash/assets/cn-p015-figure-01.webp)
 
 * Chiffre de la source chinoise (p.15)*
 
@@ -708,7 +708,7 @@ Que les images soient séparées ou emballées, NAND est finalement mise à jour
 
 <!-- cn PDF p.19 -->
 
-![Chiffre de source chinois (p.19)](/assets/localized/figures/en/a3ebe823eb205928fb1e.png)
+![Chiffre de source chinois (p.19)](/assets/localized/figures/en/a3ebe823eb205928fb1e.webp)
 
 * Chiffre de source chinoise (p.19)*
 
@@ -1036,7 +1036,7 @@ Pour valider le timing, exécutez power_lost_test dans la charge de travail rée
 
 <!-- cn PDF p.25 -->
 
-![Chiffre de source chinois (p.25)](/docs/rockchip-rtthread-spiflash/assets/cn-p025-figure-01.png)
+![Chiffre de source chinois (p.25)](/docs/rockchip-rtthread-spiflash/assets/cn-p025-figure-01.webp)
 
 * Chiffre de la source chinoise (p.25)*
 

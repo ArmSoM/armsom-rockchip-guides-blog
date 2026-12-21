@@ -17,7 +17,7 @@ tags:
 - Sige7S
 - ArmSoM
 - Rockchip
-image: /assets/rk3588s/block-diagram.png
+image: /assets/rk3588s/block-diagram.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -40,13 +40,13 @@ translation_method: machine-assisted; editorial review pending
 
 ## 図表とパッケージ図面をブロックする {#block-diagram-and-package-drawings}
 
-![RK3588Sブロック図、PDFページ16](/assets/rk3588s/block-diagram.png)
+![RK3588Sブロック図、PDFページ16](/assets/rk3588s/block-diagram.webp)
 
-![ページのトップへ 17](/assets/rk3588s/top-marking.png)
+![ページのトップへ 17](/assets/rk3588s/top-marking.webp)
 
-![パッケージ トップとボトムビュー、PDFページ 18](/assets/rk3588s/package-top-bottom.png)
+![パッケージ トップとボトムビュー、PDFページ 18](/assets/rk3588s/package-top-bottom.webp)
 
-![パッケージ 側面図および次元、PDFのページ 19](/assets/rk3588s/package-side-dimensions.png)
+![パッケージ 側面図および次元、PDFのページ 19](/assets/rk3588s/package-side-dimensions.webp)
 
 オリジナルの寸法を保持する英語の図面。 ソースは、FCCSP1253L、17×17 mmボディ、0.26 mmボールと0.4 mmピッチを仕様します。 これらは、CM7SまたはSige7S板寸法ではなく、チップパッケージ寸法です。
 

@@ -82,7 +82,7 @@ Le dépannage de la précision du modèle est généralement effectué à partir
 
 Par conséquent, ce chapitre fournit des suggestions et des solutions de dépannage pour les deux aspects du dépannage de précision du simulateur et du dépannage de précision de l'exécution. La figure suivante montre les étapes spécifiques de dépannage:
 
-![Figure 5-1 L'étape de l'analyse de précision](/assets/images/rknn-v250/sdk-guide/en/p154-figure-01.png)
+![Figure 5-1 L'étape de l'analyse de précision](/assets/images/rknn-v250/sdk-guide/en/p154-figure-01.webp)
 
 Figure 5-1 L'étape de l'analyse de précision
 

@@ -11,7 +11,7 @@ author: "ArmSoM"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "CM5", "Sige5", "Rockchip", "ArmSoM"]
-image: "/assets/rk3576/block-diagram.png"
+image: "/assets/rk3576/block-diagram.webp"
 ---
 
 The **RK3576 Datasheet V1.0, dated 2024-03-15, contains 46 pages** covering architecture, package, pins and electrical conditions. This article is a reading guide, not a line-by-line translation or a claim that the initial revision is the latest specification.
@@ -31,7 +31,7 @@ The **RK3576 Datasheet V1.0, dated 2024-03-15, contains 46 pages** covering arch
 
 ## Architecture and memory
 
-![RK3576 V1.0 block diagram](/assets/rk3576/block-diagram.png)
+![RK3576 V1.0 block diagram](/assets/rk3576/block-diagram.webp)
 
 V1.0 describes four Cortex-A72 and four Cortex-A53 cores with 1MB and 512KB shared L2 respectively. Two 16-bit memory channels support LPDDR4/4X-4266 and LPDDR5-4800 with up to 16GB address space. Storage options include eMMC 5.1, UFS 2.0 and serial Flash; board connectivity depends on the design.
 
@@ -43,11 +43,11 @@ V1.0 describes four Cortex-A72 and four Cortex-A53 cores with 1MB and 512KB shar
 
 ## Package and pins
 
-![Marking and package top view, page 23](/assets/rk3576/marking-top.png)
+![Marking and package top view, page 23](/assets/rk3576/marking-top.webp)
 
-![Package bottom and side views, page 24](/assets/rk3576/package-bottom-side.png)
+![Package bottom and side views, page 24](/assets/rk3576/package-bottom-side.webp)
 
-![Package dimensions, page 25](/assets/rk3576/package-dimensions.png)
+![Package dimensions, page 25](/assets/rk3576/package-dimensions.webp)
 
 V1.0 specifies FCCSP698L, a 16.1 × 17.2mm body, 0.30mm balls and mixed 0.55/0.60/0.65mm pitches. MSL is 3 and ball material is SnAgCu. Do not generate a footprint from a simplified single-pitch description; use the original dimension table and official design files.
 

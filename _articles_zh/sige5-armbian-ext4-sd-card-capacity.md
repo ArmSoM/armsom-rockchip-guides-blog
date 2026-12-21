@@ -14,8 +14,8 @@ tags:
 - Sige5
 - Armbian
 - ext4
-image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png
-social_image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png
+image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.webp
+social_image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.webp
 social_image_alt: 示例中的大幅落差发生在整卡与分区之间，数值为近似值。
 ---
 
@@ -29,7 +29,7 @@ social_image_alt: 示例中的大幅落差发生在整卡与分区之间，数�
 
 还要统一单位。标称 64 GB 按十进制计量，换成二进制约为 59.6 GiB。这个差异解释不了 8 GiB 的根分区。下面两份容量清单都按字节打印，比较时取 `lsblk` 的 SIZE 和 df 的总容量列。
 
-![示例中的大幅落差发生在整卡与分区之间，数值为近似值。](/assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png)
+![示例中的大幅落差发生在整卡与分区之间，数值为近似值。](/assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.webp)
 
 *示例中的大幅落差发生在整卡与分区之间，数值为近似值。*
 

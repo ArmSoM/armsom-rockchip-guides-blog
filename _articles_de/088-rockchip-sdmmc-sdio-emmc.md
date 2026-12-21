@@ -763,7 +763,7 @@ Die englischen Testnamen bleiben zum genauen Abgleich mit der testlist-Ausgabe e
 
 <!-- Source EN PDF p.18; unit 115 -->
 
-![Originalabbildung der SD-Kartenverdrahtung und Erkennungspins](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p018-X101.png)
+![Originalabbildung der SD-Kartenverdrahtung und Erkennungspins](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p018-X101.webp)
 
 *Originalabbildung der SD-Kartenverdrahtung und Erkennungspins — Quelle der Originalabbildung: EN PDF p.18.*
 
@@ -825,19 +825,19 @@ Bei dauerhafter Versorgung von VCC_SD/VCCIO_SD sicherstellen, dass beide Spannun
 
 <!-- Source EN PDF p.19; unit 130 -->
 
-![Originalschaltung der SDIO-Daten- und Befehlsleitungen](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X108.png)
+![Originalschaltung der SDIO-Daten- und Befehlsleitungen](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X108.webp)
 
 *Originalschaltung der SDIO-Daten- und Befehlsleitungen — Quelle der Originalabbildung: EN PDF p.19.*
 
 <!-- Source EN PDF p.19; unit 131 -->
 
-![Originalschaltung der WiFi-IO-Versorgung und Steuerung](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X109.png)
+![Originalschaltung der WiFi-IO-Versorgung und Steuerung](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X109.webp)
 
 *Originalschaltung der WiFi-IO-Versorgung und Steuerung — Quelle der Originalabbildung: EN PDF p.19.*
 
 <!-- Source EN PDF p.19; unit 132 -->
 
-![Originalschaltung des WiFi-Oszillators und seiner Versorgung](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X110.png)
+![Originalschaltung des WiFi-Oszillators und seiner Versorgung](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X110.webp)
 
 *Originalschaltung des WiFi-Oszillators und seiner Versorgung — Quelle der Originalabbildung: EN PDF p.19.*
 
@@ -879,7 +879,7 @@ Zwei Quarzoszillatoren: 32K und 26M/37.4M; beide liefern im normalen Betrieb Aus
 
 <!-- Source EN PDF p.20; unit 143 -->
 
-![Originalschaltung und Versorgung von eMMC](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X113.png)
+![Originalschaltung und Versorgung von eMMC](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X113.webp)
 
 *Originalschaltung und Versorgung von eMMC — Quelle der Originalabbildung: EN PDF p.20.*
 
@@ -889,7 +889,7 @@ Zulässige eMMC-Spannungskombinationen:
 
 <!-- Source EN PDF p.20; unit 145 -->
 
-![Originaltabelle der eMMC-Spannungskombinationen](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X114.png)
+![Originaltabelle der eMMC-Spannungskombinationen](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X114.webp)
 
 *Originaltabelle der eMMC-Spannungskombinationen — Quelle der Originalabbildung: EN PDF p.20.*
 
@@ -934,13 +934,13 @@ Zur SD-Kartenerkennung: Der Controller sendet 48clk mit 48bit Daten an die Karte
 
 <!-- Source EN PDF p.21; unit 154 -->
 
-![Originaldiagramm von Befehlen und Antworten](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X118.png)
+![Originaldiagramm von Befehlen und Antworten](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X118.webp)
 
 *Originaldiagramm von Befehlen und Antworten — Quelle der Originalabbildung: EN PDF p.21.*
 
 <!-- Source EN PDF p.21; unit 155 -->
 
-![Originaloszillogramm von Hostbefehl und Kartenantwort](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X119.png)
+![Originaloszillogramm von Hostbefehl und Kartenantwort](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X119.webp)
 
 *Originaloszillogramm von Hostbefehl und Kartenantwort — Quelle der Originalabbildung: EN PDF p.21.*
 

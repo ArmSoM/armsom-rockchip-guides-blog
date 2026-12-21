@@ -56,7 +56,7 @@ tags: ["RKNN", "Toolkit2", "RK3588", "RK3576", "V2.5.0"]
 
 RK3562开发板:
 
-![中文原稿配图 · PDF 8](/assets/images/rknn-v250/sdkquick/en/p008-figure-01.png)
+![中文原稿配图 · PDF 8](/assets/images/rknn-v250/sdkquick/en/p008-figure-01.webp)
 
 *中文原稿配图 · PDF 8*
 
@@ -64,7 +64,7 @@ RK3562开发板:
 
 RK3566开发板:
 
-![中文原稿配图 · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-01.png)
+![中文原稿配图 · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-01.webp)
 
 *中文原稿配图 · PDF 9*
 
@@ -72,7 +72,7 @@ RK3566开发板:
 
 RK3568开发板:
 
-![中文原稿配图 · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-02.png)
+![中文原稿配图 · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-02.webp)
 
 *中文原稿配图 · PDF 9*
 
@@ -80,7 +80,7 @@ RK3568开发板:
 
 RK3588开发板:
 
-![中文原稿配图 · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-03.png)
+![中文原稿配图 · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-03.webp)
 
 *中文原稿配图 · PDF 9*
 
@@ -88,7 +88,7 @@ RK3588开发板:
 
 RK3576开发板:
 
-![中文原稿配图 · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-01.png)
+![中文原稿配图 · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-01.webp)
 
 *中文原稿配图 · PDF 10*
 
@@ -96,7 +96,7 @@ RK3576开发板:
 
 RV1126B开发板:
 
-![中文原稿配图 · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-02.png)
+![中文原稿配图 · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-02.webp)
 
 *中文原稿配图 · PDF 10*
 
@@ -104,7 +104,7 @@ RV1126B开发板:
 
 RV1126B开发板侧面:
 
-![中文原稿配图 · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-03.png)
+![中文原稿配图 · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-03.webp)
 
 *中文原稿配图 · PDF 10*
 
@@ -114,7 +114,7 @@ RV1126B开发板侧面:
 
 USB-A数据线(适用于RK3562/RK3568开发板):
 
-![中文原稿配图 · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-01.png)
+![中文原稿配图 · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-01.webp)
 
 *中文原稿配图 · PDF 11*
 
@@ -122,7 +122,7 @@ USB-A数据线(适用于RK3562/RK3568开发板):
 
 Micro USB数据线(适用于RK3566开发板):
 
-![中文原稿配图 · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-02.png)
+![中文原稿配图 · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-02.webp)
 
 *中文原稿配图 · PDF 11*
 
@@ -130,7 +130,7 @@ Micro USB数据线(适用于RK3566开发板):
 
 USB-C数据线(适用于RK3576/RK3588开发板):
 
-![中文原稿配图 · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-03.png)
+![中文原稿配图 · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-03.webp)
 
 *中文原稿配图 · PDF 11*
 
@@ -140,7 +140,7 @@ USB-C数据线(适用于RK3576/RK3588开发板):
 
 输出12V-2A的电源适配器(适用于RK3562/RK3566/RK3568开发板):
 
-![中文原稿配图 · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-01.png)
+![中文原稿配图 · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-01.webp)
 
 *中文原稿配图 · PDF 12*
 
@@ -148,7 +148,7 @@ USB-C数据线(适用于RK3576/RK3588开发板):
 
 输出12V-3A的电源适配器(适用于RK3576/RK3588开发板):
 
-![中文原稿配图 · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-02.png)
+![中文原稿配图 · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-02.webp)
 
 *中文原稿配图 · PDF 12*
 

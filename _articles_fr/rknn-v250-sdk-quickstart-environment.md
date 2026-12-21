@@ -165,7 +165,7 @@ dmesg | grep -i rknpu
 
 Comme le montre la figure suivante, la version actuelle du pilote RKNPU2 est 0.8.8.
 
-![Figure source en anglais · PDF 16](/assets/images/rknn-v250/sdkquick/en/p016-figure-01.png)
+![Figure source en anglais · PDF 16](/assets/images/rknn-v250/sdkquick/en/p016-figure-01.webp)
 
 * Chiffre source en anglais · PDF 16*
 

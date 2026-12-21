@@ -13,8 +13,8 @@ tags:
 - Android
 - VINTF
 - HAL
-image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png
-social_image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png
+image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp
+social_image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp
 social_image_alt: Exigence d’instance dans la matrice du framework face à la déclaration du manifeste
 ---
 
@@ -35,7 +35,7 @@ adb shell ls /odm/etc/vintf
 adb shell ls /system/etc/vintf
 ```
 
-![Exigence d’instance dans la matrice du framework face à la déclaration du manifeste](/assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png)
+![Exigence d’instance dans la matrice du framework face à la déclaration du manifeste](/assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp)
 
 ## Vérifier ensuite le service
 

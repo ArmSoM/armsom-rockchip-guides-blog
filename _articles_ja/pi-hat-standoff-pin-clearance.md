@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 40 ピンのコネクタも同様に見えるため、確認する価値があります。 Raspberry Pi とターゲット ボードの図面を比較すると、実際の検証は、一定の縮尺で印刷された上面図から始めることができます。
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Raspberry Pi ハードウェアと GPIO のドキュメント](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)

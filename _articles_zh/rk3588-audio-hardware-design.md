@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p158.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p158.webp"
 ---
 
 
@@ -43,11 +43,11 @@ image: "/assets/rk3588-hardware-series/rk3588-en-p158.png"
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3588 音频硬件：I2S、PDM 与多麦克风 · 2-165](/assets/rk3588-hardware-series/rk3588-en-p158.png)](/assets/rk3588-hardware-series/rk3588-en-p158.png)
+[![RK3588 音频硬件：I2S、PDM 与多麦克风 · 2-165](/assets/rk3588-hardware-series/rk3588-en-p158.webp)](/assets/rk3588-hardware-series/rk3588-en-p158.webp)
 
 中文原稿 · PDF 144 · 2-165
 
-[![RK3588 音频硬件：I2S、PDM 与多麦克风 · 2-171](/assets/rk3588-hardware-series/rk3588-en-p167.png)](/assets/rk3588-hardware-series/rk3588-en-p167.png)
+[![RK3588 音频硬件：I2S、PDM 与多麦克风 · 2-171](/assets/rk3588-hardware-series/rk3588-en-p167.webp)](/assets/rk3588-hardware-series/rk3588-en-p167.webp)
 
 中文原稿 · PDF 152 · 2-171
 

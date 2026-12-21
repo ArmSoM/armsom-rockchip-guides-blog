@@ -14,8 +14,8 @@ tags:
 - Sige7
 - NAS
 - Linux
-image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png
-social_image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png
+image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.webp
+social_image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.webp
 social_image_alt: Both example images are 8 GiB long. The backup has 6 GiB more allocated.
 ---
 
@@ -27,7 +27,7 @@ Pause writes or use a consistent snapshot. This example compares `disk.img` with
 
 Holes in a sparse image read as zeros and typically require no data blocks. Suppose the source has a logical length of 8 GiB and occupies 2 GiB. A copier that writes those holes as ordinary zeros can allocate all 8 GiB at the destination. SHA-256 can still match.
 
-![Both example images are 8 GiB long. The backup has 6 GiB more allocated.](/assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png)
+![Both example images are 8 GiB long. The backup has 6 GiB more allocated.](/assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.webp)
 
 *Both example images are 8 GiB long. The backup has 6 GiB more allocated.*
 

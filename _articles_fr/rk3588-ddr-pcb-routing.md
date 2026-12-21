@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p262.png
+image: /assets/rk3588-hardware-series/rk3588-en-p262.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ LPDDR5 tableau 3-13 donne DQ/DM à DQS/WCLK dans un octet ≤25mil, adresse/tém
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Routement de DDR RK3588 : correspondance longueur et délai · 3-131](/assets/rk3588-hardware-series/rk3588-en-p262.png)](/assets/rk3588-hardware-series/rk3588-en-p262.png)
+[![Routement de DDR RK3588 : correspondance longueur et délai · 3-131](/assets/rk3588-hardware-series/rk3588-en-p262.webp)](/assets/rk3588-hardware-series/rk3588-en-p262.webp)
 
 Original anglais · PDF 262 · 3-131
 
-[![Routement RDR RK3588 : correspondance longueur et délai · tableau:3-13](/assets/rk3588-hardware-series/rk3588-en-p260.png)](/assets/rk3588-hardware-series/rk3588-en-p260.png)
+[![Routement RDR RK3588 : correspondance longueur et délai · tableau:3-13](/assets/rk3588-hardware-series/rk3588-en-p260.webp)](/assets/rk3588-hardware-series/rk3588-en-p260.webp)
 
 Original anglais · PDF 260 · tableau:3-13
 

@@ -24,7 +24,7 @@ tags: ["ArmSoM", "Rockchip", "Android"]
 
 ### 2.1 界面预览
 
-![功能测试界面，中文原稿第 6 页。](/assets/localized/figures/en/73324c48a2f225386c22.png)
+![功能测试界面，中文原稿第 6 页。](/assets/localized/figures/en/73324c48a2f225386c22.webp)
 
 功能测试界面，中文原稿第 6 页。
 
@@ -69,7 +69,7 @@ WIFI 参数：`wifi_ap` 是测试 AP 名称，`password` 是密码，`connect = 
 
 运行 `EncryptTool` 目录中的 `EncryptTool`，点击“加密”，选择 `Factory_Test.ini`。工具在相同目录生成 `Factory_Test_Signed.bin`，将其重命名为 `Factory_Test.bin`。
 
-![EncryptTool，中文原稿第 8 页。](/assets/localized/figures/en/013e1d85290c0491827e.png)
+![EncryptTool，中文原稿第 8 页。](/assets/localized/figures/en/013e1d85290c0491827e.webp)
 
 EncryptTool，中文原稿第 8 页。
 
@@ -98,7 +98,7 @@ EncryptTool，中文原稿第 8 页。
 
 ### 3.1 界面预览
 
-![老化测试界面，中文原稿第 11 页。](/docs/rockchip-box-factory-test-tool/images/cn-p011-1.png)
+![老化测试界面，中文原稿第 11 页。](/docs/rockchip-box-factory-test-tool/images/cn-p011-1.webp)
 
 老化测试界面，中文原稿第 11 页。
 

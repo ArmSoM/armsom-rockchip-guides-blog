@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p102.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p102.webp"
 ---
 
 
@@ -43,7 +43,7 @@ Die Referenz nutzt 10nF in TX und RX, vorzugsweise 0201; PCIe-Werte nicht kopier
 
 Die Referenzseiten enthalten die zugehörigen Schalt- oder Zeitdiagramme; für volle Auflösung anklicken. Bezeichner und Werte gehören zum Referenzentwurf, nicht zum Schaltplan eines ArmSoM-Produkts.
 
-[![RK3588-SATA: drei Controller und gemeinsame PHYs · 2-94](/assets/rk3588-hardware-series/rk3588-en-p102.png)](/assets/rk3588-hardware-series/rk3588-en-p102.png)
+[![RK3588-SATA: drei Controller und gemeinsame PHYs · 2-94](/assets/rk3588-hardware-series/rk3588-en-p102.webp)](/assets/rk3588-hardware-series/rk3588-en-p102.webp)
 
 Englisches Original · PDF 102 · 2-94
 

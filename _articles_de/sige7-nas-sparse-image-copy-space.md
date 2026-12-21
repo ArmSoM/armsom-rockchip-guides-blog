@@ -14,8 +14,8 @@ tags:
 - Sige7
 - NAS
 - Linux
-image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png
-social_image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png
+image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.webp
+social_image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.webp
 social_image_alt: Beide Abbilder sind 8 GiB lang. Die Kopie belegt 6 GiB mehr.
 ---
 
@@ -27,7 +27,7 @@ Pausieren Sie Schreibzugriffe oder nutzen Sie einen konsistenten Snapshot. Das B
 
 Lücken einer dünn belegten Datei liefern beim Lesen Nullen und benötigen meist keine Datenblöcke. Ein 8 GiB langes Abbild belegt beispielsweise 2 GiB. Schreibt das Kopierprogramm jede Lücke als Nullen, kann das Ziel volle 8 GiB belegen. Die SHA-256-Prüfsumme bleibt dabei gleich.
 
-![Beide Abbilder sind 8 GiB lang. Die Kopie belegt 6 GiB mehr.](/assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png)
+![Beide Abbilder sind 8 GiB lang. Die Kopie belegt 6 GiB mehr.](/assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.webp)
 
 *Beide Abbilder sind 8 GiB lang. Die Kopie belegt 6 GiB mehr.*
 

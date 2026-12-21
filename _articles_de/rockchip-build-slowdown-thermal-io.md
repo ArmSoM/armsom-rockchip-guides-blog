@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Speicherdruck, Auslagerung und Speicherwarteschlangen können die gleiche Aufgabe ebenfalls überfordern. Messwerte sollten im Laufe der Zeit aufgezeichnet werden, sodass Geschwindigkeitsänderungen auf Temperatur, Frequenz oder Wartezeit abgebildet werden können.
@@ -41,7 +41,7 @@ cat /sys/class/thermal/thermal_zone*/temp
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Linux-Kernel-Temperaturkontrollschnittstelle](https://docs.kernel.org/driver-api/thermal/sysfs-api.html)

@@ -13,8 +13,8 @@ tags:
 - SGMII
 - 1000BASE-X
 - PCS
-image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.png
-social_image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.png
+image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.webp
+social_image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.webp
 social_image_alt: The serial rate can agree while the PCS endpoints interpret the control word differently
 ---
 
@@ -32,7 +32,7 @@ ethtool eth0
 ip -s link show dev eth0
 ```
 
-![The serial rate can agree while the PCS endpoints interpret the control word differently](/assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.png)
+![The serial rate can agree while the PCS endpoints interpret the control word differently](/assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.webp)
 
 ## Collect evidence from both ends
 

@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Le double 2,5 GbE de Sige7 peut permettre une autre configuration. Lors de la sélection d'un modèle, attribuez d'abord des rôles en fonction du WAN, du LAN d'entreprise et du réseau de maintenance, puis déterminez si le troisième port physique est utile.
@@ -41,7 +41,7 @@ Répertoriez la disposition des cartes, des commutateurs, des câbles, des ports
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Manuel FriendlyELEC NanoPi R6S](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

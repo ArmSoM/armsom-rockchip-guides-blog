@@ -14,7 +14,7 @@ tags:
 - NV12
 - MPP
 image: /assets/engineering-notes-20261208/gstreamer-rockchip-negotiated-caps.webp
-social_image: /assets/engineering-notes-20261208/gstreamer-rockchip-negotiated-caps-share.png
+social_image: /assets/engineering-notes-20261208/gstreamer-rockchip-negotiated-caps-share.webp
 social_image_alt: Negotiated NV12 at the converter input and RGB at its output
 ---
 

@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-98.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-98.webp
 ---
 
 ## Applicability
@@ -34,11 +34,11 @@ RK3572 provides two MIPI D-PHY CSI RX groups, D-PHY 1.2 at up to 2.5 Gbit/s/lane
 | CSI2 D0/D1 | CSI2 D0/D1 + CLK2 |
 | CSI2 D2/D3 | CSI3 D0/D1 + CLK3 |
 
-[![CSI0/CSI1 lane allocation](/assets/rk3572-hardware-20261119/guide-en-2-95.png)](/assets/rk3572-hardware-20261119/guide-en-2-95.png)
+[![CSI0/CSI1 lane allocation](/assets/rk3572-hardware-20261119/guide-en-2-95.webp)](/assets/rk3572-hardware-20261119/guide-en-2-95.webp)
 
 *CSI0/CSI1 lane allocation*
 
-[![CSI2/CSI3 lane allocation](/assets/rk3572-hardware-20261119/guide-en-2-96.png)](/assets/rk3572-hardware-20261119/guide-en-2-96.png)
+[![CSI2/CSI3 lane allocation](/assets/rk3572-hardware-20261119/guide-en-2-96.webp)](/assets/rk3572-hardware-20261119/guide-en-2-96.webp)
 
 *CSI2/CSI3 lane allocation*
 
@@ -54,7 +54,7 @@ CIF supports BT.601 RAW 8/10/12-bit and 8-bit YCbCr422, BT.656 8-bit and BT.1120
 
 ## 4. VOP outputs and HDMI/eDP multiplexing
 
-[![VOP and display-interface map](/assets/rk3572-hardware-20261119/guide-en-2-98.png)](/assets/rk3572-hardware-20261119/guide-en-2-98.png)
+[![VOP and display-interface map](/assets/rk3572-hardware-20261119/guide-en-2-98.webp)](/assets/rk3572-hardware-20261119/guide-en-2-98.webp)
 
 *VOP and display-interface map*
 
@@ -62,15 +62,15 @@ HDMI and eDP share a Combo PHY and are not two independent simultaneous outputs.
 
 ## 5. HDMI: REXT, coupling and TMDS bias
 
-[![HDMI REXT reference resistor](/assets/rk3572-hardware-20261119/guide-en-2-100.png)](/assets/rk3572-hardware-20261119/guide-en-2-100.png)
+[![HDMI REXT reference resistor](/assets/rk3572-hardware-20261119/guide-en-2-100.webp)](/assets/rk3572-hardware-20261119/guide-en-2-100.webp)
 
 *HDMI REXT reference resistor*
 
-[![HDMI differential coupling](/assets/rk3572-hardware-20261119/guide-en-2-101.png)](/assets/rk3572-hardware-20261119/guide-en-2-101.png)
+[![HDMI differential coupling](/assets/rk3572-hardware-20261119/guide-en-2-101.webp)](/assets/rk3572-hardware-20261119/guide-en-2-101.webp)
 
 *HDMI differential coupling*
 
-[![TMDS bias and switching circuit](/assets/rk3572-hardware-20261119/guide-en-2-102.png)](/assets/rk3572-hardware-20261119/guide-en-2-102.png)
+[![TMDS bias and switching circuit](/assets/rk3572-hardware-20261119/guide-en-2-102.webp)](/assets/rk3572-hardware-20261119/guide-en-2-102.webp)
 
 *TMDS bias and switching circuit*
 
@@ -78,11 +78,11 @@ Use 8.2 kΩ, 1% from REXT to ground near the SoC and 220 nF series capacitors, p
 
 ## 6. HDMI control-pin voltage matching
 
-[![CEC isolation reference](/assets/rk3572-hardware-20261119/guide-en-2-107.png)](/assets/rk3572-hardware-20261119/guide-en-2-107.png)
+[![CEC isolation reference](/assets/rk3572-hardware-20261119/guide-en-2-107.webp)](/assets/rk3572-hardware-20261119/guide-en-2-107.webp)
 
 *CEC isolation reference*
 
-[![DDC level translation](/assets/rk3572-hardware-20261119/guide-en-2-108.png)](/assets/rk3572-hardware-20261119/guide-en-2-108.png)
+[![DDC level translation](/assets/rk3572-hardware-20261119/guide-en-2-108.webp)](/assets/rk3572-hardware-20261119/guide-en-2-108.webp)
 
 *DDC level translation*
 
@@ -90,11 +90,11 @@ Match HPD to the selected VCCIO6 or PMUIO1 domain. CEC uses 3.3 V and a 27 kΩ p
 
 ## 7. eDP, DSI and panel control
 
-[![eDP main-link AC coupling](/assets/rk3572-hardware-20261119/guide-en-2-110.png)](/assets/rk3572-hardware-20261119/guide-en-2-110.png)
+[![eDP main-link AC coupling](/assets/rk3572-hardware-20261119/guide-en-2-110.webp)](/assets/rk3572-hardware-20261119/guide-en-2-110.webp)
 
 *eDP main-link AC coupling*
 
-[![eDP AUX reference connection](/assets/rk3572-hardware-20261119/guide-en-2-111.png)](/assets/rk3572-hardware-20261119/guide-en-2-111.png)
+[![eDP AUX reference connection](/assets/rk3572-hardware-20261119/guide-en-2-111.webp)](/assets/rk3572-hardware-20261119/guide-en-2-111.webp)
 
 *eDP AUX reference connection*
 

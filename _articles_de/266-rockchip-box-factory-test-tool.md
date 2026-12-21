@@ -24,7 +24,7 @@ Das Werkzeug prüft Geräte in der Fertigung sowie die Stabilität bei Langzeitb
 
 ### 2.1 Oberfläche
 
-![Funktionstest-Oberfläche, chinesische Quelle S. 6.](/assets/localized/figures/en/73324c48a2f225386c22.png)
+![Funktionstest-Oberfläche, chinesische Quelle S. 6.](/assets/localized/figures/en/73324c48a2f225386c22.webp)
 
 Funktionstest-Oberfläche, chinesische Quelle S. 6.
 
@@ -69,7 +69,7 @@ WIFI-Parameter: `wifi_ap` bezeichnet den AP, `password` dessen Kennwort; `connec
 
 `EncryptTool` im Verzeichnis `EncryptTool` starten, „Encrypt“ anklicken und `Factory_Test.ini` auswählen. Im selben Verzeichnis entsteht `Factory_Test_Signed.bin`; in `Factory_Test.bin` umbenennen.
 
-![EncryptTool, chinesische Quelle S. 8.](/assets/localized/figures/en/013e1d85290c0491827e.png)
+![EncryptTool, chinesische Quelle S. 8.](/assets/localized/figures/en/013e1d85290c0491827e.webp)
 
 EncryptTool, chinesische Quelle S. 8.
 
@@ -98,7 +98,7 @@ Die angezeigte Mac-Adresse ist standardmäßig die Ethernet-Adresse.
 
 ### 3.1 Oberfläche
 
-![Dauertest-Oberfläche, chinesische Quelle S. 11.](/docs/rockchip-box-factory-test-tool/images/cn-p011-1.png)
+![Dauertest-Oberfläche, chinesische Quelle S. 11.](/docs/rockchip-box-factory-test-tool/images/cn-p011-1.webp)
 
 Dauertest-Oberfläche, chinesische Quelle S. 11.
 

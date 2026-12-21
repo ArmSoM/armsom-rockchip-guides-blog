@@ -9,7 +9,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "PCB"]
-image: "/assets/rk3568-hardware-series/rk3568-cn-p20.png"
+image: "/assets/rk3568-hardware-series/rk3568-cn-p20.webp"
 excerpt: "RK3568 hardware design: 10 circuit, PCB and production topics — Source-based circuits, interface constraints, PCB and validation boundaries."
 ---
 

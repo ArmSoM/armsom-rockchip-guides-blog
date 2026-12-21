@@ -35,7 +35,7 @@ Android Automotiveは、プリインストールされたIVIアプリケーシ�
 
 タブレットSDKは、AOSPを使用しています。自動車SDKは、Googleの自動車UI、差別化されたドライバ/パッセンジャー権限、複数のディスプレイ/タッチ/バックライト、オーディオゾーン、クラスターサポートでAAOSを使用します。 一部のクラスターパッチはRedmineを通じて供給されました。 運転席と複数の乗客を独立して操作することを可能にします。 上部のインターフェースは、標準のGoogle APIです。参照:https://source.android.com/docs/devices/automotive. Car APIには、CarSensorManagerが含まれています。サポートされたAPIはパッケージ/サービス/車/車載ライブラリに住んでいます。 CarService:packages/services/Car/; 車APK:packages/apps/Car/;車HAL OEM-propertyインターフェイス:ハードウェア/インターフェイス/自動車/車両/車/。
 
-![車両HALとAAOSアーキテクチャ](/docs/rockchip-android-automotive/images/aaos-architecture.png)
+![車両HALとAAOSアーキテクチャ](/docs/rockchip-android-automotive/images/aaos-architecture.webp)
 
 車両HALとAAOSアーキテクチャ - 元のソース図、PDFページ4(CN)。
 

@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-54.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-54.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -29,13 +29,13 @@ La conception de la puissance RK3572 est plus que la connexion de rails de tensi
 
 Le paquet dirige les conceptions ordinaires non-batterie AIoT vers RK806-5/RK806S-5 et les projets de batteries vers la branche RK809C-8 plus RK805B-8. Les variantes correspondantes de -5 de RK806 et RK806S sont présentées comme des options compatibles, mais les recommandations d'entrée et la configuration OTP comptent toujours. RK806-2 n'est pas un substitut direct de RK806-5. Le nom de base RK806 n'identifie pas la séquence de puissance.
 
-[![Connexion RK806 typique](/assets/rk3572-hardware-20261119/guide-en-2-50.png)](/assets/rk3572-hardware-20261119/guide-en-2-50.png)
+[![Connexion RK806 typique](/assets/rk3572-hardware-20261119/guide-en-2-50.webp)](/assets/rk3572-hardware-20261119/guide-en-2-50.webp)
 
 *Connexion Typique RK806*
 
 ## 2. Arbre de puissance et séquences d'interface locale {#2-power-tree-and-local-interface-sequences}
 
-[![Arbre de puissance RK3572](/assets/rk3572-hardware-20261119/guide-en-2-54.png)](/assets/rk3572-hardware-20261119/guide-en-2-54.png)
+[![Arbre de puissance RK3572](/assets/rk3572-hardware-20261119/guide-en-2-54.webp)](/assets/rk3572-hardware-20261119/guide-en-2-54.webp)
 
 * Arbre de puissance RK3572*
 

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Si vous disposez déjà d’une carte porteuse Raspberry Pi CM4, de la dalle et de sa nappe, suivez les signaux DSI utilisés sur le schéma. Faites-les correspondre au connecteur de l’ArmSoM CM5 pour repérer les liaisons manquantes avant de commander un prototype.
@@ -42,7 +42,7 @@ Enregistrez le numéro de révision vérifié de la carte de support, le numéro
 
 ## Documentation de la carte et références
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-cm5) · [CM5 · Fiche produit](https://www.armsom.org/cm5)
 - [Documentation du module informatique Raspberry Pi et de la carte support](https://www.raspberrypi.com/documentation/computers/compute-module.html)

@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Nur weil der Player Ton erzeugen kann, heißt das nicht, dass der Ton an die Kopfhörerbuchse gesendet wird. Bei der Fehlerbehebung am Vor-Ort-Terminal von Orange Pi oder ArmSoM sollten Sie zunächst bestätigen, dass die Zielplatine über einen entsprechenden Analogausgang verfügt, und dann den Standard-Wiedergabepfad aufzeichnen.
@@ -42,7 +42,7 @@ wpctl eignet sich für Systeme, die PipeWire und WirePlumber verwenden.
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [ALSA Project Befehlszeilen-Audio-Tool](https://github.com/alsa-project/alsa-utils)

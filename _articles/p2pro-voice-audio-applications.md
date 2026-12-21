@@ -10,11 +10,11 @@ author: "ArmSoM"
 category: "production"
 products: ["P2pro"]
 tags: ["RK3308B-S", "RK3308", "P2pro", "Audio", "IoT", "ArmSoM"]
-image: "/assets/rk3308bs/p2pro-layout.png"
+image: "/assets/rk3308bs/p2pro-layout.webp"
 last_modified_at: '2026-11-23'
 ---
 
-![Original illustration — ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.png)
+![Original illustration — ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.webp)
 
 A voice development board is useful when microphones, output, networking and Linux software can be integrated. RK3308B-S-based ArmSoM P2 Pro suits voice prototypes, network audio nodes and multichannel capture experiments. Establish a stable signal chain before adding complex algorithms.
 

@@ -14,7 +14,7 @@ tags:
 - DMA-BUF
 - inode
 image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting.webp
-social_image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting-share.png
+social_image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting-share.webp
 social_image_alt: Общий буфер на 4 МиБ и отдельный на 2 МиБ дают в сумме 6 МиБ
 ---
 

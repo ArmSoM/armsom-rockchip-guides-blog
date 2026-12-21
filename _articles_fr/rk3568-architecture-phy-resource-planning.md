@@ -15,7 +15,7 @@ tags:
 - fiche technique
 - conception matérielle
 - ArmSoM
-image: /assets/datasheet-series-20261110/rk3568-datasheet-p19.png
+image: /assets/datasheet-series-20261110/rk3568-datasheet-p19.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -26,7 +26,7 @@ Cet article utilise la révision de la fiche technique spécifiée. Les valeurs 
 **RK3568 · Rockchip RK3568 Fiche technique V1.2-20210601.pdf · PDF 7-19.**
 
 
-[![Architecture RK3568 : DDR, affichages et PHYs partagés](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)
+[![Architecture RK3568 : DDR, affichages et PHYs partagés](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)
 
 * Figure originale en anglais, source PDF p. 19.*
 

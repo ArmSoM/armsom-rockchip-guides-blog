@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Чтобы Linux мог создать сетевой интерфейс, драйвер, поддерживающий устройство, также должен быть успешно привязан и инициализирован. Если сетевая карта расширения ROCK или ArmSoM не появляется, сначала сохраните два набора свидетельств об устройстве и драйвере.
@@ -41,7 +41,7 @@ journalctl -k -b
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Интерфейс PCIe E Key Radxa ROCK 5A](https://docs.radxa.com/en/rock5/rock5a/getting-started/interface-usage/pcie-e-key)

@@ -264,7 +264,7 @@ It is used in multiple model serial running scenarios, where the intermediate fe
 
 For example, there are two models in the figure below. The Internal Tensor occupancy of model 1 is larger than that of model 2. If model 1 and model 2 are run sequentially, only one block of memory at the address 0x00000000~0x000c4000 needs to be allocated for model 1 and model 2 to share. After the inference of model 1 finishes, this memory can be used by model 2 to read and write Internal Tensor data, thereby saving memory.
 
-![Figure 5-16 Example of two model Internal Tensors sharing the same memory address space ](/assets/images/rknn-v250/sdk-guide/en/p179-figure-01.png)
+![Figure 5-16 Example of two model Internal Tensors sharing the same memory address space ](/assets/images/rknn-v250/sdk-guide/en/p179-figure-01.webp)
 
 Figure 5-16 Example of two model Internal Tensors sharing the same memory address space
 
@@ -300,7 +300,7 @@ int rknn_dup_context(rknn_context* context_in,rknn_context* context_out)
 
 where context_in is the already initialized context, and context_out is the context that reuses context_in. As shown in the figure below, the model structures of the two contexts are the same, so the contexts can be reused.
 
-![Figure 5-17 Example of two identical model reuse contexts ](/assets/images/rknn-v250/sdk-guide/en/p181-figure-01.png)
+![Figure 5-17 Example of two identical model reuse contexts ](/assets/images/rknn-v250/sdk-guide/en/p181-figure-01.webp)
 
 Figure 5-17 Example of two identical model reuse contexts
 
@@ -310,7 +310,7 @@ When multiple models with different resolutions have the same weights, they can 
 
 As shown in the figure below, the weights of model A and model B are exactly the same.
 
-![Figure 5-18 Example of two models with different resolutions sharing weights ](/assets/images/rknn-v250/sdk-guide/en/p182-figure-01.png)
+![Figure 5-18 Example of two models with different resolutions sharing weights ](/assets/images/rknn-v250/sdk-guide/en/p182-figure-01.webp)
 
 Figure 5-18 Example of two models with different resolutions sharing weights
 

@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/067f59a3622b0f70ffab.png
+image: /assets/localized/figures/en/067f59a3622b0f70ffab.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ SDカードVDDは3.3Vです。 VCCIO2をSD3.0の交渉の後で1.8Vに転換す�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S SDMMCおよびSDIO Wi-Fi:電圧切替および保護 · 2-66](/assets/localized/figures/en/067f59a3622b0f70ffab.png)](/assets/localized/figures/en/067f59a3622b0f70ffab.png)
+[![RK3588S SDMMCおよびSDIO Wi-Fi:電圧切替および保護 · 2-66](/assets/localized/figures/en/067f59a3622b0f70ffab.webp)](/assets/localized/figures/en/067f59a3622b0f70ffab.webp)
 
 中国語オリジナル・PDF 78・2-66
 

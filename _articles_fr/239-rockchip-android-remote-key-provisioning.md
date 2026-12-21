@@ -39,7 +39,7 @@ Référence de la plate-forme ArmSoM: contenu technique complet de la clé de co
 
 La fourniture de clés à distance (RKP) introduit la gestion de clés qui déplace la fourniture de l'usine vers les airs. Il combine l'extraction de clés publiques en usine, la fourniture de certificats sans fil et des certificats de courte durée. Dans le cadre de l'infrastructure d'attestation Android, il renforce la chaîne de confiance et rend la confiance de l'appareil plus récupérable après les vulnérabilités.
 
-![RKP 2](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p002-figure-01.png)
+![RKP 2](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p002-figure-01.webp)
 
 Graphique 1. Déroulement du programme de travail RKP
 
@@ -153,19 +153,19 @@ Date:   Sat May 6 15:48:30 2023 +0800
 
 2. Ouvrez KeyboxWriter-v1.55 de `RKTools\windows\KeyboxWriter-v1.55.7z` et sélectionnez la touche Google à écrire.
 
-![RKP 5](/assets/localized/figures/en/7c63755cdfab75b11bd3.png)
+![RKP 5](/assets/localized/figures/en/7c63755cdfab75b11bd3.webp)
 
 3. Ouvrez la configuration et sélectionnez le répertoire PC où les RKP RSE seront stockés.
 
-![RKP 5](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p005-figure-02.png)
+![RKP 5](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p005-figure-02.webp)
 
 4. Mettez le périphérique en mode clignotant, puis cliquez sur Démarrer.
 
-![RKP 6](/assets/localized/figures/en/2d5e93bf177e61640859.png)
+![RKP 6](/assets/localized/figures/en/2d5e93bf177e61640859.webp)
 
 Le RKP CSR de l'appareil est enregistré dans le dossier configuré, comme indiqué ci-dessous.
 
-![RKP 6](/assets/localized/figures/en/0a85456cd6642ac0c980.png)
+![RKP 6](/assets/localized/figures/en/0a85456cd6642ac0c980.webp)
 
 Format de fichier RSE :
 
@@ -175,7 +175,7 @@ Important:
 
 1. L'écriture de la clé Google avant l'écriture d'un numéro de série provoque une erreur parce que le RKP RSE ne peut pas être lu, comme indiqué ci-dessous.
 
-![RKP 7](/assets/localized/figures/en/ce5f34abc47bf28a85ba.png)
+![RKP 7](/assets/localized/figures/en/ce5f34abc47bf28a85ba.webp)
 
 2. Après avoir écrit le numéro de série, redémarrez normalement, réintroduisez le mode chargeur, puis récupérez le RKP CSR avec KeyboxWriter.
 
@@ -195,7 +195,7 @@ Télécharger `device_info_uploader.py`.
 
 3. Trouvez `COMPANY_ID` pour la commande de téléchargement : connectez-vous aux approbations des partenaires Android et inspectez les métadonnées de l'entreprise sous Builds > Métadonnées. Un exemple suit.
 
-![RKP 7](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p007-figure-02.png)
+![RKP 7](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p007-figure-02.webp)
 
 Graphique 2. ID de l'entreprise dans les approbations de partenaires
 
@@ -225,13 +225,13 @@ Format `csrs.json` comme ci-dessous; c'est le format stdout de `rkp_factory_extr
 
 3. Copiez cette URL dans un nouvel onglet de navigateur pour ouvrir la connexion à Google. Sélectionnez votre compte d'entreprise, au format `android-partner-api@company.com`, comme indiqué.
 
-![RKP 8](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p008-figure-01.png)
+![RKP 8](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p008-figure-01.webp)
 
 Graphique 3. Sélectionnez un compte
 
 4. Sélectionnez Autoriser à accorder l'accès à l'application de test pour afficher et gérer les informations sur l'appareil partenaire, comme indiqué.
 
-![RKP 9](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p009-figure-01.png)
+![RKP 9](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p009-figure-01.webp)
 
 Graphique 4. Permettre l'accès au compte Google
 

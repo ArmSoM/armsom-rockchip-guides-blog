@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Ordinary terminals usually connect to a default network. A single wire between a gateway and a managed switch may carry multiple VLANs. The actual menu depends on the target FriendlyWrt version and hardware.
@@ -41,7 +41,7 @@ Try first when there is a backup device or an independent console, and keep a ma
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [OpenWrt DSA and VLAN configuration](https://openwrt.org/docs/guide-user/network/dsa/dsa-mini-tutorial)

@@ -55,7 +55,7 @@ translation_method: machine-assisted; editorial review pending
 
 ### 2.1 FactoryToolバッチ書き込み {#21-factorytool-batch-flashing}
 
-![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p004-figure-01.png)
+![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p004-figure-01.webp)
 
 *英語のツールスクリーンショット*
 
@@ -67,7 +67,7 @@ translation_method: machine-assisted; editorial review pending
 
 ### 2.2 OemTool:デモ画像作成 {#22-oemtool-demo-image-creation}
 
-![英語版ツールスクリーンショット](/assets/localized/figures/en/eb6f90a9ee6f0790ed28.png)
+![英語版ツールスクリーンショット](/assets/localized/figures/en/eb6f90a9ee6f0790ed28.webp)
 
 *英語のツールスクリーンショット*
 
@@ -83,7 +83,7 @@ translation_method: machine-assisted; editorial review pending
 
 ### 2.3 SD_Firmware_Tool:SDのアップグレード カード {#23-sd_firmware_tool-sd-upgrade-cards}
 
-![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p006-figure-01.png)
+![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p006-figure-01.webp)
 
 *英語のツールスクリーンショット*
 
@@ -99,7 +99,7 @@ SDのアップグレード カード作成:
 
 ### 2.4 SpiImageTool:プログラマーイメージ {#24-spiimagetool-programmer-images}
 
-![英語版ツールスクリーンショット](/assets/localized/figures/en/983578382c2aab2e5af9.png)
+![英語版ツールスクリーンショット](/assets/localized/figures/en/983578382c2aab2e5af9.webp)
 
 *英語のツールスクリーンショット*
 
@@ -121,7 +121,7 @@ SDのアップグレード カード作成:
 
 2. AndroidTool/rockdev では、mkupdate.bat を実行して update.img を生成します。 Ubuntu では mkupdate.sh を実行します。 スクリーンショットはmkupdate.batを示しています:
 
-![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p007-figure-01.png)
+![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p007-figure-01.webp)
 
 *英語のツールスクリーンショット*
 
@@ -132,13 +132,13 @@ RKImageMaker.exe -RK31 RK3188Loader(L)_V2.10.bin Image\update.img update.img -os
 
 -RK31に特に注意を払って下さい:それは装置に一致しなければなりません。 未知の場合は、AndroidToolを開き、高度な機能を入力し、プラットフォームのローダーファイルを選択してダウンロードをクリックします。
 
-![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p007-figure-02.png)
+![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p007-figure-02.webp)
 
 *英語のツールスクリーンショット*
 
 チップの読み込み情報をクリックします。 右側に情報が表示されます。画像チップフラグは必須パラメータです。
 
-![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p007-figure-03.png)
+![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p007-figure-03.webp)
 
 *英語のツールスクリーンショット*
 
@@ -168,13 +168,13 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.1 ダウンロード ブートの失敗: ケース 1 {#51-download-boot-failure-case-1}
 
-![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p008-figure-01.png)
+![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p008-figure-01.webp)
 
 *英語のツールスクリーンショット*
 
 ログメッセージ:
 
-![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p009-figure-01.png)
+![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p009-figure-01.webp)
 
 *英語のツールスクリーンショット*
 
@@ -186,7 +186,7 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.2 ダウンロード ブートの失敗: ケース 2 {#52-download-boot-failure-case-2}
 
-![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p009-figure-02.png)
+![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p009-figure-02.webp)
 
 *英語のツールスクリーンショット*
 
@@ -194,7 +194,7 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.3 IDBの失敗を準備する {#53-prepare-idb-failure}
 
-![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p009-figure-03.png)
+![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p009-figure-03.webp)
 
 *英語のツールスクリーンショット*
 
@@ -202,7 +202,7 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.4 IDBの失敗をダウンロード {#54-download-idb-failure}
 
-![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p010-figure-01.png)
+![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p010-figure-01.webp)
 
 *英語のツールスクリーンショット*
 
@@ -214,7 +214,7 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.5 ファームウェアのダウンロードの失敗 {#55-firmware-download-failure}
 
-![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p010-figure-02.png)
+![英語版ツールスクリーンショット](/docs/rockchip-firmware-production/assets/en-p010-figure-02.webp)
 
 *英語のツールスクリーンショット*
 

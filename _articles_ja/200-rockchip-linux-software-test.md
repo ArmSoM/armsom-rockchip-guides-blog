@@ -165,7 +165,7 @@ sh /rockchip-test/video/test_gst_multivideo.sh
 
 PCにSDカードをインサートし、PC上でSD_Firmware_Tool.exeを実行し、ファームウェアのアップグレード/SDブートを選択し、ファームウェア- update.imgを選択し、作成を開始します。 SDKがマスクを入力し、フラッシュを消去した後、電源オフします。 準備したSDカードを入力し、SDKに電源を入れ、ファームウェアを自動的に焼く。
 
-![RockchipLinuxソフトウェアとシステムテストガイド — en 6](/docs/rockchip-linux-software-test/assets/en-p006-figure-01.png)
+![RockchipLinuxソフトウェアとシステムテストガイド — en 6](/docs/rockchip-linux-software-test/assets/en-p006-figure-01.webp)
 
 #### 1.1.9 ファイルを検索する {#119-search-the-file}
 
@@ -241,7 +241,7 @@ su linaro-c "DISPLAY=:0 xrandr--output HDMI-1--above DSI-1"
 
 方法1:左下隅にあるSound&amp;Video----&gt;PulseAudioの音量コントロールを開きます。
 
-![RockchipLinuxソフトウェアとシステムテストガイド — en 7](/assets/localized/figures/en/d8716d33a4874489035d.png)
+![RockchipLinuxソフトウェアとシステムテストガイド — en 7](/assets/localized/figures/en/d8716d33a4874489035d.webp)
 
 方法2:サウンドカードを確認し、再生するためにサウンドカードを選択します。
 

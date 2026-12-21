@@ -56,7 +56,7 @@ Note: Due to different production batches, the type and location of the data cab
 
 RK3562 development board:
 
-![English source figure · PDF 8](/assets/images/rknn-v250/sdkquick/en/p008-figure-01.png)
+![English source figure · PDF 8](/assets/images/rknn-v250/sdkquick/en/p008-figure-01.webp)
 
 *English source figure · PDF 8*
 
@@ -64,7 +64,7 @@ Figure 2-1 RK3562 development board
 
 RK3566 development board:
 
-![English source figure · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-01.png)
+![English source figure · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-01.webp)
 
 *English source figure · PDF 9*
 
@@ -72,7 +72,7 @@ Figure 2-2 RK3566 development board
 
 RK3568 development board:
 
-![English source figure · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-02.png)
+![English source figure · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-02.webp)
 
 *English source figure · PDF 9*
 
@@ -80,7 +80,7 @@ Figure 2-3 RK3568 development board
 
 RK3588 development board:
 
-![English source figure · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-03.png)
+![English source figure · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-03.webp)
 
 *English source figure · PDF 9*
 
@@ -88,7 +88,7 @@ Figure 2-4 RK3588 development board
 
 RK3576 development board:
 
-![English source figure · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-01.png)
+![English source figure · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-01.webp)
 
 *English source figure · PDF 10*
 
@@ -96,7 +96,7 @@ Figure 2-5 RK3576 development board
 
 RV1126B development board:
 
-![English source figure · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-02.png)
+![English source figure · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-02.webp)
 
 *English source figure · PDF 10*
 
@@ -104,7 +104,7 @@ Figure 2-6 RV1126B development board
 
 RV1126B development board (side view):
 
-![English source figure · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-03.png)
+![English source figure · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-03.webp)
 
 *English source figure · PDF 10*
 
@@ -114,7 +114,7 @@ Figure 2-7 RV1126B development board (side view)
 
 USB-A data cable (for RK3562/RK3568 development boards):
 
-![English source figure · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-01.png)
+![English source figure · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-01.webp)
 
 *English source figure · PDF 11*
 
@@ -122,7 +122,7 @@ Figure 2-8 USB-A data cable (for RK3562/RK3568 development boards)
 
 Micro USB data cable (for RK3566 development board):
 
-![English source figure · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-02.png)
+![English source figure · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-02.webp)
 
 *English source figure · PDF 11*
 
@@ -130,7 +130,7 @@ Figure 2-9 Micro USB data cable (for RK3566 development board)
 
 USB-C data cable (for RK3576/RK3588 development boards):
 
-![English source figure · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-03.png)
+![English source figure · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-03.webp)
 
 *English source figure · PDF 11*
 
@@ -140,7 +140,7 @@ Figure 2-10 USB-C data cable (for RK3576/RK3588 development boards)
 
 Power adapter with 12V-2A output (for RK3562/RK3566/RK3568 development boards):
 
-![English source figure · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-01.png)
+![English source figure · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-01.webp)
 
 *English source figure · PDF 12*
 
@@ -148,7 +148,7 @@ Figure 2-11 Power adapter with 12V-2A output (for RK3562/RK3566/RK3568 developme
 
 Power adapter with 12V-3A output (for RK3576/RK3588 development boards):
 
-![English source figure · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-02.png)
+![English source figure · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-02.webp)
 
 *English source figure · PDF 12*
 

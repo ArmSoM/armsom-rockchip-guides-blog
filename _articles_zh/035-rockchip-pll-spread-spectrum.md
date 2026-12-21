@@ -24,12 +24,12 @@ excerpt: "Rockchip PLL 展频时钟的参数、寄存器和风险完整参考。
 
 时钟边沿通常是系统最高频信号，也是 EMI 常见来源。SSCG/SSG 通过调制时钟频率，将原本集中在窄频段的能量分散，从而降低基频和奇次谐波峰值。同步的数据、地址和控制信号也会随时钟调制，所以它是系统级方案。
 
-![原图：SSG 工作原理](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p5-X42.png)
+![原图：SSG 工作原理](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p5-X42.webp)
 
 - **调制速率**：输出频率在设定范围内变化的速度；应远低于源时钟以避免建立/保持时间问题，并高于 20 Hz–20 kHz 可听频段。源文建议通常选择 30–120 kHz。
 - **调制深度**：输出频率偏离源频率的百分比；深度越大通常 EMI 峰值越低，但必须不超过系统容许范围。
 
-![原图：不同调制深度的 EMI 峰值对比](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p6-X48.png)
+![原图：不同调制深度的 EMI 峰值对比](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p6-X48.webp)
 
 ## 2. PLL 参数配置
 

@@ -14,8 +14,8 @@ tags:
 - UART
 - 8N1
 - FIFO
-image: /assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.png
+image: /assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.webp
 social_image_alt: Два коротких чтения дают полную последовательность.
 ---
 
@@ -38,7 +38,7 @@ read #1     40  41
 read #2             42  43  44
 ```
 
-![Два коротких чтения дают полную последовательность.](/assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.png)
+![Два коротких чтения дают полную последовательность.](/assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.webp)
 
 *Два коротких чтения дают полную последовательность.*
 

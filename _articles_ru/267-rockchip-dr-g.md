@@ -39,7 +39,7 @@ Dr.G объединяет скрипты и приложения повседн�
 dr-g -h
 ```
 
-![Команда справки (PDF 6)](/docs/rockchip-dr-g/images/bilingual-p006-1.png)
+![Команда справки (PDF 6)](/docs/rockchip-dr-g/images/bilingual-p006-1.webp)
 
 Команда справки (PDF 6)
 
@@ -47,7 +47,7 @@ dr-g -h
 
 Для совместимости Dr.G собран как 32-битный binary; рекомендуемое размещение — `/system/bin`. При отсутствии библиотеки, например `librga.so not found`, скопируйте нужную `.so` из `/vendor/lib/` в `/system/lib/`; исходный push-скрипт делает это автоматически.
 
-![Ошибка зависимости librga (PDF 6)](/docs/rockchip-dr-g/images/bilingual-p006-2.png)
+![Ошибка зависимости librga (PDF 6)](/docs/rockchip-dr-g/images/bilingual-p006-2.webp)
 
 Ошибка зависимости librga (PDF 6)
 
@@ -61,7 +61,7 @@ dr-g -h
 
 Распакуйте соответствующий архив, убедитесь в соединении ADB и работоспособности `adb root`, `adb remount`, `adb shell`, затем выполните `only_push_dr-g.bat` для установки и диагностики на плате.
 
-![Скрипт установки (PDF 7)](/assets/localized/figures/en/f9759d69d8ccfcf9caf2.png)
+![Скрипт установки (PDF 7)](/assets/localized/figures/en/f9759d69d8ccfcf9caf2.webp)
 
 Скрипт установки (PDF 7)
 
@@ -77,7 +77,7 @@ dr-g -dump-info
 
 Собирает `manifest.xml`, `commit_id.xml`, `build.prop`, `anr_trace`, `logcat`, `dmesg`, приоритеты I/O, текущие частоты/напряжения и максимальные частоты CPU/GPU/DDR, `vop_clk_summary`, состояние fence, `dumpsys SurfaceFlinger`, процессы `ps`. Создаёт `/data/dr-g-file/dumpInfo.tar`.
 
-![Пример системных сведений (PDF 8)](/docs/rockchip-dr-g/images/bilingual-p008-1.png)
+![Пример системных сведений (PDF 8)](/docs/rockchip-dr-g/images/bilingual-p008-1.webp)
 
 Пример системных сведений (PDF 8)
 
@@ -85,7 +85,7 @@ dr-g -dump-info
 
 Двойной щелчок по `push_and_pull_dr-g.bat` собирает сведения и сохраняет `dumpInfo.tar` в каталоге с отметкой времени по текущему пути. Только для установки используйте `only_push_dr-g.bat`, только для получения архива — `only_pull_dr-g.bat`.
 
-![Сбор одним действием (PDF 9)](/assets/localized/figures/en/478c44fe50a929e49a95.png)
+![Сбор одним действием (PDF 9)](/assets/localized/figures/en/478c44fe50a929e49a95.webp)
 
 Сбор одним действием (PDF 9)
 
@@ -99,7 +99,7 @@ dr-g -sys-set perf
 
 Устанавливает максимальные частоты CPU/GPU/DDR, отключает термоконтроль и выводит частоты для отладки производительности. Поскольку термоконтроль отключается, проверьте охлаждение в контролируемых условиях.
 
-![Максимальные частоты (PDF 9)](/docs/rockchip-dr-g/images/bilingual-p009-2.png)
+![Максимальные частоты (PDF 9)](/docs/rockchip-dr-g/images/bilingual-p009-2.webp)
 
 Максимальные частоты (PDF 9)
 
@@ -111,7 +111,7 @@ dr-g -sys-set info
 
 Выводит текущие частоты CPU/GPU/DDR и состояние термоконтроля для отладки.
 
-![Проверка частот (PDF 10)](/docs/rockchip-dr-g/images/bilingual-p010-1.png)
+![Проверка частот (PDF 10)](/docs/rockchip-dr-g/images/bilingual-p010-1.webp)
 
 Проверка частот (PDF 10)
 
@@ -125,15 +125,15 @@ dr-g -sys-set gpu high
 
 Для поиска узкого места GPU команды устанавливают максимальные частоты CPU и DDR, а для GPU выбирают низкий, средний или высокий уровень таблицы; сравните поведение приложения.
 
-![GPU низкая (PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-1.png)
+![GPU низкая (PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-1.webp)
 
 GPU низкая (PDF 11)
 
-![GPU средняя (PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-2.png)
+![GPU средняя (PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-2.webp)
 
 GPU средняя (PDF 11)
 
-![GPU высокая (PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-3.png)
+![GPU высокая (PDF 11)](/docs/rockchip-dr-g/images/bilingual-p011-3.webp)
 
 GPU высокая (PDF 11)
 
@@ -147,15 +147,15 @@ dr-g -sys-set cpu high
 
 Для поиска узкого места CPU команды устанавливают максимальные частоты GPU и DDR, а для CPU выбирают низкий, средний или высокий уровень таблицы; сравните поведение приложения.
 
-![CPU низкая (PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-1.png)
+![CPU низкая (PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-1.webp)
 
 CPU низкая (PDF 12)
 
-![CPU средняя (PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-2.png)
+![CPU средняя (PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-2.webp)
 
 CPU средняя (PDF 12)
 
-![CPU высокая (PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-3.png)
+![CPU высокая (PDF 12)](/docs/rockchip-dr-g/images/bilingual-p012-3.webp)
 
 CPU высокая (PDF 12)
 
@@ -169,15 +169,15 @@ dr-g -sys-set ddr high
 
 Для поиска узкого места DDR команды устанавливают максимальные частоты CPU и GPU, а для DDR выбирают низкий, средний или высокий уровень таблицы; сравните поведение приложения.
 
-![DDR низкая (PDF 13)](/docs/rockchip-dr-g/images/bilingual-p013-1.png)
+![DDR низкая (PDF 13)](/docs/rockchip-dr-g/images/bilingual-p013-1.webp)
 
 DDR низкая (PDF 13)
 
-![DDR средняя (PDF 13)](/docs/rockchip-dr-g/images/bilingual-p013-2.png)
+![DDR средняя (PDF 13)](/docs/rockchip-dr-g/images/bilingual-p013-2.webp)
 
 DDR средняя (PDF 13)
 
-![DDR высокая (PDF 14)](/docs/rockchip-dr-g/images/bilingual-p014-1.png)
+![DDR высокая (PDF 14)](/docs/rockchip-dr-g/images/bilingual-p014-1.webp)
 
 DDR высокая (PDF 14)
 
@@ -189,7 +189,7 @@ dr-g -sys-set reset
 
 Восстанавливает системное регулирование частот CPU/DDR/GPU и термоконтроль.
 
-![Восстановление регулирования (PDF 14)](/docs/rockchip-dr-g/images/bilingual-p014-2.png)
+![Восстановление регулирования (PDF 14)](/docs/rockchip-dr-g/images/bilingual-p014-2.webp)
 
 Восстановление регулирования (PDF 14)
 
@@ -203,7 +203,7 @@ dr-g -io-qos get
 
 Выводит приоритеты и таблицу name с номерами для последующей настройки.
 
-![Приоритеты I/O (PDF 15)](/docs/rockchip-dr-g/images/bilingual-p015-1.png)
+![Приоритеты I/O (PDF 15)](/docs/rockchip-dr-g/images/bilingual-p015-1.webp)
 
 Приоритеты I/O (PDF 15)
 
@@ -220,7 +220,7 @@ dr-g -io-qos set 0 1
 
 Первые примеры задают `[4]` приоритет 1 и `[1]` приоритет 2. Третья команда `set 0 1` противоречит обоим исходным комментариям «установить [0] в 0». Расхождение сохранено; перед выполнением проверьте справку инструмента.
 
-![Настройка I/O (PDF 16)](/docs/rockchip-dr-g/images/bilingual-p016-1.png)
+![Настройка I/O (PDF 16)](/docs/rockchip-dr-g/images/bilingual-p016-1.webp)
 
 Настройка I/O (PDF 16)
 
@@ -234,7 +234,7 @@ dr-g -rga info
 
 Выводит версию RGA, аппаратные форматы, коэффициенты масштабирования и максимальное разрешение входа/выхода.
 
-![Сведения RGA (PDF 16)](/docs/rockchip-dr-g/images/bilingual-p016-2.png)
+![Сведения RGA (PDF 16)](/docs/rockchip-dr-g/images/bilingual-p016-2.webp)
 
 Сведения RGA (PDF 16)
 
@@ -246,7 +246,7 @@ dr-g -rga test
 
 Проверяет преобразование, масштабирование, вращение и композицию поддерживаемых форматов, сравнивая CRC с сохранёнными. Несовпадение источник рассматривает как признак проблемы RGA.
 
-![Самопроверка RGA (PDF 17)](/docs/rockchip-dr-g/images/bilingual-p017-1.png)
+![Самопроверка RGA (PDF 17)](/docs/rockchip-dr-g/images/bilingual-p017-1.webp)
 
 Самопроверка RGA (PDF 17)
 
@@ -258,7 +258,7 @@ dr-g -rga perf
 
 По частоте DDR и RGA aclk вычисляет теоретическое время для 720p, 1080p и 4k и сравнивает с измеренным.
 
-![Эффективность RGA (PDF 17)](/docs/rockchip-dr-g/images/bilingual-p017-2.png)
+![Эффективность RGA (PDF 17)](/docs/rockchip-dr-g/images/bilingual-p017-2.webp)
 
 Эффективность RGA (PDF 17)
 
@@ -271,11 +271,11 @@ dr-g -rga demo
 dr-g -rga demo sw1280sh720sf0dw1280dh720df0rt2sx0sy0dx0dy0
 ```
 
-![Исходные данные RGA (PDF 18)](/docs/rockchip-dr-g/images/bilingual-p018-1.png)
+![Исходные данные RGA (PDF 18)](/docs/rockchip-dr-g/images/bilingual-p018-1.webp)
 
 Исходные данные RGA (PDF 18)
 
-![Результат RGA (PDF 18)](/docs/rockchip-dr-g/images/bilingual-p018-2.png)
+![Результат RGA (PDF 18)](/docs/rockchip-dr-g/images/bilingual-p018-2.webp)
 
 Результат RGA (PDF 18)
 
@@ -312,11 +312,11 @@ dr-g -rga demo sw1280sh720sf0dw1280dh720df0rt2sx0sy0dx0dy0
 
 Пример поворачивает `/data/in0w1280-h720-rgba8888.bin` на 180° в `/data/out0w1280-h720-rgba8888.bin`. Скопируйте raw-данные для просмотра. Снимок показывает соответствующий путь `out0w1280-h720-rgba8888.bin`.
 
-![Журнал RGA (PDF 19)](/docs/rockchip-dr-g/images/bilingual-p019-1.png)
+![Журнал RGA (PDF 19)](/docs/rockchip-dr-g/images/bilingual-p019-1.webp)
 
 Журнал RGA (PDF 19)
 
-![Результат вращения RGA (PDF 20)](/assets/localized/figures/en/cbe433a663ba92881fd1.png)
+![Результат вращения RGA (PDF 20)](/assets/localized/figures/en/cbe433a663ba92881fd1.webp)
 
 Результат вращения RGA (PDF 20)
 
@@ -332,7 +332,7 @@ dr-g -gpu max-load-bg
 
 Можно добавить время в секундах: 100 означает 100 секунд при нагрузке около 100%, для прогона или нагрузки системы. `max-load-bg` работает в фоне, не меняя изображение; остальное как у `max-load`. В некоторых строках вёрстка разрывает `max-load` на `max -load`; параметр восстановлен по непрерывному примеру той же страницы.
 
-![Максимальная нагрузка GPU (PDF 20)](/docs/rockchip-dr-g/images/bilingual-p020-2.png)
+![Максимальная нагрузка GPU (PDF 20)](/docs/rockchip-dr-g/images/bilingual-p020-2.webp)
 
 Максимальная нагрузка GPU (PDF 20)
 
@@ -344,7 +344,7 @@ dr-g -gpu max-fps
 
 Shell выводит максимальную частоту кадров приложения GPU. Источник связывает её с обновлением экрана и советует проверить настройки при большом отклонении от 60fps. Это условия исходного теста, а не требование 60Hz для всех экранов.
 
-![Максимальная частота кадров GPU (PDF 21)](/docs/rockchip-dr-g/images/bilingual-p021-1.png)
+![Максимальная частота кадров GPU (PDF 21)](/docs/rockchip-dr-g/images/bilingual-p021-1.webp)
 
 Максимальная частота кадров GPU (PDF 21)
 
@@ -357,7 +357,7 @@ dr-g -gpu perf
 
 Перед тестом установите максимальные частоты CPU/DDR/GPU. Выводятся время теста и эталон платформы; превышение более чем на 10% источник считает признаком неполной производительности GPU.
 
-![Производительность GPU (PDF 21)](/docs/rockchip-dr-g/images/bilingual-p021-2.png)
+![Производительность GPU (PDF 21)](/docs/rockchip-dr-g/images/bilingual-p021-2.webp)
 
 Производительность GPU (PDF 21)
 
@@ -367,7 +367,7 @@ dr-g -gpu perf
 dr-g -gpu gles11
 ```
 
-![GLES 1.1 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-1.png)
+![GLES 1.1 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-1.webp)
 
 GLES 1.1 (PDF 22)
 
@@ -375,7 +375,7 @@ GLES 1.1 (PDF 22)
 dr-g -gpu gles20
 ```
 
-![GLES 2.0 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-2.png)
+![GLES 2.0 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-2.webp)
 
 GLES 2.0 (PDF 22)
 
@@ -383,7 +383,7 @@ GLES 2.0 (PDF 22)
 dr-g -gpu gles30
 ```
 
-![GLES 3.0 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-3.png)
+![GLES 3.0 (PDF 22)](/docs/rockchip-dr-g/images/bilingual-p022-3.webp)
 
 GLES 3.0 (PDF 22)
 
@@ -397,7 +397,7 @@ dr-g -cl
 
 В исходнике `dr-g –cl` содержит типографское тире; по снимку восстановлено ASCII `-cl`. Сообщение `OpenCL test OK !` означает успех исходного теста OpenCL.
 
-![Тест OpenCL (PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-1.png)
+![Тест OpenCL (PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-1.webp)
 
 Тест OpenCL (PDF 23)
 
@@ -409,7 +409,7 @@ dr-g -vk info
 
 Выводит версию Vulkan, поддерживаемые расширения и функции.
 
-![Сведения Vulkan (PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-2.png)
+![Сведения Vulkan (PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-2.webp)
 
 Сведения Vulkan (PDF 23)
 
@@ -419,7 +419,7 @@ dr-g -vk test
 
 Рисует простой треугольник. Видимый треугольник и `vulkan test ok` означают успешную проверку среды драйвера Vulkan.
 
-![Результат Vulkan (PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-3.png)
+![Результат Vulkan (PDF 23)](/docs/rockchip-dr-g/images/bilingual-p023-3.webp)
 
 Результат Vulkan (PDF 23)
 
@@ -433,7 +433,7 @@ dr-g -vop -c chip-type
 
 Настраивает VOP и увеличивает нагрузку DDR, проверяя вывод при заданных условиях. `chip-type`: `rk3399`, `rk3326`, `rk3368`, `rk3328`, `rk3288`, `rk3128`, `rk3188`. Список отличается от §2.1 и не доказывает более широкую поддержку.
 
-![Максимальная нагрузка VOP (PDF 24)](/docs/rockchip-dr-g/images/bilingual-p024-1.png)
+![Максимальная нагрузка VOP (PDF 24)](/docs/rockchip-dr-g/images/bilingual-p024-1.webp)
 
 Максимальная нагрузка VOP (PDF 24)
 
@@ -446,11 +446,11 @@ dr-g -vop -w <win_id>@<crtc_id>:<src_left>,<src_top>,<src_w>,<src_h>:<dst_left>,
 dr-g -vop -w 0@0:0,0,1536,2048:0,0,1536,2048#1@AR24 -f 1536x2048@AR24
 ```
 
-![Источник VOP (PDF 25)](/docs/rockchip-dr-g/images/bilingual-p025-1.png)
+![Источник VOP (PDF 25)](/docs/rockchip-dr-g/images/bilingual-p025-1.webp)
 
 Источник VOP (PDF 25)
 
-![Результат VOP (PDF 25)](/docs/rockchip-dr-g/images/bilingual-p025-2.png)
+![Результат VOP (PDF 25)](/docs/rockchip-dr-g/images/bilingual-p025-2.webp)
 
 Результат VOP (PDF 25)
 
@@ -464,7 +464,7 @@ dr-g -log-ans
 
 Сопоставляет logcat с заранее заданными правилами ошибок, выдаёт предупреждение и рекомендации. Предварительно подготовленные правила позволяют сразу выводить нужную строку и уменьшают ручной поиск в сложных журналах.
 
-![Анализ журналов (PDF 26)](/docs/rockchip-dr-g/images/bilingual-p026-1.png)
+![Анализ журналов (PDF 26)](/docs/rockchip-dr-g/images/bilingual-p026-1.webp)
 
 Анализ журналов (PDF 26)
 
@@ -472,7 +472,7 @@ dr-g -log-ans
 
 `log_id` — ID журнала правила; `match_str` — строка поиска; `advice` — рекомендация.
 
-![Исходные XML-правила (PDF 26)](/docs/rockchip-dr-g/images/bilingual-p026-2.png)
+![Исходные XML-правила (PDF 26)](/docs/rockchip-dr-g/images/bilingual-p026-2.webp)
 
 Исходные XML-правила (PDF 26)
 

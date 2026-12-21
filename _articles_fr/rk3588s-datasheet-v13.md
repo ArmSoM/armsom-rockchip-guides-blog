@@ -17,7 +17,7 @@ tags:
 - Sige7S
 - ArmSoM
 - Rockchip
-image: /assets/rk3588s/block-diagram.png
+image: /assets/rk3588s/block-diagram.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -40,13 +40,13 @@ La référence technique couvre les pages 6 à 35 du PDF. Le matériel de couver
 
 ## Diagramme de bloc et dessins du colis {#block-diagram-and-package-drawings}
 
-![Schéma de bloc RK3588S, PDF page 16](/assets/rk3588s/block-diagram.png)
+![Schéma de bloc RK3588S, PDF page 16](/assets/rk3588s/block-diagram.webp)
 
-![Haut de la page, PDF page 17](/assets/rk3588s/top-marking.png)
+![Haut de la page, PDF page 17](/assets/rk3588s/top-marking.webp)
 
-![Vue en haut et en bas, PDF page 18](/assets/rk3588s/package-top-bottom.png)
+![Vue en haut et en bas, PDF page 18](/assets/rk3588s/package-top-bottom.webp)
 
-![Vue latérale et dimensions de l'emballage, PDF page 19](/assets/rk3588s/package-side-dimensions.png)
+![Vue latérale et dimensions de l'emballage, PDF page 19](/assets/rk3588s/package-side-dimensions.webp)
 
 Les dessins anglais conservent leurs dimensions originales. La source spécifie FCCSP1253L, un corps de 17 × 17 mm, des balles 0.26 mm et un pas 0.4 mm. Ce sont des dimensions de paquet de puces, pas des dimensions CM7S ou Sige7S.
 

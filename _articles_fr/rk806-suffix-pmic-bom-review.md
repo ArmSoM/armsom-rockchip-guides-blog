@@ -16,8 +16,8 @@ tags:
 - PMIC
 - RK3576
 - RK3588
-image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png
-social_image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png
+image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.webp
+social_image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.webp
 social_image_alt: Chaque ligne décrit un exemple distinct à contrôler avant substitution.
 ---
 
@@ -29,7 +29,7 @@ Le document porte la version V1.14 et la table V4.26. Une ligne RK3576/J/S indiq
 
 Une option RK3588 emploie deux RK806-2. Une autre ligne RK3588/J/S associe RK806-1 et régulateurs externes RK860. Réduire simplement la quantité à un fait perdre la trace des rails confiés aux régulateurs externes.
 
-![Chaque ligne décrit un exemple distinct à contrôler avant substitution.](/assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png)
+![Chaque ligne décrit un exemple distinct à contrôler avant substitution.](/assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.webp)
 
 *Chaque ligne décrit un exemple distinct à contrôler avant substitution.*
 

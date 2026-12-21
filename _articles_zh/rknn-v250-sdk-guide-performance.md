@@ -71,7 +71,7 @@ tags: ["RKNN", "Toolkit2", "V2.5.0", "NPU"]
 
 模型部署时,用戶在跑通结果后,会有进一步的性能优化需求,此节将从完整的模型性能优化流程来介绍如何调优。并展开介绍用戶最常用的操作:模型性能分析,图级别优化,算子级别优化。完整优化流程如下图所示:
 
-![图5-2 模型性能优化流程 ](/assets/localized/figures/en/d1af845bc2adbdbbbddd.png)
+![图5-2 模型性能优化流程 ](/assets/localized/figures/en/d1af845bc2adbdbbbddd.webp)
 
 图5-2 模型性能优化流程
 
@@ -160,11 +160,11 @@ rknn.eval_perf()
 
 性能分析报告信息如下(仅截出性能相关部分)
 
-![图5-3 性能分析报告 ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-01.png)
+![图5-3 性能分析报告 ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-01.webp)
 
 图5-3 性能分析报告
 
-![图5-4 性能分析报告 ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-02.png)
+![图5-4 性能分析报告 ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-02.webp)
 
 图5-4 性能分析报告
 
@@ -174,7 +174,7 @@ rknn.eval_perf()
 
 如下图中,可以从Time一栏找出耗时高的算子,优先优化高耗时算子。也可以兼顾观察Op Type一栏找出高耗时的算子是不是属于同类OpType,以便统一优化。
 
-![图5-5 高耗时算子性能分析 ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-03.png)
+![图5-5 高耗时算子性能分析 ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-03.webp)
 
 图5-5 高耗时算子性能分析
 
@@ -184,7 +184,7 @@ rknn.eval_perf()
 
 如下图中,可以看到某些高耗时的算子是运行在CPU上的,将这些CPU算子NPU化将可以极大改善高耗时影响。一般来说,用戶的大部分性能优化问题都会在将CPU算子NPU化后得到解决。因此要重点注意CPU算子的耗时情况。
 
-![图5-6 CPU算子性能分析 ](/assets/images/rknn-v250/sdk-guide/en/p165-figure-01.png)
+![图5-6 CPU算子性能分析 ](/assets/images/rknn-v250/sdk-guide/en/p165-figure-01.webp)
 
 图5-6 CPU算子性能分析
 
@@ -202,7 +202,7 @@ NPU硬件限制无法支持(是否可以算法等效成其他NPU可支持的其�
 
 如下图所示:
 
-![图5-7 NPU算子性能瓶颈分析 ](/assets/images/rknn-v250/sdk-guide/en/p166-figure-01.png)
+![图5-7 NPU算子性能瓶颈分析 ](/assets/images/rknn-v250/sdk-guide/en/p166-figure-01.webp)
 
 图5-7 NPU算子性能瓶颈分析
 
@@ -230,7 +230,7 @@ NPU硬件限制无法支持(是否可以算法等效成其他NPU可支持的其�
 
 例如下图,以shufflenetv2_0.5模型为例,将其中channel shuffle操作改为卷积近似替换。weight数值为0/1,可以达成重排数据的效果,假如无法在NPU实现该Transpose、Reshape操作,可以将这些算子整合成Conv算子实现数据重排。
 
-![图5-8 卷积重排 ](/assets/images/rknn-v250/sdk-guide/en/p167-figure-01.png)
+![图5-8 卷积重排 ](/assets/images/rknn-v250/sdk-guide/en/p167-figure-01.webp)
 
 图5-8 卷积重排
 
@@ -242,7 +242,7 @@ NPU支持一些算子组合进行融合,可以适当调整部分算子的运算�
 
 例如下图,在不改变计算正确性的情况下,通过调整Transpose与Clip算子的顺序,使得Conv与Clip融合运算,提高了性能。
 
-![图5-9 算子图优化/融合 ](/assets/images/rknn-v250/sdk-guide/en/p168-figure-01.png)
+![图5-9 算子图优化/融合 ](/assets/images/rknn-v250/sdk-guide/en/p168-figure-01.webp)
 
 图5-9 算子图优化/融合
 
@@ -265,7 +265,7 @@ NPU支持一些算子组合进行融合,可以适当调整部分算子的运算�
 
 方案来源:https://github.com/ultralytics/yolov5/issues/4825
 
-![图5-10 算子等效图变换 ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-01.png)
+![图5-10 算子等效图变换 ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-01.webp)
 
 图5-10 算子等效图变换
 
@@ -275,7 +275,7 @@ NPU支持一些算子组合进行融合,可以适当调整部分算子的运算�
 
 例如下图可以通过简单调整图顺序以达成同类算子合并目的。
 
-![图5-11 同类项算子合并 ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-02.png)
+![图5-11 同类项算子合并 ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-02.webp)
 
 图5-11 同类项算子合并
 
@@ -283,7 +283,7 @@ NPU支持一些算子组合进行融合,可以适当调整部分算子的运算�
 
 例如下图可以通过调整算子顺序将重复性的同类算子单独提取出来只执行一次操作。
 
-![图5-12 重复性算子合并 ](/assets/images/rknn-v250/sdk-guide/en/p170-figure-01.png)
+![图5-12 重复性算子合并 ](/assets/images/rknn-v250/sdk-guide/en/p170-figure-01.webp)
 
 图5-12 重复性算子合并
 
@@ -343,7 +343,7 @@ Height * Width&gt; 1时4对齐
 
 同等规模的算子,Width大Height小的尺寸,面向DDR读写更友好。如下图所示,右图卷积效率高于左图卷积
 
-![图5-13 同等规格卷积对比 ](/assets/images/rknn-v250/sdk-guide/en/p172-figure-01.png)
+![图5-13 同等规格卷积对比 ](/assets/images/rknn-v250/sdk-guide/en/p172-figure-01.webp)
 
 图5-13 同等规格卷积对比
 
@@ -390,11 +390,11 @@ Ksize / Kstride 的比值越大,利用率相对更高。例如(Ksize=3, Kstride=
 
 RKNN软件栈会将某些特定的图关系匹配成自定义算子,如下图所示,如果没有被融合成对应的算子,可以考察一下是否连接关系不同没有匹配上。
 
-![图5-14 Glu子图融合 ](/assets/images/rknn-v250/sdk-guide/en/p173-figure-01.png)
+![图5-14 Glu子图融合 ](/assets/images/rknn-v250/sdk-guide/en/p173-figure-01.webp)
 
 图5-14 Glu子图融合
 
-![图5-15 LayerNorm子图融合 ](/assets/images/rknn-v250/sdk-guide/en/p174-figure-01.png)
+![图5-15 LayerNorm子图融合 ](/assets/images/rknn-v250/sdk-guide/en/p174-figure-01.webp)
 
 图5-15 LayerNorm子图融合
 

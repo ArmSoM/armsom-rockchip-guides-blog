@@ -24,7 +24,7 @@ Widevine-DRM-Client in Gerät/SoC integrieren; GMS/AOSP und Android14-LR-Upgrade
 
 Im Fokus: CDM und OEMCrypto HAL im roten Rahmen:
 
-![Widevine-Ökosystem (Vektorgrafik der Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p03-1.png)
+![Widevine-Ökosystem (Vektorgrafik der Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p03-1.webp)
 
 Widevine-Ökosystem (Vektorgrafik der Quelle)
 
@@ -50,7 +50,7 @@ Das für GMS angeforderte SDK enthält vendor/widevine. GAS-/AAOS-Autogeräte er
 
 Widevine unterstützt AOSP ohne GMS direkt. Quellenablauf:
 
-![AOSP-Integrationsablauf (Vektorgrafik)](/docs/rockchip-android-widevine-l1/images/pdf-p05-2.png)
+![AOSP-Integrationsablauf (Vektorgrafik)](/docs/rockchip-android-widevine-l1/images/pdf-p05-2.webp)
 
 AOSP-Integrationsablauf (Vektorgrafik)
 
@@ -140,7 +140,7 @@ Mit rkpacker in kdb umwandeln und Tool1.64 flashen; vorhandene Keyboxes bleiben 
 
 Neues Android14 verwendet Provisioning4.0.
 
-![Quellengrafik: PDF-Seite 8, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p08-3.png)
+![Quellengrafik: PDF-Seite 8, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p08-3.webp)
 
 Quellengrafik: PDF-Seite 8, Abbildung 1 (chinesische Quelle)
 
@@ -154,33 +154,33 @@ Quellengrafik: PDF-Seite 8, Abbildung 1 (chinesische Quelle)
 
 Zuerst Chipsatzregistrierung(2) bestätigen. AOSP registriert bei Widevine; GMS meist über3pl mit APFE-Produktdaten. Screenshots: Gerät wählen→Edit→CPU Make/CPU Model im roten Feld ausfüllen→Register DRM.
 
-![Quellengrafik: PDF-Seite 9, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p09-4.png)
+![Quellengrafik: PDF-Seite 9, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p09-4.webp)
 
 Quellengrafik: PDF-Seite 9, Abbildung 1 (chinesische Quelle)
 
-![Quellengrafik: PDF-Seite 9, Abbildung 2 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p09-5.png)
+![Quellengrafik: PDF-Seite 9, Abbildung 2 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p09-5.webp)
 
 Quellengrafik: PDF-Seite 9, Abbildung 2 (chinesische Quelle)
 
-![Quellengrafik: PDF-Seite 10, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p10-6.png)
+![Quellengrafik: PDF-Seite 10, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p10-6.webp)
 
 Quellengrafik: PDF-Seite 10, Abbildung 1 (chinesische Quelle)
 
-![Quellengrafik: PDF-Seite 10, Abbildung 2 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p10-7.png)
+![Quellengrafik: PDF-Seite 10, Abbildung 2 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p10-7.webp)
 
 Quellengrafik: PDF-Seite 10, Abbildung 2 (chinesische Quelle)
 
-![Quellengrafik: PDF-Seite 10, Abbildung 3 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p10-8.png)
+![Quellengrafik: PDF-Seite 10, Abbildung 3 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p10-8.webp)
 
 Quellengrafik: PDF-Seite 10, Abbildung 3 (chinesische Quelle)
 
-![Quellengrafik: PDF-Seite 10, Abbildung 4 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p10-9.png)
+![Quellengrafik: PDF-Seite 10, Abbildung 4 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p10-9.webp)
 
 Quellengrafik: PDF-Seite 10, Abbildung 4 (chinesische Quelle)
 
 Formularbeispiel: Provisioning4.0, Key Upload, DICE No, OEM_CRYPTO_V18_5, TEE/TA-OTA Yes, individuelles OTA Yes, Rollbackschutz Yes, privilegiertes Debugging deaktiviert Yes, Audioabschaltung No. LR: Keybox/Verifier key.5.1 Digitalausgang(unspecified ohne Ausgang/HDCP) und5.2 Abschalten digitaler Videoausgänge gerätespezifisch ausfüllen, nicht HDCP_V2_3/Yes kopieren. Erfolgsbeispiel folgt.
 
-![Quellengrafik: PDF-Seite 11, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p11-10.png)
+![Quellengrafik: PDF-Seite 11, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p11-10.webp)
 
 Quellengrafik: PDF-Seite 11, Abbildung 1 (chinesische Quelle)
 
@@ -199,7 +199,7 @@ Nach Seriennummer/ID Attestation normal neu starten. RKP erzeugt CSR in vendor s
 #define VENDOR_CSR_ID 67
 ```
 
-![Quellengrafik: PDF-Seite 12, Abbildung 1 (chinesische Quelle)](/assets/localized/figures/en/4947a86e1c97e83c9b59.png)
+![Quellengrafik: PDF-Seite 12, Abbildung 1 (chinesische Quelle)](/assets/localized/figures/en/4947a86e1c97e83c9b59.webp)
 
 Quellengrafik: PDF-Seite 12, Abbildung 1 (chinesische Quelle)
 
@@ -218,11 +218,11 @@ Netz mit Google-/YouTube-Zugriff verbinden, neu starten oder Zertifikatsdownload
 
 new Drminfo.apk installieren. System ID muss Registrierung entsprechen; Vendor-/Version-Unterschiede ignorieren.
 
-![Quellengrafik: PDF-Seite 14, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p14-12.png)
+![Quellengrafik: PDF-Seite 14, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p14-12.webp)
 
 Quellengrafik: PDF-Seite 14, Abbildung 1 (chinesische Quelle)
 
-![Quellengrafik: PDF-Seite 15, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p15-13.png)
+![Quellengrafik: PDF-Seite 15, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p15-13.webp)
 
 Quellengrafik: PDF-Seite 15, Abbildung 1 (chinesische Quelle)
 
@@ -232,7 +232,7 @@ Bei4.0 System ID statt nur Level=L1 prüfen.2147483647 bedeutet fehlendes Zertif
 
 Markierte ExoPlayer-Demo-Einträge sollten über1Minute laufen. Formate stehen in SoC-Dateien vendor/rockchip/common/vpu/etc/media_codecs_c2_rk***.xml und media_codecs_secure_rk***.xml.
 
-![Quellengrafik: PDF-Seite 16, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p16-14.png)
+![Quellengrafik: PDF-Seite 16, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p16-14.webp)
 
 Quellengrafik: PDF-Seite 16, Abbildung 1 (chinesische Quelle)
 
@@ -246,7 +246,7 @@ Nein; gleiche Plattform und Android-Version sind möglich. Mindestens Device Nam
 
 DrmInfo zeigt L1; logcat prüfen:
 
-![Quellengrafik: PDF-Seite 17, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p17-15.png)
+![Quellengrafik: PDF-Seite 17, Abbildung 1 (chinesische Quelle)](/docs/rockchip-android-widevine-l1/images/pdf-p17-15.webp)
 
 Quellengrafik: PDF-Seite 17, Abbildung 1 (chinesische Quelle)
 

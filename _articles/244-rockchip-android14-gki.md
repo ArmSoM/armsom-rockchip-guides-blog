@@ -22,7 +22,7 @@ Source scope: Rockchip Android14 GKI, Chinese RK-KF-YF-775 and English RK-KF-YF-
 
 GKI (Generic Kernel Image) addresses kernel fragmentation through a common core kernel with SoC/board drivers moved into loadable modules. A stable kernel module interface permits independent updates of modules and the core. Interfaces can be extended upstream. Vendors must use the defined interfaces; new core interfaces must be submitted to Google, a potentially long process that requires advance planning. The source describes mandatory GKI as a difficulty for Android14 GMS/EDLA certification.
 
-![GKI architecture](/docs/rockchip-android14-gki/images/architecture-en.png)
+![GKI architecture](/docs/rockchip-android14-gki/images/architecture-en.webp)
 
 GKI architecture - Original source figure; PDF page 5 (EN).
 
@@ -136,15 +136,15 @@ make installclean;make vendorbootimage -j12
 
 Either flash rockdev/Image-rk3562_ugo/update.img with the Rockchip development tool, or flash separate images. For separate images, right-click the tool’s blank area → import configuration → import TXT → parameter.txt. Select each corresponding image; A and B use the same image. The prose names rockdev/Image-rk3588_t/ but its tree names rk3562_ugo; select your actual product, not a mixed example.
 
-![Complete-image flashing](/docs/rockchip-android14-gki/images/flash-complete-en.png)
+![Complete-image flashing](/docs/rockchip-android14-gki/images/flash-complete-en.webp)
 
 Complete-image flashing - Original source figure; PDF page 9 (EN).
 
-![Import partition configuration](/docs/rockchip-android14-gki/images/flash-import-en.png)
+![Import partition configuration](/docs/rockchip-android14-gki/images/flash-import-en.webp)
 
 Import partition configuration - Original source figure; PDF page 10 (EN).
 
-![Separate-image flashing](/docs/rockchip-android14-gki/images/flash-parts-en.png)
+![Separate-image flashing](/docs/rockchip-android14-gki/images/flash-parts-en.webp)
 
 Separate-image flashing - Original source figure; PDF page 10 (EN).
 
@@ -514,11 +514,11 @@ kernel_kobj
 
 AOSP periodically releases boot.img and matching protected KO. Open https://source.android.com/docs/core/architecture/kernel/gki-android14-6_1-release-builds, select the intended Android14-6.1 release and download boot-6.1.img; copy it to mkcombinedroot/prebuilts/boot-6.1.img. From Android14, download the protected modules with it: they must match boot.img to load correctly. Follow the kernel link for system_dlkm_staging_archive.tar.gz; extract and copy KO from flatten/lib/modules/ into kernel/prebuilts/6.1/arm64/. Do not update kernel/prebuilts/6.1/arm64/modules.load: replacing it can prevent module loading. Check it after extraction/copy because it may be overwritten.
 
-![AOSP boot release download](/docs/rockchip-android14-gki/images/aosp-boot-en.png)
+![AOSP boot release download](/docs/rockchip-android14-gki/images/aosp-boot-en.webp)
 
 AOSP boot release download - Original source figure; PDF page 19 (EN).
 
-![Matching protected modules](/docs/rockchip-android14-gki/images/aosp-modules-en.png)
+![Matching protected modules](/docs/rockchip-android14-gki/images/aosp-modules-en.webp)
 
 Matching protected modules - Original source figure; PDF page 19 (EN).
 

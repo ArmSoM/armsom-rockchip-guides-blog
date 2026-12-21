@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p42.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p42.webp"
 ---
 
 
@@ -49,11 +49,11 @@ TX/RX 直连；REFCLK 在 SoC 端串接 0Ω，并在颗粒端预留电容；RSTN
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 UFS 硬件设计：颗粒兼容、电源顺序与高速差分线 · 2-22](/assets/rk3576-hardware-series-2/rk3576-en-p42.png)](/assets/rk3576-hardware-series-2/rk3576-en-p42.png)
+[![RK3576 UFS 硬件设计：颗粒兼容、电源顺序与高速差分线 · 2-22](/assets/rk3576-hardware-series-2/rk3576-en-p42.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p42.webp)
 
 中文原稿 · PDF 41 · 2-22
 
-[![RK3576 UFS 硬件设计：颗粒兼容、电源顺序与高速差分线 · 2-23](/assets/rk3576-hardware-series-2/rk3576-en-p43.png)](/assets/rk3576-hardware-series-2/rk3576-en-p43.png)
+[![RK3576 UFS 硬件设计：颗粒兼容、电源顺序与高速差分线 · 2-23](/assets/rk3576-hardware-series-2/rk3576-en-p43.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p43.webp)
 
 中文原稿 · PDF 42 · 2-23
 

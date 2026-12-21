@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: []
 tags: ["H618", "hardware design", "Allwinner"]
-image: "/assets/localized/figures/en/61f64d99e36d50511c40.png"
+image: "/assets/localized/figures/en/61f64d99e36d50511c40.webp"
 ---
 
 # H618: первый запуск, прошивка, DDR и диагностика
@@ -51,9 +51,9 @@ cat /sys/kernel/debug/cpufreq_table
 
 Снимки справочных страниц сохраняют китайские подписи. Соответствующий английский выпуск не найден; четыре языка используют китайские оригиналы. Параметры и шаги в тексте копируются, снимки служат сверке. Номера — физические страницы PDF.
 
-[![H618: первый запуск, прошивка, DDR и диагностика · H618-18 · PDF 8](/assets/localized/figures/en/61f64d99e36d50511c40.png)](/assets/localized/figures/en/61f64d99e36d50511c40.png)
+[![H618: первый запуск, прошивка, DDR и диагностика · H618-18 · PDF 8](/assets/localized/figures/en/61f64d99e36d50511c40.webp)](/assets/localized/figures/en/61f64d99e36d50511c40.webp)
 
-[![H618: первый запуск, прошивка, DDR и диагностика · H618-12 · PDF 10](/assets/localized/figures/en/7c47a206885029fb7a4d.png)](/assets/localized/figures/en/7c47a206885029fb7a4d.png)
+[![H618: первый запуск, прошивка, DDR и диагностика · H618-12 · PDF 10](/assets/localized/figures/en/7c47a206885029fb7a4d.webp)](/assets/localized/figures/en/7c47a206885029fb7a4d.webp)
 
 ## Выбор платформы ArmSoM
 

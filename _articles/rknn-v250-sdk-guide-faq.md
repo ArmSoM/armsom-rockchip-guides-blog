@@ -166,7 +166,7 @@ The bfloat16 dependency library fails to install
 
 An error occurs when installing the bfloat16 dependency library, as follows:
 
-![Figure 5-19 bfloat16 dependent library installation failure log ](/assets/images/rknn-v250/sdk-guide/en/p185-figure-01.png)
+![Figure 5-19 bfloat16 dependent library installation failure log ](/assets/images/rknn-v250/sdk-guide/en/p185-figure-01.webp)
 
 Figure 5-19 bfloat16 dependent library installation failure log
 

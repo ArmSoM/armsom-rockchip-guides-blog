@@ -62,7 +62,7 @@ Le contrôleur principal PLL fournit l'horloge requise pour TXCLK, tandis que l'
 
 <!-- source: EN PDF p6; unit 5 -->
 
-![Diagramme de connexion en mode original, EN p6](/docs/rockchip-gmac-mode-configuration/assets/en-p6-X116.png)
+![Diagramme de connexion en mode original, EN p6](/docs/rockchip-gmac-mode-configuration/assets/en-p6-X116.webp)
 
 *Schéma de connexion en mode original : EN PDF p6.*
 
@@ -76,7 +76,7 @@ La PLL maître fournit l'horloge requise pour TXCLK et l'horloge PHY 25M est fou
 
 <!-- source: EN PDF p7; unit 8 -->
 
-![Diagramme de connexion en mode original, EN p7](/docs/rockchip-gmac-mode-configuration/assets/en-p7-X121.png)
+![Diagramme de connexion en mode original, EN p7](/docs/rockchip-gmac-mode-configuration/assets/en-p7-X121.webp)
 
 *Schéma de connexion en mode original : EN PDF p7.*
 
@@ -90,7 +90,7 @@ L'horloge requise pour TXCLK est fournie par le PHY, et l'horloge 25M pour le PH
 
 <!-- source: EN PDF p8; unit 11 -->
 
-![Diagramme de connexion en mode original, EN p8](/docs/rockchip-gmac-mode-configuration/assets/en-p8-X125.png)
+![Diagramme de connexion en mode original, EN p8](/docs/rockchip-gmac-mode-configuration/assets/en-p8-X125.webp)
 
 *Schéma de connexion en mode original : EN PDF p8.*
 
@@ -104,7 +104,7 @@ L'horloge requise par TXCLK est fournie par le PHY et l'horloge PHY 25M est four
 
 <!-- source: EN PDF p9; unit 14 -->
 
-![Diagramme de connexion en mode original, EN p9](/docs/rockchip-gmac-mode-configuration/assets/en-p9-X129.png)
+![Diagramme de connexion en mode original, EN p9](/docs/rockchip-gmac-mode-configuration/assets/en-p9-X129.webp)
 
 *Schéma de connexion en mode original : EN PDF p9.*
 
@@ -122,7 +122,7 @@ Le contrôleur fournit l'horloge requise pour RMII
 
 <!-- source: EN PDF p10; unit 18 -->
 
-![Diagramme de connexion en mode original, EN p10](/docs/rockchip-gmac-mode-configuration/assets/en-p10-X134.png)
+![Diagramme de connexion en mode original, EN p10](/docs/rockchip-gmac-mode-configuration/assets/en-p10-X134.webp)
 
 *Schéma de connexion en mode original : EN PDF p10.*
 
@@ -136,7 +136,7 @@ PHY fournit l'horloge requise pour RMII
 
 <!-- source: EN PDF p11; unit 21 -->
 
-![Diagramme de connexion en mode original, EN p11](/docs/rockchip-gmac-mode-configuration/assets/en-p11-X138.png)
+![Diagramme de connexion en mode original, EN p11](/docs/rockchip-gmac-mode-configuration/assets/en-p11-X138.webp)
 
 *Schéma de connexion en mode original : EN PDF p11.*
 

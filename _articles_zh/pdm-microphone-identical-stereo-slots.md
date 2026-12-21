@@ -14,8 +14,8 @@ tags:
 - PDM
 - P2 Pro
 - SDI
-image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png
-social_image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png
+image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.webp
+social_image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.webp
 social_image_alt: 示意两个麦克风轮流驱动数据线，Z 表示高阻。
 ---
 
@@ -42,7 +42,7 @@ print("L == R", sum(a == b for a, b in active), "/", len(active))
 
 两颗麦共用 DATA 时，按器件时序设置相反的 L/R 选择，在各自时隙驱动总线。若只装一颗或另一颗虚焊，释放后的高阻线上可能暂时保持前一个电平，接收端会在另一个时隙采到相同的位。
 
-![示意两个麦克风轮流驱动数据线，Z 表示高阻。](/assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png)
+![示意两个麦克风轮流驱动数据线，Z 表示高阻。](/assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.webp)
 
 *示意两个麦克风轮流驱动数据线，Z 表示高阻。*
 

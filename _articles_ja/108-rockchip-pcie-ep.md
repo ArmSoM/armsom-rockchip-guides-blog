@@ -47,7 +47,7 @@ PCIe Boot は、PCIe のファームウェア・ロードロジックを ROM コ
 
 <!-- Source PDF p.6 -->
 
-![中国語のソースフローチャート、ページ 6](/docs/rockchip-pcie-ep/assets/cn-p006-figure-01.png)
+![中国語のソースフローチャート、ページ 6](/docs/rockchip-pcie-ep/assets/cn-p006-figure-01.webp)
 
 *中国語源泉フローチャート、ページ6*
 
@@ -59,7 +59,7 @@ Flash Boot は RK SOC SPI フラッシュ ブート方式です。SPI フラッ�
 
 <!-- Source PDF p.7 -->
 
-![中国語のソースフローチャート、ページ 7](/docs/rockchip-pcie-ep/assets/cn-p007-figure-01.png)
+![中国語のソースフローチャート、ページ 7](/docs/rockchip-pcie-ep/assets/cn-p007-figure-01.webp)
 
 *中国語のソースフローチャート、ページ7*
 
@@ -75,7 +75,7 @@ Flash BootはRK SOC SPI Flash bootスキームです。Loaderステージでは�
 
 後段のファームウェアが読み込まれます。詳細はRockchip_Developer_Guide_Dual_Storage_CN.pdfをご覧ください。フローチャートは以下です。
 
-![中国語のソースフローチャート、ページ 8](/docs/rockchip-pcie-ep/assets/cn-p008-figure-01.png)
+![中国語のソースフローチャート、ページ 8](/docs/rockchip-pcie-ep/assets/cn-p008-figure-01.webp)
 
 *中国語のソースフローチャート、ページ8*
 
@@ -87,7 +87,7 @@ Flash BootはRK SOC SPI Flash bootスキームです。Loaderステージでは�
 
 <!-- Source PDF p.9 -->
 
-![中国語ソースフローチャート、ページ9](/docs/rockchip-pcie-ep/assets/cn-p009-figure-01.png)
+![中国語ソースフローチャート、ページ9](/docs/rockchip-pcie-ep/assets/cn-p009-figure-01.webp)
 
 *中国語のソースフローチャート、ページ9*
 

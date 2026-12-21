@@ -21,7 +21,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "HDCP Key Writer"]
 工具用于写入授权的 HDCP key，输入是专用打包工具生成的 `.skf`。手册 V1.0.1 与下载包 1.0.5 版本不同。本节保留全部配置、HdcpKeyPack 示例和 KeyConvertor 图示；只展示文件名和示例日志，不提供真实密钥。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.png" target="_blank" rel="noopener" aria-label="查看完整图片"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.png" alt="HDCP Key Writer 主界面与写入日志" width="894" height="569" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.webp" target="_blank" rel="noopener" aria-label="查看完整图片"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.webp" alt="HDCP Key Writer 主界面与写入日志" width="894" height="569" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 1：HDCP Key Writer 主界面与写入日志</strong></figcaption>
 </figure>
 
@@ -39,12 +39,12 @@ tags: ["ArmSoM", "Rockchip", "Tools", "HDCP Key Writer"]
 | HDCP / AES | 分别使能各 HDCP 写入项；RK3588 的每个 key 可独立使能传输 AES 加密 |
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.png" target="_blank" rel="noopener" aria-label="查看完整图片"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.png" alt="通用配置与 HDCP 写入项" width="894" height="566" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.webp" target="_blank" rel="noopener" aria-label="查看完整图片"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.webp" alt="通用配置与 HDCP 写入项" width="894" height="566" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 2：通用配置与 HDCP 写入项</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.png" target="_blank" rel="noopener" aria-label="查看完整图片"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.png" alt="为 HDCP key 启用 AES 传输加密" width="849" height="364" style="width:100%;max-width:849px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.webp" target="_blank" rel="noopener" aria-label="查看完整图片"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.webp" alt="为 HDCP key 启用 AES 传输加密" width="849" height="364" style="width:100%;max-width:849px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 3：为 HDCP key 启用 AES 传输加密</strong></figcaption>
 </figure>
 
@@ -80,7 +80,7 @@ file D:\rktools\002-windows\003-hdcp\RKDevInfoTool\bin\.\hdcpkeys\fw_hdcp_receiv
 KeyConvertor 原图中的提取步骤：选择原始 `.bin`，设置提取范围和每文件 KEY 个数，再点击“提取”。示例将 10 个 key、每文件 3 个，拆成 `1-3`、`4-6`、`7-9`、`10-10` 四组，并把拆分后的 bin 转成对应 skf；结果在图示 `separate_key` 目录。这个数量是原文演示值，不是生产配额。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.png" target="_blank" rel="noopener" aria-label="查看完整图片"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.png" alt="KeyConvertor 提取、分组与转换结果" width="894" height="693" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.webp" target="_blank" rel="noopener" aria-label="查看完整图片"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.webp" alt="KeyConvertor 提取、分组与转换结果" width="894" height="693" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 4：KeyConvertor 提取、分组与转换结果</strong></figcaption>
 </figure>
 

@@ -64,7 +64,7 @@ Génére des images de partition dans `rockdev`. Le titre source indique égalem
 La capture d'écran source de Windows confirme que `-2` signifie 2k données dans une page, ne pas changer `-p 4` en une page physique 2 KB. Une transcription copiable suit. SYNOPSIS énumère moins d'options que les OPTIONS; cette différence de source est conservée.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/454e7646c90d/p01-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/454e7646c90d/p01-f01.png" alt="Aide de la commande programmer_image_tool" width="894" height="422" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/454e7646c90d/p01-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/454e7646c90d/p01-f01.webp" alt="Aide de la commande programmer_image_tool" width="894" height="422" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 1: Aide de la commande programmer_image_tool</strong></figcaption>
 </figure>
 
@@ -92,7 +92,7 @@ OPTIONS:
 ```
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/47ce51e919d3/p01-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/47ce51e919d3/p01-f01.png" alt="Options de format d'entrée et idblock" width="1026" height="526" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/47ce51e919d3/p01-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/47ce51e919d3/p01-f01.webp" alt="Options de format d'entrée et idblock" width="1026" height="526" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 2: Options de format d'entrée et de bloc idblock</strong></figcaption>
 </figure>
 

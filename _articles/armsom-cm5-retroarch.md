@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: projects
 products: [CM5]
 tags: [ArmSoM, CM5, RK3576, RetroArch, Debian, Linux, libretro]
-image: /assets/localized/figures/en/a7bbf7433fb6d2a619ef.png
+image: /assets/localized/figures/en/a7bbf7433fb6d2a619ef.webp
 ---
 
 Connect a display, open RetroArch and press an arrow key: familiar pixel graphics appear on the screen driven by ArmSoM CM5. For this project, we built a retro gaming demonstration on a CM5 development kit running a native Debian 12 desktop. We tried Falling, GBAtris and Snake and shared the source-build workflow for developers who want to reproduce it.
 
-![Falling, GBAtris and Snake screenshots captured on ArmSoM CM5](/assets/localized/figures/en/a7bbf7433fb6d2a619ef.png)
+![Falling, GBAtris and Snake screenshots captured on ArmSoM CM5](/assets/localized/figures/en/a7bbf7433fb6d2a619ef.webp)
 
 *Left to right: Falling, GBAtris and Snake. The original screenshots were enlarged using nearest-neighbor scaling and arranged into a composite to preserve pixel edges. The composite dimensions are not the games’ rendering resolution.*
 
@@ -40,7 +40,7 @@ RetroArch is an open-source, cross-platform frontend that provides a shared inte
 
 For enthusiasts, a common interface makes a game library easier to organize. For developers, open source and modular cores make it possible to build tailored interactive experiences around Linux devices. This project uses the RetroArch frontend and the Nestopia and mGBA cores to bring community software to the CM5 development kit.
 
-![XMB menu illustration from the upstream RetroArch README](/assets/cm5-retroarch/retroarch-xmb-readme.jpg)
+![XMB menu illustration from the upstream RetroArch README](/assets/cm5-retroarch/retroarch-xmb-readme.webp)
 
 *RetroArch XMB menu illustration from the upstream README, not a screenshot from this CM5 demonstration.*
 
@@ -48,7 +48,7 @@ For enthusiasts, a common interface makes a game library easier to organize. For
 
 ArmSoM CM5 integrates the Rockchip RK3576, memory and onboard storage on a 55 × 40 mm compute module. With a carrier board, it can become a desktop game development kit. Adding your own buttons, display and enclosure also opens up projects such as a miniature arcade cabinet or a dedicated interactive terminal.
 
-![ArmSoM CM5 compute module product image](/assets/cm5-retroarch/armsom-cm5-product.png)
+![ArmSoM CM5 compute module product image](/assets/cm5-retroarch/armsom-cm5-product.webp)
 
 *Product image from the official ArmSoM documentation. The compute module requires a carrier board, power supply and peripherals.*
 

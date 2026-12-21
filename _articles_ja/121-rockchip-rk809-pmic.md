@@ -59,21 +59,21 @@ RK809は高性能のPMIC統合5の高現在のDCDCDCs、9 LDOsの2 SWITCHの出�
 
 ### 1.3 ピン機能 {#13-pin-functions}
 
-![中国語PDFオリジナル・p6](/docs/rockchip-rk809-pmic/assets/cn-p006-figure-01.png)
+![中国語PDFオリジナル・p6](/docs/rockchip-rk809-pmic/assets/cn-p006-figure-01.webp)
 
 *中国語PDFオリジナル・p6*
 
 SLEEPとINTに特に注意を払ってください。スリープピンは、拡張GPIO機能も提供します。
 
-![中国語PDFオリジナル・p7](/docs/rockchip-rk809-pmic/assets/cn-p007-figure-01.png)
+![中国語PDFオリジナル・p7](/docs/rockchip-rk809-pmic/assets/cn-p007-figure-01.webp)
 
 *中国語PDFオリジナル・p7*
 
-![中国語PDFオリジナル・p7](/docs/rockchip-rk809-pmic/assets/cn-p007-figure-02.png)
+![中国語PDFオリジナル・p7](/docs/rockchip-rk809-pmic/assets/cn-p007-figure-02.webp)
 
 *中国語PDFオリジナル・p7*
 
-![中国語PDFオリジナル・p8](/docs/rockchip-rk809-pmic/assets/cn-p008-figure-01.png)
+![中国語PDFオリジナル・p8](/docs/rockchip-rk809-pmic/assets/cn-p008-figure-01.webp)
 
 *中国語PDFオリジナル・p8*
 
@@ -203,11 +203,11 @@ I2Cアドレス: 7ビット スレーブアドレス `0x20`. PMIC は 3 つの�
 
 2. 電源シーケンシング: SoCプラットフォームは異なるレールシーケンスを要求できます。 現在のシーケンスは以下に示されています。 特定のデータシートの最新の適用データシートを参照してください。
 
-![中国語PDFオリジナル・p10](/docs/rockchip-rk809-pmic/assets/cn-p010-figure-01.png)
+![中国語PDFオリジナル・p10](/docs/rockchip-rk809-pmic/assets/cn-p010-figure-01.webp)
 
 *中国語PDFオリジナル・p10*
 
-![中国語PDFオリジナル・p10](/docs/rockchip-rk809-pmic/assets/cn-p010-figure-02.png)
+![中国語PDFオリジナル・p10](/docs/rockchip-rk809-pmic/assets/cn-p010-figure-02.webp)
 
 *中国語PDFオリジナル・p10*
 

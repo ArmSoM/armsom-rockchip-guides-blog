@@ -68,7 +68,7 @@ RK806 интегрирует 10 сильноточных DCDC, 5 NLDO, 6 PLDO и
 
 <!-- cn PDF p.5 -->
 
-![Рисунок из китайского PDF — p.5](/docs/rockchip-rk806-pmic/assets/cn-p005-figure-01.png)
+![Рисунок из китайского PDF — p.5](/docs/rockchip-rk806-pmic/assets/cn-p005-figure-01.webp)
 
 *Рисунок из китайского PDF — p.5*
 
@@ -78,13 +78,13 @@ RK806 интегрирует 10 сильноточных DCDC, 5 NLDO, 6 PLDO и
 
 <!-- cn PDF p.6 -->
 
-![Рисунок из китайского PDF — p.6](/docs/rockchip-rk806-pmic/assets/cn-p006-figure-01.png)
+![Рисунок из китайского PDF — p.6](/docs/rockchip-rk806-pmic/assets/cn-p006-figure-01.webp)
 
 *Рисунок из китайского PDF — p.6*
 
 <!-- cn PDF p.7 -->
 
-![Рисунок из китайского PDF — p.7](/docs/rockchip-rk806-pmic/assets/cn-p007-figure-01.png)
+![Рисунок из китайского PDF — p.7](/docs/rockchip-rk806-pmic/assets/cn-p007-figure-01.webp)
 
 *Рисунок из китайского PDF — p.7*
 
@@ -605,7 +605,7 @@ regulator_put(vdd_ana);                             // 释放vdd_ana
 
 <!-- cn PDF p.15 -->
 
-![Рисунок из китайского PDF — p.15](/docs/rockchip-rk806-pmic/assets/cn-p015-figure-01.png)
+![Рисунок из китайского PDF — p.15](/docs/rockchip-rk806-pmic/assets/cn-p015-figure-01.webp)
 
 Расшифровка читаемого содержимого исходного изображения (пример источника; обрезанные неразборчивые фрагменты не восстанавливаются догадками):
 
@@ -641,7 +641,7 @@ vcc5v0_host               vdd_0v75_pll_s0        vddq_ddr_s0
 
 <!-- cn PDF p.16 -->
 
-![Рисунок из китайского PDF — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-01.png)
+![Рисунок из китайского PDF — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-01.webp)
 
 Расшифровка читаемого содержимого исходного изображения (пример источника; обрезанные неразборчивые фрагменты не восстанавливаются догадками):
 
@@ -712,7 +712,7 @@ vcc5v0_host               vdd_0v75_pll_s0        vddq_ddr_s0
 
 <!-- cn PDF p.16 -->
 
-![Рисунок из китайского PDF — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-02.png)
+![Рисунок из китайского PDF — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-02.webp)
 
 Расшифровка читаемого содержимого исходного изображения (пример источника; обрезанные неразборчивые фрагменты не восстанавливаются догадками):
 

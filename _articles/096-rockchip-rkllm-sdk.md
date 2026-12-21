@@ -328,7 +328,7 @@ If the queried NPU kernel version is lower than v0.9.8, please proceed to the of
 
 <!-- PDF p.13; extraction unit 58 -->
 
-![RKLLM original technical figure — PDF p.13](/docs/rockchip-rkllm-sdk/assets/en-p013-figure-02.png)
+![RKLLM original technical figure — PDF p.13](/docs/rockchip-rkllm-sdk/assets/en-p013-figure-02.webp)
 
 Copyable transcription of the original log (not an ArmSoM measurement; blurred account not reconstructed):
 
@@ -1814,7 +1814,7 @@ export RKLLM_LOG_LEVEL=2
 
 <!-- PDF p.56; extraction unit 262 -->
 
-![RKLLM original technical figure — PDF p.56](/docs/rockchip-rkllm-sdk/assets/en-p056-figure-02.png)
+![RKLLM original technical figure — PDF p.56](/docs/rockchip-rkllm-sdk/assets/en-p056-figure-02.webp)
 
 Copyable transcription of the original log (not an ArmSoM measurement; blurred account not reconstructed):
 
@@ -2020,7 +2020,7 @@ After executing the above command, the one-click deployment script will perform 
 
 <!-- PDF p.60; extraction unit 292 -->
 
-![RKLLM original technical figure — PDF p.60](/docs/rockchip-rkllm-sdk/assets/en-p060-figure-02.png)
+![RKLLM original technical figure — PDF p.60](/docs/rockchip-rkllm-sdk/assets/en-p060-figure-02.webp)
 
 Copyable transcription of the original log (not an ArmSoM measurement; blurred account not reconstructed):
 
@@ -2054,7 +2054,7 @@ In this section, we will outline and introduce the implementation approach of th
 
 <!-- PDF p.61; extraction unit 296 -->
 
-![RKLLM original technical figure — PDF p.61](/docs/rockchip-rkllm-sdk/assets/en-p061-figure-02.png)
+![RKLLM original technical figure — PDF p.61](/docs/rockchip-rkllm-sdk/assets/en-p061-figure-02.webp)
 
 <!-- PDF p.61; extraction unit 297 -->
 
@@ -2530,7 +2530,7 @@ Gradio is a simple and easy-to-use Python library used for quickly building inte
 
 <!-- PDF p.72; extraction unit 345 -->
 
-![RKLLM original technical figure — PDF p.72](/docs/rockchip-rkllm-sdk/assets/en-p072-figure-02.png)
+![RKLLM original technical figure — PDF p.72](/docs/rockchip-rkllm-sdk/assets/en-p072-figure-02.webp)
 
 <!-- PDF p.72; extraction unit 346 -->
 
@@ -2601,7 +2601,7 @@ After executing the above command, the one-click deployment script will perform 
 
 <!-- PDF p.74; extraction unit 360 -->
 
-![RKLLM original technical figure — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-02.png)
+![RKLLM original technical figure — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-02.webp)
 
 Copyable transcription of the original log (not an ArmSoM measurement; blurred account not reconstructed):
 
@@ -2631,7 +2631,7 @@ The deployment implementation of RKLLM-Server-Gradio is similar to RKLLM-Server-
 
 <!-- PDF p.74; extraction unit 364 -->
 
-![RKLLM original technical figure — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-03.png)
+![RKLLM original technical figure — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-03.webp)
 
 <!-- PDF p.74; extraction unit 365 -->
 
@@ -2674,7 +2674,7 @@ client = Client("http://172.16.10.xx:8080/")
 
 <!-- PDF p.76; extraction unit 373 -->
 
-![RKLLM original technical figure — PDF p.76](/assets/localized/figures/en/0593f27d5a192716617a.png)
+![RKLLM original technical figure — PDF p.76](/assets/localized/figures/en/0593f27d5a192716617a.webp)
 
 Copyable transcription of the original log (not an ArmSoM measurement; blurred account not reconstructed):
 

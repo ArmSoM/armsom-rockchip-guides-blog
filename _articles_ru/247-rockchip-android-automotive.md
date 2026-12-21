@@ -29,7 +29,7 @@ Android Automotive запускает предустановленные IVI и 
 
 Tablet SDK использует AOSP, automotive — AAOS с Google UI, правами водителя/пассажиров, экранами/касаниями/подсветкой, аудиозонами/cluster. Некоторые cluster-патчи предоставлялись через Redmine. Водитель/пассажиры работают независимо. API стандартные Google:https://source.android.com/docs/devices/automotive. CarSensorManager и API:packages/services/Car/car-lib; CarService:packages/services/Car/; APK:packages/apps/Car/; OEM-свойства VHAL:hardware/interfaces/automotive/vehicle/.
 
-![Архитектура Vehicle HAL/AAOS](/docs/rockchip-android-automotive/images/aaos-architecture.png)
+![Архитектура Vehicle HAL/AAOS](/docs/rockchip-android-automotive/images/aaos-architecture.webp)
 
 Архитектура Vehicle HAL/AAOS - Оригинальная иллюстрация;страница PDF 4 (CN).
 

@@ -57,7 +57,7 @@ translation_method: machine-assisted; editorial review pending
 
 MIPI DSI Lane0 の双方向転送機能を使用して、接続されたパネルの ID を読み取り、デバイス ツリー内の事前定義されたパネルの説明と自動的に照合します。
 
-![双方向MIPI DSI Lane0(中国語オリジナル、PDFページ4)によるパネルIDの読み込み](/docs/rockchip-mipi-panel-compatibility/assets/cn-p4-X187.jpg)
+![双方向MIPI DSI Lane0(中国語オリジナル、PDFページ4)によるパネルIDの読み込み](/docs/rockchip-mipi-panel-compatibility/assets/cn-p4-X187.webp)
 
 #### 2.1.2 デバイスツリーの修正 {#212-device-tree-fixup}
 

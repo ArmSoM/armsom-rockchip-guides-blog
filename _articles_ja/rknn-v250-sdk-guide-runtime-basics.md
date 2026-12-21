@@ -102,7 +102,7 @@ RKNNモデルの入力と出力は、テンソルで管理されます。 オン
 
 NHWCとNCHWのデータレイアウトは、ディープラーニングの共通データレイアウトであり、このセクションでは追加の説明はありません。 このセクションでは、RKNPUハードウェア専用のNC1HWC2データフォーマットの保存と変換に焦点を当てています。
 
-![図3-1 RKNPU NC1HWC2のデータレイアウトとストレージ](/assets/images/rknn-v250/sdk-guide/en/p064-figure-01.png)
+![図3-1 RKNPU NC1HWC2のデータレイアウトとストレージ](/assets/images/rknn-v250/sdk-guide/en/p064-figure-01.webp)
 
 図3-1 RKNPU NC1HWC2のデータレイアウトとストレージ
 
@@ -119,19 +119,19 @@ NHWCとNCHWのデータレイアウトは、ディープラーニングの共通
 
 たとえば、RK3568の1, 13, 2, 2) 機能を取ると、メモリレイアウトのデータ変換のために、上記のアライメント要件に応じて、機能に対応するNC1HWC2(1, 13, 2, 2)は(1, 2, 2, 2, 8, 8)です。 下記の図にNC1HWC2の保存が示されています。赤部分はアライメント用に無効なデータが追加されています。
 
-![図3-2 NC1HWC2データレイアウトの拡張](/assets/images/rknn-v250/sdk-guide/en/p065-figure-01.png)
+![図3-2 NC1HWC2データレイアウトの拡張](/assets/images/rknn-v250/sdk-guide/en/p065-figure-01.webp)
 
 図3-2 NC1HWC2データレイアウトの拡張
 
 無効なデータを削除し、NCHW に変換します。つまり、メモリに以下のように配置される(1, 13, 2, 2)データです。
 
-![図 3-3 NCHW データレイアウト](/assets/images/rknn-v250/sdk-guide/en/p066-figure-01.png)
+![図 3-3 NCHW データレイアウト](/assets/images/rknn-v250/sdk-guide/en/p066-figure-01.webp)
 
 図 3-3 NCHW データレイアウト
 
 無効なデータを削除し、NHWC に変換します。つまり、1, 2, 13,) メモリに以下のように配置されます。
 
-![図3-4 NHWCのデータレイアウト](/assets/images/rknn-v250/sdk-guide/en/p067-figure-01.png)
+![図3-4 NHWCのデータレイアウト](/assets/images/rknn-v250/sdk-guide/en/p067-figure-01.webp)
 
 図3-4 NHWCのデータレイアウト
 

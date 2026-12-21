@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 ROCK 5A ワイヤレス拡張を選択する場合は、実際にスロットに配置されているバス、モジュール ドライバー、アンテナ、シャーシの固定ポイントも確認する必要があります。 ArmSoM の拡張機能を選択する場合も同じ調達アプローチが適用されますが、スロット機能は個別に検証する必要があります。
@@ -41,7 +41,7 @@ rfkill list
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Radxa ROCK 5A の PCIe E Key インターフェイス](https://docs.radxa.com/en/rock5/rock5a/getting-started/interface-usage/pcie-e-key)

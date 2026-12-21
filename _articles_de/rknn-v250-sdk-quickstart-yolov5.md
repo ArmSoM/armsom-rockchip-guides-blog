@@ -93,7 +93,7 @@ person @ (79 354 122 516) 0.339
 
 Das Standard-Eingabebild ist model/bus.jpg. Das Ergebnisbild folgt:
 
-![Abbildung der englischen Quelle · PDF 27](/assets/images/rknn-v250/sdkquick/en/p027-figure-01.png)
+![Abbildung der englischen Quelle · PDF 27](/assets/images/rknn-v250/sdkquick/en/p027-figure-01.webp)
 
 *Abbildung der englischen Quelle · PDF 27*
 
@@ -157,7 +157,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 Ausgabebild:
 
-![Abbildung der englischen Quelle · PDF 29](/assets/images/rknn-v250/sdkquick/en/p029-figure-01.png)
+![Abbildung der englischen Quelle · PDF 29](/assets/images/rknn-v250/sdkquick/en/p029-figure-01.webp)
 
 *Abbildung der englischen Quelle · PDF 29*
 

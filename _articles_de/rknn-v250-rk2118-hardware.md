@@ -69,27 +69,27 @@ Hinweis: Das RK_EVB1_RK2118G_V20 wird im Folgenden als RK2118 bezeichnet.
 
 **1. Evaluierungsboard**
 
-![Abbildung 2-1. Evaluierungsboard RK_EVB1_RK2118G_V20](/assets/images/rknn-v250/rk2118/en/p005-figure-01.png)
+![Abbildung 2-1. Evaluierungsboard RK_EVB1_RK2118G_V20](/assets/images/rknn-v250/rk2118/en/p005-figure-01.webp)
 
 Abbildung 2-1. Evaluierungsboard RK_EVB1_RK2118G_V20
 
-![Abbildung 2-2. Evaluierungsboard RK_EVB1_RK2118G_V20](/assets/images/rknn-v250/rk2118/en/p005-figure-02.png)
+![Abbildung 2-2. Evaluierungsboard RK_EVB1_RK2118G_V20](/assets/images/rknn-v250/rk2118/en/p005-figure-02.webp)
 
 Abbildung 2-2. Evaluierungsboard RK_EVB1_RK2118G_V20
 
 **2. Datenkabel zwischen Board und Computer**
 
-![Abbildung 2-3. USB-C-Datenkabel](/assets/images/rknn-v250/rk2118/en/p006-figure-01.png)
+![Abbildung 2-3. USB-C-Datenkabel](/assets/images/rknn-v250/rk2118/en/p006-figure-01.webp)
 
 Abbildung 2-3. USB-C-Datenkabel
 
-![Abbildung 2-4. USB-A-Datenkabel](/assets/images/rknn-v250/rk2118/en/p006-figure-02.png)
+![Abbildung 2-4. USB-A-Datenkabel](/assets/images/rknn-v250/rk2118/en/p006-figure-02.webp)
 
 Abbildung 2-4. USB-A-Datenkabel
 
 **3. Netzteil**
 
-![Abbildung 2-5. Netzteil mit Ausgang 12V-2A](/assets/images/rknn-v250/rk2118/en/p006-figure-03.png)
+![Abbildung 2-5. Netzteil mit Ausgang 12V-2A](/assets/images/rknn-v250/rk2118/en/p006-figure-03.webp)
 
 Abbildung 2-5. Netzteil mit Ausgang 12V-2A
 

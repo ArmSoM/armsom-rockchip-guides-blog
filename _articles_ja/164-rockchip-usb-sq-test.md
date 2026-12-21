@@ -91,17 +91,17 @@ RK3506 OTG1 デバイスコマンド: `io -4 0xff780804 0x40`. または、USB-I
 
 2. ツールを開き、デバイスを選択し、テスト(図1)をクリックします。
 
-![ソースコード — PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-01.png)
+![ソースコード — PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-01.webp)
 
 図1. 試験の種類を選択します。
 
 3. ターゲットデバイスとテストパックを選択し、EXECUTE(図2)。 コントローラーはテストパケットモードに入り、図3に示した波形で周期的なパケットを送信します。
 
-![ソースコード — PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-02.png)
+![ソースコード — PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-02.webp)
 
 図2. デバイスとテストコマンドを選択します。
 
-![ソースコード — PDF p10](/docs/rockchip-usb-sq-test/assets/cn-p010-figure-01.png)
+![ソースコード — PDF p10](/docs/rockchip-usb-sq-test/assets/cn-p010-figure-01.webp)
 
 図3. 波形をテストして下さい。
 
@@ -177,7 +177,7 @@ Agilent 9000/90000、TektronixまたはLeCroyのようなUSBテスト ソフト�
 
 1. セットアップをビルドします。 豊富な、Agilent N5416A USB 2.0の承諾テスト選択およびAgilent USB2.0の高速装置SQテストに従って下さい。 Tektronix/LeCroy では、公式ウェブサイトから指示書を受け取ります。 図4は、Agilent USB2 Device SQ セットアップを示しています。
 
-![ソースコード — PDF p14](/docs/rockchip-usb-sq-test/assets/cn-p014-figure-01.png)
+![ソースコード — PDF p14](/docs/rockchip-usb-sq-test/assets/cn-p014-figure-01.webp)
 
 図4. アクセシビリティーUSB2 SQセットアップ
 
@@ -187,7 +187,7 @@ Agilent 9000/90000、TektronixまたはLeCroyのようなUSBテスト ソフト�
 
 フィクスチャーの1つの端にテストの下にホストを接続し、フラッシュドライブなどの高速デバイスを他の(図5)に接続し、テストコマンドを実行します。
 
-![ソースコード — PDF p15](/docs/rockchip-usb-sq-test/assets/cn-p015-figure-01.png)
+![ソースコード — PDF p15](/docs/rockchip-usb-sq-test/assets/cn-p015-figure-01.webp)
 
 図5. 豊富なUSB2の据え付け品の関係。
 
@@ -195,7 +195,7 @@ Agilent 9000/90000、TektronixまたはLeCroyのようなUSBテスト ソフト�
 
 3. 自動USBソフトウェアで波形を解析します。 試験モードでは、連続周期テストパケットパターンがオシロスコープ(図6)で表示されます。 ソフトウェアはそれらを分析し、完全なテストレポートを発生させます。
 
-![ソースコード — PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-01.png)
+![ソースコード — PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-01.webp)
 
 図6. USB2信号品質分析。
 
@@ -205,11 +205,11 @@ Agilent 9000/90000、TektronixまたはLeCroyのようなUSBテスト ソフト�
 
 USB2は、エンドとファーエンドの目マスクを使用できます。 高速SQでは、ポートとフィクスチャーの使用間10cm以上のケーブルが短くなります。 10cmを超えるケーブルはファーエンドを使用します。 信頼できるRockchip USB2の質のために、源は共通参照として端のマスクの近くで厳密な推薦します。 マスクの7/8は標準目を示します。
 
-![ソースコード — PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-02.png)
+![ソースコード — PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-02.webp)
 
 図7. USB2 の高速端の目の図の近く。
 
-![ソースコード — PDF p17](/docs/rockchip-usb-sq-test/assets/cn-p017-figure-01.png)
+![ソースコード — PDF p17](/docs/rockchip-usb-sq-test/assets/cn-p017-figure-01.webp)
 
 図8. USB2 高速遠方エンドアイ図。 標準的な目は細い跡および広い入り口があります。 インターシムボル干渉歪みは波形を歪め、シンボルが整列し、ぼかし/目を閉じるのを防ぎます。 ノイズをさらにぼかすと、開口部を狭くする。 目開きは歪みと干渉の重症度を示します。
 
@@ -219,23 +219,23 @@ USB2は、エンドとファーエンドの目マスクを使用できます。 
 
 2. 振幅の間違いや崩壊などの重度の歪みは、通常、誤ったテスト手順を示します。 図9では、振幅は2倍の正常である。 と あいだに、これは一般的にD + / Dで50オームSMAの終了を欠落させることを意味します。 図10の崩壊は通常、Agilentフィクスチャースイッチがオンでないことを意味します。
 
-![ソースコード — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-01.png)
+![ソースコード — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-01.webp)
 
 図9。 目の広さのゆがみ。
 
-![ソースコード — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-02.png)
+![ソースコード — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-02.webp)
 
 図10. 目の信号は崩壊します。
 
 3. クローズドアイ: 図11はマスクを交差させます。 大容量ESDデバイスや電子スイッチ用のDP/DMをチェックし、現在再試用するために削除します。 USB ドライバーエンジニアリングのサポートで、ソフトウェアの PHY ドライブの強度と上昇/降下エッジを調整します。
 
-![ソースコード — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-03.png)
+![ソースコード — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-03.webp)
 
 図11 USB の目を閉めて下さい。
 
 4. ぼやけたか密かに縞目(図12)は、重度のクロストーク、おそらくインピーダンスの不一致または騒音を示しています。 まずは、DP/DMの高容量ESD部品やスイッチを取り外して再テストします。 次にケーブルのインピーダンスを点検するか、またはケーブルを取り替えて下さい。 最後にPCBのルーティング、USB 24 MHzのクロックソースとPHYの供給のさざ波を点検して下さい。
 
-![ソースコード — PDF p19](/docs/rockchip-usb-sq-test/assets/cn-p019-figure-01.png)
+![ソースコード — PDF p19](/docs/rockchip-usb-sq-test/assets/cn-p019-figure-01.webp)
 
 図12. USB の目を悩まして下さい。
 
@@ -282,15 +282,15 @@ USB 2.0電気コンプライアンステスト仕様1.07は、EL_16受信機の�
 
 1. デバイス感度フィクスチャーをTektronixジェネレーターとoscilloscope を図13のように接続します。
 
-![ソースコード — PDF p22](/docs/rockchip-usb-sq-test/assets/cn-p022-figure-01.png)
+![ソースコード — PDF p22](/docs/rockchip-usb-sq-test/assets/cn-p022-figure-01.webp)
 
 図13. Tektronix USB2 Rx 接続
 
-![ソースコード — PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-01.png)
+![ソースコード — PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-01.webp)
 
 図14. Tektronix信号発生器。
 
-![ソースコード — PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-02.png)
+![ソースコード — PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-02.webp)
 
 図15. USB2 Rx装置感受性の据え付け品。
 
@@ -306,11 +306,11 @@ USB 2.0電気コンプライアンステスト仕様1.07は、EL_16受信機の�
 
 図16は、リアルタイムでパケットとDUT NAK応答の発生器をサンプリングし、図形テストレポートを作成します。
 
-![ソースコード — PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-01.png)
+![ソースコード — PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-01.webp)
 
 図16. USB2 Rx信号。
 
-![ソースコード — PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-02.png)
+![ソースコード — PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-02.webp)
 
 図17. USB2 Rxのレポート。 EL_16/EL_17 が失敗したら、USB2 PHY Squelch パラメータを調整してみてください。Rockchip USB SQ ツールを参照してください。
 
@@ -348,7 +348,7 @@ Type 'q' to stop the test: q (退出测试脚本)
 
 USB3は、デュアルバスアーキテクチャーを備え、USB2にSuperSpeedを追加しています。 ANSI 8b/10bエンコーディング、フルデュプレックス、ケーブル長3mまで5 Gbpsで超高速バスが運行しています。 図18は典型的なアーキテクチャを示しています。
 
-![ソースコード — PDF p26](/docs/rockchip-usb-sq-test/assets/cn-p026-figure-01.png)
+![ソースコード — PDF p26](/docs/rockchip-usb-sq-test/assets/cn-p026-figure-01.webp)
 
 図18. USB3バスアーキテクチャ。
 
@@ -364,11 +364,11 @@ USB3の電気テストはTx、Rxの許容の承諾およびケーブル/コネ�
 
 送信機は指定されたパターンを放つ必要があります。 リアルタイムスコープは、目、振幅、ジッタ、平均的なデータレートを分析し、上昇/降下時間を表示します。 USB2、5 Gbps USB3とは異なり、低振幅の12 GHzおよび低ノイズ上のスコープが必要です。 指定されたテストポイントは、直接フィクスチャ測定ではなく、コンプライアンスチャネルの終了です。 チャネル モデル ホスト3のmケーブル+5インチPCBか装置3のm + 11インチのPCB。 USB3はSパラメータモデルを提供します。 練習では、フィクスチャから直接DUTを接続し、Sパラメータを使用してスコープ内のチャンネルを埋め込む。 図19のTP1は測定ポイントです。
 
-![ソースコード — PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-01.png)
+![ソースコード — PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-01.webp)
 
 図19. USB3 Txテストモデル。
 
-![ソースコード — PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-02.png)
+![ソースコード — PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-02.webp)
 
 図20。 USB3 Txの目の条件。
 
@@ -381,7 +381,7 @@ USB3の電気テストはTx、Rxの許容の承諾およびケーブル/コネ�
 | ライヴ |  |  | 0.23 | UI | 1, 2, 3, 5 |
 | ツイート |  |  | 0.66 | UI | 1, 2, 3 |
 
-![ソースコード — PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-01.png)
+![ソースコード — PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-01.webp)
 
 図21。 USB3 Txの電気条件。
 
@@ -398,7 +398,7 @@ USB3の電気テストはTx、Rxの許容の承諾およびケーブル/コネ�
 
 LFPS(端を隠す)、SSC(端を隠す)、Tx(端/端を囲む):目図、Tj/Rj/Djおよび広さ。
 
-![ソースコード — PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-02.png)
+![ソースコード — PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-02.webp)
 
 図22. USB3 Tx の豊富なオプション。
 
@@ -406,7 +406,7 @@ LFPS(端を隠す)、SSC(端を隠す)、Tx(端/端を囲む):目図、Tj/Rj/Dj�
 
 USB3はTx信号統合のテストの前にコンプライアンス モードを要求します。 ポーリング時に最初のLFPSタイムアウトの後、コントローラーはPolling.LFPSをコンプライアンスモード(図23)に残します。
 
-![ソースコード — PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-01.png)
+![ソースコード — PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-01.webp)
 
 図23. USB3 のコンプライアンス・モードに入る。
 
@@ -414,21 +414,21 @@ USB3はTx信号統合のテストの前にコンプライアンス モードを�
 
 Agilentは、90000シリーズのスコープ(13 GHzまで)、U7243A自動準拠ソフトウェアおよびUSB3トランスミッタテスト用のU7242Aフィクスチャを推薦します。
 
-![ソースコード — PDF p29](/assets/localized/figures/en/cf59f9f56625be5d6c61.png)
+![ソースコード — PDF p29](/assets/localized/figures/en/cf59f9f56625be5d6c61.webp)
 
 図24. アクセシビリティーUSB3 Txのセットアップ
 
-![ソースコード — PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-03.png)
+![ソースコード — PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-03.webp)
 
 図25. 豊富なUSB3 Tx U7242の据え付け品。
 
 また、USB3.1 Gen1 Type-C(図26)にはN7015A、U7242Aと同じソフトウェアを使用しております。 USB3/3.1 Type-C信号統合テストでは、Keysight N7015A-16A Type-C Test Kitを参照してください。
 
-![ソースコード — PDF p30](/docs/rockchip-usb-sq-test/assets/cn-p030-figure-01.png)
+![ソースコード — PDF p30](/docs/rockchip-usb-sq-test/assets/cn-p030-figure-01.webp)
 
 図26. 豊富なN7015AタイプCの据え付け品。 図27にTektronixのセットアップが示されています。 DPO/MSO70000 の USB-Tx は自動 USB3 の送信機の測定を提供します: https://www.tek.com.cn/datasheet/usb3-transmitter-and-receiver-solutions-datasheet 。
 
-![ソースコード — PDF p31](/docs/rockchip-usb-sq-test/assets/cn-p031-figure-01.png)
+![ソースコード — PDF p31](/docs/rockchip-usb-sq-test/assets/cn-p031-figure-01.webp)
 
 図27. Tektronix USB3 Tx 接続
 
@@ -455,29 +455,29 @@ Agilentは、90000シリーズのスコープ(13 GHzまで)、U7243A自動準拠
 
 ステップ1:自動テストソフトウェアを設定します。
 
-![ソースコード — PDF p32](/docs/rockchip-usb-sq-test/assets/cn-p032-figure-01.png)
+![ソースコード — PDF p32](/docs/rockchip-usb-sq-test/assets/cn-p032-figure-01.webp)
 
 図28はソフトウェアV2.01を示しています。 Newer V3.00.0001 は異なるインタフェースです。 以下のようにチャンネルを設定します。
 
-![ソースコード — PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-01.png)
+![ソースコード — PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-01.webp)
 
 図29. ノーマルチャンネルのデフォルトは3 mケーブルと5インチのPCBモデルを埋め込まれています。 フィクスチャーを直接DUTに接続します。 10cmを超える物理的なケーブルは、ファーエンドテストに失敗する可能性があります。 [なし] または 10 cm 未満のケーブルを使用する。
 
 ステップ2:すべてのUSB3テストを選択します。
 
-![ソースコード — PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-02.png)
+![ソースコード — PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-02.webp)
 
 図30. 試験項目の選択
 
 ステップ3:自動テストパターン変更をオートメイトに設定し、他の設定をデフォルトで残します。
 
-![ソースコード — PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-01.png)
+![ソースコード — PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-01.webp)
 
 図31. 設定をテストして下さい。
 
 ステップ4:5 V VBUSの供給を含む、スコープ、備品および装置をプロンプトで接続して下さい。
 
-![ソースコード — PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-02.png)
+![ソースコード — PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-02.webp)
 
 図32. デバイスTx接続。
 
@@ -485,45 +485,45 @@ Agilentは、90000シリーズのスコープ(13 GHzまで)、U7243A自動準拠
 
 5.1 LFPSテスト指示。
 
-![ソースコード — PDF p35](/docs/rockchip-usb-sq-test/assets/cn-p035-figure-01.png)
+![ソースコード — PDF p35](/docs/rockchip-usb-sq-test/assets/cn-p035-figure-01.webp)
 
 図33。 LFPSテストの前に、DUTからUSB3フィクスチャを取り外し、OKをクリックし、再接続します。
 
-![ソースコード — PDF p35](/assets/localized/figures/en/5285c7fadd7ea460f9b4.png)
+![ソースコード — PDF p35](/assets/localized/figures/en/5285c7fadd7ea460f9b4.webp)
 
 図34. LFPS参照波形。
 
 5.2 LFPSの後、SSCテストのためにプロンプトとして接続を変更します。
 
-![ソースコード — PDF p36](/assets/localized/figures/en/c1a38e286095c6b2bd1b.png)
+![ソースコード — PDF p36](/assets/localized/figures/en/c1a38e286095c6b2bd1b.webp)
 
 図35. SSC接続
 
 5.3 SSC の後、アイ・ディグラムおよびジッタ テストのための関係を変えて下さい。
 
-![ソースコード — PDF p36](/docs/rockchip-usb-sq-test/assets/cn-p036-figure-02.png)
+![ソースコード — PDF p36](/docs/rockchip-usb-sq-test/assets/cn-p036-figure-02.webp)
 
 図36。 眼科とジッタ接続。
 
 5.4 生成されたテストレポートを自動的に確認します。
 
-![ソースコード — PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-01.png)
+![ソースコード — PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-01.webp)
 
 図37. 試験報告。
 
-![ソースコード — PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-02.png)
+![ソースコード — PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-02.webp)
 
 図38。 LFPSバースト幅。
 
-![ソースコード — PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-01.png)
+![ソースコード — PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-01.webp)
 
 図39. LFPSは時間の間隔を繰り返します。
 
-![ソースコード — PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-02.png)
+![ソースコード — PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-02.webp)
 
 図40. ショートチャンネルアイ。
 
-![ソースコード — PDF p39](/docs/rockchip-usb-sq-test/assets/cn-p039-figure-01.png)
+![ソースコード — PDF p39](/docs/rockchip-usb-sq-test/assets/cn-p039-figure-01.webp)
 
 図41. 遠いエンドの目。
 
@@ -585,7 +585,7 @@ USB3 Rxの電気テストは受信機のジッターの許容テストです。 
 
 ループバックエントリ: Polling.Configuration でリンクトレーニング, テスターの T2 パターン内の Loopback ビットの検出は自動的に、USB3 PHY をループバックモード (図 42) に設定します。
 
-![ソースコード — PDF p42](/docs/rockchip-usb-sq-test/assets/cn-p042-figure-01.png)
+![ソースコード — PDF p42](/docs/rockchip-usb-sq-test/assets/cn-p042-figure-01.webp)
 
 図42。 USB3のループバックの記入項目。 受信機のジッター許容テスト手順については、SuperSpeed USB Rev の電気コンプライアンステスト仕様を参照してください。
 

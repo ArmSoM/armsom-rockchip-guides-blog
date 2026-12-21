@@ -14,7 +14,7 @@ tags:
 - RK3528
 - RK3528A
 - ハードウェア設計
-image: /assets/localized/figures/en/ea744a874a77adaef97d.png
+image: /assets/localized/figures/en/ea744a874a77adaef97d.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,35 +52,35 @@ ACODECアナログ出力は、スピーカーを駆動するアンプが必要�
 
 対応する英語の原本は供給されません。 中国語PDFは、以下の4つの言語で、チップと物理的なページごとにラベルを付けて使用しています。 RK3528の画像はRK3528Aイメージとして提示されていません。
 
-[![RK3528・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 63](/assets/localized/figures/en/ea744a874a77adaef97d.png)](/assets/localized/figures/en/ea744a874a77adaef97d.png)
+[![RK3528・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 63](/assets/localized/figures/en/ea744a874a77adaef97d.webp)](/assets/localized/figures/en/ea744a874a77adaef97d.webp)
 
 RK3528・CN・PDF 63
 
-[![RK3528・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 74](/assets/localized/figures/en/642c89dec802a4bf63aa.png)](/assets/localized/figures/en/642c89dec802a4bf63aa.png)
+[![RK3528・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 74](/assets/localized/figures/en/642c89dec802a4bf63aa.webp)](/assets/localized/figures/en/642c89dec802a4bf63aa.webp)
 
 RK3528・CN・PDF 74
 
-[![RK3528・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 64](/assets/localized/figures/en/f14a3918ea7479803179.png)](/assets/localized/figures/en/f14a3918ea7479803179.png)
+[![RK3528・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 64](/assets/localized/figures/en/f14a3918ea7479803179.webp)](/assets/localized/figures/en/f14a3918ea7479803179.webp)
 
 RK3528・CN・PDF 64
 
-[![RK3528・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 66](/assets/localized/figures/en/3873584783ab0d401369.png)](/assets/localized/figures/en/3873584783ab0d401369.png)
+[![RK3528・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 66](/assets/localized/figures/en/3873584783ab0d401369.webp)](/assets/localized/figures/en/3873584783ab0d401369.webp)
 
 RK3528・CN・PDF 66
 
-[![RK3528A・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 63](/assets/rk3528-hardware-series/rk3528a-p63.png)](/assets/rk3528-hardware-series/rk3528a-p63.png)
+[![RK3528A・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 63](/assets/rk3528-hardware-series/rk3528a-p63.webp)](/assets/rk3528-hardware-series/rk3528a-p63.webp)
 
 RK3528A・CN・PDF 63
 
-[![RK3528A・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 74](/assets/localized/figures/en/3ca15da5ba147a83f1fa.png)](/assets/localized/figures/en/3ca15da5ba147a83f1fa.png)
+[![RK3528A・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 74](/assets/localized/figures/en/3ca15da5ba147a83f1fa.webp)](/assets/localized/figures/en/3ca15da5ba147a83f1fa.webp)
 
 RK3528A・CN・PDF 74
 
-[![RK3528A・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 64](/assets/localized/figures/en/af2f8fb98a570a78a421.png)](/assets/localized/figures/en/af2f8fb98a570a78a421.png)
+[![RK3528A・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 64](/assets/localized/figures/en/af2f8fb98a570a78a421.webp)](/assets/localized/figures/en/af2f8fb98a570a78a421.webp)
 
 RK3528A・CN・PDF 64
 
-[![RK3528A・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 66](/assets/localized/figures/en/dd25e13cad974628b09f.png)](/assets/localized/figures/en/dd25e13cad974628b09f.png)
+[![RK3528A・RK3528/RK3528Aディスプレイとオーディオ:HDMI、CVBS、TSI、アナログレイアウト・PDF 66](/assets/localized/figures/en/dd25e13cad974628b09f.webp)](/assets/localized/figures/en/dd25e13cad974628b09f.webp)
 
 RK3528A・CN・PDF 66
 

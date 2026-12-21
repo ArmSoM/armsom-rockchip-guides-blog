@@ -62,7 +62,7 @@ L'algorithme de réseau multimicrophone fournit deux canaux de voix différents.
 
 Ce processus effectue la réponse et le positionnement de la machine par réveil, et produit l'audio de l'emplacement de la personne de réveil. Le processus spécifique est illustré à la figure 1.
 
-![Figure technique originale](/assets/localized/figures/en/c4d0a8ef803334be32d3.png)
+![Figure technique originale](/assets/localized/figures/en/c4d0a8ef803334be32d3.webp)
 
 Figure 1 Schéma du bloc du système de réveil
 
@@ -84,7 +84,7 @@ Figure 1 Schéma du bloc du système de réveil
 
 Ce processus ne se réveille pas. Sauf pour le module Wakeup, les autres modules sont similaires au processus de wake-up. Le processus spécifique est illustré à la figure 2.
 
-![Figure technique originale](/assets/localized/figures/en/c580444d7f45774ba7c4.png)
+![Figure technique originale](/assets/localized/figures/en/c580444d7f45774ba7c4.webp)
 
 Figure 2 Schéma de bloc du système de processus d'appel
 
@@ -102,21 +102,21 @@ Figure 2 Schéma de bloc du système de processus d'appel
 
 L'algorithme d'appel multi-microphone fournit deux canaux de voix différents. Les effets produits par les deux canaux sont les suivants. Notez que l'audio de test utilise le haut-parleur WV2215, le microphone utilise le MSM261D4030H1CPM, et l'environnement de test est le studio Rockchip. Les courbes de réponse et de distorsion de fréquence de l'enceinte sont les suivantes : Figure 3 WV2215
 
-![Figure technique originale](/assets/localized/figures/en/957256d13b3219ef4e68.png)
+![Figure technique originale](/assets/localized/figures/en/957256d13b3219ef4e68.webp)
 
-![Figure technique originale](/assets/localized/figures/en/fe93493b42e41f09ba43.png)
+![Figure technique originale](/assets/localized/figures/en/fe93493b42e41f09ba43.webp)
 
 Les statistiques des effets de l'algorithme sont effectuées à l'aide de la méthode de réveil plus bruit. Le canal de gauche est l'entrée originale et le canal de droite est la sortie après traitement par algorithme. Parmi eux, la figure de gauche est la figure du domaine de fréquence, et la figure de droite est le résultat statistique du domaine de temps dans la gamme de bruit pur. Effet d'annulation de l'écho linéaire Ce qui suit est le résultat du traitement de l'écho linéaire. Il est à noter que l'audio n'est pas mesuré dans un environnement acoustique professionnel et qu'il y a du bruit environnemental. Le résultat est à titre de référence seulement.
 
-![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p008-figure-03.png)
+![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p008-figure-03.webp)
 
-![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p008-figure-04.png)
+![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p008-figure-04.webp)
 
 Figure 4 Diagramme de bloc du système d'annulation d'écho linéaire Dans ce scénario, l'annulation d'écho est d'environ 30dB en moyenne. Effet d'annulation non linéaire de l'écho Le résultat suivant est le résultat du traitement non linéaire de l'écho. Il convient de noter que l'audio n'est pas mesuré dans un environnement acoustique professionnel et que les résultats ne sont que des références.
 
-![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p008-figure-05.png)
+![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p008-figure-05.webp)
 
-![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p008-figure-06.png)
+![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p008-figure-06.webp)
 
 Figure 5 Schéma de bloc du système d'annulation d'écho non linéaire Dans ce scénario, l'annulation d'écho est en moyenne d'environ 40dB.
 
@@ -124,15 +124,15 @@ Figure 5 Schéma de bloc du système d'annulation d'écho non linéaire Dans ce 
 
 Voici un test d'interférence. Le site d'essai est Rockchip Studio. La valeur de décibel à 1 m de la source sonore d'essai est 70dB. La source sonore d'essai est à 5 m du réseau de microphone. La valeur de décibel à 1 m de la source sonore d'interférence est 64dB. La source sonore d'interférence est à 1m du tableau de microphone : Effet du processus de réveil Voici un test de réveil dans un environnement général. Les résultats sont à titre indicatif seulement:
 
-![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p009-figure-01.png)
+![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p009-figure-01.webp)
 
-![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p009-figure-02.png)
+![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p009-figure-02.webp)
 
 Figure 6 Schéma d'effet du processus de réveil Dans ce scénario, l'élimination du bruit de fond est en moyenne d'environ 28dB. Remarque : Le réveil vocal utilise uniquement des poutres fixes pour éviter les dommages vocaux. Effet du processus d'appel Voici un test d'appel dans un environnement général, les résultats sont à titre indicatif seulement :
 
-![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p009-figure-03.png)
+![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p009-figure-03.webp)
 
-![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p009-figure-04.png)
+![Figure technique originale](/docs/rockchip-audio-vqe/assets/en-p009-figure-04.webp)
 
 Figure 7 Diagramme d'effet du processus d'appel Dans ce scénario, l'élimination moyenne du bruit de fond est d'environ 36dB.
 

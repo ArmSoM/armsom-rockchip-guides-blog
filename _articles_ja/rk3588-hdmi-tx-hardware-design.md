@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p138.png
+image: /assets/rk3588-hardware-series/rk3588-en-p138.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ REXTは8.2kΩ、1%です。 DDCは5Vの翻訳を必要とします。TX CECの�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588 HDMI TX:FRL、TMDS、互換性回路・2-139](/assets/rk3588-hardware-series/rk3588-en-p138.png)](/assets/rk3588-hardware-series/rk3588-en-p138.png)
+[![RK3588 HDMI TX:FRL、TMDS、互換性回路・2-139](/assets/rk3588-hardware-series/rk3588-en-p138.webp)](/assets/rk3588-hardware-series/rk3588-en-p138.webp)
 
 オリジナル・PDF 138・2-139
 
-[![RK3588 HDMI TX:FRL、TMDS、互換性回路・2-150](/assets/rk3588-hardware-series/rk3588-en-p144.png)](/assets/rk3588-hardware-series/rk3588-en-p144.png)
+[![RK3588 HDMI TX:FRL、TMDS、互換性回路・2-150](/assets/rk3588-hardware-series/rk3588-en-p144.webp)](/assets/rk3588-hardware-series/rk3588-en-p144.webp)
 
 オリジナル・PDF 144・2-150
 

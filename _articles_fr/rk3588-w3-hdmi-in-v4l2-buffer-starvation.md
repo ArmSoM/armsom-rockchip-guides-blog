@@ -14,8 +14,8 @@ tags:
 - RK3588
 - HDMI RX
 - V4L2
-image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png
-social_image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png
+image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp
+social_image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp
 social_image_alt: L’application détient les indices 0 à 3. Après lecture, chaque tampon doit retourner dans la file.
 ---
 
@@ -37,7 +37,7 @@ v4l2-ctl -d "$dev" --stream-mmap=4 --stream-poll \
   --stream-count=120 --stream-to=/dev/null
 ```
 
-![L’application détient les indices 0 à 3. Après lecture, chaque tampon doit retourner dans la file.](/assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png)
+![L’application détient les indices 0 à 3. Après lecture, chaque tampon doit retourner dans la file.](/assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp)
 
 *L’application détient les indices 0 à 3. Après lecture, chaque tampon doit retourner dans la file.*
 

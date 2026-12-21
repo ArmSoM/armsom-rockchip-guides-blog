@@ -10,4 +10,4 @@
 - 尚未独立确认历史服务器链接可达性、账户许可、适用实际 SDK。本文仅流程参考，不声称 ArmSoM 硬件已测试。
 - 静态技术整理完成；全站构建、SEO、浏览器验收由主代理统一进行。两个安全副本已目视确认完整链接被覆盖，其他步骤、图中文字与已模糊的用户名保留；图像生成导致分辨率变化，因此明确作为脱敏副本而非逐像素原图。
 - 脱敏使用内置 image_gen，最终提示词：Edit this documentation screenshot for privacy. Cover ONLY the entire blue password-reset URL line with one fully opaque solid black rectangle, including its complete token and URL. Preserve every other pixel, Chinese text, layout, dimensions, existing blurred login name, and red box as closely as possible. Do not rewrite or invent any text. This is a redacted documentation copy, not a new illustration. 英文副本采用相同的完整 URL 遮盖约束。
-- 脱敏副本：assets/cn-p019-figure-01-redacted.png、assets/en-p021-figure-01-redacted.png。不公开原始令牌。
+- 脱敏副本：assets/cn-p019-figure-01-redacted.png、assets/en-p021-figure-01-redacted.webp。不公开原始令牌。

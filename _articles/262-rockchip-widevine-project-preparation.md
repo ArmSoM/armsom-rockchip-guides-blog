@@ -32,7 +32,7 @@ The source introduces Widevine as Google DRM functionality introduced after Andr
 | L2 | Yes | Factory | Yes | Keys never exposed in clear to host CPU | Clear video streams delivered to renderer |
 | L3 | Yes | Field | No | Clear keys exposed to host CPU | Clear video streams delivered to decoder |
 
-![Original security-level comparison](/docs/rockchip-widevine-project-preparation/images/p004-01.png)
+![Original security-level comparison](/docs/rockchip-widevine-project-preparation/images/p004-01.webp)
 
 *Original security-level comparison — Chinese source PDF; original figure, p. 4.*
 
@@ -40,7 +40,7 @@ Because L2 demand was limited, the guide mainly offers L1 and L3. L3 provides ba
 
 ### 1.2 Widevine workflow
 
-![Provisioning, content and license workflow](/docs/rockchip-widevine-project-preparation/images/p005-01.png)
+![Provisioning, content and license workflow](/docs/rockchip-widevine-project-preparation/images/p005-01.webp)
 
 *Provisioning, content and license workflow — Chinese source PDF; original figure, p. 5.*
 
@@ -52,7 +52,7 @@ Because L2 demand was limited, the guide mainly offers L1 and L3. L3 provides ba
 
 ### 2.1 Project relationships
 
-![Google, Rockchip and device manufacturer relationships](/docs/rockchip-widevine-project-preparation/images/p006-01.png)
+![Google, Rockchip and device manufacturer relationships](/docs/rockchip-widevine-project-preparation/images/p006-01.webp)
 
 *Google, Rockchip and device manufacturer relationships — Chinese source PDF; original figure, p. 6.*
 
@@ -60,7 +60,7 @@ The diagram assigns Keybox delivery to Google and SDK/Widevine patches to Rockch
 
 ### 2.2 Project development sequence
 
-![L1 project development flow](/assets/localized/figures/en/ddb8177d7bc2e40bc234.png)
+![L1 project development flow](/assets/localized/figures/en/ddb8177d7bc2e40bc234.webp)
 
 *L1 project development flow — Chinese source PDF; original figure, p. 7.*
 
@@ -75,7 +75,7 @@ The diagram assigns Keybox delivery to Google and SDK/Widevine patches to Rockch
 
 ### 2.3 Keybox application steps
 
-![Keybox application and production workflow](/docs/rockchip-widevine-project-preparation/images/p008-01.png)
+![Keybox application and production workflow](/docs/rockchip-widevine-project-preparation/images/p008-01.webp)
 
 *Keybox application and production workflow — Chinese source PDF; original figure, p. 8.*
 
@@ -114,7 +114,7 @@ This part primarily targets AOSP. ATV certification projects must follow the app
 3. Sign in at [Integration Platform](https://integration.widevine.com/).
 4. Under Devices → Management, use the three actions: add a device, edit an existing device record, or generate Keyboxes for an existing device. The source spells the corresponding button `GENERATEKEYBOXS`.
 
-![Device Management interface](/docs/rockchip-widevine-project-preparation/images/p011-01.png)
+![Device Management interface](/docs/rockchip-widevine-project-preparation/images/p011-01.webp)
 
 *Device Management interface — Chinese source PDF; original figure, p. 11.*
 

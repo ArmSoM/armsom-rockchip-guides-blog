@@ -41,7 +41,7 @@ Le code source diffère par plate-forme; demander le code correspondant par l'in
 
 ### 1.1 Écran d'accueil et fonctionnement de base {#11-home-screen-and-basic-operation}
 
-![Figure 1: Écran d'accueil du Centre des médias](/docs/rockchip-box-media-application/images/p006-01.png)
+![Figure 1: Écran d'accueil du Centre des médias](/docs/rockchip-box-media-application/images/p006-01.webp)
 
 *Figure 1: Écran d'accueil du Centre des médias — source partagée en chinois/anglais PDF; capture d'écran originale, p. 6.*
 
@@ -51,7 +51,7 @@ L'écran d'accueil liste les stockages locaux (interne, carte SD, clé USB, disq
 2. Gauche/droite sélectionne sa catégorie de médias; confirme l'ouvre.
 3. Menu ouvre la figure 2 pour ajouter NFS/Samba, rafraîchir le réseau DLNA ou tous les appareils, et configurer le nom d'affichage DLNA, activer l'état et d'autres paramètres.
 
-![Figure 2: menu d'accueil](/docs/rockchip-box-media-application/images/p007-01.png)
+![Figure 2: menu d'accueil](/docs/rockchip-box-media-application/images/p007-01.webp)
 
 *Figure 2 : menu d'accueil — PDF source chinoise/anglaise partagée; capture d'écran originale, p. 7.*
 
@@ -68,7 +68,7 @@ Media Center scanne et classifie automatiquement les fichiers. Vidéo, Image et 
 
 ### 2.1 Lecture vidéo {#21-video-playback}
 
-![Figure 3: Lecteur vidéo](/docs/rockchip-box-media-application/images/p009-01.png)
+![Figure 3: Lecteur vidéo](/docs/rockchip-box-media-application/images/p009-01.webp)
 
 *Figure 3: lecteur vidéo — source chinoise/anglaise partagée PDF; capture d'écran originale, p. 9.*
 
@@ -79,29 +79,29 @@ Sélectionnez une vidéo dans Fichier ou Vidéo et confirmez. Par défaut : plei
 3. Maintenez à droite/à gauche pour aller plus vite/remonter.
 4. Le menu ouvre les commandes en bas. PIP n'apparaît que si la fonctionnalité PIP du système est activée.
 
-![Figure 4: menu vidéo](/docs/rockchip-box-media-application/images/p010-01.png)
+![Figure 4: menu vidéo](/docs/rockchip-box-media-application/images/p010-01.webp)
 
 *Figure 4: menu vidéo — PDF source chinois/anglais partagé; capture d'écran originale, p. 10.*
 
 Chercher sélectionne une position de lecture exacte (figure 5).
 
-![Figure 5: Chercher](/docs/rockchip-box-media-application/images/p010-02.png)
+![Figure 5: Chercher](/docs/rockchip-box-media-application/images/p010-02.webp)
 
 *Figure 5: Chercher — Source chinoise/anglaise partagée PDF; capture d'écran originale, p. 10.*
 
 Le réglage comprend l'échelle d'affichage, la sélection des canaux, le mode de lecture, les sous-titres, les pistes audio et le mode 3D.
 
-![Figure 6: Paramètres vidéo](/docs/rockchip-box-media-application/images/p011-01.png)
+![Figure 6: Paramètres vidéo](/docs/rockchip-box-media-application/images/p011-01.webp)
 
 *Figure 6 : Paramètres vidéo — Source chinoise/anglaise partagée PDF; capture d'écran originale, p. 11.*
 
 PIP joue dans l'image en image, permettant à d'autres applications de fonctionner après avoir quitté Media Center. Tenez à la maison pour montrer les tâches récentes et centre PIP. Vous pouvez ensuite restaurer l'écran complet, fermer le PIP ou le faire pause.
 
-![Figure 7: Lecture PIP](/assets/localized/figures/en/034c8def3cc9b1d8f878.png)
+![Figure 7: Lecture PIP](/assets/localized/figures/en/034c8def3cc9b1d8f878.webp)
 
 *Figure 7 : Lecture PIP — Source partagée en chinois/anglais PDF; capture d'écran originale, p. 11.*
 
-![Figure 8: Contrôles PIP](/docs/rockchip-box-media-application/images/p012-01.png)
+![Figure 8: Contrôles PIP](/docs/rockchip-box-media-application/images/p012-01.webp)
 
 *Figure 8 : Contrôles PIP — Source partagée chinois/anglais PDF; capture d'écran originale, p. 12.*
 
@@ -115,13 +115,13 @@ RK DLNA est un composant multi-écrans avec trois types de dispositifs:
 
 Pour maintenir la compatibilité et éviter les interférences DLNA tierces, RK DLNA est intégré séparément dans Media Center pour une intégration rapide des produits. Activez-le à partir de DLNA Media Center ou de l'application de guide DLNA. Dans l'état du service `Opened`, les applications DLNA téléphone/PC peuvent lancer et effectuer des opérations connexes. Si elle n'est pas disponible, suivre le guide de coulée original de la figure 9.
 
-![Figure 9: Guide de l'ADND](/docs/rockchip-box-media-application/images/p013-01.png)
+![Figure 9: Guide de l'ADND](/docs/rockchip-box-media-application/images/p013-01.webp)
 
 *Figure 9 : Guide de l'ALDN — Source partagée en chinois/anglais PDF; capture d'écran originale, p. 13.*
 
 ### 2.3 Lecture de musique {#23-music-playback}
 
-![Figure 10: Lecteur de musique](/assets/localized/figures/en/be852f969d50d483d381.png)
+![Figure 10: Lecteur de musique](/assets/localized/figures/en/be852f969d50d483d381.webp)
 
 *Figure 10 : lecteur de musique — source chinoise/anglaise partagée PDF; capture d'écran originale, p. 14.*
 
@@ -131,7 +131,7 @@ Sélectionnez la musique dans Fichier ou Musique et confirmez; boucle est par d�
 2. Gauche/droite : règle la position de lecture.
 3. Le menu ouvre la figure 11. Mode de lecture définit le mode de lecture; Image définit l'arrière-plan.
 
-![Figure 11 : menu musique](/docs/rockchip-box-media-application/images/p015-01.png)
+![Figure 11 : menu musique](/docs/rockchip-box-media-application/images/p015-01.webp)
 
 *Figure 11 : menu musical — source chinoise/anglaise partagée PDF; capture d'écran originale, p. 15.*
 
@@ -139,20 +139,20 @@ Sélectionnez la musique dans Fichier ou Musique et confirmez; boucle est par d�
 
 Sélectionnez une image dans Fichier ou Image et confirmez. Par défaut : avance automatique toutes les **5 secondes**, transition de fade et musique de fond activée.
 
-![Figure 12 : Affichage de l'image](/docs/rockchip-box-media-application/images/p016-01.png)
+![Figure 12 : Affichage de l'image](/docs/rockchip-box-media-application/images/p016-01.webp)
 
 *Figure 12 : affichage d'image — source chinoise/anglaise partagée PDF; capture d'écran originale, p. 16.*
 
 1. Confirmez le jeu automatique des toggles.
 2. Le menu ouvre le menu image en bas.
 
-![Figure 13 : menu image](/docs/rockchip-box-media-application/images/p016-02.png)
+![Figure 13 : menu image](/docs/rockchip-box-media-application/images/p016-02.webp)
 
 *Figure 13 : menu image — PDF source chinoise/anglaise partagée; capture d'écran originale, p. 16.*
 
 Zoom In/Out ouvre les commandes de zoom. Configuration ouvre la figure 14 pour définir le mode de transition, l'intervalle et la visibilité de détail d'image. La musique ouvre une boîte de dialogue pour activer/désactiver la musique de fond pendant la lecture d'image.
 
-![Figure 14 : Paramètres de l'image](/docs/rockchip-box-media-application/images/p017-01.png)
+![Figure 14 : Paramètres de l'image](/docs/rockchip-box-media-application/images/p017-01.webp)
 
 *Figure 14 : paramètres de l'image — source chinoise/anglaise partagée PDF; capture d'écran originale, p. 17.*
 
@@ -160,7 +160,7 @@ La source spécifie le support image 4K sur les plateformes SDK Android 7.0+ ave
 
 ### 2.5 Installation APK {#25-apk-installation}
 
-![Figure 15: Installation de l'APK](/docs/rockchip-box-media-application/images/p018-01.png)
+![Figure 15: Installation de l'APK](/docs/rockchip-box-media-application/images/p018-01.webp)
 
 *Figure 15: Installation APK — Source partagée chinois/anglais PDF; capture d'écran originale, p. 18.*
 
@@ -170,61 +170,61 @@ Démarrez Media Center, sélectionnez un APK dans Fichier et confirmez pour ouvr
 
 Gérer le stockage local (disques internes, SD, USB et portables), les périphériques/fichiers DLNA UPN/NFS et LAN découverts. Samba et NFS doivent être ajoutés et montés manuellement; l'exemple de Samba suit.
 
-![Figure 16: ajouter un périphérique réseau](/docs/rockchip-box-media-application/images/p019-01.png)
+![Figure 16: ajouter un périphérique réseau](/docs/rockchip-box-media-application/images/p019-01.webp)
 
 *Figure 16 : ajouter un périphérique réseau — source chinoise/anglaise partagée PDF; capture d'écran originale, p. 19.*
 
 Choisissez Ajouter un périphérique Samba et entrez l'adresse réseau, le nom d'utilisateur et le mot de passe à monter. La figure 17 montre le succès.
 
-![Figure 17: Monté à Samba](/docs/rockchip-box-media-application/images/p019-02.png)
+![Figure 17: Monté à Samba](/docs/rockchip-box-media-application/images/p019-02.webp)
 
 *Figure 17: Samba monté — source partagée chinois/anglais PDF; capture d'écran originale, p. 19.*
 
 Pour supprimer un périphérique réseau, choisissez supprimer les périphériques et sélectionnez-le dans la boîte de dialogue.
 
-![Figure 18: supprimer le périphérique réseau](/docs/rockchip-box-media-application/images/p020-01.png)
+![Figure 18: supprimer le périphérique réseau](/docs/rockchip-box-media-application/images/p020-01.webp)
 
 *Figure 18: supprimer l'appareil réseau — source chinoise/anglaise partagée PDF; capture d'écran originale, p. 20.*
 
-![Figure 19: vue du répertoire](/docs/rockchip-box-media-application/images/p020-02.png)
+![Figure 19: vue du répertoire](/docs/rockchip-box-media-application/images/p020-02.webp)
 
 *Figure 19: vue de répertoire — Source chinoise/anglaise partagée PDF; capture d'écran originale, p. 20.*
 
 Depuis l’écran d’accueil, sélectionnez File pour un périphérique et confirmez pour ouvrir son répertoire. Menu affiche le menu de la figure 20 : copie, suppression, déplacement, renommage, tri, recherche de fichiers et une fonction appelée « 蓝牙分析 / bluetooth analysis » dans les sources. Les versions chinoise et anglaise utilisent ce terme sans l’expliquer ; il n’est donc pas renommé ici en partage Bluetooth.
 
-![Figure 20: Opérations de fichiers](/docs/rockchip-box-media-application/images/p021-01.png)
+![Figure 20: Opérations de fichiers](/docs/rockchip-box-media-application/images/p021-01.webp)
 
 *Figure 20 : Opérations de fichiers — Source chinoise/anglaise partagée PDF; capture d'écran originale, p. 21.*
 
 La liste suit la structure du répertoire, les dossiers d'abord et les fichiers ensuite. Up/down sélectionne un élément. Aperçu et détails à droite dépendent de son type.
 
-![Figure 21 : aperçu du dossier](/docs/rockchip-box-media-application/images/p021-02.png)
+![Figure 21 : aperçu du dossier](/docs/rockchip-box-media-application/images/p021-02.webp)
 
 *Figure 21: aperçu du dossier — Source chinoise/anglaise partagée PDF; capture d'écran originale, p. 21.*
 
-![Figure 22: Aperçu vidéo](/docs/rockchip-box-media-application/images/p021-03.png)
+![Figure 22: Aperçu vidéo](/docs/rockchip-box-media-application/images/p021-03.webp)
 
 *Figure 22: aperçu vidéo — Source chinoise/anglaise partagée PDF; capture d'écran originale, p. 21.*
 
 1. **Folder:** icône du dossier, nom et nombre de fichiers/dossiers pour enfants. Confirmez les charges de ses enfants dans la même page. L'anglais seulement dit le nombre de sous-dossiers; le chinois comprend des fichiers et des dossiers, conservés ici.
 2. **Vidéo:** miniature si disponible, autrement par défaut icône vidéo. Détails: nom du fichier, taille, type, durée, dernière modification. Confirmez le démarrage de la lecture vidéo.
 
-![Figure 23: Aperçu de la musique](/docs/rockchip-box-media-application/images/p022-01.png)
+![Figure 23: Aperçu de la musique](/docs/rockchip-box-media-application/images/p022-01.webp)
 
 *Figure 23: aperçu musical — Source chinoise/anglaise partagée PDF; capture d'écran originale, p. 22.*
 
-![Figure 24: aperçu de l'image](/docs/rockchip-box-media-application/images/p022-02.png)
+![Figure 24: aperçu de l'image](/docs/rockchip-box-media-application/images/p022-02.webp)
 
 *Figure 24: aperçu de l'image — Source chinoise/anglaise partagée PDF; capture d'écran originale, p. 22.*
 
 3. **Musique:** album art si disponible, autrement par défaut icône de musique. Les détails ressemblent à une vidéo. Confirmez que la musique commence.
 4. **Photo :** miniature si disponible, autrement icône d'image par défaut. Lignes détaillées: nom du fichier, taille, type, dernière modification, description. Confirmer ouvre la navigation de l'image.
 
-![Figure 25: Aperçu de l'APK](/docs/rockchip-box-media-application/images/p023-01.png)
+![Figure 25: Aperçu de l'APK](/docs/rockchip-box-media-application/images/p023-01.webp)
 
 *Figure 25: Aperçu APK — Source chinoise/anglaise partagée PDF; capture d'écran originale, p. 23.*
 
-![Figure 26: autres types de fichiers](/docs/rockchip-box-media-application/images/p023-02.png)
+![Figure 26: autres types de fichiers](/docs/rockchip-box-media-application/images/p023-02.webp)
 
 *Figure 26: autres types de fichiers — source chinoise/anglaise partagée PDF; capture d'écran originale, p. 23.*
 

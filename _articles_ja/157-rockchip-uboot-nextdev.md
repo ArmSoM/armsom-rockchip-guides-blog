@@ -484,7 +484,7 @@ U-Bootは、CONFIG_SYS_TEXT_BASEアドレスに先代の loader がロードさ�
 
 RK linuxプログラムのストレージレイアウトは、次のとおりであり、Androidプログラムは基本的にはブート/rootfsの定義がLinuxプラットフォームのものと異なることを除いて同じです。
 
-![出典図、英語PDF p28](/docs/rockchip-uboot-nextdev/assets/en-p028-figure-01.png)
+![出典図、英語PDF p28](/docs/rockchip-uboot-nextdev/assets/en-p028-figure-01.webp)
 
 映像の参照: http://opensource.rock-chips.com/wiki_Partitions
 
@@ -1489,7 +1489,7 @@ dfu 0 $devtype $devnum
 
 devtype が mmc または mtd である場合、この時点で PC に USB ダウンロード ガジェットデバイスを見つけ、Zadadig を使用して、デバイス ドライバーを交換し、交換後のスクリーンショットは次のようにします。
 
-![出典図、英語PDF p56](/docs/rockchip-uboot-nextdev/assets/en-p056-figure-01.png)
+![出典図、英語PDF p56](/docs/rockchip-uboot-nextdev/assets/en-p056-figure-01.webp)
 
 ホストコンピューターソフトウェアを使用して、Windowsコマンドラインから次のを実行します
 
@@ -1570,7 +1570,7 @@ Resetting USB to switch back to runtime mode
 
 DTO(Devcie Tree Overlay)は、既存のプライマリデバイスツリーBlobの上にオーバーレイされる二次デバイスツリーBlob(DTBO)を可能にするAndroid Pで導入された必須機能です。 DTOは、システムオンチップのSoCデバイスツリーを維持し、デバイス固有のデバイスツリーを動的にオーバーレイし、ノードをツリーに追加し、既存のツリー内のプロパティに変更を加える。 プライマリデバイスツリーブロブ(*.dtb)は通常、ベンダーによって提供され、セカンダリーデバイスツリーブロブ(*.dtbo)はODM / OEMなどで提供でき、最終的にカーネルに渡る前にブートローダによって結合される。 下の図のように:
 
-![出典図、英語PDF p58](/docs/rockchip-uboot-nextdev/assets/en-p058-figure-01.png)
+![出典図、英語PDF p58](/docs/rockchip-uboot-nextdev/assets/en-p058-figure-01.webp)
 
 のイメージ: https://source.android.google.cn/devices/architecture/dto Note: DTB と DTO の DTBO のコンパイルは通常の DTB コンパイルとは異なるため、特別な構文の違いがあります。 .dts を dtc とコンパイルするときは、_symbols_ ノードを .dtbo に追加するためにオプション -@ を追加する必要があります。 _symbols_ ノードには、DTO ライブラリが参照としてリストを使用できるラベル付きのすべてのノードのリストが含まれています。 以下は例です。
 
@@ -2194,11 +2194,11 @@ RKプラットフォームのUボットは、ハードウェア上のGPIOまた�
 
 ADCとGPIOの両方が、ハードウェアバージョンの決定に現在サポートされています。 ADC 参照の設計 RK3326-EVB/PX30-EVB マザーボードは予約された電圧ディバイダーの抵抗器、別の抵抗の分光器に異なった ADC の価値があります、従って別のハードウェア版を定めることができます:.
 
-![出典図、英語PDF p74](/docs/rockchip-uboot-nextdev/assets/en-p074-figure-01.png)
+![出典図、英語PDF p74](/docs/rockchip-uboot-nextdev/assets/en-p074-figure-01.webp)
 
 MIPIパネルには、プルダウン抵抗器が搭載されています。
 
-![出典図、英語PDF p75](/docs/rockchip-uboot-nextdev/assets/en-p075-figure-01.png)
+![出典図、英語PDF p75](/docs/rockchip-uboot-nextdev/assets/en-p075-figure-01.webp)
 
 異なる mipi スクリーンは、異なる抵抗値で設定され、独自の ADC パラメータ値が EVB マザーボードと組み合わせて決定されます。 現在のV1バージョンのADC計算方法:ADCパラメータの最大値が1024で、ADC_IN0ピンが1.8Vの供給電圧に直接引き込まれ、EVBボードに接続すると、MIPI画面に10Kプルダウン抵抗器があり、ADC = 1024*10K/(10K + 51K) = 167.8 。 GPIO 参照の設計 現在、GPIO のハードウェア参照の設計はユーザーによってカスタマイズすることができる。
 
@@ -2309,7 +2309,7 @@ RKプラットフォーム上でSDとUSBディスクのブートカードとア�
 
 クリック 開始 作成
 
-![出典図、英語PDF p79](/docs/rockchip-uboot-nextdev/assets/en-p079-figure-01.png)
+![出典図、英語PDF p79](/docs/rockchip-uboot-nextdev/assets/en-p079-figure-01.webp)
 
 #### 4.12.3 SD の構成 {#4123-sd-configuration}
 
@@ -7032,7 +7032,7 @@ AVB : Android 検証済みのブート OTP &amp; のヒューズ : 1 時間プ�
 
 10.Bob は、受信したメッセージの要約を新しく生成されたメッセージのまとめと比較し、同意すると、受信したメッセージは変更されていない。 上記のDESアルゴリズムは、AES暗号化アルゴリズムやパブリックプライベートキーアルゴリズムなど、他のアルゴリズムと交換でき、RSAアルゴリズムに置き換えられます。
 
-![出典図, 英語PDF p196](/assets/localized/figures/en/b1348964df2e4d566c6c.png)
+![出典図, 英語PDF p196](/assets/localized/figures/en/b1348964df2e4d566c6c.webp)
 
 #### 6.4.5 AVBの {#645-avb}
 
@@ -7095,7 +7095,7 @@ testkey_psk.pem  --output vbmeta.img
 
 その結果、vbmeta.imgは、vbmetaパーティションなど、対応するパーティションに最終的に書かれています。 PrivateKey.pem と PublicKey.pem を SecureBootTool で生成します。
 
-![出典図, 英語 PDF p198](/docs/rockchip-uboot-nextdev/assets/en-p198-figure-01.png)
+![出典図, 英語 PDF p198](/docs/rockchip-uboot-nextdev/assets/en-p198-figure-01.webp)
 
 署名 permanent_attributes.bin:
 
@@ -7124,7 +7124,7 @@ fastboot oem fuse at-perm-attr
 
 署名プロセス全体:
 
-![出典図, 英語PDF p199](/docs/rockchip-uboot-nextdev/assets/en-p199-figure-01.png)
+![出典図, 英語PDF p199](/docs/rockchip-uboot-nextdev/assets/en-p199-figure-01.webp)
 
 ##### 6.4.5.3 AVBロック {#6453-avb-lock}
 
@@ -7175,11 +7175,11 @@ fastboot oem at-unlock-vboot
 
 最終的なOTP装置はプロセスの鍵を開けます:
 
-![出典図、英語PDF p201](/assets/localized/figures/en/6ff2c3cc0736b0715d27.png)
+![出典図、英語PDF p201](/assets/localized/figures/en/6ff2c3cc0736b0715d27.webp)
 
 最終的なヒューズ装置はプロセスの鍵を開けます:
 
-![出典図, 英語PDF p202](/assets/localized/figures/en/cac1b8dcd78a6eebe6f7.png)
+![出典図, 英語PDF p202](/assets/localized/figures/en/cac1b8dcd78a6eebe6f7.webp)
 
 最終的な操作手順は次のとおりです。
 
@@ -7656,17 +7656,17 @@ finished. total time: 0.636s
 
 以下は、Windowsファームウェアのダウンロードツールです
 
-![出典図, 英語PDF p213](/docs/rockchip-uboot-nextdev/assets/en-p213-figure-01.png)
+![出典図, 英語PDF p213](/docs/rockchip-uboot-nextdev/assets/en-p213-figure-01.webp)
 
 A/B システムのダウンロード
 
-![出典図, 英語 PDF p214](/docs/rockchip-uboot-nextdev/assets/en-p214-figure-01.png)
+![出典図, 英語 PDF p214](/docs/rockchip-uboot-nextdev/assets/en-p214-figure-01.webp)
 
 #### 6.4.9 プリローダー検証済み {#649-pre-loader-verified}
 
 詳しくは「Rockchip・セキュア・ブート・アプリケーション・ノート」をご覧ください。
 
-![出典図, 英語PDF p215](/docs/rockchip-uboot-nextdev/assets/en-p215-figure-01.png)
+![出典図, 英語PDF p215](/docs/rockchip-uboot-nextdev/assets/en-p215-figure-01.webp)
 
 #### 6.4.10 U-boot 検証済み {#6410-u-boot-verified}
 
@@ -7676,7 +7676,7 @@ OTP装置検証プロセス:
 
 #### 6.4.11 システム検証ブート {#6411-system-verification-boot}
 
-![出典図, 英語PDF p220](/docs/rockchip-uboot-nextdev/assets/en-p220-figure-02.png)
+![出典図, 英語PDF p220](/docs/rockchip-uboot-nextdev/assets/en-p220-figure-02.webp)
 
 U-Bootが渡したcmdlineパラメータを解析し、dm-verifyでシステムブートを検証し、システムfs_mgrサービスをロードして有効化する。 fs_mgr は、ファームウェアがfsmgr_flags パラメーターに基づいてロードされることを検証します。 ファームウェアハッシュ&amp;ハッシュツリーは、次のパラメータavbでvbmeta.imgに保存されます。 avbモードスロットでパーティションをロードして検証します。 スロットセレクトはA / B用であり、cmdlineのパラメータ「androidboot.slot_suffix=_a」で読み込まれます。
 
@@ -7778,7 +7778,7 @@ fastboot oem fuse at-rsa-perm-attr
 
 1. EFUSEのダウンロード(エフェクトツールはウィンドウバージョンでのみ使用可能)、特定のローダーを選択し、対応するデバイスを選択し、ダウンロードを開始をクリックします。
 
-![出典図, 英語PDF p223](/assets/localized/figures/en/f8b8688f7278799a58ac.png)
+![出典図, 英語PDF p223](/assets/localized/figures/en/f8b8688f7278799a58ac.webp)
 
 1. OTPプラットフォームローダー公開鍵のダウンロード 参照してください Rockchip-Secure-Boot-Application-Note.md
 
@@ -7936,19 +7936,19 @@ SDカードはさまざまな機能として使用され、SDカードの中の�
 
 SDカードの起動プロセスは、プリローダーブートプロセスとubootブートプロセスに分けることができます。 SDカードのIDBブロックにSDカードと起動フラグをロードして検出し、これらのフラグに従って異なる機能を実行します。 プロセスは次の通りです:
 
-![出典図, 英語 PDF p229](/assets/localized/figures/en/ccf38edba5f60e5e1241.png)
+![出典図, 英語 PDF p229](/assets/localized/figures/en/ccf38edba5f60e5e1241.webp)
 
 ##### 6.5.4.1 プリローダーブート {#6541-pre-loader-boot}
 
-![出典図、英語PDF p230](/assets/localized/figures/en/789c5045b14de5d43b7b.png)
+![出典図、英語PDF p230](/assets/localized/figures/en/789c5045b14de5d43b7b.webp)
 
 マスクROMは、利用可能なミニローダーファームウェアのコピー(TRMからマスクROMによってサポートされているブートストレージメディアを決定し、それらを優先順位付けし、マスクROMはファームウェアの利用可能なストレージをスキャン)、ミニローダーにジャンプします。 ストレージデバイスを再読み込みし、SDカードを検出すると、SDBフォーマットファームウェアが含まれているかどうかが検出されます。 SDカードが検出された場合、SDカードにIDB形式のファームウェアが含まれているか確認してください。 もしそうなら、カードのフラグを決定します。 SDカードが利用可能で、フラグビットが「0」または「1」の場合、U-BootファームウェアをSDカードから読み、U-Bootをロードして起動すると、フラグが「2」の場合は、カードの修理プロセスを入力し、ローダーの下にファームウェアを更新します。 通常のブートプロセスは、他のストレージとロードのためにスキャンし、次のレベルのローダーを起動することです。
 
 ##### 6.5.4.2 Uブートブート {#6542-u-boot-boot}
 
-![UボットSDのブートの流れ、英語PDF p232](/docs/rockchip-uboot-nextdev/assets/en-p232-uboot-flow-vector.png)
+![UボットSDのブートの流れ、英語PDF p232](/docs/rockchip-uboot-nextdev/assets/en-p232-uboot-flow-vector.webp)
 
-![U-Boot SD のブートの流れは継続しました、英語 PDF p233](/docs/rockchip-uboot-nextdev/assets/en-p233-uboot-flow-vector.png)
+![U-Boot SD のブートの流れは継続しました、英語 PDF p233](/docs/rockchip-uboot-nextdev/assets/en-p233-uboot-flow-vector.webp)
 
 SDカードがIDBフォーマットのファームウェアを含んでいるかどうかSDカードが検出された場合、Uブートは貯蔵装置を、再調査します。 もしそうなら、カードバイアスフラグが0であるかどうかを決定し、カーネルに渡されたcmdlineに'sdfwupdate'を追加してください。 最後に、SDカードの誤ったパーティションを読み、回復モードである場合は、カードのブートモードを読んで、ロードして回復を開始します。 SD のブート カード: U ボットは記憶装置を、SD カードを検出すれば再調査します、SD カードが IDB のフォーマット ファームウェアを含んでいるかどうか確認します、そうなら、カード旗が 1 であるかどうかを。 最後に、SDカードの誤ったパーティションを読み、それが回復である場合、それが通常のモードであれば、カードのブートモードを読み、ブートカーネルをロードします。
 

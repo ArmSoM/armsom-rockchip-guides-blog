@@ -10,10 +10,10 @@ author: "ArmSoM"
 category: "linux"
 products: ["Sige5", "Sige7"]
 tags: ["Armbian", "Linux", "ArmSoM", "Rockchip", "Debian", "Ubuntu"]
-image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
 ---
 
-![Sige5 / Sige7 + Armbian：六种值得动手的 Linux 应用方案](/assets/rk3576/sige5.png)
+![Sige5 / Sige7 + Armbian：六种值得动手的 Linux 应用方案](/assets/rk3576/sige5.webp)
 
 *ArmSoM 官方产品图；图中芯片功能不代表当前 Armbian 镜像已支持全部硬件加速。*
 
@@ -33,7 +33,7 @@ image: "/assets/rk3576/sige5.png"
 Armbian 分别提供 [Sige5](https://armbian.com/boards/armsom-sige5) 与 [Sige7](https://armbian.com/boards/armsom-sige7) 页面。不要因为两块板的外形相近就交换镜像。当前条目属于社区支持；镜像选择与首次启动参见本系列入门篇。
 
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 *ArmSoM 官方产品图；图中芯片功能不代表当前 Armbian 镜像已支持全部硬件加速。*
 

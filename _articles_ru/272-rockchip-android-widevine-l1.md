@@ -24,7 +24,7 @@ tags: ["ArmSoM", "Rockchip", "Android"]
 
 Основное внимание CDM и OEMCrypto HAL в красной рамке:
 
-![Экосистема Widevine (векторная схема источника)](/docs/rockchip-android-widevine-l1/images/pdf-p03-1.png)
+![Экосистема Widevine (векторная схема источника)](/docs/rockchip-android-widevine-l1/images/pdf-p03-1.webp)
 
 Экосистема Widevine (векторная схема источника)
 
@@ -50,7 +50,7 @@ SDK для GMS по умолчанию содержит vendor/widevine. Для 
 
 Widevine напрямую поддерживает AOSP без GMS. Схема источника:
 
-![Процесс AOSP (векторная схема)](/docs/rockchip-android-widevine-l1/images/pdf-p05-2.png)
+![Процесс AOSP (векторная схема)](/docs/rockchip-android-widevine-l1/images/pdf-p05-2.webp)
 
 Процесс AOSP (векторная схема)
 
@@ -140,7 +140,7 @@ cp -rf bin/arm64/rockchip_rkp_factory_extraction_tool_lr bin/arm64/rockchip_rkp_
 
 Новый Android14 использует Provisioning4.0.
 
-![Рисунок источника: страница PDF 8, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p08-3.png)
+![Рисунок источника: страница PDF 8, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p08-3.webp)
 
 Рисунок источника: страница PDF 8, рисунок 1 (китайский источник)
 
@@ -154,33 +154,33 @@ cp -rf bin/arm64/rockchip_rkp_factory_extraction_tool_lr bin/arm64/rockchip_rkp_
 
 Сначала подтвердите регистрацию чипа(2). AOSP регистрируется в Widevine; GMS обычно через3pl с данными APFE. Снимки: выбрать устройство→Edit→заполнить CPU Make/CPU Model в красной рамке→Register DRM.
 
-![Рисунок источника: страница PDF 9, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p09-4.png)
+![Рисунок источника: страница PDF 9, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p09-4.webp)
 
 Рисунок источника: страница PDF 9, рисунок 1 (китайский источник)
 
-![Рисунок источника: страница PDF 9, рисунок 2 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p09-5.png)
+![Рисунок источника: страница PDF 9, рисунок 2 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p09-5.webp)
 
 Рисунок источника: страница PDF 9, рисунок 2 (китайский источник)
 
-![Рисунок источника: страница PDF 10, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p10-6.png)
+![Рисунок источника: страница PDF 10, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p10-6.webp)
 
 Рисунок источника: страница PDF 10, рисунок 1 (китайский источник)
 
-![Рисунок источника: страница PDF 10, рисунок 2 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p10-7.png)
+![Рисунок источника: страница PDF 10, рисунок 2 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p10-7.webp)
 
 Рисунок источника: страница PDF 10, рисунок 2 (китайский источник)
 
-![Рисунок источника: страница PDF 10, рисунок 3 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p10-8.png)
+![Рисунок источника: страница PDF 10, рисунок 3 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p10-8.webp)
 
 Рисунок источника: страница PDF 10, рисунок 3 (китайский источник)
 
-![Рисунок источника: страница PDF 10, рисунок 4 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p10-9.png)
+![Рисунок источника: страница PDF 10, рисунок 4 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p10-9.webp)
 
 Рисунок источника: страница PDF 10, рисунок 4 (китайский источник)
 
 Пример формы: Provisioning4.0, Key Upload, DICE No, OEM_CRYPTO_V18_5, OTA TEE/TA Yes, индивидуальное OTA Yes, защита отката Yes, привилегированная отладка отключена Yes, отключение аудио No. LR: Keybox/Verifier key.5.1 цифровой выход(unspecified без него/HDCP) и5.2 отключение цифрового видео заполняйте по устройству, не копируйте HDCP_V2_3/Yes. Далее пример успешной регистрации.
 
-![Рисунок источника: страница PDF 11, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p11-10.png)
+![Рисунок источника: страница PDF 11, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p11-10.webp)
 
 Рисунок источника: страница PDF 11, рисунок 1 (китайский источник)
 
@@ -199,7 +199,7 @@ rkp_factory_extraction_tool64 --output_format build+csr > /sdcard/csr.json
 #define VENDOR_CSR_ID 67
 ```
 
-![Рисунок источника: страница PDF 12, рисунок 1 (китайский источник)](/assets/localized/figures/en/4947a86e1c97e83c9b59.png)
+![Рисунок источника: страница PDF 12, рисунок 1 (китайский источник)](/assets/localized/figures/en/4947a86e1c97e83c9b59.webp)
 
 Рисунок источника: страница PDF 12, рисунок 1 (китайский источник)
 
@@ -218,11 +218,11 @@ rkp_factory_extraction_tool64 --output_format build+csr > /sdcard/csr.json
 
 Установите new Drminfo.apk. System ID совпадает с регистрацией; различия Vendor/Version игнорируйте.
 
-![Рисунок источника: страница PDF 14, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p14-12.png)
+![Рисунок источника: страница PDF 14, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p14-12.webp)
 
 Рисунок источника: страница PDF 14, рисунок 1 (китайский источник)
 
-![Рисунок источника: страница PDF 15, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p15-13.png)
+![Рисунок источника: страница PDF 15, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p15-13.webp)
 
 Рисунок источника: страница PDF 15, рисунок 1 (китайский источник)
 
@@ -232,7 +232,7 @@ rkp_factory_extraction_tool64 --output_format build+csr > /sdcard/csr.json
 
 Отмеченные элементы ExoPlayer Demo должны играть более1минуты. Форматы задают файлы SoC vendor/rockchip/common/vpu/etc/media_codecs_c2_rk***.xml и media_codecs_secure_rk***.xml.
 
-![Рисунок источника: страница PDF 16, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p16-14.png)
+![Рисунок источника: страница PDF 16, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p16-14.webp)
 
 Рисунок источника: страница PDF 16, рисунок 1 (китайский источник)
 
@@ -246,7 +246,7 @@ rkp_factory_extraction_tool64 --output_format build+csr > /sdcard/csr.json
 
 DrmInfo показывает L1; проверьте logcat:
 
-![Рисунок источника: страница PDF 17, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p17-15.png)
+![Рисунок источника: страница PDF 17, рисунок 1 (китайский источник)](/docs/rockchip-android-widevine-l1/images/pdf-p17-15.webp)
 
 Рисунок источника: страница PDF 17, рисунок 1 (китайский источник)
 

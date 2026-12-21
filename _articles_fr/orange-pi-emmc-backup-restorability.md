@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Lors de l'établissement d'un processus de récupération pour Orange Pi ou ArmSoM, vous devez d'abord préciser si l'objectif est de récupérer des fichiers d'application, de récupérer l'intégralité de la machine du même modèle ou de migrer vers un stockage d'une capacité différente.
@@ -33,7 +33,7 @@ Mesurez respectivement le temps nécessaire à la préparation des médias, à l
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Entrepôt de construction du système officiel Orange Pi](https://github.com/orangepi-xunlong/orangepi-build)

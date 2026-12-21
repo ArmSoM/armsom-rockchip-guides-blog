@@ -787,7 +787,7 @@ Based on the official LIBDRM version, the main modifications are as follows: By 
 
 <!-- source:en p22 unit:102 -->
 
-![libdrm](/docs/rockchip-debian/assets/en-p022-figure-01.png)
+![libdrm](/docs/rockchip-debian/assets/en-p022-figure-01.webp)
 
 <!-- source:en p22 unit:103 -->
 

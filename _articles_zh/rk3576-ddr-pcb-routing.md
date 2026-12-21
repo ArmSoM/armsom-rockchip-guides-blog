@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p228.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p228.webp"
 ---
 
 
@@ -51,7 +51,7 @@ LPDDR4X 的 VDD2/VDDQ 和 LPDDR5 的 VDD2H，三个频段 100kHz–1MHz、1–30
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 设计指南参考图 · 3-112 / 3-113](/assets/rk3576-hardware-series/rk3576-en-p228.png)](/assets/rk3576-hardware-series/rk3576-en-p228.png)
+[![RK3576 设计指南参考图 · 3-112 / 3-113](/assets/rk3576-hardware-series/rk3576-en-p228.webp)](/assets/rk3576-hardware-series/rk3576-en-p228.webp)
 
 中文原稿 · PDF 207 · 3-112 / 3-113
 

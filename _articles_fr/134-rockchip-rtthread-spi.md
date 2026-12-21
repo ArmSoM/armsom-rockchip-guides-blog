@@ -88,7 +88,7 @@ Séquence de transfert d'esclaves RK SPI :
 
 <!-- cn PDF p.5 -->
 
-![Chiffre de source chinois (p.5)](/assets/localized/figures/en/30d4be675e78028c3a33.png)
+![Chiffre de source chinois (p.5)](/assets/localized/figures/en/30d4be675e78028c3a33.webp)
 
 * Chiffre de la source chinoise (p.5)*
 
@@ -111,7 +111,7 @@ Côté maître:
 
 <!-- cn PDF p.6 -->
 
-![Chiffre de source chinois (p.6)](/docs/rockchip-rtthread-spi/assets/cn-p006-figure-01.png)
+![Chiffre de source chinois (p.6)](/docs/rockchip-rtthread-spi/assets/cn-p006-figure-01.webp)
 
 * Chiffre de la source chinoise (p.6)*
 

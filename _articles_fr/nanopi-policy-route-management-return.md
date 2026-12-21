@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Si vous rencontrez « le service local est normal mais le segment de réseau spécifique ne peut pas être connecté » sur la passerelle FriendlyELEC ou ArmSoM, vous pouvez restaurer le chemin réel à partir de l'adresse source, de la table de routage et des règles de politique.
@@ -43,7 +43,7 @@ L'exemple d'adresse appartient au segment du réseau documentaire et doit être 
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Manuel de requête de routage iproute2](https://github.com/iproute2/iproute2/blob/main/man/man8/ip-route.8.in)

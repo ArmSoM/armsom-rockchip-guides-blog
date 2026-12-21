@@ -211,7 +211,7 @@ c2_info("setupSuperMode: setup super mode %d", superMode);
 
 ### 2.8 Microsoft MVCTプロトコル認証 {#28-microsoft-mvct-protocol-certification}
 
-![MVCT拡張アーキテクチャ(中国語PDFの英語図)](/docs/rockchip-mediacodec-vendor-parameters/images/pdf-p08-1.png)
+![MVCT拡張アーキテクチャ(中国語PDFの英語図)](/docs/rockchip-mediacodec-vendor-parameters/images/pdf-p08-1.webp)
 
 MVCT拡張アーキテクチャ(中国語PDFの英語図)
 

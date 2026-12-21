@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 If you already have a Raspberry Pi CM4 carrier, panel and ribbon cable, trace the active DSI interface on the carrier schematic. Map each signal to the ArmSoM CM5 connector to find missing connections before ordering a prototype.
@@ -42,7 +42,7 @@ Record the verified carrier board revision number, screen material number, wirin
 
 ## Board documentation and references
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · hardware and interface manual](https://docs.armsom.org/armsom-cm5) · [CM5 · product page](https://www.armsom.org/cm5)
 - [Raspberry Pi computing module and carrier board documentation](https://www.raspberrypi.com/documentation/computers/compute-module.html)

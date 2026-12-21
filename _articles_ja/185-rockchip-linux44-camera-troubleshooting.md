@@ -952,7 +952,7 @@ module: [xcore]  [ISP] [AF]   [AWB] [AEC] [NO]
 
 <!-- en PDF p.20; unit 189 -->
 
-![出典技術図・EN PDF p.20](/docs/rockchip-linux44-camera-troubleshooting/assets/en-p020-vector-01.png)
+![出典技術図・EN PDF p.20](/docs/rockchip-linux44-camera-troubleshooting/assets/en-p020-vector-01.webp)
 
 ## 5. .. 応用開発 {#5-application-development}
 

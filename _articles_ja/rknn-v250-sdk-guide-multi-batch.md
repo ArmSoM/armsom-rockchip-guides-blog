@@ -80,7 +80,7 @@ RKNN2 SDK V2.5.0・14/22**
 
 RK3588 NPUとRK3576 NPUの2コアに3コアあります。 マルチコア性能を効率的に活用するために、マルチバッチインフェレンス機能が提供されます。 マルチバッチの推論が有効になっている場合、rknn_dup_contextは内部的にコンテキストをコピーするために呼び出されます(rknn_dup_contextはコンテキストの内部だけをコピーし、重量は再使用されます)。 rknn_batch_size=2 の場合、コピーは 1 枚作成されます。rknn_batch_size &gt;=3 の場合、2 枚のコピーが作成されます(ほとんどの 3 コアは同時に作業し、メモリ廃棄物を避けるために 2 枚のみ作成されます)。 各コンテキストcore_maskは0に設定され、複数のコア内で自動スケジューリングができるようにします。 rknn_run() が実行されると、スレッドプールは内部で作成され、3つのスレッドは同時に呼び出され、3つのコンテキストに不当を打ちます。
 
-![図 4-7 多面体内部原理図](/assets/images/rknn-v250/sdk-guide/en/p121-figure-01.png)
+![図 4-7 多面体内部原理図](/assets/images/rknn-v250/sdk-guide/en/p121-figure-01.webp)
 
 図 4-7 多面体内部原理図
 
@@ -102,7 +102,7 @@ ret = rknn.build(do_quantization=True, dataset='./dataset.txt', rknn_batch_size=
 
 マルチバッチ機能が有効になっている場合、クライド入力と出力サイズはrknn_batch_size回で、有効でないと有効になります。 各内部コンテキストは、独自の入力オフセットを計算し、この入力オフセットに従って、インピーダンスの入力データを取り出し、独自の出力オフセットを計算し、この出力オフセットに従って独自の出力に書きます。 たとえば、入力オフセットはrknn_batch_sizeに分けられたqueried input_sizeであり、出力オフセットはrknn_batch_sizeによって分けられるqueried output_sizeです。
 
-![図4-8 多バッチ内部入出力アドレスオフセット図](/assets/images/rknn-v250/sdk-guide/en/p122-figure-01.png)
+![図4-8 多バッチ内部入出力アドレスオフセット図](/assets/images/rknn-v250/sdk-guide/en/p122-figure-01.webp)
 
 図4-8 多バッチ内部入出力アドレスオフセット図
 

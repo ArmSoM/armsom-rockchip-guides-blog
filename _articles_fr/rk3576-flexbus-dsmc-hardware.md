@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p156.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p156.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,7 +56,7 @@ DSMC limite plus que la longueur totale : L2/L3 en dessous de 500mil, L4 en dess
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 FlexBus et DSMC: FPGA, PSRAM et routage parallèle · 2-153](/assets/rk3576-hardware-series-2/rk3576-en-p156.png)](/assets/rk3576-hardware-series-2/rk3576-en-p156.png)
+[![RK3576 FlexBus et DSMC: FPGA, PSRAM et routage parallèle · 2-153](/assets/rk3576-hardware-series-2/rk3576-en-p156.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p156.webp)
 
 Original anglais · PDF 156 · 2-153
 

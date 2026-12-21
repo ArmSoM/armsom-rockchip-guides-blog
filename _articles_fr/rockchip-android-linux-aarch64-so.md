@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Les bibliothèques C d'Android, les éditeurs de liens dynamiques, les niveaux d'API NDK et les règles d'empaquetage APK diffèrent de ceux des distributions Linux de bureau. Lors de l'intégration croisée pour RKNN ou d'autres bibliothèques natives, vous devez choisir respectivement la version cible officielle.
@@ -42,7 +42,7 @@ Remplacez ./libexample.so par la bibliothèque partagée à vérifier.
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [ABI pris en charge par Android NDK](https://developer.android.com/ndk/guides/abis)

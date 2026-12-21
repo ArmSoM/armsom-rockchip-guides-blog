@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Перед миграцией сохраните доступные точки восстановления исходного устройства, затем разделите конфигурацию на бизнес-политики, привязки интерфейсов и удостоверения устройств и перенесите их в новую систему одну за другой.
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Создание FriendlyWrt и выпуск FriendlyELEC](https://github.com/friendlyarm/Actions-FriendlyWrt)

@@ -54,7 +54,7 @@ Establish a software baseline on the CM5 companion IO board before moving to a c
 
 ## Source illustration
 
-[![Source illustration — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
+[![Source illustration — rk3576](/assets/hardware-design-series/rk3576-en.webp)](/assets/hardware-design-series/rk3576-en.webp)
 
 Original from the English document, shared by EN/RU/DE. Reference design, not an ArmSoM board schematic.
 
@@ -113,7 +113,7 @@ Record PCB/BOM revisions, image checksum, Loader/DDR firmware, SDK/BSP, kernel, 
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 design-guide reference · 1-2 / 1-3](/assets/rk3576-hardware-series/rk3576-en-p22.png)](/assets/rk3576-hardware-series/rk3576-en-p22.png)
+[![RK3576 design-guide reference · 1-2 / 1-3](/assets/rk3576-hardware-series/rk3576-en-p22.webp)](/assets/rk3576-hardware-series/rk3576-en-p22.webp)
 
 English original · PDF 22 · 1-2 / 1-3
 

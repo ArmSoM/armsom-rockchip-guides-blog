@@ -84,7 +84,7 @@ RK3576 USB コントローラーと PHY の内部接続関係、および対応�
 
 <!-- en PDF p.6; unit 12 -->
 
-![英語版テクニカルフィギュア・PDF p.6](/docs/rockchip-rk3576-usb/assets/en-p006-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.6](/docs/rockchip-rk3576-usb/assets/en-p006-figure-01.webp)
 
 <!-- en PDF p.6; unit 13 -->
 
@@ -116,7 +116,7 @@ RK3576 USB コントローラーと PHY の内部接続関係、および対応�
 
 <!-- en PDF p.7; unit 20 -->
 
-![英語版テクニカルフィギュア・PDF p.7](/docs/rockchip-rk3576-usb/assets/en-p007-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.7](/docs/rockchip-rk3576-usb/assets/en-p007-figure-01.webp)
 
 <!-- en PDF p.7; unit 21 -->
 
@@ -124,7 +124,7 @@ RK3576 USB コントローラーと PHY の内部接続関係、および対応�
 
 <!-- en PDF p.8; unit 22 -->
 
-![英語版テクニカルフィギュア・PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-01.webp)
 
 <!-- en PDF p.8; unit 23 -->
 
@@ -132,7 +132,7 @@ RK3576 USB コントローラーと PHY の内部接続関係、および対応�
 
 <!-- en PDF p.8; unit 24 -->
 
-![英語版テクニカルフィギュア・PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-02.png)
+![英語版テクニカルフィギュア・PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-02.webp)
 
 <!-- en PDF p.8; unit 25 -->
 
@@ -180,7 +180,7 @@ RK3576は2つの独立したUSB 2.0 PHYsを支えます。 内部的に、すべ
 
 <!-- en PDF p.9; unit 36 -->
 
-![英語版テクニカルフィギュア・PDF p.9](/docs/rockchip-rk3576-usb/assets/en-p009-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.9](/docs/rockchip-rk3576-usb/assets/en-p009-figure-01.webp)
 
 <!-- en PDF p.9; unit 37 -->
 
@@ -268,7 +268,7 @@ RK3576 USB3.1 OTG0はUSB 3.1/DPのコンボPHYを利用します。 内部的に
 
 <!-- en PDF p.11; unit 57 -->
 
-![英語版テクニカルフィギュア・PDF p.11](/docs/rockchip-rk3576-usb/assets/en-p011-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.11](/docs/rockchip-rk3576-usb/assets/en-p011-figure-01.webp)
 
 <!-- en PDF p.11; unit 58 -->
 
@@ -350,7 +350,7 @@ RK3576 USB3.1 OTG1はUSB3.1/PCIe/SATAのコンボPHY1を利用します。 内�
 
 <!-- en PDF p.13; unit 75 -->
 
-![英語版テクニカルフィギュア・PDF p.13](/docs/rockchip-rk3576-usb/assets/en-p013-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.13](/docs/rockchip-rk3576-usb/assets/en-p013-figure-01.webp)
 
 <!-- en PDF p.13; unit 76 -->
 
@@ -524,7 +524,7 @@ RK3576 EVB1 USB 3.1 OTG0 Type-Cのハードウェア回路設計を例にとら�
 
 <!-- en PDF p.16; unit 116 -->
 
-![英語版テクニカルフィギュア・PDF p.16](/docs/rockchip-rk3576-usb/assets/en-p016-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.16](/docs/rockchip-rk3576-usb/assets/en-p016-figure-01.webp)
 
 <!-- en PDF p.17; unit 117 -->
 
@@ -532,7 +532,7 @@ RK3576 EVB1 USB 3.1 OTG0 Type-Cのハードウェア回路設計を例にとら�
 
 <!-- en PDF p.17; unit 118 -->
 
-![英語版テクニカルフィギュア・PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-01.webp)
 
 <!-- en PDF p.17; unit 119 -->
 
@@ -540,7 +540,7 @@ RK3576 EVB1 USB 3.1 OTG0 Type-Cのハードウェア回路設計を例にとら�
 
 <!-- en PDF p.17; unit 120 -->
 
-![英語版テクニカルフィギュア・PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-02.png)
+![英語版テクニカルフィギュア・PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-02.webp)
 
 <!-- en PDF p.17; unit 121 -->
 
@@ -572,7 +572,7 @@ RK3576 EVB1 USB 3.1 OTG0 Type-Cのハードウェア回路設計を例にとら�
 
 <!-- en PDF p.18; unit 129 -->
 
-![英語版テクニカルフィギュア・PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-01.webp)
 
 <!-- en PDF p.18; unit 130 -->
 
@@ -580,7 +580,7 @@ RK3576 EVB1 USB 3.1 OTG0 Type-Cのハードウェア回路設計を例にとら�
 
 <!-- en PDF p.18; unit 131 -->
 
-![英語版テクニカルフィギュア・PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-02.png)
+![英語版テクニカルフィギュア・PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-02.webp)
 
 <!-- en PDF p.18; unit 132 -->
 
@@ -612,7 +612,7 @@ RK3576 EVB1 USB 3.1 OTG0 Type-Cのハードウェア回路設計を例にとら�
 
 <!-- en PDF p.19; unit 139 -->
 
-![英語版テクニカルフィギュア・PDF p.19](/docs/rockchip-rk3576-usb/assets/en-p019-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.19](/docs/rockchip-rk3576-usb/assets/en-p019-figure-01.webp)
 
 <!-- en PDF p.19; unit 140 -->
 
@@ -620,7 +620,7 @@ RK3576 EVB1 USB 3.1 OTG0 Type-Cのハードウェア回路設計を例にとら�
 
 <!-- en PDF p.20; unit 141 -->
 
-![英語版テクニカルフィギュア・PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-01.png)
+![英語版テクニカルフィギュア・PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-01.webp)
 
 <!-- en PDF p.20; unit 142 -->
 
@@ -636,7 +636,7 @@ RK3576 EVB1 USB 3.1 OTG0 Type-Cのハードウェア回路設計を例にとら�
 
 <!-- en PDF p.20; unit 145 -->
 
-![英語版テクニカルフィギュア・PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-02.png)
+![英語版テクニカルフィギュア・PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-02.webp)
 
 <!-- en PDF p.20; unit 146 -->
 
@@ -2364,7 +2364,7 @@ VBUSDETは40kΩの内部プルダウンを持っています。 デバイスモ�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576の設計ガイドの参照・ 2-71/ 2-72](/assets/rk3576-hardware-series/rk3576-en-p90.png)](/assets/rk3576-hardware-series/rk3576-en-p90.png)
+[![RK3576の設計ガイドの参照・ 2-71/ 2-72](/assets/rk3576-hardware-series/rk3576-en-p90.webp)](/assets/rk3576-hardware-series/rk3576-en-p90.webp)
 
 オリジナル・PDF 90・2-71・2-72
 

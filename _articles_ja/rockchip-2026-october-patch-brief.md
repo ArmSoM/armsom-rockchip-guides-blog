@@ -16,7 +16,7 @@ tags:
 - RK3572
 - RK3308
 - CVE
-image: /assets/localized/figures/en/90f86adb77ab45348c74.png
+image: /assets/localized/figures/en/90f86adb77ab45348c74.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -97,6 +97,6 @@ cat /proc/device-tree/model
 
 ## ソースリストと読書ノート {#source-list-and-reading-notes}
 
-![供給された10月2026の6つの問題番号、トピック、レベル、モジュールおよび日付のRockchipパッチリスト](/assets/localized/figures/en/90f86adb77ab45348c74.png)
+![供給された10月2026の6つの問題番号、トピック、レベル、モジュールおよび日付のRockchipパッチリスト](/assets/localized/figures/en/90f86adb77ab45348c74.webp)
 
 原画は中国語で、各言語のコピー可能なテーブルで残っています。 6つの問題リンクは、チェックされた公式レコードにつながります。詳細と添付ファイルにはRedmineアクセスが必要になる場合があります。 このレビューでは、ラインバイラインパッチコード監査、パッチ実行またはハードウェアアプリケーション/テストではなく、説明、履歴、添付名をカバーしました。 マッチングSDKの公式チャンネルでパッケージを入手してください。この記事はホストしません。

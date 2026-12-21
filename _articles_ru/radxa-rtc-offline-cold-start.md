@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 Проблема может быть во времени выключения или во времени, показанном при запуске. При рассмотрении промышленных целей серии ROCK или ArmSoM аппаратную тактовую частоту, системную тактовую частоту и сетевую синхронизацию следует оценивать отдельно.
@@ -41,7 +41,7 @@ cat /sys/class/rtc/rtc0/name
 
 ## Документация платы и источники
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-forge1) · [Forge1 · Страница продукта](https://www.armsom.org/product-page/forge1)
 - [Аппаратный интерфейс серии Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

@@ -49,7 +49,7 @@ Panel: abstraction of LCD, HDMI and other display devices.
 
 RK2108
 
-![RK2108 display pipeline](/docs/rockchip-rtthread-display/assets/cn-p004-figure-01.png)
+![RK2108 display pipeline](/docs/rockchip-rtthread-display/assets/cn-p004-figure-01.webp)
 
 *RK2108 display pipeline*
 
@@ -57,7 +57,7 @@ For other platforms, see the display-pipeline description in Rockchip_Developer_
 
 ## 2. Software architecture
 
-![Display software architecture](/docs/rockchip-rtthread-display/assets/cn-p005-figure-01.png)
+![Display software architecture](/docs/rockchip-rtthread-display/assets/cn-p005-figure-01.webp)
 
 *Display software architecture*
 
@@ -194,7 +194,7 @@ Describes the VOP post color-matrix stage:
 | uint8_t *colorMatrixCoe | Conversion matrix coefficients |
 | uint8_t *colorMatrixOffset | Conversion matrix offsets |
 
-![Original color conversion matrix](/docs/rockchip-rtthread-display/assets/cn-p010-figure-01.png)
+![Original color conversion matrix](/docs/rockchip-rtthread-display/assets/cn-p010-figure-01.webp)
 
 *Original color conversion matrix*
 
@@ -245,7 +245,7 @@ Describes the VOP post-clip stage:
 
 RK2108
 
-![RK2108 data alignment](/docs/rockchip-rtthread-display/assets/cn-p011-figure-01.png)
+![RK2108 data alignment](/docs/rockchip-rtthread-display/assets/cn-p011-figure-01.webp)
 
 *RK2108 data alignment*
 
@@ -295,7 +295,7 @@ cd bsp/rockchip-pisces
 
 4. Open Kconfig, find “Panel Type” and define RT_USING_PANEL_NEW_PANEL following the existing config RT_USING_PANEL entries.
 
-![Kconfig new-panel example](/docs/rockchip-rtthread-display/assets/cn-p012-figure-01.png)
+![Kconfig new-panel example](/docs/rockchip-rtthread-display/assets/cn-p012-figure-01.webp)
 
 *Kconfig new-panel example*
 
@@ -314,7 +314,7 @@ cd bsp/rockchip-pisces
 
 ### 6.3 Typical scan timing
 
-![Display scan timing](/docs/rockchip-rtthread-display/assets/cn-p012-figure-02.png)
+![Display scan timing](/docs/rockchip-rtthread-display/assets/cn-p012-figure-02.webp)
 
 *Display scan timing*
 
@@ -360,7 +360,7 @@ cd bsp/rockchip-pisces
 
 1. MIPI DSI CMD example:
 
-![Initialization command screenshot excerpt](/docs/rockchip-rtthread-display/assets/cn-p014-figure-01.png)
+![Initialization command screenshot excerpt](/docs/rockchip-rtthread-display/assets/cn-p014-figure-01.webp)
 
 *Initialization command screenshot excerpt*
 
@@ -385,7 +385,7 @@ The first three hexadecimal bytes are Data Type, Delay and Payload Length. From 
 
 2. First-command decoding:
 
-![First initialization command](/docs/rockchip-rtthread-display/assets/cn-p014-figure-02.png)
+![First initialization command](/docs/rockchip-rtthread-display/assets/cn-p014-figure-02.webp)
 
 *First initialization command*
 
@@ -404,7 +404,7 @@ Payload: 0x11
 
 3. Second-command decoding:
 
-![Second initialization command](/docs/rockchip-rtthread-display/assets/cn-p015-figure-01.png)
+![Second initialization command](/docs/rockchip-rtthread-display/assets/cn-p015-figure-01.webp)
 
 *Second initialization command*
 
@@ -423,7 +423,7 @@ Payload: 0xf0 0x5a 0x5a
 
 4. Data Type definitions
 
-![Processor-sourced packet types](/docs/rockchip-rtthread-display/assets/cn-p015-figure-02.png)
+![Processor-sourced packet types](/docs/rockchip-rtthread-display/assets/cn-p015-figure-02.webp)
 
 *Processor-sourced packet types*
 
@@ -458,7 +458,7 @@ Payload: 0xf0 0x5a 0x5a
 | 0x0D | 00 1101 | Packed Pixel Stream, 30-bit RGB, 10-10-10 Format | Long |
 | 0x1D | 01 1101 | Packed Pixel Stream, 36-bit RGB, 12-12-12 Format | Long |
 
-![Packet types continued](/docs/rockchip-rtthread-display/assets/cn-p016-figure-01.png)
+![Packet types continued](/docs/rockchip-rtthread-display/assets/cn-p016-figure-01.webp)
 
 *Packet types continued*
 
@@ -473,7 +473,7 @@ Payload: 0xf0 0x5a 0x5a
 
 5. DCS Write
 
-![DCS Write types](/docs/rockchip-rtthread-display/assets/cn-p016-figure-02.png)
+![DCS Write types](/docs/rockchip-rtthread-display/assets/cn-p016-figure-02.webp)
 
 *DCS Write types*
 
@@ -487,7 +487,7 @@ A DCS packet contains one DCS-command byte and n parameter bytes. For n < 2, use
 
 6. Generic Write
 
-![Generic Write types](/docs/rockchip-rtthread-display/assets/cn-p016-figure-03.png)
+![Generic Write types](/docs/rockchip-rtthread-display/assets/cn-p016-figure-03.webp)
 
 *Generic Write types*
 
@@ -508,7 +508,7 @@ A Generic Packet contains n parameter bytes. For n < 3, use a Short Packet: n=0 
 
 10. Example
 
-![Dimming settings and commands](/docs/rockchip-rtthread-display/assets/cn-p017-figure-01.png)
+![Dimming settings and commands](/docs/rockchip-rtthread-display/assets/cn-p017-figure-01.webp)
 
 *Dimming settings and commands*
 
@@ -683,7 +683,7 @@ Display one frame using steps 1–9. For multiple frames, modify win_config and 
 
 1. Demo for panels supporting partial refresh in both X and Y.
 
-![XY partial-refresh coordinates](/docs/rockchip-rtthread-display/assets/cn-p021-figure-01.png)
+![XY partial-refresh coordinates](/docs/rockchip-rtthread-display/assets/cn-p021-figure-01.webp)
 
 *XY partial-refresh coordinates*
 
@@ -745,7 +745,7 @@ RT_ASSERT(ret == RT_EOK);
 
 2. Demo for Y-only partial refresh, without X support.
 
-![Y-only partial-refresh coordinates](/docs/rockchip-rtthread-display/assets/cn-p023-figure-01.png)
+![Y-only partial-refresh coordinates](/docs/rockchip-rtthread-display/assets/cn-p023-figure-01.webp)
 
 *Y-only partial-refresh coordinates*
 

@@ -45,7 +45,7 @@ La source spécifie RK3588 / Linux 5.10, avec BuildRoot et Android marqués Y et
 
 <!-- Source EN PDF p.16; unit 2 -->
 
-![Figure technique originale — PDF p.16](/assets/localized/figures/en/6d8627df1431a044139e.png)
+![Figure technique originale — PDF p.16](/assets/localized/figures/en/6d8627df1431a044139e.webp)
 
 <!-- Source EN PDF p.16; unit 3 -->
 
@@ -177,7 +177,7 @@ Les principales fonctions du module logiciel RkAiq sont : obtenir des statistiqu
 
 <!-- Source EN PDF p.18; unit 32 -->
 
-![Figure technique originale — PDF p.18](/docs/rockchip-isp30-development/assets/en-p018-X701.png)
+![Figure technique originale — PDF p.18](/docs/rockchip-isp30-development/assets/en-p018-X701.webp)
 
 <!-- Source EN PDF p.18; unit 33 -->
 
@@ -193,7 +193,7 @@ Le diagramme global du logiciel et du matériel de ISP30 est illustré à la fig
 
 <!-- Source EN PDF p.19; unit 36 -->
 
-![Figure technique originale — PDF p.19](/docs/rockchip-isp30-development/assets/en-p019-X706.png)
+![Figure technique originale — PDF p.19](/docs/rockchip-isp30-development/assets/en-p019-X706.webp)
 
 <!-- Source EN PDF p.19; unit 37 -->
 
@@ -225,7 +225,7 @@ Figure 1-2 Diagramme d'architecture générale de RkAiq
 
 <!-- Source EN PDF p.20; unit 44 -->
 
-![Figure technique originale — PDF p.20](/docs/rockchip-isp30-development/assets/en-p020-X710.png)
+![Figure technique originale — PDF p.20](/docs/rockchip-isp30-development/assets/en-p020-X710.webp)
 
 <!-- Source EN PDF p.20; unit 45 -->
 
@@ -261,7 +261,7 @@ L'intégration directe RkAiq lib peut être intégrée directement dans les appl
 
 <!-- Source EN PDF p.22; unit 53 -->
 
-![Figure technique originale — PDF p.22](/docs/rockchip-isp30-development/assets/en-p022-X717.png)
+![Figure technique originale — PDF p.22](/docs/rockchip-isp30-development/assets/en-p022-X717.webp)
 
 <!-- Source EN PDF p.23; unit 54 -->
 
@@ -1947,7 +1947,7 @@ Remarque : La fonction de traitement hors ligne n'a pas été testée.
 
 <!-- Source EN PDF p.46; unit 380 -->
 
-![Figure technique originale — PDF p.46](/docs/rockchip-isp30-development/assets/en-p046-X802.png)
+![Figure technique originale — PDF p.46](/docs/rockchip-isp30-development/assets/en-p046-X802.webp)
 
 <!-- Source EN PDF p.46; unit 381 -->
 
@@ -6493,7 +6493,7 @@ Si les paramètres sont correctement définis, l'exemple suivant est utilisé po
 
 <!-- Source EN PDF p.115; unit 1212 -->
 
-![Figure technique originale — PDF p.115](/docs/rockchip-isp30-development/assets/en-p115-X1039.png)
+![Figure technique originale — PDF p.115](/docs/rockchip-isp30-development/assets/en-p115-X1039.webp)
 
 <!-- Source EN PDF p.115; unit 1213 -->
 
@@ -6509,7 +6509,7 @@ Il y a plusieurs raisons pour lesquelles le scintillement peut survenir lorsque 
 
 <!-- Source EN PDF p.115; unit 1216 -->
 
-![Figure technique originale — PDF p.115](/docs/rockchip-isp30-development/assets/en-p115-X1040.png)
+![Figure technique originale — PDF p.115](/docs/rockchip-isp30-development/assets/en-p115-X1040.webp)
 
 <!-- Source EN PDF p.115; unit 1217 -->
 
@@ -6525,7 +6525,7 @@ fonction, en définissant deux séries d'expositions (différentes expositions e
 
 <!-- Source EN PDF p.116; unit 1220 -->
 
-![Figure technique originale — PDF p.116](/docs/rockchip-isp30-development/assets/en-p116-X1044.png)
+![Figure technique originale — PDF p.116](/docs/rockchip-isp30-development/assets/en-p116-X1044.webp)
 
 <!-- Source EN PDF p.116; unit 1221 -->
 
@@ -6533,7 +6533,7 @@ Comme le montre la figure, on peut observer que l'exposition oscille entre 59ms 
 
 <!-- Source EN PDF p.116; unit 1222 -->
 
-![Figure technique originale — PDF p.116](/docs/rockchip-isp30-development/assets/en-p116-X1045.png)
+![Figure technique originale — PDF p.116](/docs/rockchip-isp30-development/assets/en-p116-X1045.webp)
 
 <!-- Source EN PDF p.116; unit 1223 -->
 
@@ -6541,7 +6541,7 @@ Comme le montre la figure, on peut observer que l'exposition oscille entre 59ms 
 
 <!-- Source EN PDF p.116; unit 1224 -->
 
-![Figure technique originale — PDF p.116](/docs/rockchip-isp30-development/assets/en-p116-X1046.png)
+![Figure technique originale — PDF p.116](/docs/rockchip-isp30-development/assets/en-p116-X1046.webp)
 
 <!-- Source EN PDF p.117; unit 1225 -->
 
@@ -8966,7 +8966,7 @@ Le module AF se compose de deux parties : les statistiques d'information AF et l
 
 <!-- Source EN PDF p.147; unit 1720 -->
 
-![Figure technique originale — PDF p.147](/docs/rockchip-isp30-development/assets/en-p147-X1161.png)
+![Figure technique originale — PDF p.147](/docs/rockchip-isp30-development/assets/en-p147-X1161.webp)
 
 <!-- Source EN PDF p.147; unit 1721 -->
 
@@ -8986,7 +8986,7 @@ La sortie de windowB contient principalement des informations FV, des informatio
 
 <!-- Source EN PDF p.148; unit 1725 -->
 
-![Figure technique originale — PDF p.148](/docs/rockchip-isp30-development/assets/en-p148-X1167.png)
+![Figure technique originale — PDF p.148](/docs/rockchip-isp30-development/assets/en-p148-X1167.webp)
 
 <!-- Source EN PDF p.148; unit 1726 -->
 
@@ -23398,7 +23398,7 @@ ISP30 prend en charge le traitement des données d'image pour obtenir les inform
 
 <!-- Source EN PDF p.387; unit 4259 -->
 
-![Figure technique originale — PDF p.387](/assets/localized/figures/en/e0061909610ccb7d02e2.png)
+![Figure technique originale — PDF p.387](/assets/localized/figures/en/e0061909610ccb7d02e2.webp)
 
 <!-- Source EN PDF p.387; unit 4260 -->
 
@@ -24220,7 +24220,7 @@ Statistiques de découpe Image 15x15 blocs (comme montré dans le schéma de blo
 
 <!-- Source EN PDF p.399; unit 4415 -->
 
-![Figure technique originale — PDF p.399](/docs/rockchip-isp30-development/assets/en-p399-X2080.png)
+![Figure technique originale — PDF p.399](/docs/rockchip-isp30-development/assets/en-p399-X2080.webp)
 
 <!-- Source EN PDF p.399; unit 4416 -->
 
@@ -24710,7 +24710,7 @@ Mode linéaire AE LOG
 
 <!-- Source EN PDF p.409; unit 4487 -->
 
-![Figure technique originale — PDF p.409](/docs/rockchip-isp30-development/assets/en-p409-X2117.png)
+![Figure technique originale — PDF p.409](/docs/rockchip-isp30-development/assets/en-p409-X2117.webp)
 
 <!-- Source EN PDF p.409; unit 4488 -->
 
@@ -24843,7 +24843,7 @@ En résumé, vous pouvez connaître la luminosité du cadre actuel RawMeanLuma e
 
 <!-- Source EN PDF p.411; unit 4510 -->
 
-![Figure technique originale — PDF p.411](/docs/rockchip-isp30-development/assets/en-p411-X2122.png)
+![Figure technique originale — PDF p.411](/docs/rockchip-isp30-development/assets/en-p411-X2122.webp)
 
 <!-- Source EN PDF p.411; unit 4511 -->
 
@@ -25110,7 +25110,7 @@ Lorsque le mode est linéaire, le niveau de log de fusion est le suivant:
 
 <!-- Source EN PDF p.417; unit 4559 -->
 
-![Figure technique originale — PDF p.417](/docs/rockchip-isp30-development/assets/en-p417-X2143.png)
+![Figure technique originale — PDF p.417](/docs/rockchip-isp30-development/assets/en-p417-X2143.webp)
 
 <!-- Source EN PDF p.417; unit 4560 -->
 
@@ -25118,7 +25118,7 @@ Lorsque le mode est HDR et que le cadre de base est long, le niveau de log de fu
 
 <!-- Source EN PDF p.417; unit 4561 -->
 
-![Figure technique originale — PDF p.417](/docs/rockchip-isp30-development/assets/en-p417-X2144.png)
+![Figure technique originale — PDF p.417](/docs/rockchip-isp30-development/assets/en-p417-X2144.webp)
 
 <!-- Source EN PDF p.418; unit 4562 -->
 
@@ -25145,7 +25145,7 @@ Lorsque le mode est HDR et que le cadre de base est court, le niveau de log de f
 
 <!-- Source EN PDF p.418; unit 4564 -->
 
-![Figure technique originale — PDF p.418](/docs/rockchip-isp30-development/assets/en-p418-X2148.png)
+![Figure technique originale — PDF p.418](/docs/rockchip-isp30-development/assets/en-p418-X2148.webp)
 
 <!-- Source EN PDF p.419; unit 4565 -->
 
@@ -25202,7 +25202,7 @@ Quand le niveau de log RDC est 20ff3
 
 <!-- Source EN PDF p.420; unit 4573 -->
 
-![Figure technique originale — PDF p.420](/docs/rockchip-isp30-development/assets/en-p420-X2155.png)
+![Figure technique originale — PDF p.420](/docs/rockchip-isp30-development/assets/en-p420-X2155.webp)
 
 <!-- Source EN PDF p.421; unit 4574 -->
 
@@ -25294,7 +25294,7 @@ Lorsque la fonction Enhance est activée, le niveau de log Dehaze est de 2000ff3
 
 <!-- Source EN PDF p.423; unit 4588 -->
 
-![Figure technique originale — PDF p.423](/docs/rockchip-isp30-development/assets/en-p423-X2168.png)
+![Figure technique originale — PDF p.423](/docs/rockchip-isp30-development/assets/en-p423-X2168.webp)
 
 <!-- Source EN PDF p.423; unit 4589 -->
 
@@ -25319,7 +25319,7 @@ Lorsque la fonction Dehaze est activée et que cfg_alpha=0, le niveau de log Deh
 
 <!-- Source EN PDF p.424; unit 4591 -->
 
-![Figure technique originale — PDF p.424](/docs/rockchip-isp30-development/assets/en-p424-X2172.png)
+![Figure technique originale — PDF p.424](/docs/rockchip-isp30-development/assets/en-p424-X2172.webp)
 
 <!-- Source EN PDF p.424; unit 4592 -->
 
@@ -25345,7 +25345,7 @@ Lorsque la fonction Dehaze est activée et que cfg_alpha=1, le niveau de log Deh
 
 <!-- Source EN PDF p.424; unit 4594 -->
 
-![Figure technique originale — PDF p.424](/docs/rockchip-isp30-development/assets/en-p424-X2173.png)
+![Figure technique originale — PDF p.424](/docs/rockchip-isp30-development/assets/en-p424-X2173.webp)
 
 <!-- Source EN PDF p.425; unit 4595 -->
 
@@ -25370,7 +25370,7 @@ Lorsque la fonction Hist est activée, le niveau de log Dehaze est 2000ff3
 
 <!-- Source EN PDF p.425; unit 4597 -->
 
-![Figure technique originale — PDF p.425](/docs/rockchip-isp30-development/assets/en-p425-X2176.png)
+![Figure technique originale — PDF p.425](/docs/rockchip-isp30-development/assets/en-p425-X2176.webp)
 
 <!-- Source EN PDF p.426; unit 4598 -->
 
@@ -25439,7 +25439,7 @@ Sous-module CamHwIsp20
 
 <!-- Source EN PDF p.428; unit 4606 -->
 
-![Figure technique originale — PDF p.428](/docs/rockchip-isp30-development/assets/en-p428-X2185.png)
+![Figure technique originale — PDF p.428](/docs/rockchip-isp30-development/assets/en-p428-X2185.webp)
 
 <!-- Source EN PDF p.428; unit 4607 -->
 
@@ -25447,7 +25447,7 @@ Le journal ci-dessus n'est imprimé qu'une fois que la bibliothèque AIQ est cha
 
 <!-- Source EN PDF p.428; unit 4608 -->
 
-![Figure technique originale — PDF p.428](/docs/rockchip-isp30-development/assets/en-p428-X2186.png)
+![Figure technique originale — PDF p.428](/docs/rockchip-isp30-development/assets/en-p428-X2186.webp)
 
 <!-- Source EN PDF p.429; unit 4609 -->
 
@@ -25464,7 +25464,7 @@ La figure log ci-dessus montre les nouveaux paramètres configurés par le calqu
 
 <!-- Source EN PDF p.429; unit 4611 -->
 
-![Figure technique originale — PDF p.429](/docs/rockchip-isp30-development/assets/en-p429-X2190.png)
+![Figure technique originale — PDF p.429](/docs/rockchip-isp30-development/assets/en-p429-X2190.webp)
 
 <!-- Source EN PDF p.429; unit 4612 -->
 
@@ -25476,7 +25476,7 @@ Le sous-module de fil de la série Isp20Pol
 
 <!-- Source EN PDF p.429; unit 4614 -->
 
-![Figure technique originale — PDF p.429](/docs/rockchip-isp30-development/assets/en-p429-X2191.png)
+![Figure technique originale — PDF p.429](/docs/rockchip-isp30-development/assets/en-p429-X2191.webp)
 
 <!-- Source EN PDF p.429; unit 4615 -->
 
@@ -25493,7 +25493,7 @@ Le journal des figures ci-dessus commence un rechapage du cadre lorsque le mode 
 
 <!-- Source EN PDF p.429; unit 4617 -->
 
-![Figure technique originale — PDF p.429](/docs/rockchip-isp30-development/assets/en-p429-X2192.png)
+![Figure technique originale — PDF p.429](/docs/rockchip-isp30-development/assets/en-p429-X2192.webp)
 
 <!-- Source EN PDF p.429; unit 4618 -->
 
@@ -25513,7 +25513,7 @@ Sous-module CapteurHw
 
 <!-- Source EN PDF p.430; unit 4621 -->
 
-![Figure technique originale — PDF p.430](/docs/rockchip-isp30-development/assets/en-p430-X2195.png)
+![Figure technique originale — PDF p.430](/docs/rockchip-isp30-development/assets/en-p430-X2195.webp)
 
 <!-- Source EN PDF p.430; unit 4622 -->
 
@@ -25562,7 +25562,7 @@ Pour l'arrangement de stockage des données brutes12 en mémoire, en prenant un 
 
 <!-- Source EN PDF p.431; unit 4630 -->
 
-![Figure technique originale — PDF p.431](/docs/rockchip-isp30-development/assets/en-p431-X2199.png)
+![Figure technique originale — PDF p.431](/docs/rockchip-isp30-development/assets/en-p431-X2199.webp)
 
 transcription modifiable (le chiffre original a déjà des étiquettes chinoises):
 
@@ -25583,7 +25583,7 @@ Pour l'arrangement de stockage des données brutes12 en mémoire, en prenant un 
 
 <!-- Source EN PDF p.431; unit 4633 -->
 
-![Figure technique originale — PDF p.431](/docs/rockchip-isp30-development/assets/en-p431-X2200.png)
+![Figure technique originale — PDF p.431](/docs/rockchip-isp30-development/assets/en-p431-X2200.webp)
 
 transcription modifiable (le chiffre original a déjà des étiquettes chinoises):
 
@@ -25599,7 +25599,7 @@ transcription modifiable (le chiffre original a déjà des étiquettes chinoises
 
 <!-- Source EN PDF p.431; unit 4635 -->
 
-![Figure technique originale — PDF p.431](/assets/localized/figures/en/6254985e26f279e667fd.png)
+![Figure technique originale — PDF p.431](/assets/localized/figures/en/6254985e26f279e667fd.webp)
 
 transcription modifiable (le chiffre original a déjà des étiquettes chinoises):
 
@@ -25638,7 +25638,7 @@ Un bloc de données se compose de trois parties : ID identifiant, longueur du bl
 
 <!-- Source EN PDF p.432; unit 4640 -->
 
-![Figure technique originale — PDF p.432](/docs/rockchip-isp30-development/assets/en-p432-X2208.png)
+![Figure technique originale — PDF p.432](/docs/rockchip-isp30-development/assets/en-p432-X2208.webp)
 
 transcription modifiable (le chiffre original a déjà des étiquettes chinoises):
 
@@ -25691,7 +25691,7 @@ Définition du bloc brut
 
 <!-- Source EN PDF p.432; unit 4643 -->
 
-![Figure technique originale — PDF p.432](/assets/localized/figures/en/0ecbb9704eaf13f314a9.png)
+![Figure technique originale — PDF p.432](/assets/localized/figures/en/0ecbb9704eaf13f314a9.webp)
 
 transcription modifiable (le chiffre original a déjà des étiquettes chinoises):
 
@@ -25721,7 +25721,7 @@ Ce segment de données peut stocker des données d'image brutes, ou tampon fd ou
 
 <!-- Source EN PDF p.433; unit 4646 -->
 
-![Figure technique originale — PDF p.433](/assets/localized/figures/en/fcb113aaa154735815ed.png)
+![Figure technique originale — PDF p.433](/assets/localized/figures/en/fcb113aaa154735815ed.webp)
 
 transcription modifiable (le chiffre original a déjà des étiquettes chinoises):
 
@@ -25735,7 +25735,7 @@ Définition du bloc Statistiques de cadre
 
 <!-- Source EN PDF p.433; unit 4648 -->
 
-![Figure technique originale — PDF p.433](/docs/rockchip-isp30-development/assets/en-p433-X2214.png)
+![Figure technique originale — PDF p.433](/docs/rockchip-isp30-development/assets/en-p433-X2214.webp)
 
 transcription modifiable (le chiffre original a déjà des étiquettes chinoises):
 
@@ -25768,7 +25768,7 @@ Définition du bloc de format d'enregistrement
 
 <!-- Source EN PDF p.433; unit 4650 -->
 
-![Figure technique originale — PDF p.433](/docs/rockchip-isp30-development/assets/en-p433-X2215.png)
+![Figure technique originale — PDF p.433](/docs/rockchip-isp30-development/assets/en-p433-X2215.webp)
 
 transcription modifiable (le chiffre original a déjà des étiquettes chinoises):
 
@@ -25786,7 +25786,7 @@ Définition du bloc d'enregistrement
 
 <!-- Source EN PDF p.433; unit 4652 -->
 
-![Figure technique originale — PDF p.433](/assets/localized/figures/en/301e0dc72e840eaec30b.png)
+![Figure technique originale — PDF p.433](/assets/localized/figures/en/301e0dc72e840eaec30b.webp)
 
 transcription modifiable (le chiffre original a déjà des étiquettes chinoises):
 
@@ -25800,7 +25800,7 @@ Définition du bloc d'information de la plate-forme
 
 <!-- Source EN PDF p.433; unit 4654 -->
 
-![Figure technique originale — PDF p.433](/assets/localized/figures/en/2229d989f447b5210308.png)
+![Figure technique originale — PDF p.433](/assets/localized/figures/en/2229d989f447b5210308.webp)
 
 transcription modifiable (le chiffre original a déjà des étiquettes chinoises):
 

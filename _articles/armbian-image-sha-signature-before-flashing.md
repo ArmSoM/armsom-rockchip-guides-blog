@@ -13,8 +13,8 @@ tags:
 - Armbian
 - SHA-256
 - OpenPGP
-image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png
-social_image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png
+image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.webp
+social_image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.webp
 social_image_alt: One compressed image is checked against its digest and its detached signature
 ---
 
@@ -32,7 +32,7 @@ sha256sum -c "$image.sha"
 gpg --verify "$image.asc" "$image"
 ```
 
-![One compressed image is checked against its digest and its detached signature](/assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png)
+![One compressed image is checked against its digest and its detached signature](/assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.webp)
 
 ## Act on a mismatch
 

@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Pour vérifier le DHCP de FriendlyWrt/OpenWrt pour NanoPi ou ArmSoM, utilisez d'abord un commutateur indépendant ou un ordinateur portable de test directement connecté pour créer un segment de réseau isolé afin que l'expérience n'affecte pas la passerelle normale et l'équipement d'impression du bureau.
@@ -33,7 +33,7 @@ Dans la fenêtre contrôlée en ligne, sélectionnez un terminal ordinaire pour 
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Configuration OpenWrt DHCP et DNS](https://openwrt.org/docs/guide-user/base-system/dhcp)

@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-1.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-1.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -27,7 +27,7 @@ RK3572 が最初にボードが UART の出力、チェック力、メインク�
 
 ## 1. . 24 MHzの時計および負荷コンデンサー {#1-the-24-mhz-clock-and-load-capacitors}
 
-[![24 MHzの水晶参照回路](/assets/rk3572-hardware-20261119/guide-en-2-1.png)](/assets/rk3572-hardware-20261119/guide-en-2-1.png)
+[![24 MHzの水晶参照回路](/assets/rk3572-hardware-20261119/guide-en-2-1.webp)](/assets/rk3572-hardware-20261119/guide-en-2-1.webp)
 
 *24 MHzの水晶参照回路*
 
@@ -53,7 +53,7 @@ RK3572 が最初にボードが UART の出力、チェック力、メインク�
 
 ## 3. . 脈拍幅および力の沈殿の遅れを調節して下さい異なる {#3-reset-pulse-width-and-power-settling-delay-differ}
 
-[![RK3572のリセット回路](/assets/rk3572-hardware-20261119/guide-en-2-3.png)](/assets/rk3572-hardware-20261119/guide-en-2-3.png)
+[![RK3572のリセット回路](/assets/rk3572-hardware-20261119/guide-en-2-3.webp)](/assets/rk3572-hardware-20261119/guide-en-2-3.webp)
 
 *RK3572のリセット回路*
 
@@ -61,7 +61,7 @@ NPOR_uはP32にあり、活動的な低いです。 ガイドは、24 MHzクロ�
 
 RESET_LをPMUIO0_VCC1V8まで引きて下さい;参照の不足分コンデンサーは100 nFです。 PMICの双方向RESETBでコンセプションを回避するために、オープンドレイン外部のwatchdog出力を優先します。 サーマルプロテクションは、TSADC、RST_OUT、リセットチェーンを介して動作することができます。通常のデバッグGPIOとしてこのパスを再特定しないでください。
 
-[![リセットと熱保護パス](/assets/rk3572-hardware-20261119/guide-en-2-4.png)](/assets/rk3572-hardware-20261119/guide-en-2-4.png)
+[![リセットと熱保護パス](/assets/rk3572-hardware-20261119/guide-en-2-4.webp)](/assets/rk3572-hardware-20261119/guide-en-2-4.webp)
 
 *リセットと熱保護パス*
 
@@ -83,7 +83,7 @@ SARADC_IN0_BOOTはブートの順序を選びます;それを引っ張ること�
 | 10 | 10 kΩ | 88.7 kΩ | 3680 | EMMC → SDMMC0_m0 → USB |
 | 11 | 10 kΩ | NC | 4095 | EMMC → USB |
 
-[![ブート ADC抵抗器構成](/assets/rk3572-hardware-20261119/guide-en-2-5.png)](/assets/rk3572-hardware-20261119/guide-en-2-5.png)
+[![ブート ADC抵抗器構成](/assets/rk3572-hardware-20261119/guide-en-2-5.webp)](/assets/rk3572-hardware-20261119/guide-en-2-5.webp)
 
 *ブート ADC抵抗器構成*
 

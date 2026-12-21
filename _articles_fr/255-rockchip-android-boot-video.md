@@ -31,11 +31,11 @@ Ce guide explique le principe d'exploitation, la personnalisation et l'utilisati
 
 Pour une utilisation rapide voir §3. L'animation de démarrage native est étendue avec la lecture/le contrôle de bootvideo. Un autre changement important traite l'audio de démarrage-vidéo dans le service audio pour maintenir un volume stable. Le diagramme de flux original est divisé en deux objets d'image, montrés consécutivement ci-dessous.
 
-![Flux vidéo de démarrage, partie supérieure](/docs/rockchip-android-boot-video/images/bootvideo-flow.png)
+![Flux vidéo de démarrage, partie supérieure](/docs/rockchip-android-boot-video/images/bootvideo-flow.webp)
 
 Flux de vidéo de démarrage, partie supérieure - Figure source originale; page 6 (PDF).
 
-![Flux vidéo de démarrage, continuité](/docs/rockchip-android-boot-video/images/audio-flow.png)
+![Flux vidéo de démarrage, continuité](/docs/rockchip-android-boot-video/images/audio-flow.webp)
 
 Flux de vidéo,continuation - Figure source originale; page 6 (PDF).
 
@@ -65,7 +65,7 @@ Une compilation réussie copie bootanimation.ts dans le répertoire multimédia 
 out/target/product/rk3328_box/system/media/bootanimation.ts
 ```
 
-![Construire la sortie](/docs/rockchip-android-boot-video/images/installed-file.png)
+![Construire la sortie](/docs/rockchip-android-boot-video/images/installed-file.webp)
 
 Construisez la sortie - Figure source originale; page 7 (CN) en format PDF.
 

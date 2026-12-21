@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p222.png
+image: /assets/rk3588-hardware-series/rk3588-en-p222.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ Le tableau 3-7 définit les cibles PDN BIG dépendantes de la fréquence, et non
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3588 puissance PCB et PDN: cuivre, retours et découplage · 3-60](/assets/rk3588-hardware-series/rk3588-en-p222.png)](/assets/rk3588-hardware-series/rk3588-en-p222.png)
+[![RK3588 puissance PCB et PDN: cuivre, retours et découplage · 3-60](/assets/rk3588-hardware-series/rk3588-en-p222.webp)](/assets/rk3588-hardware-series/rk3588-en-p222.webp)
 
 Original anglais · PDF 222 · 3-60
 

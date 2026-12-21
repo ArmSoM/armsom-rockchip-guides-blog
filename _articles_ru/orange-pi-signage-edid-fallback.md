@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Это может быть связано с изменениями режима вывода, масштабирования телевизора или соотношения сторон браузера. Сначала сравните режим, считываемый Orange Pi, и фактическое время, используемое экраном, а затем измените размер шрифта веб-страницы. Этот тест можно использовать при развертывании на панели управления АрмСоМ.
@@ -40,7 +40,7 @@ cat /sys/class/drm/card*-*/status
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Официальная конфигурация уровня платы Orange Pi 5 Plus](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5plus.conf)

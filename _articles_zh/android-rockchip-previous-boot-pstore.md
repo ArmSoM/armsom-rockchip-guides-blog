@@ -13,8 +13,8 @@ tags:
 - Android
 - ramoops
 - pstore
-image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png
-social_image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png
+image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp
+social_image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp
 social_image_alt: 上一轮崩溃记录经过复位保留，和新一轮内核日志形成两条时间线
 ---
 
@@ -33,7 +33,7 @@ adb shell ls -la /sys/fs/pstore
 adb pull /sys/fs/pstore ./pstore-capture
 ```
 
-![上一轮崩溃记录经过复位保留，和新一轮内核日志形成两条时间线](/assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png)
+![上一轮崩溃记录经过复位保留，和新一轮内核日志形成两条时间线](/assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp)
 
 ## 目录为空能说明什么？
 

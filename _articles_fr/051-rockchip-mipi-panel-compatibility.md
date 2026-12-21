@@ -57,7 +57,7 @@ Ce guide aide les développeurs et les utilisateurs à configurer et à activer 
 
 Utilisez la capacité de transfert bidirectionnel de MIPI DSI Lane0 pour lire l'ID du panneau connecté et faire correspondre automatiquement une description de panneau prédéfinie dans l'arborescence des périphériques.
 
-![Lecture de l'identifiant du panneau par la voie MIPI DSI bidirectionnelle Lane0 (original chinois, page PDF 4)](/docs/rockchip-mipi-panel-compatibility/assets/cn-p4-X187.jpg)
+![Lecture de l'identifiant du panneau par la voie MIPI DSI bidirectionnelle Lane0 (original chinois, page PDF 4)](/docs/rockchip-mipi-panel-compatibility/assets/cn-p4-X187.webp)
 
 #### 2.1.2 Correction de l'arborescence des périphériques {#212-device-tree-fixup}
 

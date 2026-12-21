@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige1"]
 tags: ["RK3528", "hardware design", "ArmSoM"]
-image: "/assets/datasheet-series-20261110/rk3528-datasheet-p14.png"
+image: "/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp"
 ---
 
 This task-focused guide explains the source with key specifications, limitations and original figures. It is not a page-by-page translation or a complete pin/register manual. Vendor examples are not ArmSoM measurements. Check the actual board revision, schematic, SDK/BSP, kernel and drivers before applying them; no new hardware validation was performed for this article.
@@ -23,7 +23,7 @@ The V1.0 datasheet positions RK3528 for IPTV, OTT and multimedia equipment. Four
 
 
 
-[![RK3528 vendor block diagram](/assets/datasheet-series-20261110/rk3528-datasheet-p14.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p14.png)
+[![RK3528 vendor block diagram](/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp)
 
 *RK3528 vendor block diagram — Original English figure. `Rockchip RK3528 Datasheet V1.0-20230522.pdf`, PDF p. 14.*
 

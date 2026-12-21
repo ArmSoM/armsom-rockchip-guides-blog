@@ -30,7 +30,7 @@ Intégrer le client Widevine DRM dans un appareil/SoC, en distinguant les mises 
 
 Focus sur le CDM et OEMCrypto HAL en rouge:
 
-![Écosystème à grande surface (diagramme vectorielle source)](/docs/rockchip-android-widevine-l1/images/pdf-p03-1.png)
+![Écosystème à grande surface (diagramme vectorielle source)](/docs/rockchip-android-widevine-l1/images/pdf-p03-1.webp)
 
 Écosystème à grande surface (diagramme vectorielle source)
 
@@ -56,7 +56,7 @@ Le SDK demandé par GMS inclut le fournisseur/widevine par défaut. Les appareil
 
 Widevine prend directement en charge l'AOSP sans GMS. Flux de travail source :
 
-![flux de travail d'intégration AOSP (diagramme vectoriel source)](/docs/rockchip-android-widevine-l1/images/pdf-p05-2.png)
+![flux de travail d'intégration AOSP (diagramme vectoriel source)](/docs/rockchip-android-widevine-l1/images/pdf-p05-2.webp)
 
 flux de travail d'intégration AOSP (diagramme vectoriel source)
 
@@ -146,7 +146,7 @@ Convertir en kdb avec rkpacker et flash avec outil1.64, en conservant la compati
 
 Nouveau Android14 utilise Provisioning4.0 comme suit.
 
-![Figure technique de la source: PDF page 8, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p08-3.png)
+![Figure technique de la source: PDF page 8, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p08-3.webp)
 
 Figure technique de la source: PDF page 8, figure 1 (source chinoise)
 
@@ -160,33 +160,33 @@ Figure technique de la source: PDF page 8, figure 1 (source chinoise)
 
 Première confirmation de l'enregistrement des chipset(étape2). Registres AOSP avec Widevine; GMS utilise généralement a3pl et les informations existantes sur les produits APFE. Captures d'écran: sélectionnez un appareil→Edit→complete CPU Make/CPU Model→Inscrivez le DRM.
 
-![Figure technique de la source: PDF page 9, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p09-4.png)
+![Figure technique de la source: PDF page 9, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p09-4.webp)
 
 Figure technique de la source: PDF page 9, figure 1 (source chinoise)
 
-![Figure technique de la source : PDF page 9, figure 2 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p09-5.png)
+![Figure technique de la source : PDF page 9, figure 2 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p09-5.webp)
 
 Figure technique de la source : PDF page 9, figure 2 (source chinoise)
 
-![Figure technique de la source: PDF page 10, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p10-6.png)
+![Figure technique de la source: PDF page 10, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p10-6.webp)
 
 Figure technique de la source: PDF page 10, figure 1 (source chinoise)
 
-![Figure technique de la source: PDF page 10, figure 2 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p10-7.png)
+![Figure technique de la source: PDF page 10, figure 2 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p10-7.webp)
 
 Figure technique de la source: PDF page 10, figure 2 (source chinoise)
 
-![Figure technique de la source: PDF page 10, figure 3 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p10-8.png)
+![Figure technique de la source: PDF page 10, figure 3 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p10-8.webp)
 
 Figure technique de la source: PDF page 10, figure 3 (source chinoise)
 
-![Figure technique de la source: PDF page 10, figure 4 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p10-9.png)
+![Figure technique de la source: PDF page 10, figure 4 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p10-9.webp)
 
 Figure technique de la source: PDF page 10, figure 4 (source chinoise)
 
 L'exemple de formulaire sélectionne Provisionnement4.0, Key Upload, DICE No, OEM_CRYPTO_V18_5, TEE/TA OTA Oui, OTA individuelle Oui, protection de retour Oui, désactivation de débogage privilégié Oui, arrêt audio-sortie Non. LR utilise la touche Boîte à clés/Vérificateur. Champs5.1 Le support des sorties numériques (non spécifié si aucune sortie numérique/HDCP) et5.2 les sorties vidéo numériques invalidantes doivent refléter l'appareil, et non pas copier aveuglément HDCP_V2_3/Oui. Voici un exemple d'enregistrement réussi.
 
-![Figure technique de la source : PDF page 11, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p11-10.png)
+![Figure technique de la source : PDF page 11, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p11-10.webp)
 
 Figure technique de la source : PDF page 11, figure 1 (source chinoise)
 
@@ -205,7 +205,7 @@ Après la programmation de l'Atestation série/ID redémarre normalement une foi
 #define VENDOR_CSR_ID 67
 ```
 
-![Figure technique de la source: PDF page 12, figure 1 (source chinoise)](/assets/localized/figures/en/4947a86e1c97e83c9b59.png)
+![Figure technique de la source: PDF page 12, figure 1 (source chinoise)](/assets/localized/figures/en/4947a86e1c97e83c9b59.webp)
 
 Figure technique de la source: PDF page 12, figure 1 (source chinoise)
 
@@ -224,11 +224,11 @@ Connectez-vous à un réseau atteignant Google/YouTube; redémarrez ou attendez 
 
 Installez un nouveau Drminfo.apk. L'ID système doit correspondre à l'enregistrement; ignorer les différences entre le fournisseur et la version.
 
-![Figure technique de la source: PDF page 14, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p14-12.png)
+![Figure technique de la source: PDF page 14, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p14-12.webp)
 
 Figure technique de la source: PDF page 14, figure 1 (source chinoise)
 
-![Figure technique de la source: PDF page 15, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p15-13.png)
+![Figure technique de la source: PDF page 15, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p15-13.webp)
 
 Figure technique de la source: PDF page 15, figure 1 (source chinoise)
 
@@ -238,7 +238,7 @@ Pour Provisioning4.0 vérifier l'ID du système, non seulement Security Level=L1
 
 Les éléments de démonstration de la boîte rouge/flèche d'ExoPlayer devraient jouer plus de 1minute. Les formats dépendent du fournisseur/puce de SoC=s/common/vpu/etc/media_codecs_c2_rk***.xml et media_codecs_secure_rk***.xml.
 
-![Figure technique de la source: PDF page 16, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p16-14.png)
+![Figure technique de la source: PDF page 16, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p16-14.webp)
 
 Figure technique de la source: PDF page 16, figure 1 (source chinoise)
 
@@ -252,7 +252,7 @@ Non; la même puce/plateforme et la même version Android peuvent être utilisé
 
 DrmInfo montre L1; inspecter le logcat:
 
-![Figure technique de la source: PDF page 17, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p17-15.png)
+![Figure technique de la source: PDF page 17, figure 1 (source chinoise)](/docs/rockchip-android-widevine-l1/images/pdf-p17-15.webp)
 
 Figure technique de la source: PDF page 17, figure 1 (source chinoise)
 

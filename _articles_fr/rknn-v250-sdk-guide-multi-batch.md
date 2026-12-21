@@ -80,7 +80,7 @@ Sources et correction: le chinois suit le chinois V2.5.0 (182 pages); l'anglais,
 
 Il y a 3 cœurs à l'intérieur du NPU RK3588 et 2 cœurs à l'intérieur du NPU RK3576. Afin d'utiliser plus efficacement les performances multi-cœur, une fonction d'inférence multi-composants est fournie. Lorsque l'inférence multi-batches est activée, rknn_dup_context est appelé en interne pour copier le contexte ( rknn_dup_context copie uniquement l'Internal du contexte , et le Poids est réutilisé). Lorsque rknn_batch_size=2 , une copie est faite ; lorsque rknn_batch_size &gt;=3 , deux copies sont faites (au plus 3 cœurs fonctionnent en même temps, et seulement deux copies sont faites pour éviter les pertes de mémoire). Chaque contexte core_mask sera réglé à 0 pour permettre une programmation automatique à l'intérieur des multiples cœurs. Lorsque rknn_run() est exécuté, un pool de threads est créé en interne et 3 threads sont appelés en même temps pour effectuer une inférence sur les 3 contextes.
 
-![Figure 4-7 Diagramme de principe interne multi-lots](/assets/images/rknn-v250/sdk-guide/en/p121-figure-01.png)
+![Figure 4-7 Diagramme de principe interne multi-lots](/assets/images/rknn-v250/sdk-guide/en/p121-figure-01.webp)
 
 Figure 4-7 Diagramme de principe interne multi-lots
 
@@ -102,7 +102,7 @@ Afin d'obtenir des performances optimales, il est recommandé que rknn_batch_siz
 
 Lorsque la fonction multi-bateaux est activée, les tailles d'entrée et de sortie que l'on demande sont rknn_batch_size fois celles quand elle n'est pas activée. Chaque contexte interne calcule son propre décalage d'entrée, prend les données d'entrée pour inférence selon ce décalage d'entrée, puis calcule son propre décalage d'entrée, et écrit à sa propre sortie selon ce décalage d'entrée. En prenant le deuxième lot comme exemple, l'offset d'entrée est le input_size qui a été interrogé divisé par rknn_batch_size , et l'offset de sortie est le output_size qui a été interrogé divisé par rknn_batch_size .
 
-![Figure 4-8 Diagramme de décalage de l'adresse d'entrée et de sortie interne multi-lots](/assets/images/rknn-v250/sdk-guide/en/p122-figure-01.png)
+![Figure 4-8 Diagramme de décalage de l'adresse d'entrée et de sortie interne multi-lots](/assets/images/rknn-v250/sdk-guide/en/p122-figure-01.webp)
 
 Figure 4-8 Diagramme de décalage de l'adresse d'entrée et de sortie interne multi-lots
 

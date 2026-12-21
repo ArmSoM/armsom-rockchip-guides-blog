@@ -14,7 +14,7 @@ tags:
 - RK3528
 - RK3528A
 - conception matérielle
-image: /assets/rk3528-hardware-series/rk3528-p18.png
+image: /assets/rk3528-hardware-series/rk3528-p18.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending

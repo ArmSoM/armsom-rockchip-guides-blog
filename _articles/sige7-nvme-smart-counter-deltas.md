@@ -15,7 +15,7 @@ tags:
 - NVMe
 - SMART
 image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas.webp
-social_image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas-share.png
+social_image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas-share.webp
 social_image_alt: Illustrative changes between two SMART snapshots of one NVMe controller
 ---
 
@@ -48,7 +48,7 @@ Run the before and after reads at two distinct times. Check the controller path 
 
 Check the interval for shutdowns, restarts and kernel NVMe timeouts. An error-log count can include command errors, so inspect the entries. Compare important files against known checksums separately. Save the next snapshot after an orderly shutdown as a new baseline.
 
-![Sige7 portable NAS from the ArmSoMNAS case study](/assets/armsomnas-case/compact-desktop.png)
+![Sige7 portable NAS from the ArmSoMNAS case study](/assets/armsomnas-case/compact-desktop.webp)
 
 ## Technical references and further reading
 

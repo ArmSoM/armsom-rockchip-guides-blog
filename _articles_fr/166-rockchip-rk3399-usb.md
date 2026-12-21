@@ -57,7 +57,7 @@ Remarque :
 
 5. La connexion interne des contrôleurs USB RK3399 et des PHY (à l'exclusion de HSIC), ainsi que les interfaces physiques USB correspondantes, sont montrées à la figure 1-1 ci-dessous.
 
-![Figure technique originale 1, anglais PDF page 6](/docs/rockchip-rk3399-usb/assets/en-p006-figure-01.png)
+![Figure technique originale 1, anglais PDF page 6](/docs/rockchip-rk3399-usb/assets/en-p006-figure-01.webp)
 
 * Figure technique originale 1, anglais PDF page 6*
 
@@ -79,7 +79,7 @@ Figure 1-1 Schéma schématique des connexions USB et PHY RK3399 Remarque :
 
 RK3399 USB peut prendre en charge les types d'interface USB communs comme le montre la figure 2-1. Lors de la conception du produit, le circuit matériel USB peut être conçu de manière flexible selon les exigences réelles du scénario d'application.
 
-![Figure technique originale 2, anglais PDF page 7](/docs/rockchip-rk3399-usb/assets/en-p007-figure-01.png)
+![Figure technique originale 2, anglais PDF page 7](/docs/rockchip-rk3399-usb/assets/en-p007-figure-01.webp)
 
 * Figure technique originale 2, anglais PDF page 7*
 
@@ -91,13 +91,13 @@ Figure 2-1 Types d'interfaces USB pris en charge par RK3399
 
 Le type-C0/1 RK3588 prend en charge les fonctionnalités d'interface de type-C, comme le montre la figure 2-2 ci-dessous, avec les principales fonctionnalités prises en charge comme suit: Support pour PD Type-C (exige une puce de contrôleur de type-C externe) Support pour USB 3.1 Gen1 5Gbps support pour le mode alternatif DP
 
-![Figure technique originale 3, anglais PDF page 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-01.png)
+![Figure technique originale 3, anglais PDF page 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-01.webp)
 
 * Figure technique originale 3, anglais PDF page 8*
 
 Figure 2-2 Interface USB 3.1/DP de type C La définition de la broche pour les extrémités mâle et femelle de l'interface Type-C est présentée à la figure 2-3 ci-dessous.
 
-![Figure technique originale 4, anglais PDF page 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-02.png)
+![Figure technique originale 4, anglais PDF page 8](/docs/rockchip-rk3399-usb/assets/en-p008-figure-02.webp)
 
 *Figure technique originale 4, anglais PDF page 8*
 
@@ -169,7 +169,7 @@ RK3399 Type-C0 peut être divisé en une interface USB 3.1 indépendante de type
 
 Le RK3399 peut être simplifié vers une interface USB 2.0 de type C. Comme le montre la figure 2-4 : supporte la PD de type C (qui nécessite une puce externe de contrôleur de type C) supporte le transfert de données USB 2.0 480Mbps Ne supporte pas le mode DP Alternative Cette approche de conception vise principalement à simplifier la conception du circuit matériel, mais elle réduira le taux de transfert USB maximum. En même temps, pour pouvoir adapter cette interface, il faut apporter des modifications importantes au DTS USB Linux. Veuillez vous référer à la configuration USB 2.0 de type C uniquement DTS.
 
-![Figure technique originale 5, anglais PDF page 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-01.png)
+![Figure technique originale 5, anglais PDF page 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-01.webp)
 
 * Figure technique originale 5, anglais PDF page 12*
 
@@ -181,7 +181,7 @@ Figure 2-4 Interface USB 2.0 de type C uniquement
 
 Le RK3399 peut prendre en charge jusqu'à 2 interfaces USB 3.1 de type A, y compris: Type-C0 à Type-A USB 3.1 Type-C1 à Type-A USB 3.1
 
-![Figure technique originale 6, anglais PDF page 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-02.png)
+![Figure technique originale 6, anglais PDF page 12](/docs/rockchip-rk3399-usb/assets/en-p012-figure-02.webp)
 
 *Figure technique originale 6, anglais PDF page 12*
 
@@ -191,7 +191,7 @@ Figure 2-5 Interface USB 3.1
 
 Le RK3399 peut prendre en charge jusqu'à 4 interfaces USB 2.0 de type A, y compris: Type-C0 à Type-A USB 2.0 Type-C1 à Type-A USB 2.0 USB 2.0 HOST0 USB 2.0 HOST1
 
-![Figure technique originale 7, anglais PDF page 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-01.png)
+![Figure technique originale 7, anglais PDF page 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-01.webp)
 
 * Figure technique originale 7, anglais PDF page 13*
 
@@ -203,7 +203,7 @@ Figure 2-6 Interface USB 2.0 de type A
 
 Le type-C0/1 RK3399 peut supporter la conception de l'interface de Micro USB 3.1. Cependant, compte tenu de la plus grande surface de PCB occupée par l'interface Micro USB 3.1, elle est actuellement moins couramment utilisée dans les produits. La différence de broche entre Micro USB 3.1 et Type-A USB 3.1 est principalement l'ajout de la broche ID OTG, qui est utilisée pour la détection matérielle automatique des niveaux de tension ID et le changement automatique de logiciel de commutation du mode OTG Device/HOST. La broche OTG ID doit être connectée à la broche RK3399 TYPEC0_ID (Type_C1 correspond à TYPEC1_ID), et l'ID est tiré à l'intérieur jusqu'à un niveau de haute tension de 1.8V dans la puce, il n'est donc pas nécessaire de tirer le circuit externe.
 
-![Figure technique originale 8, anglais PDF page 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-02.png)
+![Figure technique originale 8, anglais PDF page 13](/docs/rockchip-rk3399-usb/assets/en-p013-figure-02.webp)
 
 * Figure technique originale 8, anglais PDF page 13*
 
@@ -213,7 +213,7 @@ Figure 2-7 Interface micro USB 3.1
 
 Le type-C0 RK3399 peut supporter la conception de l'interface de Micro USB 2.0. Cette approche de conception vise principalement à simplifier la conception du circuit matériel, mais elle réduira le taux de transfert USB maximal. La différence de broche entre Micro USB 2.0 et Type-A USB 2.0 est principalement l'ajout de la broche ID OTG, qui est utilisée pour la détection matérielle automatique des niveaux de tension ID et la commutation entre le mode OTG Device/HOST. La broche OTG ID doit être connectée à la broche RK3399 TYPEC0_ID. L'ID est déjà tiré à un niveau de haute tension de 1.8V internement dans la puce, il n'est donc pas nécessaire de tirer le circuit externe.
 
-![Figure technique originale 9, anglais PDF page 14](/docs/rockchip-rk3399-usb/assets/en-p014-figure-01.png)
+![Figure technique originale 9, anglais PDF page 14](/docs/rockchip-rk3399-usb/assets/en-p014-figure-01.webp)
 
 * Figure technique originale 9, anglais PDF page 14*
 

@@ -29,7 +29,7 @@ excerpt: "Полные протоколы RGB/MCU, поддержка платф
 
 RGB также называется DPI (Display Pixel Interface). Для синхронизации используются четыре сигнала: Vsync, Hsync, Den (Enable) и DCLK (Dotclk). В зависимости от способа синхронизации различают DE mode и SYNC mode. Тайминги выхода RGB Rockchip совместимы с обоими режимами.
 
-![Тайминги режима DE](/docs/rockchip-rgb-mcu/assets/cn-p4-1.png)
+![Тайминги режима DE](/docs/rockchip-rgb-mcu/assets/cn-p4-1.webp)
 
 *Тайминги режима DE*
 
@@ -39,7 +39,7 @@ RGB также называется DPI (Display Pixel Interface). Для син
 
 #### 1.1.2 Режим SYNC
 
-![Тайминги режима SYNC](/docs/rockchip-rgb-mcu/assets/cn-p5-1.png)
+![Тайминги режима SYNC](/docs/rockchip-rgb-mcu/assets/cn-p5-1.webp)
 
 *Тайминги режима SYNC*
 
@@ -51,7 +51,7 @@ MCU также называется DBI или интерфейсом 8080. Он
 
 #### 1.2.1 Тайминги записи
 
-![Тайминги записи MCU](/docs/rockchip-rgb-mcu/assets/cn-p6-1.png)
+![Тайминги записи MCU](/docs/rockchip-rgb-mcu/assets/cn-p6-1.webp)
 
 *Тайминги записи MCU*
 
@@ -59,7 +59,7 @@ CSX, D/CX и WRX последовательно переводятся в низ
 
 #### 1.2.2 Тайминги чтения
 
-![Тайминги чтения MCU и первые недействительные данные](/docs/rockchip-rgb-mcu/assets/cn-p6-2.png)
+![Тайминги чтения MCU и первые недействительные данные](/docs/rockchip-rgb-mcu/assets/cn-p6-2.webp)
 
 *Тайминги чтения MCU и первые недействительные данные*
 
@@ -374,7 +374,7 @@ RV1126B-P использует ROCKCHIP_MCU_DATA_MAP_DATA_1x24, чтобы ап�
 
 ### 4.1 Тракты вывода
 
-![Тракты RGB/MCU для VOP 1.0/2.0](/docs/rockchip-rgb-mcu/assets/cn-p15-1.png)
+![Тракты RGB/MCU для VOP 1.0/2.0](/docs/rockchip-rgb-mcu/assets/cn-p15-1.webp)
 
 *Тракты RGB/MCU для VOP 1.0/2.0*
 
@@ -458,7 +458,7 @@ VOP (Video Output Process) — блок обработки изображени�
 
 Datasheet панели содержит рекомендуемые display-timings. Значения можно подстраивать под приложение в пределах заданных минимальных и максимальных границ. Следующий datasheet соответствует примеру узла панели:
 
-![Исходная таблица таймингов панели примера](/docs/rockchip-rgb-mcu/assets/cn-p17-1.png)
+![Исходная таблица таймингов панели примера](/docs/rockchip-rgb-mcu/assets/cn-p17-1.webp)
 
 *Исходная таблица таймингов панели примера*
 
@@ -605,7 +605,7 @@ EXPORT_SYMBOL(drm_mode_vrefresh);
 
 Некоторые RGB-панели требуют команд инициализации через SPI. drivers/gpu/drm/panel/panel-simple.c поддерживает протокол 3-wire 9-bit serial interface:
 
-![Протокол инициализации трёхпроводного 9-битного SPI](/docs/rockchip-rgb-mcu/assets/cn-p20-1.png)
+![Протокол инициализации трёхпроводного 9-битного SPI](/docs/rockchip-rgb-mcu/assets/cn-p20-1.webp)
 
 *Протокол инициализации трёхпроводного 9-битного SPI*
 
@@ -1008,7 +1008,7 @@ VOP 2.0: arch/arm64/boot/dts/rockchip/rk3562-evb1-lp4x-v10-mcu-k350c4516t.dts. �
 
 Частота кадров обычно задаётся при инициализации последовательности и должна соответствовать расчёту в разделе настройки панели. Фрагмент руководства IC примера:
 
-![Исходная таблица регистра управления частотой кадров FRMCTR1](/docs/rockchip-rgb-mcu/assets/cn-p27-1.png)
+![Исходная таблица регистра управления частотой кадров FRMCTR1](/docs/rockchip-rgb-mcu/assets/cn-p27-1.webp)
 
 *Исходная таблица регистра управления частотой кадров FRMCTR1*
 
@@ -1018,7 +1018,7 @@ VOP 2.0: arch/arm64/boot/dts/rockchip/rk3562-evb1-lp4x-v10-mcu-k350c4516t.dts. �
 | 1-й параметр | 1 | 1 | ↑ | XX | FRS[3:0] / 0 / 0 / DIVA[1:0] | B0h |
 | 2-й параметр | 1 | 1 | ↑ | XX | 0 / 0 / 0 / RTNA[4:0] | 11h |
 
-![Исходный фрагмент соответствия FRS и частоты кадров](/docs/rockchip-rgb-mcu/assets/cn-p27-2.png)
+![Исходный фрагмент соответствия FRS и частоты кадров](/docs/rockchip-rgb-mcu/assets/cn-p27-2.webp)
 
 *Исходный фрагмент соответствия FRS и частоты кадров*
 
@@ -1041,15 +1041,15 @@ VOP 2.0: arch/arm64/boot/dts/rockchip/rk3562-evb1-lp4x-v10-mcu-k350c4516t.dts. �
 
 mcu-timing задаёт тайминги управляющих сигналов CSN/WEN/REN в режиме normal. Свойства соответствуют интервалам ниже. Подробные тайминги и требования взяты из datasheet панели примера DTS. Далее описана настройка mcu-timing и clock-frequency в display-timings.
 
-![Тайминги управляющих сигналов MCU normal](/docs/rockchip-rgb-mcu/assets/cn-p28-1.png)
+![Тайминги управляющих сигналов MCU normal](/docs/rockchip-rgb-mcu/assets/cn-p28-1.webp)
 
 *Тайминги управляющих сигналов MCU normal*
 
-![Тайминги записи/чтения панели](/docs/rockchip-rgb-mcu/assets/cn-p28-2.png)
+![Тайминги записи/чтения панели](/docs/rockchip-rgb-mcu/assets/cn-p28-2.webp)
 
 *Тайминги записи/чтения панели*
 
-![Исходные требования тайминга IC панели](/docs/rockchip-rgb-mcu/assets/cn-p29-1.png)
+![Исходные требования тайминга IC панели](/docs/rockchip-rgb-mcu/assets/cn-p29-1.webp)
 
 *Исходные требования тайминга IC панели*
 
@@ -1253,13 +1253,13 @@ static void mcu_interframe_work_func(struct work_struct *work)
 
 раздел аппаратных соединений выше.
 
-![Пример соединений контактов RGB/MCU](/docs/rockchip-rgb-mcu/assets/cn-p33-1.png)
+![Пример соединений контактов RGB/MCU](/docs/rockchip-rgb-mcu/assets/cn-p33-1.webp)
 
 *Пример соединений контактов RGB/MCU*
 
 2\. По datasheet панели настройте полярность enable/reset, последовательность питания и канал PWM подсветки. Для MCU-панели также задайте правильную последовательность инициализации.
 
-![Пример соединений reset, enable и PWM подсветки](/docs/rockchip-rgb-mcu/assets/cn-p33-2.png)
+![Пример соединений reset, enable и PWM подсветки](/docs/rockchip-rgb-mcu/assets/cn-p33-2.webp)
 
 *Пример соединений reset, enable и PWM подсветки*
 

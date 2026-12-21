@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 For ZERO 3W or ArmSoM collectors equipped with wireless modules, the application layer is concerned about how long there is no available data and whether it will be uploaded again after recovery.
@@ -33,7 +33,7 @@ For example, if 10 records are collected per second, a 15-second interruption mu
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Radxa ZERO 3 Series Hardware Interface](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

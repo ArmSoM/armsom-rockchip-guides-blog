@@ -178,7 +178,7 @@ Unterstützt programmierbare negative und positive Lautstärkeverstärkung
 
 <!-- source-page: 6; block: en-0038 -->
 
-![Technische Originalabbildung: 2.2 ACodec-Blockdiagramm (S. 6)](/docs/rockchip-rv-acodec/assets/en-p006-fig01.png)
+![Technische Originalabbildung: 2.2 ACodec-Blockdiagramm (S. 6)](/docs/rockchip-rv-acodec/assets/en-p006-fig01.webp)
 
 <!-- source-page: 6; block: en-0039 -->
 
@@ -190,7 +190,7 @@ Das Blockdiagramm zeigt 2 ADC-Eingänge zur Aufnahme und 1 DAC-Ausgang zur Wiede
 
 <!-- source-page: 7; block: en-0041 -->
 
-![Technische Originalabbildung: 2.2 ACodec-Blockdiagramm (S. 7)](/docs/rockchip-rv-acodec/assets/en-p007-fig01.png)
+![Technische Originalabbildung: 2.2 ACodec-Blockdiagramm (S. 7)](/docs/rockchip-rv-acodec/assets/en-p007-fig01.webp)
 
 <!-- source-page: 7; block: en-0042 -->
 
@@ -206,7 +206,7 @@ RV1126B/RV1126BP unterstützen standardmäßig zwei stromsparende, leistungsfäh
 
 <!-- source-page: 8; block: en-0045 -->
 
-![Technische Originalabbildung: 2.2 ACodec-Blockdiagramm (S. 8)](/docs/rockchip-rv-acodec/assets/en-p008-fig01.png)
+![Technische Originalabbildung: 2.2 ACodec-Blockdiagramm (S. 8)](/docs/rockchip-rv-acodec/assets/en-p008-fig01.webp)
 
 <!-- source-page: 8; block: en-0046 -->
 
@@ -801,7 +801,7 @@ Beispiel für eine Zweikanalaufnahme auf RV1106B/RV1103B: links Mikrofon, rechts
 
 <!-- source-page: 16; block: en-0150 -->
 
-![Technische Originalabbildung: 3.4 ACodec-Userspace-Konfiguration für RV1106B/RV1103B (S. 16)](/docs/rockchip-rv-acodec/assets/en-p016-fig01.png)
+![Technische Originalabbildung: 3.4 ACodec-Userspace-Konfiguration für RV1106B/RV1103B (S. 16)](/docs/rockchip-rv-acodec/assets/en-p016-fig01.webp)
 
 <!-- source-page: 16; block: en-0151 -->
 
@@ -1063,7 +1063,7 @@ Die erwartete Reihenfolge der Daten ist MIC0/MIC1/Loopback0. Die folgenden Diagr
 
 <!-- source-page: 21; block: en-0173 -->
 
-![Technische Originalabbildung: 3.5 ACodec-Userspace-Konfiguration für RV1126B/RV1126BP (S. 21)](/docs/rockchip-rv-acodec/assets/en-p021-fig01.png)
+![Technische Originalabbildung: 3.5 ACodec-Userspace-Konfiguration für RV1126B/RV1126BP (S. 21)](/docs/rockchip-rv-acodec/assets/en-p021-fig01.webp)
 
 <!-- source-page: 22; block: en-0174 -->
 

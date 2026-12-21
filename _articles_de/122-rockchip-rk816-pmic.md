@@ -48,17 +48,17 @@ Aus Anwendersicht werden die RK816-Funktionen als vier Bereiche beschrieben:
 
 ### 1.3 Pinfunktionen
 
-![Originalabbildung aus dem chinesischen PDF · p5](/docs/rockchip-rk816-pmic/assets/cn-p005-figure-01.png)
+![Originalabbildung aus dem chinesischen PDF · p5](/docs/rockchip-rk816-pmic/assets/cn-p005-figure-01.webp)
 
 *Originalabbildung aus dem chinesischen PDF · p5*
 
 Bei den folgenden Beschreibungen besonders auf die Pins SLEEP und INT achten.
 
-![Originalabbildung aus dem chinesischen PDF · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-01.png)
+![Originalabbildung aus dem chinesischen PDF · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-01.webp)
 
 *Originalabbildung aus dem chinesischen PDF · p6*
 
-![Originalabbildung aus dem chinesischen PDF · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-02.png)
+![Originalabbildung aus dem chinesischen PDF · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-02.webp)
 
 *Originalabbildung aus dem chinesischen PDF · p6*
 
@@ -158,7 +158,7 @@ Normalerweise Low für den normal-Modus; High schaltet auf sleep oder shutdown u
 
 2. Einschaltsequenz: SoC-Plattformen können unterschiedliche Reihenfolgen der Versorgungsschienen verlangen. Die Sequenzen sind unten dargestellt; Einzelheiten dem aktuellen passenden Datenblatt entnehmen.
 
-![Originalabbildung aus dem chinesischen PDF · p8](/docs/rockchip-rk816-pmic/assets/cn-p008-figure-01.png)
+![Originalabbildung aus dem chinesischen PDF · p8](/docs/rockchip-rk816-pmic/assets/cn-p008-figure-01.webp)
 
 *Originalabbildung aus dem chinesischen PDF · p8*
 
@@ -591,13 +591,13 @@ Schreiben: `echo w [addr] [value] > /sys/rk816/rk816_test`
 
 Beispiel: `echo r 0x2f > /sys/rk816/rk816_test` liest Register 0x2f; das Quellenergebnis ist 0x9b.
 
-![Originalabbildung aus dem chinesischen PDF · p16](/docs/rockchip-rk816-pmic/assets/cn-p016-figure-01.png)
+![Originalabbildung aus dem chinesischen PDF · p16](/docs/rockchip-rk816-pmic/assets/cn-p016-figure-01.webp)
 
 *Originalabbildung aus dem chinesischen PDF · p16*
 
 `echo w 0x2f 0x9c > /sys/rk816/rk816_test` setzt Register 0x2f auf 0x9c. Danach zur Kontrolle erneut lesen.
 
-![Originalabbildung aus dem chinesischen PDF · p17](/docs/rockchip-rk816-pmic/assets/cn-p017-figure-01.png)
+![Originalabbildung aus dem chinesischen PDF · p17](/docs/rockchip-rk816-pmic/assets/cn-p017-figure-01.webp)
 
 *Originalabbildung aus dem chinesischen PDF · p17*
 

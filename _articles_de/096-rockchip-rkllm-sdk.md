@@ -356,7 +356,7 @@ Bei einer NPU-Treiberversion unter v0.9.8 eine aktualisierte offizielle Firmware
 
 <!-- PDF p.13; extraction unit 58 -->
 
-![Technische Originalabbildung zu RKLLM — PDF p.13](/docs/rockchip-rkllm-sdk/assets/en-p013-figure-02.png)
+![Technische Originalabbildung zu RKLLM — PDF p.13](/docs/rockchip-rkllm-sdk/assets/en-p013-figure-02.webp)
 
 Kopierbare Abschrift des Originalprotokolls (keine ArmSoM-Messung; unkenntliches Konto nicht rekonstruiert):
 
@@ -1842,7 +1842,7 @@ export RKLLM_LOG_LEVEL=2
 
 <!-- PDF p.56; extraction unit 262 -->
 
-![Technische Originalabbildung zu RKLLM — PDF p.56](/docs/rockchip-rkllm-sdk/assets/en-p056-figure-02.png)
+![Technische Originalabbildung zu RKLLM — PDF p.56](/docs/rockchip-rkllm-sdk/assets/en-p056-figure-02.webp)
 
 Kopierbare Abschrift des Originalprotokolls (keine ArmSoM-Messung; unkenntliches Konto nicht rekonstruiert):
 
@@ -2048,7 +2048,7 @@ Nach dem Aufruf führt das Bereitstellungsskript folgende Schritte aus:
 
 <!-- PDF p.60; extraction unit 292 -->
 
-![Technische Originalabbildung zu RKLLM — PDF p.60](/docs/rockchip-rkllm-sdk/assets/en-p060-figure-02.png)
+![Technische Originalabbildung zu RKLLM — PDF p.60](/docs/rockchip-rkllm-sdk/assets/en-p060-figure-02.webp)
 
 Kopierbare Abschrift des Originalprotokolls (keine ArmSoM-Messung; unkenntliches Konto nicht rekonstruiert):
 
@@ -2082,7 +2082,7 @@ Im Folgenden wird die Implementierung von RKLLM-Server-Flask erläutert, um Code
 
 <!-- PDF p.61; extraction unit 296 -->
 
-![Technische Originalabbildung zu RKLLM — PDF p.61](/docs/rockchip-rkllm-sdk/assets/en-p061-figure-02.png)
+![Technische Originalabbildung zu RKLLM — PDF p.61](/docs/rockchip-rkllm-sdk/assets/en-p061-figure-02.webp)
 
 <!-- PDF p.61; extraction unit 297 -->
 
@@ -2547,7 +2547,7 @@ Gradio ist eine einfach nutzbare Python-Bibliothek zum schnellen Aufbau interakt
 
 <!-- PDF p.72; extraction unit 345 -->
 
-![Technische Originalabbildung zu RKLLM — PDF p.72](/docs/rockchip-rkllm-sdk/assets/en-p072-figure-02.png)
+![Technische Originalabbildung zu RKLLM — PDF p.72](/docs/rockchip-rkllm-sdk/assets/en-p072-figure-02.webp)
 
 <!-- PDF p.72; extraction unit 346 -->
 
@@ -2618,7 +2618,7 @@ Nach dem Aufruf führt das Bereitstellungsskript folgende Schritte aus:
 
 <!-- PDF p.74; extraction unit 360 -->
 
-![Technische Originalabbildung zu RKLLM — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-02.png)
+![Technische Originalabbildung zu RKLLM — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-02.webp)
 
 Kopierbare Abschrift des Originalprotokolls (keine ArmSoM-Messung; unkenntliches Konto nicht rekonstruiert):
 
@@ -2648,7 +2648,7 @@ Die Implementierung von RKLLM-Server-Gradio entspricht weitgehend RKLLM-Server-F
 
 <!-- PDF p.74; extraction unit 364 -->
 
-![Technische Originalabbildung zu RKLLM — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-03.png)
+![Technische Originalabbildung zu RKLLM — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-03.webp)
 
 <!-- PDF p.74; extraction unit 365 -->
 
@@ -2691,7 +2691,7 @@ client = Client("http://172.16.10.xx:8080/")
 
 <!-- PDF p.76; extraction unit 373 -->
 
-![Technische Originalabbildung zu RKLLM — PDF p.76](/assets/localized/figures/en/0593f27d5a192716617a.png)
+![Technische Originalabbildung zu RKLLM — PDF p.76](/assets/localized/figures/en/0593f27d5a192716617a.webp)
 
 Kopierbare Abschrift des Originalprotokolls (keine ArmSoM-Messung; unkenntliches Konto nicht rekonstruiert):
 

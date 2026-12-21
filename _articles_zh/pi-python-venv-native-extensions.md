@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 先在源板记录 Python 小版本、系统位数和依赖来源，再在目标镜像新建虚拟环境。源代码和测试输入可以随项目迁移。
@@ -42,7 +42,7 @@ python3 -m pip debug --verbose
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Raspberry Pi OS 软件文档](https://www.raspberrypi.com/documentation/computers/os.html)

@@ -84,7 +84,7 @@ La relation de connexion interne du contrôleur USB RK3576 et du PHY, ainsi que 
 
 <!-- en PDF p.6; unit 12 -->
 
-![Figure technique source anglaise · PDF p.6](/docs/rockchip-rk3576-usb/assets/en-p006-figure-01.png)
+![Figure technique source anglaise · PDF p.6](/docs/rockchip-rk3576-usb/assets/en-p006-figure-01.webp)
 
 <!-- en PDF p.6; unit 13 -->
 
@@ -116,7 +116,7 @@ Les deux contrôleurs USB indépendants de RK3576 peuvent prendre en charge diff
 
 <!-- en PDF p.7; unit 20 -->
 
-![Figure technique source anglaise · PDF p.7](/docs/rockchip-rk3576-usb/assets/en-p007-figure-01.png)
+![Figure technique source anglaise · PDF p.7](/docs/rockchip-rk3576-usb/assets/en-p007-figure-01.webp)
 
 <!-- en PDF p.7; unit 21 -->
 
@@ -124,7 +124,7 @@ Figure 2 Carte de trajectoire USB RK3576
 
 <!-- en PDF p.8; unit 22 -->
 
-![Figure technique source anglaise · PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-01.png)
+![Figure technique source anglaise · PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-01.webp)
 
 <!-- en PDF p.8; unit 23 -->
 
@@ -132,7 +132,7 @@ Figure 3 Carte de trajectoire USBDP RK3576 OTG0
 
 <!-- en PDF p.8; unit 24 -->
 
-![Figure technique source anglaise · PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-02.png)
+![Figure technique source anglaise · PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-02.webp)
 
 <!-- en PDF p.8; unit 25 -->
 
@@ -180,7 +180,7 @@ RK3576 prend en charge deux PHYs USB 2.0 indépendants. En interne, tous les PHY
 
 <!-- en PDF p.9; unit 36 -->
 
-![Figure technique source anglaise · PDF p.9](/docs/rockchip-rk3576-usb/assets/en-p009-figure-01.png)
+![Figure technique source anglaise · PDF p.9](/docs/rockchip-rk3576-usb/assets/en-p009-figure-01.webp)
 
 <!-- en PDF p.9; unit 37 -->
 
@@ -268,7 +268,7 @@ RK3576 USB3.1 OTG0 utilise l'USB 3.1/DP Combo PHY. À l'intérieur de la puce, l
 
 <!-- en PDF p.11; unit 57 -->
 
-![Figure technique source anglaise · PDF p.11](/docs/rockchip-rk3576-usb/assets/en-p011-figure-01.png)
+![Figure technique source anglaise · PDF p.11](/docs/rockchip-rk3576-usb/assets/en-p011-figure-01.webp)
 
 <!-- en PDF p.11; unit 58 -->
 
@@ -350,7 +350,7 @@ Le RK3576 USB3.1 OTG1 utilise un USB3.1/PCIe/SATA Combo PHY1. À l'intérieur de
 
 <!-- en PDF p.13; unit 75 -->
 
-![Figure technique source anglaise · PDF p.13](/docs/rockchip-rk3576-usb/assets/en-p013-figure-01.png)
+![Figure technique source anglaise · PDF p.13](/docs/rockchip-rk3576-usb/assets/en-p013-figure-01.webp)
 
 <!-- en PDF p.13; unit 76 -->
 
@@ -524,7 +524,7 @@ Prise en compte de la conception du circuit matériel de RK3576 EVB1 USB 3.1 OTG
 
 <!-- en PDF p.16; unit 116 -->
 
-![Figure technique source anglaise · PDF p.16](/docs/rockchip-rk3576-usb/assets/en-p016-figure-01.png)
+![Figure technique source anglaise · PDF p.16](/docs/rockchip-rk3576-usb/assets/en-p016-figure-01.webp)
 
 <!-- en PDF p.17; unit 117 -->
 
@@ -532,7 +532,7 @@ Figure 8 Circuit de type C RK3576
 
 <!-- en PDF p.17; unit 118 -->
 
-![Figure technique source anglaise · PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-01.png)
+![Figure technique source anglaise · PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-01.webp)
 
 <!-- en PDF p.17; unit 119 -->
 
@@ -540,7 +540,7 @@ Figure 9 Interface de type C RK3576
 
 <!-- en PDF p.17; unit 120 -->
 
-![Figure technique source anglaise · PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-02.png)
+![Figure technique source anglaise · PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-02.webp)
 
 <!-- en PDF p.17; unit 121 -->
 
@@ -572,7 +572,7 @@ Cette solution est applicable à RK3576 USB 3.1 OTG0 Type-C, qui peut être divi
 
 <!-- en PDF p.18; unit 129 -->
 
-![Figure technique source anglaise · PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-01.png)
+![Figure technique source anglaise · PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-01.webp)
 
 <!-- en PDF p.18; unit 130 -->
 
@@ -580,7 +580,7 @@ Figure 11 Circuit USB 3.1/DP de type RK3576
 
 <!-- en PDF p.18; unit 131 -->
 
-![Figure technique source anglaise · PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-02.png)
+![Figure technique source anglaise · PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-02.webp)
 
 <!-- en PDF p.18; unit 132 -->
 
@@ -612,7 +612,7 @@ Cette solution est applicable pour RK3576 USB 3.1 OTG0 Type-C qui peut être div
 
 <!-- en PDF p.19; unit 139 -->
 
-![Figure technique source anglaise · PDF p.19](/docs/rockchip-rk3576-usb/assets/en-p019-figure-01.png)
+![Figure technique source anglaise · PDF p.19](/docs/rockchip-rk3576-usb/assets/en-p019-figure-01.webp)
 
 <!-- en PDF p.19; unit 140 -->
 
@@ -620,7 +620,7 @@ Figure 13 Circuit USB 2.0/DP de type RK3576
 
 <!-- en PDF p.20; unit 141 -->
 
-![Figure technique source anglaise · PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-01.png)
+![Figure technique source anglaise · PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-01.webp)
 
 <!-- en PDF p.20; unit 142 -->
 
@@ -636,7 +636,7 @@ Comme mentionné précédemment, la différence clé entre RK3576 USB3.1 OTG0 et
 
 <!-- en PDF p.20; unit 145 -->
 
-![Figure technique source anglaise · PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-02.png)
+![Figure technique source anglaise · PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-02.webp)
 
 <!-- en PDF p.20; unit 146 -->
 
@@ -2364,7 +2364,7 @@ VBUSDET a environ 40k. Le niveau élevé en mode périphérique est de 2,7–3.3
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 référence de conception-guide · 2-71 / 2-72](/assets/rk3576-hardware-series/rk3576-en-p90.png)](/assets/rk3576-hardware-series/rk3576-en-p90.png)
+[![RK3576 référence de conception-guide · 2-71 / 2-72](/assets/rk3576-hardware-series/rk3576-en-p90.webp)](/assets/rk3576-hardware-series/rk3576-en-p90.webp)
 
 Original anglais · PDF 90 · 2-71 / 2-72
 

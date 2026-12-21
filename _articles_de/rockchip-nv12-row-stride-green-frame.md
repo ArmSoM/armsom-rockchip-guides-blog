@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Das Lesen ausgerichteter Rockchip-Videopuffer als ein kontinuierliches, enges Bild kann zu einer Fehlausrichtung auf der rechten Seite oder zu Verschiebungen der Farbebene führen. Rufen Sie das Layout zunächst von der Produktionspufferschnittstelle ab und leiten Sie es nicht nur von der Bildschirmgröße ab.
@@ -42,7 +42,7 @@ Speichern Sie den ursprünglichen Deskriptor, die konvertierte Kompaktkarte und 
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Rockchip MPP- und Codec-Beispiele](https://github.com/rockchip-linux/mpp)

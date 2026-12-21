@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["P2pro"]
 tags: ["RK3308", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/3d9001ca97cd457f6636.png"
+image: "/assets/localized/figures/en/3d9001ca97cd457f6636.webp"
 ---
 
 # Периферия RK3308: USB, RMII, дисплей и отладка
@@ -35,19 +35,19 @@ LCDC имеет 18 линий данных; RGB/MCU выбирают по исх
 
 В этой подборке доступны только китайские оригиналы. Все четыре языка используют одинаковые исходные изображения с контекстом; надписи внутри не переведены. Текст редактируемый. Указаны физические страницы PDF.
 
-[![Периферия RK3308: USB, RMII, дисплей и отладка · PDF 43](/assets/localized/figures/en/3d9001ca97cd457f6636.png)](/assets/localized/figures/en/3d9001ca97cd457f6636.png)
+[![Периферия RK3308: USB, RMII, дисплей и отладка · PDF 43](/assets/localized/figures/en/3d9001ca97cd457f6636.webp)](/assets/localized/figures/en/3d9001ca97cd457f6636.webp)
 
 PDF 43
 
-[![Периферия RK3308: USB, RMII, дисплей и отладка · PDF 45](/assets/localized/figures/en/37f94e9feee9320af30c.png)](/assets/localized/figures/en/37f94e9feee9320af30c.png)
+[![Периферия RK3308: USB, RMII, дисплей и отладка · PDF 45](/assets/localized/figures/en/37f94e9feee9320af30c.webp)](/assets/localized/figures/en/37f94e9feee9320af30c.webp)
 
 PDF 45
 
-[![Периферия RK3308: USB, RMII, дисплей и отладка · PDF 47](/assets/localized/figures/en/3b50987428b350a07072.png)](/assets/localized/figures/en/3b50987428b350a07072.png)
+[![Периферия RK3308: USB, RMII, дисплей и отладка · PDF 47](/assets/localized/figures/en/3b50987428b350a07072.webp)](/assets/localized/figures/en/3b50987428b350a07072.webp)
 
 PDF 47
 
-[![Периферия RK3308: USB, RMII, дисплей и отладка · PDF 48](/assets/localized/figures/en/6e33410ee69b68584a4a.png)](/assets/localized/figures/en/6e33410ee69b68584a4a.png)
+[![Периферия RK3308: USB, RMII, дисплей и отладка · PDF 48](/assets/localized/figures/en/6e33410ee69b68584a4a.webp)](/assets/localized/figures/en/6e33410ee69b68584a4a.webp)
 
 PDF 48
 

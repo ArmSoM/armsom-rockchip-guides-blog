@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 When reviewing ROCK 5B, 5B+ or converting the same industrial case into an ArmSoM terminal, first determine the PCB revision, obtain the corresponding mechanical diagram and interface layout, and then decide whether to use the mold.
@@ -33,7 +33,7 @@ Use an equal-proportion hole template or the first version of the casing to test
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B Series Description](https://docs.radxa.com/en/rock5/rock5b/getting-started/introduction)

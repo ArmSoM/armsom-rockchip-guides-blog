@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Перечисление в документации SPI, UART и PWM не означает, что каждый набор функций будет работать одновременно на одном и том же наборе физических контактов. При оценке штыревого разъема ROCK 5B или замене несущей платы на ArmSoM распределите ресурсы для всего проекта.
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Проверка 40-контактного разъема для Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/getting-started/interface-usage/pin-40-test)

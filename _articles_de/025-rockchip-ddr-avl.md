@@ -74,7 +74,7 @@ Verwenden Sie auf RK3399 für stabilen Betrieb rk3399_ddr_XXXMHz_v1.22.bin und r
 
 Es dürfen nur Bauteile nach Wochencode 1937 (2019, Woche 37) verwendet werden. Frühere Bauteile können Abstürze oder Instabilität verursachen.
 
-![Originalfoto der Bauteilkennzeichnung [5]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure01.png)
+![Originalfoto der Bauteilkennzeichnung [5]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure01.webp)
 
 *Originalfoto der Bauteilkennzeichnung [5]*
 
@@ -90,7 +90,7 @@ Aktualisieren Sie auf RK3568/RK3566 den Loader auf rk3568_ddr_xxxMHz_v1.09.bin /
 
 Verwenden Sie nur Bauteile nach Wochencode 2101 (2021, Woche 01); frühere Bauteile können Abstürze oder Instabilität verursachen.
 
-![Originalfoto der Bauteilkennzeichnung [8]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure02.png)
+![Originalfoto der Bauteilkennzeichnung [8]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure02.webp)
 
 *Originalfoto der Bauteilkennzeichnung [8]*
 
@@ -98,7 +98,7 @@ Verwenden Sie nur Bauteile nach Wochencode 2101 (2021, Woche 01); frühere Baute
 
 Verwenden Sie nur Bauteile nach Wochencode 2118. Die ersten vier Ziffern der dritten Beschriftungszeile stehen für 2021, Woche 18. Frühere Bauteile können Abstürze oder Instabilität verursachen.
 
-![Originalfoto der Bauteilkennzeichnung [9]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure03.png)
+![Originalfoto der Bauteilkennzeichnung [9]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure03.webp)
 
 *Originalfoto der Bauteilkennzeichnung [9]*
 
@@ -106,7 +106,7 @@ Verwenden Sie nur Bauteile nach Wochencode 2118. Die ersten vier Ziffern der dri
 
 Verwenden Sie nur Bauteile nach Wochencode 022. Die ersten drei Ziffern der vierten Beschriftungszeile stehen für 2020, Woche 22. Frühere Bauteile können Abstürze oder Instabilität verursachen.
 
-![Originalfoto der Bauteilkennzeichnung [10]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure04.png)
+![Originalfoto der Bauteilkennzeichnung [10]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure04.webp)
 
 *Originalfoto der Bauteilkennzeichnung [10]*
 
@@ -122,7 +122,7 @@ Aktualisieren Sie für den LPDDR4X-Modus auf RK3568/RK3566 die DDR-bin-Datei auf
 
 Verwenden Sie nur Bauteile nach Wochencode 201. Die Quelle deutet die ersten drei Ziffern der vierten Zeile als 2022, Woche 2; frühere Bauteile können abstürzen. Die Zuordnung von Code und Datum muss bestätigt werden.
 
-![Originalfoto der Bauteilkennzeichnung [13]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure05.png)
+![Originalfoto der Bauteilkennzeichnung [13]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure05.webp)
 
 *Originalfoto der Bauteilkennzeichnung [13]*
 
@@ -146,11 +146,11 @@ Aktualisieren Sie auf RK3588 auf rk3588_ddr_lp4_2112MHz_lp5_2736MHz_v1.10.bin un
 
 Im Mustervergleich der Quelle kann das linke Muster beim Booten scheitern; das rechte Muster bestand den Test der Quelle.
 
-![Originalfoto der Bauteilkennzeichnung [18] — FAIL](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure06.png)
+![Originalfoto der Bauteilkennzeichnung [18] — FAIL](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure06.webp)
 
 *Originalfoto der Bauteilkennzeichnung [18] — FAIL*
 
-![Originalfoto der Bauteilkennzeichnung [18] — PASS](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure07.png)
+![Originalfoto der Bauteilkennzeichnung [18] — PASS](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure07.webp)
 
 *Originalfoto der Bauteilkennzeichnung [18] — PASS*
 
@@ -162,7 +162,7 @@ Aktualisieren Sie auf RK3576 die DDR-bin-Datei auf V1.04 oder neuer.
 
 Nur Produkte nach Wochencode 2328 sind mit S/A gekennzeichnet. Produkte vor 2328 sind N/A und funktionieren möglicherweise nicht in Kundenanwendungen. Die Quelle deutet die letzten vier Ziffern der dritten Zeile zugleich als 2024, Woche 11, während ein anderer Satz 2023, Woche 28 nennt. Dieser Widerspruch bleibt zur Klärung erhalten.
 
-![Originalfoto der Bauteilkennzeichnung [20]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure01.png)
+![Originalfoto der Bauteilkennzeichnung [20]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure01.webp)
 
 *Originalfoto der Bauteilkennzeichnung [20]*
 
@@ -178,7 +178,7 @@ Deaktivieren Sie vor dem Einsatz automatischen Self-Refresh, Frequenzumschaltung
 
 Produkte mit den Wochencodes 2333, 2409, 2417, 2419, 2427 und 2431 erfüllen die Anforderungen nicht. Das Beispiel verwendet die ersten vier Ziffern der dritten Zeile; 2333 steht für 2023, Woche 33.
 
-![Originalfoto der Bauteilkennzeichnung [23]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure02.png)
+![Originalfoto der Bauteilkennzeichnung [23]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure02.webp)
 
 *Originalfoto der Bauteilkennzeichnung [23]*
 
@@ -218,7 +218,7 @@ Verwenden Sie auf RK3576 rk3576_ddr_lp4_2112MHz_lp5_2736MHz_v1.10.bin oder neuer
 
 BWMYAX32P8A-64G nach Wochencode 2514 ist S/A. Frühere Produktion ist N/A und funktioniert in der genannten Kundenanwendung nicht ordnungsgemäß. Die Quelle bezeichnet 2514 sowohl als „2025, Woche 4“ als auch als „Woche 14“; die Chargengrenze muss geklärt werden. BWMYAX32P8A-32G nach Wochencode 2502 ist S/A. Frühere Produktion ist N/A; vor Woche 2 des Jahres 2025 tritt der beschriebene Fehler in der Kundenanwendung auf.
 
-![Originalfoto der Bauteilkennzeichnung [32]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure03.png)
+![Originalfoto der Bauteilkennzeichnung [32]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure03.webp)
 
 *Originalfoto der Bauteilkennzeichnung [32]*
 

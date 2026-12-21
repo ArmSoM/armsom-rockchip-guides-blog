@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: []
 tags: ["SDDiskTool", "Rockchip", "生产测试", "固件升级"]
-image: "/assets/guides-20261208/sd-upgrade-en.png"
-social_image: "/assets/guides-20261208/sd-upgrade-en.png"
+image: "/assets/guides-20261208/sd-upgrade-en.webp"
+social_image: "/assets/guides-20261208/sd-upgrade-en.webp"
 social_image_alt: "从制作 SD 升级卡到拔卡复核版本的步骤"
 ---
 
 卡写完后看到 `Success`，只能签收 PC 端这一步。现场真正要交付的是另一件事：升级卡拔掉、板子重新上电，运行的仍是约定的固件。尤其是要把卡寄给客户时，要事先说明它是从卡启动，还是会改写板载存储。
 
-![从制作 SD 升级卡到拔卡复核版本的步骤](/assets/guides-20261208/sd-upgrade-en.png)
+![从制作 SD 升级卡到拔卡复核版本的步骤](/assets/guides-20261208/sd-upgrade-en.webp)
 
 ## 给每张交付卡写明用途
 

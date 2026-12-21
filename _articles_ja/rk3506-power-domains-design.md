@@ -15,7 +15,7 @@ tags:
 - RK3506
 - ハードウェア設計
 - ArmSoM
-image: /assets/localized/figures/en/7774ca24073f73b1a7c4.png
+image: /assets/localized/figures/en/7774ca24073f73b1a7c4.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -77,19 +77,19 @@ RK3506ハードウェア設計ガイドV1.0(2024-09)に基づく、G2とB/Jを�
 
 中国語のみのオリジナルは、このバッチでご利用いただけます。 同じソースイメージを4言語で使用し、図文を保持する。画像ラベルは翻訳されていない。 編集可能。 ページの数字は、物理的なPDFページです。
 
-[![RK3506 パワードメイン: G2、B/J、キャリア境界線・PDF 36](/assets/localized/figures/en/7774ca24073f73b1a7c4.png)](/assets/localized/figures/en/7774ca24073f73b1a7c4.png)
+[![RK3506 パワードメイン: G2、B/J、キャリア境界線・PDF 36](/assets/localized/figures/en/7774ca24073f73b1a7c4.webp)](/assets/localized/figures/en/7774ca24073f73b1a7c4.webp)
 
 PDF 61 データシート
 
-[![RK3506 パワードメイン: G2、B/J、キャリア境界線・PDF 42](/assets/localized/figures/en/c2dede1529b50bb4b5d3.png)](/assets/localized/figures/en/c2dede1529b50bb4b5d3.png)
+[![RK3506 パワードメイン: G2、B/J、キャリア境界線・PDF 42](/assets/localized/figures/en/c2dede1529b50bb4b5d3.webp)](/assets/localized/figures/en/c2dede1529b50bb4b5d3.webp)
 
 PDF 42 データシート
 
-[![RK3506 パワードメイン: G2、B/J、キャリア境界線・PDF 47](/assets/localized/figures/en/8014cca5d2f05952e85f.png)](/assets/localized/figures/en/8014cca5d2f05952e85f.png)
+[![RK3506 パワードメイン: G2、B/J、キャリア境界線・PDF 47](/assets/localized/figures/en/8014cca5d2f05952e85f.webp)](/assets/localized/figures/en/8014cca5d2f05952e85f.webp)
 
 PDF 74 データシート
 
-[![RK3506 パワードメイン: G2、B/J、キャリア境界線・PDF 49](/assets/localized/figures/en/cd5a9031883008e548cc.png)](/assets/localized/figures/en/cd5a9031883008e548cc.png)
+[![RK3506 パワードメイン: G2、B/J、キャリア境界線・PDF 49](/assets/localized/figures/en/cd5a9031883008e548cc.webp)](/assets/localized/figures/en/cd5a9031883008e548cc.webp)
 
 PDF 49 データシート
 

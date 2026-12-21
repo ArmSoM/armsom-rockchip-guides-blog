@@ -10,10 +10,10 @@ author: "ArmSoM"
 category: "linux"
 products: ["CM5"]
 tags: ["Armbian", "Linux", "ArmSoM", "Rockchip", "Debian", "Ubuntu"]
-image: "/assets/rk3576/cm5.png"
+image: "/assets/rk3576/cm5.webp"
 ---
 
-![CM5 with Armbian: from compute-module prototype to a custom Linux device](/assets/rk3576/cm5.png)
+![CM5 with Armbian: from compute-module prototype to a custom Linux device](/assets/rk3576/cm5.webp)
 
 *Official ArmSoM product image; illustrated chip capabilities do not establish complete acceleration support in an Armbian image.*
 

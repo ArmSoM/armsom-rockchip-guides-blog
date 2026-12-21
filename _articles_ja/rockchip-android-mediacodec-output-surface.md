@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Rockchip Android デバイスにプレーヤーを移植する場合は、アプリケーションによって実際に選択されるコーデック コンポーネントと出力ターゲットから始める必要があります。
@@ -33,7 +33,7 @@ Rockchip Android デバイスにプレーヤーを移植する場合は、アプ
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Android MediaCodec API](https://developer.android.com/reference/android/media/MediaCodec)

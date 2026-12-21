@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Zwei Videos gleicher Größe können Hardware und Player völlig unterschiedlich belasten. Um ein Orange Pi- oder ArmSoM-Wiedergabeterminal zu erstellen, erstellen Sie zunächst eine Stream-Datenkarte für die fehlerhafte Datei.
@@ -41,7 +41,7 @@ Ersetzen Sie sample.mp4 durch Ihre eigene Testdatei.
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [ffprobe-Dokument von FFmpeg](https://ffmpeg.org/ffprobe.html)

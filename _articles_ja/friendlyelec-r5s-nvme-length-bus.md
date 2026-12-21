@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 NanoPi R5S にストレージを追加する場合は、まずボードの対応するスロット プロトコルの改訂バージョン、サポートされるサイズ、固定位置を確認し、次にディスクの材質情報を確認します。 ArmSoM への移行には検討も必要です。
@@ -33,7 +33,7 @@ NanoPi R5S にストレージを追加する場合は、まずボードの対応
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPi R5S マニュアル](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R5S)

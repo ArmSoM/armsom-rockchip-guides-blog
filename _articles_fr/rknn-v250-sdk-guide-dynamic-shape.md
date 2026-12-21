@@ -156,7 +156,7 @@ Après avoir obtenu le modèle RKNN de forme dynamique, utilisez l'API RKNPU2 C 
 
 Le processus de déploiement d'un modèle RKNN de forme dynamique à l'aide de l'API générale est illustré dans la figure ci-dessous:
 
-![Figure 4-5 Processus d'appel général de l'API de l'interface d'entrée de forme dynamique](/assets/images/rknn-v250/sdk-guide/en/p110-figure-01.png)
+![Figure 4-5 Processus d'appel général de l'API de l'interface d'entrée de forme dynamique](/assets/images/rknn-v250/sdk-guide/en/p110-figure-01.webp)
 
 Figure 4-5 Processus d'appel général de l'API de l'interface d'entrée de forme dynamique
 
@@ -337,7 +337,7 @@ ret = rknn_outputs_release(ctx, io_num.n_output, outputs);
 
 Pour l'API à copie zéro, après une initialisation réussie, la liste des formes d'entrée supportées par le modèle RKNN peut être interrogée par rknn_query() et la mémoire d'entrée et de sortie est attribuée en appelant l'interface rknn_create_mem(). Ensuite, en appelant l'interface rknn_set_input_shapes() et en passant dans le pointeur du tableau rknn_tensor_attr contenant les informations de forme de chaque entrée, la forme utilisée pour l'inférence courante peut être définie. Après avoir défini la forme d'entrée, rknn_query() peut être appelé à nouveau pour interroger les formes d'entrée et de sortie après le réglage réussi. Enfin, appelez l'interface rknn_set_io_mem() pour définir la mémoire d'entrée et de sortie requise. Chaque fois que la forme d'entrée est commutée, une nouvelle forme doit être re-déterminée, les données de la nouvelle taille de forme préparées et l'interface rknn_set_io_mem() appelée à nouveau. S'il n'est pas nécessaire de changer la forme d'entrée avant l'inférence, il n'est pas nécessaire d'appeler l'interface rknn_set_input_shapes() à plusieurs reprises. Le processus d'utilisation typique est illustré dans la figure ci-dessous:
 
-![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p116-vector-1172.png)
+![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p116-vector-1172.webp)
 
 Figure 4-6 Processus d'appel d'API à copie zéro de l'interface d'entrée de forme dynamique
 

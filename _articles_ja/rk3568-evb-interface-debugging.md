@@ -14,7 +14,7 @@ tags:
 - RK3568
 - ハードウェア設計
 - ArmSoM
-image: /assets/hardware-reference-20261110/rk3568-evb-p11.png
+image: /assets/hardware-reference-20261110/rk3568-evb-p11.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -30,7 +30,7 @@ translation_method: machine-assisted; editorial review pending
 
 
 
-[![RK3568 EVB システム接続](/assets/hardware-reference-20261110/rk3568-evb-p11.png)](/assets/hardware-reference-20261110/rk3568-evb-p11.png)
+[![RK3568 EVB システム接続](/assets/hardware-reference-20261110/rk3568-evb-p11.webp)](/assets/hardware-reference-20261110/rk3568-evb-p11.webp)
 
 ※RK3568 EVBシステム接続 — 元の中国図、対応する英語図はこのバッチに見つかりませんでした。 `Rockchip_RK3568_EVB_User_Guide_V1.0_CN.pdf`、PDF p。 お電話でのお問い合わせ
 
@@ -42,7 +42,7 @@ translation_method: machine-assisted; editorial review pending
 
 
 
-[![RK3568 EVB フロントインターフェースレイアウト](/assets/hardware-reference-20261110/rk3568-evb-p13.png)](/assets/hardware-reference-20261110/rk3568-evb-p13.png)
+[![RK3568 EVB フロントインターフェースレイアウト](/assets/hardware-reference-20261110/rk3568-evb-p13.webp)](/assets/hardware-reference-20261110/rk3568-evb-p13.webp)
 
 *RK3568 EVB フロントインターフェースレイアウト — 元の中国図; 対応する英語図はこのバッチで見つかりませんでした。 `Rockchip_RK3568_EVB_User_Guide_V1.0_CN.pdf`、PDF p。 日 時
 

@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 NanoPi または ArmSoM 産業用端末を選択する場合は、筐体内の温度、隣接する熱源、設置方向、連続使用時間を把握した上で、長期負荷テストを設定してください。
@@ -33,7 +33,7 @@ NanoPi または ArmSoM 産業用端末を選択する場合は、筐体内の�
 
 ## ボードの技術資料
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-forge1) · [Forge1 · 製品ページ](https://www.armsom.org/product-page/forge1)
 - [FriendlyELEC NanoPi R6S マニュアル](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

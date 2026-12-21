@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 現場でよくあるのは、光モデムとネットワーク ポートの両方がオンになっているにもかかわらず、上流のビジネス サービスに到達できないことです。 NanoPi マルチ WAN ゲートウェイを受け入れる場合は、リンク障害、上流障害、および幹線復旧後の状態を確認してください。
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [OpenWrt マルチ WAN とポリシー ルーティング](https://openwrt.org/docs/guide-user/network/wan/multiwan/mwan3)

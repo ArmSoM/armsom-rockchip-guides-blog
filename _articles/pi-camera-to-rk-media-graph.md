@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 First confirm the sensor model, cable pins, direction, channel and voltage, and then study how to replace the Raspberry Pi's camera command. Interfaces with the same number of pins may connect power and signals to different locations.
@@ -40,7 +40,7 @@ media-ctl -p
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Raspberry Pi Camera Software and Connection Instructions](https://www.raspberrypi.com/documentation/accessories/camera-software.html)

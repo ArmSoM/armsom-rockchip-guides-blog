@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 When the camera, RGA, and display work in parallel, returning the buffer to the acquisition queue early may overwrite the data that is still being displayed in the next frame.
@@ -33,7 +33,7 @@ If a slow consumer only saves screenshots occasionally, it may be more cost-effe
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Linux kernel DMA-BUF synchronization and sharing](https://docs.kernel.org/driver-api/dma-buf.html)

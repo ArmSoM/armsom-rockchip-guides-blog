@@ -264,7 +264,7 @@ RKNN API提供了外部管理NPU内存的机制,通过RKNN_FLAG_INTERNAL_ALLOC_O
 
 例如,下图中有两个模型,模型1的Internal Tensor占用大于模型2,如果模型1和模型2顺序地运行,可以只开辟0x00000000~0x000c4000地址的一块内存给模型1和2共用,模型1推理结束后,这块内存可以被模型2用来读写Internal Tensor数据,从而节省内存。
 
-![图5-16 两个模型Internal Tensor共享同一块内存地址空间的示例图 ](/assets/images/rknn-v250/sdk-guide/en/p179-figure-01.png)
+![图5-16 两个模型Internal Tensor共享同一块内存地址空间的示例图 ](/assets/images/rknn-v250/sdk-guide/en/p179-figure-01.webp)
 
 图5-16 两个模型Internal Tensor共享同一块内存地址空间的示例图
 
@@ -300,7 +300,7 @@ int rknn_dup_context(rknn_context* context_in,rknn_context* context_out)
 
 其中,context_in是已初始化的上下文,而context_out是复用context_in的上下文。如下图所示,两个context的模型结构相同,因此可以复用上下文。
 
-![图5-17 两个相同的模型复用上下文的示例图 ](/assets/images/rknn-v250/sdk-guide/en/p181-figure-01.png)
+![图5-17 两个相同的模型复用上下文的示例图 ](/assets/images/rknn-v250/sdk-guide/en/p181-figure-01.webp)
 
 图5-17 两个相同的模型复用上下文的示例图
 
@@ -310,7 +310,7 @@ int rknn_dup_context(rknn_context* context_in,rknn_context* context_out)
 
 如下图所示,模型A和模型B的权重完全相同。
 
-![图5-18 两个不同分辨率模型共享权重的示例图 ](/assets/images/rknn-v250/sdk-guide/en/p182-figure-01.png)
+![图5-18 两个不同分辨率模型共享权重的示例图 ](/assets/images/rknn-v250/sdk-guide/en/p182-figure-01.webp)
 
 图5-18 两个不同分辨率模型共享权重的示例图
 

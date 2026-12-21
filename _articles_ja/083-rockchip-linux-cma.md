@@ -41,7 +41,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- Source CN PDF p.4, unit 1 -->
 
-![CMA ドライバーフレームワーク(中国原本 PDF, ページ 4)](/docs/rockchip-linux-cma/assets/cn-p004-X37.png)
+![CMA ドライバーフレームワーク(中国原本 PDF, ページ 4)](/docs/rockchip-linux-cma/assets/cn-p004-X37.webp)
 
 *CMA ドライバー フレームワーク (オリジナルの中国語 PDF、4 ページ)*
 

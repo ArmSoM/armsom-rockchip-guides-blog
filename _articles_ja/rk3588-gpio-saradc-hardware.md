@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p92.png
+image: /assets/rk3588-hardware-series/rk3588-en-p92.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ SARADCは12ビット、1MS/s、8つの入力が付いている0–1.8Vです;IN0
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588 GPIOとSARADC:ドメインとボタン入力・2-71](/assets/rk3588-hardware-series/rk3588-en-p92.png)](/assets/rk3588-hardware-series/rk3588-en-p92.png)
+[![RK3588 GPIOとSARADC:ドメインとボタン入力・2-71](/assets/rk3588-hardware-series/rk3588-en-p92.webp)](/assets/rk3588-hardware-series/rk3588-en-p92.webp)
 
 オリジナル・PDF 92・2-71
 

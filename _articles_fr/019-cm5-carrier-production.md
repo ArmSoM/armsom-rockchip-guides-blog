@@ -95,7 +95,7 @@ En intégrant le calcul et la mémoire, le CM5 permet de concentrer le projet su
 
 ## Illustration source {#source-illustration}
 
-[![Graphique des sources — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
+[![Graphique des sources — rk3576](/assets/hardware-design-series/rk3576-en.webp)](/assets/hardware-design-series/rk3576-en.webp)
 
 Illustration conservée dans la langue du document anglais d’origine. Elle représente une conception de référence, pas le schéma d’une carte ArmSoM.
 

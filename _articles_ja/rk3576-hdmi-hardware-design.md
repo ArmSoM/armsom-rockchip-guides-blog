@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p110.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p110.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -57,11 +57,11 @@ HDMI_TX_ON_Hは、参照MOS/590Ωのバイアスネットワークを制御す�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576 HDMIハードウェア:FRL/TMDS、DDCレベルおよび保護・2-107](/assets/rk3576-hardware-series-2/rk3576-en-p110.png)](/assets/rk3576-hardware-series-2/rk3576-en-p110.png)
+[![RK3576 HDMIハードウェア:FRL/TMDS、DDCレベルおよび保護・2-107](/assets/rk3576-hardware-series-2/rk3576-en-p110.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p110.webp)
 
 オリジナル・PDF 110・2-107
 
-[![RK3576 HDMIハードウェア:FRL/TMDS、DDCレベルおよび保護・2-113](/assets/rk3576-hardware-series-2/rk3576-en-p113.png)](/assets/rk3576-hardware-series-2/rk3576-en-p113.png)
+[![RK3576 HDMIハードウェア:FRL/TMDS、DDCレベルおよび保護・2-113](/assets/rk3576-hardware-series-2/rk3576-en-p113.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p113.webp)
 
 オリジナル・PDF 113・2-113
 

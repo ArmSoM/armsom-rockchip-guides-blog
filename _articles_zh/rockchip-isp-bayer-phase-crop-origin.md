@@ -14,8 +14,8 @@ tags:
 - Rockchip ISP
 - Bayer
 - RAW
-image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png
-social_image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png
+image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp
+social_image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp
 social_image_alt: 从 RGGB 原点向右或向下移动一格，得到两种不同的 Bayer 排列。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 从 RGGB 原点向右或向下移动一格，得到两种不�
 
 假设原始阵列首两行是 RG、GB。从左边删去一列，新的首两行变成 GR、BG，即 GRBG。只删第一行得到 GBRG；行和列各删一格得到 BGGR。尺寸相同的两张图仍可有不同相位，关键是原点的横纵奇偶。
 
-![从 RGGB 原点向右或向下移动一格，得到两种不同的 Bayer 排列。](/assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png)
+![从 RGGB 原点向右或向下移动一格，得到两种不同的 Bayer 排列。](/assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp)
 
 *从 RGGB 原点向右或向下移动一格，得到两种不同的 Bayer 排列。*
 

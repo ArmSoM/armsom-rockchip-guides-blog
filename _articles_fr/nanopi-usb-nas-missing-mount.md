@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Si le disque USB initialement suspendu à ce chemin est déconnecté, l'application peut échouer ou elle peut être écrite sur le disque système dans un répertoire normal portant le même nom lors du redémarrage. Pour un petit NAS NanoPi ou ArmSoM, vérifier que le répertoire existe ne suffit pas.
@@ -42,7 +42,7 @@ Remplacez /srv/share par le répertoire partagé réel.
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Dépendance de l'unité systemd et séquence de démarrage](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)

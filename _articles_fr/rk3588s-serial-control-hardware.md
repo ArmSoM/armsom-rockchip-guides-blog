@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/9188ec454aa0b143771d.png
+image: /assets/localized/figures/en/9188ec454aa0b143771d.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,7 +51,7 @@ La référence de traction I2C est de 2,2k. Les valeurs réelles dépendent de l
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S UART, SPI, CAN, I2C et PWM](/assets/localized/figures/en/9188ec454aa0b143771d.png)](/assets/localized/figures/en/9188ec454aa0b143771d.png)
+[![RK3588S UART, SPI, CAN, I2C et PWM](/assets/localized/figures/en/9188ec454aa0b143771d.webp)](/assets/localized/figures/en/9188ec454aa0b143771d.webp)
 
 Original chinois · PDF 145 · 2-147
 

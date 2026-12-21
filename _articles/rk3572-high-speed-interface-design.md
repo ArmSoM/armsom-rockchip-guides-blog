@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-84.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-84.webp
 ---
 
 ## Applicability
@@ -31,17 +31,17 @@ For RK3572 SSDs, SATA drives and fast peripherals, start with the controller-to-
 | Combo PHY1 | PCIe0_M1 / SATA0_M1 / USB3_DRD1 |
 | Combo PHY2 | PCIe1 / SATA1 |
 
-[![PCIe controller-to-PHY map](/assets/rk3572-hardware-20261119/guide-en-2-84.png)](/assets/rk3572-hardware-20261119/guide-en-2-84.png)
+[![PCIe controller-to-PHY map](/assets/rk3572-hardware-20261119/guide-en-2-84.webp)](/assets/rk3572-hardware-20261119/guide-en-2-84.webp)
 
 *PCIe controller-to-PHY map*
 
 Hardware Guide V1.1 explicitly describes two PCIe 2.1 x1 controllers, RC only with no EP mode, and two SATA controllers. Datasheet V1.1 lists two PCIe/SATA/USB Combo interfaces plus one PCIe/SATA Combo interface: three multiplexed PHY paths. Controller counts and PHY counts describe different resources. Do not add alternative mux routes and claim three independent PCIe or SATA ports; exposed interfaces still depend on the board design.
 
-[![Reference combination of USB2 and PCIe0](/assets/rk3572-hardware-20261119/guide-en-2-66.png)](/assets/rk3572-hardware-20261119/guide-en-2-66.png)
+[![Reference combination of USB2 and PCIe0](/assets/rk3572-hardware-20261119/guide-en-2-66.webp)](/assets/rk3572-hardware-20261119/guide-en-2-66.webp)
 
 *Reference combination of USB2 and PCIe0*
 
-[![Reference combination of USB2 and SATA0](/assets/rk3572-hardware-20261119/guide-en-2-67.png)](/assets/rk3572-hardware-20261119/guide-en-2-67.png)
+[![Reference combination of USB2 and SATA0](/assets/rk3572-hardware-20261119/guide-en-2-67.webp)](/assets/rk3572-hardware-20261119/guide-en-2-67.webp)
 
 *Reference combination of USB2 and SATA0*
 
@@ -49,11 +49,11 @@ Hardware Guide V1.1 explicitly describes two PCIe 2.1 x1 controllers, RC only wi
 
 PCIE0/1_REFCLKP/N can be input or output, defaulting to output for an external EP. Identify the 100 MHz clock source; do not configure both ends as outputs. TX uses 100 nF series capacitors, preferably 0201; RX and REFCLK connect directly as specified. TXP/TXN polarity inversion is protocol-supported, not permission to swap other clocks, lanes or controls.
 
-[![Reference clock as output](/assets/rk3572-hardware-20261119/guide-en-2-87.png)](/assets/rk3572-hardware-20261119/guide-en-2-87.png)
+[![Reference clock as output](/assets/rk3572-hardware-20261119/guide-en-2-87.webp)](/assets/rk3572-hardware-20261119/guide-en-2-87.webp)
 
 *Reference clock as output*
 
-[![Reference clock as input](/assets/rk3572-hardware-20261119/guide-en-2-88.png)](/assets/rk3572-hardware-20261119/guide-en-2-88.png)
+[![Reference clock as input](/assets/rk3572-hardware-20261119/guide-en-2-88.webp)](/assets/rk3572-hardware-20261119/guide-en-2-88.webp)
 
 *Reference clock as input*
 
@@ -66,7 +66,7 @@ PCIE0/1_REFCLKP/N can be input or output, defaulting to output for an external E
 
 ## 3. SATA wiring, hot-plug and port multipliers
 
-[![SATA controllers and Combo PHYs](/assets/rk3572-hardware-20261119/guide-en-2-82.png)](/assets/rk3572-hardware-20261119/guide-en-2-82.png)
+[![SATA controllers and Combo PHYs](/assets/rk3572-hardware-20261119/guide-en-2-82.webp)](/assets/rk3572-hardware-20261119/guide-en-2-82.webp)
 
 *SATA controllers and Combo PHYs*
 

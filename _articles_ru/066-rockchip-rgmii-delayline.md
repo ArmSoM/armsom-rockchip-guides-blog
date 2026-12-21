@@ -65,7 +65,7 @@ Gigabit Ethernet Rockchip использует RGMII. Регулируемые �
 
 <!-- Source EN PDF p.5, unit 8 -->
 
-![Узлы sysfs RGMII delayline — источник EN PDF p.5](/docs/rockchip-rgmii-delayline/assets/en-p05-figure1.png)
+![Узлы sysfs RGMII delayline — источник EN PDF p.5](/docs/rockchip-rgmii-delayline/assets/en-p05-figure1.webp)
 
 *Узлы sysfs RGMII delayline — источник EN PDF p.5.*
 
@@ -117,7 +117,7 @@ echo 1000 > phy_lb_scan
 
 <!-- Source EN PDF p.6, unit 15 -->
 
-![Окно сканирования TX/RX loopback — источник EN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure1.png)
+![Окно сканирования TX/RX loopback — источник EN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure1.webp)
 
 *Окно сканирования TX/RX loopback — источник EN PDF p.6.*
 
@@ -127,7 +127,7 @@ echo 1000 > phy_lb_scan
 
 <!-- Source EN PDF p.6, unit 17 -->
 
-![Координаты центра окна delayline — источник EN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure2.png)
+![Координаты центра окна delayline — источник EN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure2.webp)
 
 *Координаты центра окна delayline — источник EN PDF p.6.*
 
@@ -163,7 +163,7 @@ echo 1000 > phy_lb
 
 <!-- Source EN PDF p.7, unit 22 -->
 
-![Настройки delayline и результат PHY loopback — источник EN PDF p.7](/docs/rockchip-rgmii-delayline/assets/en-p07-figure1.png)
+![Настройки delayline и результат PHY loopback — источник EN PDF p.7](/docs/rockchip-rgmii-delayline/assets/en-p07-figure1.webp)
 
 *Настройки delayline и результат PHY loopback — источник EN PDF p.7.*
 
@@ -254,7 +254,7 @@ Device Drivers →
 
 <!-- Source EN PDF p.8, unit 35 -->
 
-![Выбор встроенной задержки RX/TX PHY — источник EN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure1.png)
+![Выбор встроенной задержки RX/TX PHY — источник EN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure1.webp)
 
 *Выбор встроенной задержки RX/TX PHY — источник EN PDF p.8.*
 
@@ -279,7 +279,7 @@ Device Drivers →
 
 <!-- Source EN PDF p.8, unit 39 -->
 
-![Сканирование только TX в режиме rgmii-rxid — источник EN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure2.png)
+![Сканирование только TX в режиме rgmii-rxid — источник EN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure2.webp)
 
 *Сканирование только TX в режиме rgmii-rxid — источник EN PDF p.8.*
 
@@ -330,7 +330,7 @@ Device Drivers →
 
 <!-- Source EN PDF p.9, unit 45 -->
 
-![Временные требования RGMII и примечания — источник EN PDF p.9](/docs/rockchip-rgmii-delayline/assets/en-p09-figure1.png)
+![Временные требования RGMII и примечания — источник EN PDF p.9](/docs/rockchip-rgmii-delayline/assets/en-p09-figure1.webp)
 
 *Временные требования RGMII и примечания — источник EN PDF p.9.*
 
@@ -417,7 +417,7 @@ MAC_CLK или RXCLK формируется PHY. При плохой целос�
 
 <!-- Source EN PDF p.11, unit 61 -->
 
-![Осциллограмма разности фаз TXC/TXD — источник EN PDF p.11](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png)
+![Осциллограмма разности фаз TXC/TXD — источник EN PDF p.11](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp)
 
 *Осциллограмма разности фаз TXC/TXD — источник EN PDF p.11.*
 

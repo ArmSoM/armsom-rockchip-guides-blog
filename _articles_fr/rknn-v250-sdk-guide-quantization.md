@@ -84,7 +84,7 @@ La quantisation du modèle se réfère à la conversion des paramètres flottant
 
 Selon la forme de la fonction de cartographie entre les valeurs de point flottant et les nombres de points fixes, la quantisation peut être divisée en quantification linéaire et en quantification non linéaire. Les méthodes courantes de quantification non linéaire comprennent la quantisation exponentielle, la quantification du carnet de codes et la quantification linéaire par pièce. RKNN-Toolkit2 prend en charge la quantification linéaire seulement. Dans la quantification linéaire, les intervalles entre les nombres à points fixes sont uniformes; par exemple, la quantisation linéaire INT8 divise la plage de quantification de façon uniforme en 256 valeurs, ce qui explique pourquoi elle est aussi appelée quantification uniforme. Selon que le point zéro de quantification est 0, la quantification linéaire peut être divisée en quantification symétrique et quantification asymétrique. La quantification symétrique est une forme simplifiée de quantification asymétrique; la quantisation asymétrique traite généralement mieux les distributions de données non uniformes, de sorte que la quantification asymétrique est plus couramment utilisée dans la pratique.
 
-![Figure 2-2 Quantification symétrique linéaire et quantisation asymétrique linéaire](/assets/images/rknn-v250/sdk-guide/en/p041-figure-01.png)
+![Figure 2-2 Quantification symétrique linéaire et quantisation asymétrique linéaire](/assets/images/rknn-v250/sdk-guide/en/p041-figure-01.webp)
 
 Figure 2-2 Quantification symétrique linéaire et quantisation asymétrique linéaire
 
@@ -126,7 +126,7 @@ où la plage de troncation est déterminée par le type de données quantifiées
 
 La granularité quantique définit les paramètres du tenseur à point flottant d'un modèle qui sont quantifiés dans leur ensemble. RKNN-Toolkit2 supporte trois granularités de quantification : Par-Layer / Par- Channel / Group. La quantisation par layer quantifie tous les canaux des poids ou activations d'une couche dans son ensemble, tous les canaux partageant les mêmes paramètres de quantification. La quantisation par canal quantifie chaque canal de sortie des poids d'une couche indépendamment, chaque canal ayant ses propres paramètres de quantification. La quantification de groupe s'applique uniquement aux poids linéaires; en plus de la quantification par canal, les éléments de chaque canal de sortie sont divisés en groupes et chaque groupe est quantifié indépendamment.
 
-![Figure 2-3 Quantification par layer, par canal et par groupe](/assets/images/rknn-v250/sdk-guide/en/p042-figure-01.png)
+![Figure 2-3 Quantification par layer, par canal et par groupe](/assets/images/rknn-v250/sdk-guide/en/p042-figure-01.webp)
 
 Figure 2-3 Quantification par layer, par canal et par groupe
 
@@ -303,7 +303,7 @@ Lorsqu'on utilise la fonction de quantification hybride, elle comporte quatre é
 
 1. Chargez le modèle original et générer le fichier de configuration de quantification, le fichier temporaire de modèle et le fichier de données. Le processus d'appel d'interface spécifique est le suivant:
 
-![Figure 2-4 Quantification hybride Étape 1](/assets/images/rknn-v250/sdk-guide/en/p047-figure-01.png)
+![Figure 2-4 Quantification hybride Étape 1](/assets/images/rknn-v250/sdk-guide/en/p047-figure-01.webp)
 
 Figure 2-4 Quantification hybride Étape 1
 
@@ -339,7 +339,7 @@ La section "quantize_parameters" contient les paramètres de quantification pour
 
 1. Générer le modèle RKNN. Le processus d'appel d'interface spécifique est le suivant:
 
-![Figure 2-5 Quantification hybride étape 3](/assets/images/rknn-v250/sdk-guide/en/p049-figure-01.png)
+![Figure 2-5 Quantification hybride étape 3](/assets/images/rknn-v250/sdk-guide/en/p049-figure-01.webp)
 
 Figure 2-5 Quantification hybride étape 3
 
@@ -483,7 +483,7 @@ Dans un modèle QAT, lorsqu'un opérateur ne peut pas être quantifié, le calcu
 
 1. Précédé et suivi par des opérateurs quantifiables:
 
-![Figure 2-6 OP QAT précédé et suivi par des opérateurs quantifiables](/assets/images/rknn-v250/sdk-guide/en/p054-figure-01.png)
+![Figure 2-6 OP QAT précédé et suivi par des opérateurs quantifiables](/assets/images/rknn-v250/sdk-guide/en/p054-figure-01.webp)
 
 Figure 2-6 OP QAT précédé et suivi par des opérateurs quantifiables
 
@@ -491,7 +491,7 @@ Comme le montre la figure ci-dessus à gauche, l'opérateur gelu dans le modèle
 
 1. Les opérateurs non quantifiables existent avant ou après:
 
-![Figure 2-7 OP QAT précédé et suivi par des opérateurs non quantifiables](/assets/images/rknn-v250/sdk-guide/en/p055-figure-01.png)
+![Figure 2-7 OP QAT précédé et suivi par des opérateurs non quantifiables](/assets/images/rknn-v250/sdk-guide/en/p055-figure-01.webp)
 
 Figure 2-7 OP QAT précédé et suivi par des opérateurs non quantifiables
 

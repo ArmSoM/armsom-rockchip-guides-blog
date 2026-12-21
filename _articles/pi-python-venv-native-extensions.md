@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 First record the Python minor version, system bits and dependency sources on the source board, and then create a new virtual environment in the target image. Source code and test input can be migrated with the project.
@@ -42,7 +42,7 @@ python3 -m pip debug --verbose
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Raspberry Pi OS Software Documentation](https://www.raspberrypi.com/documentation/computers/os.html)

@@ -389,7 +389,7 @@ Die Konfiguration ist in der folgenden Abbildung dargestellt. Rote Markierungen 
 
 <!-- Source EN PDF p.12, block 73 -->
 
-![Technische Originalabbildung — PDF S. 12](/docs/rockchip-crypto-hwrng/assets/en-p12-figure1.png)
+![Technische Originalabbildung — PDF S. 12](/docs/rockchip-crypto-hwrng/assets/en-p12-figure1.webp)
 
 <!-- Source EN PDF p.12, block 74 -->
 
@@ -554,7 +554,7 @@ Die Konfigurationsoptionen für Hardware-Crypto werden erst angezeigt, wenn CONF
 
 <!-- Source EN PDF p.15, block 103 -->
 
-![Technische Originalabbildung — PDF S. 15](/docs/rockchip-crypto-hwrng/assets/en-p15-figure1.png)
+![Technische Originalabbildung — PDF S. 15](/docs/rockchip-crypto-hwrng/assets/en-p15-figure1.webp)
 
 <!-- Source EN PDF p.15, block 104 -->
 
@@ -3353,7 +3353,7 @@ Als Beispiel für den Einfluss der Blockgröße auf die Rechenleistung dient der
 
 <!-- Source EN PDF p.48, block 663 -->
 
-![Technische Originalabbildung — PDF S. 48](/docs/rockchip-crypto-hwrng/assets/en-p48-figure1.png)
+![Technische Originalabbildung — PDF S. 48](/docs/rockchip-crypto-hwrng/assets/en-p48-figure1.webp)
 
 | Block (Byte) | virt (kB/s) | dma_fd (kB/s) |
 |---|---|---|
@@ -3442,7 +3442,7 @@ DES/3DES/AES/SM4: Insgesamt werden 128M Daten getestet, jeweils 4M Klartext und 
 
 <!-- Source EN PDF p.50, block 679 -->
 
-![Technische Originalabbildung — PDF S. 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure1.png)
+![Technische Originalabbildung — PDF S. 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure1.webp)
 
 | Algorithmus | Modus | Tatsächlicher Quellwert (MBps) | Theoretisch (MBps) |
 |---|---|---|---|
@@ -3480,7 +3480,7 @@ Entschlüsselung mit privatem Schlüssel: plaintext = d^d % n
 
 <!-- Source EN PDF p.50, block 683 -->
 
-![Technische Originalabbildung — PDF S. 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure2.png)
+![Technische Originalabbildung — PDF S. 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure2.webp)
 
 | RSA | Operation | Zeit laut Quelle (ms) |
 |---|---|---|

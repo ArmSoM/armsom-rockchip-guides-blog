@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p45.png
+image: /assets/rk3588-hardware-series/rk3588-en-p45.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -54,11 +54,11 @@ EMMCIO et le dispositif à double alimentation sont des préoccupations différe
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3588 eMMC: horloge, pull-ups et strobe · 2-21](/assets/rk3588-hardware-series/rk3588-en-p45.png)](/assets/rk3588-hardware-series/rk3588-en-p45.png)
+[![RK3588 eMMC: horloge, pull-ups et strobe · 2-21](/assets/rk3588-hardware-series/rk3588-en-p45.webp)](/assets/rk3588-hardware-series/rk3588-en-p45.webp)
 
 Original anglais · PDF 45 · 2-21
 
-[![RK3588 eMMC: horloge, pull-ups et strobe · 2-22](/assets/rk3588-hardware-series/rk3588-en-p46.png)](/assets/rk3588-hardware-series/rk3588-en-p46.png)
+[![RK3588 eMMC: horloge, pull-ups et strobe · 2-22](/assets/rk3588-hardware-series/rk3588-en-p46.webp)](/assets/rk3588-hardware-series/rk3588-en-p46.webp)
 
 Original anglais · PDF 46 · 2-22
 

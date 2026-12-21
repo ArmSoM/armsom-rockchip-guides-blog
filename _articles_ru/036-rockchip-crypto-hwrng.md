@@ -389,7 +389,7 @@ drivers/crypto/rockchip/rkce // crypto ce driver
 
 <!-- Source EN PDF p.12, block 73 -->
 
-![Технический рисунок из исходника — PDF 12](/docs/rockchip-crypto-hwrng/assets/en-p12-figure1.png)
+![Технический рисунок из исходника — PDF 12](/docs/rockchip-crypto-hwrng/assets/en-p12-figure1.webp)
 
 <!-- Source EN PDF p.12, block 74 -->
 
@@ -554,7 +554,7 @@ rng: rng@fe378000 {
 
 <!-- Source EN PDF p.15, block 103 -->
 
-![Технический рисунок из исходника — PDF 15](/docs/rockchip-crypto-hwrng/assets/en-p15-figure1.png)
+![Технический рисунок из исходника — PDF 15](/docs/rockchip-crypto-hwrng/assets/en-p15-figure1.webp)
 
 <!-- Source EN PDF p.15, block 104 -->
 
@@ -3353,7 +3353,7 @@ export rkcrypto_trace_level=1/2/3/4
 
 <!-- Source EN PDF p.48, block 663 -->
 
-![Технический рисунок из исходника — PDF 48](/docs/rockchip-crypto-hwrng/assets/en-p48-figure1.png)
+![Технический рисунок из исходника — PDF 48](/docs/rockchip-crypto-hwrng/assets/en-p48-figure1.webp)
 
 | Блок (Byte) | virt (kB/s) | dma_fd (kB/s) |
 |---|---|---|
@@ -3442,7 +3442,7 @@ DES/3DES/AES/SM4: всего 128M данных; за один вызов — 4M 
 
 <!-- Source EN PDF p.50, block 679 -->
 
-![Технический рисунок из исходника — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure1.png)
+![Технический рисунок из исходника — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure1.webp)
 
 | Алгоритм | Режим | Измерено в исходнике (MBps) | Теоретически (MBps) |
 |---|---|---|---|
@@ -3480,7 +3480,7 @@ DES/3DES/AES/SM4: всего 128M данных; за один вызов — 4M 
 
 <!-- Source EN PDF p.50, block 683 -->
 
-![Технический рисунок из исходника — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure2.png)
+![Технический рисунок из исходника — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure2.webp)
 
 | RSA | Операция | Время исходного теста (ms) |
 |---|---|---|

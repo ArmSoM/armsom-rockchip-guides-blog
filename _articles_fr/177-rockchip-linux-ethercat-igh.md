@@ -36,7 +36,7 @@ Les ambiguïtés de source retenues : alias -p 0 0 est annoté comme changeant �
 
 IgH EtherCAT est une station maître d'EtherCAT ouverte conçue pour fonctionner sur les systèmes Linux. Le maître IgH EtherCAT communique avec les périphériques esclaves d'EtherCAT en construisant un périphérique de caractères Linux, permettant aux applications d'accéder au module maître d'EtherCAT via le périphérique de caractères. Le paquet de développement IgH EtherCAT comprend des outils EtherCAT, qui fournissent diverses commandes qui peuvent être exécutées au niveau de l'application Linux. Ces commandes permettent l'accès direct et la configuration des périphériques esclaves, tels que la configuration des adresses des esclaves, l'affichage des configurations de bus, l'affichage des données PDO et la lecture et l'écriture des paramètres SDO.
 
-![Diagramme de la source](/docs/rockchip-linux-ethercat-igh/assets/en-p005-figure-01.png)
+![Diagramme de la source](/docs/rockchip-linux-ethercat-igh/assets/en-p005-figure-01.webp)
 
 Pour plus de détails, veuillez consulter le site officiel de l'IgH: IgH EtherCAT Documentation
 
@@ -386,11 +386,11 @@ ethercat cstruct
 
 Avec les informations de base obtenues ci-dessus, vous pouvez écrire une application simple EtherCAT IgH, qui peut se référer au code dans ethercat_igh\examples\dc_user\main.c . Remplacer les informations PDO obtenues par la cstruct éthercat par les el3102_pdo_entries et el4102_pdos dans l'exemple officiel pour effectuer une simple initialisation. Le processus principal est le suivant :
 
-![Diagramme de la source](/docs/rockchip-linux-ethercat-igh/assets/en-p015-figure-01.png)
+![Diagramme de la source](/docs/rockchip-linux-ethercat-igh/assets/en-p015-figure-01.webp)
 
 Voici un exemple de démo autodéveloppée par RK comme référence : Voici le diagramme topologique de la démo autodéveloppée RK :
 
-![Diagramme de la source](/docs/rockchip-linux-ethercat-igh/assets/en-p016-figure-02.png)
+![Diagramme de la source](/docs/rockchip-linux-ethercat-igh/assets/en-p016-figure-02.webp)
 
 La station principale est connectée à un MADHT1505BA1 par un câble Ethernet, et le MADHT1505BA1 est connecté à un autre MADHT1505BA1 par un câble Ethernet, avec les moteurs connectés au lecteur MADHT1505BA1 à l'aide de câbles d'alimentation et de câbles encodeurs. Vous pouvez obtenir l'application de la démo auto-développée RK à partir de l'emplacement suivant:
 

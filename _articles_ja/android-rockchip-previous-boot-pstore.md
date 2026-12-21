@@ -13,8 +13,8 @@ tags:
 - Android
 - ramoops
 - pstore
-image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png
-social_image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png
+image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp
+social_image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp
 social_image_alt: 前回のクラッシュ記録と現在のカーネルログを別の起動区間として示した図
 ---
 
@@ -33,7 +33,7 @@ adb shell ls -la /sys/fs/pstore
 adb pull /sys/fs/pstore ./pstore-capture
 ```
 
-![前回のクラッシュ記録と現在のカーネルログを別の起動区間として示した図](/assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png)
+![前回のクラッシュ記録と現在のカーネルログを別の起動区間として示した図](/assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp)
 
 ## 空のディレクトリーを解釈する
 

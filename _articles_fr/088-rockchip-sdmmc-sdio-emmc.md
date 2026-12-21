@@ -773,7 +773,7 @@ Les noms de test originaux en anglais sont conservés pour une comparaison exact
 
 <!-- Source EN PDF p.18; unit 115 -->
 
-![Acheminement et broches de détection de cartes SD originales](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p018-X101.png)
+![Acheminement et broches de détection de cartes SD originales](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p018-X101.webp)
 
 *Pincles de routage et de détection des cartes SD originales — Source de la figure originale: EN PDF p.18.*
 
@@ -835,19 +835,19 @@ Si l'alimentation électrique de VCC_SD/VCCIO_SD est à long terme, veuillez vou
 
 <!-- Source EN PDF p.19; unit 130 -->
 
-![Données et circuits de commande originaux SDIO](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X108.png)
+![Données et circuits de commande originaux SDIO](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X108.webp)
 
 *Data original et circuit de commande SDIO — Source de la figure originale: EN PDF p.19.*
 
 <!-- Source EN PDF p.19; unit 131 -->
 
-![Circuits d'alimentation et de contrôle d'origine WiFi IO](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X109.png)
+![Circuits d'alimentation et de contrôle d'origine WiFi IO](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X109.webp)
 
 *Circuit d'alimentation et de contrôle WiFi original — Source de la figure originale: EN PDF p.19.*
 
 <!-- Source EN PDF p.19; unit 132 -->
 
-![Oscillateur WiFi original et circuits d'approvisionnement](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X110.png)
+![Oscillateur WiFi original et circuits d'approvisionnement](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X110.webp)
 
 *Oscillateur et circuit d'approvisionnement WiFi original — Source de la figure originale: EN PDF p.19.*
 
@@ -889,7 +889,7 @@ Deux oscillateurs de cristal: 32K et 26M/37.4M, les deux seront en forme d'onde 
 
 <!-- Source EN PDF p.20; unit 143 -->
 
-![Circuits et fournitures originaux eMMC](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X113.png)
+![Circuits et fournitures originaux eMMC](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X113.webp)
 
 *Cycle et fournitures eMMC originaux — Source de la figure originale: EN PDF p.20.*
 
@@ -899,7 +899,7 @@ Combinaisons de tension valides eMMC:
 
 <!-- Source EN PDF p.20; unit 145 -->
 
-![Tableau des combinaisons de tension originales eMMC](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X114.png)
+![Tableau des combinaisons de tension originales eMMC](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X114.webp)
 
 *Tableau des combinaisons de tension originales eMMC — Source de la figure originale: EN PDF p.20.*
 
@@ -944,13 +944,13 @@ Une brève explication de la façon d'identifier une carte SD : Le contrôleur e
 
 <!-- Source EN PDF p.21; unit 154 -->
 
-![Commande originale et chronométrage de la réponse](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X118.png)
+![Commande originale et chronométrage de la réponse](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X118.webp)
 
 *Calendrier de la commande et de la réponse originale — Source de la figure originale: EN PDF p.21.*
 
 <!-- Source EN PDF p.21; unit 155 -->
 
-![Capture originale de l'oscilloscope hôte-commande et de la réponse carte](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X119.png)
+![Capture originale de l'oscilloscope hôte-commande et de la réponse carte](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X119.webp)
 
 *Création originale de l'oscilloscope hôte-commande et de la carte-réponse — Source de la figure originale: EN PDF p.21.*
 

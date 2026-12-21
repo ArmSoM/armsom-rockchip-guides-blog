@@ -61,7 +61,7 @@ D50 (5000K±100K) により、他の環境からの迷光干渉を回避しま�
 
 <!-- Source EN PDF p.9, block 5 -->
 
-![英語のソースからの技術図、p.9](/docs/rockchip-camera-otp-calibration/assets/en-p09-figure1.png)
+![英語のソースからの技術図、p.9](/docs/rockchip-camera-otp-calibration/assets/en-p09-figure1.webp)
 
 *英語ソースの技術図、PDF p.9.*
 
@@ -260,7 +260,7 @@ PDAF キャリブレーションは、ゲイン マップ キャリブレーシ�
 
 <!-- Source EN PDF p.12, block 53 -->
 
-![英語のソースからの技術図、p.12](/docs/rockchip-camera-otp-calibration/assets/en-p12-figure1.png)
+![英語のソースからの技術図、p.12](/docs/rockchip-camera-otp-calibration/assets/en-p12-figure1.webp)
 
 *英語ソースの技術図、PDF p.12.*
 
@@ -393,7 +393,7 @@ D50 (5000K±100K) は、他の環境での迷光干渉を回避します。
 
 <!-- Source EN PDF p.16, block 75 -->
 
-![英語版のソースからの技術図、p.16](/docs/rockchip-camera-otp-calibration/assets/en-p16-figure1.png)
+![英語版のソースからの技術図、p.16](/docs/rockchip-camera-otp-calibration/assets/en-p16-figure1.webp)
 
 *英語ソースの技術図、PDF p.16.*
 
@@ -437,13 +437,13 @@ pdaf_gainmap_calibration(...) 関数はゲインマップデータを生成し�
 
 DCC(焦点変換係数)は、モータ位置と左右の画像差の関係を表し、異なる領域に画像を分割し、同じステップでモータを動かし、pd値を異なる位置で計算し、異なる領域のDCC値を取得するには線形回帰を使用します ---DCCMAP
 
-![ソースの式、PDF p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-formula1.png)
+![ソースの式、PDF p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-formula1.webp)
 
 `DCC = Δlensposition[dac]/Δphasedisparity[pixel]`
 
 <!-- Source EN PDF p.17, block 85 -->
 
-![英語のソース、p.17 の技術的な図](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure1.png)
+![英語のソース、p.17 の技術的な図](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure1.webp)
 
 *英語ソースの技術図、PDF p.17.*
 
@@ -473,19 +473,19 @@ D50 (5000K±100K) により、他の環境からの迷光干渉を回避しま�
 
 <!-- Source EN PDF p.17, block 92 -->
 
-![英語のソース、p.17 の技術的な図](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure2.png)
+![英語のソース、p.17 の技術的な図](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure2.webp)
 
 *英語ソースの技術図、PDF p.17.*
 
 <!-- Source EN PDF p.18, block 93 -->
 
-![英語のソースからの技術図、p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure2.png)
+![英語のソースからの技術図、p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure2.webp)
 
 *英語ソースの技術図、PDF p.18.*
 
 <!-- Source EN PDF p.18, block 94 -->
 
-![英語のソースからの技術図、p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure1.png)
+![英語のソースからの技術図、p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure1.webp)
 
 *英語ソースの技術図、PDF p.18.*
 
@@ -497,7 +497,7 @@ D50 (5000K±100K) により、他の環境からの迷光干渉を回避しま�
 
 標準の幅は、レンズの水平 FOV と推奨される校正距離 a によって異なります。
 
-![出典式, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula1.png)
+![出典式, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula1.webp)
 
 `S >= a * tan(FOV * pi/360) * 2/0.9`
 
@@ -509,11 +509,11 @@ D50 (5000K±100K) により、他の環境からの迷光干渉を回避しま�
 
 標準の幅は、レンズの水平 FOV と推奨される校正距離 a によって異なります。
 
-![出典式, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula2.png)
+![出典式, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula2.webp)
 
 `λ[mm] = (u[um]/1000) * raw_width/(6 * dccmap_width)`
 
-![出典式, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula3.png)
+![出典式, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula3.webp)
 
 `W[mm] = (a[mm] - f[mm])/f[mm] * λ[mm]`
 
@@ -527,7 +527,7 @@ DCC キャリブレーションには、標準ボードの正しいカスタマ�
 
 <!-- Source EN PDF p.18, block 101 -->
 
-![英語のソースからの技術図、p.18](/assets/localized/figures/en/e5902edf7a3856f4578e.png)
+![英語のソースからの技術図、p.18](/assets/localized/figures/en/e5902edf7a3856f4578e.webp)
 
 *英語ソースの技術図、PDF p.18.*
 
@@ -567,7 +567,7 @@ DCC キャリブレーションには、標準ボードの正しいカスタマ�
 
 <!-- Source EN PDF p.19, block 110 -->
 
-![英語版のソースからの技術図、p.19](/assets/localized/figures/en/9741ec641a6f47018c06.png)
+![英語版のソースからの技術図、p.19](/assets/localized/figures/en/9741ec641a6f47018c06.webp)
 
 *英語ソースの技術図、PDF p.19.*
 
@@ -579,7 +579,7 @@ DCC キャリブレーションには、標準ボードの正しいカスタマ�
 
 . . カメラを3分間温めるようにし、モーターをイメージブラー位置DAC0に調節します。
 
-![出典式、PDF p.19](/docs/rockchip-camera-otp-calibration/assets/en-p19-formula1.png)
+![出典式、PDF p.19](/docs/rockchip-camera-otp-calibration/assets/en-p19-formula1.webp)
 
 `DAC0 ∈ (DACinf + 0.2 * abs(DACinf - DACmacro), DACinf + 0.8 * abs(DACinf - DACmacro)]`
 
@@ -613,7 +613,7 @@ DCC キャリブレーションには、標準ボードの正しいカスタマ�
 
 <!-- Source EN PDF p.20, block 119 -->
 
-![英語版のソースからの技術図、p.20](/assets/localized/figures/en/41f726579bebc14d6b65.png)
+![英語版のソースからの技術図、p.20](/assets/localized/figures/en/41f726579bebc14d6b65.webp)
 
 *英語ソースの技術図、PDF p.20.*
 
@@ -1000,7 +1000,7 @@ sensor.iniファイルの設定と、sensor.iniファイルからPDセンサー�
 
 <!-- Source EN PDF p.30, block 177 -->
 
-![英語版のソースからの技術図、p.30](/docs/rockchip-camera-otp-calibration/assets/en-p30-figure1.png)
+![英語版のソースからの技術図、p.30](/docs/rockchip-camera-otp-calibration/assets/en-p30-figure1.webp)
 
 *英語ソースの技術図、PDF p.30.*
 

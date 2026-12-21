@@ -74,7 +74,7 @@ On RK3399, use rk3399_ddr_XXXMHz_v1.22.bin and rk3399_bl31_v1.28.elf or later ve
 
 Only parts produced after week code 1937 (2019, week 37) may be used. Earlier parts may cause crashes or instability.
 
-![Source part-marking photograph [5]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure01.png)
+![Source part-marking photograph [5]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure01.webp)
 
 *Source part-marking photograph [5]*
 
@@ -90,7 +90,7 @@ On RK3568/RK3566, update the loader to rk3568_ddr_xxxMHz_v1.09.bin / rk3566_ddr_
 
 Only parts after week code 2101 (2021, week 01) may be used; earlier parts may cause crashes or instability.
 
-![Source part-marking photograph [8]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure02.png)
+![Source part-marking photograph [8]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure02.webp)
 
 *Source part-marking photograph [8]*
 
@@ -98,7 +98,7 @@ Only parts after week code 2101 (2021, week 01) may be used; earlier parts may c
 
 Only parts after week code 2118 may be used. The first four digits of the third marking row mean 2021, week 18. Earlier parts may cause crashes or instability.
 
-![Source part-marking photograph [9]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure03.png)
+![Source part-marking photograph [9]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure03.webp)
 
 *Source part-marking photograph [9]*
 
@@ -106,7 +106,7 @@ Only parts after week code 2118 may be used. The first four digits of the third 
 
 Only parts after week code 022 may be used. The first three digits of the fourth marking row mean 2020, week 22. Earlier parts may cause crashes or instability.
 
-![Source part-marking photograph [10]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure04.png)
+![Source part-marking photograph [10]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure04.webp)
 
 *Source part-marking photograph [10]*
 
@@ -122,7 +122,7 @@ For LPDDR4X mode on RK3568/RK3566, update the DDR bin to V1.13 or later.
 
 Only parts after week code 201 may be used. The source describes the first three digits of the fourth row as 2022, week 2; earlier parts may crash. The code/date interpretation requires confirmation.
 
-![Source part-marking photograph [13]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure05.png)
+![Source part-marking photograph [13]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure05.webp)
 
 *Source part-marking photograph [13]*
 
@@ -146,11 +146,11 @@ On RK3588, update to rk3588_ddr_lp4_2112MHz_lp5_2736MHz_v1.10.bin and rk3588_bl3
 
 In the source sample comparison, the left sample may fail to boot; the right sample passed the source test.
 
-![Source part-marking photograph [18] — FAIL](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure06.png)
+![Source part-marking photograph [18] — FAIL](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure06.webp)
 
 *Source part-marking photograph [18] — FAIL*
 
-![Source part-marking photograph [18] — PASS](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure07.png)
+![Source part-marking photograph [18] — PASS](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure07.webp)
 
 *Source part-marking photograph [18] — PASS*
 
@@ -162,7 +162,7 @@ On RK3576, update the DDR bin to V1.04 or later.
 
 Only products after week code 2328 are marked S/A; products before 2328 are N/A and may not work in customer applications. The source also describes the last four digits of the third row as 2024, week 11, while another sentence says 2023, week 28. This contradiction is retained for confirmation.
 
-![Source part-marking photograph [20]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure01.png)
+![Source part-marking photograph [20]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure01.webp)
 
 *Source part-marking photograph [20]*
 
@@ -178,7 +178,7 @@ Disable automatic self-refresh, frequency switching and standby wake-up before u
 
 Products with week codes 2333, 2409, 2417, 2419, 2427 and 2431 do not meet requirements. The example uses the first four digits of the third row; 2333 means 2023, week 33.
 
-![Source part-marking photograph [23]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure02.png)
+![Source part-marking photograph [23]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure02.webp)
 
 *Source part-marking photograph [23]*
 
@@ -218,7 +218,7 @@ On RK3576, use rk3576_ddr_lp4_2112MHz_lp5_2736MHz_v1.10.bin or later.
 
 BWMYAX32P8A-64G after week code 2514 is S/A; earlier production is N/A and cannot work correctly in the cited customer application. The source calls 2514 “2025, week 4” but also says “week 14”; confirm the lot cutoff. BWMYAX32P8A-32G after week code 2502 is S/A; earlier production is N/A and has the stated customer-application failure before week 2 of 2025.
 
-![Source part-marking photograph [32]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure03.png)
+![Source part-marking photograph [32]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure03.webp)
 
 *Source part-marking photograph [32]*
 

@@ -13,7 +13,7 @@ tags:
 - RK3568
 - conception matérielle
 - PCB
-image: /assets/localized/figures/en/e0e01aac2112038d5d2f.png
+image: /assets/localized/figures/en/e0e01aac2112038d5d2f.webp
 excerpt: 'RK3568 Matériel Ethernet: double GMAC, RGMII et QSGMII — Circuits basés sur des sources, contraintes d''interface, limites PCB et validation.'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -52,15 +52,15 @@ Correspondez aux données RGMII TX/facile à celles de TXCLK et RX/valable à ce
 
 Les captures d'écran de la page source conservent les étiquettes et le contexte des circuits; les tableaux de texte et de paramètres des articles restent modifiables. Aucune édition en anglais du guide principal chinois n'a été fournie, de sorte que ses chiffres restent en chinois dans les quatre langues. Les images du guide des PCB anglais sont étiquetées en conséquence. Les références de page sont des pages PDF physiques.
 
-[![Matériel Ethernet RK3568: double GMAC, RGMII et QSGMII — Guide matériel chinois, PDF 82](/assets/localized/figures/en/e0e01aac2112038d5d2f.png)](/assets/localized/figures/en/e0e01aac2112038d5d2f.png)
+[![Matériel Ethernet RK3568: double GMAC, RGMII et QSGMII — Guide matériel chinois, PDF 82](/assets/localized/figures/en/e0e01aac2112038d5d2f.webp)](/assets/localized/figures/en/e0e01aac2112038d5d2f.webp)
 
 Guide du matériel chinois · PDF 82
 
-[![RK3568 Matériel Ethernet: double GMAC, RGMII et QSGMII — Guide matériel chinois, PDF 126](/assets/localized/figures/en/8987acd50c866165f594.png)](/assets/localized/figures/en/8987acd50c866165f594.png)
+[![RK3568 Matériel Ethernet: double GMAC, RGMII et QSGMII — Guide matériel chinois, PDF 126](/assets/localized/figures/en/8987acd50c866165f594.webp)](/assets/localized/figures/en/8987acd50c866165f594.webp)
 
 Guide matériel chinois · PDF 126
 
-[![RK3568 Matériel Ethernet: double GMAC, RGMII et QSGMII — Guide matériel chinois, PDF 187](/assets/localized/figures/en/5ebb7808f93295d98311.png)](/assets/localized/figures/en/5ebb7808f93295d98311.png)
+[![RK3568 Matériel Ethernet: double GMAC, RGMII et QSGMII — Guide matériel chinois, PDF 187](/assets/localized/figures/en/5ebb7808f93295d98311.webp)](/assets/localized/figures/en/5ebb7808f93295d98311.webp)
 
 Guide du matériel chinois · PDF 187
 

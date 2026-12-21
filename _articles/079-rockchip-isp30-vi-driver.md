@@ -123,7 +123,7 @@ Linux Kernel-4.19
 
 For the RV1126/RV1109 and RK356X platforms, VICAP and ISP are two independent image processing IPs. If the images collected by VICAP are processed by ISP, the v4l2 sub device of the VICAP corresponding interface needs to be generated at the driver level to link to the node corresponding to the ISP. , To provide parameters for the ISP driver to use. Please refer to RKISP driver for ISP driver description and RKVICAP driver for VICAP driver description. The overall block diagram of the specific VICAP interfaces and the ISP link is as follows:
 
-![ISP and VICAP connection topology — original English figure, PDF page 10](/docs/rockchip-isp30-vi-driver/assets/en-p10-X243.jpg)
+![ISP and VICAP connection topology — original English figure, PDF page 10](/docs/rockchip-isp30-vi-driver/assets/en-p10-X243.webp)
 
 *ISP and VICAP connection topology — original English figure, PDF page 10*
 
@@ -175,11 +175,11 @@ The following block diagram describes the topology of the RKISP driver:
 
 RKISP2 supports receiving MIPI sensor to output HDR 3 frames or 2 frames mode, the hardware collects data to DDR through 3 or 2 dmatx, and then reads the ISP through 3 or 2 dmarx, and the ISP does 3 or 2 frames synthesis, drive chain The road is as follows:
 
-![Three-frame HDR path — original English figure, PDF page 13](/docs/rockchip-isp30-vi-driver/assets/en-p13-X256.png)
+![Three-frame HDR path — original English figure, PDF page 13](/docs/rockchip-isp30-vi-driver/assets/en-p13-X256.webp)
 
 *Three-frame HDR path — original English figure, PDF page 13*
 
-![Two-frame HDR path — original English figure, PDF page 13](/docs/rockchip-isp30-vi-driver/assets/en-p13-X257.png)
+![Two-frame HDR path — original English figure, PDF page 13](/docs/rockchip-isp30-vi-driver/assets/en-p13-X257.webp)
 
 *Two-frame HDR path — original English figure, PDF page 13*
 
@@ -213,7 +213,7 @@ Please refer to the specific dts link method of each interface CIS Device Regist
 
 The following figure describes the topology of the device driven by RKVICAP:
 
-![VICAP interface topology — original English figure, PDF page 15](/docs/rockchip-isp30-vi-driver/assets/en-p15-X267.jpg)
+![VICAP interface topology — original English figure, PDF page 15](/docs/rockchip-isp30-vi-driver/assets/en-p15-X267.webp)
 
 *VICAP interface topology — original English figure, PDF page 15*
 
@@ -221,7 +221,7 @@ The following figure describes the topology of the device driven by RKVICAP:
 
 ## 7. Hardware Block
 
-![RK3588 VI hardware blocks — original English figure, PDF page 16](/docs/rockchip-isp30-vi-driver/assets/en-p16-X270.png)
+![RK3588 VI hardware blocks — original English figure, PDF page 16](/docs/rockchip-isp30-vi-driver/assets/en-p16-X270.webp)
 
 *RK3588 VI hardware blocks — original English figure, PDF page 16*
 
@@ -235,7 +235,7 @@ A single hardware ISP supports up to four multiplexes, and the supported resolut
 
 The hardware supports the acquisition of up to 7 sensors: 6MIPI + 1DVP, and the multi-sensor software path is as follows:
 
-![RK3588 multi-sensor paths — original English figure, PDF page 16](/docs/rockchip-isp30-vi-driver/assets/en-p16-X271.png)
+![RK3588 multi-sensor paths — original English figure, PDF page 16](/docs/rockchip-isp30-vi-driver/assets/en-p16-X271.webp)
 
 *RK3588 multi-sensor paths — original English figure, PDF page 16*
 
@@ -247,7 +247,7 @@ Block diagram description:
 
 VICAP collects sensor 8K data, then sends the left and right images to two ISPs for processing, and then outputs them to DDR, the process is as follows:
 
-![Dual-ISP 8K synthesis — original English figure, PDF page 18](/docs/rockchip-isp30-vi-driver/assets/en-p18-X281.png)
+![Dual-ISP 8K synthesis — original English figure, PDF page 18](/docs/rockchip-isp30-vi-driver/assets/en-p18-X281.webp)
 
 *Dual-ISP 8K synthesis — original English figure, PDF page 18*
 
@@ -7236,7 +7236,7 @@ remove function
 
 1.2) Obtain the pwm configuration. According to the control method of the motor, the phase difference of AB phase is 90 degrees. This can be achieved by aligning the center of the PWM setting of the B phase. Configure center-aligned at the dts pwm node. For details, seeMP6507 device registration(DTS);
 
-![Motor excitation sequence and winding connections — original English figure, PDF page 163](/docs/rockchip-isp30-vi-driver/assets/en-p163-X756.png)
+![Motor excitation sequence and winding connections — original English figure, PDF page 163](/docs/rockchip-isp30-vi-driver/assets/en-p163-X756.webp)
 
 *Motor excitation sequence and winding connections — original English figure, PDF page 163*
 
@@ -7317,7 +7317,7 @@ This callback mainly implements RK private control commands, involving:
 
 3.1 Trapezoidal curve You can simply accelerate and decelerate at equal intervals and speeds as shown in the figure.
 
-![Trapezoidal motor acceleration — original English figure, PDF page 165](/docs/rockchip-isp30-vi-driver/assets/en-p165-X763.png)
+![Trapezoidal motor acceleration — original English figure, PDF page 165](/docs/rockchip-isp30-vi-driver/assets/en-p165-X763.webp)
 
 *Trapezoidal motor acceleration — original English figure, PDF page 165*
 
@@ -7327,7 +7327,7 @@ among them,
 
 Vmin refers to the motor starting speed Vmax refers to the target speed of the motor fac is the curve coefficient, generally in the range of 4~6, the larger the value, the steeper the middle of the curve i is the speed segment number, if it is divided into 32 segments to accelerate, the value is 0~31 Num is half of the number of speed segments. If divided into 32 segments, num is 16
 
-![Motor S-curve acceleration — original English figure, PDF page 165](/docs/rockchip-isp30-vi-driver/assets/en-p165-X764.png)
+![Motor S-curve acceleration — original English figure, PDF page 165](/docs/rockchip-isp30-vi-driver/assets/en-p165-X764.webp)
 
 *Motor S-curve acceleration — original English figure, PDF page 165*
 
@@ -9093,7 +9093,7 @@ Note:
 
 Non-compact type refers to storing raw10 and raw12 data output by the sensor in 16 bits, aligned with high bits. Regarding the storage arrangement of raw12 data in the memory, taking a 4-byte memory segment as an example, the data storage method is as follows:
 
-![Non-compact RAW memory layout — original English figure, PDF page 207](/docs/rockchip-isp30-vi-driver/assets/en-p207-X900.png)
+![Non-compact RAW memory layout — original English figure, PDF page 207](/docs/rockchip-isp30-vi-driver/assets/en-p207-X900.webp)
 
 *Non-compact RAW memory layout — original English figure, PDF page 207*
 
@@ -9101,7 +9101,7 @@ Non-compact type refers to storing raw10 and raw12 data output by the sensor in 
 
 Regarding the storage arrangement of raw12 data in the memory, taking a 4-byte memory segment as an example, the data storage method is as follows:
 
-![Compact RAW memory layout — original English figure, PDF page 207](/docs/rockchip-isp30-vi-driver/assets/en-p207-X901.png)
+![Compact RAW memory layout — original English figure, PDF page 207](/docs/rockchip-isp30-vi-driver/assets/en-p207-X901.webp)
 
 *Compact RAW memory layout — original English figure, PDF page 207*
 
@@ -9550,7 +9550,7 @@ AE log printing is turned on as follows：
 
 AE log contains information such as MeanLuma (brightness statistics), TmoMeanLuma (brightness statistics after TMO), exposure parameters, etc. Through these parameter information, the cause of flicker can be analyzed preliminarily.
 
-![AE exposure log example — original English figure, PDF page 217](/docs/rockchip-isp30-vi-driver/assets/en-p217-X940.png)
+![AE exposure log example — original English figure, PDF page 217](/docs/rockchip-isp30-vi-driver/assets/en-p217-X940.webp)
 
 *AE exposure log example — original English figure, PDF page 217*
 
@@ -9571,7 +9571,7 @@ Flicker analysis:
 
 1\. The flicker caused by TMO synthesis is as shown in the figure below. After the log is filtered, you can clearly see the statistical values of the short frame and the medium frame (the statistical value of the medium frame in the two-frame mode is the statistical value of the long frame) has been stable, but the statistical value after TMO But there is a jump, indicating that the relevant parameters of TMO are not applicable in some scenarios. At this step, you can refer to the tunning guide document to adjust the parameters. If it still cannot be solved, please contact the IQ engineer of RK for assistance.
 
-![TMO brightness jump log example — original English figure, PDF page 217](/docs/rockchip-isp30-vi-driver/assets/en-p217-X941.png)
+![TMO brightness jump log example — original English figure, PDF page 217](/docs/rockchip-isp30-vi-driver/assets/en-p217-X941.webp)
 
 *TMO brightness jump log example — original English figure, PDF page 217*
 
@@ -9776,7 +9776,7 @@ CISHdrTimeRegSumFac=1.00 6.00
 
 The Sony DOL document has the following description:
 
-![DOL two-frame settings and exposure formulas — original English figure, PDF page 222](/docs/rockchip-isp30-vi-driver/assets/en-p222-X957.png)
+![DOL two-frame settings and exposure formulas — original English figure, PDF page 222](/docs/rockchip-isp30-vi-driver/assets/en-p222-X957.webp)
 
 *DOL two-frame settings and exposure formulas — original English figure, PDF page 222*
 

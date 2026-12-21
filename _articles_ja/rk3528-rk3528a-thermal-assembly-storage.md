@@ -14,7 +14,7 @@ tags:
 - RK3528
 - RK3528A
 - ハードウェア設計
-image: /assets/rk3528-hardware-series/rk3528-p161.png
+image: /assets/rk3528-hardware-series/rk3528-p161.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,27 +51,27 @@ translation_method: machine-assisted; editorial review pending
 
 対応する英語の原本は供給されません。 中国語PDFは、以下の4つの言語で、チップと物理的なページごとにラベルを付けて使用しています。 RK3528の画像はRK3528Aイメージとして提示されていません。
 
-[![RK3528・RK3528/RK3528A熱設計・製作:冷却、リフロー、湿気制御・PDF 161](/assets/rk3528-hardware-series/rk3528-p161.png)](/assets/rk3528-hardware-series/rk3528-p161.png)
+[![RK3528・RK3528/RK3528A熱設計・製作:冷却、リフロー、湿気制御・PDF 161](/assets/rk3528-hardware-series/rk3528-p161.webp)](/assets/rk3528-hardware-series/rk3528-p161.webp)
 
 RK3528・CN・PDF 161
 
-[![RK3528・RK3528/RK3528A熱設計・製作:冷却、リフロー、湿気制御・PDF 163](/assets/rk3528-hardware-series/rk3528-p163.png)](/assets/rk3528-hardware-series/rk3528-p163.png)
+[![RK3528・RK3528/RK3528A熱設計・製作:冷却、リフロー、湿気制御・PDF 163](/assets/rk3528-hardware-series/rk3528-p163.webp)](/assets/rk3528-hardware-series/rk3528-p163.webp)
 
 RK3528・CN・PDF 163
 
-[![RK3528・RK3528/RK3528A熱設計・製作:冷却、リフロー、湿気制御・PDF 160](/assets/localized/figures/en/8363324d425f4f899a21.png)](/assets/localized/figures/en/8363324d425f4f899a21.png)
+[![RK3528・RK3528/RK3528A熱設計・製作:冷却、リフロー、湿気制御・PDF 160](/assets/localized/figures/en/8363324d425f4f899a21.webp)](/assets/localized/figures/en/8363324d425f4f899a21.webp)
 
 RK3528・CN・PDF 160
 
-[![RK3528A・RK3528/RK3528A熱設計・製作:冷却、リフロー、湿気制御・PDF 161](/assets/rk3528-hardware-series/rk3528a-p161.png)](/assets/rk3528-hardware-series/rk3528a-p161.png)
+[![RK3528A・RK3528/RK3528A熱設計・製作:冷却、リフロー、湿気制御・PDF 161](/assets/rk3528-hardware-series/rk3528a-p161.webp)](/assets/rk3528-hardware-series/rk3528a-p161.webp)
 
 RK3528A・CN・PDF 161
 
-[![RK3528A・RK3528/RK3528A熱設計・製作:冷却、リフロー、湿気制御・PDF 163](/assets/rk3528-hardware-series/rk3528a-p163.png)](/assets/rk3528-hardware-series/rk3528a-p163.png)
+[![RK3528A・RK3528/RK3528A熱設計・製作:冷却、リフロー、湿気制御・PDF 163](/assets/rk3528-hardware-series/rk3528a-p163.webp)](/assets/rk3528-hardware-series/rk3528a-p163.webp)
 
 RK3528A・CN・PDF 163
 
-[![RK3528A・RK3528/RK3528A熱設計・製作:冷却、リフロー、湿気制御・PDF 160](/assets/localized/figures/en/9b5071209ce85dd1ebb6.png)](/assets/localized/figures/en/9b5071209ce85dd1ebb6.png)
+[![RK3528A・RK3528/RK3528A熱設計・製作:冷却、リフロー、湿気制御・PDF 160](/assets/localized/figures/en/9b5071209ce85dd1ebb6.webp)](/assets/localized/figures/en/9b5071209ce85dd1ebb6.webp)
 
 RK3528A・CN・PDF 160
 

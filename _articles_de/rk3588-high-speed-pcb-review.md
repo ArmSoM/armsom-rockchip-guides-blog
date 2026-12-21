@@ -58,7 +58,7 @@ Ein Träger ist nur Teil des Kanals eines ArmSoM-Moduls. Ebenso zertifiziert ein
 
 ## Abbildung aus der Quelle
 
-[![Abbildung aus der Quelle — rk3588](/assets/hardware-design-series/rk3588-en.png)](/assets/hardware-design-series/rk3588-en.png)
+[![Abbildung aus der Quelle — rk3588](/assets/hardware-design-series/rk3588-en.webp)](/assets/hardware-design-series/rk3588-en.webp)
 
 Original aus dem englischen Dokument, gemeinsam für EN/RU/DE. Referenzdesign, kein ArmSoM-Platinenschaltplan.
 
@@ -112,15 +112,15 @@ Wird L2 unter einem Kondensator entfernt, muss L3 Masse sein; bei L2/L3-Aussparu
 
 Die Referenzseiten enthalten die zugehörigen Schalt- oder Zeitdiagramme; für volle Auflösung anklicken. Bezeichner und Werte gehören zum Referenzentwurf, nicht zum Schaltplan eines ArmSoM-Produkts.
 
-[![RK3588-Hochgeschwindigkeits-PCB: Pads und Vias ab 8GT/s · 3-36](/assets/rk3588-hardware-series/rk3588-en-p204.png)](/assets/rk3588-hardware-series/rk3588-en-p204.png)
+[![RK3588-Hochgeschwindigkeits-PCB: Pads und Vias ab 8GT/s · 3-36](/assets/rk3588-hardware-series/rk3588-en-p204.webp)](/assets/rk3588-hardware-series/rk3588-en-p204.webp)
 
 Englisches Original · PDF 204 · 3-36
 
-[![RK3588-Hochgeschwindigkeits-PCB: Pads und Vias ab 8GT/s · 3-40](/assets/rk3588-hardware-series/rk3588-en-p206.png)](/assets/rk3588-hardware-series/rk3588-en-p206.png)
+[![RK3588-Hochgeschwindigkeits-PCB: Pads und Vias ab 8GT/s · 3-40](/assets/rk3588-hardware-series/rk3588-en-p206.webp)](/assets/rk3588-hardware-series/rk3588-en-p206.webp)
 
 Englisches Original · PDF 206 · 3-40
 
-[![RK3588-Hochgeschwindigkeits-PCB: Pads und Vias ab 8GT/s · 3-41](/assets/rk3588-hardware-series/rk3588-en-p207.png)](/assets/rk3588-hardware-series/rk3588-en-p207.png)
+[![RK3588-Hochgeschwindigkeits-PCB: Pads und Vias ab 8GT/s · 3-41](/assets/rk3588-hardware-series/rk3588-en-p207.webp)](/assets/rk3588-hardware-series/rk3588-en-p207.webp)
 
 Englisches Original · PDF 207 · 3-41
 

@@ -15,7 +15,7 @@ tags:
 - RK730
 - ハードウェア設計
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-block.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-block.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -23,7 +23,7 @@ translation_method: machine-assisted; editorial review pending
 
 RK730データシートV1.2 に更新しました。 パラメーターは、ArmSoMハードウェア測定ではなく、ベンダー仕様です。 シリコンリビジョン、ボード接続、SDK/BSP、ドライバーのマッチング 付属の英語オリジナルから、全ての数字が来ます。
 
-[![RK730の可聴周波コーデックの設計:マイクロフォン、I2Sの時計および差動の出力](/assets/rk3572-hardware-20261119/rk730-v12-block.png)](/assets/rk3572-hardware-20261119/rk730-v12-block.png)
+[![RK730の可聴周波コーデックの設計:マイクロフォン、I2Sの時計および差動の出力](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)
 
 ※RK730 音声コーデック設計:マイク、I2Sクロック、差分出力*
 
@@ -33,7 +33,7 @@ RK730は2つのADCチャネル、2つのDACチャネル、マイクロフォン�
 
 
 
-[![RK730ブロック図と正規出力アプリケーション](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)
+[![RK730ブロック図と正規出力アプリケーション](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)
 
 
 ## 信号チェーンとして仕様を読みます {#read-the-specifications-as-a-signal-chain}
@@ -65,7 +65,7 @@ V1.2表4-2は、`1001–1011` から**MCLK** へ 24 MHz の入力を明示的に
 
 
 
-[![RK730の差出出力の参照回路](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)
+[![RK730の差出出力の参照回路](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)
 
 
 ## 参照回路および修正の点検 {#reference-circuit-and-revision-checks}

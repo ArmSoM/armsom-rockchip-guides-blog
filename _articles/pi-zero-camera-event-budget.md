@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 When evaluating whether to migrate a program on a Raspberry Pi Zero 2 W to an ArmSoM with an NPU, first write down how late an event must be seen, and how short an action is allowed to be missed.
@@ -33,7 +33,7 @@ Use the same input size and frame-taking strategy on the Sige5 candidate solutio
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Raspberry Pi Camera Software and Connection Instructions](https://www.raspberrypi.com/documentation/accessories/camera-software.html)

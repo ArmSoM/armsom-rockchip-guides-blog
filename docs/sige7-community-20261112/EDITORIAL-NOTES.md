@@ -18,8 +18,8 @@
 
 ## 配图
 
-- /assets/rk3588/sige7.png：复用仓库官方产品图，未修改图片。
-- /assets/armsomnas-case/compact-desktop.png：复用用户案例实物照片，图注明确项目附件不是Sige7标配，也不是Jeff的测试装置。
+- /assets/rk3588/sige7.webp：复用仓库官方产品图，未修改图片。
+- /assets/armsomnas-case/compact-desktop.webp：复用用户案例实物照片，图注明确项目附件不是Sige7标配，也不是Jeff的测试装置。
 - 四语图片相同，alt与图注本地化；没有使用人物照片、认证徽章或伪造推荐引语。
 
 ## 结构与验证

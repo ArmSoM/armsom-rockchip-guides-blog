@@ -108,7 +108,7 @@ python yolov5.py --model_path ../model/yolov5s_relu.onnx --img_show
 
 默认输入图片为 model/bus.jpg ,输出结果如下:
 
-![中文原稿配图 · PDF 21](/assets/images/rknn-v250/rv1106/en/p022-figure-01.png)
+![中文原稿配图 · PDF 21](/assets/images/rknn-v250/rv1106/en/p022-figure-01.webp)
 
 *中文原稿配图 · PDF 21*
 
@@ -192,7 +192,7 @@ adb pull /data/rknn_yolov5_demo/out.png .
 
 输出图片如下:
 
-![中文原稿配图 · PDF 24](/assets/images/rknn-v250/rv1106/en/p025-figure-01.png)
+![中文原稿配图 · PDF 24](/assets/images/rknn-v250/rv1106/en/p025-figure-01.webp)
 
 *中文原稿配图 · PDF 24*
 

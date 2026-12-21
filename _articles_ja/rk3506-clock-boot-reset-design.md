@@ -15,7 +15,7 @@ tags:
 - RK3506
 - ハードウェア設計
 - ArmSoM
-image: /assets/localized/figures/en/21a76a0012720e82dfd6.png
+image: /assets/localized/figures/en/21a76a0012720e82dfd6.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -43,23 +43,23 @@ SARADC_IN0は、一般的な入力ではなく、ブートの選択のために�
 
 中国語のみのオリジナルは、このバッチでご利用いただけます。 同じソースイメージを4言語で使用し、図文を保持する。画像ラベルは翻訳されていない。 編集可能。 ページの数字は、物理的なPDFページです。
 
-[![RK3506の最低システム:時計、リセットおよび回復・PDF 20](/assets/localized/figures/en/21a76a0012720e82dfd6.png)](/assets/localized/figures/en/21a76a0012720e82dfd6.png)
+[![RK3506の最低システム:時計、リセットおよび回復・PDF 20](/assets/localized/figures/en/21a76a0012720e82dfd6.webp)](/assets/localized/figures/en/21a76a0012720e82dfd6.webp)
 
 PDF 20 データシート
 
-[![RK3506の最低システム:時計、リセットおよび回復•PDF 24](/assets/localized/figures/en/933351f5e3da0a514cee.png)](/assets/localized/figures/en/933351f5e3da0a514cee.png)
+[![RK3506の最低システム:時計、リセットおよび回復•PDF 24](/assets/localized/figures/en/933351f5e3da0a514cee.webp)](/assets/localized/figures/en/933351f5e3da0a514cee.webp)
 
 PDF 24 データシート
 
-[![RK3506の最低システム:時計、リセットおよび回復・PDF 25](/assets/localized/figures/en/a57d4c1073e93e4e0d93.png)](/assets/localized/figures/en/a57d4c1073e93e4e0d93.png)
+[![RK3506の最低システム:時計、リセットおよび回復・PDF 25](/assets/localized/figures/en/a57d4c1073e93e4e0d93.webp)](/assets/localized/figures/en/a57d4c1073e93e4e0d93.webp)
 
 PDF 25 データシート
 
-[![RK3506の最低システム:時計、リセットおよび回復・PDF 54](/assets/localized/figures/en/c6fdc238d23dfa8e2a8a.png)](/assets/localized/figures/en/c6fdc238d23dfa8e2a8a.png)
+[![RK3506の最低システム:時計、リセットおよび回復・PDF 54](/assets/localized/figures/en/c6fdc238d23dfa8e2a8a.webp)](/assets/localized/figures/en/c6fdc238d23dfa8e2a8a.webp)
 
 PDF 61 データシート
 
-[![RK3506の最低システム:時計、リセットおよび回復・PDF 100](/assets/localized/figures/en/a247c7b91490f3ecc044.png)](/assets/localized/figures/en/a247c7b91490f3ecc044.png)
+[![RK3506の最低システム:時計、リセットおよび回復・PDF 100](/assets/localized/figures/en/a247c7b91490f3ecc044.webp)](/assets/localized/figures/en/a247c7b91490f3ecc044.webp)
 
 PDF 100 データシート
 

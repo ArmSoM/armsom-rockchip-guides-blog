@@ -956,7 +956,7 @@ For example, open the debug log of ISP and AWB:
 
 <!-- en PDF p.20; unit 189 -->
 
-![Source technical figure · EN PDF p.20](/docs/rockchip-linux44-camera-troubleshooting/assets/en-p020-vector-01.png)
+![Source technical figure · EN PDF p.20](/docs/rockchip-linux44-camera-troubleshooting/assets/en-p020-vector-01.webp)
 
 ## 5. Application Development
 

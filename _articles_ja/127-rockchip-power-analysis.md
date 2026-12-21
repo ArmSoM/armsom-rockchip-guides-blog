@@ -43,7 +43,7 @@ translation_method: machine-assisted; editorial review pending
 
 VD_GPU:GPUを含む、消費電力は比較的大きいので、電圧ドメインを分離します。 VD_PMU:PMU、SRAM、GPIO、PVTMなどのモジュールを含む中断および再開プロセスに関連する。 ブロック図は次のとおりです。
 
-![RK3399の電圧および力ドメイン](/docs/rockchip-power-analysis/assets/en-p005-figure-01.png)
+![RK3399の電圧および力ドメイン](/docs/rockchip-power-analysis/assets/en-p005-figure-01.webp)
 
 *RK3399の電圧および力ドメイン*
 
@@ -51,7 +51,7 @@ VD_GPU:GPUを含む、消費電力は比較的大きいので、電圧ドメイ�
 
 SoCの外部電源は、主にDCDCDCとLDOで構成されています。 DCDCDCは通常、高変換効率でスイッチング供給を意味します。 ソースは、明確な分離器なしで80%90%としてその効率を印刷します。 高電流で効率を向上させるためにDCDCDCを使用してください。 LDOでは、入力電流が均等に出力されるので、効率は出力電圧/入力電圧です。 3.8V入力と1.0V出力では、効率性は1V/3.8V=26.3%であり、低速です。 RK3126+RK816方式では、4つのRK816 BUCK出力はARM、LOG、DDRおよびIOを供給します。これらの電流は比較的大きいため(BUCKはステップダウンDCDCDCです)。 通常の低電流でPLL、PHY、周辺機器を6つ供給します。図は以下です。
 
-![RK3126およびRK816の電源](/docs/rockchip-power-analysis/assets/en-p006-figure-01.png)
+![RK3126およびRK816の電源](/docs/rockchip-power-analysis/assets/en-p006-figure-01.webp)
 
 ※RK3126、RK816電源*
 
@@ -84,7 +84,7 @@ cat /sys/class/thermal/thermal_zone0/temp
 
 シリーズは抵抗器Rを回路に接続し、抵抗器の2つの側面間の電圧相違Uを測定し、そして現在のI=U/Rを接続します。 一般的に、0.01Ωの抵抗器を使うのですが、電流に応じて抵抗を調整する必要があります。 テイクアウト RK3399 EVBボードは、例えば、この方法で、シリーズは0.01オーム抵抗器を出力に接続します VDD_CPU_B, VDD_CPU_L, VCC_1V8 とりあえず VCC_DDR 、下記の映像で示されるように:
 
-![RK3399 EVBの現在の測定回路](/docs/rockchip-power-analysis/assets/en-p007-figure-01.png)
+![RK3399 EVBの現在の測定回路](/docs/rockchip-power-analysis/assets/en-p007-figure-01.webp)
 
 *RK3399 EVB電流測定回路*
 
@@ -92,13 +92,13 @@ cat /sys/class/thermal/thermal_zone0/temp
 
 測定する電力の多くのチャネルがあるので、マルチチャンネル電圧/電流コレクターを使用して、テスト効率を効果的に改善することができます。 PowerMeterageはRockChipによって開発された電圧/電流コレクションツールであり、同時に消費電力データ20チャンネルを測定することができます。 インターフェイスは次のとおりです。
 
-![PowerMeterage ソースインターフェイス例](/docs/rockchip-power-analysis/assets/en-p008-figure-01.png)
+![PowerMeterage ソースインターフェイス例](/docs/rockchip-power-analysis/assets/en-p008-figure-01.webp)
 
 *PowerMeterage のソース・インタフェースの例*
 
 PowerMeterageのハードウェア接続は以下です。
 
-![PowerMeterageハードウェア接続](/assets/localized/figures/en/53535584b41b635e6817.png)
+![PowerMeterageハードウェア接続](/assets/localized/figures/en/53535584b41b635e6817.webp)
 
 *パワーメータハードウェア接続*
 

@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 If the USB disk originally hanging on this path is disconnected, the application may fail, or it may be written to the system disk to a normal directory with the same name during restart. For a NanoPi or ArmSoM small NAS, checking that the directory exists is not enough.
@@ -42,7 +42,7 @@ Replace /srv/share with the actual shared directory.
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [systemd unit dependency and startup sequence](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)

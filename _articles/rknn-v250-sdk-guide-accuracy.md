@@ -75,7 +75,7 @@ Model accuracy issue troubleshooting is generally carried out from two aspects: 
 
 Therefore, this chapter provides troubleshooting suggestions and solutions for the two aspects of simulator accuracy troubleshooting and runtime accuracy troubleshooting. The following figure shows the specific troubleshooting steps:
 
-![Figure 5-1 The step of accuracy analysis ](/assets/images/rknn-v250/sdk-guide/en/p154-figure-01.png)
+![Figure 5-1 The step of accuracy analysis ](/assets/images/rknn-v250/sdk-guide/en/p154-figure-01.webp)
 
 Figure 5-1 The step of accuracy analysis
 

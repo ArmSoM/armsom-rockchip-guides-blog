@@ -14,8 +14,8 @@ tags:
 - dtoverlay
 - DTBO
 - Rockchip
-image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png
-social_image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png
+image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.webp
+social_image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.webp
 social_image_alt: The i2c3 reference needs an export from the base or an earlier overlay.
 ---
 
@@ -27,7 +27,7 @@ Suppose the peripheral refers to `&i2c3`. The compiled overlay normally lists ex
 
 Look up `i2c3` in `/__symbols__`. If only `i2c2` appears, check the schematic, pins and board revision before considering another controller. For label-based targeting, also check that the base build emitted symbols with `dtc -@`.
 
-![The i2c3 reference needs an export from the base or an earlier overlay.](/assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png)
+![The i2c3 reference needs an export from the base or an earlier overlay.](/assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.webp)
 
 *The i2c3 reference needs an export from the base or an earlier overlay.*
 

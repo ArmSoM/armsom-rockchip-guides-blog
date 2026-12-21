@@ -59,7 +59,7 @@ Note: RK3588S ne contient pas de module HDMI RX.
 
 ### 1.2 Schéma fonctionnel de l'entrée HDMI {#12-hdmi-in-block-diagram}
 
-![Architecture HDMI RX — PDF chinois p. 5](/docs/rockchip-hdmi-rx/assets/cn-p5-1.png)
+![Architecture HDMI RX — PDF chinois p. 5](/docs/rockchip-hdmi-rx/assets/cn-p5-1.webp)
 
 Architecture HDMI RX — PDF chinois p. 5
 
@@ -125,13 +125,13 @@ Les paramètres de la carte doivent correspondre aux connexions réelles du circ
 
 niveau hpd-trigger: niveau actif qui déclenche HPD. `<1>` signifie que la broche de contrôle RK3588 et le HPD HDMI-port ont le même niveau; `<0>` signifie des niveaux opposés.
 
-![Circuit de commande HPD — PDF chinois p. 7](/assets/localized/figures/en/e4b1bb4e68e734b8b902.png)
+![Circuit de commande HPD — PDF chinois p. 7](/assets/localized/figures/en/e4b1bb4e68e734b8b902.webp)
 
 Circuit de commande HPD — PDF chinois p. 7
 
 hdmirx-det-gpios : broche de détection de prise HDMI. Configurez le GPIO et le niveau actif en fonction du matériel. Pour un fonctionnement actif-bas, configurez un pull-up interne dans pinctrl.
 
-![Circuit de détection d'insertion HDMI — PDF chinois p. 7](/docs/rockchip-hdmi-rx/assets/cn-p7-2.png)
+![Circuit de détection d'insertion HDMI — PDF chinois p. 7](/docs/rockchip-hdmi-rx/assets/cn-p7-2.webp)
 
 Circuit de détection d'insertion HDMI — PDF chinois p. 7
 
@@ -335,7 +335,7 @@ EDID peut être modifié avec un éditeur EDID puis remplacé dans le pilote. La
 
 ### 3.1 Flux de travail vidéo HDMI IN {#31-hdmi-in-video-workflow}
 
-![APK flux ouvert/ferme — chinois PDF p. 12](/assets/localized/figures/en/98a52d8f790f107a36c8.png)
+![APK flux ouvert/ferme — chinois PDF p. 12](/assets/localized/figures/en/98a52d8f790f107a36c8.webp)
 
 APK flux ouvert/ferme — chinois PDF p. 12
 
@@ -355,19 +355,19 @@ hdmirx_delayed_work_res_change : reconfigure le contrôleur et attend le verroui
 
 Flux de changement de résolution :
 
-![Flux de changement de résolution — chinois PDF p. 13](/assets/localized/figures/en/70eae6c8e641aa2f2a88.png)
+![Flux de changement de résolution — chinois PDF p. 13](/assets/localized/figures/en/70eae6c8e641aa2f2a88.webp)
 
 Flux de changement de résolution — chinois PDF p. 13
 
 Flux de branchement à chaud :
 
-![Flux de prise chaude — PDF chinois p. 14](/assets/localized/figures/en/6b9f4305e54a0f029fbd.png)
+![Flux de prise chaude — PDF chinois p. 14](/assets/localized/figures/en/6b9f4305e54a0f029fbd.webp)
 
 Flux de prise chaude — PDF chinois p. 14
 
 ### 3.3 Rotation du tampon d'image {#33-image-buffer-rotation}
 
-![Rotation image-buffer — Chinois PDF p. 15](/docs/rockchip-hdmi-rx/assets/cn-p15-1.png)
+![Rotation image-buffer — Chinois PDF p. 15](/docs/rockchip-hdmi-rx/assets/cn-p15-1.webp)
 
 Rotation image-buffer — Chinois PDF p. 15
 
@@ -416,7 +416,7 @@ Extrayez d'abord les clés requises du fichier de clés d'origine avec l'outil d
 
 Si vous n'utilisez pas l'outil de programmation Rockchip, divisez les clés afin que chaque fichier contienne une clé. Entrez 1 dans le champ Clés par fichier de l'outil et extrayez les fichiers ; la conversion en .skf n'est pas nécessaire.
 
-![Outil de conversion de clé HDCP — PDF chinois p. 16](/assets/localized/figures/en/eae4c0b90f6adbae7599.png)
+![Outil de conversion de clé HDCP — PDF chinois p. 16](/assets/localized/figures/en/eae4c0b90f6adbae7599.webp)
 
 Outil de conversion de clé HDCP — PDF chinois p. 16
 
@@ -424,7 +424,7 @@ Dans l'outil de programmation, sélectionnez hdcp1.4Hdmirx et RK3588. RK3588 ajo
 
 Remarque : après avoir programmé une touche, l'outil passe automatiquement à la touche suivante.
 
-![Configuration de programmation HDCP 1.4 — PDF chinois p. 17](/assets/localized/figures/en/5a2bc2f83317f545a9cd.png)
+![Configuration de programmation HDCP 1.4 — PDF chinois p. 17](/assets/localized/figures/en/5a2bc2f83317f545a9cd.webp)
 
 Configuration de programmation HDCP 1.4 — PDF chinois p. 17
 
@@ -516,7 +516,7 @@ Programmation des clés RX HDCP2.3 :
 
 (3) Les clés HDCP2.3 ne nécessitent pas de chiffrement AES dans ce workflow. Sélectionnez uniquement RK3588 et hdcp2x hdmirx.
 
-![Configuration de programmation HDCP 2.3 — PDF chinois p. 19](/assets/localized/figures/en/72b2fd93cd922a008e9c.png)
+![Configuration de programmation HDCP 2.3 — PDF chinois p. 19](/assets/localized/figures/en/72b2fd93cd922a008e9c.webp)
 
 Configuration de programmation HDCP 2.3 — PDF chinois p. 19
 

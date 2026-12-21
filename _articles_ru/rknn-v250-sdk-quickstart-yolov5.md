@@ -93,7 +93,7 @@ person @ (79 354 122 516) 0.339
 
 Входное изображение по умолчанию — model/bus.jpg. Результат показан ниже:
 
-![Рисунок английского оригинала · PDF 27](/assets/images/rknn-v250/sdkquick/en/p027-figure-01.png)
+![Рисунок английского оригинала · PDF 27](/assets/images/rknn-v250/sdkquick/en/p027-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 27*
 
@@ -157,7 +157,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 Выходное изображение:
 
-![Рисунок английского оригинала · PDF 29](/assets/images/rknn-v250/sdkquick/en/p029-figure-01.png)
+![Рисунок английского оригинала · PDF 29](/assets/images/rknn-v250/sdkquick/en/p029-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 29*
 

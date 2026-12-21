@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 La source de chaleur peut être le SoC ou le SSD NVMe proche du PCB. Les tests de stockage de ROCK 5 ou Sige7 doivent observer les changements de température et de débit du contrôleur de disque et du SoC respectivement. Le simple remplacement du refroidisseur de processeur ne résoudra pas nécessairement le problème d'écriture persistant.
@@ -41,7 +41,7 @@ En prenant comme indicateurs la consommation de temps quantile élevée de la so
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [FAQ officielle du Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/faq)

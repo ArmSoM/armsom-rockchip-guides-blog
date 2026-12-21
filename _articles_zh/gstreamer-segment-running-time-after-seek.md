@@ -14,8 +14,8 @@ tags:
 - GStreamer
 - PTS
 - GstSegment
-image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png
-social_image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png
+image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.webp
+social_image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.webp
 social_image_alt: 同一帧在两条时间线上都比本段起点晚 240 毫秒。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 同一帧在两条时间线上都比本段起点晚 240 毫秒
 
 假设时间格式为 TIME，rate=1、offset=0，新片段 start=12.000 秒、base=3.000 秒。PTS 为 12.240 秒时，片段内已前进 0.240 秒，对应运行时间 3.240 秒。拖动后第一帧的 PTS 保留媒体时间线上的数值是合理的。
 
-![同一帧在两条时间线上都比本段起点晚 240 毫秒。](/assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png)
+![同一帧在两条时间线上都比本段起点晚 240 毫秒。](/assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.webp)
 
 *同一帧在两条时间线上都比本段起点晚 240 毫秒。*
 

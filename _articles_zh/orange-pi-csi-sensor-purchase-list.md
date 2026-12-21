@@ -14,7 +14,7 @@ tags:
 - 香橙派
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 相机模组的可用性横跨传感器、镜头、排线、板端接口和驱动。希望一款模组覆盖 Orange Pi 与 ArmSoM，必须为每个平台列出独立组合，并为寄样设定可观察的结果。
@@ -42,7 +42,7 @@ image: /assets/rk3588/sige7.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Orange Pi 5 官方板级配置](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

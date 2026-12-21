@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Eine zuverlässige RKNN-Bereitstellung muss beantworten können, auf welchen SoC das Modell konvertiert wurde, mit welchem ​​Toolset es generiert wurde und auf welchem ​​Zielbild es verifiziert wurde. Die Bereitstellung dieser Fakten zusammen mit dem Modell ist effizienter als die Speicherung eines separaten Transformationsskripts.
@@ -42,7 +42,7 @@ Behalten Sie die zuletzt übergebene Modell-, Programm- und Betriebsumgebungsbes
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Требования к питанию Raspberry Pi 5 и Sige7 необходимо проверить в руководствах соответственно, и во время отладки можно использовать тот же набор контрольных экспериментов. Во-первых, различайте перезагрузку компьютера, сброс шины USB и ошибку файловой системы.
@@ -41,7 +41,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Технические характеристики Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)

@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/92c4801a8501333919df.png
+image: /assets/localized/figures/en/92c4801a8501333919df.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,11 +51,11 @@ translation_method: machine-assisted; editorial review pending
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S オーディオハードウェア: I2S、PDM、マイクアレイ・ 2-132](/assets/localized/figures/en/92c4801a8501333919df.png)](/assets/localized/figures/en/92c4801a8501333919df.png)
+[![RK3588S オーディオハードウェア: I2S、PDM、マイクアレイ・ 2-132](/assets/localized/figures/en/92c4801a8501333919df.webp)](/assets/localized/figures/en/92c4801a8501333919df.webp)
 
 中国語オリジナル・PDF 124・2-132
 
-[![RK3588S オーディオハードウェア: I2S、PDM、マイクアレイ・ 2-138](/assets/localized/figures/en/8d26d4ab13b9fdb4b9d1.png)](/assets/localized/figures/en/8d26d4ab13b9fdb4b9d1.png)
+[![RK3588S オーディオハードウェア: I2S、PDM、マイクアレイ・ 2-138](/assets/localized/figures/en/8d26d4ab13b9fdb4b9d1.webp)](/assets/localized/figures/en/8d26d4ab13b9fdb4b9d1.webp)
 
 中国語オリジナル・PDF 132・2-138
 

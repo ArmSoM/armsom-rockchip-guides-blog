@@ -58,7 +58,7 @@ Android7.0以降、アニメーションとサウンドが組み込まれてい�
 
 ブートアニメーションは、単一のGIFではなく、個々のPNGフレームのシーケンスです。 パッケージフレームは、ZIPストア(圧縮なし)を使用してbootanimation.zipとして。 desc.txtはANSI形式で保存され、画像サイズ、フレームレート、繰り返しカウントとフォルダ名を指定します。part0は最初のステージのPNGフレームを保持します。part1は2段フレームを保持しています。 アーカイブスクリーンショットには、part2も含まれていますが、記述例はpart0/part1のみを定義します。
 
-![資料アーカイブ:バイリンガルソースの中国語UI](/assets/localized/figures/en/59ec24ec427c389cfaac.png)
+![資料アーカイブ:バイリンガルソースの中国語UI](/assets/localized/figures/en/59ec24ec427c389cfaac.webp)
 
 資料のアーカイブ:バイリンガルソースの中国語UI - 元のソース図、PDFページ7(BILINGUAL)。
 
@@ -72,7 +72,7 @@ Line1 は width480,height427,30 フレーム/秒 を意味します。 各行は
 
 連続アニメーションシーケンスを用意し、ターゲットパネルに合わせてフレームをサイズ変更し、例えば0000.png,0001.pngなどのシーケンシャル名でPNGをエクスポートします。 パート0/part1のフレームを置き、desc.txtを合わせて下さい。 ソーススクリーンショットは、番号付きPNGファイルを示しています。
 
-![連続したPNGフレーム(ZIP設定ダイアログではなく)](/docs/rockchip-android-boot-shutdown-animation/images/zip-store.png)
+![連続したPNGフレーム(ZIP設定ダイアログではなく)](/docs/rockchip-android-boot-shutdown-animation/images/zip-store.webp)
 
 順次 PNG フレーム (ZIP 設定ダイアログではなく) - 元のソース図、PDF ページ 9 (BILINGUAL)。
 

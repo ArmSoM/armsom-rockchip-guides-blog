@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p78.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p78.webp"
 ---
 
 
@@ -48,11 +48,11 @@ The Wi-Fi example first drives WIFI_REG_ON_H/BT_REG_ON_H high and enables GPIO r
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 design-guide reference · 2-54](/assets/rk3576-hardware-series/rk3576-en-p78.png)](/assets/rk3576-hardware-series/rk3576-en-p78.png)
+[![RK3576 design-guide reference · 2-54](/assets/rk3576-hardware-series/rk3576-en-p78.webp)](/assets/rk3576-hardware-series/rk3576-en-p78.webp)
 
 English original · PDF 78 · 2-54
 
-[![RK3576 design-guide reference · 2-26 / 2-27](/assets/rk3576-hardware-series/rk3576-en-p58.png)](/assets/rk3576-hardware-series/rk3576-en-p58.png)
+[![RK3576 design-guide reference · 2-26 / 2-27](/assets/rk3576-hardware-series/rk3576-en-p58.webp)](/assets/rk3576-hardware-series/rk3576-en-p58.webp)
 
 English original · PDF 58 · 2-26 / 2-27
 

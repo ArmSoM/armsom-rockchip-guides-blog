@@ -76,7 +76,7 @@ En utilisant RK3399 comme exemple, ouvrez le chapitre GRM/PMUGRF de son TRM et r
 
 <!-- Source CN PDF p.5, block 9 -->
 
-![Chiffre technique de la source chinoise, p.5](/docs/rockchip-gpio/assets/cn-p05-figure1.png)
+![Chiffre technique de la source chinoise, p.5](/docs/rockchip-gpio/assets/cn-p05-figure1.webp)
 
 *Figure technique issue de la source chinoise, PDF p.5.*
 
@@ -93,7 +93,7 @@ En utilisant RK3399 comme exemple, ouvrez le chapitre GRM/PMUGRF de son TRM et r
 
 <!-- Source CN PDF p.5, block 10 -->
 
-![Chiffre technique de la source chinoise, p.5](/docs/rockchip-gpio/assets/cn-p05-figure2.png)
+![Chiffre technique de la source chinoise, p.5](/docs/rockchip-gpio/assets/cn-p05-figure2.webp)
 
 *Figure technique issue de la source chinoise, PDF p.5.*
 
@@ -107,7 +107,7 @@ Après avoir localisé les registres par mot-clé, vérifiez la source correspon
 
 <!-- Source CN PDF p.6, block 12 -->
 
-![Figure technique de la source chinoise, p.6](/docs/rockchip-gpio/assets/cn-p06-figure1.png)
+![Figure technique de la source chinoise, p.6](/docs/rockchip-gpio/assets/cn-p06-figure1.webp)
 
 *Figure technique issue de la source chinoise, PDF p.6.*
 
@@ -316,7 +316,7 @@ Ici `drive-strength = <2>` sélectionne le niveau de force de l'entraînement 2,
 
 <!-- Source CN PDF p.10, block 40 -->
 
-![Chiffre technique tiré de la source chinoise, p.10](/docs/rockchip-gpio/assets/cn-p10-figure1.png)
+![Chiffre technique tiré de la source chinoise, p.10](/docs/rockchip-gpio/assets/cn-p10-figure1.webp)
 
 *Figure technique issue de la source chinoise, PDF p.10.*
 
@@ -1302,7 +1302,7 @@ Définissez CONFIG_I2C_GPIO=y dans defconfig ou sélectionnez le bitbang basé s
 
 <!-- Source CN PDF p.26, block 158 -->
 
-![Figure technique de la source chinoise, p.26](/docs/rockchip-gpio/assets/cn-p26-figure1.png)
+![Figure technique de la source chinoise, p.26](/docs/rockchip-gpio/assets/cn-p26-figure1.webp)
 
 *Figure technique issue de la source chinoise, PDF p.26.*
 
@@ -1429,7 +1429,7 @@ Cherchez gpio4b0 dans le RK3399 TRM pour trouver cette description du registre:
 
 <!-- Source CN PDF p.28, block 178 -->
 
-![Chiffre technique tiré de la source chinoise, p.28](/docs/rockchip-gpio/assets/cn-p28-figure1.png)
+![Chiffre technique tiré de la source chinoise, p.28](/docs/rockchip-gpio/assets/cn-p28-figure1.webp)
 
 *Figure technique issue de la source chinoise, PDF p.28.*
 
@@ -1443,7 +1443,7 @@ Le TRM identifie GRF comme base de registre et 0x0e024 comme offset :
 
 <!-- Source CN PDF p.28, block 180 -->
 
-![Chiffre technique tiré de la source chinoise, p.28](/docs/rockchip-gpio/assets/cn-p28-figure2.png)
+![Chiffre technique tiré de la source chinoise, p.28](/docs/rockchip-gpio/assets/cn-p28-figure2.webp)
 
 *Figure technique issue de la source chinoise, PDF p.28.*
 
@@ -1455,13 +1455,13 @@ Recherchez le mappage d'adresses dans la fiche technique et localisez l'adresse 
 
 <!-- Source CN PDF p.29, block 182 -->
 
-![Chiffre technique tiré de la source chinoise, p.29](/docs/rockchip-gpio/assets/cn-p29-figure1.png)
+![Chiffre technique tiré de la source chinoise, p.29](/docs/rockchip-gpio/assets/cn-p29-figure1.webp)
 
 *Figure technique issue de la source chinoise, PDF p.29.*
 
 <!-- Source CN PDF p.29, block 183 -->
 
-![Chiffre technique tiré de la source chinoise, p.29](/docs/rockchip-gpio/assets/cn-p29-figure2.png)
+![Chiffre technique tiré de la source chinoise, p.29](/docs/rockchip-gpio/assets/cn-p29-figure2.webp)
 
 *Figure technique issue de la source chinoise, PDF p.29.*
 
@@ -1537,7 +1537,7 @@ La valeur convertie s'exécute du moins significatif à droite au plus significa
 
 <!-- Source CN PDF p.30, block 196 -->
 
-![Chiffre technique de la source chinoise, p.30](/docs/rockchip-gpio/assets/cn-p30-figure1.png)
+![Chiffre technique de la source chinoise, p.30](/docs/rockchip-gpio/assets/cn-p30-figure1.webp)
 
 *Figure technique issue de la source chinoise, PDF p.30.*
 
@@ -1571,7 +1571,7 @@ Pourquoi le bit 16 de la valeur hexadécimale suivant l'adresse du registre doit
 
 <!-- Source CN PDF p.31, block 203 -->
 
-![Chiffre technique tiré de la source chinoise, p.31](/docs/rockchip-gpio/assets/cn-p31-figure1.png)
+![Chiffre technique tiré de la source chinoise, p.31](/docs/rockchip-gpio/assets/cn-p31-figure1.webp)
 
 *Figure technique issue de la source chinoise, PDF p.31.*
 
@@ -1595,7 +1595,7 @@ Register reads peut également déterminer si un GPIO est une entrée ou une sor
 
 <!-- Source CN PDF p.31, block 207 -->
 
-![Chiffre technique tiré de la source chinoise, p.31](/docs/rockchip-gpio/assets/cn-p31-figure2.png)
+![Chiffre technique tiré de la source chinoise, p.31](/docs/rockchip-gpio/assets/cn-p31-figure2.webp)
 
 *Figure technique issue de la source chinoise, PDF p.31.*
 
@@ -1635,7 +1635,7 @@ Interpréter en utilisant les descriptions de registre GPIO dans le RK3399 TRM. 
 
 <!-- Source CN PDF p.32, block 212 -->
 
-![Chiffre technique tiré de la source chinoise, p.32](/docs/rockchip-gpio/assets/cn-p32-figure1.png)
+![Chiffre technique tiré de la source chinoise, p.32](/docs/rockchip-gpio/assets/cn-p32-figure1.webp)
 
 *Figure technique issue de la source chinoise, PDF p.32.*
 
@@ -1674,7 +1674,7 @@ Chaque paire de chiffres hexadécimaux convertit en huit bits binaires, correspo
 
 <!-- Source CN PDF p.32, block 216 -->
 
-![Chiffre technique tiré de la source chinoise, p.32](/docs/rockchip-gpio/assets/cn-p32-figure2.png)
+![Chiffre technique tiré de la source chinoise, p.32](/docs/rockchip-gpio/assets/cn-p32-figure2.webp)
 
 *Figure technique issue de la source chinoise, PDF p.32.*
 
@@ -1958,7 +1958,7 @@ Toutes les valeurs du résultat sont suspectement identiques. Si certaines ou to
 
 <!-- Source CN PDF p.36, block 262 -->
 
-![Chiffre technique tiré de la source chinoise, p.36](/docs/rockchip-gpio/assets/cn-p36-figure1.png)
+![Chiffre technique tiré de la source chinoise, p.36](/docs/rockchip-gpio/assets/cn-p36-figure1.webp)
 
 *Figure technique issue de la source chinoise, PDF p.36.*
 
@@ -2173,7 +2173,7 @@ Le logiciel ne peut pas contrôler le niveau immédiatement au démarrage. Séle
 
 <!-- Source CN PDF p.39, block 291 -->
 
-![Chiffre technique de la source chinoise, p.39](/docs/rockchip-gpio/assets/cn-p39-figure1.png)
+![Chiffre technique de la source chinoise, p.39](/docs/rockchip-gpio/assets/cn-p39-figure1.webp)
 
 *Figure technique issue de la source chinoise, PDF p.39.*
 
@@ -2240,7 +2240,7 @@ Pour RK3588, et pour d'autres plateformes comme RK3576 avec le même numéro, co
 
 <!-- Source CN PDF p.41, block 304 -->
 
-![Chiffre technique tiré de la source chinoise, p.41](/docs/rockchip-gpio/assets/cn-p41-figure1.png)
+![Chiffre technique tiré de la source chinoise, p.41](/docs/rockchip-gpio/assets/cn-p41-figure1.webp)
 
 *Figure technique issue de la source chinoise, PDF p.41.*
 

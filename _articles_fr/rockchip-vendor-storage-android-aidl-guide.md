@@ -24,8 +24,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Référence de la plateforme
-image: /assets/engineering-guides-20261117/vendor-storage-en.png
-social_image: /assets/engineering-guides-20261117/vendor-storage-en.png
+image: /assets/engineering-guides-20261117/vendor-storage-en.webp
+social_image: /assets/engineering-guides-20261117/vendor-storage-en.webp
 social_image_alt: 'VendeurStorage: identifiez le chemin de données'
 last_modified_at: '2026-12-01'
 translation_status: draft

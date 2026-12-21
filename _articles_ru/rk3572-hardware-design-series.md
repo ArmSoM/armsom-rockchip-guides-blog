@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-1-2.png
+image: /assets/rk3572-hardware-20261119/guide-en-1-2.webp
 ---
 
 ## Область применения
@@ -23,11 +23,11 @@ image: /assets/rk3572-hardware-20261119/guide-en-1-2.png
 
 Комплект RK3572 включает datasheet, аппаратное руководство, инструкции EVB, шаблоны DDR, схемы и отчёты испытаний. Причиной переделок нередко становится смешивание ревизий и документов для разных задач. Серия построена вокруг инженерных решений с привязкой каждого интерфейса к его аппаратному контексту.
 
-[![Опорная конфигурация RK3572 EVB](/assets/rk3572-hardware-20261119/guide-en-1-2.png)](/assets/rk3572-hardware-20261119/guide-en-1-2.png)
+[![Опорная конфигурация RK3572 EVB](/assets/rk3572-hardware-20261119/guide-en-1-2.webp)](/assets/rk3572-hardware-20261119/guide-en-1-2.webp)
 
 *Опорная конфигурация RK3572 EVB*
 
-[![Функции и интерфейсы RK3572](/assets/rk3572-hardware-20261119/guide-en-1-1.png)](/assets/rk3572-hardware-20261119/guide-en-1-1.png)
+[![Функции и интерфейсы RK3572](/assets/rk3572-hardware-20261119/guide-en-1-1.webp)](/assets/rk3572-hardware-20261119/guide-en-1-1.webp)
 
 *Функции и интерфейсы RK3572*
 

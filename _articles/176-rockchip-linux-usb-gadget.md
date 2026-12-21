@@ -28,7 +28,7 @@ Code-comment meanings: S50usbdevice lives in /etc/init.d/ and uses .usb_config t
 
 USB Gadget is a system running inside a USB peripheral normally has at least three layers inside the kernel to handle USB protocol processing, and may have additional layers in user space code. The gadget API is used by the middle layer to interact with the lowest level (which directly handles hardware). In Linux, from the bottom up, these layers are: USB Controller: This is the lowest software level. It is the only layer that talks to hardware. That hardware is exposed through endpoint objects, which accept streams of IN/OUT buffers, and through callbacks that interact with gadget drivers. USB Gadget: The lower boundary of this driver implements hardware-neutral USB functions, using calls to the controller driver. For example, setup a function by using ep0 protocol response including class-specific functionality, and managing IN and OUT transfers on all currently enabled endpoints. Upper Level: Most gadget drivers have an upper boundary that connects to some Linux driver or framework in Linux. Through that boundary flows the data which the gadget driver produces and/or consumes through protocol transfers over USB. Additional Layers: Other layers may exist. These could include kernel layers, such as network protocol stacks, as well as user mode applications building on standard POSIX system call APIs such as open() , close() , read() and write() .
 
-![Source figure — PDF p5](/docs/rockchip-linux-usb-gadget/assets/en-p005-figure-01.png)
+![Source figure — PDF p5](/docs/rockchip-linux-usb-gadget/assets/en-p005-figure-01.webp)
 
 NOTE: reference documents: https://www.kernel.org/doc/htmldocs/gadget/intro.html
 
@@ -76,7 +76,7 @@ usbdevice # /usr/bin/
 /tmp/.usb_config # S50usbdevice ⾃动⽣成
 ```
 
-![Source figure — PDF p7](/docs/rockchip-linux-usb-gadget/assets/en-p007-figure-01.png)
+![Source figure — PDF p7](/docs/rockchip-linux-usb-gadget/assets/en-p007-figure-01.webp)
 
 You can directly modify .usb_config and execute S50usbdevce script to configure USB function when needed. After USB function is configured successfully, the following log will be showed to indicate USB is ready:
 
@@ -151,7 +151,7 @@ card 2: rk3xxx [rk3xxx], device 0: USB Audio [USB Audio]
 
 UAC test process needs to build a loopback of audio data stream to test UAC Playback and Capture functions at the same time:
 
-![Source figure — PDF p9](/docs/rockchip-linux-usb-gadget/assets/en-p009-figure-01.png)
+![Source figure — PDF p9](/docs/rockchip-linux-usb-gadget/assets/en-p009-figure-01.webp)
 
 (1) PC plays audio to Device Linux:
 
@@ -162,7 +162,7 @@ aplay -D "plughw:2,0" -f S16_LE -r 48000 -c 2 /userdata/test.wav
 
 Windows: Right-click the sound icon at the bottom right corner-> Open Sound Settings -> Select output device and select the device (generally its name is Source/Sink which is related to Windows version), and then open the player to play music.
 
-![Source figure — PDF p9](/assets/localized/figures/en/1ade6270601b9ba29147.png)
+![Source figure — PDF p9](/assets/localized/figures/en/1ade6270601b9ba29147.webp)
 
 (2) Device will redirect the audio from UAC Playback to Capture
 
@@ -178,11 +178,11 @@ arecord -D "hw:2,0" -f S16_LE -r 44100 -c 2 -t raw -N | aplay -D "hw:1,0" -f S16
 
 Windows: Right-click the sound icon at the lower right corner-> "Open Sound Settings"-> Select the input device and select the device (generally its name is Source/Sink which is related to Windows version)
 
-![Source figure — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-01.png)
+![Source figure — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-01.webp)
 
 Click on Device properties->Additional device properties , select item Listen and Listen to this device ,click on Play through this device to select the original playback device of PC.
 
-![Source figure — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-02.png)
+![Source figure — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-02.webp)
 
 In this way you will hear the test audio from the speaker of your PC.
 
@@ -277,7 +277,7 @@ echo "ums_block_auto_mount=on" >> /tmp/.usb_config
 
 All above operations can be configured in Buildroot in this path: Target packages-> Rockchip BSP packages-> rockchip usb mass storage. After configuration, rebuild RKscript to generate /etc/init.d/.usb_config automatically.
 
-![Source figure — PDF p12](/docs/rockchip-linux-usb-gadget/assets/en-p012-figure-01.png)
+![Source figure — PDF p12](/docs/rockchip-linux-usb-gadget/assets/en-p012-figure-01.webp)
 
 #### 2.2.6 ACM (CDC - ACM: Communication Device Class - Abstract Control Model)
 
@@ -324,7 +324,7 @@ echo usb_uvc_en > /tmp/.usb_config #默认输出640x480格式图像
 
 Checking tool on the Host: it recommends to use guvcview in Linux and amcap in Windows, select Device-> UVC Camera / Options-> Preview
 
-![Source figure — PDF p13](/docs/rockchip-linux-usb-gadget/assets/en-p014-figure-01.png)
+![Source figure — PDF p13](/docs/rockchip-linux-usb-gadget/assets/en-p014-figure-01.webp)
 
 The bottom left corner shows the frame rate. Note: uvc_app is just a test demo, not an formal application. It displays 4 solid-color stripes. Users can modify the application according to this demo. UVC application is needed when using UVC function; otherwise, starting UVC function directly will cause abnormal USB functions. If your system is a read-only file system, S50usbdevice should be modified in advance before the system is packaged UVC is not friendly support hot plug. Once USB Gadget completes unbind action, UVC will not be used normally, which is caused by V4L2 registration mechanism.
 

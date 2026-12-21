@@ -49,17 +49,17 @@ RK860 est un régulateur continu/DC synchrone à haute efficacité 2.4MHz capabl
 
 ### 1.3 Diagrammes d'application types {#13-typical-application-diagrams}
 
-![Graphique 1-1. Demande générale (original anglais).](/docs/rockchip-rk860-datasheet/images/p06-general.png)
+![Graphique 1-1. Demande générale (original anglais).](/docs/rockchip-rk860-datasheet/images/p06-general.webp)
 
 Graphique 1-1. Demande générale (original anglais).
 
-![Graphique 1-2. Application spéciale avec C1≥1uF, AP/CAP et le routage PCB (original anglais).](/docs/rockchip-rk860-datasheet/images/p07-special.png)
+![Graphique 1-2. Application spéciale avec C1≥1uF, AP/CAP et le routage PCB (original anglais).](/docs/rockchip-rk860-datasheet/images/p07-special.webp)
 
 Graphique 1-2. Application spéciale avec C1≥1uF, AP/CAP et le routage PCB (original anglais).
 
 ### 1.4 Affectation des épingles {#14-pin-assignment}
 
-![Graphique 1-3. Affectation de l'épingle, vue en haut (original anglais).](/docs/rockchip-rk860-datasheet/images/p07-pins.png)
+![Graphique 1-3. Affectation de l'épingle, vue en haut (original anglais).](/docs/rockchip-rk860-datasheet/images/p07-pins.webp)
 
 Graphique 1-3. Affectation de l'épingle, vue en haut (original anglais).
 
@@ -213,35 +213,35 @@ Sauf indication contraire: circuit d'application typique, VIN=3.8V, VOUT=1.0V, L
 
 Toutes les courbes ci-dessous sont des exemples de sources, et non des mesures ArmSoM. Préserver leurs conditions d'exploitation lors de leur interprétation.
 
-![Efficacité par rapport au courant de charge : Vin=3.3V, 4.2V, 5.0V (original anglais).](/docs/rockchip-rk860-datasheet/images/p14-efficiency.png)
+![Efficacité par rapport au courant de charge : Vin=3.3V, 4.2V, 5.0V (original anglais).](/docs/rockchip-rk860-datasheet/images/p14-efficiency.webp)
 
 Efficacité par rapport au courant de charge : Vin=3.3V, 4.2V, 5.0V (original anglais).
 
-![Ripple versus courant de charge : Vin=3.8V (original anglais).](/docs/rockchip-rk860-datasheet/images/p14-ripple.png)
+![Ripple versus courant de charge : Vin=3.8V (original anglais).](/docs/rockchip-rk860-datasheet/images/p14-ripple.webp)
 
 Ripple versus courant de charge : Vin=3.8V (original anglais).
 
-![Arrêt depuis l'activation : Vin=3.8V, Vout=0.8V, Iout=7A (original anglais).](/docs/rockchip-rk860-datasheet/images/p14-shutdown.png)
+![Arrêt depuis l'activation : Vin=3.8V, Vout=0.8V, Iout=7A (original anglais).](/docs/rockchip-rk860-datasheet/images/p14-shutdown.webp)
 
 Arrêt depuis l'activation : Vin=3.8V, Vout=0.8V, Iout=7A (original anglais).
 
-![Démarrer depuis l'activation : Vin=3.8V, Vout=0.8V, Iout=7A (original anglais).](/docs/rockchip-rk860-datasheet/images/p14-startup.png)
+![Démarrer depuis l'activation : Vin=3.8V, Vout=0.8V, Iout=7A (original anglais).](/docs/rockchip-rk860-datasheet/images/p14-startup.webp)
 
 Démarrer depuis l'activation : Vin=3.8V, Vout=0.8V, Iout=7A (original anglais).
 
-![Charge transitoire: Vin=3.8V, Vout=0.8V, Iout=0,05~3A, 1A/uS (original anglais).](/docs/rockchip-rk860-datasheet/images/p14-transient1.png)
+![Charge transitoire: Vin=3.8V, Vout=0.8V, Iout=0,05~3A, 1A/uS (original anglais).](/docs/rockchip-rk860-datasheet/images/p14-transient1.webp)
 
 Charge transitoire: Vin=3.8V, Vout=0.8V, Iout=0,05~3A, 1A/uS (original anglais).
 
-![Charge transitoire: Vin=3.8V, Vout=0.8V, Iout=0.1~7A, 1A/uS (original anglais).](/docs/rockchip-rk860-datasheet/images/p14-transient2.png)
+![Charge transitoire: Vin=3.8V, Vout=0.8V, Iout=0.1~7A, 1A/uS (original anglais).](/docs/rockchip-rk860-datasheet/images/p14-transient2.webp)
 
 Charge transitoire: Vin=3.8V, Vout=0.8V, Iout=0.1~7A, 1A/uS (original anglais).
 
-![Protection en court-circuit : Vin=3.8V, Vout=0.8V, Iout=7A~short (original anglais).](/docs/rockchip-rk860-datasheet/images/p15-short1.png)
+![Protection en court-circuit : Vin=3.8V, Vout=0.8V, Iout=7A~short (original anglais).](/docs/rockchip-rk860-datasheet/images/p15-short1.webp)
 
 Protection en court-circuit : Vin=3.8V, Vout=0.8V, Iout=7A~short (original anglais).
 
-![Protection en court-circuit : Vin=3.8V, Vout=0.8V, Iout=short~7A (original anglais).](/docs/rockchip-rk860-datasheet/images/p15-short2.png)
+![Protection en court-circuit : Vin=3.8V, Vout=0.8V, Iout=short~7A (original anglais).](/docs/rockchip-rk860-datasheet/images/p15-short2.webp)
 
 Protection en court-circuit : Vin=3.8V, Vout=0.8V, Iout=short~7A (original anglais).
 
@@ -258,13 +258,13 @@ Protection en court-circuit : Vin=3.8V, Vout=0.8V, Iout=short~7A (original angla
 
 ### 6.2 Marquage supérieur {#62-top-marking}
 
-![Marquage supérieur (original anglais). DX: marque de l'appareil; YY: code de date; M: code de colis; XXXXX: numéro de lot, éventuellement lettres; première broche indiquée. Le diagramme map DA/DB/DC/DD à RK860-0/1/2/3, tandis que le tableau de commande utilise D0/D1/D2/D3. Vérifiez auprès du fournisseur.](/docs/rockchip-rk860-datasheet/images/p16-mark.png)
+![Marquage supérieur (original anglais). DX: marque de l'appareil; YY: code de date; M: code de colis; XXXXX: numéro de lot, éventuellement lettres; première broche indiquée. Le diagramme map DA/DB/DC/DD à RK860-0/1/2/3, tandis que le tableau de commande utilise D0/D1/D2/D3. Vérifiez auprès du fournisseur.](/docs/rockchip-rk860-datasheet/images/p16-mark.webp)
 
 Marquage supérieur (original anglais). DX: marque de l'appareil; YY: code de date; M: code de colis; XXXXX: numéro de lot, éventuellement lettres; première broche indiquée. Le diagramme map DA/DB/DC/DD à RK860-0/1/2/3, tandis que le tableau de commande utilise D0/D1/D2/D3. Vérifiez auprès du fournisseur.
 
 ### 6.3 Dimensions {#63-dimensions}
 
-![Graphique 6-1. WLCSP20, 0.4mm pas; toutes les dimensions en mm (original anglais).](/docs/rockchip-rk860-datasheet/images/p16-dimension.png)
+![Graphique 6-1. WLCSP20, 0.4mm pas; toutes les dimensions en mm (original anglais).](/docs/rockchip-rk860-datasheet/images/p16-dimension.webp)
 
 Graphique 6-1. WLCSP20, 0.4mm pas; toutes les dimensions en mm (original anglais).
 
@@ -283,11 +283,11 @@ Le routage des PCB affecte directement les performances de l'appareil.
 - Gardez les tampons GND de CIN, COUT et la puce du même côté, ou assez près.
 - Pour un long circuit de rétroaction, le texte original dit de suivre la figure 6-2 : placer C1 près du COUT et connecter VOUT de CAP. La présentation des cas spéciaux est indiquée à la figure 6-4 dans le corps; conservez cette différence de numérotation lors de la consultation de la source.
 
-![Graphique 6-3. Mise en page générale des PCB (original anglais).](/docs/rockchip-rk860-datasheet/images/p17-layout1.png)
+![Graphique 6-3. Mise en page générale des PCB (original anglais).](/docs/rockchip-rk860-datasheet/images/p17-layout1.webp)
 
 Graphique 6-3. Mise en page générale des PCB (original anglais).
 
-![Graphique 6-4. Mise en page des PCB pour les cas spéciaux (original anglais).](/docs/rockchip-rk860-datasheet/images/p17-layout2.png)
+![Graphique 6-4. Mise en page des PCB pour les cas spéciaux (original anglais).](/docs/rockchip-rk860-datasheet/images/p17-layout2.webp)
 
 Graphique 6-4. Mise en page des PCB pour les cas spéciaux (original anglais).
 
@@ -350,7 +350,7 @@ Tableau 7-4. Profils de refluage de classement
 3. Chaque composant de la charge d'essai doit satisfaire aux exigences relatives au profil de classification.
 4. Les emballages SMD déjà classés selon un niveau de sensibilité à l'humidité selon les procédures/critères J-STD-020, JESD22-A112 (rescindés) ou IPC-SM-786 (rescindés) précédents ne doivent pas être reclassifiés à moins qu'un changement de niveau de classification ou une température de classement supérieure ne soit souhaité.
 
-![Profil de classification (sous-titre : -Figure 5-1, original anglais).](/docs/rockchip-rk860-datasheet/images/p20-reflow.png)
+![Profil de classification (sous-titre : -Figure 5-1, original anglais).](/docs/rockchip-rk860-datasheet/images/p20-reflow.webp)
 
 Profil de classification (sous-titre : -Figure 5-1, original anglais).
 

@@ -15,7 +15,7 @@ tags:
 - NVMe
 - SMART
 image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas.webp
-social_image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas-share.png
+social_image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas-share.webp
 social_image_alt: Пример изменения счётчиков между двумя снимками SMART одного контроллера
 ---
 
@@ -48,7 +48,7 @@ jq '{unsafe_shutdowns,media_errors,num_err_log_entries}' smart-{before,after}.js
 
 Проверьте перезагрузки и тайм-ауты NVMe между снимками. В журнал ошибок могут попадать и ошибки команд. Файлы проверьте по известным контрольным суммам. После штатного выключения и запуска сохраните новую точку отсчёта.
 
-![Портативный NAS на Sige7 из проекта ArmSoMNAS](/assets/armsomnas-case/compact-desktop.png)
+![Портативный NAS на Sige7 из проекта ArmSoMNAS](/assets/armsomnas-case/compact-desktop.webp)
 
 ## Технические источники и материалы
 

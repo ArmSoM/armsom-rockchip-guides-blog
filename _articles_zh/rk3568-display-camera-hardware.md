@@ -9,7 +9,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "PCB"]
-image: "/assets/localized/figures/en/1d618f8653d54f5299b2.png"
+image: "/assets/localized/figures/en/1d618f8653d54f5299b2.webp"
 excerpt: "RK3568 显示与摄像头：VOP、MIPI、HDMI 与供电 — 依据原稿核对电路、接口约束、PCB 与验证边界。"
 ---
 
@@ -48,15 +48,15 @@ RK3568 不直接提供 VGA 输出，原稿使用外部 RTD2166 等转换方案�
 
 下列为原稿页面截图，供核对电路、图例与上下文，正文及参数表保留为可编辑文字。中文主指南没有对应英文整稿，因此其截图在四语中均保留中文；独立英文 PCB 稿的截图明确标为英文来源。PDF 页码均为物理页码。
 
-[![RK3568 显示与摄像头：VOP、MIPI、HDMI 与供电 — 中文硬件设计指南, PDF 91](/assets/localized/figures/en/1d618f8653d54f5299b2.png)](/assets/localized/figures/en/1d618f8653d54f5299b2.png)
+[![RK3568 显示与摄像头：VOP、MIPI、HDMI 与供电 — 中文硬件设计指南, PDF 91](/assets/localized/figures/en/1d618f8653d54f5299b2.webp)](/assets/localized/figures/en/1d618f8653d54f5299b2.webp)
 
 中文硬件设计指南 · PDF 91
 
-[![RK3568 显示与摄像头：VOP、MIPI、HDMI 与供电 — 中文硬件设计指南, PDF 95](/assets/localized/figures/en/150a613d8cc7cc01aecc.png)](/assets/localized/figures/en/150a613d8cc7cc01aecc.png)
+[![RK3568 显示与摄像头：VOP、MIPI、HDMI 与供电 — 中文硬件设计指南, PDF 95](/assets/localized/figures/en/150a613d8cc7cc01aecc.webp)](/assets/localized/figures/en/150a613d8cc7cc01aecc.webp)
 
 中文硬件设计指南 · PDF 95
 
-[![RK3568 显示与摄像头：VOP、MIPI、HDMI 与供电 — 中文硬件设计指南, PDF 98](/assets/localized/figures/en/b32dbd3797614bf3b422.png)](/assets/localized/figures/en/b32dbd3797614bf3b422.png)
+[![RK3568 显示与摄像头：VOP、MIPI、HDMI 与供电 — 中文硬件设计指南, PDF 98](/assets/localized/figures/en/b32dbd3797614bf3b422.webp)](/assets/localized/figures/en/b32dbd3797614bf3b422.webp)
 
 中文硬件设计指南 · PDF 98
 

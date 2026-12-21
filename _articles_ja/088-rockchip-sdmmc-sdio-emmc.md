@@ -773,7 +773,7 @@ echo N > /sys/kernel/debug/mmc1/mmc1:aaaa/test
 
 <!-- Source EN PDF p.18; unit 115 -->
 
-![元のSDカード ルーティングおよび検出ピン](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p018-X101.png)
+![元のSDカード ルーティングおよび検出ピン](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p018-X101.webp)
 
 *オリジナルの SD カードのルーティングおよび検出ピン — 元の図の出典: EN PDF p.18.*
 
@@ -835,19 +835,19 @@ VCC_SD/VCCIO_SDの電源が長期供給の場合、カードを差し込み、�
 
 <!-- Source EN PDF p.19; unit 130 -->
 
-![元のSDIOデータおよび命令回路](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X108.png)
+![元のSDIOデータおよび命令回路](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X108.webp)
 
 *オリジナルの SDIO データおよびコマンド回路 — 元の図の出典: EN PDF p.19.*
 
 <!-- Source EN PDF p.19; unit 131 -->
 
-![元のWiFi IOの供給および制御回路](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X109.png)
+![元のWiFi IOの供給および制御回路](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X109.webp)
 
 *オリジナルの WiFi IO 供給および制御回路 — 元の図の出典: EN PDF p.19.*
 
 <!-- Source EN PDF p.19; unit 132 -->
 
-![元のWiFiの発振器および供給の回路](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X110.png)
+![元のWiFiの発振器および供給の回路](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X110.webp)
 
 *オリジナルの WiFi 発振器と電源回路 — 元の図の出典: EN PDF p.19.*
 
@@ -889,7 +889,7 @@ WIFI_REG_ON: 3.3v は、通常動作するとき、WiFi がオフにすると 0v
 
 <!-- Source EN PDF p.20; unit 143 -->
 
-![元のeMMCの回路および供給](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X113.png)
+![元のeMMCの回路および供給](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X113.webp)
 
 ※オリジナルeMMCの回路と供給 — オリジナルフィギュアソース: EN PDF p.20.*
 
@@ -899,7 +899,7 @@ eMMCの有効な電圧組合せ:
 
 <!-- Source EN PDF p.20; unit 145 -->
 
-![元のeMMCの電圧組合せのテーブル](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X114.png)
+![元のeMMCの電圧組合せのテーブル](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X114.webp)
 
 ※オリジナルeMMCの電圧コンビネーションテーブル — オリジナルフィギュアソース: EN PDF p.20.*
 
@@ -944,13 +944,13 @@ SD カードを識別する方法の簡単な説明: コントローラーは 48
 
 <!-- Source EN PDF p.21; unit 154 -->
 
-![元のコマンドと応答のタイミング](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X118.png)
+![元のコマンドと応答のタイミング](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X118.webp)
 
 *元のコマンドと応答のタイミング — 元の図出典:EN PDF p.21.*
 
 <!-- Source EN PDF p.21; unit 155 -->
 
-![オリジナルホストコマンドとカードレスポンスオシロスコープキャプチャ](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X119.png)
+![オリジナルホストコマンドとカードレスポンスオシロスコープキャプチャ](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X119.webp)
 
 *元のホスト コマンドおよびカード応答オシロスコープ キャプチャ — 元の図の出典: EN PDF p.21.*
 

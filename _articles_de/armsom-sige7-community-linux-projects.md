@@ -10,14 +10,14 @@ author: "ArmSoM Editorial"
 category: "projects"
 products: ["Sige7"]
 tags: ["ArmSoM", "Sige7", "RK3588", "Linux", "Community", "NAS", "Edge AI"]
-image: "/assets/rk3588/sige7.png"
+image: "/assets/rk3588/sige7.webp"
 ---
 
 Bei der Auswahl eines Einplatinencomputers zählen praktische Fragen: Lassen sich die benötigten Geräte anschließen, läuft ein geeignetes Betriebssystem und gibt es hilfreiche Informationen bei Problemen? Öffentliche Diskussionen, verständliche Dokumentation und funktionierende Projekte verdienen ebenso Beachtung wie technische Daten.
 
 ArmSoM Sige7 verbindet RK3588-Rechenleistung mit Netzwerk- und Speicheranschlüssen auf einer kompakten Platine. Dieser Beitrag nimmt Erfahrungen aus der Community als Ausgangspunkt für die Planung eines Linux-Projekts. Als konkretes Beispiel dient der bereits veröffentlichte ArmSoMNAS-Anwenderbericht.
 
-![Offizielle Produktdarstellung des ArmSoM Sige7](/assets/rk3588/sige7.png)
+![Offizielle Produktdarstellung des ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 *Offizielles Sige7-Produktbild. Anschlüsse und Ausstattung sind anhand der jeweiligen Hardwareversion zu prüfen.*
 
@@ -43,7 +43,7 @@ Schnittstellenraten und Rechenleistung helfen bei der Vorauswahl. Anwendungserge
 
 Unser veröffentlichter **ArmSoMNAS-Anwenderbericht** zeigt ein Entwicklerprojekt, das Sige7 mit einer Erweiterung für zwei NVMe-Laufwerke, USV, OLED und modularem Gehäuse zu einem tragbaren Netzwerkspeicher-Prototyp kombiniert.
 
-![ArmSoMNAS-Anwenderprototyp mit angeschlossenem Bildschirm und Tastatur](/assets/armsomnas-case/compact-desktop.png)
+![ArmSoMNAS-Anwenderprototyp mit angeschlossenem Bildschirm und Tastatur](/assets/armsomnas-case/compact-desktop.webp)
 
 *Foto aus dem veröffentlichten ArmSoMNAS-Projekt. Erweiterungsmodule und Gehäuse gehören zu diesem Projekt; sie sind weder Standardzubehör des Sige7 noch Jeffs Testaufbau.*
 

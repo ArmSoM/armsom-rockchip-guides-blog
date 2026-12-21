@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Das duale 2,5-GbE-Gerät von Sige7 kann sich ein anderes Layout leisten. Weisen Sie bei der Auswahl eines Modells zunächst Rollen nach WAN, Business-LAN und Wartungsnetzwerk zu und ermitteln Sie dann, ob der dritte physische Port wertvoll ist.
@@ -41,7 +41,7 @@ Listen Sie die Anordnung von Platinen, Schaltern, Kabeln, Verwaltungsanschlüsse
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPi R6S Handbuch](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

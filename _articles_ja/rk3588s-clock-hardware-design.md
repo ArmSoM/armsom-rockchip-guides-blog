@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/545e8221ab28eba2d4dc.png
+image: /assets/localized/figures/en/545e8221ab28eba2d4dc.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,11 +51,11 @@ XOUT24M の 22Ω はドライブを制限します; 任意に XOUT24M と XIN24M
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588Sクロック:24MHz、32kHzとレイアウト・2-1](/assets/localized/figures/en/545e8221ab28eba2d4dc.png)](/assets/localized/figures/en/545e8221ab28eba2d4dc.png)
+[![RK3588Sクロック:24MHz、32kHzとレイアウト・2-1](/assets/localized/figures/en/545e8221ab28eba2d4dc.webp)](/assets/localized/figures/en/545e8221ab28eba2d4dc.webp)
 
 中国語オリジナル・PDF 22・2-1
 
-[![RK3588Sクロック:24MHz、32kHzとレイアウト・3-37](/assets/localized/figures/en/0bcdb790c90ac0383713.png)](/assets/localized/figures/en/0bcdb790c90ac0383713.png)
+[![RK3588Sクロック:24MHz、32kHzとレイアウト・3-37](/assets/localized/figures/en/0bcdb790c90ac0383713.webp)](/assets/localized/figures/en/0bcdb790c90ac0383713.webp)
 
 中国語オリジナル・PDF 169・337
 

@@ -167,7 +167,7 @@ dmesg | grep -i rknpu
 
 Comme le montre la figure suivante, la version du pilote RKNPU2 dans cet exemple est 0,8.5:
 
-![Figure source en anglais · PDF 16](/assets/images/rknn-v250/rv1106/en/p016-figure-01.png)
+![Figure source en anglais · PDF 16](/assets/images/rknn-v250/rv1106/en/p016-figure-01.webp)
 
 * Chiffre source en anglais · PDF 16*
 

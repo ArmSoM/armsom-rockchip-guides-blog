@@ -13,8 +13,8 @@ tags:
 - RK3572
 - Zero5
 - H.265
-image: /assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-en.png
-social_image: /assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-en.png
+image: /assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-en.webp
+social_image: /assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-en.webp
 social_image_alt: The RK3572 limits depend on the direction and format of the stream.
 ---
 
@@ -32,7 +32,7 @@ ffprobe -v error -select_streams v:0 \
   -of default=noprint_wrappers=1 sample.mp4
 ```
 
-![The RK3572 limits depend on the direction and format of the stream.](/assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-en.png)
+![The RK3572 limits depend on the direction and format of the stream.](/assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-en.webp)
 
 *The RK3572 limits depend on the direction and format of the stream.*
 

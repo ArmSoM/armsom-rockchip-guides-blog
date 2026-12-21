@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 What is more common at the scene is that both the optical modem and the network port are on, but the upstream business service cannot be reached. When accepting the NanoPi multi-WAN gateway, verify the link failure, upstream failure and status after restoring the main line.
@@ -33,7 +33,7 @@ After restoring the main line, observe whether it is switched back immediately a
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [OpenWrt Multi-WAN and Policy Routing](https://openwrt.org/docs/guide-user/network/wan/multiwan/mwan3)

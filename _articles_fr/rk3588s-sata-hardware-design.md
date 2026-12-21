@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/2809a71298102cb343df.png
+image: /assets/localized/figures/en/2809a71298102cb343df.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,11 +51,11 @@ La référence utilise 10nF dans TX et RX, de préférence 0201; ne pas copier l
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S SATA: trois contrôleurs et PHYs partagés · 2-92](/assets/localized/figures/en/2809a71298102cb343df.png)](/assets/localized/figures/en/2809a71298102cb343df.png)
+[![RK3588S SATA: trois contrôleurs et PHYs partagés · 2-92](/assets/localized/figures/en/2809a71298102cb343df.webp)](/assets/localized/figures/en/2809a71298102cb343df.webp)
 
 Original chinois · PDF 91 · 2-92
 
-[![RK3588S SATA: trois contrôleurs et PHYs partagés · 2-93](/assets/localized/figures/en/d37c9fd2b88dbb4ee76b.png)](/assets/localized/figures/en/d37c9fd2b88dbb4ee76b.png)
+[![RK3588S SATA: trois contrôleurs et PHYs partagés · 2-93](/assets/localized/figures/en/d37c9fd2b88dbb4ee76b.webp)](/assets/localized/figures/en/d37c9fd2b88dbb4ee76b.webp)
 
 Original chinois · PDF 93 · 2-93
 

@@ -58,7 +58,7 @@ RKNN2 V2.5.0 RV1103/RV1103B/RV1106/RV1106Bのクイックスタートのため�
 
 RV1103開発ボード
 
-![英語版のソースコード・PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-01.png)
+![英語版のソースコード・PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-01.webp)
 
 *英語のソース図・PDF 10*
 
@@ -66,7 +66,7 @@ RV1103開発ボード
 
 RV1103B開発ボード
 
-![英語版のソースコード・PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-02.png)
+![英語版のソースコード・PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-02.webp)
 
 *英語のソース図・PDF 10*
 
@@ -74,7 +74,7 @@ RV1103B開発ボード
 
 RV1106開発ボード
 
-![英語版のソースコード・PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-01.png)
+![英語版のソースコード・PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-01.webp)
 
 *英語のソース図・PDF 11*
 
@@ -82,7 +82,7 @@ RV1106開発ボード
 
 マイクロ USB のデータ ケーブル
 
-![英語版のソースコード・PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-02.png)
+![英語版のソースコード・PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-02.webp)
 
 *英語のソース図・PDF 11*
 
@@ -90,7 +90,7 @@ RV1106開発ボード
 
 電源アダプタ
 
-![英語版のソースコード・PDF 12](/assets/images/rknn-v250/rv1106/en/p012-figure-01.png)
+![英語版のソースコード・PDF 12](/assets/images/rknn-v250/rv1106/en/p012-figure-01.webp)
 
 *英語のソース図・PDF 12*
 
@@ -108,7 +108,7 @@ RV1106開発ボード
 
 4. 電源スイッチをオンにして開発ボードシステムが起動するのを待ちます。
 
-![英語版のソースコード・PDF 13](/assets/images/rknn-v250/rv1106/en/p013-figure-01.png)
+![英語版のソースコード・PDF 13](/assets/images/rknn-v250/rv1106/en/p013-figure-01.webp)
 
 *英語のソース図・PDF 13*
 

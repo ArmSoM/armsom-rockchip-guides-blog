@@ -593,7 +593,7 @@ Redmineアクセスを取得したら、 [ソースリンク](https://redmine.ro
 
 ### 10.2 HSギヤ情報 {#102-hs-gear-information}
 
-![HSギヤ: オリジナルの英語PDF](/docs/rockchip-ufs/assets/en-p017-figure-01.png)
+![HSギヤ: オリジナルの英語PDF](/docs/rockchip-ufs/assets/en-p017-figure-01.webp)
 
 ※HSギア:英語PDFオリジナル*
 

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Raspberry Pi と Sige5 のそれぞれに起動タイムラインを残し、収集サービスがシリアル ポートまたはカメラを開いたときにシステムが対応するデバイスを作成したかどうかを確認します。
@@ -42,7 +42,7 @@ your-collector.service を実際のサービス名に置き換えます。
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [systemd ユニットの依存関係と起動シーケンス](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)

@@ -20,7 +20,7 @@ tags:
 - LM7
 - Rockchip
 - ArmSoM
-image: /assets/rk3588/block-diagram.png
+image: /assets/rk3588/block-diagram.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -43,7 +43,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## 建築と計算 {#architecture-and-compute}
 
-![RK3588 V1.4ブロック図](/assets/rk3588/block-diagram.png)
+![RK3588 V1.4ブロック図](/assets/rk3588/block-diagram.webp)
 
 4 A76と4 A55コアは、3MB L3を共有しています。 各A76には512KB L2と各A55 128KB L2があります。 32GBアドレス空間まで、16ビットの4チャンネル対応LPDDR4/4X/5に対応 NPU は 6 TOPS に、INT4/INT8/INT16、FP16、BF16 および TF32 によってリストされている評価されます。 チップフォーマットは、すべてのツールバージョンですべてのオペレータの組み合わせを保証するものではありません。
 
@@ -55,11 +55,11 @@ JPEGデコーダは、見出しに不整合性、ページ9の端に「エンベ
 
 ## パッケージおよび次元 {#package-and-dimensions}
 
-![マーク・トップビュー 17ページ](/assets/rk3588/marking-top.png)
+![マーク・トップビュー 17ページ](/assets/rk3588/marking-top.webp)
 
-![ボトムとサイドビュー、ページ 18](/assets/rk3588/package-bottom-side.png)
+![ボトムとサイドビュー、ページ 18](/assets/rk3588/package-bottom-side.webp)
 
-![パッケージ次元のテーブル、ページ19](/assets/rk3588/package-dimensions.png)
+![パッケージ次元のテーブル、ページ19](/assets/rk3588/package-dimensions.webp)
 
 FCBGA1088Lは23×23mmボディ、わずかな0.36mmの球の直径および0.65mmピッチ、MSL3およびSnAgCuの球材料を持っています。 V1.4の技術的なリビジョンには、パッケージ寸法と図が含まれます。 公正な寸法だけでなく、フルトレースや公式デザインファイルからPCBフットプリントを構築します。
 

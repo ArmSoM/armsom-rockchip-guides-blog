@@ -38,7 +38,7 @@ These checks are retained from the source draft. Translation and formatting do n
 
 ## 发布流程 / Publishing workflow
 
-![ArmSoM technical article publishing workflow](assets/technical-article-publishing-workflow.png)
+![ArmSoM technical article publishing workflow](assets/technical-article-publishing-workflow.webp)
 
 原稿第 4 张图用于发布协作，因此保留在交接说明中；技术正文保留图 1–3。
 

@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/17b5d4e3f26ab06694ca.png
+image: /assets/localized/figures/en/17b5d4e3f26ab06694ca.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ LPDDR5 のため、同じバイト DQ/DM に DQS/WCLK の不一致は ≤25mil �
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S DDRルーティング:長さと遅延マッチング・3-85](/assets/localized/figures/en/17b5d4e3f26ab06694ca.png)](/assets/localized/figures/en/17b5d4e3f26ab06694ca.png)
+[![RK3588S DDRルーティング:長さと遅延マッチング・3-85](/assets/localized/figures/en/17b5d4e3f26ab06694ca.webp)](/assets/localized/figures/en/17b5d4e3f26ab06694ca.webp)
 
 中国語オリジナル・PDF 200・3-85
 
-[![RK3588S DDRルーティング:長さと遅延マッチング・3-91](/assets/localized/figures/en/e98a377c14e581138ca4.png)](/assets/localized/figures/en/e98a377c14e581138ca4.png)
+[![RK3588S DDRルーティング:長さと遅延マッチング・3-91](/assets/localized/figures/en/e98a377c14e581138ca4.webp)](/assets/localized/figures/en/e98a377c14e581138ca4.webp)
 
 中国語オリジナル・PDF 203・3-91
 

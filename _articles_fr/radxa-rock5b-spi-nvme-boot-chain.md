@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Écrire une bonne image pour le SSD n’est qu’une partie de l’histoire. Lorsque vous jugez « impossible de démarrer à partir de NVMe », vous devez d'abord trouver où s'arrête la chaîne de démarrage.
@@ -42,7 +42,7 @@ Le même schéma de chaîne de démarrage peut également être dessiné sur d'a
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [FAQ officielle du Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/faq)

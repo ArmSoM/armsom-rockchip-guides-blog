@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 40 针接口外观接近，只说明值得继续核对。对照树莓派和目标板图纸，实际验证可以从一张按比例打印的俯视图开始。
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Raspberry Pi 硬件与 GPIO 文档](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)

@@ -241,7 +241,7 @@ Débit d'appel général de l'API (comme indiqué à la figure 3-1) :
 
 <!-- source EN p11 unit 73 -->
 
-![Figure tirée de la source PDF — 11](/assets/images/rknn-v250/apis/runtime/en/p011-figure-01.png)
+![Figure tirée de la source PDF — 11](/assets/images/rknn-v250/apis/runtime/en/p011-figure-01.webp)
 
 <!-- source EN p11 unit 74 -->
 
@@ -289,7 +289,7 @@ Flux d'appel API à copie zéro (en prenant comme exemple la mémoire d'entrée/
 
 <!-- source EN p12 unit 85 -->
 
-![Figure tirée de la source PDF — 12](/assets/images/rknn-v250/apis/runtime/en/p012-figure-01.png)
+![Figure tirée de la source PDF — 12](/assets/images/rknn-v250/apis/runtime/en/p012-figure-01.webp)
 
 <!-- source EN p12 unit 86 -->
 

@@ -320,7 +320,7 @@ number on the pin */
 
 <!-- Source EN PDF p.9, block 23 -->
 
-![Технический рисунок исходника — PDF 9](/docs/rockchip-dsmc/assets/en-p09-figure1.png)
+![Технический рисунок исходника — PDF 9](/docs/rockchip-dsmc/assets/en-p09-figure1.webp)
 
 Редактируемая расшифровка рисунка:
 
@@ -345,7 +345,7 @@ number on the pin */
 
 <!-- Source EN PDF p.10, block 27 -->
 
-![Технический рисунок исходника — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure1.png)
+![Технический рисунок исходника — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure1.webp)
 
 Редактируемая расшифровка рисунка:
 
@@ -362,7 +362,7 @@ number on the pin */
 
 <!-- Source EN PDF p.10, block 29 -->
 
-![Технический рисунок исходника — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure2.png)
+![Технический рисунок исходника — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure2.webp)
 
 Редактируемая расшифровка рисунка:
 
@@ -560,7 +560,7 @@ CPU может напрямую обращаться к ведомой памя�
 
 <!-- Source EN PDF p.14, block 56 -->
 
-![Технический рисунок исходника — PDF 14](/docs/rockchip-dsmc/assets/en-p14-figure1.png)
+![Технический рисунок исходника — PDF 14](/docs/rockchip-dsmc/assets/en-p14-figure1.webp)
 
 Редактируемая расшифровка рисунка:
 
@@ -585,7 +585,7 @@ CPU может напрямую обращаться к ведомой памя�
 
 <!-- Source EN PDF p.15, block 60 -->
 
-![Технический рисунок исходника — PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure1.png)
+![Технический рисунок исходника — PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure1.webp)
 
 Редактируемая расшифровка рисунка:
 
@@ -606,7 +606,7 @@ CPU может напрямую обращаться к ведомой памя�
 
 <!-- Source EN PDF p.15, block 63 -->
 
-![Технический рисунок исходника — PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure2.png)
+![Технический рисунок исходника — PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure2.webp)
 
 Редактируемая расшифровка рисунка:
 
@@ -647,7 +647,7 @@ CPU может напрямую обращаться к ведомой памя�
 
 <!-- Source EN PDF p.16, block 70 -->
 
-![Технический рисунок исходника — PDF 16](/docs/rockchip-dsmc/assets/en-p16-figure1.png)
+![Технический рисунок исходника — PDF 16](/docs/rockchip-dsmc/assets/en-p16-figure1.webp)
 
 Редактируемая расшифровка рисунка:
 

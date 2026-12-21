@@ -116,7 +116,7 @@ python yolov5.py --model_path ../model/yolov5s_relu.onnx --img_show
 
 L'image d'entrée par défaut est model/bus.jpg . La sortie est indiquée ci-dessous :
 
-![Chiffre source en anglais · PDF 22](/assets/images/rknn-v250/rv1106/en/p022-figure-01.png)
+![Chiffre source en anglais · PDF 22](/assets/images/rknn-v250/rv1106/en/p022-figure-01.webp)
 
 * Chiffre source en anglais · PDF 22*
 
@@ -200,7 +200,7 @@ adb pull /data/rknn_yolov5_demo/out.png .
 
 L'image de sortie est montrée ci-dessous :
 
-![Figure source anglaise · PDF 25](/assets/images/rknn-v250/rv1106/en/p025-figure-01.png)
+![Figure source anglaise · PDF 25](/assets/images/rknn-v250/rv1106/en/p025-figure-01.webp)
 
 * Chiffre source en anglais · PDF 25*
 

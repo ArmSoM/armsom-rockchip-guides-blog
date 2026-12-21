@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/bdd931e32247192fbac6.png"
+image: "/assets/localized/figures/en/bdd931e32247192fbac6.webp"
 ---
 
 # RK3506-Industrieschnittstellen: RMII, FlexBus und DSMC
@@ -64,23 +64,23 @@ Quelle: PDF85–90. PinMux, I/O-Spannung und DTS gemeinsam prüfen; ein Pin stel
 
 Für diese Auswahl liegen nur chinesische Originale vor. Alle vier Sprachen verwenden dieselben Quellenbilder mit Abbildungskontext; Bildbeschriftungen wurden nicht übersetzt. Der Text ist editierbar. Seitenzahlen bezeichnen physische PDF-Seiten.
 
-[![RK3506-Industrieschnittstellen: RMII, FlexBus und DSMC · PDF 76](/assets/localized/figures/en/bdd931e32247192fbac6.png)](/assets/localized/figures/en/bdd931e32247192fbac6.png)
+[![RK3506-Industrieschnittstellen: RMII, FlexBus und DSMC · PDF 76](/assets/localized/figures/en/bdd931e32247192fbac6.webp)](/assets/localized/figures/en/bdd931e32247192fbac6.webp)
 
 PDF 76
 
-[![RK3506-Industrieschnittstellen: RMII, FlexBus und DSMC · PDF 79](/assets/localized/figures/en/beca1c7834ff107db949.png)](/assets/localized/figures/en/beca1c7834ff107db949.png)
+[![RK3506-Industrieschnittstellen: RMII, FlexBus und DSMC · PDF 79](/assets/localized/figures/en/beca1c7834ff107db949.webp)](/assets/localized/figures/en/beca1c7834ff107db949.webp)
 
 PDF 79
 
-[![RK3506-Industrieschnittstellen: RMII, FlexBus und DSMC · PDF 83](/assets/localized/figures/en/3a8c0cb96885ca50ed42.png)](/assets/localized/figures/en/3a8c0cb96885ca50ed42.png)
+[![RK3506-Industrieschnittstellen: RMII, FlexBus und DSMC · PDF 83](/assets/localized/figures/en/3a8c0cb96885ca50ed42.webp)](/assets/localized/figures/en/3a8c0cb96885ca50ed42.webp)
 
 PDF 83
 
-[![RK3506-Industrieschnittstellen: RMII, FlexBus und DSMC · PDF 124](/assets/localized/figures/en/4c5cffd2ec27092dba49.png)](/assets/localized/figures/en/4c5cffd2ec27092dba49.png)
+[![RK3506-Industrieschnittstellen: RMII, FlexBus und DSMC · PDF 124](/assets/localized/figures/en/4c5cffd2ec27092dba49.webp)](/assets/localized/figures/en/4c5cffd2ec27092dba49.webp)
 
 PDF 124
 
-[![RK3506-Industrieschnittstellen: RMII, FlexBus und DSMC · PDF 125](/assets/localized/figures/en/f12abe87974153c17366.png)](/assets/localized/figures/en/f12abe87974153c17366.png)
+[![RK3506-Industrieschnittstellen: RMII, FlexBus und DSMC · PDF 125](/assets/localized/figures/en/f12abe87974153c17366.webp)](/assets/localized/figures/en/f12abe87974153c17366.webp)
 
 PDF 125
 

@@ -10,8 +10,8 @@ author: "ArmSoM"
 category: "interfaces"
 products: []
 tags: ["RK3568", "RGMII", "Ethernet", "PHY"]
-image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png"
-social_image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png"
+image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp"
+social_image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp"
 social_image_alt: "Rockchip RGMII 时序资料中的 TXC/TXD 波形示例"
 ---
 
@@ -40,6 +40,6 @@ ethtool -S eth0 | grep -Ei 'crc|fcs|align|drop|miss|fifo'
 
 ## 核对 RGMII 延迟由谁提供
 
-![Rockchip RGMII 时序资料中的 TXC/TXD 波形示例](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png)
+![Rockchip RGMII 时序资料中的 TXC/TXD 波形示例](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp)
 
 把原理图中的 MAC、PHY 和 PCB 时钟走线放在同一张图上。逐向核对 PHY 的 strap/寄存器、Linux `phy-mode` 及 Rockchip MAC 的延迟配置。`rgmii-id`、`rgmii-rxid` 和 `rgmii-txid` 表达 PHY 侧承担的不同延迟，具体实现看驱动。重复加延迟或某一向完全缺失，都值得排查。保留原始值，按当前板型指南做窗口验证，最后再用相同的双向负载和温度条件复测。[Linux PHY 文档](https://docs.kernel.org/networking/phy.html) · [Rockchip RGMII 延迟窗口示例](/zh/articles/066-rockchip-rgmii-delayline/)

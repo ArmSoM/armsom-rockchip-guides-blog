@@ -94,7 +94,7 @@ Other features. Multiple GPIO groups support interrupts on every GPIO, level/edg
 
 ## 1.3 Block diagram
 
-![1-1. Block diagram (English original).](/docs/rockchip-rk3588-datasheet/images/figure-1-1.png)
+![1-1. Block diagram (English original).](/docs/rockchip-rk3588-datasheet/images/figure-1-1.webp)
 
 1-1. Block diagram (English original).
 
@@ -110,25 +110,25 @@ RK3588 and RK3588-D are RoHS-compliant FCBGA1088L devices, supplied as 600PCS by
 
 Rockchip = brand; RKXXXX = chip name; ABC = subcontractor code; XXXXXX = die lot number; DEFG = date code; NXXXXXX FXX = OSAT sub-lot information. The corner marker identifies the first pin.
 
-![2-1. Package markings (English original).](/docs/rockchip-rk3588-datasheet/images/figure-2-1.png)
+![2-1. Package markings (English original).](/docs/rockchip-rk3588-datasheet/images/figure-2-1.webp)
 
 2-1. Package markings (English original).
 
 ### 2.3 Dimensions
 
-![2-2. Package top view (English original).](/docs/rockchip-rk3588-datasheet/images/figure-2-2.png)
+![2-2. Package top view (English original).](/docs/rockchip-rk3588-datasheet/images/figure-2-2.webp)
 
 2-2. Package top view (English original).
 
-![2-3. Package bottom view (English original).](/docs/rockchip-rk3588-datasheet/images/figure-2-3.png)
+![2-3. Package bottom view (English original).](/docs/rockchip-rk3588-datasheet/images/figure-2-3.webp)
 
 2-3. Package bottom view (English original).
 
-![2-4. Package side view (English original).](/docs/rockchip-rk3588-datasheet/images/figure-2-4.png)
+![2-4. Package side view (English original).](/docs/rockchip-rk3588-datasheet/images/figure-2-4.webp)
 
 2-4. Package side view (English original).
 
-![2-5. Package dimensions (English original).](/docs/rockchip-rk3588-datasheet/images/figure-2-5.png)
+![2-5. Package dimensions (English original).](/docs/rockchip-rk3588-datasheet/images/figure-2-5.webp)
 
 2-5. Package dimensions (English original).
 

@@ -32,7 +32,7 @@ DSI-2 входит в набор протоколов связи, определ
 
 <!-- Source CN PDF p.6, block 2 -->
 
-![Технический рисунок исходника — PDF 6](/docs/rockchip-mipi-dsi2/assets/cn-p06-figure1.png)
+![Технический рисунок исходника — PDF 6](/docs/rockchip-mipi-dsi2/assets/cn-p06-figure1.webp)
 
 <!-- Source CN PDF p.6, block 3 -->
 
@@ -113,7 +113,7 @@ MIPI DSI-2 совместим со всеми функциями протоко�
 
 <!-- Source CN PDF p.7, block 20 -->
 
-![Технический рисунок исходника — PDF 7](/assets/localized/figures/en/b770af64c02422c119fb.png)
+![Технический рисунок исходника — PDF 7](/assets/localized/figures/en/b770af64c02422c119fb.webp)
 
 Редактируемая расшифровка исходного рисунка:
 
@@ -135,7 +135,7 @@ MIPI DSI-2 совместим со всеми функциями протоко�
 
 <!-- Source CN PDF p.8, block 23 -->
 
-![Технический рисунок исходника — PDF 8](/docs/rockchip-mipi-dsi2/assets/cn-p08-figure1.png)
+![Технический рисунок исходника — PDF 8](/docs/rockchip-mipi-dsi2/assets/cn-p08-figure1.webp)
 
 <!-- Source CN PDF p.8, block 24 -->
 
@@ -151,7 +151,7 @@ MIPI DSI использует дифференциальную передачу 
 
 <!-- Source CN PDF p.8, block 27 -->
 
-![Технический рисунок исходника — PDF 8](/assets/localized/figures/en/d61db0456e0da6b96483.png)
+![Технический рисунок исходника — PDF 8](/assets/localized/figures/en/d61db0456e0da6b96483.webp)
 
 <!-- Source CN PDF p.8, block 28 -->
 
@@ -371,7 +371,7 @@ rk3588s-evb4: dsi0->dphy->1080p_panel && dsi1->dphy->cmd_dsc_panel;
 
 <!-- Source CN PDF p.13, block 54 -->
 
-![Технический рисунок исходника — PDF 13](/docs/rockchip-mipi-dsi2/assets/cn-p13-figure1.png)
+![Технический рисунок исходника — PDF 13](/docs/rockchip-mipi-dsi2/assets/cn-p13-figure1.webp)
 
 <!-- Source CN PDF p.13, block 55 -->
 
@@ -391,7 +391,7 @@ rk3588s-evb4: dsi0->dphy->1080p_panel && dsi1->dphy->cmd_dsc_panel;
 
 <!-- Source CN PDF p.14, block 59 -->
 
-![Технический рисунок исходника — PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure1.png)
+![Технический рисунок исходника — PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure1.webp)
 
 <!-- Source CN PDF p.14, block 60 -->
 
@@ -399,7 +399,7 @@ rk3588s-evb4: dsi0->dphy->1080p_panel && dsi1->dphy->cmd_dsc_panel;
 
 <!-- Source CN PDF p.14, block 61 -->
 
-![Технический рисунок исходника — PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure2.png)
+![Технический рисунок исходника — PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure2.webp)
 
 <!-- Source CN PDF p.14, block 62 -->
 
@@ -432,7 +432,7 @@ ECC [7:0] = 0x01
 
 <!-- Source CN PDF p.15, block 68 -->
 
-![Технический рисунок исходника — PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure1.png)
+![Технический рисунок исходника — PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure1.webp)
 
 <!-- Source CN PDF p.15, block 69 -->
 
@@ -444,7 +444,7 @@ ECC [7:0] = 0x01
 
 <!-- Source CN PDF p.15, block 71 -->
 
-![Технический рисунок исходника — PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure2.png)
+![Технический рисунок исходника — PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure2.webp)
 
 <!-- Source CN PDF p.16, block 72 -->
 
@@ -452,7 +452,7 @@ ECC [7:0] = 0x01
 
 <!-- Source CN PDF p.16, block 73 -->
 
-![Технический рисунок исходника — PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure1.png)
+![Технический рисунок исходника — PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure1.webp)
 
 <!-- Source CN PDF p.16, block 74 -->
 
@@ -460,7 +460,7 @@ ECC [7:0] = 0x01
 
 <!-- Source CN PDF p.16, block 75 -->
 
-![Технический рисунок исходника — PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure2.png)
+![Технический рисунок исходника — PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure2.webp)
 
 <!-- Source CN PDF p.17, block 76 -->
 
@@ -468,7 +468,7 @@ ECC [7:0] = 0x01
 
 <!-- Source CN PDF p.17, block 77 -->
 
-![Технический рисунок исходника — PDF 17](/docs/rockchip-mipi-dsi2/assets/cn-p17-figure1.png)
+![Технический рисунок исходника — PDF 17](/docs/rockchip-mipi-dsi2/assets/cn-p17-figure1.webp)
 
 <!-- Source CN PDF p.17, block 78 -->
 
@@ -493,7 +493,7 @@ ECC [7:0] = 0x01
 
 <!-- Source CN PDF p.18, block 81 -->
 
-![Технический рисунок исходника — PDF 18](/docs/rockchip-mipi-dsi2/assets/cn-p18-figure1.png)
+![Технический рисунок исходника — PDF 18](/docs/rockchip-mipi-dsi2/assets/cn-p18-figure1.webp)
 
 <!-- Source CN PDF p.18, block 82 -->
 
@@ -505,7 +505,7 @@ ECC [7:0] = 0x01
 
 <!-- Source CN PDF p.19, block 84 -->
 
-![Технический рисунок исходника — PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure1.png)
+![Технический рисунок исходника — PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure1.webp)
 
 Редактируемая расшифровка исходного рисунка:
 
@@ -542,7 +542,7 @@ DSC означает Display Stream Compression. Ниже приведена с�
 
 <!-- Source CN PDF p.19, block 87 -->
 
-![Технический рисунок исходника — PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure2.png)
+![Технический рисунок исходника — PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure2.webp)
 
 <!-- Source CN PDF p.19, block 88 -->
 
@@ -554,7 +554,7 @@ DSC означает Display Stream Compression. Ниже приведена с�
 
 <!-- Source CN PDF p.20, block 90 -->
 
-![Технический рисунок исходника — PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure1.png)
+![Технический рисунок исходника — PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure1.webp)
 
 <!-- Source CN PDF p.20, block 91 -->
 
@@ -577,7 +577,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.20, block 95 -->
 
-![Технический рисунок исходника — PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure2.png)
+![Технический рисунок исходника — PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure2.webp)
 
 <!-- Source CN PDF p.21, block 96 -->
 
@@ -589,7 +589,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.21, block 98 -->
 
-![Технический рисунок исходника — PDF 21](/assets/localized/figures/en/74d8e14f53ef9a7f31bf.png)
+![Технический рисунок исходника — PDF 21](/assets/localized/figures/en/74d8e14f53ef9a7f31bf.webp)
 
 Редактируемая расшифровка исходного рисунка:
 
@@ -604,7 +604,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.21, block 100 -->
 
-![Технический рисунок исходника — PDF 21](/docs/rockchip-mipi-dsi2/assets/cn-p21-figure2.png)
+![Технический рисунок исходника — PDF 21](/docs/rockchip-mipi-dsi2/assets/cn-p21-figure2.webp)
 
 <!-- Source CN PDF p.21, block 101 -->
 
@@ -636,7 +636,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.22, block 108 -->
 
-![Технический рисунок исходника — PDF 22](/docs/rockchip-mipi-dsi2/assets/cn-p22-figure1.png)
+![Технический рисунок исходника — PDF 22](/docs/rockchip-mipi-dsi2/assets/cn-p22-figure1.webp)
 
 Редактируемая расшифровка исходного рисунка:
 
@@ -736,7 +736,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.23, block 116 -->
 
-![Технический рисунок исходника — PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure1.png)
+![Технический рисунок исходника — PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure1.webp)
 
 Редактируемая расшифровка исходного рисунка:
 
@@ -759,7 +759,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.23, block 119 -->
 
-![Технический рисунок исходника — PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure2.png)
+![Технический рисунок исходника — PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure2.webp)
 
 <!-- Source CN PDF p.24, block 120 -->
 
@@ -767,7 +767,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.24, block 121 -->
 
-![Технический рисунок исходника — PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure1.png)
+![Технический рисунок исходника — PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure1.webp)
 
 <!-- Source CN PDF p.24, block 122 -->
 
@@ -775,7 +775,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.24, block 123 -->
 
-![Технический рисунок исходника — PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure2.png)
+![Технический рисунок исходника — PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure2.webp)
 
 <!-- Source CN PDF p.25, block 124 -->
 
@@ -783,7 +783,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.25, block 125 -->
 
-![Технический рисунок исходника — PDF 25](/docs/rockchip-mipi-dsi2/assets/cn-p25-figure1.png)
+![Технический рисунок исходника — PDF 25](/docs/rockchip-mipi-dsi2/assets/cn-p25-figure1.webp)
 
 <!-- Source CN PDF p.25, block 126 -->
 
@@ -918,7 +918,7 @@ Documentation/devicetree/bindings/graph.txt
 
 <!-- Source CN PDF p.27, block 150 -->
 
-![Технический рисунок исходника — PDF 27](/docs/rockchip-mipi-dsi2/assets/cn-p27-figure1.png)
+![Технический рисунок исходника — PDF 27](/docs/rockchip-mipi-dsi2/assets/cn-p27-figure1.webp)
 
 <!-- Source CN PDF p.27, block 151 -->
 
@@ -1018,7 +1018,7 @@ MODE1:
 
 <!-- Source CN PDF p.29, block 159 -->
 
-![Технический рисунок исходника — PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure1.png)
+![Технический рисунок исходника — PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure1.webp)
 
 <!-- Source CN PDF p.29, block 160 -->
 
@@ -1026,7 +1026,7 @@ MODE2:
 
 <!-- Source CN PDF p.29, block 161 -->
 
-![Технический рисунок исходника — PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure2.png)
+![Технический рисунок исходника — PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure2.webp)
 
 <!-- Source CN PDF p.29, block 162 -->
 
@@ -1103,7 +1103,7 @@ MODE2:
 
 <!-- Source CN PDF p.31, block 168 -->
 
-![Технический рисунок исходника — PDF 31](/docs/rockchip-mipi-dsi2/assets/cn-p31-figure1.png)
+![Технический рисунок исходника — PDF 31](/docs/rockchip-mipi-dsi2/assets/cn-p31-figure1.webp)
 
 <!-- Source CN PDF p.31, block 169 -->
 
@@ -1190,7 +1190,7 @@ MODE2:
 
 <!-- Source CN PDF p.33, block 175 -->
 
-![Технический рисунок исходника — PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure1.png)
+![Технический рисунок исходника — PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure1.webp)
 
 <!-- Source CN PDF p.33, block 176 -->
 
@@ -1198,7 +1198,7 @@ MODE2:
 
 <!-- Source CN PDF p.33, block 177 -->
 
-![Технический рисунок исходника — PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure2.png)
+![Технический рисунок исходника — PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure2.webp)
 
 <!-- Source CN PDF p.34, block 178 -->
 
@@ -1224,7 +1224,7 @@ dsi0_panel: panel@0 {
 
 <!-- Source CN PDF p.34, block 182 -->
 
-![Технический рисунок исходника — PDF 34](/docs/rockchip-mipi-dsi2/assets/cn-p34-figure1.png)
+![Технический рисунок исходника — PDF 34](/docs/rockchip-mipi-dsi2/assets/cn-p34-figure1.webp)
 
 <!-- Source CN PDF p.34, block 183 -->
 
@@ -1244,7 +1244,7 @@ dsi0_panel: panel@0 {
 
 <!-- Source CN PDF p.35, block 187 -->
 
-![Технический рисунок исходника — PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure1.png)
+![Технический рисунок исходника — PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure1.webp)
 
 <!-- Source CN PDF p.35, block 188 -->
 
@@ -1272,7 +1272,7 @@ MIPI DSI поддерживает динамическое незаметное 
 
 <!-- Source CN PDF p.35, block 194 -->
 
-![Технический рисунок исходника — PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure2.png)
+![Технический рисунок исходника — PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure2.webp)
 
 <!-- Source CN PDF p.36, block 195 -->
 
@@ -1284,7 +1284,7 @@ MIPI DSI поддерживает динамическое незаметное 
 
 <!-- Source CN PDF p.36, block 197 -->
 
-![Технический рисунок исходника — PDF 36](/docs/rockchip-mipi-dsi2/assets/cn-p36-figure1.png)
+![Технический рисунок исходника — PDF 36](/docs/rockchip-mipi-dsi2/assets/cn-p36-figure1.webp)
 
 <!-- Source CN PDF p.36, block 198 -->
 
@@ -1296,7 +1296,7 @@ MIPI DSI поддерживает динамическое незаметное 
 
 <!-- Source CN PDF p.36, block 200 -->
 
-![Технический рисунок исходника — PDF 36](/assets/localized/figures/en/de47cf16672255ec1806.png)
+![Технический рисунок исходника — PDF 36](/assets/localized/figures/en/de47cf16672255ec1806.webp)
 
 <!-- Source CN PDF p.37, block 201 -->
 
@@ -1308,7 +1308,7 @@ MIPI DSI поддерживает динамическое незаметное 
 
 <!-- Source CN PDF p.37, block 203 -->
 
-![Технический рисунок исходника — PDF 37](/assets/localized/figures/en/a01dafd21e7353037ab2.png)
+![Технический рисунок исходника — PDF 37](/assets/localized/figures/en/a01dafd21e7353037ab2.webp)
 
 <!-- Source CN PDF p.37, block 204 -->
 
@@ -1316,7 +1316,7 @@ MIPI DSI поддерживает динамическое незаметное 
 
 <!-- Source CN PDF p.37, block 205 -->
 
-![Технический рисунок исходника — PDF 37](/docs/rockchip-mipi-dsi2/assets/cn-p37-figure2.png)
+![Технический рисунок исходника — PDF 37](/docs/rockchip-mipi-dsi2/assets/cn-p37-figure2.webp)
 
 Редактируемая расшифровка исходного рисунка:
 
@@ -1337,7 +1337,7 @@ MIPI DSI поддерживает динамическое незаметное 
 
 <!-- Source CN PDF p.38, block 207 -->
 
-![Технический рисунок исходника — PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure1.png)
+![Технический рисунок исходника — PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure1.webp)
 
 <!-- Source CN PDF p.38, block 208 -->
 
@@ -1361,7 +1361,7 @@ MIPI DSI поддерживает динамическое незаметное 
 
 <!-- Source CN PDF p.38, block 213 -->
 
-![Технический рисунок исходника — PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure2.png)
+![Технический рисунок исходника — PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure2.webp)
 
 Редактируемая расшифровка исходного рисунка:
 
@@ -1381,7 +1381,7 @@ MIPI DSI поддерживает динамическое незаметное 
 
 <!-- Source CN PDF p.39, block 216 -->
 
-![Технический рисунок исходника — PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure1.png)
+![Технический рисунок исходника — PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure1.webp)
 
 <!-- Source CN PDF p.39, block 217 -->
 
@@ -1393,7 +1393,7 @@ MIPI DSI поддерживает динамическое незаметное 
 
 <!-- Source CN PDF p.39, block 219 -->
 
-![Технический рисунок исходника — PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure2.png)
+![Технический рисунок исходника — PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure2.webp)
 
 Редактируемая расшифровка исходного рисунка:
 
@@ -1419,7 +1419,7 @@ MIPI DSI поддерживает динамическое незаметное 
 
 <!-- Source CN PDF p.40, block 222 -->
 
-![Технический рисунок исходника — PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure1.png)
+![Технический рисунок исходника — PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure1.webp)
 
 <!-- Source CN PDF p.40, block 223 -->
 
@@ -1427,7 +1427,7 @@ MIPI DSI поддерживает динамическое незаметное 
 
 <!-- Source CN PDF p.40, block 224 -->
 
-![Технический рисунок исходника — PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure2.png)
+![Технический рисунок исходника — PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure2.webp)
 
 <!-- Source CN PDF p.41, block 225 -->
 
@@ -1435,7 +1435,7 @@ MIPI DSI поддерживает динамическое незаметное 
 
 <!-- Source CN PDF p.41, block 226 -->
 
-![Технический рисунок исходника — PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure1.png)
+![Технический рисунок исходника — PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure1.webp)
 
 <!-- Source CN PDF p.41, block 227 -->
 
@@ -1465,7 +1465,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.41, block 232 -->
 
-![Технический рисунок исходника — PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure2.png)
+![Технический рисунок исходника — PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure2.webp)
 
 <!-- Source CN PDF p.41, block 233 -->
 
@@ -1473,7 +1473,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.42, block 234 -->
 
-![Технический рисунок исходника — PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure1.png)
+![Технический рисунок исходника — PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure1.webp)
 
 <!-- Source CN PDF p.42, block 235 -->
 
@@ -1485,7 +1485,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.42, block 237 -->
 
-![Технический рисунок исходника — PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure2.png)
+![Технический рисунок исходника — PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure2.webp)
 
 Редактируемая расшифровка исходного рисунка:
 
@@ -1497,7 +1497,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.43, block 239 -->
 
-![Технический рисунок исходника — PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure1.png)
+![Технический рисунок исходника — PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure1.webp)
 
 <!-- Source CN PDF p.43, block 240 -->
 
@@ -1513,7 +1513,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.43, block 243 -->
 
-![Технический рисунок исходника — PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure2.png)
+![Технический рисунок исходника — PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure2.webp)
 
 <!-- Source CN PDF p.43, block 244 -->
 
@@ -1521,7 +1521,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.43, block 245 -->
 
-![Технический рисунок исходника — PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure3.png)
+![Технический рисунок исходника — PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure3.webp)
 
 <!-- Source CN PDF p.44, block 246 -->
 
@@ -1533,7 +1533,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.44, block 248 -->
 
-![Технический рисунок исходника — PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure1.png)
+![Технический рисунок исходника — PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure1.webp)
 
 <!-- Source CN PDF p.44, block 249 -->
 
@@ -1545,7 +1545,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.44, block 251 -->
 
-![Технический рисунок исходника — PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure2.png)
+![Технический рисунок исходника — PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure2.webp)
 
 <!-- Source CN PDF p.45, block 252 -->
 
@@ -1553,7 +1553,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.45, block 253 -->
 
-![Технический рисунок исходника — PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure1.png)
+![Технический рисунок исходника — PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure1.webp)
 
 <!-- Source CN PDF p.45, block 254 -->
 
@@ -1561,7 +1561,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.45, block 255 -->
 
-![Технический рисунок исходника — PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure2.png)
+![Технический рисунок исходника — PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure2.webp)
 
 <!-- Source CN PDF p.46, block 256 -->
 
@@ -1573,7 +1573,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.46, block 258 -->
 
-![Технический рисунок исходника — PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure1.png)
+![Технический рисунок исходника — PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure1.webp)
 
 <!-- Source CN PDF p.46, block 259 -->
 
@@ -1585,7 +1585,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.46, block 261 -->
 
-![Технический рисунок исходника — PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure2.png)
+![Технический рисунок исходника — PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure2.webp)
 
 <!-- Source CN PDF p.46, block 262 -->
 
@@ -1597,7 +1597,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.47, block 264 -->
 
-![Технический рисунок исходника — PDF 47](/docs/rockchip-mipi-dsi2/assets/cn-p47-figure1.png)
+![Технический рисунок исходника — PDF 47](/docs/rockchip-mipi-dsi2/assets/cn-p47-figure1.webp)
 
 Редактируемая расшифровка исходного рисунка:
 
@@ -1612,7 +1612,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.48, block 266 -->
 
-![Технический рисунок исходника — PDF 48](/docs/rockchip-mipi-dsi2/assets/cn-p48-figure1.png)
+![Технический рисунок исходника — PDF 48](/docs/rockchip-mipi-dsi2/assets/cn-p48-figure1.webp)
 
 Редактируемая расшифровка исходного рисунка:
 
@@ -1658,7 +1658,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.49, block 269 -->
 
-![Технический рисунок исходника — PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure1.png)
+![Технический рисунок исходника — PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure1.webp)
 
 <!-- Source CN PDF p.49, block 270 -->
 
@@ -1666,7 +1666,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.49, block 271 -->
 
-![Технический рисунок исходника — PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure2.png)
+![Технический рисунок исходника — PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure2.webp)
 
 <!-- Source CN PDF p.50, block 272 -->
 
@@ -1674,7 +1674,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.50, block 273 -->
 
-![Технический рисунок исходника — PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure1.png)
+![Технический рисунок исходника — PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure1.webp)
 
 <!-- Source CN PDF p.50, block 274 -->
 
@@ -1682,7 +1682,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.50, block 275 -->
 
-![Технический рисунок исходника — PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure2.png)
+![Технический рисунок исходника — PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure2.webp)
 
 <!-- Source CN PDF p.51, block 276 -->
 
@@ -1690,7 +1690,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.51, block 277 -->
 
-![Технический рисунок исходника — PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure1.png)
+![Технический рисунок исходника — PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure1.webp)
 
 <!-- Source CN PDF p.51, block 278 -->
 
@@ -1698,7 +1698,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101).
 
 <!-- Source CN PDF p.51, block 279 -->
 
-![Технический рисунок исходника — PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure2.png)
+![Технический рисунок исходника — PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure2.webp)
 
 <!-- Source CN PDF p.52, block 280 -->
 
@@ -1961,7 +1961,7 @@ U-Boot:
 
 <!-- Source CN PDF p.56, block 312 -->
 
-![Технический рисунок исходника — PDF 56](/docs/rockchip-mipi-dsi2/assets/cn-p56-figure1.png)
+![Технический рисунок исходника — PDF 56](/docs/rockchip-mipi-dsi2/assets/cn-p56-figure1.webp)
 
 <!-- Source CN PDF p.57, block 313 -->
 
@@ -1969,7 +1969,7 @@ U-Boot:
 
 <!-- Source CN PDF p.57, block 314 -->
 
-![Технический рисунок исходника — PDF 57](/docs/rockchip-mipi-dsi2/assets/cn-p57-figure1.png)
+![Технический рисунок исходника — PDF 57](/docs/rockchip-mipi-dsi2/assets/cn-p57-figure1.webp)
 
 <!-- Source CN PDF p.57, block 315 -->
 
@@ -2065,7 +2065,7 @@ MIPI DSI имеет специальные контакты, которые мо
 
 <!-- Source CN PDF p.59, block 329 -->
 
-![Технический рисунок исходника — PDF 59](/docs/rockchip-mipi-dsi2/assets/cn-p59-figure1.png)
+![Технический рисунок исходника — PDF 59](/docs/rockchip-mipi-dsi2/assets/cn-p59-figure1.webp)
 
 <!-- Source CN PDF p.59, block 330 -->
 
@@ -2965,7 +2965,7 @@ echo level > res_dn
 
 <!-- Source CN PDF p.73, block 433 -->
 
-![Технический рисунок исходника — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure1.png)
+![Технический рисунок исходника — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure1.webp)
 
 Редактируемая расшифровка исходного рисунка:
 
@@ -2986,7 +2986,7 @@ echo level > res_dn
 
 <!-- Source CN PDF p.73, block 434 -->
 
-![Технический рисунок исходника — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure2.png)
+![Технический рисунок исходника — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure2.webp)
 
 Редактируемая расшифровка исходного рисунка:
 
@@ -3039,11 +3039,11 @@ level: 0~7
 
 <!-- Source CN PDF p.73, block 438 -->
 
-![Технический рисунок исходника — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure3.png)
+![Технический рисунок исходника — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure3.webp)
 
 <!-- Source CN PDF p.74, block 439 -->
 
-![Технический рисунок исходника — PDF 74](/docs/rockchip-mipi-dsi2/assets/cn-p74-figure1.png)
+![Технический рисунок исходника — PDF 74](/docs/rockchip-mipi-dsi2/assets/cn-p74-figure1.webp)
 
 <!-- Source CN PDF p.74, block 440 -->
 

@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 检查 Raspberry Pi 容器迁移时，分别核对镜像架构、宿主设备和业务数据卷，可以把问题定位到明确的边界。
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Docker 多平台镜像说明](https://docs.docker.com/build/building/multi-platform/)

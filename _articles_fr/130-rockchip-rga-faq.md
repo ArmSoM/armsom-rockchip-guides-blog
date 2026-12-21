@@ -1186,7 +1186,7 @@ Q2.11:Quelle est la raison de la différence de couleur grave (trop rose ou trop
 
 <!-- en PDF p.31 -->
 
-![Figure PDF originale en anglais — p.31](/docs/rockchip-rga-faq/assets/en-p031-figure-01.png)
+![Figure PDF originale en anglais — p.31](/docs/rockchip-rga-faq/assets/en-p031-figure-01.webp)
 
 * Figure PDF originale anglaise — p.31*
 
@@ -1196,7 +1196,7 @@ Résultat effectif :
 
 <!-- en PDF p.32 -->
 
-![Figure PDF originale en anglais — p.32](/docs/rockchip-rga-faq/assets/en-p032-figure-01.png)
+![Figure PDF originale en anglais — p.32](/docs/rockchip-rga-faq/assets/en-p032-figure-01.webp)
 
 * Figure PDF originale anglaise — p.32*
 
@@ -1214,7 +1214,7 @@ Q2.12:Comment RGA implémente-t-il le sous-titre de superposition OSD? Attentes 
 
 <!-- en PDF p.33 -->
 
-![Figure PDF originale en anglais — p.33](/docs/rockchip-rga-faq/assets/en-p033-figure-01.png)
+![Figure PDF originale en anglais — p.33](/docs/rockchip-rga-faq/assets/en-p033-figure-01.webp)
 
 * Figure PDF originale en anglais — p.33*
 
@@ -1267,7 +1267,7 @@ Q2.16:Appelez RGA pour effectuer la superposition alpha. La valeur alpha de l'im
 
 <!-- en PDF p.35 -->
 
-![Figure PDF originale en anglais — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-01.png)
+![Figure PDF originale en anglais — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-01.webp)
 
 * Figure PDF originale anglaise — p.35*
 
@@ -1277,7 +1277,7 @@ Attentes :
 
 <!-- en PDF p.35 -->
 
-![Figure PDF originale en anglais — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-02.png)
+![Figure PDF originale en anglais — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-02.webp)
 
 * Figure PDF originale anglaise — p.35*
 
@@ -1287,7 +1287,7 @@ Résultats réels :
 
 <!-- en PDF p.36 -->
 
-![Figure PDF originale en anglais — p.36](/docs/rockchip-rga-faq/assets/en-p036-figure-01.png)
+![Figure PDF originale en anglais — p.36](/docs/rockchip-rga-faq/assets/en-p036-figure-01.webp)
 
 * Figure PDF originale anglaise — p.36*
 
@@ -1305,7 +1305,7 @@ Q2.18:Lorsque RGA est appelé pour effectuer la rotation d'image, l'image de sor
 
 <!-- en PDF p.37 -->
 
-![Figure PDF originale en anglais — p.37](/docs/rockchip-rga-faq/assets/en-p037-figure-01.png)
+![Figure PDF originale en anglais — p.37](/docs/rockchip-rga-faq/assets/en-p037-figure-01.webp)
 
 * Figure PDF originale anglaise — p.37*
 
@@ -1315,7 +1315,7 @@ Résultat réel :
 
 <!-- en PDF p.38 -->
 
-![Figure PDF originale en anglais — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-01.png)
+![Figure PDF originale en anglais — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-01.webp)
 
 * Figure PDF originale anglaise — p.38*
 
@@ -1329,7 +1329,7 @@ Q2.19:RGB888 résultats de l'échelle de sortie montrent que l'image est inclin�
 
 <!-- en PDF p.38 -->
 
-![Figure PDF originale en anglais — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-02.png)
+![Figure PDF originale en anglais — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-02.webp)
 
 * Figure PDF originale anglaise — p.38*
 
@@ -1339,7 +1339,7 @@ Produit(1282 × 720):
 
 <!-- en PDF p.39 -->
 
-![Figure PDF originale en anglais — p.39](/docs/rockchip-rga-faq/assets/en-p039-figure-01.png)
+![Figure PDF originale en anglais — p.39](/docs/rockchip-rga-faq/assets/en-p039-figure-01.webp)
 
 * Figure PDF originale anglaise — p.39*
 
@@ -1357,7 +1357,7 @@ Q2.21:Des petites rayures noires ou vertes apparaissent après avoir appelé RGA
 
 <!-- en PDF p.40 -->
 
-![Figure PDF originale en anglais — p.40](/docs/rockchip-rga-faq/assets/en-p040-figure-01.png)
+![Figure PDF originale en anglais — p.40](/docs/rockchip-rga-faq/assets/en-p040-figure-01.webp)
 
 * Figure PDF originale anglaise — p.40*
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p45.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p45.webp"
 ---
 
 
@@ -44,11 +44,11 @@ EMMCIO and the device dual supplies are different concerns; verify device sequen
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 eMMC: clock, pull-ups and strobe · 2-21](/assets/rk3588-hardware-series/rk3588-en-p45.png)](/assets/rk3588-hardware-series/rk3588-en-p45.png)
+[![RK3588 eMMC: clock, pull-ups and strobe · 2-21](/assets/rk3588-hardware-series/rk3588-en-p45.webp)](/assets/rk3588-hardware-series/rk3588-en-p45.webp)
 
 English original · PDF 45 · 2-21
 
-[![RK3588 eMMC: clock, pull-ups and strobe · 2-22](/assets/rk3588-hardware-series/rk3588-en-p46.png)](/assets/rk3588-hardware-series/rk3588-en-p46.png)
+[![RK3588 eMMC: clock, pull-ups and strobe · 2-22](/assets/rk3588-hardware-series/rk3588-en-p46.webp)](/assets/rk3588-hardware-series/rk3588-en-p46.webp)
 
 English original · PDF 46 · 2-22
 

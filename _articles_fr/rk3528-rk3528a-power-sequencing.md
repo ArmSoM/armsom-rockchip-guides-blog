@@ -14,7 +14,7 @@ tags:
 - RK3528
 - RK3528A
 - conception matérielle
-image: /assets/localized/figures/en/fc2a27e566328cd7a7d8.png
+image: /assets/localized/figures/en/fc2a27e566328cd7a7d8.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -86,35 +86,35 @@ Tableau 2-9, page 39. L'alimentation facultative s'applique à la condition de p
 
 Aucun original anglais correspondant n'a été fourni. Les quatre langues utilisent les chiffres PDF chinois ci-dessous, étiquetés séparément par puce et page physique; les images RK3528 ne sont pas présentées sous forme d'images RK3528A.
 
-[![RK3528 · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 48](/assets/localized/figures/en/fc2a27e566328cd7a7d8.png)](/assets/localized/figures/en/fc2a27e566328cd7a7d8.png)
+[![RK3528 · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 48](/assets/localized/figures/en/fc2a27e566328cd7a7d8.webp)](/assets/localized/figures/en/fc2a27e566328cd7a7d8.webp)
 
 RK3528 · CN · PDF 48
 
-[![RK3528 · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 49](/assets/localized/figures/en/56e9527911a793524e2c.png)](/assets/localized/figures/en/56e9527911a793524e2c.png)
+[![RK3528 · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 49](/assets/localized/figures/en/56e9527911a793524e2c.webp)](/assets/localized/figures/en/56e9527911a793524e2c.webp)
 
 RK3528 · CN · PDF 49
 
-[![RK3528 · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 41](/assets/localized/figures/en/378a9b3926ccec9ab85a.png)](/assets/localized/figures/en/378a9b3926ccec9ab85a.png)
+[![RK3528 · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 41](/assets/localized/figures/en/378a9b3926ccec9ab85a.webp)](/assets/localized/figures/en/378a9b3926ccec9ab85a.webp)
 
 RK3528 · CN · PDF 41
 
-[![RK3528 · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 43](/assets/localized/figures/en/02641122d6b48bb6e5b7.png)](/assets/localized/figures/en/02641122d6b48bb6e5b7.png)
+[![RK3528 · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 43](/assets/localized/figures/en/02641122d6b48bb6e5b7.webp)](/assets/localized/figures/en/02641122d6b48bb6e5b7.webp)
 
 RK3528 · CN · PDF 43
 
-[![RK3528A · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 48](/assets/localized/figures/en/a7896686e9f7a71b851c.png)](/assets/localized/figures/en/a7896686e9f7a71b851c.png)
+[![RK3528A · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 48](/assets/localized/figures/en/a7896686e9f7a71b851c.webp)](/assets/localized/figures/en/a7896686e9f7a71b851c.webp)
 
 RK3528A · CN · PDF 48
 
-[![RK3528A · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 49](/assets/localized/figures/en/f1fd106282e9c9e64595.png)](/assets/localized/figures/en/f1fd106282e9c9e64595.png)
+[![RK3528A · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 49](/assets/localized/figures/en/f1fd106282e9c9e64595.webp)](/assets/localized/figures/en/f1fd106282e9c9e64595.webp)
 
 RK3528A · CN · PDF 49
 
-[![RK3528A · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 41](/assets/localized/figures/en/078317b732ec901a968e.png)](/assets/localized/figures/en/078317b732ec901a968e.png)
+[![RK3528A · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 41](/assets/localized/figures/en/078317b732ec901a968e.webp)](/assets/localized/figures/en/078317b732ec901a968e.webp)
 
 RK3528A · CN · PDF 41
 
-[![RK3528A · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 43](/assets/localized/figures/en/7d7649f37a29db142299.png)](/assets/localized/figures/en/7d7649f37a29db142299.png)
+[![RK3528A · RK3528 / RK3528A conception de puissance: rails discrets, séquençage et contrôles de charge · PDF 43](/assets/localized/figures/en/7d7649f37a29db142299.webp)](/assets/localized/figures/en/7d7649f37a29db142299.webp)
 
 RK3528A · CN · PDF 43
 

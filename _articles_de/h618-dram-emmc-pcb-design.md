@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: []
 tags: ["H618", "hardware design", "Allwinner"]
-image: "/assets/localized/figures/en/06e838e3ca268dff118d.png"
+image: "/assets/localized/figures/en/06e838e3ca268dff118d.webp"
 ---
 
 # H618 DDR und eMMC: Vorlagen, Impedanz und PCB-Prüfung
@@ -36,9 +36,9 @@ Obere Signale beziehen sich auf durchgängige GND, untere auf VCC-DRAM. CK/DQS: 
 
 Die Referenzseiten behalten chinesische Bildbeschriftungen. Keine passende englische Ausgabe gefunden; alle vier Sprachen verwenden die chinesischen Originale. Textparameter und Schritte bleiben kopierbar, Bilder dienen dem Abgleich. Nummern bezeichnen physische PDF-Seiten.
 
-[![H618 DDR und eMMC: Vorlagen, Impedanz und PCB-Prüfung · H618-design · PDF 14](/assets/localized/figures/en/06e838e3ca268dff118d.png)](/assets/localized/figures/en/06e838e3ca268dff118d.png)
+[![H618 DDR und eMMC: Vorlagen, Impedanz und PCB-Prüfung · H618-design · PDF 14](/assets/localized/figures/en/06e838e3ca268dff118d.webp)](/assets/localized/figures/en/06e838e3ca268dff118d.webp)
 
-[![H618 DDR und eMMC: Vorlagen, Impedanz und PCB-Prüfung · H618-design · PDF 15](/assets/localized/figures/en/0558d80da1c681e75540.png)](/assets/localized/figures/en/0558d80da1c681e75540.png)
+[![H618 DDR und eMMC: Vorlagen, Impedanz und PCB-Prüfung · H618-design · PDF 15](/assets/localized/figures/en/0558d80da1c681e75540.webp)](/assets/localized/figures/en/0558d80da1c681e75540.webp)
 
 ## ArmSoM-Plattform auswählen
 

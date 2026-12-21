@@ -13,8 +13,8 @@ tags:
 - RK3576
 - UFS
 - YMUS9B2TE3A2C1
-image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png
-social_image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png
+image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.webp
+social_image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.webp
 social_image_alt: Beide Zählweisen ergeben dieselbe Bytezahl.
 ---
 
@@ -26,7 +26,7 @@ Rockchip führt dieses Bauteil mit 256 GB. Prüfen Sie die Bestückungsliste und
 
 Liefert `--getsz` den Wert 500.000.000 und `--getss` den Wert 4096, zählt der erste Wert Einheiten zu 512 Byte. Der zweite nennt die logische Sektorgröße. Das ergibt 256.000.000.000 Byte, rund 238,42 GiB oder 62.500.000 logische Blöcke zu 4 KiB.
 
-![Beide Zählweisen ergeben dieselbe Bytezahl.](/assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png)
+![Beide Zählweisen ergeben dieselbe Bytezahl.](/assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.webp)
 
 *Beide Zählweisen ergeben dieselbe Bytezahl.*
 

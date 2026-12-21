@@ -1734,7 +1734,7 @@ Pass if the device still operates normally after 24 hours; otherwise fail. Searc
 
 For UBIFS and IDB (Pre loader) images, obtain NAND parameters from its manual: page size usually 2KB/4KB; OOB usually 64B/128B/256B; pages/block usually 64/128. block size = page_size * page_per_block, usually 128KB/256KB; block size with OOB = (page_size + oob_size) * page_per_block. Programmer and UBIFS images commonly default to 2KB pages/128KB blocks; adjust for other devices after checking the manual.
 
-![English source figure, page 52](/docs/rockchip-flash-open-source/assets/en-p052-figure-01.png)
+![English source figure, page 52](/docs/rockchip-flash-open-source/assets/en-p052-figure-01.webp)
 
 *English source figure, page 52*
 
@@ -1870,7 +1870,7 @@ Unexpected power loss omits normal system deinitialization and can leave NAND op
 
 Commands processed at unstable voltage can cause random faults. Filesystem recovery protects structure against incomplete writes, but data can be lost. PMIC monitors a rail and asserts CPU reset below a threshold, stopping NAND erase/write commands; discharge circuitry sustains working voltage for about 1ms to finish the last operation. Reset IC works similarly. RK NPOR raises an interrupt below threshold and allows voltage-state queries. Prefer battery-backed or constant power. Otherwise monitor VCC IO with PMIC/Reset IC/RK NPOR to reset the CPU before low-voltage writes, and optimize VCC3V3 capacitors using RK drawings to sustain the final operation for tPROG, preferably tBERS if possible. Reduce outages during flash accesses. Protect key data with dual firmware copies and read-only storage; writable partitions should have recovery or OTA. In real product/workload conditions, run power_lost_test and capture VCC3V3/RESETn power-down timing:
 
-![English source figure, page 57](/docs/rockchip-flash-open-source/assets/en-p057-figure-01.png)
+![English source figure, page 57](/docs/rockchip-flash-open-source/assets/en-p057-figure-01.webp)
 
 *English source figure, page 57*
 

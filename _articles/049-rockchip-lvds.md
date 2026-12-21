@@ -98,7 +98,7 @@ MEDIA_BUS_FMT_RGB888_1X7X4_SPWG : vesa-24
 
 ## 2. Electrical Characteristics
 
-![Source technical figure — PDF 5](/docs/rockchip-lvds/assets/en-p5-X49.png)
+![Source technical figure — PDF 5](/docs/rockchip-lvds/assets/en-p5-X49.webp)
 
 The typical implementation circuit of the LVDS driver is shown in the figure above. Essentially, it is a differential amplifier circuit driven by a constant current source.
 
@@ -150,7 +150,7 @@ The actual effects of these 5 scenarios are shown in the following figure:
 
 For RK356X, the allocation relationship between the Video Port and LVDS is shown in the following figure:
 
-![Source technical figure — PDF 10](/docs/rockchip-lvds/assets/en-p10-X69.jpg)
+![Source technical figure — PDF 10](/docs/rockchip-lvds/assets/en-p10-X69.webp)
 
 ## 5. LVDS Configuration Examples for Different Scenarios
 
@@ -213,7 +213,7 @@ Whether to output from VP1 or VP2 to LVDS
 
 For single-channel LVDS on RK356X, there are 4 allocation relationships between LVDS and VP, as shown in the following figure:
 
-![Source technical figure — PDF 12](/docs/rockchip-lvds/assets/en-p12-X81.png)
+![Source technical figure — PDF 12](/docs/rockchip-lvds/assets/en-p12-X81.webp)
 
 Taking VP1 outputting LVDS0 as an example, the following briefly introduces the DTS configuration process:
 
@@ -319,7 +319,7 @@ The configuration in this section is applicable to RK356X.
 
 2\. Specify the allocation method of the Video Port. For Dual LVDS on RK356X, it can be selected to output on either VP1 or VP2. The following figure shows all possible allocation methods.
 
-![Source technical figure — PDF 14](/docs/rockchip-lvds/assets/en-p14-X88.png)
+![Source technical figure — PDF 14](/docs/rockchip-lvds/assets/en-p14-X88.webp)
 
 The following example shows the output using VP1, that is, Method 1 in the figure:
 
@@ -424,7 +424,7 @@ For this case, do not set the  dual-channel  attribute, otherwise it will be rec
 
 In practical use, the allocation method of the Video Port needs to be specified. There are 2 possible allocation methods, as shown in the following figure:
 
-![Source technical figure — PDF 17](/docs/rockchip-lvds/assets/en-p17-X100.png)
+![Source technical figure — PDF 17](/docs/rockchip-lvds/assets/en-p17-X100.webp)
 
 The following DTS examples respectively correspond to Method 1 and Method 2 in the figure:
 
@@ -481,7 +481,7 @@ It is worth noting that in this case, it is currently implemented as an extensio
 
 2\. Specify the allocation method of the Video Port. For the scenario of one VP connected to two single- channel LVDS panels on RK356X, it can be selected to output on either VP1 or VP2. The possible allocation methods are shown in the following figure.
 
-![Source technical figure — PDF 19](/docs/rockchip-lvds/assets/en-p19-X106.png)
+![Source technical figure — PDF 19](/docs/rockchip-lvds/assets/en-p19-X106.webp)
 
 The following example shows the output using VP1, that is, Method 1 in the figure:
 
@@ -539,7 +539,7 @@ For the configuration of each panel's timing, it can refer to the single-channel
 
 In terms of the allocation method of the Video Port and LVDS, it can be specified to output from either VP1 or VP2:
 
-![Source technical figure — PDF 21](/docs/rockchip-lvds/assets/en-p21-X112.png)
+![Source technical figure — PDF 21](/docs/rockchip-lvds/assets/en-p21-X112.webp)
 
 ```text
 /* Output using VP1 */
@@ -573,13 +573,13 @@ cat /sys/kernel/debug/dri/0/summary
 
 When Dual LVDS is enabled and the driver has been successfully loaded, the Connector node named  LVDS-DUAL  will be displayed:
 
-![Source technical figure — PDF 22](/docs/rockchip-lvds/assets/en-p22-X115.jpg)
+![Source technical figure — PDF 22](/docs/rockchip-lvds/assets/en-p22-X115.webp)
 
 Note that for the scenario where one VP is connected to two single-channel LVDS panels and each panel displays half of the content in the VP, it will also be displayed as LVDS-DUAL.
 
 When two single-channel LVDS panels are used, different LVDS Connector nodes can be seen:
 
-![Source technical figure — PDF 23](/docs/rockchip-lvds/assets/en-p23-X120.jpg)
+![Source technical figure — PDF 23](/docs/rockchip-lvds/assets/en-p23-X120.webp)
 
 At this time, which VP the LVDS Connector is allocated to depends on the specific configuration.
 

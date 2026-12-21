@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V0.1.0
-image: /assets/rknn3-v120/rknn3-v010-mcp-deployment-en.png
-social_image: /assets/rknn3-v120/rknn3-v010-mcp-deployment-en.png
+image: /assets/rknn3-v120/rknn3-v010-mcp-deployment-en.webp
+social_image: /assets/rknn3-v120/rknn3-v010-mcp-deployment-en.webp
 social_image_alt: MCP導入検討:タスクを定義し、アクセス → 計画を見直し → ローカル操作の記録 → 成果物と結果を受け取る
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ translation_method: machine-assisted; editorial review pending
 
 > 正式な文書に基づくオリジナルの技術解釈と実装ガイドです。 このワークフローはArmSoMハードウェアで検証されていない。 展開前にターゲットチップ、SDK、ランタイム、ドライバー、ファームウェアをマッチング。
 
-[![MCP導入検討:タスクを定義し、アクセス → 計画を見直し → ローカル操作の記録 → 成果物と結果を受け取る](/assets/rknn3-v120/rknn3-v010-mcp-deployment-en.png)](/assets/rknn3-v120/rknn3-v010-mcp-deployment-en.svg)
+[![MCP導入検討:タスクを定義し、アクセス → 計画を見直し → ローカル操作の記録 → 成果物と結果を受け取る](/assets/rknn3-v120/rknn3-v010-mcp-deployment-en.webp)](/assets/rknn3-v120/rknn3-v010-mcp-deployment-en.svg)
 
 ※原本ArmSoMワークフローイラストはハードウェアテスト結果ではありません。 ベクトル版のイメージを開きます。*
 

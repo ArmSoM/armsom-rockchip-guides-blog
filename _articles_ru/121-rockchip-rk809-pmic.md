@@ -50,21 +50,21 @@ RK809 — высокопроизводительный PMIC с 5 сильнот�
 
 ### 1.3 Функции выводов
 
-![Оригинальный рисунок китайского PDF · p6](/docs/rockchip-rk809-pmic/assets/cn-p006-figure-01.png)
+![Оригинальный рисунок китайского PDF · p6](/docs/rockchip-rk809-pmic/assets/cn-p006-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p6*
 
 Особое внимание уделите SLEEP и INT; вывод sleep также предоставляет расширенную функцию GPIO.
 
-![Оригинальный рисунок китайского PDF · p7](/docs/rockchip-rk809-pmic/assets/cn-p007-figure-01.png)
+![Оригинальный рисунок китайского PDF · p7](/docs/rockchip-rk809-pmic/assets/cn-p007-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p7*
 
-![Оригинальный рисунок китайского PDF · p7](/docs/rockchip-rk809-pmic/assets/cn-p007-figure-02.png)
+![Оригинальный рисунок китайского PDF · p7](/docs/rockchip-rk809-pmic/assets/cn-p007-figure-02.webp)
 
 *Оригинальный рисунок китайского PDF · p7*
 
-![Оригинальный рисунок китайского PDF · p8](/docs/rockchip-rk809-pmic/assets/cn-p008-figure-01.png)
+![Оригинальный рисунок китайского PDF · p8](/docs/rockchip-rk809-pmic/assets/cn-p008-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p8*
 
@@ -194,11 +194,11 @@ RK809 — высокопроизводительный PMIC с 5 сильнот�
 
 2. Последовательность включения: требования к порядку включения линий могут различаться между SoC. Ниже приведены последовательности; конкретные требования уточняйте по актуальному datasheet.
 
-![Оригинальный рисунок китайского PDF · p10](/docs/rockchip-rk809-pmic/assets/cn-p010-figure-01.png)
+![Оригинальный рисунок китайского PDF · p10](/docs/rockchip-rk809-pmic/assets/cn-p010-figure-01.webp)
 
 *Оригинальный рисунок китайского PDF · p10*
 
-![Оригинальный рисунок китайского PDF · p10](/docs/rockchip-rk809-pmic/assets/cn-p010-figure-02.png)
+![Оригинальный рисунок китайского PDF · p10](/docs/rockchip-rk809-pmic/assets/cn-p010-figure-02.webp)
 
 *Оригинальный рисунок китайского PDF · p10*
 

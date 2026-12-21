@@ -19,7 +19,7 @@ tags:
 - LM7
 - Rockchip
 - ArmSoM
-image: /assets/rk3588/block-diagram.png
+image: /assets/rk3588/block-diagram.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -27,7 +27,7 @@ translation_method: machine-assisted; editorial review pending
 
 RK3588は、コンピューティング、イメージング、ビデオ、および高速周辺機器を1つのプラットフォームで組み合わせています。 ArmSoMは、ダイレクトアプリケーションプロトタイピング用のSige7、取り外し可能なモジュール設計用AIM7、LGA統合用LM7の3つの出発点を提供しています。 データが入力する方法から、処理され、システムを残して、ハードウェアを選択します。
 
-![元のRK3588のブロック図、V1.4のページ16](/assets/rk3588/block-diagram.png)
+![元のRK3588のブロック図、V1.4のページ16](/assets/rk3588/block-diagram.webp)
 
 ## 建築と責任を計算する {#compute-architecture-and-responsibilities}
 

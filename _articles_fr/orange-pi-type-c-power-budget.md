@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Lors de la configuration d'une alimentation de terminal industriel pour Orange Pi ou Sige7, vous devez confirmer les exigences d'entrée du modèle exact, les capacités du câble et s'il y a une négociation d'alimentation, puis prendre en compte la charge de démarrage des périphériques.
@@ -33,7 +33,7 @@ Enregistrez le modèle d'alimentation électrique, l'engrenage de sortie, la lon
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Configuration officielle au niveau de la carte Orange Pi 5 Plus](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5plus.conf)

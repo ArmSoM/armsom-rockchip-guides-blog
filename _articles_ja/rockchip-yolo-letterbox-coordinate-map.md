@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 一般的な理由は、後処理で補助エッジを差し引くのを忘れていることです。 Rockchip ボード上で YOLO を調整する場合、元の画像サイズ、拡大縮小されたサイズ、および実際の 4 辺パディングを同時に記録する必要があります。モデルの入力サイズだけでは、すべての変換を復元することはできません。
@@ -41,7 +41,7 @@ image: /assets/rk3588/sige7.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Rockchip RKNN Model Zoo](https://github.com/airockchip/rknn_model_zoo)

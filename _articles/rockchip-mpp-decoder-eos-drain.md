@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 If the offline frame extraction project exits immediately after the last input package is submitted, the end of the short film will be especially prone to missing frames. First record two different events: input end and output end.
@@ -41,7 +41,7 @@ Count normal ends, read timeouts, format changes and errors separately. Run it o
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Rockchip MPP and codec examples](https://github.com/rockchip-linux/mpp)

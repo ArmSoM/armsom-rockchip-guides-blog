@@ -16,8 +16,8 @@ tags:
 - Linux
 - UDP
 - SO_BINDTODEVICE
-image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png
-social_image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png
+image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.webp
+social_image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.webp
 social_image_alt: The Sige7 keeps SSH on eth0 while a UDP socket bound to eth1 sends from 192.0.2.10 to port 5005 on 192.0.2.20.
 ---
 
@@ -27,7 +27,7 @@ Set **`SO_BINDTODEVICE`** on the Linux UDP socket, then bind its local IPv4 addr
 
 Consider an [ArmSoM Sige7](https://www.armsom.org/sige7) with an RK3588 and two 2.5GbE ports. One cable runs to the management network and the other goes straight to a capture PC. SSH works and the sender prints a byte count, yet the PC shows nothing. Three observations help locate the gap. Which route did Linux select? Which port carried the packet? What did the receiving process read?
 
-![The Sige7 keeps SSH on eth0 while a UDP socket bound to eth1 sends from 192.0.2.10 to port 5005 on 192.0.2.20.](/assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png)
+![The Sige7 keeps SSH on eth0 while a UDP socket bound to eth1 sends from 192.0.2.10 to port 5005 on 192.0.2.20.](/assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.webp)
 
 *Example wiring for an isolated lab. Interface names are illustrative. Check the mapping on your board before assigning a role to either connector.*
 

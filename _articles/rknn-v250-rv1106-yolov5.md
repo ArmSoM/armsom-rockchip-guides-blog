@@ -108,7 +108,7 @@ python yolov5.py --model_path ../model/yolov5s_relu.onnx --img_show
 
 The default input image is model/bus.jpg . The output is shown below:
 
-![English source figure · PDF 22](/assets/images/rknn-v250/rv1106/en/p022-figure-01.png)
+![English source figure · PDF 22](/assets/images/rknn-v250/rv1106/en/p022-figure-01.webp)
 
 *English source figure · PDF 22*
 
@@ -192,7 +192,7 @@ adb pull /data/rknn_yolov5_demo/out.png .
 
 The output image is shown below:
 
-![English source figure · PDF 25](/assets/images/rknn-v250/rv1106/en/p025-figure-01.png)
+![English source figure · PDF 25](/assets/images/rknn-v250/rv1106/en/p025-figure-01.webp)
 
 *English source figure · PDF 25*
 

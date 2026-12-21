@@ -30,7 +30,7 @@ Rockchip chips provide anti-copy-board technology to protect customer firmware, 
 
 Rockchip programs a unique CPUID into each chip OTP during manufacture. Read CPUID and encrypt it with a symmetric Key to obtain ENC-CPUID, which can be stored in vendor storage. After boot, read ENC-CPUID from vendor storage, decrypt it to DEC-CPUID and compare it with CPUID. A mismatch indicates an unauthorized device, which is restarted to prevent copying.
 
-![Figure 1: technical diagram/tool screenshot, English source page 4](/docs/rockchip-anti-copy-board/assets/en-p004-figure-01.png)
+![Figure 1: technical diagram/tool screenshot, English source page 4](/docs/rockchip-anti-copy-board/assets/en-p004-figure-01.webp)
 
 *Figure 1: technical diagram/tool screenshot, English source page 4*
 
@@ -56,7 +56,7 @@ Steps for the low-level solution:
 
 Complete flowchart of the low-level solution:
 
-![Figure 2: technical diagram/tool screenshot, English source page 6](/docs/rockchip-anti-copy-board/assets/en-p006-figure-01.png)
+![Figure 2: technical diagram/tool screenshot, English source page 6](/docs/rockchip-anti-copy-board/assets/en-p006-figure-01.webp)
 
 *Figure 2: technical diagram/tool screenshot, English source page 6*
 
@@ -64,7 +64,7 @@ Complete flowchart of the low-level solution:
 
 1. Program ENC-CPUID using BoardProofTool. Hold recovery during power-on to enter Loader mode. Create low.bin, edit it in hexadecimal and insert a 32-byte key. Open BoardProofTool.exe, click the key selector (密钥), choose low.bin and click Execute (执行).
 
-![Figure 3: technical diagram/tool screenshot, English source page 7](/docs/rockchip-anti-copy-board/assets/en-p007-figure-01.png)
+![Figure 3: technical diagram/tool screenshot, English source page 7](/docs/rockchip-anti-copy-board/assets/en-p007-figure-01.webp)
 
 *Figure 3: technical diagram/tool screenshot, English source page 7*
 
@@ -115,7 +115,7 @@ verify success!
 
 OTP reserves space for customer anti-copy data. Generate private DATA and MAC and choose a function func such that MAC = func(DATA). Program DATA into OTP and embed MAC in trusted-application (TA) code. After boot, invoke the TA to read DATA from OTP and check whether DATA and MAC obey the selected relationship. A mismatch indicates an unauthorized device and triggers restart.
 
-![Figure 4: technical diagram/tool screenshot, English source page 8](/docs/rockchip-anti-copy-board/assets/en-p008-figure-01.png)
+![Figure 4: technical diagram/tool screenshot, English source page 8](/docs/rockchip-anti-copy-board/assets/en-p008-figure-01.webp)
 
 *Figure 4: technical diagram/tool screenshot, English source page 8*
 
@@ -141,7 +141,7 @@ Steps for the mid-level solution:
 
 Complete flowchart of the mid-level solution:
 
-![Figure 5: technical diagram/tool screenshot, English source page 10](/docs/rockchip-anti-copy-board/assets/en-p010-figure-01.png)
+![Figure 5: technical diagram/tool screenshot, English source page 10](/docs/rockchip-anti-copy-board/assets/en-p010-figure-01.webp)
 
 *Figure 5: technical diagram/tool screenshot, English source page 10*
 
@@ -149,7 +149,7 @@ Complete flowchart of the mid-level solution:
 
 1. Program DATA into OTP with BoardProofTool. Hold recovery during power-on to enter Loader. Create mid.bin in a hex editor containing 16 bytes of private anti-copy data. Select the data file (数据) in BoardProofTool.exe and execute (执行). OTP is one-time programmable: each device can have this private data written only once.
 
-![Figure 6: technical diagram/tool screenshot, English source page 11](/docs/rockchip-anti-copy-board/assets/en-p011-figure-01.png)
+![Figure 6: technical diagram/tool screenshot, English source page 11](/docs/rockchip-anti-copy-board/assets/en-p011-figure-01.webp)
 
 *Figure 6: technical diagram/tool screenshot, English source page 11*
 
@@ -207,7 +207,7 @@ I/TA: Goodbye!
 
 OTP reserves space for customer private keys; see OEM Cipher Key in Rockchip_Developer_Guide_OTP_CN.md. This solution relies on an OEM Cipher Key programmed during factory production. To prevent disclosure, the system exposes a programming interface but no read interface. Some platforms also support Hardware Read locking: after locking, the CPU cannot read the key. Choose plaintext data and encrypt it with the private OEM Cipher Key using AES to obtain enc-data. Store enc-data at a specified flash location or embed it in code; configure plaintext data in the app. After boot, decrypt enc-data with OEM Cipher Key to dec-data and compare it with data. Tampering with data/enc-data or copying flash firmware to an unauthorized chip causes a mismatch; the device is then considered unauthorized and restarted.
 
-![Figure 7: technical diagram/tool screenshot, English source page 13](/docs/rockchip-anti-copy-board/assets/en-p013-figure-01.png)
+![Figure 7: technical diagram/tool screenshot, English source page 13](/docs/rockchip-anti-copy-board/assets/en-p013-figure-01.webp)
 
 *Figure 7: technical diagram/tool screenshot, English source page 13*
 
@@ -227,13 +227,13 @@ Steps for the high-level solution:
 
 3. In the app, encrypt data with OEM Cipher Key to enc-data and store it at a specified flash location or embed it in code.
 
-![Figure 8: technical diagram/tool screenshot, English source page 14](/docs/rockchip-anti-copy-board/assets/en-p014-figure-01.png)
+![Figure 8: technical diagram/tool screenshot, English source page 14](/docs/rockchip-anti-copy-board/assets/en-p014-figure-01.webp)
 
 *Figure 8: technical diagram/tool screenshot, English source page 14*
 
 4. After boot, the app decrypts flash enc-data with OEM Cipher Key to dec-data and compares it with plaintext data in its code. Continue normally or immediately restart according to the result.
 
-![Figure 9: technical diagram/tool screenshot, English source page 14](/docs/rockchip-anti-copy-board/assets/en-p014-figure-02.png)
+![Figure 9: technical diagram/tool screenshot, English source page 14](/docs/rockchip-anti-copy-board/assets/en-p014-figure-02.webp)
 
 *Figure 9: technical diagram/tool screenshot, English source page 14*
 
@@ -241,7 +241,7 @@ Steps for the high-level solution:
 
 Complete flowchart of the mid-level (source wording in the high-level chapter) solution:
 
-![Figure 10: technical diagram/tool screenshot, English source page 15](/docs/rockchip-anti-copy-board/assets/en-p015-figure-01.png)
+![Figure 10: technical diagram/tool screenshot, English source page 15](/docs/rockchip-anti-copy-board/assets/en-p015-figure-01.webp)
 
 *Figure 10: technical diagram/tool screenshot, English source page 15*
 
@@ -249,7 +249,7 @@ Complete flowchart of the mid-level (source wording in the high-level chapter) s
 
 1. Program OEM Cipher Key with BoardProofTool. Hold recovery during power-on to enter Loader. Create high.bin in a hex editor with a 16-byte private OEM Cipher Key (24 or 32 bytes are also supported). In BoardProofTool.exe choose Key Index, select high.bin through the key control (密钥), and execute (执行). OTP is one-time programmable: each device can program a private OEM Cipher Key only once for the same Key Index.
 
-![Figure 11: technical diagram/tool screenshot, English source page 16](/docs/rockchip-anti-copy-board/assets/en-p016-figure-01.png)
+![Figure 11: technical diagram/tool screenshot, English source page 16](/docs/rockchip-anti-copy-board/assets/en-p016-figure-01.webp)
 
 *Figure 11: technical diagram/tool screenshot, English source page 16*
 

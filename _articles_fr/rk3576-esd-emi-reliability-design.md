@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p258.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p258.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -55,7 +55,7 @@ Enregistrer les symptômes de port, de polarité, de point d'essai, de mode et d
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 ESD et EMI: décharge de connecteur, réinitialiser l'immunité et examen de la production · 5-1](/assets/rk3576-hardware-series-2/rk3576-en-p258.png)](/assets/rk3576-hardware-series-2/rk3576-en-p258.png)
+[![RK3576 ESD et EMI: décharge de connecteur, réinitialiser l'immunité et examen de la production · 5-1](/assets/rk3576-hardware-series-2/rk3576-en-p258.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p258.webp)
 
 Original anglais · PDF 258 · 5-1
 

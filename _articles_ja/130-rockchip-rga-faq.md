@@ -1186,7 +1186,7 @@ Q2.11:RGAの他の機能が正常である間、RGBおよびYUVのフォーマ�
 
 <!-- en PDF p.31 -->
 
-![原本英語PDF図 — p.31](/docs/rockchip-rga-faq/assets/en-p031-figure-01.png)
+![原本英語PDF図 — p.31](/docs/rockchip-rga-faq/assets/en-p031-figure-01.webp)
 
 ※オリジナルPDFファイル — p.31*
 
@@ -1196,7 +1196,7 @@ Q2.11:RGAの他の機能が正常である間、RGBおよびYUVのフォーマ�
 
 <!-- en PDF p.32 -->
 
-![オリジナルPDFファイル — p.32](/docs/rockchip-rga-faq/assets/en-p032-figure-01.png)
+![オリジナルPDFファイル — p.32](/docs/rockchip-rga-faq/assets/en-p032-figure-01.webp)
 
 ※オリジナルPDFファイル — p.32*
 
@@ -1214,7 +1214,7 @@ Q2.12:RGAがOSDオーバーレイサブタイトルをどのように実装し�
 
 <!-- en PDF p.33 -->
 
-![オリジナルPDFファイル — p.33](/docs/rockchip-rga-faq/assets/en-p033-figure-01.png)
+![オリジナルPDFファイル — p.33](/docs/rockchip-rga-faq/assets/en-p033-figure-01.webp)
 
 ※オリジナルPDFファイル — p.33*
 
@@ -1267,7 +1267,7 @@ Q2.16:RGAを呼び出して、アルファオーバーレイを実行します�
 
 <!-- en PDF p.35 -->
 
-![オリジナルPDFファイル — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-01.png)
+![オリジナルPDFファイル — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-01.webp)
 
 ※オリジナルPDFファイル — p.35*
 
@@ -1277,7 +1277,7 @@ Q2.16:RGAを呼び出して、アルファオーバーレイを実行します�
 
 <!-- en PDF p.35 -->
 
-![オリジナルPDFファイル — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-02.png)
+![オリジナルPDFファイル — p.35](/docs/rockchip-rga-faq/assets/en-p035-figure-02.webp)
 
 ※オリジナルPDFファイル — p.35*
 
@@ -1287,7 +1287,7 @@ Q2.16:RGAを呼び出して、アルファオーバーレイを実行します�
 
 <!-- en PDF p.36 -->
 
-![オリジナルPDF図 — p.36](/docs/rockchip-rga-faq/assets/en-p036-figure-01.png)
+![オリジナルPDF図 — p.36](/docs/rockchip-rga-faq/assets/en-p036-figure-01.webp)
 
 ※オリジナルPDFファイル — p.36*
 
@@ -1305,7 +1305,7 @@ Q2.18:RGAが画像の回転を行なうように呼び出されると、出力�
 
 <!-- en PDF p.37 -->
 
-![原本英語PDF図 — p.37](/docs/rockchip-rga-faq/assets/en-p037-figure-01.png)
+![原本英語PDF図 — p.37](/docs/rockchip-rga-faq/assets/en-p037-figure-01.webp)
 
 ※オリジナルPDFファイル — p.37*
 
@@ -1315,7 +1315,7 @@ Q2.18:RGAが画像の回転を行なうように呼び出されると、出力�
 
 <!-- en PDF p.38 -->
 
-![オリジナルPDF図 — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-01.png)
+![オリジナルPDF図 — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-01.webp)
 
 ※オリジナルPDFファイル — p.38*
 
@@ -1329,7 +1329,7 @@ Q2.19:RGB888出力スケーリング結果は、画像がスラントされ、�
 
 <!-- en PDF p.38 -->
 
-![オリジナルPDF図 — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-02.png)
+![オリジナルPDF図 — p.38](/docs/rockchip-rga-faq/assets/en-p038-figure-02.webp)
 
 ※オリジナルPDFファイル — p.38*
 
@@ -1339,7 +1339,7 @@ Q2.19:RGB888出力スケーリング結果は、画像がスラントされ、�
 
 <!-- en PDF p.39 -->
 
-![オリジナルPDFファイル — p.39](/docs/rockchip-rga-faq/assets/en-p039-figure-01.png)
+![オリジナルPDFファイル — p.39](/docs/rockchip-rga-faq/assets/en-p039-figure-01.webp)
 
 *オリジナルPDFファイル — p.39*
 
@@ -1357,7 +1357,7 @@ Q2.21:RGAを呼び出して画像処理をすると、小さな黒いか緑色�
 
 <!-- en PDF p.40 -->
 
-![オリジナルPDFファイル — p.40](/docs/rockchip-rga-faq/assets/en-p040-figure-01.png)
+![オリジナルPDFファイル — p.40](/docs/rockchip-rga-faq/assets/en-p040-figure-01.webp)
 
 *オリジナルPDFファイル — p.40*
 

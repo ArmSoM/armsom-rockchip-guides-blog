@@ -30,7 +30,7 @@ translation_method: machine-assisted; editorial review pending
 
 赤い箱のCDMおよびOEMCrypto HALに焦点を合わせて下さい:
 
-![ワイドブインエコシステム(ソースベクトル図)](/docs/rockchip-android-widevine-l1/images/pdf-p03-1.png)
+![ワイドブインエコシステム(ソースベクトル図)](/docs/rockchip-android-widevine-l1/images/pdf-p03-1.webp)
 
 ワイドブインエコシステム(ソースベクトル図)
 
@@ -56,7 +56,7 @@ GMS 要求SDKには、デフォルトでベンダー/ワイドバインが含ま
 
 GMS なしで AOSP を直接サポートする Widevine 。 ソースワークフロー:
 
-![AOSP 統合ワークフロー(ソースベクトル図)](/docs/rockchip-android-widevine-l1/images/pdf-p05-2.png)
+![AOSP 統合ワークフロー(ソースベクトル図)](/docs/rockchip-android-widevine-l1/images/pdf-p05-2.webp)
 
 AOSP 統合ワークフロー(ソースベクトル図)
 
@@ -146,7 +146,7 @@ cp -rf bin/arm64/rockchip_rkp_factory_extraction_tool_lr bin/arm64/rockchip_rkp_
 
 新しいAndroid14は、次のようにプロビジョニング4.0を使用します。
 
-![出典技術図:PDFページ8、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p08-3.png)
+![出典技術図:PDFページ8、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p08-3.webp)
 
 出典技術図:PDFページ8、図1(中国語)
 
@@ -160,33 +160,33 @@ cp -rf bin/arm64/rockchip_rkp_factory_extraction_tool_lr bin/arm64/rockchip_rkp_
 
 チップセット登録(ステップ2)を最初に確認します。 AOSPはWidevineに登録しています。GMSは一般的に、A3plと既存のAPFE製品情報を使用します。 スクリーンショット: デバイスを選択→編集→完成赤のボックス CPU メイク/CPU Model→Register DRM.
 
-![出典技術図:PDFページ9、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p09-4.png)
+![出典技術図:PDFページ9、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p09-4.webp)
 
 出典技術図:PDFページ9、図1(中国語)
 
-![出典技術図:PDFページ9、図2(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p09-5.png)
+![出典技術図:PDFページ9、図2(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p09-5.webp)
 
 出典技術図:PDFページ9、図2(中国語)
 
-![出典技術図:PDFページ10、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p10-6.png)
+![出典技術図:PDFページ10、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p10-6.webp)
 
 出典技術図:PDFページ10、図1(中国語)
 
-![出典技術図:PDFページ10、図2(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p10-7.png)
+![出典技術図:PDFページ10、図2(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p10-7.webp)
 
 出典技術図:PDFページ10、図2(中国語)
 
-![出典技術図:PDFページ10、図3(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p10-8.png)
+![出典技術図:PDFページ10、図3(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p10-8.webp)
 
 出典技術図:PDFページ10、図3(中国語)
 
-![出典技術図:PDFページ10、図4(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p10-9.png)
+![出典技術図:PDFページ10、図4(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p10-9.webp)
 
 出典技術図:PDFページ10、図4(中国語)
 
 フォームの例では、プロビジョニング4.0、キーのアップロード、DICE No、OEM_CRYPTO_V18_5、TEE/TA OTA はい、個々のOTA はい、ロールバック保護 はい、特権デバッグ無効 はい、可聴周波出力シャットダウン いいえ。 LR は Keybox/Verifier キーを使用します。 Fields5.1 デジタル出力サポート(デジタル出力/HDCP がない場合の未指定)と5.2 がデジタルビデオ出力を無効にすると、デバイスを反映し、HDCP_V2_3/Yes をブラインドでコピーしないようにする必要があります。 必須項目は、以下のとおりです。
 
-![出典技術図:PDFページ11、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p11-10.png)
+![出典技術図:PDFページ11、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p11-10.webp)
 
 出典技術図:PDFページ11、図1(中国語)
 
@@ -205,7 +205,7 @@ rkp_factory_extraction_tool64 --output_format build+csr > /sdcard/csr.json
 #define VENDOR_CSR_ID 67
 ```
 
-![出典技術図:PDFページ12、図1(中国語)](/assets/localized/figures/en/4947a86e1c97e83c9b59.png)
+![出典技術図:PDFページ12、図1(中国語)](/assets/localized/figures/en/4947a86e1c97e83c9b59.webp)
 
 出典技術図:PDFページ12、図1(中国語)
 
@@ -224,11 +224,11 @@ Google/YouTube へのアクセスネットワークに接続します。 証明�
 
 Drminfo.apk をインストールします。 システム ID は登録に一致しなければなりません。ベンダー/バージョンの違いを無視して下さい。
 
-![出典技術図:PDFページ14、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p14-12.png)
+![出典技術図:PDFページ14、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p14-12.webp)
 
 出典技術図:PDFページ14、図1(中国語)
 
-![出典技術図:PDFページ15、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p15-13.png)
+![出典技術図:PDFページ15、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p15-13.webp)
 
 出典技術図:PDFページ15、図1(中国語)
 
@@ -238,7 +238,7 @@ Drminfo.apk をインストールします。 システム ID は登録に一致
 
 ExoPlayerデモ赤ボックス/矢印項目は1分以上再生する必要があります。 フォーマットは、SoCのベンダー/ロックチップ/common/vpu/etc/media_codecs_c2_rk***.xmlとmedia_codecs_secure_rk***.xmlに依存します。
 
-![出典技術図:PDFページ16、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p16-14.png)
+![出典技術図:PDFページ16、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p16-14.webp)
 
 出典技術図:PDFページ16、図1(中国語)
 
@@ -252,7 +252,7 @@ ExoPlayerデモ赤ボックス/矢印項目は1分以上再生する必要があ
 
 DrmInfo は L1 を示しています。logcat の検査:
 
-![出典技術図:PDFページ17、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p17-15.png)
+![出典技術図:PDFページ17、図1(中国語)](/docs/rockchip-android-widevine-l1/images/pdf-p17-15.webp)
 
 出典技術図:PDFページ17、図1(中国語)
 

@@ -49,7 +49,7 @@ Panel: абстракция устройств отображения LCD, HDMI 
 
 RK2108
 
-![Тракт дисплея RK2108](/docs/rockchip-rtthread-display/assets/cn-p004-figure-01.png)
+![Тракт дисплея RK2108](/docs/rockchip-rtthread-display/assets/cn-p004-figure-01.webp)
 
 *Тракт дисплея RK2108*
 
@@ -57,7 +57,7 @@ RK2108
 
 ## 2. Программная архитектура
 
-![Программная архитектура дисплея](/docs/rockchip-rtthread-display/assets/cn-p005-figure-01.png)
+![Программная архитектура дисплея](/docs/rockchip-rtthread-display/assets/cn-p005-figure-01.webp)
 
 *Программная архитектура дисплея*
 
@@ -194,7 +194,7 @@ GUI-приложения RT-Thread взаимодействуют с драйв�
 | uint8_t *colorMatrixCoe | Коэффициенты матрицы |
 | uint8_t *colorMatrixOffset | Смещения матрицы |
 
-![Исходная цветовая матрица](/docs/rockchip-rtthread-display/assets/cn-p010-figure-01.png)
+![Исходная цветовая матрица](/docs/rockchip-rtthread-display/assets/cn-p010-figure-01.webp)
 
 *Исходная цветовая матрица*
 
@@ -245,7 +245,7 @@ colorMatrixCoe[3][3] = {
 
 RK2108
 
-![Выравнивание данных RK2108](/docs/rockchip-rtthread-display/assets/cn-p011-figure-01.png)
+![Выравнивание данных RK2108](/docs/rockchip-rtthread-display/assets/cn-p011-figure-01.webp)
 
 *Выравнивание данных RK2108*
 
@@ -295,7 +295,7 @@ cd bsp/rockchip-pisces
 
 4. Откройте Kconfig, найдите “Panel Type” и определите RT_USING_PANEL_NEW_PANEL по примеру config RT_USING_PANEL.
 
-![Новая панель в Kconfig](/docs/rockchip-rtthread-display/assets/cn-p012-figure-01.png)
+![Новая панель в Kconfig](/docs/rockchip-rtthread-display/assets/cn-p012-figure-01.webp)
 
 *Новая панель в Kconfig*
 
@@ -314,7 +314,7 @@ cd bsp/rockchip-pisces
 
 ### 6.3 Типовая временная диаграмма развёртки
 
-![Временная диаграмма развёртки](/docs/rockchip-rtthread-display/assets/cn-p012-figure-02.png)
+![Временная диаграмма развёртки](/docs/rockchip-rtthread-display/assets/cn-p012-figure-02.webp)
 
 *Временная диаграмма развёртки*
 
@@ -360,7 +360,7 @@ cd bsp/rockchip-pisces
 
 1. Пример MIPI DSI CMD:
 
-![Фрагмент команд инициализации](/docs/rockchip-rtthread-display/assets/cn-p014-figure-01.png)
+![Фрагмент команд инициализации](/docs/rockchip-rtthread-display/assets/cn-p014-figure-01.webp)
 
 *Фрагмент команд инициализации*
 
@@ -385,7 +385,7 @@ struct rockchip_cmd cmd_on[] =
 
 2. Разбор первой команды:
 
-![Первая команда инициализации](/docs/rockchip-rtthread-display/assets/cn-p014-figure-02.png)
+![Первая команда инициализации](/docs/rockchip-rtthread-display/assets/cn-p014-figure-02.webp)
 
 *Первая команда инициализации*
 
@@ -404,7 +404,7 @@ Payload: 0x11
 
 3. Разбор второй команды:
 
-![Вторая команда инициализации](/docs/rockchip-rtthread-display/assets/cn-p015-figure-01.png)
+![Вторая команда инициализации](/docs/rockchip-rtthread-display/assets/cn-p015-figure-01.webp)
 
 *Вторая команда инициализации*
 
@@ -423,7 +423,7 @@ Payload: 0xf0 0x5a 0x5a
 
 4. Определения Data Type
 
-![Типы пакетов от процессора](/docs/rockchip-rtthread-display/assets/cn-p015-figure-02.png)
+![Типы пакетов от процессора](/docs/rockchip-rtthread-display/assets/cn-p015-figure-02.webp)
 
 *Типы пакетов от процессора*
 
@@ -458,7 +458,7 @@ Payload: 0xf0 0x5a 0x5a
 | 0x0D | 00 1101 | Упакованный поток, 30-bit RGB, 10-10-10 | Длинный |
 | 0x1D | 01 1101 | Упакованный поток, 36-bit RGB, 12-12-12 | Длинный |
 
-![Продолжение типов пакетов](/docs/rockchip-rtthread-display/assets/cn-p016-figure-01.png)
+![Продолжение типов пакетов](/docs/rockchip-rtthread-display/assets/cn-p016-figure-01.webp)
 
 *Продолжение типов пакетов*
 
@@ -473,7 +473,7 @@ Payload: 0xf0 0x5a 0x5a
 
 5. DCS Write
 
-![Типы DCS Write](/docs/rockchip-rtthread-display/assets/cn-p016-figure-02.png)
+![Типы DCS Write](/docs/rockchip-rtthread-display/assets/cn-p016-figure-02.webp)
 
 *Типы DCS Write*
 
@@ -487,7 +487,7 @@ Payload: 0xf0 0x5a 0x5a
 
 6. Generic Write
 
-![Типы Generic Write](/docs/rockchip-rtthread-display/assets/cn-p016-figure-03.png)
+![Типы Generic Write](/docs/rockchip-rtthread-display/assets/cn-p016-figure-03.webp)
 
 *Типы Generic Write*
 
@@ -508,7 +508,7 @@ Generic Packet содержит n байтов параметров. При n < 
 
 10. Пример
 
-![Регулировка яркости и команды](/docs/rockchip-rtthread-display/assets/cn-p017-figure-01.png)
+![Регулировка яркости и команды](/docs/rockchip-rtthread-display/assets/cn-p017-figure-01.webp)
 
 *Регулировка яркости и команды*
 
@@ -683,7 +683,7 @@ RT_ASSERT(ret == RT_EOK);
 
 1. Пример для панелей с частичным обновлением по X и Y.
 
-![Координаты обновления XY](/docs/rockchip-rtthread-display/assets/cn-p021-figure-01.png)
+![Координаты обновления XY](/docs/rockchip-rtthread-display/assets/cn-p021-figure-01.webp)
 
 *Координаты обновления XY*
 
@@ -745,7 +745,7 @@ RT_ASSERT(ret == RT_EOK);
 
 2. Пример обновления только по Y, без поддержки X.
 
-![Координаты обновления только Y](/docs/rockchip-rtthread-display/assets/cn-p023-figure-01.png)
+![Координаты обновления только Y](/docs/rockchip-rtthread-display/assets/cn-p023-figure-01.webp)
 
 *Координаты обновления только Y*
 

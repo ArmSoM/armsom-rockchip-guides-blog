@@ -14,8 +14,8 @@ tags:
 - Forge1
 - Linux
 - fsync
-image: /assets/fae-engineering-20261214/linux-atomic-config-fsync-rename-forge1-en.png
-social_image: /assets/fae-engineering-20261214/linux-atomic-config-fsync-rename-forge1-en.png
+image: /assets/fae-engineering-20261214/linux-atomic-config-fsync-rename-forge1-en.webp
+social_image: /assets/fae-engineering-20261214/linux-atomic-config-fsync-rename-forge1-en.webp
 social_image_alt: 数据同步、原子改名、目录同步对应三个不同的完成条件。
 ---
 
@@ -57,7 +57,7 @@ def save_config(target, settings):
 save_config(Path("demo-settings.json"), {"revision": 2})
 ```
 
-![数据同步、原子改名、目录同步对应三个不同的完成条件。](/assets/fae-engineering-20261214/linux-atomic-config-fsync-rename-forge1-en.png)
+![数据同步、原子改名、目录同步对应三个不同的完成条件。](/assets/fae-engineering-20261214/linux-atomic-config-fsync-rename-forge1-en.webp)
 
 *数据同步、原子改名、目录同步对应三个不同的完成条件。*
 

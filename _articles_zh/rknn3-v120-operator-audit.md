@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-operator-audit-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-operator-audit-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-operator-audit-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-operator-audit-en.webp"
 social_image_alt: "算子约束检查: 列出图中节点 → 核对目标平台 → 检查类型与形状 → 构建最小复现"
 ---
 
@@ -20,7 +20,7 @@ social_image_alt: "算子约束检查: 列出图中节点 → 核对目标平台
 
 > 本文为基于官方文档的原创技术解读与实施建议。尚未在 ArmSoM 硬件上验证本流程；具体支持范围需匹配目标芯片、SDK、Runtime、驱动和固件。
 
-[![算子约束检查: 列出图中节点 → 核对目标平台 → 检查类型与形状 → 构建最小复现](/assets/rknn3-v120/rknn3-v120-operator-audit-en.png)](/assets/rknn3-v120/rknn3-v120-operator-audit-en.svg)
+[![算子约束检查: 列出图中节点 → 核对目标平台 → 检查类型与形状 → 构建最小复现](/assets/rknn3-v120/rknn3-v120-operator-audit-en.webp)](/assets/rknn3-v120/rknn3-v120-operator-audit-en.svg)
 
 *ArmSoM 原创流程图：实施步骤示意，不代表硬件测试结果。点击可查看矢量图。*
 

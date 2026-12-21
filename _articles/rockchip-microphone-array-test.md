@@ -19,7 +19,7 @@ tags:
 - RK3308
 date: '2026-11-23'
 last_modified_at: '2026-11-23'
-image: /assets/microphone-array-test/figure-01.png
+image: /assets/microphone-array-test/figure-01.webp
 ---
 
 Recording sound is only the beginning of microphone-array development. Voice terminals, conference devices and products with a loudspeaker also need to answer three questions: does maximum playback volume clip the recording, do the microphone channels have consistent gain and delay, and can the processing remove playback echo while preserving the person speaking?
@@ -68,13 +68,13 @@ At maximum loudspeaker power, microphone data must remain unclipped and the soun
 3. At 100% volume, play `white_noise.wav` and confirm that sound pressure at the microphone does not exceed 90 dB.
 4. If clipping occurs, identify the level at which it begins and reduce loudspeaker power until the waveform is clean. Also reduce power and repeat the test if pressure exceeds 90 dB.
 
-[![Figure 1: clipped waveform (left) and normal waveform (right)](/assets/microphone-array-test/figure-01.png)](/assets/microphone-array-test/figure-01.png)
+[![Figure 1: clipped waveform (left) and normal waveform (right)](/assets/microphone-array-test/figure-01.webp)](/assets/microphone-array-test/figure-01.webp)
 
 *Figure 1: clipped waveform (left) and normal waveform (right)*
 
 A single frequency or a listening check can miss a frequency-dependent overload. The sweep illustration shows how the recorded amplitude changes with stimulus level.
 
-[![Figure 2: sweep signals at different levels](/assets/microphone-array-test/figure-02.png)](/assets/microphone-array-test/figure-02.png)
+[![Figure 2: sweep signals at different levels](/assets/microphone-array-test/figure-02.webp)](/assets/microphone-array-test/figure-02.webp)
 
 *Figure 2: sweep signals at different levels*
 
@@ -109,7 +109,7 @@ THD = sqrt(10^((-64 − (-30))/10) + 10^((-46 − (-30))/10))
 
 This is a calculation example, not a passing result. Repeat at multiple frequencies and connect the values to obtain a THD curve and identify the troublesome bands.
 
-[![Figure 3: spectrum and harmonic analysis of a sweep](/assets/microphone-array-test/figure-03.png)](/assets/microphone-array-test/figure-03.png)
+[![Figure 3: spectrum and harmonic analysis of a sweep](/assets/microphone-array-test/figure-03.webp)](/assets/microphone-array-test/figure-03.webp)
 
 *Figure 3: spectrum and harmonic analysis of a sweep*
 
@@ -139,7 +139,7 @@ This test evaluates the capture conditions of the assembled system. Its result m
 3. Stop the source and record another **10 s**.
 4. Compare the active and silent segment energies in Audition to determine full-band SNR. The source requires a value **above 20 dB**.
 
-[![Figure 4: SNR analysis of active and silent segments](/assets/microphone-array-test/figure-04.png)](/assets/microphone-array-test/figure-04.png)
+[![Figure 4: SNR analysis of active and silent segments](/assets/microphone-array-test/figure-04.webp)](/assets/microphone-array-test/figure-04.webp)
 
 *Figure 4: SNR analysis of active and silent segments*
 
@@ -154,7 +154,7 @@ This test measures how strongly the received signal falls when the microphone po
 
 Identify each port and its recording channel. Blocking the whole enclosure and recording one overall result does not replace the per-microphone check.
 
-[![Figure 5: sealing test with microphone ports blocked in turn](/assets/microphone-array-test/figure-05.png)](/assets/microphone-array-test/figure-05.png)
+[![Figure 5: sealing test with microphone ports blocked in turn](/assets/microphone-array-test/figure-05.webp)](/assets/microphone-array-test/figure-05.webp)
 
 *Figure 5: sealing test with microphone ports blocked in turn*
 
@@ -164,13 +164,13 @@ Identify each port and its recording channel. Blocking the whole enclosure and r
 
 Microphones receiving the same signal should produce approximately equal amplitudes. Play `swp_48k_16b.wav` at **100%** volume and compare all MIC channels simultaneously. Figure 6 is a failing example of amplitude consistency.
 
-[![Figure 6: failing example of amplitude consistency](/assets/microphone-array-test/figure-06.png)](/assets/microphone-array-test/figure-06.png)
+[![Figure 6: failing example of amplitude consistency](/assets/microphone-array-test/figure-06.webp)](/assets/microphone-array-test/figure-06.webp)
 
 *Figure 6: failing example of amplitude consistency*
 
 If particular frequency bands differ, measure each microphone's frequency response. The source requires differences between microphones to remain within **±1 dB**. This is a channel-consistency requirement; the example curve below is not a complete target response for every product.
 
-[![Figure 7: example microphone frequency response](/assets/microphone-array-test/figure-07.png)](/assets/microphone-array-test/figure-07.png)
+[![Figure 7: example microphone frequency response](/assets/microphone-array-test/figure-07.webp)](/assets/microphone-array-test/figure-07.webp)
 
 *Figure 7: example microphone frequency response*
 
@@ -187,7 +187,7 @@ The source uses a two-microphone linear array with **3.5 cm** spacing. Angles ar
 
 Place the source **1 m** away, first facing the center and then from the side. Play a **1 kHz** sine wave and calculate inter-channel delays. Figure 8 illustrates how to read a waveform delay; its marked **4 sample intervals** are illustrative and do not replace the geometric values in the table.
 
-[![Figure 8: phase consistency and waveform delay](/assets/microphone-array-test/figure-08.png)](/assets/microphone-array-test/figure-08.png)
+[![Figure 8: phase consistency and waveform delay](/assets/microphone-array-test/figure-08.webp)](/assets/microphone-array-test/figure-08.webp)
 
 *Figure 8: phase consistency and waveform delay*
 

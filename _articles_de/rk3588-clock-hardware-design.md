@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p27.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p27.webp"
 ---
 
 
@@ -43,11 +43,11 @@ Vor dem Abschalten von 24MHz die Aufweckabhängigkeiten prüfen. Der Sparpfad nu
 
 Die Referenzseiten enthalten die zugehörigen Schalt- oder Zeitdiagramme; für volle Auflösung anklicken. Bezeichner und Werte gehören zum Referenzentwurf, nicht zum Schaltplan eines ArmSoM-Produkts.
 
-[![RK3588-Takte: 24MHz, 32kHz und Layout · 2-1](/assets/rk3588-hardware-series/rk3588-en-p27.png)](/assets/rk3588-hardware-series/rk3588-en-p27.png)
+[![RK3588-Takte: 24MHz, 32kHz und Layout · 2-1](/assets/rk3588-hardware-series/rk3588-en-p27.webp)](/assets/rk3588-hardware-series/rk3588-en-p27.webp)
 
 Englisches Original · PDF 27 · 2-1
 
-[![RK3588-Takte: 24MHz, 32kHz und Layout · 3-43](/assets/rk3588-hardware-series/rk3588-en-p211.png)](/assets/rk3588-hardware-series/rk3588-en-p211.png)
+[![RK3588-Takte: 24MHz, 32kHz und Layout · 3-43](/assets/rk3588-hardware-series/rk3588-en-p211.webp)](/assets/rk3588-hardware-series/rk3588-en-p211.webp)
 
 Englisches Original · PDF 211 · 3-43
 

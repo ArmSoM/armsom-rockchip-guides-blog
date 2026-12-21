@@ -38,7 +38,7 @@ translation_method: machine-assisted; editorial review pending
 
 Devfreq は、指定されたガバナに従って周波数と電圧を動的に変更するためにカーネル開発者によって定義されたフレームワーク モデルです。性能を考慮して消費電力を下げることも効果的です。 Devfreq は CPUFreq に似ていますが、CPUFreq は CPU にのみ使用され、Devfreq は CPU に加えて周波数を動的に変更する必要があるモジュールに使用されます。 Devfreq フレームワークは、ガバナー、コア、ドライバー、イベントで構成されます。ソフトウェアのフレームワークは次のとおりです。
 
-![建築図は、英語の原画からPDFまで。 5月5日](/docs/rockchip-devfreq/assets/en-p5-1.png)
+![建築図は、英語の原画からPDFまで。 5月5日](/docs/rockchip-devfreq/assets/en-p5-1.webp)
 
 Devfreqガバナー：周波数をいつ変更するか、どの周波数に変更するかを決定するために使用されます。カーネルには次のガバナーが含まれています。
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/7d46f292ae2b09098913.png"
+image: "/assets/localized/figures/en/7d46f292ae2b09098913.webp"
 ---
 
 
@@ -47,11 +47,11 @@ TMDS-Text auf Seite 108 und Layout auf Seite 220 nennen 590Ω, Tabelle 2-24 auf 
 
 Für diese Reihe liegt kein entsprechendes englisches Designhandbuch vor. Alle vier Fassungen nutzen chinesische Originalausschnitte mit lokalisierten Beschriftungen. Bilder lassen sich in voller Auflösung öffnen; Text und Parametertabellen bleiben kopierbar. Seitenangaben beziehen sich auf physische PDF-Seiten.
 
-[![RK3588S-HDMI-TX: FRL, TMDS und Kompatibilität · 2-112](/assets/localized/figures/en/7d46f292ae2b09098913.png)](/assets/localized/figures/en/7d46f292ae2b09098913.png)
+[![RK3588S-HDMI-TX: FRL, TMDS und Kompatibilität · 2-112](/assets/localized/figures/en/7d46f292ae2b09098913.webp)](/assets/localized/figures/en/7d46f292ae2b09098913.webp)
 
 Chinesisches Original · PDF 108 · 2-112
 
-[![RK3588S-HDMI-TX: FRL, TMDS und Kompatibilität · 2-119](/assets/localized/figures/en/162a13751e943b77b4ef.png)](/assets/localized/figures/en/162a13751e943b77b4ef.png)
+[![RK3588S-HDMI-TX: FRL, TMDS und Kompatibilität · 2-119](/assets/localized/figures/en/162a13751e943b77b4ef.webp)](/assets/localized/figures/en/162a13751e943b77b4ef.webp)
 
 Chinesisches Original · PDF 112 · 2-119
 

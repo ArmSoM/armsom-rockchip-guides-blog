@@ -14,7 +14,7 @@ tags:
 - DMA-BUF
 - inode
 image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting.webp
-social_image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting-share.png
+social_image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting-share.webp
 social_image_alt: 两个进程引用同一个 4 MiB 缓冲区时，按 inode 去重后的总量示例
 ---
 

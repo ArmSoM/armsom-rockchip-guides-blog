@@ -14,7 +14,7 @@ tags:
 - 友善之臂
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 排查 NanoPi 或 ArmSoM 网关时，先确认客户端把查询发给谁，再验证该解析器给出的记录。浏览器缓存或加密 DNS 都可能改变实际路径。
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [OpenWrt DHCP 与 DNS 配置](https://openwrt.org/docs/guide-user/base-system/dhcp)

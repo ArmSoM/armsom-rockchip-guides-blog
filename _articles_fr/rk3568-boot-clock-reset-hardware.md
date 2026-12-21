@@ -13,7 +13,7 @@ tags:
 - RK3568
 - conception matérielle
 - PCB
-image: /assets/localized/figures/en/cc5eb92bd99dc2865836.png
+image: /assets/localized/figures/en/cc5eb92bd99dc2865836.webp
 excerpt: 'Système minimum RK3568 : horloges, réinitialisation, démarrage et débogage — Circuits basés sur la source, contraintes d''interface, limites PCB et validation.'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -55,11 +55,11 @@ Conserver les résistances 100 . et TVS sur UART2_RX_M0/TX_M0 - Oui. Page 25 imp
 
 Les captures d'écran de la page source conservent les étiquettes et le contexte des circuits; les tableaux de texte et de paramètres des articles restent modifiables. Aucune édition en anglais du guide principal chinois n'a été fournie, de sorte que ses chiffres restent en chinois dans les quatre langues. Les images du guide des PCB anglais sont étiquetées en conséquence. Les références de page sont des pages PDF physiques.
 
-[![Système minimum RK3568: horloges, réinitialisation, démarrage et débogage — Guide matériel chinois, PDF 20](/assets/localized/figures/en/cc5eb92bd99dc2865836.png)](/assets/localized/figures/en/cc5eb92bd99dc2865836.png)
+[![Système minimum RK3568: horloges, réinitialisation, démarrage et débogage — Guide matériel chinois, PDF 20](/assets/localized/figures/en/cc5eb92bd99dc2865836.webp)](/assets/localized/figures/en/cc5eb92bd99dc2865836.webp)
 
 Guide du matériel chinois · PDF 20
 
-[![Système minimum RK3568: horloges, réinitialisation, démarrage et débogage — Guide matériel chinois, PDF 22](/assets/localized/figures/en/1d9ae64a8bf7c739ed8c.png)](/assets/localized/figures/en/1d9ae64a8bf7c739ed8c.png)
+[![Système minimum RK3568: horloges, réinitialisation, démarrage et débogage — Guide matériel chinois, PDF 22](/assets/localized/figures/en/1d9ae64a8bf7c739ed8c.webp)](/assets/localized/figures/en/1d9ae64a8bf7c739ed8c.webp)
 
 Guide du matériel chinois · PDF 22
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p96.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p96.webp"
 ---
 
 
@@ -49,11 +49,11 @@ image: "/assets/rk3576-hardware-series-2/rk3576-en-p96.png"
 
 Ниже страницы источника со схемами или временными диаграммами; нажмите для полного разрешения. Обозначения и номиналы относятся к эталонной схеме, не к схеме изделия ArmSoM.
 
-[![SATA RK3576: общие PHY, развязка и питание накопителя · 2-85](/assets/rk3576-hardware-series-2/rk3576-en-p96.png)](/assets/rk3576-hardware-series-2/rk3576-en-p96.png)
+[![SATA RK3576: общие PHY, развязка и питание накопителя · 2-85](/assets/rk3576-hardware-series-2/rk3576-en-p96.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p96.webp)
 
 Английский оригинал · PDF 96 · 2-85
 
-[![SATA RK3576: общие PHY, развязка и питание накопителя · 2-86](/assets/rk3576-hardware-series-2/rk3576-en-p97.png)](/assets/rk3576-hardware-series-2/rk3576-en-p97.png)
+[![SATA RK3576: общие PHY, развязка и питание накопителя · 2-86](/assets/rk3576-hardware-series-2/rk3576-en-p97.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p97.webp)
 
 Английский оригинал · PDF 97 · 2-86
 

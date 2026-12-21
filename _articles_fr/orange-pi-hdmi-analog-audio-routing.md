@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Ce n’est pas parce que le lecteur peut produire du son que le son est envoyé à la prise casque. Lors du dépannage du terminal sur site d'Orange Pi ou d'ArmSoM, vous devez d'abord confirmer que la carte cible dispose d'une sortie analogique correspondante, puis enregistrer le chemin de lecture par défaut.
@@ -42,7 +42,7 @@ wpctl convient aux systèmes utilisant PipeWire et WirePlumber.
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Outil audio de ligne de commande du projet ALSA](https://github.com/alsa-project/alsa-utils)

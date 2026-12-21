@@ -15,7 +15,7 @@ tags:
 - NVMe
 - SMART
 image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas.webp
-social_image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas-share.png
+social_image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas-share.webp
 social_image_alt: 同一 NVMe 控制器前后两次 SMART 快照的示例差值
 ---
 
@@ -48,7 +48,7 @@ jq '{unsafe_shutdowns,media_errors,num_err_log_entries}' smart-{before,after}.js
 
 找出两次读取间的掉电、重启和内核 NVMe 超时记录。错误日志条目数还可能包含命令层错误，应查看具体条目；如需判断文件是否损坏，要和已知校验值比较。把正常关机后的快照留作下一次基线。
 
-![ArmSoMNAS 用户案例中的 Sige7 便携 NAS](/assets/armsomnas-case/compact-desktop.png)
+![ArmSoMNAS 用户案例中的 Sige7 便携 NAS](/assets/armsomnas-case/compact-desktop.webp)
 
 ## 技术资料与延伸阅读
 

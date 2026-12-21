@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 画像を変更した後、Rockchip ボードがロゴ画面で停止したら、まず電源投入時からの完全なシリアル ポート レコードを保存し、最後の識別可能な情報にマークを付けます。これは、静止写真が表示された場合にブートローダーを変更するよりも効果的です。
@@ -33,7 +33,7 @@ image: /assets/rk3576/cm5.png
 
 ## ボードの技術資料
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-cm5) · [CM5 · 製品ページ](https://www.armsom.org/cm5)
 - [Rockchip ブート ファームウェアとツール](https://github.com/rockchip-linux/rkbin)

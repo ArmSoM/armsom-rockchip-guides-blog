@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-11.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-11.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -36,11 +36,11 @@ La conception de RK3572 DDR nécessite un choix coordonné de l'organisation DRA
 
 Les limites ne valident pas toutes les combinaisons de capacités, de paquets et de grades. -64 bits DRAM , dans un dessin de référence, décrit l'organisation du paquet mémoire et le schéma de connexion ; il ne fait pas le contrôleur RK3572 64 bits. La référence à deux dispositifs nécessite des capacités égales. Correspond au modèle et au RADBIN.
 
-[![Raccordement point à point avec DRAM 32 bits](/assets/rk3572-hardware-20261119/guide-en-2-11.png)](/assets/rk3572-hardware-20261119/guide-en-2-11.png)
+[![Raccordement point à point avec DRAM 32 bits](/assets/rk3572-hardware-20261119/guide-en-2-11.webp)](/assets/rk3572-hardware-20261119/guide-en-2-11.webp)
 
 * Connexion point à point avec DRAM 32 bits*
 
-[![Topologie alternative de l'emballage DRAM](/assets/rk3572-hardware-20261119/guide-en-2-12.png)](/assets/rk3572-hardware-20261119/guide-en-2-12.png)
+[![Topologie alternative de l'emballage DRAM](/assets/rk3572-hardware-20261119/guide-en-2-12.webp)](/assets/rk3572-hardware-20261119/guide-en-2-12.webp)
 
 * Topologie alternative de l'emballage DRAM*
 
@@ -67,11 +67,11 @@ Les limites ne valident pas toutes les combinaisons de capacités, de paquets et
 
 Le tableau reprend les exemples de fourniture du guide; la fiche de données DRAM sélectionnée demeure en vigueur pour cet appareil. SoC ZQ utilise 120 ↓, 1% à DDRPHY_VDDQ_S0. DRAM ZQ utilise 240 ↓, 1%: à VDD2 pour LPDDR4 et VDDQ pour LPDDR4X/LPDDR5. LPDDR4 ODT_CA se connecte à VDD2. Vérifiez à la fois la résistance et le filet de destination; les deux circuits ZQ ne sont pas identiques.
 
-[![Pin RK3572 DDR ZQ](/assets/rk3572-hardware-20261119/guide-en-2-9.png)](/assets/rk3572-hardware-20261119/guide-en-2-9.png)
+[![Pin RK3572 DDR ZQ](/assets/rk3572-hardware-20261119/guide-en-2-9.webp)](/assets/rk3572-hardware-20261119/guide-en-2-9.webp)
 
 *RK3572 DDR pin ZQ*
 
-[![Références DRAM ZQ et ODT](/assets/rk3572-hardware-20261119/guide-en-2-10.png)](/assets/rk3572-hardware-20261119/guide-en-2-10.png)
+[![Références DRAM ZQ et ODT](/assets/rk3572-hardware-20261119/guide-en-2-10.webp)](/assets/rk3572-hardware-20261119/guide-en-2-10.webp)
 
 *Références DRAM ZQ et ODT*
 
@@ -93,17 +93,17 @@ LPDDR5 sépare l'horloge de commande CK de l'horloge de données WCK, qui peut f
 
 Le guide énumère les contraintes ps et mil; elles n'établissent pas de facteur de conversion universel. Le retard dépend de la mise en place, du diélectrique et des vias. Vérifiez d'abord la durée du vol, y compris les vias. L'espacement ordinaire est d'au moins 2W; les horloges ou strobes par rapport aux autres traces devraient de préférence utiliser au moins 3W, avec 2W comme minimum. L'espacement de la sérépentine S est d'au moins 3W; les moyennes serrées ne remplacent pas l'analyse de la chronologie.
 
-[![Contraintes d'espacement de la sérépentine](/assets/rk3572-hardware-20261119/guide-en-3-113.png)](/assets/rk3572-hardware-20261119/guide-en-3-113.png)
+[![Contraintes d'espacement de la sérépentine](/assets/rk3572-hardware-20261119/guide-en-3-113.webp)](/assets/rk3572-hardware-20261119/guide-en-3-113.webp)
 
 * Contraintes d'espacement de la serpentine*
 
 ## 6. Plans de référence, retour vias et intégrité de la puissance {#6-reference-planes-return-vias-and-power-integrity}
 
-[![Retourner vias près des transitions de calque](/assets/rk3572-hardware-20261119/guide-en-3-109.png)](/assets/rk3572-hardware-20261119/guide-en-3-109.png)
+[![Retourner vias près des transitions de calque](/assets/rk3572-hardware-20261119/guide-en-3-109.webp)](/assets/rk3572-hardware-20261119/guide-en-3-109.webp)
 
 *Retour vias près des transitions de calque*
 
-[![Accord de signalisation et de retour](/assets/rk3572-hardware-20261119/guide-en-3-110.png)](/assets/rk3572-hardware-20261119/guide-en-3-110.png)
+[![Accord de signalisation et de retour](/assets/rk3572-hardware-20261119/guide-en-3-110.webp)](/assets/rk3572-hardware-20261119/guide-en-3-110.webp)
 
 * Accord de signature et de retour*
 

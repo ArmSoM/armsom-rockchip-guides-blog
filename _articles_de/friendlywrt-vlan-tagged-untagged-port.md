@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Gewöhnliche Terminals stellen normalerweise eine Verbindung zu einem Standardnetzwerk her. Eine einzelne Leitung zwischen einem Gateway und einem verwalteten Switch kann mehrere VLANs übertragen. Das tatsächliche Menü hängt von der Zielversion und Hardware von FriendlyWrt ab.
@@ -41,7 +41,7 @@ Versuchen Sie es zunächst, wenn ein Backup-Gerät oder eine unabhängige Konsol
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [OpenWrt DSA- und VLAN-Konfiguration](https://openwrt.org/docs/guide-user/network/dsa/dsa-mini-tutorial)

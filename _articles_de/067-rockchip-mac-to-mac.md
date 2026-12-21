@@ -428,7 +428,7 @@ Bei RGMII-Schnittstellen muss die Verzögerungsleitung konfiguriert werden. Übl
 
 <!-- Source EN PDF p.11, unit 45 -->
 
-![Phasenverlauf von TXC/TXD bei MAC-to-MAC — Quelle: englisches PDF, S.11](/docs/rockchip-mac-to-mac/assets/en-p11-figure1.png)
+![Phasenverlauf von TXC/TXD bei MAC-to-MAC — Quelle: englisches PDF, S.11](/docs/rockchip-mac-to-mac/assets/en-p11-figure1.webp)
 
 *Phasenverlauf von TXC/TXD bei MAC-to-MAC — Quelle: englisches PDF, S.11.*
 

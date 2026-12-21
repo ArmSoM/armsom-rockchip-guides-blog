@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p106.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p106.webp"
 ---
 
 
@@ -44,11 +44,11 @@ PCIe2 CLKREQn/WAKEn require function pins from the same Mx group. PERSTn may use
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 PCIe: lanes, reference clocks and supplies · 2-96](/assets/rk3588-hardware-series/rk3588-en-p106.png)](/assets/rk3588-hardware-series/rk3588-en-p106.png)
+[![RK3588 PCIe: lanes, reference clocks and supplies · 2-96](/assets/rk3588-hardware-series/rk3588-en-p106.webp)](/assets/rk3588-hardware-series/rk3588-en-p106.webp)
 
 English original · PDF 106 · 2-96
 
-[![RK3588 PCIe: lanes, reference clocks and supplies · 2-99](/assets/rk3588-hardware-series/rk3588-en-p112.png)](/assets/rk3588-hardware-series/rk3588-en-p112.png)
+[![RK3588 PCIe: lanes, reference clocks and supplies · 2-99](/assets/rk3588-hardware-series/rk3588-en-p112.webp)](/assets/rk3588-hardware-series/rk3588-en-p112.webp)
 
 English original · PDF 112 · 2-99
 

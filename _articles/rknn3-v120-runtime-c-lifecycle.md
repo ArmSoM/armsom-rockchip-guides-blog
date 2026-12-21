@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.webp"
 social_image_alt: "C Runtime lifecycle: Create context → Load and initialize model → Execute and synchronize → Release by dependency"
 ---
 
@@ -20,7 +20,7 @@ Long-running C/C++ integration needs explicit resource control. Knowing when an 
 
 > This is an original technical interpretation and implementation guide based on official documentation. This workflow has not been verified on ArmSoM hardware. Match the target chip, SDK, Runtime, driver and firmware before deployment.
 
-[![C Runtime lifecycle: Create context → Load and initialize model → Execute and synchronize → Release by dependency](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png)](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.svg)
+[![C Runtime lifecycle: Create context → Load and initialize model → Execute and synchronize → Release by dependency](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.webp)](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.svg)
 
 *Original ArmSoM workflow illustration; it does not represent hardware test results. Open the image for its vector version.*
 

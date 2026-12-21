@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp"
 social_image_alt: "平台与部署: 确认目标芯片 → 确定部署角色 → 固定软件版本 → 建立实测基线"
 ---
 
@@ -20,7 +20,7 @@ RKNN3 的价值需要放到完整系统中判断：应用运行在哪里，推�
 
 > 本文为基于官方文档的原创技术解读与实施建议。尚未在 ArmSoM 硬件上验证本流程；具体支持范围需匹配目标芯片、SDK、Runtime、驱动和固件。
 
-[![平台与部署: 确认目标芯片 → 确定部署角色 → 固定软件版本 → 建立实测基线](/assets/rknn3-v120/rknn3-v120-platform-guide-en.png)](/assets/rknn3-v120/rknn3-v120-platform-guide-en.svg)
+[![平台与部署: 确认目标芯片 → 确定部署角色 → 固定软件版本 → 建立实测基线](/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp)](/assets/rknn3-v120/rknn3-v120-platform-guide-en.svg)
 
 *ArmSoM 原创流程图：实施步骤示意，不代表硬件测试结果。点击可查看矢量图。*
 

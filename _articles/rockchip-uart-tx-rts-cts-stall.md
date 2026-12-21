@@ -14,8 +14,8 @@ tags:
 - UART
 - RTS
 - CTS
-image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png
+image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.webp
 social_image_alt: Cross the handshake lines to grant each side permission to transmit.
 ---
 
@@ -34,7 +34,7 @@ cat /proc/cmdline
 cat /proc/tty/driver/serial
 ```
 
-![Cross the handshake lines to grant each side permission to transmit.](/assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png)
+![Cross the handshake lines to grant each side permission to transmit.](/assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.webp)
 
 *Cross the handshake lines to grant each side permission to transmit.*
 

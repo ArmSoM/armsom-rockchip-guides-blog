@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png
+image: /assets/rknn3-v120/rknn3-v120-lite-python-inference-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-lite-python-inference-en.webp
 social_image_alt: 'Python sur la cible : Charger des artefacts correspondants → Inspecter les attributs tensor → Soumettre et attendre l''achèvement → Lire les résultats et la version'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ Python peut connecter l'inférence aux caméras, files d'attente et prototypes, 
 
 > Il s'agit d'un guide original d'interprétation et de mise en oeuvre technique basé sur la documentation officielle. Ce workflow n'a pas été vérifié sur le matériel ArmSoM. Correspond à la puce cible, SDK, Runtime, pilote et firmware avant le déploiement.
 
-[![Python sur la cible : Charger des artefacts correspondants → Inspecter les attributs tensor → Soumettre et attendre l'achèvement → Lire les résultats et la version](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png)](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.svg)
+[![Python sur la cible : Charger des artefacts correspondants → Inspecter les attributs tensor → Soumettre et attendre l'achèvement → Lire les résultats et la version](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.webp)](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.svg)
 
 *Exemple de flux de travail original ArmSoM; il ne représente pas les résultats des tests matériels. Ouvrez l'image pour sa version vectorisée.*
 

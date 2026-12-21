@@ -16,13 +16,13 @@ tags:
 - datasheet
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-block.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-block.webp
 last_modified_at: '2026-11-19'
 ---
 
 Обновлено по RK730 Datasheet V1.2. Параметры принадлежат производителю, а не аппаратным измерениям ArmSoM. Сверяйте ревизию кристалла, подключения платы, SDK/BSP и драйвер. Все рисунки взяты из предоставленного английского оригинала.
 
-[![RK730: PLL, I2S, sidetone и адресация I2C](/assets/rk3572-hardware-20261119/rk730-v12-block.png)](/assets/rk3572-hardware-20261119/rk730-v12-block.png)
+[![RK730: PLL, I2S, sidetone и адресация I2C](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)
 
 *RK730: PLL, I2S, sidetone и адресация I2C*
 
@@ -84,7 +84,7 @@ last_modified_at: '2026-11-19'
 
 ## Сигнальный тракт sidetone
 
-[![Цифровое смешивание ADC и I2S](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.png)](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.png)
+[![Цифровое смешивание ADC и I2S](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.webp)](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.webp)
 
 *Цифровое смешивание ADC и I2S*
 
@@ -99,7 +99,7 @@ last_modified_at: '2026-11-19'
 
 
 
-[![Временная диаграмма I2C](/assets/rk3572-hardware-20261119/rk730-v12-i2c.png)](/assets/rk3572-hardware-20261119/rk730-v12-i2c.png)
+[![Временная диаграмма I2C](/assets/rk3572-hardware-20261119/rk730-v12-i2c.webp)](/assets/rk3572-hardware-20261119/rk730-v12-i2c.webp)
 
 *Временная диаграмма I2C*
 
@@ -107,27 +107,27 @@ last_modified_at: '2026-11-19'
 
 V1.2 добавляет описание ведомого SPI: низкий SPI_CSn выбирает интерфейс, SPI_CLK формирует ведущий, SPI_DIN считывается по нарастающему фронту. Запись состоит из трёх 8-битных слов: 7-битный адрес микросхемы с битом R/W, адрес регистра и данные. Полная таблица мультиплексирования SPI на 28 выводов отсутствует, поэтому по названиям сигналов нельзя выводить схему подключения. Сначала уточните ревизию и опорную схему. Аудиоформаты — I2S, левое и правое выравнивание, DSP/PCM с вариантами A/B. Проверяйте по диаграммам фронты кадра, задержку первого бита относительно LRCLK и разрядность данных.
 
-[![SPI](/assets/rk3572-hardware-20261119/rk730-v12-spi.png)](/assets/rk3572-hardware-20261119/rk730-v12-spi.png)
+[![SPI](/assets/rk3572-hardware-20261119/rk730-v12-spi.webp)](/assets/rk3572-hardware-20261119/rk730-v12-spi.webp)
 
 *SPI*
 
-[![I2S](/assets/rk3572-hardware-20261119/rk730-v12-i2s.png)](/assets/rk3572-hardware-20261119/rk730-v12-i2s.png)
+[![I2S](/assets/rk3572-hardware-20261119/rk730-v12-i2s.webp)](/assets/rk3572-hardware-20261119/rk730-v12-i2s.webp)
 
 *I2S*
 
-[![Левое выравнивание](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.png)](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.png)
+[![Левое выравнивание](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.webp)](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.webp)
 
 *Левое выравнивание*
 
-[![Правое выравнивание](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.png)](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.png)
+[![Правое выравнивание](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.webp)](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.webp)
 
 *Правое выравнивание*
 
-[![DSP/PCM A](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.png)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.png)
+[![DSP/PCM A](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.webp)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.webp)
 
 *DSP/PCM A*
 
-[![DSP/PCM B](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.png)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.png)
+[![DSP/PCM B](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.webp)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.webp)
 
 *DSP/PCM B*
 

@@ -14,8 +14,8 @@ tags:
 - VICAP
 - V4L2
 - Camera
-image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png
+image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.webp
 social_image_alt: 同一镜头重启后可能换了节点名，实体与实物标签可用于复核。
 ---
 
@@ -36,7 +36,7 @@ v4l2-ctl -d /dev/video3 --all
 v4l2-ctl -d /dev/video3 --list-formats-ext
 ```
 
-![同一镜头重启后可能换了节点名，实体与实物标签可用于复核。](/assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png)
+![同一镜头重启后可能换了节点名，实体与实物标签可用于复核。](/assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.webp)
 
 *同一镜头重启后可能换了节点名，实体与实物标签可用于复核。*
 

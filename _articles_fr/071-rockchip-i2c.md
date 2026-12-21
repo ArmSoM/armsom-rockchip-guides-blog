@@ -37,7 +37,7 @@ Rockchip I2C transfère des données entre des appareils externes à l'aide de S
 
 [Notes éditoriales](/docs/rockchip-i2c/EDITORIAL-NOTES.md) · [Documentation ArmSoM](https://docs.armsom.org/) · [Rockchip Linux](https://github.com/rockchip-linux)
 
-![Câblage de traction SDA/SCL I2C — source FR PDF p.2](/docs/rockchip-i2c/assets/en-p02-bus.png)
+![Câblage de traction SDA/SCL I2C — source FR PDF p.2](/docs/rockchip-i2c/assets/en-p02-bus.webp)
 
 *Câblage pull-up I2C SDA/SCL — source EN PDF p.2.*
 
@@ -55,7 +55,7 @@ Le flux d'I2C est à peu près le même pour les deux pilotes au sujet du noyau 
 
 <!-- Source EN PDF p.6, unit 3 -->
 
-![Débit de commande I2C uniquement — source EN PDF p.6](/docs/rockchip-i2c/assets/en-p06-figure1.png)
+![Débit de commande I2C uniquement — source EN PDF p.6](/docs/rockchip-i2c/assets/en-p06-figure1.webp)
 
 *Flux de contrôleur de transmission I2C uniquement — source EN PDF p.6.*
 
@@ -65,7 +65,7 @@ Le flux d'I2C est à peu près le même pour les deux pilotes au sujet du noyau 
 
 <!-- Source EN PDF p.7, unit 5 -->
 
-![Débit du régulateur en mode mixte I2C — source EN PDF p.7](/docs/rockchip-i2c/assets/en-p07-figure1.png)
+![Débit du régulateur en mode mixte I2C — source EN PDF p.7](/docs/rockchip-i2c/assets/en-p07-figure1.webp)
 
 *Flux de contrôleur en mode mixte I2C — source EN PDF p.7.*
 
@@ -75,7 +75,7 @@ Le flux d'I2C est à peu près le même pour les deux pilotes au sujet du noyau 
 
 <!-- Source EN PDF p.8, unit 7 -->
 
-![Flux de commande de réception I2C uniquement — source FR PDF p.8](/docs/rockchip-i2c/assets/en-p08-figure1.png)
+![Flux de commande de réception I2C uniquement — source FR PDF p.8](/docs/rockchip-i2c/assets/en-p08-figure1.webp)
 
 *Flux de contrôleur de réception I2C uniquement — source EN PDF p.8.*
 
@@ -93,7 +93,7 @@ La partie principale de la configuration des paramètres I2C est la configuratio
 
 <!-- Source EN PDF p.9, unit 11 -->
 
-![I2C fréquence et limites de montée/d'arrivée — source FR PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure1.png)
+![I2C fréquence et limites de montée/d'arrivée — source FR PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure1.webp)
 
 *Fréquence I2C et limites de montée/descente — source EN PDF p.9.*
 
@@ -111,7 +111,7 @@ Le front montant Tr et le front descendant Tf doivent être mesurés avec un osc
 
 <!-- Source EN PDF p.9, unit 13 -->
 
-![Mesure de l'oscilloscope de montée/de chute I2C — source FR PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure2.png)
+![Mesure de l'oscilloscope de montée/de chute I2C — source FR PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure2.webp)
 
 *Mesure par oscilloscope de montée/descente I2C — source EN PDF p.9.*
 

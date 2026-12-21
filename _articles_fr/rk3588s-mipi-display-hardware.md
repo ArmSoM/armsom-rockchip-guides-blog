@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/b61be9491fa540a07f51.png
+image: /assets/localized/figures/en/b61be9491fa540a07f51.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ Correspondez à la puissance du rétroéclairage, activez, réinitialisez, touch
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![Affichages MIPI RK3588S : intégration D-PHY, C-PHY et panneaux · 2-124](/assets/localized/figures/en/b61be9491fa540a07f51.png)](/assets/localized/figures/en/b61be9491fa540a07f51.png)
+[![Affichages MIPI RK3588S : intégration D-PHY, C-PHY et panneaux · 2-124](/assets/localized/figures/en/b61be9491fa540a07f51.webp)](/assets/localized/figures/en/b61be9491fa540a07f51.webp)
 
 Original chinois · PDF 115 · 2-124
 
-[![Affichages MIPI RK3588S : D-PHY, C-PHY et intégration de panneaux · 3-121](/assets/localized/figures/en/44c7e83c19c217171802.png)](/assets/localized/figures/en/44c7e83c19c217171802.png)
+[![Affichages MIPI RK3588S : D-PHY, C-PHY et intégration de panneaux · 3-121](/assets/localized/figures/en/44c7e83c19c217171802.webp)](/assets/localized/figures/en/44c7e83c19c217171802.webp)
 
 Original chinois · PDF 222 · 3-121
 

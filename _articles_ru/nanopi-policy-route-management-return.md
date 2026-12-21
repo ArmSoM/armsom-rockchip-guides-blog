@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Если вы столкнулись с тем, что «локальная служба работает нормально, но определенный сегмент сети не может быть подключен» на шлюзе FriendlyELEC или ArmSoM, вы можете восстановить реальный путь из исходного адреса, таблицы маршрутизации и правил политики.
@@ -43,7 +43,7 @@ ip route get 192.0.2.50 from 192.0.2.1
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Руководство по запросу маршрутизации iproute2](https://github.com/iproute2/iproute2/blob/main/man/man8/ip-route.8.in)

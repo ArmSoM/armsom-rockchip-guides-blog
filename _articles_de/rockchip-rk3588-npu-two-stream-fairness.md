@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Baseline mit zwei festen Videos und derselben Zielbildrate, bevor der Parallelitätskontext oder die Kernzuweisung berücksichtigt wird. Der Wert der Kerneinstellungen hängt von der aktuellen Laufzeitbibliothek und dem Chip-Unterstützungsbereich ab.
@@ -33,7 +33,7 @@ Zeichnen Sie die schlechteste Leistung eines Kanals auf, wenn zwei Kanäle gleic
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p78.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p78.webp"
 ---
 
 
@@ -48,11 +48,11 @@ Wi-Fi 例子先置 WIFI_REG_ON_H/BT_REG_ON_H 为高并启用 GPIO retention，�
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 设计指南参考图 · 2-54](/assets/rk3576-hardware-series/rk3576-en-p78.png)](/assets/rk3576-hardware-series/rk3576-en-p78.png)
+[![RK3576 设计指南参考图 · 2-54](/assets/rk3576-hardware-series/rk3576-en-p78.webp)](/assets/rk3576-hardware-series/rk3576-en-p78.webp)
 
 中文原稿 · PDF 72 · 2-54
 
-[![RK3576 设计指南参考图 · 2-26 / 2-27](/assets/rk3576-hardware-series/rk3576-en-p58.png)](/assets/rk3576-hardware-series/rk3576-en-p58.png)
+[![RK3576 设计指南参考图 · 2-26 / 2-27](/assets/rk3576-hardware-series/rk3576-en-p58.webp)](/assets/rk3576-hardware-series/rk3576-en-p58.webp)
 
 中文原稿 · PDF 55 · 2-26 / 2-27
 

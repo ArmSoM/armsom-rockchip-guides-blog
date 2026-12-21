@@ -13,7 +13,7 @@ tags:
 - A733
 - conception matérielle
 - Allwinner
-image: /assets/allwinner-hardware-series/a733-design-p19.png
+image: /assets/allwinner-hardware-series/a733-design-p19.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ Connectez HUSB311 VBUS au connecteur VBUS, et non VBUS-318. Un contournement DCI
 
 Ces captures de pages de référence conservent les étiquettes de figures chinoises originales. Aucune édition correspondante en anglais n'a été trouvée; les quatre langues utilisent les originaux chinois. Les paramètres et les étapes du texte restent copiables; capture la vérification de support. Les numéros de page sont des pages PDF physiques.
 
-[![Système d'alimentation A733 : AXP318W, séquençage et chemins de charge · A733-design · PDF 19](/assets/allwinner-hardware-series/a733-design-p19.png)](/assets/allwinner-hardware-series/a733-design-p19.png)
+[![Système d'alimentation A733 : AXP318W, séquençage et chemins de charge · A733-design · PDF 19](/assets/allwinner-hardware-series/a733-design-p19.webp)](/assets/allwinner-hardware-series/a733-design-p19.webp)
 
-[![Système d'alimentation A733 : AXP318W, séquençage et chemins de charge · A733-design · PDF 24](/assets/localized/figures/en/8017de4b5a29c4d511d1.png)](/assets/localized/figures/en/8017de4b5a29c4d511d1.png)
+[![Système d'alimentation A733 : AXP318W, séquençage et chemins de charge · A733-design · PDF 24](/assets/localized/figures/en/8017de4b5a29c4d511d1.webp)](/assets/localized/figures/en/8017de4b5a29c4d511d1.webp)
 
-[![Système d'alimentation A733 : AXP318W, séquençage et chemins de charge · A733-design · PDF 33](/assets/localized/figures/en/999ac3c2ff2d4cadb152.png)](/assets/localized/figures/en/999ac3c2ff2d4cadb152.png)
+[![Système d'alimentation A733 : AXP318W, séquençage et chemins de charge · A733-design · PDF 33](/assets/localized/figures/en/999ac3c2ff2d4cadb152.webp)](/assets/localized/figures/en/999ac3c2ff2d4cadb152.webp)
 
 ## Choisir une plateforme ArmSoM {#choosing-an-armsom-platform}
 

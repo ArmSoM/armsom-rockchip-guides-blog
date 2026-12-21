@@ -189,7 +189,7 @@ Prise en charge du gain de volume négatif programmable et du gain de volume pos
 
 <!-- source-page: 6; block: en-0038 -->
 
-![Graphique de blocs ACodec 2.2 (p. 6)](/docs/rockchip-rv-acodec/assets/en-p006-fig01.png)
+![Graphique de blocs ACodec 2.2 (p. 6)](/docs/rockchip-rv-acodec/assets/en-p006-fig01.webp)
 
 <!-- source-page: 6; block: en-0039 -->
 
@@ -201,7 +201,7 @@ On peut trouver dans le diagramme de blocs que RV1106 et RV1103 prennent en char
 
 <!-- source-page: 7; block: en-0041 -->
 
-![Graphique de blocs ACodec 2.2 (p. 7)](/docs/rockchip-rv-acodec/assets/en-p007-fig01.png)
+![Graphique de blocs ACodec 2.2 (p. 7)](/docs/rockchip-rv-acodec/assets/en-p007-fig01.webp)
 
 <!-- source-page: 7; block: en-0042 -->
 
@@ -217,7 +217,7 @@ Le RV1126B/RV1126BP prend en charge par défaut deux ADC de faible puissance et 
 
 <!-- source-page: 8; block: en-0045 -->
 
-![Graphique de blocs ACodec 2.2 (p. 8)](/docs/rockchip-rv-acodec/assets/en-p008-fig01.png)
+![Graphique de blocs ACodec 2.2 (p. 8)](/docs/rockchip-rv-acodec/assets/en-p008-fig01.webp)
 
 <!-- source-page: 8; block: en-0046 -->
 
@@ -812,7 +812,7 @@ RV1106B/RV1103B Exemple de capture à 2 canaux, le canal gauche est MIC et le ca
 
 <!-- source-page: 16; block: en-0150 -->
 
-![Illustration technique de la source : 3.4 RV1106B/RV1103B ACodec Configuration du niveau utilisateur (p. 16)](/docs/rockchip-rv-acodec/assets/en-p016-fig01.png)
+![Illustration technique de la source : 3.4 RV1106B/RV1103B ACodec Configuration du niveau utilisateur (p. 16)](/docs/rockchip-rv-acodec/assets/en-p016-fig01.webp)
 
 <!-- source-page: 16; block: en-0151 -->
 
@@ -1074,7 +1074,7 @@ L'arrangement prévu des données MIC0/MIC1/Loopback0 est le suivant. Les diagra
 
 <!-- source-page: 21; block: en-0173 -->
 
-![Illustration technique de la source : 3.5 RV1126B/RV1126BP ACodec Configuration du niveau utilisateur (p. 21)](/docs/rockchip-rv-acodec/assets/en-p021-fig01.png)
+![Illustration technique de la source : 3.5 RV1126B/RV1126BP ACodec Configuration du niveau utilisateur (p. 21)](/docs/rockchip-rv-acodec/assets/en-p021-fig01.webp)
 
 <!-- source-page: 22; block: en-0174 -->
 

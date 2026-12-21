@@ -68,7 +68,7 @@ RK805 bietet vier Funktionsgruppen:
 
 <!-- cn PDF p.5 -->
 
-![Originalabbildung aus chinesischem PDF — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-01.png)
+![Originalabbildung aus chinesischem PDF — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-01.webp)
 
 *Originalabbildung aus chinesischem PDF — p.5*
 
@@ -78,13 +78,13 @@ Besonders auf SLEEP und INT achten.
 
 <!-- cn PDF p.5 -->
 
-![Originalabbildung aus chinesischem PDF — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-02.png)
+![Originalabbildung aus chinesischem PDF — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-02.webp)
 
 *Originalabbildung aus chinesischem PDF — p.5*
 
 <!-- cn PDF p.6 -->
 
-![Originalabbildung aus chinesischem PDF — p.6](/docs/rockchip-rk805-pmic/assets/cn-p006-figure-01.png)
+![Originalabbildung aus chinesischem PDF — p.6](/docs/rockchip-rk805-pmic/assets/cn-p006-figure-01.webp)
 
 *Originalabbildung aus chinesischem PDF — p.6*
 
@@ -193,7 +193,7 @@ DCDC3 lässt sich nur durch externe Spannungsteilerwiderstände, nicht per Regis
 
 <!-- cn PDF p.7 -->
 
-![Originalabbildung aus chinesischem PDF — p.7](/docs/rockchip-rk805-pmic/assets/cn-p007-figure-01.png)
+![Originalabbildung aus chinesischem PDF — p.7](/docs/rockchip-rk805-pmic/assets/cn-p007-figure-01.webp)
 
 *Originalabbildung aus chinesischem PDF — p.7*
 
@@ -612,7 +612,7 @@ Die PMIC-Treiberlogik ist einfach; entscheidend sind Registerwerte. Knoten: /sys
 
 <!-- cn PDF p.14 -->
 
-![Originalabbildung aus chinesischem PDF — p.14](/docs/rockchip-rk805-pmic/assets/cn-p014-figure-01.png)
+![Originalabbildung aus chinesischem PDF — p.14](/docs/rockchip-rk805-pmic/assets/cn-p014-figure-01.webp)
 
 Transkription lesbarer Bildinhalte (Quellbeispiel; unlesbare abgeschnittene Randfragmente werden nicht geraten):
 
@@ -636,7 +636,7 @@ Nach dem Schreiben erneut lesen, um den Erfolg zu überprüfen.
 
 <!-- cn PDF p.15 -->
 
-![Originalabbildung aus chinesischem PDF — p.15](/docs/rockchip-rk805-pmic/assets/cn-p015-figure-01.png)
+![Originalabbildung aus chinesischem PDF — p.15](/docs/rockchip-rk805-pmic/assets/cn-p015-figure-01.webp)
 
 Transkription lesbarer Bildinhalte (Quellbeispiel; unlesbare abgeschnittene Randfragmente werden nicht geraten):
 

@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p96.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p96.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -57,11 +57,11 @@ SATA リファレンスは、TX と RX の 10nF カップリングを好みに 0
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576 SATAハードウェア: PHY共有、カップリングおよびドライブ力・2-85](/assets/rk3576-hardware-series-2/rk3576-en-p96.png)](/assets/rk3576-hardware-series-2/rk3576-en-p96.png)
+[![RK3576 SATAハードウェア: PHY共有、カップリングおよびドライブ力・2-85](/assets/rk3576-hardware-series-2/rk3576-en-p96.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p96.webp)
 
 オリジナル・PDF 96・2-85
 
-[![RK3576 SATAハードウェア: PHY共有、カップリングおよびドライブ力・2-86](/assets/rk3576-hardware-series-2/rk3576-en-p97.png)](/assets/rk3576-hardware-series-2/rk3576-en-p97.png)
+[![RK3576 SATAハードウェア: PHY共有、カップリングおよびドライブ力・2-86](/assets/rk3576-hardware-series-2/rk3576-en-p97.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p97.webp)
 
 オリジナル・PDF 97・2-86
 

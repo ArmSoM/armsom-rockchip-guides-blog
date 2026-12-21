@@ -94,7 +94,7 @@ ISP. VICAP поддерживает BT601/BT656/BT1120, шесть интерф�
 
 ## 1.3 Блок-схема
 
-![1-1. Блок-схема (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-1-1.png)
+![1-1. Блок-схема (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-1-1.webp)
 
 1-1. Блок-схема (английский оригинал).
 
@@ -110,11 +110,11 @@ RK3588S и RK3588S-D: процессоры приложений RoHS FCCSP1253L,
 
 Rockchip —марка; RKXXXX —чип; ABC —подрядчик; XXXXXX —партия кристаллов; DEFG —дата; NXXXXXX FXX —подпартия OSAT. Точка отмечает вывод1. На изображении даты YYWW, в легенде DEFG; оба обозначения сохранены.
 
-![2-1. Маркировка корпуса (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-2-1.png)
+![2-1. Маркировка корпуса (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-2-1.webp)
 
 2-1. Маркировка корпуса (английский оригинал).
 
-![2-2. Маркировка корпуса (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-2-2.png)
+![2-2. Маркировка корпуса (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-2-2.webp)
 
 2-2. Маркировка корпуса (английский оригинал).
 
@@ -122,19 +122,19 @@ Rockchip —марка; RKXXXX —чип; ABC —подрядчик; XXXXXX —�
 
 Источник дважды использует номер2-4 для вида снизу/сбоку; имена файлов различают их. Размеры сохранены в мм/дюймах.
 
-![2-3. Вид корпуса сверху (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-2-3.png)
+![2-3. Вид корпуса сверху (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-2-3.webp)
 
 2-3. Вид корпуса сверху (английский оригинал).
 
-![2-4-bottom. Вид корпуса снизу (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-2-4-bottom.png)
+![2-4-bottom. Вид корпуса снизу (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-2-4-bottom.webp)
 
 2-4-bottom. Вид корпуса снизу (английский оригинал).
 
-![2-4-side. Вид корпуса сбоку (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-2-4-side.png)
+![2-4-side. Вид корпуса сбоку (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-2-4-side.webp)
 
 2-4-side. Вид корпуса сбоку (английский оригинал).
 
-![2-5. Размеры корпуса (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-2-5.png)
+![2-5. Размеры корпуса (английский оригинал).](/docs/rockchip-rk3588s-datasheet/images/figure-2-5.webp)
 
 2-5. Размеры корпуса (английский оригинал).
 

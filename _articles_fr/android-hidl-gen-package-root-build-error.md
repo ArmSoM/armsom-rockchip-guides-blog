@@ -13,8 +13,8 @@ tags:
 - Android
 - HIDL
 - Rockchip
-image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png
-social_image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png
+image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.webp
+social_image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.webp
 social_image_alt: La racine et la version du paquet permettent de retrouver ICapture.hal.
 ---
 
@@ -26,7 +26,7 @@ Sur une branche Android Rockchip qui utilise HIDL, les tâches parallèles entre
 
 Prenons un exemple fictif, `vendor.demo.camera@1.0::ICapture` avec `-r vendor.demo:vendor/demo/interfaces`. Remplacez `vendor.demo` par le dossier de droite et ajoutez camera, 1.0 et `ICapture.hal`. Depuis la racine des sources, vérifiez les déclarations avec le chemin réel.
 
-![La racine et la version du paquet permettent de retrouver ICapture.hal.](/assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png)
+![La racine et la version du paquet permettent de retrouver ICapture.hal.](/assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.webp)
 
 *La racine et la version du paquet permettent de retrouver ICapture.hal.*
 

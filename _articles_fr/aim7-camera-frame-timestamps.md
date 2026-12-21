@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "interfaces"
 products: ["AIM7"]
 tags: ["AIM7", "RK3588", "V4L2", "synchronisation des caméras"]
-image: "/assets/armsom-aim7-four-camera-preview/demo-still.png"
-social_image: "/assets/armsom-aim7-four-camera-preview/demo-still.png"
+image: "/assets/armsom-aim7-four-camera-preview/demo-still.webp"
+social_image: "/assets/armsom-aim7-four-camera-preview/demo-still.webp"
 social_image_alt: "Aperçu des quatre caméras sur AIM7 et AIM-IO"
 ---
 
 La démonstration ArmSoM sur AIM7 et AIM-IO affiche deux IMX219 et deux OV13850 simultanément. Pour surveiller quatre postes, voir chaque poste peut suffire. Pour mesurer une pièce en mouvement, les images doivent correspondre à des expositions assez proches dans le temps. Le critère de réception dépend de l’usage. [Documentation de l’AIM7](https://docs.armsom.org/armsom-aim7)
 
 
-![Aperçu des quatre caméras sur AIM7 et AIM-IO](/assets/armsom-aim7-four-camera-preview/demo-still.png)
+![Aperçu des quatre caméras sur AIM7 et AIM-IO](/assets/armsom-aim7-four-camera-preview/demo-still.webp)
 
 ## Placer un événement commun dans les quatre champs
 

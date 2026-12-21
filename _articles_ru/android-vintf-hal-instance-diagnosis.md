@@ -13,8 +13,8 @@ tags:
 - Android
 - VINTF
 - HAL
-image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png
-social_image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png
+image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp
+social_image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp
 social_image_alt: Сопоставление требования к экземпляру HAL с объявлением в манифесте устройства
 ---
 
@@ -35,7 +35,7 @@ adb shell ls /odm/etc/vintf
 adb shell ls /system/etc/vintf
 ```
 
-![Сопоставление требования к экземпляру HAL с объявлением в манифесте устройства](/assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png)
+![Сопоставление требования к экземпляру HAL с объявлением в манифесте устройства](/assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp)
 
 ## Проверьте работающую службу
 

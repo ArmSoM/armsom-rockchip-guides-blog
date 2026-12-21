@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p80.png
+image: /assets/rk3588-hardware-series/rk3588-en-p80.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ EXT_EN attribue maître/esclave; SYNC/SYNC_CLK synchronise le double design, ave
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3588 et RK806: arbres à puissance PMIC simples et doubles · 2-60](/assets/rk3588-hardware-series/rk3588-en-p80.png)](/assets/rk3588-hardware-series/rk3588-en-p80.png)
+[![RK3588 et RK806: arbres à puissance PMIC simples et doubles · 2-60](/assets/rk3588-hardware-series/rk3588-en-p80.webp)](/assets/rk3588-hardware-series/rk3588-en-p80.webp)
 
 Original anglais · PDF 80 · 2-60
 
-[![RK3588 et RK806: arbres à puissance PMIC simples et doubles · 2-63](/assets/rk3588-hardware-series/rk3588-en-p83.png)](/assets/rk3588-hardware-series/rk3588-en-p83.png)
+[![RK3588 et RK806: arbres à puissance PMIC simples et doubles · 2-63](/assets/rk3588-hardware-series/rk3588-en-p83.webp)](/assets/rk3588-hardware-series/rk3588-en-p83.webp)
 
 Original anglais · PDF 83 · 2-63
 

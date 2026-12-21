@@ -13,8 +13,8 @@ tags:
 - RK3572
 - BGA
 - PCB
-image: /assets/rk3572-datasheet/marking-top.png
-social_image: /assets/rk3572-datasheet/marking-top.png
+image: /assets/rk3572-datasheet/marking-top.webp
+social_image: /assets/rk3572-datasheet/marking-top.webp
 social_image_alt: RK3572 package marking and top view from the manufacturer’s drawing
 ---
 
@@ -24,7 +24,7 @@ The first-pin mark appears at the lower left of the marking illustration, while 
 
 Use Figure 2-1 for the surface marking, Figure 2-2 for the package top and Figure 2-3 for the underside with the solder balls facing the observer. In the side view, Figure 2-4, A1 labels a mechanical dimension.
 
-![RK3572 package marking and top view from the manufacturer’s drawing](/assets/rk3572-datasheet/marking-top.png)
+![RK3572 package marking and top view from the manufacturer’s drawing](/assets/rk3572-datasheet/marking-top.webp)
 
 ## Check three points in CAD
 
@@ -32,7 +32,7 @@ Mark A1 on a board-top plot. Pick two named balls from the pin table that make a
 
 Figure numbers here refer to V1.0. If the project library targets V1.1 or later, sign off against that revision’s package drawing, ball table and revision history, using the same three-point check.
 
-![RK3572 ball-side view and side-view dimensions](/assets/rk3572-datasheet/package-bottom-side.png)
+![RK3572 ball-side view and side-view dimensions](/assets/rk3572-datasheet/package-bottom-side.webp)
 
 ## Hand off the assembly orientation
 

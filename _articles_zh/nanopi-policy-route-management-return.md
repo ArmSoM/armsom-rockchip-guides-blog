@@ -14,7 +14,7 @@ tags:
 - 友善之臂
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 FriendlyELEC 或 ArmSoM 网关上遇到“本地看服务正常、特定网段却连不上”，可以从源地址、路由表和策略规则三处恢复真实路径。
@@ -43,7 +43,7 @@ ip route get 192.0.2.50 from 192.0.2.1
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [iproute2 路由查询手册](https://github.com/iproute2/iproute2/blob/main/man/man8/ip-route.8.in)

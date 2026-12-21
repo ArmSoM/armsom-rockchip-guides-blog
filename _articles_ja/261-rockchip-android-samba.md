@@ -32,13 +32,13 @@ ArmSoM 開発者向けプラットフォームリファレンス ソース: RK-S
 
 Googleは[samba-documents-provider](https://github.com/google/samba-documents-provider/)でオープンソースのAndroid Sambaクライアントを提供します。 ソースガイドは、公式のプレコンパイルされたAPKが提供されていないことを述べています: ソースからそれをビルドするか、他の人がコンパイルしたAPKを入手してください。 つまり、元のガイドは、現在のリリースの新鮮なチェックではなく、記述します。
 
-![アンドロイドSambaクライアント接続フォーム](/docs/rockchip-android-samba/images/p002-01.png)
+![アンドロイドSambaクライアント接続フォーム](/docs/rockchip-android-samba/images/p002-01.webp)
 
 ※Android Samba クライアント接続フォーム — 中国語 原図、p 必須項目
 
 Samba サーバーとアカウントの詳細で共有されたフォルダーを入力し、`MOUNT` を選択します。 マウントが成功すると、アプリはGoogleファイルを自動的に開き、マウントされた共有を閲覧できます。
 
-![Googleファイルへの共有](/docs/rockchip-android-samba/images/p003-01.png)
+![Googleファイルへの共有](/docs/rockchip-android-samba/images/p003-01.webp)
 
 *Googleファイル共有 - 中国ソースPDF、元の図、p。 .* .
 

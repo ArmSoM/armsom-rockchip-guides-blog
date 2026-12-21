@@ -346,7 +346,7 @@ queried NPUカーネルバージョンがv0.9.8より下がっている場合は
 
 <!-- PDF p.13; extraction unit 58 -->
 
-![RKLLMオリジナル技術図 — PDF p.13](/docs/rockchip-rkllm-sdk/assets/en-p013-figure-02.png)
+![RKLLMオリジナル技術図 — PDF p.13](/docs/rockchip-rkllm-sdk/assets/en-p013-figure-02.webp)
 
 元のログのコピー可能(ArmSoM測定ではなく、ぼやけたアカウントが再構築されていない)
 
@@ -1832,7 +1832,7 @@ export RKLLM_LOG_LEVEL=2
 
 <!-- PDF p.56; extraction unit 262 -->
 
-![RKLLMオリジナル技術図 — PDF p.56](/docs/rockchip-rkllm-sdk/assets/en-p056-figure-02.png)
+![RKLLMオリジナル技術図 — PDF p.56](/docs/rockchip-rkllm-sdk/assets/en-p056-figure-02.webp)
 
 元のログのコピー可能(ArmSoM測定ではなく、ぼやけたアカウントが再構築されていない)
 
@@ -2038,7 +2038,7 @@ RKLLM-Server-Flask のワンクリック展開スクリプトは build_rkllm_ser
 
 <!-- PDF p.60; extraction unit 292 -->
 
-![RKLLMオリジナル技術図 — PDF p.60](/docs/rockchip-rkllm-sdk/assets/en-p060-figure-02.png)
+![RKLLMオリジナル技術図 — PDF p.60](/docs/rockchip-rkllm-sdk/assets/en-p060-figure-02.webp)
 
 元のログのコピー可能(ArmSoM測定ではなく、ぼやけたアカウントが再構築されていない)
 
@@ -2072,7 +2072,7 @@ Press CTRL+C to quit
 
 <!-- PDF p.61; extraction unit 296 -->
 
-![RKLLMオリジナル技術図 — PDF p.61](/docs/rockchip-rkllm-sdk/assets/en-p061-figure-02.png)
+![RKLLMオリジナル技術図 — PDF p.61](/docs/rockchip-rkllm-sdk/assets/en-p061-figure-02.webp)
 
 <!-- PDF p.61; extraction unit 297 -->
 
@@ -2548,7 +2548,7 @@ Gradioは、機械学習モデルのインタラクティブなインターフ�
 
 <!-- PDF p.72; extraction unit 345 -->
 
-![RKLLMオリジナル技術図 — PDF p.72](/docs/rockchip-rkllm-sdk/assets/en-p072-figure-02.png)
+![RKLLMオリジナル技術図 — PDF p.72](/docs/rockchip-rkllm-sdk/assets/en-p072-figure-02.webp)
 
 <!-- PDF p.72; extraction unit 346 -->
 
@@ -2619,7 +2619,7 @@ Gradioは、機械学習モデルのインタラクティブなインターフ�
 
 <!-- PDF p.74; extraction unit 360 -->
 
-![RKLLMオリジナル技術図 — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-02.png)
+![RKLLMオリジナル技術図 — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-02.webp)
 
 元のログのコピー可能(ArmSoM測定ではなく、ぼやけたアカウントが再構築されていない)
 
@@ -2649,7 +2649,7 @@ RKLLM-Server-Gradioの展開実装はRKLLM-Server-Flaskと似ています。ま�
 
 <!-- PDF p.74; extraction unit 364 -->
 
-![RKLLMオリジナル技術図 — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-03.png)
+![RKLLMオリジナル技術図 — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-03.webp)
 
 <!-- PDF p.74; extraction unit 365 -->
 
@@ -2692,7 +2692,7 @@ client = Client("http://172.16.10.xx:8080/")
 
 <!-- PDF p.76; extraction unit 373 -->
 
-![RKLLMオリジナル技術図 — PDF p.76](/assets/localized/figures/en/0593f27d5a192716617a.png)
+![RKLLMオリジナル技術図 — PDF p.76](/assets/localized/figures/en/0593f27d5a192716617a.webp)
 
 元のログのコピー可能(ArmSoM測定ではなく、ぼやけたアカウントが再構築されていない)
 

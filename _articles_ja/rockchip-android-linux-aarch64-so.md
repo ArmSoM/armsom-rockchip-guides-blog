@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Android の C ライブラリ、ダイナミック リンカー、NDK API レベル、および APK パッケージ化ルールは、デスクトップ Linux ディストリビューションとは異なります。 RKNN または他のネイティブ ライブラリのクロスエンド統合を行う場合は、それぞれ公式のターゲット ビルドを選択する必要があります。
@@ -42,7 +42,7 @@ readelf -d ./libexample.so
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Android NDK でサポートされる ABI](https://developer.android.com/ndk/guides/abis)

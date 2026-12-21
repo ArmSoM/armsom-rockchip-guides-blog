@@ -14,8 +14,8 @@ tags:
 - Rockchip ISP
 - Bayer
 - RAW
-image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png
-social_image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png
+image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp
+social_image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp
 social_image_alt: Ein Pixel rechts oder unterhalb des RGGB-Ursprungs ergeben sich unterschiedliche Bayer-Muster.
 ---
 
@@ -27,7 +27,7 @@ Bei gleichem Sensor, Licht und gleicher Belichtung zwei kleine RAW-Aufnahmen mit
 
 Beginnen die ersten beiden Zeilen mit RG und GB, entstehen nach dem Entfernen der ersten Spalte GR und BG, also GRBG. Entfernt man nur die erste Zeile, erhält man GBRG. Ein Versatz um eins auf beiden Achsen ergibt BGGR. Auch gleich große Bilder können unterschiedliche Phasen haben.
 
-![Ein Pixel rechts oder unterhalb des RGGB-Ursprungs ergeben sich unterschiedliche Bayer-Muster.](/assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png)
+![Ein Pixel rechts oder unterhalb des RGGB-Ursprungs ergeben sich unterschiedliche Bayer-Muster.](/assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp)
 
 *Ein Pixel rechts oder unterhalb des RGGB-Ursprungs ergeben sich unterschiedliche Bayer-Muster.*
 

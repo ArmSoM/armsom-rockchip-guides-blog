@@ -56,7 +56,7 @@ GStreamerはオープンソースのマルチメディアフレームワーク�
 
 下の図のように、ビデオエンコーディングの基本的なプロセスを記述する例としてビデオ再生を、Rockchipプラットフォーム上でデコードし表示します。
 
-![RockchipLinux GStreamerユーザーガイド](/docs/rockchip-linux-gstreamer/assets/en-p005-figure-01.png)
+![RockchipLinux GStreamerユーザーガイド](/docs/rockchip-linux-gstreamer/assets/en-p005-figure-01.webp)
 
 ビデオファイル(mp4)は、最初にビデオ(h264、h265エンコーディングなど)とデバイザーによるオーディオストリームにデカールされ、ビデオストリームはビデオデコーダー(mppvideodecやmppjpegdecなど)によってデコーダーされます。 オーディオストリームはオーディオデコーダーによってデコードされ、最終的にデコーデッドビデオデータは、ディスプレイプラグイン(xvimagesink、ウェイランズ、ink、ink、等)を介して表示するために送信されます。 等)、音声再生プラグイン(ALASinkなど)を通じて音を再生するために、デコードされたオーディオデータをサウンドカードに送信します。 Rockchipプラットフォームは、デコードプラグインを含むRockchipプラグインを介してビデオエンコーディングとデコードのためのハードウェアアクセラレーションを実行します:mppvideodecとmppjpegdec;エンコーディングプラグイン:mpph264enc、mppvp8enc、mppjpegencなど。 GStreamerは、ビデオデコードステージで最初にRockchipのプラグインを呼び出します。 一般的なプロセスは次のとおりです。mppvideodec などのプラグインは、MPP が提供する API を呼び出すため、MPP は Rockchip プラットフォームの video コーデックミドルウェアで、vpu ドライバー (vpu_service) を呼び出します。 ハードウェアコーデック機能もMPPが提供するテストデモ(mpi_dec_test\mpi_enc_testなど)から直接テストできます。 ディスプレイプラグイン(xvimagesink、waylandsinkなど)を介してデコードされたビデオデータは、ディスプレイ用のディスプレイデバイスに送信されます。 異なるディスプレイプラグインは、異なるディスプレイアーキテクチャAPIを呼び出して、さまざまなディスプレイアーキテクチャと接続します。 例えば、xvimagesink は X11 のディスプレイアーキテクチャに接続するために X11 の API を呼び出すため、Waylandink の API は Wayland のディスプレイアーキテクチャなどに接続します。
 
@@ -1271,7 +1271,7 @@ gst_mpp_dec_handle_frame : MPPからmppパケットをMPPから取得 get_mpp_pa
 
 回転の角度、0°、90°、180°、270°は利用できます。幅:ゼロはスケーリングしません。高さ:ゼロはスケーリングしません。クロップ長方形:&lt;x、y、w、h&gt;によって作物の範囲を指定しました。つまり&lt;x、y&gt;、次のプラグインにw*hイメージを刻む。 スケールリングは、クロップよりも優先度が高いので、クロップパラメータは、クロップ長方形=「&lt;1920、0、1920、1080&gt;」幅= 3840高さ= 1080 を指定すると、処理ロジックの図で示されているように、スケール幅と高さに基づいて計算する必要があります。
 
-![RockchipLinux GStreamerユーザーガイド](/docs/rockchip-linux-gstreamer/assets/en-p030-figure-01.png)
+![RockchipLinux GStreamerユーザーガイド](/docs/rockchip-linux-gstreamer/assets/en-p030-figure-01.webp)
 
 arm-afbc: ARM フレームバッファ圧縮, デフォルトで無効に, RK3399などのいくつかのプラットフォームは、AFBCをサポートしていません. DDR帯域幅占有を削減でき、一部のチップのデコード効率が大幅に向上します。フォーマット: 出力形式。 0-"auto でなければ、フォーマットは変換されます。高速モード: MPP の高速モードを有効にします。 例えば、RK3588プラットフォームではデコード処理の部分を並列化してデコード効率を改善することができます。 デフォルトでエンバル。無視エラー:MPPデコーダーのエラーを無視し、デコードされたフレームを出力します。 デフォルトで有効化。
 

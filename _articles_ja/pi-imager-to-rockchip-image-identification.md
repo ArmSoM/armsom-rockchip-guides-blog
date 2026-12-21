@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 これは、指定されたバイトがメディアに書き込まれたことのみを証明します。 Raspberry PiからSige5に乗り換える際に最初に確認するのは、どのボード用のファイルなのか、どのブートメディアを用意しているのか、リリースノートにどのような書き込み方法が記載されているのか、ということです。このチェックにより、起動の失敗を SD カードの破損と誤認することを防ぐことができます。
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Raspberry Pi システム インストール ガイド](https://www.raspberrypi.com/documentation/computers/getting-started.html)

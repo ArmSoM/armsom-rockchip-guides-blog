@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7S
 - RK3588S
-image: /assets/rk3588s/sige7s.png
+image: /assets/rk3588s/sige7s.webp
 ---
 
 Le scanner, l'appareil photo et le disque USB peuvent chacun être utilisés indépendamment, et il n'est pas prévu que les trois fonctionnent en même temps. Avant de remplacer la carte, vous devez dessiner les ports réels et la topologie de la liaison montante.
@@ -40,7 +40,7 @@ journalctl -k -b
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7S](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S](/assets/rk3588s/sige7s.webp)
 
 - [ArmSoM Sige7S · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7s) · [Sige7S · Fiche produit](https://www.armsom.org/sige7s)
 - [Configuration officielle au niveau de la carte Orange Pi 5B](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

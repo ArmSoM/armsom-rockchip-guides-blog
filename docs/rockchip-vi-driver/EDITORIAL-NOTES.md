@@ -26,16 +26,16 @@
 
 | PDF 页 | 文件 | 内容 |
 | --- | --- | --- |
-| 7 | assets/en-p7-X177.jpg | VI 软件拓扑 |
+| 7 | assets/en-p7-X177.webp | VI 软件拓扑 |
 | 8 | assets/en-p8-X184.jpg | ISP/ISPP Media 拓扑 |
-| 10 | assets/en-p10-X190.png | 三帧 HDR 路径 |
-| 10 | assets/en-p10-X191.png | 两帧 HDR 路径 |
-| 12 | assets/en-p12-X201.jpg | VICAP 实体、pad 与连接关系 |
-| 85 | assets/en-p85-X457.png | 电机激励序列与接线；激励表同时恢复可编辑文本 |
-| 86 | assets/en-p86-X460.png | 梯形加速曲线 |
-| 87 | assets/en-p87-X463.png | S 形加速曲线 |
-| 120 | assets/en-p120-X579.png | RAW12 非紧凑位布局 |
-| 120 | assets/en-p120-X580.png | RAW12 紧凑位布局 |
+| 10 | assets/en-p10-X190.webp | 三帧 HDR 路径 |
+| 10 | assets/en-p10-X191.webp | 两帧 HDR 路径 |
+| 12 | assets/en-p12-X201.webp | VICAP 实体、pad 与连接关系 |
+| 85 | assets/en-p85-X457.webp | 电机激励序列与接线；激励表同时恢复可编辑文本 |
+| 86 | assets/en-p86-X460.webp | 梯形加速曲线 |
+| 87 | assets/en-p87-X463.webp | S 形加速曲线 |
+| 120 | assets/en-p120-X579.webp | RAW12 非紧凑位布局 |
+| 120 | assets/en-p120-X580.webp | RAW12 紧凑位布局 |
 
 ## 原文疑点、待核实事项
 

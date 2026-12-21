@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 La difficulté est de savoir comment restaurer la courbe historique après la déconnexion du réseau. Déterminez d'abord l'identifiant unique de chaque enregistrement d'échantillonnage, puis concevez la file d'attente locale et la confirmation côté serveur pour éviter les points en double ou les segments manquants.
@@ -33,7 +33,7 @@ La capacité est estimée sur la base de la taille réelle du disque, de la fré
 
 ## Documentation de la carte et références
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-forge1) · [Forge1 · Fiche produit](https://www.armsom.org/product-page/forge1)
 - [Entrepôt de construction du système officiel Orange Pi](https://github.com/orangepi-xunlong/orangepi-build)

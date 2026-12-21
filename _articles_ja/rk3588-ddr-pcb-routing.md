@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p262.png
+image: /assets/rk3588-hardware-series/rk3588-en-p262.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ LPDDR5テーブル3-13は、DQ/DMをバイト≤25mil内のDQS / WCLKに与え�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588 DDRルーティング:長さと遅延マッチング・3-131](/assets/rk3588-hardware-series/rk3588-en-p262.png)](/assets/rk3588-hardware-series/rk3588-en-p262.png)
+[![RK3588 DDRルーティング:長さと遅延マッチング・3-131](/assets/rk3588-hardware-series/rk3588-en-p262.webp)](/assets/rk3588-hardware-series/rk3588-en-p262.webp)
 
 オリジナル・PDF 262・3131
 
-[![RK3588 DDRルーティング:長さと遅延マッチング・テーブル:3-13](/assets/rk3588-hardware-series/rk3588-en-p260.png)](/assets/rk3588-hardware-series/rk3588-en-p260.png)
+[![RK3588 DDRルーティング:長さと遅延マッチング・テーブル:3-13](/assets/rk3588-hardware-series/rk3588-en-p260.webp)](/assets/rk3588-hardware-series/rk3588-en-p260.webp)
 
 英語オリジナル・PDF 260・テーブル:3-13
 

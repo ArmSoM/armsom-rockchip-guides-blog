@@ -10,7 +10,7 @@ author: "ArmSoM"
 category: "ai"
 products: ["CM7S", "Sige7S"]
 tags: ["RK3588S", "CM7S", "Sige7S", "ArmSoM", "Rockchip"]
-image: "/assets/rk3588s/block-diagram.png"
+image: "/assets/rk3588s/block-diagram.webp"
 ---
 
 An effective RK3588S design assigns work to the appropriate hardware engines and avoids unnecessary data copies. CM7S and Sige7S provide starting points for this approach. The following are proposed application paths, not verified customer deployments or benchmark results.
@@ -19,7 +19,7 @@ An effective RK3588S design assigns work to the appropriate hardware engines and
 
 A typical pipeline is camera or stream input → capture/decode → resize and format conversion → NPU inference → post-processing → display or result upload. The CPU handles business logic, supported video goes through hardware codecs, compatible image transformations can use RGA, and converted supported models run on the NPU.
 
-![RK3588S hardware blocks](/assets/rk3588s/block-diagram.png)
+![RK3588S hardware blocks](/assets/rk3588s/block-diagram.webp)
 
 Prototype on Sige7S with a validated input device. Consider a CM7S carrier when sensor choice, isolation or enclosure requirements demand custom hardware. Successful capture alone is insufficient: exposure, white balance, lens distortion and IQ tuning affect inference quality.
 

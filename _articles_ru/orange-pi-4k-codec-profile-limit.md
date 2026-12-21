@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Два видео одинакового размера могут оказывать совершенно разную нагрузку на оборудование и плееры. Чтобы создать терминал воспроизведения Orange Pi или ArmSoM, сначала создайте карту потоковых данных для неудавшегося файла.
@@ -41,7 +41,7 @@ ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,profile,pix
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [ffprobe документ FFmpeg](https://ffmpeg.org/ffprobe.html)

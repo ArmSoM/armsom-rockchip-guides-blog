@@ -78,7 +78,7 @@ Sources et correction: le chinois suit le chinois V2.5.0 (182 pages); l'anglais,
 
 Lors du déploiement d'un modèle, après avoir obtenu les résultats correctement, les utilisateurs auront d'autres besoins d'optimisation des performances. Cette section décrit comment adapter le modèle à la perspective du flux d'optimisation complet des performances du modèle. Il décrit ensuite les opérations les plus couramment utilisées par les utilisateurs : analyse des performances du modèle, optimisation au niveau des graphiques et optimisation au niveau des opérateurs. Le débit d'optimisation complet est représenté par la figure suivante:
 
-![Figure 5-2 Débit d'optimisation des performances du modèle](/assets/localized/figures/en/d1af845bc2adbdbbbddd.png)
+![Figure 5-2 Débit d'optimisation des performances du modèle](/assets/localized/figures/en/d1af845bc2adbdbbbddd.webp)
 
 Figure 5-2 Débit d'optimisation des performances du modèle
 
@@ -169,11 +169,11 @@ rknn.eval_perf()
 
 Les renseignements sur le rapport d'analyse du rendement sont les suivants (seules les parties liées au rendement sont extraites)
 
-![Figure 5-3 Rapport d'analyse des résultats](/assets/images/rknn-v250/sdk-guide/en/p164-figure-01.png)
+![Figure 5-3 Rapport d'analyse des résultats](/assets/images/rknn-v250/sdk-guide/en/p164-figure-01.webp)
 
 Figure 5-3 Rapport d'analyse des résultats
 
-![Figure 5-4 Rapport d'analyse des résultats](/assets/images/rknn-v250/sdk-guide/en/p164-figure-02.png)
+![Figure 5-4 Rapport d'analyse des résultats](/assets/images/rknn-v250/sdk-guide/en/p164-figure-02.webp)
 
 Figure 5-4 Rapport d'analyse des résultats
 
@@ -183,7 +183,7 @@ Vous pouvez rapidement localiser les informations souhaitées à partir du profi
 
 Comme le montre la figure ci-dessous, vous pouvez trouver les opérateurs très longs à partir de la colonne Temps et les optimiser en premier. Vous pouvez également regarder la colonne Type d'op pour savoir si les opérateurs très longs appartiennent au même type d'op, de sorte qu'ils peuvent être optimisés uniformément.
 
-![Figure 5-5 Analyse des performances des opérateurs très longs](/assets/images/rknn-v250/sdk-guide/en/p164-figure-03.png)
+![Figure 5-5 Analyse des performances des opérateurs très longs](/assets/images/rknn-v250/sdk-guide/en/p164-figure-03.webp)
 
 Figure 5-5 Analyse des performances des opérateurs très longs
 
@@ -193,7 +193,7 @@ Il est à noter qu'un opérateur très long n'est pas nécessairement un opérat
 
 Comme le montre la figure ci-dessous, vous pouvez voir que certains opérateurs très longs fonctionnent sur le CPU. La conversion de ces opérateurs CPU pour fonctionner sur le NPU peut grandement atténuer l'impact de leur consommation de temps élevée. De manière générale, la plupart des problèmes d'optimisation des performances des utilisateurs sont résolus après la conversion des opérateurs CPU en NPU. Par conséquent, porter une attention particulière à la consommation de temps des opérateurs de CPU.
 
-![Figure 5-6 Analyse des performances de l'opérateur du processeur](/assets/images/rknn-v250/sdk-guide/en/p165-figure-01.png)
+![Figure 5-6 Analyse des performances de l'opérateur du processeur](/assets/images/rknn-v250/sdk-guide/en/p165-figure-01.webp)
 
 Figure 5-6 Analyse des performances de l'opérateur du processeur
 
@@ -211,7 +211,7 @@ Lorsque vous considérez la consommation de temps élevée des opérateurs NPU, 
 
 Comme le montre la figure ci-dessous:
 
-![Figure 5-7 Analyse des goulots d'étranglement de l'opérateur du NPU](/assets/images/rknn-v250/sdk-guide/en/p166-figure-01.png)
+![Figure 5-7 Analyse des goulots d'étranglement de l'opérateur du NPU](/assets/images/rknn-v250/sdk-guide/en/p166-figure-01.webp)
 
 Figure 5-7 Analyse des goulots d'étranglement de l'opérateur du NPU
 
@@ -237,7 +237,7 @@ Pour les opérations non NPU, certaines transformations graphiques équivalentes
 
 Par exemple, dans la figure ci-dessous, en prenant le modèle shufflenetv2_0.5 comme exemple, l'opération de shuffle de canal dans elle est remplacée par une convolution approximative. Les valeurs de poids sont 0/1, ce qui peut avoir pour effet de réorganiser les données. Si les opérations de Transposition et de Reformage ne peuvent pas être mises en œuvre sur le NPU, ces opérateurs peuvent être regroupés en un opérateur Conv pour réaliser la réorganisation des données.
 
-![Figure 5-8 Réarrangement de la convolution](/assets/images/rknn-v250/sdk-guide/en/p167-figure-01.png)
+![Figure 5-8 Réarrangement de la convolution](/assets/images/rknn-v250/sdk-guide/en/p167-figure-01.webp)
 
 Figure 5-8 Réarrangement de la convolution
 
@@ -249,7 +249,7 @@ Bien que la pile logicielle RKNN effectue un certain degré d'optimisation graph
 
 Par exemple, dans la figure ci-dessous, sans changer la justesse du calcul, en ajustant l'ordre des opérateurs Transpose et Clip, Conv et Clip sont fusionnés dans l'opération, améliorant ainsi les performances.
 
-![Figure 5-9 Optimisation/fusion du graphique de l'opérateur](/assets/images/rknn-v250/sdk-guide/en/p168-figure-01.png)
+![Figure 5-9 Optimisation/fusion du graphique de l'opérateur](/assets/images/rknn-v250/sdk-guide/en/p168-figure-01.webp)
 
 Figure 5-9 Optimisation/fusion du graphique de l'opérateur
 
@@ -272,7 +272,7 @@ Par exemple, la figure ci-dessous montre la transformation du graphique équival
 
 Source de la solution: https://github.com/ultralytics/yolov5/issues/4825
 
-![Figure 5-10 Transformation du graphique équivalent opérateur](/assets/images/rknn-v250/sdk-guide/en/p169-figure-01.png)
+![Figure 5-10 Transformation du graphique équivalent opérateur](/assets/images/rknn-v250/sdk-guide/en/p169-figure-01.webp)
 
 Figure 5-10 Transformation du graphique équivalent opérateur
 
@@ -282,7 +282,7 @@ Lorsque certains opérateurs sont calculés plusieurs fois par succession, ils p
 
 Par exemple, dans la figure ci-dessous, des opérateurs similaires peuvent être fusionnés en ajustant simplement l'ordre du graphique.
 
-![Figure 5-11 Consolidation de termes similaires par l'opérateur](/assets/images/rknn-v250/sdk-guide/en/p169-figure-02.png)
+![Figure 5-11 Consolidation de termes similaires par l'opérateur](/assets/images/rknn-v250/sdk-guide/en/p169-figure-02.webp)
 
 Figure 5-11 Consolidation de termes similaires par l'opérateur
 
@@ -290,7 +290,7 @@ Certaines structures graphiques ont des parties communes avec des opérations de
 
 Par exemple, dans la figure ci-dessous, en ajustant l'ordre de l'opérateur, les opérateurs répétitifs du même type peuvent être extraits séparément de sorte que l'opération ne soit exécutée qu'une seule fois.
 
-![Figure 5-12 Fusion d'opérateurs répétitifs](/assets/images/rknn-v250/sdk-guide/en/p170-figure-01.png)
+![Figure 5-12 Fusion d'opérateurs répétitifs](/assets/images/rknn-v250/sdk-guide/en/p170-figure-01.webp)
 
 Figure 5-12 Fusion d'opérateurs répétitifs
 
@@ -353,7 +353,7 @@ Tableau 5-4 RK3562
 
 Pour les opérateurs de même échelle, une taille avec une largeur plus grande et une hauteur plus petite est plus conviviale pour la lecture et l'écriture de DDR. Comme le montre la figure ci-dessous, l'efficacité de convolution de la figure droite est supérieure à celle de la figure gauche.
 
-![Figure 5-13 Comparaison des convolutions de la même spécification](/assets/images/rknn-v250/sdk-guide/en/p172-figure-01.png)
+![Figure 5-13 Comparaison des convolutions de la même spécification](/assets/images/rknn-v250/sdk-guide/en/p172-figure-01.webp)
 
 Figure 5-13 Comparaison des convolutions de la même spécification
 
@@ -400,11 +400,11 @@ La discussion ci-dessus ne porte que sur les facteurs qui influent sur l'utilisa
 
 La pile logicielle RKNN correspond à certaines relations graphiques spécifiques en opérateurs personnalisés, comme le montre la figure ci-dessous. S'ils ne sont pas fusionnés dans les opérateurs correspondants, vous pouvez vérifier si les relations de connexion sont différentes, ce qui n'a pas de correspondance.
 
-![Figure 5-14 Fusion du sous-graphe Glu](/assets/images/rknn-v250/sdk-guide/en/p173-figure-01.png)
+![Figure 5-14 Fusion du sous-graphe Glu](/assets/images/rknn-v250/sdk-guide/en/p173-figure-01.webp)
 
 Figure 5-14 Fusion du sous-graphe Glu
 
-![Figure 5-15 Fusion du sous-graphe LayerNorm](/assets/images/rknn-v250/sdk-guide/en/p174-figure-01.png)
+![Figure 5-15 Fusion du sous-graphe LayerNorm](/assets/images/rknn-v250/sdk-guide/en/p174-figure-01.webp)
 
 Figure 5-15 Fusion du sous-graphe LayerNorm
 

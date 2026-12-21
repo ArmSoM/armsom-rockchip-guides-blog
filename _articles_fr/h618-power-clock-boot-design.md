@@ -13,7 +13,7 @@ tags:
 - H618
 - conception matérielle
 - Allwinner
-image: /assets/localized/figures/en/a2ad81e0496f9ba4775b.png
+image: /assets/localized/figures/en/a2ad81e0496f9ba4775b.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -48,9 +48,9 @@ DCXO prend en charge uniquement 24MHz. La tolérance cristalline est ≤10ppm av
 
 Ces captures de pages de référence conservent les étiquettes de figures chinoises originales. Aucune édition correspondante en anglais n'a été trouvée; les quatre langues utilisent les originaux chinois. Les paramètres et les étapes du texte restent copiables; capture la vérification de support. Les numéros de page sont des pages PDF physiques.
 
-[![Système minimum H618: AXP313A, 24MHz sélection d'horloge et de démarrage · H618-design · PDF 6](/assets/localized/figures/en/a2ad81e0496f9ba4775b.png)](/assets/localized/figures/en/a2ad81e0496f9ba4775b.png)
+[![Système minimum H618: AXP313A, 24MHz sélection d'horloge et de démarrage · H618-design · PDF 6](/assets/localized/figures/en/a2ad81e0496f9ba4775b.webp)](/assets/localized/figures/en/a2ad81e0496f9ba4775b.webp)
 
-[![Système minimum H618: AXP313A, 24MHz sélection d'horloge et de démarrage · H618-design · PDF 9](/assets/localized/figures/en/700bf5e96801797b600a.png)](/assets/localized/figures/en/700bf5e96801797b600a.png)
+[![Système minimum H618: AXP313A, 24MHz sélection d'horloge et de démarrage · H618-design · PDF 9](/assets/localized/figures/en/700bf5e96801797b600a.webp)](/assets/localized/figures/en/700bf5e96801797b600a.webp)
 
 ## Choisir une plateforme ArmSoM {#choosing-an-armsom-platform}
 

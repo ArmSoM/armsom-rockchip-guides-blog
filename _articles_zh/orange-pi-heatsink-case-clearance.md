@@ -14,7 +14,7 @@ tags:
 - 香橙派
 - Sige7S
 - RK3588S
-image: /assets/rk3588s/sige7s.png
+image: /assets/rk3588s/sige7s.webp
 ---
 
 为 Orange Pi 或 Sige7S 设计外壳时，先选定准确板号与配件版本，再用剖面图检查最高点。
@@ -33,7 +33,7 @@ image: /assets/rk3588s/sige7s.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7S](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S](/assets/rk3588s/sige7s.webp)
 
 - [ArmSoM Sige7S 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7s) · [Sige7S 产品页](https://www.armsom.org/sige7s)
 - [Orange Pi 5 官方板级配置](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

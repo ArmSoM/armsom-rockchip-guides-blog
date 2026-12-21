@@ -24,7 +24,7 @@ tags: ["ArmSoM", "Rockchip", "Android"]
 
 用Windows/Linux的MediaInfo读取编码、分辨率、码率、扫描方式、位深等，再对照Datasheet或Codec Benchmark。两者是判断芯片能力的必要依据，缺失时向供应商获取。
 
-![原稿第3页图1（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p03-1.png)
+![原稿第3页图1（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p03-1.webp)
 
 原稿第3页图1（中文PDF原图）
 
@@ -221,11 +221,11 @@ adb shell busybox top
 top -H -p $(pidof com.quectel.quecencdectester)
 ```
 
-![原稿第9页图1（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p09-2.png)
+![原稿第9页图1（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p09-2.webp)
 
 原稿第9页图1（中文PDF原图）
 
-![原稿第9页图2（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p09-3.png)
+![原稿第9页图2（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p09-3.webp)
 
 原稿第9页图2（中文PDF原图）
 
@@ -236,7 +236,7 @@ simpleperf record -o /sdcard/perf.data -g -p 1349 --duration 10
 simpleperf report -i /sdcard/perf.data -g caller > /sdcard/perfdata
 ```
 
-![原稿第10页图1（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p10-4.png)
+![原稿第10页图1（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p10-4.webp)
 
 原稿第10页图1（中文PDF原图）
 
@@ -253,7 +253,7 @@ showmap $(pidof xxx)
 
 showmap定位映射，RSS/PSS单位K。常见dmabuf经ION/DRM/dmaBufferHeap分配，用于零拷贝解码显示，检查初始化、销毁、info-change申请释放；malloc由alloc/malloc分配，可用Malloc Debug。映射/dmabuf为DMA，malloc或anon:scudo为malloc。
 
-![原稿第11页图1（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p11-5.png)
+![原稿第11页图1（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p11-5.webp)
 
 原稿第11页图1（中文PDF原图）
 
@@ -313,7 +313,7 @@ adb shell "logcat -c ;logcat" > hwc
 
 修复原稿命令末尾弯引号为ASCII引号。4）若日志有error frame，先排查送解码器的输入是否丢帧。按1.4 dump（原稿误指第4章），H264可用eseye/Vega H264 Analyzer，H265用HEVCAnalyzer。检查正常解码预览和POC，若输入正确而硬解错误，提交片源与完整Logcat。
 
-![原稿第13页图1（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p13-6.png)
+![原稿第13页图1（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p13-6.webp)
 
 原稿第13页图1（中文PDF原图）
 
@@ -324,7 +324,7 @@ adb shell "logcat -c ;logcat" > hwc
 1. eseye/Vega查单帧QP，原图16–29；>40宏块易模糊，调码率/策略。QP正常仍马赛克则抓输入排查。
 2. 无统一码率表：实际≥设定仍高QP，设定可能太小，应提高；实际<设定且高QP，查是否BITRATE_MODE_VBR；实际超设定很多则手调QP策略。
 
-![原稿第14页图1（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p14-7.png)
+![原稿第14页图1（中文PDF原图）](/docs/rockchip-android-multimedia-faq/images/pdf-p14-7.webp)
 
 原稿第14页图1（中文PDF原图）
 

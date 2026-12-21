@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Lors de la sélection d'accessoires PoE officiellement pris en charge, vous devez vérifier le numéro de carte, le module alimenté, la capacité d'alimentation du commutateur et l'emplacement d'installation des accessoires. Lorsque vous passez à une solution ArmSoM, vous devez également vérifier indépendamment si un répartiteur externe ou une autre conception alimentée est requis.
@@ -33,7 +33,7 @@ Testez si le périphérique démarre tout seul après le redémarrage du commuta
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Interface matérielle de la série Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

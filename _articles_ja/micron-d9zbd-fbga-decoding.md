@@ -15,7 +15,7 @@ tags:
 - DDR
 - RK3566
 image: /assets/engineering-notes-20261208/micron-d9zbd-fbga-decoding.webp
-social_image: /assets/engineering-notes-20261208/micron-d9zbd-fbga-decoding-share.png
+social_image: /assets/engineering-notes-20261208/micron-d9zbd-fbga-decoding-share.webp
 social_image_alt: D9ZBD の刻印、発注型番、RK3566 の評価条件の対応
 ---
 

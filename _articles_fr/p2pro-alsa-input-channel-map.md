@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "interfaces"
 products: ["P2pro"]
 tags: ["P2 Pro", "RK3308B-S", "ALSA", "audio"]
-image: "/assets/rk3308bs/p2pro-layout.png"
-social_image: "/assets/rk3308bs/p2pro-layout.png"
+image: "/assets/rk3308bs/p2pro-layout.webp"
+social_image: "/assets/rk3308bs/p2pro-layout.webp"
 social_image_alt: "Implantation et connecteurs de l’ArmSoM P2 Pro"
 ---
 
 Avant la formation de faisceaux ou l’estimation de direction, identifiez le micro relié à chaque canal WAV. Tous les vumètres peuvent bouger même si les canaux sont permutés. Sur le P2 Pro, joignez au résultat la révision de la carte, le brochage et le faisceau utilisé. Le connecteur audio fournit des entrées micro ; la géométrie du réseau dépend du montage. [Interfaces audio du P2 Pro](https://docs.armsom.org/armsom-p2pro)
 
 
-![Implantation et connecteurs de l’ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.png)
+![Implantation et connecteurs de l’ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.webp)
 
 ## Interroger les capacités de l’entrée
 

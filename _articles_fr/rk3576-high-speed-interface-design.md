@@ -58,7 +58,7 @@ Tester chaque interface au rythme prévu, puis tester les interfaces adjacentes 
 
 ## Illustration source {#source-illustration}
 
-[![Graphique des sources — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
+[![Graphique des sources — rk3576](/assets/hardware-design-series/rk3576-en.webp)](/assets/hardware-design-series/rk3576-en.webp)
 
 Illustration conservée dans la langue du document anglais d’origine. Elle représente une conception de référence, pas le schéma d’une carte ArmSoM.
 
@@ -115,11 +115,11 @@ Placer l'amortissement selon la direction de source de l'interface spécifique, 
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Interfaces à grande vitesse RK3576 : impédance, chemins de retour, talons et révision des canaux · 3-18](/assets/rk3576-hardware-series-2/rk3576-en-p180.png)](/assets/rk3576-hardware-series-2/rk3576-en-p180.png)
+[![Interfaces à grande vitesse RK3576 : impédance, chemins de retour, talons et révision des canaux · 3-18](/assets/rk3576-hardware-series-2/rk3576-en-p180.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p180.webp)
 
 Original anglais · PDF 180 · 3-18
 
-[![Interfaces haute vitesse RK3576 : impédance, chemins de retour, talons et révision des canaux · 3-29](/assets/rk3576-hardware-series-2/rk3576-en-p184.png)](/assets/rk3576-hardware-series-2/rk3576-en-p184.png)
+[![Interfaces haute vitesse RK3576 : impédance, chemins de retour, talons et révision des canaux · 3-29](/assets/rk3576-hardware-series-2/rk3576-en-p184.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p184.webp)
 
 Original anglais · PDF 184 · 3-29
 

@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p82.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p82.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ SoC ボード設計については、中国語および英語の RK3576 ハー�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576 SDカードとSDIO Wi-Fi:電圧切替、電源、RFレイアウト・2-57](/assets/rk3576-hardware-series-2/rk3576-en-p82.png)](/assets/rk3576-hardware-series-2/rk3576-en-p82.png)
+[![RK3576 SDカードとSDIO Wi-Fi:電圧切替、電源、RFレイアウト・2-57](/assets/rk3576-hardware-series-2/rk3576-en-p82.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p82.webp)
 
 オリジナル・PDF 82・2-57
 
-[![RK3576 SDカードとSDIO Wi-Fi:電圧切替、電源、RFレイアウト・3-145](/assets/rk3576-hardware-series-2/rk3576-en-p250.png)](/assets/rk3576-hardware-series-2/rk3576-en-p250.png)
+[![RK3576 SDカードとSDIO Wi-Fi:電圧切替、電源、RFレイアウト・3-145](/assets/rk3576-hardware-series-2/rk3576-en-p250.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p250.webp)
 
 オリジナル・PDF 250・3-145
 

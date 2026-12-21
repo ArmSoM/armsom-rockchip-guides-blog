@@ -213,7 +213,7 @@ sudo apt install bsdiff
 
 新しく、古いOTA画像とパッケージを区別し、パッケージ化することで、差分パッケージを作成します。
 
-![RockchipLinux updateEngineアップグレードガイド — diff](/docs/rockchip-linux-upgrade/assets/en-differential-flow.png)
+![RockchipLinux updateEngineアップグレードガイド — diff](/docs/rockchip-linux-upgrade/assets/en-differential-flow.webp)
 
 差分の流れ: 古いと新しいupdate.imgを解凍し、計算uboot/trust/boot/rootfsの違いは、diff_imgに区別されていない新しい画像からパーティションとともにそれらの違いをパッケージ化します。
 
@@ -291,7 +291,7 @@ AvbABData: slot_a および slot_b のブート情報
 
 #### 4.2.3 ブートプロセスフローチャート {#423-boot-process-flow-chart}
 
-![RockchipLinux updateEngineアップグレードガイド — en 14](/docs/rockchip-linux-upgrade/assets/en-p014-figure-01.png)
+![RockchipLinux updateEngineアップグレードガイド — en 14](/docs/rockchip-linux-upgrade/assets/en-p014-figure-01.webp)
 
 ### 4.3 コンパイル構成 {#43-compilation-configuration}
 
@@ -503,7 +503,7 @@ updateEngine --misc=other --reboot
 
 アップグレードディスクを作成すると、SDDiskToolカード作成ツールによって作成されるSDカードをマシンにアップグレードするための設定が示されます。このセクションでは、アップグレードディスクの作成方法とアップグレードの問題について詳しく紹介します。 アップグレードディスクを作成する 下の図のように、プロジェクトディレクトリの「tools\windows\SDDiskTool」でツールを使用して、アップグレードディスクを作成します。
 
-![RockchipLinux updateEngineアップグレードガイド — en 20](/docs/rockchip-linux-upgrade/assets/en-p020-figure-01.png)
+![RockchipLinux updateEngineアップグレードガイド — en 20](/docs/rockchip-linux-upgrade/assets/en-p020-figure-01.webp)
 
 パッケージしたupdate.imgファイルを選択します。 その後、「作成」ボタンをクリックします。 作成が成功すると、プロンプトが表示されます。 この時点で、SDカードのルートディレクトリに2つのファイルがあり、アップグレードされたファームウェアupdate.imgはsdupdate.imgという名前になります。 準備完了後、SDカードをデバイスに差し込み、電源を入れます。
 

@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "CM5", "Sige5", "Rockchip", "ArmSoM"]
-image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
 ---
 
 Sige5 stellt RK3576 als direkt mit Peripherie nutzbaren Einplatinencomputer bereit. Die folgenden sechs Konzepte beschreiben Datenfluss, Integrationsaufwand und Prüfungen, die aus einem Prototyp ein belastbares Produkt machen können.
 
-![ArmSoM Sige5 Einplatinencomputer](/assets/rk3576/sige5.png)
+![ArmSoM Sige5 Einplatinencomputer](/assets/rk3576/sige5.webp)
 
 ## 1. Sichtprüfung und Arbeitsplatzassistenz
 

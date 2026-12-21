@@ -101,7 +101,7 @@ Autres caractéristiques. Plusieurs groupes GPIO supportent les interruptions su
 
 ## 1.3 Diagramme de bloc {#13-block-diagram}
 
-![1-1. Diagramme de bloc (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-1-1.png)
+![1-1. Diagramme de bloc (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-1-1.webp)
 
 1-1. Diagramme de bloc (original anglais).
 
@@ -117,11 +117,11 @@ RK3588S et RK3588S-D sont des processeurs d'applications FCCSP1253L conformes à
 
 Rockchip identifie la marque; RKXXXX la puce; ABC le sous-traitant; XXXXXX le lot de die; DEFG le code de date; NXXXXXX FXX le sous-lot OSAT. Le point identifie pin1. Les photographies montrent YYWW dans la position de date, tandis que la légende l'appelle DEFG.
 
-![2-1. Marques de colis (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-2-1.png)
+![2-1. Marques de colis (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-2-1.webp)
 
 2-1. Marques de colis (original anglais).
 
-![2-2. Marques de colis (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-2-2.png)
+![2-2. Marques de colis (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-2-2.webp)
 
 2-2. Marques de colis (original anglais).
 
@@ -129,19 +129,19 @@ Rockchip identifie la marque; RKXXXX la puce; ABC le sous-traitant; XXXXXX le lo
 
 La figure source2-4 est utilisée deux fois, pour les vues de fond et latérales; les noms de fichiers les distinguent. Les valeurs sont conservées en mm et en pouces.
 
-![2-3. Vue en haut du paquet (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-2-3.png)
+![2-3. Vue en haut du paquet (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-2-3.webp)
 
 2-3. Vue en haut du paquet (original anglais).
 
-![2-4-bas. Vue en bas du paquet (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-2-4-bottom.png)
+![2-4-bas. Vue en bas du paquet (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-2-4-bottom.webp)
 
 2-4-bas. Vue en bas du paquet (original anglais).
 
-![2-4 côté. Vue de côté du paquet (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-2-4-side.png)
+![2-4 côté. Vue de côté du paquet (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-2-4-side.webp)
 
 2-4 côté. Vue de côté du paquet (original anglais).
 
-![2-5. Dimensions de l'emballage (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-2-5.png)
+![2-5. Dimensions de l'emballage (original anglais).](/docs/rockchip-rk3588s-datasheet/images/figure-2-5.webp)
 
 2-5. Dimensions de l'emballage (original anglais).
 

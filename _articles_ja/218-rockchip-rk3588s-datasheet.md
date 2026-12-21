@@ -101,7 +101,7 @@ JPEGコード エンコーダは、ベースラインシーケンシャルDCT、
 
 ## 1.3 ブロック図 {#13-block-diagram}
 
-![1-1. . ブロック図(英語オリジナル)](/docs/rockchip-rk3588s-datasheet/images/figure-1-1.png)
+![1-1. . ブロック図(英語オリジナル)](/docs/rockchip-rk3588s-datasheet/images/figure-1-1.webp)
 
 1-1. . ブロック図(英語オリジナル)
 
@@ -117,11 +117,11 @@ RK3588SおよびRK3588S-DはRoHS迎合的なFCCSP1253Lの塗布プロセッサ�
 
 Rockchipは、ブランドを識別します。 RKXXXX チップ; ABC サブコントラクター; XXXXXX ダイロット; DEFG 日付コード; NXXXXXX FXX OSAT サブロット。 ドットはピン1 を識別します。 伝説がDEFGを呼び出しながら、写真は日付位置でYWWを表示します。
 
-![2-1. インフォメーション パッケージマーク(英語オリジナル)](/docs/rockchip-rk3588s-datasheet/images/figure-2-1.png)
+![2-1. インフォメーション パッケージマーク(英語オリジナル)](/docs/rockchip-rk3588s-datasheet/images/figure-2-1.webp)
 
 2-1. インフォメーション パッケージマーク(英語オリジナル)
 
-![2-2. . パッケージマーク(英語オリジナル)](/docs/rockchip-rk3588s-datasheet/images/figure-2-2.png)
+![2-2. . パッケージマーク(英語オリジナル)](/docs/rockchip-rk3588s-datasheet/images/figure-2-2.webp)
 
 2-2. . パッケージマーク(英語オリジナル)
 
@@ -129,19 +129,19 @@ Rockchipは、ブランドを識別します。 RKXXXX チップ; ABC サブコ�
 
 Source 図2-4 は、下と側ビューの 2 回使用しています。ファイル名は区別します。 値はmmとインチで保存されます。
 
-![2-3. . パッケージトップビュー(英語オリジナル)](/docs/rockchip-rk3588s-datasheet/images/figure-2-3.png)
+![2-3. . パッケージトップビュー(英語オリジナル)](/docs/rockchip-rk3588s-datasheet/images/figure-2-3.webp)
 
 2-3. . パッケージトップビュー(英語オリジナル)
 
-![2-4-ボトム。 パッケージの最下図(英語オリジナル)。](/docs/rockchip-rk3588s-datasheet/images/figure-2-4-bottom.png)
+![2-4-ボトム。 パッケージの最下図(英語オリジナル)。](/docs/rockchip-rk3588s-datasheet/images/figure-2-4-bottom.webp)
 
 2-4-ボトム。 パッケージの最下図(英語オリジナル)。
 
-![2-4-side. (片側) パッケージ側ビュー(英語オリジナル)](/docs/rockchip-rk3588s-datasheet/images/figure-2-4-side.png)
+![2-4-side. (片側) パッケージ側ビュー(英語オリジナル)](/docs/rockchip-rk3588s-datasheet/images/figure-2-4-side.webp)
 
 2-4-side. (片側) パッケージ側ビュー(英語オリジナル)
 
-![2-5. . パッケージ寸法(英語オリジナル)](/docs/rockchip-rk3588s-datasheet/images/figure-2-5.png)
+![2-5. . パッケージ寸法(英語オリジナル)](/docs/rockchip-rk3588s-datasheet/images/figure-2-5.webp)
 
 2-5. . パッケージ寸法(英語オリジナル)
 

@@ -57,17 +57,17 @@ RK816は4つの高性能のPMIC統合4の現在のDCDCDCs、1のBOOSTのコン�
 
 ### 1.3 ピン機能 {#13-pin-functions}
 
-![中国語PDFオリジナル・p5](/docs/rockchip-rk816-pmic/assets/cn-p005-figure-01.png)
+![中国語PDFオリジナル・p5](/docs/rockchip-rk816-pmic/assets/cn-p005-figure-01.webp)
 
 *中国語PDFオリジナル・p5*
 
 下記の説明でSLEEPとINTピンに特に注意を払ってください。
 
-![中国語PDFオリジナル・p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-01.png)
+![中国語PDFオリジナル・p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-01.webp)
 
 *中国語PDFオリジナル・p6*
 
-![中国語PDFオリジナル・p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-02.png)
+![中国語PDFオリジナル・p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-02.webp)
 
 *中国語PDFオリジナル・p6*
 
@@ -167,7 +167,7 @@ pmic_sleep ピン:
 
 2. 電源シーケンシング: SoCプラットフォームは異なるレールシーケンスを要求できます。 現在のシーケンスは以下に示されています。 特定のデータシートの最新の適用データシートを参照してください。
 
-![中国語PDFオリジナル・p8](/docs/rockchip-rk816-pmic/assets/cn-p008-figure-01.png)
+![中国語PDFオリジナル・p8](/docs/rockchip-rk816-pmic/assets/cn-p008-figure-01.webp)
 
 *中国語PDFオリジナル・p8*
 
@@ -600,13 +600,13 @@ PMIC ドライバーロジックは比較的単純です。最終レジスタ設
 
 例:`echo r 0x2f > /sys/rk816/rk816_test` は 0x2f を読み込み、ソースの結果は 0x9b です。
 
-![中国語PDFオリジナル・p16](/docs/rockchip-rk816-pmic/assets/cn-p016-figure-01.png)
+![中国語PDFオリジナル・p16](/docs/rockchip-rk816-pmic/assets/cn-p016-figure-01.webp)
 
 *中国語PDFオリジナル・p16*
 
 `echo w 0x2f 0x9c > /sys/rk816/rk816_test`セットは0x2fを0x9cに登録します。 書き込み後、成功を確認するように戻ってください。
 
-![中国語PDFオリジナル・p17](/docs/rockchip-rk816-pmic/assets/cn-p017-figure-01.png)
+![中国語PDFオリジナル・p17](/docs/rockchip-rk816-pmic/assets/cn-p017-figure-01.webp)
 
 *中国語PDFオリジナル・p17*
 

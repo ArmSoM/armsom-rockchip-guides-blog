@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 Выбирая небольшую плату для крепления в шкафу или готовясь к изготовлению промышленного терминала АрмСоМ, сначала нарисуйте кабели и каналы обслуживания, которые разрешено прокладывать на месте, а затем учтите, насколько мала плата.
@@ -33,7 +33,7 @@ image: /assets/rk3506/forge1.jpg
 
 ## Документация платы и источники
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-forge1) · [Forge1 · Страница продукта](https://www.armsom.org/product-page/forge1)
 - [Аппаратный интерфейс серии Radxa ZERO 3](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

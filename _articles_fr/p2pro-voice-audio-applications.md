@@ -17,13 +17,13 @@ tags:
 - Audio
 - IdO
 - ArmSoM
-image: /assets/rk3308bs/p2pro-layout.png
+image: /assets/rk3308bs/p2pro-layout.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![Illustration originale — ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.png)
+![Illustration originale — ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.webp)
 
 Une carte de développement vocal est utile lorsque les microphones, la sortie, le réseau et les logiciels Linux peuvent être intégrés. ArmSoM P2 Pro, basé sur RK3308B-S, s'adapte aux prototypes de voix, aux nœuds audio réseau et aux expériences de capture multicanaux. Établir une chaîne de signal stable avant d'ajouter des algorithmes complexes.
 

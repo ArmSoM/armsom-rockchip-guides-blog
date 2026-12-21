@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Wenn beides fehlt, haben Trainingsdaten, Belichtung oder optische Bedingungen mehr Priorität. Wenn der Fehler hauptsächlich nach der Quantisierung auftritt, fahren Sie mit dem Kalibrierungssatz fort. Dadurch werden Maskierungsprobleme durch wiederholtes Anpassen des Schwellenwerts vermieden.
@@ -41,7 +41,7 @@ Ersetzen Sie zunächst nur das Kalibrierungsmuster und behalten Sie dabei das Mo
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

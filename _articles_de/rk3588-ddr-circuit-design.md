@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p40.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p40.webp"
 ---
 
 
@@ -42,11 +42,11 @@ Zwei 32-Bit-Bausteine nutzen Punkt-zu-Punkt-DQ/CA. Die Vorlage bestückt für LP
 
 Die Referenzseiten enthalten die zugehörigen Schalt- oder Zeitdiagramme; für volle Auflösung anklicken. Bezeichner und Werte gehören zum Referenzentwurf, nicht zum Schaltplan eines ArmSoM-Produkts.
 
-[![RK3588-DDR-Schaltung: LPDDR4/4X/5 und Kapazität · 2-12](/assets/rk3588-hardware-series/rk3588-en-p40.png)](/assets/rk3588-hardware-series/rk3588-en-p40.png)
+[![RK3588-DDR-Schaltung: LPDDR4/4X/5 und Kapazität · 2-12](/assets/rk3588-hardware-series/rk3588-en-p40.webp)](/assets/rk3588-hardware-series/rk3588-en-p40.webp)
 
 Englisches Original · PDF 40 · 2-12
 
-[![RK3588-DDR-Schaltung: LPDDR4/4X/5 und Kapazität · 2-18](/assets/rk3588-hardware-series/rk3588-en-p43.png)](/assets/rk3588-hardware-series/rk3588-en-p43.png)
+[![RK3588-DDR-Schaltung: LPDDR4/4X/5 und Kapazität · 2-18](/assets/rk3588-hardware-series/rk3588-en-p43.webp)](/assets/rk3588-hardware-series/rk3588-en-p43.webp)
 
 Englisches Original · PDF 43 · 2-18
 

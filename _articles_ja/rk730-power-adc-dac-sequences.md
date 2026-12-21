@@ -16,7 +16,7 @@ tags:
 - データシート
 - ハードウェア設計
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-application.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-application.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -24,7 +24,7 @@ translation_method: machine-assisted; editorial review pending
 
 RK730データシートV1.2 に更新しました。 パラメーターは、ArmSoMハードウェア測定ではなく、ベンダー仕様です。 シリコンリビジョン、ボード接続、SDK/BSP、ドライバーのマッチング 付属の英語オリジナルから、全ての数字が来ます。
 
-[![RK730の起動および操業停止:力、ADCの録音およびDACのプレーバック](/assets/rk3572-hardware-20261119/rk730-v12-application.png)](/assets/rk3572-hardware-20261119/rk730-v12-application.png)
+[![RK730の起動および操業停止:力、ADCの録音およびDACのプレーバック](/assets/rk3572-hardware-20261119/rk730-v12-application.webp)](/assets/rk3572-hardware-20261119/rk730-v12-application.webp)
 
 ※RK730 起動とシャットダウン: パワー、ADC 録画、DAC 再生*
 

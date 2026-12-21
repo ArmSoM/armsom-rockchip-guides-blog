@@ -68,7 +68,7 @@ RK805 functions can be grouped into four parts:
 
 <!-- cn PDF p.5 -->
 
-![Original figure from Chinese PDF — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-01.png)
+![Original figure from Chinese PDF — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-01.webp)
 
 *Original figure from Chinese PDF — p.5*
 
@@ -78,13 +78,13 @@ Pay particular attention to SLEEP and INT in the following description.
 
 <!-- cn PDF p.5 -->
 
-![Original figure from Chinese PDF — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-02.png)
+![Original figure from Chinese PDF — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-02.webp)
 
 *Original figure from Chinese PDF — p.5*
 
 <!-- cn PDF p.6 -->
 
-![Original figure from Chinese PDF — p.6](/docs/rockchip-rk805-pmic/assets/cn-p006-figure-01.png)
+![Original figure from Chinese PDF — p.6](/docs/rockchip-rk805-pmic/assets/cn-p006-figure-01.webp)
 
 *Original figure from Chinese PDF — p.6*
 
@@ -193,7 +193,7 @@ DCDC3 voltage cannot be changed through registers, only through external divider
 
 <!-- cn PDF p.7 -->
 
-![Original figure from Chinese PDF — p.7](/docs/rockchip-rk805-pmic/assets/cn-p007-figure-01.png)
+![Original figure from Chinese PDF — p.7](/docs/rockchip-rk805-pmic/assets/cn-p007-figure-01.webp)
 
 *Original figure from Chinese PDF — p.7*
 
@@ -612,7 +612,7 @@ PMIC driver usage logic is simple; final register configuration is crucial. Insp
 
 <!-- cn PDF p.14 -->
 
-![Original figure from Chinese PDF — p.14](/docs/rockchip-rk805-pmic/assets/cn-p014-figure-01.png)
+![Original figure from Chinese PDF — p.14](/docs/rockchip-rk805-pmic/assets/cn-p014-figure-01.webp)
 
 Transcription of legible source-image content (source example; unreadable clipped edge fragments are not guessed):
 
@@ -636,7 +636,7 @@ Read back after writing to confirm success.
 
 <!-- cn PDF p.15 -->
 
-![Original figure from Chinese PDF — p.15](/docs/rockchip-rk805-pmic/assets/cn-p015-figure-01.png)
+![Original figure from Chinese PDF — p.15](/docs/rockchip-rk805-pmic/assets/cn-p015-figure-01.webp)
 
 Transcription of legible source-image content (source example; unreadable clipped edge fragments are not guessed):
 

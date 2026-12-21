@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Raspberry Pi CM4 用のキャリアボード、画面、フラットケーブルを流用するなら、使用中の DSI 信号を回路図上でたどり、ArmSoM CM5 のコネクターに対応付けます。試作機を注文する前に不足している信号を特定できます。
@@ -42,7 +42,7 @@ Raspberry Pi CM4 用のキャリアボード、画面、フラットケーブル
 
 ## ボードの技術資料
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-cm5) · [CM5 · 製品ページ](https://www.armsom.org/cm5)
 - [Raspberry Pi コンピューティング モジュールとキャリア ボードのドキュメント](https://www.raspberrypi.com/documentation/computers/compute-module.html)

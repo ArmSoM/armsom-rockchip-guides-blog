@@ -13,7 +13,7 @@ tags:
 - RK3568
 - ハードウェア設計
 - PCB
-image: /assets/localized/figures/en/0c45e741d4f64656ad87.png
+image: /assets/localized/figures/en/0c45e741d4f64656ad87.webp
 excerpt: RK3568高速拡張:USB、SATA、PCIeのマウジングとクロック — ソースベースの回路、インターフェイス制約、PCBおよび検証境界。
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -55,15 +55,15 @@ PCIe2.0はx1 RCです。出力するREFCLKのデフォルトは入力できま�
 
 ソースページスクリーンショットは、回路ラベルとコンテキストを保存します。 記事のテキストとパラメータテーブルは編集可能になります。 中国語ガイドの英語版は付属していませんので、その数字は中国語を4つの言語で残しています。 別々の英語PCBガイドからのイメージはそれに応じて分類されます。 ページの参照は、物理的なPDFページです。
 
-[![RK3568高速拡張:USB、SATA、PCIeのマウジングとクロック - 中国ハードウェアガイド、PDF 74](/assets/localized/figures/en/0c45e741d4f64656ad87.png)](/assets/localized/figures/en/0c45e741d4f64656ad87.png)
+[![RK3568高速拡張:USB、SATA、PCIeのマウジングとクロック - 中国ハードウェアガイド、PDF 74](/assets/localized/figures/en/0c45e741d4f64656ad87.webp)](/assets/localized/figures/en/0c45e741d4f64656ad87.webp)
 
 中国語のハードウェアガイド・PDF 74
 
-[![RK3568高速拡張:USB、SATA、PCIeのマウジングとクロック — 中国ハードウェアガイド、PDF 80](/assets/rk3568-hardware-series/rk3568-cn-p80.png)](/assets/rk3568-hardware-series/rk3568-cn-p80.png)
+[![RK3568高速拡張:USB、SATA、PCIeのマウジングとクロック — 中国ハードウェアガイド、PDF 80](/assets/rk3568-hardware-series/rk3568-cn-p80.webp)](/assets/rk3568-hardware-series/rk3568-cn-p80.webp)
 
 中国語のハードウェアガイド・PDF 80
 
-[![RK3568高速拡張:USB、SATA、PCIeのマウジングとクロック - 中国ハードウェアガイド、PDF 88](/assets/localized/figures/en/f1f220d19a660a508e3f.png)](/assets/localized/figures/en/f1f220d19a660a508e3f.png)
+[![RK3568高速拡張:USB、SATA、PCIeのマウジングとクロック - 中国ハードウェアガイド、PDF 88](/assets/localized/figures/en/f1f220d19a660a508e3f.webp)](/assets/localized/figures/en/f1f220d19a660a508e3f.webp)
 
 中国語のハードウェアガイド・PDF 88
 

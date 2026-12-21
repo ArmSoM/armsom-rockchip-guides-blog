@@ -428,7 +428,7 @@ index a4076b888f7d..27a853b48c8a 100644
 
 <!-- Source EN PDF p.11, unit 45 -->
 
-![Осциллограмма фаз TXC/TXD MAC-to-MAC — источник EN PDF p.11](/docs/rockchip-mac-to-mac/assets/en-p11-figure1.png)
+![Осциллограмма фаз TXC/TXD MAC-to-MAC — источник EN PDF p.11](/docs/rockchip-mac-to-mac/assets/en-p11-figure1.webp)
 
 *Осциллограмма фаз TXC/TXD MAC-to-MAC — источник EN PDF p.11.*
 

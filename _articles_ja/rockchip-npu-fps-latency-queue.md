@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Rockchip ビジュアル プログラムは 30 FPS を継続的に出力し、数百ミリ秒前のシーンを表示することが完全に可能です。アラームまたは人間とコンピュータの対話項目は、収集時から結果が表示されるかメッセージが送信されるまでカウントする必要があります。
@@ -42,7 +42,7 @@ Rockchip ビジュアル プログラムは 30 FPS を継続的に出力し、�
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Rockchip RKNN Model Zoo](https://github.com/airockchip/rknn_model_zoo)

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Beim Umstieg von Raspberry Pi auf Sige5 muss zunächst überprüft werden, für welches Board die Datei bestimmt ist, welches Boot-Medium vorbereitet ist und welche Schreibmethode in den Versionshinweisen angegeben ist. Durch diese Prüfung kann vermieden werden, dass der Startfehler mit einer beschädigten SD-Karte verwechselt wird.
@@ -33,7 +33,7 @@ Schreiben Sie nach Erfolg die Bildquelle, den Prüfwert, das Startmedium und die
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Installationsanleitung für das Raspberry Pi-System](https://www.raspberrypi.com/documentation/computers/getting-started.html)

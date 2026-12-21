@@ -21,7 +21,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "HDCP Key Writer"]
 Das Werkzeug programmiert lizenzierte HDCP-Schlüssel aus speziell gepackten `.skf`-Dateien. Handbuch V1.0.1 und Paket 1.0.5 unterscheiden sich. Alle Einstellungen, das HdcpKeyPack-Beispiel und die KeyConvertor-Abbildung bleiben erhalten. Gezeigt werden Dateinamen und Beispiellogs, keine echten Schlüssel.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.png" alt="HDCP Key Writer: Hauptfenster und Schreibprotokoll" width="894" height="569" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.webp" alt="HDCP Key Writer: Hauptfenster und Schreibprotokoll" width="894" height="569" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 1: HDCP Key Writer: Hauptfenster und Schreibprotokoll</strong></figcaption>
 </figure>
 
@@ -39,12 +39,12 @@ Das Werkzeug programmiert lizenzierte HDCP-Schlüssel aus speziell gepackten `.s
 | HDCP / AES | HDCP-Punkte einzeln aktivieren; bei RK3588 AES-Transportverschlüsselung je Schlüssel einstellen |
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.png" alt="Allgemeine Einstellungen und HDCP-Schreiboptionen" width="894" height="566" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.webp" alt="Allgemeine Einstellungen und HDCP-Schreiboptionen" width="894" height="566" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 2: Allgemeine Einstellungen und HDCP-Schreiboptionen</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.png" alt="AES-Verschlüsselung für die Übertragung eines HDCP-Schlüssels aktivieren" width="849" height="364" style="width:100%;max-width:849px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.webp" alt="AES-Verschlüsselung für die Übertragung eines HDCP-Schlüssels aktivieren" width="849" height="364" style="width:100%;max-width:849px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 3: AES-Verschlüsselung für die Übertragung eines HDCP-Schlüssels aktivieren</strong></figcaption>
 </figure>
 
@@ -80,7 +80,7 @@ Die letzte Quellseite erklärt Dateiauswahl und Konfiguration von KeyConvertor i
 Die KeyConvertor-Abbildung wählt eine ursprüngliche `.bin`, Bereich und KEY-Anzahl je Datei und dann Extract. Zehn Schlüssel mit drei je Datei ergeben `1-3`, `4-6`, `7-9`, `10-10`; jede bin wird in skf im gezeigten `separate_key`-Verzeichnis umgewandelt. Die Anzahl ist ein Beispiel, keine Produktionsquote.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.png" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.png" alt="KeyConvertor: Extraktion, Gruppierung und Konvertierungsergebnisse" width="894" height="693" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.webp" target="_blank" rel="noopener" aria-label="Bild in voller Größe öffnen"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.webp" alt="KeyConvertor: Extraktion, Gruppierung und Konvertierungsergebnisse" width="894" height="693" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Abbildung 4: KeyConvertor: Extraktion, Gruppierung und Konvertierungsergebnisse</strong></figcaption>
 </figure>
 

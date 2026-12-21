@@ -56,7 +56,7 @@ Pour utiliser le stockage principal non-bootable, joignez-le à un dispositif am
 
 <!-- Chinese baseline PDF p.4 -->
 
-![2.1 Régime général de démarrage à deux étages RK: original anglais, page 5](/docs/rockchip-dual-storage/assets/en-p005-figure-01.png)
+![2.1 Régime général de démarrage à deux étages RK: original anglais, page 5](/docs/rockchip-dual-storage/assets/en-p005-figure-01.webp)
 
 *2.1 Régime général de démarrage à deux étages RK: original anglais, page 5*
 
@@ -87,7 +87,7 @@ Certains SoCs RK supportent PCIe EP et peuvent former des cartes de fin de gamme
 
 <!-- Chinese baseline PDF p.5 -->
 
-![2.2 Plan de démarrage du double stockage RK PCIe EP: original anglais, page 6](/docs/rockchip-dual-storage/assets/en-p006-figure-01.png)
+![2.2 Plan de démarrage du double stockage RK PCIe EP: original anglais, page 6](/docs/rockchip-dual-storage/assets/en-p006-figure-01.webp)
 
 *2.2 Plan de démarrage à double stockage RK PCIe EP: original anglais, page 6*
 
@@ -458,7 +458,7 @@ Programme en une seule opération :
 
 <!-- Chinese baseline PDF p.12 -->
 
-![5. Programmation firmware: original anglais, page 13](/docs/rockchip-dual-storage/assets/en-p013-figure-01.png)
+![5. Programmation firmware: original anglais, page 13](/docs/rockchip-dual-storage/assets/en-p013-figure-01.webp)
 
 *5. Programmation firmware : original anglais, page 13*
 
@@ -603,7 +603,7 @@ Par défaut, les mises à jour de NOR Loader placent automatiquement les images 
 
 <!-- Chinese baseline PDF p.15 -->
 
-![8.1 Mise en page de la partition du firmware NOR : original anglais, page 16](/docs/rockchip-dual-storage/assets/en-p016-figure-01.png)
+![8.1 Mise en page de la partition du firmware NOR : original anglais, page 16](/docs/rockchip-dual-storage/assets/en-p016-figure-01.webp)
 
 *8.1 Mise en page de la partition du firmware NOR : original anglais, page 16*
 
@@ -613,7 +613,7 @@ Modifier le fichier de configuration AndroidTool :
 
 <!-- Chinese baseline PDF p.15 -->
 
-![8.1 Mise en page de la partition du firmware NOR : original anglais, page 17](/docs/rockchip-dual-storage/assets/en-p017-figure-01.png)
+![8.1 Mise en page de la partition du firmware NOR : original anglais, page 17](/docs/rockchip-dual-storage/assets/en-p017-figure-01.webp)
 
 *8.1 Mise en page de la partition du firmware NOR : original anglais, page 17*
 

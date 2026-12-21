@@ -34,7 +34,7 @@ GStreamer是一个开源多媒体框架,目前Linux SDK(除了IPC外)的多媒�
 
 如下图所示,以视频播放为例,说明下Rockchip平台视频编解码和显示基本流程:
 
-![Rockchip Linux GStreamer 用户指南](/docs/rockchip-linux-gstreamer/assets/en-p005-figure-01.png)
+![Rockchip Linux GStreamer 用户指南](/docs/rockchip-linux-gstreamer/assets/en-p005-figure-01.webp)
 
 视频文件(如mp4)先经过demuxer解封装为视频(如h264,h265编码)和音频流,视频流经过解码器video decoder(如mppvideodec和mppjpegdec)解码;音频流经过音频解码器audio decoder解码,最后通过显示插件(如xvimagesink,waylandsink等)将解码后的视频数据送显,通过音频播放插件(alsasink等)将解码后的音频数据送入声卡播放声音。Rockchip平台针对视频编解码实现硬件加速,通过插件rockchipmpp实现,其中包括解码插件:mppvideodec和mppjpegdec;编码插件:mpph264enc,mppvp8enc,mppjpegenc等。GStreamer在视频解码阶段会优先调用rockchipmpp插件,大致流程如下:mppvideodec等插件调用MPP提供的接口,MPP是Rockchip平台的视频编解码中间件会调用vpu驱动(vpu_service)。硬件编解码功能也可直接通过MPP提供测试接口进行测试 (比如mpi_dec_test\mpi_enc_test...)。解码后的视频数据经过显示插件(如xvimagesink,waylandsink等)送入显示设备进行显示,不同显示插件调用不同显示架构接口以对接不同的显示架构,如xvimagesink会调用X11接口对接X11显示架构,waylandsink调用Wayland接口对接Wayland显示架构等。显示相关具体参考 SDK文档Rockchip_Developer_Guide_Linux_Graphics_CN.pdfMPP源码参考 &lt;SDK&gt;/external/mpp/ ,MPP相关说明文档参考&lt;SDK&gt;/docs/Linux/Multimedia/Rockchip_Developer_Guide_MPP_CN.pdf测试demo参考: &lt;SDK&gt;/external/mpp/test
 
@@ -1253,7 +1253,7 @@ gst_mpp_dec_start: 创建MPP实例,内存分配器等。gst_mpp_dec_set_format: 
 
 rotation: 旋转⻆度,默认为0°,可选0°,90°,180°,270°。width: 宽度,默认为0,不进行缩放。height: 高度,默认为0,不进行缩放。crop-rectangle: 裁剪,使用方式为&lt;x, y, w, h&gt;,即裁剪源&lt;x, y&gt;为起点,宽高为w * h的图像送至下级。需要注意的是,缩放的优先级比裁剪高,因此裁剪参数应以缩放后宽高为标准进行计算,如图所示为指定 crop-rectangle=‘&lt;1920,0,1920,1080&gt;' width=3840 height=1080 时的处理逻辑:
 
-![Rockchip Linux GStreamer 用户指南](/docs/rockchip-linux-gstreamer/assets/en-p030-figure-01.png)
+![Rockchip Linux GStreamer 用户指南](/docs/rockchip-linux-gstreamer/assets/en-p030-figure-01.webp)
 
 arm-afbc: AFBC压缩格式,默认不开启,部分平台如RK3399不支持。开启后可以降低DDR带宽占用,部分芯片解码效率会有明显提高。format: 输出格式,默认为0 "auto",不进行格式转换。fast-mode: 开启MPP Fast Mode,如在RK3588平台上可以使部分解码流程并行,提升解码效率。默认开启。
 

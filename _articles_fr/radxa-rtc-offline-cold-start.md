@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 Le problème peut provenir du timing de mise hors tension ou de l’heure de lecture au démarrage. Lorsque vous examinez les cibles industrielles de la série ROCK ou ArmSoM, la synchronisation matérielle, la synchronisation système et la synchronisation réseau doivent être évaluées séparément.
@@ -41,7 +41,7 @@ cat /sys/class/rtc/rtc0/name
 
 ## Documentation de la carte et références
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-forge1) · [Forge1 · Fiche produit](https://www.armsom.org/product-page/forge1)
 - [Interface matérielle de la série Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

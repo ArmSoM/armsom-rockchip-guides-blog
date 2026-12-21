@@ -26,7 +26,7 @@ tags: [ArmSoM, Rockchip, USB, UVC, Linux]
 
 На рис. 1 показан обмен UVC в Linux. Слева — модули UVC USB Device и соответствующие пути ядра, справа — USB Host. Руководство посвящено диагностике драйвера UVC на Host; методы в основном относятся к Linux-5.10 Rockchip, не обязательно применимы к другим ядрам и не предназначены для диагностики приложения UVC. На стороне Host приложение может обращаться к UVC-драйверу через V4L2 либо через libusb к универсальному USB-драйверу Devio. Rockchip поддерживает оба варианта; выбор определяется приложением.
 
-![Рисунок из китайского оригинала](/docs/rockchip-linux-usb-host-uvc/assets/cn-p004-figure-01.png)
+![Рисунок из китайского оригинала](/docs/rockchip-linux-usb-host-uvc/assets/cn-p004-figure-01.webp)
 
 Рис. 1. Обмен UVC в Linux
 
@@ -36,7 +36,7 @@ tags: [ArmSoM, Rockchip, USB, UVC, Linux]
 
 USB-анализатор протокола в реальном времени перехватывает обмен на USB для захвата пакетов и анализа протокола. На рис. 2 показано типичное подключение USB 2.0: анализатор включается последовательно между Device и Host, а на ПК устанавливается соответствующая программа. Это наиболее прямой и эффективный способ определить, находится ли причина на стороне Device или Host.
 
-![Рисунок из китайского оригинала](/docs/rockchip-linux-usb-host-uvc/assets/cn-p005-figure-01.png)
+![Рисунок из китайского оригинала](/docs/rockchip-linux-usb-host-uvc/assets/cn-p005-figure-01.webp)
 
 Рис. 2. Подключение USB-анализатора. Он подходит для анализа следующих типичных проблем UVC:
 
@@ -475,11 +475,11 @@ index 03dfe96bceba..79ffe93b19ae 100644
 
 4. Передайте информацию заголовка скрипту Python uvc-data.py для разбора txt; скрипт автоматически сохраняет кадры UVC как .jpg.
 
-![Рисунок из китайского оригинала](/docs/rockchip-linux-usb-host-uvc/assets/cn-p016-figure-01.png)
+![Рисунок из китайского оригинала](/docs/rockchip-linux-usb-host-uvc/assets/cn-p016-figure-01.webp)
 
 Рис. 3. Данные анализатора UVC
 
-![Рисунок из китайского оригинала](/docs/rockchip-linux-usb-host-uvc/assets/cn-p016-figure-02.png)
+![Рисунок из китайского оригинала](/docs/rockchip-linux-usb-host-uvc/assets/cn-p016-figure-02.webp)
 
 Рис. 4. Текстовые данные UVC. Python-скрипт извлечения кадров uvc-data.py:
 
@@ -685,7 +685,7 @@ usb 3: not running at top speed; connect to a high speed hub
 
 4. Устройство задаёт формат, разрешение, полосу и другие параметры по COMMIT Host.
 
-![Рисунок из китайского оригинала](/docs/rockchip-linux-usb-host-uvc/assets/cn-p021-figure-01.png)
+![Рисунок из китайского оригинала](/docs/rockchip-linux-usb-host-uvc/assets/cn-p021-figure-01.webp)
 
 Рис. 5. Согласование параметров UVC. Решение: захватите полный обмен перечисления и запуска предпросмотра анализатором USB либо usbmon и проверьте корректность согласования. Если подтверждена ошибка Probe/Commit, исправьте соответствующую логику драйвера или приложения.
 

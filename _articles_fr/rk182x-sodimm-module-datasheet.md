@@ -14,7 +14,7 @@ tags:
 - RK1828
 - RKNN3
 - AI
-image: /assets/rk182x/sodimm-block.png
+image: /assets/rk182x/sodimm-block.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,7 +51,7 @@ Listes RGA BT.601/709 conversion, dithering, 8192×8192 source/4096×4096 destin
 
 ## 3. Interfaces et multiplexage {#3-interfaces-and-multiplexing}
 
-![Multiplexage USB/PCIe, source Fig.1-1](/assets/rk182x/sodimm-mux.png)
+![Multiplexage USB/PCIe, source Fig.1-1](/assets/rk182x/sodimm-mux.webp)
 
 Deux PHY Combo servent deux contrôleurs PCIe2.1 et un contrôleur DRD USB3.0; USB SuperSpeed est multiplexé à un PHY. Chaque liaison PCIe est x1, RC/EP, 2.5/5.0Gbps par direction. Ne comptez pas toutes les fonctions USB/PCIe comme des ports simultanés inconditionnels.
 
@@ -71,9 +71,9 @@ Deux PHY Combo servent deux contrôleurs PCIe2.1 et un contrôleur DRD USB3.0; U
 
 ## 4. Connexions typiques de l'hôte {#4-typical-host-connections}
 
-![Diagramme de bloc du module, Fig.1-2](/assets/rk182x/sodimm-block.png)
-![Connexion PCIe, Fig.1-3](/assets/rk182x/sodimm-pcie.png)
-![Connexion USB3.0, Fig.1-4](/assets/rk182x/sodimm-usb.png)
+![Diagramme de bloc du module, Fig.1-2](/assets/rk182x/sodimm-block.webp)
+![Connexion PCIe, Fig.1-3](/assets/rk182x/sodimm-pcie.webp)
+![Connexion USB3.0, Fig.1-4](/assets/rk182x/sodimm-usb.webp)
 
 L'exemple PCIe utilise le module PCIe0 EP et 12V/4A, avec une résistance de sélection de démarrage de 2,7k. L'exemple USB sélectionne USB0 avec0-. Revue de réinitialisation, CLKREQ, WAKE/PERST optionnel, SMBus, debug UART/JTAG et ventilateur PWM/tachymètre en fonction des diagrammes et de la conception de référence finale. Ne pas alimenter une carte porteuse non vérifié basé sur la seule prose.
 
@@ -81,9 +81,9 @@ L'exemple PCIe utilise le module PCIe0 EP et 12V/4A, avec une résistance de sé
 
 Le module mesure 69,6×45mm avec un connecteur SO-DIMM de 260 broches à 0.5mm pas. Dessins en cartes à barres montrant une épaisseur de PCB de 1,20 ± 0.12mm et une hauteur maximale de composant de 2 40mm/1.25mm sur les deux côtés. Prévoir le dissipateur et la prise de chaleur; les dimensions sont en mm.
 
-![Haut et côté à barre, Fig.2-1/2-2](/assets/rk182x/sodimm-bare-top-side.png)
-![Fond et lavabo à sec, fig. 2-3 à 2-5](/assets/rk182x/sodimm-bottom-heatsink.png)
-![Bas de la résine, Fig.2-6](/assets/rk182x/sodimm-heatsink-bottom.png)
+![Haut et côté à barre, Fig.2-1/2-2](/assets/rk182x/sodimm-bare-top-side.webp)
+![Fond et lavabo à sec, fig. 2-3 à 2-5](/assets/rk182x/sodimm-bottom-heatsink.webp)
+![Bas de la résine, Fig.2-6](/assets/rk182x/sodimm-heatsink-bottom.webp)
 
 Liste complète de 260 broches; conservez les noms de mux, RSVD, NC et la double barre oblique source sur pin195.
 

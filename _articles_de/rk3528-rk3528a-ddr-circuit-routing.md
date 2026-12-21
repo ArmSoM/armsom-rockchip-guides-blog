@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige1"]
 tags: ["RK3528", "RK3528A", "hardware design"]
-image: "/assets/localized/figures/en/dba7dcbb4eafdc1fdb96.png"
+image: "/assets/localized/figures/en/dba7dcbb4eafdc1fdb96.webp"
 ---
 
 # RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB
@@ -126,43 +126,43 @@ PDF-Seiten 24–26 enthalten 74 Zeilen, die in beiden extrahierten Tabellen iden
 
 Es liegen keine entsprechenden englischen Originale vor. Alle vier Sprachen nutzen chinesische PDF-Abbildungen mit Chip- und physischer Seitenangabe; RK3528-Bilder werden nicht als RK3528A-Bilder ausgegeben.
 
-[![RK3528 · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 27](/assets/localized/figures/en/dba7dcbb4eafdc1fdb96.png)](/assets/localized/figures/en/dba7dcbb4eafdc1fdb96.png)
+[![RK3528 · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 27](/assets/localized/figures/en/dba7dcbb4eafdc1fdb96.webp)](/assets/localized/figures/en/dba7dcbb4eafdc1fdb96.webp)
 
 RK3528 · CN · PDF 27
 
-[![RK3528 · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 30](/assets/localized/figures/en/2d26c25e25245b6663f9.png)](/assets/localized/figures/en/2d26c25e25245b6663f9.png)
+[![RK3528 · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 30](/assets/localized/figures/en/2d26c25e25245b6663f9.webp)](/assets/localized/figures/en/2d26c25e25245b6663f9.webp)
 
 RK3528 · CN · PDF 30
 
-[![RK3528 · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 28](/assets/localized/figures/en/59b746606d7f9d0949a0.png)](/assets/localized/figures/en/59b746606d7f9d0949a0.png)
+[![RK3528 · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 28](/assets/localized/figures/en/59b746606d7f9d0949a0.webp)](/assets/localized/figures/en/59b746606d7f9d0949a0.webp)
 
 RK3528 · CN · PDF 28
 
-[![RK3528 · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 31](/assets/localized/figures/en/96f65c58022113330e91.png)](/assets/localized/figures/en/96f65c58022113330e91.png)
+[![RK3528 · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 31](/assets/localized/figures/en/96f65c58022113330e91.webp)](/assets/localized/figures/en/96f65c58022113330e91.webp)
 
 RK3528 · CN · PDF 31
 
-[![RK3528 · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 32](/assets/localized/figures/en/08e8f343f86572e5f5c4.png)](/assets/localized/figures/en/08e8f343f86572e5f5c4.png)
+[![RK3528 · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 32](/assets/localized/figures/en/08e8f343f86572e5f5c4.webp)](/assets/localized/figures/en/08e8f343f86572e5f5c4.webp)
 
 RK3528 · CN · PDF 32
 
-[![RK3528A · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 27](/assets/localized/figures/en/17facd0f1a8c86252b10.png)](/assets/localized/figures/en/17facd0f1a8c86252b10.png)
+[![RK3528A · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 27](/assets/localized/figures/en/17facd0f1a8c86252b10.webp)](/assets/localized/figures/en/17facd0f1a8c86252b10.webp)
 
 RK3528A · CN · PDF 27
 
-[![RK3528A · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 30](/assets/localized/figures/en/1b9ef39233f9ecfb5bc6.png)](/assets/localized/figures/en/1b9ef39233f9ecfb5bc6.png)
+[![RK3528A · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 30](/assets/localized/figures/en/1b9ef39233f9ecfb5bc6.webp)](/assets/localized/figures/en/1b9ef39233f9ecfb5bc6.webp)
 
 RK3528A · CN · PDF 30
 
-[![RK3528A · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 28](/assets/localized/figures/en/6d576043db758bc41382.png)](/assets/localized/figures/en/6d576043db758bc41382.png)
+[![RK3528A · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 28](/assets/localized/figures/en/6d576043db758bc41382.webp)](/assets/localized/figures/en/6d576043db758bc41382.webp)
 
 RK3528A · CN · PDF 28
 
-[![RK3528A · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 31](/assets/localized/figures/en/c11332ce23887cfa2620.png)](/assets/localized/figures/en/c11332ce23887cfa2620.png)
+[![RK3528A · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 31](/assets/localized/figures/en/c11332ce23887cfa2620.webp)](/assets/localized/figures/en/c11332ce23887cfa2620.webp)
 
 RK3528A · CN · PDF 31
 
-[![RK3528A · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 32](/assets/localized/figures/en/dd1e8fca90aa10eff9e3.png)](/assets/localized/figures/en/dd1e8fca90aa10eff9e3.png)
+[![RK3528A · RK3528 / RK3528A DDR: Topologie, Versorgung, Pin-Swaps und PCB · PDF 32](/assets/localized/figures/en/dd1e8fca90aa10eff9e3.webp)](/assets/localized/figures/en/dd1e8fca90aa10eff9e3.webp)
 
 RK3528A · CN · PDF 32
 

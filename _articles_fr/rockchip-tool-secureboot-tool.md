@@ -40,22 +40,22 @@ Key=2048
 ```
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p05-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p05-f01.png" alt="Désignation et flux de vérification des images de démarrage" width="1248" height="815" style="width:100%;max-width:1248px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p05-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p05-f01.webp" alt="Désignation et flux de vérification des images de démarrage" width="1248" height="815" style="width:100%;max-width:1248px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 1: Signalisation et flux de vérification des images de démarrage</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p06-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p06-f01.png" alt="Fenêtre principale SecureBootTool" width="900" height="600" style="width:100%;max-width:900px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p06-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p06-f01.webp" alt="Fenêtre principale SecureBootTool" width="900" height="600" style="width:100%;max-width:900px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 2: Fenêtre principale SecureBootTool</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p07-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p07-f01.png" alt="Sélectionnez la puce cible" width="256" height="71" style="width:100%;max-width:256px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p07-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p07-f01.webp" alt="Sélectionnez la puce cible" width="256" height="71" style="width:100%;max-width:256px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 3: Sélectionner la puce cible</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p07-f02.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p07-f02.png" alt="Sélectionnez le mode eFuse ou logiciel" width="216" height="84" style="width:100%;max-width:216px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p07-f02.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p07-f02.webp" alt="Sélectionnez le mode eFuse ou logiciel" width="216" height="84" style="width:100%;max-width:216px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 4: Sélectionner eFuse ou mode logiciel</strong></figcaption>
 </figure>
 
@@ -64,17 +64,17 @@ Key=2048
 La source nécessite une paire de clés par conception de produit, réutilisée pour le firmware ultérieur et sauvegardée séparément. Générer, confirmer et enregistrer, puis charger à partir de cet endroit. Les clés OpenSSL `.pem` RSA2048 sont prises en charge. Perdre des clés peut empêcher les mises à jour et la récupération signées futures. Les captures d'écran montrent le flux de travail, et non un système de gestion des clés de production.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p09-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p09-f01.png" alt="Confirmer l'enregistrement de la paire de clés générée" width="897" height="594" style="width:100%;max-width:897px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p09-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p09-f01.webp" alt="Confirmer l'enregistrement de la paire de clés générée" width="897" height="594" style="width:100%;max-width:897px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 5: Confirmer l'enregistrement de la paire de clés générée</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p10-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p10-f01.png" alt="Choisissez le répertoire de stockage des clés" width="906" height="596" style="width:100%;max-width:906px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p10-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p10-f01.webp" alt="Choisissez le répertoire de stockage des clés" width="906" height="596" style="width:100%;max-width:906px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 6: Choisir le répertoire de stockage des clés</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p11-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p11-f01.png" alt="Charger le fichier privé-clé enregistré" width="969" height="775" style="width:100%;max-width:969px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p11-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p11-f01.webp" alt="Charger le fichier privé-clé enregistré" width="969" height="775" style="width:100%;max-width:969px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 7: Chargez le fichier privé enregistré</strong></figcaption>
 </figure>
 
@@ -94,22 +94,22 @@ create misc.img.... done.
 ```
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p12-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p12-f01.png" alt="Construisez des images de démarrage et de récupération contenant le noyau" width="728" height="161" style="width:100%;max-width:728px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p12-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p12-f01.webp" alt="Construisez des images de démarrage et de récupération contenant le noyau" width="728" height="161" style="width:100%;max-width:728px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 8: Construire des images de démarrage et de récupération contenant le noyau</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p07-f03.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p07-f03.png" alt="Commencez à signer avec le logiciel de signature Firmware" width="222" height="60" style="width:100%;max-width:222px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p07-f03.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p07-f03.webp" alt="Commencez à signer avec le logiciel de signature Firmware" width="222" height="60" style="width:100%;max-width:222px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 9: Commencez à signer avec le logiciel de signalisation</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p13-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p13-f01.png" alt="Sélectionnez le firmware à signer" width="963" height="784" style="width:100%;max-width:963px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p13-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p13-f01.webp" alt="Sélectionnez le firmware à signer" width="963" height="784" style="width:100%;max-width:963px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 10 : Sélectionner le firmware à signer</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p14-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p14-f01.png" alt="firmware signature succès prompt" width="888" height="594" style="width:100%;max-width:888px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p14-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p14-f01.webp" alt="firmware signature succès prompt" width="888" height="594" style="width:100%;max-width:888px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 11 : Suggestion de succès de la signature du firmware</strong></figcaption>
 </figure>
 
@@ -118,22 +118,22 @@ create misc.img.... done.
 Ouvrez l'outil eFuse, sélectionnez le micrologiciel de production signé et appuyez sur Démarrer. Un appareil vide se met en marche sur USB dans `maskromrockusb`, déclenchant la programmation automatique; plusieurs appareils sont pris en charge. RK312X a besoin d'un appareil avec une puissance eFuse séparée, alors que RK3288 PCPA fournit une puissance contrôlée par logiciel. Avant un lot, programmez un appareil, mettez à niveau le firmware signé et vérifiez toutes les fonctions. eFuse est une fourniture irréversible, et non une procédure pour tester de façon occasionnelle sur une carte normale.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p15-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p15-f01.png" alt="Ouvrir l'outil eFuse" width="1224" height="744" style="width:100%;max-width:1224px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p15-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p15-f01.webp" alt="Ouvrir l'outil eFuse" width="1224" height="744" style="width:100%;max-width:1224px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 12 : Ouvrir l'outil eFuse</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p16-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p16-f01.png" alt="Sélectionnez le firmware de production signé" width="1206" height="792" style="width:100%;max-width:1206px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p16-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p16-f01.webp" alt="Sélectionnez le firmware de production signé" width="1206" height="792" style="width:100%;max-width:1206px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 13: Sélectionner le micrologiciel de production signé</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p17-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p17-f01.png" alt="Démarrez l'outil et attendez l'appareil" width="1303" height="789" style="width:100%;max-width:1303px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p17-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p17-f01.webp" alt="Démarrez l'outil et attendez l'appareil" width="1303" height="789" style="width:100%;max-width:1303px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 14: Démarrer l'outil et attendre le périphérique</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p18-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p18-f01.png" alt="Inspecter le résultat de la programmation eFuse" width="868" height="657" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p18-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p18-f01.webp" alt="Inspecter le résultat de la programmation eFuse" width="868" height="657" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 15: Inspecter le résultat de la programmation eFuse</strong></figcaption>
 </figure>
 
@@ -142,17 +142,17 @@ Ouvrez l'outil eFuse, sélectionnez le micrologiciel de production signé et app
 Mise à niveau du firmware signé avec l'outil de production correspondant. La source indique que Secure Boot n'est pas activé sans la programmation eFuse. Son test négatif écrit un firmware non signé: boot devrait échouer, rester dans `maskromrockusb`, et signaler une erreur d'outil après la mise à niveau de Loader. Les captures d'écran originales suivent; ce ne sont pas des mesures ArmSoM.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p20-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p20-f01.png" alt="Chargez le firmware signé dans l'outil de lot" width="868" height="682" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p20-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p20-f01.webp" alt="Chargez le firmware signé dans l'outil de lot" width="868" height="682" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 16: Charger le micrologiciel signé dans l'outil de lot</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p21-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p21-f01.png" alt="Mise à niveau réussie du logiciel de vérification signé" width="868" height="683" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p21-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p21-f01.webp" alt="Mise à niveau réussie du logiciel de vérification signé" width="868" height="683" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 17: Mise à niveau réussie du logiciel de vérification signé</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p22-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p22-f01.png" alt="Vérification négative avec firmware non signé" width="868" height="682" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p22-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p22-f01.webp" alt="Vérification négative avec firmware non signé" width="868" height="682" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 18: Vérification négative avec firmware non signé</strong></figcaption>
 </figure>
 

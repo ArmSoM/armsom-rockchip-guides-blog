@@ -157,7 +157,7 @@ dmesg | grep -i rknpu
 
 As shown in the following figure, the current RKNPU2 driver version is 0.8.8.
 
-![English source figure · PDF 16](/assets/images/rknn-v250/sdkquick/en/p016-figure-01.png)
+![English source figure · PDF 16](/assets/images/rknn-v250/sdkquick/en/p016-figure-01.webp)
 
 *English source figure · PDF 16*
 

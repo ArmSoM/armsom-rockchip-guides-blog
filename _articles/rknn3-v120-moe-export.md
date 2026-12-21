@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-moe-export-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-moe-export-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-moe-export-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-moe-export-en.webp"
 social_image_alt: "MoE model export: Inspect expert structure → Check weight layout → Validate one layer → Validate model and device"
 ---
 
@@ -20,7 +20,7 @@ MoE separates the experts used for one computation from the total parameters sto
 
 > This is an original technical interpretation and implementation guide based on official documentation. This workflow has not been verified on ArmSoM hardware. Match the target chip, SDK, Runtime, driver and firmware before deployment.
 
-[![MoE model export: Inspect expert structure → Check weight layout → Validate one layer → Validate model and device](/assets/rknn3-v120/rknn3-v120-moe-export-en.png)](/assets/rknn3-v120/rknn3-v120-moe-export-en.svg)
+[![MoE model export: Inspect expert structure → Check weight layout → Validate one layer → Validate model and device](/assets/rknn3-v120/rknn3-v120-moe-export-en.webp)](/assets/rknn3-v120/rknn3-v120-moe-export-en.svg)
 
 *Original ArmSoM workflow illustration; it does not represent hardware test results. Open the image for its vector version.*
 

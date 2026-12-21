@@ -29,7 +29,7 @@ Source: Rockchip_Developer_Guide_RGB_MCU_CN.pdf, V1.7.1, 34 pages. Only Chinese 
 
 RGB is also called DPI (Display Pixel Interface). It uses four synchronization signals: Vsync, Hsync, Den (Enable) and DCLK (Dotclk). The synchronization method distinguishes DE mode from SYNC mode. Rockchip RGB output timing can support both.
 
-![DE-mode timing](/docs/rockchip-rgb-mcu/assets/cn-p4-1.png)
+![DE-mode timing](/docs/rockchip-rgb-mcu/assets/cn-p4-1.webp)
 
 *DE-mode timing*
 
@@ -39,7 +39,7 @@ The validity of DB[23:0] depends only on Den. The source states that data is val
 
 #### 1.1.2 SYNC mode
 
-![SYNC-mode timing](/docs/rockchip-rgb-mcu/assets/cn-p5-1.png)
+![SYNC-mode timing](/docs/rockchip-rgb-mcu/assets/cn-p5-1.webp)
 
 *SYNC-mode timing*
 
@@ -51,7 +51,7 @@ MCU is also called DBI or the 8080 interface. It supports bidirectional communic
 
 #### 1.2.1 Write timing
 
-![MCU write timing](/docs/rockchip-rgb-mcu/assets/cn-p6-1.png)
+![MCU write timing](/docs/rockchip-rgb-mcu/assets/cn-p6-1.webp)
 
 *MCU write timing*
 
@@ -59,7 +59,7 @@ CSX, D/CX and WRX are driven low in sequence. While DB[23:0] is valid, WRX first
 
 #### 1.2.2 Read timing
 
-![MCU read timing and initial dummy data](/docs/rockchip-rgb-mcu/assets/cn-p6-2.png)
+![MCU read timing and initial dummy data](/docs/rockchip-rgb-mcu/assets/cn-p6-2.webp)
 
 *MCU read timing and initial dummy data*
 
@@ -374,7 +374,7 @@ The example below configures RV1126B to use the earlier RV1126 hardware connecti
 
 ### 4.1 Display paths
 
-![RGB/MCU paths for VOP 1.0/2.0](/docs/rockchip-rgb-mcu/assets/cn-p15-1.png)
+![RGB/MCU paths for VOP 1.0/2.0](/docs/rockchip-rgb-mcu/assets/cn-p15-1.webp)
 
 *RGB/MCU paths for VOP 1.0/2.0*
 
@@ -458,7 +458,7 @@ Optional: configure enable-delay-ms/reset-delay-ms/prepare-delay-ms/unprepare-de
 
 The panel datasheet recommends display-timings values. They may be fine-tuned within the specified minimum/maximum limits for the application. The following datasheet corresponds to the example panel node:
 
-![Original example panel timing table](/docs/rockchip-rgb-mcu/assets/cn-p17-1.png)
+![Original example panel timing table](/docs/rockchip-rgb-mcu/assets/cn-p17-1.webp)
 
 *Original example panel timing table*
 
@@ -605,7 +605,7 @@ EXPORT_SYMBOL(drm_mode_vrefresh);
 
 Some RGB panels require initialization commands over SPI. drivers/gpu/drm/panel/panel-simple.c supports the 3-wire 9-bit serial interface protocol:
 
-![Three-wire 9-bit SPI initialization protocol](/docs/rockchip-rgb-mcu/assets/cn-p20-1.png)
+![Three-wire 9-bit SPI initialization protocol](/docs/rockchip-rgb-mcu/assets/cn-p20-1.webp)
 
 *Three-wire 9-bit SPI initialization protocol*
 
@@ -1008,7 +1008,7 @@ Each sequence row contains, from left to right: command type cmd/data, delay in 
 
 Frame rate is normally configured during sequence initialization and must match the rate calculated in Panel Configuration. The example driver-IC manual states:
 
-![Original FRMCTR1 frame-rate-control register table](/docs/rockchip-rgb-mcu/assets/cn-p27-1.png)
+![Original FRMCTR1 frame-rate-control register table](/docs/rockchip-rgb-mcu/assets/cn-p27-1.webp)
 
 *Original FRMCTR1 frame-rate-control register table*
 
@@ -1018,7 +1018,7 @@ Frame rate is normally configured during sequence initialization and must match 
 | 1st parameter | 1 | 1 | ↑ | XX | FRS[3:0] / 0 / 0 / DIVA[1:0] | B0h |
 | 2nd parameter | 1 | 1 | ↑ | XX | 0 / 0 / 0 / RTNA[4:0] | 11h |
 
-![Original excerpt of FRS/frame-rate mapping](/docs/rockchip-rgb-mcu/assets/cn-p27-2.png)
+![Original excerpt of FRS/frame-rate mapping](/docs/rockchip-rgb-mcu/assets/cn-p27-2.webp)
 
 *Original excerpt of FRS/frame-rate mapping*
 
@@ -1041,15 +1041,15 @@ Frame rate is normally configured during sequence initialization and must match 
 
 mcu-timing configures normal-mode control signals CSN/WEN/REN. Its properties correspond to the intervals below. Detailed timing and interval requirements are from the datasheet of the panel used in the DTS example. The following explains how to configure mcu-timing and clock-frequency in display-timings.
 
-![MCU normal-mode control-signal timing](/docs/rockchip-rgb-mcu/assets/cn-p28-1.png)
+![MCU normal-mode control-signal timing](/docs/rockchip-rgb-mcu/assets/cn-p28-1.webp)
 
 *MCU normal-mode control-signal timing*
 
-![Panel write/read timing](/docs/rockchip-rgb-mcu/assets/cn-p28-2.png)
+![Panel write/read timing](/docs/rockchip-rgb-mcu/assets/cn-p28-2.webp)
 
 *Panel write/read timing*
 
-![Original panel driver-IC timing requirements](/docs/rockchip-rgb-mcu/assets/cn-p29-1.png)
+![Original panel driver-IC timing requirements](/docs/rockchip-rgb-mcu/assets/cn-p29-1.webp)
 
 *Original panel driver-IC timing requirements*
 
@@ -1253,13 +1253,13 @@ For specific application requirements, modify the implementation of the work ite
 
 Hardware Connections above.
 
-![Example RGB/MCU pin connections](/docs/rockchip-rgb-mcu/assets/cn-p33-1.png)
+![Example RGB/MCU pin connections](/docs/rockchip-rgb-mcu/assets/cn-p33-1.webp)
 
 *Example RGB/MCU pin connections*
 
 2\. Use the panel datasheet to configure enable/reset polarity, power sequencing and the backlight PWM channel. For MCU panels, also configure the correct initialization sequence.
 
-![Example reset, enable and backlight PWM connections](/docs/rockchip-rgb-mcu/assets/cn-p33-2.png)
+![Example reset, enable and backlight PWM connections](/docs/rockchip-rgb-mcu/assets/cn-p33-2.webp)
 
 *Example reset, enable and backlight PWM connections*
 

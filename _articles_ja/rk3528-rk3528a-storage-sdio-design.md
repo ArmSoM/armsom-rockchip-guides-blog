@@ -14,7 +14,7 @@ tags:
 - RK3528
 - RK3528A
 - ハードウェア設計
-image: /assets/localized/figures/en/562003e82eddaa67d5c1.png
+image: /assets/localized/figures/en/562003e82eddaa67d5c1.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,27 +56,27 @@ PDFページ33の図2-23は、CLKシリーズ抵抗0Ωをラベル付けし、�
 
 対応する英語の原本は供給されません。 中国語PDFは、以下の4つの言語で、チップと物理的なページごとにラベルを付けて使用しています。 RK3528の画像はRK3528Aイメージとして提示されていません。
 
-[![RK3528 · RK3528/RK3528A ストレージとワイヤレスインターフェイス: eMMC、FSPI、SDMMC、SDIO・PDF 33](/assets/localized/figures/en/562003e82eddaa67d5c1.png)](/assets/localized/figures/en/562003e82eddaa67d5c1.png)
+[![RK3528 · RK3528/RK3528A ストレージとワイヤレスインターフェイス: eMMC、FSPI、SDMMC、SDIO・PDF 33](/assets/localized/figures/en/562003e82eddaa67d5c1.webp)](/assets/localized/figures/en/562003e82eddaa67d5c1.webp)
 
 RK3528・CN・PDF 33
 
-[![RK3528 · RK3528/RK3528A ストレージとワイヤレスインターフェイス: eMMC、FSPI、SDMMC、SDIO・PDF 52](/assets/rk3528-hardware-series/rk3528-p52.png)](/assets/rk3528-hardware-series/rk3528-p52.png)
+[![RK3528 · RK3528/RK3528A ストレージとワイヤレスインターフェイス: eMMC、FSPI、SDMMC、SDIO・PDF 52](/assets/rk3528-hardware-series/rk3528-p52.webp)](/assets/rk3528-hardware-series/rk3528-p52.webp)
 
 RK3528・CN・PDF 52
 
-[![RK3528 · RK3528/RK3528A ストレージとワイヤレスインターフェイス: eMMC、FSPI、SDMMC、SDIO・PDF 35](/assets/localized/figures/en/e8ebfa6ca96512cf017d.png)](/assets/localized/figures/en/e8ebfa6ca96512cf017d.png)
+[![RK3528 · RK3528/RK3528A ストレージとワイヤレスインターフェイス: eMMC、FSPI、SDMMC、SDIO・PDF 35](/assets/localized/figures/en/e8ebfa6ca96512cf017d.webp)](/assets/localized/figures/en/e8ebfa6ca96512cf017d.webp)
 
 RK3528・CN・PDF 35
 
-[![RK3528A · RK3528/RK3528A ストレージとワイヤレスインターフェイス: eMMC、FSPI、SDMMC、SDIO・PDF 33](/assets/localized/figures/en/e20eb148771342295177.png)](/assets/localized/figures/en/e20eb148771342295177.png)
+[![RK3528A · RK3528/RK3528A ストレージとワイヤレスインターフェイス: eMMC、FSPI、SDMMC、SDIO・PDF 33](/assets/localized/figures/en/e20eb148771342295177.webp)](/assets/localized/figures/en/e20eb148771342295177.webp)
 
 RK3528A・CN・PDF 33
 
-[![RK3528A · RK3528/RK3528A ストレージとワイヤレスインターフェイス: eMMC、FSPI、SDMMC、SDIO・PDF 52](/assets/rk3528-hardware-series/rk3528a-p52.png)](/assets/rk3528-hardware-series/rk3528a-p52.png)
+[![RK3528A · RK3528/RK3528A ストレージとワイヤレスインターフェイス: eMMC、FSPI、SDMMC、SDIO・PDF 52](/assets/rk3528-hardware-series/rk3528a-p52.webp)](/assets/rk3528-hardware-series/rk3528a-p52.webp)
 
 RK3528A・CN・PDF 52
 
-[![RK3528A · RK3528/RK3528A ストレージとワイヤレスインターフェイス: eMMC、FSPI、SDMMC、SDIO・PDF 35](/assets/localized/figures/en/9b20c2551f0c1bfadac1.png)](/assets/localized/figures/en/9b20c2551f0c1bfadac1.png)
+[![RK3528A · RK3528/RK3528A ストレージとワイヤレスインターフェイス: eMMC、FSPI、SDMMC、SDIO・PDF 35](/assets/localized/figures/en/9b20c2551f0c1bfadac1.webp)](/assets/localized/figures/en/9b20c2551f0c1bfadac1.webp)
 
 RK3528A・CN・PDF 35
 

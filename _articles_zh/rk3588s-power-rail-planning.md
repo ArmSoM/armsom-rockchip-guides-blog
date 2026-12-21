@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/5b98d5a0abc864d81397.png"
+image: "/assets/localized/figures/en/5b98d5a0abc864d81397.webp"
 ---
 
 
@@ -42,11 +42,11 @@ RK3588S 有 PCIe2.0/SATA3.0 PHY0 和 PCIe2.0/SATA3.0/USB3.0 PHY2，两者各有 
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S 电源域：首次供电与未用 PHY · 2-46](/assets/localized/figures/en/5b98d5a0abc864d81397.png)](/assets/localized/figures/en/5b98d5a0abc864d81397.png)
+[![RK3588S 电源域：首次供电与未用 PHY · 2-46](/assets/localized/figures/en/5b98d5a0abc864d81397.webp)](/assets/localized/figures/en/5b98d5a0abc864d81397.webp)
 
 中文原稿 · PDF 60 · 2-46
 
-[![RK3588S 电源域：首次供电与未用 PHY · 2-47](/assets/localized/figures/en/14b57e59025cf409746c.png)](/assets/localized/figures/en/14b57e59025cf409746c.png)
+[![RK3588S 电源域：首次供电与未用 PHY · 2-47](/assets/localized/figures/en/14b57e59025cf409746c.webp)](/assets/localized/figures/en/14b57e59025cf409746c.webp)
 
 中文原稿 · PDF 61 · 2-47
 

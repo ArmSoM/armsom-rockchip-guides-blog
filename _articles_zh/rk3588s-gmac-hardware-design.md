@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/fa2416e5c1bf8ddcd498.png"
+image: "/assets/localized/figures/en/fa2416e5c1bf8ddcd498.webp"
 ---
 
 
@@ -43,11 +43,11 @@ TX 预留 SoC 端 0Ω，RX 在 PHY 端串 22Ω，MDIO 上拉 1.5–1.8kΩ。PHY 
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S 以太网硬件：GMAC、PHY 与时钟方向 · 2-139](/assets/localized/figures/en/fa2416e5c1bf8ddcd498.png)](/assets/localized/figures/en/fa2416e5c1bf8ddcd498.png)
+[![RK3588S 以太网硬件：GMAC、PHY 与时钟方向 · 2-139](/assets/localized/figures/en/fa2416e5c1bf8ddcd498.webp)](/assets/localized/figures/en/fa2416e5c1bf8ddcd498.webp)
 
 中文原稿 · PDF 133 · 2-139
 
-[![RK3588S 以太网硬件：GMAC、PHY 与时钟方向 · 2-140](/assets/localized/figures/en/7dc3ee07d8e3751d65b6.png)](/assets/localized/figures/en/7dc3ee07d8e3751d65b6.png)
+[![RK3588S 以太网硬件：GMAC、PHY 与时钟方向 · 2-140](/assets/localized/figures/en/7dc3ee07d8e3751d65b6.webp)](/assets/localized/figures/en/7dc3ee07d8e3751d65b6.webp)
 
 中文原稿 · PDF 135 · 2-140
 

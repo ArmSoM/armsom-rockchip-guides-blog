@@ -13,8 +13,8 @@ tags:
 - Android
 - rk30sdk
 - Device Tree
-image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png
-social_image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png
+image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.webp
+social_image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.webp
 social_image_alt: Product label, running device tree and assembly BOM provide different evidence of identity
 ---
 
@@ -34,7 +34,7 @@ adb shell getprop ro.build.fingerprint
 adb exec-out cat /sys/firmware/devicetree/base/compatible | tr '\000' '\n'
 ```
 
-![Product label, running device tree and assembly BOM provide different evidence of identity](/assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png)
+![Product label, running device tree and assembly BOM provide different evidence of identity](/assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.webp)
 
 ## Match the hardware records
 

@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Two videos of the same size may put completely different pressures on hardware and players. To build an Orange Pi or ArmSoM playback terminal, first create a stream data card for the failed file.
@@ -41,7 +41,7 @@ Replace sample.mp4 with your own test file.
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [ffprobe document of FFmpeg](https://ffmpeg.org/ffprobe.html)

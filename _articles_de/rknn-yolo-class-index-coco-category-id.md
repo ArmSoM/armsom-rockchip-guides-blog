@@ -14,8 +14,8 @@ tags:
 - RKNN
 - YOLOv8
 - COCO
-image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png
-social_image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png
+image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.webp
+social_image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.webp
 social_image_alt: Modellindex 11 steht für stop sign mit COCO-ID 13; die 12 ist übersprungen.
 ---
 
@@ -27,7 +27,7 @@ Für ein festes Bild auf dem ArmSoM-Board den nullbasierten Klassenindex, die na
 
 Im COCO-Beispiel für YOLOv8 aus dem Rockchip Model Zoo steht Index 0 für person und die Datensatz-ID 1. Aussagekräftiger ist Index 11. Er steht für stop sign mit ID 13. Wer pauschal eins addiert, schreibt 12. Ein Test allein mit person findet den Fehler nicht.
 
-![Modellindex 11 steht für stop sign mit COCO-ID 13; die 12 ist übersprungen.](/assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png)
+![Modellindex 11 steht für stop sign mit COCO-ID 13; die 12 ist übersprungen.](/assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.webp)
 
 *Modellindex 11 steht für stop sign mit COCO-ID 13; die 12 ist übersprungen.*
 

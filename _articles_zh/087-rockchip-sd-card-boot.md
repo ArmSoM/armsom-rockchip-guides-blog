@@ -46,7 +46,7 @@ Rockchip 将 SD 卡划分为常规 SD 卡、SD 升级卡、SD 启动卡和 SD �
 
 Rockchip 提供专用工具制作 `update.img`。使用 Rockchip SDK 时，可进入 `RKTools/linux/Linux_Pack_Firmware/rockdev/` 目录，如下。
 
-![固件打包目录 — 配图（中文稿对应位置），PDF 第 4](/assets/localized/figures/en/d19dee7a517df074199d.png)
+![固件打包目录 — 配图（中文稿对应位置），PDF 第 4](/assets/localized/figures/en/d19dee7a517df074199d.webp)
 
 *固件打包目录 — 配图（中文稿对应位置），PDF 第 4*
 
@@ -107,7 +107,7 @@ recover-script recover-script
 
 SD 升级卡由 RK 工具制作，用于通过 SD 卡升级本地存储（例如 eMMC、nand flash）中的系统，无需 PC 或网络。启动代码写入 SD 卡保留区，固件拷贝到可见分区。主控从 SD 卡启动后，由启动代码和升级代码把固件烧写到本地主存储。SD 升级卡还支持 PCBA 测试和 Demo 文件拷贝，使固件升级脱离 PC，提高生产效率。制作流程如下。
 
-![升级卡创建界面 — 配图（中文稿对应位置），PDF 第 6](/docs/rockchip-sd-card-boot/assets/cn-p06.png)
+![升级卡创建界面 — 配图（中文稿对应位置），PDF 第 6](/docs/rockchip-sd-card-boot/assets/cn-p06.webp)
 
 *升级卡创建界面 — 配图（中文稿对应位置），PDF 第 6*
 
@@ -162,7 +162,7 @@ SD 升级卡由 RK 工具制作，用于通过 SD 卡升级本地存储（例如
 
 SD 启动卡由 RK 工具制作，使设备系统直接从 SD 卡启动，便于更新新编译的固件而无需烧写设备存储，也可作为设备主存储。主要用于系统从 SD 卡启动或 PCBA 测试。注意：PCBA 测试只是 recovery 下的一个功能项，升级卡和启动卡均可使用。制作流程如下。
 
-![启动卡创建界面 — 配图（中文稿对应位置），PDF 第 8](/docs/rockchip-sd-card-boot/assets/cn-p08.png)
+![启动卡创建界面 — 配图（中文稿对应位置），PDF 第 8](/docs/rockchip-sd-card-boot/assets/cn-p08.webp)
 
 *启动卡创建界面 — 配图（中文稿对应位置），PDF 第 8*
 
@@ -217,7 +217,7 @@ SD 启动卡由 RK 工具制作，使设备系统直接从 SD 卡启动，便于
 
 SD 修复卡功能类似升级卡，但固件升级发生在 pre-loader（miniloader）的 SD 卡升级代码中。工具先把启动代码写入 SD 卡保留区，再把固件拷贝到可见分区。主控从 SD 卡启动时，升级代码将固件更新到本地主存储。主要用于设备固件损坏后，通过 SD 卡修复设备。制作流程如下。
 
-![修复卡创建界面 — 配图（中文稿对应位置），PDF 第 10](/docs/rockchip-sd-card-boot/assets/cn-p10.png)
+![修复卡创建界面 — 配图（中文稿对应位置），PDF 第 10](/docs/rockchip-sd-card-boot/assets/cn-p10.webp)
 
 *修复卡创建界面 — 配图（中文稿对应位置），PDF 第 10*
 
@@ -313,7 +313,7 @@ SD 卡 boot 流程分为 pre-loader/SPL 启动流程和 U-Boot 启动流程。pr
 
 ### 5.1 pre-loader 启动流程
 
-![pre-loader 流程原图 — 配图（中文稿对应位置），PDF 第 13](/assets/localized/figures/en/a8e55ee227fc3d36dad6.png)
+![pre-loader 流程原图 — 配图（中文稿对应位置），PDF 第 13](/assets/localized/figures/en/a8e55ee227fc3d36dad6.webp)
 
 *pre-loader 流程原图 — 配图（中文稿对应位置），PDF 第 13*
 
@@ -321,7 +321,7 @@ SD 卡 boot 流程分为 pre-loader/SPL 启动流程和 U-Boot 启动流程。pr
 
 ### 5.2 SPL 启动流程
 
-![SPL 流程矢量原图裁取 — 配图（中文稿对应位置），PDF 第 14](/assets/localized/figures/en/66cb5fc743393af77de5.png)
+![SPL 流程矢量原图裁取 — 配图（中文稿对应位置），PDF 第 14](/assets/localized/figures/en/66cb5fc743393af77de5.webp)
 
 *SPL 流程矢量原图裁取 — 配图（中文稿对应位置），PDF 第 14*
 
@@ -329,11 +329,11 @@ Start → SPL → 查找存储设备。无 SD 卡时查找其他存储设备；�
 
 ### 5.3 U-Boot 启动流程
 
-![U-Boot 流程第一部分 — 配图（中文稿对应位置），PDF 第 16](/assets/localized/figures/en/35afd9142cf27bd3e13a.png)
+![U-Boot 流程第一部分 — 配图（中文稿对应位置），PDF 第 16](/assets/localized/figures/en/35afd9142cf27bd3e13a.webp)
 
 *U-Boot 流程第一部分 — 配图（中文稿对应位置），PDF 第 16*
 
-![U-Boot 流程跨页续图 — 配图（中文稿对应位置），PDF 第 17](/assets/localized/figures/en/04aba36daf1f84840448.png)
+![U-Boot 流程跨页续图 — 配图（中文稿对应位置），PDF 第 17](/assets/localized/figures/en/04aba36daf1f84840448.webp)
 
 *U-Boot 流程跨页续图 — 配图（中文稿对应位置），PDF 第 17*
 

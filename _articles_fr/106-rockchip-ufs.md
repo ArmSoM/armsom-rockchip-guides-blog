@@ -593,7 +593,7 @@ Après avoir obtenu l'accès à Redmine, téléchargez ufs-utils depuis [le lien
 
 ### 10.2 Renseignements sur les rapports du SH {#102-hs-gear-information}
 
-![Équipement HS: Anglais PDF original](/docs/rockchip-ufs/assets/en-p017-figure-01.png)
+![Équipement HS: Anglais PDF original](/docs/rockchip-ufs/assets/en-p017-figure-01.webp)
 
 *HS Équipement: Anglais PDF original*
 

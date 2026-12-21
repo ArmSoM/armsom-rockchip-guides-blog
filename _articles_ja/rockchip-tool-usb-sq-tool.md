@@ -30,7 +30,7 @@ translation_method: machine-assisted; editorial review pending
 ソースRK3562の例は、`]`で終了します。それは保持され、直接コンパイルできません。 楕円は、パッチを完成させない、インサートポイントのスケッチです。 数字は、元の中国V1.4.0の数字です。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p04-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p04-f01.png" alt="USBプラットフォームとPHYタイプを選択します。" width="744" height="747" style="width:100%;max-width:744px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p04-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p04-f01.webp" alt="USBプラットフォームとPHYタイプを選択します。" width="744" height="747" style="width:100%;max-width:744px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図1: USBプラットフォームとPHYタイプを選択します</strong></figcaption>
 </figure>
 
@@ -39,7 +39,7 @@ translation_method: machine-assisted; editorial review pending
 RK3399 USB2.0はTYPE-C0、TYPE-C1、HOST0およびHOST1を支えます。 調整手順:
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p05-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p05-f01.png" alt="RK3399 USB2.0 PHYの調整インターフェイス" width="984" height="1002" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p05-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p05-f01.webp" alt="RK3399 USB2.0 PHYの調整インターフェイス" width="984" height="1002" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図2:RK3399 USB2.0 PHYチューニングインターフェース</strong></figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ RK3399 USB2.0はTYPE-C0、TYPE-C1、HOST0およびHOST1を支えます。 調整
 RK3568 USB2.0はOTG、HOST1、HOST2およびHOST3を支えます。 調整手順:
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p07-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p07-f01.png" alt="RK3568 USB2.0 PHY パラメータとコード出力" width="984" height="1025" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p07-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p07-f01.webp" alt="RK3568 USB2.0 PHY パラメータとコード出力" width="984" height="1025" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図3:RK3568 USB2.0 PHYパラメータとコード出力</strong></figcaption>
 </figure>
 
@@ -110,7 +110,7 @@ RK3568 は、閾値の切断を解除します。ホストの切断検出チュ�
 1) USB2.0 デバイスを解凍しない。 削除が切断ログを生成しない場合は、次の改善を試してください。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p09-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p09-f01.png" alt="EOP の事前エンファシスオプション" width="984" height="381" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p09-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p09-f01.webp" alt="EOP の事前エンファシスオプション" width="984" height="381" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図4: EOP の事前エンファシスオプション</strong></figcaption>
 </figure>
 
@@ -129,7 +129,7 @@ RK356X B_Sessionvalidチューニングは、USBデバイス(ADB/MTP)を認識�
 RK3588 USB2.0はタイプC0、タイプC1、USB2.0 HOST0およびUSB2.0 HOST1を支えます。 ステップ:
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p10-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p10-f01.png" alt="RK3588 USB2.0 PHYの調整インターフェイス" width="984" height="828" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p10-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p10-f01.webp" alt="RK3588 USB2.0 PHYの調整インターフェイス" width="984" height="828" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図5:RK3588 USB2.0 PHY調整インターフェイス</strong></figcaption>
 </figure>
 
@@ -157,7 +157,7 @@ RK3588 USB2.0はタイプC0、タイプC1、USB2.0 HOST0およびUSB2.0 HOST1を
 RK3588 USB3.1の調整はUSB3-OTG0 (USB3&amp;Dpの櫛Phy0)、カバーします USB3-OTG1 (USB3&amp;Dpの櫛Phy1)およびUSB3-HOST2 (USB3&amp;PCIE&amp;SATAの櫛Phy)。 ステップ:
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p12-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p12-f01.png" alt="RK3588 USB3.1 PHYの港および変数" width="984" height="1041" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p12-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p12-f01.webp" alt="RK3588 USB3.1 PHYの港および変数" width="984" height="1041" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図6:RK3588 USB3.1 PHYポートとパラメータ</strong></figcaption>
 </figure>
 
@@ -190,7 +190,7 @@ RK3588 USB3.1の調整はUSB3-OTG0 (USB3&amp;Dpの櫛Phy0)、カバーします 
 RV1106 USB2.0は、プレエンファシス、その強度、ODT、目の高さ、スクリュック、バリド、および切断しきい値をサポートしています。 RV1103 と RV1103B は VBUS DET パッケージ ピンを欠いているため、Bvalid を調整できません。他のオプションは RV1106 にマッチします。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p14-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p14-f01.png" alt="RV1106 USB2.0 PHYの調整インターフェイス" width="984" height="960" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p14-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p14-f01.webp" alt="RV1106 USB2.0 PHYの調整インターフェイス" width="984" height="960" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図7:RV1106 USB2.0 PHY調整インターフェイス</strong></figcaption>
 </figure>
 
@@ -211,7 +211,7 @@ RV1106 USB2.0は、プレエンファシス、その強度、ODT、目の高さ�
 RV1109 USB2.0は、足のレート、目の高さ、スクリュックをサポートし、しきい値を切断します。 RV1126 には同じオプションがあります。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p15-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p15-f01.png" alt="RV1109 USB2.0 PHYの調整インターフェイス" width="984" height="666" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p15-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p15-f01.webp" alt="RV1109 USB2.0 PHYの調整インターフェイス" width="984" height="666" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図8:RV1109 USB2.0 PHY調整インターフェイス</strong></figcaption>
 </figure>
 
@@ -229,7 +229,7 @@ RV1109 USB2.0は、足のレート、目の高さ、スクリュックをサポ�
 RK3528 USB3.1は完全なTxswingおよびTxmarginの低い振動およびTxmargin、Tx Deemphasisおよびブーストのレベルを支えます。 RK3562 と RK3568 は、これらのオプションを共有します。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p16-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p16-f01.png" alt="RK3528 USB3.1 PHYの調整インターフェイス" width="984" height="687" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p16-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p16-f01.webp" alt="RK3528 USB3.1 PHYの調整インターフェイス" width="984" height="687" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図9:RK3528 USB3.1 PHY調整インターフェイス</strong></figcaption>
 </figure>
 

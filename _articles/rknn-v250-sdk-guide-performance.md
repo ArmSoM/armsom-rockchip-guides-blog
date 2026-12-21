@@ -71,7 +71,7 @@ Sources and proofreading: Chinese follows Chinese V2.5.0 (182 pages); English, R
 
 When deploying a model, after getting the results running correctly, users will have further performance optimization needs. This section describes how to tune the model from the perspective of the complete model performance optimization flow. It then elaborates on the operations most commonly used by users: model performance analysis, graph-level optimization, and operator-level optimization. The complete optimization flow is shown in the following figure:
 
-![Figure 5-2 Model performance optimization flow ](/assets/localized/figures/en/d1af845bc2adbdbbbddd.png)
+![Figure 5-2 Model performance optimization flow ](/assets/localized/figures/en/d1af845bc2adbdbbbddd.webp)
 
 Figure 5-2 Model performance optimization flow
 
@@ -162,11 +162,11 @@ rknn.eval_perf()
 
 The performance analysis report information is as follows (only the performance-related parts are excerpted)
 
-![Figure 5-3 Performance analysis report ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-01.png)
+![Figure 5-3 Performance analysis report ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-01.webp)
 
 Figure 5-3 Performance analysis report
 
-![Figure 5-4 Performance analysis report ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-02.png)
+![Figure 5-4 Performance analysis report ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-02.webp)
 
 Figure 5-4 Performance analysis report
 
@@ -176,7 +176,7 @@ You can quickly locate the desired information from the overall performance prof
 
 As shown in the figure below, you can find the highly time-consuming operators from the Time column and optimize them first. You can also look at the Op Type column to find out whether the highly time-consuming operators belong to the same OpType, so that they can be optimized uniformly.
 
-![Figure 5-5 Performance analysis of highly time-consuming operators ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-03.png)
+![Figure 5-5 Performance analysis of highly time-consuming operators ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-03.webp)
 
 Figure 5-5 Performance analysis of highly time-consuming operators
 
@@ -186,7 +186,7 @@ It is worth noting that a highly time-consuming operator is not necessarily an i
 
 As shown in the figure below, you can see that some highly time-consuming operators run on the CPU. Converting these CPU operators to run on the NPU can greatly mitigate the impact of their high time consumption. Generally speaking, most of users' performance optimization problems are solved after converting the CPU operators to NPU. Therefore, pay special attention to the time consumption of CPU operators.
 
-![Figure 5-6 CPU operator performance analysis ](/assets/images/rknn-v250/sdk-guide/en/p165-figure-01.png)
+![Figure 5-6 CPU operator performance analysis ](/assets/images/rknn-v250/sdk-guide/en/p165-figure-01.webp)
 
 Figure 5-6 CPU operator performance analysis
 
@@ -204,7 +204,7 @@ When considering the high time consumption of NPU operators, you can use the thr
 
 As shown in the figure below:
 
-![Figure 5-7 NPU operator performance bottleneck analysis ](/assets/images/rknn-v250/sdk-guide/en/p166-figure-01.png)
+![Figure 5-7 NPU operator performance bottleneck analysis ](/assets/images/rknn-v250/sdk-guide/en/p166-figure-01.webp)
 
 Figure 5-7 NPU operator performance bottleneck analysis
 
@@ -230,7 +230,7 @@ For non-NPU ops, some equivalent graph transformations can be made to replace th
 
 For example, in the figure below, taking the shufflenetv2_0.5 model as an example, the channel shuffle operation in it is replaced with an approximate convolution. The weight values are 0/1, which can achieve the effect of rearranging data. If the Transpose and Reshape operations cannot be implemented on the NPU, these operators can be consolidated into a Conv operator to achieve the data rearrangement.
 
-![Figure 5-8 Convolution rearrangement ](/assets/images/rknn-v250/sdk-guide/en/p167-figure-01.png)
+![Figure 5-8 Convolution rearrangement ](/assets/images/rknn-v250/sdk-guide/en/p167-figure-01.webp)
 
 Figure 5-8 Convolution rearrangement
 
@@ -242,7 +242,7 @@ Although the RKNN software stack performs a certain degree of graph optimization
 
 For example, in the figure below, without changing the correctness of the calculation, by adjusting the order of the Transpose and Clip operators, Conv and Clip are fused in the operation, improving performance.
 
-![Figure 5-9 Operator graph optimization/fusion ](/assets/images/rknn-v250/sdk-guide/en/p168-figure-01.png)
+![Figure 5-9 Operator graph optimization/fusion ](/assets/images/rknn-v250/sdk-guide/en/p168-figure-01.webp)
 
 Figure 5-9 Operator graph optimization/fusion
 
@@ -265,7 +265,7 @@ For example, the figure below shows the equivalent graph transformation of Yolov
 
 Solution source: https://github.com/ultralytics/yolov5/issues/4825
 
-![Figure 5-10 Operator equivalent graph transformation ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-01.png)
+![Figure 5-10 Operator equivalent graph transformation ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-01.webp)
 
 Figure 5-10 Operator equivalent graph transformation
 
@@ -275,7 +275,7 @@ When certain operators are computed multiple times in succession, they can be si
 
 For example, in the figure below, similar operators can be merged by simply adjusting the order of the graph.
 
-![Figure 5-11 Operator merging of similar terms ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-02.png)
+![Figure 5-11 Operator merging of similar terms ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-02.webp)
 
 Figure 5-11 Operator merging of similar terms
 
@@ -283,7 +283,7 @@ Some graph structures have common parts with same-type operations that can be re
 
 For example, in the figure below, by adjusting the operator order, the repetitive operators of the same type can be extracted separately so that the operation is executed only once.
 
-![Figure 5-12 Repetitive operator merging ](/assets/images/rknn-v250/sdk-guide/en/p170-figure-01.png)
+![Figure 5-12 Repetitive operator merging ](/assets/images/rknn-v250/sdk-guide/en/p170-figure-01.webp)
 
 Figure 5-12 Repetitive operator merging
 
@@ -346,7 +346,7 @@ Table 5-4 RK3562
 
 For operators of the same scale, a size with a larger Width and a smaller Height is more friendly to DDR reading and writing. As shown in the figure below, the convolution efficiency of the right figure is higher than that of the left figure
 
-![Figure 5-13 Comparison of convolutions of the same specification ](/assets/images/rknn-v250/sdk-guide/en/p172-figure-01.png)
+![Figure 5-13 Comparison of convolutions of the same specification ](/assets/images/rknn-v250/sdk-guide/en/p172-figure-01.webp)
 
 Figure 5-13 Comparison of convolutions of the same specification
 
@@ -393,11 +393,11 @@ The above discussion only examines the factors that affect utilization due to in
 
 The RKNN software stack will match certain specific graph relationships into custom operators, as shown in the figure below. If they are not fused into the corresponding operators, you can check whether the connection relationships are different, resulting in no match.
 
-![Figure 5-14 Glu subgraph fusion ](/assets/images/rknn-v250/sdk-guide/en/p173-figure-01.png)
+![Figure 5-14 Glu subgraph fusion ](/assets/images/rknn-v250/sdk-guide/en/p173-figure-01.webp)
 
 Figure 5-14 Glu subgraph fusion
 
-![Figure 5-15 LayerNorm subgraph fusion ](/assets/images/rknn-v250/sdk-guide/en/p174-figure-01.png)
+![Figure 5-15 LayerNorm subgraph fusion ](/assets/images/rknn-v250/sdk-guide/en/p174-figure-01.webp)
 
 Figure 5-15 LayerNorm subgraph fusion
 

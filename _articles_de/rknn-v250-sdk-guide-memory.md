@@ -264,7 +264,7 @@ Bei serieller Ausführung mehrerer Modelle wird der Zwischentensorspeicher zwisc
 
 Im Beispiel benötigt der Internal Tensor von Modell 1 mehr Speicher als der von Modell 2. Bei serieller Ausführung reicht ein gemeinsam genutzter Block im Bereich 0x00000000~0x000c4000. Nach Modell 1 kann Modell 2 darin Internal-Tensor-Daten lesen und schreiben, wodurch Speicher gespart wird.
 
-![Abbildung 5-16. Zwei Modelle teilen denselben Adressraum für Internal Tensor ](/assets/images/rknn-v250/sdk-guide/en/p179-figure-01.png)
+![Abbildung 5-16. Zwei Modelle teilen denselben Adressraum für Internal Tensor ](/assets/images/rknn-v250/sdk-guide/en/p179-figure-01.webp)
 
 Abbildung 5-16. Zwei Modelle teilen denselben Adressraum für Internal Tensor
 
@@ -300,7 +300,7 @@ int rknn_dup_context(rknn_context* context_in,rknn_context* context_out)
 
 context_in ist der bereits initialisierte Kontext; context_out verwendet context_in wieder. In der Abbildung besitzen beide Kontexte dieselbe Modellstruktur und können daher wiederverwendet werden.
 
-![Abbildung 5-17. Kontextwiederverwendung zweier gleicher Modelle ](/assets/images/rknn-v250/sdk-guide/en/p181-figure-01.png)
+![Abbildung 5-17. Kontextwiederverwendung zweier gleicher Modelle ](/assets/images/rknn-v250/sdk-guide/en/p181-figure-01.webp)
 
 Abbildung 5-17. Kontextwiederverwendung zweier gleicher Modelle
 
@@ -310,7 +310,7 @@ Modelle unterschiedlicher Auflösung mit denselben Gewichten können diese zur S
 
 Im folgenden Diagramm sind die Gewichte der Modelle A und B vollständig identisch.
 
-![Abbildung 5-18. Gemeinsame Gewichte zweier Modelle unterschiedlicher Auflösung ](/assets/images/rknn-v250/sdk-guide/en/p182-figure-01.png)
+![Abbildung 5-18. Gemeinsame Gewichte zweier Modelle unterschiedlicher Auflösung ](/assets/images/rknn-v250/sdk-guide/en/p182-figure-01.webp)
 
 Abbildung 5-18. Gemeinsame Gewichte zweier Modelle unterschiedlicher Auflösung
 

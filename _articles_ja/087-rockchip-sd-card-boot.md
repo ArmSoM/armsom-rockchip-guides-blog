@@ -54,7 +54,7 @@ Rockchip は、通常の SD カード、SD アップグレード カード、SD 
 
 Rockchip は、`update.img` を作成するための専用ツールを提供しています。以下に示すように、Rockchip SDK で `RKTools/linux/Linux_Pack_Firmware/rockdev/` を開きます。
 
-![ファームウェアパッケージディレクトリ — 中国オリジナル、PDF p. 日 時](/assets/localized/figures/en/d19dee7a517df074199d.png)
+![ファームウェアパッケージディレクトリ — 中国オリジナル、PDF p. 日 時](/assets/localized/figures/en/d19dee7a517df074199d.webp)
 
 *ファームウェアパッケージディレクトリ — 中国オリジナル、PDF p. ワンルーム
 
@@ -115,7 +115,7 @@ recover-script recover-script
 
 RK ツールは、PC やネットワークなしで eMMC や NAND フラッシュなどのローカルストレージでシステムを更新するために SD アップグレード カードを作成します。 ブート コードは、カードの予約済みエリアと可視パーティションにコピーされたファームウェアに書かれています。 コントローラがカードからブートをブートし、コードをアップグレードすると、ファームウェアをローカルメインストレージに書き込みます。 アップグレードカードは、PCBA テストとデモファイルをコピーして、PC 独立アップデートを有効にし、生産効率を向上させることができます。 作成手順は次のとおりです。
 
-![アップグレードカード作成ダイアログ — 中国語オリジナル、PDF p 6 の 6](/docs/rockchip-sd-card-boot/assets/cn-p06.png)
+![アップグレードカード作成ダイアログ — 中国語オリジナル、PDF p 6 の 6](/docs/rockchip-sd-card-boot/assets/cn-p06.webp)
 
 *カード作成ダイアログ - 中国語オリジナル、PDF p 6* の
 
@@ -170,7 +170,7 @@ RK ツールは、PC やネットワークなしで eMMC や NAND フラッシ�
 
 RK ツールは SD ブート カードを作成し、デバイスがカードから直接起動できるようにします。これにより、デバイス ストレージをフラッシュすることなく、新しくコンパイルされたファームウェアを簡単に更新できるようになります。カードはメインストレージとしても機能します。その主な用途は、SD ブートと PCBA テストです。 PCBA テストは単なる回復機能であり、アップグレード カードとブート カードの両方で利用できます。作成手順は以下の通りです。
 
-![ブートカード作成ダイアログ — 中国オリジナル、PDF p. 日 時 分](/docs/rockchip-sd-card-boot/assets/cn-p08.png)
+![ブートカード作成ダイアログ — 中国オリジナル、PDF p. 日 時 分](/docs/rockchip-sd-card-boot/assets/cn-p08.webp)
 
 *ブートカード作成ダイアログ — 中国語オリジナル、PDF p 8* の
 
@@ -225,7 +225,7 @@ RK ツールは SD ブート カードを作成し、デバイスがカードか
 
 リペア カードはアップグレード カードと同様に機能しますが、ファームウェアのアップデートはプリローダー (ミニローダー) の SD アップグレード コードで行われます。このツールはまずブート コードを予約領域に書き込み、次にファームウェアを可視パーティションにコピーします。コントローラーが SD から起動すると、アップグレード コードによってローカルのメイン ストレージが更新されます。これは主に、ファームウェアが破損したデバイスを修復します。作成手順は以下の通りです。
 
-![修理カード作成ダイアログ — 中国オリジナル、PDF p. 日 時 分](/docs/rockchip-sd-card-boot/assets/cn-p10.png)
+![修理カード作成ダイアログ — 中国オリジナル、PDF p. 日 時 分](/docs/rockchip-sd-card-boot/assets/cn-p10.webp)
 
 *リペアカード作成ダイアログ — 中国語オリジナル、PDF p 日 時
 
@@ -321,7 +321,7 @@ SD ブートは、プリローダー/SPL ステージと U-Boot ステージで�
 
 ### 5.1 プリローダーのブート フロー {#51-pre-loader-boot-flow}
 
-![オリジナルプリローダーフロー — 中国原本、PDF p 日 時 分](/assets/localized/figures/en/a8e55ee227fc3d36dad6.png)
+![オリジナルプリローダーフロー — 中国原本、PDF p 日 時 分](/assets/localized/figures/en/a8e55ee227fc3d36dad6.webp)
 
 *オリジナルプレローダーフロー — 中国原本、PDF p 日 時
 
@@ -329,7 +329,7 @@ SD ブートは、プリローダー/SPL ステージと U-Boot ステージで�
 
 ### 5.2 SPL ブート フロー {#52-spl-boot-flow}
 
-![オリジナルのベクトル図から抽出されたSPLフロー - 中国オリジナル、PDF p。 日 時 時](/assets/localized/figures/en/66cb5fc743393af77de5.png)
+![オリジナルのベクトル図から抽出されたSPLフロー - 中国オリジナル、PDF p。 日 時 時](/assets/localized/figures/en/66cb5fc743393af77de5.webp)
 
 *SPLフローは、元のベクトル図から抽出されたものです。中国原本、PDF p。 14* の
 
@@ -337,11 +337,11 @@ SD ブートは、プリローダー/SPL ステージと U-Boot ステージで�
 
 ### 5.3 U-Boot の起動フロー {#53-u-boot-boot-flow}
 
-![U-Boot フロー、最初の部分 — 中国オリジナル、PDF p。 16 日](/assets/localized/figures/en/35afd9142cf27bd3e13a.png)
+![U-Boot フロー、最初の部分 — 中国オリジナル、PDF p。 16 日](/assets/localized/figures/en/35afd9142cf27bd3e13a.webp)
 
 ※U-Boot フロー、最初の部分 — 中国オリジナル、PDF p。 16* の
 
-![U-Boot フロー、次の PDF ページでの継続 - 中国オリジナル、PDF p。 17 日](/assets/localized/figures/en/04aba36daf1f84840448.png)
+![U-Boot フロー、次の PDF ページでの継続 - 中国オリジナル、PDF p。 17 日](/assets/localized/figures/en/04aba36daf1f84840448.webp)
 
 ※U-Boot フロー、PDF ページの継続 - 中国語オリジナル、PDF p。 17* 日
 

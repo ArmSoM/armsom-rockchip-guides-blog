@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Der PCIe-Erweiterungspfad des Raspberry Pi 5 unterscheidet sich von der M.2-Schnittstelle auf dem Sige7-Board, und auch der Gehäuseraum, die Verkabelung und die Wartungsanforderungen für die beiden Konfigurationen ändern sich.
@@ -42,7 +42,7 @@ Bestimmen Sie, ob das Festplatten-Rack einzeln zerlegt werden kann, ob das urspr
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Raspberry Pi 5 Produktspezifikationen](https://www.raspberrypi.com/products/raspberry-pi-5/)

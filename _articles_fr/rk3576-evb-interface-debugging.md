@@ -15,7 +15,7 @@ tags:
 - RK3576
 - conception matérielle
 - ArmSoM
-image: /assets/hardware-reference-20261110/rk3576-evb-p12.png
+image: /assets/hardware-reference-20261110/rk3576-evb-p12.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -31,7 +31,7 @@ Le manuel cible `RK_EVB1_RK3576_LP4XD200P132SD6_V10_20231211YWQ_final`. Son tabl
 
 
 
-[![RK3576 EVB1 schéma du système](/assets/hardware-reference-20261110/rk3576-evb-p12.png)](/assets/hardware-reference-20261110/rk3576-evb-p12.png)
+[![RK3576 EVB1 schéma du système](/assets/hardware-reference-20261110/rk3576-evb-p12.webp)](/assets/hardware-reference-20261110/rk3576-evb-p12.webp)
 
 *RK3576 EVB1 schéma système — figure originale chinoise; aucune figure anglaise correspondante n'a été trouvée dans ce lot. `Rockchip_RK3576_EVB1_User_Guide_V1.0_CN.pdf`, PDF p. 12.*
 
@@ -43,7 +43,7 @@ Le Type-C principal gère le téléchargement et le mode Alt DP; un autre Type-C
 
 
 
-[![Mise en page de l'interface RK3576 EVB1](/assets/localized/figures/en/1002bd9a0aab9fc17048.png)](/assets/localized/figures/en/1002bd9a0aab9fc17048.png)
+[![Mise en page de l'interface RK3576 EVB1](/assets/localized/figures/en/1002bd9a0aab9fc17048.webp)](/assets/localized/figures/en/1002bd9a0aab9fc17048.webp)
 
 *RK3576 EVB1 interface layout — chiffre chinois original; aucun chiffre anglais correspondant n'a été trouvé dans ce lot. `Rockchip_RK3576_EVB1_User_Guide_V1.0_CN.pdf`, PDF p. 14.*
 
@@ -72,7 +72,7 @@ C'est un exemple source, pas un paramètre pour chaque version de logiciel. Cons
 
 
 
-[![Arbre de puissance RK3576 EVB1](/assets/hardware-reference-20261110/rk3576-evb-p23.png)](/assets/hardware-reference-20261110/rk3576-evb-p23.png)
+[![Arbre de puissance RK3576 EVB1](/assets/hardware-reference-20261110/rk3576-evb-p23.webp)](/assets/hardware-reference-20261110/rk3576-evb-p23.webp)
 
 *RK3576 EVB1 arbre de puissance — figure originale chinoise; aucune figure anglaise correspondante n'a été trouvée dans ce lot. `Rockchip_RK3576_EVB1_User_Guide_V1.0_CN.pdf`, PDF p. 23.*
 

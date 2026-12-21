@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 ROCK 5 或 Sige7 的存储测试应分别观察盘控制器与 SoC 的温度和吞吐变化。只给 CPU 换散热器未必解决持续写入问题。
@@ -41,7 +41,7 @@ ROCK 5 或 Sige7 的存储测试应分别观察盘控制器与 SoC 的温度和�
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B 官方常见问题](https://docs.radxa.com/en/rock5/rock5b/faq)

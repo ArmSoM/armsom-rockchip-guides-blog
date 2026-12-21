@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Les terminaux équipés de caméras s'appuient sur des pilotes de noyau, des arborescences de périphériques, des micrologiciels et des outils de l'espace utilisateur. Lors de la mise à niveau des appareils ROCK 5B ou ArmSoM, exécutez d'abord une régression commerciale complète sur un prototype du même matériel.
@@ -33,7 +33,7 @@ Laissez l'équipement pilote expérimenter le démarrage hors tension, l'acquisi
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Manuel rsetup pour Radxa OS](https://docs.radxa.com/en/rock5/rock5b/radxa-os/rsetup)

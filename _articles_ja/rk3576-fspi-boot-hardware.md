@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p45.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p45.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ SoCでCLKに0Ωを予約します。 50Ωのシングルエンドルーティン
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576 FSPI ブートハードウェア:NOR/NAND、電圧およびチップ選択のデフォルト・2-24](/assets/rk3576-hardware-series-2/rk3576-en-p45.png)](/assets/rk3576-hardware-series-2/rk3576-en-p45.png)
+[![RK3576 FSPI ブートハードウェア:NOR/NAND、電圧およびチップ選択のデフォルト・2-24](/assets/rk3576-hardware-series-2/rk3576-en-p45.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p45.webp)
 
 オリジナル・PDF 45・2-24
 
-[![RK3576 FSPI ブートハードウェア:NOR/NAND、電圧およびチップ選択のデフォルト・2-25](/assets/rk3576-hardware-series-2/rk3576-en-p47.png)](/assets/rk3576-hardware-series-2/rk3576-en-p47.png)
+[![RK3576 FSPI ブートハードウェア:NOR/NAND、電圧およびチップ選択のデフォルト・2-25](/assets/rk3576-hardware-series-2/rk3576-en-p47.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p47.webp)
 
 オリジナル・PDF 47・2-25
 

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 ログ、データベース トランザクション、一時ファイル、アップロード キャッシュはすべて、主要な書き込みソースにすることができます。まず、一般的なシフトに従ってターゲット ボードをサンプリングし、それを特定のメモリ デバイスの耐久性情報と比較します。
@@ -33,7 +33,7 @@ image: /assets/rk3576/cm5.png
 
 ## ボードの技術資料
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-cm5) · [CM5 · 製品ページ](https://www.armsom.org/cm5)
 - [ArmSoM CM5 キャリアボード設計：Raspberry Pi の試作から製品へ](https://blog.armsom.org/ja/articles/019-cm5-carrier-production/)

@@ -15,7 +15,7 @@ tags:
 - RK3506
 - ハードウェア設計
 - ArmSoM
-image: /assets/localized/figures/en/64993f05322c0f0d4cc5.png
+image: /assets/localized/figures/en/64993f05322c0f0d4cc5.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -116,23 +116,23 @@ DDR2/3Lテーブルは、50Ω±10%のシングルエンドと100Ω±10%の差分
 
 中国語のみのオリジナルは、このバッチでご利用いただけます。 同じソースイメージを4言語で使用し、図文を保持する。画像ラベルは翻訳されていない。 編集可能。 ページの数字は、物理的なPDFページです。
 
-[![RK3506 DDR、eMMCおよびFSPI:回路とルーティング・PDF 28](/assets/localized/figures/en/64993f05322c0f0d4cc5.png)](/assets/localized/figures/en/64993f05322c0f0d4cc5.png)
+[![RK3506 DDR、eMMCおよびFSPI:回路とルーティング・PDF 28](/assets/localized/figures/en/64993f05322c0f0d4cc5.webp)](/assets/localized/figures/en/64993f05322c0f0d4cc5.webp)
 
 PDF 112 データシート
 
-[![RK3506 DDR、eMMCおよびFSPI:回路とルーティング・PDF 30](/assets/localized/figures/en/f7080a0d32f506552ed1.png)](/assets/localized/figures/en/f7080a0d32f506552ed1.png)
+[![RK3506 DDR、eMMCおよびFSPI:回路とルーティング・PDF 30](/assets/localized/figures/en/f7080a0d32f506552ed1.webp)](/assets/localized/figures/en/f7080a0d32f506552ed1.webp)
 
 PDF 30 データシート
 
-[![RK3506 DDR、eMMCおよびFSPI:回路とルーティング・PDF 32](/assets/localized/figures/en/07f73b678aebefd2aa07.png)](/assets/localized/figures/en/07f73b678aebefd2aa07.png)
+[![RK3506 DDR、eMMCおよびFSPI:回路とルーティング・PDF 32](/assets/localized/figures/en/07f73b678aebefd2aa07.webp)](/assets/localized/figures/en/07f73b678aebefd2aa07.webp)
 
 PDF 32 データシート
 
-[![RK3506 DDR、eMMCおよびFSPI:回路とルーティング・PDF 34](/assets/localized/figures/en/1e8bd6999aa07ed02d22.png)](/assets/localized/figures/en/1e8bd6999aa07ed02d22.png)
+[![RK3506 DDR、eMMCおよびFSPI:回路とルーティング・PDF 34](/assets/localized/figures/en/1e8bd6999aa07ed02d22.webp)](/assets/localized/figures/en/1e8bd6999aa07ed02d22.webp)
 
 PDF 346 データシート
 
-[![RK3506 DDR、eMMCおよびFSPI:回路とルーティング・PDF 130](/assets/localized/figures/en/a8e251b7e372be2fb891.png)](/assets/localized/figures/en/a8e251b7e372be2fb891.png)
+[![RK3506 DDR、eMMCおよびFSPI:回路とルーティング・PDF 130](/assets/localized/figures/en/a8e251b7e372be2fb891.webp)](/assets/localized/figures/en/a8e251b7e372be2fb891.webp)
 
 PDF 135 データシート
 

@@ -164,7 +164,7 @@ bfloat16依赖库安装不上
 
 bfloat16的依赖库安装出错,如下:
 
-![图5-19 bfloat16依赖库安装失败日志更换pip源为阿里源,或者更新RKNN-Toolkit2至1.5.0以及之后的版本(1.5.0以及之后的版本已经去除bfloat16库的依赖)。 ](/assets/images/rknn-v250/sdk-guide/en/p185-figure-01.png)
+![图5-19 bfloat16依赖库安装失败日志更换pip源为阿里源,或者更新RKNN-Toolkit2至1.5.0以及之后的版本(1.5.0以及之后的版本已经去除bfloat16库的依赖)。 ](/assets/images/rknn-v250/sdk-guide/en/p185-figure-01.webp)
 
 图5-19 bfloat16依赖库安装失败日志更换pip源为阿里源,或者更新RKNN-Toolkit2至1.5.0以及之后的版本(1.5.0以及之后的版本已经去除bfloat16库的依赖)。
 

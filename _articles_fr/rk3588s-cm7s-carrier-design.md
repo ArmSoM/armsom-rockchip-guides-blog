@@ -59,7 +59,7 @@ Sige7s ou une plateforme CM7s IO peut établir une base de référence d'applica
 
 ## Illustration source {#source-illustration}
 
-[![Illustration de source — rk3588s](/assets/localized/figures/en/8a57a886df9f10d90566.png)](/assets/localized/figures/en/8a57a886df9f10d90566.png)
+[![Illustration de source — rk3588s](/assets/localized/figures/en/8a57a886df9f10d90566.webp)](/assets/localized/figures/en/8a57a886df9f10d90566.webp)
 
 Original chinois; aucun chiffre correspondant en anglais n'a été trouvé dans les matériaux fournis. Conception de référence, pas un schéma de tableau ArmSoM.
 
@@ -111,11 +111,11 @@ Vérifiez le démarrage à froid, UART et récupération, puis les périphériqu
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![Conception de porte-avions RK3588S et CM7S : ressources et validation · 1-1](/assets/localized/figures/en/7c94cb64d79d9e982eda.png)](/assets/localized/figures/en/7c94cb64d79d9e982eda.png)
+[![Conception de porte-avions RK3588S et CM7S : ressources et validation · 1-1](/assets/localized/figures/en/7c94cb64d79d9e982eda.webp)](/assets/localized/figures/en/7c94cb64d79d9e982eda.webp)
 
 Original chinois · PDF 17 · 1-1
 
-[![Conception de porte-avions RK3588S et CM7S : ressources et validation · 1-4](/assets/localized/figures/en/38c908acd0dfb6373e98.png)](/assets/localized/figures/en/38c908acd0dfb6373e98.png)
+[![Conception de porte-avions RK3588S et CM7S : ressources et validation · 1-4](/assets/localized/figures/en/38c908acd0dfb6373e98.webp)](/assets/localized/figures/en/38c908acd0dfb6373e98.webp)
 
 Original chinois · PDF 20 · 1-4
 

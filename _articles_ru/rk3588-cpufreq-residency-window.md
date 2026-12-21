@@ -15,8 +15,8 @@ tags:
 - RK3588
 - CPUFreq
 - Linux
-image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png
-social_image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png
+image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.webp
+social_image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.webp
 social_image_alt: Соотношение времени 1 к 4 даёт средневзвешенные 1,56 ГГц.
 ---
 
@@ -28,7 +28,7 @@ social_image_alt: Соотношение времени 1 к 4 даёт сред
 
 Если доступен time_in_state, сохраните таблицу до и после нагрузки. Сопоставляйте строки по частоте. Пусть счётчик для 600 МГц вырос на 200, а для 1,8 ГГц на 800. При двух состояниях доли равны 20% и 80%, средневзвешенная частота — 1,56 ГГц. Единица счётчика в отношении сокращается.
 
-![Соотношение времени 1 к 4 даёт средневзвешенные 1,56 ГГц.](/assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png)
+![Соотношение времени 1 к 4 даёт средневзвешенные 1,56 ГГц.](/assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.webp)
 
 *Соотношение времени 1 к 4 даёт средневзвешенные 1,56 ГГц.*
 

@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 USB peripheral mode requires a combination of the correct board port, data cable, controller role, and configured device functionality. The different interface uses of ZERO 3 should be checked according to the specific board diagram.
@@ -33,7 +33,7 @@ If the target is a USB network, check the network interfaces and addresses at bo
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Radxa ZERO 3 Series Hardware Interface](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

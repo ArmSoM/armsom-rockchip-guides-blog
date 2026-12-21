@@ -121,7 +121,7 @@ Unterstützt werden High Speed (480Mbps), Full Speed (12Mbps) und Low Speed (1.5
 
 <!-- en PDF p.11; unit 16 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.11](/docs/rockchip-linux-usb/assets/en-p011-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.11](/docs/rockchip-linux-usb/assets/en-p011-figure-01.webp)
 
 <!-- en PDF p.11; unit 17 -->
 
@@ -150,7 +150,7 @@ Kompatibilität: Universal Serial Bus Specification, Revision 2.0. Funktionen:
 
 <!-- en PDF p.12; unit 20 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.12](/docs/rockchip-linux-usb/assets/en-p012-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.12](/docs/rockchip-linux-usb/assets/en-p012-figure-01.webp)
 
 <!-- en PDF p.12; unit 21 -->
 
@@ -193,7 +193,7 @@ USB-3.0-xHCI-Host-Funktionen:
 
 <!-- en PDF p.13; unit 25 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.13](/docs/rockchip-linux-usb/assets/en-p013-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.13](/docs/rockchip-linux-usb/assets/en-p013-figure-01.webp)
 
 <!-- en PDF p.13; unit 26 -->
 
@@ -209,7 +209,7 @@ USB-2.0-PHYs gibt es mit einem oder zwei Ports. Abbildung 1-4 zeigt die Zwei-Por
 
 <!-- en PDF p.14; unit 29 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-01.webp)
 
 <!-- en PDF p.14; unit 30 -->
 
@@ -232,7 +232,7 @@ Unterstützt werden:
 
 <!-- en PDF p.14; unit 33 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-02.png)
+![Technische Abbildung aus dem englischen Original, PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-02.webp)
 
 <!-- en PDF p.14; unit 34 -->
 
@@ -264,7 +264,7 @@ USB 2.0 arbeitet mit 480MHz. Die Quelle empfiehlt 7–8 MIL breite DP-/DM-Leiter
 
 <!-- en PDF p.15; unit 41 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.15](/assets/localized/figures/en/06232ec8ecf5a61a05d3.png)
+![Technische Abbildung aus dem englischen Original, PDF p.15](/assets/localized/figures/en/06232ec8ecf5a61a05d3.webp)
 
 <!-- en PDF p.15; unit 42 -->
 
@@ -272,7 +272,7 @@ Abbildung 2-1. USB-2.0-Host-Pins des SoC. VBUS-Steuerung und Schnittstellenschal
 
 <!-- en PDF p.16; unit 43 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-01.webp)
 
 <!-- en PDF p.16; unit 44 -->
 
@@ -280,7 +280,7 @@ Abbildung 2-2. USB-2.0-Host-VBUS-Steuerung und Schnittstelle.
 
 <!-- en PDF p.16; unit 45 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-02.png)
+![Technische Abbildung aus dem englischen Original, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-02.webp)
 
 <!-- en PDF p.16; unit 46 -->
 
@@ -296,7 +296,7 @@ HSIC (High Speed Inter Chip) nutzt 240MHz DDR und erreicht wie USB 2.0 480Mbps. 
 
 <!-- en PDF p.16; unit 49 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-03.png)
+![Technische Abbildung aus dem englischen Original, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-03.webp)
 
 <!-- en PDF p.16; unit 50 -->
 
@@ -328,7 +328,7 @@ Die vollständige Referenzschaltung zeigen Abbildungen 2-5–2-8 am PX30 EVB.
 
 <!-- en PDF p.17; unit 55 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.17](/docs/rockchip-linux-usb/assets/en-p017-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.17](/docs/rockchip-linux-usb/assets/en-p017-figure-01.webp)
 
 <!-- en PDF p.17; unit 56 -->
 
@@ -336,7 +336,7 @@ Abbildung 2-5. USB-2.0-OTG-Pins des SoC.
 
 <!-- en PDF p.18; unit 57 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-01.webp)
 
 <!-- en PDF p.18; unit 58 -->
 
@@ -344,7 +344,7 @@ Abbildung 2-6. USB-2.0-OTG-Micro-Schnittstelle.
 
 <!-- en PDF p.18; unit 59 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-02.png)
+![Technische Abbildung aus dem englischen Original, PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-02.webp)
 
 <!-- en PDF p.18; unit 60 -->
 
@@ -352,7 +352,7 @@ Abbildung 2-7. USB-2.0-OTG_DET-Schaltung.
 
 <!-- en PDF p.19; unit 61 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-01.webp)
 
 <!-- en PDF p.19; unit 62 -->
 
@@ -368,15 +368,15 @@ USB 3.0 OTG erreicht maximal 5Gbps und ist abwärtskompatibel zu USB 2.0 OTG. De
 
 <!-- en PDF p.19; unit 65 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-02.png)
+![Technische Abbildung aus dem englischen Original, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-02.webp)
 
 <!-- en PDF p.19; unit 66 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-03.png)
+![Technische Abbildung aus dem englischen Original, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-03.webp)
 
 <!-- en PDF p.20; unit 67 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-01.webp)
 
 <!-- en PDF p.20; unit 68 -->
 
@@ -384,7 +384,7 @@ Abbildung 2-9. Type-C-Pinbelegung.
 
 <!-- en PDF p.20; unit 69 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-02.png)
+![Technische Abbildung aus dem englischen Original, PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-02.webp)
 
 <!-- en PDF p.20; unit 70 -->
 
@@ -392,7 +392,7 @@ Abbildung 2-10. USB-3.0-OTG-Pins des SoC.
 
 <!-- en PDF p.21; unit 71 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-01.webp)
 
 <!-- en PDF p.21; unit 72 -->
 
@@ -400,7 +400,7 @@ Abbildung 2-11. USB-3.0-OTG-Type-C-Schnittstelle.
 
 <!-- en PDF p.21; unit 73 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-02.png)
+![Technische Abbildung aus dem englischen Original, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-02.webp)
 
 <!-- en PDF p.21; unit 74 -->
 
@@ -408,11 +408,11 @@ Abbildung 2-12. Type-C-CC-Erkennung mit FUSB302.
 
 <!-- en PDF p.21; unit 75 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-03.png)
+![Technische Abbildung aus dem englischen Original, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-03.webp)
 
 <!-- en PDF p.21; unit 76 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-04.png)
+![Technische Abbildung aus dem englischen Original, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-04.webp)
 
 <!-- en PDF p.21; unit 77 -->
 
@@ -420,7 +420,7 @@ Abbildung 2-13. USB-3.0-VBUS-Steuerung 1: GPIO.
 
 <!-- en PDF p.22; unit 78 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.22](/docs/rockchip-linux-usb/assets/en-p022-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.22](/docs/rockchip-linux-usb/assets/en-p022-figure-01.webp)
 
 <!-- en PDF p.22; unit 79 -->
 
@@ -478,7 +478,7 @@ Abbildung 2-15 zeigt RK3506G_EVB1. Zwischen Anschluss-VBUS und GPIO invertiert e
 
 <!-- en PDF p.23; unit 90 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.23](/docs/rockchip-linux-usb/assets/en-p023-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.23](/docs/rockchip-linux-usb/assets/en-p023-figure-01.webp)
 
 <!-- en PDF p.23; unit 91 -->
 
@@ -508,7 +508,7 @@ Abbildung 2-16 zeigt RK3506G Test1. Ein externer ID-Pull-up ist nicht nötig. St
 
 <!-- en PDF p.24; unit 97 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.24](/docs/rockchip-linux-usb/assets/en-p024-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.24](/docs/rockchip-linux-usb/assets/en-p024-figure-01.webp)
 
 <!-- en PDF p.24; unit 98 -->
 
@@ -1479,7 +1479,7 @@ Der Linux-USB-Stack ist geschichtet. Abbildung 5-1 zeigt links Device-Treiber, r
 
 <!-- en PDF p.44; unit 217 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.44](/docs/rockchip-linux-usb/assets/en-p044-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.44](/docs/rockchip-linux-usb/assets/en-p044-figure-01.webp)
 
 <!-- en PDF p.44; unit 218 -->
 
@@ -1883,7 +1883,7 @@ USB 2.0 OTG nutzt DWC2, siehe Abbildung 5-2. AHB-Master/-Slave dienen dem intern
 
 <!-- en PDF p.53; unit 258 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.53](/docs/rockchip-linux-usb/assets/en-p053-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.53](/docs/rockchip-linux-usb/assets/en-p053-figure-01.webp)
 
 <!-- en PDF p.53; unit 259 -->
 
@@ -1891,7 +1891,7 @@ Abbildung 5-2. DWC2-Systemblockdiagramm. Abbildung 5-3 zeigt Device-, Host- und 
 
 <!-- en PDF p.54; unit 260 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.54](/assets/localized/figures/en/fae42477e2abd8c5501a.png)
+![Technische Abbildung aus dem englischen Original, PDF p.54](/assets/localized/figures/en/fae42477e2abd8c5501a.webp)
 
 <!-- en PDF p.54; unit 261 -->
 
@@ -2037,7 +2037,7 @@ Der Controller kombiniert USB-2.0-EHCI mit USB-1.1-OHCI. Grüne Blöcke in Abbil
 
 <!-- en PDF p.58; unit 277 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.58](/docs/rockchip-linux-usb/assets/en-p058-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.58](/docs/rockchip-linux-usb/assets/en-p058-figure-01.webp)
 
 <!-- en PDF p.58; unit 278 -->
 
@@ -2262,7 +2262,7 @@ USB 3.0 OTG verwendet DWC3, siehe Abbildung 5-5.
 
 <!-- en PDF p.62; unit 301 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.62](/docs/rockchip-linux-usb/assets/en-p062-figure-01.png)
+![Technische Abbildung aus dem englischen Original, PDF p.62](/docs/rockchip-linux-usb/assets/en-p062-figure-01.webp)
 
 <!-- en PDF p.62; unit 302 -->
 
@@ -2622,9 +2622,9 @@ Bei RK3506G EVB1 invertiert ein Transistor zwischen Anschluss-VBUS und VBUSDET G
 
 <!-- en diagram text units 335–348: transcribed in flow appendix -->
 
-![Originalablauf; editierbare Transkription am Ende, PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.png)
+![Originalablauf; editierbare Transkription am Ende, PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.webp)
 
-![Originalablauf; editierbare Transkription am Ende, PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.png)
+![Originalablauf; editierbare Transkription am Ende, PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.webp)
 
 <!-- en PDF p.71; unit 349 -->
 
@@ -2640,9 +2640,9 @@ Bei RK3506G EVB1 invertiert ein Transistor zwischen Anschluss-VBUS und VBUSDET G
 
 <!-- en diagram text units 352–362: transcribed in flow appendix -->
 
-![Originalablauf; editierbare Transkription am Ende, PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.png)
+![Originalablauf; editierbare Transkription am Ende, PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.webp)
 
-![Originalablauf; editierbare Transkription am Ende, PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.png)
+![Originalablauf; editierbare Transkription am Ende, PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.webp)
 
 <!-- en PDF p.74; unit 363 -->
 
@@ -3670,7 +3670,7 @@ DCP: Dedicated Charging Port. BC1.2 verlangt den Kurzschluss von D+ und D- im La
 
 <!-- en PDF p.93; unit 508 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.93](/assets/localized/figures/en/83a8b999338ef973b019.png)
+![Technische Abbildung aus dem englischen Original, PDF p.93](/assets/localized/figures/en/83a8b999338ef973b019.webp)
 
 <!-- en PDF p.93; unit 509 -->
 
@@ -3678,7 +3678,7 @@ Abbildung 8-1. Ladeerkennung. Typische SDP-Signale D+/D-:
 
 <!-- en PDF p.94; unit 510 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.94](/assets/localized/figures/en/5e0941a3fb8008191597.png)
+![Technische Abbildung aus dem englischen Original, PDF p.94](/assets/localized/figures/en/5e0941a3fb8008191597.webp)
 
 <!-- en PDF p.94; unit 511 -->
 
@@ -3686,7 +3686,7 @@ Abbildung 8-2. SDP-Signale. Typische DCP-Signale D+/D-:
 
 <!-- en PDF p.95; unit 512 -->
 
-![Technische Abbildung aus dem englischen Original, PDF p.95](/assets/localized/figures/en/60deeb567af56d83f79d.png)
+![Technische Abbildung aus dem englischen Original, PDF p.95](/assets/localized/figures/en/60deeb567af56d83f79d.webp)
 
 <!-- en PDF p.95; unit 513 -->
 
@@ -5037,13 +5037,13 @@ dev_mount udisk /mnt/udisk 1 /devices/platform/usb20_Host/usb2
 
 Jedes Diagramm bleibt in zwei Original-PDF-Seitenfragmenten erhalten, nicht als Ersatz für editierbaren Text. VBUS: Device-Hotplug → VBUS-Pegeländerung → GPIO-Interrupt → invertierten GPIO prüfen. Low sendet EXTCON_USB True; PHY setzt bvalid High; steigende Flanke plant otg_sm_work; Ladegeräterkennung; PHY fortsetzen; DP hochziehen und enumerieren. High sendet EXTCON_USB False; PHY setzt bvalid Low; Controller-Disconnect-Interrupt; Gadget-disconnect-Callback; PHY suspendieren; Ende. ID: OTG-Kabel-Hotplug → ID-GPIO-Interrupt. Low sendet EXTCON_USB_HOST True; PHY setzt IDDIG Low; fallende ID-Flanke löst Interrupt aus; Host initialisieren; VBUS regulator aktivieren. High sendet EXTCON_USB_HOST False; PHY setzt IDDIG High; steigende ID-Flanke löst Interrupt aus; Device initialisieren; VBUS regulator deaktivieren; Ende.
 
-![Originale Vektor-Flussdiagramme · EN PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.png)
+![Originale Vektor-Flussdiagramme · EN PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.webp)
 
-![Originale Vektor-Flussdiagramme · EN PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.png)
+![Originale Vektor-Flussdiagramme · EN PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.webp)
 
-![Originale Vektor-Flussdiagramme · EN PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.png)
+![Originale Vektor-Flussdiagramme · EN PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.webp)
 
-![Originale Vektor-Flussdiagramme · EN PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.png)
+![Originale Vektor-Flussdiagramme · EN PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.webp)
 
 ## Vollständige VID/PID-Tabellen aus Chinesisch V2.4.0
 

@@ -17,13 +17,13 @@ tags:
 - オーディオ
 - クラウド
 - ArmSoM
-image: /assets/rk3308bs/block-diagram.png
+image: /assets/rk3308bs/block-diagram.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![オリジナルイラスト — RK3308B-S](/assets/rk3308bs/block-diagram.png)
+![オリジナルイラスト — RK3308B-S](/assets/rk3308bs/block-diagram.webp)
 
 オリジナルの**RK3308B-SデータシートV1.0、2021-10、72ページ**をダウンロードし、このエンジニアリングガイドをアーキテクチャ、オーディオ、パッケージング、電気限界、熱データにダウンロードしてください。 ラインバイラインの翻訳ではありません。ボールマップ、ピンマルチプレックス、電気テーブルはPDFに保存されます。
 
@@ -65,9 +65,9 @@ eMMCはCMDのキューなしで明示的にHS200まで4.41/4.51/5.0/5.1、1/4/8�
 
 ## オリジナルパッケージイラスト {#original-package-illustrations}
 
-![RK3308B-S の印、元のページ 17](/assets/rk3308bs/marking.png)
+![RK3308B-S の印、元のページ 17](/assets/rk3308bs/marking.webp)
 
-![RK3308B-Sの上、側面および底パッケージのビュー、元のページ 18](/assets/rk3308bs/package.png)
+![RK3308B-Sの上、側面および底パッケージのビュー、元のページ 18](/assets/rk3308bs/package.webp)
 
 マニュアルはTFBGA355を仕様します。 正式な寸法とPCBの足跡の許容を、Webイメージを測定するのではなく使用してください。 隣接するH-Sパッケージ図面は、代替されてはならない。
 

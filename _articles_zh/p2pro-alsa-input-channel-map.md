@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "interfaces"
 products: ["P2pro"]
 tags: ["P2 Pro", "RK3308B-S", "ALSA", "音频"]
-image: "/assets/rk3308bs/p2pro-layout.png"
-social_image: "/assets/rk3308bs/p2pro-layout.png"
+image: "/assets/rk3308bs/p2pro-layout.webp"
+social_image: "/assets/rk3308bs/p2pro-layout.webp"
 social_image_alt: "ArmSoM P2 Pro 的板卡布局与接口位置"
 ---
 
 P2 Pro 的音频排针给阵列开发留出了多路麦克风输入。做波束成形或方向判断前，要先知道 WAV 文件里第 1、2、3 声道分别来自哪颗麦。即使每一路都“有声音”，接线顺序或声道映射错了，后面的算法也可能把声源判到另一侧。[P2 Pro 排针与音频接口](https://docs.armsom.org/armsom-p2pro)
 
-![ArmSoM P2 Pro 的板卡布局与接口位置](/assets/rk3308bs/p2pro-layout.png)
+![ArmSoM P2 Pro 的板卡布局与接口位置](/assets/rk3308bs/p2pro-layout.webp)
 
 ## 先让 ALSA 告诉你能录什么
 

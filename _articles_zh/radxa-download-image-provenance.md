@@ -14,7 +14,7 @@ tags:
 - Radxa
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 无论使用 Radxa 官方下载还是 ArmSoM 发布镜像，都应记录文件、来源、板型与后续改动。文件名和日期只适合辅助查找。
@@ -41,7 +41,7 @@ sha256sum ./board-image.img
 
 ## 板卡与技术资料
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 硬件与接口手册](https://docs.armsom.org/zh/armsom-cm5) · [CM5 产品页](https://www.armsom.org/cm5)
 - [Radxa ROCK 5B 官方下载页](https://docs.radxa.com/en/rock5/rock5b/download)

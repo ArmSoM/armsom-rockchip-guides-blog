@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/b78d566d01b36b422b06.png
+image: /assets/localized/figures/en/b78d566d01b36b422b06.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,7 +51,7 @@ Vérifiez les retours cassés, les longues goujons, la conversion en mode commun
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S ESD et EMI: protection des interfaces et chemins de retour · 3-36](/assets/localized/figures/en/b78d566d01b36b422b06.png)](/assets/localized/figures/en/b78d566d01b36b422b06.png)
+[![RK3588S ESD et EMI: protection des interfaces et chemins de retour · 3-36](/assets/localized/figures/en/b78d566d01b36b422b06.webp)](/assets/localized/figures/en/b78d566d01b36b422b06.webp)
 
 Original chinois · PDF 166 · 3-36
 

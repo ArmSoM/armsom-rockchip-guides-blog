@@ -57,7 +57,7 @@ The RKNN software stack enables users to quickly deploy AI models to Rockchip ch
 
 <!-- source: EN PDF p7; unit 4 -->
 
-![Figure 1-1 RKNN Software Stack](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-01.png)
+![Figure 1-1 RKNN Software Stack](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-01.webp)
 
 <!-- source: EN PDF p7; unit 5 -->
 
@@ -77,7 +77,7 @@ RKNN-Toolkit2 is a development suite that allows users to convert, infer, and ev
 
 <!-- source: EN PDF p7; unit 9 -->
 
-![Figure 1-2 RKNN-Toolkit2 Software Diagram](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-02.png)
+![Figure 1-2 RKNN-Toolkit2 Software Diagram](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-02.webp)
 
 <!-- source: EN PDF p7; unit 10 -->
 
@@ -125,7 +125,7 @@ General API: Provides a simple and straightforward set of inference APIs that ar
 
 <!-- source: EN PDF p8; unit 21 -->
 
-![Figure 1-3 Data Processing Flow of the General API Zero-copy API: The process is shown in Figure 1-4. It optimizes the data processing flow of the general API. Data normalization, quantization, and model inference are all performed on the NPU, while the data layout conversion and dequantization of the NPU output are executed on the CPU or NPU. The zero-copy API has higher efficiency in handling the input data flow. It supports obtaining data between different IP cores without data copying to reduce CPU and DDR bandwidth consumption. For example, data obtained through a camera or decoded data can be directly imported into the NPU by zero-copy API.](/docs/rockchip-rknn-sdk-user-guide/assets/en-p008-figure-01.png)
+![Figure 1-3 Data Processing Flow of the General API Zero-copy API: The process is shown in Figure 1-4. It optimizes the data processing flow of the general API. Data normalization, quantization, and model inference are all performed on the NPU, while the data layout conversion and dequantization of the NPU output are executed on the CPU or NPU. The zero-copy API has higher efficiency in handling the input data flow. It supports obtaining data between different IP cores without data copying to reduce CPU and DDR bandwidth consumption. For example, data obtained through a camera or decoded data can be directly imported into the NPU by zero-copy API.](/docs/rockchip-rknn-sdk-user-guide/assets/en-p008-figure-01.webp)
 
 <!-- source: EN PDF p8; unit 22 -->
 
@@ -133,7 +133,7 @@ Figure 1-3 Data Processing Flow of the General API Zero-copy API: The process is
 
 <!-- source: EN PDF p9; unit 23 -->
 
-![Figure 1-4 Data Processing Flow of the Zero-copy API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-02.png)
+![Figure 1-4 Data Processing Flow of the Zero-copy API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-02.webp)
 
 <!-- source: EN PDF p9; unit 24 -->
 
@@ -153,7 +153,7 @@ Users can refer to the flowchart to understand the overall development steps of 
 
 <!-- source: EN PDF p9; unit 28 -->
 
-![Figure 1-5 RKNN Development Flowchart](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-01.png)
+![Figure 1-5 RKNN Development Flowchart](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-01.webp)
 
 <!-- source: EN PDF p9; unit 29 -->
 
@@ -1159,7 +1159,7 @@ RKNN-Toolkit2 provides many functions, including model conversion, performance a
 
 <!-- source: EN PDF p21; unit 228 -->
 
-![Figure 3-1 The flow chart of model conversion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p021-figure-01.png)
+![Figure 3-1 The flow chart of model conversion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p021-figure-01.webp)
 
 <!-- source: EN PDF p21; unit 229 -->
 
@@ -1843,7 +1843,7 @@ Accuracy analysis results shown below:
 
 <!-- source: EN PDF p30; unit 374 -->
 
-![Figure 3-2 Accuracy analysis results](/docs/rockchip-rknn-sdk-user-guide/assets/en-p030-figure-01.png)
+![Figure 3-2 Accuracy analysis results](/docs/rockchip-rknn-sdk-user-guide/assets/en-p030-figure-01.webp)
 
 ```text
 # simulator_error: calculate the output error of each layer of the simulator (compared to the 'golden' value).
@@ -1937,7 +1937,7 @@ The result evaluation of performance is shown below:
 
 <!-- source: EN PDF p32; unit 387 -->
 
-![Figure 3-3 Performance evaluation results](/docs/rockchip-rknn-sdk-user-guide/assets/en-p032-figure-01.png)
+![Figure 3-3 Performance evaluation results](/docs/rockchip-rknn-sdk-user-guide/assets/en-p032-figure-01.webp)
 
 ```text
 Network Layer Information Table
@@ -2109,7 +2109,7 @@ The general API calling process is shown in Figure 3-4. The process in yellow fo
 
 <!-- source: EN PDF p34; unit 412 -->
 
-![Figure 3-4 The flow chart of general API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p034-figure-01.png)
+![Figure 3-4 The flow chart of general API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p034-figure-01.webp)
 
 <!-- source: EN PDF p34; unit 413 -->
 
@@ -2295,7 +2295,7 @@ The basic process of deploying an RKNN model using RKNN-Toolkit Lite2 is shown i
 
 <!-- source: EN PDF p37; unit 439 -->
 
-![Figure 3-5 the flow chart of RKNN-Toolkit Lite2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p037-figure-01.png)
+![Figure 3-5 the flow chart of RKNN-Toolkit Lite2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p037-figure-01.webp)
 
 <!-- source: EN PDF p37; unit 440 -->
 
@@ -2595,7 +2595,7 @@ Developers need to include rknn\_matmul\_api.h header file when compiling their 
 
 <!-- source: EN PDF p42; unit 496 -->
 
-![Original technical figure (EN PDF p42)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p042-vector-01.png)
+![Original technical figure (EN PDF p42)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p042-vector-01.webp)
 
 <!-- source: EN PDF p42; unit 510 -->
 
@@ -2721,7 +2721,7 @@ There are two ways of symmetric quantization and asymmetric quantization, symmet
 
 <!-- source: EN PDF p47; unit 538 -->
 
-![Original technical figure (EN PDF p47)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p047-vector-01.png)
+![Original technical figure (EN PDF p47)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p047-vector-01.webp)
 
 <!-- source: EN PDF p47; unit 554 -->
 
@@ -2807,7 +2807,7 @@ Using the RK3566/RK3568 platform and the int8 data type as an example, the eleme
 
 <!-- source: EN PDF p50; unit 572 -->
 
-![Original technical figure (EN PDF p50)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p050-vector-01.png)
+![Original technical figure (EN PDF p50)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p050-vector-01.webp)
 
 <!-- source: EN PDF p50; unit 581 -->
 
@@ -2855,7 +2855,7 @@ Based on the RK3566/RK3568 platform, the element correspondence of matrix B of i
 
 <!-- source: EN PDF p51; unit 587 -->
 
-![Original technical figure (EN PDF p51)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p051-vector-01.png)
+![Original technical figure (EN PDF p51)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p051-vector-01.webp)
 
 <!-- source: EN PDF p51; unit 595 -->
 
@@ -3472,7 +3472,7 @@ The default input image is model/bus.jpg, and the result image is as follows:
 
 <!-- source: EN PDF p59; unit 699 -->
 
-![Figure 4-1 RKNN output image of python demo](/docs/rockchip-rknn-sdk-user-guide/assets/en-p059-figure-01.png)
+![Figure 4-1 RKNN output image of python demo](/docs/rockchip-rknn-sdk-user-guide/assets/en-p059-figure-01.webp)
 
 <!-- source: EN PDF p59; unit 700 -->
 
@@ -3546,7 +3546,7 @@ The output image is as follows:
 
 <!-- source: EN PDF p60; unit 714 -->
 
-![Figure 4-2 RKNN output image of C demo](/docs/rockchip-rknn-sdk-user-guide/assets/en-p060-figure-01.png)
+![Figure 4-2 RKNN output image of C demo](/docs/rockchip-rknn-sdk-user-guide/assets/en-p060-figure-01.webp)
 
 <!-- source: EN PDF p60; unit 715 -->
 
@@ -3566,7 +3566,7 @@ Currently, there are four data formats of RKNN: NHWC, NCHW, NC1HWC2, and UNDEFIN
 
 <!-- source: EN PDF p61; unit 719 -->
 
-![Figure 5-1 RKNPU NC1HWC2 data format and storage](/docs/rockchip-rknn-sdk-user-guide/assets/en-p061-figure-01.png)
+![Figure 5-1 RKNPU NC1HWC2 data format and storage](/docs/rockchip-rknn-sdk-user-guide/assets/en-p061-figure-01.webp)
 
 <!-- source: EN PDF p61; unit 720 -->
 
@@ -3593,7 +3593,7 @@ Next, we will introduce the process of converting NC1HWC2 data format into NCHW 
 
 <!-- source: EN PDF p62; unit 725 -->
 
-![Figure 5-2 NC1HWC2 data arrangement expansion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-01.png)
+![Figure 5-2 NC1HWC2 data arrangement expansion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-01.webp)
 
 <!-- source: EN PDF p62; unit 726 -->
 
@@ -3605,7 +3605,7 @@ Remove invalid data and convert into NCHW, that is, (1, 13, 2, 2) format data wh
 
 <!-- source: EN PDF p62; unit 728 -->
 
-![Figure 5-3 NCHW layout](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-02.png)
+![Figure 5-3 NCHW layout](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-02.webp)
 
 <!-- source: EN PDF p62; unit 729 -->
 
@@ -3617,7 +3617,7 @@ Remove invalid data and convert into NHWC, that is, (1, 2, 2, 13) format data wh
 
 <!-- source: EN PDF p63; unit 731 -->
 
-![Figure 5-4 NHWC layout](/docs/rockchip-rknn-sdk-user-guide/assets/en-p063-figure-01.png)
+![Figure 5-4 NHWC layout](/docs/rockchip-rknn-sdk-user-guide/assets/en-p063-figure-01.webp)
 
 <!-- source: EN PDF p63; unit 732 -->
 
@@ -3731,7 +3731,7 @@ Figure 5-5 and Figure 5-6.The main difference between the two APIs is that each 
 
 <!-- source: EN PDF p65; unit 744 -->
 
-![Figure 5-5 Data processing flow of general API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-01.png)
+![Figure 5-5 Data processing flow of general API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-01.webp)
 
 <!-- source: EN PDF p65; unit 745 -->
 
@@ -3739,7 +3739,7 @@ Figure 5-5 Data processing flow of general API
 
 <!-- source: EN PDF p65; unit 746 -->
 
-![Figure 5-6 Data processing flow of zero-copy API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-02.png)
+![Figure 5-6 Data processing flow of zero-copy API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-02.webp)
 
 <!-- source: EN PDF p65; unit 747 -->
 
@@ -3791,7 +3791,7 @@ The zero-copy API interface uses the rknn\_tensor\_memory structure, it's necess
 
 <!-- source: EN PDF p66; unit 758 -->
 
-![Figure 5-7: The process of zero copy API interface (input/output allocated internally)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p066-figure-01.png)
+![Figure 5-7: The process of zero copy API interface (input/output allocated internally)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p066-figure-01.webp)
 
 <!-- source: EN PDF p66; unit 759 -->
 
@@ -3811,7 +3811,7 @@ The input/output memory information structure created by the rknn\_create\_mem()
 
 <!-- source: EN PDF p67; unit 763 -->
 
-![Figure 5-8 The process zero-copy API interface (input/output allocated externally)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p067-figure-01.png)
+![Figure 5-8 The process zero-copy API interface (input/output allocated externally)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p067-figure-01.webp)
 
 <!-- source: EN PDF p67; unit 764 -->
 
@@ -3827,7 +3827,7 @@ As shown in Figure 5-8, the input/output memory is called by external allocation
 
 <!-- source: EN PDF p68; unit 767 -->
 
-![Figure 5-9 The process of zero copy API interface (input/output/weights/internal tensor allocated externally)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p068-figure-01.png)
+![Figure 5-9 The process of zero copy API interface (input/output/weights/internal tensor allocated externally)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p068-figure-01.webp)
 
 <!-- source: EN PDF p68; unit 768 -->
 
@@ -4405,7 +4405,7 @@ The process of deploying a dynamic shape RKNN model using a general API is shown
 
 <!-- source: EN PDF p79; unit 885 -->
 
-![Figure 5-10 General API calling process of dynamic shape input interface)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p079-figure-01.png)
+![Figure 5-10 General API calling process of dynamic shape input interface)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p079-figure-01.webp)
 
 <!-- source: EN PDF p79; unit 886 -->
 
@@ -4651,7 +4651,7 @@ For the zero-copy API, can query the input shape list supported by the RKNN mode
 
 <!-- source: EN PDF p84; unit 917 -->
 
-![Figure 5-11 Zero-copy API calling process of dynamic shape input interface](/docs/rockchip-rknn-sdk-user-guide/assets/en-p084-figure-01.png)
+![Figure 5-11 Zero-copy API calling process of dynamic shape input interface](/docs/rockchip-rknn-sdk-user-guide/assets/en-p084-figure-01.webp)
 
 <!-- source: EN PDF p84; unit 918 -->
 
@@ -4848,7 +4848,7 @@ Write the C code implementation of the custom operator, load, register and execu
 
 <!-- source: EN PDF p89; unit 937 -->
 
-![Figure 5-12 Complete process of registering custom operators](/docs/rockchip-rknn-sdk-user-guide/assets/en-p089-figure-01.png)
+![Figure 5-12 Complete process of registering custom operators](/docs/rockchip-rknn-sdk-user-guide/assets/en-p089-figure-01.webp)
 
 <!-- source: EN PDF p89; unit 938 -->
 
@@ -5048,7 +5048,7 @@ After obtaining the RKNN model with custom operators, start calling the C API fo
 
 <!-- source: EN PDF p93; unit 972 -->
 
-![Figure 5-13 C API calling process for registering custom operators](/docs/rockchip-rknn-sdk-user-guide/assets/en-p093-figure-01.png)
+![Figure 5-13 C API calling process for registering custom operators](/docs/rockchip-rknn-sdk-user-guide/assets/en-p093-figure-01.webp)
 
 <!-- source: EN PDF p93; unit 973 -->
 
@@ -5798,7 +5798,7 @@ There are three cores inside the RK3588 NPU and two cores inside the RK3576 NPU.
 
 <!-- source: EN PDF p104; unit 1073 -->
 
-![Figure 5-14 Multi-batch internal principle](/docs/rockchip-rknn-sdk-user-guide/assets/en-p104-figure-01.png)
+![Figure 5-14 Multi-batch internal principle](/docs/rockchip-rknn-sdk-user-guide/assets/en-p104-figure-01.webp)
 
 <!-- source: EN PDF p104; unit 1074 -->
 
@@ -5840,7 +5840,7 @@ When multi-batch function is turned on, the queried input and output size is rkn
 
 <!-- source: EN PDF p105; unit 1083 -->
 
-![Figure 5-15 Multi-batch internal input and output address offset](/docs/rockchip-rknn-sdk-user-guide/assets/en-p105-figure-01.png)
+![Figure 5-15 Multi-batch internal input and output address offset](/docs/rockchip-rknn-sdk-user-guide/assets/en-p105-figure-01.webp)
 
 <!-- source: EN PDF p105; unit 1084 -->
 
@@ -6401,7 +6401,7 @@ The model weight sparseness is reset to zero in a user-defined manner during the
 
 <!-- source: EN PDF p113; unit 1175 -->
 
-![Figure 5-16 4:2 input direction sparsity principle diagram](/docs/rockchip-rknn-sdk-user-guide/assets/en-p113-figure-01.png)
+![Figure 5-16 4:2 input direction sparsity principle diagram](/docs/rockchip-rknn-sdk-user-guide/assets/en-p113-figure-01.webp)
 
 <!-- source: EN PDF p113; unit 1176 -->
 
@@ -6546,7 +6546,7 @@ When using Python code for inference, you can set verbose=True when building the
 
 <!-- source: EN PDF p116; unit 1200 -->
 
-![Figure 5-17 4:2 input direction sparse Python printing log](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-01.png)
+![Figure 5-17 4:2 input direction sparse Python printing log](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-01.webp)
 
 | Log prefix | ID | OpType | DataType | Target | InputShape | OutputShape | Cycles(DDR/NPU/Total) | SparseRatio | RW(KB) | FullName |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6585,7 +6585,7 @@ Figure 5-17 4:2 input direction sparse Python printing log
 
 <!-- source: EN PDF p116; unit 1202 -->
 
-![Figure 5-18 4:2 input direction sparse C API printing log](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-02.png)
+![Figure 5-18 4:2 input direction sparse C API printing log](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-02.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | Cycles(DDR/NPU/Total) | Time(us) | MacUsage(%) | WorkLoad(0/1) | SparseRatio | RW(KB) | FullName |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6830,7 +6830,7 @@ Model quantization refers to the process of converting the floating-point parame
 
 Taking linear asymmetric quantization as an example, the calculation principle of quantizing floating-point numbers to signed fixed-point numbers is as follows:
 
-![Equation (6-1)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-01.png)
+![Equation (6-1)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-01.webp)
 
 ```text
 x_int = clamp(round(x / s) + z; -2^(b-1), 2^(b-1) - 1)
@@ -6840,7 +6840,7 @@ x_int = clamp(round(x / s) + z; -2^(b-1), 2^(b-1) - 1)
 
 Where x is the floating-point number, x\_int is the quantized fixed-point number, round(·) denotes the round operation, s is the quantization scale factor, z is the quantization zero point, and b is the quantization bit width, such as 8 in the INT8 data type. clamp is the truncation operation, defined as follows:
 
-![Equation (6-2)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-02.png)
+![Equation (6-2)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-02.webp)
 
 ```text
 clamp(x; a, c) = a, if x < a
@@ -6852,7 +6852,7 @@ clamp(x; a, c) = a, if x < a
 
 The process of converting fixed-point numbers to floating-point numbers is called dequantization, defined as follows:
 
-![Equation (6-3)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-03.png)
+![Equation (6-3)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-03.webp)
 
 ```text
 x ≈ x_hat = s (x_int - z)
@@ -6862,13 +6862,13 @@ x ≈ x_hat = s (x_int - z)
 
 Given a quantization range (q\_min) and a clipping range (c\_min), the calculation formulas for the quantization parameters s and z are as follows:
 
-![Equation (6-4)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-04.png)
+![Equation (6-4)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-04.webp)
 
 ```text
 s = (q_max - q_min) / (c_max - c_min) = (q_max - q_min) / (2^b - 1)
 ```
 
-![Equation (6-5)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-05.png)
+![Equation (6-5)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-05.webp)
 
 ```text
 z = c_max - round(q_max / s) OR z = c_min - round(q_min / s)
@@ -6900,7 +6900,7 @@ Symmetric quantization is a simplified version of asymmetric quantization. In th
 
 <!-- source: EN PDF p120; unit 1262 -->
 
-![Figure 6-1 Linear Symmetric Quantization and Linear Asymmetric Quantization](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-01.png)
+![Figure 6-1 Linear Symmetric Quantization and Linear Asymmetric Quantization](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-01.webp)
 
 <!-- source: EN PDF p120; unit 1263 -->
 
@@ -6916,7 +6916,7 @@ Per-Layer quantization quantizes all channels of a network layer as a whole, and
 
 <!-- source: EN PDF p120; unit 1266 -->
 
-![Figure 6-2 Per-Layer Quantization and Per-Channel Quantization](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-02.png)
+![Figure 6-2 Per-Layer Quantization and Per-Channel Quantization](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-02.webp)
 
 <!-- source: EN PDF p120; unit 1267 -->
 
@@ -6938,13 +6938,13 @@ The quantization scale factor and zero point are crucial parameters that affect 
 
 The Normal quantization algorithm determines the maximum and minimum values of the quantization range directly by calculating the maximum and minimum values of the floating-point numbers. From the quantization calculation principle in Chapter 6.1.2, it can be seen that the Normal quantization algorithm does not introduce truncation error but is sensitive to outliers because large outliers may cause significant rounding errors.
 
-![Equation (6-6)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-06.png)
+![Equation (6-6)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-06.webp)
 
 ```text
 q_min = min V
 ```
 
-![Equation (6-7)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-07.png)
+![Equation (6-7)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-07.webp)
 
 ```text
 q_max = max V
@@ -6958,7 +6958,7 @@ Where V is the floating-point number tensor.
 
 The KL-Divergence quantization algorithm computes the distributions of the floating-point numbers and fixed- point numbers. It updates the distributions by adjusting different thresholds and determines the maximum and minimum values of the quantization range by minimizing the KL divergence to maximize the similarity between the two distributions. The KL-Divergence quantization algorithm minimizes the distribution difference between the floating-point and fixed-point numbers, allowing it to better adapt to non-uniform data distributions and mitigate the impact of a few outliers.
 
-![Equation (6-8)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-08.png)
+![Equation (6-8)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-08.webp)
 
 ```text
 arg min_(q_min,q_max) H(Ψ(V), Ψ(V_int))
@@ -6972,7 +6972,7 @@ where H(·) is the KL divergence calculation formula, Ψ(·) is the distribution
 
 The MMSE (Minimum Mean Square Error) quantization algorithm determines the maximum and minimum values of the quantization range by minimizing the mean square error loss between the floating-point numbers and the quantized and dequantized floating-point numbers. It mitigates the quantization accuracy loss caused by large outliers to some extent. The MMSE quantization algorithm is implemented through a brute-force iterative search for an approximate solution, which results in slower speed and higher memory overhead. However, it generally achieves higher quantization accuracy compared to the Normal quantization algorithm.
 
-![Equation (6-9)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-09.png)
+![Equation (6-9)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-09.webp)
 
 ```text
 arg min_(q_min,q_max) ||V - V_hat(q_min, q_max)||_F^2
@@ -7122,7 +7122,7 @@ When using the hybrid quantization feature, it involves four specific steps.
 
 <!-- source: EN PDF p123; unit 1310 -->
 
-![Figure 6-3 Hybrid quantization step 1](/docs/rockchip-rknn-sdk-user-guide/assets/en-p123-figure-01.png)
+![Figure 6-3 Hybrid quantization step 1](/docs/rockchip-rknn-sdk-user-guide/assets/en-p123-figure-01.webp)
 
 <!-- source: EN PDF p123; unit 1311 -->
 
@@ -7174,7 +7174,7 @@ The "quantize\_parameters" section contains the quantization parameters for each
 
 <!-- source: EN PDF p124; unit 1318 -->
 
-![Figure 6-4 Hybrid quantization step 3](/docs/rockchip-rknn-sdk-user-guide/assets/en-p124-figure-01.png)
+![Figure 6-4 Hybrid quantization step 3](/docs/rockchip-rknn-sdk-user-guide/assets/en-p124-figure-01.webp)
 
 <!-- source: EN PDF p124; unit 1319 -->
 
@@ -7412,7 +7412,7 @@ In QAT model, when an operator cannot be quantized, floating-point computation w
 
 <!-- source: EN PDF p129; unit 1365 -->
 
-![Figure 6-5 QAT OP is preceded and followed by quantifiable operators](/docs/rockchip-rknn-sdk-user-guide/assets/en-p129-figure-01.png)
+![Figure 6-5 QAT OP is preceded and followed by quantifiable operators](/docs/rockchip-rknn-sdk-user-guide/assets/en-p129-figure-01.webp)
 
 <!-- source: EN PDF p129; unit 1366 -->
 
@@ -7428,7 +7428,7 @@ As shown in the left image above, the gelu operator in the original model is a f
 
 <!-- source: EN PDF p130; unit 1369 -->
 
-![Figure 6-6 QAT OP is preceded and followed by non-quantifiable operators](/docs/rockchip-rknn-sdk-user-guide/assets/en-p130-figure-01.png)
+![Figure 6-6 QAT OP is preceded and followed by non-quantifiable operators](/docs/rockchip-rknn-sdk-user-guide/assets/en-p130-figure-01.webp)
 
 <!-- source: EN PDF p130; unit 1370 -->
 
@@ -7476,7 +7476,7 @@ Therefore, this chapter will give troubleshooting suggestions and solutions for 
 
 <!-- source: EN PDF p131; unit 1381 -->
 
-![Figure 7-1 The step of accuracy analysis](/docs/rockchip-rknn-sdk-user-guide/assets/en-p131-figure-01.png)
+![Figure 7-1 The step of accuracy analysis](/docs/rockchip-rknn-sdk-user-guide/assets/en-p131-figure-01.webp)
 
 <!-- source: EN PDF p131; unit 1382 -->
 
@@ -7923,7 +7923,7 @@ You can get the following performance analysis report:
 
 <!-- source: EN PDF p138; unit 1489 -->
 
-![Figure 8-1 Performance analysis report](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-01.png)
+![Figure 8-1 Performance analysis report](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-01.webp)
 
 | OpType | CallNumber | CPUTime(us) | GPUTime(us) | NPUTime(us) | TotalTime(us) | TimeRatio(%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7942,7 +7942,7 @@ Figure 8-1 Performance analysis report
 
 <!-- source: EN PDF p138; unit 1491 -->
 
-![Figure 8-2 Performance analysis report](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-02.png)
+![Figure 8-2 Performance analysis report](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-02.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | DDRCycles | NPUCycles | MaxCycles | Time(us) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7977,7 +7977,7 @@ As shown in the figure below, you can find the operators with high time consumpt
 
 <!-- source: EN PDF p139; unit 1496 -->
 
-![Figure 8-3 Performance analysis of time-consuming operators](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-01.png)
+![Figure 8-3 Performance analysis of time-consuming operators](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-01.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | DDRCycles | NPUCycles | MaxCycles | Time(us) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8012,7 +8012,7 @@ As shown in the figure below, you can see that some time-consuming operators run
 
 <!-- source: EN PDF p139; unit 1501 -->
 
-![Figure 8-4 CPU operator performance analysis](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-02.png)
+![Figure 8-4 CPU operator performance analysis](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-02.webp)
 
 | OpType | CallNumber | CPUTime(us) | GPUTime(us) | NPUTime(us) | TotalTime(us) | TimeRatio(%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8067,7 +8067,7 @@ As shown below:
 
 <!-- source: EN PDF p140; unit 1510 -->
 
-![Figure 8-5 NPU operator performance analysis](/docs/rockchip-rknn-sdk-user-guide/assets/en-p140-figure-01.png)
+![Figure 8-5 NPU operator performance analysis](/docs/rockchip-rknn-sdk-user-guide/assets/en-p140-figure-01.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | DDR Cycles | NPU Cycles | Total Cycles | Time(us) | MacUsage(% [clipped] | Task Number | Regcmd Size | RW [clipped] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8147,7 +8147,7 @@ For example, in the figure below, the shufflenetv2\_0.5 model is taken as an exa
 
 <!-- source: EN PDF p141; unit 1523 -->
 
-![Figure 8-6 Convolution rearrangement](/docs/rockchip-rknn-sdk-user-guide/assets/en-p141-figure-01.png)
+![Figure 8-6 Convolution rearrangement](/docs/rockchip-rknn-sdk-user-guide/assets/en-p141-figure-01.webp)
 
 <!-- source: EN PDF p141; unit 1524 -->
 
@@ -8171,7 +8171,7 @@ For example, in the figure below, without changing the correctness of the calcul
 
 <!-- source: EN PDF p142; unit 1529 -->
 
-![Figure 8-7 Operator graph optimization/fusion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p142-figure-01.png)
+![Figure 8-7 Operator graph optimization/fusion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p142-figure-01.webp)
 
 <!-- source: EN PDF p142; unit 1530 -->
 
@@ -8210,7 +8210,7 @@ Solution source: https://github.com/ultralytics/yolov5/issues/4825
 
 <!-- source: EN PDF p143; unit 1537 -->
 
-![Figure 8-8 Operator equivalent graph transformation](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-01.png)
+![Figure 8-8 Operator equivalent graph transformation](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-01.webp)
 
 <!-- source: EN PDF p143; unit 1538 -->
 
@@ -8230,7 +8230,7 @@ For example, in the figure below, similar operators can be merged by simply adju
 
 <!-- source: EN PDF p143; unit 1542 -->
 
-![Figure 8-9 Operator merging of similar terms](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-02.png)
+![Figure 8-9 Operator merging of similar terms](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-02.webp)
 
 <!-- source: EN PDF p143; unit 1543 -->
 
@@ -8246,7 +8246,7 @@ For example, in the figure below, the reshape operator can be extracted separate
 
 <!-- source: EN PDF p144; unit 1546 -->
 
-![Figure 8-10 Repeatability operator merging](/docs/rockchip-rknn-sdk-user-guide/assets/en-p144-figure-01.png)
+![Figure 8-10 Repeatability operator merging](/docs/rockchip-rknn-sdk-user-guide/assets/en-p144-figure-01.webp)
 
 <!-- source: EN PDF p144; unit 1547 -->
 
@@ -8342,7 +8342,7 @@ Operators of the same size have larger Width and smaller Height, making them mor
 
 <!-- source: EN PDF p146; unit 1564 -->
 
-![Figure 8-11 Convolution of same size comparison](/docs/rockchip-rknn-sdk-user-guide/assets/en-p146-figure-01.png)
+![Figure 8-11 Convolution of same size comparison](/docs/rockchip-rknn-sdk-user-guide/assets/en-p146-figure-01.webp)
 
 <!-- source: EN PDF p146; unit 1565 -->
 
@@ -8431,7 +8431,7 @@ The RKNN software stack will match certain graph relationships into custom opera
 
 <!-- source: EN PDF p147; unit 1585 -->
 
-![Figure 8-12 Glu subgraph fusion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p147-figure-01.png)
+![Figure 8-12 Glu subgraph fusion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p147-figure-01.webp)
 
 <!-- source: EN PDF p147; unit 1586 -->
 
@@ -8439,7 +8439,7 @@ Figure 8-12 Glu subgraph fusion
 
 <!-- source: EN PDF p148; unit 1587 -->
 
-![Figure 8-13 LayerNorm subgraph fusion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p148-figure-01.png)
+![Figure 8-13 LayerNorm subgraph fusion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p148-figure-01.webp)
 
 <!-- source: EN PDF p148; unit 1588 -->
 
@@ -8682,7 +8682,7 @@ For example, there are two models in the figure below. The Internal Tensor occup
 
 <!-- source: EN PDF p152; unit 1621 -->
 
-![Figure 9-1 Example of two model Internal Tensors sharing the same memory address space](/docs/rockchip-rknn-sdk-user-guide/assets/en-p152-figure-01.png)
+![Figure 9-1 Example of two model Internal Tensors sharing the same memory address space](/docs/rockchip-rknn-sdk-user-guide/assets/en-p152-figure-01.webp)
 
 <!-- source: EN PDF p152; unit 1622 -->
 
@@ -8742,7 +8742,7 @@ As shown in the figure below, the model structure of the two contexts is the sam
 
 <!-- source: EN PDF p153; unit 1631 -->
 
-![Figure 9-2 Example of two identical model reuse contexts](/docs/rockchip-rknn-sdk-user-guide/assets/en-p153-figure-01.png)
+![Figure 9-2 Example of two identical model reuse contexts](/docs/rockchip-rknn-sdk-user-guide/assets/en-p153-figure-01.webp)
 
 <!-- source: EN PDF p153; unit 1632 -->
 
@@ -8762,7 +8762,7 @@ As shown in the figure below, the weights of model A and model B are exactly the
 
 <!-- source: EN PDF p154; unit 1636 -->
 
-![Figure 9-3 Example of two models with different resolutions sharing weights](/docs/rockchip-rknn-sdk-user-guide/assets/en-p154-figure-01.png)
+![Figure 9-3 Example of two models with different resolutions sharing weights](/docs/rockchip-rknn-sdk-user-guide/assets/en-p154-figure-01.webp)
 
 <!-- source: EN PDF p154; unit 1637 -->
 
@@ -8985,7 +8985,7 @@ One error occurred during the installation of bfloat16 lib as follows:
 
 <!-- source: EN PDF p157; unit 1686 -->
 
-![Figure 10-1 bfloat16 dependent library installation failure log](/docs/rockchip-rknn-sdk-user-guide/assets/en-p157-figure-01.png)
+![Figure 10-1 bfloat16 dependent library installation failure log](/docs/rockchip-rknn-sdk-user-guide/assets/en-p157-figure-01.webp)
 
 The original screenshot is clipped; only visible text is transcribed. Missing portions are not reconstructed.
 

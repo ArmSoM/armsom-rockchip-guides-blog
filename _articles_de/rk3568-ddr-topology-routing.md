@@ -9,7 +9,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "PCB"]
-image: "/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png"
+image: "/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp"
 excerpt: "RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Schaltungen, Schnittstellenvorgaben, PCB und Prüfgrenzen anhand der Quellen."
 ---
 
@@ -159,31 +159,31 @@ Die englischen PCB-Seiten 32–43 trennen Daten, Steuerung und Befehle. DDR3/DDR
 
 Die Quellenseiten erhalten Schaltungsbeschriftung und Kontext; Text und Tabellen bleiben editierbar. Eine passende englische Ausgabe des chinesischen Haupthandbuchs liegt nicht vor, daher bleiben dessen Abbildungen in allen Sprachen chinesisch. Bilder des separaten englischen PCB-Handbuchs sind entsprechend markiert. Seitenzahlen beziehen sich auf physische PDF-Seiten.
 
-[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Chinesisches Hardwarehandbuch, PDF 31](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png)](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png)
+[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Chinesisches Hardwarehandbuch, PDF 31](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp)](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp)
 
 Chinesisches Hardwarehandbuch · PDF 31
 
-[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Chinesisches Hardwarehandbuch, PDF 34](/assets/localized/figures/en/6c280492fd9637669faa.png)](/assets/localized/figures/en/6c280492fd9637669faa.png)
+[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Chinesisches Hardwarehandbuch, PDF 34](/assets/localized/figures/en/6c280492fd9637669faa.webp)](/assets/localized/figures/en/6c280492fd9637669faa.webp)
 
 Chinesisches Hardwarehandbuch · PDF 34
 
-[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Englischer High-Speed-PCB-Leitfaden, PDF 44](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.png)
+[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Englischer High-Speed-PCB-Leitfaden, PDF 44](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.webp)
 
 Englischer High-Speed-PCB-Leitfaden · PDF 44
 
-[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Englischer High-Speed-PCB-Leitfaden, PDF 33](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.png)
+[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Englischer High-Speed-PCB-Leitfaden, PDF 33](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.webp)
 
 Englischer High-Speed-PCB-Leitfaden · PDF 33
 
-[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Englischer High-Speed-PCB-Leitfaden, PDF 34](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.png)
+[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Englischer High-Speed-PCB-Leitfaden, PDF 34](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.webp)
 
 Englischer High-Speed-PCB-Leitfaden · PDF 34
 
-[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Englischer High-Speed-PCB-Leitfaden, PDF 36](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.png)
+[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Englischer High-Speed-PCB-Leitfaden, PDF 36](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.webp)
 
 Englischer High-Speed-PCB-Leitfaden · PDF 36
 
-[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Englischer High-Speed-PCB-Leitfaden, PDF 37](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.png)
+[![RK3568-DDR-Design: Bausteine, Topologie, ECC und Routing — Englischer High-Speed-PCB-Leitfaden, PDF 37](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.webp)
 
 Englischer High-Speed-PCB-Leitfaden · PDF 37
 

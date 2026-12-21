@@ -57,7 +57,7 @@ RKNN软件栈可以帮助用户快速的将AI模型部署到Rockchip芯片。整
 
 <!-- source: CN PDF p7; unit 4 -->
 
-![图 1-1 RKNN 软件栈](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-01.png)
+![图 1-1 RKNN 软件栈](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-01.webp)
 
 <!-- source: CN PDF p7; unit 5 -->
 
@@ -77,7 +77,7 @@ RKNN-Toolkit2是为用户提供在计算机上进行模型转换、推理和性�
 
 <!-- source: CN PDF p7; unit 9 -->
 
-![图 1-2 RKNN-Toolkit2 软件框图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-02.png)
+![图 1-2 RKNN-Toolkit2 软件框图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-02.webp)
 
 <!-- source: CN PDF p7; unit 10 -->
 
@@ -125,7 +125,7 @@ RKNN Runtime负责加载RKNN模型，并调用NPU驱动实现在NPU上推理RKNN
 
 <!-- source: CN PDF p8; unit 21 -->
 
-![图1-3 通用API的数据处理流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p008-figure-01.png)
+![图1-3 通用API的数据处理流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p008-figure-01.webp)
 
 <!-- source: CN PDF p8; unit 22 -->
 
@@ -137,7 +137,7 @@ RKNN Runtime负责加载RKNN模型，并调用NPU驱动实现在NPU上推理RKNN
 
 <!-- source: CN PDF p8; unit 24 -->
 
-![图1-4 零拷贝API数据处理流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-02.png)
+![图1-4 零拷贝API数据处理流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-02.webp)
 
 <!-- source: CN PDF p8; unit 25 -->
 
@@ -157,7 +157,7 @@ RKNN Runtime负责加载RKNN模型，并调用NPU驱动实现在NPU上推理RKNN
 
 <!-- source: CN PDF p9; unit 29 -->
 
-![图 1-5 RKNN 开发流程图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-01.png)
+![图 1-5 RKNN 开发流程图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-01.webp)
 
 <!-- source: CN PDF p9; unit 30 -->
 
@@ -1144,7 +1144,7 @@ RKNN-Toolkit2提供了丰富的功能，包括模型转换、性能分析、部�
 
 <!-- source: CN PDF p20; unit 222 -->
 
-![图3-1 模型转换流程图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p021-figure-01.png)
+![图3-1 模型转换流程图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p021-figure-01.webp)
 
 <!-- source: CN PDF p20; unit 223 -->
 
@@ -1822,7 +1822,7 @@ ret = rknn.accuracy_analysis(inputs=[img_path], target=platform, device_id='515e
 
 <!-- source: CN PDF p28; unit 366 -->
 
-![图3-2 精度分析结果](/docs/rockchip-rknn-sdk-user-guide/assets/en-p030-figure-01.png)
+![图3-2 精度分析结果](/docs/rockchip-rknn-sdk-user-guide/assets/en-p030-figure-01.webp)
 
 ```text
 # simulator_error: calculate the output error of each layer of the simulator (compared to the 'golden' value).
@@ -1931,7 +1931,7 @@ DDR Current Frequency List:
 
 <!-- source: CN PDF p29; unit 384 -->
 
-![图3-3 性能评估结果](/docs/rockchip-rknn-sdk-user-guide/assets/en-p032-figure-01.png)
+![图3-3 性能评估结果](/docs/rockchip-rknn-sdk-user-guide/assets/en-p032-figure-01.webp)
 
 ```text
 Network Layer Information Table
@@ -2073,7 +2073,7 @@ the size of model, current model size is: 11.86 MiB
 
 <!-- source: CN PDF p32; unit 401 -->
 
-![图3-4 通用API调用流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p034-figure-01.png)
+![图3-4 通用API调用流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p034-figure-01.webp)
 
 <!-- source: CN PDF p32; unit 402 -->
 
@@ -2300,7 +2300,7 @@ pip3 install rknn_toolkit_lite2-x.y.z-cp312-cp312-linux_aarch64.whl
 
 <!-- source: CN PDF p36; unit 438 -->
 
-![图3-5 RKNN-Toolkit Lite2基本使用流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p037-figure-01.png)
+![图3-5 RKNN-Toolkit Lite2基本使用流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p037-figure-01.webp)
 
 <!-- source: CN PDF p36; unit 439 -->
 
@@ -2604,7 +2604,7 @@ Matmul API多用于深度学习中的参数计算任务，例如，在当前被�
 
 <!-- source: CN PDF p41; unit 498 -->
 
-![原稿技术配图 (CN PDF p41)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p042-vector-01.png)
+![原稿技术配图 (CN PDF p41)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p042-vector-01.webp)
 
 <!-- source: CN PDF p41; unit 511 -->
 
@@ -2734,7 +2734,7 @@ Per-Group方式: scale和zp数组的长度为N\*K/group\_size，每个组的元�
 
 <!-- source: CN PDF p45; unit 539 -->
 
-![原稿技术配图 (CN PDF p45)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p047-vector-01.png)
+![原稿技术配图 (CN PDF p45)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p047-vector-01.webp)
 
 <!-- source: CN PDF p45; unit 555 -->
 
@@ -2816,7 +2816,7 @@ Note
 
 <!-- source: CN PDF p47; unit 572 -->
 
-![原稿技术配图 (CN PDF p47)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p050-vector-01.png)
+![原稿技术配图 (CN PDF p47)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p050-vector-01.webp)
 
 <!-- source: CN PDF p47; unit 581 -->
 
@@ -2863,7 +2863,7 @@ void norm_layout_to_perf_layout(Ti *src, To *dst, int32_t M, int32_t K, int32_t 
 
 <!-- source: CN PDF p49; unit 587 -->
 
-![原稿技术配图 (CN PDF p49)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p051-vector-01.png)
+![原稿技术配图 (CN PDF p49)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p051-vector-01.webp)
 
 <!-- source: CN PDF p49; unit 595 -->
 
@@ -3467,7 +3467,7 @@ python yolov5.py --model_path ../model/yolov5s_relu.rknn --target rk3588 --img_s
 
 <!-- source: CN PDF p58; unit 698 -->
 
-![图4-1 RKNN Python Demo可视化结果](/docs/rockchip-rknn-sdk-user-guide/assets/en-p059-figure-01.png)
+![图4-1 RKNN Python Demo可视化结果](/docs/rockchip-rknn-sdk-user-guide/assets/en-p059-figure-01.webp)
 
 <!-- source: CN PDF p58; unit 699 -->
 
@@ -3544,7 +3544,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 <!-- source: CN PDF p59; unit 713 -->
 
-![图4-2 RKNN C demo可视化结果](/docs/rockchip-rknn-sdk-user-guide/assets/en-p060-figure-01.png)
+![图4-2 RKNN C demo可视化结果](/docs/rockchip-rknn-sdk-user-guide/assets/en-p060-figure-01.webp)
 
 <!-- source: CN PDF p59; unit 714 -->
 
@@ -3568,7 +3568,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 <!-- source: CN PDF p60; unit 719 -->
 
-![图5-1 RKNPU NC1HWC2数据排布与存储](/docs/rockchip-rknn-sdk-user-guide/assets/en-p061-figure-01.png)
+![图5-1 RKNPU NC1HWC2数据排布与存储](/docs/rockchip-rknn-sdk-user-guide/assets/en-p061-figure-01.webp)
 
 <!-- source: CN PDF p60; unit 720 -->
 
@@ -3599,7 +3599,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 <!-- source: CN PDF p61; unit 726 -->
 
-![图5-2 NC1HWC2数据排布展开](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-01.png)
+![图5-2 NC1HWC2数据排布展开](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-01.webp)
 
 <!-- source: CN PDF p61; unit 727 -->
 
@@ -3611,7 +3611,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 <!-- source: CN PDF p61; unit 729 -->
 
-![图5-3 NCHW 数据排布](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-02.png)
+![图5-3 NCHW 数据排布](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-02.webp)
 
 <!-- source: CN PDF p61; unit 730 -->
 
@@ -3623,7 +3623,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 <!-- source: CN PDF p61; unit 732 -->
 
-![图5-4 NHWC 数据排布](/docs/rockchip-rknn-sdk-user-guide/assets/en-p063-figure-01.png)
+![图5-4 NHWC 数据排布](/docs/rockchip-rknn-sdk-user-guide/assets/en-p063-figure-01.webp)
 
 <!-- source: CN PDF p61; unit 733 -->
 
@@ -3732,7 +3732,7 @@ int NC1HWC2_to_NHWC(const int8_t* src, int8_t* dst, int* dims, int channel, int 
 
 <!-- source: CN PDF p63; unit 744 -->
 
-![图5-5 通用API的数据处理流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-01.png)
+![图5-5 通用API的数据处理流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-01.webp)
 
 <!-- source: CN PDF p63; unit 745 -->
 
@@ -3740,7 +3740,7 @@ int NC1HWC2_to_NHWC(const int8_t* src, int8_t* dst, int* dims, int channel, int 
 
 <!-- source: CN PDF p63; unit 746 -->
 
-![图5-6 零拷贝API数据处理流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-02.png)
+![图5-6 零拷贝API数据处理流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-02.webp)
 
 <!-- source: CN PDF p63; unit 747 -->
 
@@ -3792,7 +3792,7 @@ int NC1HWC2_to_NHWC(const int8_t* src, int8_t* dst, int* dims, int channel, int 
 
 <!-- source: CN PDF p65; unit 758 -->
 
-![图5-7 零拷贝 API接口调用流程（输入/输出内部分配）](/docs/rockchip-rknn-sdk-user-guide/assets/en-p066-figure-01.png)
+![图5-7 零拷贝 API接口调用流程（输入/输出内部分配）](/docs/rockchip-rknn-sdk-user-guide/assets/en-p066-figure-01.webp)
 
 <!-- source: CN PDF p65; unit 759 -->
 
@@ -3812,7 +3812,7 @@ rknn\_create\_mem()接口创建的输入/输出内存信息结构体包含了文
 
 <!-- source: CN PDF p66; unit 763 -->
 
-![图5-8 零拷贝API接口调用流程（输入/输出外部分配）](/docs/rockchip-rknn-sdk-user-guide/assets/en-p067-figure-01.png)
+![图5-8 零拷贝API接口调用流程（输入/输出外部分配）](/docs/rockchip-rknn-sdk-user-guide/assets/en-p067-figure-01.webp)
 
 <!-- source: CN PDF p66; unit 764 -->
 
@@ -3828,7 +3828,7 @@ rknn\_create\_mem()接口创建的输入/输出内存信息结构体包含了文
 
 <!-- source: CN PDF p67; unit 767 -->
 
-![图5-9 零拷贝 API接口调用流程（输入/输出/权重/中间结果外部分配）](/docs/rockchip-rknn-sdk-user-guide/assets/en-p068-figure-01.png)
+![图5-9 零拷贝 API接口调用流程（输入/输出/权重/中间结果外部分配）](/docs/rockchip-rknn-sdk-user-guide/assets/en-p068-figure-01.webp)
 
 <!-- source: CN PDF p67; unit 768 -->
 
@@ -4393,7 +4393,7 @@ The following functions are subject to the MaxShape:
 
 <!-- source: CN PDF p77; unit 879 -->
 
-![图5-10 动态shape输入接口的通用API调用流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p079-figure-01.png)
+![图5-10 动态shape输入接口的通用API调用流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p079-figure-01.webp)
 
 <!-- source: CN PDF p77; unit 880 -->
 
@@ -4637,7 +4637,7 @@ ret = rknn_outputs_release(ctx, io_num.n_output, outputs);
 
 <!-- source: CN PDF p82; unit 911 -->
 
-![图5-11 动态shape输入接口的零拷贝API调用流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p084-figure-01.png)
+![图5-11 动态shape输入接口的零拷贝API调用流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p084-figure-01.webp)
 
 <!-- source: CN PDF p82; unit 912 -->
 
@@ -4835,7 +4835,7 @@ RKNN自定义算子主要包括两大步骤：
 
 <!-- source: CN PDF p86; unit 932 -->
 
-![图5-12 注册自定义算子的完整流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p089-figure-01.png)
+![图5-12 注册自定义算子的完整流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p089-figure-01.webp)
 
 <!-- source: CN PDF p86; unit 933 -->
 
@@ -5027,7 +5027,7 @@ rknn.reg\_custom\_op()需要在rknn.config()和rknn.load\_xxx()之间调用。
 
 <!-- source: CN PDF p89; unit 969 -->
 
-![图5-13 注册自定义算子的C API调用流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p093-figure-01.png)
+![图5-13 注册自定义算子的C API调用流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p093-figure-01.webp)
 
 <!-- source: CN PDF p89; unit 970 -->
 
@@ -5743,7 +5743,7 @@ RK3588 NPU内部有3个核心，RK3576 NPU内部有2个核心，为了更高效�
 
 <!-- source: CN PDF p99; unit 1067 -->
 
-![图5-14 多batch内部原理图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p104-figure-01.png)
+![图5-14 多batch内部原理图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p104-figure-01.webp)
 
 <!-- source: CN PDF p99; unit 1068 -->
 
@@ -5785,7 +5785,7 @@ ret = rknn.build(do_quantization=True, dataset='./dataset.txt', rknn_batch_size=
 
 <!-- source: CN PDF p100; unit 1077 -->
 
-![图5-15 多batch内部输入输出地址偏移图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p105-figure-01.png)
+![图5-15 多batch内部输入输出地址偏移图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p105-figure-01.webp)
 
 <!-- source: CN PDF p100; unit 1078 -->
 
@@ -6315,7 +6315,7 @@ int rknn_mem_sync(rknn_context context, rknn_tensor_mem* mem, rknn_mem_sync_mode
 
 <!-- source: CN PDF p107; unit 1169 -->
 
-![图5-16 4:2 输入方向稀疏化原理图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p113-figure-01.png)
+![图5-16 4:2 输入方向稀疏化原理图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p113-figure-01.webp)
 
 <!-- source: CN PDF p107; unit 1170 -->
 
@@ -6461,7 +6461,7 @@ rknn.config(target_platform=’rk3576’, sparse_infer=True)
 
 <!-- source: CN PDF p109; unit 1194 -->
 
-![图5-17 4:2 输入方向稀疏化Python打印日志](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-01.png)
+![图5-17 4:2 输入方向稀疏化Python打印日志](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-01.webp)
 
 | Log prefix | ID | OpType | DataType | Target | InputShape | OutputShape | Cycles(DDR/NPU/Total) | SparseRatio | RW(KB) | FullName |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6500,7 +6500,7 @@ rknn.config(target_platform=’rk3576’, sparse_infer=True)
 
 <!-- source: CN PDF p109; unit 1196 -->
 
-![图5-18 4:2 输入方向稀疏化C API打印日志](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-02.png)
+![图5-18 4:2 输入方向稀疏化C API打印日志](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-02.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | Cycles(DDR/NPU/Total) | Time(us) | MacUsage(%) | WorkLoad(0/1) | SparseRatio | RW(KB) | FullName |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6745,7 +6745,7 @@ Transpose并合并部分维度：'a,b,c,d-&gt;d,acb,1'
 
 以线性非对称量化为例，浮点数量化为有符号定点数的计算原理如下：
 
-![公式 (6-1)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-01.png)
+![公式 (6-1)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-01.webp)
 
 ```text
 x_int = clamp(round(x / s) + z; -2^(b-1), 2^(b-1) - 1)
@@ -6755,7 +6755,7 @@ x_int = clamp(round(x / s) + z; -2^(b-1), 2^(b-1) - 1)
 
 其中 x 为浮点数，x\_int 为量化定点数，round(·) 为四舍五入运算，s 为量化比例因子，z 为量化零点，b 为量化位宽，如 INT8 数据类型中 b 为 8；clamp 为截断运算，具体定义如下：
 
-![公式 (6-2)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-02.png)
+![公式 (6-2)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-02.webp)
 
 ```text
 clamp(x; a, c) = a, if x < a
@@ -6767,7 +6767,7 @@ clamp(x; a, c) = a, if x < a
 
 从定点数转换为浮点数称为反量化过程，具体定义如下：
 
-![公式 (6-3)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-03.png)
+![公式 (6-3)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-03.webp)
 
 ```text
 x ≈ x_hat = s (x_int - z)
@@ -6777,13 +6777,13 @@ x ≈ x_hat = s (x_int - z)
 
 设量化范围为 (q\_min)，截断范围为 (c\_min)，量化参数 s 和 z 的计算公式如下：
 
-![公式 (6-4)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-04.png)
+![公式 (6-4)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-04.webp)
 
 ```text
 s = (q_max - q_min) / (c_max - c_min) = (q_max - q_min) / (2^b - 1)
 ```
 
-![公式 (6-5)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-05.png)
+![公式 (6-5)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-05.webp)
 
 ```text
 z = c_max - round(q_max / s) OR z = c_min - round(q_min / s)
@@ -6815,7 +6815,7 @@ z = c_max - round(q_max / s) OR z = c_min - round(q_min / s)
 
 <!-- source: CN PDF p114; unit 1256 -->
 
-![图6-1 线性对称量化和线性非对称量化](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-01.png)
+![图6-1 线性对称量化和线性非对称量化](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-01.webp)
 
 <!-- source: CN PDF p114; unit 1257 -->
 
@@ -6831,7 +6831,7 @@ Per-Layer量化将网络层的所有通道作为一个整体进行量化，所�
 
 <!-- source: CN PDF p114; unit 1260 -->
 
-![图6-2 Per-Layer量化和Per-Channel量化](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-02.png)
+![图6-2 Per-Layer量化和Per-Channel量化](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-02.webp)
 
 <!-- source: CN PDF p114; unit 1261 -->
 
@@ -6853,13 +6853,13 @@ Per-Layer量化将网络层的所有通道作为一个整体进行量化，所�
 
 Normal量化算法是通过计算浮点数中的最大值和最小值直接确定量化范围的最大值和最小值。从6.1.2量化计算原理可知，Normal量化算法不会产生截断误差，但对异常值很敏感，因为大异常值可能会导致舍入误差过大。
 
-![公式 (6-6)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-06.png)
+![公式 (6-6)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-06.webp)
 
 ```text
 q_min = min V
 ```
 
-![公式 (6-7)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-07.png)
+![公式 (6-7)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-07.webp)
 
 ```text
 q_max = max V
@@ -6873,7 +6873,7 @@ q_max = max V
 
 KL-Divergence量化算法计算浮点数和定点数的分布，通过调整不同的阈值来更新浮点数和定点数的分布，并根据KL散度最小化两个分布的相似性来确定量化范围的最大值和最小值。KL-Divergence量化算法通过最小化浮点数和定点数之间的分布差异，能够更好地适应非均匀的数据分布并缓解少数异常值的影响。
 
-![公式 (6-8)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-08.png)
+![公式 (6-8)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-08.webp)
 
 ```text
 arg min_(q_min,q_max) H(Ψ(V), Ψ(V_int))
@@ -6887,7 +6887,7 @@ arg min_(q_min,q_max) H(Ψ(V), Ψ(V_int))
 
 MMSE量化算法通过最小化浮点数与量化反量化后浮点数的均方误差损失，确定量化范围的最大值和最小值，在一定程度上缓解大异常值带来的量化精度丢失问题。由于MMSE量化算法的具体实现是采用暴力迭代搜索近似解，速度较慢，内存开销较大，但通常会比Normal量化算法具有更高的量化精度。
 
-![公式 (6-9)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-09.png)
+![公式 (6-9)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-09.webp)
 
 ```text
 arg min_(q_min,q_max) ||V - V_hat(q_min, q_max)||_F^2
@@ -7037,7 +7037,7 @@ b0.jpg b1.jpg
 
 <!-- source: CN PDF p117; unit 1304 -->
 
-![图6-3 混合量化第一步](/docs/rockchip-rknn-sdk-user-guide/assets/en-p123-figure-01.png)
+![图6-3 混合量化第一步](/docs/rockchip-rknn-sdk-user-guide/assets/en-p123-figure-01.webp)
 
 <!-- source: CN PDF p117; unit 1305 -->
 
@@ -7089,7 +7089,7 @@ quantize\_parameters下是模型中每个tensor的量化参数。每个tensor的
 
 <!-- source: CN PDF p118; unit 1313 -->
 
-![图6-4 混合量化第三步](/docs/rockchip-rknn-sdk-user-guide/assets/en-p124-figure-01.png)
+![图6-4 混合量化第三步](/docs/rockchip-rknn-sdk-user-guide/assets/en-p124-figure-01.webp)
 
 <!-- source: CN PDF p118; unit 1314 -->
 
@@ -7328,7 +7328,7 @@ QAT模型中，当算子无法量化，会采用浮点进行计算。这类算�
 
 <!-- source: CN PDF p122; unit 1361 -->
 
-![图6-5 QAT OP 前后为可量化算子状态](/docs/rockchip-rknn-sdk-user-guide/assets/en-p129-figure-01.png)
+![图6-5 QAT OP 前后为可量化算子状态](/docs/rockchip-rknn-sdk-user-guide/assets/en-p129-figure-01.webp)
 
 <!-- source: CN PDF p122; unit 1362 -->
 
@@ -7344,7 +7344,7 @@ QAT模型中，当算子无法量化，会采用浮点进行计算。这类算�
 
 <!-- source: CN PDF p123; unit 1365 -->
 
-![图6-6 QAT OP 前后为非量化算子状态](/docs/rockchip-rknn-sdk-user-guide/assets/en-p130-figure-01.png)
+![图6-6 QAT OP 前后为非量化算子状态](/docs/rockchip-rknn-sdk-user-guide/assets/en-p130-figure-01.webp)
 
 <!-- source: CN PDF p123; unit 1366 -->
 
@@ -7396,7 +7396,7 @@ QAT模型中，当算子无法量化，会采用浮点进行计算。这类算�
 
 <!-- source: CN PDF p124; unit 1378 -->
 
-![图7-1 精度排查步骤](/docs/rockchip-rknn-sdk-user-guide/assets/en-p131-figure-01.png)
+![图7-1 精度排查步骤](/docs/rockchip-rknn-sdk-user-guide/assets/en-p131-figure-01.webp)
 
 <!-- source: CN PDF p124; unit 1379 -->
 
@@ -7676,7 +7676,7 @@ dataset：rknn.build()接口的量化校正集配置，用于在量化过程中�
 
 <!-- source: CN PDF p129; unit 1448 -->
 
-![图8-1 模型性能优化流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-01.png)
+![图8-1 模型性能优化流程](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-01.webp)
 
 <!-- source: CN PDF p129; unit 1449 -->
 
@@ -7839,7 +7839,7 @@ rknn.eval_perf()
 
 <!-- source: CN PDF p131; unit 1485 -->
 
-![图8-2 性能分析报告](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-02.png)
+![图8-2 性能分析报告](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-02.webp)
 
 | OpType | CallNumber | CPUTime(us) | GPUTime(us) | NPUTime(us) | TotalTime(us) | TimeRatio(%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7858,7 +7858,7 @@ rknn.eval_perf()
 
 <!-- source: CN PDF p131; unit 1487 -->
 
-![图8-3 性能分析报告](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-01.png)
+![图8-3 性能分析报告](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-01.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | DDRCycles | NPUCycles | MaxCycles | Time(us) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7893,7 +7893,7 @@ rknn.eval_perf()
 
 <!-- source: CN PDF p132; unit 1492 -->
 
-![图8-4 高耗时算子性能分析](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-02.png)
+![图8-4 高耗时算子性能分析](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-02.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | DDRCycles | NPUCycles | MaxCycles | Time(us) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7928,7 +7928,7 @@ rknn.eval_perf()
 
 <!-- source: CN PDF p132; unit 1497 -->
 
-![图8-5 CPU算子性能分析](/docs/rockchip-rknn-sdk-user-guide/assets/en-p140-figure-01.png)
+![图8-5 CPU算子性能分析](/docs/rockchip-rknn-sdk-user-guide/assets/en-p140-figure-01.webp)
 
 | OpType | CallNumber | CPUTime(us) | GPUTime(us) | NPUTime(us) | TotalTime(us) | TimeRatio(%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7983,7 +7983,7 @@ NPU硬件限制无法支持（是否可以算法等效成其他NPU可支持的�
 
 <!-- source: CN PDF p133; unit 1506 -->
 
-![图8-6 NPU算子性能瓶颈分析](/docs/rockchip-rknn-sdk-user-guide/assets/en-p141-figure-01.png)
+![图8-6 NPU算子性能瓶颈分析](/docs/rockchip-rknn-sdk-user-guide/assets/en-p141-figure-01.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | DDR Cycles | NPU Cycles | Total Cycles | Time(us) | MacUsage(% [clipped] | Task Number | Regcmd Size | RW [clipped] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8063,7 +8063,7 @@ NPU硬件限制无法支持（是否可以算法等效成其他NPU可支持的�
 
 <!-- source: CN PDF p134; unit 1519 -->
 
-![图8-7 卷积重排](/docs/rockchip-rknn-sdk-user-guide/assets/en-p142-figure-01.png)
+![图8-7 卷积重排](/docs/rockchip-rknn-sdk-user-guide/assets/en-p142-figure-01.webp)
 
 <!-- source: CN PDF p134; unit 1520 -->
 
@@ -8087,7 +8087,7 @@ NPU支持一些算子组合进行融合，可以适当调整部分算子的运�
 
 <!-- source: CN PDF p134; unit 1525 -->
 
-![图8-8 算子图优化/融合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-01.png)
+![图8-8 算子图优化/融合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-01.webp)
 
 <!-- source: CN PDF p134; unit 1526 -->
 
@@ -8126,7 +8126,7 @@ NPU支持一些算子组合进行融合，可以适当调整部分算子的运�
 
 <!-- source: CN PDF p135; unit 1533 -->
 
-![图8-9 算子等效图变换](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-02.png)
+![图8-9 算子等效图变换](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-02.webp)
 
 <!-- source: CN PDF p135; unit 1534 -->
 
@@ -8146,7 +8146,7 @@ NPU支持一些算子组合进行融合，可以适当调整部分算子的运�
 
 <!-- source: CN PDF p136; unit 1538 -->
 
-![图8-10 同类项算子合并](/docs/rockchip-rknn-sdk-user-guide/assets/en-p144-figure-01.png)
+![图8-10 同类项算子合并](/docs/rockchip-rknn-sdk-user-guide/assets/en-p144-figure-01.webp)
 
 <!-- source: CN PDF p136; unit 1539 -->
 
@@ -8162,7 +8162,7 @@ NPU支持一些算子组合进行融合，可以适当调整部分算子的运�
 
 <!-- source: CN PDF p136; unit 1542 -->
 
-![图8-11 重复性算子合并](/docs/rockchip-rknn-sdk-user-guide/assets/en-p146-figure-01.png)
+![图8-11 重复性算子合并](/docs/rockchip-rknn-sdk-user-guide/assets/en-p146-figure-01.webp)
 
 <!-- source: CN PDF p136; unit 1543 -->
 
@@ -8258,7 +8258,7 @@ Height \* Width&gt; 1时4对齐
 
 <!-- source: CN PDF p138; unit 1560 -->
 
-![图8-12 同等规格卷积对比](/docs/rockchip-rknn-sdk-user-guide/assets/en-p147-figure-01.png)
+![图8-12 同等规格卷积对比](/docs/rockchip-rknn-sdk-user-guide/assets/en-p147-figure-01.webp)
 
 <!-- source: CN PDF p138; unit 1561 -->
 
@@ -8347,7 +8347,7 @@ RKNN软件栈会将某些特定的图关系匹配成自定义算子，如下图�
 
 <!-- source: CN PDF p139; unit 1581 -->
 
-![图8-13 Glu子图融合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p148-figure-01.png)
+![图8-13 Glu子图融合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p148-figure-01.webp)
 
 <!-- source: CN PDF p139; unit 1582 -->
 
@@ -8355,7 +8355,7 @@ RKNN软件栈会将某些特定的图关系匹配成自定义算子，如下图�
 
 <!-- source: CN PDF p140; unit 1583 -->
 
-![图8-14 LayerNorm子图融合](/docs/rockchip-rknn-sdk-user-guide/assets/cn-p140-figure-01.png)
+![图8-14 LayerNorm子图融合](/docs/rockchip-rknn-sdk-user-guide/assets/cn-p140-figure-01.webp)
 
 <!-- source: CN PDF p140; unit 1584 -->
 
@@ -8624,7 +8624,7 @@ RKNN API提供了外部管理NPU内存的机制，通过RKNN\_FLAG\_MEM\_ALLOC\_
 
 <!-- source: CN PDF p144; unit 1617 -->
 
-![图9-1 两个模型Internal Tensor共享同一块内存地址空间的示例图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p152-figure-01.png)
+![图9-1 两个模型Internal Tensor共享同一块内存地址空间的示例图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p152-figure-01.webp)
 
 <!-- source: CN PDF p144; unit 1618 -->
 
@@ -8677,7 +8677,7 @@ int rknn_dup_context(rknn_context* context_in,rknn_context* context_out)
 
 <!-- source: CN PDF p145; unit 1626 -->
 
-![图9-2 两个相同的模型复用上下文的示例图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p153-figure-01.png)
+![图9-2 两个相同的模型复用上下文的示例图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p153-figure-01.webp)
 
 <!-- source: CN PDF p145; unit 1627 -->
 
@@ -8697,7 +8697,7 @@ int rknn_dup_context(rknn_context* context_in,rknn_context* context_out)
 
 <!-- source: CN PDF p146; unit 1631 -->
 
-![图9-3 两个不同分辨率模型共享权重的示例图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p154-figure-01.png)
+![图9-3 两个不同分辨率模型共享权重的示例图](/docs/rockchip-rknn-sdk-user-guide/assets/en-p154-figure-01.webp)
 
 <!-- source: CN PDF p146; unit 1632 -->
 
@@ -8955,7 +8955,7 @@ bfloat16的依赖库安装出错，如下：
 
 <!-- source: CN PDF p149; unit 1689 -->
 
-![图10-1 bfloat16依赖库安装失败日志](/docs/rockchip-rknn-sdk-user-guide/assets/en-p157-figure-01.png)
+![图10-1 bfloat16依赖库安装失败日志](/docs/rockchip-rknn-sdk-user-guide/assets/en-p157-figure-01.webp)
 
 原始截图自身已截断；仅转录可见内容，不猜补不可见部分。
 

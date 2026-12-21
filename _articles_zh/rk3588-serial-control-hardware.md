@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p177.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p177.webp"
 ---
 
 
@@ -43,7 +43,7 @@ I2C 上拉参考 2.2kΩ，实际取决于总线负载和电平；HDMI DDC 是专
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3588 UART、SPI、CAN、I2C 与 PWM 分配 · table:2-50](/assets/rk3588-hardware-series/rk3588-en-p177.png)](/assets/rk3588-hardware-series/rk3588-en-p177.png)
+[![RK3588 UART、SPI、CAN、I2C 与 PWM 分配 · table:2-50](/assets/rk3588-hardware-series/rk3588-en-p177.webp)](/assets/rk3588-hardware-series/rk3588-en-p177.webp)
 
 中文原稿 · PDF 162 · table:2-50
 

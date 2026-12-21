@@ -13,8 +13,8 @@ tags:
 - Android
 - VINTF
 - HAL
-image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png
-social_image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png
+image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp
+social_image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp
 social_image_alt: Android framework 兼容矩阵中的实例要求与设备清单提供的实例之间的匹配
 ---
 
@@ -35,7 +35,7 @@ adb shell ls /odm/etc/vintf
 adb shell ls /system/etc/vintf
 ```
 
-![Android framework 兼容矩阵中的实例要求与设备清单提供的实例之间的匹配](/assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png)
+![Android framework 兼容矩阵中的实例要求与设备清单提供的实例之间的匹配](/assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp)
 
 ## 静态检查通过后还要看什么？
 

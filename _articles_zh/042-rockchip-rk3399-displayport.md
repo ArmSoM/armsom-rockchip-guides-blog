@@ -47,7 +47,7 @@ RK3399 DP 接口功能参数如下表格：
 
 DP 与 VOP 和 PHY 的连接关系如下：
 
-![原文技术图 (CN, 5)](/docs/rockchip-rk3399-displayport/assets/en-p6-1.png)
+![原文技术图 (CN, 5)](/docs/rockchip-rk3399-displayport/assets/en-p6-1.webp)
 
 RK3399 上有两个 VOP, 分别是 VOPB 和 VOPL, DP 可以选择其中一个 VOP 作为前级的输入源。当选择VOPB 作为 DP 输入源，DP 支持的最大分辨率为 4096x2160@60Hz, 当选择 VOPL 作为 DP 输入源，DP支持的最大分辨率为 2650x1600@60Hz。DP 后级的输出有两个 UPHY0 和 UPHY1 可以选择，但同一时间只能 UPHY0 或 UPHY1，不能同时使用。
 
@@ -1041,11 +1041,11 @@ CONFIG_EXTCON_PD_VIRTUAL=y
 
 以只使用 UPHY0 为例，如若硬件设计如下，DP lane 映射如下图：
 
-![原文技术图 (CN, 22)](/docs/rockchip-rk3399-displayport/assets/en-p24-1.png)
+![原文技术图 (CN, 22)](/docs/rockchip-rk3399-displayport/assets/en-p24-1.webp)
 
-![原文技术图 (CN, 22)](/docs/rockchip-rk3399-displayport/assets/en-p25-1.png)
+![原文技术图 (CN, 22)](/docs/rockchip-rk3399-displayport/assets/en-p25-1.webp)
 
-![原文技术图 (CN, 23)](/docs/rockchip-rk3399-displayport/assets/en-p25-2.png)
+![原文技术图 (CN, 23)](/docs/rockchip-rk3399-displayport/assets/en-p25-2.webp)
 
 2.2.3.1 Kernel 5.10 及以上版本
 

@@ -17,7 +17,7 @@ tags:
 - Sige7S
 - ArmSoM
 - Rockchip
-image: /assets/rk3588s/block-diagram.png
+image: /assets/rk3588s/block-diagram.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -29,7 +29,7 @@ RK3588S の設計は、適切なハードウェア エンジンに作業を割�
 
 典型的なパイプラインは、カメラまたはストリーム入力→キャプチャ/デコード→リサイズとフォーマット変換→NPU推論→後処理→表示または結果アップロードです。 CPU は、ビジネスロジック、サポートされたビデオがハードウェアコーデックを通過し、互換性のあるイメージ変換は RGA を使用できます。また、NPU 上で実行されるサポートモデルを変換します。
 
-![RK3588Sのハードウェア ブロック](/assets/rk3588s/block-diagram.png)
+![RK3588Sのハードウェア ブロック](/assets/rk3588s/block-diagram.webp)
 
 Sige7S のプロトタイプは、検証済み入力デバイスで行います。 センサーの選択、分離またはエンクロージャの条件の要求の注文のハードウェアが要求するとき CM7S キャリアを考慮して下さい。 成功するキャプチャだけでは不十分です:暴露、白バランス、レンズの歪みとIQチューニングは、推論品質に影響を与えます。
 

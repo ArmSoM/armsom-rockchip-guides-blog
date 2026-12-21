@@ -156,7 +156,7 @@ En sonde, le driver utilise le nom de la fourniture pour obtenir le régulateur 
 
 <!-- Source CN PDF p.6, unit 18 -->
 
-![Figure technique — 072, source CN PDF p.6, cn-p06-initialisation-flow.png](/assets/localized/figures/en/698df68ba451aabc04bd.png)
+![Figure technique — 072, source CN PDF p.6, cn-p06-initialisation-flow.png](/assets/localized/figures/en/698df68ba451aabc04bd.webp)
 
 *Figure technique — 072, source CN PDF p.6, cn-p06-initialization-flow.png.*
 
@@ -228,13 +228,13 @@ En utilisant le domaine schématique et bt656 de RK3399-EVB comme exemple, les c
 
 <!-- Source CN PDF p.7, unit 41 -->
 
-![Figure technique — 072, source CN PDF p.7, cn-p07-figure1.png](/docs/rockchip-io-domain/assets/cn-p07-figure1.png)
+![Figure technique — 072, source CN PDF p.7, cn-p07-figure1.png](/docs/rockchip-io-domain/assets/cn-p07-figure1.webp)
 
 *Figure technique — 072, source CN PDF p.7, cn-p07-figure1.png.*
 
 <!-- Source CN PDF p.8, unit 42 -->
 
-![Figure technique — 072, source CN PDF p.8, cn-p08-figure1.png](/docs/rockchip-io-domain/assets/cn-p08-figure1.png)
+![Figure technique — 072, source CN PDF p.8, cn-p08-figure1.png](/docs/rockchip-io-domain/assets/cn-p08-figure1.webp)
 
 *Figure technique — 072, source CN PDF p.8, cn-p08-figure1.png.*
 
@@ -268,7 +268,7 @@ Descriptions du registre TRM :
 
 <!-- Source CN PDF p.8, unit 50 -->
 
-![Figure technique — 072, source CN PDF p.8, cn-p08-figure2.png](/docs/rockchip-io-domain/assets/cn-p08-figure2.png)
+![Figure technique — 072, source CN PDF p.8, cn-p08-figure2.png](/docs/rockchip-io-domain/assets/cn-p08-figure2.webp)
 
 *Figure technique — 072, source CN PDF p.8, cn-p08-figure2.png.*
 
@@ -280,7 +280,7 @@ Transcription modifiable de la figure source visible ; les en-têtes sont édit
 
 <!-- Source CN PDF p.8, unit 51 -->
 
-![Figure technique — 072, source CN PDF p.8, cn-p08-figure3.png](/docs/rockchip-io-domain/assets/cn-p08-figure3.png)
+![Figure technique — 072, source CN PDF p.8, cn-p08-figure3.png](/docs/rockchip-io-domain/assets/cn-p08-figure3.webp)
 
 *Figure technique — 072, source CN PDF p.8, cn-p08-figure3.png.*
 
@@ -296,13 +296,13 @@ Schéma matériel :
 
 <!-- Source CN PDF p.9, unit 53 -->
 
-![Figure technique — 072, source CN PDF p.9, cn-p09-figure1.png](/docs/rockchip-io-domain/assets/cn-p09-figure1.png)
+![Figure technique — 072, source CN PDF p.9, cn-p09-figure1.png](/docs/rockchip-io-domain/assets/cn-p09-figure1.webp)
 
 *Figure technique — 072, source CN PDF p.9, cn-p09-figure1.png.*
 
 <!-- Source CN PDF p.9, unit 54 -->
 
-![Figure technique — 072, source CN PDF p.9, cn-p09-figure2.png](/docs/rockchip-io-domain/assets/cn-p09-figure2.png)
+![Figure technique — 072, source CN PDF p.9, cn-p09-figure2.png](/docs/rockchip-io-domain/assets/cn-p09-figure2.webp)
 
 *Figure technique — 072, source CN PDF p.9, cn-p09-figure2.png.*
 
@@ -375,13 +375,13 @@ Identifiez d'abord le domaine du schéma ou de la feuille de données. Dans cet 
 
 <!-- Source CN PDF p.10, unit 64 -->
 
-![Figure technique — 072, source CN PDF p.10, cn-p10-figure1.png](/docs/rockchip-io-domain/assets/cn-p10-figure1.png)
+![Figure technique — 072, source CN PDF p.10, cn-p10-figure1.png](/docs/rockchip-io-domain/assets/cn-p10-figure1.webp)
 
 *Figure technique — 072, source CN PDF p.10, cn-p10-figure1.png.*
 
 <!-- Source CN PDF p.11, unit 65 -->
 
-![Figure technique — 072, source CN PDF p.11, cn-p11-figure1.png](/docs/rockchip-io-domain/assets/cn-p11-figure1.png)
+![Figure technique — 072, source CN PDF p.11, cn-p11-figure1.png](/docs/rockchip-io-domain/assets/cn-p11-figure1.webp)
 
 *Figure technique — 072, source CN PDF p.11, cn-p11-figure1.png.*
 
@@ -391,7 +391,7 @@ Recherchez le nom du logiciel correspondant dans `rockchip-io-domain.txt` ; ici
 
 <!-- Source CN PDF p.11, unit 67 -->
 
-![Figure technique — 072, source CN PDF p.11, cn-p11-figure2.png](/docs/rockchip-io-domain/assets/cn-p11-figure2.png)
+![Figure technique — 072, source CN PDF p.11, cn-p11-figure2.png](/docs/rockchip-io-domain/assets/cn-p11-figure2.webp)
 
 *Figure technique — 072, source CN PDF p.11, cn-p11-figure2.png.*
 
@@ -420,7 +420,7 @@ Localisez le registre dans le TRM et lisez-le avec `io` ou un autre outil approp
 
 <!-- Source CN PDF p.11, unit 69 -->
 
-![Figure technique — 072, source CN PDF p.11, cn-p11-figure3.png](/docs/rockchip-io-domain/assets/cn-p11-figure3.png)
+![Figure technique — 072, source CN PDF p.11, cn-p11-figure3.png](/docs/rockchip-io-domain/assets/cn-p11-figure3.webp)
 
 *Figure technique — 072, source CN PDF p.11, cn-p11-figure3.png.*
 

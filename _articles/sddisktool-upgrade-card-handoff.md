@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: []
 tags: ["SDDiskTool", "Rockchip", "firmware", "factory testing"]
-image: "/assets/guides-20261208/sd-upgrade-en.png"
-social_image: "/assets/guides-20261208/sd-upgrade-en.png"
+image: "/assets/guides-20261208/sd-upgrade-en.webp"
+social_image: "/assets/guides-20261208/sd-upgrade-en.webp"
 social_image_alt: "SD upgrade card preparation and card-free build verification"
 ---
 
 A successful SDDiskTool run answers a question about the card writer. The customer has a different question: after removing the card and cycling power, does the board run the agreed release? Define that test before shipping cards, particularly if inserting one can overwrite onboard storage.
 
-![SD upgrade card preparation and card-free build verification](/assets/guides-20261208/sd-upgrade-en.png)
+![SD upgrade card preparation and card-free build verification](/assets/guides-20261208/sd-upgrade-en.webp)
 
 ## Label each card by its intended behavior
 

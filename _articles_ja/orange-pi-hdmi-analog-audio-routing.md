@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 プレーヤーが音を出せるからといって、その音がヘッドフォンジャックに送られるわけではありません。 Orange Pi または ArmSoM のオンサイト端末のトラブルシューティングを行う場合は、まずターゲット ボードに対応するアナログ出力があることを確認してから、デフォルトの再生パスを記録する必要があります。
@@ -42,7 +42,7 @@ wpctl は、PipeWire および WirePlumber を使用するシステムに適し�
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [ALSA プロジェクト コマンド ライン オーディオ ツール](https://github.com/alsa-project/alsa-utils)

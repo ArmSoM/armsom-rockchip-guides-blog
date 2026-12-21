@@ -91,7 +91,7 @@ The automatic white balance algorithm can automatically calculate WB gain (the w
 
 <!-- Source EN PDF p.10, block 15 -->
 
-![English source figure, PDF p.10, #15](/docs/rockchip-isp30-color-optimization/assets/en-p10-figure1.png)
+![English source figure, PDF p.10, #15](/docs/rockchip-isp30-color-optimization/assets/en-p10-figure1.webp)
 
 *English source figure, PDF p.10, #15.*
 
@@ -280,7 +280,7 @@ Corresponds to the autoPara.blkMeasureMode member in JSON
 
 <!-- Source EN PDF p.15, block 51 -->
 
-![English source figure, PDF p.15, #51](/docs/rockchip-isp30-color-optimization/assets/en-p15-figure1.png)
+![English source figure, PDF p.15, #51](/docs/rockchip-isp30-color-optimization/assets/en-p15-figure1.webp)
 
 *English source figure, PDF p.15, #51.*
 
@@ -325,7 +325,7 @@ The RGB domain to XY domain transformation parameters are automatically generate
 
 <!-- Source EN PDF p.16, block 60 -->
 
-![English source figure, PDF p.16, #60](/docs/rockchip-isp30-color-optimization/assets/en-p16-figure1.png)
+![English source figure, PDF p.16, #60](/docs/rockchip-isp30-color-optimization/assets/en-p16-figure1.webp)
 
 *English source figure, PDF p.16, #60.*
 
@@ -350,7 +350,7 @@ The XY field white point interval is shown above, and the white point inside the
 
 <!-- Source EN PDF p.17, block 66 -->
 
-![English source figure, PDF p.17, #66](/docs/rockchip-isp30-color-optimization/assets/en-p17-figure1.png)
+![English source figure, PDF p.17, #66](/docs/rockchip-isp30-color-optimization/assets/en-p17-figure1.webp)
 
 *English source figure, PDF p.17, #66.*
 
@@ -402,7 +402,7 @@ Determine whether it is a white point by calculating the brightness difference b
 
 <!-- Source EN PDF p.18, block 78 -->
 
-![English source figure, PDF p.18, #78](/docs/rockchip-isp30-color-optimization/assets/en-p18-figure1.png)
+![English source figure, PDF p.18, #78](/docs/rockchip-isp30-color-optimization/assets/en-p18-figure1.webp)
 
 *English source figure, PDF p.18, #78.*
 
@@ -441,7 +441,7 @@ Corresponds to the autoPara.extraWpRange parameter in JSON,
 
 <!-- Source EN PDF p.19, block 87 -->
 
-![English source figure, PDF p.19, #87](/docs/rockchip-isp30-color-optimization/assets/en-p19-figure1.png)
+![English source figure, PDF p.19, #87](/docs/rockchip-isp30-color-optimization/assets/en-p19-figure1.webp)
 
 *English source figure, PDF p.19, #87.*
 
@@ -463,7 +463,7 @@ The lumalimit module mentions that if you want to improve the accuracy of white 
 
 <!-- Source EN PDF p.20, block 91 -->
 
-![English source figure, PDF p.20, #91](/docs/rockchip-isp30-color-optimization/assets/en-p20-figure1.png)
+![English source figure, PDF p.20, #91](/docs/rockchip-isp30-color-optimization/assets/en-p20-figure1.webp)
 
 *English source figure, PDF p.20, #91.*
 
@@ -519,7 +519,7 @@ The white point of different blocks can be configured with different weights, wh
 
 <!-- Source EN PDF p.22, block 101 -->
 
-![English source figure, PDF p.22, #101](/docs/rockchip-isp30-color-optimization/assets/en-p22-figure1.png)
+![English source figure, PDF p.22, #101](/docs/rockchip-isp30-color-optimization/assets/en-p22-figure1.webp)
 
 *English source figure, PDF p.22, #101.*
 
@@ -654,7 +654,7 @@ Probabilistic calculation parameters for different light sources in WpType3
 
 <!-- Source EN PDF p.26, block 126 -->
 
-![English source figure, PDF p.26, #126](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure1.png)
+![English source figure, PDF p.26, #126](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure1.webp)
 
 *English source figure, PDF p.26, #126.*
 
@@ -664,7 +664,7 @@ Prob_i = probLV_i * probDis_i * probWP_i
 
 <!-- Source EN PDF p.26, block 127 -->
 
-![English source figure, PDF p.26, #127](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure2.png)
+![English source figure, PDF p.26, #127](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure2.webp)
 
 *English source figure, PDF p.26, #127.*
 
@@ -682,7 +682,7 @@ The Euclidean distance (gain_dis) from the wbgain of the previous frame to the s
 
 <!-- Source EN PDF p.26, block 130 -->
 
-![English source figure, PDF p.26, #130](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure3.png)
+![English source figure, PDF p.26, #130](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure3.webp)
 
 *English source figure, PDF p.26, #130.*
 
@@ -699,7 +699,7 @@ Corresponds to the structure of autoExtPara.probCalcDis in JSON
 
 <!-- Source EN PDF p.26, block 133 -->
 
-![English source figure, PDF p.26, #133](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure4.png)
+![English source figure, PDF p.26, #133](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure4.webp)
 
 *English source figure, PDF p.26, #133.*
 
@@ -725,7 +725,7 @@ Light sources that cannot be strictly distinguished, such as PD50 = max(pout, pi
 
 <!-- Source EN PDF p.27, block 138 -->
 
-![English source figure, PDF p.27, #138](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure1.png)
+![English source figure, PDF p.27, #138](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure1.webp)
 
 *English source figure, PDF p.27, #138.*
 
@@ -743,7 +743,7 @@ The parameters in the corresponding JSON are as follows
 
 <!-- Source EN PDF p.27, block 141 -->
 
-![English source figure, PDF p.27, #141](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure2.png)
+![English source figure, PDF p.27, #141](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure2.webp)
 
 *English source figure, PDF p.27, #141.*
 
@@ -788,7 +788,7 @@ It is not recommended for the time being, corresponding to the structure of auto
 
 <!-- Source EN PDF p.28, block 149 -->
 
-![English source figure, PDF p.28, #149](/docs/rockchip-isp30-color-optimization/assets/en-p28-figure1.png)
+![English source figure, PDF p.28, #149](/docs/rockchip-isp30-color-optimization/assets/en-p28-figure1.webp)
 
 *English source figure, PDF p.28, #149.*
 
@@ -859,7 +859,7 @@ When the color temperature is not adjusted ct_out the 2D grid corresponding to t
 
 <!-- Source EN PDF p.31, block 161 -->
 
-![English source figure, PDF p.31, #161](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure1.png)
+![English source figure, PDF p.31, #161](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure1.webp)
 
 *English source figure, PDF p.31, #161.*
 
@@ -873,7 +873,7 @@ For adjustments to the overall color style:
 
 <!-- Source EN PDF p.31, block 164 -->
 
-![English source figure, PDF p.31, #164](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure2.png)
+![English source figure, PDF p.31, #164](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure2.webp)
 
 *English source figure, PDF p.31, #164.*
 
@@ -883,7 +883,7 @@ For adjustments to the overall color style:
 
 <!-- Source EN PDF p.32, block 166 -->
 
-![English source figure, PDF p.32, #166](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure1.png)
+![English source figure, PDF p.32, #166](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure1.webp)
 
 *English source figure, PDF p.32, #166.*
 
@@ -893,7 +893,7 @@ For adjustments to the overall color style:
 
 <!-- Source EN PDF p.32, block 168 -->
 
-![English source figure, PDF p.32, #168](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure2.png)
+![English source figure, PDF p.32, #168](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure2.webp)
 
 *English source figure, PDF p.32, #168.*
 
@@ -903,7 +903,7 @@ The tonal adjustment effect is as follows (the middle is the original image, wit
 
 <!-- Source EN PDF p.33, block 170 -->
 
-![English source figure, PDF p.33, #170](/docs/rockchip-isp30-color-optimization/assets/en-p33-figure1.png)
+![English source figure, PDF p.33, #170](/docs/rockchip-isp30-color-optimization/assets/en-p33-figure1.webp)
 
 *English source figure, PDF p.33, #170.*
 
@@ -1132,7 +1132,7 @@ Shoot the x-rite 24 color card under the A, CWF, D50, D65, D75, HZ, TL84 light s
 
 <!-- Source EN PDF p.38, block 231 -->
 
-![English source figure, PDF p.38, #231](/docs/rockchip-isp30-color-optimization/assets/en-p38-figure1.png)
+![English source figure, PDF p.38, #231](/docs/rockchip-isp30-color-optimization/assets/en-p38-figure1.webp)
 
 *English source figure, PDF p.38, #231.*
 
@@ -1146,7 +1146,7 @@ Shoot the x-rite 24 color card under the A, CWF, D50, D65, D75, HZ, TL84 light s
 
 <!-- Source EN PDF p.39, block 234 -->
 
-![English source figure, PDF p.39, #234](/docs/rockchip-isp30-color-optimization/assets/en-p39-figure1.png)
+![English source figure, PDF p.39, #234](/docs/rockchip-isp30-color-optimization/assets/en-p39-figure1.webp)
 
 *English source figure, PDF p.39, #234.*
 
@@ -1156,13 +1156,13 @@ Shoot the x-rite 24 color card under the A, CWF, D50, D65, D75, HZ, TL84 light s
 
 <!-- Source EN PDF p.39, block 236 -->
 
-![English source figure, PDF p.39, #236](/assets/localized/figures/en/014c46032e77018a6696.png)
+![English source figure, PDF p.39, #236](/assets/localized/figures/en/014c46032e77018a6696.webp)
 
 *English source figure, PDF p.39, #236.*
 
 <!-- Source EN PDF p.40, block 237 -->
 
-![English source figure, PDF p.40, #237](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure1.png)
+![English source figure, PDF p.40, #237](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure1.webp)
 
 *English source figure, PDF p.40, #237.*
 
@@ -1180,7 +1180,7 @@ Operation instructions for adjusting the white point interval in the UV and XY d
 
 <!-- Source EN PDF p.40, block 241 -->
 
-![English source figure, PDF p.40, #241](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure2.png)
+![English source figure, PDF p.40, #241](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure2.webp)
 
 *English source figure, PDF p.40, #241.*
 
@@ -1190,7 +1190,7 @@ Operation instructions for adjusting the white point interval in the UV and XY d
 
 <!-- Source EN PDF p.41, block 243 -->
 
-![English source figure, PDF p.41, #243](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure1.png)
+![English source figure, PDF p.41, #243](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure1.webp)
 
 *English source figure, PDF p.41, #243.*
 
@@ -1200,13 +1200,13 @@ Operation instructions for adjusting the white point interval in the UV and XY d
 
 <!-- Source EN PDF p.41, block 245 -->
 
-![English source figure, PDF p.41, #245](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure2.png)
+![English source figure, PDF p.41, #245](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure2.webp)
 
 *English source figure, PDF p.41, #245.*
 
 <!-- Source EN PDF p.42, block 246 -->
 
-![English source figure, PDF p.42, #246](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure1.png)
+![English source figure, PDF p.42, #246](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure1.webp)
 
 *English source figure, PDF p.42, #246.*
 
@@ -1228,7 +1228,7 @@ Operation instructions for adjusting the white point interval in the UV and XY d
 
 <!-- Source EN PDF p.42, block 251 -->
 
-![English source figure, PDF p.42, #251](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure2.png)
+![English source figure, PDF p.42, #251](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure2.webp)
 
 *English source figure, PDF p.42, #251.*
 
@@ -1242,7 +1242,7 @@ Operation instructions for adjusting the white point interval in the UV and XY d
 
 <!-- Source EN PDF p.43, block 254 -->
 
-![English source figure, PDF p.43, #254](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure1.png)
+![English source figure, PDF p.43, #254](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure1.webp)
 
 *English source figure, PDF p.43, #254.*
 
@@ -1252,7 +1252,7 @@ Operation instructions for adjusting the white point interval in the UV and XY d
 
 <!-- Source EN PDF p.43, block 256 -->
 
-![English source figure, PDF p.43, #256](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure2.png)
+![English source figure, PDF p.43, #256](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure2.webp)
 
 *English source figure, PDF p.43, #256.*
 
@@ -1266,13 +1266,13 @@ Operation instructions for adjusting the white point interval in the UV and XY d
 
 <!-- Source EN PDF p.44, block 259 -->
 
-![English source figure, PDF p.44, #259](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure1.png)
+![English source figure, PDF p.44, #259](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure1.webp)
 
 *English source figure, PDF p.44, #259.*
 
 <!-- Source EN PDF p.44, block 260 -->
 
-![English source figure, PDF p.44, #260](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure2.png)
+![English source figure, PDF p.44, #260](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure2.webp)
 
 *English source figure, PDF p.44, #260.*
 
@@ -1330,7 +1330,7 @@ Error demonstration (the intervals of the large boxes are contiguous, but there 
 
 <!-- Source EN PDF p.45, block 269 -->
 
-![English source figure, PDF p.45, #269](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure1.png)
+![English source figure, PDF p.45, #269](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure1.webp)
 
 *English source figure, PDF p.45, #269.*
 
@@ -1340,7 +1340,7 @@ Correct demonstration:
 
 <!-- Source EN PDF p.45, block 271 -->
 
-![English source figure, PDF p.45, #271](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure2.png)
+![English source figure, PDF p.45, #271](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure2.webp)
 
 *English source figure, PDF p.45, #271.*
 
@@ -1370,7 +1370,7 @@ If the 7th block of the circled D75 light source falls in the hz range, it will 
 
 <!-- Source EN PDF p.46, block 278 -->
 
-![English source figure, PDF p.46, #278](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure1.png)
+![English source figure, PDF p.46, #278](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure1.webp)
 
 *English source figure, PDF p.46, #278.*
 
@@ -1380,7 +1380,7 @@ After readjustment, the 7th block B of the D75 light source is not in the same l
 
 <!-- Source EN PDF p.46, block 280 -->
 
-![English source figure, PDF p.46, #280](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure2.png)
+![English source figure, PDF p.46, #280](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure2.webp)
 
 *English source figure, PDF p.46, #280.*
 
@@ -1406,7 +1406,7 @@ Final white point condition:
 
 <!-- Source EN PDF p.47, block 286 -->
 
-![English source figure, PDF p.47, #286](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure1.png)
+![English source figure, PDF p.47, #286](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure1.webp)
 
 *English source figure, PDF p.47, #286.*
 
@@ -1420,7 +1420,7 @@ A light
 
 <!-- Source EN PDF p.47, block 289 -->
 
-![English source figure, PDF p.47, #289](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure2.png)
+![English source figure, PDF p.47, #289](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure2.webp)
 
 *English source figure, PDF p.47, #289.*
 
@@ -1430,7 +1430,7 @@ CWF:
 
 <!-- Source EN PDF p.48, block 291 -->
 
-![English source figure, PDF p.48, #291](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure1.png)
+![English source figure, PDF p.48, #291](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure1.webp)
 
 *English source figure, PDF p.48, #291.*
 
@@ -1440,7 +1440,7 @@ D50
 
 <!-- Source EN PDF p.48, block 293 -->
 
-![English source figure, PDF p.48, #293](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure2.png)
+![English source figure, PDF p.48, #293](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure2.webp)
 
 *English source figure, PDF p.48, #293.*
 
@@ -1450,7 +1450,7 @@ D65
 
 <!-- Source EN PDF p.49, block 295 -->
 
-![English source figure, PDF p.49, #295](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure1.png)
+![English source figure, PDF p.49, #295](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure1.webp)
 
 *English source figure, PDF p.49, #295.*
 
@@ -1460,7 +1460,7 @@ D75
 
 <!-- Source EN PDF p.49, block 297 -->
 
-![English source figure, PDF p.49, #297](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure2.png)
+![English source figure, PDF p.49, #297](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure2.webp)
 
 *English source figure, PDF p.49, #297.*
 
@@ -1470,7 +1470,7 @@ HZ
 
 <!-- Source EN PDF p.50, block 299 -->
 
-![English source figure, PDF p.50, #299](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure1.png)
+![English source figure, PDF p.50, #299](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure1.webp)
 
 *English source figure, PDF p.50, #299.*
 
@@ -1480,7 +1480,7 @@ TL84
 
 <!-- Source EN PDF p.50, block 301 -->
 
-![English source figure, PDF p.50, #301](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure2.png)
+![English source figure, PDF p.50, #301](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure2.webp)
 
 *English source figure, PDF p.50, #301.*
 
@@ -1514,7 +1514,7 @@ The awb log used for debug is export persist_camera_engine_log=0x2ff4
 
 <!-- Source EN PDF p.51, block 309 -->
 
-![English source figure, PDF p.51, #309](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure1.png)
+![English source figure, PDF p.51, #309](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure1.webp)
 
 *English source figure, PDF p.51, #309.*
 
@@ -1558,7 +1558,7 @@ processing awb_gain_algo The wbgain for the final output of this module
 
 <!-- Source EN PDF p.51, block 317 -->
 
-![English source figure, PDF p.51, #317](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure2.png)
+![English source figure, PDF p.51, #317](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure2.webp)
 
 *English source figure, PDF p.51, #317.*
 
@@ -1633,7 +1633,7 @@ When the variance change with tolerance to wbgain is less than this value, wbgai
 
 <!-- Source EN PDF p.52, block 332 -->
 
-![English source figure, PDF p.52, #332](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure1.png)
+![English source figure, PDF p.52, #332](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure1.webp)
 
 *English source figure, PDF p.52, #332.*
 
@@ -1709,7 +1709,7 @@ type0: gain ==> stategy_result.gain ==> wbGainType1+wbGainType3 ==> wbgain_s1 ==
 
 <!-- Source EN PDF p.52, block 336 -->
 
-![English source figure, PDF p.52, #336](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure2.png)
+![English source figure, PDF p.52, #336](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure2.webp)
 
 *English source figure, PDF p.52, #336.*
 
@@ -1814,7 +1814,7 @@ On the right is the scene in question, and on the left is the effect of the scra
 
 <!-- Source EN PDF p.54, block 357 -->
 
-![English source figure, PDF p.54, #357](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure1.png)
+![English source figure, PDF p.54, #357](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure1.webp)
 
 *English source figure, PDF p.54, #357.*
 
@@ -1836,7 +1836,7 @@ Procedure:
 
 <!-- Source EN PDF p.54, block 362 -->
 
-![English source figure, PDF p.54, #362](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure2.png)
+![English source figure, PDF p.54, #362](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure2.webp)
 
 *English source figure, PDF p.54, #362.*
 
@@ -1846,7 +1846,7 @@ Procedure:
 
 <!-- Source EN PDF p.55, block 364 -->
 
-![English source figure, PDF p.55, #364](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure1.png)
+![English source figure, PDF p.55, #364](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure1.webp)
 
 *English source figure, PDF p.55, #364.*
 
@@ -1856,7 +1856,7 @@ It can be seen that there are very few white spots identified, and the graph is 
 
 <!-- Source EN PDF p.55, block 366 -->
 
-![English source figure, PDF p.55, #366](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure2.png)
+![English source figure, PDF p.55, #366](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure2.webp)
 
 *English source figure, PDF p.55, #366.*
 
@@ -1886,7 +1886,7 @@ After modifying the white point range of XY and UV, the white point detection is
 
 <!-- Source EN PDF p.56, block 373 -->
 
-![English source figure, PDF p.56, #373](/docs/rockchip-isp30-color-optimization/assets/en-p56-figure1.png)
+![English source figure, PDF p.56, #373](/docs/rockchip-isp30-color-optimization/assets/en-p56-figure1.webp)
 
 *English source figure, PDF p.56, #373.*
 
@@ -1904,7 +1904,7 @@ After the tool and board are connected, you can click "Get online Image" to obta
 
 <!-- Source EN PDF p.57, block 377 -->
 
-![English source figure, PDF p.57, #377](/docs/rockchip-isp30-color-optimization/assets/en-p57-figure1.png)
+![English source figure, PDF p.57, #377](/docs/rockchip-isp30-color-optimization/assets/en-p57-figure1.webp)
 
 *English source figure, PDF p.57, #377.*
 
@@ -1946,7 +1946,7 @@ This function can be used to assist in viewing the effects of different WBgains 
 
 <!-- Source EN PDF p.58, block 388 -->
 
-![English source figure, PDF p.58, #388](/docs/rockchip-isp30-color-optimization/assets/en-p58-figure1.png)
+![English source figure, PDF p.58, #388](/docs/rockchip-isp30-color-optimization/assets/en-p58-figure1.webp)
 
 *English source figure, PDF p.58, #388.*
 
@@ -1956,7 +1956,7 @@ Click the Run Simulator2 button to get the effect of blc-lsc-wb-ccm-gamma. The B
 
 <!-- Source EN PDF p.59, block 390 -->
 
-![English source figure, PDF p.59, #390](/docs/rockchip-isp30-color-optimization/assets/en-p59-figure1.png)
+![English source figure, PDF p.59, #390](/docs/rockchip-isp30-color-optimization/assets/en-p59-figure1.webp)
 
 *English source figure, PDF p.59, #390.*
 
@@ -2038,7 +2038,7 @@ As shown in the figure below, the 22 blocks of the color card are not fully reco
 
 <!-- Source EN PDF p.60, block 399 -->
 
-![English source figure, PDF p.60, #399](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure1.png)
+![English source figure, PDF p.60, #399](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure1.webp)
 
 *English source figure, PDF p.60, #399.*
 
@@ -2048,7 +2048,7 @@ And because the point is mapped to u 60 under the D65 light source, located betw
 
 <!-- Source EN PDF p.60, block 401 -->
 
-![English source figure, PDF p.60, #401](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure2.png)
+![English source figure, PDF p.60, #401](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure2.webp)
 
 *English source figure, PDF p.60, #401.*
 
@@ -2074,7 +2074,7 @@ By viewing the log, it is found that the current mode=1 is the manual mode
 
 <!-- Source EN PDF p.60, block 407 -->
 
-![English source figure, PDF p.60, #407](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure3.png)
+![English source figure, PDF p.60, #407](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure3.webp)
 
 *English source figure, PDF p.60, #407.*
 
@@ -2094,7 +2094,7 @@ Changing the white balance mode resolves this issue
 
 <!-- Source EN PDF p.61, block 410 -->
 
-![English source figure, PDF p.61, #410](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure1.png)
+![English source figure, PDF p.61, #410](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure1.webp)
 
 *English source figure, PDF p.61, #410.*
 
@@ -2104,7 +2104,7 @@ The actual effect is as follows, the white balance is not done correctly
 
 <!-- Source EN PDF p.61, block 412 -->
 
-![English source figure, PDF p.61, #412](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure2.png)
+![English source figure, PDF p.61, #412](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure2.webp)
 
 *English source figure, PDF p.61, #412.*
 
@@ -2118,7 +2118,7 @@ The later test found that the near-infrared band was not cut off because the inf
 
 <!-- Source EN PDF p.61, block 415 -->
 
-![English source figure, PDF p.61, #415](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure3.png)
+![English source figure, PDF p.61, #415](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure3.webp)
 
 *English source figure, PDF p.61, #415.*
 
@@ -2193,7 +2193,7 @@ The CCM calibration tool supports 3x3 CCM (aij) pre-calibration of 24-color card
 
 <!-- Source EN PDF p.62, block 422 -->
 
-![English source figure, PDF p.62, #422](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure1.png)
+![English source figure, PDF p.62, #422](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure1.webp)
 
 *English source figure, PDF p.62, #422.*
 
@@ -2207,7 +2207,7 @@ It supports multiple groups of CCMs with different color temperatures, and when 
 
 <!-- Source EN PDF p.62, block 424 -->
 
-![English source figure, PDF p.62, #424](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure2.png)
+![English source figure, PDF p.62, #424](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure2.webp)
 
 *English source figure, PDF p.62, #424.*
 
@@ -2265,7 +2265,7 @@ For pixels in the specified Y interval, the color correction intensity can be ad
 
 <!-- Source EN PDF p.63, block 435 -->
 
-![English source figure, PDF p.63, #435](/docs/rockchip-isp30-color-optimization/assets/en-p63-figure1.png)
+![English source figure, PDF p.63, #435](/docs/rockchip-isp30-color-optimization/assets/en-p63-figure1.webp)
 
 *English source figure, PDF p.63, #435.*
 
@@ -2314,7 +2314,7 @@ Under the TuningPara node
 
 The CCM module has the following two CCM matrix calculation methods: (1) Select the standard white balance gain and white balance gain statistics CCM parameters of the light source with the smallest Euclidean distance; (2) The CCM matrix is weighted to calculate the CCM matrix by using the distance probability between the standard white balance gain and the white balance gain statistical value of each light source as the weight. The distance probability prob for each light source is calculated as follows:
 
-![Source vector distance-probability equations](/docs/rockchip-isp30-color-optimization/assets/en-p64-vector-formulas.png)
+![Source vector distance-probability equations](/docs/rockchip-isp30-color-optimization/assets/en-p64-vector-formulas.webp)
 
 ```text
 dist = sqrt((Rgain-awbGain[0])^2 * wr + (Bgain-awbGain[1])^2 * wb)
@@ -2475,7 +2475,7 @@ Case picture:
 
 <!-- Source EN PDF p.67, block 479 -->
 
-![English source figure, PDF p.67, #479](/docs/rockchip-isp30-color-optimization/assets/en-p67-figure1.png)
+![English source figure, PDF p.67, #479](/docs/rockchip-isp30-color-optimization/assets/en-p67-figure1.webp)
 
 *English source figure, PDF p.67, #479.*
 
@@ -2517,7 +2517,7 @@ If the color cast of 13-15 color blocks, or other color blocks of more concern, 
 
 <!-- Source EN PDF p.68, block 489 -->
 
-![English source figure, PDF p.68, #489](/docs/rockchip-isp30-color-optimization/assets/en-p68-figure1.png)
+![English source figure, PDF p.68, #489](/docs/rockchip-isp30-color-optimization/assets/en-p68-figure1.webp)
 
 *English source figure, PDF p.68, #489.*
 
@@ -2682,13 +2682,13 @@ In the chromatic difference plot on the left below, the color shift of the 6/18t
 
 <!-- Source EN PDF p.70, block 526 -->
 
-![English source figure, PDF p.70, #526](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure1.png)
+![English source figure, PDF p.70, #526](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure1.webp)
 
 *English source figure, PDF p.70, #526.*
 
 <!-- Source EN PDF p.70, block 527 -->
 
-![English source figure, PDF p.70, #527](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure2.png)
+![English source figure, PDF p.70, #527](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure2.webp)
 
 *English source figure, PDF p.70, #527.*
 
@@ -2726,13 +2726,13 @@ Use tools such as faststone to adjust a color of interest on the RK acquisition 
 
 <!-- Source EN PDF p.71, block 536 -->
 
-![English source figure, PDF p.71, #536](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure1.png)
+![English source figure, PDF p.71, #536](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure1.webp)
 
 *English source figure, PDF p.71, #536.*
 
 <!-- Source EN PDF p.71, block 537 -->
 
-![English source figure, PDF p.71, #537](/assets/localized/figures/en/74d049e6f97d86f85725.png)
+![English source figure, PDF p.71, #537](/assets/localized/figures/en/74d049e6f97d86f85725.webp)
 
 *English source figure, PDF p.71, #537.*
 
@@ -2742,7 +2742,7 @@ For example: adjust the B component as the target value, use fastone to subtract
 
 <!-- Source EN PDF p.71, block 539 -->
 
-![English source figure, PDF p.71, #539](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure3.png)
+![English source figure, PDF p.71, #539](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure3.webp)
 
 *English source figure, PDF p.71, #539.*
 
@@ -2756,7 +2756,7 @@ Compare the green RGB of RK at this time to 64 85 90, the target is 65 86 69, an
 
 <!-- Source EN PDF p.72, block 542 -->
 
-![English source figure, PDF p.72, #542](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure1.png)
+![English source figure, PDF p.72, #542](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure1.webp)
 
 *English source figure, PDF p.72, #542.*
 
@@ -2805,7 +2805,7 @@ The formula for the color correction matrix is as follows:
 
 <!-- Source EN PDF p.72, block 547 -->
 
-![English source figure, PDF p.72, #547](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure2.png)
+![English source figure, PDF p.72, #547](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure2.webp)
 
 *English source figure, PDF p.72, #547.*
 
@@ -2819,7 +2819,7 @@ In order to ensure that the white balance is not destroyed, the parameters must 
 
 <!-- Source EN PDF p.72, block 549 -->
 
-![English source figure, PDF p.72, #549](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure3.png)
+![English source figure, PDF p.72, #549](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure3.webp)
 
 *English source figure, PDF p.72, #549.*
 
@@ -2833,7 +2833,7 @@ Each channel is primarily derived from the color component of the original chann
 
 <!-- Source EN PDF p.72, block 551 -->
 
-![English source figure, PDF p.72, #551](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure4.png)
+![English source figure, PDF p.72, #551](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure4.webp)
 
 *English source figure, PDF p.72, #551.*
 
@@ -2847,7 +2847,7 @@ At the same time, try to make the main diagonal element value difference small, 
 
 <!-- Source EN PDF p.72, block 553 -->
 
-![English source figure, PDF p.72, #553](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure5.png)
+![English source figure, PDF p.72, #553](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure5.webp)
 
 *English source figure, PDF p.72, #553.*
 
@@ -2857,7 +2857,7 @@ a13
 
 <!-- Source EN PDF p.72, block 554 -->
 
-![English source figure, PDF p.72, #554](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure6.png)
+![English source figure, PDF p.72, #554](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure6.webp)
 
 *English source figure, PDF p.72, #554.*
 
@@ -2871,7 +2871,7 @@ If a13 is positive, highly saturated red becomes purplish; if a31 is positive, h
 
 <!-- Source EN PDF p.73, block 556 -->
 
-![English source figure, PDF p.73, #556](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure1.png)
+![English source figure, PDF p.73, #556](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure1.webp)
 
 *English source figure, PDF p.73, #556.*
 
@@ -2885,7 +2885,7 @@ When a21 is negative, the larger its absolute value, the smaller the corrected r
 
 <!-- Source EN PDF p.73, block 558 -->
 
-![English source figure, PDF p.73, #558](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure2.png)
+![English source figure, PDF p.73, #558](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure2.webp)
 
 *English source figure, PDF p.73, #558.*
 
@@ -2899,7 +2899,7 @@ a23
 
 <!-- Source EN PDF p.73, block 561 -->
 
-![English source figure, PDF p.73, #561](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure3.png)
+![English source figure, PDF p.73, #561](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure3.webp)
 
 *English source figure, PDF p.73, #561.*
 
@@ -2909,7 +2909,7 @@ a13
 
 <!-- Source EN PDF p.73, block 562 -->
 
-![English source figure, PDF p.73, #562](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure4.png)
+![English source figure, PDF p.73, #562](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure4.webp)
 
 *English source figure, PDF p.73, #562.*
 
@@ -2919,7 +2919,7 @@ a31
 
 <!-- Source EN PDF p.73, block 563 -->
 
-![English source figure, PDF p.73, #563](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure5.png)
+![English source figure, PDF p.73, #563](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure5.webp)
 
 *English source figure, PDF p.73, #563.*
 
@@ -2929,7 +2929,7 @@ a13
 
 <!-- Source EN PDF p.73, block 564 -->
 
-![English source figure, PDF p.73, #564](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure6.png)
+![English source figure, PDF p.73, #564](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure6.webp)
 
 *English source figure, PDF p.73, #564.*
 
@@ -2943,7 +2943,7 @@ When blue (red) is purplish and a13 (a31) is positive, reduce the R (B) componen
 
 <!-- Source EN PDF p.73, block 566 -->
 
-![English source figure, PDF p.73, #566](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure7.png)
+![English source figure, PDF p.73, #566](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure7.webp)
 
 *English source figure, PDF p.73, #566.*
 
@@ -2953,7 +2953,7 @@ a23
 
 <!-- Source EN PDF p.73, block 567 -->
 
-![English source figure, PDF p.73, #567](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure8.png)
+![English source figure, PDF p.73, #567](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure8.webp)
 
 *English source figure, PDF p.73, #567.*
 
@@ -2967,7 +2967,7 @@ When blue (red) is oversaturated and a23 (a21) is negative, increase G by reduci
 
 <!-- Source EN PDF p.73, block 569 -->
 
-![English source figure, PDF p.73, #569](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure9.png)
+![English source figure, PDF p.73, #569](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure9.webp)
 
 *English source figure, PDF p.73, #569.*
 
@@ -2977,7 +2977,7 @@ a23
 
 <!-- Source EN PDF p.73, block 570 -->
 
-![English source figure, PDF p.73, #570](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure10.png)
+![English source figure, PDF p.73, #570](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure10.webp)
 
 *English source figure, PDF p.73, #570.*
 
@@ -2987,7 +2987,7 @@ a21
 
 <!-- Source EN PDF p.73, block 572 -->
 
-![English source figure, PDF p.73, #572](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure11.png)
+![English source figure, PDF p.73, #572](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure11.webp)
 
 *English source figure, PDF p.73, #572.*
 
@@ -2997,7 +2997,7 @@ a13
 
 <!-- Source EN PDF p.73, block 573 -->
 
-![English source figure, PDF p.73, #573](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure12.png)
+![English source figure, PDF p.73, #573](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure12.webp)
 
 *English source figure, PDF p.73, #573.*
 
@@ -3007,7 +3007,7 @@ a11
 
 <!-- Source EN PDF p.73, block 574 -->
 
-![English source figure, PDF p.73, #574](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure13.png)
+![English source figure, PDF p.73, #574](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure13.webp)
 
 *English source figure, PDF p.73, #574.*
 
@@ -3021,7 +3021,7 @@ When purple is bluish, increase R by increasing a13 and decreasing a11 and a12; 
 
 <!-- Source EN PDF p.73, block 576 -->
 
-![English source figure, PDF p.73, #576](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure14.png)
+![English source figure, PDF p.73, #576](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure14.webp)
 
 *English source figure, PDF p.73, #576.*
 
@@ -3031,7 +3031,7 @@ a33
 
 <!-- Source EN PDF p.73, block 577 -->
 
-![English source figure, PDF p.73, #577](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure15.png)
+![English source figure, PDF p.73, #577](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure15.webp)
 
 *English source figure, PDF p.73, #577.*
 
@@ -3041,7 +3041,7 @@ a31
 
 <!-- Source EN PDF p.73, block 578 -->
 
-![English source figure, PDF p.73, #578](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure16.png)
+![English source figure, PDF p.73, #578](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure16.webp)
 
 *English source figure, PDF p.73, #578.*
 
@@ -3051,7 +3051,7 @@ a32
 
 <!-- Source EN PDF p.73, block 580 -->
 
-![English source figure, PDF p.73, #580](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure17.png)
+![English source figure, PDF p.73, #580](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure17.webp)
 
 *English source figure, PDF p.73, #580.*
 
@@ -3061,7 +3061,7 @@ a21
 
 <!-- Source EN PDF p.73, block 581 -->
 
-![English source figure, PDF p.73, #581](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure18.png)
+![English source figure, PDF p.73, #581](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure18.webp)
 
 *English source figure, PDF p.73, #581.*
 
@@ -3079,7 +3079,7 @@ When skin is yellowish green, reduce G and increase B: greatly decrease a22 and 
 
 <!-- Source EN PDF p.73, block 584 -->
 
-![English source figure, PDF p.73, #584](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure19.png)
+![English source figure, PDF p.73, #584](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure19.webp)
 
 *English source figure, PDF p.73, #584.*
 
@@ -3089,7 +3089,7 @@ a22
 
 <!-- Source EN PDF p.73, block 585 -->
 
-![English source figure, PDF p.73, #585](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure20.png)
+![English source figure, PDF p.73, #585](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure20.webp)
 
 *English source figure, PDF p.73, #585.*
 
@@ -3099,7 +3099,7 @@ a23
 
 <!-- Source EN PDF p.73, block 586 -->
 
-![English source figure, PDF p.73, #586](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure21.png)
+![English source figure, PDF p.73, #586](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure21.webp)
 
 *English source figure, PDF p.73, #586.*
 
@@ -3109,7 +3109,7 @@ a21
 
 <!-- Source EN PDF p.73, block 587 -->
 
-![English source figure, PDF p.73, #587](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure22.png)
+![English source figure, PDF p.73, #587](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure22.webp)
 
 *English source figure, PDF p.73, #587.*
 
@@ -3119,7 +3119,7 @@ a31
 
 <!-- Source EN PDF p.73, block 588 -->
 
-![English source figure, PDF p.73, #588](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure23.png)
+![English source figure, PDF p.73, #588](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure23.webp)
 
 *English source figure, PDF p.73, #588.*
 
@@ -3129,7 +3129,7 @@ a32
 
 <!-- Source EN PDF p.73, block 589 -->
 
-![English source figure, PDF p.73, #589](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure24.png)
+![English source figure, PDF p.73, #589](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure24.webp)
 
 *English source figure, PDF p.73, #589.*
 
@@ -3147,7 +3147,7 @@ a33
 
 <!-- Source EN PDF p.73, block 593 -->
 
-![English source figure, PDF p.73, #593](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure25.png)
+![English source figure, PDF p.73, #593](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure25.webp)
 
 *English source figure, PDF p.73, #593.*
 
@@ -3157,7 +3157,7 @@ Using faststone to adjust RGB, it was found that reducing the G component could 
 
 <!-- Source EN PDF p.74, block 595 -->
 
-![English source figure, PDF p.74, #595](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure1.png)
+![English source figure, PDF p.74, #595](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure1.webp)
 
 *English source figure, PDF p.74, #595.*
 
@@ -3167,7 +3167,7 @@ The red plastic sheet in the red box is orange, RGB = [212, 78, 80], and the G c
 
 <!-- Source EN PDF p.74, block 597 -->
 
-![English source figure, PDF p.74, #597](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure2.png)
+![English source figure, PDF p.74, #597](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure2.webp)
 
 *English source figure, PDF p.74, #597.*
 
@@ -3181,7 +3181,7 @@ G' = a21*R + a22*G + a23*B
 
 <!-- Source EN PDF p.74, block 599 -->
 
-![English source figure, PDF p.74, #599](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure3.png)
+![English source figure, PDF p.74, #599](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure3.webp)
 
 *English source figure, PDF p.74, #599.*
 
@@ -3195,7 +3195,7 @@ Original correction factor:
 
 <!-- Source EN PDF p.74, block 601 -->
 
-![English source figure, PDF p.74, #601](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure4.png)
+![English source figure, PDF p.74, #601](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure4.webp)
 
 *English source figure, PDF p.74, #601.*
 
@@ -3209,7 +3209,7 @@ Since the red plastic sheet has the largest R component, reduce a21 and increase
 
 <!-- Source EN PDF p.74, block 603 -->
 
-![English source figure, PDF p.74, #603](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure5.png)
+![English source figure, PDF p.74, #603](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure5.webp)
 
 *English source figure, PDF p.74, #603.*
 
@@ -3219,7 +3219,7 @@ a22
 
 <!-- Source EN PDF p.74, block 605 -->
 
-![English source figure, PDF p.74, #605](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure6.png)
+![English source figure, PDF p.74, #605](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure6.webp)
 
 *English source figure, PDF p.74, #605.*
 
@@ -3233,7 +3233,7 @@ Adjusted correction factor:
 
 <!-- Source EN PDF p.74, block 607 -->
 
-![English source figure, PDF p.74, #607](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure7.png)
+![English source figure, PDF p.74, #607](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure7.webp)
 
 *English source figure, PDF p.74, #607.*
 
@@ -3247,7 +3247,7 @@ Red plastic sheet: RGB = [208, 56, 76].
 
 <!-- Source EN PDF p.75, block 610 -->
 
-![English source figure, PDF p.75, #610](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure1.png)
+![English source figure, PDF p.75, #610](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure1.webp)
 
 *English source figure, PDF p.75, #610.*
 
@@ -3257,7 +3257,7 @@ The skin color in the red box is yellowish green, RGB = [216, 174, 124], where t
 
 <!-- Source EN PDF p.75, block 612 -->
 
-![English source figure, PDF p.75, #612](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure2.png)
+![English source figure, PDF p.75, #612](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure2.webp)
 
 *English source figure, PDF p.75, #612.*
 
@@ -3271,7 +3271,7 @@ Original correction factor:
 
 <!-- Source EN PDF p.75, block 614 -->
 
-![English source figure, PDF p.75, #614](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure4.png)
+![English source figure, PDF p.75, #614](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure4.webp)
 
 *English source figure, PDF p.75, #614.*
 
@@ -3281,7 +3281,7 @@ a23
 
 <!-- Source EN PDF p.75, block 615 -->
 
-![English source figure, PDF p.75, #615](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure3.png)
+![English source figure, PDF p.75, #615](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure3.webp)
 
 *English source figure, PDF p.75, #615.*
 
@@ -3291,7 +3291,7 @@ a22
 
 <!-- Source EN PDF p.75, block 616 -->
 
-![English source figure, PDF p.75, #616](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure5.png)
+![English source figure, PDF p.75, #616](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure5.webp)
 
 *English source figure, PDF p.75, #616.*
 
@@ -3305,7 +3305,7 @@ As in case 1, reduce G: greatly decrease a22 and increase a23, fine-tune a21.
 
 <!-- Source EN PDF p.75, block 618 -->
 
-![English source figure, PDF p.75, #618](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure6.png)
+![English source figure, PDF p.75, #618](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure6.webp)
 
 *English source figure, PDF p.75, #618.*
 
@@ -3315,7 +3315,7 @@ Skin color at this time: RGB = [212, 169, 124];
 
 <!-- Source EN PDF p.75, block 620 -->
 
-![English source figure, PDF p.75, #620](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure7.png)
+![English source figure, PDF p.75, #620](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure7.webp)
 
 *English source figure, PDF p.75, #620.*
 
@@ -3329,7 +3329,7 @@ To increase B, since R is large, greatly increase a31; to preserve the row sum o
 
 <!-- Source EN PDF p.75, block 622 -->
 
-![English source figure, PDF p.75, #622](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure8.png)
+![English source figure, PDF p.75, #622](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure8.webp)
 
 *English source figure, PDF p.75, #622.*
 
@@ -3339,7 +3339,7 @@ a32
 
 <!-- Source EN PDF p.75, block 623 -->
 
-![English source figure, PDF p.75, #623](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure9.png)
+![English source figure, PDF p.75, #623](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure9.webp)
 
 *English source figure, PDF p.75, #623.*
 
@@ -3349,13 +3349,13 @@ a33
 
 <!-- Source EN PDF p.75, block 625 -->
 
-![English source figure, PDF p.75, #625](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure10.png)
+![English source figure, PDF p.75, #625](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure10.webp)
 
 *English source figure, PDF p.75, #625.*
 
 <!-- Source EN PDF p.76, block 626 -->
 
-![English source figure, PDF p.76, #626](/docs/rockchip-isp30-color-optimization/assets/en-p76-figure1.png)
+![English source figure, PDF p.76, #626](/docs/rockchip-isp30-color-optimization/assets/en-p76-figure1.webp)
 
 *English source figure, PDF p.76, #626.*
 
@@ -3404,7 +3404,7 @@ As for which option to choose, the actual project directly weighs color preferen
 
 <!-- Source EN PDF p.77, block 636 -->
 
-![English source figure, PDF p.77, #636](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure1.png)
+![English source figure, PDF p.77, #636](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure1.webp)
 
 *English source figure, PDF p.77, #636.*
 
@@ -3418,7 +3418,7 @@ Any color can be mapped independently to another value
 
 <!-- Source EN PDF p.77, block 639 -->
 
-![English source figure, PDF p.77, #639](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure2.png)
+![English source figure, PDF p.77, #639](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure2.webp)
 
 *English source figure, PDF p.77, #639.*
 
@@ -3494,13 +3494,13 @@ RKISP 3D-LutTool converts the A-B (color channel) Cartesian coordinate system to
 
 <!-- Source EN PDF p.79, block 654 -->
 
-![English source figure, PDF p.79, #654](/docs/rockchip-isp30-color-optimization/assets/en-p79-figure1.png)
+![English source figure, PDF p.79, #654](/docs/rockchip-isp30-color-optimization/assets/en-p79-figure1.webp)
 
 *English source figure, PDF p.79, #654.*
 
 <!-- Source EN PDF p.80, block 655 -->
 
-![English source figure, PDF p.80, #655](/docs/rockchip-isp30-color-optimization/assets/en-p80-figure1.png)
+![English source figure, PDF p.80, #655](/docs/rockchip-isp30-color-optimization/assets/en-p80-figure1.webp)
 
 *English source figure, PDF p.80, #655.*
 
@@ -3510,13 +3510,13 @@ Figure 4.4-1 Enhanced green saturation
 
 <!-- Source EN PDF p.81, block 657 -->
 
-![English source figure, PDF p.81, #657](/docs/rockchip-isp30-color-optimization/assets/en-p81-figure1.png)
+![English source figure, PDF p.81, #657](/docs/rockchip-isp30-color-optimization/assets/en-p81-figure1.webp)
 
 *English source figure, PDF p.81, #657.*
 
 <!-- Source EN PDF p.82, block 658 -->
 
-![English source figure, PDF p.82, #658](/docs/rockchip-isp30-color-optimization/assets/en-p82-figure1.png)
+![English source figure, PDF p.82, #658](/docs/rockchip-isp30-color-optimization/assets/en-p82-figure1.webp)
 
 *English source figure, PDF p.82, #658.*
 
@@ -3574,7 +3574,7 @@ Adjust the skin tone of your face:
 
 <!-- Source EN PDF p.83, block 672 -->
 
-![English source figure, PDF p.83, #672](/docs/rockchip-isp30-color-optimization/assets/en-p83-figure1.png)
+![English source figure, PDF p.83, #672](/docs/rockchip-isp30-color-optimization/assets/en-p83-figure1.webp)
 
 *English source figure, PDF p.83, #672.*
 
@@ -3584,7 +3584,7 @@ Adjust the skin tone of your face:
 
 <!-- Source EN PDF p.84, block 674 -->
 
-![English source figure, PDF p.84, #674](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure1.png)
+![English source figure, PDF p.84, #674](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure1.webp)
 
 *English source figure, PDF p.84, #674.*
 
@@ -3594,7 +3594,7 @@ Adjust the skin tone of your face:
 
 <!-- Source EN PDF p.84, block 676 -->
 
-![English source figure, PDF p.84, #676](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure2.png)
+![English source figure, PDF p.84, #676](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure2.webp)
 
 *English source figure, PDF p.84, #676.*
 

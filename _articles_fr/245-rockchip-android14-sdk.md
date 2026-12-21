@@ -359,7 +359,7 @@ msk ARCH=arm64 rockchip_defconfig android-14.config rk356x.config && msk ARCH=ar
 
 ## Outils clignotants et fichiers de sortie {#flashing-tools-and-output-files}
 
-![Interface source clignotant-outil](/docs/rockchip-android14-sdk/images/flash-tool-en.png)
+![Interface source clignotant-outil](/docs/rockchip-android14-sdk/images/flash-tool-en.webp)
 
 Interface source clignotant-outil - Figure source originale; page 18 (EN) PDF.
 
@@ -436,7 +436,7 @@ fastboot flash odm odm.img
 adb reboot bootloader
 ```
 
-![écran de périphérique fastbootd](/docs/rockchip-android14-sdk/images/fastbootd-en.png)
+![écran de périphérique fastbootd](/docs/rockchip-android14-sdk/images/fastbootd-en.webp)
 
 écran de périphérique fastbootd - Figure source originale; PDF page 20 (EN).
 
@@ -576,15 +576,15 @@ Choisissez une référence DTS selon la topologie puce, PMIC et matériel. Ce ta
 
 Les correctifs importants sont publiés à https://redmine.rock-chips.com/projects/rockchip_patch/issues. Pour vous abonner, connectez-vous à l'aide d'un compte Redmine enregistré par Rockchip, ouvrez Mon compte, définissez des notifications par courriel pour toutes les notifications de projets sélectionnés, sélectionnez le projet de sortie de patch et Enregistrer. Les notifications arrivent ensuite à l'e-mail enregistré lorsque les correctifs sont publiés. Aucun abonnement ou changement de compte externe n'a été effectué ici.
 
-![Ouvrir mon compte](/docs/rockchip-android14-sdk/images/redmine-account-en.png)
+![Ouvrir mon compte](/docs/rockchip-android14-sdk/images/redmine-account-en.webp)
 
 Ouvrir mon compte - Figure source originale; PDF page 26 (EN).
 
-![Sélectionner le champ de notification](/docs/rockchip-android14-sdk/images/redmine-notifications-en.png)
+![Sélectionner le champ de notification](/docs/rockchip-android14-sdk/images/redmine-notifications-en.webp)
 
 Sélectionnez la portée de la notification - Figure source originale; PDF page 26 (EN).
 
-![Sélectionnez le projet patch et enregistrez](/docs/rockchip-android14-sdk/images/redmine-project-en.png)
+![Sélectionnez le projet patch et enregistrez](/docs/rockchip-android14-sdk/images/redmine-project-en.webp)
 
 Sélectionnez le projet patch et enregistrez - Chiffre source original; PDF page 27 (EN).
 
@@ -993,13 +993,13 @@ PCBA identifie rapidement les défauts de fabrication. Les articles listés sont
 
 DeviceTest vérifie les périphériques après assemblage complet. Entrez000.= dans la calculatrice. Sur la ligne de production, sélectionnez ESSAI CONTRÔLE pour tester les éléments sélectionnés de façon séquentielle; marquez le passage ou l'échec. Les articles rouges indiquent des défaillances; réparation basée sur les résultats. Pour une personnalisation, demandez au contact FAE le code source.
 
-![Sélection/résultats de l'essai de l'appareil](/docs/rockchip-android14-sdk/images/devicetest-start-en.png)
+![Sélection/résultats de l'essai de l'appareil](/docs/rockchip-android14-sdk/images/devicetest-start-en.webp)
 
 Sélection/résultats de l'essai de l'appareil - Figure source originale; page 36 (EN) en format PDF.
 
 ## Outils d'accueil {#host-tools}
 
-![Outil de clignotant Windows](/docs/rockchip-android14-sdk/images/windows-tool-en.png)
+![Outil de clignotant Windows](/docs/rockchip-android14-sdk/images/windows-tool-en.webp)
 
 Outil de flashage Windows - Figure source originale; page PDF 37 (EN).
 
@@ -1479,7 +1479,7 @@ index 29b9e98..c1b21cf 100644
 
 SN doit commencer par une lettre et être au plus14octets. Une erreur LZ4 de compilation du noyau peut signifier que l'hôte LZ4 est trop vieux; source nécessite1.8.3+. Vérifiez lz4 -v. Il propose d'écraser /usr/bin/lz4 avec le binaire construit par Android; cela modifie un outil géré par système, donc examiner la compatibilité et préserver les options de récupération avant de l'appliquer. La sortie de version source dit aussi -refuser de lire depuis une console.
 
-![Erreur de construction de LZ4](/docs/rockchip-android14-sdk/images/lz4-error-en.png)
+![Erreur de construction de LZ4](/docs/rockchip-android14-sdk/images/lz4-error-en.webp)
 
 Erreur de construction de LZ4 - Figure source originale; page 56 (EN) en format PDF.
 
@@ -1566,11 +1566,11 @@ B-1 : générer une clé RSA, remplaçant user@host par votre email. Gardez id_r
 ssh-keygen -t rsa -C "user@host"
 ```
 
-![Exemple de génération de clés RSA](/docs/rockchip-android14-sdk/images/keygen-en.png)
+![Exemple de génération de clés RSA](/docs/rockchip-android14-sdk/images/keygen-en.webp)
 
 Exemple de génération de clés RSA - Figure source originale; PDF page 60 (EN).
 
-![Généré des noms de fichiers clés](/docs/rockchip-android14-sdk/images/public-key-en.png)
+![Généré des noms de fichiers clés](/docs/rockchip-android14-sdk/images/public-key-en.webp)
 
 Noms de clés générés - Figure source originale; page 60 (EN) PDF.
 
@@ -1585,11 +1585,11 @@ eval `keychain --eval ~/.ssh/id_rsa`
 
 B-3 : la source décrit l'utilisation de la même identité sur plusieurs machines autorisées en copiant en toute sécurité id_rsa à ~/.ssh/id_rsa sur la cible. Cela étend le même titre de compétence privé; ne jamais l'envoyer à des tiers ou à des machines non fiables. Une mauvaise clé privée produit l'échec d'authentification montré; l'identité correcte permet le clonage. Pour l'erreur source -Agent a admis la défaillance à signer en utilisant la clé , lancez ssh-add ~/.ssh/id_rsa.
 
-![Erreur d'identité/d'authentification erronée](/docs/rockchip-android14-sdk/images/wrong-key-en.png)
+![Erreur d'identité/d'authentification erronée](/docs/rockchip-android14-sdk/images/wrong-key-en.webp)
 
 Erreur d'identité/d'authentification erronée - Figure source originale; page 61 (EN) en format PDF.
 
-![Clone avec la bonne identité](/docs/rockchip-android14-sdk/images/clone-success-en.png)
+![Clone avec la bonne identité](/docs/rockchip-android14-sdk/images/clone-success-en.webp)
 
 Clone avec la bonne identité - Figure source originale; PDF page 61 (EN).
 
@@ -1607,11 +1607,11 @@ vi .ssh/config
 IdentityFile ~/.ssh1/id_rsa
 ```
 
-![Manuel ssh_config](/docs/rockchip-android14-sdk/images/ssh-manual-en.png)
+![Manuel ssh_config](/docs/rockchip-android14-sdk/images/ssh-manual-en.webp)
 
 Manuel ssh_config - Figure source originale; PDF page 62 (EN).
 
-![Fichier d'identité alternatif](/docs/rockchip-android14-sdk/images/ssh-config-en.png)
+![Fichier d'identité alternatif](/docs/rockchip-android14-sdk/images/ssh-config-en.webp)
 
 Fichier d'identité alternatif - Figure source originale; PDF page 62 (EN).
 

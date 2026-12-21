@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "interfaces"
 products: ["AIM7"]
 tags: ["AIM7", "RK3588", "V4L2", "相机同步"]
-image: "/assets/armsom-aim7-four-camera-preview/demo-still.png"
-social_image: "/assets/armsom-aim7-four-camera-preview/demo-still.png"
+image: "/assets/armsom-aim7-four-camera-preview/demo-still.webp"
+social_image: "/assets/armsom-aim7-four-camera-preview/demo-still.webp"
 social_image_alt: "AIM7 与 AIM-IO 四路相机现场预览"
 ---
 
 在 ArmSoM AIM7 + AIM-IO 的演示里，两颗 IMX219 和两颗 OV13850 可以同时显示四个视角。对巡检人员，四个窗口能分别看清工位可能就够了。对运动测量，同一个零件在左图与右图中必须对应接近的曝光时刻。这是两种不同的验收。[AIM7 板卡文档](https://docs.armsom.org/armsom-aim7)
 
-![AIM7 与 AIM-IO 四路相机现场预览](/assets/armsom-aim7-four-camera-preview/demo-still.png)
+![AIM7 与 AIM-IO 四路相机现场预览](/assets/armsom-aim7-four-camera-preview/demo-still.webp)
 
 ## 做一个四路都看得见的时间标记
 

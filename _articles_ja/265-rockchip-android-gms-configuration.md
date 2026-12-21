@@ -166,7 +166,7 @@ index 7be1f37..01ccba9 100644
 
 アンドロイド12 +プレビルドは、メインラインまたはコンパイルが失敗しなければいけません。 例:`T1003604/mainline_m_2022_feb_preload_5` を両方使用して下さい。
 
-![不一致のメインライン/プレビルド、中国語PDF p.9 のためのビルドエラー例。英語のカウンターパートなし。](/docs/rockchip-android-gms-configuration/images/cn-p009-1.png)
+![不一致のメインライン/プレビルド、中国語PDF p.9 のためのビルドエラー例。英語のカウンターパートなし。](/docs/rockchip-android-gms-configuration/images/cn-p009-1.webp)
 
 不一致のメインライン/プレビルド、中国語PDF p.9 のためのビルドエラー例。英語のカウンターパートなし。
 

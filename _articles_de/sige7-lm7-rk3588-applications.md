@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "AIM7", "Sige7", "LM7", "Rockchip", "ArmSoM"]
-image: "/assets/rk3588/sige7.png"
+image: "/assets/rk3588/sige7.webp"
 ---
 
 Sige7 und LM7 nutzen RK3588 für unterschiedliche Entwicklungswege. Sige7 ist ein SBC mit fertigen Anschlüssen; LM7 ein LGA-Modul für eine eigene Basisplatine. Die Unterscheidung ist nicht einfach eine Leistungsklasse.
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 ## Zuerst die Bauform wählen
 
@@ -49,7 +49,7 @@ Wahrnehmung, Karten und Planung auf RK3588 mit einem eigenen Bewegungscontroller
 
 ## 6. Eigene kommerzielle Terminals
 
-![ArmSoM LM7](/assets/rk3588/lm7.png)
+![ArmSoM LM7](/assets/rk3588/lm7.webp)
 
 Nach erfolgreicher Anwendungserprobung eine LM7-Basisplatine für Gehäuse, Spezialanschlüsse und Prüfpunkte entwerfen. Einschaltfolge, Routing, Fertigung, Löten/Nacharbeit und Programmierung einplanen. LM7 verlangt laut Dokumentation 4V±5% Modulversorgung. Sige7s Boardversorgung darf nicht direkt übernommen werden.
 

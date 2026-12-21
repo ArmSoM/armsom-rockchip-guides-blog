@@ -760,7 +760,7 @@ Solution: There are two scenarios: Split screen at startup, when the device spli
 
 <!-- en PDF p.21; unit 131 -->
 
-![Original figure · EN PDF p.21](/docs/rockchip-linux510-camera-troubleshooting/assets/en-p021-figure-01.png)
+![Original figure · EN PDF p.21](/docs/rockchip-linux510-camera-troubleshooting/assets/en-p021-figure-01.webp)
 
 ```c
 ret = rn6752_write(client, 0x80, 0x31);

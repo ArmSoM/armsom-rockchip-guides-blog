@@ -68,7 +68,7 @@ RK801は4つの高電流DCDCs、2 LDO、1 SWITCH、1 PWRONの調節可能な電�
 
 <!-- en PDF p.6 -->
 
-![オリジナル英語図 — p.6](/docs/rockchip-rk801-pmic/assets/en-p006-figure-01.png)
+![オリジナル英語図 — p.6](/docs/rockchip-rk801-pmic/assets/en-p006-figure-01.webp)
 
 *オリジナル英語図 — p.6*
 
@@ -78,13 +78,13 @@ RK801は4つの高電流DCDCs、2 LDO、1 SWITCH、1 PWRONの調節可能な電�
 
 <!-- en PDF p.7 -->
 
-![オリジナル英語図 — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-01.png)
+![オリジナル英語図 — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-01.webp)
 
 *オリジナル英語図 — p.7*
 
 <!-- en PDF p.7 -->
 
-![オリジナル英語図 — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-02.png)
+![オリジナル英語図 — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-02.webp)
 
 *オリジナル英語図 — p.7*
 
@@ -284,7 +284,7 @@ DTS構成は下記のものを含んでいます:I2Cの土台、主体、調整�
 
 <!-- en PDF p.11 -->
 
-![オリジナル英語図 — p.11](/docs/rockchip-rk801-pmic/assets/en-p011-figure-01.png)
+![オリジナル英語図 — p.11](/docs/rockchip-rk801-pmic/assets/en-p011-figure-01.webp)
 
 *オリジナル英語図 — p.11*
 

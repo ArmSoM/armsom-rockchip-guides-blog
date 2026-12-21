@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Bei Konferenzterminals und der Lokalisierung von Schallquellen wirken sich Kanalreihenfolge, Abtastrate und Verstärkung auf nachfolgende Algorithmen aus. Beim Portieren eines Raspberry Pi-Projekts sollten Sie die ursprünglichen Mehrkanal-Samples beibehalten, bevor Sie die Rauschunterdrückung oder die automatische Verstärkung aktivieren.
@@ -40,7 +40,7 @@ arecord -L
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [ALSA Project Befehlszeilen-Audio-Tool](https://github.com/alsa-project/alsa-utils)

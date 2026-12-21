@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p86.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p86.webp"
 ---
 
 
@@ -47,7 +47,7 @@ SARADC provides 12bit, up to 1MS/s and eight 0–1.8V inputs. IN0 serves boot co
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 GPIO and SARADC: voltage domains, back-power and key sensing · 2-61](/assets/rk3576-hardware-series-2/rk3576-en-p86.png)](/assets/rk3576-hardware-series-2/rk3576-en-p86.png)
+[![RK3576 GPIO and SARADC: voltage domains, back-power and key sensing · 2-61](/assets/rk3576-hardware-series-2/rk3576-en-p86.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p86.webp)
 
 English original · PDF 86 · 2-61
 

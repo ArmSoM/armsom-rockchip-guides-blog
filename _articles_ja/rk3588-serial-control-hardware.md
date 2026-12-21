@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p177.png
+image: /assets/rk3588-hardware-series/rk3588-en-p177.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ I2Cは2.2kΩ参照のプルアップ、バスのローディングおよび電�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588 UART、SPI、CAN、I2C、PWMの割り当て・テーブル:2-50](/assets/rk3588-hardware-series/rk3588-en-p177.png)](/assets/rk3588-hardware-series/rk3588-en-p177.png)
+[![RK3588 UART、SPI、CAN、I2C、PWMの割り当て・テーブル:2-50](/assets/rk3588-hardware-series/rk3588-en-p177.webp)](/assets/rk3588-hardware-series/rk3588-en-p177.webp)
 
 英語オリジナル・PDF 177・テーブル:2-50
 

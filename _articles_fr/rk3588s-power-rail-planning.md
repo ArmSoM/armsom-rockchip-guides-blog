@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/5b98d5a0abc864d81397.png
+image: /assets/localized/figures/en/5b98d5a0abc864d81397.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -50,11 +50,11 @@ RK3588S fournit PCIe2.0/SATA3.0 PHY0 et PCIe2.0/SATA3.0/USB3.0 PHY2, chacun avec
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![rails RK3588S : exigences de démarrage et PHYs inutilisés · 2-46](/assets/localized/figures/en/5b98d5a0abc864d81397.png)](/assets/localized/figures/en/5b98d5a0abc864d81397.png)
+[![rails RK3588S : exigences de démarrage et PHYs inutilisés · 2-46](/assets/localized/figures/en/5b98d5a0abc864d81397.webp)](/assets/localized/figures/en/5b98d5a0abc864d81397.webp)
 
 Original chinois · PDF 60 · 2-46
 
-[![rails RK3588S: exigences de démarrage et PHYs inutilisés · 2-47](/assets/localized/figures/en/14b57e59025cf409746c.png)](/assets/localized/figures/en/14b57e59025cf409746c.png)
+[![rails RK3588S: exigences de démarrage et PHYs inutilisés · 2-47](/assets/localized/figures/en/14b57e59025cf409746c.webp)](/assets/localized/figures/en/14b57e59025cf409746c.webp)
 
 Original chinois · PDF 61 · 2-47
 

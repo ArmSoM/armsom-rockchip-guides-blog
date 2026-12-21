@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 При создании образа доставки для Raspberry Pi или ArmSoM начните с различения конфигураций, общих для операционной системы, и уникальной идентификации каждого устройства.
@@ -33,7 +33,7 @@ image: /assets/rk3576/cm5.png
 
 ## Документация платы и источники
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-cm5) · [CM5 · Страница продукта](https://www.armsom.org/cm5)
 - [machine-id из systemd и зеркальная инициализация](https://www.freedesktop.org/software/systemd/man/latest/machine-id.html)

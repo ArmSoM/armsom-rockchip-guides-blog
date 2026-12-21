@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: []
 tags: ["A733", "hardware design", "Allwinner"]
-image: "/assets/allwinner-hardware-series/a733-design-p19.png"
+image: "/assets/allwinner-hardware-series/a733-design-p19.webp"
 ---
 
 # A733 power system: AXP318W, sequencing and charging paths
@@ -46,11 +46,11 @@ Connect HUSB311 VBUS to connector VBUS, not VBUS-318. A validated DCIN–PS bypa
 
 These reference-page captures retain the original Chinese figure labels. No matching English edition was found; all four languages use the Chinese originals. Text parameters and steps remain copyable; captures support checking. Page numbers are physical PDF pages.
 
-[![A733 power system: AXP318W, sequencing and charging paths · A733-design · PDF 19](/assets/allwinner-hardware-series/a733-design-p19.png)](/assets/allwinner-hardware-series/a733-design-p19.png)
+[![A733 power system: AXP318W, sequencing and charging paths · A733-design · PDF 19](/assets/allwinner-hardware-series/a733-design-p19.webp)](/assets/allwinner-hardware-series/a733-design-p19.webp)
 
-[![A733 power system: AXP318W, sequencing and charging paths · A733-design · PDF 24](/assets/localized/figures/en/8017de4b5a29c4d511d1.png)](/assets/localized/figures/en/8017de4b5a29c4d511d1.png)
+[![A733 power system: AXP318W, sequencing and charging paths · A733-design · PDF 24](/assets/localized/figures/en/8017de4b5a29c4d511d1.webp)](/assets/localized/figures/en/8017de4b5a29c4d511d1.webp)
 
-[![A733 power system: AXP318W, sequencing and charging paths · A733-design · PDF 33](/assets/localized/figures/en/999ac3c2ff2d4cadb152.png)](/assets/localized/figures/en/999ac3c2ff2d4cadb152.png)
+[![A733 power system: AXP318W, sequencing and charging paths · A733-design · PDF 33](/assets/localized/figures/en/999ac3c2ff2d4cadb152.webp)](/assets/localized/figures/en/999ac3c2ff2d4cadb152.webp)
 
 ## Choosing an ArmSoM platform
 

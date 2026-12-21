@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 5 と 5B は RK3588S を使用し、5 Plus は RK3588 を使用します。イメージを選択するときは、物理モデルから公式のボードレベルの構成を探す必要があります。 ArmSoM 上でアプリケーションを再利用したい場合は、独自のボード タイプに応じてシステムを再選択する必要もあります。
@@ -41,7 +41,7 @@ Orange Pi ビルド リポジトリは、orangepi5、orangepi5b、および oran
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Orange Pi 5 公式ボードレベル構成](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

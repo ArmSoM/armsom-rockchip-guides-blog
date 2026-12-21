@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: ["Sige5"]
 tags: ["Armbian", "Sige5", "eMMC", "NVMe"]
-image: "/assets/rk3576/sige5.png"
-social_image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
+social_image: "/assets/rk3576/sige5.webp"
 social_image_alt: "ArmSoM Sige5 开发板"
 ---
 
 给 Sige5 插上 microSD 再启动，桌面能打开，却发现之前装的软件还在。这时最先要确认的是当前挂载为 `/` 的设备。板上能识别一块 SSD、启动日志里出现过 eMMC、桌面文件管理器能看到 SD 卡，这三件事都不能单独回答这个问题。
 
-![ArmSoM Sige5 开发板](/assets/rk3576/sige5.png)
+![ArmSoM Sige5 开发板](/assets/rk3576/sige5.webp)
 
 ## 一次启动，保存三条只读结果
 

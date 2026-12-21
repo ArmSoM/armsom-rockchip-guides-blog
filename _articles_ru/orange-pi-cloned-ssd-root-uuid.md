@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Загрузчик, ядро ​​и корневая файловая система могут быть взяты с разных носителей, а полнодисковый клон может копировать один и тот же идентификатор раздела. После завершения миграции хранилища Orange Pi или ArmSoM вам необходимо подтвердить поэтапно.
@@ -41,7 +41,7 @@ cat /proc/cmdline
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [lsblk исходный код руководства util-linux](https://github.com/util-linux/util-linux/blob/master/lsblk-cmd/lsblk.8.adoc)

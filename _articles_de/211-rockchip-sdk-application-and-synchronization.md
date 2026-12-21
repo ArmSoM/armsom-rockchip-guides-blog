@@ -50,7 +50,7 @@ Nachfolgend ist der Antragsprozess für das Rockchip SDK einschließlich aller v
 
 <!-- source:en p5 unit:43f -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p005-application-flow.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p005-application-flow.webp)
 
 <!-- source:en p5 unit:44 -->
 
@@ -62,7 +62,7 @@ Bei erstmaliger Zusammenarbeit mit Rockchip sendet das System nach Unterzeichnun
 
 <!-- source:en p6 unit:46 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p006-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p006-figure-01.webp)
 
 <!-- source:en p6 unit:47 -->
 
@@ -70,15 +70,15 @@ Nach Anklicken von „Fill out the Information Form“ erscheint folgendes Regis
 
 <!-- source:en p7 unit:48 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p007-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p007-figure-01.webp)
 
 <!-- source:en p7 unit:49 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p007-figure-02.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p007-figure-02.webp)
 
 <!-- source:en p8 unit:50 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p008-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p008-figure-01.webp)
 
 <!-- source:en p8 unit:51 -->
 
@@ -151,7 +151,7 @@ Nach Abschluss der internen Abläufe durch den Rockchip-Geschäftskontakt sendet
 
 <!-- source:en p10 unit:64 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p010-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p010-figure-01.webp)
 
 <!-- source:en p10 unit:65 -->
 
@@ -159,7 +159,7 @@ Nach Anklicken von „SDK Kit Submission“ erscheint folgende Seite:
 
 <!-- source:en p11 unit:66 -->
 
-![SDK](/assets/localized/figures/en/b01373c8a99501c979da.png)
+![SDK](/assets/localized/figures/en/b01373c8a99501c979da.webp)
 
 <!-- source:en p11 unit:67 -->
 
@@ -167,7 +167,7 @@ Kopieren Sie den Inhalt der öffentlichen Unternehmensschlüsseldatei (*.pub) in
 
 <!-- source:en p12 unit:68 -->
 
-![SDK](/assets/localized/figures/en/372deb2e5daaea81227c.png)
+![SDK](/assets/localized/figures/en/372deb2e5daaea81227c.webp)
 
 <!-- source:en p12 unit:69 -->
 
@@ -193,7 +193,7 @@ Schützen Sie das erzeugte Schlüsselpaar. Es ist unabhängig von Serverwechseln
 
 <!-- source:en p13 unit:74 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p013-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p013-figure-01.webp)
 
 <!-- source:en p13 unit:75 -->
 
@@ -201,7 +201,7 @@ Der Link gilt 7 Tage; danach ist ein neuer Antrag erforderlich. Reichen Sie den 
 
 <!-- source:en p14 unit:76 -->
 
-![SDK](/assets/localized/figures/en/5cb7fba3a36dbf336a27.png)
+![SDK](/assets/localized/figures/en/5cb7fba3a36dbf336a27.webp)
 
 <!-- source:en p14 unit:77 -->
 
@@ -209,7 +209,7 @@ Nach Ablage und Aktivierung des Schlüsselupdates sendet Rockchip „Rockchip - 
 
 <!-- source:en p15 unit:78 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p015-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p015-figure-01.webp)
 
 <!-- source:en p15 unit:79 -->
 
@@ -221,11 +221,11 @@ Im nächsten internen Verfahrensschritt erhalten Sie „Rockchip-SDK has been ac
 
 <!-- source:en p16 unit:81 -->
 
-![SDK](/assets/localized/figures/en/2e32e201be1483826052.png)
+![SDK](/assets/localized/figures/en/2e32e201be1483826052.webp)
 
 <!-- source:en p16 unit:82 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p016-figure-02.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p016-figure-02.webp)
 
 <!-- source:en p17 unit:83 -->
 
@@ -330,7 +330,7 @@ Die SDK-Aktivierungs-E-Mail enthält die Release-Dokumentation mit repo-Download
 
 <!-- source:en p19 unit:102 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p019-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p019-figure-01.webp)
 
 <!-- source:en p19 unit:103 -->
 
@@ -350,7 +350,7 @@ Der Vor-Ort-Reservierungslink gilt 7 Tage; danach ist ein neuer Antrag erforderl
 
 <!-- source:en p20 unit:107 -->
 
-![SDK](/assets/localized/figures/en/f993d702b6785c81b4d5.png)
+![SDK](/assets/localized/figures/en/f993d702b6785c81b4d5.webp)
 
 <!-- source:en p20 unit:108 -->
 
@@ -358,7 +358,7 @@ Tragen Sie Name, Telefonnummer und E-Mail der Kontaktperson, Rockchip-Standort (
 
 <!-- source:en p21 unit:109 -->
 
-![SDK](/assets/localized/figures/en/5cb7fba3a36dbf336a27.png)
+![SDK](/assets/localized/figures/en/5cb7fba3a36dbf336a27.webp)
 
 <!-- source:en p21 unit:110 -->
 
@@ -366,7 +366,7 @@ Nach erfolgreicher Reservierung erhält die Kontaktperson „Rockchip-SDK On-sit
 
 <!-- source:en p22 unit:111 -->
 
-![SDK](/assets/localized/figures/en/3bc3cdd8c0109fbcad5b.png)
+![SDK](/assets/localized/figures/en/3bc3cdd8c0109fbcad5b.webp)
 
 <!-- source:en p23 unit:113 -->
 
@@ -431,7 +431,7 @@ Rockchip-Hardwareunterlagen und SDK KIT werden getrennt bereitgestellt. Der Antr
 
 <!-- source:en p24 unit:123f -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p024-hardware-flow.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p024-hardware-flow.webp)
 
 <!-- source:en p24 unit:125 -->
 
@@ -707,7 +707,7 @@ Rockchip verwaltet SDK-Code mit repo nach Googles Verfahren. Die repo-/git-Histo
 
 <!-- source:en p35 unit:169 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p035-version-control.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p035-version-control.webp)
 
 <!-- source:en p35 unit:170 -->
 

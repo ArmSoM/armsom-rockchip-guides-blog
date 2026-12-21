@@ -106,7 +106,7 @@ MEDIA_BUS_FMT_RGB888_1X7X4_SPWG : vesa-24
 
 ## 2. . 電気特性 {#2-electrical-characteristics}
 
-![ソース技術図 — PDF 5](/docs/rockchip-lvds/assets/en-p5-X49.png)
+![ソース技術図 — PDF 5](/docs/rockchip-lvds/assets/en-p5-X49.webp)
 
 LVDS ドライバーの一般的な実装回路を上の図に示します。本質的には、定電流源によって駆動される差動増幅回路です。
 
@@ -158,7 +158,7 @@ LVDS ドライバーの一般的な実装回路を上の図に示します。本
 
 RK356X の場合、ビデオ ポートと LVDS の割り当て関係は次の図に示されています。
 
-![ソース技術図 — PDF 10](/docs/rockchip-lvds/assets/en-p10-X69.jpg)
+![ソース技術図 — PDF 10](/docs/rockchip-lvds/assets/en-p10-X69.webp)
 
 ## 5. .. 異なるシナリオのLVDS構成例 {#5-lvds-configuration-examples-for-different-scenarios}
 
@@ -221,7 +221,7 @@ VP1 または VP2 から LVDS に出力するかどうか
 
 RK356X のシングルチャネル LVDS の場合、次の図に示すように、LVDS と VP の間に 4 つの割り当て関係があります。
 
-![ソース技術図 — PDF 12](/docs/rockchip-lvds/assets/en-p12-X81.png)
+![ソース技術図 — PDF 12](/docs/rockchip-lvds/assets/en-p12-X81.webp)
 
 LVDS0 を出力する VP1 を例として、DTS 構成プロセスを簡単に紹介します。
 
@@ -327,7 +327,7 @@ panel {
 
 2\。ビデオポートの割り当て方法を指定します。 RK356X のデュアル LVDS の場合、VP1 または VP2 のいずれかに出力するように選択できます。次の図は、考えられるすべての割り当て方法を示しています。
 
-![ソース技術図 — PDF 14](/docs/rockchip-lvds/assets/en-p14-X88.png)
+![ソース技術図 — PDF 14](/docs/rockchip-lvds/assets/en-p14-X88.webp)
 
 次の例は、VP1、つまり図の方法 1 を使用した出力を示しています。
 
@@ -432,7 +432,7 @@ panel {
 
 実際の使用では、Video Port の割り当て方法を指定する必要があります。次の図に示すように、2 つの割り当て方法が考えられます。
 
-![ソース技術図 - PDF 17](/docs/rockchip-lvds/assets/en-p17-X100.png)
+![ソース技術図 - PDF 17](/docs/rockchip-lvds/assets/en-p17-X100.webp)
 
 次の DTS の例は、図の方法 1 と方法 2 にそれぞれ対応します。
 
@@ -489,7 +489,7 @@ panel {
 
 2\。ビデオポートの割り当て方法を指定します。 RK356X 上の 2 つのシングルチャネル LVDS パネルに接続された 1 つの VP のシナリオでは、VP1 または VP2 のいずれかに出力するように選択できます。可能な割り当て方法を次の図に示します。
 
-![ソース技術図 — PDF 19](/docs/rockchip-lvds/assets/en-p19-X106.png)
+![ソース技術図 — PDF 19](/docs/rockchip-lvds/assets/en-p19-X106.webp)
 
 次の例は、VP1、つまり図の方法 1 を使用した出力を示しています。
 
@@ -547,7 +547,7 @@ panel {
 
 ビデオ ポートと LVDS の割り当て方法に関しては、VP1 または VP2 のいずれかから出力するように指定できます。
 
-![ソース技術図 - PDF 21](/docs/rockchip-lvds/assets/en-p21-X112.png)
+![ソース技術図 - PDF 21](/docs/rockchip-lvds/assets/en-p21-X112.webp)
 
 ```text
 /* Output using VP1 */
@@ -581,13 +581,13 @@ cat /sys/kernel/debug/dri/0/summary
 
 デュアル LVDS が有効になり、ドライバーが正常にロードされると、LVDS-DUAL という名前のコネクタ ノードが表示されます。
 
-![ソース技術図 - PDF 22](/docs/rockchip-lvds/assets/en-p22-X115.jpg)
+![ソース技術図 - PDF 22](/docs/rockchip-lvds/assets/en-p22-X115.webp)
 
 1 つの VP が 2 つのシングルチャネル LVDS パネルに接続され、各パネルが VP のコンテンツの半分を表示するシナリオでは、LVDS-DUAL としても表示されることに注意してください。
 
 2 つのシングルチャネル LVDS パネルを使用すると、異なる LVDS コネクタ ノードが表示されます。
 
-![ソース技術図 - PDF 23](/docs/rockchip-lvds/assets/en-p23-X120.jpg)
+![ソース技術図 - PDF 23](/docs/rockchip-lvds/assets/en-p23-X120.webp)
 
 現時点では、LVDS コネクタがどの VP に割り当てられるかは、特定の構成によって異なります。
 

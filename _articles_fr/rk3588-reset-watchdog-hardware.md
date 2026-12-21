@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p29.png
+image: /assets/rk3588-hardware-series/rk3588-en-p29.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ RK806-1/2 libère RESETB après le retard de démarrage; tirer bas pendant le fo
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3588 réinitialisation, chien de garde et protection thermique · 2-3](/assets/rk3588-hardware-series/rk3588-en-p29.png)](/assets/rk3588-hardware-series/rk3588-en-p29.png)
+[![RK3588 réinitialisation, chien de garde et protection thermique · 2-3](/assets/rk3588-hardware-series/rk3588-en-p29.webp)](/assets/rk3588-hardware-series/rk3588-en-p29.webp)
 
 Original anglais · PDF 29 · 2-3
 
-[![RK3588 réinitialisation, chien de garde et protection thermique · 2-5](/assets/rk3588-hardware-series/rk3588-en-p30.png)](/assets/rk3588-hardware-series/rk3588-en-p30.png)
+[![RK3588 réinitialisation, chien de garde et protection thermique · 2-5](/assets/rk3588-hardware-series/rk3588-en-p30.webp)](/assets/rk3588-hardware-series/rk3588-en-p30.webp)
 
 Original anglais · PDF 30 · 2-5
 

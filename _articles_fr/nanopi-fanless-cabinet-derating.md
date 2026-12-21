@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 Lorsque vous choisissez des terminaux industriels NanoPi ou ArmSoM, comprenez d'abord la température à l'intérieur de l'armoire, les sources de chaleur adjacentes, le sens d'installation et le temps de travail continu, puis configurez un test de charge à long terme.
@@ -33,7 +33,7 @@ Si la température globale dans l'armoire est trop élevée, la priorité doit �
 
 ## Documentation de la carte et références
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-forge1) · [Forge1 · Fiche produit](https://www.armsom.org/product-page/forge1)
 - [Manuel FriendlyELEC NanoPi R6S](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

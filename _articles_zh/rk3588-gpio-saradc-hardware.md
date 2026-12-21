@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p92.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p92.webp"
 ---
 
 
@@ -43,7 +43,7 @@ SARADC 为 12bit、1MS/s、0–1.8V，共八路；IN0_BOOT 专用启动，IN1 �
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3588 GPIO 与 SARADC：电源域和按键边界 · 2-71](/assets/rk3588-hardware-series/rk3588-en-p92.png)](/assets/rk3588-hardware-series/rk3588-en-p92.png)
+[![RK3588 GPIO 与 SARADC：电源域和按键边界 · 2-71](/assets/rk3588-hardware-series/rk3588-en-p92.webp)](/assets/rk3588-hardware-series/rk3588-en-p92.webp)
 
 中文原稿 · PDF 81 · 2-71
 

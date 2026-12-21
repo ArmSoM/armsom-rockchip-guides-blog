@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Bestätigen Sie zunächst das Sensormodell, die Kabelpins, die Richtung, den Kanal und die Spannung und lernen Sie dann, wie Sie den Kamerabefehl des Raspberry Pi ersetzen. Schnittstellen mit der gleichen Anzahl von Pins können Strom und Signale an unterschiedliche Orte anschließen.
@@ -40,7 +40,7 @@ media-ctl -p
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Raspberry Pi-Kamerasoftware und Anschlussanweisungen](https://www.raspberrypi.com/documentation/accessories/camera-software.html)

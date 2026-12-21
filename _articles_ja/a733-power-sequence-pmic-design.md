@@ -13,7 +13,7 @@ tags:
 - A733
 - ハードウェア設計
 - オールウィンター
-image: /assets/allwinner-hardware-series/a733-design-p19.png
+image: /assets/allwinner-hardware-series/a733-design-p19.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ HUSB311 VBUS を VBUS のコネクターに、VBUS-318 接続しません接続�
 
 これらは、元の中国図ラベルを保持するページキャプチャです。 マッチング英語のエディションが見つかりませんでした。中国語のオリジナルを4言語で使用しています。 テキストパラメータと手順はコピー可能であり、サポートチェックをキャプチャします。 ページの数字は、物理的なPDFページです。
 
-[![A733 パワーシステム: AXP318W、シーケンシングと充電パス ・ A733-design ・ PDF 19](/assets/allwinner-hardware-series/a733-design-p19.png)](/assets/allwinner-hardware-series/a733-design-p19.png)
+[![A733 パワーシステム: AXP318W、シーケンシングと充電パス ・ A733-design ・ PDF 19](/assets/allwinner-hardware-series/a733-design-p19.webp)](/assets/allwinner-hardware-series/a733-design-p19.webp)
 
-[![A733 パワーシステム: AXP318W、シーケンシングと充電パス ・ A733-design ・ PDF 24](/assets/localized/figures/en/8017de4b5a29c4d511d1.png)](/assets/localized/figures/en/8017de4b5a29c4d511d1.png)
+[![A733 パワーシステム: AXP318W、シーケンシングと充電パス ・ A733-design ・ PDF 24](/assets/localized/figures/en/8017de4b5a29c4d511d1.webp)](/assets/localized/figures/en/8017de4b5a29c4d511d1.webp)
 
-[![A733 パワーシステム: AXP318W、シーケンシングと充電パス ・ A733-design ・ PDF 33](/assets/localized/figures/en/999ac3c2ff2d4cadb152.png)](/assets/localized/figures/en/999ac3c2ff2d4cadb152.png)
+[![A733 パワーシステム: AXP318W、シーケンシングと充電パス ・ A733-design ・ PDF 33](/assets/localized/figures/en/999ac3c2ff2d4cadb152.webp)](/assets/localized/figures/en/999ac3c2ff2d4cadb152.webp)
 
 ## ArmSoMプラットフォームの選択 {#choosing-an-armsom-platform}
 

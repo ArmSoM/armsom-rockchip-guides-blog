@@ -50,7 +50,7 @@ The following hardware is required to run the examples in this guide:
 
 RV1103 Development Board
 
-![English source figure · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-01.png)
+![English source figure · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-01.webp)
 
 *English source figure · PDF 10*
 
@@ -58,7 +58,7 @@ Figure 2-1 RV1103 development board
 
 RV1103B Development Board
 
-![English source figure · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-02.png)
+![English source figure · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-02.webp)
 
 *English source figure · PDF 10*
 
@@ -66,7 +66,7 @@ Figure 2-2 RV1103B development board
 
 RV1106 Development Board
 
-![English source figure · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-01.png)
+![English source figure · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-01.webp)
 
 *English source figure · PDF 11*
 
@@ -74,7 +74,7 @@ Figure 2-3 RV1106 development board
 
 Micro USB Data Cable
 
-![English source figure · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-02.png)
+![English source figure · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-02.webp)
 
 *English source figure · PDF 11*
 
@@ -82,7 +82,7 @@ Figure 2-4 Micro USB data cable
 
 Power Adapter
 
-![English source figure · PDF 12](/assets/images/rknn-v250/rv1106/en/p012-figure-01.png)
+![English source figure · PDF 12](/assets/images/rknn-v250/rv1106/en/p012-figure-01.webp)
 
 *English source figure · PDF 12*
 
@@ -100,7 +100,7 @@ The following steps use RV1106 as an example to illustrate how to connect the de
 
 4. Turn on the power switch and wait for the development board system to start.
 
-![English source figure · PDF 13](/assets/images/rknn-v250/rv1106/en/p013-figure-01.png)
+![English source figure · PDF 13](/assets/images/rknn-v250/rv1106/en/p013-figure-01.webp)
 
 *English source figure · PDF 13*
 

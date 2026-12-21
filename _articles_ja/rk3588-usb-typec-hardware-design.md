@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p93.png
+image: /assets/rk3588-hardware-series/rk3588-en-p93.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ USB3 HOST2はSATA/PCIeでリソースを共有します。同時に3つすべて
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588 USBとタイプC:コントローラ、PHY、回復・2-74](/assets/rk3588-hardware-series/rk3588-en-p93.png)](/assets/rk3588-hardware-series/rk3588-en-p93.png)
+[![RK3588 USBとタイプC:コントローラ、PHY、回復・2-74](/assets/rk3588-hardware-series/rk3588-en-p93.webp)](/assets/rk3588-hardware-series/rk3588-en-p93.webp)
 
 オリジナル・PDF 93・2-74
 
-[![RK3588 USBとタイプC:コントローラ、PHY、回復・2-82](/assets/rk3588-hardware-series/rk3588-en-p96.png)](/assets/rk3588-hardware-series/rk3588-en-p96.png)
+[![RK3588 USBとタイプC:コントローラ、PHY、回復・2-82](/assets/rk3588-hardware-series/rk3588-en-p96.webp)](/assets/rk3588-hardware-series/rk3588-en-p96.webp)
 
 オリジナル・PDF 96・2-82
 

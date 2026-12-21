@@ -31,7 +31,7 @@ excerpt: "Полный путь от драйвера RK628D и CameraHAL3 до 
 
 ### 1.1 Реализация HDMI IN с RK628D
 
-![Блок-схема RK AP и RK628D — китайский PDF, стр. 4](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p4-1.png)
+![Блок-схема RK AP и RK628D — китайский PDF, стр. 4](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p4-1.webp)
 
 Блок-схема RK AP и RK628D — китайский PDF, стр. 4
 
@@ -88,7 +88,7 @@ CONFIG_VIDEO_LT6911UXC=y
 
 ### 2.1 Последовательность работы APK HDMI IN
 
-![Рабочий процесс APK — китайский PDF, стр. 6](/assets/localized/figures/en/6a092b74c452a0cdfb23.png)
+![Рабочий процесс APK — китайский PDF, стр. 6](/assets/localized/figures/en/6a092b74c452a0cdfb23.webp)
 
 Рабочий процесс APK — китайский PDF, стр. 6
 
@@ -96,15 +96,15 @@ CONFIG_VIDEO_LT6911UXC=y
 
 В драйвере RK628D следует уделить внимание трём основным частям: инициализации, обработке прерываний горячего подключения и обработке прерываний изменения разрешения. См. следующие блок-схемы.
 
-![Подключение в драйвере — китайский PDF, стр. 8](/assets/localized/figures/en/0ea578f6468dce01bbf2.png)
+![Подключение в драйвере — китайский PDF, стр. 8](/assets/localized/figures/en/0ea578f6468dce01bbf2.webp)
 
 Подключение в драйвере — китайский PDF, стр. 8
 
-![Инициализация драйвера — китайский PDF, стр. 8](/assets/localized/figures/en/0602354d8379f3a0b009.png)
+![Инициализация драйвера — китайский PDF, стр. 8](/assets/localized/figures/en/0602354d8379f3a0b009.webp)
 
 Инициализация драйвера — китайский PDF, стр. 8
 
-![Смена разрешения — китайский PDF, стр. 9](/assets/localized/figures/en/0861302c784db5e2cd69.png)
+![Смена разрешения — китайский PDF, стр. 9](/assets/localized/figures/en/0861302c784db5e2cd69.webp)
 
 Смена разрешения — китайский PDF, стр. 9
 
@@ -122,7 +122,7 @@ CONFIG_VIDEO_LT6911UXC=y
 git log drivers/gpu/drm/rockchip/rk628/
 ```
 
-![История коммитов RK628 DRM — китайский PDF, стр. 10](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p10-1.png)
+![История коммитов RK628 DRM — китайский PDF, стр. 10](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p10-1.webp)
 
 История коммитов RK628 DRM — китайский PDF, стр. 10
 
@@ -171,7 +171,7 @@ Date:   Mon Dec 14 15:25:19 2020 +0800
 git log drivers/media/i2c/rk628_csi.c
 ```
 
-![Коммиты драйвера RK628 CSI — китайский PDF, стр. 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-1.png)
+![Коммиты драйвера RK628 CSI — китайский PDF, стр. 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-1.webp)
 
 Коммиты драйвера RK628 CSI — китайский PDF, стр. 11
 
@@ -211,7 +211,7 @@ Date:   Wed Apr 21 15:14:20 2021 +0800
 
 Код hardware/rockchip/camera/ должен содержать следующий коммит:
 
-![Коммит конфигурации CameraHAL — китайский PDF, стр. 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-2.png)
+![Коммит конфигурации CameraHAL — китайский PDF, стр. 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-2.webp)
 
 Коммит конфигурации CameraHAL — китайский PDF, стр. 11
 
@@ -238,7 +238,7 @@ Date:   Tue Apr 27 21:16:59 2021 +0800
 
 Код device/rockchip/common/ должен содержать следующий коммит:
 
-![Коммит прав устройства — китайский PDF, стр. 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-3.png)
+![Коммит прав устройства — китайский PDF, стр. 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-3.webp)
 
 Коммит прав устройства — китайский PDF, стр. 11
 
@@ -257,7 +257,7 @@ Date:   Tue Apr 27 21:26:48 2021 +0800
 
 Код RKDocs/common/ должен содержать следующий коммит:
 
-![Коммит APK в RKDocs — китайский PDF, стр. 12](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p12-1.png)
+![Коммит APK в RKDocs — китайский PDF, стр. 12](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p12-1.webp)
 
 Коммит APK в RKDocs — китайский PDF, стр. 12
 
@@ -324,7 +324,7 @@ RK628D является устройством I2C и должен быть ра
 
 reg: адрес I2C. Типовой 7-битный адрес RK628D — 0x50. При использовании нескольких RK628D их адреса I2C можно изменить посредством GPIO, как показано ниже:
 
-![Адрес ведомого I2C и GPIO — китайский PDF, стр. 13](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p13-1.png)
+![Адрес ведомого I2C и GPIO — китайский PDF, стр. 13](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p13-1.webp)
 
 Адрес ведомого I2C и GPIO — китайский PDF, стр. 13
 
@@ -360,13 +360,13 @@ reset-gpios: GPIO управления сбросом RK628D.
 
 hpd-output-inverted: инверсия выхода HPD. Включите параметр, если схема инвертирует выходной уровень HPD.
 
-![Схема HPD — китайский PDF, стр. 14](/assets/localized/figures/en/72bbece5154f7ecef299.png)
+![Схема HPD — китайский PDF, стр. 14](/assets/localized/figures/en/72bbece5154f7ecef299.webp)
 
 Схема HPD — китайский PDF, стр. 14
 
 plugin-det-gpios: GPIO обнаружения подключения HDMI. Проверьте, инвертирует ли схема уровень, и правильно задайте активный уровень.
 
-![Схема обнаружения подключения — китайский PDF, стр. 14](/assets/localized/figures/en/dcba2c7185cb985127ba.png)
+![Схема обнаружения подключения — китайский PDF, стр. 14](/assets/localized/figures/en/dcba2c7185cb985127ba.webp)
 
 Схема обнаружения подключения — китайский PDF, стр. 14
 
@@ -805,7 +805,7 @@ name: должно совпадать с именем драйвера с учё
 
 moduleId: должен совпадать с index в DTS драйвера.
 
-![XML профиля камеры — китайский PDF, стр. 19](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p19-1.png)
+![XML профиля камеры — китайский PDF, стр. 19](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p19-1.webp)
 
 XML профиля камеры — китайский PDF, стр. 19
 
@@ -818,7 +818,7 @@ XML профиля камеры — китайский PDF, стр. 19
         <hwType value="SUPPORTED_HW_RKISP1"/>
 ```
 
-![Индекс модуля DTS — китайский PDF, стр. 20](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-1.png)
+![Индекс модуля DTS — китайский PDF, стр. 20](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-1.webp)
 
 Индекс модуля DTS — китайский PDF, стр. 20
 
@@ -842,7 +842,7 @@ XML профиля камеры — китайский PDF, стр. 19
 
 scaler.availableStreamConfigurations / scaler.availableMinFrameDurations / scaler.availableStallDurations: правильно задайте поддерживаемые драйвером разрешения и минимальные интервалы кадров. При добавлении нового разрешения в драйвер добавьте соответствующую настройку и здесь.
 
-![Разрешения и длительности кадров XML — китайский PDF, стр. 20](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-2.png)
+![Разрешения и длительности кадров XML — китайский PDF, стр. 20](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-2.webp)
 
 Разрешения и длительности кадров XML — китайский PDF, стр. 20
 
@@ -888,7 +888,7 @@ scaler.availableStreamConfigurations / scaler.availableMinFrameDurations / scale
 
 sensor.orientation: угол поворота изображения; поддерживаются значения 0, 90, 180 и 270.
 
-![XML ориентации сенсора — китайский PDF, стр. 21](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p21-1.png)
+![XML ориентации сенсора — китайский PDF, стр. 21](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p21-1.webp)
 
 XML ориентации сенсора — китайский PDF, стр. 21
 
@@ -1116,7 +1116,7 @@ APK обращается к узлу устройства RK628D через ioct
 rkCamera2/jni/native.cpp
 ```
 
-![Пример открытия устройства C++ — китайский PDF, стр. 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-1.png)
+![Пример открытия устройства C++ — китайский PDF, стр. 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-1.webp)
 
 Пример открытия устройства C++ — китайский PDF, стр. 25
 
@@ -1143,7 +1143,7 @@ static void openDevice(JNIEnv *env, jobject thiz)
 
 Код получения текущего состояния подключения и разрешения показан ниже:
 
-![Запрос сигнала и формата C++ — китайский PDF, стр. 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-2.png)
+![Запрос сигнала и формата C++ — китайский PDF, стр. 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-2.webp)
 
 Запрос сигнала и формата C++ — китайский PDF, стр. 25
 
@@ -1179,7 +1179,7 @@ static void getDeviceFormat(int *format)
 
 Поскольку APK обращается к узлу устройства, исходник предлагает проверить отключение SELinux командой getenforce. На снимке показан переход в permissive. Это отладочная процедура исходника, а не рекомендация отключать защиту в рабочей системе.
 
-![Пример диагностики SELinux — китайский PDF, стр. 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-3.png)
+![Пример диагностики SELinux — китайский PDF, стр. 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-3.webp)
 
 Пример диагностики SELinux — китайский PDF, стр. 25
 
@@ -1198,7 +1198,7 @@ Permissive
 
 Сначала завершите отладку драйвера согласно соответствующему разделу. Затем следующей командой проверьте правильность регистрации устройства камеры в CameraHal. Если регистрация неверна, проверьте camera3_profiles.xml согласно разделу его настройки.
 
-![Состояние Camera service — китайский PDF, стр. 26](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p26-1.png)
+![Состояние Camera service — китайский PDF, стр. 26](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p26-1.webp)
 
 Состояние Camera service — китайский PDF, стр. 26
 
@@ -1485,7 +1485,7 @@ rk3288:/ # echo 0x000 0xffffffff > /d/regmap/1-0051-grf/registers
 
 RK628D является устройством MFD. Сразу после включения probe дочерних устройств, например COMBRXPHY, может вернуть -517, поскольку probe родительского устройства ещё не завершён. Попытка повторяется, поэтому первоначальные ошибки не мешают работе, если последующий отложенный probe успешен.
 
-![Журнал MFD probe — китайский PDF, стр. 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-1.png)
+![Журнал MFD probe — китайский PDF, стр. 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-1.webp)
 
 Журнал MFD probe — китайский PDF, стр. 31
 
@@ -1512,7 +1512,7 @@ RK628D является устройством MFD. Сразу после вкл
 
 При ошибках выполняются повторные попытки, максимум до retry 2. Если после них работа нормализуется, исходник считает сигнал нормальным.
 
-![Повтор обнаружения тактирования — китайский PDF, стр. 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-2.png)
+![Повтор обнаружения тактирования — китайский PDF, стр. 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-2.webp)
 
 Повтор обнаружения тактирования — китайский PDF, стр. 31
 
@@ -1550,7 +1550,7 @@ hy phy-rk628-combrxphy.4: phy poweron failed --> -22
 
 После нормальной синхронизации COMBRXPHY контроллер HDMI RX может определить тайминги. Они вычисляются, поэтому возможны небольшие расхождения, обычно на единицу. Подробные определения таймингов приведены в документации стандартов CEA.
 
-![Журнал нормального тайминга HDMI — китайский PDF, стр. 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-3.png)
+![Журнал нормального тайминга HDMI — китайский PDF, стр. 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-3.webp)
 
 Журнал нормального тайминга HDMI — китайский PDF, стр. 31
 
@@ -1566,7 +1566,7 @@ m00_b_rk628-csi rk628-csi: enable_stream: disable
 
 ### 6.6 Ошибки разрешений при открытии subdev
 
-![Ошибка прав устройства — китайский PDF, стр. 32](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-1.png)
+![Ошибка прав устройства — китайский PDF, стр. 32](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-1.webp)
 
 Ошибка прав устройства — китайский PDF, стр. 32
 
@@ -1592,7 +1592,7 @@ rk3288:/ # cat /vendor/ueventd.rc | grep subdev
 
 SDK, описанный в исходнике, уже содержит этот коммит. Если он отсутствует, используйте следующее изменение в device/rockchip/common/ как пример. Перед рабочим использованием широкие разрешения узлов устройств требуют проверки безопасности.
 
-![Патч прав ueventd — китайский PDF, стр. 32](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-2.png)
+![Патч прав ueventd — китайский PDF, стр. 32](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-2.webp)
 
 Патч прав ueventd — китайский PDF, стр. 32
 

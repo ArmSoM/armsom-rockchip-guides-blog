@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 The heat source may be the SoC or the NVMe SSD close to the PCB. Storage testing of ROCK 5 or Sige7 should observe temperature and throughput changes of the disk controller and SoC respectively. Just replacing the CPU cooler won't necessarily solve the persistent writing problem.
@@ -41,7 +41,7 @@ Taking the high quantile time consumption of transaction submission and the resp
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B official FAQ](https://docs.radxa.com/en/rock5/rock5b/faq)

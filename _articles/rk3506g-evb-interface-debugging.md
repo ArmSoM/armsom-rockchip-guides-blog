@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506G", "hardware design", "ArmSoM"]
-image: "/assets/hardware-reference-20261110/rk3506g-evb-p12.png"
+image: "/assets/hardware-reference-20261110/rk3506g-evb-p12.webp"
 ---
 
 This task-focused guide explains the source with key specifications, limitations and original figures. It is not a page-by-page translation or a complete pin/register manual. Vendor examples are not ArmSoM measurements. Check the actual board revision, schematic, SDK/BSP, kernel and drivers before applying them; no new hardware validation was performed for this article.
@@ -23,7 +23,7 @@ The manual targets `RK_EVB1_RK3506G_V10_20240511Pana.brd`. Its table gives 128MB
 
 
 
-[![RK3506G EVB1 system diagram](/assets/hardware-reference-20261110/rk3506g-evb-p12.png)](/assets/hardware-reference-20261110/rk3506g-evb-p12.png)
+[![RK3506G EVB1 system diagram](/assets/hardware-reference-20261110/rk3506g-evb-p12.webp)](/assets/hardware-reference-20261110/rk3506g-evb-p12.webp)
 
 *RK3506G EVB1 system diagram — Original Chinese figure; no corresponding English figure was found in this batch. `Rockchip_RK3506G_EVB1_User_Guide_V1.0_20240719_CN.pdf`, PDF p. 12.*
 
@@ -42,7 +42,7 @@ The manual targets `RK_EVB1_RK3506G_V10_20240511Pana.brd`. Its table gives 128MB
 
 
 
-[![RK3506G EVB1 interface layout](/assets/localized/figures/en/403248eb99b7bf940fbb.png)](/assets/localized/figures/en/403248eb99b7bf940fbb.png)
+[![RK3506G EVB1 interface layout](/assets/localized/figures/en/403248eb99b7bf940fbb.webp)](/assets/localized/figures/en/403248eb99b7bf940fbb.webp)
 
 *RK3506G EVB1 interface layout — Original Chinese figure; no corresponding English figure was found in this batch. `Rockchip_RK3506G_EVB1_User_Guide_V1.0_20240719_CN.pdf`, PDF p. 14.*
 

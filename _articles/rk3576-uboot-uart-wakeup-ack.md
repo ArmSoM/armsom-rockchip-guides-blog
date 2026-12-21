@@ -15,8 +15,8 @@ tags:
 - RK3576
 - U-Boot
 - UART
-image: /assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-en.png
-social_image: /assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-en.png
+image: /assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-en.webp
+social_image: /assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-en.webp
 social_image_alt: Read reception, acknowledgement and wake action separately.
 ---
 
@@ -37,7 +37,7 @@ index:0   cmdsize:10   acksize:8    wakeup? no
 index:1   cmdsize:8    acksize:10   wakeup? yes
 ```
 
-![Read reception, acknowledgement and wake action separately.](/assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-en.png)
+![Read reception, acknowledgement and wake action separately.](/assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-en.webp)
 
 *Read reception, acknowledgement and wake action separately.*
 

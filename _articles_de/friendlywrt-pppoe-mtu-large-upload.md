@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Vergleichen Sie zunächst die Ergebnisse kleiner Anfragen, großer Anfragen und derselben Datei, die von einem anderen Netzwerk über den von Ihnen verwalteten Link hochgeladen wurde.
@@ -40,7 +40,7 @@ Speichern Sie den ursprünglichen Wert und ändern Sie jeweils nur ein Element. 
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [IETF PPPoE-Protokollbeschreibung RFC 2516](https://datatracker.ietf.org/doc/html/rfc2516)

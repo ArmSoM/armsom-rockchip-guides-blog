@@ -16,13 +16,13 @@ tags:
 - datasheet
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-application.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-application.webp
 last_modified_at: '2026-11-19'
 ---
 
 Updated against RK730 Datasheet V1.2. Parameters are vendor specifications, not ArmSoM hardware measurements. Match silicon revision, board connections, SDK/BSP and driver. All figures come from the supplied English original.
 
-[![RK730 startup and shutdown: power, ADC recording and DAC playback](/assets/rk3572-hardware-20261119/rk730-v12-application.png)](/assets/rk3572-hardware-20261119/rk730-v12-application.png)
+[![RK730 startup and shutdown: power, ADC recording and DAC playback](/assets/rk3572-hardware-20261119/rk730-v12-application.webp)](/assets/rk3572-hardware-20261119/rk730-v12-application.webp)
 
 *RK730 startup and shutdown: power, ADC recording and DAC playback*
 

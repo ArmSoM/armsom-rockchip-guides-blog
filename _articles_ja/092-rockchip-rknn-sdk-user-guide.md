@@ -66,7 +66,7 @@ RKNN ソフトウェア スタックを使用すると、ユーザーは AI モ�
 
 <!-- source: EN PDF p7; unit 4 -->
 
-![図 1-1 RKNN ソフトウェア スタック](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-01.png)
+![図 1-1 RKNN ソフトウェア スタック](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-01.webp)
 
 <!-- source: EN PDF p7; unit 5 -->
 
@@ -86,7 +86,7 @@ RKNN-Toolkit2 は、ユーザーがコンピュータ上でモデルを変換、
 
 <!-- source: EN PDF p7; unit 9 -->
 
-![図 1-2 RKNN-Toolkit2 ソフトウェア図](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-02.png)
+![図 1-2 RKNN-Toolkit2 ソフトウェア図](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-02.webp)
 
 <!-- source: EN PDF p7; unit 10 -->
 
@@ -134,7 +134,7 @@ RKNN ランタイムは主に、RKNN モデルをロードし、NPU ドライバ
 
 <!-- source: EN PDF p8; unit 21 -->
 
-![図 1-3 一般 API のデータ処理フロー ゼロコピー API: プロセスを図 1-4 に示します。一般的な API のデータ処理フローを最適化します。データの正規化、量子化、モデル推論はすべて NPU で実行され、データ レイアウトの変換と NPU 出力の逆量子化は CPU または NPU で実行されます。ゼロコピー API は、入力データ フローの処理効率が高くなります。データをコピーせずに異なる IP コア間でデータを取得することをサポートし、CPU と DDR の帯域幅の消費を削減します。たとえば、カメラから取得したデータやデコードしたデータをゼロコピー API によって NPU に直接インポートできます。](/docs/rockchip-rknn-sdk-user-guide/assets/en-p008-figure-01.png)
+![図 1-3 一般 API のデータ処理フロー ゼロコピー API: プロセスを図 1-4 に示します。一般的な API のデータ処理フローを最適化します。データの正規化、量子化、モデル推論はすべて NPU で実行され、データ レイアウトの変換と NPU 出力の逆量子化は CPU または NPU で実行されます。ゼロコピー API は、入力データ フローの処理効率が高くなります。データをコピーせずに異なる IP コア間でデータを取得することをサポートし、CPU と DDR の帯域幅の消費を削減します。たとえば、カメラから取得したデータやデコードしたデータをゼロコピー API によって NPU に直接インポートできます。](/docs/rockchip-rknn-sdk-user-guide/assets/en-p008-figure-01.webp)
 
 <!-- source: EN PDF p8; unit 22 -->
 
@@ -142,7 +142,7 @@ RKNN ランタイムは主に、RKNN モデルをロードし、NPU ドライバ
 
 <!-- source: EN PDF p9; unit 23 -->
 
-![図1-4 ゼロコピーAPIのデータ処理フロー](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-02.png)
+![図1-4 ゼロコピーAPIのデータ処理フロー](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-02.webp)
 
 <!-- source: EN PDF p9; unit 24 -->
 
@@ -162,7 +162,7 @@ RKNN ランタイムは主に、RKNN モデルをロードし、NPU ドライバ
 
 <!-- source: EN PDF p9; unit 28 -->
 
-![図 1-5 RKNN 開発フローチャート](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-01.png)
+![図 1-5 RKNN 開発フローチャート](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-01.webp)
 
 <!-- source: EN PDF p9; unit 29 -->
 
@@ -1168,7 +1168,7 @@ RKNN-Toolkit2 は、モデル変換、パフォーマンス分析、デプロイ
 
 <!-- source: EN PDF p21; unit 228 -->
 
-![図 3-1 モデル変換のフローチャート](/docs/rockchip-rknn-sdk-user-guide/assets/en-p021-figure-01.png)
+![図 3-1 モデル変換のフローチャート](/docs/rockchip-rknn-sdk-user-guide/assets/en-p021-figure-01.webp)
 
 <!-- source: EN PDF p21; unit 229 -->
 
@@ -1852,7 +1852,7 @@ ret = rknn.accuracy_analysis(inputs=[img_path], target=platform, device_id='515e
 
 <!-- source: EN PDF p30; unit 374 -->
 
-![図 3-2 精度解析結果](/docs/rockchip-rknn-sdk-user-guide/assets/en-p030-figure-01.png)
+![図 3-2 精度解析結果](/docs/rockchip-rknn-sdk-user-guide/assets/en-p030-figure-01.webp)
 
 ```text
 # simulator_error: calculate the output error of each layer of the simulator (compared to the 'golden' value).
@@ -1946,7 +1946,7 @@ DDR Current Frequency List:
 
 <!-- source: EN PDF p32; unit 387 -->
 
-![図 3-3 性能評価結果](/docs/rockchip-rknn-sdk-user-guide/assets/en-p032-figure-01.png)
+![図 3-3 性能評価結果](/docs/rockchip-rknn-sdk-user-guide/assets/en-p032-figure-01.webp)
 
 ```text
 Network Layer Information Table
@@ -2118,7 +2118,7 @@ the size of model, current model size is: 11.86 MiB
 
 <!-- source: EN PDF p34; unit 412 -->
 
-![図 3-4 一般的な API のフローチャート](/docs/rockchip-rknn-sdk-user-guide/assets/en-p034-figure-01.png)
+![図 3-4 一般的な API のフローチャート](/docs/rockchip-rknn-sdk-user-guide/assets/en-p034-figure-01.webp)
 
 <!-- source: EN PDF p34; unit 413 -->
 
@@ -2304,7 +2304,7 @@ RKNN-Toolkit Lite2 を使用して RKNN モデルをデプロイする基本プ�
 
 <!-- source: EN PDF p37; unit 439 -->
 
-![図 3-5 RKNN-Toolkit Lite2 のフローチャート](/docs/rockchip-rknn-sdk-user-guide/assets/en-p037-figure-01.png)
+![図 3-5 RKNN-Toolkit Lite2 のフローチャート](/docs/rockchip-rknn-sdk-user-guide/assets/en-p037-figure-01.webp)
 
 <!-- source: EN PDF p37; unit 440 -->
 
@@ -2604,7 +2604,7 @@ Matmul API の構造とインターフェイスはこのヘッダー ファイ�
 
 <!-- source: EN PDF p42; unit 496 -->
 
-![オリジナル技術図(EN PDF p42)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p042-vector-01.png)
+![オリジナル技術図(EN PDF p42)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p042-vector-01.webp)
 
 <!-- source: EN PDF p42; unit 510 -->
 
@@ -2730,7 +2730,7 @@ Matmul の量子化方法には、Per-Layer、Per-Channel、Per-Group の 3 種�
 
 <!-- source: EN PDF p47; unit 538 -->
 
-![オリジナル技術図(EN PDF p47)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p047-vector-01.png)
+![オリジナル技術図(EN PDF p47)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p047-vector-01.webp)
 
 <!-- source: EN PDF p47; unit 554 -->
 
@@ -2816,7 +2816,7 @@ RK3566/RK3568プラットフォームとint8データタイプを例にすると
 
 <!-- source: EN PDF p50; unit 572 -->
 
-![オリジナル技術図(EN PDF p50)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p050-vector-01.png)
+![オリジナル技術図(EN PDF p50)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p050-vector-01.webp)
 
 <!-- source: EN PDF p50; unit 581 -->
 
@@ -2864,7 +2864,7 @@ RK3566/RK3568プラットフォームをベースに、[K, N]から[N/16, K/32, 
 
 <!-- source: EN PDF p51; unit 587 -->
 
-![オリジナル技術図(EN PDF p51)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p051-vector-01.png)
+![オリジナル技術図(EN PDF p51)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p051-vector-01.webp)
 
 <!-- source: EN PDF p51; unit 595 -->
 
@@ -3481,7 +3481,7 @@ python yolov5.py --model_path ../model/yolov5.rknn --target rk3588 --img_show
 
 <!-- source: EN PDF p59; unit 699 -->
 
-![図 4-1 Python デモの RKNN 出力イメージ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p059-figure-01.png)
+![図 4-1 Python デモの RKNN 出力イメージ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p059-figure-01.webp)
 
 <!-- source: EN PDF p59; unit 700 -->
 
@@ -3555,7 +3555,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 <!-- source: EN PDF p60; unit 714 -->
 
-![図 4-2 C デモの RKNN 出力イメージ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p060-figure-01.png)
+![図 4-2 C デモの RKNN 出力イメージ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p060-figure-01.webp)
 
 <!-- source: EN PDF p60; unit 715 -->
 
@@ -3575,7 +3575,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 <!-- source: EN PDF p61; unit 719 -->
 
-![図5-1 RKNPU NC1HWC2のデータフォーマットとストレージ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p061-figure-01.png)
+![図5-1 RKNPU NC1HWC2のデータフォーマットとストレージ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p061-figure-01.webp)
 
 <!-- source: EN PDF p61; unit 720 -->
 
@@ -3602,7 +3602,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 <!-- source: EN PDF p62; unit 725 -->
 
-![図5-2 NC1HWC2データ配置拡張](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-01.png)
+![図5-2 NC1HWC2データ配置拡張](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-01.webp)
 
 <!-- source: EN PDF p62; unit 726 -->
 
@@ -3614,7 +3614,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 <!-- source: EN PDF p62; unit 728 -->
 
-![図 5-3 NCHW のレイアウト](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-02.png)
+![図 5-3 NCHW のレイアウト](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-02.webp)
 
 <!-- source: EN PDF p62; unit 729 -->
 
@@ -3626,7 +3626,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 <!-- source: EN PDF p63; unit 731 -->
 
-![図 5-4 NHWC のレイアウト](/docs/rockchip-rknn-sdk-user-guide/assets/en-p063-figure-01.png)
+![図 5-4 NHWC のレイアウト](/docs/rockchip-rknn-sdk-user-guide/assets/en-p063-figure-01.webp)
 
 <!-- source: EN PDF p63; unit 732 -->
 
@@ -3740,7 +3740,7 @@ RKNN モデルを推論する場合、元のデータは、入力処理、NPU �
 
 <!-- source: EN PDF p65; unit 744 -->
 
-![図5-5 一般APIのデータ処理の流れ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-01.png)
+![図5-5 一般APIのデータ処理の流れ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-01.webp)
 
 <!-- source: EN PDF p65; unit 745 -->
 
@@ -3748,7 +3748,7 @@ RKNN モデルを推論する場合、元のデータは、入力処理、NPU �
 
 <!-- source: EN PDF p65; unit 746 -->
 
-![図5-6 ゼロコピーAPIのデータ処理フロー](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-02.png)
+![図5-6 ゼロコピーAPIのデータ処理フロー](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-02.webp)
 
 <!-- source: EN PDF p65; unit 747 -->
 
@@ -3800,7 +3800,7 @@ RKNN モデルを推論する場合、元のデータは、入力処理、NPU �
 
 <!-- source: EN PDF p66; unit 758 -->
 
-![図 5-7: ゼロコピー API インターフェースのプロセス (入力/出力は内部的に割り当てられます)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p066-figure-01.png)
+![図 5-7: ゼロコピー API インターフェースのプロセス (入力/出力は内部的に割り当てられます)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p066-figure-01.webp)
 
 <!-- source: EN PDF p66; unit 759 -->
 
@@ -3820,7 +3820,7 @@ rknn\_create\_mem() インターフェイスによって作成される入出力
 
 <!-- source: EN PDF p67; unit 763 -->
 
-![図 5-8 プロセスのゼロコピー API インターフェイス (入力/出力は外部に割り当てられます)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p067-figure-01.png)
+![図 5-8 プロセスのゼロコピー API インターフェイス (入力/出力は外部に割り当てられます)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p067-figure-01.webp)
 
 <!-- source: EN PDF p67; unit 764 -->
 
@@ -3836,7 +3836,7 @@ rknn\_create\_mem() インターフェイスによって作成される入出力
 
 <!-- source: EN PDF p68; unit 767 -->
 
-![図 5-9 ゼロコピー API インターフェースの処理 (入力/出力/重み/外部に割り当てられた内部テンソル)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p068-figure-01.png)
+![図 5-9 ゼロコピー API インターフェースの処理 (入力/出力/重み/外部に割り当てられた内部テンソル)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p068-figure-01.webp)
 
 <!-- source: EN PDF p68; unit 768 -->
 
@@ -4414,7 +4414,7 @@ The following functions are subject to the MaxShape:
 
 <!-- source: EN PDF p79; unit 885 -->
 
-![図5-10 動的形状入力インターフェースの一般API呼び出し処理)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p079-figure-01.png)
+![図5-10 動的形状入力インターフェースの一般API呼び出し処理)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p079-figure-01.webp)
 
 <!-- source: EN PDF p79; unit 886 -->
 
@@ -4660,7 +4660,7 @@ ret = rknn_outputs_release(ctx, io_num.n_output, outputs);
 
 <!-- source: EN PDF p84; unit 917 -->
 
-![図 5-11 動的形状入力インターフェースのゼロコピー API 呼び出しプロセス](/docs/rockchip-rknn-sdk-user-guide/assets/en-p084-figure-01.png)
+![図 5-11 動的形状入力インターフェースのゼロコピー API 呼び出しプロセス](/docs/rockchip-rknn-sdk-user-guide/assets/en-p084-figure-01.webp)
 
 <!-- source: EN PDF p84; unit 918 -->
 
@@ -4857,7 +4857,7 @@ RKNN-Toolkit2 を使用してカスタム オペレーターを登録し、RKNN 
 
 <!-- source: EN PDF p89; unit 937 -->
 
-![図 5-12 カスタム オペレータの登録の完全なプロセス](/docs/rockchip-rknn-sdk-user-guide/assets/en-p089-figure-01.png)
+![図 5-12 カスタム オペレータの登録の完全なプロセス](/docs/rockchip-rknn-sdk-user-guide/assets/en-p089-figure-01.webp)
 
 <!-- source: EN PDF p89; unit 938 -->
 
@@ -5057,7 +5057,7 @@ rknn.reg\_custom\_op() は、rknn.config() と rknn.load\_xxx() の間で呼び�
 
 <!-- source: EN PDF p93; unit 972 -->
 
-![図 5-13 カスタム オペレータを登録するための C API 呼び出しプロセス](/docs/rockchip-rknn-sdk-user-guide/assets/en-p093-figure-01.png)
+![図 5-13 カスタム オペレータを登録するための C API 呼び出しプロセス](/docs/rockchip-rknn-sdk-user-guide/assets/en-p093-figure-01.webp)
 
 <!-- source: EN PDF p93; unit 973 -->
 
@@ -5807,7 +5807,7 @@ RK3588 NPU 内には 3 つのコアがあり、RK3576 NPU 内には 2 つのコ�
 
 <!-- source: EN PDF p104; unit 1073 -->
 
-![図 5-14 マルチバッチの内部原理](/docs/rockchip-rknn-sdk-user-guide/assets/en-p104-figure-01.png)
+![図 5-14 マルチバッチの内部原理](/docs/rockchip-rknn-sdk-user-guide/assets/en-p104-figure-01.webp)
 
 <!-- source: EN PDF p104; unit 1074 -->
 
@@ -5849,7 +5849,7 @@ ret = rknn.build(do_quantization=True, dataset='./dataset.txt', rknn_batch_size=
 
 <!-- source: EN PDF p105; unit 1083 -->
 
-![図 5-15 マルチバッチの内部入力および出力アドレス オフセット](/docs/rockchip-rknn-sdk-user-guide/assets/en-p105-figure-01.png)
+![図 5-15 マルチバッチの内部入力および出力アドレス オフセット](/docs/rockchip-rknn-sdk-user-guide/assets/en-p105-figure-01.webp)
 
 <!-- source: EN PDF p105; unit 1084 -->
 
@@ -6410,7 +6410,7 @@ int rknn_mem_sync(rknn_context context, rknn_tensor_mem* mem, rknn_mem_sync_mode
 
 <!-- source: EN PDF p113; unit 1175 -->
 
-![図 5-16 4:2 入力方向スパーシティの原理図](/docs/rockchip-rknn-sdk-user-guide/assets/en-p113-figure-01.png)
+![図 5-16 4:2 入力方向スパーシティの原理図](/docs/rockchip-rknn-sdk-user-guide/assets/en-p113-figure-01.webp)
 
 <!-- source: EN PDF p113; unit 1176 -->
 
@@ -6555,7 +6555,7 @@ C APIを使用してデプロイする場合は、最初にRKNN-Toolkit2を使�
 
 <!-- source: EN PDF p116; unit 1200 -->
 
-![図 5-17 4:2 入力方向のスパース Python 印刷ログ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-01.png)
+![図 5-17 4:2 入力方向のスパース Python 印刷ログ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-01.webp)
 
 | ログプレフィックス | ID | 操作タイプ | データ型 | ターゲット | 入力形状 | 出力形状 | サイクル数(DDR/NPU/合計) | スパース比率 | RW(KB) | フルネーム |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6594,7 +6594,7 @@ C APIを使用してデプロイする場合は、最初にRKNN-Toolkit2を使�
 
 <!-- source: EN PDF p116; unit 1202 -->
 
-![図 5-18 4:2 入力方向スパース C API 印刷ログ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-02.png)
+![図 5-18 4:2 入力方向スパース C API 印刷ログ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-02.webp)
 
 | ID | 操作タイプ | データ型 | ターゲット | 入力形状 | 出力形状 | サイクル数(DDR/NPU/合計) | 時間(私たち) | Macの使用率(%) | 作業負荷(0/1) | スパース比率 | RW(KB) | フルネーム |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6839,7 +6839,7 @@ onnx\_edit インターフェイスの入力\_transform と出力\_transform に
 
 線形非対称量子化を例に挙げると、浮動小数点数を符号付き固定小数点数に量子化する計算原理は次のとおりです。
 
-![等量(6-1)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-01.png)
+![等量(6-1)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-01.webp)
 
 ```text
 x_int = clamp(round(x / s) + z; -2^(b-1), 2^(b-1) - 1)
@@ -6849,7 +6849,7 @@ x_int = clamp(round(x / s) + z; -2^(b-1), 2^(b-1) - 1)
 
 x が浮動小数点数である x\_int は、四分化固定ポイント番号で、 round(·) は、丸操作を記述する、s は量子化スケール係数であり、z は量子化ゼロポイントであり、b は、INT8 データタイプで8などの量子化ビット幅です。 クランプは、次のように定義される分岐動作です。
 
-![等量(6-2)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-02.png)
+![等量(6-2)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-02.webp)
 
 ```text
 clamp(x; a, c) = a, if x < a
@@ -6861,7 +6861,7 @@ clamp(x; a, c) = a, if x < a
 
 固定小数点数を浮動小数点数に変換するプロセスは逆量子化と呼ばれ、次のように定義されます。
 
-![等価 (6-3)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-03.png)
+![等価 (6-3)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-03.webp)
 
 ```text
 x ≈ x_hat = s (x_int - z)
@@ -6871,13 +6871,13 @@ x ≈ x_hat = s (x_int - z)
 
 量子化範囲 (q\_min) とクリッピング範囲 (c\_min) が与えられると、量子化パラメーター s と z の計算式は次のようになります。
 
-![等量(6-4)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-04.png)
+![等量(6-4)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-04.webp)
 
 ```text
 s = (q_max - q_min) / (c_max - c_min) = (q_max - q_min) / (2^b - 1)
 ```
 
-![等量(6-5)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-05.png)
+![等量(6-5)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-05.webp)
 
 ```text
 z = c_max - round(q_max / s) OR z = c_min - round(q_min / s)
@@ -6909,7 +6909,7 @@ z = c_max - round(q_max / s) OR z = c_min - round(q_min / s)
 
 <!-- source: EN PDF p120; unit 1262 -->
 
-![図 6-1 線形対称量子化と線形非対称量子化](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-01.png)
+![図 6-1 線形対称量子化と線形非対称量子化](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-01.webp)
 
 <!-- source: EN PDF p120; unit 1263 -->
 
@@ -6925,7 +6925,7 @@ z = c_max - round(q_max / s) OR z = c_min - round(q_min / s)
 
 <!-- source: EN PDF p120; unit 1266 -->
 
-![図 6-2 レイヤーごとの量子化とチャネルごとの量子化](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-02.png)
+![図 6-2 レイヤーごとの量子化とチャネルごとの量子化](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-02.webp)
 
 <!-- source: EN PDF p120; unit 1267 -->
 
@@ -6947,13 +6947,13 @@ z = c_max - round(q_max / s) OR z = c_min - round(q_min / s)
 
 標準量子化アルゴリズムは、浮動小数点数の最大値と最小値を計算することによって、量子化範囲の最大値と最小値を直接決定します。 6.1.2 章の量子化計算原理から、通常の量子化アルゴリズムは切り捨て誤差を導入しませんが、大きな外れ値が重大な丸め誤差を引き起こす可能性があるため、外れ値の影響を受けやすいことがわかります。
 
-![等量 (6-6)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-06.png)
+![等量 (6-6)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-06.webp)
 
 ```text
 q_min = min V
 ```
 
-![酸味(6-7)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-07.png)
+![酸味(6-7)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-07.webp)
 
 ```text
 q_max = max V
@@ -6967,7 +6967,7 @@ q_max = max V
 
 KL-Divergence 量子化アルゴリズムは、浮動小数点数と固定小数点数の分布を計算します。さまざまなしきい値を調整して分布を更新し、KL 発散を最小化して 2 つの分布間の類似性を最大化することで量子化範囲の最大値と最小値を決定します。 KL-Divergence 量子化アルゴリズムは、浮動小数点数と固定小数点数の間の分布の差を最小限に抑え、不均一なデータ分布に適切に適応し、いくつかの外れ値の影響を軽減できるようにします。
 
-![等量(6-8)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-08.png)
+![等量(6-8)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-08.webp)
 
 ```text
 arg min_(q_min,q_max) H(Ψ(V), Ψ(V_int))
@@ -6981,7 +6981,7 @@ arg min_(q_min,q_max) H(Ψ(V), Ψ(V_int))
 
 MMSE (最小平均二乗誤差) 量子化アルゴリズムは、浮動小数点数と量子化および逆量子化された浮動小数点数の間の平均二乗誤差損失を最小限に抑えることによって、量子化範囲の最大値と最小値を決定します。これにより、大きな外れ値によって引き起こされる量子化精度の損失がある程度軽減されます。 MMSE 量子化アルゴリズムは、近似解を求めるブルートフォース反復検索によって実装されるため、速度が遅くなり、メモリのオーバーヘッドが高くなります。ただし、通常、通常の量子化アルゴリズムと比較して、より高い量子化精度が実現されます。
 
-![等量 (6-9)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-09.png)
+![等量 (6-9)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-09.webp)
 
 ```text
 arg min_(q_min,q_max) ||V - V_hat(q_min, q_max)||_F^2
@@ -7131,7 +7131,7 @@ b0.jpg b1.jpg
 
 <!-- source: EN PDF p123; unit 1310 -->
 
-![図 6-3 ハイブリッド量子化ステップ 1](/docs/rockchip-rknn-sdk-user-guide/assets/en-p123-figure-01.png)
+![図 6-3 ハイブリッド量子化ステップ 1](/docs/rockchip-rknn-sdk-user-guide/assets/en-p123-figure-01.webp)
 
 <!-- source: EN PDF p123; unit 1311 -->
 
@@ -7183,7 +7183,7 @@ quantize_parameters:
 
 <!-- source: EN PDF p124; unit 1318 -->
 
-![図 6-4 ハイブリッド量子化ステップ 3](/docs/rockchip-rknn-sdk-user-guide/assets/en-p124-figure-01.png)
+![図 6-4 ハイブリッド量子化ステップ 3](/docs/rockchip-rknn-sdk-user-guide/assets/en-p124-figure-01.webp)
 
 <!-- source: EN PDF p124; unit 1319 -->
 
@@ -7421,7 +7421,7 @@ QAT モデルでは、演算子を量子化できない場合、浮動小数点�
 
 <!-- source: EN PDF p129; unit 1365 -->
 
-![図 6-5 QAT OP の前後には定量化可能な演算子が続きます](/docs/rockchip-rknn-sdk-user-guide/assets/en-p129-figure-01.png)
+![図 6-5 QAT OP の前後には定量化可能な演算子が続きます](/docs/rockchip-rknn-sdk-user-guide/assets/en-p129-figure-01.webp)
 
 <!-- source: EN PDF p129; unit 1366 -->
 
@@ -7437,7 +7437,7 @@ QAT モデルでは、演算子を量子化できない場合、浮動小数点�
 
 <!-- source: EN PDF p130; unit 1369 -->
 
-![図 6-6 QAT OP の前後には数量化できない演算子が続きます](/docs/rockchip-rknn-sdk-user-guide/assets/en-p130-figure-01.png)
+![図 6-6 QAT OP の前後には数量化できない演算子が続きます](/docs/rockchip-rknn-sdk-user-guide/assets/en-p130-figure-01.webp)
 
 <!-- source: EN PDF p130; unit 1370 -->
 
@@ -7485,7 +7485,7 @@ QAT トレーニングでは、さまざまなハードウェアの特性に基�
 
 <!-- source: EN PDF p131; unit 1381 -->
 
-![図 7-1 精度分析のステップ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p131-figure-01.png)
+![図 7-1 精度分析のステップ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p131-figure-01.webp)
 
 <!-- source: EN PDF p131; unit 1382 -->
 
@@ -7932,7 +7932,7 @@ rknn.eval_perf()
 
 <!-- source: EN PDF p138; unit 1489 -->
 
-![図 8-1 パフォーマンス分析レポート](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-01.png)
+![図 8-1 パフォーマンス分析レポート](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-01.webp)
 
 | 操作タイプ | 電話番号 | CPU時間(us) | GPU時間(us) | NPU時間(us) | 合計時間(us) | 時間比率(%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7951,7 +7951,7 @@ rknn.eval_perf()
 
 <!-- source: EN PDF p138; unit 1491 -->
 
-![図 8-2 パフォーマンス分析レポート](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-02.png)
+![図 8-2 パフォーマンス分析レポート](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-02.webp)
 
 | ID | 操作タイプ | データ型 | ターゲット | 入力形状 | 出力形状 | DDRサイクル | NPUサイクル | 最大サイクル数 | 時間(私たち) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7986,7 +7986,7 @@ rknn.eval_perf()
 
 <!-- source: EN PDF p139; unit 1496 -->
 
-![図 8-3 時間のかかるオペレーターのパフォーマンス分析](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-01.png)
+![図 8-3 時間のかかるオペレーターのパフォーマンス分析](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-01.webp)
 
 | ID | 操作タイプ | データ型 | ターゲット | 入力形状 | 出力形状 | DDRサイクル | NPUサイクル | 最大サイクル数 | 時間(私たち) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8021,7 +8021,7 @@ rknn.eval_perf()
 
 <!-- source: EN PDF p139; unit 1501 -->
 
-![図 8-4 CPU オペレーターのパフォーマンス分析](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-02.png)
+![図 8-4 CPU オペレーターのパフォーマンス分析](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-02.webp)
 
 | 操作タイプ | 電話番号 | CPU時間(us) | GPU時間(us) | NPU時間(us) | 合計時間(us) | 時間比率(%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8076,7 +8076,7 @@ NPU オペレーターの時間がかかる問題を分析する場合、DDR サ
 
 <!-- source: EN PDF p140; unit 1510 -->
 
-![図 8-5 NPU オペレーターのパフォーマンス分析](/docs/rockchip-rknn-sdk-user-guide/assets/en-p140-figure-01.png)
+![図 8-5 NPU オペレーターのパフォーマンス分析](/docs/rockchip-rknn-sdk-user-guide/assets/en-p140-figure-01.webp)
 
 | ID | 操作タイプ | データ型 | ターゲット | 入力形状 | 出力形状 | DDR サイクル | NPU サイクル | 合計サイクル数 | 時間(私たち) | MacUsage(% [クリップ済み] | タスク番号 | Regcmd サイズ | RW [クリップ] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8156,7 +8156,7 @@ RKNN-Toolkit2 ツールチェーンでは、ソフトウェア スタックは�
 
 <!-- source: EN PDF p141; unit 1523 -->
 
-![図 8-6 畳み込みの並べ替え](/docs/rockchip-rknn-sdk-user-guide/assets/en-p141-figure-01.png)
+![図 8-6 畳み込みの並べ替え](/docs/rockchip-rknn-sdk-user-guide/assets/en-p141-figure-01.webp)
 
 <!-- source: EN PDF p141; unit 1524 -->
 
@@ -8180,7 +8180,7 @@ RKNN ソフトウェア スタックはある程度のグラフ最適化を備�
 
 <!-- source: EN PDF p142; unit 1529 -->
 
-![図 8-7 演算子グラフの最適化/融合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p142-figure-01.png)
+![図 8-7 演算子グラフの最適化/融合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p142-figure-01.webp)
 
 <!-- source: EN PDF p142; unit 1530 -->
 
@@ -8219,7 +8219,7 @@ RKNN ソフトウェア スタックはある程度のグラフ最適化を備�
 
 <!-- source: EN PDF p143; unit 1537 -->
 
-![図 8-8 演算子の等価グラフ変換](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-01.png)
+![図 8-8 演算子の等価グラフ変換](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-01.webp)
 
 <!-- source: EN PDF p143; unit 1538 -->
 
@@ -8239,7 +8239,7 @@ Reshape、Transpose、Slice、一部の Add/Mul/Sub/Div など、特定のオペ
 
 <!-- source: EN PDF p143; unit 1542 -->
 
-![図 8-9 類似した用語の演算子結合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-02.png)
+![図 8-9 類似した用語の演算子結合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-02.webp)
 
 <!-- source: EN PDF p143; unit 1543 -->
 
@@ -8255,7 +8255,7 @@ Reshape、Transpose、Slice、一部の Add/Mul/Sub/Div など、特定のオペ
 
 <!-- source: EN PDF p144; unit 1546 -->
 
-![図 8-10 反復性演算子の結合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p144-figure-01.png)
+![図 8-10 反復性演算子の結合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p144-figure-01.webp)
 
 <!-- source: EN PDF p144; unit 1547 -->
 
@@ -8351,7 +8351,7 @@ Reshape、Transpose、Slice、一部の Add/Mul/Sub/Div など、特定のオペ
 
 <!-- source: EN PDF p146; unit 1564 -->
 
-![図 8-11 同じサイズの畳み込みの比較](/docs/rockchip-rknn-sdk-user-guide/assets/en-p146-figure-01.png)
+![図 8-11 同じサイズの畳み込みの比較](/docs/rockchip-rknn-sdk-user-guide/assets/en-p146-figure-01.webp)
 
 <!-- source: EN PDF p146; unit 1565 -->
 
@@ -8440,7 +8440,7 @@ RKNN ソフトウェア スタックは、次の図に示すように、特定�
 
 <!-- source: EN PDF p147; unit 1585 -->
 
-![図 8-12 Glu サブグラフ融合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p147-figure-01.png)
+![図 8-12 Glu サブグラフ融合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p147-figure-01.webp)
 
 <!-- source: EN PDF p147; unit 1586 -->
 
@@ -8448,7 +8448,7 @@ RKNN ソフトウェア スタックは、次の図に示すように、特定�
 
 <!-- source: EN PDF p148; unit 1587 -->
 
-![図 8-13 LayerNorm サブグラフの融合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p148-figure-01.png)
+![図 8-13 LayerNorm サブグラフの融合](/docs/rockchip-rknn-sdk-user-guide/assets/en-p148-figure-01.webp)
 
 <!-- source: EN PDF p148; unit 1588 -->
 
@@ -8691,7 +8691,7 @@ RKNN API は、NPU メモリの外部管理のためのメカニズムを提供�
 
 <!-- source: EN PDF p152; unit 1621 -->
 
-![図 9-1 同じメモリ アドレス空間を共有する 2 つのモデル内部テンソルの例](/docs/rockchip-rknn-sdk-user-guide/assets/en-p152-figure-01.png)
+![図 9-1 同じメモリ アドレス空間を共有する 2 つのモデル内部テンソルの例](/docs/rockchip-rknn-sdk-user-guide/assets/en-p152-figure-01.webp)
 
 <!-- source: EN PDF p152; unit 1622 -->
 
@@ -8751,7 +8751,7 @@ context\_in は初期化されたコンテキストであり、context\_out は 
 
 <!-- source: EN PDF p153; unit 1631 -->
 
-![図 9-2 2 つの同一モデルの再利用コンテキストの例](/docs/rockchip-rknn-sdk-user-guide/assets/en-p153-figure-01.png)
+![図 9-2 2 つの同一モデルの再利用コンテキストの例](/docs/rockchip-rknn-sdk-user-guide/assets/en-p153-figure-01.webp)
 
 <!-- source: EN PDF p153; unit 1632 -->
 
@@ -8771,7 +8771,7 @@ context\_in は初期化されたコンテキストであり、context\_out は 
 
 <!-- source: EN PDF p154; unit 1636 -->
 
-![図 9-3 異なる解像度で重みを共有する 2 つのモデルの例](/docs/rockchip-rknn-sdk-user-guide/assets/en-p154-figure-01.png)
+![図 9-3 異なる解像度で重みを共有する 2 つのモデルの例](/docs/rockchip-rknn-sdk-user-guide/assets/en-p154-figure-01.webp)
 
 <!-- source: EN PDF p154; unit 1637 -->
 
@@ -8994,7 +8994,7 @@ bfloat16 lib のインストール中に次のようなエラーが 1 つ発生�
 
 <!-- source: EN PDF p157; unit 1686 -->
 
-![図 10-1 bfloat16 依存ライブラリのインストール失敗ログ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p157-figure-01.png)
+![図 10-1 bfloat16 依存ライブラリのインストール失敗ログ](/docs/rockchip-rknn-sdk-user-guide/assets/en-p157-figure-01.webp)
 
 元のスクリーンショットは切り取られています。目に見えるテキストのみが転写されます。欠落した部分は再構築されません。
 

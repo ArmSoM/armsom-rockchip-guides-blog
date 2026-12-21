@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Die Auflistung von SPI, UART und PWM in der Dokumentation bedeutet nicht, dass jeder Funktionssatz gleichzeitig auf demselben Satz physischer Pins funktioniert. Wenn Sie den ROCK 5B-Pin-Header evaluieren oder die Trägerplatine durch ein ArmSoM ersetzen, nehmen Sie eine Ressourcenzuweisung für das gesamte Projekt vor.
@@ -33,7 +33,7 @@ Priorisieren Sie einen anderen Satz Pins, die im Handbuch klar erwähnt werden, 
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [40-Pin-Steckerverifizierung für Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/getting-started/interface-usage/pin-40-test)

@@ -16,7 +16,7 @@ tags:
 - RK3588
 - ハードウェア設計
 - ArmSoM
-image: /assets/localized/figures/en/61b2f9c8eb7249aa504e.png
+image: /assets/localized/figures/en/61b2f9c8eb7249aa504e.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -48,7 +48,7 @@ translation_method: machine-assisted; editorial review pending
 
 
 
-[![ベンダー供給のさざ波テストおよび条件](/assets/localized/figures/en/61b2f9c8eb7249aa504e.png)](/assets/localized/figures/en/61b2f9c8eb7249aa504e.png)
+[![ベンダー供給のさざ波テストおよび条件](/assets/localized/figures/en/61b2f9c8eb7249aa504e.webp)](/assets/localized/figures/en/61b2f9c8eb7249aa504e.webp)
 
 *ベンダー供給リップルテストと条件 — 元の中国図; このバッチで対応する英語図が見つかりませんでした。 `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`、PDF p。 必須項目
 
@@ -62,7 +62,7 @@ translation_method: machine-assisted; editorial review pending
 
 
 
-[![RK3588 NVR DEMOの電力シーケンス例](/assets/hardware-reference-20261110/rk3588-test-p07.png)](/assets/hardware-reference-20261110/rk3588-test-p07.png)
+[![RK3588 NVR DEMOの電力シーケンス例](/assets/hardware-reference-20261110/rk3588-test-p07.webp)](/assets/hardware-reference-20261110/rk3588-test-p07.webp)
 
 ※RK3588 NVR DEMOの電源シーケンス例 — 元の中国図; 対応する英語図は、このバッチで見つかりませんでした。 `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`、PDF p。 郵便番号
 
@@ -82,7 +82,7 @@ translation_method: machine-assisted; editorial review pending
 
 
 
-[![オリジナルRGMIIテストテーブルとノート](/assets/hardware-reference-20261110/rk3588-test-p44.png)](/assets/hardware-reference-20261110/rk3588-test-p44.png)
+[![オリジナルRGMIIテストテーブルとノート](/assets/hardware-reference-20261110/rk3588-test-p44.webp)](/assets/hardware-reference-20261110/rk3588-test-p44.webp)
 
 ※原発のRGMIIテストテーブルとノート — 元の中国図; 対応する英語図はこのバッチに見つかりませんでした。 `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`、PDF p。 お電話でのお問い合わせ
 

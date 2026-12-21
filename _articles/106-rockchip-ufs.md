@@ -583,7 +583,7 @@ After obtaining Redmine access, download ufs-utils from [the source link](https:
 
 ### 10.2 HS Gear information
 
-![HS Gear: English PDF original](/docs/rockchip-ufs/assets/en-p017-figure-01.png)
+![HS Gear: English PDF original](/docs/rockchip-ufs/assets/en-p017-figure-01.webp)
 
 *HS Gear: English PDF original*
 

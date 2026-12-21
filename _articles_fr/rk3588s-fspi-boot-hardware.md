@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/23822ffb467533cdddb0.png
+image: /assets/localized/figures/en/23822ffb467533cdddb0.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,7 +56,7 @@ PDF page 42 liste uniquement FSPI_M0 et FSPI_M2 mais mentionne trois domaines d'
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![Flash FSPI RK3588S: démarrage, fourniture et correspondance · 2-23](/assets/localized/figures/en/23822ffb467533cdddb0.png)](/assets/localized/figures/en/23822ffb467533cdddb0.png)
+[![Flash FSPI RK3588S: démarrage, fourniture et correspondance · 2-23](/assets/localized/figures/en/23822ffb467533cdddb0.webp)](/assets/localized/figures/en/23822ffb467533cdddb0.webp)
 
 Original chinois · PDF 42 · 2-23
 

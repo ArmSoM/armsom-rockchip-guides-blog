@@ -13,7 +13,7 @@ tags:
 - A733
 - conception matérielle
 - Allwinner
-image: /assets/localized/figures/en/ea8c8a90d1dce0f70cdd.png
+image: /assets/localized/figures/en/ea8c8a90d1dce0f70cdd.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -44,13 +44,13 @@ AC101 a deux ADC/deux DAC; AC101B a trois ADC/deux DAC et une bourre de bourrele
 
 Ces captures de pages de référence conservent les étiquettes de figures chinoises originales. Aucune édition correspondante en anglais n'a été trouvée; les quatre langues utilisent les originaux chinois. Les paramètres et les étapes du texte restent copiables; capture la vérification de support. Les numéros de page sont des pages PDF physiques.
 
-[![Périphériques A733 : USB, PCIe, Wi-Fi, Ethernet et audio · A733-design · PDF 67](/assets/localized/figures/en/ea8c8a90d1dce0f70cdd.png)](/assets/localized/figures/en/ea8c8a90d1dce0f70cdd.png)
+[![Périphériques A733 : USB, PCIe, Wi-Fi, Ethernet et audio · A733-design · PDF 67](/assets/localized/figures/en/ea8c8a90d1dce0f70cdd.webp)](/assets/localized/figures/en/ea8c8a90d1dce0f70cdd.webp)
 
-[![Périphériques A733 : USB, PCIe, Wi-Fi, Ethernet et audio · A733-design · PDF 75](/assets/allwinner-hardware-series/a733-design-p75.png)](/assets/allwinner-hardware-series/a733-design-p75.png)
+[![Périphériques A733 : USB, PCIe, Wi-Fi, Ethernet et audio · A733-design · PDF 75](/assets/allwinner-hardware-series/a733-design-p75.webp)](/assets/allwinner-hardware-series/a733-design-p75.webp)
 
-[![Périphériques A733 : USB, PCIe, Wi-Fi, Ethernet et audio · A733-design · PDF 106](/assets/localized/figures/en/350bc526da2f43936be3.png)](/assets/localized/figures/en/350bc526da2f43936be3.png)
+[![Périphériques A733 : USB, PCIe, Wi-Fi, Ethernet et audio · A733-design · PDF 106](/assets/localized/figures/en/350bc526da2f43936be3.webp)](/assets/localized/figures/en/350bc526da2f43936be3.webp)
 
-[![Périphériques A733 : USB, PCIe, Wi-Fi, Ethernet et audio · A733-design · PDF 108](/assets/allwinner-hardware-series/a733-design-p108.png)](/assets/allwinner-hardware-series/a733-design-p108.png)
+[![Périphériques A733 : USB, PCIe, Wi-Fi, Ethernet et audio · A733-design · PDF 108](/assets/allwinner-hardware-series/a733-design-p108.webp)](/assets/allwinner-hardware-series/a733-design-p108.webp)
 
 ## Choisir une plateforme ArmSoM {#choosing-an-armsom-platform}
 

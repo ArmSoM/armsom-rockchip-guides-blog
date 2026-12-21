@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: []
 tags: ["Rockusb", "Windows", "RKDevTool", "SetupAPI"]
-image: "/assets/guides-20261208/rockusb-en.png"
-social_image: "/assets/guides-20261208/rockusb-en.png"
+image: "/assets/guides-20261208/rockusb-en.webp"
+social_image: "/assets/guides-20261208/rockusb-en.webp"
 social_image_alt: "Installing the Rockchip driver and identifying the board"
 ---
 
 A blank RKDevTool window gives you three places to investigate. Did Windows see a new USB device? Which driver did it bind? Was the board in the download mode the tool expects? Start with one board and write down the time you plugged it in. You can answer all three questions before attempting a flash.
 
-![Installing the Rockchip driver and identifying the board](/assets/guides-20261208/rockusb-en.png)
+![Installing the Rockchip driver and identifying the board](/assets/guides-20261208/rockusb-en.webp)
 
 ## Watch one connection in Device Manager
 

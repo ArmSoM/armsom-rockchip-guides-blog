@@ -23078,7 +23078,7 @@ SRCはサポートします:float32/bool/int8/float16/int32/int64;DSTは支え�
 
 
 
-![中国語オリジナル:モデル入力アライメント制限 — PDF p.336](/assets/localized/figures/en/85f42851d9d874b5dd37.png)
+![中国語オリジナル:モデル入力アライメント制限 — PDF p.336](/assets/localized/figures/en/85f42851d9d874b5dd37.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 
@@ -23120,7 +23120,7 @@ SRCはサポートします:float32/bool/int8/float16/int32/int64;DSTは支え�
 
 
 
-![中国語オリジナル:モデル入力アライメント制限 — PDF p.336](/assets/localized/figures/en/2a7c1f30c3316aa240d1.png)
+![中国語オリジナル:モデル入力アライメント制限 — PDF p.336](/assets/localized/figures/en/2a7c1f30c3316aa240d1.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 
@@ -23162,7 +23162,7 @@ SRCはサポートします:float32/bool/int8/float16/int32/int64;DSTは支え�
 
 
 
-![中国語オリジナル:モデル入力アライメント制限 — PDF p.337](/assets/localized/figures/en/a61bc1b0f37af0f1f9d3.png)
+![中国語オリジナル:モデル入力アライメント制限 — PDF p.337](/assets/localized/figures/en/a61bc1b0f37af0f1f9d3.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 
@@ -23190,7 +23190,7 @@ SRCはサポートします:float32/bool/int8/float16/int32/int64;DSTは支え�
 
 
 
-![中国語オリジナル:モデル入力アライメント制限 — PDF p.337](/assets/localized/figures/en/394e7c34a5da8203e145.png)
+![中国語オリジナル:モデル入力アライメント制限 — PDF p.337](/assets/localized/figures/en/394e7c34a5da8203e145.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 
@@ -23232,7 +23232,7 @@ SRCはサポートします:float32/bool/int8/float16/int32/int64;DSTは支え�
 
 
 
-![中国語オリジナル:モデル入力アライメント制限 — PDF p.338](/assets/localized/figures/en/f723083815c331ab90c5.png)
+![中国語オリジナル:モデル入力アライメント制限 — PDF p.338](/assets/localized/figures/en/f723083815c331ab90c5.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 
@@ -23274,7 +23274,7 @@ SRCはサポートします:float32/bool/int8/float16/int32/int64;DSTは支え�
 
 
 
-![中国語オリジナル:モデル入力アライメント制限 — PDF p.338](/assets/localized/figures/en/70c5cafa78135d00a04a.png)
+![中国語オリジナル:モデル入力アライメント制限 — PDF p.338](/assets/localized/figures/en/70c5cafa78135d00a04a.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 
@@ -23301,7 +23301,7 @@ SRCはサポートします:float32/bool/int8/float16/int32/int64;DSTは支え�
 
 
 
-![中国語オリジナル:モデル入力アライメント制限 — PDF p.338](/assets/localized/figures/en/f957368a35e3364eb67f.png)
+![中国語オリジナル:モデル入力アライメント制限 — PDF p.338](/assets/localized/figures/en/f957368a35e3364eb67f.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 

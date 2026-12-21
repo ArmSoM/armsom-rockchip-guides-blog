@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 位置合わせされた Rockchip ビデオ バッファを 1 つの連続したタイトな画像として読み取ると、右側の位置ずれやカラー プレーンのシフトが発生する可能性があります。まず、画面サイズからレイアウトを取得するのではなく、プロダクション バッファ インターフェイスからレイアウトを取得します。
@@ -42,7 +42,7 @@ image: /assets/rk3588/sige7.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Rockchip MPP とコーデックの例](https://github.com/rockchip-linux/mpp)

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige1"]
 tags: ["RK3528", "datasheet", "hardware design", "ArmSoM"]
-image: "/assets/datasheet-series-20261110/rk3528-datasheet-p16.png"
+image: "/assets/datasheet-series-20261110/rk3528-datasheet-p16.webp"
 ---
 
 This article uses the specified datasheet revision. Values are vendor specifications, not ArmSoM measurements; no new hardware validation was performed. Check the actual silicon revision, board schematic, SDK/BSP, kernel and drivers. The explanations and editable tables assist reading; consult the original PDF for the complete specification and bit definitions not expanded here.
@@ -18,7 +18,7 @@ This article uses the specified datasheet revision. Values are vendor specificat
 **RK3528 · Rockchip RK3528 Datasheet V1.0-20230522.pdf · PDF 15–22.**
 
 
-[![RK3528 package and pins: all 401 ball assignments](/assets/datasheet-series-20261110/rk3528-datasheet-p16.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p16.png)
+[![RK3528 package and pins: all 401 ball assignments](/assets/datasheet-series-20261110/rk3528-datasheet-p16.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p16.webp)
 
 *Original English figure, source PDF p. 16.*
 
@@ -498,13 +498,13 @@ Grouped by PDF page. Only extraction-induced line breaks inside signal names wer
 ## Additional source figures
 
 
-[![RK3528 package and pins: all 401 ball assignments](/assets/datasheet-series-20261110/rk3528-datasheet-p15.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p15.png)
+[![RK3528 package and pins: all 401 ball assignments](/assets/datasheet-series-20261110/rk3528-datasheet-p15.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p15.webp)
 
 *Original English figure, source PDF p. 15.*
 
 
 
-[![RK3528 package and pins: all 401 ball assignments](/assets/datasheet-series-20261110/rk3528-datasheet-p17.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p17.png)
+[![RK3528 package and pins: all 401 ball assignments](/assets/datasheet-series-20261110/rk3528-datasheet-p17.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p17.webp)
 
 *Original English figure, source PDF p. 17.*
 

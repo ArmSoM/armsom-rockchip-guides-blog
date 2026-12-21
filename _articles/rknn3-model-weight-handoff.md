@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "ai"
 products: []
 tags: ["RKNN3", "RK3572", "YOLOv6", "deployment"]
-image: "/assets/guides-20261208/rknn3-model-manifest.png"
-social_image: "/assets/guides-20261208/rknn3-model-manifest.png"
+image: "/assets/guides-20261208/rknn3-model-manifest.webp"
+social_image: "/assets/guides-20261208/rknn3-model-manifest.webp"
 social_image_alt: "RKNN3 model, weights and reference image in one checksum manifest"
 ---
 
 A YOLOv6 demo runs on the development bench. A colleague copies the `.rknn` file to a second RK3572 and the application fails before processing its first frame. The Rockchip RKNN3 example also takes a `.weight` file from the same conversion. Identical filenames from two different builds can hide a mismatched pair. [Rockchip YOLOv6 example](https://github.com/airockchip/rknn3-model-zoo/blob/main/examples/yolov6/README.md)
 
-![RKNN3 model, weights and reference image in one checksum manifest](/assets/guides-20261208/rknn3-model-manifest.png)
+![RKNN3 model, weights and reference image in one checksum manifest](/assets/guides-20261208/rknn3-model-manifest.webp)
 
 ## Generate the manifest where the reference result worked
 

@@ -13,7 +13,7 @@ tags:
 - H618
 - conception matérielle
 - Allwinner
-image: /assets/localized/figures/en/06e838e3ca268dff118d.png
+image: /assets/localized/figures/en/06e838e3ca268dff118d.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -42,9 +42,9 @@ Utiliser 33 Φ dans les CLK et 10 k φ de la DMC à la CCP-PC. Fournir le domain
 
 Ces captures de pages de référence conservent les étiquettes de figures chinoises originales. Aucune édition correspondante en anglais n'a été trouvée; les quatre langues utilisent les originaux chinois. Les paramètres et les étapes du texte restent copiables; capture la vérification de support. Les numéros de page sont des pages PDF physiques.
 
-[![H618 DDR et eMMC : modèles, impédance et révision des PCB · Conception H618 · PDF 14](/assets/localized/figures/en/06e838e3ca268dff118d.png)](/assets/localized/figures/en/06e838e3ca268dff118d.png)
+[![H618 DDR et eMMC : modèles, impédance et révision des PCB · Conception H618 · PDF 14](/assets/localized/figures/en/06e838e3ca268dff118d.webp)](/assets/localized/figures/en/06e838e3ca268dff118d.webp)
 
-[![H618 DDR et eMMC : modèles, impédance et révision des PCB · Conception H618 · PDF 15](/assets/localized/figures/en/0558d80da1c681e75540.png)](/assets/localized/figures/en/0558d80da1c681e75540.png)
+[![H618 DDR et eMMC : modèles, impédance et révision des PCB · Conception H618 · PDF 15](/assets/localized/figures/en/0558d80da1c681e75540.webp)](/assets/localized/figures/en/0558d80da1c681e75540.webp)
 
 ## Choisir une plateforme ArmSoM {#choosing-an-armsom-platform}
 

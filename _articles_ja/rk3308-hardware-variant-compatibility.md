@@ -59,7 +59,7 @@ P2 Pro を使用して、キャプチャ、再生、ストレージ、ネット�
 
 ## ソースの図 {#source-illustration}
 
-[![ソースイラスト — rk3308](/assets/hardware-design-series/rk3308-en.png)](/assets/hardware-design-series/rk3308-en.png)
+[![ソースイラスト — rk3308](/assets/hardware-design-series/rk3308-en.webp)](/assets/hardware-design-series/rk3308-en.webp)
 
 英語の原資料に掲載された図です。リファレンス設計を示すもので、ArmSoM ボードの回路図ではありません。
 

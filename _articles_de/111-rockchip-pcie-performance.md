@@ -100,7 +100,7 @@ Beim Durchlaufen der Transaktions- und Sicherungsschicht werden Verwaltungsinfor
 
 <!-- en PDF p.8 -->
 
-![Englische Originalabbildung — 8](/docs/rockchip-pcie-performance/assets/en-p008-figure-01.png)
+![Englische Originalabbildung — 8](/docs/rockchip-pcie-performance/assets/en-p008-figure-01.webp)
 
 *Englische Originalabbildung — 8*
 
@@ -910,7 +910,7 @@ PCIe ermöglicht CPU-Zugriffe auf der RC-Seite über BAR zum Lesen/Schreiben von
 
 <!-- en PDF p.24 -->
 
-![Englische Originalabbildung — 24](/docs/rockchip-pcie-performance/assets/en-p024-figure-01.png)
+![Englische Originalabbildung — 24](/docs/rockchip-pcie-performance/assets/en-p024-figure-01.webp)
 
 *Englische Originalabbildung — 24*
 

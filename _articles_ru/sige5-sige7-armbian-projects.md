@@ -10,10 +10,10 @@ author: "ArmSoM"
 category: "linux"
 products: ["Sige5", "Sige7"]
 tags: ["Armbian", "Linux", "ArmSoM", "Rockchip", "Debian", "Ubuntu"]
-image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
 ---
 
-![Sige5 / Sige7 с Armbian: шесть практических проектов на Linux](/assets/rk3576/sige5.png)
+![Sige5 / Sige7 с Armbian: шесть практических проектов на Linux](/assets/rk3576/sige5.webp)
 
 *Официальное изображение ArmSoM; функции чипа не подтверждают полную поддержку ускорения в образе Armbian.*
 
@@ -33,7 +33,7 @@ image: "/assets/rk3576/sige5.png"
 У Armbian отдельные записи [Sige5](https://armbian.com/boards/armsom-sige5) и [Sige7](https://armbian.com/boards/armsom-sige7). Сходная форма не делает образы взаимозаменяемыми. Сейчас указан уровень Community; выбор образа и первый запуск рассмотрены во вводной статье серии.
 
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 *Официальное изображение ArmSoM; функции чипа не подтверждают полную поддержку ускорения в образе Armbian.*
 

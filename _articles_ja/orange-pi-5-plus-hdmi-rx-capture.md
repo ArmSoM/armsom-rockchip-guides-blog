@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Orange Pi 5 Plus を会議キャプチャに使用する場合、最初のステップはボード図から HDMI 入力を特定することです。別の Rockchip ボードに切り替える場合は、そのモデルが実際に受信機に接続されているかどうかも確認する必要があります。
@@ -41,7 +41,7 @@ Orange Pi 5 Plus を会議キャプチャに使用する場合、最初のステ
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Orange Pi 5 Plus 公式ボードレベル構成](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5plus.conf)

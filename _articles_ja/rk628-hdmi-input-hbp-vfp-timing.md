@@ -15,8 +15,8 @@ tags:
 - RK628H
 - HDMI IN
 - EDID
-image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.png
-social_image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.png
+image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.webp
+social_image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.webp
 social_image_alt: 有効幅が同じ 1920 画素でも HBP は 148 画素と 560 画素に分かれます。
 ---
 
@@ -37,7 +37,7 @@ B   2600 − 1920 − 80 − 40 = 560
 VFP = Vsync_start − Vactive
 ```
 
-![有効幅が同じ 1920 画素でも HBP は 148 画素と 560 画素に分かれます。](/assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.png)
+![有効幅が同じ 1920 画素でも HBP は 148 画素と 560 画素に分かれます。](/assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.webp)
 
 *有効幅が同じ 1920 画素でも HBP は 148 画素と 560 画素に分かれます。*
 

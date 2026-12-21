@@ -14,7 +14,7 @@ tags:
 - 友善之臂
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 评估 NanoPi R4S 或 ArmSoM 上的混合服务时，先记录设备具体内存配置、日志保留期和连接规模，再讨论“能装几个插件”。
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [FriendlyELEC NanoPi R4S 手册](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R4S)

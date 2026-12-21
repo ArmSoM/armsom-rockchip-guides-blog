@@ -73,7 +73,7 @@ Sources and proofreading: Chinese follows Chinese V2.5.0 (182 pages); English, R
 
 Users can refer to the following flowchart to understand the overall RKNN development steps. The process is mainly divided into 3 parts: model conversion, model evaluation, and on-board deployment and running.
 
-![Figure 1-5 RKNN Development Flowchart ](/assets/images/rknn-v250/sdk-guide/en/p025-figure-01.png)
+![Figure 1-5 RKNN Development Flowchart ](/assets/images/rknn-v250/sdk-guide/en/p025-figure-01.webp)
 
 Figure 1-5 RKNN Development Flowchart
 

@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 R6C оснащен встроенным M.2 NVMe, одним сетевым портом 2,5GbE и одним гигабитным, а R6S предоставляет два сетевых порта 2,5GbE и один гигабитный. Только объяснив место, где сохраняются данные и отвечает ли оно как за маршрутизацию, так и за замену диска, мы сможем объяснить, почему мы выбрали один из них или перешли на ArmSoM Sige7.
@@ -41,7 +41,7 @@ R6C оснащен встроенным M.2 NVMe, одним сетевым по
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Инструкция по эксплуатации FriendlyELEC NanoPi R6C](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6C)

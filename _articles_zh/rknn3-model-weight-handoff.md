@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "ai"
 products: []
 tags: ["RKNN3", "RK3572", "YOLOv6", "模型部署"]
-image: "/assets/guides-20261208/rknn3-model-manifest.png"
-social_image: "/assets/guides-20261208/rknn3-model-manifest.png"
+image: "/assets/guides-20261208/rknn3-model-manifest.webp"
+social_image: "/assets/guides-20261208/rknn3-model-manifest.webp"
 social_image_alt: "RKNN3 交付时成对保存模型、权重并校验参考图"
 ---
 
 第一次在开发机旁边跑通 YOLOv6，第二次把模型交给同事，只传了一个 `.rknn`。在 Rockchip 的 RK3572 RKNN3 示例里，应用还要读取同一次转换导出的 `.weight`。即使两个文件名看起来完全一致，一份来自周一、一份来自周三，也已经不是原来验收过的组合。[Rockchip YOLOv6 示例](https://github.com/airockchip/rknn3-model-zoo/blob/main/examples/yolov6/README.md)
 
-![RKNN3 交付时成对保存模型、权重并校验参考图](/assets/guides-20261208/rknn3-model-manifest.png)
+![RKNN3 交付时成对保存模型、权重并校验参考图](/assets/guides-20261208/rknn3-model-manifest.webp)
 
 ## 在转换端生成一份可以复查的清单
 

@@ -15,8 +15,8 @@ tags:
 - SPI
 - spidev
 - CS
-image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png
-social_image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png
+image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.webp
+social_image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.webp
 social_image_alt: CS stays active across the boundary between the command and the reply.
 ---
 
@@ -45,7 +45,7 @@ int read_id(int fd, uint8_t cmd, uint8_t *id)
 }
 ```
 
-![CS stays active across the boundary between the command and the reply.](/assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png)
+![CS stays active across the boundary between the command and the reply.](/assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.webp)
 
 *CS stays active across the boundary between the command and the reply.*
 

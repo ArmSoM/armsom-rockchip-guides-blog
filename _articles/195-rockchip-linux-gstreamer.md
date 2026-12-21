@@ -34,7 +34,7 @@ GStreamer is an open source multimedia framework. Currently, the multimedia of a
 
 As shown in the figure below, take video playback as an example to illustrate the basic process of video encoding, decoding and display on the Rockchip platform:
 
-![Rockchip Linux GStreamer User Guide](/docs/rockchip-linux-gstreamer/assets/en-p005-figure-01.png)
+![Rockchip Linux GStreamer User Guide](/docs/rockchip-linux-gstreamer/assets/en-p005-figure-01.webp)
 
 The video file (such as mp4) is first decapsulated into video (such as h264, h265 encoding) and audio stream by demuxer, and the video stream is decoded by video decoder (such as mppvideodec and mppjpegdec); the audio stream is decoded by audio decoder, and finally the decoded video data is sent to display through the display plug-in (such as xvimagesink, waylandsink, etc.), and the decoded audio data is sent to the sound card to play the sound through the audio playback plug-in (alsasink, etc.). The Rockchip platform implements hardware acceleration for video encoding and decoding through the rockchipmpp plug-in, including decoding plug-ins: mppvideodec and mppjpegdec; encoding plug-ins: mpph264enc, mppvp8enc, mppjpegenc, etc. GStreamer will call the rockchipmpp plug-in first in the video decoding stage. The general process is as follows: plug-ins such as mppvideodec call the API provided by MPP, and MPP is the video codec middleware of the Rockchip platform and will call the vpu driver (vpu_service). The hardware codec function can also be tested directly through the test demo provided by MPP (such as mpi_dec_test\mpi_enc_test...). The decoded video data is sent to the display device through display plug-ins (such as xvimagesink, waylandsink, etc.) for display. Different display plug-ins call different display architecture API to connect with different display architectures. For example, xvimagesink will call the API of X11 to connect to the X11 display architecture, and waylandsink calls the API of Wayland connects to the Wayland display architecture, etc.
 
@@ -1249,7 +1249,7 @@ gst_mpp_dec_handle_frame: Get the mpp packet from MPP by get_mpp_packet, send to
 
 rotation: Angle of rotation, 0°, 90°, 180°, 270° are avaliable. width: Zero for no scaling. height: Zero for no scaling. crop-rectangle: Specified the crop range by &lt;x, y, w, h&gt;, which means start from the &lt;x, y&gt;, cropping a w*h image to next plugin. It should be noted that scaling has a higher priority than cropping, so cropping parameters should be calculated based on the scaled width and height, as shown in the figure for the processing logic when specifying crop- rectangle=‘&lt;1920,0,1920,1080&gt;' width=3840 height=1080 :
 
-![Rockchip Linux GStreamer User Guide](/docs/rockchip-linux-gstreamer/assets/en-p030-figure-01.png)
+![Rockchip Linux GStreamer User Guide](/docs/rockchip-linux-gstreamer/assets/en-p030-figure-01.webp)
 
 arm-afbc: ARM Frame Buffer Compression, disabled by default, some platform such as RK3399 do not support AFBC. Enable it the DDR bandwidth occupation can be reduced, and the decoding efficiency of some chips will be significantly improved. format: Output format. If it is not 0-"auto", the format will be converted. fast-mode: Enable MPP fast mode. For example, on the RK3588 platform, part of the decoding process can be parallelized to improve decoding efficiency. Enbaled by default. ignore-error: Ignore error of MPP decoder, force output the decoded frame. Enabled by default.
 

@@ -45,7 +45,7 @@ excerpt: "Полное руководство Rockchip по двум накоп�
 
 <!-- Chinese baseline PDF p.4 -->
 
-![2.1 Общая схема загрузки двух накопителей RK: английский оригинал, стр. 5](/docs/rockchip-dual-storage/assets/en-p005-figure-01.png)
+![2.1 Общая схема загрузки двух накопителей RK: английский оригинал, стр. 5](/docs/rockchip-dual-storage/assets/en-p005-figure-01.webp)
 
 *2.1 Общая схема загрузки двух накопителей RK: английский оригинал, стр. 5*
 
@@ -76,7 +76,7 @@ U-Boot по умолчанию инициализирует тип памяти 
 
 <!-- Chinese baseline PDF p.5 -->
 
-![2.2 Схема загрузки двух накопителей RK PCIe EP: английский оригинал, стр. 6](/docs/rockchip-dual-storage/assets/en-p006-figure-01.png)
+![2.2 Схема загрузки двух накопителей RK PCIe EP: английский оригинал, стр. 6](/docs/rockchip-dual-storage/assets/en-p006-figure-01.webp)
 
 *2.2 Схема загрузки двух накопителей RK PCIe EP: английский оригинал, стр. 6*
 
@@ -447,7 +447,7 @@ CMDLINE:mtdparts=rk29xxnand:0x00000080@0x00000000(gpt),0x00000400@0x00000200(pci
 
 <!-- Chinese baseline PDF p.12 -->
 
-![5. Запись прошивки: английский оригинал, стр. 13](/docs/rockchip-dual-storage/assets/en-p013-figure-01.png)
+![5. Запись прошивки: английский оригинал, стр. 13](/docs/rockchip-dual-storage/assets/en-p013-figure-01.webp)
 
 *5. Запись прошивки: английский оригинал, стр. 13*
 
@@ -592,7 +592,7 @@ CMDLINE: mtdparts=sfc_nor:0x00040000@0x00180000(vnvm),0x00600000@0x00200000(uboo
 
 <!-- Chinese baseline PDF p.15 -->
 
-![8.1 Сокращение разметки NOR-прошивки: английский оригинал, стр. 16](/docs/rockchip-dual-storage/assets/en-p016-figure-01.png)
+![8.1 Сокращение разметки NOR-прошивки: английский оригинал, стр. 16](/docs/rockchip-dual-storage/assets/en-p016-figure-01.webp)
 
 *8.1 Сокращение разметки NOR-прошивки: английский оригинал, стр. 16*
 
@@ -602,7 +602,7 @@ CMDLINE: mtdparts=sfc_nor:0x00040000@0x00180000(vnvm),0x00600000@0x00200000(uboo
 
 <!-- Chinese baseline PDF p.15 -->
 
-![8.1 Сокращение разметки NOR-прошивки: английский оригинал, стр. 17](/docs/rockchip-dual-storage/assets/en-p017-figure-01.png)
+![8.1 Сокращение разметки NOR-прошивки: английский оригинал, стр. 17](/docs/rockchip-dual-storage/assets/en-p017-figure-01.webp)
 
 *8.1 Сокращение разметки NOR-прошивки: английский оригинал, стр. 17*
 

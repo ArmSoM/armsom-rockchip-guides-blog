@@ -55,7 +55,7 @@ RK3399 DP インターフェイスの機能パラメータは以下の通りで�
 
 DP、VOP、PHYの接続関係は以下のとおりです。
 
-![源の技術的な図(EN、6)](/docs/rockchip-rk3399-displayport/assets/en-p6-1.png)
+![源の技術的な図(EN、6)](/docs/rockchip-rk3399-displayport/assets/en-p6-1.webp)
 
 RK3399 には VOPB と VOPL の二つの VOP があり、DP の入力元としてどちらかを選択できます。VOPB を選択した場合の最大対応解像度は 4096x2160@60Hz、VOPL の場合は 2650x1600@60Hz です。DP 出力先には UPHY0 と UPHY1 がありますが、一度に利用できるのは一方だけで、同時には使用できません。
 
@@ -1034,11 +1034,11 @@ CONFIG_EXTCON_PD_VIRTUAL=y
 
 ハードウェア設計が次の場合、UPHY0のみの使用を例にとらえ、以下の図にDPレーンマッピングが表示されます。
 
-![出典技術図(EN、24)](/docs/rockchip-rk3399-displayport/assets/en-p24-1.png)
+![出典技術図(EN、24)](/docs/rockchip-rk3399-displayport/assets/en-p24-1.webp)
 
-![出典技術図(EN、25)](/docs/rockchip-rk3399-displayport/assets/en-p25-1.png)
+![出典技術図(EN、25)](/docs/rockchip-rk3399-displayport/assets/en-p25-1.webp)
 
-![出典技術図(EN、25)](/docs/rockchip-rk3399-displayport/assets/en-p25-2.png)
+![出典技術図(EN、25)](/docs/rockchip-rk3399-displayport/assets/en-p25-2.webp)
 
 2.2.3.1 カーネル 5.10 以降のバージョン
 

@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Wenn Sie dem NanoPi R5S Speicher hinzufügen, überprüfen Sie zunächst die entsprechende überarbeitete Version des Steckplatzprotokolls, die unterstützte Größe und die feste Position des Boards und überprüfen Sie dann die Materialinformationen der Festplatte. Der Wechsel zu ArmSoM erfordert ebenfalls eine Überprüfung.
@@ -33,7 +33,7 @@ Führen Sie typische Lese- und Schreiblasten im endgültigen Gehäuse aus und ze
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPi R5S Handbuch](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R5S)

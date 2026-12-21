@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Bei ZERO 3W- oder ArmSoM-Kollektoren, die mit drahtlosen Modulen ausgestattet sind, ist die Anwendungsschicht besorgt darüber, wie lange keine Daten verfügbar sind und ob sie nach der Wiederherstellung erneut hochgeladen werden.
@@ -33,7 +33,7 @@ Wenn beispielsweise 10 Datensätze pro Sekunde gesammelt werden, muss eine 15-se
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Hardware-Schnittstelle der Radxa ZERO 3-Serie](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

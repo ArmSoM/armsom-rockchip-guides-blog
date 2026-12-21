@@ -45,19 +45,19 @@ ArmSoMプラットフォーム参照:メーカーRKファームウェアアッ�
 
 生産用具のメッセージ:
 
-![オリジナルスクリーンショットや図形、PDFページ2、図1](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ2、図1](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-01.webp)
 
 開発ツールのメッセージ:
 
-![オリジナルスクリーンショット、図形、PDFページ2、図2](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-02.png)
+![オリジナルスクリーンショット、図形、PDFページ2、図2](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p002-figure-02.webp)
 
 プロダクションツールのログディレクトリにログファイル:
 
-![オリジナルスクリーンショットや図形、PDFページ3、図3](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ3、図3](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-01.webp)
 
 開発ツールのログディレクトリにログファイル:
 
-![オリジナルスクリーンショットや図形、PDFページ3、図4](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-02.png)
+![オリジナルスクリーンショットや図形、PDFページ3、図4](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p003-figure-02.webp)
 
 考えられる原因:
 
@@ -93,19 +93,19 @@ ArmSoMプラットフォーム参照:メーカーRKファームウェアアッ�
 
 生産ツール メッセージ:
 
-![オリジナルスクリーンショットや図形、PDFページ4、図5](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ4、図5](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-01.webp)
 
 開発ツール メッセージ:
 
-![オリジナルスクリーンショットや図形、PDFページ4、図6](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-02.png)
+![オリジナルスクリーンショットや図形、PDFページ4、図6](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p004-figure-02.webp)
 
 生産用具のログ:
 
-![オリジナルスクリーンショットや図形、PDFページ5、図7](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ5、図7](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-01.webp)
 
 開発ツールのログ:
 
-![オリジナルスクリーンショットや図形、PDFページ5、図8](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-02.png)
+![オリジナルスクリーンショットや図形、PDFページ5、図8](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p005-figure-02.webp)
 
 考えられる原因:
 
@@ -131,15 +131,15 @@ ArmSoMプラットフォーム参照:メーカーRKファームウェアアッ�
 
 製造ツールは、IDBの準備障害を報告します。
 
-![オリジナルスクリーンショットや図形、PDFページ6、図9](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ6、図9](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-01.webp)
 
 生産用具のログ:
 
-![オリジナルスクリーンショットや図形、PDFページ6、図10](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-02.png)
+![オリジナルスクリーンショットや図形、PDFページ6、図10](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p006-figure-02.webp)
 
 ID_BLOCKを書くための開発ツールのレポートの失敗:
 
-![オリジナルスクリーンショットや図形、PDFページ 7,図11](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p007-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ 7,図11](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p007-figure-01.webp)
 
 開発ツールのログは、NAND FLASHが見つかりませんでしたと、ID_BLOCK書き込みが失敗しました。
 
@@ -167,7 +167,7 @@ ID_BLOCKを書くための開発ツールのレポートの失敗:
 
 4. シリアルログを使用して、はんだ付けを診断するのに役立ちます。 通常のNANDデバイスは、以下の通りフラッシュIDを印刷します。 EMMC デバイスは通常、このソースのブートパスで FLASH ID を印刷しません。
 
-![オリジナルスクリーンショットや図形、PDFページ 8, 図12](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p008-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ 8, 図12](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p008-figure-01.webp)
 
 FLASH ID バイトがメーカーを識別する最初のバージョン:
 
@@ -203,89 +203,89 @@ FLASH ID バイトがメーカーを識別する最初のバージョン:
 
 1. 下のログは、NAND FLASHやEMMCのはんだ付けが悪いというソースによって属性づけられます。
 
-![オリジナルスクリーンショットや図形、PDFページ9、図13](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p009-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ9、図13](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p009-figure-01.webp)
 
 2. ナットは2個のみ装着しますが、4個分はシステムが検出されます。 ソースは、この属性を不良な NAND チップ選択 (CS) はんだ付けします。
 
-![オリジナルスクリーンショットや図形、PDFページ10、図14](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ10、図14](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-01.webp)
 
 3. NANDチップは2枚装着して検出しますが、IDは誤りがあります。 初期バイト2cは、ミクロンを識別します。 この例では、予想88の代わりに2バイト目は8Cです。 ソースははんだ付け障害を解消します。 正確な部分を点検しないで欠陥としてすべてのリストされていない ID を扱いません。
 
-![オリジナルスクリーンショットや図形、PDFページ10、図15](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-02.png)
+![オリジナルスクリーンショットや図形、PDFページ10、図15](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-02.webp)
 
 ### 2.4. . IDB 書き込み障害 {#24-idb-writing-failure}
 
 生産ツールは、ID_BLOCK書き込み障害を報告します。
 
-![オリジナルスクリーンショットや図形、PDFページ 11,図16](/assets/localized/figures/en/6b83396022819731c41d.png)
+![オリジナルスクリーンショットや図形、PDFページ 11,図16](/assets/localized/figures/en/6b83396022819731c41d.webp)
 
 開発ツールID_BLOCK書き込み障害:
 
-![オリジナルスクリーンショットや図形、PDFページ 11, 図17](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p011-figure-02.png)
+![オリジナルスクリーンショットや図形、PDFページ 11, 図17](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p011-figure-02.webp)
 
 開発ツールのログは比較ミスマッチを報告します。
 
-![オリジナルスクリーンショットや図形、PDFページ12、図18](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ12、図18](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-01.webp)
 
 生産用具のログ:
 
-![オリジナルスクリーンショットや図形、PDFページ12、図19](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-02.png)
+![オリジナルスクリーンショットや図形、PDFページ12、図19](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-02.webp)
 
 LOGディレクトリに複数のバイナリファイルも表示されます。
 
-![オリジナルスクリーンショットや図形、PDFページ12、図20](/assets/localized/figures/en/125b08234da50d649109.png)
+![オリジナルスクリーンショットや図形、PDFページ12、図20](/assets/localized/figures/en/125b08234da50d649109.webp)
 
 同じ接頭辞とサフィックス「フラッシュ」と「ファイル」のファイルに関するバイナリ比較ツールを使用します。
 
-![オリジナルスクリーンショットや図形、PDFページ13、図21](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ13、図21](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-01.webp)
 
 以下に示す例では、DDRのトラブルを示唆するビットがいくつか異なるビットが1つまたは数回表示されます。 セクション2.2に従ってください。これは診断手掛かりで、それ自体が証明されていません。
 
-![オリジナルスクリーンショットや図形、PDFページ13、図22](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-02.png)
+![オリジナルスクリーンショットや図形、PDFページ13、図22](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-02.webp)
 
 異なるビットは、通常、ソースの例ではNANDトラブルを示します。 アップグレードを再試行するのがおすすめです。 過度のNAND供給のさざ波か不用なフィルター コンデンサーは同じ徴候を引き起こすことができます。 電源が正常で、アップグレードを繰り返しても、その診断を確認した後にNANDを交換してください。
 
-![オリジナルスクリーンショットや図形、PDFページ13、図23](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-03.png)
+![オリジナルスクリーンショットや図形、PDFページ13、図23](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-03.webp)
 
 ### . 2.5. . ファームウェアのダウンロードの失敗 {#25-firmware-download-failure}
 
 生産ツールは、ファームウェアのダウンロードの失敗を報告します:
 
-![オリジナルスクリーンショットや図形、PDFページ14、図24](/assets/localized/figures/en/57ce9b4014559971daeb.png)
+![オリジナルスクリーンショットや図形、PDFページ14、図24](/assets/localized/figures/en/57ce9b4014559971daeb.webp)
 
 制作ツールのログ: `WriteLBA failed`、エラーコード `(-3)`。
 
-![オリジナルスクリーンショットや図形、PDFページ14、図25](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-02.png)
+![オリジナルスクリーンショットや図形、PDFページ14、図25](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-02.webp)
 
 制作ツールのログ: `ReadLBA failed`、エラーコード `(-4)`。
 
-![オリジナルスクリーンショットや図、PDFページ 14, 図26](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-03.png)
+![オリジナルスクリーンショットや図、PDFページ 14, 図26](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-03.webp)
 
 ソースは、USB通信を中断するケースの両方に属性します。 2.1 のチェックをセクションで使用します。
 
 生産ツールのログ: `RKA_File_Check failed`.
 
-![オリジナルスクリーンショットや図形、PDFページ15、図27](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p015-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ15、図27](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p015-figure-01.webp)
 
 log ディレクトリには、ファームウェアのデータと誤ったデータがフラッシュから読み戻すように2つのファイルも含まれています。
 
-![オリジナルスクリーンショットや図形、PDFページ15、図28](/assets/localized/figures/en/53f5c7e24e52644f0eda.png)
+![オリジナルスクリーンショットや図形、PDFページ15、図28](/assets/localized/figures/en/53f5c7e24e52644f0eda.webp)
 
 2つのファイルを比較します。 異なるビットが DDR トラブルを示唆する 1 つまたはいくつか; セクション 2.2 に従ってください。
 
-![オリジナルスクリーンショットや図形、PDFページ16、図29](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ16、図29](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-01.webp)
 
-![オリジナルスクリーンショットや図形、PDFページ16、図30](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-02.png)
+![オリジナルスクリーンショットや図形、PDFページ16、図30](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-02.webp)
 
 様々なビットでは、NANDが疑わしいと判断し、製造ツールの「修理」モードや、開発ツールの「消去IDB」を改良する前に提案するソースです。 これらの操作は、データを破壊し、メタデータをブートすることができます。 バックアップして、最初にターゲットを検証します。 オリジナルボタン画像は下記の通りです。
 
-![オリジナルスクリーンショットや図形、PDFページ16、図31](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-03.png)
+![オリジナルスクリーンショットや図形、PDFページ16、図31](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-03.webp)
 
 選択した修理/消去ステップと必要なチェックの後にのみ、リフレアします。
 
 過度のNAND供給のさざ波か欠落したフィルター コンデンサーはこれも引き起こすことができます。 供給チェックやリフレが解決しない場合は、診断後にNANDを交換してください。
 
-![オリジナルスクリーンショットや図形、PDFページ16、図32](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-04.png)
+![オリジナルスクリーンショットや図形、PDFページ16、図32](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-04.webp)
 
 開発ツールメッセージ/ログは、生産ツールと似ているので、同じ解析を適用します。
 
@@ -293,11 +293,11 @@ log ディレクトリには、ファームウェアのデータと誤ったデ�
 
 生産ツールチップ検証は通常、選択したファームウェアがSoCに一致しないと失敗します。 開発中、ファームウェアをパッケージ化するために使用されるチップパラメータは誤ってもよい。 ソースは、開発ツールがチップ情報をチェックしないと述べています。 間違ったファームウェアは、起動またはアップグレードモードに戻りません。 正しいファームウェアを洗い流します。
 
-![オリジナルスクリーンショットや図形、PDFページ 17, 図33](/assets/localized/figures/en/4bb112bb7a31b1d3da6f.png)
+![オリジナルスクリーンショットや図形、PDFページ 17, 図33](/assets/localized/figures/en/4bb112bb7a31b1d3da6f.webp)
 
 ファームウェアはRK30ですが、RK29と誤ってパッケージ化されています。 `mkupdate.bat` を開き、チップ引数を補正します。
 
-![オリジナルスクリーンショットや図形、PDFページ 17, 図34](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-02.png)
+![オリジナルスクリーンショットや図形、PDFページ 17, 図34](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-02.webp)
 
 ```bat
 Afptool -pack ./ Image\update.img
@@ -309,7 +309,7 @@ pause
 
 `RKImageMaker.exe` チップ引数を `-RK30` に変更して、この RK30 の例を変更します。
 
-![オリジナルスクリーンショットや図形、PDFページ 17, 数字35](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-03.png)
+![オリジナルスクリーンショットや図形、PDFページ 17, 数字35](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-03.webp)
 
 ```bat
 Afptool -pack ./ Image\update.img
@@ -327,7 +327,7 @@ pause
 
 ケース1:開発ツールで書き込みした後、デバイスは起動せず、USB上でアップグレードモードに表示されます。 シリアル出力は以下に示します。
 
-![オリジナルスクリーンショットや図形、PDFページ18、図36](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p018-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ18、図36](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p018-figure-01.webp)
 
 読みやすいキーシリアル状態(抜粋;完全なログは元の画像に残します):
 
@@ -346,7 +346,7 @@ Start RockUsb...
 
 ソースは、recovery.imgをフラッシュすることなくmisc.imgを書き込みさせるケースです。
 
-![オリジナルスクリーンショットや図形、PDFページ19、図37](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p019-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ19、図37](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p019-figure-01.webp)
 
 治療:recovery.imgを磨きます。 ソースは、32KBよりも大きい別のファイルを記述して、そのコマンドをクリアするために誤って書きすることも説明しています。これは破壊的であり、現代のレイアウトに盲目を適用してはならない。
 
@@ -360,15 +360,15 @@ Start RockUsb...
 
 2. 振動計でパワーアップタイミングを測定します。 CMDは、EMMC VCCQで上昇する必要があります。 CMDがVCCQよりも遅く上昇すると、EMMCデバイスは起動できません。
 
-![オリジナルスクリーンショットや図形、PDFページ 20, 図38](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ 20, 図38](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-01.webp)
 
 3. CMDとCLKをグリッチにチェック。 一部のEMMCデバイスは、不具合が発生した場合に起動できません。 ソースは、RK3066とTI PMUでこれを観察し、パワーアップシーケンスを変更提案します。
 
-![オリジナルスクリーンショットや図形、PDFページ 20, 図39](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-02.png)
+![オリジナルスクリーンショットや図形、PDFページ 20, 図39](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p020-figure-02.webp)
 
 4. CMD、CLK、データに関するオーバーシュートチェック、シリーズの終了はヘルプが必要となる場合があります。 たとえば強いCLKリングは、ロジックエラーが発生する可能性があります。
 
-![オリジナルスクリーンショットや図形、PDFページ21、図40](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p021-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ21、図40](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p021-figure-01.webp)
 
 5. VCC ripple をチェックし、適切なフィルタリングコンデンサを検討してください。
 
@@ -390,17 +390,17 @@ RK3188、PX3、PX2、RK3066、RK3168の事前プログラミングファーム�
 
 1. 回路図/レイアウト、CMDおよびDATA0-DATA7のプルアップ(推奨10K)、およびはんだのジョイントを点検して下さい。 NCピンでEMMC信号をルートしない 基板は、NCピンでDATA6を接続し、その結果、ゆっくりとブートをブートします。
 
-![オリジナルスクリーンショットや図形、PDFページ 22, 図41](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p022-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ 22, 図41](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p022-figure-01.webp)
 
 2. パワーアップでDATA0-DATA7を測定(ソースは最初の信号DATOを綴ります)。 データは、この例では2usより下回る必要があります。 図2は、図1の赤字領域を拡張し、上昇時間を測定します。
 
 図1:
 
-![オリジナルスクリーンショットや図形、PDFページ23、図42](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ23、図42](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-01.webp)
 
 図2: 上昇時間波形を拡大。
 
-![オリジナルスクリーンショットや図形、PDFページ23、図43](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-02.png)
+![オリジナルスクリーンショットや図形、PDFページ23、図43](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p023-figure-02.webp)
 
 ### . . . Android が実行している間、EMMC はエラーを読み書きします {#35-emmc-readwrite-errors-while-android-runs}
 
@@ -415,13 +415,13 @@ RK3188、PX3、PX2、RK3066、RK3168の事前プログラミングファーム�
 1. Wi-Fi などの外部アクティビティが EMMC の電源を妨害するかどうかをチェックします。 ソースは別の供給をお勧めします。
 2. 振動計でバスのタイミングを測定します。 たとえば、DDRモードのCLKエッジが低下する時に不十分な保持時間を示します。これは、ロジックエラーを引き起こす可能性があります。
 
-![オリジナルスクリーンショットや図形、PDFページ 24, 数字 44](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p024-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ 24, 数字 44](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p024-figure-01.webp)
 
 ### 3.6. . EMMCのパワー消費量 {#36-emmc-power-consumption}
 
 ソースは100-300mAを引用し、読み書きとスタンバイで100-700uAを引用します。 消費は速度モード、EMMCの頻度/容量、インターフェイス電圧、温度、製造業者プロセスおよび引き込み抵抗によって決まります。 以下は、ユニバーサル・リミテッドではなく、指定されていないEMMCモデルの典型的な例です。
 
-![オリジナルスクリーンショットや図形、PDFページ 25, 図45](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p025-figure-01.png)
+![オリジナルスクリーンショットや図形、PDFページ 25, 図45](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p025-figure-01.webp)
 
 タブ= 25°C @3.3V
 

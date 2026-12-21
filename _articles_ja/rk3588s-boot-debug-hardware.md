@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/e7c14b11f574a0429971.png
+image: /assets/localized/figures/en/e7c14b11f574a0429971.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,11 +51,11 @@ SDMMC_DETは、リセット終了前に安定しなければなりません:SDMM
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588Sのブートおよび回復: マスクローム、JTAGおよびUART ·2-6](/assets/localized/figures/en/e7c14b11f574a0429971.png)](/assets/localized/figures/en/e7c14b11f574a0429971.png)
+[![RK3588Sのブートおよび回復: マスクローム、JTAGおよびUART ·2-6](/assets/localized/figures/en/e7c14b11f574a0429971.webp)](/assets/localized/figures/en/e7c14b11f574a0429971.webp)
 
 中国語オリジナル・PDF 26・2-6
 
-[![RK3588Sブートと回復:マスクローム、JTAGとUART·2-10](/assets/localized/figures/en/7cb1376ed0444d5519d7.png)](/assets/localized/figures/en/7cb1376ed0444d5519d7.png)
+[![RK3588Sブートと回復:マスクローム、JTAGとUART·2-10](/assets/localized/figures/en/7cb1376ed0444d5519d7.webp)](/assets/localized/figures/en/7cb1376ed0444d5519d7.webp)
 
 中国語オリジナル・PDF 29・2-10
 

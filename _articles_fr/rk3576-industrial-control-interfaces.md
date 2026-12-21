@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p160.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p160.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ CAN TX utilise une traction externe de référence de 4,7k. Il y a 16 canaux PWM
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Interfaces de contrôle RK3576 : UART, I2C/I3C, SPI, CAN et PWM · 2-155](/assets/rk3576-hardware-series-2/rk3576-en-p160.png)](/assets/rk3576-hardware-series-2/rk3576-en-p160.png)
+[![Interfaces de contrôle RK3576 : UART, I2C/I3C, SPI, CAN et PWM · 2-155](/assets/rk3576-hardware-series-2/rk3576-en-p160.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p160.webp)
 
 Original anglais · PDF 160 · 2-155
 
-[![Interfaces de contrôle RK3576 : UART, I2C/I3C, SPI, CAN et PWM · 2-156](/assets/rk3576-hardware-series-2/rk3576-en-p168.png)](/assets/rk3576-hardware-series-2/rk3576-en-p168.png)
+[![Interfaces de contrôle RK3576 : UART, I2C/I3C, SPI, CAN et PWM · 2-156](/assets/rk3576-hardware-series-2/rk3576-en-p168.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p168.webp)
 
 Original anglais · PDF 168 · 2-156
 

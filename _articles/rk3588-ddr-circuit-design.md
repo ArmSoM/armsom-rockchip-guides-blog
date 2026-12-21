@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p40.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p40.webp"
 ---
 
 
@@ -42,11 +42,11 @@ Two 32-bit devices use point-to-point DQ/CA. The compatible template fits R3811 
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 DDR circuits: LPDDR4/4X/5 and capacity · 2-12](/assets/rk3588-hardware-series/rk3588-en-p40.png)](/assets/rk3588-hardware-series/rk3588-en-p40.png)
+[![RK3588 DDR circuits: LPDDR4/4X/5 and capacity · 2-12](/assets/rk3588-hardware-series/rk3588-en-p40.webp)](/assets/rk3588-hardware-series/rk3588-en-p40.webp)
 
 English original · PDF 40 · 2-12
 
-[![RK3588 DDR circuits: LPDDR4/4X/5 and capacity · 2-18](/assets/rk3588-hardware-series/rk3588-en-p43.png)](/assets/rk3588-hardware-series/rk3588-en-p43.png)
+[![RK3588 DDR circuits: LPDDR4/4X/5 and capacity · 2-18](/assets/rk3588-hardware-series/rk3588-en-p43.webp)](/assets/rk3588-hardware-series/rk3588-en-p43.webp)
 
 English original · PDF 43 · 2-18
 

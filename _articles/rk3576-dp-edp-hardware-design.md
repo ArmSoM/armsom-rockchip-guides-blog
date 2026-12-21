@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p115.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p115.webp"
 ---
 
 
@@ -48,11 +48,11 @@ Reference impedance is 100Ω for dedicated DP, 95Ω when shared with USB, and 90
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 DP/eDP design: PHY allocation, AUX and coupling discrepancies · 2-116](/assets/rk3576-hardware-series-2/rk3576-en-p115.png)](/assets/rk3576-hardware-series-2/rk3576-en-p115.png)
+[![RK3576 DP/eDP design: PHY allocation, AUX and coupling discrepancies · 2-116](/assets/rk3576-hardware-series-2/rk3576-en-p115.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p115.webp)
 
 English original · PDF 115 · 2-116
 
-[![RK3576 DP/eDP design: PHY allocation, AUX and coupling discrepancies · 2-121](/assets/rk3576-hardware-series-2/rk3576-en-p118.png)](/assets/rk3576-hardware-series-2/rk3576-en-p118.png)
+[![RK3576 DP/eDP design: PHY allocation, AUX and coupling discrepancies · 2-121](/assets/rk3576-hardware-series-2/rk3576-en-p118.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p118.webp)
 
 English original · PDF 118 · 2-121
 

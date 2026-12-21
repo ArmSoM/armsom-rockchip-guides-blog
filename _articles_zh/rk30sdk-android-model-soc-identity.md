@@ -13,8 +13,8 @@ tags:
 - Android
 - rk30sdk
 - Device Tree
-image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png
-social_image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png
+image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.webp
+social_image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.webp
 social_image_alt: 产品标签、设备树和板级 BOM 提供三类可交叉核实的身份信息
 ---
 
@@ -34,7 +34,7 @@ adb shell getprop ro.build.fingerprint
 adb exec-out cat /sys/firmware/devicetree/base/compatible | tr '\000' '\n'
 ```
 
-![产品标签、设备树和板级 BOM 提供三类可交叉核实的身份信息](/assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png)
+![产品标签、设备树和板级 BOM 提供三类可交叉核实的身份信息](/assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.webp)
 
 ## 什么时候可以匹配资料？
 

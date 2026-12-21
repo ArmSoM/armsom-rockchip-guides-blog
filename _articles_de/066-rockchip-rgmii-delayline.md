@@ -65,7 +65,7 @@ Nachdem der Code aus dem vorherigen Schritt geprüft und kompiliert wurde, werde
 
 <!-- Source EN PDF p.5, unit 8 -->
 
-![RGMII-Delayline-sysfs-Knoten — englische Quell-PDF, S. 5](/docs/rockchip-rgmii-delayline/assets/en-p05-figure1.png)
+![RGMII-Delayline-sysfs-Knoten — englische Quell-PDF, S. 5](/docs/rockchip-rgmii-delayline/assets/en-p05-figure1.webp)
 
 *RGMII-Delayline-sysfs-Knoten — englische Quell-PDF, S. 5.*
 
@@ -117,7 +117,7 @@ Die horizontale Achse stellt die Delayline in TX-Richtung dar (Koordinatenbereic
 
 <!-- Source EN PDF p.6, unit 15 -->
 
-![TX-/RX-Loopback-Scanfenster — englische Quell-PDF, S. 6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure1.png)
+![TX-/RX-Loopback-Scanfenster — englische Quell-PDF, S. 6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure1.webp)
 
 *TX-/RX-Loopback-Scanfenster — englische Quell-PDF, S. 6.*
 
@@ -127,7 +127,7 @@ Nach dem Scanfenster werden außerdem die Koordinaten des Mittelpunkts ausgegebe
 
 <!-- Source EN PDF p.6, unit 17 -->
 
-![Mittelpunktkoordinaten des Delayline-Scans — englische Quell-PDF, S. 6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure2.png)
+![Mittelpunktkoordinaten des Delayline-Scans — englische Quell-PDF, S. 6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure2.webp)
 
 *Mittelpunktkoordinaten des Delayline-Scans — englische Quell-PDF, S. 6.*
 
@@ -163,7 +163,7 @@ echo 1000 > phy_lb
 
 <!-- Source EN PDF p.7, unit 22 -->
 
-![Konfigurierte Delayline und PHY-Loopback-Ergebnis — englische Quell-PDF, S. 7](/docs/rockchip-rgmii-delayline/assets/en-p07-figure1.png)
+![Konfigurierte Delayline und PHY-Loopback-Ergebnis — englische Quell-PDF, S. 7](/docs/rockchip-rgmii-delayline/assets/en-p07-figure1.webp)
 
 *Konfigurierte Delayline und PHY-Loopback-Ergebnis — englische Quell-PDF, S. 7.*
 
@@ -254,7 +254,7 @@ Wenn die Hardware die RX-Verzögerung des PHY aktiviert, beispielsweise beim RTL
 
 <!-- Source EN PDF p.8, unit 35 -->
 
-![Auswahl der internen RX-/TX-Verzögerung des PHY — englische Quell-PDF, S. 8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure1.png)
+![Auswahl der internen RX-/TX-Verzögerung des PHY — englische Quell-PDF, S. 8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure1.webp)
 
 *Auswahl der internen RX-/TX-Verzögerung des PHY — englische Quell-PDF, S. 8.*
 
@@ -279,7 +279,7 @@ Ein Scan mit dem oben beschriebenen Verfahren ergibt:
 
 <!-- Source EN PDF p.8, unit 39 -->
 
-![Reiner TX-Scan im Modus rgmii-rxid — englische Quell-PDF, S. 8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure2.png)
+![Reiner TX-Scan im Modus rgmii-rxid — englische Quell-PDF, S. 8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure2.webp)
 
 *Reiner TX-Scan im Modus rgmii-rxid — englische Quell-PDF, S. 8.*
 
@@ -330,7 +330,7 @@ Gemäß der in der Quelle als aktuell bezeichneten RGMII-Spezifikation müssen d
 
 <!-- Source EN PDF p.9, unit 45 -->
 
-![RGMII-Timinganforderungen und Hinweise — englische Quell-PDF, S. 9](/docs/rockchip-rgmii-delayline/assets/en-p09-figure1.png)
+![RGMII-Timinganforderungen und Hinweise — englische Quell-PDF, S. 9](/docs/rockchip-rgmii-delayline/assets/en-p09-figure1.webp)
 
 *RGMII-Timinganforderungen und Hinweise — englische Quell-PDF, S. 9.*
 
@@ -417,7 +417,7 @@ Signalverlauf der TXC-/TXD-Phase:
 
 <!-- Source EN PDF p.11, unit 61 -->
 
-![Signalverlauf der TXC-/TXD-Phasenmessung — englische Quell-PDF, S. 11](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png)
+![Signalverlauf der TXC-/TXD-Phasenmessung — englische Quell-PDF, S. 11](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp)
 
 *Signalverlauf der TXC-/TXD-Phasenmessung — englische Quell-PDF, S. 11.*
 

@@ -10,14 +10,14 @@ author: "ArmSoM Editorial"
 category: "projects"
 products: ["Sige7"]
 tags: ["ArmSoMNAS", "Sige7", "RK3588", "NAS", "NVMe", "Armbian", "OpenMediaVault", "User Story"]
-image: "/assets/armsomnas-case/compact-desktop.png"
+image: "/assets/armsomnas-case/compact-desktop.webp"
 ---
 
 移动存储不一定只能是一块接在电脑上的硬盘。UberNAS 社区的开发者希望做一台可以随身携带、通过网络共享文件，并按需求增加电池与显示模块的小型 NAS。他们选择 ArmSoM Sige7 作为计算平台，将双 NVMe 扩展、UPS 和 OLED 组合成了一套模块化原型。
 
 本文依据用户提供的案例材料整理，将项目统一称为 **ArmSoMNAS**，重点介绍其中基于 Sige7 的方案。模块和整机照片来自原项目，展示的是用户设计，并非 Sige7 默认随附的配件。
 
-[![用户提供的紧凑型原型与桌面使用场景。](/assets/armsomnas-case/compact-desktop.png)](/assets/armsomnas-case/compact-desktop.png)
+[![用户提供的紧凑型原型与桌面使用场景。](/assets/armsomnas-case/compact-desktop.webp)](/assets/armsomnas-case/compact-desktop.webp)
 
 *用户提供的紧凑型原型与桌面使用场景。*
 
@@ -44,7 +44,7 @@ image: "/assets/armsomnas-case/compact-desktop.png"
 
 Twin NVMe 是一块带两个 M.2 NVMe 插槽的扩展 PCB，可连接到 Sige7 背面的 M.2 接口。它使存储扩展成为单独的模块，便于围绕 SSD、结构高度与散热继续优化。
 
-[![Twin NVMe 扩展板原型；图中安装了一块 SSD，另一个插槽可见。](/assets/armsomnas-case/twin-nvme-module.png)](/assets/armsomnas-case/twin-nvme-module.png)
+[![Twin NVMe 扩展板原型；图中安装了一块 SSD，另一个插槽可见。](/assets/armsomnas-case/twin-nvme-module.webp)](/assets/armsomnas-case/twin-nvme-module.webp)
 
 *Twin NVMe 扩展板原型；图中安装了一块 SSD，另一个插槽可见。*
 
@@ -56,7 +56,7 @@ RAID 0 偏向容量与条带化使用，但不提供单盘故障冗余；RAID 1 
 
 UPS 模块使用两节 18650 外形的 LiFePO4 电芯，并通过基于 RP2040 的智能电池控制器支持 USB HID 通信。原文写作“RPi 2040”，此处按常见芯片名称规范书写，具体硬件仍以模块资料为准。
 
-[![UPS 模块与电池座原型，来自用户案例素材。](/assets/armsomnas-case/ups-module.png)](/assets/armsomnas-case/ups-module.png)
+[![UPS 模块与电池座原型，来自用户案例素材。](/assets/armsomnas-case/ups-module.webp)](/assets/armsomnas-case/ups-module.webp)
 
 *UPS 模块与电池座原型，来自用户案例素材。*
 
@@ -68,7 +68,7 @@ UPS 模块使用两节 18650 外形的 LiFePO4 电芯，并通过基于 RP2040 �
 
 显示模块把一块 OLED 与两个可由软件定义功能的按键集成在一起。对于没有常驻显示器的 NAS，这给本地状态显示和简短操作提供了入口。
 
-[![OLED 屏幕与双按键模块，位于网络和 USB 接口上方。](/assets/armsomnas-case/oled-buttons.png)](/assets/armsomnas-case/oled-buttons.png)
+[![OLED 屏幕与双按键模块，位于网络和 USB 接口上方。](/assets/armsomnas-case/oled-buttons.webp)](/assets/armsomnas-case/oled-buttons.webp)
 
 *OLED 屏幕与双按键模块，位于网络和 USB 接口上方。*
 
@@ -78,16 +78,16 @@ UPS 模块使用两节 18650 外形的 LiFePO4 电芯，并通过基于 RP2040 �
 
 仅使用 Sige7 与 Twin NVMe 模块，可以形成更精简的桌面存储原型。增加 UPS、OLED 和按键后，则得到功能更完整的移动组合。用户可以按使用场景选择模块，不必始终携带全部配置。
 
-[![完整模块版的网络、USB 与显示面板。](/assets/armsomnas-case/assembled-front.png)](/assets/armsomnas-case/assembled-front.png)
+[![完整模块版的网络、USB 与显示面板。](/assets/armsomnas-case/assembled-front.webp)](/assets/armsomnas-case/assembled-front.webp)
 
 *完整模块版的网络、USB 与显示面板。*
-[![完整模块版的另一侧接口与外壳。](/assets/armsomnas-case/assembled-rear.png)](/assets/armsomnas-case/assembled-rear.png)
+[![完整模块版的另一侧接口与外壳。](/assets/armsomnas-case/assembled-rear.webp)](/assets/armsomnas-case/assembled-rear.webp)
 
 *完整模块版的另一侧接口与外壳。*
 
 原型采用带散热鳍片的铝制外壳。案例介绍了被动散热方案，也提到可按配置选择主动散热。是否需要风扇仍取决于 SSD、持续负载、环境温度和机壳设计；资料没有提供覆盖这些条件的温升测试。
 
-[![原型与线缆放入收纳包，展示便携形态。](/assets/armsomnas-case/travel-kit.png)](/assets/armsomnas-case/travel-kit.png)
+[![原型与线缆放入收纳包，展示便携形态。](/assets/armsomnas-case/travel-kit.webp)](/assets/armsomnas-case/travel-kit.webp)
 
 *原型与线缆放入收纳包，展示便携形态。*
 
@@ -99,7 +99,7 @@ UPS 模块使用两节 18650 外形的 LiFePO4 电芯，并通过基于 RP2040 �
 
 [OpenMediaVault](https://www.openmediavault.org/)提供基于 Web 的存储与共享管理。它把磁盘、共享服务和状态信息集中到管理界面中，适合将一台 Linux 板卡组织成可维护的 NAS。具体 RAID、UPS 联动及附加功能仍取决于版本和配置。
 
-[![原稿提供的 OpenMediaVault 参考界面；其中多盘、容量、温度和运行时间不作为本文双盘原型的实测结果。](/assets/armsomnas-case/omv-reference-dashboard.png)](/assets/armsomnas-case/omv-reference-dashboard.png)
+[![原稿提供的 OpenMediaVault 参考界面；其中多盘、容量、温度和运行时间不作为本文双盘原型的实测结果。](/assets/armsomnas-case/omv-reference-dashboard.webp)](/assets/armsomnas-case/omv-reference-dashboard.webp)
 
 *原稿提供的 OpenMediaVault 参考界面；其中多盘、容量、温度和运行时间不作为本文双盘原型的实测结果。*
 

@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 Wenn Sie eine kleine Platine zur Befestigung im Schrank auswählen oder die Herstellung eines ArmSoM-Industrieterminals vorbereiten, zeichnen Sie zunächst die Kabel und Wartungskanäle, die vor Ort verlegt werden dürfen, und überlegen Sie dann, wie klein die Platine ist.
@@ -33,7 +33,7 @@ Wenn die Anforderungen auch einen Feldbus im Schaltschrank umfassen, sollten die
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-forge1) · [Forge1 · Produktseite](https://www.armsom.org/product-page/forge1)
 - [Hardware-Schnittstelle der Radxa ZERO 3-Serie](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

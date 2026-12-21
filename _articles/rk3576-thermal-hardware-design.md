@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p254.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p254.webp"
 ---
 
 
@@ -48,7 +48,7 @@ Use the final enclosure, orientation and ambient temperature for CPU, NPU, video
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 thermal design: thermal resistance, PCB conduction and sustained loads · 4-1](/assets/rk3576-hardware-series-2/rk3576-en-p254.png)](/assets/rk3576-hardware-series-2/rk3576-en-p254.png)
+[![RK3576 thermal design: thermal resistance, PCB conduction and sustained loads · 4-1](/assets/rk3576-hardware-series-2/rk3576-en-p254.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p254.webp)
 
 English original · PDF 254 · 4-1
 

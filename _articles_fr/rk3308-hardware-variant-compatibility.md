@@ -59,7 +59,7 @@ Utilisez P2 Pro pour établir des logiciels de capture, de lecture, de stockage 
 
 ## Illustration source {#source-illustration}
 
-[![Graphique des sources — rk3308](/assets/hardware-design-series/rk3308-en.png)](/assets/hardware-design-series/rk3308-en.png)
+[![Graphique des sources — rk3308](/assets/hardware-design-series/rk3308-en.webp)](/assets/hardware-design-series/rk3308-en.webp)
 
 Illustration conservée dans la langue du document anglais d’origine. Elle représente une conception de référence, pas le schéma d’une carte ArmSoM.
 

@@ -70,7 +70,7 @@ FSPI/SFC/SPI を適応させるために、フレームワークはコントロ�
 
 <!-- cn PDF p.6 -->
 
-![中国のソース図(p.6)](/assets/localized/figures/en/a38f485f1af22e0febf2.png)
+![中国のソース図(p.6)](/assets/localized/figures/en/a38f485f1af22e0febf2.webp)
 
 *中国語のソース図(p.6)*
 
@@ -541,7 +541,7 @@ snor_test io_stress 2097152 2097152 5000 8 2
 
 <!-- cn PDF p.15 -->
 
-![中国のソース図(p.15)](/docs/rockchip-rtthread-spiflash/assets/cn-p015-figure-01.png)
+![中国のソース図(p.15)](/docs/rockchip-rtthread-spiflash/assets/cn-p015-figure-01.webp)
 
 *中国語のソース図(p.15)*
 
@@ -708,7 +708,7 @@ Windows/Linux 用の SocToolKit を使う。量産ツールのマッチングが
 
 <!-- cn PDF p.19 -->
 
-![中国のソース図(p.19)](/assets/localized/figures/en/a3ebe823eb205928fb1e.png)
+![中国のソース図(p.19)](/assets/localized/figures/en/a3ebe823eb205928fb1e.webp)
 
 *中国語のソース図(p.19)*
 
@@ -1036,7 +1036,7 @@ RK デモボードに続くキャパシタンスを追加して、NAND VCCIO フ
 
 <!-- cn PDF p.25 -->
 
-![中国のソース図(p.25)](/docs/rockchip-rtthread-spiflash/assets/cn-p025-figure-01.png)
+![中国のソース図(p.25)](/docs/rockchip-rtthread-spiflash/assets/cn-p025-figure-01.webp)
 
 *中国語のソース図(p.25)*
 

@@ -14,8 +14,8 @@ tags:
 - PCIe
 - AER
 - Linux
-image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png
-social_image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png
+image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.webp
+social_image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.webp
 social_image_alt: Both locations increase by three; a single report can contribute at both points.
 ---
 
@@ -27,7 +27,7 @@ Use lspci -t to identify the endpoint under test and its upstream root port. Rec
 
 Suppose the endpoint's correctable Receiver Error count rises from 2 to 5. The root port's received correctable-error messages rise from 8 to 11. Each delta is three. A downstream report can also reach the upstream counter. Adding the deltas does not establish six distinct faults, and neither count is a packet-loss ratio.
 
-![Both locations increase by three; a single report can contribute at both points.](/assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png)
+![Both locations increase by three; a single report can contribute at both points.](/assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.webp)
 
 *Both locations increase by three; a single report can contribute at both points.*
 

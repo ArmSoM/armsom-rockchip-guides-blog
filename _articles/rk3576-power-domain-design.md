@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p77.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p77.webp"
 ---
 
 
@@ -50,7 +50,7 @@ Vendor table 2-19 records separate extreme module workloads at 25°C on a bare b
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 design-guide reference · 2-53](/assets/rk3576-hardware-series/rk3576-en-p77.png)](/assets/rk3576-hardware-series/rk3576-en-p77.png)
+[![RK3576 design-guide reference · 2-53](/assets/rk3576-hardware-series/rk3576-en-p77.webp)](/assets/rk3576-hardware-series/rk3576-en-p77.webp)
 
 English original · PDF 77 · 2-53
 

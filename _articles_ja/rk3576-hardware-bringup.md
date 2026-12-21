@@ -61,7 +61,7 @@ DDR、クロック、レギュレータは、カスタムSoCボードの最小�
 
 ## ソースの図 {#source-illustration}
 
-[![ソースイラスト — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
+[![ソースイラスト — rk3576](/assets/hardware-design-series/rk3576-en.webp)](/assets/hardware-design-series/rk3576-en.webp)
 
 英語の原資料に掲載された図です。リファレンス設計を示すもので、ArmSoM ボードの回路図ではありません。
 
@@ -120,7 +120,7 @@ UART出力なし、地上、電圧、TX/RX、デフォルト1500000bps設定、2
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576の設計ガイドの参照・1-2/1-3](/assets/rk3576-hardware-series/rk3576-en-p22.png)](/assets/rk3576-hardware-series/rk3576-en-p22.png)
+[![RK3576の設計ガイドの参照・1-2/1-3](/assets/rk3576-hardware-series/rk3576-en-p22.webp)](/assets/rk3576-hardware-series/rk3576-en-p22.webp)
 
 オリジナル・PDF 22・1-2/1-3
 

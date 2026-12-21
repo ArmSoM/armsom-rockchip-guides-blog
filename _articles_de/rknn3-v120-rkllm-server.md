@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp"
 social_image_alt: "Modelle als Dienst: Modellpaket prüfen → Lokalen Dienst starten → Einzelanfrage prüfen → Integrieren und überwachen"
 ---
 
@@ -20,7 +20,7 @@ Nach dem lokalen Modelllauf benötigt eine Anwendung häufig eine API. Serving e
 
 > Dieser eigenständige Fachartikel erläutert offizielle Dokumentation und gibt Umsetzungsempfehlungen. Der Ablauf wurde nicht auf ArmSoM-Hardware geprüft. Zielchip, SDK, Runtime, Treiber und Firmware müssen vor der Bereitstellung zusammenpassen.
 
-[![Modelle als Dienst: Modellpaket prüfen → Lokalen Dienst starten → Einzelanfrage prüfen → Integrieren und überwachen](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.png)](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.svg)
+[![Modelle als Dienst: Modellpaket prüfen → Lokalen Dienst starten → Einzelanfrage prüfen → Integrieren und überwachen](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp)](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.svg)
 
 *Originale Ablaufgrafik von ArmSoM: Arbeitsschritte, keine Hardware-Messergebnisse. Anklicken öffnet die Vektorfassung.*
 

@@ -9,7 +9,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "PCB"]
-image: "/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png"
+image: "/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp"
 excerpt: "DDR для RK3568: микросхемы, топология, ECC и трассировка — Схемы, ограничения интерфейсов, PCB и условия проверки по источникам."
 ---
 
@@ -159,31 +159,31 @@ DDR3/DDR3L и DDR4 допускают обмен целыми байтами и 
 
 Снимки страниц сохраняют подписи схем и контекст; текст и таблицы статьи редактируемые. Соответствующего английского издания основного руководства нет, поэтому его рисунки остаются китайскими во всех версиях. Материалы отдельного английского PCB-гайда отмечены отдельно. Номера относятся к физическим страницам PDF.
 
-[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Китайское руководство, PDF 31](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png)](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png)
+[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Китайское руководство, PDF 31](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp)](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp)
 
 Китайское руководство · PDF 31
 
-[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Китайское руководство, PDF 34](/assets/localized/figures/en/6c280492fd9637669faa.png)](/assets/localized/figures/en/6c280492fd9637669faa.png)
+[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Китайское руководство, PDF 34](/assets/localized/figures/en/6c280492fd9637669faa.webp)](/assets/localized/figures/en/6c280492fd9637669faa.webp)
 
 Китайское руководство · PDF 34
 
-[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Английское руководство PCB, PDF 44](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.png)
+[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Английское руководство PCB, PDF 44](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.webp)
 
 Английское руководство PCB · PDF 44
 
-[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Английское руководство PCB, PDF 33](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.png)
+[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Английское руководство PCB, PDF 33](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.webp)
 
 Английское руководство PCB · PDF 33
 
-[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Английское руководство PCB, PDF 34](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.png)
+[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Английское руководство PCB, PDF 34](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.webp)
 
 Английское руководство PCB · PDF 34
 
-[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Английское руководство PCB, PDF 36](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.png)
+[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Английское руководство PCB, PDF 36](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.webp)
 
 Английское руководство PCB · PDF 36
 
-[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Английское руководство PCB, PDF 37](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.png)
+[![DDR для RK3568: микросхемы, топология, ECC и трассировка — Английское руководство PCB, PDF 37](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.webp)
 
 Английское руководство PCB · PDF 37
 

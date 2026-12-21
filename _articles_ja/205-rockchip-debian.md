@@ -794,7 +794,7 @@ LIBDRM公式バージョンに基づいて、主な変更は次のとおりで�
 
 <!-- source:en p22 unit:102 -->
 
-![libdrm(リブダーム)](/docs/rockchip-debian/assets/en-p022-figure-01.png)
+![libdrm(リブダーム)](/docs/rockchip-debian/assets/en-p022-figure-01.webp)
 
 <!-- source:en p22 unit:103 -->
 

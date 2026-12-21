@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p158.png
+image: /assets/rk3588-hardware-series/rk3588-en-p158.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ Utilisez des horloges à chaîne de maisy pour plusieurs appareils I2S/PDM et é
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Matériel audio RK3588: tableaux I2S, PDM et microphone · 2-165](/assets/rk3588-hardware-series/rk3588-en-p158.png)](/assets/rk3588-hardware-series/rk3588-en-p158.png)
+[![Matériel audio RK3588: tableaux I2S, PDM et microphone · 2-165](/assets/rk3588-hardware-series/rk3588-en-p158.webp)](/assets/rk3588-hardware-series/rk3588-en-p158.webp)
 
 Original anglais · PDF 158 · 2-165
 
-[![Matériel audio RK3588: tableaux I2S, PDM et microphone · 2-171](/assets/rk3588-hardware-series/rk3588-en-p167.png)](/assets/rk3588-hardware-series/rk3588-en-p167.png)
+[![Matériel audio RK3588: tableaux I2S, PDM et microphone · 2-171](/assets/rk3588-hardware-series/rk3588-en-p167.webp)](/assets/rk3588-hardware-series/rk3588-en-p167.webp)
 
 Original anglais · PDF 167 · 2-171
 

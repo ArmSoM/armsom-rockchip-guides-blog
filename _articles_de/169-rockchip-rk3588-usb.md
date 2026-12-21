@@ -102,7 +102,7 @@ Abbildung 1 zeigt interne Verbindungen von Controllern und PHYs sowie zugehörig
 
 <!-- en PDF p.7; unit 17 -->
 
-![Technische Abbildung aus englischem Original · PDF p.7](/docs/rockchip-rk3588-usb/assets/en-p007-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.7](/docs/rockchip-rk3588-usb/assets/en-p007-figure-01.webp)
 
 <!-- en PDF p.7; unit 18 -->
 
@@ -146,7 +146,7 @@ Abbildung 2 zeigt übliche unterstützte Anschlüsse. Die Hardware kann an die A
 
 <!-- en PDF p.8; unit 31 -->
 
-![Technische Abbildung aus englischem Original · PDF p.8](/docs/rockchip-rk3588-usb/assets/en-p008-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.8](/docs/rockchip-rk3588-usb/assets/en-p008-figure-01.webp)
 
 <!-- en PDF p.8; unit 32 -->
 
@@ -166,7 +166,7 @@ Type-C0/1 unterstützen vollständiges Type-C[1], Abbildung 3; Schaltungsdetails
 
 <!-- en PDF p.9; unit 36 -->
 
-![Technische Abbildung aus englischem Original · PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-01.webp)
 
 <!-- en PDF p.9; unit 37 -->
 
@@ -174,7 +174,7 @@ Abbildung 3: Type-C USB3.1/DP.
 
 <!-- en PDF p.9; unit 38 -->
 
-![Technische Abbildung aus englischem Original · PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-02.png)
+![Technische Abbildung aus englischem Original · PDF p.9](/docs/rockchip-rk3588-usb/assets/en-p009-figure-02.webp)
 
 <!-- en PDF p.9; unit 39 -->
 
@@ -240,7 +240,7 @@ Type-C0/1 können auf USB2.0 Only vereinfacht werden, Abbildung 5: PD mit extern
 
 <!-- en PDF p.12; unit 49 -->
 
-![Technische Abbildung aus englischem Original · PDF p.12](/docs/rockchip-rk3588-usb/assets/en-p012-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.12](/docs/rockchip-rk3588-usb/assets/en-p012-figure-01.webp)
 
 <!-- en PDF p.12; unit 50 -->
 
@@ -260,7 +260,7 @@ Maximal drei Type-A USB3.1: umgewandeltes Type-C0, umgewandeltes Type-C1 und USB
 
 <!-- en PDF p.13; unit 54 -->
 
-![Technische Abbildung aus englischem Original · PDF p.13](/docs/rockchip-rk3588-usb/assets/en-p013-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.13](/docs/rockchip-rk3588-usb/assets/en-p013-figure-01.webp)
 
 <!-- en PDF p.13; unit 55 -->
 
@@ -276,7 +276,7 @@ Maximal vier Type-A USB2.0: umgewandeltes Type-C0, umgewandeltes Type-C1, USB2.0
 
 <!-- en PDF p.14; unit 58 -->
 
-![Technische Abbildung aus englischem Original · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-01.webp)
 
 <!-- en PDF p.14; unit 59 -->
 
@@ -296,7 +296,7 @@ Type-C0/1 erlauben Micro USB3.1; wegen größerer PCB-Fläche ist dieser Anschlu
 
 <!-- en PDF p.14; unit 63 -->
 
-![Technische Abbildung aus englischem Original · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-02.png)
+![Technische Abbildung aus englischem Original · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p014-figure-02.webp)
 
 <!-- en PDF p.14; unit 64 -->
 
@@ -316,7 +316,7 @@ Gegenüber Type-A USB2.0 kommt OTG ID für automatische Hardware-Erkennung und D
 
 <!-- en PDF p.15; unit 68 -->
 
-![Technische Abbildung aus englischem Original · PDF p.15](/docs/rockchip-rk3588-usb/assets/en-p015-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.15](/docs/rockchip-rk3588-usb/assets/en-p015-figure-01.webp)
 
 <!-- en PDF p.15; unit 69 -->
 
@@ -340,7 +340,7 @@ HOST0/1 und USB3_HOST2: Config0 — HOST0 + HOST1 ohne HOST2; Config1 — HOST0 
 
 <!-- en PDF p.16; unit 72 -->
 
-![Technische Abbildung aus englischem Original · PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-01.webp)
 
 <!-- en PDF p.16; unit 73 -->
 
@@ -348,7 +348,7 @@ Abbildung 10: RK3588 USB Config Map. Details stehen in USB Controller Configure 
 
 <!-- en PDF p.16; unit 74 -->
 
-![Technische Abbildung aus englischem Original · PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-02.png)
+![Technische Abbildung aus englischem Original · PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p016-figure-02.webp)
 
 <!-- en PDF p.16; unit 75 -->
 
@@ -364,7 +364,7 @@ Der Abschnitt beschreibt praktische Schaltungsvarianten. Anschlüsse in Abbildun
 
 <!-- en PDF p.17; unit 79 -->
 
-![Technische Abbildung aus englischem Original · PDF p.17](/docs/rockchip-rk3588-usb/assets/en-p017-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.17](/docs/rockchip-rk3588-usb/assets/en-p017-figure-01.webp)
 
 <!-- en PDF p.17; unit 80 -->
 
@@ -438,7 +438,7 @@ RK3588 hat vier unabhängige USB2.0 PHYs; RK3588S fehlt PHY1. Alle liegen in PD_
 
 <!-- en PDF p.19; unit 92 -->
 
-![Technische Abbildung aus englischem Original · PDF p.19](/docs/rockchip-rk3588-usb/assets/en-p019-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.19](/docs/rockchip-rk3588-usb/assets/en-p019-figure-01.webp)
 
 <!-- en PDF p.19; unit 93 -->
 
@@ -555,7 +555,7 @@ RK3588 hat zwei unabhängige USB3.1/DP Combo PHYs; RK3588S fehlt PHY1. Beide lie
 
 <!-- en PDF p.22; unit 116 -->
 
-![Technische Abbildung aus englischem Original · PDF p.22](/docs/rockchip-rk3588-usb/assets/en-p022-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.22](/docs/rockchip-rk3588-usb/assets/en-p022-figure-01.webp)
 
 <!-- en PDF p.22; unit 117 -->
 
@@ -633,7 +633,7 @@ RK3588 unterstützt einen USB3.1/SATA/PCIe Combo PHY in PD_BUS (Alive) mit eigen
 
 <!-- en PDF p.24; unit 131 -->
 
-![Technische Abbildung aus englischem Original · PDF p.24](/docs/rockchip-rk3588-usb/assets/en-p024-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.24](/docs/rockchip-rk3588-usb/assets/en-p024-figure-01.webp)
 
 <!-- en PDF p.24; unit 132 -->
 
@@ -707,7 +707,7 @@ RK3588 Maskrom verwendet immer Type-C0 USB2.0 zum Firmwareladen, Abbildung 16. A
 
 <!-- en PDF p.26; unit 148 -->
 
-![Technische Abbildung aus englischem Original · PDF p.26](/docs/rockchip-rk3588-usb/assets/en-p026-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.26](/docs/rockchip-rk3588-usb/assets/en-p026-figure-01.webp)
 
 <!-- en PDF p.26; unit 149 -->
 
@@ -747,7 +747,7 @@ Gilt für Type-C0 und Type-C1; Beispiel RK3588 EVB1 Type-C0.
 
 <!-- en PDF p.27; unit 160 -->
 
-![Technische Abbildung aus englischem Original · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-01.webp)
 
 <!-- en PDF p.27; unit 161 -->
 
@@ -755,7 +755,7 @@ Abbildung 17: Type-C0-Schaltung.
 
 <!-- en PDF p.27; unit 162 -->
 
-![Technische Abbildung aus englischem Original · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-02.png)
+![Technische Abbildung aus englischem Original · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p027-figure-02.webp)
 
 <!-- en PDF p.27; unit 163 -->
 
@@ -763,7 +763,7 @@ Abbildung 18: Type-C0-PD-Controller und VBUS-Steuerung.
 
 <!-- en PDF p.28; unit 164 -->
 
-![Technische Abbildung aus englischem Original · PDF p.28](/docs/rockchip-rk3588-usb/assets/en-p028-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.28](/docs/rockchip-rk3588-usb/assets/en-p028-figure-01.webp)
 
 <!-- en PDF p.28; unit 165 -->
 
@@ -795,7 +795,7 @@ Type-C0/1 werden in Type-A USB3.1 und DP mit zwei Lanes getrennt. Beispiel EVB2 
 
 <!-- en PDF p.29; unit 172 -->
 
-![Technische Abbildung aus englischem Original · PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-01.webp)
 
 <!-- en PDF p.29; unit 173 -->
 
@@ -803,7 +803,7 @@ Abbildung 20: Type-A USB3.1/DP.
 
 <!-- en PDF p.29; unit 174 -->
 
-![Technische Abbildung aus englischem Original · PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-02.png)
+![Technische Abbildung aus englischem Original · PDF p.29](/docs/rockchip-rk3588-usb/assets/en-p029-figure-02.webp)
 
 <!-- en PDF p.29; unit 175 -->
 
@@ -835,7 +835,7 @@ Type-C0/1 lassen sich in USB2.0 und DP mit vier Lanes teilen. Beispiel Type-C1 d
 
 <!-- en PDF p.30; unit 182 -->
 
-![Technische Abbildung aus englischem Original · PDF p.30](/docs/rockchip-rk3588-usb/assets/en-p030-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.30](/docs/rockchip-rk3588-usb/assets/en-p030-figure-01.webp)
 
 <!-- en PDF p.30; unit 183 -->
 
@@ -843,7 +843,7 @@ Abbildung 22: Type-A USB2.0/DP.
 
 <!-- en PDF p.31; unit 184 -->
 
-![Technische Abbildung aus englischem Original · PDF p.31](/docs/rockchip-rk3588-usb/assets/en-p031-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.31](/docs/rockchip-rk3588-usb/assets/en-p031-figure-01.webp)
 
 <!-- en PDF p.31; unit 185 -->
 
@@ -871,7 +871,7 @@ Gilt für Type-C0, Type-C1 und USB3.1 HOST2. Die ersten beiden stehen im USB3.1/
 
 <!-- en PDF p.32; unit 192 -->
 
-![Technische Abbildung aus englischem Original · PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-01.webp)
 
 <!-- en PDF p.32; unit 193 -->
 
@@ -879,7 +879,7 @@ Abbildung 24: USB3.1-HOST2-Schaltung.
 
 <!-- en PDF p.32; unit 194 -->
 
-![Technische Abbildung aus englischem Original · PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-02.png)
+![Technische Abbildung aus englischem Original · PDF p.32](/docs/rockchip-rk3588-usb/assets/en-p032-figure-02.webp)
 
 <!-- en PDF p.32; unit 195 -->
 
@@ -903,7 +903,7 @@ Gilt für USB2.0 HOST0/1; Beispiel EVB1.
 
 <!-- en PDF p.33; unit 200 -->
 
-![Technische Abbildung aus englischem Original · PDF p.33](/docs/rockchip-rk3588-usb/assets/en-p033-figure-01.png)
+![Technische Abbildung aus englischem Original · PDF p.33](/docs/rockchip-rk3588-usb/assets/en-p033-figure-01.webp)
 
 <!-- en PDF p.33; unit 201 -->
 

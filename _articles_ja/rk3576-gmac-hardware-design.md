@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p149.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p149.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ RMII 50MHzは、MACまたはPHYから来ているかもしれません。スキ�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576のイーサネット ハードウェア:RGMIIの遅れ、PHYの時計および保護2-144](/assets/rk3576-hardware-series-2/rk3576-en-p149.png)](/assets/rk3576-hardware-series-2/rk3576-en-p149.png)
+[![RK3576のイーサネット ハードウェア:RGMIIの遅れ、PHYの時計および保護2-144](/assets/rk3576-hardware-series-2/rk3576-en-p149.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p149.webp)
 
 オリジナル・PDF 149・2-144
 
-[![RK3576のイーサネット ハードウェア:RGMIIの遅れ、PHYの時計および保護 · 2-149](/assets/rk3576-hardware-series-2/rk3576-en-p151.png)](/assets/rk3576-hardware-series-2/rk3576-en-p151.png)
+[![RK3576のイーサネット ハードウェア:RGMIIの遅れ、PHYの時計および保護 · 2-149](/assets/rk3576-hardware-series-2/rk3576-en-p151.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p151.webp)
 
 オリジナル・PDF 151・2-149
 

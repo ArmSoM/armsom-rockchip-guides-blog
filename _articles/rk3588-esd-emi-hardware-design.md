@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p208.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p208.webp"
 ---
 
 
@@ -43,7 +43,7 @@ Check broken returns, long stubs, common-mode conversion and switching supplies 
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 ESD and EMI: interface protection and return paths · 3-42](/assets/rk3588-hardware-series/rk3588-en-p208.png)](/assets/rk3588-hardware-series/rk3588-en-p208.png)
+[![RK3588 ESD and EMI: interface protection and return paths · 3-42](/assets/rk3588-hardware-series/rk3588-en-p208.webp)](/assets/rk3588-hardware-series/rk3588-en-p208.webp)
 
 English original · PDF 208 · 3-42
 

@@ -32,7 +32,7 @@ DSI-2 belongs to the set of communication protocols defined by the MIPI Alliance
 
 <!-- Source CN PDF p.6, block 2 -->
 
-![Source technical figure — PDF 6](/docs/rockchip-mipi-dsi2/assets/cn-p06-figure1.png)
+![Source technical figure — PDF 6](/docs/rockchip-mipi-dsi2/assets/cn-p06-figure1.webp)
 
 <!-- Source CN PDF p.6, block 3 -->
 
@@ -113,7 +113,7 @@ MIPI DSI-2 supports all MIPI DSI protocol functions and additionally supports MI
 
 <!-- Source CN PDF p.7, block 20 -->
 
-![Source technical figure — PDF 7](/assets/localized/figures/en/b770af64c02422c119fb.png)
+![Source technical figure — PDF 7](/assets/localized/figures/en/b770af64c02422c119fb.webp)
 
 Editable transcription of the original figure:
 
@@ -135,7 +135,7 @@ The RK3588 MIPI DPHY version differs from previous platforms and supports bandwi
 
 <!-- Source CN PDF p.8, block 23 -->
 
-![Source technical figure — PDF 8](/docs/rockchip-mipi-dsi2/assets/cn-p08-figure1.png)
+![Source technical figure — PDF 8](/docs/rockchip-mipi-dsi2/assets/cn-p08-figure1.webp)
 
 <!-- Source CN PDF p.8, block 24 -->
 
@@ -151,7 +151,7 @@ The following figure illustrates its application areas.
 
 <!-- Source CN PDF p.8, block 27 -->
 
-![Source technical figure — PDF 8](/assets/localized/figures/en/d61db0456e0da6b96483.png)
+![Source technical figure — PDF 8](/assets/localized/figures/en/d61db0456e0da6b96483.webp)
 
 <!-- Source CN PDF p.8, block 28 -->
 
@@ -371,7 +371,7 @@ rk3588s-evb4: dsi0->dphy->1080p_panel && dsi1->dphy->cmd_dsc_panel;
 
 <!-- Source CN PDF p.13, block 54 -->
 
-![Source technical figure — PDF 13](/docs/rockchip-mipi-dsi2/assets/cn-p13-figure1.png)
+![Source technical figure — PDF 13](/docs/rockchip-mipi-dsi2/assets/cn-p13-figure1.webp)
 
 <!-- Source CN PDF p.13, block 55 -->
 
@@ -391,7 +391,7 @@ By default, the MIPI DPHY clock lane operates continuously, a behavior supported
 
 <!-- Source CN PDF p.14, block 59 -->
 
-![Source technical figure — PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure1.png)
+![Source technical figure — PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure1.webp)
 
 <!-- Source CN PDF p.14, block 60 -->
 
@@ -399,7 +399,7 @@ When saving power is important, particularly during transmission, non-continuous
 
 <!-- Source CN PDF p.14, block 61 -->
 
-![Source technical figure — PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure2.png)
+![Source technical figure — PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure2.webp)
 
 <!-- Source CN PDF p.14, block 62 -->
 
@@ -432,7 +432,7 @@ Appending MIPI_DSI_MODE_EOT_PACKET to dsi,flags controls whether the SoC MIPI DS
 
 <!-- Source CN PDF p.15, block 68 -->
 
-![Source technical figure — PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure1.png)
+![Source technical figure — PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure1.webp)
 
 <!-- Source CN PDF p.15, block 69 -->
 
@@ -444,7 +444,7 @@ On a data lane, a line generally contains two LP11 blanking intervals, as shown 
 
 <!-- Source CN PDF p.15, block 71 -->
 
-![Source technical figure — PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure2.png)
+![Source technical figure — PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure2.webp)
 
 <!-- Source CN PDF p.16, block 72 -->
 
@@ -452,7 +452,7 @@ Some display modules or external MIPI bridge chips do not support two LP-11 inte
 
 <!-- Source CN PDF p.16, block 73 -->
 
-![Source technical figure — PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure1.png)
+![Source technical figure — PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure1.webp)
 
 <!-- Source CN PDF p.16, block 74 -->
 
@@ -460,7 +460,7 @@ Some display modules or external MIPI bridge chips do not support two LP-11 inte
 
 <!-- Source CN PDF p.16, block 75 -->
 
-![Source technical figure — PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure2.png)
+![Source technical figure — PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure2.webp)
 
 <!-- Source CN PDF p.17, block 76 -->
 
@@ -468,7 +468,7 @@ Some display modules or external MIPI bridge chips do not support two LP-11 inte
 
 <!-- Source CN PDF p.17, block 77 -->
 
-![Source technical figure — PDF 17](/docs/rockchip-mipi-dsi2/assets/cn-p17-figure1.png)
+![Source technical figure — PDF 17](/docs/rockchip-mipi-dsi2/assets/cn-p17-figure1.webp)
 
 <!-- Source CN PDF p.17, block 78 -->
 
@@ -493,7 +493,7 @@ Some display modules or external MIPI bridge chips do not support two LP-11 inte
 
 <!-- Source CN PDF p.18, block 81 -->
 
-![Source technical figure — PDF 18](/docs/rockchip-mipi-dsi2/assets/cn-p18-figure1.png)
+![Source technical figure — PDF 18](/docs/rockchip-mipi-dsi2/assets/cn-p18-figure1.webp)
 
 <!-- Source CN PDF p.18, block 82 -->
 
@@ -505,7 +505,7 @@ The MIPI DSI driver automatically calculates bandwidth for each operating mode u
 
 <!-- Source CN PDF p.19, block 84 -->
 
-![Source technical figure — PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure1.png)
+![Source technical figure — PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure1.webp)
 
 Editable transcription of the original figure:
 
@@ -542,7 +542,7 @@ DSC means Display Stream Compression. The following diagram shows a complete DSC
 
 <!-- Source CN PDF p.19, block 87 -->
 
-![Source technical figure — PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure2.png)
+![Source technical figure — PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure2.webp)
 
 <!-- Source CN PDF p.19, block 88 -->
 
@@ -554,7 +554,7 @@ To accelerate encoding and reduce compression distortion, DSC divides every fram
 
 <!-- Source CN PDF p.20, block 90 -->
 
-![Source technical figure — PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure1.png)
+![Source technical figure — PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure1.webp)
 
 <!-- Source CN PDF p.20, block 91 -->
 
@@ -577,7 +577,7 @@ Before compression, the source and sink agree on a supported slice count and div
 
 <!-- Source CN PDF p.20, block 95 -->
 
-![Source technical figure — PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure2.png)
+![Source technical figure — PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure2.webp)
 
 <!-- Source CN PDF p.21, block 96 -->
 
@@ -589,7 +589,7 @@ For 4Kp60, the following table compares MIPI D/C-PHY bandwidth before and after 
 
 <!-- Source CN PDF p.21, block 98 -->
 
-![Source technical figure — PDF 21](/assets/localized/figures/en/74d8e14f53ef9a7f31bf.png)
+![Source technical figure — PDF 21](/assets/localized/figures/en/74d8e14f53ef9a7f31bf.webp)
 
 Editable transcription of the original figure:
 
@@ -604,7 +604,7 @@ The following source waveforms were measured when RK3588 MIPI DSI drove a 1440x3
 
 <!-- Source CN PDF p.21, block 100 -->
 
-![Source technical figure — PDF 21](/docs/rockchip-mipi-dsi2/assets/cn-p21-figure2.png)
+![Source technical figure — PDF 21](/docs/rockchip-mipi-dsi2/assets/cn-p21-figure2.webp)
 
 <!-- Source CN PDF p.21, block 101 -->
 
@@ -636,7 +636,7 @@ PPS is 128 bytes long. The following table describes important information requi
 
 <!-- Source CN PDF p.22, block 108 -->
 
-![Source technical figure — PDF 22](/docs/rockchip-mipi-dsi2/assets/cn-p22-figure1.png)
+![Source technical figure — PDF 22](/docs/rockchip-mipi-dsi2/assets/cn-p22-figure1.webp)
 
 Editable transcription of the original figure:
 
@@ -736,7 +736,7 @@ The following customer-provided display-module parameters illustrate when DSC ca
 
 <!-- Source CN PDF p.23, block 116 -->
 
-![Source technical figure — PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure1.png)
+![Source technical figure — PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure1.webp)
 
 Editable transcription of the original figure:
 
@@ -759,7 +759,7 @@ The following diagram shows the display path in a customer design using a 2560x2
 
 <!-- Source CN PDF p.23, block 119 -->
 
-![Source technical figure — PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure2.png)
+![Source technical figure — PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure2.webp)
 
 <!-- Source CN PDF p.24, block 120 -->
 
@@ -767,7 +767,7 @@ The following diagram shows the display path in a customer design using a 2560x2
 
 <!-- Source CN PDF p.24, block 121 -->
 
-![Source technical figure — PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure1.png)
+![Source technical figure — PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure1.webp)
 
 <!-- Source CN PDF p.24, block 122 -->
 
@@ -775,7 +775,7 @@ The following diagram shows the display path in a customer design using a 2560x2
 
 <!-- Source CN PDF p.24, block 123 -->
 
-![Source technical figure — PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure2.png)
+![Source technical figure — PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure2.webp)
 
 <!-- Source CN PDF p.25, block 124 -->
 
@@ -783,7 +783,7 @@ The following diagram shows the display path in a customer design using a 2560x2
 
 <!-- Source CN PDF p.25, block 125 -->
 
-![Source technical figure — PDF 25](/docs/rockchip-mipi-dsi2/assets/cn-p25-figure1.png)
+![Source technical figure — PDF 25](/docs/rockchip-mipi-dsi2/assets/cn-p25-figure1.webp)
 
 <!-- Source CN PDF p.25, block 126 -->
 
@@ -918,7 +918,7 @@ Documentation/devicetree/bindings/graph.txt
 
 <!-- Source CN PDF p.27, block 150 -->
 
-![Source technical figure — PDF 27](/docs/rockchip-mipi-dsi2/assets/cn-p27-figure1.png)
+![Source technical figure — PDF 27](/docs/rockchip-mipi-dsi2/assets/cn-p27-figure1.webp)
 
 <!-- Source CN PDF p.27, block 151 -->
 
@@ -1018,7 +1018,7 @@ MODE1:
 
 <!-- Source CN PDF p.29, block 159 -->
 
-![Source technical figure — PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure1.png)
+![Source technical figure — PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure1.webp)
 
 <!-- Source CN PDF p.29, block 160 -->
 
@@ -1026,7 +1026,7 @@ MODE2:
 
 <!-- Source CN PDF p.29, block 161 -->
 
-![Source technical figure — PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure2.png)
+![Source technical figure — PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure2.webp)
 
 <!-- Source CN PDF p.29, block 162 -->
 
@@ -1103,7 +1103,7 @@ For dual-channel operation, note the highlighted properties: rockchip,dual-chann
 
 <!-- Source CN PDF p.31, block 168 -->
 
-![Source technical figure — PDF 31](/docs/rockchip-mipi-dsi2/assets/cn-p31-figure1.png)
+![Source technical figure — PDF 31](/docs/rockchip-mipi-dsi2/assets/cn-p31-figure1.webp)
 
 <!-- Source CN PDF p.31, block 169 -->
 
@@ -1190,7 +1190,7 @@ For dual-channel operation, note the highlighted properties: rockchip,dual-chann
 
 <!-- Source CN PDF p.33, block 175 -->
 
-![Source technical figure — PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure1.png)
+![Source technical figure — PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure1.webp)
 
 <!-- Source CN PDF p.33, block 176 -->
 
@@ -1198,7 +1198,7 @@ For dual-channel operation, note the highlighted properties: rockchip,dual-chann
 
 <!-- Source CN PDF p.33, block 177 -->
 
-![Source technical figure — PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure2.png)
+![Source technical figure — PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure2.webp)
 
 <!-- Source CN PDF p.34, block 178 -->
 
@@ -1224,7 +1224,7 @@ dsi0_panel: panel@0 {
 
 <!-- Source CN PDF p.34, block 182 -->
 
-![Source technical figure — PDF 34](/docs/rockchip-mipi-dsi2/assets/cn-p34-figure1.png)
+![Source technical figure — PDF 34](/docs/rockchip-mipi-dsi2/assets/cn-p34-figure1.webp)
 
 <!-- Source CN PDF p.34, block 183 -->
 
@@ -1244,7 +1244,7 @@ dsi0_panel: panel@0 {
 
 <!-- Source CN PDF p.35, block 187 -->
 
-![Source technical figure — PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure1.png)
+![Source technical figure — PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure1.webp)
 
 <!-- Source CN PDF p.35, block 188 -->
 
@@ -1272,7 +1272,7 @@ MIPI DSI supports dynamic, seamless frame-rate switching, for example between 12
 
 <!-- Source CN PDF p.35, block 194 -->
 
-![Source technical figure — PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure2.png)
+![Source technical figure — PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure2.webp)
 
 <!-- Source CN PDF p.36, block 195 -->
 
@@ -1284,7 +1284,7 @@ When MIPI DSI operates in COMMAND mode and the panel contains GRAM, the host DSI
 
 <!-- Source CN PDF p.36, block 197 -->
 
-![Source technical figure — PDF 36](/docs/rockchip-mipi-dsi2/assets/cn-p36-figure1.png)
+![Source technical figure — PDF 36](/docs/rockchip-mipi-dsi2/assets/cn-p36-figure1.webp)
 
 <!-- Source CN PDF p.36, block 198 -->
 
@@ -1296,7 +1296,7 @@ When MIPI DSI operates in COMMAND mode and the panel contains GRAM, the host DSI
 
 <!-- Source CN PDF p.36, block 200 -->
 
-![Source technical figure — PDF 36](/assets/localized/figures/en/de47cf16672255ec1806.png)
+![Source technical figure — PDF 36](/assets/localized/figures/en/de47cf16672255ec1806.webp)
 
 <!-- Source CN PDF p.37, block 201 -->
 
@@ -1308,7 +1308,7 @@ When MIPI DSI operates in COMMAND mode and the panel contains GRAM, the host DSI
 
 <!-- Source CN PDF p.37, block 203 -->
 
-![Source technical figure — PDF 37](/assets/localized/figures/en/a01dafd21e7353037ab2.png)
+![Source technical figure — PDF 37](/assets/localized/figures/en/a01dafd21e7353037ab2.webp)
 
 <!-- Source CN PDF p.37, block 204 -->
 
@@ -1316,7 +1316,7 @@ The following table lists all lane states that may occur during normal DPHY oper
 
 <!-- Source CN PDF p.37, block 205 -->
 
-![Source technical figure — PDF 37](/docs/rockchip-mipi-dsi2/assets/cn-p37-figure2.png)
+![Source technical figure — PDF 37](/docs/rockchip-mipi-dsi2/assets/cn-p37-figure2.webp)
 
 Editable transcription of the original figure:
 
@@ -1337,7 +1337,7 @@ Editable transcription of the original figure:
 
 <!-- Source CN PDF p.38, block 207 -->
 
-![Source technical figure — PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure1.png)
+![Source technical figure — PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure1.webp)
 
 <!-- Source CN PDF p.38, block 208 -->
 
@@ -1361,7 +1361,7 @@ These modes and their entry sequences are defined below.
 
 <!-- Source CN PDF p.38, block 213 -->
 
-![Source technical figure — PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure2.png)
+![Source technical figure — PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure2.webp)
 
 Editable transcription of the original figure:
 
@@ -1381,7 +1381,7 @@ While data lanes operate in LP mode, data lane 0 is used for Escape Mode. It ent
 
 <!-- Source CN PDF p.39, block 216 -->
 
-![Source technical figure — PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure1.png)
+![Source technical figure — PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure1.webp)
 
 <!-- Source CN PDF p.39, block 217 -->
 
@@ -1393,7 +1393,7 @@ After the data lane enters Escape Mode, the transmitter sends an 8-bit Escape Co
 
 <!-- Source CN PDF p.39, block 219 -->
 
-![Source technical figure — PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure2.png)
+![Source technical figure — PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure2.webp)
 
 Editable transcription of the original figure:
 
@@ -1419,7 +1419,7 @@ After the lane enters Escape Mode and sends the Low-Power Data Transmission (LPD
 
 <!-- Source CN PDF p.40, block 222 -->
 
-![Source technical figure — PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure1.png)
+![Source technical figure — PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure1.webp)
 
 <!-- Source CN PDF p.40, block 223 -->
 
@@ -1427,7 +1427,7 @@ The following oscilloscope capture shows LPDT.
 
 <!-- Source CN PDF p.40, block 224 -->
 
-![Source technical figure — PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure2.png)
+![Source technical figure — PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure2.webp)
 
 <!-- Source CN PDF p.41, block 225 -->
 
@@ -1435,7 +1435,7 @@ The following oscilloscope capture shows LPDT.
 
 <!-- Source CN PDF p.41, block 226 -->
 
-![Source technical figure — PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure1.png)
+![Source technical figure — PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure1.webp)
 
 <!-- Source CN PDF p.41, block 227 -->
 
@@ -1465,7 +1465,7 @@ To exit high-speed data transmission, invert the differential state immediately 
 
 <!-- Source CN PDF p.41, block 232 -->
 
-![Source technical figure — PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure2.png)
+![Source technical figure — PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure2.webp)
 
 <!-- Source CN PDF p.41, block 233 -->
 
@@ -1473,7 +1473,7 @@ The following oscilloscope capture shows HSDT.
 
 <!-- Source CN PDF p.42, block 234 -->
 
-![Source technical figure — PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure1.png)
+![Source technical figure — PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure1.webp)
 
 <!-- Source CN PDF p.42, block 235 -->
 
@@ -1485,7 +1485,7 @@ To obtain information from the display module, the first SoC DPHY data lane perf
 
 <!-- Source CN PDF p.42, block 237 -->
 
-![Source technical figure — PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure2.png)
+![Source technical figure — PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure2.webp)
 
 Editable transcription of the original figure:
 
@@ -1497,7 +1497,7 @@ The following oscilloscope capture shows BTA while reading back from the display
 
 <!-- Source CN PDF p.43, block 239 -->
 
-![Source technical figure — PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure1.png)
+![Source technical figure — PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure1.webp)
 
 <!-- Source CN PDF p.43, block 240 -->
 
@@ -1513,7 +1513,7 @@ In both LP and HS data transmission, data is packaged into long and short packet
 
 <!-- Source CN PDF p.43, block 243 -->
 
-![Source technical figure — PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure2.png)
+![Source technical figure — PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure2.webp)
 
 <!-- Source CN PDF p.43, block 244 -->
 
@@ -1521,7 +1521,7 @@ Example:
 
 <!-- Source CN PDF p.43, block 245 -->
 
-![Source technical figure — PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure3.png)
+![Source technical figure — PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure3.webp)
 
 <!-- Source CN PDF p.44, block 246 -->
 
@@ -1533,7 +1533,7 @@ The following oscilloscope capture shows the above SPa sent to the display modul
 
 <!-- Source CN PDF p.44, block 248 -->
 
-![Source technical figure — PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure1.png)
+![Source technical figure — PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure1.webp)
 
 <!-- Source CN PDF p.44, block 249 -->
 
@@ -1545,7 +1545,7 @@ The following oscilloscope capture shows the above SPa sent to the display modul
 
 <!-- Source CN PDF p.44, block 251 -->
 
-![Source technical figure — PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure2.png)
+![Source technical figure — PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure2.webp)
 
 <!-- Source CN PDF p.45, block 252 -->
 
@@ -1553,7 +1553,7 @@ The following oscilloscope capture shows the above SPa sent to the display modul
 
 <!-- Source CN PDF p.45, block 253 -->
 
-![Source technical figure — PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure1.png)
+![Source technical figure — PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure1.webp)
 
 <!-- Source CN PDF p.45, block 254 -->
 
@@ -1561,7 +1561,7 @@ Example:
 
 <!-- Source CN PDF p.45, block 255 -->
 
-![Source technical figure — PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure2.png)
+![Source technical figure — PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure2.webp)
 
 <!-- Source CN PDF p.46, block 256 -->
 
@@ -1573,7 +1573,7 @@ The following oscilloscope capture shows the above LPa sent to the display modul
 
 <!-- Source CN PDF p.46, block 258 -->
 
-![Source technical figure — PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure1.png)
+![Source technical figure — PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure1.webp)
 
 <!-- Source CN PDF p.46, block 259 -->
 
@@ -1585,7 +1585,7 @@ The following oscilloscope capture shows the above LPa sent to the display modul
 
 <!-- Source CN PDF p.46, block 261 -->
 
-![Source technical figure — PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure2.png)
+![Source technical figure — PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure2.webp)
 
 <!-- Source CN PDF p.46, block 262 -->
 
@@ -1597,7 +1597,7 @@ Both SPa and LPa contain Data Identification (DI), which determines whether a pa
 
 <!-- Source CN PDF p.47, block 264 -->
 
-![Source technical figure — PDF 47](/docs/rockchip-mipi-dsi2/assets/cn-p47-figure1.png)
+![Source technical figure — PDF 47](/docs/rockchip-mipi-dsi2/assets/cn-p47-figure1.webp)
 
 Editable transcription of the original figure:
 
@@ -1612,7 +1612,7 @@ Most data types currently defined by the MIPI protocol are listed below.
 
 <!-- Source CN PDF p.48, block 266 -->
 
-![Source technical figure — PDF 48](/docs/rockchip-mipi-dsi2/assets/cn-p48-figure1.png)
+![Source technical figure — PDF 48](/docs/rockchip-mipi-dsi2/assets/cn-p48-figure1.webp)
 
 Editable transcription of the original figure:
 
@@ -1658,7 +1658,7 @@ Editable transcription of the original figure:
 
 <!-- Source CN PDF p.49, block 269 -->
 
-![Source technical figure — PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure1.png)
+![Source technical figure — PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure1.webp)
 
 <!-- Source CN PDF p.49, block 270 -->
 
@@ -1666,7 +1666,7 @@ Editable transcription of the original figure:
 
 <!-- Source CN PDF p.49, block 271 -->
 
-![Source technical figure — PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure2.png)
+![Source technical figure — PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure2.webp)
 
 <!-- Source CN PDF p.50, block 272 -->
 
@@ -1674,7 +1674,7 @@ Editable transcription of the original figure:
 
 <!-- Source CN PDF p.50, block 273 -->
 
-![Source technical figure — PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure1.png)
+![Source technical figure — PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure1.webp)
 
 <!-- Source CN PDF p.50, block 274 -->
 
@@ -1682,7 +1682,7 @@ The following oscilloscope capture shows Non Burst Sync Pulse operation.
 
 <!-- Source CN PDF p.50, block 275 -->
 
-![Source technical figure — PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure2.png)
+![Source technical figure — PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure2.webp)
 
 <!-- Source CN PDF p.51, block 276 -->
 
@@ -1690,7 +1690,7 @@ The following oscilloscope capture shows Non Burst Sync Pulse operation.
 
 <!-- Source CN PDF p.51, block 277 -->
 
-![Source technical figure — PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure1.png)
+![Source technical figure — PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure1.webp)
 
 <!-- Source CN PDF p.51, block 278 -->
 
@@ -1698,7 +1698,7 @@ The following oscilloscope capture shows Video Burst operation.
 
 <!-- Source CN PDF p.51, block 279 -->
 
-![Source technical figure — PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure2.png)
+![Source technical figure — PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure2.webp)
 
 <!-- Source CN PDF p.52, block 280 -->
 
@@ -1961,7 +1961,7 @@ Normal communication produces the following messages. Otherwise, check panel tim
 
 <!-- Source CN PDF p.56, block 312 -->
 
-![Source technical figure — PDF 56](/docs/rockchip-mipi-dsi2/assets/cn-p56-figure1.png)
+![Source technical figure — PDF 56](/docs/rockchip-mipi-dsi2/assets/cn-p56-figure1.webp)
 
 <!-- Source CN PDF p.57, block 313 -->
 
@@ -1969,7 +1969,7 @@ Normal communication produces the following messages. Otherwise, check panel tim
 
 <!-- Source CN PDF p.57, block 314 -->
 
-![Source technical figure — PDF 57](/docs/rockchip-mipi-dsi2/assets/cn-p57-figure1.png)
+![Source technical figure — PDF 57](/docs/rockchip-mipi-dsi2/assets/cn-p57-figure1.webp)
 
 <!-- Source CN PDF p.57, block 315 -->
 
@@ -2065,7 +2065,7 @@ The following capture shows the MIPI DSI data field rate matching the display mo
 
 <!-- Source CN PDF p.59, block 329 -->
 
-![Source technical figure — PDF 59](/docs/rockchip-mipi-dsi2/assets/cn-p59-figure1.png)
+![Source technical figure — PDF 59](/docs/rockchip-mipi-dsi2/assets/cn-p59-figure1.webp)
 
 <!-- Source CN PDF p.59, block 330 -->
 
@@ -2965,7 +2965,7 @@ Level reference:
 
 <!-- Source CN PDF p.73, block 433 -->
 
-![Source technical figure — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure1.png)
+![Source technical figure — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure1.webp)
 
 Editable transcription of the original figure:
 
@@ -2986,7 +2986,7 @@ Source note: all `M%_COMBO_MD#_ANA_CON0`, `M%_DPHY_MD#_ANA_CON0` and `M%_DPHY_MC
 
 <!-- Source CN PDF p.73, block 434 -->
 
-![Source technical figure — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure2.png)
+![Source technical figure — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure2.webp)
 
 Editable transcription of the original figure:
 
@@ -3039,11 +3039,11 @@ The signal parameters in the red rectangles below can all be adjusted.
 
 <!-- Source CN PDF p.73, block 438 -->
 
-![Source technical figure — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure3.png)
+![Source technical figure — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure3.webp)
 
 <!-- Source CN PDF p.74, block 439 -->
 
-![Source technical figure — PDF 74](/docs/rockchip-mipi-dsi2/assets/cn-p74-figure1.png)
+![Source technical figure — PDF 74](/docs/rockchip-mipi-dsi2/assets/cn-p74-figure1.webp)
 
 <!-- Source CN PDF p.74, block 440 -->
 

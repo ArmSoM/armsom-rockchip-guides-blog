@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p106.png
+image: /assets/rk3588-hardware-series/rk3588-en-p106.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -54,11 +54,11 @@ PCIe2 CLKREQn/WAKEN nécessite des broches de fonction du même groupe Mx. PERST
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3588 PCIe: voies, horloges de référence et fournitures · 2-96](/assets/rk3588-hardware-series/rk3588-en-p106.png)](/assets/rk3588-hardware-series/rk3588-en-p106.png)
+[![RK3588 PCIe: voies, horloges de référence et fournitures · 2-96](/assets/rk3588-hardware-series/rk3588-en-p106.webp)](/assets/rk3588-hardware-series/rk3588-en-p106.webp)
 
 Original anglais · PDF 106 · 2-96
 
-[![RK3588 PCIe: voies, horloges de référence et fournitures · 2-99](/assets/rk3588-hardware-series/rk3588-en-p112.png)](/assets/rk3588-hardware-series/rk3588-en-p112.png)
+[![RK3588 PCIe: voies, horloges de référence et fournitures · 2-99](/assets/rk3588-hardware-series/rk3588-en-p112.webp)](/assets/rk3588-hardware-series/rk3588-en-p112.webp)
 
 Original anglais · PDF 112 · 2-99
 

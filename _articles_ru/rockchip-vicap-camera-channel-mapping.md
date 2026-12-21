@@ -14,8 +14,8 @@ tags:
 - VICAP
 - V4L2
 - Camera
-image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png
+image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.webp
 social_image_alt: Имя узла может измениться при загрузке. Метка позволяет опознать камеру.
 ---
 
@@ -36,7 +36,7 @@ v4l2-ctl -d /dev/video3 --all
 v4l2-ctl -d /dev/video3 --list-formats-ext
 ```
 
-![Имя узла может измениться при загрузке. Метка позволяет опознать камеру.](/assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png)
+![Имя узла может измениться при загрузке. Метка позволяет опознать камеру.](/assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.webp)
 
 *Имя узла может измениться при загрузке. Метка позволяет опознать камеру.*
 

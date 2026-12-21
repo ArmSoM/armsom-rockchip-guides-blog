@@ -13,8 +13,8 @@ tags:
 - RK817
 - PMIC
 - regulator
-image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png
-social_image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png
+image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.webp
+social_image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.webp
 social_image_alt: The programmed voltage, regulator output and peripheral supply are distinct observations
 ---
 
@@ -36,7 +36,7 @@ done
 cat /sys/kernel/debug/regulator/regulator_summary
 ```
 
-![The programmed voltage, regulator output and peripheral supply are distinct observations](/assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png)
+![The programmed voltage, regulator output and peripheral supply are distinct observations](/assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.webp)
 
 ## Measure on both sides of the path
 

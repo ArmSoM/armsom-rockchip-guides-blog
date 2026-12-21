@@ -49,7 +49,7 @@ This guide helps developers and users configure and enable compatibility with mu
 
 Use the bidirectional transfer capability of MIPI DSI Lane0 to read the connected panel's ID and automatically match a predefined panel description in the device tree.
 
-![Reading the panel ID through bidirectional MIPI DSI Lane0 (Chinese original, PDF page 4)](/docs/rockchip-mipi-panel-compatibility/assets/cn-p4-X187.jpg)
+![Reading the panel ID through bidirectional MIPI DSI Lane0 (Chinese original, PDF page 4)](/docs/rockchip-mipi-panel-compatibility/assets/cn-p4-X187.webp)
 
 #### 2.1.2 Device-tree fixup
 

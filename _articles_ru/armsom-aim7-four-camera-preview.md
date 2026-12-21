@@ -43,7 +43,7 @@ image: "/assets/armsom-aim7-four-camera-preview/cover.jpg"
 
 AIM7 объединяет четыре ядра Cortex-A76, четыре Cortex-A55 и NPU с производительностью до 6 TOPS (INT8). Интерфейсы выводятся через плату-носитель. Здесь рассматривается именно **сочетание AIM7 и AIM-IO**; схему подключения и настройки образа нельзя автоматически переносить на любую другую плату. [Характеристики AIM7](https://www.armsom.org/aim7)
 
-[![AIM7 и AIM-IO с четырьмя окнами просмотра камер](/assets/armsom-aim7-four-camera-preview/demo-still.png)](/assets/armsom-aim7-four-camera-preview/demo-still.png)
+[![AIM7 и AIM-IO с четырьмя окнами просмотра камер](/assets/armsom-aim7-four-camera-preview/demo-still.webp)](/assets/armsom-aim7-four-camera-preview/demo-still.webp)
 
 *Собранная система и четыре окна просмотра из предоставленных материалов. Исходное подключение и содержимое экрана сохранены.*
 

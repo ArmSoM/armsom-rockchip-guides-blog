@@ -15,7 +15,7 @@ tags:
 - fiche technique
 - conception matérielle
 - ArmSoM
-image: /assets/datasheet-series-20261110/rk3528-datasheet-p14.png
+image: /assets/datasheet-series-20261110/rk3528-datasheet-p14.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -26,7 +26,7 @@ Cet article utilise la révision de la fiche technique spécifiée. Les valeurs 
 **RK3528 · Rockchip RK3528 Fiche technique V1.0-20230522.pdf · PDF 6–14.**
 
 
-[![Architecture RK3528 : mémoire, vidéo 4K et PHYs partagés](/assets/datasheet-series-20261110/rk3528-datasheet-p14.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p14.png)
+[![Architecture RK3528 : mémoire, vidéo 4K et PHYs partagés](/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp)
 
 * Figure originale en anglais, source PDF p. 14.*
 

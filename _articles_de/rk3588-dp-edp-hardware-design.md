@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p146.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p146.webp"
 ---
 
 
@@ -44,11 +44,11 @@ Die drei TYPEC0_DP0-Versorgungen und REXT 8.2kΩ mit 1% laut Anleitung auch ohne
 
 Die Referenzseiten enthalten die zugehörigen Schalt- oder Zeitdiagramme; für volle Auflösung anklicken. Bezeichner und Werte gehören zum Referenzentwurf, nicht zum Schaltplan eines ArmSoM-Produkts.
 
-[![RK3588-DP und eDP: PHYs, AUX und Kopplung · 2-151](/assets/rk3588-hardware-series/rk3588-en-p146.png)](/assets/rk3588-hardware-series/rk3588-en-p146.png)
+[![RK3588-DP und eDP: PHYs, AUX und Kopplung · 2-151](/assets/rk3588-hardware-series/rk3588-en-p146.webp)](/assets/rk3588-hardware-series/rk3588-en-p146.webp)
 
 Englisches Original · PDF 146 · 2-151
 
-[![RK3588-DP und eDP: PHYs, AUX und Kopplung · 2-160](/assets/rk3588-hardware-series/rk3588-en-p152.png)](/assets/rk3588-hardware-series/rk3588-en-p152.png)
+[![RK3588-DP und eDP: PHYs, AUX und Kopplung · 2-160](/assets/rk3588-hardware-series/rk3588-en-p152.webp)](/assets/rk3588-hardware-series/rk3588-en-p152.webp)
 
 Englisches Original · PDF 152 · 2-160
 

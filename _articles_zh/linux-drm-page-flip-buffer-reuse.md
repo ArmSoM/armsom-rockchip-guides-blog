@@ -14,8 +14,8 @@ tags:
 - DRM
 - KMS
 - page flip
-image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png
-social_image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png
+image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp
+social_image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp
 social_image_alt: 常规翻页请求从 A 切换到 B，匹配的完成事件后再重用 A。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 常规翻页请求从 A 切换到 B，匹配的完成事件后
 
 给请求附上帧序号，处理与这次请求、这条 CRTC 匹配的完成事件。例中此时 B 已接替 A 扫描，A 才回到可供绘制的池。两个缓冲必须有独立后备存储。如果另一显示器、平面或处理单元仍在用 A，需要同时满足那些消费者的释放条件。
 
-![常规翻页请求从 A 切换到 B，匹配的完成事件后再重用 A。](/assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png)
+![常规翻页请求从 A 切换到 B，匹配的完成事件后再重用 A。](/assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp)
 
 *常规翻页请求从 A 切换到 B，匹配的完成事件后再重用 A。*
 

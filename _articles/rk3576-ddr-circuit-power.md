@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p36.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p36.webp"
 ---
 
 
@@ -51,11 +51,11 @@ In RK3576_Template_LP4XD200P132SD6_24X34_2133MHz, low-standby-power LPDDR4 uses 
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 design-guide reference · 2-13](/assets/rk3576-hardware-series/rk3576-en-p36.png)](/assets/rk3576-hardware-series/rk3576-en-p36.png)
+[![RK3576 design-guide reference · 2-13](/assets/rk3576-hardware-series/rk3576-en-p36.webp)](/assets/rk3576-hardware-series/rk3576-en-p36.webp)
 
 English original · PDF 36 · 2-13
 
-[![RK3576 design-guide reference · 2-15](/assets/rk3576-hardware-series/rk3576-en-p37.png)](/assets/rk3576-hardware-series/rk3576-en-p37.png)
+[![RK3576 design-guide reference · 2-15](/assets/rk3576-hardware-series/rk3576-en-p37.webp)](/assets/rk3576-hardware-series/rk3576-en-p37.webp)
 
 English original · PDF 37 · 2-15
 

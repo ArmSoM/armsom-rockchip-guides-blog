@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Une livraison RKNN fiable doit être en mesure de déterminer vers quel SoC le modèle a été converti, quel ensemble d'outils a été utilisé pour le générer et sur quelle image cible il a été vérifié. Il est plus efficace de fournir ces faits avec le modèle que de stocker un script de transformation distinct.
@@ -42,7 +42,7 @@ Conservez la dernière description passée du modèle, du programme et de l'envi
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

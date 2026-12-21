@@ -15,7 +15,7 @@ tags:
 - RK730
 - conception matérielle
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-block.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-block.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -23,7 +23,7 @@ translation_method: machine-assisted; editorial review pending
 
 Mis à jour en fonction de la fiche technique V1.2 de RK730. Les paramètres sont des spécifications du fournisseur, pas des mesures matérielles ArmSoM. Révision de silicium de correspondance, connexions de carte, SDK/BSP et pilote. Tous les chiffres proviennent de l'original anglais fourni.
 
-[![Conception du codec audio RK730 : microphones, horloges I2S et sorties différentielles](/assets/rk3572-hardware-20261119/rk730-v12-block.png)](/assets/rk3572-hardware-20261119/rk730-v12-block.png)
+[![Conception du codec audio RK730 : microphones, horloges I2S et sorties différentielles](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)
 
 * Conception de codec audio RK730 : microphones, horloges I2S et sorties différentielles*
 
@@ -33,7 +33,7 @@ RK730 intègre deux canaux ADC, deux canaux DAC, l'amplification du microphone e
 
 
 
-[![Schéma de bloc RK730 et application de sortie normale](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)
+[![Schéma de bloc RK730 et application de sortie normale](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)
 
 
 ## Lire les spécifications comme une chaîne de signal {#read-the-specifications-as-a-signal-chain}
@@ -65,7 +65,7 @@ La réplication mono ADC et le mélange latéral sont disponibles. Pour une inte
 
 
 
-[![Circuit de référence de sortie différentielle RK730](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)
+[![Circuit de référence de sortie différentielle RK730](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)
 
 
 ## Contrôles du circuit de référence et des révisions {#reference-circuit-and-revision-checks}

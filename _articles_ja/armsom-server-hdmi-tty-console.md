@@ -54,7 +54,7 @@ ArmSoM の投稿記事と映像をもとに、Ubuntu Server / Debian 12 イメ�
 
 ローカルコマンドを実行するにはデスクトップは必要ありません。 逆に、TTYは自動的にブラウザやグラフィカルウィンドウを提供していません。 窓のカメラのプレビューのために、必要なグラフィカルな環境で画像を選択します。
 
-[![Debian のローカル端末とArmSoMシステム情報を録画で12個](/assets/armsom-server-hdmi-tty-console/demo-still.png)](/assets/armsom-server-hdmi-tty-console/demo-still.png)
+[![Debian のローカル端末とArmSoMシステム情報を録画で12個](/assets/armsom-server-hdmi-tty-console/demo-still.webp)](/assets/armsom-server-hdmi-tty-console/demo-still.webp)
 
 *Debian は、元の録音のローカルコンソール12台です。 カーネル、アカウント、ステータス値が、各ボードやイメージではなく、このデモンストレーションに所属しています。*
 

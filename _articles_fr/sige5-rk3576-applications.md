@@ -17,7 +17,7 @@ tags:
 - Sige5
 - Rockchip
 - ArmSoM
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -25,7 +25,7 @@ translation_method: machine-assisted; editorial review pending
 
 Sige5 paquets RK3576 comme un SBC qui peut se connecter directement aux périphériques. Ces six concepts de développement décrivent le flux de données prévu, l'intégration requise et les mesures nécessaires avant de transformer un prototype en produit.
 
-![ArmSoM Sige5 ordinateur mono-board](/assets/rk3576/sige5.png)
+![ArmSoM Sige5 ordinateur mono-board](/assets/rk3576/sige5.webp)
 
 ## 1. Inspection de la vision et assistance au poste de travail {#1-vision-inspection-and-workstation-assistance}
 

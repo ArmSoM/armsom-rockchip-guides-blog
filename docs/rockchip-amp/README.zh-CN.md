@@ -47,15 +47,15 @@
 
 多核异构系统将传统平台两套系统合二为一。在传统平台中,Linux 系统和实时系统往往是完全独立的两套系统,需要完整的两颗处理器和两套外围电路。而在多核异构系统中,通过合理的处理器核心、外设等资源划分,同一颗 SoC 芯片就能够独立运行 Linux 系统和实时系统。在满足系统软件功能和硬件外设的丰富性要求的同时,满足系统的实时性要求。
 
-![Rockchip AMP 原文配图: 1.1.1 多核异构系统简介 — 9](assets/zh-p009-fig01.png)
+![Rockchip AMP 原文配图: 1.1.1 多核异构系统简介 — 9](assets/en-p009-fig01.webp)
 
 多核异构系统也支持同一颗 SoC 芯片同时独立运行多个实时系统。
 
-![Rockchip AMP 原文配图: 1.1.1 多核异构系统简介 — 10](assets/zh-p010-fig01.png)
+![Rockchip AMP 原文配图: 1.1.1 多核异构系统简介 — 10](assets/en-p010-fig01.webp)
 
 多核异构系统还支持同一颗 SoC 芯片以 SMP + AMP 的方式运行。
 
-![Rockchip AMP 原文配图: 1.1.1 多核异构系统简介 — 10](assets/zh-p010-fig02.png)
+![Rockchip AMP 原文配图: 1.1.1 多核异构系统简介 — 10](assets/en-p010-fig02.webp)
 
 多核异构系统应用于产品设计中,还具有明显的性价比优势和产品体积优势。目前已经广泛应用于电力行业、工控行业、消费电子、汽⻋电子等产品中。
 
@@ -65,11 +65,11 @@
 
 在运行平台方面,Linux 提供标准的 Linux Kernel ,RTOS 提供开源的 RT-Thread ,Bare-metal 提供基于 RK HAL 硬件抽象层的裸机开发库。同时,瑞芯微多核异构系统支持客戶自行适配更多的运行平台,例如可以基于 RK HAL 硬件抽象层适配指定的 RTOS 等。
 
-![Rockchip AMP 原文配图: 1.1.2 瑞芯微多核异构系统 — 11](assets/zh-p011-fig01.png)
+![Rockchip AMP 原文配图: 1.1.2 瑞芯微多核异构系统 — 11](assets/en-p011-fig01.webp)
 
 在处理器核心方面,瑞芯微多核异构系统支持 SoC 中同构的 ARM Cortex-A 每个处理器核心独立运行。也支持 SoC 中异构的 ARM Cortex-M 或 RISC-V 处理器核心独立运行。瑞芯微多核异构系统通过合理的处理器核心资源划分,将特定的任务分配到最适合的处理器核心进行处理,从而使 SoC 发挥出更优秀的性能和能效表现。
 
-![Rockchip AMP 原文配图: 1.1.2 瑞芯微多核异构系统 — 11](assets/zh-p011-fig02.png)
+![Rockchip AMP 原文配图: 1.1.2 瑞芯微多核异构系统 — 11](assets/en-p011-fig02.webp)
 
 目前,瑞芯微多核异构系统主要采用无监督的 AMP 方案。不使用虚拟化管理,从而在运行实时系统时获得更快的中断响应,以满足电力、工控等行业应用中严苛的硬实时性要求。
 
@@ -183,7 +183,7 @@
 
 在电力继电保护装置中,既对系统的实时性有要求,例如对各种电气量进行实时采集和数据分析、对保护控制信号进行实时响应等。又对系统的丰富性有要求,需要使用复杂的软件功能和硬件外设,例如显示设备、USB 设备、以太网设备等。使用瑞芯微多核异构系统,将传统平台两套系统合二为一,一套板卡就能同时独立运行 Linux 系统和实时系统,实现上述所有功能。
 
-![Rockchip AMP 原文配图: 1.3.1 AP + AP 案例:电力继电保护装置 — 15](assets/zh-p015-fig01.png)
+![Rockchip AMP 原文配图: 1.3.1 AP + AP 案例:电力继电保护装置 — 15](assets/en-p015-fig01.webp)
 
 并且,得益于 AP 的高性能特性,在用于实时系统处理任务时,也能获得运行更高效、算力更强劲的使用体验。
 
@@ -191,7 +191,7 @@
 
 在扫地机器人中,既需要运行 Linux 系统,使用复杂外设,例如 WiFi 、Camera 、Audio 等,实现网络连接、地图存储、算法处理等功能。又需要运行实时系统,使用简单外设,例如 PWM 、SPI 、UART 、ADC 、GPIO 等,实现环境感知、运动控制、状况检测等功能。使用瑞芯微多核异构系统,将传统平台两套系统合二为一,省去外挂的 MCU , 实现上述所有功能。
 
-![Rockchip AMP 原文配图: 1.3.2 AP + MCU 案例:扫地机器人 — 16](assets/zh-p016-fig01.png)
+![Rockchip AMP 原文配图: 1.3.2 AP + MCU 案例:扫地机器人 — 16](assets/en-p016-fig01.webp)
 
 并且,使用 SoC 内部的这颗 MCU 作为实时处理器或协处理器,也能让 Linux 系统获得更完整的性能释放。
 
@@ -541,7 +541,7 @@ RK_PARAMETER="parameter.txt"                      # 分区表配置文件
 
 AMP SDK 配置建议使用 make menuconfig 的方式,这种方式可以自动整理编译宏之间的依赖关系,避免生成无效编译配置。
 
-![Rockchip AMP 原文配图: 3.1.1 统一编译配置文件 — 24](assets/zh-p024-fig01.png)
+![Rockchip AMP 原文配图: 3.1.1 统一编译配置文件 — 24](assets/en-p025-fig01.webp)
 
 #### 3.1.2 AMP 固件打包配置文件
 
@@ -937,15 +937,15 @@ make rk3562_defconfig rk-amp.config
 
 在瑞芯微多核异构系统中,将 AP + AP 系统架构分为 Linux + RTOS / Bare-metal 和 RTOS + Bare-metal 两种。在 Linux + RTOS / Bare-metal 系统架构中,运行 Linux 的处理器核心作为主核( Master Core )。运行 RTOS / Bare-metal 的处理器核心作为从核( Remote Core )。在 RTOS + Bare-metal 系统架构中,第一个启动的处理器核心作为主核( Master Core )。其它处理器核心作为从核( Remote Core )。主核负责整个多核异构系统中共享资源的划分和管理,并运行主站服务程序。
 
-![Rockchip AMP 原文配图: 4.1.1 AP + AP 系统架构 — 33](assets/zh-p033-fig01.png)
+![Rockchip AMP 原文配图: 4.1.1 AP + AP 系统架构 — 33](assets/en-p034-fig01.webp)
 
-![Rockchip AMP 原文配图: 4.1.1 AP + AP 系统架构 — 34](assets/zh-p034-fig01.png)
+![Rockchip AMP 原文配图: 4.1.1 AP + AP 系统架构 — 34](assets/en-p035-fig01.webp)
 
 #### 4.1.2 AP + MCU 系统架构
 
 在瑞芯微多核异构系统中, AP + MCU 系统架构为 Linux + MCU RTOS / Bare-metal 。运行 Linux 的 AP 处理器核心作为主核( Master Core )。运行 RTOS / Bare-metal 的 MCU 处理器核心作为从核( Remote Core )。主核负责整个多核异构系统中共享资源的划分和管理,并运行主站服务程序。
 
-![Rockchip AMP 原文配图: 4.1.2 AP + MCU 系统架构 — 34](assets/zh-p034-fig02.png)
+![Rockchip AMP 原文配图: 4.1.2 AP + MCU 系统架构 — 34](assets/en-p036-fig01.webp)
 
 ### 4.2 Linux Kernel 资源配置
 
@@ -1883,7 +1883,7 @@ AP Cores ( Application Processor ),一般为 ARM Cortex-A 处理器核心。
 
 MCU Core ( Micro Controller Unit ),一般为 ARM Cortex-M 或 RISC-V 处理器核心。
 
-![Rockchip AMP 原文配图: 5.1 Rockchip SoC 处理器架构 — 56](assets/zh-p056-fig01.png)
+![Rockchip AMP 原文配图: 5.1 Rockchip SoC 处理器架构 — 56](assets/en-p058-fig01.webp)
 
 ### 5.2 AP + AP 启动方案
 
@@ -1895,7 +1895,7 @@ MCU Core ( Micro Controller Unit ),一般为 ARM Cortex-M 或 RISC-V 处理器�
 
 使用 Kernel + RT-Thread / HAL 的启动方案时默认RTOS 运行在 CPU3 上。启动时,Bootloader 运行在 CPU0 上,先加载到 U-Boot。U-Boot 中,读取并启动 CPU3 运行AMP 固件。U-Boot 继续运行在 CPU0 中,继续加载启动 Linux Kernel,Linux Kernel 再将 CPU1 和 CPU2 启动起来。流程框图如下:
 
-![Rockchip AMP 原文配图: 5.2.1.1 示例固件: Kernel + RT-Thread / HAL — 57](assets/zh-p057-fig01.png)
+![Rockchip AMP 原文配图: 5.2.1.1 示例固件: Kernel + RT-Thread / HAL — 57](assets/en-p059-fig01.webp)
 
 Kernel + RT-Thread / HAL 的打包文件 amp_linux.its 配置如下:
 
@@ -1975,7 +1975,7 @@ Kernel + RT-Thread / HAL 的打包文件 amp_linux.its 配置如下:
 
 使用 Kernel + 3 * HAL 的启动方案时默认 Linux 运行在 CPU0 上。启动时,Bootloader 运行在 CPU0 上,先加载到 U-Boot。U-Boot 中, 读取 amp.img 固件,按 loadables = “amp1”,“amp2”,"amp3"; 顺序,加载 Bare-metal 固件,并启动响应 CPU1, CPU2, CPU3 核心。U-Boot 继续运行在 CPU0 中,继续加载启动 Linux Kernel。流程框图如下:
 
-![Rockchip AMP 原文配图: 5.2.1.2 示例固件: Kernel + 3 * HAL — 59](assets/zh-p059-fig01.png)
+![Rockchip AMP 原文配图: 5.2.1.2 示例固件: Kernel + 3 * HAL — 59](assets/en-p061-fig01.webp)
 
 Kernel + 3 * HAL / RT-Thread 的打包文件 amp_linux.its 配置如下:
 
@@ -2066,7 +2066,7 @@ description = "FIT source file for rockchip AMP";
 
 使用 HAL + HAL 的启动方案时,前级 Bootloader 运行在 CPU0 上,先加载到 U-Boot 中,读取 amp.img 固件,加载 cpu1.bin、 cpu2.bin、 cpu3.bin 3个 Bare-metal 固件,并启动响应 CPU1, CPU2, CPU3 核心。U-Boot 仍然运行在 CPU0 中,继续加载剩余的 Bare-metal cpu0.bin 固件。流程框图如下:
 
-![Rockchip AMP 原文配图: 5.2.2.1 示例固件: HAL + HAL — 61](assets/zh-p061-fig01.png)
+![Rockchip AMP 原文配图: 5.2.2.1 示例固件: HAL + HAL — 61](assets/en-p063-fig01.webp)
 
 HAL + HAL 的打包文件 amp_linux.its 配置如下:
 
@@ -2146,7 +2146,7 @@ description = "FIT source file for rockchip AMP";
 
 使用 RTOS + Bare-metal 的启动方案时,前级 Bootloader 运行在 CPU0 上,先加载到 U-Boot 中, 读取 amp.img 固件,加载 cpu1.bin(RTOS固件)和 cpu2.bin、 cpu3.bin 2 个 Bare-metal 固件,并启动响应 CPU1, CPU2, CPU3 核心。U-Boot 继续运行在 CPU0 中,继续加载启动 Bare-metal 固件,即 cpu0.bin。流程框图如下:
 
-![Rockchip AMP 原文配图: 5.2.2.2 示例固件: RT-Thread + HAL — 63](assets/zh-p063-fig01.png)
+![Rockchip AMP 原文配图: 5.2.2.2 示例固件: RT-Thread + HAL — 63](assets/en-p066-fig01.webp)
 
 RT-Thread + HAL 的打包文件 amp_linux.its 配置如下:
 
@@ -2230,7 +2230,7 @@ description = "FIT source file for rockchip AMP";
 
 使用 Linux + 1个MCU 的启动方案,启动时,Bootloader 运行在 CPU0 上,先加载到 U-Boot。U-Boot 中,读取并启动 MCU 运行AMP 固件。U-Boot 继续运行在 CPU0 中,继续加载启动 Linux Kernel,Linux Kernel 再将 CPU1 、 CPU2、CPU3 启动起来。流程框图如下:
 
-![Rockchip AMP 原文配图: 5.3.1.1 示例固件: Kernel + mcu RT-Thread / HAL — 65](assets/zh-p065-fig01.png)
+![Rockchip AMP 原文配图: 5.3.1.1 示例固件: Kernel + mcu RT-Thread / HAL — 65](assets/en-p068-fig01.webp)
 
 Kernel + mcu RT-Thread / HAL 的打包文件 amp_linux.its 配置如下:
 
@@ -2531,31 +2531,31 @@ RPMsg 是在 VirtIO 上实现的一个消息传递机制,VirtIO 是一种用来�
 
 因此从整体框架上看,RPMsg 是由 Master Core 和 Remote Core 的核间中断,以及 vring0、vring1、vdev buffer 三段 Shared Memory 构成。
 
-![Rockchip AMP 原文配图: 6.3.1 标准框架 — 73](assets/zh-p073-fig01.png)
+![Rockchip AMP 原文配图: 6.3.1 标准框架 — 73](assets/en-p076-fig01.webp)
 
 #### 6.3.2 通信流程
 
 在 RPMsg 中,主-从核心通过中断和共享内存的方式进行通信,内存的管理由主核负责,在每个通信方向上都有 USED 和 AVAIL 两个缓冲区,这两个缓冲区可以按照 RPMsg 的消息格式分成一块一块,由这些内存块可以链接成一个环。
 
-![Rockchip AMP 原文配图: 6.3.2 通信流程 — 74](assets/zh-p074-fig01.png)
+![Rockchip AMP 原文配图: 6.3.2 通信流程 — 74](assets/en-p077-fig01.webp)
 
 因此当主核(Master Core)和从核(Remote Core)进行通信时:
 
 1. Master Core 发送时,从 vring0(USED) 中取得一块 buffer,再将消息按照 RPMsg 协议填充 2. 将处理好的内存 buffer 链接到 ving1(AVAIL) 3. 触发中断通知 Remote Core 有数据处理待处理
 
-![Rockchip AMP 原文配图: 6.3.2 通信流程 — 74](assets/zh-p074-fig02.png)
+![Rockchip AMP 原文配图: 6.3.2 通信流程 — 74](assets/en-p077-fig02.webp)
 
 类似的,当从核需要和主核进行通信时:
 
 1. 从核根据队列从 vring1(AVAIL) 中取得一块 buffer,再将消息按照 RPMsg 协议填充 2. 将处理好的内存 buffer 链接到 ving0(USED) 3. 触发中断通知 Master Core 有数据处理待处理
 
-![Rockchip AMP 原文配图: 6.3.2 通信流程 — 75](assets/zh-p075-fig01.png)
+![Rockchip AMP 原文配图: 6.3.2 通信流程 — 75](assets/en-p078-fig01.webp)
 
 完成消息传递后,释放使用的 buffer,并等待下一笔数据发送。从核发送时,与主核发送流程相反。通信过程中的共享数据放在 vdev buffer 中。
 
 RPMsg 每次发送的最大数据⻓度取决于 payload ⻓度,这个⻓度在SDK中默认为 512 Bytes,由于 RPMsg 还带有16 Bytes的数据头,因此一次性传输的最大数据量为 496 Bytes,详细可以参考 drivers/rpmsg/virtio_rpmsg_bus.c
 
-![Rockchip AMP 原文配图: 6.3.2 通信流程 — 75](assets/zh-p075-fig02.png)
+![Rockchip AMP 原文配图: 6.3.2 通信流程 — 75](assets/en-p078-fig02.webp)
 
 #### 6.3.3 RPMsg 适配
 
@@ -2563,7 +2563,7 @@ RPMsg 每次发送的最大数据⻓度取决于 payload ⻓度,这个⻓度在S
 
 Linux Kerne RPMsg 主要代码结构:
 
-![Rockchip AMP 原文配图: 6.3.3.1 Linux Kerne l适配 RPMsg — 76](assets/zh-p076-fig01.png)
+![Rockchip AMP 原文配图: 6.3.3.1 Linux Kerne l适配 RPMsg — 76](assets/en-p079-fig01.webp)
 
 kernel/drivers/rpmsg/rockchip_rpmsg_mbox.c 是注册在 Platform Bus 上的 driver,同时向 VirtIO Bus 注册 device。它是基于 mailbox 核间中断加 Shared Memory 底层驱动接口实现的物理层(Physical Layer)。
 
@@ -2620,7 +2620,7 @@ RPMsg-Lite 是第三方开源方案,结构与 Linux RPMsg 类似。
 
 RPMsg-Lite 主要代码结构:
 
-![Rockchip AMP 原文配图: 6.3.3.2 RPMsg-Lite 适配 — 78](assets/zh-p078-fig01.png)
+![Rockchip AMP 原文配图: 6.3.3.2 RPMsg-Lite 适配 — 78](assets/en-p081-fig01.webp)
 
 RPMsg-Lite 的实现可以分为三个组件,其中两个是可选的。核心组件位于 rpmsg_lite.c。两个可选组件用于实现接收阻塞 API(在 rpmsg_queue.c 中)和 Name Service endpoint,用来创建和声明终端节点(在 rpmsg_ns.c 中)。
 
@@ -2628,7 +2628,7 @@ RPMsg-Lite 的实现可以分为三个组件,其中两个是可选的。核心�
 
 移植部分为两个层:environment 和 platform。environment 将针对每个环境单独实现,如裸机环境 Bare-metal 在 rpmsg_env_bm.c 中实现,RT-Thread 环境在 rpmsg_env_rt_thread.c 中实现,当然,开发者也可以参考这部分代码,实现对指定 RTOS 的支持。platform 在 rpmsg_platform.c 中实现,主要实现中断配置和触发,如上文介绍, 可以在这一阶段使用不同的中断(MailBox或软中断)。如果存在 cache 或者共享内存地址的偏移,也需要在 platform 中进行具体的操作,RPMsg-Lite 可以参考:
 
-![Rockchip AMP 原文配图: 6.3.3.2 RPMsg-Lite 适配 — 79](assets/zh-p079-fig01.png)
+![Rockchip AMP 原文配图: 6.3.3.2 RPMsg-Lite 适配 — 79](assets/en-p082-fig01.webp)
 
 ##### 6.3.3.3 MCU RPMsg-Lite 适配
 
@@ -4389,7 +4389,7 @@ OpenOCD 开发包为 openocd_eclipse-2020-09.zip,将该压缩文件解压至指�
 
 FT232H 是 “Future Technology Devices International Ltd” 的一款芯片,它可以通过 USB 接口与计算机通信,提供 JTAG 和 SWD 的扩展能力。
 
-![Rockchip AMP 原文配图: 9.2.1.2 硬件连接 — 121](assets/zh-p121-fig01.png)
+![Rockchip AMP 原文配图: 9.2.1.2 硬件连接 — 121](assets/en-p125-fig01.webp)
 
 FT232H 小板如上图所示:
 
@@ -4412,7 +4412,7 @@ SWD 模式, 1、3、5 off,2、4、6 on JTAG 模式, 1、3、5 on,2、4、6 off �
 -c "adapter speed 15000"               # JTAG TCK 速率,单位KHz
 ```
 
-![Rockchip AMP 原文配图: 9.2.2 使用示例 — 122](assets/zh-p122-fig01.png)
+![Rockchip AMP 原文配图: 9.2.2 使用示例 — 122](assets/en-p126-fig01.webp)
 
 3. 进入 “Debug Configurations” 配置项,打开 Source 标签页,编辑 “Path Mapping: New Mapping” 项目,加入或修改 RK356x AMP SDK 的工程路径:
 
@@ -4421,13 +4421,13 @@ SWD 模式, 1、3、5 off,2、4、6 on JTAG 模式, 1、3、5 on,2、4、6 off �
 D:<AMP_SDK>\hal        # Windows 下用于 Debug 追踪的源代码的工程路径
 ```
 
-![Rockchip AMP 原文配图: 9.2.2 使用示例 — 122](assets/zh-p122-fig02.png)
+![Rockchip AMP 原文配图: 9.2.2 使用示例 — 122](assets/en-p126-fig02.webp)
 
 以上两个路径实际为同一路径,<AMP_SDK>/rk3562/hal/ 为解析符号表时需要的路径信息。 D:<AMP_SDK>\hal\ 为 Windows 下加载工程源代码的路径。同时需要保证下载到开发板的固件,与调试代码一致。
 
 4. 以上配置完成后,通过 “Debug Configurations” 下的 “Debug” 按钮开始进行调试。此时会在 “Debugger Console” 窗口显示调试信息:
 
-![Rockchip AMP 原文配图: 9.2.2 使用示例 — 123](assets/zh-p123-fig01.png)
+![Rockchip AMP 原文配图: 9.2.2 使用示例 — 123](assets/en-p127-fig01.webp)
 
 在 Console 窗口下通过以下命令分别加入 4 个 CPU 的 *.elf 文件:
 
@@ -4448,21 +4448,21 @@ D:<AMP_SDK>\hal        # Windows 下用于 Debug 追踪的源代码的工程路�
 
 Ozone 工具是一款常用的,且带有便捷图像界面的嵌入式调试工具,借助J-Link硬件,可以实现对代码的实时跟踪, 分步运行以及多断点触发等功能。官方地址:Ozone – The Performance Analyzer (segger.com)。官方提供商业使用许可和非商业使用许可两种模式,请用戶根据实际需求选择合适的许可模式,确保合法使用。
 
-![Rockchip AMP 原文配图: 9.3.1 Windows 环境搭建 — 124](assets/zh-p124-fig01.png)
+![Rockchip AMP 原文配图: 9.3.1 Windows 环境搭建 — 124](assets/en-p128-fig01.webp)
 
 以 RK3562 为例:
 
 1. 连接好 J-Link 设备和调试板子,打开 Ozone 软件,默认跳出工程配置选项,或者点击 File->New->New Project Wizard
 
-![Rockchip AMP 原文配图: 9.3.1 Windows 环境搭建 — 125](assets/zh-p125-fig01.png)
+![Rockchip AMP 原文配图: 9.3.1 Windows 环境搭建 — 125](assets/en-p129-fig01.webp)
 
-![Rockchip AMP 原文配图: 9.3.1 Windows 环境搭建 — 126](assets/zh-p126-fig01.png)
+![Rockchip AMP 原文配图: 9.3.1 Windows 环境搭建 — 126](assets/en-p130-fig01.webp)
 
 在红框位置中,选中连接的 J-Link 设备。
 
-![Rockchip AMP 原文配图: 9.3.1 Windows 环境搭建 — 127](assets/zh-p127-fig01.png)
+![Rockchip AMP 原文配图: 9.3.1 Windows 环境搭建 — 127](assets/en-p131-fig01.webp)
 
-![Rockchip AMP 原文配图: 9.3.1 Windows 环境搭建 — 128](assets/zh-p128-fig01.png)
+![Rockchip AMP 原文配图: 9.3.1 Windows 环境搭建 — 128](assets/en-p132-fig01.webp)
 
 2. 加载目标文件:使用 Ozone 的加载功能将目标文件(通常是生成的可执行文件)加载到调试器中。如果 RK HAL 代码仓库在 Linux 环境下,Ozone 调试工具安装在 Windows 环境下,需要先在 Windows 系统中对 Linux 路径做网络磁盘映射,例如将 Linux 系统中的 "/home/xxx" 映射到 Windows 系统中的 "Z:"。再在 Ozone 软件界面左下⻆命令行使用以下命令进行工程路径映射,其中参数 "/home/xxx" 为 Linux 环境挂载到 Windows 上使用的 Linux 路径,参数 "Z:" 则为对应的 Windows 路径。
 
@@ -4472,7 +4472,7 @@ Project.AddPathSubstitute "/home/xxx" "Z:"
 
 完成这一系列操作后能得到如下 Ozone 界面。
 
-![Rockchip AMP 原文配图: 9.3.1 Windows 环境搭建 — 129](assets/zh-p129-fig01.png)
+![Rockchip AMP 原文配图: 9.3.1 Windows 环境搭建 — 129](assets/en-p133-fig01.webp)
 
 红框位置是 Debug 开关,可以实现分步调试功能,也能在代码窗上直接加断点进行调试。
 
@@ -4749,7 +4749,7 @@ RTOS 使用中断延迟测试评估系统的响应时间和延迟。示例代码
 
 测试将输出测试结果,包括每个循环的当前延迟时间和最大延迟时间等。测试结果如下图:
 
-![Rockchip AMP 原文配图: 10.2.3 测试结果 — 136](assets/zh-p136-fig01.png)
+![Rockchip AMP 原文配图: 10.2.3 测试结果 — 136](assets/en-p140-fig01.webp)
 
 测试的输出包含了一些关键指标,如以下几个例子:
 

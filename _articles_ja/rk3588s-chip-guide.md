@@ -18,14 +18,14 @@ tags:
 - Sige7S
 - ArmSoM
 - Rockchip
-image: /assets/rk3588s/block-diagram.png
+image: /assets/rk3588s/block-diagram.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
 RK3588Sは、アプリケーション処理、グラフィック、ニューラルネットワークの推論、ビデオコーデック、カメラ処理を1 SoCに引き起こします。 ArmSoMは、アプリケーションプロトタイピング、またはカスタムキャリアのための** **Sige7Sシングルボードコンピュータ**、または**CM7Sシステムオンモジュール**の2つの方法を提供しています。
 
-![元のRK3588Sのブロック図](/assets/rk3588s/block-diagram.png)
+![元のRK3588Sのブロック図](/assets/rk3588s/block-diagram.webp)
 
 ## CPU、GPU、NPUのロールを分離 {#separate-the-roles-of-cpu-gpu-and-npu}
 

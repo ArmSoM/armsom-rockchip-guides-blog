@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p171.png
+image: /assets/rk3588-hardware-series/rk3588-en-p171.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ SoCでTX上で0Ωをリザーブし、PHYと1.5〜1.8kΩ MDIOプルアップでR
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588のイーサネット ハードウェア:GMAC、PHYおよびクロック方向・ 2-175](/assets/rk3588-hardware-series/rk3588-en-p171.png)](/assets/rk3588-hardware-series/rk3588-en-p171.png)
+[![RK3588のイーサネット ハードウェア:GMAC、PHYおよびクロック方向・ 2-175](/assets/rk3588-hardware-series/rk3588-en-p171.webp)](/assets/rk3588-hardware-series/rk3588-en-p171.webp)
 
 オリジナル・PDF 171・2-175
 

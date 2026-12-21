@@ -9,7 +9,7 @@ date: "2026-11-02"
 author: "ArmSoM"
 category: "ai"
 tags: ["RK182X", "RK1820", "RK1828", "RKNN3", "AI"]
-image: "/assets/rk182x/m2-dimensions.png"
+image: "/assets/rk182x/m2-dimensions.webp"
 ---
 
 RM182XMC0 is the RK182X M.2 Key M AI-coprocessor family: RM1820MC0 and RM1828MC0. This article organises the supplied two-page Rev1.0 brief's specifications, performance table, power, figures and ordering data for ArmSoM-platform evaluation. Source measurements are not ArmSoM tests.
@@ -46,13 +46,13 @@ Host, firmware, quantisation, output length, sampling, cooling and power-measure
 
 ## 4. Power and host wiring
 
-![Module and host connection, brief page2](/assets/rk182x/m2-host.png)
+![Module and host connection, brief page2](/assets/rk182x/m2-host.webp)
 
 **An additional12V input is required alongside M.2-slot3.3V.** The diagram connects PCIe0 EP to host RC through PCIe2.1 x1, with CLKREQ, optional WAKE, RESETN_IN/0Ω, optional SMBus/I2C, and fan PWM/tachometer. Key M does not make this an NVMe SSD or guarantee arbitrary-slot power/software compatibility.
 
 ## 5. Mechanical clearance
 
-![Bare module and cooling assembly dimensions](/assets/rk182x/m2-dimensions.png)
+![Bare module and cooling assembly dimensions](/assets/rk182x/m2-dimensions.webp)
 
 The bare module is22×80mm with6mm marked in side view. The cooled assembly is marked81mm long, 25mm wide and21.75mm high. Allow for wiring, mounting and airflow beyond the2280 board outline. This illustration is not a complete manufacturing-tolerance drawing.
 

@@ -14,7 +14,7 @@ tags:
 - CSI-2
 - RAW10
 image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions.webp
-social_image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions-share.png
+social_image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions-share.webp
 social_image_alt: OV9281 全分辨率 RAW10 在两条数据通道上传输的有效载荷计算
 ---
 

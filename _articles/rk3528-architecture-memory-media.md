@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige1"]
 tags: ["RK3528", "datasheet", "hardware design", "ArmSoM"]
-image: "/assets/datasheet-series-20261110/rk3528-datasheet-p14.png"
+image: "/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp"
 ---
 
 This article uses the specified datasheet revision. Values are vendor specifications, not ArmSoM measurements; no new hardware validation was performed. Check the actual silicon revision, board schematic, SDK/BSP, kernel and drivers. The explanations and editable tables assist reading; consult the original PDF for the complete specification and bit definitions not expanded here.
@@ -18,7 +18,7 @@ This article uses the specified datasheet revision. Values are vendor specificat
 **RK3528 · Rockchip RK3528 Datasheet V1.0-20230522.pdf · PDF 6–14.**
 
 
-[![RK3528 architecture: memory, 4K video and shared PHYs](/assets/datasheet-series-20261110/rk3528-datasheet-p14.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p14.png)
+[![RK3528 architecture: memory, 4K video and shared PHYs](/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp)
 
 *Original English figure, source PDF p. 14.*
 

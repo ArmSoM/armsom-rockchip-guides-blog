@@ -43,7 +43,7 @@ Slave Double Data Rate Serial Memory Controller (SLAVE DSMC) работает к
 
 <!-- Source EN PDF p.4, block 2 -->
 
-![Соединение двух RK3506 EVB в исходнике](/docs/rockchip-slave-dsmc/assets/en-p04-figure1.png)
+![Соединение двух RK3506 EVB в исходнике](/docs/rockchip-slave-dsmc/assets/en-p04-figure1.webp)
 
 <!-- Source EN PDF p.4, block 3 -->
 

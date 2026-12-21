@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p98.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p98.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -57,11 +57,11 @@ TX、直接RX接続、方向チェックでREFCLK配線の100nFを使用して�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576 PCIe デザイン: 根コンプレックスモード、共有PHYとエンドポイントパワー・2-87](/assets/rk3576-hardware-series-2/rk3576-en-p98.png)](/assets/rk3576-hardware-series-2/rk3576-en-p98.png)
+[![RK3576 PCIe デザイン: 根コンプレックスモード、共有PHYとエンドポイントパワー・2-87](/assets/rk3576-hardware-series-2/rk3576-en-p98.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p98.webp)
 
 オリジナル・PDF 98・2-87
 
-[![RK3576 PCIeの設計:根コンプレックス モード、共有PHYsおよびエンドポイント パワー・2-90](/assets/rk3576-hardware-series-2/rk3576-en-p99.png)](/assets/rk3576-hardware-series-2/rk3576-en-p99.png)
+[![RK3576 PCIeの設計:根コンプレックス モード、共有PHYsおよびエンドポイント パワー・2-90](/assets/rk3576-hardware-series-2/rk3576-en-p99.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p99.webp)
 
 オリジナル・PDF 99・2-90
 

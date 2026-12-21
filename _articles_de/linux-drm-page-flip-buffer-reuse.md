@@ -14,8 +14,8 @@ tags:
 - DRM
 - KMS
 - page flip
-image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png
-social_image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png
+image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp
+social_image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp
 social_image_alt: Der Flip schaltet von A auf B. Erst nach dem passenden Ereignis wird A wieder frei.
 ---
 
@@ -27,7 +27,7 @@ A wird ausgelesen, B ist fertig gezeichnet. Einen normalen, zur Austastlücke sy
 
 Den Auftrag mit einer Framenummer kennzeichnen und das zugehörige Ereignis für denselben CRTC verarbeiten. Nun dient B als Bildquelle, A darf im Beispiel wieder beschrieben werden. Das setzt getrennten Speicher voraus. Weitere CRTCs, Planes oder Geräte können A unabhängig davon länger benötigen.
 
-![Der Flip schaltet von A auf B. Erst nach dem passenden Ereignis wird A wieder frei.](/assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png)
+![Der Flip schaltet von A auf B. Erst nach dem passenden Ereignis wird A wieder frei.](/assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp)
 
 *Der Flip schaltet von A auf B. Erst nach dem passenden Ereignis wird A wieder frei.*
 

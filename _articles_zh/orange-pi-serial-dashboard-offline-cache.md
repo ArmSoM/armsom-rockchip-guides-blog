@@ -14,7 +14,7 @@ tags:
 - 香橙派
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 先决定每条采样记录的唯一标识，再设计本地队列和服务端确认，才能避免重复点或中间缺段。
@@ -33,7 +33,7 @@ image: /assets/rk3506/forge1.jpg
 
 ## 板卡与技术资料
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 硬件与接口手册](https://docs.armsom.org/zh/armsom-forge1) · [Forge1 产品页](https://www.armsom.org/product-page/forge1)
 - [Orange Pi 官方系统构建仓库](https://github.com/orangepi-xunlong/orangepi-build)

@@ -428,7 +428,7 @@ RGMII interfaces require the configuration of Delayline. The common practice is 
 
 <!-- Source EN PDF p.11, unit 45 -->
 
-![MAC-to-MAC TXC/TXD phase waveform — source EN PDF p.11](/docs/rockchip-mac-to-mac/assets/en-p11-figure1.png)
+![MAC-to-MAC TXC/TXD phase waveform — source EN PDF p.11](/docs/rockchip-mac-to-mac/assets/en-p11-figure1.webp)
 
 *MAC-to-MAC TXC/TXD phase waveform — source EN PDF p.11.*
 

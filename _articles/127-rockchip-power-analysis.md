@@ -34,7 +34,7 @@ Generally all modules inside SoC have digital logic part and IO part. The digita
 
 VD_GPU: including GPU, the power consumption is relatively large, so separate a voltage domain. VD_PMU: including PMU, SRAM, GPIO, PVTM and other modules relating to suspend and resume process. The block diagram is as below:
 
-![RK3399 voltage and power domains](/docs/rockchip-power-analysis/assets/en-p005-figure-01.png)
+![RK3399 voltage and power domains](/docs/rockchip-power-analysis/assets/en-p005-figure-01.webp)
 
 *RK3399 voltage and power domains*
 
@@ -42,7 +42,7 @@ VD_GPU: including GPU, the power consumption is relatively large, so separate a 
 
 The external power supplies of the SoC mainly comprise DCDC and LDO. DCDC usually means a switching supply with high conversion efficiency; the source prints its efficiency as 80%90% without a clear separator. Use DCDC to improve efficiency at high currents. With LDO, input current equals output current, so efficiency is output voltage/input voltage. For 3.8V input and 1.0V output, efficiency is 1V/3.8V=26.3%, which is low. In the RK3126+RK816 scheme, the four RK816 BUCK outputs supply ARM, LOG, DDR and IO because these currents are relatively large (BUCK is a step-down DCDC). Its six LDOs supply PLL, PHY and peripherals with usually smaller currents. The diagram follows.
 
-![RK3126 and RK816 power supply](/docs/rockchip-power-analysis/assets/en-p006-figure-01.png)
+![RK3126 and RK816 power supply](/docs/rockchip-power-analysis/assets/en-p006-figure-01.webp)
 
 *RK3126 and RK816 power supply*
 
@@ -75,7 +75,7 @@ cat /sys/class/thermal/thermal_zone0/temp
 
 Series connect a resistor R in the circuit to measure the voltage difference U between two sides of the resistor, then the current I=U/R. Generally here we use the resistor with 0.01 ohm,but you need to adjust the resistance according to the current. Take RK3399 EVB board as example, by this method, series connect 0.01 ohm resistor to the output of VDD_CPU_B, VDD_CPU_L, VCC_1V8 and VCC_DDR, as shown in below picture:
 
-![RK3399 EVB current measurement circuit](/docs/rockchip-power-analysis/assets/en-p007-figure-01.png)
+![RK3399 EVB current measurement circuit](/docs/rockchip-power-analysis/assets/en-p007-figure-01.webp)
 
 *RK3399 EVB current measurement circuit*
 
@@ -83,13 +83,13 @@ Series connect a resistor R in the circuit to measure the voltage difference U b
 
 As there are many channels of power required to be measured, use multi-channel voltage/current collector can effectively improve the testing efficiency. PowerMeterage is the voltage/current collection tool developed by RockChip and it can measure 20 channels of power consumption data at the same time. The interface is as below:
 
-![PowerMeterage source interface example](/docs/rockchip-power-analysis/assets/en-p008-figure-01.png)
+![PowerMeterage source interface example](/docs/rockchip-power-analysis/assets/en-p008-figure-01.webp)
 
 *PowerMeterage source interface example*
 
 The hardware connection of PowerMeterage is as below:
 
-![PowerMeterage hardware connection](/assets/localized/figures/en/53535584b41b635e6817.png)
+![PowerMeterage hardware connection](/assets/localized/figures/en/53535584b41b635e6817.webp)
 
 *PowerMeterage hardware connection*
 

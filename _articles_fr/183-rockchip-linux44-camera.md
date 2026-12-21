@@ -1007,7 +1007,7 @@ Comme indiqué ci-dessus, d'abord le service stop, définissez les variables d'e
 
 <!-- en PDF p.24; unit 167 -->
 
-![Chiffre technique source · EN PDF p.24](/docs/rockchip-linux44-camera/assets/en-p024-vector-01.png)
+![Chiffre technique source · EN PDF p.24](/docs/rockchip-linux44-camera/assets/en-p024-vector-01.webp)
 
 ### 4.3 Fonction d'accélération de chargement XML {#43-xml-loading-acceleration-function}
 
@@ -1375,7 +1375,7 @@ Le code de Mipi Dphy est situé dans drivers/phy/rockchip/phy-rockchip-mipi-rx.c
 
 <!-- en PDF p.31; unit 216 -->
 
-![Chiffre technique source · EN PDF p.31](/docs/rockchip-linux44-camera/assets/en-p031-vector-01.png)
+![Chiffre technique source · EN PDF p.31](/docs/rockchip-linux44-camera/assets/en-p031-vector-01.webp)
 
 Application Espace utilisateur
 

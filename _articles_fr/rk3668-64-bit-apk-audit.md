@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "android"
 products: []
 tags: ["RK3668", "Android", "APK", "arm64-v8a"]
-image: "/assets/rk3668-rel02/en/page-4.png"
-social_image: "/assets/rk3668-rel02/en/page-4.png"
+image: "/assets/rk3668-rel02/en/page-4.webp"
+social_image: "/assets/rk3668-rel02/en/page-4.webp"
 social_image_alt: "Architecture CPU et prise en charge des applications selon RK3668 REL02"
 ---
 
 Si votre application Android utilise un SDK caméra propriétaire, demandez rapidement sa version `arm64-v8a`. La présentation RK3668 Application REL02 de Rockchip décrit une plateforme exclusivement 64 bits. Recompiler un écran Java ou Kotlin ne convertit ni une bibliothèque native 32 bits ni un exécutable auxiliaire livré avec l’application. [Rockchip RK3668 Application REL02](https://blog.armsom.org/downloads/rk3668/RK3668-SoC-Application-REL02-20261009.pdf)
 
 
-![Architecture CPU et prise en charge des applications selon RK3668 REL02](/assets/rk3668-rel02/en/page-4.png)
+![Architecture CPU et prise en charge des applications selon RK3668 REL02](/assets/rk3668-rel02/en/page-4.webp)
 
 ## Examiner le paquet réellement distribué
 

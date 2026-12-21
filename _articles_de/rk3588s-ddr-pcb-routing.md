@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/17b5d4e3f26ab06694ca.png"
+image: "/assets/localized/figures/en/17b5d4e3f26ab06694ca.webp"
 ---
 
 
@@ -45,11 +45,11 @@ Bei LPDDR5 gelten DQ/DM zu DQS/WCLK im Byte ≤25mil, Adresse/Steuerung zu CLK �
 
 Für diese Reihe liegt kein entsprechendes englisches Designhandbuch vor. Alle vier Fassungen nutzen chinesische Originalausschnitte mit lokalisierten Beschriftungen. Bilder lassen sich in voller Auflösung öffnen; Text und Parametertabellen bleiben kopierbar. Seitenangaben beziehen sich auf physische PDF-Seiten.
 
-[![RK3588S-DDR-Routing: Längen- und Laufzeitabgleich · 3-85](/assets/localized/figures/en/17b5d4e3f26ab06694ca.png)](/assets/localized/figures/en/17b5d4e3f26ab06694ca.png)
+[![RK3588S-DDR-Routing: Längen- und Laufzeitabgleich · 3-85](/assets/localized/figures/en/17b5d4e3f26ab06694ca.webp)](/assets/localized/figures/en/17b5d4e3f26ab06694ca.webp)
 
 Chinesisches Original · PDF 200 · 3-85
 
-[![RK3588S-DDR-Routing: Längen- und Laufzeitabgleich · 3-91](/assets/localized/figures/en/e98a377c14e581138ca4.png)](/assets/localized/figures/en/e98a377c14e581138ca4.png)
+[![RK3588S-DDR-Routing: Längen- und Laufzeitabgleich · 3-91](/assets/localized/figures/en/e98a377c14e581138ca4.webp)](/assets/localized/figures/en/e98a377c14e581138ca4.webp)
 
 Chinesisches Original · PDF 203 · 3-91
 

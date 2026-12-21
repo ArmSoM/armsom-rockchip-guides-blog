@@ -125,7 +125,7 @@ Linux カーネル 4.19
 
 RV1126/RV1109 および RK356X プラットフォームでは、VICAP と ISP は 2 つの独立したイメージ処理 IP です。VICAP によって収集された画像が ISP によって処理されている場合は、VICAP 対応するインタフェースの v4l2 サブデバイスは、ISP に対応するノードへのリンクをドライバーレベルで生成する必要があります。 、 ISP ドライバーにパラメーターを提供するには、ISP ドライバが使用するためのパラメーターを提供します。ISP ドライバーの説明と RKISP ドライバーのドライバーの RCAP 説明と、ICAP ガイドの構成図は、ISP の特定のブロックとして参照してください。
 
-![オリジナル英語図1、PDFページ7](/docs/rockchip-vi-driver/assets/en-p7-X177.jpg)
+![オリジナル英語図1、PDFページ7](/docs/rockchip-vi-driver/assets/en-p7-X177.webp)
 
 *オリジナルの英語図 1、PDF ページ 7*
 
@@ -172,11 +172,11 @@ RKISP ドライバーは、主に v4l2/メディア フレームワークに基�
 
 RKISP2はHDR 3フレームまたは2フレーム モードを出力するためにMIPIセンサーを受信するサポートします、ハードウェアは3か2のdmatxを通してDDRにデータを収集し、そして3か2のdmarxを通してISPを読み、ISPは3か2フレームの統合を、ドライブ チェーンします道は次のとおりです:
 
-![オリジナル英語図3、PDFページ10](/docs/rockchip-vi-driver/assets/en-p10-X190.png)
+![オリジナル英語図3、PDFページ10](/docs/rockchip-vi-driver/assets/en-p10-X190.webp)
 
 *オリジナルの英語の図 3、PDF ページ 10*
 
-![オリジナル英語図4、PDFページ10](/docs/rockchip-vi-driver/assets/en-p10-X191.png)
+![オリジナル英語図4、PDFページ10](/docs/rockchip-vi-driver/assets/en-p10-X191.webp)
 
 *オリジナルの英語の図 4、PDF ページ 10*
 
@@ -210,7 +210,7 @@ RK356Xチップでは、VICAPは1つのコアしかなく、2つのインター�
 
 次の図は、RKVICAP によって駆動されるデバイスのトポロジを示しています。
 
-![オリジナル英語図5、PDFページ12](/docs/rockchip-vi-driver/assets/en-p12-X201.jpg)
+![オリジナル英語図5、PDFページ12](/docs/rockchip-vi-driver/assets/en-p12-X201.webp)
 
 *オリジナルの英語の図 5、PDF ページ 12*
 
@@ -3806,7 +3806,7 @@ SPI 制御ドライバーチップでは、デバイスドライバの移植に 
 
 1.2) pwm の設定を取得します。モーターの制御方法によると、AB フェーズの相差は 90 度です。これは B フェーズの PWM 設定の中心を一直線に並べることによって達成することができます。 dts pwm ノードで中心整列を設定します。 詳細は、seeMP6507 デバイス登録(DTS)。
 
-![オリジナル英語図6、PDFページ85](/docs/rockchip-vi-driver/assets/en-p85-X457.png)
+![オリジナル英語図6、PDFページ85](/docs/rockchip-vi-driver/assets/en-p85-X457.webp)
 
 *オリジナルの英語の図 6、PDF ページ 85*
 
@@ -3887,7 +3887,7 @@ v4l2 サブデバイス: v4l2_i2c_subdev_init は、ドライバは、ユーザ�
 
 3.1 台形曲線 図のように、単純に等間隔・等速度で加減速することができます。
 
-![オリジナル英語図7、PDFページ86](/docs/rockchip-vi-driver/assets/en-p86-X460.png)
+![オリジナル英語図7、PDFページ86](/docs/rockchip-vi-driver/assets/en-p86-X460.webp)
 
 *オリジナルの英語の図 7、PDF ページ 86*
 
@@ -3895,7 +3895,7 @@ v4l2 サブデバイス: v4l2_i2c_subdev_init は、ドライバは、ユーザ�
 
 台形加速度が理想的でない場合は、S 字加速度を考慮できます。次の式を参照できます。 Speed = Vmin + ((Vmax-Vmin) / (1 + exp(-fac * (i-Num) / Num));    このうち、Vmin はモーターの始動速度を指します。 Vmax はモーターの目標速度を指します。 fac は曲線係数で、一般に 4 ～ 6 の範囲で、値が大きいほど曲線の中央が急になります。 i は速度セグメント番号です。加速するために 32 セグメントに分割する場合、値は 0 ～ 31 です。 Num は速度セグメント数の半分です。 32 セグメントに分割すると、num は 16
 
-![オリジナル英語図8、PDFページ87](/docs/rockchip-vi-driver/assets/en-p87-X463.png)
+![オリジナル英語図8、PDFページ87](/docs/rockchip-vi-driver/assets/en-p87-X463.webp)
 
 *オリジナルの英語の図 8、PDF ページ 87*
 
@@ -5303,7 +5303,7 @@ media-ctl コマンドを使用してトポロジを出力し、パイプライ�
 
 非コンパクトタイプとは、センサーから出力された raw10 および raw12 データを 16 ビットで上位ビットに揃えて保存することを指します。メモリ内の raw12 データの格納配置については、4 バイトのメモリ セグメントを例として、データの格納方法は次のとおりです。
 
-![オリジナル英語図9、PDFページ120](/docs/rockchip-vi-driver/assets/en-p120-X579.png)
+![オリジナル英語図9、PDFページ120](/docs/rockchip-vi-driver/assets/en-p120-X579.webp)
 
 *オリジナルの英語の図 9、PDF ページ 120*
 
@@ -5311,7 +5311,7 @@ media-ctl コマンドを使用してトポロジを出力し、パイプライ�
 
 メモリ内の raw12 データの格納配置については、4 バイトのメモリ セグメントを例として、データの格納方法は次のとおりです。
 
-![オリジナル英語図10、PDFページ120](/docs/rockchip-vi-driver/assets/en-p120-X580.png)
+![オリジナル英語図10、PDFページ120](/docs/rockchip-vi-driver/assets/en-p120-X580.webp)
 
 *オリジナルの英語図 10、PDF ページ 120*
 

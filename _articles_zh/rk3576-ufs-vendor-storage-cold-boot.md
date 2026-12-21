@@ -15,8 +15,8 @@ tags:
 - RK3576
 - UFS
 - Vendor Storage
-image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.png
-social_image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.png
+image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.webp
+social_image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.webp
 social_image_alt: 示例中标记 B 仅在本次运行可见，冷启动后的首次读数仍为 A。
 ---
 
@@ -34,7 +34,7 @@ Boot 1   UFS → RAM     read = A
 Boot 2   UFS → RAM     read = A
 ```
 
-![示例中标记 B 仅在本次运行可见，冷启动后的首次读数仍为 A。](/assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.png)
+![示例中标记 B 仅在本次运行可见，冷启动后的首次读数仍为 A。](/assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.webp)
 
 *示例中标记 B 仅在本次运行可见，冷启动后的首次读数仍为 A。*
 

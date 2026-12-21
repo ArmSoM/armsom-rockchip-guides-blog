@@ -42,7 +42,7 @@ Cet article conserve le corps technique complet du chinois RK-PC-YF-133 / V2.2.0
 
 <!-- Chinese PDF p.6 -->
 
-![1.1 Rôle du chargeur pendant la programmation: chiffre original chinois, page 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-01.png)
+![1.1 Rôle du chargeur pendant la programmation: chiffre original chinois, page 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-01.webp)
 
 *1.1 Rôle du chargeur pendant la programmation : figure originale chinoise, page 6*
 
@@ -56,7 +56,7 @@ Interface de l'outil & #160;:
 
 <!-- Chinese PDF p.6 -->
 
-![1.2 Erreurs d'outil Flash: chiffre original chinois, page 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-02.png)
+![1.2 Erreurs d'outil Flash: chiffre original chinois, page 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-02.webp)
 
 *1.2 Erreurs d'outil Flash: chiffre original chinois, page 6*
 
@@ -248,7 +248,7 @@ Outil Android: export firmware en mode maskrom:
 
 <!-- Chinese PDF p.9 -->
 
-![1.7.1 Image d'exportation: figure originale chinoise, page 9](/docs/rockchip-storage-faq/assets/cn-p009-figure-01.png)
+![1.7.1 Image d'exportation: figure originale chinoise, page 9](/docs/rockchip-storage-faq/assets/cn-p009-figure-01.webp)
 
 *1.7.1 Image d'exportation: figure originale chinoise, page 9*
 
@@ -283,7 +283,7 @@ Trousse d'outils :
 
 <!-- Chinese PDF p.10 -->
 
-![1.7.1 Image d'exportation: figure originale chinoise, page 10](/assets/localized/figures/en/3007267b7d3b037cd7ae.png)
+![1.7.1 Image d'exportation: figure originale chinoise, page 10](/assets/localized/figures/en/3007267b7d3b037cd7ae.webp)
 
 *1.7.1 Image d'exportation: figure originale chinoise, page 10*
 
@@ -297,7 +297,7 @@ Un chargeur spécial se terminant par dump_all.bin exporte des informations flas
 
 <!-- Chinese PDF p.11 -->
 
-![1.7.2 Tout pour mémoire: chiffre original chinois, page 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-01.png)
+![1.7.2 Tout pour mémoire: chiffre original chinois, page 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-01.webp)
 
 *1.7.2 Tout pour mémoire: chiffre original chinois, page 11*
 
@@ -311,7 +311,7 @@ Un chargeur spécial se terminant par stress_test.bin effectue un test de contra
 
 <!-- Chinese PDF p.11 -->
 
-![1.7.3 Test de stress éclair: figure originale chinoise, page 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-02.png)
+![1.7.3 Test de stress éclair: figure originale chinoise, page 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-02.webp)
 
 *1.7.3 Essai de stress éclair : figure originale chinoise, page 11*
 
@@ -325,7 +325,7 @@ Un chargeur spécial se terminant par erase_all.bin efface toutes les données f
 
 <!-- Chinese PDF p.12 -->
 
-![1.7.4 Effacement des éclairs : figure originale chinoise, page 12](/docs/rockchip-storage-faq/assets/cn-p012-figure-01.png)
+![1.7.4 Effacement des éclairs : figure originale chinoise, page 12](/docs/rockchip-storage-faq/assets/cn-p012-figure-01.webp)
 
 *1.7.4 Effacement du flash : figure originale chinoise, page 12*
 
@@ -1131,7 +1131,7 @@ Outil Android :
 
 <!-- Chinese PDF p.25 -->
 
-![3.3 Perte de dommages ou de firmware EMMC après utilisation: chiffre original chinois, page 25](/docs/rockchip-storage-faq/assets/cn-p025-figure-01.png)
+![3.3 Perte de dommages ou de firmware EMMC après utilisation: chiffre original chinois, page 25](/docs/rockchip-storage-faq/assets/cn-p025-figure-01.webp)
 
 *3.3 Perte de dommages ou de firmware EMMC après utilisation: chiffre original chinois, page 25*
 
@@ -1195,7 +1195,7 @@ Problème de PCB : si tous les échantillons échouent, soupçonnez le PCB, par 
 
 <!-- Chinese PDF p.27 -->
 
-![3.4 L'EMMC reste en maskrom après mise à jour: chiffre original chinois, page 27](/docs/rockchip-storage-faq/assets/cn-p027-figure-01.png)
+![3.4 L'EMMC reste en maskrom après mise à jour: chiffre original chinois, page 27](/docs/rockchip-storage-faq/assets/cn-p027-figure-01.webp)
 
 *3.4 L'EMMC reste en maskrom après mise à jour: figure originale chinoise, page 27*
 
@@ -1333,7 +1333,7 @@ Si la réduction de vitesse ou l'utilisation d'une seule ligne aide, mesurez la 
 
 <!-- Chinese PDF p.30 -->
 
-![4.8 Interfaces U-Boot MTD contre mtd_block: chiffre original chinois, page 30](/assets/localized/figures/en/e198efb8bae5d31e1463.png)
+![4.8 Interfaces U-Boot MTD contre mtd_block: chiffre original chinois, page 30](/assets/localized/figures/en/e198efb8bae5d31e1463.webp)
 
 *4.8 Interfaces U-Boot MTD contre mtd_block : figure originale chinoise, page 30*
 
@@ -1401,7 +1401,7 @@ Rappel des faits:
 
 <!-- Chinese PDF p.31 -->
 
-![5.3 La configuration/la durée de la retenue de l'IPSF n'est pas mesurée: chiffre original chinois, page 31](/docs/rockchip-storage-faq/assets/cn-p031-figure-01.png)
+![5.3 La configuration/la durée de la retenue de l'IPSF n'est pas mesurée: chiffre original chinois, page 31](/docs/rockchip-storage-faq/assets/cn-p031-figure-01.webp)
 
 *5.3 La configuration/la durée de la retenue de l'IPF n'est pas mesurée : chiffre original chinois, page 31*
 
@@ -1608,7 +1608,7 @@ Supposons que l'image - - contient uniquement des données :
 
 <!-- Chinese PDF p.35 -->
 
-![7.3 Le programmeur SLC NAND ne supporte pas les images de master-device: figure originale chinoise, page 35](/docs/rockchip-storage-faq/assets/cn-p035-figure-01.png)
+![7.3 Le programmeur SLC NAND ne supporte pas les images de master-device: figure originale chinoise, page 35](/docs/rockchip-storage-faq/assets/cn-p035-figure-01.webp)
 
 *7.3 Le programmeur SLC NAND ne supporte pas les images de master-device: figure originale chinoise, page 35*
 
@@ -1626,7 +1626,7 @@ OOB (metadata et BCH) est ajouté lors de la création d'images. Configurez l'im
 
 <!-- Chinese PDF p.36 -->
 
-![7.4 Les images du programmeur SLC NAND contiennent des données plus OOB: chiffre original chinois, page 36](/assets/localized/figures/en/04fe51724e6183e4d7bc.png)
+![7.4 Les images du programmeur SLC NAND contiennent des données plus OOB: chiffre original chinois, page 36](/assets/localized/figures/en/04fe51724e6183e4d7bc.webp)
 
 *7.4 Les images du programmeur SLC NAND contiennent des données plus OOB: chiffre original chinois, page 36*
 
@@ -1640,7 +1640,7 @@ OOB (metadata et BCH) est ajouté par le contrôleur; l'image programmée par l'
 
 <!-- Chinese PDF p.37 -->
 
-![7.5 Les images SLC NAND SDK contiennent des données sans OOB: chiffre original chinois, page 37](/assets/localized/figures/en/371bfa6a27194ec1ba0f.png)
+![7.5 Les images SLC NAND SDK contiennent des données sans OOB: chiffre original chinois, page 37](/assets/localized/figures/en/371bfa6a27194ec1ba0f.webp)
 
 *7.5 Les images SLC NAND SDK contiennent des données sans OOB: chiffre original chinois, page 37*
 
@@ -1654,7 +1654,7 @@ RK SDK parallèle SLC NAND utilise le module BCH de contrôle hôte pour ECC, co
 
 <!-- Chinese PDF p.37 -->
 
-![7.6 Mise en page du logiciel SLC NAND ECC: figure originale chinoise, page 37](/docs/rockchip-storage-faq/assets/cn-p037-figure-02.png)
+![7.6 Mise en page du logiciel SLC NAND ECC: figure originale chinoise, page 37](/docs/rockchip-storage-faq/assets/cn-p037-figure-02.webp)
 
 *7.6 Mise en page du logiciel SLC NAND ECC: figure originale chinoise, page 37*
 
@@ -1955,7 +1955,7 @@ Optimisation : un SPI NAND instable peut affecter de façon destructrice la BBT 
 
 <!-- Chinese PDF p.43 -->
 
-![8.5 Protection pour SPI NAND BBT stocké en flash: figure originale chinoise, page 43](/docs/rockchip-storage-faq/assets/cn-p043-figure-01.png)
+![8.5 Protection pour SPI NAND BBT stocké en flash: figure originale chinoise, page 43](/docs/rockchip-storage-faq/assets/cn-p043-figure-01.webp)
 
 *8.5 Protection pour SPI NAND BBT stockée en flash: figure originale chinoise, page 43*
 
@@ -2035,7 +2035,7 @@ Raison: le contrôleur SPI-flash n'a pas d'ECC intégré et dépend donc de l'EC
 
 <!-- Chinese PDF p.45 -->
 
-![8.7 Les images SPI NAND SDK contiennent des données sans OOB: figure originale chinoise, page 45](/assets/localized/figures/en/4c460ba5971c7f506519.png)
+![8.7 Les images SPI NAND SDK contiennent des données sans OOB: figure originale chinoise, page 45](/assets/localized/figures/en/4c460ba5971c7f506519.webp)
 
 *8.7 Les images SPI NAND SDK contiennent des données sans OOB: figure originale chinoise, page 45*
 

@@ -541,7 +541,7 @@ Android14 benötigt den USB-Treiber DriverAssitant V5.1.1; das Update ist im Wer
 RKTools/windows/AndroidTool/AndroidTool_Release_v3.28
 ```
 
-![Technische Originalabbildung 1](/docs/rockchip-rk3576-android14-sdk/assets/en-p014-figure-01.png)
+![Technische Originalabbildung 1](/docs/rockchip-rk3576-android14-sdk/assets/en-p014-figure-01.webp)
 
 Flash-Werkzeug unter Linux: Für RK3576 ist Linux Upgrade Tool ab Version 2.30 erforderlich. Pfad: `RKTools/linux/Linux_Upgrade_Tool/Linux_Upgrade_Tool_v2.30`.
 
@@ -631,7 +631,7 @@ fastboot flash odm odm.img
 
 Nach dem Wechsel zu fastbootd erscheinen Geräteinformationen auf dem Bildschirm:
 
-![Technische Originalabbildung 2](/docs/rockchip-rk3576-android14-sdk/assets/en-p016-figure-01.png)
+![Technische Originalabbildung 2](/docs/rockchip-rk3576-android14-sdk/assets/en-p016-figure-01.webp)
 
 Bei nicht dynamischen Partitionen fastboot im Bootloader verwenden:
 
@@ -851,15 +851,15 @@ Für zeitnahe Patch-Benachrichtigungen per E-Mail abonnieren: Schritt 1 — mit 
 
 Schritt 2 — das eigene Konto öffnen.
 
-![Technische Originalabbildung 3](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-01.png)
+![Technische Originalabbildung 3](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-01.webp)
 
 Schritt 3 — den Benachrichtigungstyp wählen. Im abgebildeten E-Mail-Auswahlfeld alle Benachrichtigungen für ausgewählte Projekte einstellen.
 
-![Technische Originalabbildung 4](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-02.png)
+![Technische Originalabbildung 4](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-02.webp)
 
 Schritt 4 — das abgebildete Patch-Projekt auswählen und speichern.
 
-![Technische Originalabbildung 5](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-03.png)
+![Technische Originalabbildung 5](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-03.webp)
 
 Nach erfolgreichem Abonnement kommen Benachrichtigungen über Rockchip-Patches an die bei Redmine registrierte E-Mail-Adresse.
 
@@ -1322,7 +1322,7 @@ df。
 
 DeviceTest prüft in der Fabrik das vollständige Gerät, vor allem die Peripherie nach dem Zusammenbau. Im SDK startet es über 000.= im Taschenrechner, wie unten gezeigt.
 
-![Technische Originalabbildung 6](/docs/rockchip-rk3576-android14-sdk/assets/en-p030-figure-01.png)
+![Technische Originalabbildung 6](/docs/rockchip-rk3576-android14-sdk/assets/en-p030-figure-01.webp)
 
 Die gewünschte Peripherie auswählen und mit TEST CHECKED nacheinander testen. Bei Erfolg pass, sonst failed wählen; das Gesamtergebnis erscheint am Bildschirm. Rot kennzeichnet Fehler, andere Einträge Erfolge. Die Fertigung kann anhand dieser Ergebnisse reparieren. Für Anpassungen den Quellcode beim FAE anfragen.
 
@@ -1340,7 +1340,7 @@ RKTools\windows\DriverAssitant_v5.1.1.zip
 
 RKTools/windows/AndroidTool/AndroidTool_Release_v3.28.zip. Das Werkzeug wird regelmäßig aktualisiert; passende Aktualisierungen synchronisieren.
 
-![Technische Originalabbildung 7](/docs/rockchip-rk3576-android14-sdk/assets/en-p031-figure-01.png)
+![Technische Originalabbildung 7](/docs/rockchip-rk3576-android14-sdk/assets/en-p031-figure-01.webp)
 
 ##### Linux-Version
 
@@ -2279,7 +2279,7 @@ SN muss mit einem Buchstaben beginnen und darf höchstens 14 Byte lang sein.
 
 Beispiel eines Fehlerprotokolls:
 
-![Technische Originalabbildung 8](/docs/rockchip-rk3576-android14-sdk/assets/en-p050-figure-01.png)
+![Technische Originalabbildung 8](/docs/rockchip-rk3576-android14-sdk/assets/en-p050-figure-01.webp)
 
 Ursache: zu alte System-LZ4-Version; erforderlich ist mindestens 1.8.3.
 
@@ -2444,11 +2444,11 @@ ssh-keygen -t rsa -C "user@host"
 
 user@host durch die eigene E-Mail-Adresse ersetzen.
 
-![Technische Originalabbildung 9](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-01.png)
+![Technische Originalabbildung 9](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-01.webp)
 
 Nach erfolgreicher Ausführung entstehen die Schlüsseldateien im eigenen Verzeichnis.
 
-![Technische Originalabbildung 10](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-02.png)
+![Technische Originalabbildung 10](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-02.webp)
 
 Privaten id_rsa und Passwort schützen; nur den öffentlichen id_rsa.pub an die SDK-Serververwaltung senden.
 
@@ -2482,7 +2482,7 @@ sonst entstehen Berechtigungs- und Schlüsselverwaltungsprobleme.
 
 Das historische Quellenverfahren kopiert den privaten id_rsa nach ~/.ssh/id_rsa eines weiteren vertrauenswürdigen Geräts. Dies vergrößert den Risikobereich; Übertragung und Berechtigungen schützen. Bei falschem privaten Schlüssel erscheint folgende Meldung; den korrekten Schlüssel verwenden.
 
-![Technische Originalabbildung 11](/docs/rockchip-rk3576-android14-sdk/assets/en-p055-figure-01.png)
+![Technische Originalabbildung 11](/docs/rockchip-rk3576-android14-sdk/assets/en-p055-figure-01.webp)
 
 Nach Ergänzen des richtigen Schlüssels kann git die Quellen klonen:
 
@@ -2508,7 +2508,7 @@ SSH gemäß ssh_config-Dokumentation konfigurieren.
 ~$ man ssh_config
 ```
 
-![Technische Originalabbildung 13](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-01.png)
+![Technische Originalabbildung 13](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-01.webp)
 
 Folgende Befehle konfigurieren SSH für den aktuellen Benutzer.
 
@@ -2519,7 +2519,7 @@ Folgende Befehle konfigurieren SSH für den aktuellen Benutzer.
 
 Das Beispiel legt ~/.ssh1/id_rsa als alternativen privaten Schlüssel fest, um zwischen Schlüsseln zu wählen.
 
-![Technische Originalabbildung 14](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-02.png)
+![Technische Originalabbildung 14](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-02.webp)
 
 ### B-5. Schlüsselberechtigungen verwalten
 

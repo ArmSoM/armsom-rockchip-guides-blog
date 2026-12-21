@@ -17,7 +17,7 @@ tags:
 - Sige7S
 - ArmSoM
 - Rockchip
-image: /assets/rk3588s/block-diagram.png
+image: /assets/rk3588s/block-diagram.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -29,7 +29,7 @@ Une conception efficace de RK3588S attribue le travail aux moteurs matériels ap
 
 Un pipeline typique est l'entrée de caméra ou de flux → capture/décode → redimensionnement et conversion de format → inférence NPU → post-traitement → affichage ou téléchargement de résultat. Le processeur gère la logique d'affaires, la vidéo prise en charge passe par les codecs matériels, les transformations d'images compatibles peuvent utiliser RGA, et converti les modèles pris en charge exécuté sur le NPU.
 
-![Blocs matériels RK3588S](/assets/rk3588s/block-diagram.png)
+![Blocs matériels RK3588S](/assets/rk3588s/block-diagram.webp)
 
 Prototype sur Sige7S avec un dispositif d'entrée validé. Considérez un porte-avions CM7S lorsque le choix du capteur, l'isolement ou les exigences de boîtier exigent du matériel personnalisé. La capture seule est insuffisante : exposition, équilibre blanc, distorsion de la lentille et réglage du QI affectent la qualité de l'inférence.
 

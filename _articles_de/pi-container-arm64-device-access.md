@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Überprüfen Sie bei der Überprüfung der Raspberry Pi-Container-Migration die Image-Architektur, das Host-Gerät und das Geschäftsdatenvolumen separat, um das Problem eindeutig einzugrenzen.
@@ -33,7 +33,7 @@ Lassen Sie den Dienst eine feste Eingabe verarbeiten, vergleichen Sie die Ausgab
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Beschreibung des Docker-Multiplattform-Images](https://docs.docker.com/build/building/multi-platform/)

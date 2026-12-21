@@ -15,13 +15,13 @@ tags:
 - RK730
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-block.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-block.webp
 last_modified_at: '2026-11-19'
 ---
 
 Обновлено по RK730 Datasheet V1.2. Параметры принадлежат производителю, а не аппаратным измерениям ArmSoM. Сверяйте ревизию кристалла, подключения платы, SDK/BSP и драйвер. Все рисунки взяты из предоставленного английского оригинала.
 
-[![Аудиокодек RK730: микрофоны, тактирование I2S и дифференциальные выходы](/assets/rk3572-hardware-20261119/rk730-v12-block.png)](/assets/rk3572-hardware-20261119/rk730-v12-block.png)
+[![Аудиокодек RK730: микрофоны, тактирование I2S и дифференциальные выходы](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)
 
 *Аудиокодек RK730: микрофоны, тактирование I2S и дифференциальные выходы*
 
@@ -31,7 +31,7 @@ RK730 содержит два канала ADC, два DAC, микрофонны
 
 
 
-[![RK730: блок-схема и обычное включение](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)
+[![RK730: блок-схема и обычное включение](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)
 
 
 ## Параметры сигнальной цепи
@@ -63,7 +63,7 @@ CE в низком/высоком состоянии выбирает `0x16`/`0x
 
 
 
-[![Дифференциальное включение RK730](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)
+[![Дифференциальное включение RK730](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)
 
 
 ## Опорная схема и проверка версии

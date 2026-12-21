@@ -14,8 +14,8 @@ tags:
 - RK3588
 - HDMI RX
 - V4L2
-image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png
-social_image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png
+image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp
+social_image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp
 social_image_alt: Приложение удерживает буферы 0–3. После обработки их нужно вернуть в очередь.
 ---
 
@@ -37,7 +37,7 @@ v4l2-ctl -d "$dev" --stream-mmap=4 --stream-poll \
   --stream-count=120 --stream-to=/dev/null
 ```
 
-![Приложение удерживает буферы 0–3. После обработки их нужно вернуть в очередь.](/assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png)
+![Приложение удерживает буферы 0–3. После обработки их нужно вернуть в очередь.](/assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp)
 
 *Приложение удерживает буферы 0–3. После обработки их нужно вернуть в очередь.*
 

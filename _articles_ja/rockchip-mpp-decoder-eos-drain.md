@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 最後の入力パッケージが送信された直後にオフライン フレーム抽出プロジェクトが終了すると、短編フィルムの最後で特にフレームが失われる傾向になります。まず、入力終了と出力終了という 2 つの異なるイベントを記録します。
@@ -41,7 +41,7 @@ image: /assets/rk3588/sige7.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Rockchip MPP とコーデックの例](https://github.com/rockchip-linux/mpp)

@@ -38,7 +38,7 @@ translation_method: machine-assisted; editorial review pending
 
 Rockit ポーティングを容易にするために、カーネルで新しいランタイムライブラリが開発されました。 以下はRRTと呼ばれます。 カーネルの RRT のブロック図は、次のようにします。
 
-![Rockchipロケットランタイムライブラリ開発者ガイド - RRT](/docs/rockchip-rockit-runtime/assets/en-p004-figure-01.png)
+![Rockchipロケットランタイムライブラリ開発者ガイド - RRT](/docs/rockchip-rockit-runtime/assets/en-p004-figure-01.webp)
 
 
 

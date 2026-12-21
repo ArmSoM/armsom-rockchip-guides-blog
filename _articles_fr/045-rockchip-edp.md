@@ -43,13 +43,13 @@ Ce document présente principalement les fonctionnalités de base, le flux de tr
 
 Le processus d'interaction entre les applications et le pilote DRM via libdrm est le suivant :
 
-![Chiffre technique de la source (EN, 6)](/docs/rockchip-edp/assets/en-p6-1.png)
+![Chiffre technique de la source (EN, 6)](/docs/rockchip-edp/assets/en-p6-1.webp)
 
 ### 2.2 Cadre du système d'interface eDP {#22-edp-interface-system-framework}
 
 La figure suivante est un diagramme typique de bloc d'application de eDP:
 
-![Chiffre technique de la source (EN, 7)](/docs/rockchip-edp/assets/en-p7-1.png)
+![Chiffre technique de la source (EN, 7)](/docs/rockchip-edp/assets/en-p7-1.webp)
 
 Le protocole eDP est une extension du protocole DP (Display Port) dans le sens d'applications intégrées et a été largement utilisé dans les domaines de produits tels que les ordinateurs portables, les tablettes et les téléphones mobiles.
 
@@ -69,7 +69,7 @@ HPD peut refléter l'état de fonctionnement du périphérique Sink. Lorsque HPD
 
 ### 2.3 Formation de liaison eDP {#23-edp-link-training}
 
-![Chiffre technique de la source (EN, 8)](/docs/rockchip-edp/assets/en-p8-1.png)
+![Chiffre technique de la source (EN, 8)](/docs/rockchip-edp/assets/en-p8-1.webp)
 
 Comme le montre la figure ci-dessus, le processus de Link Training est le suivant :
 
@@ -731,7 +731,7 @@ Fait référence au format de couleur actuellement utilisé, les détails sont e
 
 La figure suivante est extraite de l'exemple de fiche technique correspondante du panneau DTS "lg,lp079qx1-sp0v" :
 
-![Chiffre technique de la source (EN, 22)](/docs/rockchip-edp/assets/en-p22-1.png)
+![Chiffre technique de la source (EN, 22)](/docs/rockchip-edp/assets/en-p22-1.webp)
 
 Transcription modifiable du tableau de timing ci-dessus (les notes vierges restent vierges) :
 
@@ -778,9 +778,9 @@ index 8c1d0f37b8a3..e58dd8aae2ee 100644
 
 Pour le panneau "lg,lp079qx1-sp0v", le mode Panel Self-Test est un basculement dynamique entre les deux images suivantes :
 
-![Chiffre technique de la source (EN, 23)](/docs/rockchip-edp/assets/en-p23-1.png)
+![Chiffre technique de la source (EN, 23)](/docs/rockchip-edp/assets/en-p23-1.webp)
 
-![Chiffre technique de la source (EN, 24)](/docs/rockchip-edp/assets/en-p24-1.png)
+![Chiffre technique de la source (EN, 24)](/docs/rockchip-edp/assets/en-p24-1.webp)
 
 #### 4.2.2 Mode d'autotest du contrôleur {#422-controller-self-test-mode}
 
@@ -805,7 +805,7 @@ index 8c1d0f37b8a3..07a9de32f910 100644
 
 Le mode auto-test du contrôleur eDP affiche l'image suivante par défaut :
 
-![Chiffre technique de la source (EN, 25)](/docs/rockchip-edp/assets/en-p25-1.png)
+![Chiffre technique de la source (EN, 25)](/docs/rockchip-edp/assets/en-p25-1.webp)
 
 #### 4.2.3 Mode PSR {#423-psr-mode}
 
@@ -873,7 +873,7 @@ En prenant comme exemple le double scénario eDP Connector-split, les scénarios
 
 3. Le cadre DRM n'enregistre qu'un seul connecteur, et la couche d'application ne peut que requêter le périphérique eDP0.
 
-![Chiffre technique de la source (EN, 27)](/docs/rockchip-edp/assets/en-p27-1.png)
+![Chiffre technique de la source (EN, 27)](/docs/rockchip-edp/assets/en-p27-1.webp)
 
 L'exemple de configuration DTS est Kernel-6.1 arch/arm64/boot/dts/rockchip/rk3588-vehicle-serdes-display-v20.dtsi, avec les configurations clés suivantes :
 
@@ -947,7 +947,7 @@ L'interface affichée à gauche dans la fonction Connector-split doit ajouter la
 
 La fonction Connector-split mappe généralement une seule interface pilotée par VP à deux écrans/moniteurs, tandis que pour les scénarios dans lesquels deux interfaces identiques pilotent un seul écran/moniteur, la propriété rockchip, dual-channel de l'interface d'affichage gauche doit être activée.
 
-![Chiffre technique de la source (EN, 28)](/docs/rockchip-edp/assets/en-p28-1.png)
+![Chiffre technique de la source (EN, 28)](/docs/rockchip-edp/assets/en-p28-1.webp)
 
 Le mode Dual-channel peut être compris comme un sous-ensemble de la fonction Connector-split, partageant le même mécanisme de mise en œuvre. La différence réside dans le fait que lorsque le connecteur gauche est mappé, le timing doit être configuré pour correspondre au timing de sortie réel du VP, alors que lorsque la propriété de mode partagé est activée, elle est configurée pour être la moitié du timing réel du VP.
 
@@ -1573,7 +1573,7 @@ En mode Force HPD, puisqu'il n'y a pas de signal HPD pour notifier l'état prêt
 
 La configuration de la synchronisation doit se référer à la section Configuration DTS du panneau pour confirmer les paramètres activer-delay-ms/reset-delay-ms/prepare-delay-ms/unprepare-delay-ms/disable-delay-ms à l'aide d'un oscilloscope.
 
-![Chiffre technique de la source (EN, 41)](/docs/rockchip-edp/assets/en-p41-1.png)
+![Chiffre technique de la source (EN, 41)](/docs/rockchip-edp/assets/en-p41-1.webp)
 
 Pour les cas où toutes les exigences de synchronisation sont remplies selon la fiche technique mais où il y a encore des erreurs AUX, vous pouvez étendre de manière appropriée T3 (comme indiqué sur la figure, dépassant même le ≤ 200 requis), c'est-à-dire, préparation-délai-ms, pour garantir que l'extrémité du récepteur est prête avant que la source n'initie la communication AUX, comme :
 

@@ -204,7 +204,7 @@ sudo apt install bsdiff
 
 Старую и новую OTA-прошивки распаковывают, вычисляют различия и упаковывают результат.
 
-![Руководство по обновлению Rockchip Linux updateEngine — diff](/docs/rockchip-linux-upgrade/assets/en-differential-flow.png)
+![Руководство по обновлению Rockchip Linux updateEngine — diff](/docs/rockchip-linux-upgrade/assets/en-differential-flow.webp)
 
 Дифференциальный процесс: распаковать старый и новый update.img, вычислить различия uboot/trust/boot/rootfs, затем вместе с недифференцируемыми разделами нового образа упаковать их в diff_img.
 
@@ -282,7 +282,7 @@ AvbABData содержит информацию загрузки slot_a/slot_b.
 
 #### 4.2.3 Схема загрузки
 
-![Руководство по обновлению Rockchip Linux updateEngine — en 14](/docs/rockchip-linux-upgrade/assets/en-p014-figure-01.png)
+![Руководство по обновлению Rockchip Linux updateEngine — en 14](/docs/rockchip-linux-upgrade/assets/en-p014-figure-01.webp)
 
 ### 4.3 Конфигурация сборки
 
@@ -494,7 +494,7 @@ updateEngine --misc=other --reboot
 
 Карта, подготовленная SDDiskTool, вставляется в устройство для обновления. Используйте инструмент tools\windows\SDDiskTool из проекта, как на рисунке.
 
-![Руководство по обновлению Rockchip Linux updateEngine — en 20](/docs/rockchip-linux-upgrade/assets/en-p020-figure-01.png)
+![Руководство по обновлению Rockchip Linux updateEngine — en 20](/docs/rockchip-linux-upgrade/assets/en-p020-figure-01.webp)
 
 Выберите упакованный update.img через Firmware, нажмите Create. При успехе появится сообщение. В корне карты будут два файла, а update.img будет переименован в sdupdate.img. Вставьте карту в устройство и включите его.
 

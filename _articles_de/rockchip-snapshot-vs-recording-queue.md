@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Wenn das Netzwerk langsamer wird, wird die gesamte Sammlungsverbindung gestoppt. Die Aufzeichnung muss kontinuierlich erfolgen und der Upload darf verzögert werden. Für beide sollten unterschiedliche Pufferungs- und Ausfallstrategien angewendet werden. Notieren Sie beim Entwerfen zunächst, wie lange jeder Datentyp warten darf.
@@ -33,7 +33,7 @@ Halten Sie das Upload-Empfangsende in der Testumgebung an und beobachten Sie, ob
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Rockchip MPP- und Codec-Beispiele](https://github.com/rockchip-linux/mpp)

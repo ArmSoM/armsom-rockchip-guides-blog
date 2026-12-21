@@ -211,7 +211,7 @@ Modes 1/2 prioriser la qualité/bitrate pour le mouvement ordinaire; modes 3/4 p
 
 ### 2.8 Certification du protocole Microsoft MVCT {#28-microsoft-mvct-protocol-certification}
 
-![Architecture d'extension MVCT (figure anglaise dans le PDF chinois)](/docs/rockchip-mediacodec-vendor-parameters/images/pdf-p08-1.png)
+![Architecture d'extension MVCT (figure anglaise dans le PDF chinois)](/docs/rockchip-mediacodec-vendor-parameters/images/pdf-p08-1.webp)
 
 Architecture d'extension MVCT (figure anglaise dans le PDF chinois)
 

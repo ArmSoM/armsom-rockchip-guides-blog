@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "media"
 products: ["Sige3"]
 tags: ["RK3568", "H.265", "GStreamer", "MPP"]
-image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.png"
-social_image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.png"
+image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp"
+social_image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp"
 social_image_alt: "映像処理ブロックを含む Rockchip RK3568 の構成図"
 ---
 
 **RK3568 の H.265 ハードウェアエンコードは、Rockchip の仕様で 1920 × 1080、毎秒 60 フレームです。** 同じ製品ページの 4K60 はデコード側の値です。録画製品では入力、エンコーダー、ストレージが一緒にそのレートを維持できるかを確認します。以下は手元の環境で仕様に照らして測定する手順です。 [Rockchip RK3568 製品仕様](https://www.rock-chips.com/a/en/products/RK35_Series/2021/0113/1276.html)
 
-![映像処理ブロックを含む Rockchip RK3568 の構成図](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)
+![映像処理ブロックを含む Rockchip RK3568 の構成図](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)
 
 ## 入力数を固定し、出力フレームを数える
 

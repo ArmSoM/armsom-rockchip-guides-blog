@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p171.png
+image: /assets/rk3588-hardware-series/rk3588-en-p171.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ Réserve 0.- sur TX au SoC, utilisez 22.- sur RX au PHY et 1,5 à 1,8k.--MDIO. E
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Matériel Ethernet RK3588: GCAC, PHY et direction de l'horloge · 2-175](/assets/rk3588-hardware-series/rk3588-en-p171.png)](/assets/rk3588-hardware-series/rk3588-en-p171.png)
+[![Matériel Ethernet RK3588: GCAC, PHY et direction de l'horloge · 2-175](/assets/rk3588-hardware-series/rk3588-en-p171.webp)](/assets/rk3588-hardware-series/rk3588-en-p171.webp)
 
 Original anglais · PDF 171 · 2-175
 

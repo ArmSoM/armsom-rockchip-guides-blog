@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Maskrom und Loader befinden sich in unterschiedlichen Stadien und der Status im Host-Tool ist eher wertend als „Die Platinenleuchte leuchtet“. Notieren Sie beim Umgang mit Ihrem eigenen ROCK 5B die aktuelle Situation und die Daten, die Sie behalten möchten, bevor Sie sich für den offiziellen Wiederherstellungsprozess entscheiden.
@@ -33,7 +33,7 @@ Notieren Sie den Siebdruck auf der Platine, Fotos des verwendeten Datenanschluss
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B Offizielle Maskrom-Wiederherstellungsanweisungen](https://docs.radxa.com/en/rock5/rock5b/low-level-dev/install-os/rkdevtool_maskrom)

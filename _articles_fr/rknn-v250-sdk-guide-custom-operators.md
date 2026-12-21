@@ -90,7 +90,7 @@ Utilisez RKNN-Toolkit2 pour enregistrer les opérateurs personnalisés et export
 
 Le processus global est représenté par la figure suivante :
 
-![Figure 4-12 Processus complet d'enregistrement des opérateurs personnalisés](/assets/images/rknn-v250/sdk-guide/en/p134-figure-01.png)
+![Figure 4-12 Processus complet d'enregistrement des opérateurs personnalisés](/assets/images/rknn-v250/sdk-guide/en/p134-figure-01.webp)
 
 Figure 4-12 Processus complet d'enregistrement des opérateurs personnalisés
 
@@ -220,7 +220,7 @@ rknn.reg_custom_op() doit être appelé entre rknn.config() et rknn.load_xxx().
 
 Après avoir obtenu le modèle RKNN avec des opérateurs personnalisés, commencez à appeler l'API C pour le déploiement. Tout d'abord, la structure et l'interface des opérateurs personnalisés sont situées dans le fichier d'en-tête rknn_custom_op.h, et le programme de développement doit inclure ce fichier d'en-tête. Le processus d'enregistrement et d'utilisation des opérateurs personnalisés est illustré dans la figure ci-dessous:
 
-![Figure 4-13 C Processus d'appel API pour l'enregistrement des opérateurs personnalisés](/assets/images/rknn-v250/sdk-guide/en/p138-figure-01.png)
+![Figure 4-13 C Processus d'appel API pour l'enregistrement des opérateurs personnalisés](/assets/images/rknn-v250/sdk-guide/en/p138-figure-01.webp)
 
 Figure 4-13 C Processus d'appel API pour l'enregistrement des opérateurs personnalisés
 

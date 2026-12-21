@@ -32,7 +32,7 @@ Les ambiguïtés de source : les dépendances media-library dans les lignes de p
 
 ## 1. Cadre général {#1-overall-framework}
 
-![Architecture générale des sources](/docs/rockchip-linux-rkipc/assets/en-p007-figure-01.png)
+![Architecture générale des sources](/docs/rockchip-linux-rkipc/assets/en-p007-figure-01.webp)
 
 ## 2. Types de produits {#2-types-of-product}
 
@@ -64,85 +64,85 @@ Les ambiguïtés de source : les dépendances media-library dans les lignes de p
 
 ### 2.1 IPC RV1103 {#21-rv1103-ipc}
 
-![2.1 IPC RV1103 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-1.png)
+![2.1 IPC RV1103 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-1.webp)
 
 ### 2.2 IPC RV1106 {#22-rv1106-ipc}
 
-![2.2 IPC RV1106 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-2.png)
+![2.2 IPC RV1106 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-2.webp)
 
 ### 2.3 Client de la batterie IPC RV1106 {#23-rv1106-battery-ipc-client}
 
-![2.3 Client de la batterie IPC RV1106 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-3.png)
+![2.3 Client de la batterie IPC RV1106 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-3.webp)
 
 ### 2.4 Tuya de la batterie RV1106 {#24-rv1106-battery-ipc-tuya}
 
-![2.4 Batterie RV1106 IPC Tuya — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-4.png)
+![2.4 Batterie RV1106 IPC Tuya — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-4.webp)
 
 ### 2.5 RV1106 Dual-IPC {#25-rv1106-dual-ipc}
 
-![2.5 RV1106 Dual-IPC — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-5.png)
+![2.5 RV1106 Dual-IPC — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-5.webp)
 
 ### 2.6 RV1106 AIISP {#26-rv1106-aiisp}
 
-![2.6 RV1106 AIISP — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-6.png)
+![2.6 RV1106 AIISP — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-6.webp)
 
 ### 2.7 IPC RK3588 {#27-rk3588-ipc}
 
-![2.7 RK3588 IPC — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-7.png)
+![2.7 RK3588 IPC — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-7.webp)
 
 ### 2.8 RK3588 Multi-IPC {#28-rk3588-multi-ipc}
 
-![2.8 RK3588 Multi-IPC — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-8.png)
+![2.8 RK3588 Multi-IPC — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-8.webp)
 
 ### 2.9 RV1126 IPC Rkmedia {#29-rv1126-ipc-rkmedia}
 
-![2.9 RV1126 IPC Rkmedia — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-9.png)
+![2.9 RV1126 IPC Rkmedia — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-9.webp)
 
 ### 2.10 Rockit IPC RV1126 {#210-rv1126-ipc-rockit}
 
-![2.10 Rockit IPC RV1126 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-10.png)
+![2.10 Rockit IPC RV1126 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-10.webp)
 
 ### 2.11 Pile IPC RV1126 {#211-rv1126-battery-ipc}
 
-![2.11 Pile IPC RV1126 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-11.png)
+![2.11 Pile IPC RV1126 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-11.webp)
 
 ### 2.12 RV1126 Dual-IPC {#212-rv1126-dual-ipc}
 
-![2.12 RV1126 Dual-IPC — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-12.png)
+![2.12 RV1126 Dual-IPC — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-12.webp)
 
 ### 2.13 Capture d'écran RV1126 {#213-rv1126-snapshot}
 
-![2.13 Capture d'image RV1126 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-13.png)
+![2.13 Capture d'image RV1126 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-13.webp)
 
 ### 2.14 RV1126 AIISP {#214-rv1126-aiisp}
 
-![2.14 RV1126 AIISP — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-14.png)
+![2.14 RV1126 AIISP — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-14.webp)
 
 ### 2.15 IPC RK3576 {#215-rk3576-ipc}
 
-![2.15 IPC RK3576 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-15.png)
+![2.15 IPC RK3576 — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-15.webp)
 
 ### 2.16 RK3576 Multi-IPC {#216-rk3576-multi-ipc}
 
-![2.16 RK3576 Multi-IPC — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-16.png)
+![2.16 RK3576 Multi-IPC — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-16.webp)
 
 ### 2.17 RK3576 DV {#217-rk3576-dv}
 
-![2.17 RK3576 DV — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-17.png)
+![2.17 RK3576 DV — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-17.webp)
 
 ### 2.18 IPC RV1126B {#218-rv1126b-ipc}
 
-![2.18 IPC RV1126B — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-18.png)
+![2.18 IPC RV1126B — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-18.webp)
 
 C'est "FEC close" par défaut, quand isp.0.enhancement: distortion_correction=FEC, il suivra un flux de données différent.
 
 ### 2.19 RV1126B Dual-IPC {#219-rv1126b-dual-ipc}
 
-![2.19 RV1126B Dual-IPC — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-19.png)
+![2.19 RV1126B Dual-IPC — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-19.webp)
 
 ### 2.20 RV1126B DV {#220-rv1126b-dv}
 
-![2.20 RV1126B DV — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-20.png)
+![2.20 RV1126B DV — Flux de données source](/docs/rockchip-linux-rkipc/assets/en-flow-2-20.webp)
 
 ## 3. Structure du code {#3-code-structure}
 

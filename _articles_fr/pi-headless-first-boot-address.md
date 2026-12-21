@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Diviser le premier déploiement en quatre tâches : achèvement du démarrage, acquisition de l'adresse, surveillance du service et confirmation de l'identité peut éviter une réinstallation répétée du système sur site. Les utilisateurs par défaut et les méthodes d'activation SSH pour différentes images doivent être traités conformément aux notes de version.
@@ -39,7 +39,7 @@ ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Documentation d'accès à distance Raspberry Pi](https://www.raspberrypi.com/documentation/computers/remote-access.html)

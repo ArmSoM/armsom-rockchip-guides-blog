@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-moe-export-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-moe-export-en.png
+image: /assets/rknn3-v120/rknn3-v120-moe-export-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-moe-export-en.webp
 social_image_alt: MoEモデルエクスポート:エキスパート構造の検査 → 体重のレイアウトの確認 → 1層の検証 → モデルとデバイスを検証
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ MoEは、保存された合計パラメータから1つの計算に使用され�
 
 > 正式な文書に基づくオリジナルの技術解釈と実装ガイドです。 このワークフローはArmSoMハードウェアで検証されていない。 展開前にターゲットチップ、SDK、ランタイム、ドライバー、ファームウェアをマッチング。
 
-[![MoEモデルエクスポート:エキスパート構造の検査 → 体重のレイアウトの確認 → 1層の検証 → モデルとデバイスを検証](/assets/rknn3-v120/rknn3-v120-moe-export-en.png)](/assets/rknn3-v120/rknn3-v120-moe-export-en.svg)
+[![MoEモデルエクスポート:エキスパート構造の検査 → 体重のレイアウトの確認 → 1層の検証 → モデルとデバイスを検証](/assets/rknn3-v120/rknn3-v120-moe-export-en.webp)](/assets/rknn3-v120/rknn3-v120-moe-export-en.svg)
 
 ※原本ArmSoMワークフローイラストはハードウェアテスト結果ではありません。 ベクトル版のイメージを開きます。*
 

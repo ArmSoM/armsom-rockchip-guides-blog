@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-84.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-84.webp
 ---
 
 ## 适用范围
@@ -31,17 +31,17 @@ RK3572 接 SSD、SATA 硬盘或高速外设时，第一步不是数连接器，�
 | Combo PHY1 | PCIe0_M1 / SATA0_M1 / USB3_DRD1 |
 | Combo PHY2 | PCIe1 / SATA1 |
 
-[![PCIe 控制器与 PHY 的映射](/assets/rk3572-hardware-20261119/guide-en-2-84.png)](/assets/rk3572-hardware-20261119/guide-en-2-84.png)
+[![PCIe 控制器与 PHY 的映射](/assets/rk3572-hardware-20261119/guide-en-2-84.webp)](/assets/rk3572-hardware-20261119/guide-en-2-84.webp)
 
 *PCIe 控制器与 PHY 的映射*
 
 硬件指南 V1.1 明确描述两个 PCIe 2.1 x1 控制器，仅支持 RC，不支持 EP；SATA 章节也写两个控制器。数据手册 V1.1 列出两组 PCIe/SATA/USB 组合接口和一组 PCIe/SATA 组合接口，描述的是三组复用 PHY。控制器和 PHY 的统计口径不同，不能把复用位置相加，宣传为三路独立 PCIe 或 SATA；产品实际引出哪些接口仍须看板级设计。
 
-[![USB2 与 PCIe0 的参考组合](/assets/rk3572-hardware-20261119/guide-en-2-66.png)](/assets/rk3572-hardware-20261119/guide-en-2-66.png)
+[![USB2 与 PCIe0 的参考组合](/assets/rk3572-hardware-20261119/guide-en-2-66.webp)](/assets/rk3572-hardware-20261119/guide-en-2-66.webp)
 
 *USB2 与 PCIe0 的参考组合*
 
-[![USB2 与 SATA0 的参考组合](/assets/rk3572-hardware-20261119/guide-en-2-67.png)](/assets/rk3572-hardware-20261119/guide-en-2-67.png)
+[![USB2 与 SATA0 的参考组合](/assets/rk3572-hardware-20261119/guide-en-2-67.webp)](/assets/rk3572-hardware-20261119/guide-en-2-67.webp)
 
 *USB2 与 SATA0 的参考组合*
 
@@ -49,11 +49,11 @@ RK3572 接 SSD、SATA 硬盘或高速外设时，第一步不是数连接器，�
 
 PCIE0/1_REFCLKP/N 支持输入或输出，默认输出给外部 EP。设计需要明确谁产生 100 MHz 参考时钟，不能将两端都配置为输出。TX 串联 100 nF、建议 0201；RX 和 REFCLK 按指南直连。TXP/TXN 极性反转属于协议支持，但这不意味着其他时钟、lane 或控制信号可随意交换。
 
-[![参考时钟作为输出](/assets/rk3572-hardware-20261119/guide-en-2-87.png)](/assets/rk3572-hardware-20261119/guide-en-2-87.png)
+[![参考时钟作为输出](/assets/rk3572-hardware-20261119/guide-en-2-87.webp)](/assets/rk3572-hardware-20261119/guide-en-2-87.webp)
 
 *参考时钟作为输出*
 
-[![参考时钟作为输入](/assets/rk3572-hardware-20261119/guide-en-2-88.png)](/assets/rk3572-hardware-20261119/guide-en-2-88.png)
+[![参考时钟作为输入](/assets/rk3572-hardware-20261119/guide-en-2-88.webp)](/assets/rk3572-hardware-20261119/guide-en-2-88.webp)
 
 *参考时钟作为输入*
 
@@ -66,7 +66,7 @@ PCIE0/1_REFCLKP/N 支持输入或输出，默认输出给外部 EP。设计需�
 
 ## 3. SATA 连接、热插拔与 PM
 
-[![SATA 控制器与 Combo PHY](/assets/rk3572-hardware-20261119/guide-en-2-82.png)](/assets/rk3572-hardware-20261119/guide-en-2-82.png)
+[![SATA 控制器与 Combo PHY](/assets/rk3572-hardware-20261119/guide-en-2-82.webp)](/assets/rk3572-hardware-20261119/guide-en-2-82.webp)
 
 *SATA 控制器与 Combo PHY*
 

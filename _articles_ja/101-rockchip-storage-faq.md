@@ -42,7 +42,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- Chinese PDF p.6 -->
 
-![1.1 プログラミング中のローダーの役割:中国オリジナル図、ページ6](/docs/rockchip-storage-faq/assets/cn-p006-figure-01.png)
+![1.1 プログラミング中のローダーの役割:中国オリジナル図、ページ6](/docs/rockchip-storage-faq/assets/cn-p006-figure-01.webp)
 
 *1.1 プログラミング中のローダーの役割:中国オリジナル図、ページ6*
 
@@ -56,7 +56,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- Chinese PDF p.6 -->
 
-![1.2 フラッシュツールエラー:中国オリジナル図、ページ 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-02.png)
+![1.2 フラッシュツールエラー:中国オリジナル図、ページ 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-02.webp)
 
 ※1.2 フラッシュツールエラー:中国オリジナルフィギュア、ページ6*
 
@@ -248,7 +248,7 @@ SDK SPL を交換するには、コンパイルした uboot/spl/u-boot-spl.bin �
 
 <!-- Chinese PDF p.9 -->
 
-![1.7.1 輸出イメージ:中国元の図、ページ9](/docs/rockchip-storage-faq/assets/cn-p009-figure-01.png)
+![1.7.1 輸出イメージ:中国元の図、ページ9](/docs/rockchip-storage-faq/assets/cn-p009-figure-01.webp)
 
 *1.7.1 輸出イメージ:中国原図、9ページ*
 
@@ -283,7 +283,7 @@ rl 0x0 0x10000 Exportimage.bin
 
 <!-- Chinese PDF p.10 -->
 
-![1.7.1 輸出イメージ:中国元の図、10ページ](/assets/localized/figures/en/3007267b7d3b037cd7ae.png)
+![1.7.1 輸出イメージ:中国元の図、10ページ](/assets/localized/figures/en/3007267b7d3b037cd7ae.webp)
 
 *1.7.1 輸出イメージ:中国原図、10ページ*
 
@@ -297,7 +297,7 @@ dump_all.bin で終わる特別な積込み機は RK FTL に特定されたフ�
 
 <!-- Chinese PDF p.11 -->
 
-![1.7.2 ダンプ すべて: 中国オリジナルフィギュア、ページ 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-01.png)
+![1.7.2 ダンプ すべて: 中国オリジナルフィギュア、ページ 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-01.webp)
 
 *1.7.2 ダンプ 全て:中国オリジナルフィギュア、ページ 11*
 
@@ -311,7 +311,7 @@ stress_test.binで終わる特別な積込み機は基本的なフラッシュ�
 
 <!-- Chinese PDF p.11 -->
 
-![1.7.3 フラッシュストレステスト:中国オリジナルフィギュア、ページ11](/docs/rockchip-storage-faq/assets/cn-p011-figure-02.png)
+![1.7.3 フラッシュストレステスト:中国オリジナルフィギュア、ページ11](/docs/rockchip-storage-faq/assets/cn-p011-figure-02.webp)
 
 *1.7.3 フラッシュストレステスト:中国オリジナルフィギュア、ページ11*
 
@@ -325,7 +325,7 @@ erase_all.binで終わる特別な積込み機はすべてのフラッシュデ�
 
 <!-- Chinese PDF p.12 -->
 
-![1.7.4 フラッシュ消去 すべて: 中国オリジナル図, ページ 12](/docs/rockchip-storage-faq/assets/cn-p012-figure-01.png)
+![1.7.4 フラッシュ消去 すべて: 中国オリジナル図, ページ 12](/docs/rockchip-storage-faq/assets/cn-p012-figure-01.webp)
 
 ※1.7.4 フラッシュ消去 中国語オリジナル図・ページ12*
 
@@ -1131,7 +1131,7 @@ db xxxloaderxxx.bin
 
 <!-- Chinese PDF p.25 -->
 
-![3.3 EMMC の損傷またはファームウェアの損失 使用後の: 中国元の図、ページ 25](/docs/rockchip-storage-faq/assets/cn-p025-figure-01.png)
+![3.3 EMMC の損傷またはファームウェアの損失 使用後の: 中国元の図、ページ 25](/docs/rockchip-storage-faq/assets/cn-p025-figure-01.webp)
 
 ※3 EMMC ダメージやファームウェアの損失などの使用後の中国オリジナルフィギュア、ページ25*
 
@@ -1195,7 +1195,7 @@ PCBの問題:すべてのサンプルが失敗した場合、PCBを疑う場合�
 
 <!-- Chinese PDF p.27 -->
 
-![3.4 EMMCは、アップグレード後のマスクロームに残ります:中国オリジナルの図、ページ27](/docs/rockchip-storage-faq/assets/cn-p027-figure-01.png)
+![3.4 EMMCは、アップグレード後のマスクロームに残ります:中国オリジナルの図、ページ27](/docs/rockchip-storage-faq/assets/cn-p027-figure-01.webp)
 
 ※4 EMMCは、アップグレード後のマスクロームに残ります。中国オリジナルフィギュア、27ページ*
 
@@ -1333,7 +1333,7 @@ End Sub
 
 <!-- Chinese PDF p.30 -->
 
-![4.8 UボットMTD対mtd_blockインターフェイス:中国元の図、30ページ](/assets/localized/figures/en/e198efb8bae5d31e1463.png)
+![4.8 UボットMTD対mtd_blockインターフェイス:中国元の図、30ページ](/assets/localized/figures/en/e198efb8bae5d31e1463.webp)
 
 *4.8 U-Boot MTD 対 mtd_block インターフェイス: 中国の元の図、ページ 30*
 
@@ -1401,7 +1401,7 @@ FSPI は、デフォルトで U-Boot とカーネルで 4 行の転送を読み�
 
 <!-- Chinese PDF p.31 -->
 
-![5.3 FSPI の設定/ホールドタイミングは測定されません。中国元の図、31ページ](/docs/rockchip-storage-faq/assets/cn-p031-figure-01.png)
+![5.3 FSPI の設定/ホールドタイミングは測定されません。中国元の図、31ページ](/docs/rockchip-storage-faq/assets/cn-p031-figure-01.webp)
 
 ※5.3 FSPI 設定/ホールドタイミングは測定されません。中国オリジナルフィギュア、31ページ*
 
@@ -1608,7 +1608,7 @@ SLC NANDデバイスを削除し、プログラマーまたは他のツールで
 
 <!-- Chinese PDF p.35 -->
 
-![7.3 SLC NANDプログラマは、マスターデバイスイメージをサポートしていません:中国オリジナルの図、ページ35](/docs/rockchip-storage-faq/assets/cn-p035-figure-01.png)
+![7.3 SLC NANDプログラマは、マスターデバイスイメージをサポートしていません:中国オリジナルの図、ページ35](/docs/rockchip-storage-faq/assets/cn-p035-figure-01.webp)
 
 ※7.3 SLC NANDプログラマは、中国語オリジナル図、35ページ※のマスターデバイス画像に対応していません。
 
@@ -1626,7 +1626,7 @@ SLC NANDデバイスを削除し、プログラマーまたは他のツールで
 
 <!-- Chinese PDF p.36 -->
 
-![7.4 SLC NANDプログラマー画像には、データとOBBが含まれています。中国オリジナルの図、ページ36](/assets/localized/figures/en/04fe51724e6183e4d7bc.png)
+![7.4 SLC NANDプログラマー画像には、データとOBBが含まれています。中国オリジナルの図、ページ36](/assets/localized/figures/en/04fe51724e6183e4d7bc.webp)
 
 *7.4 SLC NANDプログラマーのイメージはデータとOBBを含んでいます:中国の元の図、ページ36*
 
@@ -1640,7 +1640,7 @@ SLC NANDデバイスを削除し、プログラマーまたは他のツールで
 
 <!-- Chinese PDF p.37 -->
 
-![7.5 SLC NAND SDK の画像には、OBA なしでデータが含まれています。中国オリジナルの図、ページ 37](/assets/localized/figures/en/371bfa6a27194ec1ba0f.png)
+![7.5 SLC NAND SDK の画像には、OBA なしでデータが含まれています。中国オリジナルの図、ページ 37](/assets/localized/figures/en/371bfa6a27194ec1ba0f.webp)
 
 ※7.5 SLC NAND SDK は、OOB なしのデータが含まれています。中国オリジナル図、37* のページです。
 
@@ -1654,7 +1654,7 @@ RK 並列 SDK SLC NAND は、16bits/1KB で構成された ECC 用のホスト�
 
 <!-- Chinese PDF p.37 -->
 
-![7.6 SLC NANDソフトウェアECCレイアウト:中国オリジナル図、ページ37](/docs/rockchip-storage-faq/assets/cn-p037-figure-02.png)
+![7.6 SLC NANDソフトウェアECCレイアウト:中国オリジナル図、ページ37](/docs/rockchip-storage-faq/assets/cn-p037-figure-02.webp)
 
 *7.6 SLC NANDソフトウェアECCレイアウト:中国オリジナル図、ページ37*
 
@@ -1955,7 +1955,7 @@ Date:   Thu Dec 17 16:05:27 2020 +0800
 
 <!-- Chinese PDF p.43 -->
 
-![8.5 フラッシュに保存されているSPI NAND BBTの保護:中国オリジナル図、43ページ](/docs/rockchip-storage-faq/assets/cn-p043-figure-01.png)
+![8.5 フラッシュに保存されているSPI NAND BBTの保護:中国オリジナル図、43ページ](/docs/rockchip-storage-faq/assets/cn-p043-figure-01.webp)
 
 *8.5 フラッシュに保存されているSPI NAND BBTの保護:中国オリジナルフィギュア、43ページ*
 
@@ -2035,7 +2035,7 @@ Date:   Sun Sep 24 20:24:00 2023 +0800
 
 <!-- Chinese PDF p.45 -->
 
-![8.7 SPI NAND SDK の画像には、OBA なしでデータが含まれています。中国オリジナルの図、45 ページ](/assets/localized/figures/en/4c460ba5971c7f506519.png)
+![8.7 SPI NAND SDK の画像には、OBA なしでデータが含まれています。中国オリジナルの図、45 ページ](/assets/localized/figures/en/4c460ba5971c7f506519.webp)
 
 ※8.7 SPI NAND SDK は、OOB なしのデータが含まれています。中国オリジナル図、45* のページです。
 

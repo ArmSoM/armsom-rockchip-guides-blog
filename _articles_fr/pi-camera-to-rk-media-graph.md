@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Confirmez d'abord le modèle du capteur, les broches du câble, la direction, le canal et la tension, puis étudiez comment remplacer la commande de la caméra du Raspberry Pi. Les interfaces avec le même nombre de broches peuvent connecter l'alimentation et les signaux à différents emplacements.
@@ -40,7 +40,7 @@ media-ctl -p
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Logiciel de caméra Raspberry Pi et instructions de connexion](https://www.raspberrypi.com/documentation/accessories/camera-software.html)

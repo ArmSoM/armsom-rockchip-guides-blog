@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 The 40-pin connector looks similar, which just means it's worth checking. Comparing the Raspberry Pi and target board drawings, actual verification can start with a top view printed to scale.
@@ -33,7 +33,7 @@ Record "can be installed directly", "needs to extend the pin header or transfer"
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Raspberry Pi Hardware and GPIO Documentation](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)

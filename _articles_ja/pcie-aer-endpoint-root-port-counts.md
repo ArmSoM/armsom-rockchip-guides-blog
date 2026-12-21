@@ -14,8 +14,8 @@ tags:
 - PCIe
 - AER
 - Linux
-image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png
-social_image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png
+image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.webp
+social_image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.webp
 social_image_alt: 両方の増分は 3 で、同じエラー通知が双方に含まれる場合があります。
 ---
 
@@ -27,7 +27,7 @@ lspci -t で対象エンドポイントと上流ルートポートを特定し�
 
 例えば端点の Receiver Error が 2 から 5、ルートポートが受けた訂正可能エラー通知が 8 から 11 なら、差はいずれも 3 です。下流の報告が上流の受信数にも入ることがあります。足して六つの独立した障害とは判断できず、パケット損失率にも換算できません。
 
-![両方の増分は 3 で、同じエラー通知が双方に含まれる場合があります。](/assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png)
+![両方の増分は 3 で、同じエラー通知が双方に含まれる場合があります。](/assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.webp)
 
 *両方の増分は 3 で、同じエラー通知が双方に含まれる場合があります。*
 

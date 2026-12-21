@@ -10,8 +10,8 @@ author: "ArmSoM"
 category: "interfaces"
 products: []
 tags: ["RK3568", "RGMII", "Ethernet", "PHY"]
-image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png"
-social_image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png"
+image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp"
+social_image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp"
 social_image_alt: "Осциллограмма TXC/TXD из руководства Rockchip по RGMII"
 ---
 
@@ -40,6 +40,6 @@ ethtool -S eth0 | grep -Ei 'crc|fcs|align|drop|miss|fifo'
 
 ## Определите, где вносится задержка RGMII
 
-![Осциллограмма TXC/TXD из руководства Rockchip по RGMII](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png)
+![Осциллограмма TXC/TXD из руководства Rockchip по RGMII](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp)
 
 Проследите тактовые линии между MAC, PHY и печатной платой в обоих направлениях. Сверьте аппаратные настройки PHY и его регистры, параметр Linux `phy-mode` и задержки MAC Rockchip. Режимы `rgmii-id`, `rgmii-rxid` и `rgmii-txid` задают разное распределение задержек на стороне PHY. Проверьте реализацию в установленном драйвере. Сохраните исходные значения, определите рабочее окно по методике для платы и повторите тот же тест при прежней нагрузке и температуре. [Документация Linux по PHY](https://docs.kernel.org/networking/phy.html) · [Пример проверки окна задержек RGMII от Rockchip](/ru/articles/066-rockchip-rgmii-delayline/)

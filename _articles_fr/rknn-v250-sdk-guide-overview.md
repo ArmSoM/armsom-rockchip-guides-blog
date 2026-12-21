@@ -84,7 +84,7 @@ Sources et correction: le chinois suit le chinois V2.5.0 (182 pages); l'anglais,
 
 La pile logicielle RKNN permet aux utilisateurs de déployer rapidement des modèles AI sur des puces Rockchip. Le cadre général est le suivant :
 
-![Figure 1-1 Support logiciel RKNN](/assets/images/rknn-v250/sdk-guide/en/p010-figure-01.png)
+![Figure 1-1 Support logiciel RKNN](/assets/images/rknn-v250/sdk-guide/en/p010-figure-01.webp)
 
 Figure 1-1 Support logiciel RKNN
 
@@ -94,7 +94,7 @@ Pour utiliser RKNPU, les utilisateurs doivent d'abord lancer l'outil RKNN-Toolki
 
 RKNN-Toolkit2 est une suite de développement qui permet aux utilisateurs de convertir, d'inférer et d'évaluer des modèles sur ordinateur. Le diagramme principal de la trousse d'outils RKNN2 est le suivant:
 
-![Figure 1-2 Schéma logiciel RKNN-Toolkit2](/assets/images/rknn-v250/sdk-guide/en/p011-figure-01.png)
+![Figure 1-2 Schéma logiciel RKNN-Toolkit2](/assets/images/rknn-v250/sdk-guide/en/p011-figure-01.webp)
 
 Figure 1-2 Schéma logiciel RKNN-Toolkit2
 
@@ -118,13 +118,13 @@ RKNN Runtime est responsable du chargement du modèle RKNN et appelle le pilote 
 
 Inférence générale de l'API : Fournit un ensemble simple et à faible obstacle d'APIs d'inférence qui sont faciles à utiliser. Le processus est illustré à la figure 1-3. La normalisation des données, la quantification, la conversion du format de mise en page et la déquantisation sont toutes effectuées sur le processeur, tandis que l'inférence du modèle est exécutée sur le NPU.
 
-![Figure 1-3 Flux de traitement des données de l'API générale](/assets/images/rknn-v250/sdk-guide/en/p012-figure-01.png)
+![Figure 1-3 Flux de traitement des données de l'API générale](/assets/images/rknn-v250/sdk-guide/en/p012-figure-01.webp)
 
 Figure 1-3 Flux de traitement des données de l'API générale
 
 Inférence API à copie zéro : Le processus est illustré à la figure 1-4. Il optimise le flux de traitement des données de l'API générale. La normalisation, la quantification et l'inférence du modèle sont toutes effectuées sur le NPU, tandis que la conversion du format de mise en page des données de la sortie du NPU et du processus de déquantisation sont exécutées sur le CPU ou le NPU. L'API à copie zéro est plus efficace que l'API générale dans le traitement du flux de données d'entrée. Il prend en charge les données circulant entre différents cœurs IP sans copie de données, réduisant ainsi la consommation de CPU et de bande passante DDR. Par exemple, les données obtenues par caméra ou par décodage peuvent être importées dans le NPU par copie zéro.
 
-![Figure 1-4 Flux de traitement des données de l'API à copie zéro](/assets/images/rknn-v250/sdk-guide/en/p012-figure-02.png)
+![Figure 1-4 Flux de traitement des données de l'API à copie zéro](/assets/images/rknn-v250/sdk-guide/en/p012-figure-02.webp)
 
 Figure 1-4 Flux de traitement des données de l'API à copie zéro
 

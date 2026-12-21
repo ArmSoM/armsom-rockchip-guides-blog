@@ -14,8 +14,8 @@ tags:
 - RKNN
 - librknnrt.so
 - RK3588
-image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png
-social_image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png
+image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.webp
+social_image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.webp
 social_image_alt: Two segments map the same file. The replacement on disk has a new inode.
 ---
 
@@ -27,7 +27,7 @@ A launcher may spawn a worker that loads the model. Enter the PID of a worker yo
 
 Each maps line shows permissions, device, inode and path. Group by device and inode because code and data often occupy separate mappings. `readelf` shows dependencies and search paths declared by the executable. A plugin can open the runtime later with `dlopen` without a `NEEDED` entry in the main executable.
 
-![Two segments map the same file. The replacement on disk has a new inode.](/assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png)
+![Two segments map the same file. The replacement on disk has a new inode.](/assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.webp)
 
 *Two segments map the same file. The replacement on disk has a new inode.*
 

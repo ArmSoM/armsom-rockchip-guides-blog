@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Raspberry Pi または ArmSoM CM5 キャリアボードを設計する場合、パネルの単価に加えて、ドライバーの適応、タッチ バックホール、ワイヤーハーネスのスペース、およびオンサイト交換時間も計算する必要があります。
@@ -33,7 +33,7 @@ HDMI ディスプレイと USB タッチは通常、画像とタッチを 2 つ�
 
 ## ボードの技術資料
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-cm5) · [CM5 · 製品ページ](https://www.armsom.org/cm5)
 - [Raspberry Pi コンピューティング モジュールとキャリア ボードのドキュメント](https://www.raspberrypi.com/documentation/computers/compute-module.html)

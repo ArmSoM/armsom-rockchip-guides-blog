@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/4089eeb956f322909b90.png
+image: /assets/localized/figures/en/4089eeb956f322909b90.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,7 +51,7 @@ SARADCは12ビット、1MS/s、8つの入力が付いている0–1.8Vです;IN0
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S GPIOとSARADC:ドメインとボタン入力・2-69](/assets/localized/figures/en/4089eeb956f322909b90.png)](/assets/localized/figures/en/4089eeb956f322909b90.png)
+[![RK3588S GPIOとSARADC:ドメインとボタン入力・2-69](/assets/localized/figures/en/4089eeb956f322909b90.webp)](/assets/localized/figures/en/4089eeb956f322909b90.webp)
 
 中国語オリジナル・PDF 81・2-69
 

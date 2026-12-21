@@ -59,7 +59,7 @@ PTP1588 は、正式にはネットワーク測定および制御システムの
 
 <!-- Source EN PDF p.4, unit 4 -->
 
-![遅延リクエスト応答タイミング図](/assets/localized/figures/en/7119b22d10c59c249e63.png)
+![遅延リクエスト応答タイミング図](/assets/localized/figures/en/7119b22d10c59c249e63.webp)
 
 *遅延リクエストとレスポンスのタイミング図 — 英語 PDF、p.4.*
 
@@ -91,7 +91,7 @@ offset : Clock Skew (マスターとスレーブのクロックには時間差�
 
 <!-- Source EN PDF p.5, unit 16 -->
 
-![遅延およびオフセット式](/docs/rockchip-gmac-ptp1588/assets/en-p05-figure1.png)
+![遅延およびオフセット式](/docs/rockchip-gmac-ptp1588/assets/en-p05-figure1.webp)
 
 *遅延とオフセットの式 — 英語 PDF、p.5.*
 
@@ -174,7 +174,7 @@ GMAC PTP1588のシステムタイムジェネレータモジュールは、\*GMI
 
 <!-- Source EN PDF p.7, unit 32 -->
 
-![GMACシステムタイムアキュメンテーションと増分レジスタ](/docs/rockchip-gmac-ptp1588/assets/en-p07-figure1.png)
+![GMACシステムタイムアキュメンテーションと増分レジスタ](/docs/rockchip-gmac-ptp1588/assets/en-p07-figure1.webp)
 
 *GMAC システム時間アキュムレータおよびインクリメント レジスタ — 英語 PDF、p.7.*
 
@@ -200,7 +200,7 @@ PTP1588遅延応答メカニズムのメッセージ送信と受信プロセス�
 
 <!-- Source EN PDF p.8, unit 38 -->
 
-![TX記述子タイムスタンプレイアウト](/docs/rockchip-gmac-ptp1588/assets/en-p08-figure1.png)
+![TX記述子タイムスタンプレイアウト](/docs/rockchip-gmac-ptp1588/assets/en-p08-figure1.webp)
 
 *TX 記述子タイムスタンプのレイアウト — 英語 PDF、p.8.*
 
@@ -503,7 +503,7 @@ PPS: 1 秒あたりのパルス数。デフォルトでは、GMAC は固定パ�
 
 <!-- Source EN PDF p.13, unit 79 -->
 
-![PPS残留ジッタのソースオシロスコープキャプチャ](/docs/rockchip-gmac-ptp1588/assets/en-p13-figure1.png)
+![PPS残留ジッタのソースオシロスコープキャプチャ](/docs/rockchip-gmac-ptp1588/assets/en-p13-figure1.webp)
 
 *PPS 残留ジッターのソース オシロスコープ キャプチャ — 英語 PDF、p.13.*
 
@@ -560,7 +560,7 @@ PPS: 1 秒あたりのパルス数。デフォルトでは、GMAC は固定パ�
 
 <!-- Source EN PDF p.14, unit 96 -->
 
-![源の波形はPPSの低下の端の直線を示す](/docs/rockchip-gmac-ptp1588/assets/en-p14-figure1.png)
+![源の波形はPPSの低下の端の直線を示す](/docs/rockchip-gmac-ptp1588/assets/en-p14-figure1.webp)
 
 *PPS 立下りエッジ アライメントを示すソース波形 — 英語 PDF、p.14.*
 

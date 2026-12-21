@@ -765,7 +765,7 @@ Original English test names are retained for exact comparison with testlist outp
 
 <!-- Source EN PDF p.18; unit 115 -->
 
-![Original SD card routing and detection pins](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p018-X101.png)
+![Original SD card routing and detection pins](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p018-X101.webp)
 
 *Original SD card routing and detection pins — Original figure source: EN PDF p.18.*
 
@@ -827,19 +827,19 @@ If the power supply of VCC_SD/VCCIO_SD is a long-term supply, then please ensure
 
 <!-- Source EN PDF p.19; unit 130 -->
 
-![Original SDIO data and command circuitry](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X108.png)
+![Original SDIO data and command circuitry](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X108.webp)
 
 *Original SDIO data and command circuitry — Original figure source: EN PDF p.19.*
 
 <!-- Source EN PDF p.19; unit 131 -->
 
-![Original WiFi IO supply and control circuitry](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X109.png)
+![Original WiFi IO supply and control circuitry](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X109.webp)
 
 *Original WiFi IO supply and control circuitry — Original figure source: EN PDF p.19.*
 
 <!-- Source EN PDF p.19; unit 132 -->
 
-![Original WiFi oscillator and supply circuitry](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X110.png)
+![Original WiFi oscillator and supply circuitry](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X110.webp)
 
 *Original WiFi oscillator and supply circuitry — Original figure source: EN PDF p.19.*
 
@@ -881,7 +881,7 @@ Two crystal oscillators: 32K and 26M/37.4M, both will have waveform output when 
 
 <!-- Source EN PDF p.20; unit 143 -->
 
-![Original eMMC circuitry and supplies](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X113.png)
+![Original eMMC circuitry and supplies](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X113.webp)
 
 *Original eMMC circuitry and supplies — Original figure source: EN PDF p.20.*
 
@@ -891,7 +891,7 @@ eMMC valid voltage combinations:
 
 <!-- Source EN PDF p.20; unit 145 -->
 
-![Original eMMC voltage combinations table](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X114.png)
+![Original eMMC voltage combinations table](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X114.webp)
 
 *Original eMMC voltage combinations table — Original figure source: EN PDF p.20.*
 
@@ -936,13 +936,13 @@ A brief explanation of how to identify an SD card: The controller sends out 48cl
 
 <!-- Source EN PDF p.21; unit 154 -->
 
-![Original command and response timing](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X118.png)
+![Original command and response timing](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X118.webp)
 
 *Original command and response timing — Original figure source: EN PDF p.21.*
 
 <!-- Source EN PDF p.21; unit 155 -->
 
-![Original host-command and card-response oscilloscope capture](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X119.png)
+![Original host-command and card-response oscilloscope capture](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X119.webp)
 
 *Original host-command and card-response oscilloscope capture — Original figure source: EN PDF p.21.*
 

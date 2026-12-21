@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp"
 social_image_alt: "Platforms and deployment: Identify target → Choose deployment role → Pin software versions → Measure a baseline"
 ---
 
@@ -20,7 +20,7 @@ RKNN3 should be evaluated as part of a complete system: where the application ru
 
 > This is an original technical interpretation and implementation guide based on official documentation. This workflow has not been verified on ArmSoM hardware. Match the target chip, SDK, Runtime, driver and firmware before deployment.
 
-[![Platforms and deployment: Identify target → Choose deployment role → Pin software versions → Measure a baseline](/assets/rknn3-v120/rknn3-v120-platform-guide-en.png)](/assets/rknn3-v120/rknn3-v120-platform-guide-en.svg)
+[![Platforms and deployment: Identify target → Choose deployment role → Pin software versions → Measure a baseline](/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp)](/assets/rknn3-v120/rknn3-v120-platform-guide-en.svg)
 
 *Original ArmSoM workflow illustration; it does not represent hardware test results. Open the image for its vector version.*
 

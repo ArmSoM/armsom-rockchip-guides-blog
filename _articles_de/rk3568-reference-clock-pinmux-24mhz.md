@@ -14,8 +14,8 @@ tags:
 - RK3568
 - CLK_WIFI
 - Pinmux
-image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.png
-social_image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.png
+image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.webp
+social_image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.webp
 social_image_alt: Der Messweg führt vom Taktgeber über die Pinbelegung zum Verbraucher.
 ---
 
@@ -33,7 +33,7 @@ grep -iE 'wifi|clkout|cifout' clk/clk_summary
 grep -iE 'wifi|clkout|cifout' pinctrl/*/pinmux-pins
 ```
 
-![Der Messweg führt vom Taktgeber über die Pinbelegung zum Verbraucher.](/assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.png)
+![Der Messweg führt vom Taktgeber über die Pinbelegung zum Verbraucher.](/assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.webp)
 
 *Der Messweg führt vom Taktgeber über die Pinbelegung zum Verbraucher.*
 

@@ -34,7 +34,7 @@ Rockchip a annoncé RK3572 le 8 mai 2026 pour l'électronique grand public, le m
 
 RK3572 utilise un processus **8nm**et**2× Cortex-A73 + 6× Cortex-A53**coeurs CPU. Son diagramme divise ces deux groupes en un cluster double-A73, double-A53 et quad-A53. Le**Mali-G310 GPU**soutient**Vulkan 1.4**selon le texte de l'annonce. Le NPU est évalué à**4 TOPS INT8**. L'opération indépendante dual-display atteint **4K@60fps + 2K@60fps**, avec des capacités vidéo jusqu'à 8K de décodage et un encodage 4K.
 
-![Diagramme de bloc officiel RK3572, PDF page 2; les interfaces de puces ne définissent pas les connecteurs de carte ArmSoM finals.](/assets/rk3572/block-diagram.jpg)
+![Diagramme de bloc officiel RK3572, PDF page 2; les interfaces de puces ne définissent pas les connecteurs de carte ArmSoM finals.](/assets/rk3572/block-diagram.webp)
 
 * Diagramme de bloc officiel RK3572, PDF page 2; les interfaces de puces ne définissent pas les connecteurs de carte ArmSoM finals.*
 
@@ -56,7 +56,7 @@ Rockchip rapporte plus de 100% de performances supérieures et plus de 50% de pu
 
 Le NPU interne prend en charge INT4/INT8/INT16/FP4/FP8/FP16/BF16 précision mixte et opérations MAC asymétriques W4A16. L'annonce énumère TensorFlow, Caffe, TFLite, PyTorch, ONNX NN, Android NN et MXNet. Les modèles individuels nécessitent toujours l'opérateur, la précision quantifiée et la validation de la version de la chaîne d'outils.
 
-![Rockchip image de performance CNN, PDF page 2; ses valeurs sont transcrites ci-dessous.](/assets/localized/figures/en/0b4b3a0a9458b9de8a8a.png)
+![Rockchip image de performance CNN, PDF page 2; ses valeurs sont transcrites ci-dessous.](/assets/localized/figures/en/0b4b3a0a9458b9de8a8a.webp)
 
 *Image de performance Rockchip CNN, page 2 en PDF; ses valeurs sont transcrites ci-dessous.*
 
@@ -84,7 +84,7 @@ Rockchip énumère également l'amélioration de l'image AI-PQ, la superrésolut
 
 L'annonce énumère jusqu'à 8K décodage, 4K encodage, cinq entrées de caméra, un ISP 12M et des écrans indépendants 4K@60fps + 2K@60fps. Les utilisations proposées comprennent la capture, l'enregistrement et la transmission en direct, les terminaux de PDV et l'affichage numérique.
 
-![Piste de données multimédia RK3572 originale, page PDF 3, caméra de retenue, ISP, VOP et étiquettes de sortie.](/assets/localized/figures/en/ca93f48c68a8f3772f4e.png)
+![Piste de données multimédia RK3572 originale, page PDF 3, caméra de retenue, ISP, VOP et étiquettes de sortie.](/assets/localized/figures/en/ca93f48c68a8f3772f4e.webp)
 
 *Datapath originale RK3572, PDF page 3, caméra de retenue, ISP, VOP et étiquettes de sortie.*
 

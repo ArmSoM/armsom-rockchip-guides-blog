@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Wenn mitten im Videostream auf die Vorschau zugegriffen wird, muss der Decoder möglicherweise warten, bis das Bild und die zugehörigen Parameter unabhängig mit der Decodierung beginnen. Messen Sie zunächst das Intervall zwischen den einzelnen Phasen und entscheiden Sie dann, den Encoder oder Player anzupassen.
@@ -33,7 +33,7 @@ Die gleiche Bewegungsszene wurde korrigiert und die erste Bildschirmverzögerung
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Rockchip MPP- und Codec-Beispiele](https://github.com/rockchip-linux/mpp)

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 The common reason is that the post-processing forgets to subtract the supplementary edges. When adjusting YOLO on the Rockchip board, the original image size, scaled size and actual four-sided padding should be recorded at the same time. Model input size alone cannot restore all transformations.
@@ -41,7 +41,7 @@ Use a mark near the upper left corner and a mark near the bottom for regression,
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Rockchip RKNN Model Zoo](https://github.com/airockchip/rknn_model_zoo)

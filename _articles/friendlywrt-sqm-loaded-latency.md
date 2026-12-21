@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 One of the goals of SQM is to control queuing delays under load. To evaluate whether it is worth enabling the NanoPi gateway, you need to measure both no-load and full-load delays, and whether the entire CPU can still handle shaping work.
@@ -33,7 +33,7 @@ Video conferencing projects may be willing to sacrifice a small amount of peak b
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [OpenWrt intelligent queue management](https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm)

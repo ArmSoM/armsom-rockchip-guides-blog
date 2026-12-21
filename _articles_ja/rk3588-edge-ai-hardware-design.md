@@ -62,7 +62,7 @@ AIM7、Sige7、LM7をドキュメント化された機械工とインターフ�
 
 ## ソースの図 {#source-illustration}
 
-[![ソースイラスト — rk3588](/assets/hardware-design-series/rk3588-en.png)](/assets/hardware-design-series/rk3588-en.png)
+[![ソースイラスト — rk3588](/assets/hardware-design-series/rk3588-en.webp)](/assets/hardware-design-series/rk3588-en.webp)
 
 英語の原資料に掲載された図です。リファレンス設計を示すもので、ArmSoM ボードの回路図ではありません。
 
@@ -115,7 +115,7 @@ NVR、視野および複数の表示システムは記憶、貯蔵、ネット�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588の端AIハードウェア:ワークロードから検証まで・1-3](/assets/rk3588-hardware-series/rk3588-en-p26.png)](/assets/rk3588-hardware-series/rk3588-en-p26.png)
+[![RK3588の端AIハードウェア:ワークロードから検証まで・1-3](/assets/rk3588-hardware-series/rk3588-en-p26.webp)](/assets/rk3588-hardware-series/rk3588-en-p26.webp)
 
 オリジナル・PDF 26・1-3
 

@@ -106,7 +106,7 @@ MEDIA_BUS_FMT_RGB888_1X7X4_SPWG : Vesa-24
 
 ## 2. Caractéristiques électriques {#2-electrical-characteristics}
 
-![Chiffre technique source — PDF 5](/docs/rockchip-lvds/assets/en-p5-X49.png)
+![Chiffre technique source — PDF 5](/docs/rockchip-lvds/assets/en-p5-X49.webp)
 
 Le circuit de mise en œuvre typique du pilote LVDS est illustré dans la figure ci-dessus. Il s’agit essentiellement d’un circuit amplificateur différentiel piloté par une source de courant constant.
 
@@ -158,7 +158,7 @@ Les effets réels de ces 5 scénarios sont présentés dans la figure suivante 
 
 Pour RK356X, la relation d'allocation entre le port vidéo et le LVDS est représentée dans la figure suivante :
 
-![Chiffre technique source — PDF 10](/docs/rockchip-lvds/assets/en-p10-X69.jpg)
+![Chiffre technique source — PDF 10](/docs/rockchip-lvds/assets/en-p10-X69.webp)
 
 ## 5. Exemples de configuration de LVDS pour différents scénarios {#5-lvds-configuration-examples-for-different-scenarios}
 
@@ -221,7 +221,7 @@ Indique s'il faut sortir de VP1 ou VP2 vers LVDS
 
 Pour les SDVL à canaux simples sur RK356X, il existe 4 relations d'attribution entre les SDVL et les PV, comme le montre la figure suivante :
 
-![Chiffre technique source — PDF 12](/docs/rockchip-lvds/assets/en-p12-X81.png)
+![Chiffre technique source — PDF 12](/docs/rockchip-lvds/assets/en-p12-X81.webp)
 
 En prenant comme exemple la sortie de VP1 en sortie de LVDS0, voici quelques brèves introductions du processus de configuration DTS :
 
@@ -327,7 +327,7 @@ La configuration de cette section s'applique à RK356X.
 
 2\. Spécifiez la méthode d'attribution du port vidéo. Pour Dual LVDS sur RK356X, il peut être sélectionné pour être affiché sur VP1 ou VP2. La figure suivante montre toutes les méthodes d'allocation possibles.
 
-![Chiffre technique source — PDF 14](/docs/rockchip-lvds/assets/en-p14-X88.png)
+![Chiffre technique source — PDF 14](/docs/rockchip-lvds/assets/en-p14-X88.webp)
 
 L'exemple suivant montre la sortie en utilisant VP1, c'est-à-dire la méthode 1 de la figure :
 
@@ -432,7 +432,7 @@ Dans ce cas, ne définissez pas l'attribut double canal, sinon il sera reconnu c
 
 Dans la pratique, la méthode d'attribution du port vidéo doit être précisée. Il existe deux méthodes possibles d'attribution, comme le montre la figure suivante :
 
-![Chiffre technique source — PDF 17](/docs/rockchip-lvds/assets/en-p17-X100.png)
+![Chiffre technique source — PDF 17](/docs/rockchip-lvds/assets/en-p17-X100.webp)
 
 Les exemples DTS suivants correspondent respectivement à la méthode 1 et à la méthode 2 dans la figure :
 
@@ -489,7 +489,7 @@ Il convient de noter que dans ce cas, il est actuellement mis en œuvre comme ex
 
 2\. Spécifiez la méthode d'attribution du port vidéo. Pour le scénario d'un VP connecté à deux panneaux LVDS à un seul canal sur RK356X, il peut être sélectionné pour être affiché sur VP1 ou VP2. Les méthodes d'allocation possibles sont indiquées dans la figure suivante.
 
-![Chiffre technique source — PDF 19](/docs/rockchip-lvds/assets/en-p19-X106.png)
+![Chiffre technique source — PDF 19](/docs/rockchip-lvds/assets/en-p19-X106.webp)
 
 L'exemple suivant montre la sortie en utilisant VP1, c'est-à-dire la méthode 1 de la figure :
 
@@ -547,7 +547,7 @@ Pour la configuration du timing de chaque panneau, il peut se référer à la co
 
 En termes de méthode d'allocation du port vidéo et du LVDS, il peut être spécifié pour la sortie de VP1 ou VP2:
 
-![Chiffre technique source — PDF 21](/docs/rockchip-lvds/assets/en-p21-X112.png)
+![Chiffre technique source — PDF 21](/docs/rockchip-lvds/assets/en-p21-X112.webp)
 
 ```text
 /* Output using VP1 */
@@ -581,13 +581,13 @@ cat /sys/kernel/debug/dri/0/summary
 
 Lorsque Dual LVDS est activé et que le pilote a été chargé avec succès, le nœud de connecteur nommé LVDS-DUAL s'affichera :
 
-![Chiffre technique source — PDF 22](/docs/rockchip-lvds/assets/en-p22-X115.jpg)
+![Chiffre technique source — PDF 22](/docs/rockchip-lvds/assets/en-p22-X115.webp)
 
 Notez que pour le scénario dans lequel un VP est connecté à deux panneaux LVDS monocanal et chaque panneau affiche la moitié du contenu du VP, il sera également affiché en tant que LVDS-DUAL.
 
 Lorsque deux panneaux LVDS monocanal sont utilisés, différents nœuds de connecteur LVDS peuvent être vus :
 
-![Chiffre technique source — PDF 23](/docs/rockchip-lvds/assets/en-p23-X120.jpg)
+![Chiffre technique source — PDF 23](/docs/rockchip-lvds/assets/en-p23-X120.webp)
 
 À l'heure actuelle, le vice-président auquel le connecteur LVDS est alloué dépend de la configuration spécifique.
 

@@ -14,8 +14,8 @@ tags:
 - RKNN
 - YOLOv8
 - COCO
-image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png
-social_image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png
+image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.webp
+social_image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.webp
 social_image_alt: 索引 11 映射到 stop sign，COCO 类别 ID 跨过 12 到达 13。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 索引 11 映射到 stop sign，COCO 类别 ID 跨过 12 到�
 
 Rockchip Model Zoo 的 YOLOv8 COCO 示例中，索引 0 对应 person、类别 ID 1。更好的检查点是索引 11：标签为 stop sign，评测 ID 是 13。若代码只给索引加一，它会错误写出 12。单测只放 person 就发现不了这一处。
 
-![索引 11 映射到 stop sign，COCO 类别 ID 跨过 12 到达 13。](/assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png)
+![索引 11 映射到 stop sign，COCO 类别 ID 跨过 12 到达 13。](/assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.webp)
 
 *索引 11 映射到 stop sign，COCO 类别 ID 跨过 12 到达 13。*
 

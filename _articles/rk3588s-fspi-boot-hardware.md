@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/23822ffb467533cdddb0.png"
+image: "/assets/localized/figures/en/23822ffb467533cdddb0.webp"
 ---
 
 
@@ -48,7 +48,7 @@ PDF page 42 lists only FSPI_M0 and FSPI_M2 but mentions three supply domains; bo
 
 No corresponding English design guide was found for this batch. All four editions use Chinese source screenshots with localized captions. Open an image for full resolution; the article text and parameter tables remain copyable. Page references are physical PDF pages.
 
-[![RK3588S FSPI Flash: boot, supply and matching · 2-23](/assets/localized/figures/en/23822ffb467533cdddb0.png)](/assets/localized/figures/en/23822ffb467533cdddb0.png)
+[![RK3588S FSPI Flash: boot, supply and matching · 2-23](/assets/localized/figures/en/23822ffb467533cdddb0.webp)](/assets/localized/figures/en/23822ffb467533cdddb0.webp)
 
 Chinese original · PDF 42 · 2-23
 

@@ -325,7 +325,7 @@ Pour le périphérique de bus local, l'espace mémoire est le suivant :
 
 <!-- Source EN PDF p.9, block 23 -->
 
-![Chiffre technique source — PDF 9](/docs/rockchip-dsmc/assets/en-p09-figure1.png)
+![Chiffre technique source — PDF 9](/docs/rockchip-dsmc/assets/en-p09-figure1.webp)
 
 Transcription modifiable de la figure :
 
@@ -350,7 +350,7 @@ Si l'esclave est PSRAM, la propriété rockchip,range configure la taille de l'e
 
 <!-- Source EN PDF p.10, block 27 -->
 
-![Chiffre technique source — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure1.png)
+![Chiffre technique source — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure1.webp)
 
 Transcription modifiable de la figure :
 
@@ -367,7 +367,7 @@ Si l'esclave est le bus local, la propriété rockchip,ranges configure la taill
 
 <!-- Source EN PDF p.10, block 29 -->
 
-![Chiffre technique source — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure2.png)
+![Chiffre technique source — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure2.webp)
 
 Transcription modifiable de la figure :
 
@@ -565,7 +565,7 @@ Par exemple, si vous configurez la carte, ranges = `<0x0 0x10000000 0x0 0x200000
 
 <!-- Source EN PDF p.14, block 56 -->
 
-![Chiffre technique source — PDF 14](/docs/rockchip-dsmc/assets/en-p14-figure1.png)
+![Chiffre technique source — PDF 14](/docs/rockchip-dsmc/assets/en-p14-figure1.webp)
 
 Transcription modifiable de la figure :
 
@@ -590,7 +590,7 @@ Si l'esclave est le bus local, chaque esclave a également la même capacité po
 
 <!-- Source EN PDF p.15, block 60 -->
 
-![Chiffre technique source — PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure1.png)
+![Chiffre technique source — PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure1.webp)
 
 Transcription modifiable de la figure :
 
@@ -611,7 +611,7 @@ Si l'esclave a 2 régions activées, la taille de chaque région est déterminé
 
 <!-- Source EN PDF p.15, block 63 -->
 
-![Chiffre technique source — PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure2.png)
+![Chiffre technique source — PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure2.webp)
 
 Transcription modifiable de la figure :
 
@@ -652,7 +652,7 @@ Les registres disponibles pour l’échange d’informations :
 
 <!-- Source EN PDF p.16, block 70 -->
 
-![Chiffre technique source — PDF 16](/docs/rockchip-dsmc/assets/en-p16-figure1.png)
+![Chiffre technique source — PDF 16](/docs/rockchip-dsmc/assets/en-p16-figure1.webp)
 
 Transcription modifiable de la figure :
 

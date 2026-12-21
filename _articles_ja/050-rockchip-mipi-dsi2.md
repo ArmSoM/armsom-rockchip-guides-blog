@@ -39,7 +39,7 @@ DSI-2 は、MIPI Alliance によって定義された一連の通信プロトコ
 
 <!-- Source CN PDF p.6, block 2 -->
 
-![ソース技術図 — PDF 6](/docs/rockchip-mipi-dsi2/assets/cn-p06-figure1.png)
+![ソース技術図 — PDF 6](/docs/rockchip-mipi-dsi2/assets/cn-p06-figure1.webp)
 
 <!-- Source CN PDF p.6, block 3 -->
 
@@ -120,7 +120,7 @@ MIPI DSI-2 は、すべての MIPI DSI プロトコル機能をサポートし�
 
 <!-- Source CN PDF p.7, block 20 -->
 
-![ソース技術図 — PDF 7](/assets/localized/figures/en/b770af64c02422c119fb.png)
+![ソース技術図 — PDF 7](/assets/localized/figures/en/b770af64c02422c119fb.webp)
 
 元の図の編集可能な転写:
 
@@ -142,7 +142,7 @@ RK3588 MIPI DPHY バージョンは以前のプラットフォームとは異な
 
 <!-- Source CN PDF p.8, block 23 -->
 
-![ソース技術図 - PDF 8](/docs/rockchip-mipi-dsi2/assets/cn-p08-figure1.png)
+![ソース技術図 - PDF 8](/docs/rockchip-mipi-dsi2/assets/cn-p08-figure1.webp)
 
 <!-- Source CN PDF p.8, block 24 -->
 
@@ -158,7 +158,7 @@ MIPI DSI は、差動信号を使用して、良好なハードウェア互換�
 
 <!-- Source CN PDF p.8, block 27 -->
 
-![ソース技術図 - PDF 8](/assets/localized/figures/en/d61db0456e0da6b96483.png)
+![ソース技術図 - PDF 8](/assets/localized/figures/en/d61db0456e0da6b96483.webp)
 
 <!-- Source CN PDF p.8, block 28 -->
 
@@ -378,7 +378,7 @@ rk3588s-evb4: dsi0->dphy->1080p_panel && dsi1->dphy->cmd_dsc_panel;
 
 <!-- Source CN PDF p.13, block 54 -->
 
-![ソース技術図 — PDF 13](/docs/rockchip-mipi-dsi2/assets/cn-p13-figure1.png)
+![ソース技術図 — PDF 13](/docs/rockchip-mipi-dsi2/assets/cn-p13-figure1.webp)
 
 <!-- Source CN PDF p.13, block 55 -->
 
@@ -398,7 +398,7 @@ MIPI DSI 仕様のセクション 5.6.1「クロック要件」では、すべ�
 
 <!-- Source CN PDF p.14, block 59 -->
 
-![ソース技術図 — PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure1.png)
+![ソース技術図 — PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure1.webp)
 
 <!-- Source CN PDF p.14, block 60 -->
 
@@ -406,7 +406,7 @@ MIPI DSI 仕様のセクション 5.6.1「クロック要件」では、すべ�
 
 <!-- Source CN PDF p.14, block 61 -->
 
-![ソース技術図 — PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure2.png)
+![ソース技術図 — PDF 14](/docs/rockchip-mipi-dsi2/assets/cn-p14-figure2.webp)
 
 <!-- Source CN PDF p.14, block 62 -->
 
@@ -439,7 +439,7 @@ MIPI_DSI_MODE_EOT_PACKET を dsi,flags に追加すると、SoC MIPI DSI TX が�
 
 <!-- Source CN PDF p.15, block 68 -->
 
-![ソース技術図 - PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure1.png)
+![ソース技術図 - PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure1.webp)
 
 <!-- Source CN PDF p.15, block 69 -->
 
@@ -451,7 +451,7 @@ MIPI_DSI_MODE_EOT_PACKET を dsi,flags に追加すると、SoC MIPI DSI TX が�
 
 <!-- Source CN PDF p.15, block 71 -->
 
-![ソース技術図 - PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure2.png)
+![ソース技術図 - PDF 15](/docs/rockchip-mipi-dsi2/assets/cn-p15-figure2.webp)
 
 <!-- Source CN PDF p.16, block 72 -->
 
@@ -459,7 +459,7 @@ MIPI_DSI_MODE_EOT_PACKET を dsi,flags に追加すると、SoC MIPI DSI TX が�
 
 <!-- Source CN PDF p.16, block 73 -->
 
-![ソース技術図 - PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure1.png)
+![ソース技術図 - PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure1.webp)
 
 <!-- Source CN PDF p.16, block 74 -->
 
@@ -467,7 +467,7 @@ MIPI_DSI_MODE_EOT_PACKET を dsi,flags に追加すると、SoC MIPI DSI TX が�
 
 <!-- Source CN PDF p.16, block 75 -->
 
-![ソース技術図 - PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure2.png)
+![ソース技術図 - PDF 16](/docs/rockchip-mipi-dsi2/assets/cn-p16-figure2.webp)
 
 <!-- Source CN PDF p.17, block 76 -->
 
@@ -475,7 +475,7 @@ MIPI_DSI_MODE_EOT_PACKET を dsi,flags に追加すると、SoC MIPI DSI TX が�
 
 <!-- Source CN PDF p.17, block 77 -->
 
-![ソース技術図 - PDF 17](/docs/rockchip-mipi-dsi2/assets/cn-p17-figure1.png)
+![ソース技術図 - PDF 17](/docs/rockchip-mipi-dsi2/assets/cn-p17-figure1.webp)
 
 <!-- Source CN PDF p.17, block 78 -->
 
@@ -500,7 +500,7 @@ MIPI_DSI_MODE_EOT_PACKET を dsi,flags に追加すると、SoC MIPI DSI TX が�
 
 <!-- Source CN PDF p.18, block 81 -->
 
-![ソース技術図 - PDF 18](/docs/rockchip-mipi-dsi2/assets/cn-p18-figure1.png)
+![ソース技術図 - PDF 18](/docs/rockchip-mipi-dsi2/assets/cn-p18-figure1.webp)
 
 <!-- Source CN PDF p.18, block 82 -->
 
@@ -512,7 +512,7 @@ MIPI DSI ドライバーは、次の式を使用して各動作モードの帯�
 
 <!-- Source CN PDF p.19, block 84 -->
 
-![ソース技術図 — PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure1.png)
+![ソース技術図 — PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure1.webp)
 
 元の図の編集可能な転写:
 
@@ -549,7 +549,7 @@ DSCは、ディスプレイストリーム圧縮を意味します。 次の図�
 
 <!-- Source CN PDF p.19, block 87 -->
 
-![ソース技術図 — PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure2.png)
+![ソース技術図 — PDF 19](/docs/rockchip-mipi-dsi2/assets/cn-p19-figure2.webp)
 
 <!-- Source CN PDF p.19, block 88 -->
 
@@ -561,7 +561,7 @@ DSCは、ディスプレイストリーム圧縮を意味します。 次の図�
 
 <!-- Source CN PDF p.20, block 90 -->
 
-![ソース技術図 - PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure1.png)
+![ソース技術図 - PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure1.webp)
 
 <!-- Source CN PDF p.20, block 91 -->
 
@@ -584,7 +584,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.20, block 95 -->
 
-![ソース技術図 - PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure2.png)
+![ソース技術図 - PDF 20](/docs/rockchip-mipi-dsi2/assets/cn-p20-figure2.webp)
 
 <!-- Source CN PDF p.21, block 96 -->
 
@@ -596,7 +596,7 @@ DSC_4K: active_slice_num * slice_width <= 2048 * 2
 
 <!-- Source CN PDF p.21, block 98 -->
 
-![ソース技術図 - PDF 21](/assets/localized/figures/en/74d8e14f53ef9a7f31bf.png)
+![ソース技術図 - PDF 21](/assets/localized/figures/en/74d8e14f53ef9a7f31bf.webp)
 
 元の図の編集可能な転写:
 
@@ -611,7 +611,7 @@ RK3588 MIPI DSIが1440x3120p60、4レーンディスプレイモジュールをD
 
 <!-- Source CN PDF p.21, block 100 -->
 
-![ソース技術図 - PDF 21](/docs/rockchip-mipi-dsi2/assets/cn-p21-figure2.png)
+![ソース技術図 - PDF 21](/docs/rockchip-mipi-dsi2/assets/cn-p21-figure2.webp)
 
 <!-- Source CN PDF p.21, block 101 -->
 
@@ -643,7 +643,7 @@ PPS の長さは 128 バイトです。次の表に、DSC システムに必要�
 
 <!-- Source CN PDF p.22, block 108 -->
 
-![ソース技術図 - PDF 22](/docs/rockchip-mipi-dsi2/assets/cn-p22-figure1.png)
+![ソース技術図 - PDF 22](/docs/rockchip-mipi-dsi2/assets/cn-p22-figure1.webp)
 
 元の図の編集可能な転写:
 
@@ -743,7 +743,7 @@ PPS例: 1600×2560、スライス40。 以下のトランジストは、すべ�
 
 <!-- Source CN PDF p.23, block 116 -->
 
-![ソース技術図 - PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure1.png)
+![ソース技術図 - PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure1.webp)
 
 元の図の編集可能な転写:
 
@@ -766,7 +766,7 @@ PPS例: 1600×2560、スライス40。 以下のトランジストは、すべ�
 
 <!-- Source CN PDF p.23, block 119 -->
 
-![ソース技術図 - PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure2.png)
+![ソース技術図 - PDF 23](/docs/rockchip-mipi-dsi2/assets/cn-p23-figure2.webp)
 
 <!-- Source CN PDF p.24, block 120 -->
 
@@ -774,7 +774,7 @@ PPS例: 1600×2560、スライス40。 以下のトランジストは、すべ�
 
 <!-- Source CN PDF p.24, block 121 -->
 
-![ソース技術図 - PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure1.png)
+![ソース技術図 - PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure1.webp)
 
 <!-- Source CN PDF p.24, block 122 -->
 
@@ -782,7 +782,7 @@ PPS例: 1600×2560、スライス40。 以下のトランジストは、すべ�
 
 <!-- Source CN PDF p.24, block 123 -->
 
-![ソース技術図 - PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure2.png)
+![ソース技術図 - PDF 24](/docs/rockchip-mipi-dsi2/assets/cn-p24-figure2.webp)
 
 <!-- Source CN PDF p.25, block 124 -->
 
@@ -790,7 +790,7 @@ PPS例: 1600×2560、スライス40。 以下のトランジストは、すべ�
 
 <!-- Source CN PDF p.25, block 125 -->
 
-![ソース技術図 - PDF 25](/docs/rockchip-mipi-dsi2/assets/cn-p25-figure1.png)
+![ソース技術図 - PDF 25](/docs/rockchip-mipi-dsi2/assets/cn-p25-figure1.webp)
 
 <!-- Source CN PDF p.25, block 126 -->
 
@@ -925,7 +925,7 @@ Documentation/devicetree/bindings/graph.txt
 
 <!-- Source CN PDF p.27, block 150 -->
 
-![ソース技術図 - PDF 27](/docs/rockchip-mipi-dsi2/assets/cn-p27-figure1.png)
+![ソース技術図 - PDF 27](/docs/rockchip-mipi-dsi2/assets/cn-p27-figure1.webp)
 
 <!-- Source CN PDF p.27, block 151 -->
 
@@ -1025,7 +1025,7 @@ MODE1:
 
 <!-- Source CN PDF p.29, block 159 -->
 
-![ソース技術図 - PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure1.png)
+![ソース技術図 - PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure1.webp)
 
 <!-- Source CN PDF p.29, block 160 -->
 
@@ -1033,7 +1033,7 @@ MODE2:
 
 <!-- Source CN PDF p.29, block 161 -->
 
-![ソース技術図 - PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure2.png)
+![ソース技術図 - PDF 29](/docs/rockchip-mipi-dsi2/assets/cn-p29-figure2.webp)
 
 <!-- Source CN PDF p.29, block 162 -->
 
@@ -1110,7 +1110,7 @@ MODE2:
 
 <!-- Source CN PDF p.31, block 168 -->
 
-![ソース技術図 - PDF 31](/docs/rockchip-mipi-dsi2/assets/cn-p31-figure1.png)
+![ソース技術図 - PDF 31](/docs/rockchip-mipi-dsi2/assets/cn-p31-figure1.webp)
 
 <!-- Source CN PDF p.31, block 169 -->
 
@@ -1197,7 +1197,7 @@ MODE2:
 
 <!-- Source CN PDF p.33, block 175 -->
 
-![ソース技術図 - PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure1.png)
+![ソース技術図 - PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure1.webp)
 
 <!-- Source CN PDF p.33, block 176 -->
 
@@ -1205,7 +1205,7 @@ MODE2:
 
 <!-- Source CN PDF p.33, block 177 -->
 
-![ソース技術図 - PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure2.png)
+![ソース技術図 - PDF 33](/docs/rockchip-mipi-dsi2/assets/cn-p33-figure2.webp)
 
 <!-- Source CN PDF p.34, block 178 -->
 
@@ -1231,7 +1231,7 @@ dsi0_panel: panel@0 {
 
 <!-- Source CN PDF p.34, block 182 -->
 
-![ソース技術図 - PDF 34](/docs/rockchip-mipi-dsi2/assets/cn-p34-figure1.png)
+![ソース技術図 - PDF 34](/docs/rockchip-mipi-dsi2/assets/cn-p34-figure1.webp)
 
 <!-- Source CN PDF p.34, block 183 -->
 
@@ -1251,7 +1251,7 @@ dsi0_panel: panel@0 {
 
 <!-- Source CN PDF p.35, block 187 -->
 
-![ソース技術図 - PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure1.png)
+![ソース技術図 - PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure1.webp)
 
 <!-- Source CN PDF p.35, block 188 -->
 
@@ -1279,7 +1279,7 @@ MIPI DSIは、120fpsと60fpsのダイナミックでシームレスなフレー�
 
 <!-- Source CN PDF p.35, block 194 -->
 
-![ソース技術図 - PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure2.png)
+![ソース技術図 - PDF 35](/docs/rockchip-mipi-dsi2/assets/cn-p35-figure2.webp)
 
 <!-- Source CN PDF p.36, block 195 -->
 
@@ -1291,7 +1291,7 @@ MIPI DSI が COMMAND モードで動作し、パネルに GRAM が含まれて�
 
 <!-- Source CN PDF p.36, block 197 -->
 
-![ソース技術図 — PDF 36](/docs/rockchip-mipi-dsi2/assets/cn-p36-figure1.png)
+![ソース技術図 — PDF 36](/docs/rockchip-mipi-dsi2/assets/cn-p36-figure1.webp)
 
 <!-- Source CN PDF p.36, block 198 -->
 
@@ -1303,7 +1303,7 @@ MIPI DSI が COMMAND モードで動作し、パネルに GRAM が含まれて�
 
 <!-- Source CN PDF p.36, block 200 -->
 
-![ソース技術図 — PDF 36](/assets/localized/figures/en/de47cf16672255ec1806.png)
+![ソース技術図 — PDF 36](/assets/localized/figures/en/de47cf16672255ec1806.webp)
 
 <!-- Source CN PDF p.37, block 201 -->
 
@@ -1315,7 +1315,7 @@ MIPI DSI が COMMAND モードで動作し、パネルに GRAM が含まれて�
 
 <!-- Source CN PDF p.37, block 203 -->
 
-![ソース技術図 — PDF 37](/assets/localized/figures/en/a01dafd21e7353037ab2.png)
+![ソース技術図 — PDF 37](/assets/localized/figures/en/a01dafd21e7353037ab2.webp)
 
 <!-- Source CN PDF p.37, block 204 -->
 
@@ -1323,7 +1323,7 @@ MIPI DSI が COMMAND モードで動作し、パネルに GRAM が含まれて�
 
 <!-- Source CN PDF p.37, block 205 -->
 
-![ソース技術図 — PDF 37](/docs/rockchip-mipi-dsi2/assets/cn-p37-figure2.png)
+![ソース技術図 — PDF 37](/docs/rockchip-mipi-dsi2/assets/cn-p37-figure2.webp)
 
 元の図の編集可能な転写:
 
@@ -1344,7 +1344,7 @@ MIPI DSI が COMMAND モードで動作し、パネルに GRAM が含まれて�
 
 <!-- Source CN PDF p.38, block 207 -->
 
-![ソース技術図 - PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure1.png)
+![ソース技術図 - PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure1.webp)
 
 <!-- Source CN PDF p.38, block 208 -->
 
@@ -1368,7 +1368,7 @@ DSI データ レーンは、次の 3 つのモードに入ることができま
 
 <!-- Source CN PDF p.38, block 213 -->
 
-![ソース技術図 - PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure2.png)
+![ソース技術図 - PDF 38](/docs/rockchip-mipi-dsi2/assets/cn-p38-figure2.webp)
 
 元の図の編集可能な転写:
 
@@ -1388,7 +1388,7 @@ DSI データ レーンは、次の 3 つのモードに入ることができま
 
 <!-- Source CN PDF p.39, block 216 -->
 
-![ソース技術図 — PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure1.png)
+![ソース技術図 — PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure1.webp)
 
 <!-- Source CN PDF p.39, block 217 -->
 
@@ -1400,7 +1400,7 @@ DSI データ レーンは、次の 3 つのモードに入ることができま
 
 <!-- Source CN PDF p.39, block 219 -->
 
-![ソース技術図 — PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure2.png)
+![ソース技術図 — PDF 39](/docs/rockchip-mipi-dsi2/assets/cn-p39-figure2.webp)
 
 元の図の編集可能な転写:
 
@@ -1426,7 +1426,7 @@ DSI データ レーンは、次の 3 つのモードに入ることができま
 
 <!-- Source CN PDF p.40, block 222 -->
 
-![ソース技術図 - PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure1.png)
+![ソース技術図 - PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure1.webp)
 
 <!-- Source CN PDF p.40, block 223 -->
 
@@ -1434,7 +1434,7 @@ DSI データ レーンは、次の 3 つのモードに入ることができま
 
 <!-- Source CN PDF p.40, block 224 -->
 
-![ソース技術図 - PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure2.png)
+![ソース技術図 - PDF 40](/docs/rockchip-mipi-dsi2/assets/cn-p40-figure2.webp)
 
 <!-- Source CN PDF p.41, block 225 -->
 
@@ -1442,7 +1442,7 @@ DSI データ レーンは、次の 3 つのモードに入ることができま
 
 <!-- Source CN PDF p.41, block 226 -->
 
-![ソース技術図 - PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure1.png)
+![ソース技術図 - PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure1.webp)
 
 <!-- Source CN PDF p.41, block 227 -->
 
@@ -1472,7 +1472,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101)。
 
 <!-- Source CN PDF p.41, block 232 -->
 
-![ソース技術図 - PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure2.png)
+![ソース技術図 - PDF 41](/docs/rockchip-mipi-dsi2/assets/cn-p41-figure2.webp)
 
 <!-- Source CN PDF p.41, block 233 -->
 
@@ -1480,7 +1480,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101)。
 
 <!-- Source CN PDF p.42, block 234 -->
 
-![ソース技術図 — PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure1.png)
+![ソース技術図 — PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure1.webp)
 
 <!-- Source CN PDF p.42, block 235 -->
 
@@ -1492,7 +1492,7 @@ LP-11 -> LP-01 -> LP-00 -> HS-0 -> SoT(0001_1101)。
 
 <!-- Source CN PDF p.42, block 237 -->
 
-![ソース技術図 — PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure2.png)
+![ソース技術図 — PDF 42](/docs/rockchip-mipi-dsi2/assets/cn-p42-figure2.webp)
 
 元の図の編集可能な転写:
 
@@ -1504,7 +1504,7 @@ BTA 手順: MCU は LP-11 から開始し、LP-11 → LP-10 → LP-00 → LP-10 
 
 <!-- Source CN PDF p.43, block 239 -->
 
-![ソース技術図 - PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure1.png)
+![ソース技術図 - PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure1.webp)
 
 <!-- Source CN PDF p.43, block 240 -->
 
@@ -1520,7 +1520,7 @@ LP と HS の両方のデータ送信では、データは長いパケットと�
 
 <!-- Source CN PDF p.43, block 243 -->
 
-![ソース技術図 - PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure2.png)
+![ソース技術図 - PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure2.webp)
 
 <!-- Source CN PDF p.43, block 244 -->
 
@@ -1528,7 +1528,7 @@ LP と HS の両方のデータ送信では、データは長いパケットと�
 
 <!-- Source CN PDF p.43, block 245 -->
 
-![ソース技術図 - PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure3.png)
+![ソース技術図 - PDF 43](/docs/rockchip-mipi-dsi2/assets/cn-p43-figure3.webp)
 
 <!-- Source CN PDF p.44, block 246 -->
 
@@ -1540,7 +1540,7 @@ LP と HS の両方のデータ送信では、データは長いパケットと�
 
 <!-- Source CN PDF p.44, block 248 -->
 
-![ソース技術図 - PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure1.png)
+![ソース技術図 - PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure1.webp)
 
 <!-- Source CN PDF p.44, block 249 -->
 
@@ -1552,7 +1552,7 @@ LP と HS の両方のデータ送信では、データは長いパケットと�
 
 <!-- Source CN PDF p.44, block 251 -->
 
-![ソース技術図 - PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure2.png)
+![ソース技術図 - PDF 44](/docs/rockchip-mipi-dsi2/assets/cn-p44-figure2.webp)
 
 <!-- Source CN PDF p.45, block 252 -->
 
@@ -1560,7 +1560,7 @@ LP と HS の両方のデータ送信では、データは長いパケットと�
 
 <!-- Source CN PDF p.45, block 253 -->
 
-![ソース技術図 - PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure1.png)
+![ソース技術図 - PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure1.webp)
 
 <!-- Source CN PDF p.45, block 254 -->
 
@@ -1568,7 +1568,7 @@ LP と HS の両方のデータ送信では、データは長いパケットと�
 
 <!-- Source CN PDF p.45, block 255 -->
 
-![ソース技術図 - PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure2.png)
+![ソース技術図 - PDF 45](/docs/rockchip-mipi-dsi2/assets/cn-p45-figure2.webp)
 
 <!-- Source CN PDF p.46, block 256 -->
 
@@ -1580,7 +1580,7 @@ LP と HS の両方のデータ送信では、データは長いパケットと�
 
 <!-- Source CN PDF p.46, block 258 -->
 
-![ソース技術図 - PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure1.png)
+![ソース技術図 - PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure1.webp)
 
 <!-- Source CN PDF p.46, block 259 -->
 
@@ -1592,7 +1592,7 @@ LP と HS の両方のデータ送信では、データは長いパケットと�
 
 <!-- Source CN PDF p.46, block 261 -->
 
-![ソース技術図 - PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure2.png)
+![ソース技術図 - PDF 46](/docs/rockchip-mipi-dsi2/assets/cn-p46-figure2.webp)
 
 <!-- Source CN PDF p.46, block 262 -->
 
@@ -1604,7 +1604,7 @@ SPa と LPa には両方とも、パケットが長いか短いかを判断す�
 
 <!-- Source CN PDF p.47, block 264 -->
 
-![ソース技術図 — PDF 47](/docs/rockchip-mipi-dsi2/assets/cn-p47-figure1.png)
+![ソース技術図 — PDF 47](/docs/rockchip-mipi-dsi2/assets/cn-p47-figure1.webp)
 
 元の図の編集可能な転写:
 
@@ -1619,7 +1619,7 @@ SPa と LPa には両方とも、パケットが長いか短いかを判断す�
 
 <!-- Source CN PDF p.48, block 266 -->
 
-![ソース技術図 - PDF 48](/docs/rockchip-mipi-dsi2/assets/cn-p48-figure1.png)
+![ソース技術図 - PDF 48](/docs/rockchip-mipi-dsi2/assets/cn-p48-figure1.webp)
 
 元の図の編集可能な転写:
 
@@ -1665,7 +1665,7 @@ SPa と LPa には両方とも、パケットが長いか短いかを判断す�
 
 <!-- Source CN PDF p.49, block 269 -->
 
-![ソース技術図 - PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure1.png)
+![ソース技術図 - PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure1.webp)
 
 <!-- Source CN PDF p.49, block 270 -->
 
@@ -1673,7 +1673,7 @@ SPa と LPa には両方とも、パケットが長いか短いかを判断す�
 
 <!-- Source CN PDF p.49, block 271 -->
 
-![ソース技術図 - PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure2.png)
+![ソース技術図 - PDF 49](/docs/rockchip-mipi-dsi2/assets/cn-p49-figure2.webp)
 
 <!-- Source CN PDF p.50, block 272 -->
 
@@ -1681,7 +1681,7 @@ SPa と LPa には両方とも、パケットが長いか短いかを判断す�
 
 <!-- Source CN PDF p.50, block 273 -->
 
-![ソース技術図 — PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure1.png)
+![ソース技術図 — PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure1.webp)
 
 <!-- Source CN PDF p.50, block 274 -->
 
@@ -1689,7 +1689,7 @@ SPa と LPa には両方とも、パケットが長いか短いかを判断す�
 
 <!-- Source CN PDF p.50, block 275 -->
 
-![ソース技術図 — PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure2.png)
+![ソース技術図 — PDF 50](/docs/rockchip-mipi-dsi2/assets/cn-p50-figure2.webp)
 
 <!-- Source CN PDF p.51, block 276 -->
 
@@ -1697,7 +1697,7 @@ SPa と LPa には両方とも、パケットが長いか短いかを判断す�
 
 <!-- Source CN PDF p.51, block 277 -->
 
-![ソース技術図 — PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure1.png)
+![ソース技術図 — PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure1.webp)
 
 <!-- Source CN PDF p.51, block 278 -->
 
@@ -1705,7 +1705,7 @@ SPa と LPa には両方とも、パケットが長いか短いかを判断す�
 
 <!-- Source CN PDF p.51, block 279 -->
 
-![ソース技術図 — PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure2.png)
+![ソース技術図 — PDF 51](/docs/rockchip-mipi-dsi2/assets/cn-p51-figure2.webp)
 
 <!-- Source CN PDF p.52, block 280 -->
 
@@ -1968,7 +1968,7 @@ U ブート:
 
 <!-- Source CN PDF p.56, block 312 -->
 
-![ソース技術図 - PDF 56](/docs/rockchip-mipi-dsi2/assets/cn-p56-figure1.png)
+![ソース技術図 - PDF 56](/docs/rockchip-mipi-dsi2/assets/cn-p56-figure1.webp)
 
 <!-- Source CN PDF p.57, block 313 -->
 
@@ -1976,7 +1976,7 @@ U ブート:
 
 <!-- Source CN PDF p.57, block 314 -->
 
-![ソース技術図 - PDF 57](/docs/rockchip-mipi-dsi2/assets/cn-p57-figure1.png)
+![ソース技術図 - PDF 57](/docs/rockchip-mipi-dsi2/assets/cn-p57-figure1.webp)
 
 <!-- Source CN PDF p.57, block 315 -->
 
@@ -2072,7 +2072,7 @@ MIPI DSI には、TE として多重化できる専用ピンがあります。
 
 <!-- Source CN PDF p.59, block 329 -->
 
-![ソース技術図 - PDF 59](/docs/rockchip-mipi-dsi2/assets/cn-p59-figure1.png)
+![ソース技術図 - PDF 59](/docs/rockchip-mipi-dsi2/assets/cn-p59-figure1.webp)
 
 <!-- Source CN PDF p.59, block 330 -->
 
@@ -2972,7 +2972,7 @@ echo level > res_dn
 
 <!-- Source CN PDF p.73, block 433 -->
 
-![ソース技術図 — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure1.png)
+![ソース技術図 — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure1.webp)
 
 元の図の編集可能な転写:
 
@@ -2993,7 +2993,7 @@ echo level > res_dn
 
 <!-- Source CN PDF p.73, block 434 -->
 
-![ソース技術図 — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure2.png)
+![ソース技術図 — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure2.webp)
 
 元の図の編集可能な転写:
 
@@ -3046,11 +3046,11 @@ level: 0~7
 
 <!-- Source CN PDF p.73, block 438 -->
 
-![ソース技術図 — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure3.png)
+![ソース技術図 — PDF 73](/docs/rockchip-mipi-dsi2/assets/cn-p73-figure3.webp)
 
 <!-- Source CN PDF p.74, block 439 -->
 
-![ソース技術図 — PDF 74](/docs/rockchip-mipi-dsi2/assets/cn-p74-figure1.png)
+![ソース技術図 — PDF 74](/docs/rockchip-mipi-dsi2/assets/cn-p74-figure1.webp)
 
 <!-- Source CN PDF p.74, block 440 -->
 

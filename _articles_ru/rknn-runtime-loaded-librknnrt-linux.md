@@ -14,8 +14,8 @@ tags:
 - RKNN
 - librknnrt.so
 - RK3588
-image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png
-social_image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png
+image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.webp
+social_image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.webp
 social_image_alt: Две области относятся к одному файлу. У новой копии на диске другой inode.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: Две области относятся к одному фа�
 
 В maps указаны права, устройство, inode и путь. Группируйте записи по устройству и inode, поскольку код и данные часто занимают разные области. `readelf` показывает зависимости и пути поиска исполняемого файла. Плагин может загрузить библиотеку через `dlopen` без записи `NEEDED` в основной программе.
 
-![Две области относятся к одному файлу. У новой копии на диске другой inode.](/assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png)
+![Две области относятся к одному файлу. У новой копии на диске другой inode.](/assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.webp)
 
 *Две области относятся к одному файлу. У новой копии на диске другой inode.*
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p42.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p42.webp"
 ---
 
 
@@ -49,11 +49,11 @@ Connect TX/RX directly. Use 0Ω on REFCLK at the SoC and reserve a capacitor at 
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 UFS hardware: device compatibility, sequencing and differential routing · 2-22](/assets/rk3576-hardware-series-2/rk3576-en-p42.png)](/assets/rk3576-hardware-series-2/rk3576-en-p42.png)
+[![RK3576 UFS hardware: device compatibility, sequencing and differential routing · 2-22](/assets/rk3576-hardware-series-2/rk3576-en-p42.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p42.webp)
 
 English original · PDF 42 · 2-22
 
-[![RK3576 UFS hardware: device compatibility, sequencing and differential routing · 2-23](/assets/rk3576-hardware-series-2/rk3576-en-p43.png)](/assets/rk3576-hardware-series-2/rk3576-en-p43.png)
+[![RK3576 UFS hardware: device compatibility, sequencing and differential routing · 2-23](/assets/rk3576-hardware-series-2/rk3576-en-p43.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p43.webp)
 
 English original · PDF 43 · 2-23
 

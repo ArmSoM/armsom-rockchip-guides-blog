@@ -33,7 +33,7 @@ USB Gadget работает на USB Peripheral и настраивает USB-ф
 - Upper Level связывает большинство Gadget-драйверов с конкретным драйвером или подсистемой Linux для работы USB.
 - Additional Layers могут включать сетевой стек ядра или пользовательское приложение со стандартными POSIX API `open()`, `close()`, `read()`, `write()`.
 
-![Рисунок источника — PDF p5](/docs/rockchip-linux-usb-gadget/assets/en-p005-figure-01.png)
+![Рисунок источника — PDF p5](/docs/rockchip-linux-usb-gadget/assets/en-p005-figure-01.webp)
 
 Источник: https://www.kernel.org/doc/htmldocs/gadget/intro.html
 
@@ -81,7 +81,7 @@ usbdevice # /usr/bin/
 /tmp/.usb_config # S50usbdevice ⾃动⽣成
 ```
 
-![Рисунок источника — PDF p7](/docs/rockchip-linux-usb-gadget/assets/en-p007-figure-01.png)
+![Рисунок источника — PDF p7](/docs/rockchip-linux-usb-gadget/assets/en-p007-figure-01.webp)
 
 Можно изменять .usb_config и запускать S50usbdevce для выбора USB-функций. При успешной настройке следующий журнал означает USB Ready:
 
@@ -156,7 +156,7 @@ card 2: rk3xxx [rk3xxx], device 0: USB Audio [USB Audio]
 
 Замкните аудиопоток в петлю для одновременной проверки Playback и Capture:
 
-![Рисунок источника — PDF p9](/docs/rockchip-linux-usb-gadget/assets/en-p009-figure-01.png)
+![Рисунок источника — PDF p9](/docs/rockchip-linux-usb-gadget/assets/en-p009-figure-01.webp)
 
 (1) ПК воспроизводит аудиофайл на Device. Linux:
 
@@ -167,7 +167,7 @@ aplay -D "plughw:2,0" -f S16_LE -r 48000 -c 2 /userdata/test.wav
 
 Windows: правой кнопкой значок звука внизу справа → Open Sound Settings → выберите Device как выход (обычно Source/Sink, имя зависит от Windows), откройте проигрыватель и музыку.
 
-![Рисунок источника — PDF p9](/assets/localized/figures/en/1ade6270601b9ba29147.png)
+![Рисунок источника — PDF p9](/assets/localized/figures/en/1ade6270601b9ba29147.webp)
 
 (2) Device перенаправляет UAC Playback в Capture.
 
@@ -183,11 +183,11 @@ arecord -D "hw:2,0" -f S16_LE -r 44100 -c 2 -t raw -N | aplay -D "hw:1,0" -f S16
 
 Windows: правой кнопкой значок звука → Open Sound Settings → входное устройство Device (обычно Source/Sink, имя зависит от Windows).
 
-![Рисунок источника — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-01.png)
+![Рисунок источника — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-01.webp)
 
 Откройте Device properties → Additional device properties, включите Listen to this device, укажите исходное устройство воспроизведения ПК в Playthrough this device.
 
-![Рисунок источника — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-02.png)
+![Рисунок источника — PDF p10](/docs/rockchip-linux-usb-gadget/assets/en-p010-figure-02.webp)
 
 Теперь тестовый звук слышен через динамик ПК.
 
@@ -282,7 +282,7 @@ echo "ums_block_auto_mount=on" >> /tmp/.usb_config
 
 В Buildroot это настраивается через Target packages → Rockchip BSP packages → rockchip usb mass storage. Затем пересоберите rkscript: /etc/init.d/.usb_config создаётся автоматически.
 
-![Рисунок источника — PDF p12](/docs/rockchip-linux-usb-gadget/assets/en-p012-figure-01.png)
+![Рисунок источника — PDF p12](/docs/rockchip-linux-usb-gadget/assets/en-p012-figure-01.webp)
 
 #### 2.2.6 ACM (CDC - ACM: Communication Device Class - Abstract Control Model)
 
@@ -329,7 +329,7 @@ echo usb_uvc_en > /tmp/.usb_config #默认输出640x480格式图像
 
 Средство просмотра Host: Linux — guvcview, Windows — Amcap; выберите Device → UVC Camera / Options → Preview.
 
-![Рисунок источника — PDF p13](/docs/rockchip-linux-usb-gadget/assets/en-p014-figure-01.png)
+![Рисунок источника — PDF p13](/docs/rockchip-linux-usb-gadget/assets/en-p014-figure-01.webp)
 
 Внизу слева показана частота кадров. uvc_app — только демонстрация, не готовое приложение: показывает четыре одноцветные полосы, его можно адаптировать. UVC обязательно требует приложение; без него включение нарушает USB. В системе только для чтения измените S50usbdevice до упаковки образа. Горячее отключение UVC поддерживается плохо: после unbind Gadget перестаёт работать из-за механизма регистрации V4L2-узла.
 

@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/8de503ba6508cd956b31.png
+image: /assets/localized/figures/en/8de503ba6508cd956b31.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,11 +51,11 @@ RK806-1/2は起動の遅れの後でRESETBを解放します;操作の間にそ�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S リセット、 watchdog および熱保護 ・ 2-3](/assets/localized/figures/en/8de503ba6508cd956b31.png)](/assets/localized/figures/en/8de503ba6508cd956b31.png)
+[![RK3588S リセット、 watchdog および熱保護 ・ 2-3](/assets/localized/figures/en/8de503ba6508cd956b31.webp)](/assets/localized/figures/en/8de503ba6508cd956b31.webp)
 
 中国語オリジナル・PDF 24・2-3
 
-[![RK3588S リセット、 watchdog および熱保護 · 2-5](/assets/localized/figures/en/f225692d83a8a4ecf86c.png)](/assets/localized/figures/en/f225692d83a8a4ecf86c.png)
+[![RK3588S リセット、 watchdog および熱保護 · 2-5](/assets/localized/figures/en/f225692d83a8a4ecf86c.webp)](/assets/localized/figures/en/f225692d83a8a4ecf86c.webp)
 
 中国語オリジナル・PDF 25・2-5
 

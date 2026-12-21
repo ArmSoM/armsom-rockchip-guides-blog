@@ -25,17 +25,17 @@ tags: ["ArmSoM", "Rockchip", "Tools", "PinDebug"]
 Перед любыми действиями выберите SoC. Страница Pin показывает функции по выводам/GPIO: поиск по Function; правая кнопка выводит команду настройки; двойной щелчок при подключённой плате непосредственно меняет функцию. Столбцы выводов и номеров IO сортируются. IOmux группирует сигналы по модулям.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f01.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f01.png" alt="Выбор чипа и открытие проекта" width="551" height="242" style="width:100%;max-width:551px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f01.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f01.webp" alt="Выбор чипа и открытие проекта" width="551" height="242" style="width:100%;max-width:551px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 1: Выбор чипа и открытие проекта</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f02.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f02.png" alt="Выводы и альтернативные функции в представлении Pin" width="1026" height="380" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f02.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p02-f02.webp" alt="Выводы и альтернативные функции в представлении Pin" width="1026" height="380" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 2: Выводы и альтернативные функции в представлении Pin</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f01.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f01.png" alt="Просмотр IOmux по функциональным модулям" width="1026" height="425" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f01.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f01.webp" alt="Просмотр IOmux по функциональным модулям" width="1026" height="425" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 3: Просмотр IOmux по функциональным модулям</strong></figcaption>
 </figure>
 
@@ -44,7 +44,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "PinDebug"]
 Обмен выполняется через ADB. Откройте проект, включите ADB на устройстве, подключите компьютер и нажмите значок соединения.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f02.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f02.png" alt="Подключение устройства" width="738" height="152" style="width:100%;max-width:738px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f02.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f02.webp" alt="Подключение устройства" width="738" height="152" style="width:100%;max-width:738px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 4: Подключение устройства</strong></figcaption>
 </figure>
 
@@ -53,17 +53,17 @@ tags: ["ArmSoM", "Rockchip", "Tools", "PinDebug"]
 Чтение всех регистров IOMUX обновляет Pin и IOmux. Офлайн-описание не заменяет значения реального устройства.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f03.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f03.png" alt="Чтение IOMUX с устройства" width="879" height="149" style="width:100%;max-width:879px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f03.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p03-f03.webp" alt="Чтение IOMUX с устройства" width="879" height="149" style="width:100%;max-width:879px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 5: Чтение IOMUX с устройства</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f01.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f01.png" alt="Текущие функции в представлении IOmux" width="1026" height="606" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f01.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f01.webp" alt="Текущие функции в представлении IOmux" width="1026" height="606" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 6: Текущие функции в представлении IOmux</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f02.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f02.png" alt="Подсветка включённых функций в представлении Pin" width="1026" height="516" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f02.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p04-f02.webp" alt="Подсветка включённых функций в представлении Pin" width="1026" height="516" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 7: Подсветка включённых функций в представлении Pin</strong></figcaption>
 </figure>
 
@@ -72,7 +72,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "PinDebug"]
 Флажок функционального IO выбирает эту функцию; снятие переводит вывод в GPIO. При конфликте можно отменить или подтвердить изменение.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f01.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f01.png" alt="Предупреждение о конфликте функций" width="554" height="249" style="width:100%;max-width:554px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f01.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f01.webp" alt="Предупреждение о конфликте функций" width="554" height="249" style="width:100%;max-width:554px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 8: Предупреждение о конфликте функций</strong></figcaption>
 </figure>
 
@@ -81,12 +81,12 @@ tags: ["ArmSoM", "Rockchip", "Tools", "PinDebug"]
 Выберите активный функциональный IO и правой кнопкой прочитайте/измените подтяжки и силу драйвера. Пример — EMMC_CLKOUT; перед изменением проверьте использование контроллером памяти.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f02.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f02.png" alt="Просмотр подтяжки и силы драйвера EMMC_CLKOUT" width="897" height="276" style="width:100%;max-width:897px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f02.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f02.webp" alt="Просмотр подтяжки и силы драйвера EMMC_CLKOUT" width="897" height="276" style="width:100%;max-width:897px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 9: Просмотр подтяжки и силы драйвера EMMC_CLKOUT</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f03.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f03.png" alt="Настройка свойств EMMC_CLKOUT" width="557" height="271" style="width:100%;max-width:557px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f03.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p05-f03.webp" alt="Настройка свойств EMMC_CLKOUT" width="557" height="271" style="width:100%;max-width:557px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 10: Настройка свойств EMMC_CLKOUT</strong></figcaption>
 </figure>
 
@@ -95,12 +95,12 @@ tags: ["ArmSoM", "Rockchip", "Tools", "PinDebug"]
 Пример использует GPIO1C3. Флажок функции GPIO означает режим GPIO; направление берётся из `ddr`, выходной уровень из `dr`, напряжение IO из PMU `vsel`, уровень порта из `ext_port`. Здесь `ddr` — регистр направления, не память DDR.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f01.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f01.png" alt="Состояние GPIO и уровни сигналов" width="1026" height="315" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f01.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f01.webp" alt="Состояние GPIO и уровни сигналов" width="1026" height="315" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 11: Состояние GPIO и уровни сигналов</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f02.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f02.png" alt="Настройка свойств GPIO1C3" width="533" height="401" style="width:100%;max-width:533px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f02.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f02.webp" alt="Настройка свойств GPIO1C3" width="533" height="401" style="width:100%;max-width:533px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 12: Настройка свойств GPIO1C3</strong></figcaption>
 </figure>
 
@@ -109,12 +109,12 @@ tags: ["ArmSoM", "Rockchip", "Tools", "PinDebug"]
 Инструмент читает узел regulator summary через `cat` и разбирает все домены. Полный путь узла в оригинале не указан.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f03.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f03.png" alt="Чтение информации о регуляторах" width="1026" height="292" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f03.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p06-f03.webp" alt="Чтение информации о регуляторах" width="1026" height="292" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 13: Чтение информации о регуляторах</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f01.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f01.png" alt="Информация о регуляторах и доменах питания" width="1026" height="413" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f01.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f01.webp" alt="Информация о регуляторах и доменах питания" width="1026" height="413" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 14: Информация о регуляторах и доменах питания</strong></figcaption>
 </figure>
 
@@ -123,12 +123,12 @@ tags: ["ArmSoM", "Rockchip", "Tools", "PinDebug"]
 Регистр выбора напряжения преобразуется в список доменов. В разделе 1.8 написано `vesl`, в 1.6 — `vsel`; расхождение отмечено. Значение выбора не является измеренным напряжением.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f02.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f02.png" alt="Чтение выбранного напряжения доменов" width="566" height="160" style="width:100%;max-width:566px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f02.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f02.webp" alt="Чтение выбранного напряжения доменов" width="566" height="160" style="width:100%;max-width:566px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 15: Чтение выбранного напряжения доменов</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f03.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f03.png" alt="Значения Vsel доменов питания" width="252" height="340" style="width:100%;max-width:252px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f03.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f03.webp" alt="Значения Vsel доменов питания" width="252" height="340" style="width:100%;max-width:252px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 16: Значения Vsel доменов питания</strong></figcaption>
 </figure>
 
@@ -137,12 +137,12 @@ tags: ["ArmSoM", "Rockchip", "Tools", "PinDebug"]
 Вывести выбранные IO по модулям, чтобы определить активную группу при нескольких mode.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f04.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f04.png" alt="Проверка конфигурации IOmux" width="635" height="136" style="width:100%;max-width:635px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f04.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p07-f04.webp" alt="Проверка конфигурации IOmux" width="635" height="136" style="width:100%;max-width:635px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 17: Проверка конфигурации IOmux</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f01.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f01.png" alt="Результаты проверки режимов IOmux по модулям" width="1026" height="503" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f01.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f01.webp" alt="Результаты проверки режимов IOmux по модулям" width="1026" height="503" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 18: Результаты проверки режимов IOmux по модулям</strong></figcaption>
 </figure>
 
@@ -151,7 +151,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "PinDebug"]
 После открытия проекта экспортируйте конфигурацию GPIO в Excel. Укажите SoC и различайте статические определения и прочитанные данные устройства.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f02.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f02.png" alt="Экспортированная таблица конфигурации GPIO" width="1026" height="571" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f02.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p08-f02.webp" alt="Экспортированная таблица конфигурации GPIO" width="1026" height="571" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 19: Экспортированная таблица конфигурации GPIO</strong></figcaption>
 </figure>
 
@@ -160,12 +160,12 @@ tags: ["ArmSoM", "Rockchip", "Tools", "PinDebug"]
 При открытом проекте можно без устройства искать команды IOMUX, подтяжек, силы драйвера и триггера Шмитта. Введите `help`; пример запроса — `gpio0a0`. Сгенерированная команда не подтверждает совместимость с электрической схемой платы.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f01.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f01.png" alt="Справка по командам GPIO без подключения" width="1026" height="243" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f01.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f01.webp" alt="Справка по командам GPIO без подключения" width="1026" height="243" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 20: Справка по командам GPIO без подключения</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f02.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f02.png" alt="Поиск регистровых команд для выбранного GPIO" width="1026" height="211" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f02.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/1cae2e2c0777/p09-f02.webp" alt="Поиск регистровых команд для выбранного GPIO" width="1026" height="211" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 21: Поиск регистровых команд для выбранного GPIO</strong></figcaption>
 </figure>
 

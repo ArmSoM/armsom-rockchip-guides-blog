@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Высокоскоростные физические каналы Rockchip SoC могут использоваться повторно, а дорожки, перемычки и дерево устройств на плате совместно определяют, что можно включить в конечном итоге. Блок-схема чипа может ответить только на первый уровень.
@@ -41,7 +41,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [RK3576 или RK3588: выбор платы ArmSoM для Linux](https://blog.armsom.org/ru/articles/002-rk3576-vs-rk3588-edge-linux/)

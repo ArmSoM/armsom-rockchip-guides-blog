@@ -25,8 +25,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: プラットフォームの参照
-image: /assets/engineering-guides-20261117/soc-selection-en.png
-social_image: /assets/engineering-guides-20261117/soc-selection-en.png
+image: /assets/engineering-guides-20261117/soc-selection-en.webp
+social_image: /assets/engineering-guides-20261117/soc-selection-en.webp
 social_image_alt: SoC仕様から製品まで
 last_modified_at: '2026-12-01'
 translation_status: draft

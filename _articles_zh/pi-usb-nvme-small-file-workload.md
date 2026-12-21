@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 工程目录经常包含大量短文件、元数据操作和链接阶段。比较 Raspberry Pi 5 扩展存储与 Sige7 的 NVMe 配置时，优先测团队每天实际等待的任务。
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Raspberry Pi 5 产品规格](https://www.raspberrypi.com/products/raspberry-pi-5/)

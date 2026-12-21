@@ -10,8 +10,8 @@ author: "ArmSoM"
 category: "interfaces"
 products: []
 tags: ["RK3568", "RGMII", "Ethernet", "PHY"]
-image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png"
-social_image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png"
+image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp"
+social_image: "/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp"
 social_image_alt: "Rockchip RGMII 資料の TXC/TXD タイミング波形例"
 ---
 
@@ -40,6 +40,6 @@ ethtool -S eth0 | grep -Ei 'crc|fcs|align|drop|miss|fifo'
 
 ## RGMII の遅延をどこで加えるかを確認する
 
-![Rockchip RGMII 資料の TXC/TXD タイミング波形例](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png)
+![Rockchip RGMII 資料の TXC/TXD タイミング波形例](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp)
 
 MAC、PHY、基板配線のクロック経路を方向別にたどります。PHY のストラップとレジスター、Linux の `phy-mode`、Rockchip MAC の遅延設定を確認します。`rgmii-id`、`rgmii-rxid`、`rgmii-txid` は PHY 側の遅延の担当方向が異なります。実際のドライバーがどう実装しているかを確認してください。元の設定を保存し、基板向けの手順で遅延の有効範囲を調べ、同じ負荷と温度条件で再試験します。 [Linux カーネルの PHY 資料](https://docs.kernel.org/networking/phy.html) · [Rockchip RGMII 遅延範囲の測定例](/ja/articles/066-rockchip-rgmii-delayline/)

@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 If the root file system cannot be mounted, first compare the object specified by the startup parameters with the storage actually recognized by the kernel. This judgment also applies to similar failures when deploying the same application to ArmSoM.
@@ -40,7 +40,7 @@ cat /proc/cmdline
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Orange Pi official system build warehouse](https://github.com/orangepi-xunlong/orangepi-build)

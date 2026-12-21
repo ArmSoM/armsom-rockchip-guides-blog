@@ -14,8 +14,8 @@ tags:
 - SPI NAND
 - ECC
 - MTD
-image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png
-social_image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png
+image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.webp
+social_image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.webp
 social_image_alt: Only the corrected-bit counter increases in this MTD sampling window, by six.
 ---
 
@@ -27,7 +27,7 @@ Match the partition name in /proc/mtd with the name and type under mtdX. A neigh
 
 Within one boot, note the partition, bytes and range read by the workload, and both sample times. Suppose corrected_bits goes from 17 to 23, ecc_failures stays zero and bad_blocks stays at two. Report six newly corrected bits and no observed uncorrectable event during the interval. The two existing bad blocks did not appear during this read.
 
-![Only the corrected-bit counter increases in this MTD sampling window, by six.](/assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png)
+![Only the corrected-bit counter increases in this MTD sampling window, by six.](/assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.webp)
 
 *Only the corrected-bit counter increases in this MTD sampling window, by six.*
 

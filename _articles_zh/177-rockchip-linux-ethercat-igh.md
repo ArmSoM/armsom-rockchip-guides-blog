@@ -28,7 +28,7 @@ tags: [ArmSoM, Rockchip, EtherCAT, TSN, Linux]
 
 IgH EtherCAT为运行于Linux系统的开源EtherCAT主站程序,IgH EtherCAT主站通过构建Linux字符设备,应用程序通过对字符设备的访问实现与EtherCAT主站模块的通信。IgH EtherCAT开发包配套EtherCAT工具,该工具提供各种可在Linux用戶层运行的命令,可直接实现对从站的访问和设置,如设置从站地址、显示总线配置、显示PDO数据、读写SDO参数等。
 
-![原稿图](/docs/rockchip-linux-ethercat-igh/assets/en-p005-figure-01.png)
+![原稿图](/docs/rockchip-linux-ethercat-igh/assets/en-p005-figure-01.webp)
 
 具体详情可以查看IgH的官网:https://docs.etherlab.org/ethercat/1.5/doxygen/index.html
 
@@ -378,11 +378,11 @@ ethercat cstruct
 
 以上获取的基本信息,就可以编写一个简单的EtherCAT IgH应用了,可以参考ethercat_igh\examples\dc_user\main.c代码。使用ethercat cstruct获取到的pdo信息替换官方例子中的el3102_pdo_entries和el4102_pdos等pdos信息,就可以简单做一个初始化.主要流程如下:
 
-![原稿图](/docs/rockchip-linux-ethercat-igh/assets/en-p015-figure-01.png)
+![原稿图](/docs/rockchip-linux-ethercat-igh/assets/en-p015-figure-01.webp)
 
 这里提供一个RK自研样机的例子作为示例:以下是RK自研样机的拓扑结构图:
 
-![原稿图](/docs/rockchip-linux-ethercat-igh/assets/en-p016-figure-02.png)
+![原稿图](/docs/rockchip-linux-ethercat-igh/assets/en-p016-figure-02.webp)
 
 主站通过网线连接一台MADHT1505BA1,MADHT1505BA1通过网线连接另一台MADHT1505BA1,电机分别使用动力线和编码线和驱动器MADHT1505BA1相连。可以从下面获取RK自研样机的上层应用程序:
 

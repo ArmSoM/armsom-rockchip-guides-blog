@@ -11,10 +11,10 @@ author: "ArmSoM"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506J", "RK3506B", "CM1", "Forge1", "Rockchip", "ArmSoM"]
-image: "/assets/rk3506/rk3506b-block.png"
+image: "/assets/rk3506/rk3506b-block.webp"
 ---
 
-![Original illustration — RK3506B V1.0](/assets/rk3506/rk3506b-block.png)
+![Original illustration — RK3506B V1.0](/assets/rk3506/rk3506b-block.webp)
 
 This article provides the uploaded **RK3506B Datasheet V1.0, dated 2024-08-16, 50 pages**, and an engineering reading guide covering architecture, package, pins, electrical conditions and thermal design. It is not a line-by-line translation; consult the original PDF for complete pin-multiplexing and electrical tables.
 
@@ -44,9 +44,9 @@ Display capabilities include up to 1280×1280@60fps, two-lane MIPI at 1.5Gbps/la
 
 ## Package and PCB design
 
-![RK3506B marking and package top view, original page 15](/assets/rk3506/rk3506b-marking-top.png)
+![RK3506B marking and package top view, original page 15](/assets/rk3506/rk3506b-marking-top.webp)
 
-![RK3506B bottom and side views, original page 16](/assets/rk3506/rk3506b-bottom-side.png)
+![RK3506B bottom and side views, original page 16](/assets/rk3506/rk3506b-bottom-side.webp)
 
 The package is FBGA333L, moisture sensitivity level 3, with SnAgCu ball material. Use drawings to understand orientation, but create footprints from the dimension table and current package files, not measurements taken from a web image.
 

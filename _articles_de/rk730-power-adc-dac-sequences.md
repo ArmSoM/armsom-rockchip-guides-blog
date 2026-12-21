@@ -16,13 +16,13 @@ tags:
 - datasheet
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-application.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-application.webp
 last_modified_at: '2026-11-19'
 ---
 
 Nach RK730 Datasheet V1.2 aktualisiert. Die Werte sind Herstellerspezifikationen, keine ArmSoM-Hardwaremessungen. Chiprevision, Platinenanschlüsse, SDK/BSP und Treiber müssen zusammenpassen. Alle Abbildungen stammen aus dem bereitgestellten englischen Original.
 
-[![RK730-Start und -Stopp: Versorgung, ADC-Aufnahme und DAC-Wiedergabe](/assets/rk3572-hardware-20261119/rk730-v12-application.png)](/assets/rk3572-hardware-20261119/rk730-v12-application.png)
+[![RK730-Start und -Stopp: Versorgung, ADC-Aufnahme und DAC-Wiedergabe](/assets/rk3572-hardware-20261119/rk730-v12-application.webp)](/assets/rk3572-hardware-20261119/rk730-v12-application.webp)
 
 *RK730-Start und -Stopp: Versorgung, ADC-Aufnahme und DAC-Wiedergabe*
 

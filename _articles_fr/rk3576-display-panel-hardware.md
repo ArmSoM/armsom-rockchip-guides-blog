@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p116.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p116.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ Route DPHY en paires et CPHY en trios, pas paires différentielles ordinaires. I
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Matériel d'affichage RK3576 : MIPI, RGB, rétroéclairage et puissance tactile · 2-118](/assets/rk3576-hardware-series-2/rk3576-en-p116.png)](/assets/rk3576-hardware-series-2/rk3576-en-p116.png)
+[![Matériel d'affichage RK3576 : MIPI, RGB, rétroéclairage et puissance tactile · 2-118](/assets/rk3576-hardware-series-2/rk3576-en-p116.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p116.webp)
 
 Original anglais · PDF 116 · 2-118
 
-[![Matériel d'affichage RK3576 : MIPI, RGB, rétroéclairage et puissance tactile · 2-127](/assets/rk3576-hardware-series-2/rk3576-en-p123.png)](/assets/rk3576-hardware-series-2/rk3576-en-p123.png)
+[![Matériel d'affichage RK3576 : MIPI, RGB, rétroéclairage et puissance tactile · 2-127](/assets/rk3576-hardware-series-2/rk3576-en-p123.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p123.webp)
 
 Original anglais · PDF 123 · 2-127
 

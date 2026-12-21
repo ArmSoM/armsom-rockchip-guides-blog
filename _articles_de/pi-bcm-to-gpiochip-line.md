@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Beim Transplantieren über mehrere Platinen schreiben Sie zunächst die ursprüngliche Verkabelung als physische Pins und Signalnamen ein und überprüfen Sie dann den Controller und den Reihenversatz der neuen Platine. Andernfalls kann die Software, selbst wenn sie ausgeführt werden kann, auf einer anderen Leitung ausgeführt werden.
@@ -41,7 +41,7 @@ gpioinfo --help
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Raspberry Pi-Hardware und GPIO-Dokumentation](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)

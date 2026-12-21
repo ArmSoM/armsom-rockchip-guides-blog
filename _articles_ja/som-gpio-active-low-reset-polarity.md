@@ -13,8 +13,8 @@ tags:
 - GPIO
 - SoM
 - RESET_N
-image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png
-social_image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png
+image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.webp
+social_image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.webp
 social_image_alt: アクティブ Low のリセット要求と解放に対応する端子レベル
 ---
 
@@ -32,7 +32,7 @@ gpioinfo --help
 gpioinfo
 ```
 
-![アクティブ Low のリセット要求と解放に対応する端子レベル](/assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png)
+![アクティブ Low のリセット要求と解放に対応する端子レベル](/assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.webp)
 
 ## 通常起動を観察する
 

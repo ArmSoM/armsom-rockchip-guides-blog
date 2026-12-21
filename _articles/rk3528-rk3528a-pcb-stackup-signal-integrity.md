@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige1"]
 tags: ["RK3528", "RK3528A", "hardware design"]
-image: "/assets/localized/figures/en/568370375255c495ad75.png"
+image: "/assets/localized/figures/en/568370375255c495ad75.webp"
 ---
 
 # RK3528 / RK3528A PCB review: stackup, fanout, return paths and protection
@@ -45,19 +45,19 @@ Place protection close to connectors so the discharge meets the TVS before the S
 
 No corresponding English original was supplied. All four languages use the Chinese PDF figures below, labeled separately by chip and physical page; RK3528 images are not presented as RK3528A images.
 
-[![RK3528 · RK3528 / RK3528A PCB review: stackup, fanout, return paths and protection · PDF 88](/assets/localized/figures/en/568370375255c495ad75.png)](/assets/localized/figures/en/568370375255c495ad75.png)
+[![RK3528 · RK3528 / RK3528A PCB review: stackup, fanout, return paths and protection · PDF 88](/assets/localized/figures/en/568370375255c495ad75.webp)](/assets/localized/figures/en/568370375255c495ad75.webp)
 
 RK3528 · CN · PDF 88
 
-[![RK3528 · RK3528 / RK3528A PCB review: stackup, fanout, return paths and protection · PDF 89](/assets/localized/figures/en/20a6fa5aa0c34d20fe39.png)](/assets/localized/figures/en/20a6fa5aa0c34d20fe39.png)
+[![RK3528 · RK3528 / RK3528A PCB review: stackup, fanout, return paths and protection · PDF 89](/assets/localized/figures/en/20a6fa5aa0c34d20fe39.webp)](/assets/localized/figures/en/20a6fa5aa0c34d20fe39.webp)
 
 RK3528 · CN · PDF 89
 
-[![RK3528A · RK3528 / RK3528A PCB review: stackup, fanout, return paths and protection · PDF 88](/assets/localized/figures/en/8aa5397895ff874853b8.png)](/assets/localized/figures/en/8aa5397895ff874853b8.png)
+[![RK3528A · RK3528 / RK3528A PCB review: stackup, fanout, return paths and protection · PDF 88](/assets/localized/figures/en/8aa5397895ff874853b8.webp)](/assets/localized/figures/en/8aa5397895ff874853b8.webp)
 
 RK3528A · CN · PDF 88
 
-[![RK3528A · RK3528 / RK3528A PCB review: stackup, fanout, return paths and protection · PDF 89](/assets/localized/figures/en/ec98317b8dbba4f16126.png)](/assets/localized/figures/en/ec98317b8dbba4f16126.png)
+[![RK3528A · RK3528 / RK3528A PCB review: stackup, fanout, return paths and protection · PDF 89](/assets/localized/figures/en/ec98317b8dbba4f16126.webp)](/assets/localized/figures/en/ec98317b8dbba4f16126.webp)
 
 RK3528A · CN · PDF 89
 

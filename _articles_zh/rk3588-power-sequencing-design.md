@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/localized/figures/en/f72c6f61806e02f034c7.png"
+image: "/assets/localized/figures/en/f72c6f61806e02f034c7.webp"
 ---
 
 
@@ -42,7 +42,7 @@ image: "/assets/localized/figures/en/f72c6f61806e02f034c7.png"
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3588 上下电时序：RESETn 与 S0/S3 · 2-61](/assets/localized/figures/en/f72c6f61806e02f034c7.png)](/assets/localized/figures/en/f72c6f61806e02f034c7.png)
+[![RK3588 上下电时序：RESETn 与 S0/S3 · 2-61](/assets/localized/figures/en/f72c6f61806e02f034c7.webp)](/assets/localized/figures/en/f72c6f61806e02f034c7.webp)
 
 中文原稿 · PDF 72 · 2-61
 

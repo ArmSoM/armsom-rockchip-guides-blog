@@ -14,8 +14,8 @@ tags:
 - UART
 - 8N1
 - FIFO
-image: /assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.png
+image: /assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.webp
 social_image_alt: Two short reads reconstruct one continuous sequence.
 ---
 
@@ -38,7 +38,7 @@ read #1     40  41
 read #2             42  43  44
 ```
 
-![Two short reads reconstruct one continuous sequence.](/assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.png)
+![Two short reads reconstruct one continuous sequence.](/assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.webp)
 
 *Two short reads reconstruct one continuous sequence.*
 

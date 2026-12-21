@@ -53,25 +53,25 @@ Du point de vue utilisateur, les fonctions RK808 sont décrites comme quatre par
 
 ### 1.3 Fonctions de broche {#13-pin-functions}
 
-![Original chinois PDF · p5](/docs/rockchip-rk808-pmic/assets/cn-p005-figure-01.png)
+![Original chinois PDF · p5](/docs/rockchip-rk808-pmic/assets/cn-p005-figure-01.webp)
 
 * Original chinois PDF · p5*
 
 Faites une attention particulière aux épingles SLEEP et INT dans les descriptions suivantes.
 
-![Original chinois PDF · p6](/docs/rockchip-rk808-pmic/assets/cn-p006-figure-01.png)
+![Original chinois PDF · p6](/docs/rockchip-rk808-pmic/assets/cn-p006-figure-01.webp)
 
 * Original chinois PDF · p6*
 
-![Original chinois PDF · p7](/docs/rockchip-rk808-pmic/assets/cn-p007-figure-01.png)
+![Original chinois PDF · p7](/docs/rockchip-rk808-pmic/assets/cn-p007-figure-01.webp)
 
 * Original chinois en PDF · p7*
 
-![Original chinois PDF · p8](/docs/rockchip-rk808-pmic/assets/cn-p008-figure-01.png)
+![Original chinois PDF · p8](/docs/rockchip-rk808-pmic/assets/cn-p008-figure-01.webp)
 
 * Original chinois en PDF · p8*
 
-![Original en PDF chinois · p9](/docs/rockchip-rk808-pmic/assets/cn-p009-figure-01.png)
+![Original en PDF chinois · p9](/docs/rockchip-rk808-pmic/assets/cn-p009-figure-01.webp)
 
 * Original chinois en PDF · p9*
 
@@ -195,7 +195,7 @@ Normalement bas, garder le CMI en mode normal; le lever passe au sommeil ou à l
 
 2. Séquence de mise en marche : Les plateformes SoC peuvent nécessiter différentes séquences de rail. Les séquences actuelles sont indiquées ci-dessous ; consultez la dernière fiche technique applicable pour connaître les détails.
 
-![Original chinois PDF · p11](/docs/rockchip-rk808-pmic/assets/cn-p011-figure-01.png)
+![Original chinois PDF · p11](/docs/rockchip-rk808-pmic/assets/cn-p011-figure-01.webp)
 
 * Original chinois PDF · p11*
 

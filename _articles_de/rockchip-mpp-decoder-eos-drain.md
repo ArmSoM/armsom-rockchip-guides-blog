@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Wenn das Offline-Frame-Extraktionsprojekt unmittelbar nach der Übermittlung des letzten Eingabepakets beendet wird, ist das Ende des Kurzfilms besonders anfällig für fehlende Frames. Zeichnen Sie zunächst zwei verschiedene Ereignisse auf: Eingabeende und Ausgabeende.
@@ -41,7 +41,7 @@ Zählen Sie normale Enden, Lese-Timeouts, Formatänderungen und Fehler separat. 
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Rockchip MPP- und Codec-Beispiele](https://github.com/rockchip-linux/mpp)

@@ -29,7 +29,7 @@ This is a Rockchip Devfreq platform reference, not an ArmSoM hardware-tested tut
 
 Devfreq is a framework model defined by kernel developer to dynamically change frequency and voltage according to specified governor. It can be effective to lower power consumption with taking into account the performance. Devfreq is similar to CPUFreq, but CPUFreq is only used for CPU, and Devfreq is used for modules that require changing frequency dynamically in addition to the CPU. The Devfreq framework consists of governor, core, driver and event. The software framework is as follows:
 
-![Architecture diagram from the English original, PDF p. 5](/docs/rockchip-devfreq/assets/en-p5-1.png)
+![Architecture diagram from the English original, PDF p. 5](/docs/rockchip-devfreq/assets/en-p5-1.webp)
 
 Devfreq governor：It is used to determine when to change the frequency and which frequency will be changed to. The kernel includes the following governor:
 

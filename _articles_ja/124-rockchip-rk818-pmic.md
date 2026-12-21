@@ -54,25 +54,25 @@ RK818は高性能のPMIC統合4の高現在のDCDCDCs、1の高現在のBOOST、
 
 ### 1.3 ピン機能 {#13-pin-functions}
 
-![中国語PDFオリジナル・p5](/docs/rockchip-rk818-pmic/assets/cn-p005-figure-01.png)
+![中国語PDFオリジナル・p5](/docs/rockchip-rk818-pmic/assets/cn-p005-figure-01.webp)
 
 *中国語-PDF オリジナル・p5*
 
 下記の説明でSLEEPとINTピンに特に注意を払ってください。
 
-![中国語PDFオリジナル・p5](/docs/rockchip-rk818-pmic/assets/cn-p005-figure-02.png)
+![中国語PDFオリジナル・p5](/docs/rockchip-rk818-pmic/assets/cn-p005-figure-02.webp)
 
 *中国語-PDF オリジナル・p5*
 
-![中国語PDFオリジナル・p6](/docs/rockchip-rk818-pmic/assets/cn-p006-figure-01.png)
+![中国語PDFオリジナル・p6](/docs/rockchip-rk818-pmic/assets/cn-p006-figure-01.webp)
 
 *中国語-PDF オリジナル・p6*
 
-![中国語PDFオリジナル・p6](/docs/rockchip-rk818-pmic/assets/cn-p006-figure-02.png)
+![中国語PDFオリジナル・p6](/docs/rockchip-rk818-pmic/assets/cn-p006-figure-02.webp)
 
 *中国語-PDF オリジナル・p6*
 
-![中国語PDFオリジナル・p7](/docs/rockchip-rk818-pmic/assets/cn-p007-figure-01.png)
+![中国語PDFオリジナル・p7](/docs/rockchip-rk818-pmic/assets/cn-p007-figure-01.webp)
 
 *中国語-PDF オリジナル・p7*
 
@@ -189,11 +189,11 @@ I2C 7ビット スレーブアドレス: 0x1c. PMIC は 3 つのオペレーテ�
 
 2. 電源シーケンシング: SoCプラットフォームは異なるレールシーケンスを要求できます。 現在のシーケンスは以下に示されています。 特定のデータシートの最新の適用データシートを参照してください。
 
-![中国語PDFオリジナル・p9](/assets/localized/figures/en/5b5b2b2721a244f0ec48.png)
+![中国語PDFオリジナル・p9](/assets/localized/figures/en/5b5b2b2721a244f0ec48.webp)
 
 *中国語-PDF オリジナル・p9*
 
-![中国語PDFオリジナル・p9](/docs/rockchip-rk818-pmic/assets/cn-p009-figure-02.png)
+![中国語PDFオリジナル・p9](/docs/rockchip-rk818-pmic/assets/cn-p009-figure-02.webp)
 
 *中国語-PDF オリジナル・p9*
 

@@ -15,7 +15,7 @@ tags:
 - fiche technique
 - conception matérielle
 - ArmSoM
-image: /assets/datasheet-series-20261110/rk3528-datasheet-p16.png
+image: /assets/datasheet-series-20261110/rk3528-datasheet-p16.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -26,7 +26,7 @@ Cet article utilise la révision de la fiche technique spécifiée. Les valeurs 
 **RK3528 · Rockchip RK3528 Fiche technique V1.0-20230522.pdf · PDF 15–22.**
 
 
-[![Paquet et broches RK3528 : toutes les assignations de boules 401](/assets/datasheet-series-20261110/rk3528-datasheet-p16.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p16.png)
+[![Paquet et broches RK3528 : toutes les assignations de boules 401](/assets/datasheet-series-20261110/rk3528-datasheet-p16.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p16.webp)
 
 * Figure originale en anglais, source PDF p. 16.*
 
@@ -506,13 +506,13 @@ Groupe par page PDF. Seules les coupures de ligne induites par l'extraction ont 
 ## Chiffres de sources supplémentaires {#additional-source-figures}
 
 
-[![Paquet et broches RK3528 : toutes les assignations de boules 401](/assets/datasheet-series-20261110/rk3528-datasheet-p15.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p15.png)
+[![Paquet et broches RK3528 : toutes les assignations de boules 401](/assets/datasheet-series-20261110/rk3528-datasheet-p15.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p15.webp)
 
 * Figure originale en anglais, source PDF p. 15.*
 
 
 
-[![Paquet et broches RK3528 : toutes les assignations de boules 401](/assets/datasheet-series-20261110/rk3528-datasheet-p17.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p17.png)
+[![Paquet et broches RK3528 : toutes les assignations de boules 401](/assets/datasheet-series-20261110/rk3528-datasheet-p17.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p17.webp)
 
 * Figure originale en anglais, source PDF p. 17.*
 

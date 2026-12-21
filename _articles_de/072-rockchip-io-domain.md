@@ -150,7 +150,7 @@ In probe ermittelt der Treiber anhand des Versorgungsnamens den unter diesem Nam
 
 <!-- Source CN PDF p.6, unit 18 -->
 
-![Technische Abbildung — 072, Quelle: chinesisches PDF, S.6, cn-p06-initialization-flow.png](/assets/localized/figures/en/698df68ba451aabc04bd.png)
+![Technische Abbildung — 072, Quelle: chinesisches PDF, S.6, cn-p06-initialization-flow.png](/assets/localized/figures/en/698df68ba451aabc04bd.webp)
 
 *Technische Abbildung — 072, Quelle: chinesisches PDF, S.6, cn-p06-initialization-flow.png.*
 
@@ -222,13 +222,13 @@ Am Beispiel des RK3399-EVB-Schaltplans und der Domäne bt656 ordnet das Binding 
 
 <!-- Source CN PDF p.7, unit 41 -->
 
-![Technische Abbildung — 072, Quelle: chinesisches PDF, S.7, cn-p07-figure1.png](/docs/rockchip-io-domain/assets/cn-p07-figure1.png)
+![Technische Abbildung — 072, Quelle: chinesisches PDF, S.7, cn-p07-figure1.png](/docs/rockchip-io-domain/assets/cn-p07-figure1.webp)
 
 *Technische Abbildung — 072, Quelle: chinesisches PDF, S.7, cn-p07-figure1.png.*
 
 <!-- Source CN PDF p.8, unit 42 -->
 
-![Technische Abbildung — 072, Quelle: chinesisches PDF, S.8, cn-p08-figure1.png](/docs/rockchip-io-domain/assets/cn-p08-figure1.png)
+![Technische Abbildung — 072, Quelle: chinesisches PDF, S.8, cn-p08-figure1.png](/docs/rockchip-io-domain/assets/cn-p08-figure1.webp)
 
 *Technische Abbildung — 072, Quelle: chinesisches PDF, S.8, cn-p08-figure1.png.*
 
@@ -262,7 +262,7 @@ Registerbeschreibungen im TRM:
 
 <!-- Source CN PDF p.8, unit 50 -->
 
-![Technische Abbildung — 072, Quelle: chinesisches PDF, S.8, cn-p08-figure2.png](/docs/rockchip-io-domain/assets/cn-p08-figure2.png)
+![Technische Abbildung — 072, Quelle: chinesisches PDF, S.8, cn-p08-figure2.png](/docs/rockchip-io-domain/assets/cn-p08-figure2.webp)
 
 *Technische Abbildung — 072, Quelle: chinesisches PDF, S.8, cn-p08-figure2.png.*
 
@@ -274,7 +274,7 @@ Bearbeitbare Übertragung der sichtbaren Originalabbildung; die Überschriften w
 
 <!-- Source CN PDF p.8, unit 51 -->
 
-![Technische Abbildung — 072, Quelle: chinesisches PDF, S.8, cn-p08-figure3.png](/docs/rockchip-io-domain/assets/cn-p08-figure3.png)
+![Technische Abbildung — 072, Quelle: chinesisches PDF, S.8, cn-p08-figure3.png](/docs/rockchip-io-domain/assets/cn-p08-figure3.webp)
 
 *Technische Abbildung — 072, Quelle: chinesisches PDF, S.8, cn-p08-figure3.png.*
 
@@ -290,13 +290,13 @@ Hardware-Schaltplan:
 
 <!-- Source CN PDF p.9, unit 53 -->
 
-![Technische Abbildung — 072, Quelle: chinesisches PDF, S.9, cn-p09-figure1.png](/docs/rockchip-io-domain/assets/cn-p09-figure1.png)
+![Technische Abbildung — 072, Quelle: chinesisches PDF, S.9, cn-p09-figure1.png](/docs/rockchip-io-domain/assets/cn-p09-figure1.webp)
 
 *Technische Abbildung — 072, Quelle: chinesisches PDF, S.9, cn-p09-figure1.png.*
 
 <!-- Source CN PDF p.9, unit 54 -->
 
-![Technische Abbildung — 072, Quelle: chinesisches PDF, S.9, cn-p09-figure2.png](/docs/rockchip-io-domain/assets/cn-p09-figure2.png)
+![Technische Abbildung — 072, Quelle: chinesisches PDF, S.9, cn-p09-figure2.png](/docs/rockchip-io-domain/assets/cn-p09-figure2.webp)
 
 *Technische Abbildung — 072, Quelle: chinesisches PDF, S.9, cn-p09-figure2.png.*
 
@@ -369,13 +369,13 @@ Bestimmen Sie zunächst die Domäne anhand des Schaltplans oder Datenblatts. In 
 
 <!-- Source CN PDF p.10, unit 64 -->
 
-![Technische Abbildung — 072, Quelle: chinesisches PDF, S.10, cn-p10-figure1.png](/docs/rockchip-io-domain/assets/cn-p10-figure1.png)
+![Technische Abbildung — 072, Quelle: chinesisches PDF, S.10, cn-p10-figure1.png](/docs/rockchip-io-domain/assets/cn-p10-figure1.webp)
 
 *Technische Abbildung — 072, Quelle: chinesisches PDF, S.10, cn-p10-figure1.png.*
 
 <!-- Source CN PDF p.11, unit 65 -->
 
-![Technische Abbildung — 072, Quelle: chinesisches PDF, S.11, cn-p11-figure1.png](/docs/rockchip-io-domain/assets/cn-p11-figure1.png)
+![Technische Abbildung — 072, Quelle: chinesisches PDF, S.11, cn-p11-figure1.png](/docs/rockchip-io-domain/assets/cn-p11-figure1.webp)
 
 *Technische Abbildung — 072, Quelle: chinesisches PDF, S.11, cn-p11-figure1.png.*
 
@@ -385,7 +385,7 @@ Ermitteln Sie den entsprechenden Softwarenamen in `rockchip-io-domain.txt`; hier
 
 <!-- Source CN PDF p.11, unit 67 -->
 
-![Technische Abbildung — 072, Quelle: chinesisches PDF, S.11, cn-p11-figure2.png](/docs/rockchip-io-domain/assets/cn-p11-figure2.png)
+![Technische Abbildung — 072, Quelle: chinesisches PDF, S.11, cn-p11-figure2.png](/docs/rockchip-io-domain/assets/cn-p11-figure2.webp)
 
 *Technische Abbildung — 072, Quelle: chinesisches PDF, S.11, cn-p11-figure2.png.*
 
@@ -414,7 +414,7 @@ Suchen Sie das Register im TRM und lesen Sie es mit `io` oder einem anderen geei
 
 <!-- Source CN PDF p.11, unit 69 -->
 
-![Technische Abbildung — 072, Quelle: chinesisches PDF, S.11, cn-p11-figure3.png](/docs/rockchip-io-domain/assets/cn-p11-figure3.png)
+![Technische Abbildung — 072, Quelle: chinesisches PDF, S.11, cn-p11-figure3.png](/docs/rockchip-io-domain/assets/cn-p11-figure3.webp)
 
 *Technische Abbildung — 072, Quelle: chinesisches PDF, S.11, cn-p11-figure3.png.*
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "ArmSoM"]
-image: "/assets/hardware-reference-20261110/rk3576-evb-p12.png"
+image: "/assets/hardware-reference-20261110/rk3576-evb-p12.webp"
 ---
 
 This task-focused guide explains the source with key specifications, limitations and original figures. It is not a page-by-page translation or a complete pin/register manual. Vendor examples are not ArmSoM measurements. Check the actual board revision, schematic, SDK/BSP, kernel and drivers before applying them; no new hardware validation was performed for this article.
@@ -23,7 +23,7 @@ The manual targets `RK_EVB1_RK3576_LP4XD200P132SD6_V10_20231211YWQ_final`. Its t
 
 
 
-[![RK3576 EVB1 system diagram](/assets/hardware-reference-20261110/rk3576-evb-p12.png)](/assets/hardware-reference-20261110/rk3576-evb-p12.png)
+[![RK3576 EVB1 system diagram](/assets/hardware-reference-20261110/rk3576-evb-p12.webp)](/assets/hardware-reference-20261110/rk3576-evb-p12.webp)
 
 *RK3576 EVB1 system diagram — Original Chinese figure; no corresponding English figure was found in this batch. `Rockchip_RK3576_EVB1_User_Guide_V1.0_CN.pdf`, PDF p. 12.*
 
@@ -35,7 +35,7 @@ The main Type-C handles downloading and DP Alt Mode; another Type-C is USB-UART 
 
 
 
-[![RK3576 EVB1 interface layout](/assets/localized/figures/en/1002bd9a0aab9fc17048.png)](/assets/localized/figures/en/1002bd9a0aab9fc17048.png)
+[![RK3576 EVB1 interface layout](/assets/localized/figures/en/1002bd9a0aab9fc17048.webp)](/assets/localized/figures/en/1002bd9a0aab9fc17048.webp)
 
 *RK3576 EVB1 interface layout — Original Chinese figure; no corresponding English figure was found in this batch. `Rockchip_RK3576_EVB1_User_Guide_V1.0_CN.pdf`, PDF p. 14.*
 
@@ -64,7 +64,7 @@ This is a source example, not a setting for every software release. Consult CM5/
 
 
 
-[![RK3576 EVB1 power tree](/assets/hardware-reference-20261110/rk3576-evb-p23.png)](/assets/hardware-reference-20261110/rk3576-evb-p23.png)
+[![RK3576 EVB1 power tree](/assets/hardware-reference-20261110/rk3576-evb-p23.webp)](/assets/hardware-reference-20261110/rk3576-evb-p23.webp)
 
 *RK3576 EVB1 power tree — Original Chinese figure; no corresponding English figure was found in this batch. `Rockchip_RK3576_EVB1_User_Guide_V1.0_CN.pdf`, PDF p. 23.*
 

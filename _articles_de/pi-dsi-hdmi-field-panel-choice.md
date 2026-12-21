@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Beim Entwerfen einer Raspberry Pi- oder ArmSoM CM5-Trägerplatine müssen Sie zusätzlich zum Stückpreis des Panels auch die Treiberanpassung, den Touch-Backhaul, den Platz im Kabelbaum und die Zeit für den Austausch vor Ort berechnen.
@@ -33,7 +33,7 @@ Wenn Probeproduktionen in kleinen Chargen durchgeführt werden und Panels häufi
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-cm5) · [CM5 · Produktseite](https://www.armsom.org/cm5)
 - [Dokumentation des Raspberry Pi-Rechnermoduls und der Trägerplatine](https://www.raspberrypi.com/documentation/computers/compute-module.html)

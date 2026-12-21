@@ -1319,7 +1319,7 @@ wpa_cli 指令跟wpa_supplicant进程通信,所以确保wpa_supplicant进程有�
 
 <!-- source:cn p26 unit:103 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p029-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p029-figure-01.webp)
 
 <!-- source:cn p27 unit:104 -->
 
@@ -1625,7 +1625,7 @@ bcm43438a1.hcd表示BT 对应型号Firmware文件,/dev/ttyS4是蓝牙使用哪�
 
 <!-- source:cn p32 unit:127 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p034-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p034-figure-01.webp)
 
 <!-- source:cn p32 unit:128 -->
 
@@ -1633,7 +1633,7 @@ BT扫描: hcitool scan
 
 <!-- source:cn p32 unit:129 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p035-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p035-figure-01.webp)
 
 <!-- source:cn p32 unit:130 -->
 
@@ -1856,7 +1856,7 @@ Wi-Fi/BT部分比如:发射功率、EVM、晶体频偏、接收灵敏度等等�
 
 <!-- source:cn p35 unit:159 -->
 
-![Wi-Fi / BT](/assets/localized/figures/en/d998a58ba4e3b69522b0.png)
+![Wi-Fi / BT](/assets/localized/figures/en/d998a58ba4e3b69522b0.webp)
 
 802.11b / 20 MHz / 11 Mbps / Antenna 0
 
@@ -1879,7 +1879,7 @@ Wi-Fi/BT部分比如:发射功率、EVM、晶体频偏、接收灵敏度等等�
 
 <!-- source:cn p36 unit:162 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p039-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p039-figure-01.webp)
 
 Wi-Fi 2G TRP
 
@@ -2173,7 +2173,7 @@ mmcx: new ultra high speed SDR104 SDIO card at address 0001
 
 <!-- source:cn p41 unit:209 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p044-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p044-figure-01.webp)
 
 <!-- source:cn p41 unit:210 -->
 
@@ -2189,7 +2189,7 @@ mmcx: new ultra high speed SDR104 SDIO card at address 0001
 
 <!-- source:cn p41 unit:213 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p045-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p045-figure-01.webp)
 
 <!-- source:cn p41 unit:214 -->
 
@@ -3651,7 +3651,7 @@ echo "88518 118025 177036" > /proc/sys/net/ipv4/udp_mem
 
 <!-- source:cn p65 unit:403 -->
 
-![Wi-Fi / BT](/assets/localized/figures/en/d9e1fd87a12fd5c16ea8.png)
+![Wi-Fi / BT](/assets/localized/figures/en/d9e1fd87a12fd5c16ea8.webp)
 
 <!-- source:cn p65 unit:404 -->
 

@@ -14,8 +14,8 @@ tags:
 - RK3588
 - HDMI RX
 - V4L2
-image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png
-social_image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png
+image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp
+social_image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp
 social_image_alt: 示例中编号 0 到 3 均被应用占用，只有消费完成并重新入队才能复用。
 ---
 
@@ -37,7 +37,7 @@ v4l2-ctl -d "$dev" --stream-mmap=4 --stream-poll \
   --stream-count=120 --stream-to=/dev/null
 ```
 
-![示例中编号 0 到 3 均被应用占用，只有消费完成并重新入队才能复用。](/assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png)
+![示例中编号 0 到 3 均被应用占用，只有消费完成并重新入队才能复用。](/assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp)
 
 *示例中编号 0 到 3 均被应用占用，只有消费完成并重新入队才能复用。*
 

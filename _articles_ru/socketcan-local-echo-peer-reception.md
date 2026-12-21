@@ -14,8 +14,8 @@ tags:
 - SocketCAN
 - CAN FD
 - Linux
-image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png
-social_image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png
+image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.webp
+social_image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.webp
 social_image_alt: Локально видны три кадра, в журнале приложения на втором узле отсутствует номер 42.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: Локально видны три кадра, в журнал
 
 BRS запрашивает смену скорости в фазе данных CAN FD. Флаг в локальном журнале не доказывает приём конкретным узлом. В обычном режиме шины ACK означает подтверждение одним из узлов, но не чтение целевым приложением. Виртуальный CAN и внутренняя петля контроллера не проверяют физическую связь двух плат.
 
-![Локально видны три кадра, в журнале приложения на втором узле отсутствует номер 42.](/assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png)
+![Локально видны три кадра, в журнале приложения на втором узле отсутствует номер 42.](/assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.webp)
 
 *Локально видны три кадра, в журнале приложения на втором узле отсутствует номер 42.*
 

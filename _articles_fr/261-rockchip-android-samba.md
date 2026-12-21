@@ -32,13 +32,13 @@ Ce guide V1.0.0 décrit Samba sur Rockchip Android 10/11. La source énumère to
 
 Google fournit le client Android Samba open-source à [samba-documents-provider](https://github.com/google/samba-documents-provider/). Le guide source indique qu'aucune APC précompilée officielle n'a été fournie : construire à partir de la source, ou obtenir une APC compilée par quelqu'un d'autre. Cette déclaration décrit le guide original, et non une nouvelle vérification des versions actuelles.
 
-![Formulaire de connexion client Samba Android](/docs/rockchip-android-samba/images/p002-01.png)
+![Formulaire de connexion client Samba Android](/docs/rockchip-android-samba/images/p002-01.webp)
 
 *Android Samba Formulaire de connexion client — source chinoise PDF; figure originale, p. 2.*
 
 Entrez le dossier partagé par le serveur Samba et les détails du compte, puis sélectionnez `MOUNT`. Après un montage réussi, l'application ouvre automatiquement les fichiers Google pour parcourir le partage monté.
 
-![Part montée dans les fichiers Google](/docs/rockchip-android-samba/images/p003-01.png)
+![Part montée dans les fichiers Google](/docs/rockchip-android-samba/images/p003-01.webp)
 
 *Part dans les fichiers Google — source chinoise PDF; chiffre original, p. 3.*
 

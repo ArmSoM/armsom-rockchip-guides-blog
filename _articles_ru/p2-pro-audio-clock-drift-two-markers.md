@@ -14,8 +14,8 @@ tags:
 - P2 Pro
 - RK3308
 - ALSA
-image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png
-social_image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png
+image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp
+social_image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp
 social_image_alt: После совмещения первых меток на дорожке B ко второй метке на 144 кадра больше.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: После совмещения первых меток на �
 
 В примере метки A стоят на кадрах 4 800 и 2 884 800, метки B на 7 200 и 2 887 344. Начальный сдвиг равен 2 400 кадрам. За интервал B набирает на 144 кадра больше. При 48 кГц это 3 мс или +50 ppm относительно A.
 
-![После совмещения первых меток на дорожке B ко второй метке на 144 кадра больше.](/assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png)
+![После совмещения первых меток на дорожке B ко второй метке на 144 кадра больше.](/assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp)
 
 *После совмещения первых меток на дорожке B ко второй метке на 144 кадра больше.*
 

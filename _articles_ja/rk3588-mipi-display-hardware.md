@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p147.png
+image: /assets/rk3588-hardware-series/rk3588-en-p147.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -54,11 +54,11 @@ SoCボードとキャリアのレビューのための中国および英語のRK
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588 MIPI ディスプレイ: D-PHY、C-PHY、パネルの統合・2-153](/assets/rk3588-hardware-series/rk3588-en-p147.png)](/assets/rk3588-hardware-series/rk3588-en-p147.png)
+[![RK3588 MIPI ディスプレイ: D-PHY、C-PHY、パネルの統合・2-153](/assets/rk3588-hardware-series/rk3588-en-p147.webp)](/assets/rk3588-hardware-series/rk3588-en-p147.webp)
 
 オリジナル・PDF 147・2-153
 
-[![RK3588 MIPIディスプレイ:D-PHY、C-PHY、パネルの統合・ 3-166](/assets/rk3588-hardware-series/rk3588-en-p285.png)](/assets/rk3588-hardware-series/rk3588-en-p285.png)
+[![RK3588 MIPIディスプレイ:D-PHY、C-PHY、パネルの統合・ 3-166](/assets/rk3588-hardware-series/rk3588-en-p285.webp)](/assets/rk3588-hardware-series/rk3588-en-p285.webp)
 
 オリジナル・PDF 285・3-166
 

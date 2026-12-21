@@ -14,7 +14,7 @@ tags:
 - RK3568
 - conception matérielle
 - ArmSoM
-image: /assets/datasheet-series-20261110/rk3568-datasheet-p19.png
+image: /assets/datasheet-series-20261110/rk3568-datasheet-p19.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -30,7 +30,7 @@ RK3568 combine quatre cœurs Cortex-A55, des moteurs multimédia dédiés et un 
 
 
 
-[![Schéma de bloc du fournisseur RK3568](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)
+[![Schéma de bloc du fournisseur RK3568](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)
 
 *RK3568 diagramme de bloc fournisseur — figure originale en anglais. `Rockchip RK3568 Datasheet V1.2-20210601.pdf`, PDF p. 19.*
 

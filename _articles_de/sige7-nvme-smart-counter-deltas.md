@@ -15,7 +15,7 @@ tags:
 - NVMe
 - SMART
 image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas.webp
-social_image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas-share.png
+social_image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas-share.webp
 social_image_alt: Beispiel einer Differenz zwischen zwei SMART-Aufnahmen desselben Controllers
 ---
 
@@ -48,7 +48,7 @@ Die beiden Abfragen zu verschiedenen Zeitpunkten ausführen und jeweils den Cont
 
 Im Zeitfenster nach Neustarts und NVMe-Zeitüberschreitungen suchen. Einträge im Fehlerprotokoll können auch Befehlsfehler betreffen. Wichtige Dateien gegen bekannte Prüfsummen prüfen. Nach einem regulären Herunterfahren einen neuen Ausgangswert festhalten.
 
-![Tragbares Sige7-NAS aus der ArmSoMNAS-Fallstudie](/assets/armsomnas-case/compact-desktop.png)
+![Tragbares Sige7-NAS aus der ArmSoMNAS-Fallstudie](/assets/armsomnas-case/compact-desktop.webp)
 
 ## Technische Quellen und weiterführende Lektüre
 

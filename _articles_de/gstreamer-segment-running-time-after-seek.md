@@ -14,8 +14,8 @@ tags:
 - GStreamer
 - PTS
 - GstSegment
-image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png
-social_image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png
+image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.webp
+social_image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.webp
 social_image_alt: Auf beiden Zeitachsen liegt derselbe Frame 240 ms hinter dem Segmentanfang.
 ---
 
@@ -27,7 +27,7 @@ Am selben Decoder-Ausgang oder Sink-Pad das SEGMENT-Ereignis und die PTS der fol
 
 Angenommen, das Format ist TIME, rate=1, offset=0, start=12,000 s und base=3,000 s. Eine PTS von 12,240 s liegt 0,240 s hinter dem Segmentanfang. Der Puffer gehört zur Laufzeit 3,240 s. Nach einem Seek dürfen die Zeitstempel weiterhin Positionen auf der Medienzeitachse enthalten.
 
-![Auf beiden Zeitachsen liegt derselbe Frame 240 ms hinter dem Segmentanfang.](/assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png)
+![Auf beiden Zeitachsen liegt derselbe Frame 240 ms hinter dem Segmentanfang.](/assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.webp)
 
 *Auf beiden Zeitachsen liegt derselbe Frame 240 ms hinter dem Segmentanfang.*
 

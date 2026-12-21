@@ -68,7 +68,7 @@ Using RK3399 as an example, open the GRM/PMUGRF chapter of its TRM and search fo
 
 <!-- Source CN PDF p.5, block 9 -->
 
-![Technical figure from the Chinese source, p.5](/docs/rockchip-gpio/assets/cn-p05-figure1.png)
+![Technical figure from the Chinese source, p.5](/docs/rockchip-gpio/assets/cn-p05-figure1.webp)
 
 *Technical figure from the Chinese source, PDF p.5.*
 
@@ -85,7 +85,7 @@ Using RK3399 as an example, open the GRM/PMUGRF chapter of its TRM and search fo
 
 <!-- Source CN PDF p.5, block 10 -->
 
-![Technical figure from the Chinese source, p.5](/docs/rockchip-gpio/assets/cn-p05-figure2.png)
+![Technical figure from the Chinese source, p.5](/docs/rockchip-gpio/assets/cn-p05-figure2.webp)
 
 *Technical figure from the Chinese source, PDF p.5.*
 
@@ -99,7 +99,7 @@ After locating the registers by keyword, check the supply corresponding to the p
 
 <!-- Source CN PDF p.6, block 12 -->
 
-![Technical figure from the Chinese source, p.6](/docs/rockchip-gpio/assets/cn-p06-figure1.png)
+![Technical figure from the Chinese source, p.6](/docs/rockchip-gpio/assets/cn-p06-figure1.webp)
 
 *Technical figure from the Chinese source, PDF p.6.*
 
@@ -308,7 +308,7 @@ Here `drive-strength = <2>` selects drive-strength level 2, so 2 is written to t
 
 <!-- Source CN PDF p.10, block 40 -->
 
-![Technical figure from the Chinese source, p.10](/docs/rockchip-gpio/assets/cn-p10-figure1.png)
+![Technical figure from the Chinese source, p.10](/docs/rockchip-gpio/assets/cn-p10-figure1.webp)
 
 *Technical figure from the Chinese source, PDF p.10.*
 
@@ -1294,7 +1294,7 @@ Set CONFIG_I2C_GPIO=y in defconfig or select GPIO-based bitbanging I2C in menuco
 
 <!-- Source CN PDF p.26, block 158 -->
 
-![Technical figure from the Chinese source, p.26](/docs/rockchip-gpio/assets/cn-p26-figure1.png)
+![Technical figure from the Chinese source, p.26](/docs/rockchip-gpio/assets/cn-p26-figure1.webp)
 
 *Technical figure from the Chinese source, PDF p.26.*
 
@@ -1421,7 +1421,7 @@ Search for gpio4b0 in the RK3399 TRM to find this register description:
 
 <!-- Source CN PDF p.28, block 178 -->
 
-![Technical figure from the Chinese source, p.28](/docs/rockchip-gpio/assets/cn-p28-figure1.png)
+![Technical figure from the Chinese source, p.28](/docs/rockchip-gpio/assets/cn-p28-figure1.webp)
 
 *Technical figure from the Chinese source, PDF p.28.*
 
@@ -1435,7 +1435,7 @@ The TRM identifies GRF as the register base and 0x0e024 as its offset:
 
 <!-- Source CN PDF p.28, block 180 -->
 
-![Technical figure from the Chinese source, p.28](/docs/rockchip-gpio/assets/cn-p28-figure2.png)
+![Technical figure from the Chinese source, p.28](/docs/rockchip-gpio/assets/cn-p28-figure2.webp)
 
 *Technical figure from the Chinese source, PDF p.28.*
 
@@ -1447,13 +1447,13 @@ Search for address mapping in the datasheet and locate the GRF base address:
 
 <!-- Source CN PDF p.29, block 182 -->
 
-![Technical figure from the Chinese source, p.29](/docs/rockchip-gpio/assets/cn-p29-figure1.png)
+![Technical figure from the Chinese source, p.29](/docs/rockchip-gpio/assets/cn-p29-figure1.webp)
 
 *Technical figure from the Chinese source, PDF p.29.*
 
 <!-- Source CN PDF p.29, block 183 -->
 
-![Technical figure from the Chinese source, p.29](/docs/rockchip-gpio/assets/cn-p29-figure2.png)
+![Technical figure from the Chinese source, p.29](/docs/rockchip-gpio/assets/cn-p29-figure2.webp)
 
 *Technical figure from the Chinese source, PDF p.29.*
 
@@ -1529,7 +1529,7 @@ The converted value runs from least significant on the right to most significant
 
 <!-- Source CN PDF p.30, block 196 -->
 
-![Technical figure from the Chinese source, p.30](/docs/rockchip-gpio/assets/cn-p30-figure1.png)
+![Technical figure from the Chinese source, p.30](/docs/rockchip-gpio/assets/cn-p30-figure1.webp)
 
 *Technical figure from the Chinese source, PDF p.30.*
 
@@ -1563,7 +1563,7 @@ Why must bit 16 in the hexadecimal value following the register address be 1? Bi
 
 <!-- Source CN PDF p.31, block 203 -->
 
-![Technical figure from the Chinese source, p.31](/docs/rockchip-gpio/assets/cn-p31-figure1.png)
+![Technical figure from the Chinese source, p.31](/docs/rockchip-gpio/assets/cn-p31-figure1.webp)
 
 *Technical figure from the Chinese source, PDF p.31.*
 
@@ -1587,7 +1587,7 @@ Register reads can also determine whether a GPIO is an input or output and wheth
 
 <!-- Source CN PDF p.31, block 207 -->
 
-![Technical figure from the Chinese source, p.31](/docs/rockchip-gpio/assets/cn-p31-figure2.png)
+![Technical figure from the Chinese source, p.31](/docs/rockchip-gpio/assets/cn-p31-figure2.webp)
 
 *Technical figure from the Chinese source, PDF p.31.*
 
@@ -1627,7 +1627,7 @@ Interpret it using the GPIO register descriptions in the RK3399 TRM. For example
 
 <!-- Source CN PDF p.32, block 212 -->
 
-![Technical figure from the Chinese source, p.32](/docs/rockchip-gpio/assets/cn-p32-figure1.png)
+![Technical figure from the Chinese source, p.32](/docs/rockchip-gpio/assets/cn-p32-figure1.webp)
 
 *Technical figure from the Chinese source, PDF p.32.*
 
@@ -1666,7 +1666,7 @@ Each pair of hexadecimal digits converts to eight binary bits, corresponding fro
 
 <!-- Source CN PDF p.32, block 216 -->
 
-![Technical figure from the Chinese source, p.32](/docs/rockchip-gpio/assets/cn-p32-figure2.png)
+![Technical figure from the Chinese source, p.32](/docs/rockchip-gpio/assets/cn-p32-figure2.webp)
 
 *Technical figure from the Chinese source, PDF p.32.*
 
@@ -1950,7 +1950,7 @@ All values in the result are suspiciously identical. If some or all values read 
 
 <!-- Source CN PDF p.36, block 262 -->
 
-![Technical figure from the Chinese source, p.36](/docs/rockchip-gpio/assets/cn-p36-figure1.png)
+![Technical figure from the Chinese source, p.36](/docs/rockchip-gpio/assets/cn-p36-figure1.webp)
 
 *Technical figure from the Chinese source, PDF p.36.*
 
@@ -2165,7 +2165,7 @@ Software cannot control the level immediately at power-on. Select a GPIO whose d
 
 <!-- Source CN PDF p.39, block 291 -->
 
-![Technical figure from the Chinese source, p.39](/docs/rockchip-gpio/assets/cn-p39-figure1.png)
+![Technical figure from the Chinese source, p.39](/docs/rockchip-gpio/assets/cn-p39-figure1.webp)
 
 *Technical figure from the Chinese source, PDF p.39.*
 
@@ -2232,7 +2232,7 @@ For RK3588, and for other platforms such as RK3576 with the same issue, consult 
 
 <!-- Source CN PDF p.41, block 304 -->
 
-![Technical figure from the Chinese source, p.41](/docs/rockchip-gpio/assets/cn-p41-figure1.png)
+![Technical figure from the Chinese source, p.41](/docs/rockchip-gpio/assets/cn-p41-figure1.webp)
 
 *Technical figure from the Chinese source, PDF p.41.*
 

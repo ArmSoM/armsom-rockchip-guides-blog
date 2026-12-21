@@ -14,8 +14,8 @@ tags:
 - DRM
 - KMS
 - page flip
-image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png
-social_image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png
+image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp
+social_image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp
 social_image_alt: A normal page flip switches scanout from A to B; reuse A after the matching event.
 ---
 
@@ -27,7 +27,7 @@ Suppose A is being scanned out and drawing into B has finished. Queue a normal v
 
 Tag the request with a frame number and handle the completion event for that request and CRTC. B has taken over scanout in this example, freeing A for drawing. The example assumes separate backing storage. Other CRTCs, planes or processing devices can extend A's lifetime independently.
 
-![A normal page flip switches scanout from A to B; reuse A after the matching event.](/assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png)
+![A normal page flip switches scanout from A to B; reuse A after the matching event.](/assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp)
 
 *A normal page flip switches scanout from A to B; reuse A after the matching event.*
 

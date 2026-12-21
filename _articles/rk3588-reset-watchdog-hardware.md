@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p29.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p29.webp"
 ---
 
 
@@ -43,11 +43,11 @@ RK806-1/2 releases RESETB after startup delay; pulling it low during operation o
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 reset, watchdog and thermal protection · 2-3](/assets/rk3588-hardware-series/rk3588-en-p29.png)](/assets/rk3588-hardware-series/rk3588-en-p29.png)
+[![RK3588 reset, watchdog and thermal protection · 2-3](/assets/rk3588-hardware-series/rk3588-en-p29.webp)](/assets/rk3588-hardware-series/rk3588-en-p29.webp)
 
 English original · PDF 29 · 2-3
 
-[![RK3588 reset, watchdog and thermal protection · 2-5](/assets/rk3588-hardware-series/rk3588-en-p30.png)](/assets/rk3588-hardware-series/rk3588-en-p30.png)
+[![RK3588 reset, watchdog and thermal protection · 2-5](/assets/rk3588-hardware-series/rk3588-en-p30.webp)](/assets/rk3588-hardware-series/rk3588-en-p30.webp)
 
 English original · PDF 30 · 2-5
 

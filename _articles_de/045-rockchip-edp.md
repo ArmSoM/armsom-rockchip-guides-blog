@@ -33,13 +33,13 @@ Dieses Dokument beschreibt die grundlegenden Funktionen, Abläufe und die Analys
 
 Die Interaktion zwischen Anwendungen und dem DRM-Treiber über libdrm erfolgt wie folgt:
 
-![Technische Originalabbildung (englisches PDF, S. 6)](/docs/rockchip-edp/assets/en-p6-1.png)
+![Technische Originalabbildung (englisches PDF, S. 6)](/docs/rockchip-edp/assets/en-p6-1.webp)
 
 ### 2.2 Systemarchitektur der eDP-Schnittstelle
 
 Die folgende Abbildung zeigt ein typisches eDP-Anwendungsblockdiagramm:
 
-![Technische Originalabbildung (englisches PDF, S. 7)](/docs/rockchip-edp/assets/en-p7-1.png)
+![Technische Originalabbildung (englisches PDF, S. 7)](/docs/rockchip-edp/assets/en-p7-1.webp)
 
 Das eDP-Protokoll erweitert DP (Display Port) für eingebettete Anwendungen und wird verbreitet in Laptops, Tablets und Mobiltelefonen eingesetzt.
 
@@ -59,7 +59,7 @@ HPD kann den Betriebszustand des Sink-Geräts anzeigen. High bedeutet normalerwe
 
 ### 2.3 eDP-Link-Training
 
-![Technische Originalabbildung (englisches PDF, S. 8)](/docs/rockchip-edp/assets/en-p8-1.png)
+![Technische Originalabbildung (englisches PDF, S. 8)](/docs/rockchip-edp/assets/en-p8-1.webp)
 
 Wie oben dargestellt, läuft das Link-Training folgendermaßen ab:
 
@@ -721,7 +721,7 @@ Bezeichnet das aktuell verwendete Farbformat; Details stehen in include/uapi/lin
 
 Die folgende Abbildung stammt aus dem Datenblatt des DTS-Beispielpanels "lg,lp079qx1-sp0v":
 
-![Technische Originalabbildung (englisches PDF, S. 22)](/docs/rockchip-edp/assets/en-p22-1.png)
+![Technische Originalabbildung (englisches PDF, S. 22)](/docs/rockchip-edp/assets/en-p22-1.webp)
 
 Bearbeitbare Übertragung der obigen Timingtabelle; leere Hinweisfelder bleiben leer:
 
@@ -768,9 +768,9 @@ index 8c1d0f37b8a3..e58dd8aae2ee 100644
 
 Beim Panel "lg,lp079qx1-sp0v" wechselt der Panel-Selbsttest dynamisch zwischen den folgenden beiden Bildern:
 
-![Technische Originalabbildung (englisches PDF, S. 23)](/docs/rockchip-edp/assets/en-p23-1.png)
+![Technische Originalabbildung (englisches PDF, S. 23)](/docs/rockchip-edp/assets/en-p23-1.webp)
 
-![Technische Originalabbildung (englisches PDF, S. 24)](/docs/rockchip-edp/assets/en-p24-1.png)
+![Technische Originalabbildung (englisches PDF, S. 24)](/docs/rockchip-edp/assets/en-p24-1.webp)
 
 #### 4.2.2 Controller-Selbsttestmodus
 
@@ -795,7 +795,7 @@ index 8c1d0f37b8a3..07a9de32f910 100644
 
 Der eDP-Controller-Selbsttest zeigt standardmäßig folgendes Bild:
 
-![Technische Originalabbildung (englisches PDF, S. 25)](/docs/rockchip-edp/assets/en-p25-1.png)
+![Technische Originalabbildung (englisches PDF, S. 25)](/docs/rockchip-edp/assets/en-p25-1.webp)
 
 #### 4.2.3 PSR-Modus
 
@@ -863,7 +863,7 @@ Für Connector-split mit zwei eDP-Ausgängen gelten folgende Anwendungseigenscha
 
 3. DRM registriert nur einen Connector; die Anwendungsschicht kann nur das Gerät eDP0 abfragen.
 
-![Technische Originalabbildung (englisches PDF, S. 27)](/docs/rockchip-edp/assets/en-p27-1.png)
+![Technische Originalabbildung (englisches PDF, S. 27)](/docs/rockchip-edp/assets/en-p27-1.webp)
 
 Die Beispiel-DTS ist unter Kernel 6.1 arch/arm64/boot/dts/rockchip/rk3588-vehicle-serdes-display-v20.dtsi. Wesentliche Einstellungen:
 
@@ -937,7 +937,7 @@ Die Schnittstelle für die linke Anzeige benötigt bei Connector-split die Eigen
 
 Connector-split verteilt normalerweise die von einem VP gesteuerte Schnittstelle auf zwei Panels/Monitore. Sollen zwei identische Schnittstellen ein einziges Panel bzw. einen Monitor ansteuern, muss rockchip,dual-channel an der linken Anzeigeschnittstelle aktiviert werden.
 
-![Technische Originalabbildung (englisches PDF, S. 28)](/docs/rockchip-edp/assets/en-p28-1.png)
+![Technische Originalabbildung (englisches PDF, S. 28)](/docs/rockchip-edp/assets/en-p28-1.webp)
 
 Der Zweikanalmodus ist als Teilmenge von Connector-split mit demselben Implementierungsmechanismus zu verstehen. Beim Zuordnen des linken Connectors muss dessen Timing der tatsächlichen VP-Ausgabe entsprechen; bei aktiviertem split-mode wird dagegen die Hälfte des tatsächlichen VP-Timings konfiguriert.
 
@@ -1563,7 +1563,7 @@ Im Modus Force HPD meldet kein HPD-Signal der Quelle, dass die Senke bereit ist.
 
 Prüfen Sie anhand des Abschnitts zur Panel-DTS-Konfiguration die Einstellungen enable-delay-ms/reset-delay-ms/prepare-delay-ms/unprepare-delay-ms/disable-delay-ms mit einem Oszilloskop.
 
-![Technische Originalabbildung (englisches PDF, S. 41)](/docs/rockchip-edp/assets/en-p41-1.png)
+![Technische Originalabbildung (englisches PDF, S. 41)](/docs/rockchip-edp/assets/en-p41-1.webp)
 
 Sind alle Zeitvorgaben des Datenblatts erfüllt und treten dennoch AUX-Fehler auf, kann T3 aus der Abbildung, also prepare-delay-ms, angemessen verlängert werden – gegebenenfalls sogar über die geforderte Grenze ≤ 200 hinaus. Dadurch ist die Senke bereit, bevor die Quelle die AUX-Kommunikation beginnt. Beispiel:
 

@@ -61,7 +61,7 @@ Changer une variable à la fois. Enregistrez les révisions de schéma et de mod
 
 ## Illustration source {#source-illustration}
 
-[![Graphique des sources — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
+[![Graphique des sources — rk3576](/assets/hardware-design-series/rk3576-en.webp)](/assets/hardware-design-series/rk3576-en.webp)
 
 Illustration conservée dans la langue du document anglais d’origine. Elle représente une conception de référence, pas le schéma d’une carte ArmSoM.
 
@@ -120,7 +120,7 @@ Enregistrez les révisions PCB/BOM, le total de contrôle d'image, le firmware C
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 référence de conception-guide · 1-2 / 1-3](/assets/rk3576-hardware-series/rk3576-en-p22.png)](/assets/rk3576-hardware-series/rk3576-en-p22.png)
+[![RK3576 référence de conception-guide · 1-2 / 1-3](/assets/rk3576-hardware-series/rk3576-en-p22.webp)](/assets/rk3576-hardware-series/rk3576-en-p22.webp)
 
 Original anglais · PDF 22 · 1-2 / 1-3
 

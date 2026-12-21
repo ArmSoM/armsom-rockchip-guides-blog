@@ -76,7 +76,7 @@ RK3588、RK3562、RV1106、RV1103などの新しいRKチップに特に注目し
 
 <!-- Source CN PDF p.5, block 9 -->
 
-![中国産の原料、p.5の技術的な図](/docs/rockchip-gpio/assets/cn-p05-figure1.png)
+![中国産の原料、p.5の技術的な図](/docs/rockchip-gpio/assets/cn-p05-figure1.webp)
 
 ※中国製本所の技術的な図、PDF p.5.*
 
@@ -93,7 +93,7 @@ RK3588、RK3562、RV1106、RV1103などの新しいRKチップに特に注目し
 
 <!-- Source CN PDF p.5, block 10 -->
 
-![中国産の原料、p.5の技術的な図](/docs/rockchip-gpio/assets/cn-p05-figure2.png)
+![中国産の原料、p.5の技術的な図](/docs/rockchip-gpio/assets/cn-p05-figure2.webp)
 
 ※中国製本所の技術的な図、PDF p.5.*
 
@@ -107,7 +107,7 @@ RK3588、RK3562、RV1106、RV1103などの新しいRKチップに特に注目し
 
 <!-- Source CN PDF p.6, block 12 -->
 
-![中国産出先の技術的な図、p.6](/docs/rockchip-gpio/assets/cn-p06-figure1.png)
+![中国産出先の技術的な図、p.6](/docs/rockchip-gpio/assets/cn-p06-figure1.webp)
 
 ※中国製本所の技術的な図、PDF p.6.*
 
@@ -316,7 +316,7 @@ iomuxfunc は、複数の関数を指定します。RK_FUNC_GPIO は GPIO を選
 
 <!-- Source CN PDF p.10, block 40 -->
 
-![中国産の原料、p.10の技術的な図](/docs/rockchip-gpio/assets/cn-p10-figure1.png)
+![中国産の原料、p.10の技術的な図](/docs/rockchip-gpio/assets/cn-p10-figure1.webp)
 
 *中国の情報源からの技術図、PDF p.10.*
 
@@ -1302,7 +1302,7 @@ gpio_to_desc(test->reset_gpio_index);
 
 <!-- Source CN PDF p.26, block 158 -->
 
-![中国産の原料、p.26の技術的な図](/docs/rockchip-gpio/assets/cn-p26-figure1.png)
+![中国産の原料、p.26の技術的な図](/docs/rockchip-gpio/assets/cn-p26-figure1.webp)
 
 *中国の情報源からの技術図、PDF p.26.*
 
@@ -1429,7 +1429,7 @@ GPIO4_B0/SDMMC0_D0/UART2A_RX_u
 
 <!-- Source CN PDF p.28, block 178 -->
 
-![中国産の原料、p.28の技術的な図](/docs/rockchip-gpio/assets/cn-p28-figure1.png)
+![中国産の原料、p.28の技術的な図](/docs/rockchip-gpio/assets/cn-p28-figure1.webp)
 
 *中国の情報源からの技術図、PDF p.28.*
 
@@ -1443,7 +1443,7 @@ TRM は、GRF をレジスタ ベースとして、0x0e024 をそのオフセッ
 
 <!-- Source CN PDF p.28, block 180 -->
 
-![中国産の原料、p.28の技術的な図](/docs/rockchip-gpio/assets/cn-p28-figure2.png)
+![中国産の原料、p.28の技術的な図](/docs/rockchip-gpio/assets/cn-p28-figure2.webp)
 
 *中国の情報源からの技術図、PDF p.28.*
 
@@ -1455,13 +1455,13 @@ TRM は、GRF をレジスタ ベースとして、0x0e024 をそのオフセッ
 
 <!-- Source CN PDF p.29, block 182 -->
 
-![中国産出先の技術的な図、p.29](/docs/rockchip-gpio/assets/cn-p29-figure1.png)
+![中国産出先の技術的な図、p.29](/docs/rockchip-gpio/assets/cn-p29-figure1.webp)
 
 *中国の情報源からの技術図、PDF p.29.*
 
 <!-- Source CN PDF p.29, block 183 -->
 
-![中国産出先の技術的な図、p.29](/docs/rockchip-gpio/assets/cn-p29-figure2.png)
+![中国産出先の技術的な図、p.29](/docs/rockchip-gpio/assets/cn-p29-figure2.webp)
 
 *中国の情報源からの技術図、PDF p.29.*
 
@@ -1537,7 +1537,7 @@ ff77e024: 00000555 0000855f 00000000 00000000
 
 <!-- Source CN PDF p.30, block 196 -->
 
-![中国産出先の技術的な図、p.30](/docs/rockchip-gpio/assets/cn-p30-figure1.png)
+![中国産出先の技術的な図、p.30](/docs/rockchip-gpio/assets/cn-p30-figure1.webp)
 
 *中国の情報源からの技術図、PDF p.30.*
 
@@ -1571,7 +1571,7 @@ IOツールを使用したレジスタの書き込み
 
 <!-- Source CN PDF p.31, block 203 -->
 
-![中国産出先の技術的な図、p.31](/docs/rockchip-gpio/assets/cn-p31-figure1.png)
+![中国産出先の技術的な図、p.31](/docs/rockchip-gpio/assets/cn-p31-figure1.webp)
 
 *中国の情報源からの技術図、PDF p.31.*
 
@@ -1595,7 +1595,7 @@ IO ツールを使用した GPIO レジスタの検査
 
 <!-- Source CN PDF p.31, block 207 -->
 
-![中国産出先の技術的な図、p.31](/docs/rockchip-gpio/assets/cn-p31-figure2.png)
+![中国産出先の技術的な図、p.31](/docs/rockchip-gpio/assets/cn-p31-figure2.webp)
 
 *中国の情報源からの技術図、PDF p.31.*
 
@@ -1635,7 +1635,7 @@ ff7900f0: 00000000 00000000 00000000 00000000
 
 <!-- Source CN PDF p.32, block 212 -->
 
-![中国産出先の技術的な図、p.32](/docs/rockchip-gpio/assets/cn-p32-figure1.png)
+![中国産出先の技術的な図、p.32](/docs/rockchip-gpio/assets/cn-p32-figure1.webp)
 
 *中国の情報源からの技術図、PDF p.32.*
 
@@ -1674,7 +1674,7 @@ ff7900f0: 00000000 00000000 00000000 00000000
 
 <!-- Source CN PDF p.32, block 216 -->
 
-![中国産出先の技術的な図、p.32](/docs/rockchip-gpio/assets/cn-p32-figure2.png)
+![中国産出先の技術的な図、p.32](/docs/rockchip-gpio/assets/cn-p32-figure2.webp)
 
 *中国の情報源からの技術図、PDF p.32.*
 
@@ -1958,7 +1958,7 @@ ff7900f0: 42400000 42400000 42400000 42400000
 
 <!-- Source CN PDF p.36, block 262 -->
 
-![中国産出先の技術的な図、p.36](/docs/rockchip-gpio/assets/cn-p36-figure1.png)
+![中国産出先の技術的な図、p.36](/docs/rockchip-gpio/assets/cn-p36-figure1.webp)
 
 *中国の情報源からの技術図、PDF p.36.*
 
@@ -2173,7 +2173,7 @@ IO パワー ドメインと IO リセットが正しいことが確認された
 
 <!-- Source CN PDF p.39, block 291 -->
 
-![中国産出先の技術的な図、p.39](/docs/rockchip-gpio/assets/cn-p39-figure1.png)
+![中国産出先の技術的な図、p.39](/docs/rockchip-gpio/assets/cn-p39-figure1.webp)
 
 *中国の情報源からの技術図、PDF p.39.*
 
@@ -2240,7 +2240,7 @@ RK3588 では、RK3576 などの他のプラットフォームで同じ問題で
 
 <!-- Source CN PDF p.41, block 304 -->
 
-![中国産の原料、p.41の技術的な図](/docs/rockchip-gpio/assets/cn-p41-figure1.png)
+![中国産の原料、p.41の技術的な図](/docs/rockchip-gpio/assets/cn-p41-figure1.webp)
 
 *中国の情報源からの技術図、PDF p.41.*
 

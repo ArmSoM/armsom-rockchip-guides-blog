@@ -59,7 +59,7 @@ Sige7s または CM7s IO プラットフォームは、アプリケーション�
 
 ## ソースの図 {#source-illustration}
 
-[![ソースイラスト — rk3588s](/assets/localized/figures/en/8a57a886df9f10d90566.png)](/assets/localized/figures/en/8a57a886df9f10d90566.png)
+[![ソースイラスト — rk3588s](/assets/localized/figures/en/8a57a886df9f10d90566.webp)](/assets/localized/figures/en/8a57a886df9f10d90566.webp)
 
 中国語オリジナル、英語の数字が付属の素材にマッチしない 参照設計、ArmSoM板の回路図ではない。
 
@@ -111,11 +111,11 @@ Sige7s または CM7s IO プラットフォームは、アプリケーション�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588SおよびCM7Sキャリアの設計:リソースと検証・1-1](/assets/localized/figures/en/7c94cb64d79d9e982eda.png)](/assets/localized/figures/en/7c94cb64d79d9e982eda.png)
+[![RK3588SおよびCM7Sキャリアの設計:リソースと検証・1-1](/assets/localized/figures/en/7c94cb64d79d9e982eda.webp)](/assets/localized/figures/en/7c94cb64d79d9e982eda.webp)
 
 中国語オリジナル・PDF 17・1-1
 
-[![RK3588SおよびCM7Sキャリアの設計:リソースと検証・1-4](/assets/localized/figures/en/38c908acd0dfb6373e98.png)](/assets/localized/figures/en/38c908acd0dfb6373e98.png)
+[![RK3588SおよびCM7Sキャリアの設計:リソースと検証・1-4](/assets/localized/figures/en/38c908acd0dfb6373e98.webp)](/assets/localized/figures/en/38c908acd0dfb6373e98.webp)
 
 中国語オリジナル・PDF 20・1-4
 

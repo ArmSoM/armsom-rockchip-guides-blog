@@ -14,8 +14,8 @@ tags:
 - DRM
 - KMS
 - page flip
-image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png
-social_image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png
+image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp
+social_image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp
 social_image_alt: Переключение переносит вывод с A на B; A снова доступен после нужного события.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: Переключение переносит вывод с A н
 
 Свяжите запрос с номером кадра и дождитесь соответствующего события для этого CRTC. В примере контроллер перешёл на B, и A можно снова рисовать. Буферы должны использовать разную память. Другой CRTC, плоскость или устройство обработки могут продолжать использовать A.
 
-![Переключение переносит вывод с A на B; A снова доступен после нужного события.](/assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png)
+![Переключение переносит вывод с A на B; A снова доступен после нужного события.](/assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp)
 
 *Переключение переносит вывод с A на B; A снова доступен после нужного события.*
 

@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p133.png
+image: /assets/rk3588-hardware-series/rk3588-en-p133.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ HDMI DDC は 5V を使用しますが、RK3588 IO は 5V を許容しません; 
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588 HDMI RX: キャプチャ入力、CEC、DDCレベル・2-131](/assets/rk3588-hardware-series/rk3588-en-p133.png)](/assets/rk3588-hardware-series/rk3588-en-p133.png)
+[![RK3588 HDMI RX: キャプチャ入力、CEC、DDCレベル・2-131](/assets/rk3588-hardware-series/rk3588-en-p133.webp)](/assets/rk3588-hardware-series/rk3588-en-p133.webp)
 
 オリジナル・PDF 133・2-131
 

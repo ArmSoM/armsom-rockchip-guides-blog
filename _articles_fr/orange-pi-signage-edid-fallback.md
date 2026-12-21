@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Cela peut être dû à des changements dans le mode de sortie, le zoom du téléviseur ou le rapport du navigateur. Comparez d'abord le mode lu par Orange Pi et le timing réel utilisé par l'écran, puis modifiez la taille de la police de la page Web. Ce test peut être utilisé lors du déploiement sur le tableau de bord ArmSoM.
@@ -40,7 +40,7 @@ cat /sys/class/drm/card*-*/status
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Configuration officielle au niveau de la carte Orange Pi 5 Plus](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5plus.conf)

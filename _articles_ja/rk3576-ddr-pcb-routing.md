@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series/rk3576-en-p228.png
+image: /assets/rk3576-hardware-series/rk3576-en-p228.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -59,7 +59,7 @@ LPDDR4X VDD2/VDDQおよびLPDDR5 VDD2Hの100kHz–1MHz、1–30MHzおよび30-10
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576の設計ガイドの参照・3-112/3113](/assets/rk3576-hardware-series/rk3576-en-p228.png)](/assets/rk3576-hardware-series/rk3576-en-p228.png)
+[![RK3576の設計ガイドの参照・3-112/3113](/assets/rk3576-hardware-series/rk3576-en-p228.webp)](/assets/rk3576-hardware-series/rk3576-en-p228.webp)
 
 オリジナル・PDF 228・3112・3113
 

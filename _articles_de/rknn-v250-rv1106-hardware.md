@@ -50,7 +50,7 @@ Für die Beispiele dieses Leitfadens wird folgende Hardware benötigt:
 
 RV1103-Evaluierungsboard
 
-![Abbildung der englischen Quelle · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-01.png)
+![Abbildung der englischen Quelle · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-01.webp)
 
 *Abbildung der englischen Quelle · PDF 10*
 
@@ -58,7 +58,7 @@ Abbildung 2-1. RV1103-Evaluierungsboard
 
 RV1103B-Evaluierungsboard
 
-![Abbildung der englischen Quelle · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-02.png)
+![Abbildung der englischen Quelle · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-02.webp)
 
 *Abbildung der englischen Quelle · PDF 10*
 
@@ -66,7 +66,7 @@ Abbildung 2-2. RV1103B-Evaluierungsboard
 
 RV1106-Evaluierungsboard
 
-![Abbildung der englischen Quelle · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-01.png)
+![Abbildung der englischen Quelle · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-01.webp)
 
 *Abbildung der englischen Quelle · PDF 11*
 
@@ -74,7 +74,7 @@ Abbildung 2-3. RV1106-Evaluierungsboard
 
 Micro-USB-Datenkabel
 
-![Abbildung der englischen Quelle · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-02.png)
+![Abbildung der englischen Quelle · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-02.webp)
 
 *Abbildung der englischen Quelle · PDF 11*
 
@@ -82,7 +82,7 @@ Abbildung 2-4. Micro-USB-Datenkabel
 
 Netzteil
 
-![Abbildung der englischen Quelle · PDF 12](/assets/images/rknn-v250/rv1106/en/p012-figure-01.png)
+![Abbildung der englischen Quelle · PDF 12](/assets/images/rknn-v250/rv1106/en/p012-figure-01.webp)
 
 *Abbildung der englischen Quelle · PDF 12*
 
@@ -100,7 +100,7 @@ Der Anschluss an den Computer wird am Beispiel RV1106 gezeigt:
 
 4. Den Netzschalter einschalten und den Systemstart des Boards abwarten.
 
-![Abbildung der englischen Quelle · PDF 13](/assets/images/rknn-v250/rv1106/en/p013-figure-01.png)
+![Abbildung der englischen Quelle · PDF 13](/assets/images/rknn-v250/rv1106/en/p013-figure-01.webp)
 
 *Abbildung der englischen Quelle · PDF 13*
 

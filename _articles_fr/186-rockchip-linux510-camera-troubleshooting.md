@@ -756,7 +756,7 @@ Solution : Il y a deux scénarios : Split écran au démarrage, lorsque le péri
 
 <!-- en PDF p.21; unit 131 -->
 
-![Figure originale · FR PDF p.21](/docs/rockchip-linux510-camera-troubleshooting/assets/en-p021-figure-01.png)
+![Figure originale · FR PDF p.21](/docs/rockchip-linux510-camera-troubleshooting/assets/en-p021-figure-01.webp)
 
 ```c
 ret = rn6752_write(client, 0x80, 0x31);

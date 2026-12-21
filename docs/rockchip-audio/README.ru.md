@@ -671,7 +671,7 @@ VAD (Voice Activity Detection) получает данные от DAI, выпо�
 
 <!-- source-page: 20; block: en-0133 -->
 
-![Иллюстрация из оригинала: 1.2.6 VAD (p. 20)](assets/en-p020-fig01.png)
+![Иллюстрация из оригинала: 1.2.6 VAD (p. 20)](assets/en-p020-fig01.webp)
 
 <!-- source-page: 20; block: en-0134 -->
 
@@ -739,7 +739,7 @@ VAD (Voice Activity Detection) получает данные от DAI, выпо�
 
 <!-- source-page: 21; block: en-0150 -->
 
-![Иллюстрация из оригинала: 1.3 Combo DAI (p. 21)](assets/en-p021-fig01.png)
+![Иллюстрация из оригинала: 1.3 Combo DAI (p. 21)](assets/en-p021-fig01.webp)
 
 <!-- source-page: 21; block: en-0151 -->
 
@@ -763,7 +763,7 @@ VAD (Voice Activity Detection) получает данные от DAI, выпо�
 
 <!-- source-page: 22; block: en-0156 -->
 
-![Иллюстрация из оригинала: 2.1 Основные компоненты звуковой карты (p. 22)](assets/en-p022-fig01.png)
+![Иллюстрация из оригинала: 2.1 Основные компоненты звуковой карты (p. 22)](assets/en-p022-fig01.webp)
 
 <!-- source-page: 22; block: en-0157 -->
 
@@ -871,7 +871,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 23; block: en-0175 -->
 
-![Иллюстрация из оригинала: 2.3.1.1 Настройка формата протокола (p. 23)](assets/en-p023-vector04.png)
+![Иллюстрация из оригинала: 2.3.1.1 Настройка формата протокола (p. 23)](assets/en-p023-vector04.webp)
 
 <!-- source-page: 23; block: en-0176 -->
 
@@ -883,7 +883,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 24; block: en-0178 -->
 
-![Иллюстрация из оригинала: 2.3.1.1 Настройка формата протокола (p. 24)](assets/en-p024-vector01.png)
+![Иллюстрация из оригинала: 2.3.1.1 Настройка формата протокола (p. 24)](assets/en-p024-vector01.webp)
 
 <!-- source-page: 24; block: en-0179 -->
 
@@ -899,7 +899,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 24; block: en-0182 -->
 
-![Иллюстрация из оригинала: 2.3.1.1.1 AUDIO_FMT_I2S (p. 24)](assets/en-p024-vector02.png)
+![Иллюстрация из оригинала: 2.3.1.1.1 AUDIO_FMT_I2S (p. 24)](assets/en-p024-vector02.webp)
 
 <!-- source-page: 24; block: en-0183 -->
 
@@ -907,7 +907,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 24; block: en-0184 -->
 
-![Иллюстрация из оригинала: 2.3.1.1.2 AUDIO_FMT_LEFT_J (p. 24)](assets/en-p024-vector03.png)
+![Иллюстрация из оригинала: 2.3.1.1.2 AUDIO_FMT_LEFT_J (p. 24)](assets/en-p024-vector03.webp)
 
 <!-- source-page: 25; block: en-0185 -->
 
@@ -915,7 +915,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 25; block: en-0186 -->
 
-![Иллюстрация из оригинала: 2.3.1.1.3 AUDIO_FMT_RIGHT_J (p. 25)](assets/en-p025-vector01.png)
+![Иллюстрация из оригинала: 2.3.1.1.3 AUDIO_FMT_RIGHT_J (p. 25)](assets/en-p025-vector01.webp)
 
 <!-- source-page: 25; block: en-0187 -->
 
@@ -923,7 +923,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 25; block: en-0188 -->
 
-![Иллюстрация из оригинала: 2.3.1.1.4 AUDIO_FMT_DSP_A (p. 25)](assets/en-p025-vector02.png)
+![Иллюстрация из оригинала: 2.3.1.1.4 AUDIO_FMT_DSP_A (p. 25)](assets/en-p025-vector02.webp)
 
 <!-- source-page: 25; block: en-0189 -->
 
@@ -931,7 +931,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 25; block: en-0190 -->
 
-![Иллюстрация из оригинала: 2.3.1.1.5 AUDIO_FMT_DSP_B (p. 25)](assets/en-p025-vector03.png)
+![Иллюстрация из оригинала: 2.3.1.1.5 AUDIO_FMT_DSP_B (p. 25)](assets/en-p025-vector03.webp)
 
 <!-- source-page: 25; block: en-0191 -->
 
@@ -939,7 +939,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 25; block: en-0192 -->
 
-![Иллюстрация из оригинала: 2.3.1.1.6 AUDIO_FMT_TDM_I2S (p. 25)](assets/en-p025-vector04.png)
+![Иллюстрация из оригинала: 2.3.1.1.6 AUDIO_FMT_TDM_I2S (p. 25)](assets/en-p025-vector04.webp)
 
 <!-- source-page: 26; block: en-0193 -->
 
@@ -947,7 +947,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 26; block: en-0194 -->
 
-![Иллюстрация из оригинала: 2.3.1.1.7 AUDIO_FMT_TDM_I2S_INV (p. 26)](assets/en-p026-vector01.png)
+![Иллюстрация из оригинала: 2.3.1.1.7 AUDIO_FMT_TDM_I2S_INV (p. 26)](assets/en-p026-vector01.webp)
 
 <!-- source-page: 26; block: en-0195 -->
 
@@ -955,7 +955,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 26; block: en-0196 -->
 
-![Иллюстрация из оригинала: 2.3.1.1.8 AUDIO_FMT_TDM_LEFT_J (p. 26)](assets/en-p026-vector02.png)
+![Иллюстрация из оригинала: 2.3.1.1.8 AUDIO_FMT_TDM_LEFT_J (p. 26)](assets/en-p026-vector02.webp)
 
 <!-- source-page: 26; block: en-0197 -->
 
@@ -963,7 +963,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 26; block: en-0198 -->
 
-![Иллюстрация из оригинала: 2.3.1.1.9 AUDIO_FMT_TDM_DSP_A (p. 26)](assets/en-p026-vector03.png)
+![Иллюстрация из оригинала: 2.3.1.1.9 AUDIO_FMT_TDM_DSP_A (p. 26)](assets/en-p026-vector03.webp)
 
 <!-- source-page: 26; block: en-0199 -->
 
@@ -971,7 +971,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 26; block: en-0200 -->
 
-![Иллюстрация из оригинала: 2.3.1.1.10 AUDIO_FMT_TDM_DSP_B (p. 26)](assets/en-p026-vector04.png)
+![Иллюстрация из оригинала: 2.3.1.1.10 AUDIO_FMT_TDM_DSP_B (p. 26)](assets/en-p026-vector04.webp)
 
 <!-- source-page: 27; block: en-0201 -->
 
@@ -991,7 +991,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 27; block: en-0205 -->
 
-![Иллюстрация из оригинала: 2.3.1.2.1 TDM16 x 1 (p. 27)](assets/en-p027-vector01.png)
+![Иллюстрация из оригинала: 2.3.1.2.1 TDM16 x 1 (p. 27)](assets/en-p027-vector01.webp)
 
 <!-- source-page: 27; block: en-0206 -->
 
@@ -999,7 +999,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 27; block: en-0207 -->
 
-![Иллюстрация из оригинала: 2.3.1.2.2 TDM16 x 2 (p. 27)](assets/en-p027-vector02.png)
+![Иллюстрация из оригинала: 2.3.1.2.2 TDM16 x 2 (p. 27)](assets/en-p027-vector02.webp)
 
 <!-- source-page: 27; block: en-0209 -->
 
@@ -1007,7 +1007,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 27; block: en-0210 -->
 
-![Иллюстрация из оригинала: 2.3.1.2.3 TDM16 x 3 (p. 27)](assets/en-p027-vector05.png)
+![Иллюстрация из оригинала: 2.3.1.2.3 TDM16 x 3 (p. 27)](assets/en-p027-vector05.webp)
 
 <!-- source-page: 28; block: en-0212 -->
 
@@ -1015,7 +1015,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 28; block: en-0213 -->
 
-![Иллюстрация из оригинала: 2.3.1.2.4 TDM16 x 4 (p. 28)](assets/en-p028-vector01.png)
+![Иллюстрация из оригинала: 2.3.1.2.4 TDM16 x 4 (p. 28)](assets/en-p028-vector01.webp)
 
 <!-- source-page: 28; block: en-0215 -->
 
@@ -1031,7 +1031,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 28; block: en-0218 -->
 
-![Иллюстрация из оригинала: 2.3.1.2.5 Последовательный и чередующийся порядок (p. 28)](assets/en-p028-vector06.png)
+![Иллюстрация из оригинала: 2.3.1.2.5 Последовательный и чередующийся порядок (p. 28)](assets/en-p028-vector06.webp)
 
 <!-- source-page: 28; block: en-0220 -->
 
@@ -1045,7 +1045,7 @@ FSYNC с произвольным коэффициентом заполнени�
 
 <!-- source-page: 28; block: en-0222 -->
 
-![Иллюстрация из оригинала: 2.3.1.2.5 Последовательный и чередующийся порядок (p. 28)](assets/en-p028-vector11.png)
+![Иллюстрация из оригинала: 2.3.1.2.5 Последовательный и чередующийся порядок (p. 28)](assets/en-p028-vector11.webp)
 
 <!-- source-page: 28; block: en-0223 -->
 
@@ -1083,7 +1083,7 @@ SAI V5 объединяет аудиопотоки аппаратно; пред�
 
 <!-- source-page: 29; block: en-0231 -->
 
-![Иллюстрация из оригинала: 2.3.1.3 Объединение нескольких SAI (p. 29)](assets/en-p029-vector04.png)
+![Иллюстрация из оригинала: 2.3.1.3 Объединение нескольких SAI (p. 29)](assets/en-p029-vector04.webp)
 
 <!-- source-page: 29; block: en-0232 -->
 
@@ -1099,7 +1099,7 @@ SAI V5 объединяет аудиопотоки аппаратно; пред�
 
 <!-- source-page: 29; block: en-0235 -->
 
-![Иллюстрация из оригинала: 2.3.1.4 Маска слотов (p. 29)](assets/en-p029-vector05.png)
+![Иллюстрация из оригинала: 2.3.1.4 Маска слотов (p. 29)](assets/en-p029-vector05.webp)
 
 <!-- source-page: 29; block: en-0236 -->
 
@@ -1107,7 +1107,7 @@ SAI V5 объединяет аудиопотоки аппаратно; пред�
 
 <!-- source-page: 29; block: en-0237 -->
 
-![Иллюстрация из оригинала: 2.3.1.4 Маска слотов (p. 29)](assets/en-p029-vector06.png)
+![Иллюстрация из оригинала: 2.3.1.4 Маска слотов (p. 29)](assets/en-p029-vector06.webp)
 
 <!-- source-page: 29; block: en-0238 -->
 
@@ -2091,7 +2091,7 @@ rk817_codec: codec {
 
 <!-- source-page: 44; block: en-0393 -->
 
-![Иллюстрация из оригинала: 2.3.6.2 Режим выхода DSM (p. 44)](assets/en-p044-fig01.png)
+![Иллюстрация из оригинала: 2.3.6.2 Режим выхода DSM (p. 44)](assets/en-p044-fig01.webp)
 
 <!-- source-page: 44; block: en-0394 -->
 
@@ -2773,7 +2773,7 @@ tas5731_sound: tas5731-sound {
 
 <!-- source-page: 55; block: en-0495 -->
 
-![Иллюстрация из оригинала: 2.6.2 Machine-драйвер Multi Codecs (p. 55)](assets/en-p055-fig01.png)
+![Иллюстрация из оригинала: 2.6.2 Machine-драйвер Multi Codecs (p. 55)](assets/en-p055-fig01.webp)
 
 <!-- source-page: 55; block: en-0496 -->
 
@@ -3424,7 +3424,7 @@ Date:   Tue Aug 13 22:09:29 2024 +0800
 
 <!-- source-page: 66; block: en-0584 -->
 
-![Иллюстрация из оригинала: 3.1.1 Мультиметр (p. 66)](assets/en-p066-fig01.png)
+![Иллюстрация из оригинала: 3.1.1 Мультиметр (p. 66)](assets/en-p066-fig01.webp)
 
 <!-- source-page: 66; block: en-0585 -->
 
@@ -3982,7 +3982,7 @@ aplay -D hw:1,0 --period-size=1024 --buffer-size=4096 -r 48000 -c 2 -f s16_le -t
 
 <!-- source-page: 75; block: en-0659 -->
 
-![Иллюстрация из оригинала: 3.2.4.4 amixer (p. 75)](assets/en-p075-fig01.png)
+![Иллюстрация из оригинала: 3.2.4.4 amixer (p. 75)](assets/en-p075-fig01.webp)
 
 <!-- source-page: 75; block: en-0660 -->
 

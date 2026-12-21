@@ -28,7 +28,7 @@ translation_method: machine-assisted; editorial review pending
 
 GKI(Generic Kernel Image)は、一般的なコアカーネルをSoC/boardドライバで動かし、読みやすいモジュールに移行しました。 安定したカーネルモジュールインターフェースにより、モジュールとコアの独立した更新が許可されます。 インターフェイスは上流を拡張できます。 ベンダーは、定義されたインタフェースを使用する必要があります。新しいコアインターフェイスは、事前に計画する必要がある可能性のある長いプロセスであるGoogleに提出する必要があります。 ソースは、Android14 GMS/EDLA認証の難しさとして必須GKIを記述します。
 
-![GKIの建築](/docs/rockchip-android14-gki/images/architecture-en.png)
+![GKIの建築](/docs/rockchip-android14-gki/images/architecture-en.webp)
 
 GKIアーキテクチャ - 元のソース図、PDFページ5(EN)。
 
@@ -142,15 +142,15 @@ make installclean;make vendorbootimage -j12
 
 Rockchip開発ツールでrockdev/Image-rk3562_ugo/update.imgをフラッシュするか、別々の画像をフラッシュします。 別々の画像については、ツールの空白エリア→インポート設定→TXT→parameter.txtを右クリックします。 対応する画像ごとに A と B が同じ画像を使用します。 偽名は、ロックデフ/Image-rk3588_t/が、そのツリー名はrk3562_ugo; 実際の製品を選択し、混合例ではありません。
 
-![完全画像の書き込み](/docs/rockchip-android14-gki/images/flash-complete-en.png)
+![完全画像の書き込み](/docs/rockchip-android14-gki/images/flash-complete-en.webp)
 
 完全画像の書き込み - 元のソース図、PDFページ9(EN)。
 
-![インポートパーティションの設定](/docs/rockchip-android14-gki/images/flash-import-en.png)
+![インポートパーティションの設定](/docs/rockchip-android14-gki/images/flash-import-en.webp)
 
 インポートパーティション構成 - 元のソース図、PDFページ10(EN)。
 
-![別々の画像の書き込み](/docs/rockchip-android14-gki/images/flash-parts-en.png)
+![別々の画像の書き込み](/docs/rockchip-android14-gki/images/flash-parts-en.webp)
 
 別々の画像の書き込み - 元のソース図、PDFページ10(EN)。
 
@@ -520,11 +520,11 @@ kernel_kobj
 
 AOSP は boot.img と、それに対応する保護対象の KO を定期的に公開します。https://source.android.com/docs/core/architecture/kernel/gki-android14-6_1-release-builds を開き、対象の Android14-6.1 リリースから boot-6.1.img をダウンロードし、mkcombinedroot/prebuilts/boot-6.1.img にコピーします。Android14 以降は、boot.img と一致する保護対象モジュールも同時に入手してください。対応していないモジュールは正常にロードできません。カーネルのリンクから system_dlkm_staging_archive.tar.gz を取得し、flatten/lib/modules/ 内の KO を展開して kernel/prebuilts/6.1/arm64/ にコピーします。kernel/prebuilts/6.1/arm64/modules.load は更新しないでください。置き換えるとモジュールがロードできなくなる場合があります。展開・コピー時に上書きされる可能性があるため、作業後に確認してください。
 
-![AOSP ブートリリースのダウンロード](/docs/rockchip-android14-gki/images/aosp-boot-en.png)
+![AOSP ブートリリースのダウンロード](/docs/rockchip-android14-gki/images/aosp-boot-en.webp)
 
 AOSP ブートリリースのダウンロード - 元のソース図、PDF ページ 19 (EN).
 
-![保護されたモジュールの一致](/docs/rockchip-android14-gki/images/aosp-modules-en.png)
+![保護されたモジュールの一致](/docs/rockchip-android14-gki/images/aosp-modules-en.webp)
 
 保護されたモジュールのマッチング - 元のソース図、PDFページ19(EN)。
 

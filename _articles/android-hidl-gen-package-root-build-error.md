@@ -13,8 +13,8 @@ tags:
 - Android
 - HIDL
 - Rockchip
-image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png
-social_image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png
+image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.webp
+social_image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.webp
 social_image_alt: The package root and version determine where to look for ICapture.hal.
 ---
 
@@ -26,7 +26,7 @@ On a Rockchip Android branch that still uses HIDL, parallel jobs can interleave 
 
 Suppose the interface is `vendor.demo.camera@1.0::ICapture` and the command includes `-r vendor.demo:vendor/demo/interfaces`. Replace `vendor.demo` with the directory on the right. Append camera, 1.0 and `ICapture.hal`. Substitute the real path for this fictional example and inspect the declarations from the source root.
 
-![The package root and version determine where to look for ICapture.hal.](/assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png)
+![The package root and version determine where to look for ICapture.hal.](/assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.webp)
 
 *The package root and version determine where to look for ICapture.hal.*
 

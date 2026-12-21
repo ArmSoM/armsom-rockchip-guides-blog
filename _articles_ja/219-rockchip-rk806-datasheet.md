@@ -35,21 +35,21 @@ RK806は、いくつかの外部コンポーネントとの完全なソリュー
 
 ## 1.3 ブロック図 {#13-block-diagram}
 
-![図1-1 機能ブロック図](/docs/rockchip-rk806-datasheet/images/figure-1-1.png)
+![図1-1 機能ブロック図](/docs/rockchip-rk806-datasheet/images/figure-1-1.webp)
 
 図1-1 機能ブロック図 — 英語の原本、Rev1.3、PDF のページ 9.
 
 ## 1.4 典型的な適用 {#14-typical-applications}
 
-![単一RK806の適用](/docs/rockchip-rk806-datasheet/images/figure-1-2.png)
+![単一RK806の適用](/docs/rockchip-rk806-datasheet/images/figure-1-2.webp)
 
 シングルRK806アプリケーション — 英語のオリジナル、Rev1.3、PDFページ10.
 
-![ツーRK806、I2C](/docs/rockchip-rk806-datasheet/images/figure-1-3.png)
+![ツーRK806、I2C](/docs/rockchip-rk806-datasheet/images/figure-1-3.webp)
 
 ツイート RK806 , I2C - 英語の原本, Rev1.3, PDFのページ 11.
 
-![ツーRK806、SPI](/docs/rockchip-rk806-datasheet/images/figure-1-4.png)
+![ツーRK806、SPI](/docs/rockchip-rk806-datasheet/images/figure-1-4.webp)
 
 ツイート RK806 , SPI - 英語のオリジナル, Rev1.3, PDFのページ 11.
 
@@ -63,19 +63,19 @@ RK806-1/-2/-3はRoHS QFN68 (7×7)、テープごとの供給された2000部分�
 | RK806-2 | RoHS指令 | QFN68 (7×7) | 2000 PC/テープ;5 テープ/箱;巻き枠 |
 | RK806-3 | RoHS指令 | QFN68 (7×7) | 2000 PC/テープ;5 テープ/箱;巻き枠 |
 
-![RK806-1の上の印](/docs/rockchip-rk806-datasheet/images/figure-mark-1.png)
+![RK806-1の上の印](/docs/rockchip-rk806-datasheet/images/figure-mark-1.webp)
 
 RK806-1 のトップ マーク — 英語の原物、Rev1.3、PDF ページ 12.
 
-![RK806-2の上の印](/docs/rockchip-rk806-datasheet/images/figure-mark-2.png)
+![RK806-2の上の印](/docs/rockchip-rk806-datasheet/images/figure-mark-2.webp)
 
 RK806-2 のトップ マーク — 英語の原物、Rev1.3、PDF ページ 12.
 
-![RK806-3の上の印](/docs/rockchip-rk806-datasheet/images/figure-mark-3.png)
+![RK806-3の上の印](/docs/rockchip-rk806-datasheet/images/figure-mark-3.webp)
 
 RK806-3 のトップ マーク — 英語の原物、Rev1.3、PDF のページ 13.
 
-![図2-1 QFN68寸法](/docs/rockchip-rk806-datasheet/images/figure-2-1.png)
+![図2-1 QFN68寸法](/docs/rockchip-rk806-datasheet/images/figure-2-1.webp)
 
 図2-1 QFN68 寸法 — 英語の原物、Rev1.3、PDF のページ 13.
 
@@ -107,7 +107,7 @@ RK806-3 のトップ マーク — 英語の原物、Rev1.3、PDF のページ 1
 
 単一値REF/BSCおよび幾何学的な許容セルは、ソースmin/nom/max列に及ぶ;値は独立した最小限ではなく、一度示される。
 
-![図2-2 ピン代入、ピッチ0.35mm](/docs/rockchip-rk806-datasheet/images/figure-2-2.png)
+![図2-2 ピン代入、ピッチ0.35mm](/docs/rockchip-rk806-datasheet/images/figure-2-2.webp)
 
 図2-2 ピン代入、ピッチ0.35mm — 英語原本、Rev1.3、PDFページ14
 
@@ -403,15 +403,15 @@ RK806-3 のトップ マーク — 英語の原物、Rev1.3、PDF のページ 1
 
 ステートマシンは、電源オン/ダウン、リセット、およびスリープ/出口遷移で、オフ、ACTIVE、SLEEP状態を持っています。 3つの電源オン方法: (1) VCCA、VCC1、VCC2 の VB_OK の上の、I2C/SPI にプログラム可能な PWRON の低い for500/20ms を握って下さい。 チャネルは、プリセットシーケンスでデフォルト電圧で開始します。 レールが安定して高い状態に。 T1は外部供給を点検します;3.5ms<T1<100ms is shown, and requirements must be met within100ms. The diagram also shows10ms and≤16ms intervals. (2) With those supplies above VB_OK, VDC high for more than2ms powers on; the same T1 requirement applies. (3) With0x5F<7>=0、OVP/UVLO は電源オン障害後に自動再起動をトリガーします。 起動は正常なシステム電圧が検出された後完了します。
 
-![図4-1 状態/電源オンタイミング](/docs/rockchip-rk806-datasheet/images/figure-4-1.png)
+![図4-1 状態/電源オンタイミング](/docs/rockchip-rk806-datasheet/images/figure-4-1.webp)
 
 図4-1 状態/電源オンのタイミング — 英語の原本、Rev1.3、PDF ページの 25 です。
 
-![図4-2 状態/電源オンのタイミング](/docs/rockchip-rk806-datasheet/images/figure-4-2.png)
+![図4-2 状態/電源オンのタイミング](/docs/rockchip-rk806-datasheet/images/figure-4-2.webp)
 
 図4-2 状態/電源オンのタイミング — 英語の原本、Rev1.3、PDF ページの 25 です。
 
-![図4-3 状態/電源オンのタイミング](/docs/rockchip-rk806-datasheet/images/figure-4-3.png)
+![図4-3 状態/電源オンのタイミング](/docs/rockchip-rk806-datasheet/images/figure-4-3.webp)
 
 図4-3 状態/電源オンのタイミング — 英語の原本、Rev1.3、PDF ページの 26 です。
 
@@ -419,7 +419,7 @@ RK806-3 のトップ マーク — 英語の原物、Rev1.3、PDF のページ 1
 
 ONまたはSLEEPの7つのシャットダウン方法:(1)0x76<6>=0およびPWRON低for6/8/10/12s (I2Cプログラム可能な偏差)。 RESETB は、設定されたシーケンスでシャットダウンした後に 1ms のチャネルが低くなります。 図は、EXT_EN の前に 1ms 間隔と 6ms を示しています。 (2)Write0x72<0>=1 と同じシーケンスです。 (3)0x5F<7>=1, VB_UV(typ.2.7V)またはVB_OV(typ.6.0V)を超えるVCCA/VCC1/VCC2は、SYNCを低くし、すぐにオフに切り替えます。 (4)With0x5E<3>=0, 上記VB_LO(typ.3.2V)の1msは、メソッド1シーケンスでシャットダウンします。 (5)PWRCTRLn_FUN=010およびアクティブPWRCTRLn(プログラム可能な極性)、同じシーケンス。 (6)TSD(typ.140°C)上の温度、同じシーケンス。 (7)With0x5F<7> = 0、VB_UV以下またはVB_OVを超える任意の監視された供給は、直ちにオフオフオフ; ソースはメソッド1のシーケンスも言う。両方の記述は保持される。
 
-![図4-4 PWRON 停止タイミング](/docs/rockchip-rk806-datasheet/images/figure-4-4.png)
+![図4-4 PWRON 停止タイミング](/docs/rockchip-rk806-datasheet/images/figure-4-4.webp)
 
 図4-4 PWRON 停止タイミング — 英語オリジナル、Rev1.3、PDF ページの 26 です。
 
@@ -427,7 +427,7 @@ ONまたはSLEEPの7つのシャットダウン方法:(1)0x76<6>=0およびPWRON
 
 ソースは4つのリセット方法が書かれていますが、5.0x72<7:6>=00はPMICの再起動を意味します。01は、すべてのチャンネルをデフォルトに復元し、リセットを登録することを意味します。 ON/SLEEP: (1)0x76<6>=1 および PWRON Low6/8/10/12s は再起動します。 不具合は I2C/SPI の構成可能です。 波形は1msのチャンネル間隔と244msを示しています。 (2)PWRCTRLn_FUN=011とアクティブPWRCTRLn、PWRCTRLn_POLで設定された極性、同じシーケンスで再起動します。 (3)RESETBの低リスタートを即座に、同じシーケンスにします。 (4)WDTは、0x73<4:3>=11が再起動し、同じシーケンス。 (5)Writing0x72<7:5>=001は、同じシーケンスを再起動します。
 
-![図4-5 PWRON 再起動タイミング](/docs/rockchip-rk806-datasheet/images/figure-4-5.png)
+![図4-5 PWRON 再起動タイミング](/docs/rockchip-rk806-datasheet/images/figure-4-5.webp)
 
 図4-5 PWRON 再起動タイミング — 英語のオリジナル、Rev1.3、PDF ページの 27 です。
 
@@ -570,31 +570,31 @@ RK806装置はマスター/スレーブとして協力するかもしれませ�
 
 CMD、REG_L、REG_H から転送されます。 CMDはR/W\[7](0読み取り、1書き込み)、CRC_EN\[6](1有効、0無効)、Len[3:0]が含まれています。 CRC では、Len=n−1, 最大16 のデータバイト; ホスト/スレーブは、Len+1 の位置でCRCを送信します。 CRC がなければ、Len は無視され、スレーブレジスタは 0–255 以内に増加します。 REG_Lはアドレスbits7:0です;REG_Hはbits15:8ですが、RK806はそれをas0と無視します。 REG_H in3-wire では、ホストスイッチ MO を読み込み、スレーブ SI が SO になるため、両方の側面が入力され、スレーブの力はデータを to0 に受信しました。 CRC の多項式は X8+X4+X+1、初期0x00 です。 初の説明では、CRC計算時にREG_L=REG_H=0が記述されます。その後の定義には、REG_L、REG_H、データが含まれます。 これらのソースステートメントは、黙って再構成されていないまま保持されます。 CRC は、内部計算/輸送のための CRC の後の追加の CRC_CLK_DATA ダミーバイトを必要とします。 これらの 8 ビット後のさらなる認識されていないクロックは、CRC_ERR と RK806 が動作を停止します。 CRC 読み取りには、そのようなダミーバイトを必要としません。CRC を超えるクロックは応答や無効なデータはありません。 Waveforms: 非CRCシングル書き込みは、レンに関係なく、アドレスのafter8クロックを増やします。 単一のCRC書き込みは、Dummy1を追加します。 マルチバイトCRC書き込みは、少なくとも1ダミーパケットfor≤8バイトと2 for>8バイトを送信します。 4線式CRCは、MISOの戻り値とCRCを読みます。 3線式CRC読み取りには、強制0の空のREG_H間隔が空に含まれています。 非CRCは、アドレスを8クロックごとに自動増分します。 これらの詳細なパケットは、creexist を 2 dummy-byte ステートメント in4.1.8 でカウントします。
 
-![SPI 波形: spi コマンド](/docs/rockchip-rk806-datasheet/images/figure-spi-command.png)
+![SPI 波形: spi コマンド](/docs/rockchip-rk806-datasheet/images/figure-spi-command.webp)
 
 SPI 波形: spi-command — 日本語原本、Rev1.3、PDF ページの 33.
 
-![SPI 波形: spi-write-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-no-crc.png)
+![SPI 波形: spi-write-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-no-crc.webp)
 
 SPI 波形: spi-write-no-crc — 英語のオリジナル、Rev1.3、PDF のページ 34。
 
-![SPI 波形: spi-write-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-crc.png)
+![SPI 波形: spi-write-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-crc.webp)
 
 SPI 波形: spi-write-crc — 日本語 オリジナル, Rev1.3, PDF ページ 34.
 
-![SPI 波形: spi-write-multi-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-multi-crc.png)
+![SPI 波形: spi-write-multi-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-multi-crc.webp)
 
 SPI 波形: spi-write-multi-crc — 英語の原本、Rev1.3、PDF のページ 34。
 
-![SPI 波形: spi-read-four ワイヤー](/docs/rockchip-rk806-datasheet/images/figure-spi-read-four-wire.png)
+![SPI 波形: spi-read-four ワイヤー](/docs/rockchip-rk806-datasheet/images/figure-spi-read-four-wire.webp)
 
 SPI波形: spi-read-four-wire — 日本語原本、Rev1.3、PDFページ34。
 
-![SPI 波形: spi-read-three-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-three-wire.png)
+![SPI 波形: spi-read-three-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-three-wire.webp)
 
 SPI波形: spi-read-three-wire — 日本語版, Rev1.3, PDFページ 35.
 
-![SPI 波形: spi-read-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-read-no-crc.png)
+![SPI 波形: spi-read-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-read-no-crc.webp)
 
 SPI波形: spi-read-no-crc — 日本語原本、Rev1.3、PDFページ 35
 
@@ -602,51 +602,51 @@ SPI波形: spi-read-no-crc — 日本語原本、Rev1.3、PDFページ 35
 
 同期バックコンバーター10個まで、最大6.5A、5Aまたは3Aの納入が可能です。 定時オンタイム(COT)制御を強化することで、過渡応答が向上します。 2MHz スイッチングと制御アーキテクチャは、外部インダクタンス/キャパシタンス要件を削減します。 DVSは操作の間に線形、段階的な電圧傾斜路を割り当てます。 保護には、短絡保護が含まれています。 ソース例は、 BUCK1 Vout= で 0.8V ,Vin= ,Vin= 5V 、L=0.22uHのCout=66uFの負荷0.065 - 6.5Aのslew3A/ uS MOSFETトランジションを使用して、上昇荷重ドロップは約38mVです。 建築物と建築物を共有しているほかのバックス。 電気テーブルは別々に0.65 -> 6.5Aと1A/を 指定します uS ;これらは、ArmSoMテスト結果ではなく、異なるソース条件です。 原作の図は、積立条件で上昇/降下方向と効率曲線を維持します。
 
-![図4-6 BUCK1負荷過渡](/docs/rockchip-rk806-datasheet/images/figure-4-6.png)
+![図4-6 BUCK1負荷過渡](/docs/rockchip-rk806-datasheet/images/figure-4-6.webp)
 
 図4-6 BUCK1 ロードトランジェント — 英語オリジナル、Rev1.3、PDF のページ 35
 
-![図7-BUCK1負荷過渡](/docs/rockchip-rk806-datasheet/images/figure-4-7.png)
+![図7-BUCK1負荷過渡](/docs/rockchip-rk806-datasheet/images/figure-4-7.webp)
 
 図7-BUCK1 ロードトランジェント — 英語のオリジナル、Rev1.3、PDF ページの 36.
 
-![図4-8 BUCK1の効率](/docs/rockchip-rk806-datasheet/images/figure-4-8.png)
+![図4-8 BUCK1の効率](/docs/rockchip-rk806-datasheet/images/figure-4-8.webp)
 
 図4.4 BUCK1の効率 — 英語の原物、Rev1.3、PDFページ36。
 
-![図4-9 BUCK2の効率](/docs/rockchip-rk806-datasheet/images/figure-4-9.png)
+![図4-9 BUCK2の効率](/docs/rockchip-rk806-datasheet/images/figure-4-9.webp)
 
 図4-9 BUCK2の効率 — 英語の原物、Rev1.3、PDFページ36。
 
-![図4-10 BUCK3の効率](/docs/rockchip-rk806-datasheet/images/figure-4-10.png)
+![図4-10 BUCK3の効率](/docs/rockchip-rk806-datasheet/images/figure-4-10.webp)
 
 図4-10 BUCK3 の効率 — 英語の原物、Rev1.3、PDF ページの 37.
 
-![図4-11 BUCK4の効率](/docs/rockchip-rk806-datasheet/images/figure-4-11.png)
+![図4-11 BUCK4の効率](/docs/rockchip-rk806-datasheet/images/figure-4-11.webp)
 
 図4-11 BUCK4 の効率 — 英語の原物、Rev1.3、PDF ページの 37.
 
-![図4-12 BUCK5の効率](/docs/rockchip-rk806-datasheet/images/figure-4-12.png)
+![図4-12 BUCK5の効率](/docs/rockchip-rk806-datasheet/images/figure-4-12.webp)
 
 図4-12 BUCK5 の効率 — 英語の原物、Rev1.3、PDF ページの 37.
 
-![図4-13 BUCK6の効率](/docs/rockchip-rk806-datasheet/images/figure-4-13.png)
+![図4-13 BUCK6の効率](/docs/rockchip-rk806-datasheet/images/figure-4-13.webp)
 
 図4-13 BUCK6 の効率 — 英語の原物、Rev1.3、PDF のページ 38。
 
-![図4-14 BUCK7の効率](/docs/rockchip-rk806-datasheet/images/figure-4-14.png)
+![図4-14 BUCK7の効率](/docs/rockchip-rk806-datasheet/images/figure-4-14.webp)
 
 図4-14 BUCK7 の効率 — 英語の原物、Rev1.3、PDF のページ 38.
 
-![図4-15 BUCK8の効率](/docs/rockchip-rk806-datasheet/images/figure-4-15.png)
+![図4-15 BUCK8の効率](/docs/rockchip-rk806-datasheet/images/figure-4-15.webp)
 
 図4-15 BUCK8 の効率 — 英語の原物、Rev1.3、PDF のページ 38。
 
-![図4-16 BUCK9の効率](/docs/rockchip-rk806-datasheet/images/figure-4-16.png)
+![図4-16 BUCK9の効率](/docs/rockchip-rk806-datasheet/images/figure-4-16.webp)
 
 図4-16 BUCK9 の効率 — 英語の原物、Rev1.3、PDF ページの 39.
 
-![図4-17 BUCK10の効率](/docs/rockchip-rk806-datasheet/images/figure-4-17.png)
+![図4-17 BUCK10の効率](/docs/rockchip-rk806-datasheet/images/figure-4-17.webp)
 
 図4-17 BUCK10 の効率 — 英語の原物、Rev1.3、PDF ページの 39.
 

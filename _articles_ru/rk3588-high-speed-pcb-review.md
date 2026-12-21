@@ -58,7 +58,7 @@ DRC проверяет записанные правила, но не доказ
 
 ## Иллюстрация из источника
 
-[![Иллюстрация из источника — rk3588](/assets/hardware-design-series/rk3588-en.png)](/assets/hardware-design-series/rk3588-en.png)
+[![Иллюстрация из источника — rk3588](/assets/hardware-design-series/rk3588-en.webp)](/assets/hardware-design-series/rk3588-en.webp)
 
 Оригинал английского документа, общий для EN/RU/DE. Эталонный проект, а не схема платы ArmSoM.
 
@@ -112,15 +112,15 @@ DRC проверяет записанные правила, но не доказ
 
 Ниже страницы источника со схемами или временными диаграммами; нажмите для полного разрешения. Обозначения и номиналы относятся к эталонной схеме, не к схеме изделия ArmSoM.
 
-[![Высокоскоростная PCB RK3588: площадки и переходы от 8GT/s · 3-36](/assets/rk3588-hardware-series/rk3588-en-p204.png)](/assets/rk3588-hardware-series/rk3588-en-p204.png)
+[![Высокоскоростная PCB RK3588: площадки и переходы от 8GT/s · 3-36](/assets/rk3588-hardware-series/rk3588-en-p204.webp)](/assets/rk3588-hardware-series/rk3588-en-p204.webp)
 
 Английский оригинал · PDF 204 · 3-36
 
-[![Высокоскоростная PCB RK3588: площадки и переходы от 8GT/s · 3-40](/assets/rk3588-hardware-series/rk3588-en-p206.png)](/assets/rk3588-hardware-series/rk3588-en-p206.png)
+[![Высокоскоростная PCB RK3588: площадки и переходы от 8GT/s · 3-40](/assets/rk3588-hardware-series/rk3588-en-p206.webp)](/assets/rk3588-hardware-series/rk3588-en-p206.webp)
 
 Английский оригинал · PDF 206 · 3-40
 
-[![Высокоскоростная PCB RK3588: площадки и переходы от 8GT/s · 3-41](/assets/rk3588-hardware-series/rk3588-en-p207.png)](/assets/rk3588-hardware-series/rk3588-en-p207.png)
+[![Высокоскоростная PCB RK3588: площадки и переходы от 8GT/s · 3-41](/assets/rk3588-hardware-series/rk3588-en-p207.webp)](/assets/rk3588-hardware-series/rk3588-en-p207.webp)
 
 Английский оригинал · PDF 207 · 3-41
 

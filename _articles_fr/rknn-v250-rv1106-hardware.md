@@ -58,7 +58,7 @@ Le matériel suivant est nécessaire pour exécuter les exemples dans ce guide:
 
 Conseil de développement RV1103
 
-![Figure source en anglais · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-01.png)
+![Figure source en anglais · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-01.webp)
 
 * Chiffre source en anglais · PDF 10*
 
@@ -66,7 +66,7 @@ Figure 2-1 Tableau de développement RV1103
 
 Conseil de développement RV1103B
 
-![Figure source en anglais · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-02.png)
+![Figure source en anglais · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-02.webp)
 
 * Chiffre source en anglais · PDF 10*
 
@@ -74,7 +74,7 @@ Figure 2-2 Tableau de développement RV1103B
 
 Conseil de développement RV1106
 
-![Figure source anglaise · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-01.png)
+![Figure source anglaise · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-01.webp)
 
 * Chiffre source en anglais · PDF 11*
 
@@ -82,7 +82,7 @@ Figure 2-3 Tableau de développement RV1106
 
 Câble de données micro USB
 
-![Figure source anglaise · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-02.png)
+![Figure source anglaise · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-02.webp)
 
 * Chiffre source en anglais · PDF 11*
 
@@ -90,7 +90,7 @@ Figure 2-4 Câble de données micro USB
 
 Adaptateur de puissance
 
-![Chiffre source en anglais · PDF 12](/assets/images/rknn-v250/rv1106/en/p012-figure-01.png)
+![Chiffre source en anglais · PDF 12](/assets/images/rknn-v250/rv1106/en/p012-figure-01.webp)
 
 * Chiffre source en anglais · PDF 12*
 
@@ -108,7 +108,7 @@ Les étapes suivantes utilisent RV1106 comme exemple pour illustrer comment conn
 
 4. Allumez le commutateur d'alimentation et attendez que le système de carte de développement démarre.
 
-![Figure source anglaise · PDF 13](/assets/images/rknn-v250/rv1106/en/p013-figure-01.png)
+![Figure source anglaise · PDF 13](/assets/images/rknn-v250/rv1106/en/p013-figure-01.webp)
 
 * Chiffre source en anglais · PDF 13*
 

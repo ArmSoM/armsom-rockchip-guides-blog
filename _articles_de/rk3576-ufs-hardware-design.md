@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p42.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p42.webp"
 ---
 
 
@@ -49,11 +49,11 @@ TX/RX direkt verbinden. REFCLK erhält 0Ω am SoC und einen optionalen Kondensat
 
 Die Referenzseiten enthalten die zugehörigen Schalt- oder Zeitdiagramme; für volle Auflösung anklicken. Bezeichner und Werte gehören zum Referenzentwurf, nicht zum Schaltplan eines ArmSoM-Produkts.
 
-[![RK3576-UFS-Hardware: Speicherkompatibilität, Sequenz und Differenzleitungen · 2-22](/assets/rk3576-hardware-series-2/rk3576-en-p42.png)](/assets/rk3576-hardware-series-2/rk3576-en-p42.png)
+[![RK3576-UFS-Hardware: Speicherkompatibilität, Sequenz und Differenzleitungen · 2-22](/assets/rk3576-hardware-series-2/rk3576-en-p42.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p42.webp)
 
 Englisches Original · PDF 42 · 2-22
 
-[![RK3576-UFS-Hardware: Speicherkompatibilität, Sequenz und Differenzleitungen · 2-23](/assets/rk3576-hardware-series-2/rk3576-en-p43.png)](/assets/rk3576-hardware-series-2/rk3576-en-p43.png)
+[![RK3576-UFS-Hardware: Speicherkompatibilität, Sequenz und Differenzleitungen · 2-23](/assets/rk3576-hardware-series-2/rk3576-en-p43.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p43.webp)
 
 Englisches Original · PDF 43 · 2-23
 

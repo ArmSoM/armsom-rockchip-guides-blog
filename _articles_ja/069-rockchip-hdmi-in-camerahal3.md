@@ -39,7 +39,7 @@ translation_method: machine-assisted; editorial review pending
 
 ### 1.1 RK628D と HDMI を実装 {#11-implementing-hdmi-in-with-rk628d}
 
-![RK APとRK628Dブロック図 — 中国PDF p. 日 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p4-1.png)
+![RK APとRK628Dブロック図 — 中国PDF p. 日 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p4-1.webp)
 
 RK APとRK628Dブロック図 — 中国PDF p. 日 時
 
@@ -96,7 +96,7 @@ HDMI INビデオ実装では、RK628DをMIPI SoCカメラデバイスとして�
 
 ### 2.1 HDMI IN APK ワークフロー {#21-hdmi-in-apk-workflow}
 
-![APKワークフロー — 中国語PDF p. 6 の 6](/assets/localized/figures/en/6a092b74c452a0cdfb23.png)
+![APKワークフロー — 中国語PDF p. 6 の 6](/assets/localized/figures/en/6a092b74c452a0cdfb23.webp)
 
 APKワークフロー — 中国語PDF p. 6 の 6
 
@@ -104,15 +104,15 @@ APKワークフロー — 中国語PDF p. 6 の 6
 
 RK628Dドライバは、初期化、ホットプラグ割込み処理、および解像度変更割込み処理の3つの主要な領域を持っています。 以下のフローチャートを参照してください。
 
-![ドライバーホットプラグの流れ — 中国PDF p. 日 時 分](/assets/localized/figures/en/0ea578f6468dce01bbf2.png)
+![ドライバーホットプラグの流れ — 中国PDF p. 日 時 分](/assets/localized/figures/en/0ea578f6468dce01bbf2.webp)
 
 ドライバーホットプラグの流れ — 中国PDF p. 日 時 分
 
-![ドライバーの初期化フロー — 中国PDF p. 日 時 分](/assets/localized/figures/en/0602354d8379f3a0b009.png)
+![ドライバーの初期化フロー — 中国PDF p. 日 時 分](/assets/localized/figures/en/0602354d8379f3a0b009.webp)
 
 ドライバーの初期化フロー — 中国PDF p. 日 時 分
 
-![解像度変更の流れ — 中国PDF p. 日 時 分](/assets/localized/figures/en/0861302c784db5e2cd69.png)
+![解像度変更の流れ — 中国PDF p. 日 時 分](/assets/localized/figures/en/0861302c784db5e2cd69.webp)
 
 解像度変更の流れ — 中国PDF p. 日 時 分
 
@@ -130,7 +130,7 @@ HDMI IN では、SDK を指定されたバージョン以上にアップグレ�
 git log drivers/gpu/drm/rockchip/rk628/
 ```
 
-![RK628 DRM コミット履歴 - 中国 PDF p. 日 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p10-1.png)
+![RK628 DRM コミット履歴 - 中国 PDF p. 日 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p10-1.webp)
 
 RK628 DRM コミット履歴 - 中国 PDF p. 日 時 分
 
@@ -179,7 +179,7 @@ Date:   Mon Dec 14 15:25:19 2020 +0800
 git log drivers/media/i2c/rk628_csi.c
 ```
 
-![RK628 CSIドライバは、中国PDF p. 11 をコミットします。](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-1.png)
+![RK628 CSIドライバは、中国PDF p. 11 をコミットします。](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-1.webp)
 
 RK628 CSIドライバは、中国PDF p. 11 をコミットします。
 
@@ -219,7 +219,7 @@ Date:   Wed Apr 21 15:14:20 2021 +0800
 
 hardware/rockchip/camera/ コードには、次のコミットが含まれている必要があります。
 
-![CameraHAL 設定コミット — 中国語PDF p. 日 時 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-2.png)
+![CameraHAL 設定コミット — 中国語PDF p. 日 時 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-2.webp)
 
 CameraHAL 設定コミット — 中国語PDF p. 日 時 時
 
@@ -246,7 +246,7 @@ Date:   Tue Apr 27 21:16:59 2021 +0800
 
 device/rockchip/common/ コードには、次のコミットが含まれている必要があります。
 
-![デバイス権限のコミット — 中国 PDF p. 日 時 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-3.png)
+![デバイス権限のコミット — 中国 PDF p. 日 時 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-3.webp)
 
 デバイス権限のコミット — 中国 PDF p. 日 時 時
 
@@ -265,7 +265,7 @@ Date:   Tue Apr 27 21:26:48 2021 +0800
 
 RKDocs/common/ コードには次のコミットが含まれている必要があります。
 
-![RKDocs APKコミット — 中国語PDF p. 日 時 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p12-1.png)
+![RKDocs APKコミット — 中国語PDF p. 日 時 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p12-1.webp)
 
 RKDocs APKコミット — 中国語PDF p. 日 時 時
 
@@ -332,7 +332,7 @@ RK628DはI2Cデバイスで、対応するI2Cバスの下に置く必要があ�
 
 reg: I2Cアドレス。典型的な7ビットRK628Dアドレスは0x50です。複数のRK628Dデバイスを使用する場合、GPIOストラップは、以下に示すように、I2Cアドレスを変更することができます。
 
-![I2C スレーブアドレス GPIO マッピング — 中国 PDF p. 日 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p13-1.png)
+![I2C スレーブアドレス GPIO マッピング — 中国 PDF p. 日 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p13-1.webp)
 
 I2C スレーブアドレス GPIO マッピング — 中国 PDF p. 日 時 分
 
@@ -368,13 +368,13 @@ RK628_CSIモジュールは、以下の通りハードウェア接続設定が�
 
 hpd-output-inverted: HPD 出力を反転します。回路が HPD 出力レベルを反転する場合は、このオプションを有効にします。
 
-![HPD回路 — 中国PDF p. 日 時 時](/assets/localized/figures/en/72bbece5154f7ecef299.png)
+![HPD回路 — 中国PDF p. 日 時 時](/assets/localized/figures/en/72bbece5154f7ecef299.webp)
 
 HPD回路 — 中国PDF p. 日 時 時
 
 plugin-det-gpios: HDMI プラグ検出 GPIO。回路がレベルを反転するかどうかを確認し、アクティブ レベルを正しく設定します。
 
-![インサート検出回路 — 中国PDF p. 日 時 時](/assets/localized/figures/en/dcba2c7185cb985127ba.png)
+![インサート検出回路 — 中国PDF p. 日 時 時](/assets/localized/figures/en/dcba2c7185cb985127ba.webp)
 
 インサート検出回路 — 中国PDF p. 日 時 時
 
@@ -813,7 +813,7 @@ name: ドライバー名と一致する必要があり、大文字と小文字�
 
 moduleId: ドライバーの DTS で構成されているインデックスに一致しなければなりません。
 
-![カメラプロファイルXML - 中国PDF p。 日 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p19-1.png)
+![カメラプロファイルXML - 中国PDF p。 日 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p19-1.webp)
 
 カメラプロファイルXML - 中国PDF p。 日 時
 
@@ -826,7 +826,7 @@ moduleId: ドライバーの DTS で構成されているインデックスに�
         <hwType value="SUPPORTED_HW_RKISP1"/>
 ```
 
-![DTSモジュールインデックス — 中国PDF p. 日 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-1.png)
+![DTSモジュールインデックス — 中国PDF p. 日 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-1.webp)
 
 DTSモジュールインデックス — 中国PDF p. 日 時 分
 
@@ -850,7 +850,7 @@ DTSモジュールインデックス — 中国PDF p. 日 時 分
 
 scaler.availableStreamConfigurations / scaler.availableMinFrameDurations / scaler.availableStallDurations: ドライバーと最小フレーム間隔でサポートされている解像度を正しく設定します。ドライバに新しい解像度を追加する場合は、ここで設定を追加します。
 
-![XML解像度とフレームの持続時間 — 中国語PDF p. 日 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-2.png)
+![XML解像度とフレームの持続時間 — 中国語PDF p. 日 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-2.webp)
 
 XML解像度とフレームの持続時間 — 中国語PDF p. 日 時 分
 
@@ -896,7 +896,7 @@ XML解像度とフレームの持続時間 — 中国語PDF p. 日 時 分
 
 sensor.orientation: 画像の回転角度;サポートされている値は 0、90、180、および 270 です。
 
-![センサーの向きXML — 中国PDF p. 日 時 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p21-1.png)
+![センサーの向きXML — 中国PDF p. 日 時 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p21-1.webp)
 
 センサーの向きXML — 中国PDF p. 日 時 時
 
@@ -1124,7 +1124,7 @@ APK は、ioctl を使用して RK628D デバイスノードにアクセスし�
 rkCamera2/jni/native.cpp
 ```
 
-![C++デバイスオープン例 — 中国PDF p. 日 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-1.png)
+![C++デバイスオープン例 — 中国PDF p. 日 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-1.webp)
 
 C++デバイスオープン例 — 中国PDF p. 日 時
 
@@ -1151,7 +1151,7 @@ static void openDevice(JNIEnv *env, jobject thiz)
 
 現在の接続状態と解像度を取得するコードを以下に示します。
 
-![C++ シグナル/フォーマットクエリ — 中国 PDF p. 日 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-2.png)
+![C++ シグナル/フォーマットクエリ — 中国 PDF p. 日 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-2.webp)
 
 C++ シグナル/フォーマットクエリ — 中国 PDF p. 日 時
 
@@ -1187,7 +1187,7 @@ static void getDeviceFormat(int *format)
 
 APK はデバイス ノードにアクセスするため、ソースは getenforce を使用して SELinux が無効になっているかどうかを確認するように要求します。スクリーンショットは、許可モードへの切り替えを示しています。これはソースのデバッグ手順であり、運用環境で保護を無効にすることを推奨するものではありません。
 
-![SELinux デバッグ例 — 中国語PDF p. 日 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-3.png)
+![SELinux デバッグ例 — 中国語PDF p. 日 時](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-3.webp)
 
 SELinux デバッグ例 — 中国語PDF p. 日 時
 
@@ -1206,7 +1206,7 @@ Permissive
 
 ドライバーデバッグセクションで説明されているように、最初のドライバのデバッグ。その後、カメラデバイスがCameraHalに正しく登録されていることを確認します。登録が間違っている場合は、設定セクションで説明するcamera3_profiles.xmlを調べます。
 
-![カメラサービスステータス — 中国PDF p. 日 26](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p26-1.png)
+![カメラサービスステータス — 中国PDF p. 日 26](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p26-1.webp)
 
 カメラサービスステータス — 中国PDF p. 日 26
 
@@ -1493,7 +1493,7 @@ rk3288:/ # echo 0x000 0xffffffff > /d/regmap/1-0051-grf/registers
 
 RK628DはMFD装置です。 電源オン直後、COMBRXPHYなどの子デバイスは-517でプローブに失敗するので、親がプロービングを終わらせていないためです。 彼らは再びプローブされているので、これらの初期のエラーは、その後、不良プローブが成功した場合に無害です。
 
-![MFDプローブログ — 中国PDF p. 日 時 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-1.png)
+![MFDプローブログ — 中国PDF p. 日 時 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-1.webp)
 
 MFDプローブログ — 中国PDF p. 日 時 時 分
 
@@ -1520,7 +1520,7 @@ COMBRXPHYが信号を検出しない場合、誤ったHDMIプラグ検出また�
 
 エラーにより、再試行 2 までの再試行がトリガーされます。再試行後に動作が正常になった場合、ソースは信号が正常であるとみなします。
 
-![時計検出のリトライログ - 中国PDF p. 日 時 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-2.png)
+![時計検出のリトライログ - 中国PDF p. 日 時 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-2.webp)
 
 時計検出のリトライログ - 中国PDF p. 日 時 時 分
 
@@ -1558,7 +1558,7 @@ hy phy-rk628-combrxphy.4: phy poweron failed --> -22
 
 COMBRXPHY が正常にロックされると、HDMI RX コントローラーはタイミングを解析できるようになります。これらのタイミングは計算されるため、小さな誤差 (通常は 1 単位) が発生する可能性があります。詳細なタイミング定義については、CEA 標準ドキュメントを参照してください。
 
-![通常のHDMIタイミングログ — 中国PDF p. 日 時 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-3.png)
+![通常のHDMIタイミングログ — 中国PDF p. 日 時 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-3.webp)
 
 通常のHDMIタイミングログ — 中国PDF p. 日 時 時 分
 
@@ -1574,7 +1574,7 @@ m00_b_rk628-csi rk628-csi: enable_stream: disable
 
 ### 6.6 オープンサブデバイス権限エラー {#66-open-subdevice-permission-errors}
 
-![デバイス権限エラーログ — 中国PDF p. 日 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-1.png)
+![デバイス権限エラーログ — 中国PDF p. 日 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-1.webp)
 
 デバイス権限エラーログ — 中国PDF p. 日 時 分
 
@@ -1600,7 +1600,7 @@ rk3288:/ # cat /vendor/ueventd.rc | grep subdev
 
 ソースに記載されている SDK には、このコミットがすでに含まれています。存在しない場合は、device/rockchip/common/ の次の変更を参照として使用してください。広範なデバイス権限には、運用環境で使用する前にセキュリティのレビューが必要です。
 
-![特許申請書 - 中国語PDF p. 日 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-2.png)
+![特許申請書 - 中国語PDF p. 日 時 分](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-2.webp)
 
 特許申請書 - 中国語PDF p. 日 時 分
 

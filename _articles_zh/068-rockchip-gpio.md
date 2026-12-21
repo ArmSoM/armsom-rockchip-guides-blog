@@ -68,7 +68,7 @@ linux sdk 文档路径：docs\cn\Common\IO-DOMAIN
 
 <!-- Source CN PDF p.5, block 9 -->
 
-![技术图（中文稿对应位置）, p.5](/docs/rockchip-gpio/assets/cn-p05-figure1.png)
+![技术图（中文稿对应位置）, p.5](/docs/rockchip-gpio/assets/cn-p05-figure1.webp)
 
 *技术图（中文稿对应位置）, PDF p.5.*
 
@@ -85,7 +85,7 @@ linux sdk 文档路径：docs\cn\Common\IO-DOMAIN
 
 <!-- Source CN PDF p.5, block 10 -->
 
-![技术图（中文稿对应位置）, p.5](/docs/rockchip-gpio/assets/cn-p05-figure2.png)
+![技术图（中文稿对应位置）, p.5](/docs/rockchip-gpio/assets/cn-p05-figure2.webp)
 
 *技术图（中文稿对应位置）, PDF p.5.*
 
@@ -99,7 +99,7 @@ linux sdk 文档路径：docs\cn\Common\IO-DOMAIN
 
 <!-- Source CN PDF p.6, block 12 -->
 
-![技术图（中文稿对应位置）, p.6](/docs/rockchip-gpio/assets/cn-p06-figure1.png)
+![技术图（中文稿对应位置）, p.6](/docs/rockchip-gpio/assets/cn-p06-figure1.webp)
 
 *技术图（中文稿对应位置）, PDF p.6.*
 
@@ -308,7 +308,7 @@ iomuxfunc 是指复用功能， RK_FUNC_GPIO 是配置复用为GPIO功能。 con
 
 <!-- Source CN PDF p.10, block 40 -->
 
-![技术图（中文稿对应位置）, p.10](/docs/rockchip-gpio/assets/cn-p10-figure1.png)
+![技术图（中文稿对应位置）, p.10](/docs/rockchip-gpio/assets/cn-p10-figure1.webp)
 
 *技术图（中文稿对应位置）, PDF p.10.*
 
@@ -1294,7 +1294,7 @@ config配置
 
 <!-- Source CN PDF p.26, block 158 -->
 
-![技术图（中文稿对应位置）, p.26](/docs/rockchip-gpio/assets/cn-p26-figure1.png)
+![技术图（中文稿对应位置）, p.26](/docs/rockchip-gpio/assets/cn-p26-figure1.webp)
 
 *技术图（中文稿对应位置）, PDF p.26.*
 
@@ -1421,7 +1421,7 @@ GPIO4_B0/SDMMC0_D0/UART2A_RX_u
 
 <!-- Source CN PDF p.28, block 178 -->
 
-![技术图（中文稿对应位置）, p.28](/docs/rockchip-gpio/assets/cn-p28-figure1.png)
+![技术图（中文稿对应位置）, p.28](/docs/rockchip-gpio/assets/cn-p28-figure1.webp)
 
 *技术图（中文稿对应位置）, PDF p.28.*
 
@@ -1435,7 +1435,7 @@ GPIO4_B0/SDMMC0_D0/UART2A_RX_u
 
 <!-- Source CN PDF p.28, block 180 -->
 
-![技术图（中文稿对应位置）, p.28](/docs/rockchip-gpio/assets/cn-p28-figure2.png)
+![技术图（中文稿对应位置）, p.28](/docs/rockchip-gpio/assets/cn-p28-figure2.webp)
 
 *技术图（中文稿对应位置）, PDF p.28.*
 
@@ -1447,13 +1447,13 @@ GPIO4_B0/SDMMC0_D0/UART2A_RX_u
 
 <!-- Source CN PDF p.29, block 182 -->
 
-![技术图（中文稿对应位置）, p.29](/docs/rockchip-gpio/assets/cn-p29-figure1.png)
+![技术图（中文稿对应位置）, p.29](/docs/rockchip-gpio/assets/cn-p29-figure1.webp)
 
 *技术图（中文稿对应位置）, PDF p.29.*
 
 <!-- Source CN PDF p.29, block 183 -->
 
-![技术图（中文稿对应位置）, p.29](/docs/rockchip-gpio/assets/cn-p29-figure2.png)
+![技术图（中文稿对应位置）, p.29](/docs/rockchip-gpio/assets/cn-p29-figure2.webp)
 
 *技术图（中文稿对应位置）, PDF p.29.*
 
@@ -1529,7 +1529,7 @@ ff77e024: 00000555 0000855f 00000000 00000000
 
 <!-- Source CN PDF p.30, block 196 -->
 
-![技术图（中文稿对应位置）, p.30](/docs/rockchip-gpio/assets/cn-p30-figure1.png)
+![技术图（中文稿对应位置）, p.30](/docs/rockchip-gpio/assets/cn-p30-figure1.webp)
 
 *技术图（中文稿对应位置）, PDF p.30.*
 
@@ -1563,7 +1563,7 @@ IO工具写寄存器操作
 
 <!-- Source CN PDF p.31, block 203 -->
 
-![技术图（中文稿对应位置）, p.31](/docs/rockchip-gpio/assets/cn-p31-figure1.png)
+![技术图（中文稿对应位置）, p.31](/docs/rockchip-gpio/assets/cn-p31-figure1.webp)
 
 *技术图（中文稿对应位置）, PDF p.31.*
 
@@ -1587,7 +1587,7 @@ IO工具查看GPIO寄存器
 
 <!-- Source CN PDF p.31, block 207 -->
 
-![技术图（中文稿对应位置）, p.31](/docs/rockchip-gpio/assets/cn-p31-figure2.png)
+![技术图（中文稿对应位置）, p.31](/docs/rockchip-gpio/assets/cn-p31-figure2.webp)
 
 *技术图（中文稿对应位置）, PDF p.31.*
 
@@ -1627,7 +1627,7 @@ ff7900f0: 00000000 00000000 00000000 00000000
 
 <!-- Source CN PDF p.32, block 212 -->
 
-![技术图（中文稿对应位置）, p.32](/docs/rockchip-gpio/assets/cn-p32-figure1.png)
+![技术图（中文稿对应位置）, p.32](/docs/rockchip-gpio/assets/cn-p32-figure1.webp)
 
 *技术图（中文稿对应位置）, PDF p.32.*
 
@@ -1666,7 +1666,7 @@ ff7900f0: 00000000 00000000 00000000 00000000
 
 <!-- Source CN PDF p.32, block 216 -->
 
-![技术图（中文稿对应位置）, p.32](/docs/rockchip-gpio/assets/cn-p32-figure2.png)
+![技术图（中文稿对应位置）, p.32](/docs/rockchip-gpio/assets/cn-p32-figure2.webp)
 
 *技术图（中文稿对应位置）, PDF p.32.*
 
@@ -1950,7 +1950,7 @@ ff7900f0: 42400000 42400000 42400000 42400000
 
 <!-- Source CN PDF p.36, block 262 -->
 
-![技术图（中文稿对应位置）, p.36](/docs/rockchip-gpio/assets/cn-p36-figure1.png)
+![技术图（中文稿对应位置）, p.36](/docs/rockchip-gpio/assets/cn-p36-figure1.webp)
 
 *技术图（中文稿对应位置）, PDF p.36.*
 
@@ -2165,7 +2165,7 @@ External Port Data Register：GPIO外部端口电平值(Low/High)
 
 <!-- Source CN PDF p.39, block 291 -->
 
-![技术图（中文稿对应位置）, p.39](/docs/rockchip-gpio/assets/cn-p39-figure1.png)
+![技术图（中文稿对应位置）, p.39](/docs/rockchip-gpio/assets/cn-p39-figure1.webp)
 
 *技术图（中文稿对应位置）, PDF p.39.*
 
@@ -2232,7 +2232,7 @@ io -4 0x202283AC 0x000000fd #disable Data Lane，disable Clock Lane
 
 <!-- Source CN PDF p.41, block 304 -->
 
-![技术图（中文稿对应位置）, p.41](/docs/rockchip-gpio/assets/cn-p41-figure1.png)
+![技术图（中文稿对应位置）, p.41](/docs/rockchip-gpio/assets/cn-p41-figure1.webp)
 
 *技术图（中文稿对应位置）, PDF p.41.*
 

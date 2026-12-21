@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Оставьте временную шкалу запуска на каждом Raspberry Pi и Sige5, чтобы увидеть, создала ли система соответствующее устройство, когда служба сбора данных открывает последовательный порт или камеру.
@@ -42,7 +42,7 @@ journalctl -b -u your-collector.service -o short-monotonic
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Зависимость модуля systemd и последовательность запуска](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)

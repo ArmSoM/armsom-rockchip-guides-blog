@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 これは、パス MTU、断片化、または必要な制御メッセージの返信の失敗に関連する場合がありますが、症状だけから原因を判断することはできません。まず、小さなリクエスト、大きなリクエスト、および管理しているリンク上の別のネットワークからアップロードされた同じファイルの結果を比較します。
@@ -40,7 +40,7 @@ PPP インターフェイスの実際の MTU、WAN 接続方法、オペレー�
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [IETF の PPPoE プロトコル説明 RFC 2516](https://datatracker.ietf.org/doc/html/rfc2516)

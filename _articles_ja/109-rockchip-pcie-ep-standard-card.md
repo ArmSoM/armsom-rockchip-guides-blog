@@ -193,7 +193,7 @@ done &
 
 Windows RCはWindows 10版2004の下のサポート システムだけを支えるドライバーを提供します。 より高バージョンのシステムは、ドライバーコンパイル環境を構築して、ドライバーを自分でコンパイルする必要があります。 建物のWindowsのドライバーの環境セクションを参照して、システム版およびドライバーの署名的な執行ステップを分解することだけに焦点を合わせるテスト環境をセットアップして下さい。 システム環境確認後、EPカードと電源をPCに差し込みます。 デバイスマネージャのPCIデバイスを右クリックし、「ドライバを更新」→「ドライバソフトウェア用のコンピュータをブラウズ」→提供したドライバディレクトリ(Win-Driver-RC)→「ドライバをインストールします。 インストール後、デバイスマネージャのrk35xxアクセラレータカードデバイス用のRockchipRC PCIEドライバを見ることができます。 管理者権限でテストツールを実行します。 ツールは、ファームウェアのダウンロード、速度テスト、ビデオデコードオブジェクト検出テストをサポートする、下記の図に示されています。 ツールがエラーを報告する場合は、一般的な問題処理セクションを参照してください。
 
-![オリジナル技術図、ページ13](/assets/localized/figures/en/de376f90c20c23af3931.png)
+![オリジナル技術図、ページ13](/assets/localized/figures/en/de376f90c20c23af3931.webp)
 
 ※オリジナル技術図、13ページ*
 
@@ -241,7 +241,7 @@ RKEP: 5094036 - Waiting for FW, CMD: 0
 
 ステップ2:テストクリップをツールディレクトリにコピーし、それを出力1.h264に名前を変更します。 現在のツールは、テストクリップをh264生ストリームとして固定します。 テスト時間を設定し、ビデオテストボタンをクリックし、テストを実行します。 次のようにテスト画面:
 
-![オリジナル技術図、ページ15](/assets/localized/figures/en/4fde2f3591660b080af1.png)
+![オリジナル技術図、ページ15](/assets/localized/figures/en/4fde2f3591660b080af1.webp)
 
 *オリジナル技術図、ページ15*
 
@@ -317,7 +317,7 @@ Chips Connect 開発キットは、EP カードビジネス基盤に基づいて
 
 PCIE RCとEPシステムブロック図
 
-![オリジナル技術図、ページ 19](/assets/localized/figures/en/f60bbf1ac0885d264cf8.png)
+![オリジナル技術図、ページ 19](/assets/localized/figures/en/f60bbf1ac0885d264cf8.webp)
 
 *オリジナルテクニカルフィギュア、19ページ*
 
@@ -325,7 +325,7 @@ PCIE RCとEPシステムブロック図
 
 BUFF 管理
 
-![オリジナル技術図、ページ 19](/assets/localized/figures/en/75d227be36faf1d3eedf.png)
+![オリジナル技術図、ページ 19](/assets/localized/figures/en/75d227be36faf1d3eedf.webp)
 
 *オリジナルテクニカルフィギュア、19ページ*
 
@@ -399,13 +399,13 @@ if(node) {
 
 RC EP 原則にデータを送信:
 
-![オリジナル技術図、ページ 22](/docs/rockchip-pcie-ep-standard-card/assets/en-p022-vector-01.png)
+![オリジナル技術図、ページ 22](/docs/rockchip-pcie-ep-standard-card/assets/en-p022-vector-01.webp)
 
 ※オリジナル技術図、22ページ*
 
 EPはRCの原則にデータを送信:
 
-![オリジナル技術図、ページ 23](/docs/rockchip-pcie-ep-standard-card/assets/en-p023-vector-02.png)
+![オリジナル技術図、ページ 23](/docs/rockchip-pcie-ep-standard-card/assets/en-p023-vector-02.webp)
 
 *オリジナルテクニカルフィギュア、23ページ*
 
@@ -431,13 +431,13 @@ if(node) {
 
 EPデータ受信原則:
 
-![オリジナル技術図、24ページ](/docs/rockchip-pcie-ep-standard-card/assets/en-p024-vector-03.png)
+![オリジナル技術図、24ページ](/docs/rockchip-pcie-ep-standard-card/assets/en-p024-vector-03.webp)
 
 ※オリジナル技術図、ページ24*
 
 RCデータ受信原則:
 
-![オリジナル技術図、24ページ](/docs/rockchip-pcie-ep-standard-card/assets/en-p024-vector-04.png)
+![オリジナル技術図、24ページ](/docs/rockchip-pcie-ep-standard-card/assets/en-p024-vector-04.webp)
 
 ※オリジナル技術図、ページ24*
 
@@ -509,7 +509,7 @@ struct task_user_cmd_st {
 
 5. EP アプリケーションは、タスクの申請/リリースを含むメッセージを処理する
 
-![オリジナル技術図、ページ27](/docs/rockchip-pcie-ep-standard-card/assets/en-p027-vector-05.png)
+![オリジナル技術図、ページ27](/docs/rockchip-pcie-ep-standard-card/assets/en-p027-vector-05.webp)
 
 *オリジナルテクニカルフィギュア、27ページ*
 
@@ -551,7 +551,7 @@ using rc dma: 1
 
 ビデオアクセラレーションカードは、PCIEバスでRCのビデオストリームをEPに転送し、デコードと処理のために、PCIEバスを介してディスプレイ用のメインチップに戻します。 基本データフロー処理は、以下の図に示します。
 
-![オリジナル技術図29ページ](/assets/localized/figures/en/278cd2d99a70ed3a32c6.png)
+![オリジナル技術図29ページ](/assets/localized/figures/en/278cd2d99a70ed3a32c6.webp)
 
 *オリジナルテクニカルフィギュア29ページ*
 
@@ -846,7 +846,7 @@ EP DMAエンジンtask_num = 1テスト結果を利用する
 
 典型的なパケットの送信と受信シナリオをカウントし、シリアルプロセスの応答時間の長さを測定します。
 
-![元の技術的な図、ページ 38](/docs/rockchip-pcie-ep-standard-card/assets/en-p038-vector-06.png)
+![元の技術的な図、ページ 38](/docs/rockchip-pcie-ep-standard-card/assets/en-p038-vector-06.webp)
 
 ※オリジナル技術図、38ページ*
 

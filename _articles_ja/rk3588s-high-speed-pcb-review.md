@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/00b18f5666304d1a8e79.png
+image: /assets/localized/figures/en/00b18f5666304d1a8e79.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -50,15 +50,15 @@ L2がコンデンサーの下で取り除かれる場合、L3は地面を提供�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S高速PCB:パッドと8GT /秒を超えるビア、3-30](/assets/localized/figures/en/00b18f5666304d1a8e79.png)](/assets/localized/figures/en/00b18f5666304d1a8e79.png)
+[![RK3588S高速PCB:パッドと8GT /秒を超えるビア、3-30](/assets/localized/figures/en/00b18f5666304d1a8e79.webp)](/assets/localized/figures/en/00b18f5666304d1a8e79.webp)
 
 中国語オリジナル・PDF 163・3-30
 
-[![RK3588S高速PCB:パッドと8GT /秒を超えるビアス・3-34](/assets/localized/figures/en/c83be9b8ae7e66ba7be9.png)](/assets/localized/figures/en/c83be9b8ae7e66ba7be9.png)
+[![RK3588S高速PCB:パッドと8GT /秒を超えるビアス・3-34](/assets/localized/figures/en/c83be9b8ae7e66ba7be9.webp)](/assets/localized/figures/en/c83be9b8ae7e66ba7be9.webp)
 
 中国語オリジナル・PDF 165・3-34
 
-[![RK3588S高速PCB:パッドと8GT /秒を超えるバイス・3-36](/assets/localized/figures/en/b78d566d01b36b422b06.png)](/assets/localized/figures/en/b78d566d01b36b422b06.png)
+[![RK3588S高速PCB:パッドと8GT /秒を超えるバイス・3-36](/assets/localized/figures/en/b78d566d01b36b422b06.webp)](/assets/localized/figures/en/b78d566d01b36b422b06.webp)
 
 中国語オリジナル・PDF 166・3-36
 

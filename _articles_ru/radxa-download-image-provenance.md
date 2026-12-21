@@ -14,7 +14,7 @@ tags:
 - Radxa
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Независимо от того, используете ли вы официальную загрузку Radxa или образ выпуска ArmSoM, необходимо записать файл, источник, тип платы и последующие изменения. Имена файлов и даты подходят только для автоматизированного поиска.
@@ -41,7 +41,7 @@ sha256sum ./board-image.img
 
 ## Документация платы и источники
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-cm5) · [CM5 · Страница продукта](https://www.armsom.org/cm5)
 - [Официальная страница загрузки Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/download)

@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "media"
 products: ["Sige3"]
 tags: ["RK3568", "H.265", "GStreamer", "MPP"]
-image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.png"
-social_image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.png"
+image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp"
+social_image: "/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp"
 social_image_alt: "Rockchip-Blockschaltbild des RK3568 mit Videoverarbeitung"
 ---
 
 **Rockchip spezifiziert für den H.265-Hardware-Encoder des RK3568 1920 × 1080 bei 60 Bildern pro Sekunde.** Die Angabe 4K60 auf derselben Produktseite gilt für den Decoder. Bei einem Aufnahmegerät müssen Eingang, Encoder und Speicher diese Rate gemeinsam halten. Der folgende Versuch prüft das eigene System gegen die Chip-Spezifikation. [RK3568-Spezifikation von Rockchip](https://www.rock-chips.com/a/en/products/RK35_Series/2021/0113/1276.html)
 
-![Rockchip-Blockschaltbild des RK3568 mit Videoverarbeitung](/assets/datasheet-series-20261110/rk3568-datasheet-p19.png)
+![Rockchip-Blockschaltbild des RK3568 mit Videoverarbeitung](/assets/datasheet-series-20261110/rk3568-datasheet-p19.webp)
 
 ## Eine bekannte Zahl von Bildern encodieren und nachzählen
 

@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 选 ROCK 5A 无线扩展时，还应检查插槽实际布出的总线、模块驱动、天线和机壳固定点。为 ArmSoM 选择扩展件也适用同一采购方法，但插槽能力需独立核对。
@@ -41,7 +41,7 @@ rfkill list
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Radxa ROCK 5A 的 PCIe E Key 接口](https://docs.radxa.com/en/rock5/rock5a/getting-started/interface-usage/pcie-e-key)

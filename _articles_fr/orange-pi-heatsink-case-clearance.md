@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7S
 - RK3588S
-image: /assets/rk3588s/sige7s.png
+image: /assets/rk3588s/sige7s.webp
 ---
 
 Lors de l’installation des trois dans le même boîtier, vous devez également vérifier la hauteur d’empilage, les fixations et les conduits d’air. Lors de la conception d'un boîtier pour un Orange Pi ou un Sige7S, sélectionnez le numéro exact de la carte et la version du composant, puis vérifiez les points les plus élevés avec une vue en coupe.
@@ -33,7 +33,7 @@ Fermez le couvercle, branchez les derniers câbles et faites fonctionner la char
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7S](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S](/assets/rk3588s/sige7s.webp)
 
 - [ArmSoM Sige7S · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7s) · [Sige7S · Fiche produit](https://www.armsom.org/sige7s)
 - [Configuration officielle au niveau de la carte Orange Pi 5](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

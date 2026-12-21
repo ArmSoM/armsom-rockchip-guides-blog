@@ -1734,7 +1734,7 @@ Bestanden bei normalem Betrieb nach 24 Stunden, sonst fehlgeschlagen. Protokolle
 
 Für UBIFS und IDB (Pre loader) NAND-Parameter dem Handbuch entnehmen: Seiten meist 2KB/4KB, OOB 64B/128B/256B, Seiten/Block 64/128. block size = page_size * page_per_block, meist 128KB/256KB; mit OOB: (page_size + oob_size) * page_per_block. Programmiergeräte-/UBIFS-Abbilder nutzen oft 2KB/128KB als Vorgabe; für andere Bausteine nach Handbuch anpassen.
 
-![Abbildung der englischen Quelle, Seite 52](/docs/rockchip-flash-open-source/assets/en-p052-figure-01.png)
+![Abbildung der englischen Quelle, Seite 52](/docs/rockchip-flash-open-source/assets/en-p052-figure-01.webp)
 
 *Abbildung der englischen Quelle, Seite 52*
 
@@ -1870,7 +1870,7 @@ Unerwarteter Stromverlust umgeht die normale Deinitialisierung und kann NAND bei
 
 Befehle bei instabiler Spannung können Zufallsfehler auslösen. Dateisystemwiederherstellung schützt die Struktur bei unvollständigen Schreibzugriffen, Daten können verloren gehen. PMIC überwacht eine Schiene und setzt CPU unter einer Schwelle zurück, stoppt NAND-Lösch-/Schreibbefehle; Entladeschaltung hält etwa 1ms Arbeitsspannung für die letzte Operation. Reset IC arbeitet ähnlich. RK NPOR löst unter Schwelle einen Interrupt aus und erlaubt Spannungsstatusabfragen. Batterie oder konstante Versorgung bevorzugen. Andernfalls VCC IO per PMIC/Reset IC/RK NPOR überwachen und CPU vor Niederspannungszugriffen zurücksetzen; VCC3V3-Kondensatoren anhand RK-Schaltplänen für tPROG, möglichst tBERS, optimieren. Ausfälle während Zugriffen reduzieren. Schlüsseldaten durch doppelte Firmware und Nur-Lese-Speicher schützen; beschreibbare Partitionen brauchen Wiederherstellung oder OTA. Unter realen Produkt-/Lastbedingungen power_lost_test durchführen und VCC3V3/RESETn-Abschaltzeiten erfassen:
 
-![Abbildung der englischen Quelle, Seite 57](/docs/rockchip-flash-open-source/assets/en-p057-figure-01.png)
+![Abbildung der englischen Quelle, Seite 57](/docs/rockchip-flash-open-source/assets/en-p057-figure-01.webp)
 
 *Abbildung der englischen Quelle, Seite 57*
 

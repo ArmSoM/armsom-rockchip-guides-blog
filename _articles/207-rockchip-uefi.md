@@ -82,7 +82,7 @@ $cp kernel/arch/arm64/boot/dts/rockchip/rk3588-evb1-lp4-v10-linux.dtb uefi/edk2-
 
 The ways to burn firmware for the board booting from eMMC and SPI Nor Flash are different: Booting from eMMC
 
-![Flashing dialog from the English source](/docs/rockchip-uefi/assets/en-p005-figure-01.png)
+![Flashing dialog from the English source](/docs/rockchip-uefi/assets/en-p005-figure-01.webp)
 
 The board booting from eMMC requires a parameter file, so at least, the following 3 files are required to be burned:
 
@@ -112,7 +112,7 @@ uuid:boot=7A3F0000-0000-446A-8000-702F00006273
 
 Booting from SPI Nor Flash
 
-![Flashing dialog from the English source](/docs/rockchip-uefi/assets/en-p006-figure-01.png)
+![Flashing dialog from the English source](/docs/rockchip-uefi/assets/en-p006-figure-01.webp)
 
 The way to burn firmware for SPI Nor Flash is different from eMMC, no parameter file is required:
 

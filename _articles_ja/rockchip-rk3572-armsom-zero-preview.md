@@ -34,7 +34,7 @@ Rockchipは、消費者向け電子機器、スマートハードウェア、ミ
 
 RK3572は**8nm**プロセスと**2×Cortex-A73 + 6×Cortex-A53**CPUコアを使用します。 これらをデュアルA73、デュアルA53、クワッドA53クラスターに分割します。**Mali-G310 GPU**は、発表テキストに従って**Vulkan 1.4**をサポートしています。 NPU は、**4 TOPS INT8** で評価されています。 独立したデュアルディスプレイ操作は、最大8Kデコードと4Kエンコーディングのビデオ機能を備えた** 4K@60fps + 2K@60fps**に達します。
 
-![公式RK3572ブロック図、PDFページ2。 チップインターフェイスは、最終的なArmSoMボードコネクタを定義しません。](/assets/rk3572/block-diagram.jpg)
+![公式RK3572ブロック図、PDFページ2。 チップインターフェイスは、最終的なArmSoMボードコネクタを定義しません。](/assets/rk3572/block-diagram.webp)
 
 ※公式RK3572ブロック図、PDFページ2。チップインターフェースは、最終ArmSoMボードコネクターを定義しません。*
 
@@ -56,7 +56,7 @@ Rockchipは、従来のシナリオで50%以上のパフォーマンスと50%以
 
 自社NPUはINT4/INT8/INT16/FP4/FP8/FP16/BF16の混合精度とW4A16非対称MAC動作をサポートしています。 発表リストTensorFlow、カフェ、TFLite、PyTorch、ONNX NN、Android NN、MXNet。 個々のモデルは、オペレータ、量子化精度、ツールチェーンバージョンの検証を要求します。
 
-![RockchipCNNのパフォーマンスイメージ、PDFページ2、その値は以下に示す。](/assets/localized/figures/en/0b4b3a0a9458b9de8a8a.png)
+![RockchipCNNのパフォーマンスイメージ、PDFページ2、その値は以下に示す。](/assets/localized/figures/en/0b4b3a0a9458b9de8a8a.webp)
 
 ※RockchipCNNのパフォーマンスイメージ、PDFページ2、以下に示す値が記載されています。*
 
@@ -84,7 +84,7 @@ RockchipはAI-PQ画像の拡張、AI-SRの超解像、画像ベースの検索�
 
 発表は、最大8Kデコード、4Kエンコーディング、5カメラ入力、12M ISPおよび独立4K@60fps + 2K@60fpsディスプレイをリストします。 提案された使用は複数の角度の捕獲、録音および生きている伝達、POSターミナルおよびデジタル表記を含んでいます。
 
-![元のRK3572のマルチメディアのデータ道、カメラ、ISP、VOPおよび出力ラベルを維持するPDFページ3。](/assets/localized/figures/en/ca93f48c68a8f3772f4e.png)
+![元のRK3572のマルチメディアのデータ道、カメラ、ISP、VOPおよび出力ラベルを維持するPDFページ3。](/assets/localized/figures/en/ca93f48c68a8f3772f4e.webp)
 
 ※オリジナルRK3572マルチメディアデータパス、PDFページ3、カメラ、ISP、VOP、出力ラベルの保持。*
 

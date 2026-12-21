@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-98.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-98.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -36,11 +36,11 @@ RK3572は2つのMIPI D-PHY CSI RXのグループ、D-PHY 1.2を2.5までGbit/s/l
 | CSI2 D0/D1 | CSI2 D0/D1 + CLK2 |
 | CSI2 D2/D3 | CSI3 D0/D1 + CLK3 |
 
-[![CSI0/CSI1車線の配分](/assets/rk3572-hardware-20261119/guide-en-2-95.png)](/assets/rk3572-hardware-20261119/guide-en-2-95.png)
+[![CSI0/CSI1車線の配分](/assets/rk3572-hardware-20261119/guide-en-2-95.webp)](/assets/rk3572-hardware-20261119/guide-en-2-95.webp)
 
 ※CSI0/CSI1 レーン割込み*
 
-[![CSI2/CSI3車線の配分](/assets/rk3572-hardware-20261119/guide-en-2-96.png)](/assets/rk3572-hardware-20261119/guide-en-2-96.png)
+[![CSI2/CSI3車線の配分](/assets/rk3572-hardware-20261119/guide-en-2-96.webp)](/assets/rk3572-hardware-20261119/guide-en-2-96.webp)
 
 ※CSI2/CSI3 レーン割込み*
 
@@ -56,7 +56,7 @@ CIFはBT.601 RAW 8/10/12ビットおよび8ビットYCbCr422、BT.656 8ビット
 
 ## 4. . VOP出力とHDMI/eDPのマルチプレックス {#4-vop-outputs-and-hdmiedp-multiplexing}
 
-[![VOPとディスプレイインターフェイスマップ](/assets/rk3572-hardware-20261119/guide-en-2-98.png)](/assets/rk3572-hardware-20261119/guide-en-2-98.png)
+[![VOPとディスプレイインターフェイスマップ](/assets/rk3572-hardware-20261119/guide-en-2-98.webp)](/assets/rk3572-hardware-20261119/guide-en-2-98.webp)
 
 ※VOP・ディスプレイインターフェイスマップ*
 
@@ -64,15 +64,15 @@ HDMI および eDP はコンボ PHY を共有し、2 つの独立した同時出
 
 ## 5. .. HDMI: REXT、カップリングおよびTMDSバイアス {#5-hdmi-rext-coupling-and-tmds-bias}
 
-[![HDMI REXT リファレンス抵抗器](/assets/rk3572-hardware-20261119/guide-en-2-100.png)](/assets/rk3572-hardware-20261119/guide-en-2-100.png)
+[![HDMI REXT リファレンス抵抗器](/assets/rk3572-hardware-20261119/guide-en-2-100.webp)](/assets/rk3572-hardware-20261119/guide-en-2-100.webp)
 
 *HDMI REXT リファレンス抵抗器*
 
-[![HDMIの差動カップリング](/assets/rk3572-hardware-20261119/guide-en-2-101.png)](/assets/rk3572-hardware-20261119/guide-en-2-101.png)
+[![HDMIの差動カップリング](/assets/rk3572-hardware-20261119/guide-en-2-101.webp)](/assets/rk3572-hardware-20261119/guide-en-2-101.webp)
 
 *HDMIの差動のカップリング*
 
-[![TMDSバイアスとスイッチング回路](/assets/rk3572-hardware-20261119/guide-en-2-102.png)](/assets/rk3572-hardware-20261119/guide-en-2-102.png)
+[![TMDSバイアスとスイッチング回路](/assets/rk3572-hardware-20261119/guide-en-2-102.webp)](/assets/rk3572-hardware-20261119/guide-en-2-102.webp)
 
 *TMDSバイアス・スイッチング回路*
 
@@ -80,11 +80,11 @@ HDMI および eDP はコンボ PHY を共有し、2 つの独立した同時出
 
 ## 6. .. HDMI制御ピン電圧マッチング {#6-hdmi-control-pin-voltage-matching}
 
-[![CEC絶縁リファレンス](/assets/rk3572-hardware-20261119/guide-en-2-107.png)](/assets/rk3572-hardware-20261119/guide-en-2-107.png)
+[![CEC絶縁リファレンス](/assets/rk3572-hardware-20261119/guide-en-2-107.webp)](/assets/rk3572-hardware-20261119/guide-en-2-107.webp)
 
 *CEC絶縁参考*
 
-[![DDCレベルの翻訳](/assets/rk3572-hardware-20261119/guide-en-2-108.png)](/assets/rk3572-hardware-20261119/guide-en-2-108.png)
+[![DDCレベルの翻訳](/assets/rk3572-hardware-20261119/guide-en-2-108.webp)](/assets/rk3572-hardware-20261119/guide-en-2-108.webp)
 
 *DDCレベルの翻訳*
 
@@ -92,11 +92,11 @@ HDMI および eDP はコンボ PHY を共有し、2 つの独立した同時出
 
 ## 7. . eDP、DSIおよびパネル制御 {#7-edp-dsi-and-panel-control}
 
-[![eDPのメインリンクACカップリング](/assets/rk3572-hardware-20261119/guide-en-2-110.png)](/assets/rk3572-hardware-20261119/guide-en-2-110.png)
+[![eDPのメインリンクACカップリング](/assets/rk3572-hardware-20261119/guide-en-2-110.webp)](/assets/rk3572-hardware-20261119/guide-en-2-110.webp)
 
 ※eDP 主リンク AC カップリング*
 
-[![eDP AUXリファレンス接続](/assets/rk3572-hardware-20261119/guide-en-2-111.png)](/assets/rk3572-hardware-20261119/guide-en-2-111.png)
+[![eDP AUXリファレンス接続](/assets/rk3572-hardware-20261119/guide-en-2-111.webp)](/assets/rk3572-hardware-20261119/guide-en-2-111.webp)
 
 *eDP AUX リファレンス接続*
 

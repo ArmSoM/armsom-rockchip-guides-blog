@@ -17,13 +17,13 @@ tags:
 - Audio
 - IdO
 - ArmSoM
-image: /assets/rk3308bs/block-diagram.png
+image: /assets/rk3308bs/block-diagram.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![Illustration originale — RK3308B-S](/assets/rk3308bs/block-diagram.png)
+![Illustration originale — RK3308B-S](/assets/rk3308bs/block-diagram.webp)
 
 RK3308B-S se concentre sur la capture audio, la lecture et la connectivité intégrée. Quatre cœurs Cortex-A35, un codec audio et des interfaces audio numériques en font un candidat pour les terminaux vocaux, les nœuds audio réseau et les passerelles d'équipement. ArmSoM P2 Pro fournit des interfaces de carte et des ressources de développement Linux pour passer de la capacité de puce à un prototype d'application.
 

@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/ddrbin-config-6.png
+image: /assets/rk3572-hardware-20261119/ddrbin-config-6.webp
 ---
 
 ## Geltungsbereich
@@ -55,7 +55,7 @@ Zuerst `rkbin/tools/ddrbin_tool_user_guide.txt` der passenden Version lesen und 
 
 Plattform rk3572, tatsächliche PCB-Vorlage, DRAM-Typ und durch Widerstände gewählten ADC Config prüfen. Ausgabepfad und Dateiname richten sich nach der Werkzeugversion. Ergebnis und geänderte Datei vor der SDK-Paketierung kontrollieren. Plattformen ohne ADC-Tabelle lassen laut Quelle DRAM-Typ und ADC-Argumente weg; das RK3572-Beispiel gilt nicht pauschal für alle Plattformen.
 
-[![DDRBIN-Werkzeug und Konfigurationsfelder](/assets/rk3572-hardware-20261119/ddrbin-config-5.png)](/assets/rk3572-hardware-20261119/ddrbin-config-5.png)
+[![DDRBIN-Werkzeug und Konfigurationsfelder](/assets/rk3572-hardware-20261119/ddrbin-config-5.webp)](/assets/rk3572-hardware-20261119/ddrbin-config-5.webp)
 
 *DDRBIN-Werkzeug und Konfigurationsfelder*
 
@@ -63,7 +63,7 @@ Plattform rk3572, tatsächliche PCB-Vorlage, DRAM-Typ und durch Widerstände gew
 
 Die Quelle verwendet `rk_ddrBin_tool_windows`: Plattform, DramType (im Beispiel LPDDR4) und ADC Config (2) wählen, DDRBIN importieren und Vorlagenparameter einzeln eintragen. Die Zuordnung zwischen Linux-Konfiguration und GUI nicht allein aus Screenshots ableiten; passende Anleitung, Vorlage und Ergebnisprüfung nutzen. Gezeigte Kapazitäten und Timings gelten nicht automatisch für andere Speicherbausteine.
 
-[![DDR-Parametrierung unter Windows](/assets/rk3572-hardware-20261119/ddrbin-config-6.png)](/assets/rk3572-hardware-20261119/ddrbin-config-6.png)
+[![DDR-Parametrierung unter Windows](/assets/rk3572-hardware-20261119/ddrbin-config-6.webp)](/assets/rk3572-hardware-20261119/ddrbin-config-6.webp)
 
 *DDR-Parametrierung unter Windows*
 

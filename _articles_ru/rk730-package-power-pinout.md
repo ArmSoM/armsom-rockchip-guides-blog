@@ -16,13 +16,13 @@ tags:
 - datasheet
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-package.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-package.webp
 last_modified_at: '2026-11-19'
 ---
 
 Обновлено по RK730 Datasheet V1.2. Параметры принадлежат производителю, а не аппаратным измерениям ArmSoM. Сверяйте ревизию кристалла, подключения платы, SDK/BSP и драйвер. Все рисунки взяты из предоставленного английского оригинала.
 
-[![RK730: корпус QFN28, выводы и питание аудиокодека](/assets/rk3572-hardware-20261119/rk730-v12-package.png)](/assets/rk3572-hardware-20261119/rk730-v12-package.png)
+[![RK730: корпус QFN28, выводы и питание аудиокодека](/assets/rk3572-hardware-20261119/rk730-v12-package.webp)](/assets/rk3572-hardware-20261119/rk730-v12-package.webp)
 
 *RK730: корпус QFN28, выводы и питание аудиокодека*
 
@@ -128,7 +128,7 @@ RK730 — внешний аудиокодек с двумя ADC, двумя DAC 
 ## Дополнительные иллюстрации источника
 
 
-[![RK730: корпус QFN28, выводы и питание аудиокодека](/assets/rk3572-hardware-20261119/rk730-v12-pinout.png)](/assets/rk3572-hardware-20261119/rk730-v12-pinout.png)
+[![RK730: корпус QFN28, выводы и питание аудиокодека](/assets/rk3572-hardware-20261119/rk730-v12-pinout.webp)](/assets/rk3572-hardware-20261119/rk730-v12-pinout.webp)
 
 *Английский оригинал, PDF, стр. 12.*
 

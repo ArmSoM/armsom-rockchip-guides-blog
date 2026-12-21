@@ -87,7 +87,7 @@ CM5 lets a project focus on its own interfaces, enclosure and application while 
 
 ## Source illustration
 
-[![Source illustration — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
+[![Source illustration — rk3576](/assets/hardware-design-series/rk3576-en.webp)](/assets/hardware-design-series/rk3576-en.webp)
 
 Original from the English document, shared by EN/RU/DE. Reference design, not an ArmSoM board schematic.
 

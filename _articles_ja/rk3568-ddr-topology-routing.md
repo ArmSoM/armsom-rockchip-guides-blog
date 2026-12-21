@@ -13,7 +13,7 @@ tags:
 - RK3568
 - ハードウェア設計
 - PCB
-image: /assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png
+image: /assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp
 excerpt: RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約 — ソースベースの回路、インターフェイスの制約、PCBおよび検証境界。
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -166,31 +166,31 @@ DDR3/DDR3L と DDR4 は、バイト内で交換する全バイトスワップと
 
 ソースページスクリーンショットは、回路ラベルとコンテキストを保存します。 記事のテキストとパラメータテーブルは編集可能になります。 中国語ガイドの英語版は付属していませんので、その数字は中国語を4つの言語で残しています。 別々の英語PCBガイドからのイメージはそれに応じて分類されます。 ページの参照は、物理的なPDFページです。
 
-[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—中国のハードウェアガイド、PDF 31](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png)](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png)
+[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—中国のハードウェアガイド、PDF 31](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp)](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp)
 
 中国語のハードウェアガイド・PDF 31
 
-[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—中国のハードウェアガイド、PDF 34](/assets/localized/figures/en/6c280492fd9637669faa.png)](/assets/localized/figures/en/6c280492fd9637669faa.png)
+[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—中国のハードウェアガイド、PDF 34](/assets/localized/figures/en/6c280492fd9637669faa.webp)](/assets/localized/figures/en/6c280492fd9637669faa.webp)
 
 中国語のハードウェアガイド・PDF 34
 
-[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—英語高速PCBガイド、PDF 44](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.png)
+[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—英語高速PCBガイド、PDF 44](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.webp)
 
 英語高速PCBガイド・PDF 44
 
-[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—英語高速PCBガイド、PDF 33](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.png)
+[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—英語高速PCBガイド、PDF 33](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.webp)
 
 日英高速PCBガイド・PDF 33
 
-[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—英語高速PCBガイド、PDF 34](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.png)
+[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—英語高速PCBガイド、PDF 34](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.webp)
 
 日英高速PCBガイド・PDF 34
 
-[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—英語高速PCBガイド、PDF 36](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.png)
+[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—英語高速PCBガイド、PDF 36](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.webp)
 
 日英高速PCBガイド・PDF 36
 
-[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—英語高速PCBガイド、PDF 37](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.png)
+[![RK3568 DDRの設計:装置、トポロジー、ECCおよびルーティングの制約—英語高速PCBガイド、PDF 37](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.webp)
 
 英語高速PCBガイド・PDF 37
 

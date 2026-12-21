@@ -52,25 +52,25 @@ RK817 — высокопроизводительный PMIC: 4 мощных DCDC
 
 ### 1.3 Функции выводов
 
-![Оригинал китайского PDF · p6](/docs/rockchip-rk817-pmic/assets/cn-p006-figure-01.png)
+![Оригинал китайского PDF · p6](/docs/rockchip-rk817-pmic/assets/cn-p006-figure-01.webp)
 
 *Оригинал китайского PDF · p6*
 
 Особое внимание уделите SLEEP и INT; вывод sleep также предоставляет расширенную функцию GPIO.
 
-![Оригинал китайского PDF · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-01.png)
+![Оригинал китайского PDF · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-01.webp)
 
 *Оригинал китайского PDF · p7*
 
-![Оригинал китайского PDF · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-02.png)
+![Оригинал китайского PDF · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-02.webp)
 
 *Оригинал китайского PDF · p7*
 
-![Оригинал китайского PDF · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-01.png)
+![Оригинал китайского PDF · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-01.webp)
 
 *Оригинал китайского PDF · p8*
 
-![Оригинал китайского PDF · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-02.png)
+![Оригинал китайского PDF · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-02.webp)
 
 *Оригинал китайского PDF · p8*
 
@@ -200,7 +200,7 @@ RK817 — высокопроизводительный PMIC: 4 мощных DCDC
 
 2. Последовательность включения: требования к порядку включения линий могут различаться между SoC. Ниже приведены последовательности; конкретные требования уточняйте по актуальному datasheet.
 
-![Оригинал китайского PDF · p10](/docs/rockchip-rk817-pmic/assets/cn-p010-figure-01.png)
+![Оригинал китайского PDF · p10](/docs/rockchip-rk817-pmic/assets/cn-p010-figure-01.webp)
 
 *Оригинал китайского PDF · p10*
 

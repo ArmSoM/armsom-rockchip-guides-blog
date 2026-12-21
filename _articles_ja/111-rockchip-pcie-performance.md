@@ -112,7 +112,7 @@ Linux PCIe は、主に以下のリソースを提供する sysfs インター�
 
 <!-- en PDF p.8 -->
 
-![オリジナル英語図 — 8](/docs/rockchip-pcie-performance/assets/en-p008-figure-01.png)
+![オリジナル英語図 — 8](/docs/rockchip-pcie-performance/assets/en-p008-figure-01.webp)
 
 *オリジナル英語図 — 8*
 
@@ -922,7 +922,7 @@ PCIeは、バーインターフェースからRC側からCPUアクセス動作�
 
 <!-- en PDF p.24 -->
 
-![オリジナル英語図 — 24](/docs/rockchip-pcie-performance/assets/en-p024-figure-01.png)
+![オリジナル英語図 — 24](/docs/rockchip-pcie-performance/assets/en-p024-figure-01.webp)
 
 *オリジナル英語図 — 24*
 

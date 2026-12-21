@@ -40,11 +40,11 @@ ARM TrustZone [1] est une caractéristique de base des processeurs Cortex-A, int
 
 L'architecture 64 bits suivante utilise ARM TrustZone. Le système est divisé en un monde non sécurisé à gauche et un monde sécurisé à droite. Le monde sécurisé peut accéder aux ressources dans les deux; le monde non sécurisé peut accéder uniquement aux ressources non sécurisées. L'accès à des ressources sécurisées du monde non sécurisé cause des défaillances de bus matériel ou des exceptions similaires et n'obtient pas les ressources. ARM Trusted Firmware relie les deux mondes. Pour entrer dans le monde sécurisé, un processeur non sécurisé entre d'abord ARM Trusted Firmware en utilisant l'instruction ARM SMC; Secure Monitor code change son identité pour sécuriser, puis entre dans le monde sécurisé. La transition inverse fonctionne de la même manière. Le commutateur d'identité est de niveau matériel. Rockchip Trust combine ARM Trusted Firmware et OP-TEE OS, mettant en œuvre les services requis sécurisés et Secure Monitor, le cœur du changement de monde.
 
-![Diagramme d'architecture TrustZone source anglaise](/docs/rockchip-trust/assets/en-p006-figure-01.png)
+![Diagramme d'architecture TrustZone source anglaise](/docs/rockchip-trust/assets/en-p006-figure-01.webp)
 
 * Diagramme d'architecture TrustZone source anglaise*
 
-![Diagramme d'architecture TrustZone source anglaise](/docs/rockchip-trust/assets/en-p006-figure-02.png)
+![Diagramme d'architecture TrustZone source anglaise](/docs/rockchip-trust/assets/en-p006-figure-02.webp)
 
 * Diagramme d'architecture TrustZone source anglaise*
 
@@ -52,11 +52,11 @@ L'architecture 64 bits suivante utilise ARM TrustZone. Le système est divisé e
 
 Le schéma suivant montre les modes de privilèges CPU avec TrustZone. Un processeur 64 bits possède EL0, EL1, EL2 et EL3; selon son monde, EL0/EL1 sont sécurisés ou non. Un processeur 32 bits a des modes Mon, Hyp, SVC, ABT, IRQ, FIQ, UND, SYS et UTILISATEUR; SVC, ABT, IRQ, FIQ, UND, SYS et UTILISATEUR ont également des variantes sécurisées/non sécurisées. Rockchip Trust peut être compris comme EL3 plus sécurisé EL1.
 
-![Diagramme d'architecture TrustZone source anglaise](/docs/rockchip-trust/assets/en-p007-figure-01.png)
+![Diagramme d'architecture TrustZone source anglaise](/docs/rockchip-trust/assets/en-p007-figure-01.webp)
 
 * Diagramme d'architecture TrustZone source anglaise*
 
-![Diagramme d'architecture TrustZone source anglaise](/docs/rockchip-trust/assets/en-p007-figure-02.png)
+![Diagramme d'architecture TrustZone source anglaise](/docs/rockchip-trust/assets/en-p007-figure-02.webp)
 
 * Diagramme d'architecture TrustZone source anglaise*
 
@@ -74,7 +74,7 @@ Le firmware ARM Trusted décrit les étapes EL0, EL1, EL2 et EL3 et les étapes 
 Maskrom -> Loader -> Trust -> U-Boot -> kernel -> Android
 ```
 
-![Diagramme d'architecture TrustZone source anglaise](/docs/rockchip-trust/assets/en-p008-figure-01.png)
+![Diagramme d'architecture TrustZone source anglaise](/docs/rockchip-trust/assets/en-p008-figure-01.webp)
 
 * Diagramme d'architecture TrustZone source anglaise*
 

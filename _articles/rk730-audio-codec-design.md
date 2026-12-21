@@ -15,13 +15,13 @@ tags:
 - RK730
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-block.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-block.webp
 last_modified_at: '2026-11-19'
 ---
 
 Updated against RK730 Datasheet V1.2. Parameters are vendor specifications, not ArmSoM hardware measurements. Match silicon revision, board connections, SDK/BSP and driver. All figures come from the supplied English original.
 
-[![RK730 audio codec design: microphones, I2S clocks and differential outputs](/assets/rk3572-hardware-20261119/rk730-v12-block.png)](/assets/rk3572-hardware-20261119/rk730-v12-block.png)
+[![RK730 audio codec design: microphones, I2S clocks and differential outputs](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)
 
 *RK730 audio codec design: microphones, I2S clocks and differential outputs*
 
@@ -31,7 +31,7 @@ RK730 integrates two ADC channels, two DAC channels, microphone amplification an
 
 
 
-[![RK730 block diagram and normal-output application](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)
+[![RK730 block diagram and normal-output application](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)
 
 
 ## Read the specifications as a signal chain
@@ -63,7 +63,7 @@ Mono ADC replication and side-tone mixing are available. For an intercom, identi
 
 
 
-[![RK730 differential-output reference circuit](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)
+[![RK730 differential-output reference circuit](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)
 
 
 ## Reference circuit and revision checks

@@ -47,7 +47,7 @@ Device Drivers --->
             [*] Rockchip Wireless LAN support --->
 ```
 
-![原稿第 6 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p06-1.png)
+![原稿第 6 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p06-1.webp)
 
 原稿第 6 页技术图 1（双语 PDF 原图）
 
@@ -88,7 +88,7 @@ BOARD_VENDOR_KERNEL_MODULES += \
     $(foreach file, $(WIFI_KO_FILES), $(file))
 ```
 
-![原稿第 7 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p07-2.png)
+![原稿第 7 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p07-2.webp)
 
 原稿第 7 页技术图 1（双语 PDF 原图）
 
@@ -152,7 +152,7 @@ static wifi_device supported_wifi_devices[] = {
 };
 ```
 
-![原稿第 9 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p09-3.png)
+![原稿第 9 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p09-3.webp)
 
 原稿第 9 页技术图 1（双语 PDF 原图）
 
@@ -198,11 +198,11 @@ wifi_hal_common.cpp 的 wifi_ko_file_name module_list[] 保存路径和参数，
 #define DRIVER_MODULE_NAME_UNKNOW ""
 ```
 
-![原稿第 10 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p10-4.png)
+![原稿第 10 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p10-4.webp)
 
 原稿第 10 页技术图 1（双语 PDF 原图）
 
-![原稿第 10 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p10-5.png)
+![原稿第 10 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p10-5.webp)
 
 原稿第 10 页技术图 2（双语 PDF 原图）
 
@@ -234,7 +234,7 @@ wifi_ko_file_name module_list[] =
 };
 ```
 
-![原稿第 11 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p11-6.png)
+![原稿第 11 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p11-6.webp)
 
 原稿第 11 页技术图 1（双语 PDF 原图）
 
@@ -305,15 +305,15 @@ int main(int argc, char *argv[])
 -g@android:wpa_wlan0
 ```
 
-![原稿第 12 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p12-7.png)
+![原稿第 12 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p12-7.webp)
 
 原稿第 12 页技术图 1（双语 PDF 原图）
 
-![原稿第 12 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p12-8.png)
+![原稿第 12 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p12-8.webp)
 
 原稿第 12 页技术图 2（双语 PDF 原图）
 
-![原稿第 12 页技术图 3（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p12-9.png)
+![原稿第 12 页技术图 3（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p12-9.webp)
 
 原稿第 12 页技术图 3（双语 PDF 原图）
 
@@ -336,7 +336,7 @@ WIFI_BUILD_MODULE = n
 CONFIG_AP6XXX = y
 ```
 
-![原稿第 14 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p14-10.png)
+![原稿第 14 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p14-10.webp)
 
 原稿第 14 页技术图 1（双语 PDF 原图）
 
@@ -361,11 +361,11 @@ SDIO_ID=02D0:A9BF
 MODALIAS=sdio:c02v02D0dA9BF
 ```
 
-![原稿第 15 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p15-11.png)
+![原稿第 15 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p15-11.webp)
 
 原稿第 15 页技术图 1（双语 PDF 原图）
 
-![原稿第 15 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p15-12.png)
+![原稿第 15 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p15-12.webp)
 
 原稿第 15 页技术图 2（双语 PDF 原图）
 
@@ -385,7 +385,7 @@ MODALIAS=sdio:c02v02D0dA9BF
 
 错配/缺文件回查1.1/1.2。旧截图 /vendor/lib/modules/wifi 与正文 /vendor/lib/modules/ 不同，按实际SDK打包核对。网络配置改变未重编ko可能触发kernel panic，见第5节。
 
-![原稿第 16 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p16-13.png)
+![原稿第 16 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p16-13.webp)
 
 原稿第 16 页技术图 1（双语 PDF 原图）
 
@@ -395,15 +395,15 @@ MODALIAS=sdio:c02v02D0dA9BF
 
 重点为原图绿框：
 
-![原稿第 16 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p16-14.png)
+![原稿第 16 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p16-14.webp)
 
 原稿第 16 页技术图 2（双语 PDF 原图）
 
-![原稿第 17 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p17-15.png)
+![原稿第 17 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p17-15.webp)
 
 原稿第 17 页技术图 1（双语 PDF 原图）
 
-![原稿第 17 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p17-16.png)
+![原稿第 17 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p17-16.webp)
 
 原稿第 17 页技术图 2（双语 PDF 原图）
 
@@ -416,7 +416,7 @@ MODALIAS=sdio:c02v02D0dA9BF
 
 先查电压及晶振。VBAT_WL/VCCIO_WL虽常供电，但与其他模块共用可能电压塌陷致异常，图中VCC_IO挂多个外设。
 
-![原稿第 18 页技术图 1（双语 PDF 原图）](/assets/localized/figures/en/a2fd6de6a324e9f9f686.png)
+![原稿第 18 页技术图 1（双语 PDF 原图）](/assets/localized/figures/en/a2fd6de6a324e9f9f686.webp)
 
 原稿第 18 页技术图 1（双语 PDF 原图）
 
@@ -424,35 +424,35 @@ MODALIAS=sdio:c02v02D0dA9BF
 
 命令/响应格式包含起始、传输、内容、CRC和结束位。保留长响应及各数据总线宽度图。
 
-![原稿第 18 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p18-18.png)
+![原稿第 18 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p18-18.webp)
 
 原稿第 18 页技术图 2（双语 PDF 原图）
 
-![原稿第 18 页技术图 3（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p18-19.png)
+![原稿第 18 页技术图 3（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p18-19.webp)
 
 原稿第 18 页技术图 3（双语 PDF 原图）
 
-![原稿第 19 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p19-20.png)
+![原稿第 19 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p19-20.webp)
 
 原稿第 19 页技术图 1（双语 PDF 原图）
 
-![原稿第 19 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p19-21.png)
+![原稿第 19 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p19-21.webp)
 
 原稿第 19 页技术图 2（双语 PDF 原图）
 
 原稿概述主控发送48clk/48bit，卡返回48clk/48bit；实际按命令区分长度，不能泛化全部响应。上图识别时序，下图多块读写。
 
-![原稿第 20 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p20-22.png)
+![原稿第 20 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p20-22.webp)
 
 原稿第 20 页技术图 1（双语 PDF 原图）
 
-![原稿第 20 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p20-23.png)
+![原稿第 20 页技术图 2（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p20-23.webp)
 
 原稿第 20 页技术图 2（双语 PDF 原图）
 
 实例绿色SDMMC_CLK、黄色SDMMC_CMD，CMD空闲高。原稿说起始一高一低为主控命令、两低为卡响应，应结合位时序判断；所示通常48bit/48clk，重点确认发送后卡是否响应。DTS的SDIO必须okay且引脚不得冲突复用。
 
-![原稿第 21 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p21-24.png)
+![原稿第 21 页技术图 1（双语 PDF 原图）](/docs/rockchip-wifi-configuration/images/pdf-p21-24.webp)
 
 原稿第 21 页技术图 1（双语 PDF 原图）
 

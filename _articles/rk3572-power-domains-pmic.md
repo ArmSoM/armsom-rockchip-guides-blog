@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-54.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-54.webp
 ---
 
 ## Applicability
@@ -27,13 +27,13 @@ RK3572 power design is more than connecting voltage rails. It must account for d
 
 The package directs ordinary non-battery AIoT designs to RK806-5/RK806S-5 and battery projects to the RK809C-8 plus RK805B-8 branch. The corresponding -5 variants of RK806 and RK806S are presented as compatible options, but manufacturer, input recommendations and OTP configuration still matter. RK806-2 is not a direct substitute for RK806-5. The base name RK806 does not identify the power sequence.
 
-[![Typical RK806 connection](/assets/rk3572-hardware-20261119/guide-en-2-50.png)](/assets/rk3572-hardware-20261119/guide-en-2-50.png)
+[![Typical RK806 connection](/assets/rk3572-hardware-20261119/guide-en-2-50.webp)](/assets/rk3572-hardware-20261119/guide-en-2-50.webp)
 
 *Typical RK806 connection*
 
 ## 2. Power tree and local interface sequences
 
-[![RK3572 power tree](/assets/rk3572-hardware-20261119/guide-en-2-54.png)](/assets/rk3572-hardware-20261119/guide-en-2-54.png)
+[![RK3572 power tree](/assets/rk3572-hardware-20261119/guide-en-2-54.webp)](/assets/rk3572-hardware-20261119/guide-en-2-54.webp)
 
 *RK3572 power tree*
 

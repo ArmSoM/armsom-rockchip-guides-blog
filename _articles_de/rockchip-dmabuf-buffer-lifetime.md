@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Wenn Kamera, RGA und Anzeige parallel arbeiten, kann eine vorzeitige Rückgabe des Puffers an die Erfassungswarteschlange die Daten überschreiben, die im nächsten Bild noch angezeigt werden.
@@ -33,7 +33,7 @@ Wenn ein langsamer Verbraucher Screenshots nur gelegentlich speichert, kann es k
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Linux-Kernel-DMA-BUF-Synchronisierung und -Freigabe](https://docs.kernel.org/driver-api/dma-buf.html)

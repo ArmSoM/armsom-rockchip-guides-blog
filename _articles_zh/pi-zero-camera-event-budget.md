@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 评估 Raspberry Pi Zero 2 W 上的程序要不要迁到带 NPU 的 ArmSoM 时，先写清事件最迟多久必须被看见，以及允许漏掉多短的动作。
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Raspberry Pi 相机软件与连接说明](https://www.raspberrypi.com/documentation/accessories/camera-software.html)

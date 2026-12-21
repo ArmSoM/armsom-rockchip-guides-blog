@@ -41,7 +41,7 @@ Les problèmes de qualité du signal USB dans les applications réelles peuvent 
 
 Prises en charge de l'accordage USB 2.0 RK1808, RK1820, RK2116, RK2118, RK3036, RK312X, RK3228, RK3288, RK3308, RK3308B-S, RK3326, RK3326S, RK3328, RK3399, RK3506, RK3528, RK3562, RK3566, RK3568, RK3576, RK3588, RK3588S, RV1103, RV1103B, RV1106, RV1109, RV1126, RV1126B, RV1126B-P, PX30 et PX30S. RK3328 actuellement ne supporte que USB2 ,0 OTG et HOST, pas la USB3 - Oui. Prises en charge de l'accordage USB 3.1 RK1808, RK1820, RK3399, RK3528, RK3562, RK3566, RK3568, RK3576, RK3588 et RV1126B ; d'autres plateformes sont prévues après développement/validation. L'outil fonctionne uniquement sous Windows. Téléchargement de la source : https://redmine.rock-chips.com/documents/113 - Oui. Ouvrez Rockchip USB SQ Tool.exe; le sélecteur de plate-forme dans la figure 1 apparaît. Sélectionnez un bouton de plate-forme pour ouvrir sa fenêtre de réglage.
 
-![Figure d'interface à partir de la source chinoise](/docs/rockchip-usb-sq-tool/assets/cn-p006-figure-01.png)
+![Figure d'interface à partir de la source chinoise](/docs/rockchip-usb-sq-tool/assets/cn-p006-figure-01.webp)
 
 Graphique 1. Fenêtre principale de l'outil SQ USB. Certaines plateformes partagent la même interface de réglage PHY, donc on représente le groupe. Tableaux 1 et 2 cartes USB2.0 et USB3.1 plates-formes vers leurs interfaces exemple.
 
@@ -72,7 +72,7 @@ Suivez l'ordre de réglage indiqué dans l'outil. Passez à l'étape suivante se
 
 Le réglage RK1808 USB2.0 a les mêmes paramètres que RK3568. Contrairement à RK3568, ses registres PHY ont des bits write_enable de 16 bits supérieurs, donc la lecture des valeurs initiales est inutile. Les descriptions des paramètres sont dans la sous-section RK3568 USB2.0.
 
-![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/1ee969962805c20a4dcf.png)
+![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/1ee969962805c20a4dcf.webp)
 
 Graphique 2. Interface de réglage des PHY RK1808 USB2.0
 
@@ -86,7 +86,7 @@ RK3399 USB2.0 supporte TYPE-C0, TYPE-C1, HOST0 et HOST1. Étapes d'alignement:
 
 3. Choisissez les paramètres et appuyez sur Confirmer dans la case rouge 3. Le champ adjacent génère des commandes io, et le code Output dans la case 5 génère du code de référence.
 
-![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/bb34ee32a153682f7f7d.png)
+![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/bb34ee32a153682f7f7d.webp)
 
 Graphique 3. RK3399 USB2.0 PHY Interface de réglage des signauxRK3399 USB2.0 paramètres de réglage des signaux. 
 
@@ -115,7 +115,7 @@ RK3568 USB2.0 prend en charge les systèmes OTG, HOST1, HOST2 et HOST3. Étapes 
 
 4. Appuyez sur Confirmer dans la case rouge 4. Le champ adjacent génère des commandes io et Code Output dans la case 6 génère du code de référence. Important : le champ valeur initiale contient des valeurs par défaut. Si ces valeurs par défaut ne sont pas remplacées manuellement, elles peuvent affecter le réglage. Lisez toujours la valeur courante du registre et entrez-la avant de tester.
 
-![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/84f1861ff683aea3953a.png)
+![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/84f1861ff683aea3953a.webp)
 
 Graphique 4. Interface PHY RK3568 USB2.0. Quatre catégories sont fournies : SQ, seuil squauelch, seuil de déconnexion et B_Sessionvalid. SQ ajuste la pré-emphase, la hauteur des yeux, la vitesse de chute et la force de propulsion. Le tableau 4 énumère les paramètres.
 
@@ -151,7 +151,7 @@ Log de déconnexion typique de Rockchip Host :
 
 1. Activer la pré-accentuation de l'EOP, désactivée par défaut dans le SDK, comme le montre la figure 5.
 
-![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/38a55f524ce61936f05d.png)
+![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/38a55f524ce61936f05d.webp)
 
 Graphique 5. Mise en évidence préalable de l'EOP.
 
@@ -173,7 +173,7 @@ RK3588 USB2.0 supporte TYPE-C0, TYPE-C1, USB2.0 HOST0 et USB2.0 HOST1. Étapes :
 
 3. Choisissez les paramètres et appuyez sur Confirmer dans la case rouge 2. Le champ adjacent génère des commandes io, et le code Output dans la case 3 génère du code de référence.
 
-![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/370bda39ef8a8d498fef.png)
+![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/370bda39ef8a8d498fef.webp)
 
 Graphique 6. RK3588 USB2.0 PHY Interface de réglage des signauxRK3588 USB2.0 paramètres de réglage des signaux. 
 
@@ -194,7 +194,7 @@ Tableau 5. Paramètres de réglage du signal RK3588 USB2.0
 
 RV1106 USB2.0 supporte la pré-emphase, sa résistance, ODT, hauteur des yeux, squuelch, Bvalid et seuils de déconnexion. RV1103 et RV1103B ne possèdent pas de broche de paquet VBUS DET et ne peuvent donc pas régler Bvalid ; d'autres options correspondent à RV1106.
 
-![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/d3a9f7d9ed3cd96bf660.png)
+![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/d3a9f7d9ed3cd96bf660.webp)
 
 Graphique 7. Interface de réglage des PHY RV1106 USB2.0
 
@@ -214,7 +214,7 @@ Tableau 6. Paramètres de réglage du signal RV1106 USB2.0
 
 RV1109 USB2.0 supporte la vitesse de déplacement, la hauteur des yeux, le squuelch et le seuil de déconnexion. RV1126 a les mêmes options.
 
-![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/8334c5bb4fd76c520bf9.png)
+![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/8334c5bb4fd76c520bf9.webp)
 
 Graphique 8. Interface de réglage des PHY RV1109 USB2.0
 
@@ -233,7 +233,7 @@ Tableau 7. Paramètres de réglage du signal RV1109 USB2.0
 
 RK1808 USB3.1 supporte la tension du pilote Tx, la balance du pilote Tx et la résistance pré-accentuée du pilote Tx.
 
-![Figure d'interface à partir de la source chinoise](/docs/rockchip-usb-sq-tool/assets/cn-p018-figure-01.png)
+![Figure d'interface à partir de la source chinoise](/docs/rockchip-usb-sq-tool/assets/cn-p018-figure-01.webp)
 
 Graphique 9. Interface de réglage de PHY RK1808 USB3.1
 
@@ -255,7 +255,7 @@ RK1820 USB3.1 prend en charge le Txswing complet et le Txmargin, le Low Swing et
 
 3. Choisissez les paramètres et appuyez sur Confirmer dans la case rouge 3. Le champ adjacent génère des commandes io, et le code Output dans la boîte Code Output génère du code de référence.
 
-![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/b271cdd3e8649ee2da49.png)
+![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/b271cdd3e8649ee2da49.webp)
 
 ### 2.10 RK3399 USB3.1 Interface de réglage {#210-rk3399-usb31-tuning-interface}
 
@@ -271,7 +271,7 @@ RK3399 USB3.1 prend en charge OTG0 et OTG1. Étapes :
 
 5. Choisissez les paramètres et appuyez sur Confirmer dans la case rouge 5. Le champ adjacent génère des commandes io, et le code Output dans la case 6 génère du code de référence.
 
-![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/cfba2426ee4f2b3c2be6.png)
+![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/cfba2426ee4f2b3c2be6.webp)
 
 Graphique 10. RK3399 USB3.1 Interface de réglage des signaux PHYRK3399 USB3.1 paramètres de réglage des signaux. 
 
@@ -285,7 +285,7 @@ Tableau 9. Paramètres de réglage du signal RK3399 USB3.1
 
 RK3528 USB3.1 prend en charge le Txswing complet et le Txmargin, le Low Swing et le Txmargin, le De-emphasis Tx et le niveau Boost. RK3562 et RK3568 partagent ces options.
 
-![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/c4de060c0f443eb7b3b9.png)
+![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/c4de060c0f443eb7b3b9.webp)
 
 Graphique 11. Interface de réglage de PHY RK3528 USB3.1
 
@@ -314,7 +314,7 @@ RK3588 USB3.1 couvre le réglage USB3-OTG0 (USB3&amp;Dp CombPhy0), USB3-OTG1 (US
 
 6. Choisissez les paramètres et appuyez sur Confirmer dans la case rouge 5. Le champ adjacent génère des commandes io, et le code Output dans la case 7 génère du code de référence.
 
-![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/a230a04adf4e2fbb29af.png)
+![Figure d'interface à partir de la source chinoise](/assets/localized/figures/en/a230a04adf4e2fbb29af.webp)
 
 Graphique 12. RK3588 USB3.0 PHY Interface de réglage des signauxRK3588 USB3.1 paramètres de réglage des signaux. 
 

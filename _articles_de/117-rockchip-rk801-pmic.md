@@ -60,7 +60,7 @@ Aus Anwendersicht hat RK801 zwei Funktionsgruppen:
 
 <!-- en PDF p.6 -->
 
-![Englische Originalabbildung — p.6](/docs/rockchip-rk801-pmic/assets/en-p006-figure-01.png)
+![Englische Originalabbildung — p.6](/docs/rockchip-rk801-pmic/assets/en-p006-figure-01.webp)
 
 *Englische Originalabbildung — p.6*
 
@@ -70,13 +70,13 @@ In der folgenden Beschreibung besonders auf PWRCTRL und INT achten.
 
 <!-- en PDF p.7 -->
 
-![Englische Originalabbildung — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-01.png)
+![Englische Originalabbildung — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-01.webp)
 
 *Englische Originalabbildung — p.7*
 
 <!-- en PDF p.7 -->
 
-![Englische Originalabbildung — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-02.png)
+![Englische Originalabbildung — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-02.webp)
 
 *Englische Originalabbildung — p.7*
 
@@ -283,7 +283,7 @@ Die DTS umfasst I2C-Anbindung, Hauptknoten, regulator und weitere Teile. Beispie
 
 <!-- en PDF p.11 -->
 
-![Englische Originalabbildung — p.11](/docs/rockchip-rk801-pmic/assets/en-p011-figure-01.png)
+![Englische Originalabbildung — p.11](/docs/rockchip-rk801-pmic/assets/en-p011-figure-01.webp)
 
 *Englische Originalabbildung — p.11*
 

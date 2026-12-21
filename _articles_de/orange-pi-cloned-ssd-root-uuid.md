@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Der Bootloader, der Kernel und das Root-Dateisystem können jeweils von unterschiedlichen Medien stammen, und ein vollständiger Festplattenklon kopiert möglicherweise dieselbe Partitions-ID. Nach Abschluss der Orange Pi- oder ArmSoM-Speichermigration müssen Sie Schicht für Schicht bestätigen.
@@ -41,7 +41,7 @@ cat /proc/cmdline
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [lsblk manueller Quellcode von Util-Linux](https://github.com/util-linux/util-linux/blob/master/lsblk-cmd/lsblk.8.adoc)

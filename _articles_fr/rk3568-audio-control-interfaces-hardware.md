@@ -13,7 +13,7 @@ tags:
 - RK3568
 - conception matérielle
 - PCB
-image: /assets/rk3568-hardware-series/rk3568-cn-p113.png
+image: /assets/rk3568-hardware-series/rk3568-cn-p113.webp
 excerpt: 'RK3568 audio et contrôle: I2S, UART, SPI, CAN et I2C — Circuits basés sur des sources, contraintes d''interface, limites de PCB et de validation.'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -56,11 +56,11 @@ Page 134 liste CAN 2.0B avec 1Mbps et 8Mbps sans séparer clairement les modes d
 
 Les captures d'écran de la page source conservent les étiquettes et le contexte des circuits; les tableaux de texte et de paramètres des articles restent modifiables. Aucune édition en anglais du guide principal chinois n'a été fournie, de sorte que ses chiffres restent en chinois dans les quatre langues. Les images du guide des PCB anglais sont étiquetées en conséquence. Les références de page sont des pages PDF physiques.
 
-[![RK3568 audio et contrôle: I2S, UART, SPI, CAN et I2C — Guide matériel chinois, PDF 113](/assets/rk3568-hardware-series/rk3568-cn-p113.png)](/assets/rk3568-hardware-series/rk3568-cn-p113.png)
+[![RK3568 audio et contrôle: I2S, UART, SPI, CAN et I2C — Guide matériel chinois, PDF 113](/assets/rk3568-hardware-series/rk3568-cn-p113.webp)](/assets/rk3568-hardware-series/rk3568-cn-p113.webp)
 
 Guide matériel chinois · PDF 113
 
-[![RK3568 audio et contrôle: I2S, UART, SPI, CAN et I2C — Guide matériel chinois, PDF 135](/assets/localized/figures/en/164ddfe070305ef1e7cb.png)](/assets/localized/figures/en/164ddfe070305ef1e7cb.png)
+[![RK3568 audio et contrôle: I2S, UART, SPI, CAN et I2C — Guide matériel chinois, PDF 135](/assets/localized/figures/en/164ddfe070305ef1e7cb.webp)](/assets/localized/figures/en/164ddfe070305ef1e7cb.webp)
 
 Guide du matériel chinois · PDF 135
 

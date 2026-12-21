@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-68.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-68.webp
 ---
 
 ## Applicability
@@ -27,19 +27,19 @@ RK3572 USB design must coordinate data and power roles. Type-C is a connector fo
 
 RK3572 has two USB3 DRD paths. USB2 and SuperSpeed within a path must use the same HOST/DEVICE role, not opposite roles. Combo PHY0 can serve USB3 DRD0, PCIe0 M0 or SATA0 M0; PHY1 can serve USB3 DRD1, PCIe0 M1 or SATA0 M1. Different interface names do not permit simultaneous use of one PHY.
 
-[![Combo PHY0 multiplexing](/assets/rk3572-hardware-20261119/guide-en-2-63.png)](/assets/rk3572-hardware-20261119/guide-en-2-63.png)
+[![Combo PHY0 multiplexing](/assets/rk3572-hardware-20261119/guide-en-2-63.webp)](/assets/rk3572-hardware-20261119/guide-en-2-63.webp)
 
 *Combo PHY0 multiplexing*
 
-[![USB3 DRD0 reference connection](/assets/rk3572-hardware-20261119/guide-en-2-68.png)](/assets/rk3572-hardware-20261119/guide-en-2-68.png)
+[![USB3 DRD0 reference connection](/assets/rk3572-hardware-20261119/guide-en-2-68.webp)](/assets/rk3572-hardware-20261119/guide-en-2-68.webp)
 
 *USB3 DRD0 reference connection*
 
-[![Combo PHY1 multiplexing](/assets/rk3572-hardware-20261119/guide-en-2-69.png)](/assets/rk3572-hardware-20261119/guide-en-2-69.png)
+[![Combo PHY1 multiplexing](/assets/rk3572-hardware-20261119/guide-en-2-69.webp)](/assets/rk3572-hardware-20261119/guide-en-2-69.webp)
 
 *Combo PHY1 multiplexing*
 
-[![USB3 DRD1 reference connection](/assets/rk3572-hardware-20261119/guide-en-2-74.png)](/assets/rk3572-hardware-20261119/guide-en-2-74.png)
+[![USB3 DRD1 reference connection](/assets/rk3572-hardware-20261119/guide-en-2-74.webp)](/assets/rk3572-hardware-20261119/guide-en-2-74.webp)
 
 *USB3 DRD1 reference connection*
 
@@ -47,7 +47,7 @@ RK3572 has two USB3 DRD paths. USB2 and SuperSpeed within a path must use the sa
 
 Even a mainly USB-host product needs service access to DRD0 DP/DM, VBUSDET and forced Maskrom. Reference configurations pair USB2 DRD0 with a high-speed PHY assigned to PCIe/SATA, but the selected mux diagram must be followed rather than retaining an inactive SuperSpeed connection. Keep DRD0/DRD1 numbering consistent between schematic and device tree.
 
-[![USB2 DRD0 and service connection](/assets/rk3572-hardware-20261119/guide-en-2-75.png)](/assets/rk3572-hardware-20261119/guide-en-2-75.png)
+[![USB2 DRD0 and service connection](/assets/rk3572-hardware-20261119/guide-en-2-75.webp)](/assets/rk3572-hardware-20261119/guide-en-2-75.webp)
 
 *USB2 DRD0 and service connection*
 
@@ -60,7 +60,7 @@ Even a mainly USB-host product needs service access to DRD0 DP/DM, VBUSDET and f
 | DP / DM | 2.2 Ω series resistors |
 | SuperSpeed TX / RX | TX: 100 nF, 0201; RX: 0 Ω |
 
-[![VBUS detection divider reference](/assets/rk3572-hardware-20261119/guide-en-2-76.png)](/assets/rk3572-hardware-20261119/guide-en-2-76.png)
+[![VBUS detection divider reference](/assets/rk3572-hardware-20261119/guide-en-2-76.webp)](/assets/rk3572-hardware-20261119/guide-en-2-76.webp)
 
 *VBUS detection divider reference*
 
@@ -68,7 +68,7 @@ Do not apply 5 V VBUS directly to VBUSDET. Divider analysis must include the int
 
 ## 4. Host current limiting and Type-C CC detection
 
-[![USB Host current-limit reference](/assets/rk3572-hardware-20261119/guide-en-2-80.png)](/assets/rk3572-hardware-20261119/guide-en-2-80.png)
+[![USB Host current-limit reference](/assets/rk3572-hardware-20261119/guide-en-2-80.webp)](/assets/rk3572-hardware-20261119/guide-en-2-80.webp)
 
 *USB Host current-limit reference*
 
@@ -76,7 +76,7 @@ Route host 5 V through a current-limit switch and check GPIO control against the
 
 ## 5. Choose ESD and PCB constraints together
 
-[![Type-C protection reference](/assets/rk3572-hardware-20261119/guide-en-2-81.png)](/assets/rk3572-hardware-20261119/guide-en-2-81.png)
+[![Type-C protection reference](/assets/rk3572-hardware-20261119/guide-en-2-81.webp)](/assets/rk3572-hardware-20261119/guide-en-2-81.webp)
 
 *Type-C protection reference*
 

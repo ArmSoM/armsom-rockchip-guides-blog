@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-22.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-22.webp
 ---
 
 ## Geltungsbereich
@@ -36,7 +36,7 @@ Dateisystemunterstützung im SDK bedeutet keine direkte BootROM-Unterstützung. 
 
 ## 2. eMMC: CMD, D0, CLK und STRB
 
-[![eMMC-Referenzbeschaltung](/assets/rk3572-hardware-20261119/guide-en-2-18.png)](/assets/rk3572-hardware-20261119/guide-en-2-18.png)
+[![eMMC-Referenzbeschaltung](/assets/rk3572-hardware-20261119/guide-en-2-18.webp)](/assets/rk3572-hardware-20261119/guide-en-2-18.webp)
 
 *eMMC-Referenzbeschaltung*
 
@@ -60,11 +60,11 @@ Der Leitfaden nennt UFS 2.0/2.1/2.2/3.0/3.1, nicht UFS 4.0. VCCIO7 für RSTN und
 | 2.1 / 2.2 | 3.3 V | — | 1.8 V |
 | 3.0 / 3.1 | 2.5 / 3.3 V | 1.2 V | — |
 
-[![UFS-I/O und Versorgungsdomänen](/assets/rk3572-hardware-20261119/guide-en-2-20.png)](/assets/rk3572-hardware-20261119/guide-en-2-20.png)
+[![UFS-I/O und Versorgungsdomänen](/assets/rk3572-hardware-20261119/guide-en-2-20.webp)](/assets/rk3572-hardware-20261119/guide-en-2-20.webp)
 
 *UFS-I/O und Versorgungsdomänen*
 
-[![UFS-Referenzbeschaltung](/assets/rk3572-hardware-20261119/guide-en-2-22.png)](/assets/rk3572-hardware-20261119/guide-en-2-22.png)
+[![UFS-Referenzbeschaltung](/assets/rk3572-hardware-20261119/guide-en-2-22.webp)](/assets/rk3572-hardware-20261119/guide-en-2-22.webp)
 
 *UFS-Referenzbeschaltung*
 
@@ -72,11 +72,11 @@ TX/RX werden direkt verbunden. REFCLK erhält 0 Ω am SoC und einen optionalen K
 
 ## 4. FSPI: Chip-Select-Pull-ups nicht vergessen
 
-[![FSPI0-Referenz mit vier Datenleitungen](/assets/rk3572-hardware-20261119/guide-en-2-24.png)](/assets/rk3572-hardware-20261119/guide-en-2-24.png)
+[![FSPI0-Referenz mit vier Datenleitungen](/assets/rk3572-hardware-20261119/guide-en-2-24.webp)](/assets/rk3572-hardware-20261119/guide-en-2-24.webp)
 
 *FSPI0-Referenz mit vier Datenleitungen*
 
-[![FSPI1-Referenz mit vier Datenleitungen](/assets/rk3572-hardware-20261119/guide-en-2-25.png)](/assets/rk3572-hardware-20261119/guide-en-2-25.png)
+[![FSPI1-Referenz mit vier Datenleitungen](/assets/rk3572-hardware-20261119/guide-en-2-25.webp)](/assets/rk3572-hardware-20261119/guide-en-2-25.webp)
 
 *FSPI1-Referenz mit vier Datenleitungen*
 

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Le programme visuel Rockchip, qui produit en continu 30 FPS, est tout à fait possible d'afficher la scène il y a des centaines de millisecondes. Les alarmes ou les éléments d'interaction homme-machine doivent être comptés depuis le moment de leur collecte jusqu'au moment où les résultats sont affichés ou le message est envoyé.
@@ -43,7 +43,7 @@ L'aperçu en temps réel peut prendre en premier la dernière image. Les tâches
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Rockchip RKNN Model Zoo](https://github.com/airockchip/rknn_model_zoo)

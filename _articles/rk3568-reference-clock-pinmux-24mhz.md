@@ -14,8 +14,8 @@ tags:
 - RK3568
 - CLK_WIFI
 - Pinmux
-image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.png
-social_image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.png
+image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.webp
+social_image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.webp
 social_image_alt: Trace the clock from its provider through the pin mux to the peripheral input.
 ---
 
@@ -33,7 +33,7 @@ grep -iE 'wifi|clkout|cifout' clk/clk_summary
 grep -iE 'wifi|clkout|cifout' pinctrl/*/pinmux-pins
 ```
 
-![Trace the clock from its provider through the pin mux to the peripheral input.](/assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.png)
+![Trace the clock from its provider through the pin mux to the peripheral input.](/assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.webp)
 
 *Trace the clock from its provider through the pin mux to the peripheral input.*
 

@@ -13,8 +13,8 @@ tags:
 - Android
 - ramoops
 - pstore
-image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png
-social_image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png
+image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp
+social_image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp
 social_image_alt: Erhaltene Absturzaufzeichnung und Protokoll des neuen Kernels auf getrennten Zeitachsen
 ---
 
@@ -33,7 +33,7 @@ adb shell ls -la /sys/fs/pstore
 adb pull /sys/fs/pstore ./pstore-capture
 ```
 
-![Erhaltene Absturzaufzeichnung und Protokoll des neuen Kernels auf getrennten Zeitachsen](/assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png)
+![Erhaltene Absturzaufzeichnung und Protokoll des neuen Kernels auf getrennten Zeitachsen](/assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp)
 
 ## Ein leeres Verzeichnis bewerten
 

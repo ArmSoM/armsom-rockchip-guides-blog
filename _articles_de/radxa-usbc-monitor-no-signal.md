@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Bei der Auswahl eines tragbaren Bildschirms für die ROCK-Serie oder ArmSoM müssen Sie prüfen, ob der Anschluss auf der Platine Videos ausgeben kann, ob der Bildschirm den entsprechenden Modus akzeptieren kann und wie beide Seiten mit Strom versorgt werden. Allein aus dem Aussehen der Fuge kann man keine Rückschlüsse ziehen.
@@ -33,7 +33,7 @@ Tragen Sie den verwendeten Platinenanschluss, das Bildschirmmodell, das Kabel, d
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Hardware-Schnittstelle der Radxa ROCK 5B-Serie](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

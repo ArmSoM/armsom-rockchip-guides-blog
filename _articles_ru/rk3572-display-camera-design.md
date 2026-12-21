@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-98.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-98.webp
 ---
 
 ## Область применения
@@ -34,11 +34,11 @@ RK3572 имеет две группы MIPI D-PHY CSI RX версии 1.2, до 2
 | CSI2 D0/D1 | CSI2 D0/D1 + CLK2 |
 | CSI2 D2/D3 | CSI3 D0/D1 + CLK3 |
 
-[![Распределение линий CSI0/CSI1](/assets/rk3572-hardware-20261119/guide-en-2-95.png)](/assets/rk3572-hardware-20261119/guide-en-2-95.png)
+[![Распределение линий CSI0/CSI1](/assets/rk3572-hardware-20261119/guide-en-2-95.webp)](/assets/rk3572-hardware-20261119/guide-en-2-95.webp)
 
 *Распределение линий CSI0/CSI1*
 
-[![Распределение линий CSI2/CSI3](/assets/rk3572-hardware-20261119/guide-en-2-96.png)](/assets/rk3572-hardware-20261119/guide-en-2-96.png)
+[![Распределение линий CSI2/CSI3](/assets/rk3572-hardware-20261119/guide-en-2-96.webp)](/assets/rk3572-hardware-20261119/guide-en-2-96.webp)
 
 *Распределение линий CSI2/CSI3*
 
@@ -54,7 +54,7 @@ CIF поддерживает BT.601 RAW 8/10/12-bit и YCbCr422 8-bit, BT.656 8-
 
 ## 4. Выходы VOP и MUX HDMI/eDP
 
-[![VOP и интерфейсы дисплеев](/assets/rk3572-hardware-20261119/guide-en-2-98.png)](/assets/rk3572-hardware-20261119/guide-en-2-98.png)
+[![VOP и интерфейсы дисплеев](/assets/rk3572-hardware-20261119/guide-en-2-98.webp)](/assets/rk3572-hardware-20261119/guide-en-2-98.webp)
 
 *VOP и интерфейсы дисплеев*
 
@@ -62,15 +62,15 @@ HDMI и eDP используют общий Combo PHY и не являются �
 
 ## 5. HDMI: REXT, ёмкости и смещение TMDS
 
-[![Опорный резистор HDMI REXT](/assets/rk3572-hardware-20261119/guide-en-2-100.png)](/assets/rk3572-hardware-20261119/guide-en-2-100.png)
+[![Опорный резистор HDMI REXT](/assets/rk3572-hardware-20261119/guide-en-2-100.webp)](/assets/rk3572-hardware-20261119/guide-en-2-100.webp)
 
 *Опорный резистор HDMI REXT*
 
-[![Развязка дифференциальных линий HDMI](/assets/rk3572-hardware-20261119/guide-en-2-101.png)](/assets/rk3572-hardware-20261119/guide-en-2-101.png)
+[![Развязка дифференциальных линий HDMI](/assets/rk3572-hardware-20261119/guide-en-2-101.webp)](/assets/rk3572-hardware-20261119/guide-en-2-101.webp)
 
 *Развязка дифференциальных линий HDMI*
 
-[![Смещение TMDS и ключи](/assets/rk3572-hardware-20261119/guide-en-2-102.png)](/assets/rk3572-hardware-20261119/guide-en-2-102.png)
+[![Смещение TMDS и ключи](/assets/rk3572-hardware-20261119/guide-en-2-102.webp)](/assets/rk3572-hardware-20261119/guide-en-2-102.webp)
 
 *Смещение TMDS и ключи*
 
@@ -78,11 +78,11 @@ REXT подключается к земле через 8.2 kΩ, 1% возле So
 
 ## 6. Согласование управляющих уровней HDMI
 
-[![Развязка CEC](/assets/rk3572-hardware-20261119/guide-en-2-107.png)](/assets/rk3572-hardware-20261119/guide-en-2-107.png)
+[![Развязка CEC](/assets/rk3572-hardware-20261119/guide-en-2-107.webp)](/assets/rk3572-hardware-20261119/guide-en-2-107.webp)
 
 *Развязка CEC*
 
-[![Преобразование уровней DDC](/assets/rk3572-hardware-20261119/guide-en-2-108.png)](/assets/rk3572-hardware-20261119/guide-en-2-108.png)
+[![Преобразование уровней DDC](/assets/rk3572-hardware-20261119/guide-en-2-108.webp)](/assets/rk3572-hardware-20261119/guide-en-2-108.webp)
 
 *Преобразование уровней DDC*
 
@@ -90,11 +90,11 @@ HPD согласуйте с выбранным VCCIO6 или PMUIO1. CEC исп�
 
 ## 7. eDP, DSI и управление панелью
 
-[![Развязка основного канала eDP](/assets/rk3572-hardware-20261119/guide-en-2-110.png)](/assets/rk3572-hardware-20261119/guide-en-2-110.png)
+[![Развязка основного канала eDP](/assets/rk3572-hardware-20261119/guide-en-2-110.webp)](/assets/rk3572-hardware-20261119/guide-en-2-110.webp)
 
 *Развязка основного канала eDP*
 
-[![Опорное подключение eDP AUX](/assets/rk3572-hardware-20261119/guide-en-2-111.png)](/assets/rk3572-hardware-20261119/guide-en-2-111.png)
+[![Опорное подключение eDP AUX](/assets/rk3572-hardware-20261119/guide-en-2-111.webp)](/assets/rk3572-hardware-20261119/guide-en-2-111.webp)
 
 *Опорное подключение eDP AUX*
 

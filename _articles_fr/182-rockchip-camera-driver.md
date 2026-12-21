@@ -1156,15 +1156,15 @@ Le démarrage rapide du capteur minimise la puissance, l'initialisation et le te
 
 RK RV1103, RV1103B/RV1106B, RV1126B et les hôtes associés contiennent un noyau de MCU RISC-V haute performance. Certaines parties de ISP AE/AWB fonctionnent dessus, aidant à l'initialisation de la caméra ARM/ISP et à la convergence rapide de l'image. Alors que Linux démarre après la mise en marche, le MCU converge simultanément avec AE et détermine le mode jour/nuit. Lorsque le pilote ISP du noyau enregistre, le capteur utilise les paramètres d'exposition et d'image calculés par MCU pour produire un premier cadre valide de qualité largement convergente. Débit de base:
 
-![Chiffre technique de source chinoise](/assets/localized/figures/en/e5dc69166c87849421fd.png)
+![Chiffre technique de source chinoise](/assets/localized/figures/en/e5dc69166c87849421fd.webp)
 
 Convergence rapide d'images assistée par MCU :
 
-![Chiffre technique de source chinoise](/assets/localized/figures/en/a24e3a152f92e27a7717.png)
+![Chiffre technique de source chinoise](/assets/localized/figures/en/a24e3a152f92e27a7717.webp)
 
 Débit d'entrée de flux au stade ARM:
 
-![Chiffre technique de source chinoise](/assets/localized/figures/en/864bf4211554cc1c5b99.png)
+![Chiffre technique de source chinoise](/assets/localized/figures/en/864bf4211554cc1c5b99.webp)
 
 ### 4.2 Changements de pilote {#42-driver-changes}
 
@@ -1957,11 +1957,11 @@ AOV (Always On Video) utilise des cycles de veille/éveil pour l'enregistrement 
 
 Trois scénarios : taux normal d'images pour l'aperçu à distance, les événements PIR ou la détection de personnes, nécessitant l'enregistrement/réseautage ; taux bas d'images AOV en ralenti avec une batterie suffisante, enregistrement du flux principal et maintien en vie Wi-Fi/4G ; maintien en vie de faible puissance en ralenti avec une batterie basse, alimentation en courant du SoC pendant que Wi-Fi/4G reste en vie.
 
-![Chiffre technique de source chinoise](/assets/localized/figures/en/0eec9b0e9e4369e29905.png)
+![Chiffre technique de source chinoise](/assets/localized/figures/en/0eec9b0e9e4369e29905.webp)
 
 #### 5.1.2 Flux de travail {#512-workflow}
 
-![Chiffre technique de source chinoise](/assets/localized/figures/en/58f57044b8e4bf6bb629.png)
+![Chiffre technique de source chinoise](/assets/localized/figures/en/58f57044b8e4bf6bb629.webp)
 
 #### 5.1.3 Concepts {#513-concepts}
 

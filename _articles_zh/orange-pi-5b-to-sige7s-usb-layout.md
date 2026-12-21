@@ -14,7 +14,7 @@ tags:
 - 香橙派
 - Sige7S
 - RK3588S
-image: /assets/rk3588s/sige7s.png
+image: /assets/rk3588s/sige7s.webp
 ---
 
 扫码器、相机和 USB 盘各自单独能用，并不能预测三者同时工作。换板前应该画出实际使用的端口和上行拓扑。
@@ -40,7 +40,7 @@ journalctl -k -b
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7S](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S](/assets/rk3588s/sige7s.webp)
 
 - [ArmSoM Sige7S 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7s) · [Sige7S 产品页](https://www.armsom.org/sige7s)
 - [Orange Pi 5B 官方板级配置](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

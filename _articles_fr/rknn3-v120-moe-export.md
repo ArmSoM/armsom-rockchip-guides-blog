@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-moe-export-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-moe-export-en.png
+image: /assets/rknn3-v120/rknn3-v120-moe-export-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-moe-export-en.webp
 social_image_alt: 'Exportation de modèle MoE : Inspecter la structure experte → Vérifier la mise en page du poids → Valider un calque → Valider le modèle et l''appareil'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ Le Ministère de l'environnement sépare les experts utilisés pour un calcul de
 
 > Il s'agit d'un guide original d'interprétation et de mise en oeuvre technique basé sur la documentation officielle. Ce workflow n'a pas été vérifié sur le matériel ArmSoM. Correspond à la puce cible, SDK, Runtime, pilote et firmware avant le déploiement.
 
-[![Exportation de modèle MoE : Inspecter la structure experte → Vérifier la mise en page du poids → Valider un calque → Valider le modèle et l'appareil](/assets/rknn3-v120/rknn3-v120-moe-export-en.png)](/assets/rknn3-v120/rknn3-v120-moe-export-en.svg)
+[![Exportation de modèle MoE : Inspecter la structure experte → Vérifier la mise en page du poids → Valider un calque → Valider le modèle et l'appareil](/assets/rknn3-v120/rknn3-v120-moe-export-en.webp)](/assets/rknn3-v120/rknn3-v120-moe-export-en.svg)
 
 *Exemple de flux de travail original ArmSoM; il ne représente pas les résultats des tests matériels. Ouvrez l'image pour sa version vectorisée.*
 

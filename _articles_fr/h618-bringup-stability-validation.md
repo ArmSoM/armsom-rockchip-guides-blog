@@ -13,7 +13,7 @@ tags:
 - H618
 - conception matérielle
 - Allwinner
-image: /assets/localized/figures/en/61f64d99e36d50511c40.png
+image: /assets/localized/figures/en/61f64d99e36d50511c40.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -57,9 +57,9 @@ cat /sys/kernel/debug/cpufreq_table
 
 Ces captures de pages de référence conservent les étiquettes de figures chinoises originales. Aucune édition correspondante en anglais n'a été trouvée; les quatre langues utilisent les originaux chinois. Les paramètres et les étapes du texte restent copiables; capture la vérification de support. Les numéros de page sont des pages PDF physiques.
 
-[![H618 apporte et stabilité: programmation, DDR et isolement des défauts · H618-18 · PDF 8](/assets/localized/figures/en/61f64d99e36d50511c40.png)](/assets/localized/figures/en/61f64d99e36d50511c40.png)
+[![H618 apporte et stabilité: programmation, DDR et isolement des défauts · H618-18 · PDF 8](/assets/localized/figures/en/61f64d99e36d50511c40.webp)](/assets/localized/figures/en/61f64d99e36d50511c40.webp)
 
-[![H618 apporte et stabilité : programmation, DDR et isolement des défauts · H618-12 · PDF 10](/assets/localized/figures/en/7c47a206885029fb7a4d.png)](/assets/localized/figures/en/7c47a206885029fb7a4d.png)
+[![H618 apporte et stabilité : programmation, DDR et isolement des défauts · H618-12 · PDF 10](/assets/localized/figures/en/7c47a206885029fb7a4d.webp)](/assets/localized/figures/en/7c47a206885029fb7a4d.webp)
 
 ## Choisir une plateforme ArmSoM {#choosing-an-armsom-platform}
 

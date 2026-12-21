@@ -434,7 +434,7 @@ RGMII インターフェイスには Delayline の設定が必要です。一般
 
 <!-- Source EN PDF p.11, unit 45 -->
 
-![MAC-to-MAC TXC/TXD フェーズ波形 — ソース EN PDF p.11](/docs/rockchip-mac-to-mac/assets/en-p11-figure1.png)
+![MAC-to-MAC TXC/TXD フェーズ波形 — ソース EN PDF p.11](/docs/rockchip-mac-to-mac/assets/en-p11-figure1.webp)
 
 *MAC-to-MAC TXC/TXD 位相波形 — ソース EN PDF p.11.*
 

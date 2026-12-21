@@ -14,7 +14,7 @@ tags:
 - V4L2
 - interlaced
 image: /assets/engineering-notes-20261208/bt656-interlaced-field-order-capture.webp
-social_image: /assets/engineering-notes-20261208/bt656-interlaced-field-order-capture-share.png
+social_image: /assets/engineering-notes-20261208/bt656-interlaced-field-order-capture-share.webp
 social_image_alt: Positions d’un repère mobile dans l’ordre chronologique et après inversion de chaque paire
 ---
 

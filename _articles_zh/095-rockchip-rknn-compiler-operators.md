@@ -23056,7 +23056,7 @@ SRC支持:float32/bool/int8/float16/int32/int64DST支持:float32/int8/int32/floa
 
 
 
-![模型输入对齐限制配图（中文稿对应位置） — PDF p.336](/assets/localized/figures/en/85f42851d9d874b5dd37.png)
+![模型输入对齐限制配图（中文稿对应位置） — PDF p.336](/assets/localized/figures/en/85f42851d9d874b5dd37.webp)
 
 原图可编辑转录（合并单元格展开）：
 
@@ -23098,7 +23098,7 @@ SRC支持:float32/bool/int8/float16/int32/int64DST支持:float32/int8/int32/floa
 
 
 
-![模型输入对齐限制配图（中文稿对应位置） — PDF p.336](/assets/localized/figures/en/2a7c1f30c3316aa240d1.png)
+![模型输入对齐限制配图（中文稿对应位置） — PDF p.336](/assets/localized/figures/en/2a7c1f30c3316aa240d1.webp)
 
 原图可编辑转录（合并单元格展开）：
 
@@ -23140,7 +23140,7 @@ SRC支持:float32/bool/int8/float16/int32/int64DST支持:float32/int8/int32/floa
 
 
 
-![模型输入对齐限制配图（中文稿对应位置） — PDF p.337](/assets/localized/figures/en/a61bc1b0f37af0f1f9d3.png)
+![模型输入对齐限制配图（中文稿对应位置） — PDF p.337](/assets/localized/figures/en/a61bc1b0f37af0f1f9d3.webp)
 
 原图可编辑转录（合并单元格展开）：
 
@@ -23168,7 +23168,7 @@ SRC支持:float32/bool/int8/float16/int32/int64DST支持:float32/int8/int32/floa
 
 
 
-![模型输入对齐限制配图（中文稿对应位置） — PDF p.337](/assets/localized/figures/en/394e7c34a5da8203e145.png)
+![模型输入对齐限制配图（中文稿对应位置） — PDF p.337](/assets/localized/figures/en/394e7c34a5da8203e145.webp)
 
 原图可编辑转录（合并单元格展开）：
 
@@ -23210,7 +23210,7 @@ SRC支持:float32/bool/int8/float16/int32/int64DST支持:float32/int8/int32/floa
 
 
 
-![模型输入对齐限制配图（中文稿对应位置） — PDF p.338](/assets/localized/figures/en/f723083815c331ab90c5.png)
+![模型输入对齐限制配图（中文稿对应位置） — PDF p.338](/assets/localized/figures/en/f723083815c331ab90c5.webp)
 
 原图可编辑转录（合并单元格展开）：
 
@@ -23252,7 +23252,7 @@ SRC支持:float32/bool/int8/float16/int32/int64DST支持:float32/int8/int32/floa
 
 
 
-![模型输入对齐限制配图（中文稿对应位置） — PDF p.338](/assets/localized/figures/en/70c5cafa78135d00a04a.png)
+![模型输入对齐限制配图（中文稿对应位置） — PDF p.338](/assets/localized/figures/en/70c5cafa78135d00a04a.webp)
 
 原图可编辑转录（合并单元格展开）：
 
@@ -23279,7 +23279,7 @@ SRC支持:float32/bool/int8/float16/int32/int64DST支持:float32/int8/int32/floa
 
 
 
-![模型输入对齐限制配图（中文稿对应位置） — PDF p.338](/assets/localized/figures/en/f957368a35e3364eb67f.png)
+![模型输入对齐限制配图（中文稿对应位置） — PDF p.338](/assets/localized/figures/en/f957368a35e3364eb67f.webp)
 
 原图可编辑转录（合并单元格展开）：
 

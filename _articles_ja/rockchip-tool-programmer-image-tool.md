@@ -64,7 +64,7 @@ translation_method: machine-assisted; editorial review pending
 Windows のソーススクリーンショットは、`-2` が 1 つのページで 2k のデータを意味し、`-p 4` を 2 KB の物理的なページに変更しないことを確認します。 コピー可能な転写は以下のとおりです。 SYNOPSIS は、OPTIONS よりも少ないオプションをリストします。そのソースの差が保持されます。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/454e7646c90d/p01-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/454e7646c90d/p01-f01.png" alt="programmer_image_toolコマンドヘルプ" width="894" height="422" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/454e7646c90d/p01-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/454e7646c90d/p01-f01.webp" alt="programmer_image_toolコマンドヘルプ" width="894" height="422" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図1:programmer_image_toolコマンドヘルプ</strong></figcaption>
 </figure>
 
@@ -92,7 +92,7 @@ OPTIONS:
 ```
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/47ce51e919d3/p01-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/47ce51e919d3/p01-f01.png" alt="入力形式とidblockオプション" width="1026" height="526" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/47ce51e919d3/p01-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/47ce51e919d3/p01-f01.webp" alt="入力形式とidblockオプション" width="1026" height="526" style="width:100%;max-width:1026px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図2:入力形式とidblockオプション</strong></figcaption>
 </figure>
 

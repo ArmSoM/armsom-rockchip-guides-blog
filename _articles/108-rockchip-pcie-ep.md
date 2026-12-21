@@ -39,7 +39,7 @@ PCIe Boot is the PCIe firmware-loading logic integrated into ROM code. It perfor
 
 <!-- Source PDF p.6 -->
 
-![Chinese source flowchart, page 6](/docs/rockchip-pcie-ep/assets/cn-p006-figure-01.png)
+![Chinese source flowchart, page 6](/docs/rockchip-pcie-ep/assets/cn-p006-figure-01.webp)
 
 *Chinese source flowchart, page 6*
 
@@ -51,7 +51,7 @@ Flash Boot is the RK SOC SPI Flash boot scheme. On top of SPI Flash Boot, the Lo
 
 <!-- Source PDF p.7 -->
 
-![Chinese source flowchart, page 7](/docs/rockchip-pcie-ep/assets/cn-p007-figure-01.png)
+![Chinese source flowchart, page 7](/docs/rockchip-pcie-ep/assets/cn-p007-figure-01.webp)
 
 *Chinese source flowchart, page 7*
 
@@ -67,7 +67,7 @@ Flash Boot is the RK SOC SPI Flash boot scheme. In its Loader stage, PCIe Bin pr
 
 later-stage firmware is loaded. See Rockchip_Developer_Guide_Dual_Storage_CN.pdf for details. The flowchart follows.
 
-![Chinese source flowchart, page 8](/docs/rockchip-pcie-ep/assets/cn-p008-figure-01.png)
+![Chinese source flowchart, page 8](/docs/rockchip-pcie-ep/assets/cn-p008-figure-01.webp)
 
 *Chinese source flowchart, page 8*
 
@@ -79,7 +79,7 @@ Common Boot is the general RK SOC boot scheme: PCIe initialization and enumerati
 
 <!-- Source PDF p.9 -->
 
-![Chinese source flowchart, page 9](/docs/rockchip-pcie-ep/assets/cn-p009-figure-01.png)
+![Chinese source flowchart, page 9](/docs/rockchip-pcie-ep/assets/cn-p009-figure-01.webp)
 
 *Chinese source flowchart, page 9*
 

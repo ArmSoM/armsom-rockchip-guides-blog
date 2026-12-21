@@ -13,8 +13,8 @@ tags:
 - RK3572
 - BGA
 - PCB
-image: /assets/rk3572-datasheet/marking-top.png
-social_image: /assets/rk3572-datasheet/marking-top.png
+image: /assets/rk3572-datasheet/marking-top.webp
+social_image: /assets/rk3572-datasheet/marking-top.webp
 social_image_alt: RK3572 手册中的芯片表面标记和封装顶视图
 ---
 
@@ -24,7 +24,7 @@ social_image_alt: RK3572 手册中的芯片表面标记和封装顶视图
 
 图 2-1 用于识别芯片表面标记，图 2-2 给出封装顶视方向，图 2-3 则从焊球一侧观察。把三个图号和观察方向写在校对记录里。图 2-4 侧视图中的 A1 是尺寸代号，此处没有给出球位坐标。
 
-![RK3572 手册中的芯片表面标记和封装顶视图](/assets/rk3572-datasheet/marking-top.png)
+![RK3572 手册中的芯片表面标记和封装顶视图](/assets/rk3572-datasheet/marking-top.webp)
 
 ## 用三个点核对 CAD
 
@@ -32,7 +32,7 @@ social_image_alt: RK3572 手册中的芯片表面标记和封装顶视图
 
 本文图号对应 V1.0。若项目封装库依据 V1.1 或更新版本建库，把目标版本的封装图、引脚表以及变更记录作为签核依据，保留这套三点核对方法。
 
-![RK3572 焊球底视图与侧视机械尺寸图](/assets/rk3572-datasheet/package-bottom-side.png)
+![RK3572 焊球底视图与侧视机械尺寸图](/assets/rk3572-datasheet/package-bottom-side.webp)
 
 ## 给贴片厂什么资料？
 

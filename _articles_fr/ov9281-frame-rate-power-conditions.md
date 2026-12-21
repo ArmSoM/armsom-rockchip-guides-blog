@@ -14,7 +14,7 @@ tags:
 - CSI-2
 - RAW10
 image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions.webp
-social_image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions-share.png
+social_image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions-share.webp
 social_image_alt: Charge utile RAW10 du capteur OV9281 à pleine résolution sur deux voies CSI-2
 ---
 

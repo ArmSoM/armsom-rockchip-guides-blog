@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Utilisez ONNX, des échantillons d'étalonnage et des scripts de conversion comme ressources sources pour enregistrer des résultats de conversion sans ambiguïté pour chaque cible. De cette manière, le modèle de détection transmis sur Sige7 peut être transplanté sur Sige5 de manière ordonnée.
@@ -33,7 +33,7 @@ Enregistrez l'identification de la carte cible et le résumé du modèle dans la
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p258.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p258.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -55,7 +55,7 @@ SoC ボード設計については、中国語および英語の RK3576 ハー�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576 ESDおよびEMI:コネクターの排出、リセット免除および生産の検討 ·5-1](/assets/rk3576-hardware-series-2/rk3576-en-p258.png)](/assets/rk3576-hardware-series-2/rk3576-en-p258.png)
+[![RK3576 ESDおよびEMI:コネクターの排出、リセット免除および生産の検討 ·5-1](/assets/rk3576-hardware-series-2/rk3576-en-p258.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p258.webp)
 
 オリジナル・PDF 258・5-1
 

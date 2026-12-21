@@ -10,14 +10,14 @@ author: "ArmSoM Editorial"
 category: "projects"
 products: ["Sige7"]
 tags: ["ArmSoM", "Sige7", "RK3588", "Linux", "Community", "NAS", "Edge AI"]
-image: "/assets/rk3588/sige7.png"
+image: "/assets/rk3588/sige7.webp"
 ---
 
 Choosing a single-board computer eventually comes down to practical questions: can it connect the required peripherals, run a suitable operating system and provide useful information when something goes wrong? Public discussion, clear documentation and working projects deserve attention alongside hardware specifications.
 
 ArmSoM Sige7 brings RK3588 computing, networking and storage connections together on a compact board. This article uses community discussion as a starting point for planning a Linux project, with the existing ArmSoMNAS user story as a concrete example.
 
-![Official ArmSoM Sige7 product illustration](/assets/rk3588/sige7.png)
+![Official ArmSoM Sige7 product illustration](/assets/rk3588/sige7.webp)
 
 *Official Sige7 product artwork. Check the documentation for your hardware revision and configuration.*
 
@@ -43,7 +43,7 @@ Interface rates and compute specifications help shortlist platforms. Application
 
 Our published **ArmSoMNAS user story** shows a developer project combining Sige7 with dual NVMe expansion, a UPS, an OLED and a modular enclosure to build a portable network-storage prototype.
 
-![ArmSoMNAS user prototype connected to a display and keyboard](/assets/armsomnas-case/compact-desktop.png)
+![ArmSoMNAS user prototype connected to a display and keyboard](/assets/armsomnas-case/compact-desktop.webp)
 
 *Photo from the published ArmSoMNAS user story. The expansion modules and enclosure belong to that project; they are not standard Sige7 accessories or Jeff's test setup.*
 

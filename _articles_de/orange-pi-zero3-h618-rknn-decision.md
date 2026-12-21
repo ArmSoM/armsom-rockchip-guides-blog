@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Als Migrationsressourcen können bereits ausgeführtes Kameralesen, Nachrichtenberichte und Webseitenanzeige verwendet werden, und der RKNN-Link für Rockchip NPU muss auf Hardware platziert werden, die die Toolkette unterstützt. Schauen wir uns zunächst an, welcher Schritt des bestehenden Verfahrens am zeitaufwändigsten ist.
@@ -33,7 +33,7 @@ Wählen Sie die tatsächliche Laufzeit, Bildrate und Stromversorgungsbedingungen
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Offizielle Konfiguration auf Platinenebene des Orange Pi Zero 3](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepizero3.conf)

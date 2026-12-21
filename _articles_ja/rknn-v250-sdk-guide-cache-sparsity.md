@@ -124,7 +124,7 @@ int rknn_mem_sync(rknn_context context, rknn_tensor_mem* mem, rknn_mem_sync_mode
 
 トレーニングステージ中にユーザ定義の方法でモデル重量をスパース(0に設定)します。 特定の方法は4:2入力方向の間隔を、4:2出力方向の間隔をあけること、4:4入力および出力の間隔を合わせます、16:4出力および入出力の間隔を差します。 4:2入力方向の分化の実装原理は、モデル重量の入力方向に沿って図4-9に示されています。各4連続値の2つが選択され、ゼロに設定されます。 型式重量の指定方向が4列でないと、パディング操作が行われることに注意して下さい。
 
-![図4-9 4:2 入力方向 間隔 主義図](/assets/images/rknn-v250/sdk-guide/en/p130-figure-01.png)
+![図4-9 4:2 入力方向 間隔 主義図](/assets/images/rknn-v250/sdk-guide/en/p130-figure-01.webp)
 
 図4-9 4:2 入力方向 間隔 主義図
 
@@ -226,11 +226,11 @@ C API でデプロイするときは、まず RKNN-Toolkit2 を使用して、co
 
 推論のために Python コードを使うと、RKNN オブジェクトをビルドするときに動詞=True を設定して、各レイヤーの間隔を出力するログを有効にできます。C API をインフェレンスに使用すると、環境変数 RKNN_LOG_LEVEL=4 を設定し、各レイヤーのスパース状態を出力するログを有効にします。 ログ情報は、以下の通りです。
 
-![図4-10 4:2入力方向のスパースフィケーションPython印刷ログ](/assets/images/rknn-v250/sdk-guide/en/p132-figure-01.png)
+![図4-10 4:2入力方向のスパースフィケーションPython印刷ログ](/assets/images/rknn-v250/sdk-guide/en/p132-figure-01.webp)
 
 図4-10 4:2入力方向のスパースフィケーションPython印刷ログ
 
-![図4-11 4:2入力方向のスパースレーションC API印刷ログ](/assets/images/rknn-v250/sdk-guide/en/p133-figure-01.png)
+![図4-11 4:2入力方向のスパースレーションC API印刷ログ](/assets/images/rknn-v250/sdk-guide/en/p133-figure-01.webp)
 
 図4-11 4:2入力方向のスパースレーションC API印刷ログ
 

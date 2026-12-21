@@ -14,8 +14,8 @@ tags:
 - RK3588
 - HDMI RX
 - V4L2
-image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png
-social_image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png
+image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp
+social_image: /assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp
 social_image_alt: Die Anwendung hält die Puffer 0 bis 3. Nach der Verarbeitung müssen sie zurück in die Warteschlange.
 ---
 
@@ -37,7 +37,7 @@ v4l2-ctl -d "$dev" --stream-mmap=4 --stream-poll \
   --stream-count=120 --stream-to=/dev/null
 ```
 
-![Die Anwendung hält die Puffer 0 bis 3. Nach der Verarbeitung müssen sie zurück in die Warteschlange.](/assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.png)
+![Die Anwendung hält die Puffer 0 bis 3. Nach der Verarbeitung müssen sie zurück in die Warteschlange.](/assets/fae-engineering-20261215/rk3588-w3-hdmi-in-v4l2-buffer-starvation-en.webp)
 
 *Die Anwendung hält die Puffer 0 bis 3. Nach der Verarbeitung müssen sie zurück in die Warteschlange.*
 

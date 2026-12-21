@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p184.png
+image: /assets/rk3588-hardware-series/rk3588-en-p184.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,15 +53,15 @@ SoCボードとキャリアのレビューのための中国および英語のRK
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588の積み重ねおよびfanout:HDIは穴を通る/3-1をversus](/assets/rk3588-hardware-series/rk3588-en-p184.png)](/assets/rk3588-hardware-series/rk3588-en-p184.png)
+[![RK3588の積み重ねおよびfanout:HDIは穴を通る/3-1をversus](/assets/rk3588-hardware-series/rk3588-en-p184.webp)](/assets/rk3588-hardware-series/rk3588-en-p184.webp)
 
 オリジナル・PDF 184・3-1
 
-[![RK3588の積み重ねおよびfanout:HDIは穴を通る・3-5をversus](/assets/rk3588-hardware-series/rk3588-en-p186.png)](/assets/rk3588-hardware-series/rk3588-en-p186.png)
+[![RK3588の積み重ねおよびfanout:HDIは穴を通る・3-5をversus](/assets/rk3588-hardware-series/rk3588-en-p186.webp)](/assets/rk3588-hardware-series/rk3588-en-p186.webp)
 
 オリジナル・PDF 186・3-5
 
-[![RK3588の積み重ねおよびfanout:HDIは穴を通る・3-9をversus](/assets/rk3588-hardware-series/rk3588-en-p188.png)](/assets/rk3588-hardware-series/rk3588-en-p188.png)
+[![RK3588の積み重ねおよびfanout:HDIは穴を通る・3-9をversus](/assets/rk3588-hardware-series/rk3588-en-p188.webp)](/assets/rk3588-hardware-series/rk3588-en-p188.webp)
 
 オリジナル・PDF 188・3-9
 

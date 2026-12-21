@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: ["Sige5"]
 tags: ["Armbian", "Sige5", "eMMC", "NVMe"]
-image: "/assets/rk3576/sige5.png"
-social_image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
+social_image: "/assets/rk3576/sige5.webp"
 social_image_alt: "ArmSoM Sige5 single-board computer"
 ---
 
 You insert a newly written microSD card, power up the Sige5 and find your old applications on the desktop. Start with the device mounted at `/`. A file manager listing the card or an SSD only proves Linux can see that device.
 
-![ArmSoM Sige5 single-board computer](/assets/rk3576/sige5.png)
+![ArmSoM Sige5 single-board computer](/assets/rk3576/sige5.webp)
 
 ## Trace the mounted filesystem
 

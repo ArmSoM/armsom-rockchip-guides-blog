@@ -17,13 +17,13 @@ tags:
 - Rockchip
 - デビアン
 - ユーチューブ
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![Armbian で CM5: 計算モジュールのプロトタイプからカスタム Linux デバイスへ](/assets/rk3576/cm5.png)
+![Armbian で CM5: 計算モジュールのプロトタイプからカスタム Linux デバイスへ](/assets/rk3576/cm5.webp)
 
 ※公式 ArmSoM 製品イメージ; 説明チップ機能がArmbianイメージで完全な加速サポートを確立しません。*
 

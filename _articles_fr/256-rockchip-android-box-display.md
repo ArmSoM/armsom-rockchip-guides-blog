@@ -29,7 +29,7 @@ Source:RK-SM-YF-504 V1.0.1,Chine. Cela couvre la résolution utilisateur, l'éch
 
 La plate-forme documentée Android8.1+ RK utilise DRM (Direct Rendering Manager). Interfaces supérieures configurent les paramètres DRM; HWC les applique finalement par libdrm. Le diagramme montre TVSetting → rkdisplay → HWC → libdrm → noyau.
 
-![Affichage du flux des paramètres](/docs/rockchip-android-box-display/images/display-flow.png)
+![Affichage du flux des paramètres](/docs/rockchip-android-box-display/images/display-flow.webp)
 
 Affichage des paramètres de flux - Figure source originale; PDF page 5 (CN).
 
@@ -62,7 +62,7 @@ DRM_MODE_FLAG_NVSYNC (1<<3)
 DRM_MODE_FLAG_INTERLACE (1<<4)
 ```
 
-![Définition du calendrier de résolution](/docs/rockchip-android-box-display/images/mode-timing.png)
+![Définition du calendrier de résolution](/docs/rockchip-android-box-display/images/mode-timing.webp)
 
 Définition du moment de la résolution - Figure source originale; PDF page 6 (CN).
 
@@ -91,11 +91,11 @@ Cet outil inspecte, stocke et exporte la partition. Source:device/rockchip/commo
 | -b | BCSH50,50,50,50 |
 | -R | 1 réinitialiser les paramètres de l'utilisateur seulement;2 réinitialiser la partition, y compris la sauvegarde |
 
-![Aide saveBaseParameter](/docs/rockchip-android-box-display/images/tool-help.png)
+![Aide saveBaseParameter](/docs/rockchip-android-box-display/images/tool-help.webp)
 
 Aide saveBaseParameter - Figure source originale; page 7 (CN) en format PDF.
 
-![Exemple de données de cloisonnement](/docs/rockchip-android-box-display/images/partition-dump.png)
+![Exemple de données de cloisonnement](/docs/rockchip-android-box-display/images/partition-dump.webp)
 
 Exemple de données de partition - Figure source originale; PDF page 8 (CN).
 
@@ -126,7 +126,7 @@ struct disp_info aux;
 
 main occupe la première plage d'adresses 8Ko;aux commence à offset8Ko. sizeof(disp_info) n'est pas 8Ko, donc lire/écrire les enregistrements séparément et rechercher8Ko avant l'accès auxiliaire. Le diagramme indique les étiquettes drm_display_mode52B,overscan12B,format4B,profondeur4B,caractère4B,hwc_inital_info140B,bcsh8B,réserve512B,lut_data6KB+4. Ce sont des étiquettes de diagramme source, pas un ABI vérifié: le lut_data montré a une taille de 16 bits et trois tableaux de 16 bits entrée1024, donc confirmer l'alignement/la mise en place par rapport aux en-têtes SDK réels.
 
-![Mise en page principale/aux de la partition](/docs/rockchip-android-box-display/images/partition-layout.png)
+![Mise en page principale/aux de la partition](/docs/rockchip-android-box-display/images/partition-layout.webp)
 
 Mise en page principale/aux - Figure source originale; page 9 (CN) en format PDF.
 
@@ -231,7 +231,7 @@ uint16_t lblue[1024];
 
 La seconde moitié commence à 512KB et conserve les paramètres initiaux pour la remise en service de l'usine. Le diagramme place main_backup et AUX_backup dans la première 16Ko de cette moitié, avec la même séparation8Ko.
 
-![Mise en page de sauvegarde](/docs/rockchip-android-box-display/images/backup-layout.png)
+![Mise en page de sauvegarde](/docs/rockchip-android-box-display/images/backup-layout.webp)
 
 Mise en page de sauvegarde - Figure source originale; page 11 (CN) en format PDF.
 

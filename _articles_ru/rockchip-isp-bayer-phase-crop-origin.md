@@ -14,8 +14,8 @@ tags:
 - Rockchip ISP
 - Bayer
 - RAW
-image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png
-social_image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png
+image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp
+social_image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp
 social_image_alt: Сдвиг RGGB на пиксель вправо или вниз даёт разные решётки Байера.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: Сдвиг RGGB на пиксель вправо или вни
 
 Пусть две первые строки исходника начинаются с RG и GB. После удаления первого столбца они начинаются с GR и BG: получается GRBG. Удаление только первой строки даёт GBRG, сдвиг на один по обеим осям — BGGR. Равный размер кадров не гарантирует одинаковую фазу.
 
-![Сдвиг RGGB на пиксель вправо или вниз даёт разные решётки Байера.](/assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png)
+![Сдвиг RGGB на пиксель вправо или вниз даёт разные решётки Байера.](/assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp)
 
 *Сдвиг RGGB на пиксель вправо или вниз даёт разные решётки Байера.*
 

@@ -14,8 +14,8 @@ tags:
 - RK3588
 - BGA
 - SMT
-image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.png
-social_image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.png
+image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.webp
+social_image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.webp
 social_image_alt: Coter séparément largeur, rayon et épaisseur.
 ---
 
@@ -33,7 +33,7 @@ V = A × t
 V(0.12) / V(0.10) = 1.20
 ```
 
-![Coter séparément largeur, rayon et épaisseur.](/assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.png)
+![Coter séparément largeur, rayon et épaisseur.](/assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.webp)
 
 *Coter séparément largeur, rayon et épaisseur.*
 

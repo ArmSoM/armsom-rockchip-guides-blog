@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.webp"
 social_image_alt: "Жизненный цикл C Runtime: Создать контекст → Загрузить модель → Выполнить и синхронизировать → Освободить по зависимостям"
 ---
 
@@ -20,7 +20,7 @@ social_image_alt: "Жизненный цикл C Runtime: Создать кон�
 
 > Это авторское техническое объяснение и рекомендации по внедрению на основе официальной документации. Этот процесс не проверялся на оборудовании ArmSoM. Перед внедрением согласуйте целевой чип, SDK, Runtime, драйвер и прошивку.
 
-[![Жизненный цикл C Runtime: Создать контекст → Загрузить модель → Выполнить и синхронизировать → Освободить по зависимостям](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png)](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.svg)
+[![Жизненный цикл C Runtime: Создать контекст → Загрузить модель → Выполнить и синхронизировать → Освободить по зависимостям](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.webp)](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.svg)
 
 *Оригинальная схема ArmSoM: порядок работы, а не результаты аппаратных испытаний. Нажмите для открытия векторной версии.*
 

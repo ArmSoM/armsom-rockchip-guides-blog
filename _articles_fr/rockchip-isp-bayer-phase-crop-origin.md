@@ -14,8 +14,8 @@ tags:
 - Rockchip ISP
 - Bayer
 - RAW
-image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png
-social_image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png
+image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp
+social_image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp
 social_image_alt: À partir de RGGB, un décalage d’un pixel vers la droite ou vers le bas donne deux matrices différentes.
 ---
 
@@ -27,7 +27,7 @@ Avec le même capteur, la même exposition et le même éclairage, comparez deux
 
 Si les deux premières lignes commencent par RG et GB, le retrait de la première colonne les fait commencer par GR et BG, soit GRBG. Enlever seulement la première ligne donne GBRG ; décaler les deux axes d’un pixel donne BGGR. Des images de mêmes dimensions peuvent donc avoir des phases différentes.
 
-![À partir de RGGB, un décalage d’un pixel vers la droite ou vers le bas donne deux matrices différentes.](/assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png)
+![À partir de RGGB, un décalage d’un pixel vers la droite ou vers le bas donne deux matrices différentes.](/assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.webp)
 
 *À partir de RGGB, un décalage d’un pixel vers la droite ou vers le bas donne deux matrices différentes.*
 

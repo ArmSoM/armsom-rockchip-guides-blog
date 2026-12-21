@@ -14,8 +14,8 @@ tags:
 - VQE
 - AGC
 - Audio
-image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png
+image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.webp
 social_image_alt: Drei feste Zeitfenster trennen Nahbesprechung, Pausenrauschen und leise Sprache.
 ---
 
@@ -36,7 +36,7 @@ for f in raw.wav agc-a.wav agc-b.wav; do
 done
 ```
 
-![Drei feste Zeitfenster trennen Nahbesprechung, Pausenrauschen und leise Sprache.](/assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png)
+![Drei feste Zeitfenster trennen Nahbesprechung, Pausenrauschen und leise Sprache.](/assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.webp)
 
 *Drei feste Zeitfenster trennen Nahbesprechung, Pausenrauschen und leise Sprache.*
 

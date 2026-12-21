@@ -56,7 +56,7 @@ Hinweis: Typ und Position des Datenanschlusses können je nach Produktionscharge
 
 RK3562-Entwicklungsboard:
 
-![Abbildung der englischen Quelle · PDF 8](/assets/images/rknn-v250/sdkquick/en/p008-figure-01.png)
+![Abbildung der englischen Quelle · PDF 8](/assets/images/rknn-v250/sdkquick/en/p008-figure-01.webp)
 
 *Abbildung der englischen Quelle · PDF 8*
 
@@ -64,7 +64,7 @@ Abbildung 2-1: RK3562-Entwicklungsboard
 
 RK3566-Entwicklungsboard:
 
-![Abbildung der englischen Quelle · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-01.png)
+![Abbildung der englischen Quelle · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-01.webp)
 
 *Abbildung der englischen Quelle · PDF 9*
 
@@ -72,7 +72,7 @@ Abbildung 2-2: RK3566-Entwicklungsboard
 
 RK3568-Entwicklungsboard:
 
-![Abbildung der englischen Quelle · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-02.png)
+![Abbildung der englischen Quelle · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-02.webp)
 
 *Abbildung der englischen Quelle · PDF 9*
 
@@ -80,7 +80,7 @@ Abbildung 2-3: RK3568-Entwicklungsboard
 
 RK3588-Entwicklungsboard:
 
-![Abbildung der englischen Quelle · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-03.png)
+![Abbildung der englischen Quelle · PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-03.webp)
 
 *Abbildung der englischen Quelle · PDF 9*
 
@@ -88,7 +88,7 @@ Abbildung 2-4: RK3588-Entwicklungsboard
 
 RK3576-Entwicklungsboard:
 
-![Abbildung der englischen Quelle · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-01.png)
+![Abbildung der englischen Quelle · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-01.webp)
 
 *Abbildung der englischen Quelle · PDF 10*
 
@@ -96,7 +96,7 @@ Abbildung 2-5: RK3576-Entwicklungsboard
 
 RV1126B-Entwicklungsboard:
 
-![Abbildung der englischen Quelle · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-02.png)
+![Abbildung der englischen Quelle · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-02.webp)
 
 *Abbildung der englischen Quelle · PDF 10*
 
@@ -104,7 +104,7 @@ Abbildung 2-6: RV1126B-Entwicklungsboard
 
 RV1126B-Entwicklungsboard, Seitenansicht:
 
-![Abbildung der englischen Quelle · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-03.png)
+![Abbildung der englischen Quelle · PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-03.webp)
 
 *Abbildung der englischen Quelle · PDF 10*
 
@@ -114,7 +114,7 @@ Abbildung 2-7: RV1126B-Entwicklungsboard, Seitenansicht
 
 USB-A-Datenkabel für RK3562/RK3568-Boards:
 
-![Abbildung der englischen Quelle · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-01.png)
+![Abbildung der englischen Quelle · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-01.webp)
 
 *Abbildung der englischen Quelle · PDF 11*
 
@@ -122,7 +122,7 @@ Abb. 2-8 USB-A-Datenkabel für RK3562/RK3568-Boards
 
 Micro-USB-Datenkabel für das RK3566-Board:
 
-![Abbildung der englischen Quelle · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-02.png)
+![Abbildung der englischen Quelle · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-02.webp)
 
 *Abbildung der englischen Quelle · PDF 11*
 
@@ -130,7 +130,7 @@ Abb. 2-9 Micro-USB-Datenkabel für das RK3566-Board
 
 USB-C-Datenkabel für RK3576/RK3588-Boards:
 
-![Abbildung der englischen Quelle · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-03.png)
+![Abbildung der englischen Quelle · PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-03.webp)
 
 *Abbildung der englischen Quelle · PDF 11*
 
@@ -140,7 +140,7 @@ Abb. 2-10 USB-C-Datenkabel für RK3576/RK3588-Boards
 
 12V-2A-Netzteil für RK3562/RK3566/RK3568-Boards:
 
-![Abbildung der englischen Quelle · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-01.png)
+![Abbildung der englischen Quelle · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-01.webp)
 
 *Abbildung der englischen Quelle · PDF 12*
 
@@ -148,7 +148,7 @@ Abb. 2-11 12V-2A-Netzteil für RK3562/RK3566/RK3568-Boards
 
 12V-3A-Netzteil für RK3576/RK3588-Boards:
 
-![Abbildung der englischen Quelle · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-02.png)
+![Abbildung der englischen Quelle · PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-02.webp)
 
 *Abbildung der englischen Quelle · PDF 12*
 

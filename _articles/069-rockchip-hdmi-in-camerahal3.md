@@ -31,7 +31,7 @@ Source technical version: V1.1.0. The original uses RK628D and Android 9.0 examp
 
 ### 1.1 Implementing HDMI IN with RK628D
 
-![RK AP and RK628D block diagram — Chinese PDF p. 4](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p4-1.png)
+![RK AP and RK628D block diagram — Chinese PDF p. 4](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p4-1.webp)
 
 RK AP and RK628D block diagram — Chinese PDF p. 4
 
@@ -88,7 +88,7 @@ The HDMI IN video implementation presents RK628D as a MIPI SoC camera device. Vi
 
 ### 2.1 HDMI IN APK workflow
 
-![APK workflow — Chinese PDF p. 6](/assets/localized/figures/en/6a092b74c452a0cdfb23.png)
+![APK workflow — Chinese PDF p. 6](/assets/localized/figures/en/6a092b74c452a0cdfb23.webp)
 
 APK workflow — Chinese PDF p. 6
 
@@ -96,15 +96,15 @@ APK workflow — Chinese PDF p. 6
 
 The RK628D driver has three main areas requiring attention: initialization, hot-plug interrupt handling, and resolution-change interrupt handling. Refer to the following flowcharts.
 
-![Driver hotplug flow — Chinese PDF p. 8](/assets/localized/figures/en/0ea578f6468dce01bbf2.png)
+![Driver hotplug flow — Chinese PDF p. 8](/assets/localized/figures/en/0ea578f6468dce01bbf2.webp)
 
 Driver hotplug flow — Chinese PDF p. 8
 
-![Driver initialization flow — Chinese PDF p. 8](/assets/localized/figures/en/0602354d8379f3a0b009.png)
+![Driver initialization flow — Chinese PDF p. 8](/assets/localized/figures/en/0602354d8379f3a0b009.webp)
 
 Driver initialization flow — Chinese PDF p. 8
 
-![Resolution-change flow — Chinese PDF p. 9](/assets/localized/figures/en/0861302c784db5e2cd69.png)
+![Resolution-change flow — Chinese PDF p. 9](/assets/localized/figures/en/0861302c784db5e2cd69.webp)
 
 Resolution-change flow — Chinese PDF p. 9
 
@@ -122,7 +122,7 @@ The kernel/ code must contain the following commits:
 git log drivers/gpu/drm/rockchip/rk628/
 ```
 
-![RK628 DRM commit history — Chinese PDF p. 10](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p10-1.png)
+![RK628 DRM commit history — Chinese PDF p. 10](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p10-1.webp)
 
 RK628 DRM commit history — Chinese PDF p. 10
 
@@ -171,7 +171,7 @@ Date:   Mon Dec 14 15:25:19 2020 +0800
 git log drivers/media/i2c/rk628_csi.c
 ```
 
-![RK628 CSI driver commits — Chinese PDF p. 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-1.png)
+![RK628 CSI driver commits — Chinese PDF p. 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-1.webp)
 
 RK628 CSI driver commits — Chinese PDF p. 11
 
@@ -211,7 +211,7 @@ Date:   Wed Apr 21 15:14:20 2021 +0800
 
 The hardware/rockchip/camera/ code must contain the following commit:
 
-![CameraHAL configuration commit — Chinese PDF p. 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-2.png)
+![CameraHAL configuration commit — Chinese PDF p. 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-2.webp)
 
 CameraHAL configuration commit — Chinese PDF p. 11
 
@@ -238,7 +238,7 @@ Date:   Tue Apr 27 21:16:59 2021 +0800
 
 The device/rockchip/common/ code must contain the following commit:
 
-![Device-permission commit — Chinese PDF p. 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-3.png)
+![Device-permission commit — Chinese PDF p. 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-3.webp)
 
 Device-permission commit — Chinese PDF p. 11
 
@@ -257,7 +257,7 @@ Date:   Tue Apr 27 21:26:48 2021 +0800
 
 The RKDocs/common/ code must contain the following commit:
 
-![RKDocs APK commit — Chinese PDF p. 12](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p12-1.png)
+![RKDocs APK commit — Chinese PDF p. 12](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p12-1.webp)
 
 RKDocs APK commit — Chinese PDF p. 12
 
@@ -324,7 +324,7 @@ RK628D is an I2C device and must be placed under the corresponding I2C bus. The 
 
 reg: I2C address. The typical 7-bit RK628D address is 0x50. When using multiple RK628D devices, GPIO strapping can change their I2C addresses, as shown below:
 
-![I2C slave-address GPIO mapping — Chinese PDF p. 13](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p13-1.png)
+![I2C slave-address GPIO mapping — Chinese PDF p. 13](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p13-1.webp)
 
 I2C slave-address GPIO mapping — Chinese PDF p. 13
 
@@ -360,13 +360,13 @@ The RK628_CSI module also requires hardware-connection settings, as follows:
 
 hpd-output-inverted: inverts the HPD output. Enable this option if the circuit inverts the HPD output level.
 
-![HPD circuit — Chinese PDF p. 14](/assets/localized/figures/en/72bbece5154f7ecef299.png)
+![HPD circuit — Chinese PDF p. 14](/assets/localized/figures/en/72bbece5154f7ecef299.webp)
 
 HPD circuit — Chinese PDF p. 14
 
 plugin-det-gpios: HDMI plug-detection GPIO. Check whether the circuit inverts the level and configure the active level correctly.
 
-![Insertion-detection circuit — Chinese PDF p. 14](/assets/localized/figures/en/dcba2c7185cb985127ba.png)
+![Insertion-detection circuit — Chinese PDF p. 14](/assets/localized/figures/en/dcba2c7185cb985127ba.webp)
 
 Insertion-detection circuit — Chinese PDF p. 14
 
@@ -805,7 +805,7 @@ name: must match the driver name and is case-sensitive.
 
 moduleId: must match the index configured in the driver's DTS.
 
-![Camera profile XML — Chinese PDF p. 19](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p19-1.png)
+![Camera profile XML — Chinese PDF p. 19](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p19-1.webp)
 
 Camera profile XML — Chinese PDF p. 19
 
@@ -818,7 +818,7 @@ Transcription of visible screenshot code (the source is a partial screenshot; cr
         <hwType value="SUPPORTED_HW_RKISP1"/>
 ```
 
-![DTS module index — Chinese PDF p. 20](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-1.png)
+![DTS module index — Chinese PDF p. 20](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-1.webp)
 
 DTS module index — Chinese PDF p. 20
 
@@ -842,7 +842,7 @@ Transcription of visible screenshot code (the source is a partial screenshot; cr
 
 scaler.availableStreamConfigurations / scaler.availableMinFrameDurations / scaler.availableStallDurations: correctly configure the resolutions supported by the driver and the minimum frame intervals. When adding a new resolution to the driver, add its configuration here as well.
 
-![XML resolutions and frame durations — Chinese PDF p. 20](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-2.png)
+![XML resolutions and frame durations — Chinese PDF p. 20](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-2.webp)
 
 XML resolutions and frame durations — Chinese PDF p. 20
 
@@ -888,7 +888,7 @@ Transcription of visible screenshot code (the source is a partial screenshot; cr
 
 sensor.orientation: image rotation angle; supported values are 0, 90, 180 and 270.
 
-![Sensor orientation XML — Chinese PDF p. 21](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p21-1.png)
+![Sensor orientation XML — Chinese PDF p. 21](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p21-1.webp)
 
 Sensor orientation XML — Chinese PDF p. 21
 
@@ -1116,7 +1116,7 @@ The APK accesses the RK628D device node using ioctl to obtain the current connec
 rkCamera2/jni/native.cpp
 ```
 
-![C++ device-open example — Chinese PDF p. 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-1.png)
+![C++ device-open example — Chinese PDF p. 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-1.webp)
 
 C++ device-open example — Chinese PDF p. 25
 
@@ -1143,7 +1143,7 @@ static void openDevice(JNIEnv *env, jobject thiz)
 
 The code for retrieving the current connection state and resolution is shown below:
 
-![C++ signal/format query — Chinese PDF p. 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-2.png)
+![C++ signal/format query — Chinese PDF p. 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-2.webp)
 
 C++ signal/format query — Chinese PDF p. 25
 
@@ -1179,7 +1179,7 @@ static void getDeviceFormat(int *format)
 
 Because the APK accesses a device node, the source asks to check whether SELinux is disabled, using getenforce. The screenshot demonstrates switching to permissive mode. This is a source debugging procedure, not a recommendation to disable protection in production.
 
-![SELinux debugging example — Chinese PDF p. 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-3.png)
+![SELinux debugging example — Chinese PDF p. 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-3.webp)
 
 SELinux debugging example — Chinese PDF p. 25
 
@@ -1198,7 +1198,7 @@ Permissive
 
 First complete driver debugging, as described in the driver-debugging section. Then verify that the camera device is correctly registered with CameraHal using the following command. If registration is incorrect, inspect camera3_profiles.xml as described in its configuration section.
 
-![Camera service status — Chinese PDF p. 26](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p26-1.png)
+![Camera service status — Chinese PDF p. 26](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p26-1.webp)
 
 Camera service status — Chinese PDF p. 26
 
@@ -1485,7 +1485,7 @@ rk3288:/ # echo 0x000 0xffffffff > /d/regmap/1-0051-grf/registers
 
 RK628D is an MFD device. Immediately after power-on, child devices such as COMBRXPHY can fail to probe with -517 because the parent has not finished probing. They are probed again, so these initial errors are harmless if the deferred probe subsequently succeeds.
 
-![MFD probe log — Chinese PDF p. 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-1.png)
+![MFD probe log — Chinese PDF p. 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-1.webp)
 
 MFD probe log — Chinese PDF p. 31
 
@@ -1512,7 +1512,7 @@ If COMBRXPHY does not detect a signal, an incorrect HDMI plug-detection or HPD a
 
 Errors trigger retries, up to retry 2. If operation becomes normal after retrying, the source considers the signal normal.
 
-![Clock-detection retry log — Chinese PDF p. 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-2.png)
+![Clock-detection retry log — Chinese PDF p. 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-2.webp)
 
 Clock-detection retry log — Chinese PDF p. 31
 
@@ -1550,7 +1550,7 @@ hy phy-rk628-combrxphy.4: phy poweron failed --> -22
 
 Once COMBRXPHY locks normally, the HDMI RX controller can parse the timings. These timings are calculated, so small discrepancies, commonly one unit, may occur. Refer to the CEA standard documents for detailed timing definitions.
 
-![Normal HDMI timing log — Chinese PDF p. 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-3.png)
+![Normal HDMI timing log — Chinese PDF p. 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-3.webp)
 
 Normal HDMI timing log — Chinese PDF p. 31
 
@@ -1566,7 +1566,7 @@ m00_b_rk628-csi rk628-csi: enable_stream: disable
 
 ### 6.6 Open-subdevice permission errors
 
-![Device-permission error log — Chinese PDF p. 32](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-1.png)
+![Device-permission error log — Chinese PDF p. 32](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-1.webp)
 
 Device-permission error log — Chinese PDF p. 32
 
@@ -1592,7 +1592,7 @@ rk3288:/ # cat /vendor/ueventd.rc | grep subdev
 
 The SDK described in the source already includes this commit. If it is absent, use the following change in device/rockchip/common/ as a reference. Broad device permissions require a security review before production use.
 
-![ueventd permission patch — Chinese PDF p. 32](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-2.png)
+![ueventd permission patch — Chinese PDF p. 32](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-2.webp)
 
 ueventd permission patch — Chinese PDF p. 32
 

@@ -69,27 +69,27 @@ tags: ["RK2118", "RKNN", "Toolkit2", "RT-Thread"]
 
 **1. Отладочная плата**
 
-![Рисунок 2-1. Отладочная плата RK_EVB1_RK2118G_V20](/assets/images/rknn-v250/rk2118/en/p005-figure-01.png)
+![Рисунок 2-1. Отладочная плата RK_EVB1_RK2118G_V20](/assets/images/rknn-v250/rk2118/en/p005-figure-01.webp)
 
 Рисунок 2-1. Отладочная плата RK_EVB1_RK2118G_V20
 
-![Рисунок 2-2. Отладочная плата RK_EVB1_RK2118G_V20](/assets/images/rknn-v250/rk2118/en/p005-figure-02.png)
+![Рисунок 2-2. Отладочная плата RK_EVB1_RK2118G_V20](/assets/images/rknn-v250/rk2118/en/p005-figure-02.webp)
 
 Рисунок 2-2. Отладочная плата RK_EVB1_RK2118G_V20
 
 **2. Кабели для подключения платы к компьютеру**
 
-![Рисунок 2-3. Кабель USB-C](/assets/images/rknn-v250/rk2118/en/p006-figure-01.png)
+![Рисунок 2-3. Кабель USB-C](/assets/images/rknn-v250/rk2118/en/p006-figure-01.webp)
 
 Рисунок 2-3. Кабель USB-C
 
-![Рисунок 2-4. Кабель USB-A](/assets/images/rknn-v250/rk2118/en/p006-figure-02.png)
+![Рисунок 2-4. Кабель USB-A](/assets/images/rknn-v250/rk2118/en/p006-figure-02.webp)
 
 Рисунок 2-4. Кабель USB-A
 
 **3. Адаптер питания**
 
-![Рисунок 2-5. Адаптер питания с выходом 12V-2A](/assets/images/rknn-v250/rk2118/en/p006-figure-03.png)
+![Рисунок 2-5. Адаптер питания с выходом 12V-2A](/assets/images/rknn-v250/rk2118/en/p006-figure-03.webp)
 
 Рисунок 2-5. Адаптер питания с выходом 12V-2A
 

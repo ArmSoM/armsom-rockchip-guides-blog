@@ -750,7 +750,7 @@ device node is /dev/video2
 
 <!-- en PDF p.21; unit 131 -->
 
-![Рисунок оригинала · EN PDF p.21](/docs/rockchip-linux510-camera-troubleshooting/assets/en-p021-figure-01.png)
+![Рисунок оригинала · EN PDF p.21](/docs/rockchip-linux510-camera-troubleshooting/assets/en-p021-figure-01.webp)
 
 ```c
 ret = rn6752_write(client, 0x80, 0x31);

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/08ed03b27a5705dedf67.png"
+image: "/assets/localized/figures/en/08ed03b27a5705dedf67.webp"
 ---
 
 
@@ -44,11 +44,11 @@ RK3588S 标为 MSL3，在 ≤30℃/60%RH 条件下暴露寿命 168 小时。开�
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S 焊接与存储：回流曲线、MSL3 和烘烤记录 · 6-4](/assets/localized/figures/en/08ed03b27a5705dedf67.png)](/assets/localized/figures/en/08ed03b27a5705dedf67.png)
+[![RK3588S 焊接与存储：回流曲线、MSL3 和烘烤记录 · 6-4](/assets/localized/figures/en/08ed03b27a5705dedf67.webp)](/assets/localized/figures/en/08ed03b27a5705dedf67.webp)
 
 中文原稿 · PDF 238 · 6-4
 
-[![RK3588S 焊接与存储：回流曲线、MSL3 和烘烤记录 · 7-2](/assets/localized/figures/en/4049e952506b2916141d.png)](/assets/localized/figures/en/4049e952506b2916141d.png)
+[![RK3588S 焊接与存储：回流曲线、MSL3 和烘烤记录 · 7-2](/assets/localized/figures/en/4049e952506b2916141d.webp)](/assets/localized/figures/en/4049e952506b2916141d.webp)
 
 中文原稿 · PDF 240 · 7-2
 

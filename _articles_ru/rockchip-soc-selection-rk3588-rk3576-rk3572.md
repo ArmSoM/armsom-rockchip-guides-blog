@@ -27,8 +27,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Справочник по платформе
-image: /assets/engineering-guides-20261117/soc-selection-en.png
-social_image: /assets/engineering-guides-20261117/soc-selection-en.png
+image: /assets/engineering-guides-20261117/soc-selection-en.webp
+social_image: /assets/engineering-guides-20261117/soc-selection-en.webp
 social_image_alt: От характеристик SoC к устройству
 ---
 

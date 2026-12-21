@@ -14,7 +14,7 @@ tags:
 - RK1828
 - RKNN3
 - AI
-image: /assets/rk182x/m2-dimensions.png
+image: /assets/rk182x/m2-dimensions.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -54,13 +54,13 @@ Les limites de l'hôte, du firmware, de la quantification, de la longueur de sor
 
 ## 4. Câblage de puissance et d'hôte {#4-power-and-host-wiring}
 
-![Connexion module et hôte, brève page2](/assets/rk182x/m2-host.png)
+![Connexion module et hôte, brève page2](/assets/rk182x/m2-host.webp)
 
 **Une entrée supplémentaire de 12V est requise aux côtés du lot M.23.3V.** Le diagramme relie PCIe0 EP à RC pour héberger par PCIe2.1 x1, avec CLKREQ, WAKE optionnel, RESETN_IN/0-, SMBus/I2C optionnel, et ventilateur PWM/tachymètre. La clé M ne fait pas de cela un SSD NVMe ou de garantir la compatibilité de puissance/logiciel à transfert arbitraire.
 
 ## 5. Déplacement mécanique {#5-mechanical-clearance}
 
-![Dimensions du module à barres et de l'assemblage de refroidissement](/assets/rk182x/m2-dimensions.png)
+![Dimensions du module à barres et de l'assemblage de refroidissement](/assets/rk182x/m2-dimensions.webp)
 
 Le module nu est22×80mm avec 6mm marqué en vue latérale. L'ensemble refroidi est marqué 81mm de long, 25mm large et 21.75mm haute. Permet de câblage, montage et débit d'air au-delà du contour du panneau2280. Cette illustration n'est pas un dessin complet de tolérance à la fabrication.
 

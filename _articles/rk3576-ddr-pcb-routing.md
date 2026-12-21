@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p228.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p228.webp"
 ---
 
 
@@ -51,7 +51,7 @@ For LPDDR4X VDD2/VDDQ and LPDDR5 VDD2H, impedance limits across 100kHz–1MHz, 1
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 design-guide reference · 3-112 / 3-113](/assets/rk3576-hardware-series/rk3576-en-p228.png)](/assets/rk3576-hardware-series/rk3576-en-p228.png)
+[![RK3576 design-guide reference · 3-112 / 3-113](/assets/rk3576-hardware-series/rk3576-en-p228.webp)](/assets/rk3576-hardware-series/rk3576-en-p228.webp)
 
 English original · PDF 228 · 3-112 / 3-113
 

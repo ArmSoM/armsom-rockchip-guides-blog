@@ -83,7 +83,7 @@ Write the C code implementation of the custom operator, and load, register and e
 
 The overall process is shown in the following figure:
 
-![Figure 4-12 Complete process of registering custom operators ](/assets/images/rknn-v250/sdk-guide/en/p134-figure-01.png)
+![Figure 4-12 Complete process of registering custom operators ](/assets/images/rknn-v250/sdk-guide/en/p134-figure-01.webp)
 
 Figure 4-12 Complete process of registering custom operators
 
@@ -213,7 +213,7 @@ rknn.reg_custom_op() needs to be called between rknn.config() and rknn.load_xxx(
 
 After obtaining the RKNN model with custom operators, start calling the C API for deployment. First, the structure and interface of the custom operators are located in the rknn_custom_op.h header file, and the developer program needs to include this header file. The process of registering and using custom operators is shown in the figure below:
 
-![Figure 4-13 C API calling process for registering custom operators ](/assets/images/rknn-v250/sdk-guide/en/p138-figure-01.png)
+![Figure 4-13 C API calling process for registering custom operators ](/assets/images/rknn-v250/sdk-guide/en/p138-figure-01.webp)
 
 Figure 4-13 C API calling process for registering custom operators
 

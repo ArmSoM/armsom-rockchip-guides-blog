@@ -15,8 +15,8 @@ tags:
 - RK628H
 - HDMI IN
 - EDID
-image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.png
-social_image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.png
+image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.webp
+social_image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.webp
 social_image_alt: Pour une largeur active de 1920 pixels, les deux valeurs HBP sont 148 et 560 pixels.
 ---
 
@@ -37,7 +37,7 @@ B   2600 − 1920 − 80 − 40 = 560
 VFP = Vsync_start − Vactive
 ```
 
-![Pour une largeur active de 1920 pixels, les deux valeurs HBP sont 148 et 560 pixels.](/assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.png)
+![Pour une largeur active de 1920 pixels, les deux valeurs HBP sont 148 et 560 pixels.](/assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.webp)
 
 *Pour une largeur active de 1920 pixels, les deux valeurs HBP sont 148 et 560 pixels.*
 

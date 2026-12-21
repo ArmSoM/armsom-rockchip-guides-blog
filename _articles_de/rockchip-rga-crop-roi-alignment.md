@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Wenn der Modellrahmen direkt an RGA übergeben wird, wird möglicherweise ein Fehler gemeldet, wenn sich das Ziel nahe am Rand befindet. Der Geschäftsrahmen und der tatsächliche Stichprobenrahmen sollten getrennt aufbewahrt werden, um die Erklärung von Positionsunterschieden nach dem Zuschneiden zu erleichtern.
@@ -33,7 +33,7 @@ Wählen Sie mindestens die oberen linken, unteren rechten und sehr schmalen Rech
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Rockchip Librga-Schnittstelle und Einschränkungen](https://github.com/airockchip/librga)

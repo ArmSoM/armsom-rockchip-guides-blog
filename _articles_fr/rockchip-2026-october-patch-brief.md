@@ -16,7 +16,7 @@ tags:
 - RK3572
 - RK3308
 - CVE
-image: /assets/localized/figures/en/90f86adb77ab45348c74.png
+image: /assets/localized/figures/en/90f86adb77ab45348c74.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -97,6 +97,6 @@ Utiliser la séquence : établir l'applicabilité, obtenir des correctifs et des
 
 ## Liste des sources et notes de lecture {#source-list-and-reading-notes}
 
-![Fourni octobre 2026 Liste de patchs Rockchip avec six numéros, sujets, niveaux, modules et dates](/assets/localized/figures/en/90f86adb77ab45348c74.png)
+![Fourni octobre 2026 Liste de patchs Rockchip avec six numéros, sujets, niveaux, modules et dates](/assets/localized/figures/en/90f86adb77ab45348c74.webp)
 
 L'image originale reste en chinois, avec une table copiable dans chaque langue. Les six liens de question mènent aux documents officiels vérifiés; les détails et les pièces jointes peuvent nécessiter l'accès à Redmine. Cet examen a porté sur les descriptions, l'historique et les noms des pièces jointes, et non sur les audits de codes patch linéaires, l'exécution de patchs ou l'application/essai matériel. Obtenez des paquets par le canal officiel pour le SDK correspondant; cet article ne les héberge pas.

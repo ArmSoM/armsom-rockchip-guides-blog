@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Das Modell läuft also erfolgreich, liefert aber immer wieder seltsame Klassifizierungen. Indem man die Vorverarbeitung zunächst mit manuell berechenbaren Eingaben überprüft, lässt sich die Ursache leichter finden als durch die Betrachtung realer Fotos.
@@ -41,7 +41,7 @@ Das Testdiagramm wird zur Überprüfung des Datenkanals verwendet und ist nicht 
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

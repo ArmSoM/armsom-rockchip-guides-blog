@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p88.png
+image: /assets/rk3588-hardware-series/rk3588-en-p88.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -55,7 +55,7 @@ Vérifiez le module IO, la direction UART/PCM et l'amplitude 32.768kHz; π corre
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3588 SDMMC et SDIO Wi-Fi : commutation de tension et protection · 2-67](/assets/rk3588-hardware-series/rk3588-en-p88.png)](/assets/rk3588-hardware-series/rk3588-en-p88.png)
+[![RK3588 SDMMC et SDIO Wi-Fi : commutation de tension et protection · 2-67](/assets/rk3588-hardware-series/rk3588-en-p88.webp)](/assets/rk3588-hardware-series/rk3588-en-p88.webp)
 
 Original anglais · PDF 88 · 2-67
 

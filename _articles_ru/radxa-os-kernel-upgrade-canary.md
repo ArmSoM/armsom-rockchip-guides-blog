@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Терминалы с камерами полагаются на драйверы ядра, деревья устройств, встроенное ПО и инструменты пользовательского пространства. При обновлении устройств ROCK 5B или ArmSoM сначала выполните полную бизнес-регрессию на прототипе того же оборудования.
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [rsetup Руководство для Radxa OS](https://docs.radxa.com/en/rock5/rock5b/radxa-os/rsetup)

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["P2pro"]
 tags: ["RK3308", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/96aca57fba4eadca2baf.png"
+image: "/assets/localized/figures/en/96aca57fba4eadca2baf.webp"
 ---
 
 # Загрузка и память RK3308: такт, FLASH_SEL и восстановление
@@ -35,23 +35,23 @@ UART2_M1 по умолчанию делит выводы с SDMMC. При исп
 
 В этой подборке доступны только китайские оригиналы. Все четыре языка используют одинаковые исходные изображения с контекстом; надписи внутри не переведены. Текст редактируемый. Указаны физические страницы PDF.
 
-[![Загрузка и память RK3308: такт, FLASH_SEL и восстановление · PDF 17](/assets/localized/figures/en/96aca57fba4eadca2baf.png)](/assets/localized/figures/en/96aca57fba4eadca2baf.png)
+[![Загрузка и память RK3308: такт, FLASH_SEL и восстановление · PDF 17](/assets/localized/figures/en/96aca57fba4eadca2baf.webp)](/assets/localized/figures/en/96aca57fba4eadca2baf.webp)
 
 PDF 17
 
-[![Загрузка и память RK3308: такт, FLASH_SEL и восстановление · PDF 18](/assets/localized/figures/en/10f6bee487be0ad98bae.png)](/assets/localized/figures/en/10f6bee487be0ad98bae.png)
+[![Загрузка и память RK3308: такт, FLASH_SEL и восстановление · PDF 18](/assets/localized/figures/en/10f6bee487be0ad98bae.webp)](/assets/localized/figures/en/10f6bee487be0ad98bae.webp)
 
 PDF 18
 
-[![Загрузка и память RK3308: такт, FLASH_SEL и восстановление · PDF 20](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.png)](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.png)
+[![Загрузка и память RK3308: такт, FLASH_SEL и восстановление · PDF 20](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.webp)](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.webp)
 
 PDF 20
 
-[![Загрузка и память RK3308: такт, FLASH_SEL и восстановление · PDF 49](/assets/localized/figures/en/3956c0dee2d634fd79fa.png)](/assets/localized/figures/en/3956c0dee2d634fd79fa.png)
+[![Загрузка и память RK3308: такт, FLASH_SEL и восстановление · PDF 49](/assets/localized/figures/en/3956c0dee2d634fd79fa.webp)](/assets/localized/figures/en/3956c0dee2d634fd79fa.webp)
 
 PDF 49
 
-[![Загрузка и память RK3308: такт, FLASH_SEL и восстановление · PDF 50](/assets/localized/figures/en/8ce5d565399a957c8778.png)](/assets/localized/figures/en/8ce5d565399a957c8778.png)
+[![Загрузка и память RK3308: такт, FLASH_SEL и восстановление · PDF 50](/assets/localized/figures/en/8ce5d565399a957c8778.webp)](/assets/localized/figures/en/8ce5d565399a957c8778.webp)
 
 PDF 50
 

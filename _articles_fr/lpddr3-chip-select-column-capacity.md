@@ -14,8 +14,8 @@ tags:
 - LPDDR3
 - DDR
 - AVL
-image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.png
-social_image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.png
+image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.webp
+social_image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.webp
 social_image_alt: L’adressage commun réduit uniquement la capacité de CS0.
 ---
 
@@ -35,7 +35,7 @@ CS0   2 GiB × 2¹⁰ / 2¹¹ = 1 GiB
 CS1   1 GiB × 2¹⁰ / 2¹⁰ = 1 GiB
 ```
 
-![L’adressage commun réduit uniquement la capacité de CS0.](/assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.png)
+![L’adressage commun réduit uniquement la capacité de CS0.](/assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.webp)
 
 *L’adressage commun réduit uniquement la capacité de CS0.*
 

@@ -29,7 +29,7 @@ PulseAudio (formerly Polypaudio) is a cross-platform network-capable audio servi
 
 pavucontrol selects device inputs/outputs and controls volume and other settings.
 
-![Original technical figure](/assets/localized/figures/en/07fc4d38f44402b3f833.png)
+![Original technical figure](/assets/localized/figures/en/07fc4d38f44402b3f833.webp)
 
 ## 3. PulseAudio configuration
 

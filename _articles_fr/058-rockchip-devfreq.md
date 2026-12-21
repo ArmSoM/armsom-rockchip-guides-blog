@@ -38,7 +38,7 @@ Il s'agit d'une référence de plateforme Rockchip Devfreq, pas d'un tutoriel é
 
 Devfreq est un modèle de cadre défini par le développeur du noyau pour changer dynamiquement la fréquence et la tension selon le régulateur spécifié. Il peut être efficace pour réduire la consommation d'énergie en tenant compte des performances. Devfreq est similaire à CPUFreq, mais CPUFreq n'est utilisé que pour le CPU, et Devfreq est utilisé pour les modules qui nécessitent un changement dynamique de fréquence en plus du CPU. Le cadre Devfreq est composé de gouverneur, de chef de file, de chauffeur et d'événement. Le cadre logiciel est le suivant:
 
-![Diagramme d'architecture de l'original anglais, PDF p. 5](/docs/rockchip-devfreq/assets/en-p5-1.png)
+![Diagramme d'architecture de l'original anglais, PDF p. 5](/docs/rockchip-devfreq/assets/en-p5-1.webp)
 
 Devfreq gouverneur:Il est utilisé pour déterminer quand changer la fréquence et à quelle fréquence sera changée. Le noyau comprend le régulateur suivant:
 

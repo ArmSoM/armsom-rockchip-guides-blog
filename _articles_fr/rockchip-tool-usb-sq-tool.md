@@ -30,7 +30,7 @@ Cette section suit le manuel V1.4.0 groupé. Les sections techniques corresponda
 L'exemple source RK3562 se termine par `]`; il est conservé et n'est pas directement compilable. Toutes les ellipses sont des esquisses en insert, pas des patchs complets. Tous les chiffres sont les chiffres originaux de V1.4.0 chinois.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p04-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p04-f01.png" alt="Sélectionnez la plateforme USB et le type PHY" width="744" height="747" style="width:100%;max-width:744px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p04-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p04-f01.webp" alt="Sélectionnez la plateforme USB et le type PHY" width="744" height="747" style="width:100%;max-width:744px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 1: Sélectionnez la plateforme USB et le type PHY</strong></figcaption>
 </figure>
 
@@ -39,7 +39,7 @@ L'exemple source RK3562 se termine par `]`; il est conservé et n'est pas direct
 RK3399 USB2.0 supporte TYPE-C0, TYPE-C1, HOST0 et HOST1. Étapes d'alignement:
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p05-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p05-f01.png" alt="Interface de réglage PHY RK3399 USB2.0" width="984" height="1002" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p05-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p05-f01.webp" alt="Interface de réglage PHY RK3399 USB2.0" width="984" height="1002" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 2: Interface de réglage des PHY RK3399 USB2.0</strong></figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Tableau 3. Paramètres de réglage du signal RK3399 USB2.0
 RK3568 USB2.0 prend en charge les systèmes OTG, HOST1, HOST2 et HOST3. Étapes d'alignement:
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p07-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p07-f01.png" alt="RK3568 USB2.0 Paramètres PHY et sortie de code" width="984" height="1025" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p07-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p07-f01.webp" alt="RK3568 USB2.0 Paramètres PHY et sortie de code" width="984" height="1025" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 3: Paramètres de PHY et sortie de code RK3568 USB2.0</strong></figcaption>
 </figure>
 
@@ -110,7 +110,7 @@ Log de déconnexion typique de Rockchip Host :
 1) Le débranchement d'un périphérique USB2.0 n'est pas détecté. Si la suppression ne produit pas de journal de déconnexion, essayez les améliorations suivantes :
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p09-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p09-f01.png" alt="Option de pré-accentuation des POE" width="984" height="381" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p09-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p09-f01.webp" alt="Option de pré-accentuation des POE" width="984" height="381" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 4: Option de pré-accentuation des POE</strong></figcaption>
 </figure>
 
@@ -129,7 +129,7 @@ Trois principales causes matérielles de défaillance de connexion de l'appareil
 RK3588 USB2.0 supporte TYPE-C0, TYPE-C1, USB2.0 HOST0 et USB2.0 HOST1. Étapes :
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p10-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p10-f01.png" alt="Interface de réglage PHY RK3588 USB2.0" width="984" height="828" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p10-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p10-f01.webp" alt="Interface de réglage PHY RK3588 USB2.0" width="984" height="828" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 5: Interface de réglage PHY RK3588 USB2.0</strong></figcaption>
 </figure>
 
@@ -157,7 +157,7 @@ Tableau 5. Paramètres de réglage du signal RK3588 USB2.0
 RK3588 USB3.1 couvre le réglage USB3-OTG0 (USB3&amp;Dp CombPhy0), USB3-OTG1 (USB3&amp;Dp CombPhy1) et USB3-HOST2 (USB3&amp;PCIE&amp;SATA CombPhy). Étapes :
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p12-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p12-f01.png" alt="RK3588 USB3.1 ports et paramètres PHY" width="984" height="1041" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p12-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p12-f01.webp" alt="RK3588 USB3.1 ports et paramètres PHY" width="984" height="1041" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 6: ports et paramètres PHY RK3588 USB3.1</strong></figcaption>
 </figure>
 
@@ -190,7 +190,7 @@ Tableau 11. Paramètres de réglage du signal RK3588 USB3.1
 RV1106 USB2.0 supporte la pré-emphase, sa résistance, ODT, hauteur des yeux, squuelch, Bvalid et seuils de déconnexion. RV1103 et RV1103B ne possèdent pas de broche de paquet VBUS DET et ne peuvent donc pas régler Bvalid ; d'autres options correspondent à RV1106.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p14-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p14-f01.png" alt="Interface de réglage PHY RV1106 USB2.0" width="984" height="960" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p14-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p14-f01.webp" alt="Interface de réglage PHY RV1106 USB2.0" width="984" height="960" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 7: Interface de réglage PHY RV1106 USB2.0</strong></figcaption>
 </figure>
 
@@ -211,7 +211,7 @@ Tableau 6. Paramètres de réglage du signal RV1106 USB2.0
 RV1109 USB2.0 supporte la vitesse de déplacement, la hauteur des yeux, le squuelch et le seuil de déconnexion. RV1126 a les mêmes options.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p15-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p15-f01.png" alt="Interface de réglage PHY RV1109 USB2.0" width="984" height="666" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p15-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p15-f01.webp" alt="Interface de réglage PHY RV1109 USB2.0" width="984" height="666" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 8: Interface de réglage PHY RV1109 USB2.0</strong></figcaption>
 </figure>
 
@@ -229,7 +229,7 @@ Tableau 7. Paramètres de réglage du signal RV1109 USB2.0
 RK3528 USB3.1 prend en charge le Txswing complet et le Txmargin, le Low Swing et le Txmargin, le De-emphasis Tx et le niveau Boost. RK3562 et RK3568 partagent ces options.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p16-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p16-f01.png" alt="Interface de réglage PHY RK3528 USB3.1" width="984" height="687" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/0ec9ef065fdc/p16-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/0ec9ef065fdc/p16-f01.webp" alt="Interface de réglage PHY RK3528 USB3.1" width="984" height="687" style="width:100%;max-width:984px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 9: Interface de réglage PHY RK3528 USB3.1</strong></figcaption>
 </figure>
 

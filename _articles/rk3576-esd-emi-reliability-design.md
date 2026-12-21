@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p258.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p258.webp"
 ---
 
 
@@ -47,7 +47,7 @@ Record port, polarity, test point, mode and failure symptoms. After ESD check re
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 ESD and EMI: connector discharge, reset immunity and production review · 5-1](/assets/rk3576-hardware-series-2/rk3576-en-p258.png)](/assets/rk3576-hardware-series-2/rk3576-en-p258.png)
+[![RK3576 ESD and EMI: connector discharge, reset immunity and production review · 5-1](/assets/rk3576-hardware-series-2/rk3576-en-p258.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p258.webp)
 
 English original · PDF 258 · 5-1
 

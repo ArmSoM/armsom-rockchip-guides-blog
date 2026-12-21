@@ -14,7 +14,7 @@ tags:
 - DMA-BUF
 - inode
 image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting.webp
-social_image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting-share.png
+social_image: /assets/engineering-notes-20261208/linux-dmabuf-unique-inode-accounting-share.webp
 social_image_alt: Zwei Referenzen auf 4 MiB plus ein Objekt mit 2 MiB ergeben eindeutig 6 MiB
 ---
 

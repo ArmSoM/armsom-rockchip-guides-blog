@@ -26,7 +26,7 @@ Sicherheit: Das gemeinsame FTP-Passwort der Quelle wird nicht veröffentlicht; Z
 
 Das Konto auf https://redmine.rock-chips.com wird nach dem Antrag automatisch erstellt. Das folgende Diagramm zeigt den SDK-Antragsablauf.
 
-![SDK-Antragsverfahren](/docs/rockchip-bug-system/assets/en-p005-flowchart.png)
+![SDK-Antragsverfahren](/docs/rockchip-bug-system/assets/en-p005-flowchart.webp)
 
 Üblicherweise wird ein Konto bereitgestellt. Für Sonderfälle wie mehrere Projekte oder große Abteilungen sind nach Abstimmung mehrere Konten möglich.
 
@@ -34,7 +34,7 @@ Das Konto auf https://redmine.rock-chips.com wird nach dem Antrag automatisch er
 
 Nach Abschluss der geschäftlichen Abwicklung sendet das System eine Nachricht über das angelegte Konto.
 
-![Oberfläche aus der Quelle — 6](/docs/rockchip-bug-system/assets/en-p006-figure-01.png)
+![Oberfläche aus der Quelle — 6](/docs/rockchip-bug-system/assets/en-p006-figure-01.webp)
 
 Die Nachricht enthält Anmeldenamen, anfängliches Passwort und zugeordnete E-Mail-Adresse. Öffnen Sie die Website zur Anmeldung.
 
@@ -42,7 +42,7 @@ Die Nachricht enthält Anmeldenamen, anfängliches Passwort und zugeordnete E-Ma
 
 Aktivieren Sie das Konto durch Eingabe des Anmeldenamens und des anfänglichen Passworts.
 
-![Oberfläche aus der Quelle — 6](/docs/rockchip-bug-system/assets/en-p006-figure-02.png)
+![Oberfläche aus der Quelle — 6](/docs/rockchip-bug-system/assets/en-p006-figure-02.webp)
 
 Nach Aktivierung und Anmeldung kann das System verwendet werden.
 
@@ -54,23 +54,23 @@ Nach der Aktivierung lässt sich eine Anfrage in der folgenden Reihenfolge erste
 
 Wählen Sie oben rechts das FAE-Projekt aus der Auswahlliste.
 
-![Oberfläche aus der Quelle — 7](/docs/rockchip-bug-system/assets/en-p007-figure-01.png)
+![Oberfläche aus der Quelle — 7](/docs/rockchip-bug-system/assets/en-p007-figure-01.webp)
 
 #### 1.4.2 Neue Anfrage
 
 a. Klicken Sie auf die Schaltfläche für eine neue Anfrage.
 
-![Oberfläche aus der Quelle — 7](/docs/rockchip-bug-system/assets/en-p007-figure-02.png)
+![Oberfläche aus der Quelle — 7](/docs/rockchip-bug-system/assets/en-p007-figure-02.webp)
 
 b. Lesen Sie den Redmine-Hinweis und die Vorgaben und klicken Sie auf „确认“ (Bestätigen).
 
-![Oberfläche aus der Quelle — 8](/docs/rockchip-bug-system/assets/en-p008-figure-01.png)
+![Oberfläche aus der Quelle — 8](/docs/rockchip-bug-system/assets/en-p008-figure-01.webp)
 
 #### 1.4.3 Anfrage ausfüllen
 
 Beschreiben Sie das Problem ausführlich, damit die Ingenieure Anfrage und Anforderungen verstehen können.
 
-![Oberfläche aus der Quelle — 9](/docs/rockchip-bug-system/assets/en-p009-figure-01.png)
+![Oberfläche aus der Quelle — 9](/docs/rockchip-bug-system/assets/en-p009-figure-01.webp)
 
 ### 1.5 Anfrageattribute
 
@@ -110,11 +110,11 @@ Dürfen Originaldateien aus Vertraulichkeitsgründen nicht versendet werden, bri
 
 In den persönlichen Einstellungen werden Stammdaten, Sprache, E-Mail-Adressen und Benachrichtigungen verwaltet. Klicken Sie oben rechts auf My account.
 
-![Oberfläche aus der Quelle — 11](/docs/rockchip-bug-system/assets/en-p011-figure-01.png)
+![Oberfläche aus der Quelle — 11](/docs/rockchip-bug-system/assets/en-p011-figure-01.webp)
 
 Die Seite My account wird geöffnet.
 
-![Oberfläche aus der Quelle — 11](/docs/rockchip-bug-system/assets/en-p011-figure-02.png)
+![Oberfläche aus der Quelle — 11](/docs/rockchip-bug-system/assets/en-p011-figure-02.webp)
 
 ### 2.2 Verwendung
 
@@ -122,7 +122,7 @@ Die Seite My account wird geöffnet.
 
 Im unteren Seitenbereich Vorname, Nachname und E-Mail-Adresse eintragen.
 
-![Oberfläche aus der Quelle — 12](/docs/rockchip-bug-system/assets/en-p012-figure-01.png)
+![Oberfläche aus der Quelle — 12](/docs/rockchip-bug-system/assets/en-p012-figure-01.webp)
 
 Zur Identifikation den Firmennamen und eine geschäftliche E-Mail-Adresse verwenden.
 
@@ -130,91 +130,91 @@ Zur Identifikation den Firmennamen und eine geschäftliche E-Mail-Adresse verwen
 
 a. Language anklicken.
 
-![Oberfläche aus der Quelle — 12](/docs/rockchip-bug-system/assets/en-p012-figure-02.png)
+![Oberfläche aus der Quelle — 12](/docs/rockchip-bug-system/assets/en-p012-figure-02.webp)
 
 b. Sprache auswählen und speichern.
 
-![Oberfläche aus der Quelle — 13](/docs/rockchip-bug-system/assets/en-p013-figure-01.png)
+![Oberfläche aus der Quelle — 13](/docs/rockchip-bug-system/assets/en-p013-figure-01.webp)
 
 #### 2.2.3 Benachrichtigungen
 
 Benachrichtigungen über die Auswahlliste rechts passend zum Projekt konfigurieren.
 
-![Oberfläche aus der Quelle — 14](/docs/rockchip-bug-system/assets/en-p014-figure-01.png)
+![Oberfläche aus der Quelle — 14](/docs/rockchip-bug-system/assets/en-p014-figure-01.webp)
 
 Sechs Optionen stehen bereit: alle Ereignisse meiner Projekte; alle Ereignisse ausgewählter Projekte; beobachtete Ereignisse oder solche mit meiner Beteiligung; beobachtete oder mir zugewiesene; beobachtete oder von mir erstellte; keine Benachrichtigungen.
 
-![Oberfläche aus der Quelle — 15](/docs/rockchip-bug-system/assets/en-p015-figure-01.png)
+![Oberfläche aus der Quelle — 15](/docs/rockchip-bug-system/assets/en-p015-figure-01.webp)
 
 c. Benachrichtigungen über eigene Änderungen lassen sich deaktivieren.
 
-![Oberfläche aus der Quelle — 15](/docs/rockchip-bug-system/assets/en-p015-figure-02.png)
+![Oberfläche aus der Quelle — 15](/docs/rockchip-bug-system/assets/en-p015-figure-02.webp)
 
 #### 2.2.4 Mehrere Benutzer
 
 Bei gemeinsam genutzten Konten können mehrere Adressen Aktualisierungen erhalten. Oben rechts Emails anklicken.
 
-![Oberfläche aus der Quelle — 16](/docs/rockchip-bug-system/assets/en-p016-figure-01.png)
+![Oberfläche aus der Quelle — 16](/docs/rockchip-bug-system/assets/en-p016-figure-01.webp)
 
 b. Zusätzliche Adresse eingeben und Add anklicken.
 
-![Oberfläche aus der Quelle — 16](/docs/rockchip-bug-system/assets/en-p016-figure-02.png)
+![Oberfläche aus der Quelle — 16](/docs/rockchip-bug-system/assets/en-p016-figure-02.webp)
 
 c. Hauptadresse und zusätzliche Adressen erhalten Statusänderungen der Anfragen.
 
-![Oberfläche aus der Quelle — 17](/docs/rockchip-bug-system/assets/en-p017-figure-01.png)
+![Oberfläche aus der Quelle — 17](/docs/rockchip-bug-system/assets/en-p017-figure-01.webp)
 
 d. Die Hauptadresse aus §2.2.1 erhält eine Benachrichtigung.
 
-![Oberfläche aus der Quelle — 17](/docs/rockchip-bug-system/assets/en-p017-figure-02.png)
+![Oberfläche aus der Quelle — 17](/docs/rockchip-bug-system/assets/en-p017-figure-02.webp)
 
 e. Adressen ausgeschiedener Mitarbeiter entfernen, damit sie die Verteilerliste nicht belegen und keine vertraulichen Informationen erhalten.
 
-![Oberfläche aus der Quelle — 18](/docs/rockchip-bug-system/assets/en-p018-figure-01.png)
+![Oberfläche aus der Quelle — 18](/docs/rockchip-bug-system/assets/en-p018-figure-01.webp)
 
 f. Die Hauptadresse wird über die Entfernung informiert.
 
-![Oberfläche aus der Quelle — 18](/docs/rockchip-bug-system/assets/en-p018-figure-02.png)
+![Oberfläche aus der Quelle — 18](/docs/rockchip-bug-system/assets/en-p018-figure-02.webp)
 
 #### 2.2.5 Passwort ändern
 
 a. Rechts Change password anklicken.
 
-![Oberfläche aus der Quelle — 18](/docs/rockchip-bug-system/assets/en-p018-figure-03.png)
+![Oberfläche aus der Quelle — 18](/docs/rockchip-bug-system/assets/en-p018-figure-03.webp)
 
 b. Aktuelles und neues Passwort eingeben und die Änderung anwenden.
 
-![Oberfläche aus der Quelle — 19](/docs/rockchip-bug-system/assets/en-p019-figure-01.png)
+![Oberfläche aus der Quelle — 19](/docs/rockchip-bug-system/assets/en-p019-figure-01.webp)
 
 c. Das System sendet eine Benachrichtigung über die Passwortänderung.
 
-![Oberfläche aus der Quelle — 19](/docs/rockchip-bug-system/assets/en-p019-figure-02.png)
+![Oberfläche aus der Quelle — 19](/docs/rockchip-bug-system/assets/en-p019-figure-02.webp)
 
 #### 2.2.6 Passwort vergessen
 
 Zur Wiederherstellung die Haupt-E-Mail-Adresse verwenden. https://redmine.rock-chips.com/login öffnen und Lost password anklicken.
 
-![Oberfläche aus der Quelle — 20](/docs/rockchip-bug-system/assets/en-p020-figure-01.png)
+![Oberfläche aus der Quelle — 20](/docs/rockchip-bug-system/assets/en-p020-figure-01.webp)
 
 b. E-Mail-Adresse eingeben und den Antrag absenden.
 
-![Oberfläche aus der Quelle — 20](/docs/rockchip-bug-system/assets/en-p020-figure-02.png)
+![Oberfläche aus der Quelle — 20](/docs/rockchip-bug-system/assets/en-p020-figure-02.webp)
 
 c. Eine Bestätigung über den erfolgreichen Versand erscheint.
 
-![Oberfläche aus der Quelle — 20](/docs/rockchip-bug-system/assets/en-p020-figure-03.png)
+![Oberfläche aus der Quelle — 20](/docs/rockchip-bug-system/assets/en-p020-figure-03.webp)
 
 d. Die Nachricht enthält einen Rücksetzlink und den Anmeldenamen. Unten steht eine geschwärzte Kopie: Die vollständige URL mit Rücksetztoken ist abgedeckt. Verwenden Sie nur Ihre eigene autorisierte Nachricht.
 
-![Passwort-Rücksetzmail: geschwärzte Kopie der englischen Quelle, vollständige URL abgedeckt](/docs/rockchip-bug-system/assets/en-p021-figure-01-redacted.png)
+![Passwort-Rücksetzmail: geschwärzte Kopie der englischen Quelle, vollständige URL abgedeckt](/docs/rockchip-bug-system/assets/en-p021-figure-01-redacted.webp)
 
 e. Link öffnen und ein neues Passwort festlegen.
 
-![Oberfläche aus der Quelle — 21](/docs/rockchip-bug-system/assets/en-p021-figure-02.png)
+![Oberfläche aus der Quelle — 21](/docs/rockchip-bug-system/assets/en-p021-figure-02.webp)
 
 g. Nach der Änderung erneut anmelden; die Hauptadresse erhält eine Benachrichtigung. Der Buchstabe f fehlt im Original.
 
-![Oberfläche aus der Quelle — 21](/docs/rockchip-bug-system/assets/en-p021-figure-03.png)
+![Oberfläche aus der Quelle — 21](/docs/rockchip-bug-system/assets/en-p021-figure-03.webp)
 
 ## 3. Materialien
 

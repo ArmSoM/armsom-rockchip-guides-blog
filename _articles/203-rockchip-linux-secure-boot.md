@@ -43,11 +43,11 @@ Before proceeding, refer to Product Version to know the classification of chip p
 
 ### 1.1 Linux Secure Boot Process
 
-![Rockchip Linux Secure Boot Developer Guide — en 6](/docs/rockchip-linux-secure-boot/assets/en-p006-figure-01.png)
+![Rockchip Linux Secure Boot Developer Guide — en 6](/docs/rockchip-linux-secure-boot/assets/en-p006-figure-01.webp)
 
 The above flowchart illustrates the process of Bootrom verifying the loader, and the verification process for other firmware is similar. In summary, a signed firmware package consists of Firmware (OBM Code) + Digital Signature + Public Key. Both the Digital Signature and Public Key are added by the signing tool. In terms of storage, the signed firmware is placed on eMMC or Flash, while the Public Key Hash is stored in OTP (eFuse) of the chip. During startup, the firmware's public key is verified using the hash in OTP, and then the digital signature is verified using the public key. This process ensures the binding of the chip with the signed code. Please refer to "Rockchip-Secure-Boot-Application-Note-V1.9.pdf" for details.
 
-![Rockchip Linux Secure Boot Developer Guide — en 7](/docs/rockchip-linux-secure-boot/assets/en-p007-figure-01.png)
+![Rockchip Linux Secure Boot Developer Guide — en 7](/docs/rockchip-linux-secure-boot/assets/en-p007-figure-01.webp)
 
 Note: The Trust firmware is at the same level as the Uboot firmware, both verified by SPL or Loader, following the same verification process as Uboot. On new chip platforms, the Trust firmware has been integrated into the Uboot firmware. Based on the above rules, each firmware utilizes the same set of keys for signing, It only requires writing a Public Key Hash to OTP/eFuse. Then, each firmware verifies the subsequent firmware in a cascading manner using the Public Key Hash, forming a trusted chain to ensure that the firmware in the chain is both intact and legitimate. The primary code for Secure Boot is provided by U-boot, ensuring the security of the firmware behind U-boot. The verification or encryption of the System is handled by Ramdisk (please refer to the System Security section).
 
@@ -297,7 +297,7 @@ AVB (Android Verified Boot) is primarily used in the Android system and establis
 
 Verification from Loader to U-Boot is completed by RK's proprietary solution, which requires generating a set of RSA key pairs, the same sa the FIT solution, please refer to FIT Keys Generation. In addition to this, AVB includes the following four keys: Product RootKey (PRK): The Root Key of AVB, verified by Base Secure Boot's Key in eFuse devices. In OTP devices, it is directly read from PRK-Hash information pre-stored in OTP. Product Intermediate Key (PIK): An intermediate key with intermediary roles. Product Signing Key (PSK): Used for signing firmware. Product Unlock Key (PUK): Used for unlocking the device.
 
-![Rockchip Linux Secure Boot Developer Guide — en 15](/docs/rockchip-linux-secure-boot/assets/en-p015-figure-01.png)
+![Rockchip Linux Secure Boot Developer Guide — en 15](/docs/rockchip-linux-secure-boot/assets/en-p015-figure-01.webp)
 
 AVB derives a series of files based on these four keys, as shown in the image above. For details, refer to Google AVB open source documentation:https://android.googlesource.com/platform/ext ernal/avb/+/master/README.md. In comparison to the original AVB, on Linux, we have mainly focused on extracting the core firmware verification functionality of AVB. To adapt it to the Rockchip platform on eFuse devices, we have additionally generated permanent_attributes_cer.bin . This allows us to save space in eFuse by directly verifying permanent_attributes.bin information using the loader's public key, without the need to store it in eFuse. A set of test certificates and keys is already available under tools/linux/Linux_SecurityAVB/avb_keys . You can use these during the debugging phase for convenience. However, for the final product, please replace them with your own private keys. You can generate them following the steps below.
 
@@ -722,7 +722,7 @@ Following AVB U-boot Configuration, and compile the signed U-boot.
 
 ## 3. System Security
 
-![Rockchip Linux Secure Boot Developer Guide — en 24](/docs/rockchip-linux-secure-boot/assets/en-p024-figure-01.png)
+![Rockchip Linux Secure Boot Developer Guide — en 24](/docs/rockchip-linux-secure-boot/assets/en-p024-figure-01.webp)
 
 The above diagram roughly illustrates how boot.img verifies or decrypts the system:
 
@@ -738,7 +738,7 @@ The above diagram roughly illustrates how boot.img verifies or decrypts the syst
 
 System partitions are generally much larger in volume. Calculating a hash for the entire partition during boot would consume a lot of time. Therefore, the verification of the system partition needs to be done in the Kernel by enabling the Device-Mapper feature, which can significantly reduce boot time. Combining Device-Mapper technology with Crypt can achieve rapid verification or encryption/decryption of large firmware. Let's take rapid verification as an example to introduce. The Device-Mapper-Verity mechanism divides the verification firmware into 4K chunks, calculates a hash for each 4K data chunk, iterates through multiple layers, and generates a corresponding Hash-Map and Root-Hash.
 
-![Rockchip Linux Secure Boot Developer Guide — en 25](/docs/rockchip-linux-secure-boot/assets/en-p025-figure-01.png)
+![Rockchip Linux Secure Boot Developer Guide — en 25](/docs/rockchip-linux-secure-boot/assets/en-p025-figure-01.webp)
 
 Root-Hash first verifies the Hash-Map to ensure its accuracy, and then a virtual partition is created through Device-Mapper-Verity and mounted . When using the partition, Kernel performs hash verification separately for the 4K partition where the access I/O occurs and compares it with the Hash-Map. When an error is detected during verification, it returns an I/O error, similar to symptoms of filesystem corruption. Similarly, encryption and decryption is to change the Hash algorithm into a symmetric encryption algorithm. The advantages of Device-Mapper include fast verification, and the larger the firmware, the more noticeable the effect. The disadvantages is that storage read speed may be slightly affected. For more details, you can refer to the Kernel documentation under Documentation/device- mapper/ or https://source.android.google.cn/security/verifiedboot/dm-verity.
 
@@ -836,7 +836,7 @@ dd if="$MISC" of=security-misc.img seek=$skip skip=$skip bs=1
 
 In the Ramdisk, the key handling process is depicted in the diagram:
 
-![Rockchip Linux Secure Boot Developer Guide — en 28](/docs/rockchip-linux-secure-boot/assets/en-p028-figure-01.png)
+![Rockchip Linux Secure Boot Developer Guide — en 28](/docs/rockchip-linux-secure-boot/assets/en-p028-figure-01.webp)
 
 In the diagram, operations for reading and writing keys from RPMB are all performed through the KeyBox software. Additionally, certain runtime restrictions have been implemented to prevent KeyBox from being extracted from the Ramdisk for unauthorized use. For example, it must run within a program with PID=1 and must be executed in the Ramdisk. For more details on KeyBox, you can refer to the KeyBox section.
 
@@ -848,7 +848,7 @@ In the Linux SDK, the Ramdisk is a small system generated by Buildroot, packaged
 
 In the Ramdisk, all tasks are carried out in the /init (buildroot/output/rockchip_${chip}_ramboot/target/init) script. The init script decrypts or verifies the system based on the packaging type of the system and uniformly generates vroot device. The general process is showed in the diagram below, which accommodates A/B systems, system verification, and system encryption.
 
-![Rockchip Linux Secure Boot Developer Guide — en 29](/docs/rockchip-linux-secure-boot/assets/en-p029-figure-01.png)
+![Rockchip Linux Secure Boot Developer Guide — en 29](/docs/rockchip-linux-secure-boot/assets/en-p029-figure-01.webp)
 
 [1] Under the encrypted system, the system space will be expanded according to the actual size of the system partition.
 
@@ -1036,17 +1036,17 @@ Different chips use different media for secure storage. Confirm the storage medi
 
 If the chip uses OTP to enable Secure Boot functionality, ensure that the OTP pins of the chip are powered during the Loader phase. Download the firmware using AndroidTool (Windows) / upgrade_tool (Linux). Upon the first reboot, the Loader will be responsible for writing the Key's Hash into OTP, activating Secure Boot. Upon the next reboot, the firmware will be in protection mode.
 
-![Rockchip Linux Secure Boot Developer Guide — en 35](/docs/rockchip-linux-secure-boot/assets/en-p035-figure-01.png)
+![Rockchip Linux Secure Boot Developer Guide — en 35](/docs/rockchip-linux-secure-boot/assets/en-p035-figure-01.webp)
 
 #### 5.1.2 eFuse
 
 If the chip uses eFuse to enable Secure Boot functionality, ensure that VCC_IO has power in the MaskRom state (default hardware state), and VCC_EFUSE requires the following power control circuit.
 
-![Rockchip Linux Secure Boot Developer Guide — en 35](/docs/rockchip-linux-secure-boot/assets/en-p035-figure-02.png)
+![Rockchip Linux Secure Boot Developer Guide — en 35](/docs/rockchip-linux-secure-boot/assets/en-p035-figure-02.webp)
 
 Use tools/windows/eFusetool_vXX.zip to put the board into MaskRom state. Click "Firmware," select the signed update.img or Miniloader.bin, click "Start" to begin burning eFuse.
 
-![Rockchip Linux Secure Boot Developer Guide — en 36](/docs/rockchip-linux-secure-boot/assets/en-p036-figure-01.png)
+![Rockchip Linux Secure Boot Developer Guide — en 36](/docs/rockchip-linux-secure-boot/assets/en-p036-figure-01.webp)
 
 After successfully burning eFuse, power off and restart the board, enter MaskRom mode, and download other signed firmware to the board.
 
@@ -1064,7 +1064,7 @@ Due to the sensitivity of firmware security, and because this solution is open-s
 
 In the SDK root directory, you can use make menuconfig for SDK compilation configuration. Security-related configurations are centralized under RK_SECURITY :
 
-![Rockchip Linux Secure Boot Developer Guide — en 37](/docs/rockchip-linux-secure-boot/assets/en-p037-figure-01.png)
+![Rockchip Linux Secure Boot Developer Guide — en 37](/docs/rockchip-linux-secure-boot/assets/en-p037-figure-01.webp)
 
 The sdetailed configuration is as follows:
 

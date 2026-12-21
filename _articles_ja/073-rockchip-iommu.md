@@ -47,13 +47,13 @@ IOMMU は 32 ビット仮想アドレスを物理アドレスに変換し、読�
 
 <!-- Source CN PDF p.4, unit 2 -->
 
-![IOMMU 2 レベルページテーブル構造 — ソース EN PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure1.png)
+![IOMMU 2 レベルページテーブル構造 — ソース EN PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure1.webp)
 
 *IOMMU の 2 レベルのページテーブル構造 — 出典 EN PDF p.6.*
 
 <!-- Source CN PDF p.4, unit 3 -->
 
-![32ビット IOMMU 仮想アドレスフィールド — ソース EN PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure2.png)
+![32ビット IOMMU 仮想アドレスフィールド — ソース EN PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure2.webp)
 
 *32 ビット IOMMU 仮想アドレス フィールド — ソース EN PDF p.6.*
 
@@ -67,7 +67,7 @@ DTE 構造:
 
 <!-- Source CN PDF p.4, unit 6 -->
 
-![IOMMU V1 DTE レイアウト — ソース EN PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure3.png)
+![IOMMU V1 DTE レイアウト — ソース EN PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure3.webp)
 
 *IOMMU V1 DTE レイアウト — ソース EN PDF p.6.*
 
@@ -77,7 +77,7 @@ V2 DTE 構造 (中国語 V1.2.0 ソース):
 
 <!-- Source CN PDF p.4, unit 8 -->
 
-![IOMMU V2 DTE レイアウト — CN PDF p.4 をソース](/docs/rockchip-iommu/assets/cn-p04-figure4.png)
+![IOMMU V2 DTE レイアウト — CN PDF p.4 をソース](/docs/rockchip-iommu/assets/cn-p04-figure4.webp)
 
 *IOMMU V2 DTE レイアウト — ソース CN PDF p.4.*
 
@@ -91,7 +91,7 @@ PTE 構造:
 
 <!-- Source CN PDF p.5, unit 11 -->
 
-![IOMMU V1 PTE レイアウトと権限 — ソース EN PDF p.7](/docs/rockchip-iommu/assets/en-p07-figure1.png)
+![IOMMU V1 PTE レイアウトと権限 — ソース EN PDF p.7](/docs/rockchip-iommu/assets/en-p07-figure1.webp)
 
 *IOMMU V1 PTE のレイアウトと権限 — 出典 EN PDF p.7.*
 
@@ -113,7 +113,7 @@ V2 PTE 構造 (中国語 V1.2.0 ソース):
 
 <!-- Source CN PDF p.5, unit 16 -->
 
-![IOMMU V2 PTE レイアウト — CN PDF のソース](/docs/rockchip-iommu/assets/cn-p05-figure2.png)
+![IOMMU V2 PTE レイアウト — CN PDF のソース](/docs/rockchip-iommu/assets/cn-p05-figure2.webp)
 
 *IOMMU V2 PTE レイアウト — 出典 CN PDF p.5.*
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p156.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p156.webp"
 ---
 
 
@@ -48,7 +48,7 @@ DSMC limits more than total length: L2/L3 below 500mil, L4 below 1inch, L5 below
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 FlexBus and DSMC: FPGA, PSRAM and parallel routing · 2-153](/assets/rk3576-hardware-series-2/rk3576-en-p156.png)](/assets/rk3576-hardware-series-2/rk3576-en-p156.png)
+[![RK3576 FlexBus and DSMC: FPGA, PSRAM and parallel routing · 2-153](/assets/rk3576-hardware-series-2/rk3576-en-p156.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p156.webp)
 
 English original · PDF 156 · 2-153
 

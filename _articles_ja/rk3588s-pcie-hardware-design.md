@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/72991c9352ea159c3129.png
+image: /assets/localized/figures/en/72991c9352ea159c3129.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ CLKREQn/WAKEn は、同じ Mx グループから機能ピンを要求します�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S PCIe:車線、参照時計および供給 · 2-94](/assets/localized/figures/en/72991c9352ea159c3129.png)](/assets/localized/figures/en/72991c9352ea159c3129.png)
+[![RK3588S PCIe:車線、参照時計および供給 · 2-94](/assets/localized/figures/en/72991c9352ea159c3129.webp)](/assets/localized/figures/en/72991c9352ea159c3129.webp)
 
 中国語オリジナル・PDF 94・2-94
 
-[![RK3588S PCIe:車線、参照時計および供給 · 2-95](/assets/localized/figures/en/b984a2a1014d2e038198.png)](/assets/localized/figures/en/b984a2a1014d2e038198.png)
+[![RK3588S PCIe:車線、参照時計および供給 · 2-95](/assets/localized/figures/en/b984a2a1014d2e038198.webp)](/assets/localized/figures/en/b984a2a1014d2e038198.webp)
 
 中国語オリジナル・PDF 96・2-95
 

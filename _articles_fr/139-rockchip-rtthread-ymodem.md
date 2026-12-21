@@ -34,7 +34,7 @@ Texte technique complet de la version chinoise RK-KF-YF-076 V1.0.0, pages 6–9.
 
 Ymodem transfère des fichiers sur un port série et a évolué à partir de Xmodem. Ses blocs de données habituels contiennent 128 ou 1024 octets, produisant des paquets de 133 ou 1029 octets. La source décrit CRC16 vérification et terminaison lors d'une vérification ratée. Chuck Forsberg a considéré les tailles optionnelles de paquets, les méthodes de checkum et la retransmission d'erreurs lors de la conception d'Ymodem; la source attribue les nombreuses variantes à ces options non-strictes. Les implémentations logicielles peuvent donc être incompatibles. RT-Thread cible principalement la compatibilité avec SecureCRT. L'échange expéditeur/récepteur comporte trois phases : poignée de main, transfert et terminaison.
 
-![Échange expéditeur/récepteur Ymodem](/docs/rockchip-rtthread-ymodem/assets/cn-p006-figure-01.png)
+![Échange expéditeur/récepteur Ymodem](/docs/rockchip-rtthread-ymodem/assets/cn-p006-figure-01.webp)
 
 Échange expéditeur/récepteur Ymodem
 
@@ -68,7 +68,7 @@ RT-Thread Components --->
 
 La réception utilise la console par défaut; un argument de commande sélectionne un autre UART. Entrez `ry`: la console imprime C en attendant l'hôte. Dans SecureCRT choisissez Transfert → Envoyer Ymodem et sélectionnez le fichier. Progress est affiché pendant la réception. Pour un autre périphérique, par exemple, saisissez `ry uart2`. Pendant le transfert de fichier, toute impression série est temporairement désactivée.
 
-![Exemple de fichier de réception original](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-01.png)
+![Exemple de fichier de réception original](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-01.webp)
 
 Exemple de fichier de réception original
 
@@ -86,7 +86,7 @@ Les fichiers reçus sont enregistrés dans le répertoire racine par défaut. Ch
 
 Envoyant également des valeurs par défaut à la console; un argument sélectionne un autre UART. Entrez `sy file_path` et attendez l'hôte. Dans SecureCRT choisissez Transfert → Recevez Ymodem. Les progrès sont affichés pendant la transmission. Utilisez `sy file_path uart2` pour uart2. Pendant le transfert de fichier, toute l'impression série est temporairement désactivée.
 
-![Exemple de fichier d'envoi original](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-02.png)
+![Exemple de fichier d'envoi original](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-02.webp)
 
 Exemple de fichier d'envoi original
 
@@ -112,7 +112,7 @@ Au moment de la source, le protocole et le code d'application avaient été en a
 
 4. Prise en charge d'autres applications de terminal.
 
-![Capture d'écran originale RT-Thread fusion-enregistrement](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-03.png)
+![Capture d'écran originale RT-Thread fusion-enregistrement](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-03.webp)
 
 Capture d'écran originale RT-Thread fusion-enregistrement
 

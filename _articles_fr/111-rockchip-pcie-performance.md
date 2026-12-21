@@ -112,7 +112,7 @@ En raison de l'ajout d'informations de conditionnement après le passage des don
 
 <!-- en PDF p.8 -->
 
-![Figure originale en anglais — 8](/docs/rockchip-pcie-performance/assets/en-p008-figure-01.png)
+![Figure originale en anglais — 8](/docs/rockchip-pcie-performance/assets/en-p008-figure-01.webp)
 
 * Figure originale anglaise — 8*
 
@@ -922,7 +922,7 @@ PCIe prend en charge le comportement d'accès CPU initiant du côté RC à trave
 
 <!-- en PDF p.24 -->
 
-![Chiffre original en anglais — 24](/docs/rockchip-pcie-performance/assets/en-p024-figure-01.png)
+![Chiffre original en anglais — 24](/docs/rockchip-pcie-performance/assets/en-p024-figure-01.webp)
 
 * Figure originale anglaise — 24*
 

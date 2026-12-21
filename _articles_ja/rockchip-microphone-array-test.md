@@ -19,7 +19,7 @@ tags:
 - RK3308
 date: '2026-11-23'
 last_modified_at: '2026-12-01'
-image: /assets/microphone-array-test/figure-01.png
+image: /assets/microphone-array-test/figure-01.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -70,13 +70,13 @@ translation_method: machine-assisted; editorial review pending
 3. 100%のボリュームで、`white_noise.wav`を再生し、マイクの音圧が90 dBを超えないことを確認。
 4. クリップが起こると、波形がきれいになるまで、起動して大声を下げるレベルを識別します。 また、圧力が90 dBを超えたら、電力を削減し、テストを繰り返す。
 
-[![図1: クリップされた波形(左)と通常の波形(右)](/assets/microphone-array-test/figure-01.png)](/assets/microphone-array-test/figure-01.png)
+[![図1: クリップされた波形(左)と通常の波形(右)](/assets/microphone-array-test/figure-01.webp)](/assets/microphone-array-test/figure-01.webp)
 
 ※図1: クリップされた波形(左)と通常の波形(右)*
 
 周波数またはリスニングチェックは、周波数に依存する過負荷を見逃すことができます。 重なりのイラストは、記録された振幅が刺激レベルとどのように変化するかを示しています。
 
-[![図2:異なるレベルの信号を掃引する](/assets/microphone-array-test/figure-02.png)](/assets/microphone-array-test/figure-02.png)
+[![図2:異なるレベルの信号を掃引する](/assets/microphone-array-test/figure-02.webp)](/assets/microphone-array-test/figure-02.webp)
 
 *図2:異なるレベルの信号を掃引*
 
@@ -111,7 +111,7 @@ THD = sqrt(10^((-64 − (-30))/10) + 10^((-46 − (-30))/10))
 
 渡された結果ではなく、計算例です。 複数の周波数で繰り返し、THD曲線を取得し、面倒なバンドを識別するために値を接続します。
 
-[![図3:スイープのスペクトルと調和解析](/assets/microphone-array-test/figure-03.png)](/assets/microphone-array-test/figure-03.png)
+[![図3:スイープのスペクトルと調和解析](/assets/microphone-array-test/figure-03.webp)](/assets/microphone-array-test/figure-03.webp)
 
 *図3:スイープのスペクトルと調和解析*
 
@@ -141,7 +141,7 @@ THD = sqrt(10^((-64 − (-30))/10) + 10^((-46 − (-30))/10))
 3. ソースを停止し、別の**10 s**を記録します。
 4. 監査におけるアクティブおよびサイレントセグメントのエネルギーを比較して、フルバンドSNRを決定します。 ソースは、値が必要**を20 dB**。
 
-[![図4:アクティブセグメントとサイレントセグメントのSNR解析](/assets/microphone-array-test/figure-04.png)](/assets/microphone-array-test/figure-04.png)
+[![図4:アクティブセグメントとサイレントセグメントのSNR解析](/assets/microphone-array-test/figure-04.webp)](/assets/microphone-array-test/figure-04.webp)
 
 ※図4:アクティブセグメントとサイレントセグメントのSNR解析*
 
@@ -156,7 +156,7 @@ THD = sqrt(10^((-64 − (-30))/10) + 10^((-46 − (-30))/10))
 
 各ポートと録画チャネルを識別します。 エンクロージャ全体をブロックし、全体的な結果を記録する1つのマイクロフォンのチェックを交換しません。
 
-[![図5:マイクロフォンポートでテストをシールする](/assets/microphone-array-test/figure-05.png)](/assets/microphone-array-test/figure-05.png)
+[![図5:マイクロフォンポートでテストをシールする](/assets/microphone-array-test/figure-05.webp)](/assets/microphone-array-test/figure-05.webp)
 
 *図5:マイクロホンポートでシールテストをOFFに*
 
@@ -166,13 +166,13 @@ THD = sqrt(10^((-64 − (-30))/10) + 10^((-46 − (-30))/10))
 
 同じ信号を受信するマイクは、約等度を生成する必要があります。 `swp_48k_16b.wav`を**100%**の音量で再生し、すべてのMICチャンネルを同時に比較します。 図6は、振幅の一貫性の失敗例です。
 
-[![図6: 振幅の一貫性の失敗例](/assets/microphone-array-test/figure-06.png)](/assets/microphone-array-test/figure-06.png)
+[![図6: 振幅の一貫性の失敗例](/assets/microphone-array-test/figure-06.webp)](/assets/microphone-array-test/figure-06.webp)
 
 *図6:振幅の一貫性の失敗例*
 
 特定の周波数帯域が異なる場合、各マイクロホンの周波数応答を測定します。 ソースは、マイクロフォンとの違いを要求します。**±1 dB**。 これは、チャネル一貫性の要件です。以下の例は、すべての製品に対する完全なターゲット応答ではありません。
 
-[![図7:例マイクロフォン周波数応答](/assets/microphone-array-test/figure-07.png)](/assets/microphone-array-test/figure-07.png)
+[![図7:例マイクロフォン周波数応答](/assets/microphone-array-test/figure-07.webp)](/assets/microphone-array-test/figure-07.webp)
 
 *図7:マイク周波数応答例*
 
@@ -189,7 +189,7 @@ THD = sqrt(10^((-64 − (-30))/10) + 10^((-46 − (-30))/10))
 
 ソースを置く** 1 m**離れた、中心に直面し、そして側面から。**1 kHz**正弦波を再生し、チャンネル間遅延を計算します。 図8は波形遅延の読み方を示します。マーク付き**4サンプル間隔**は、イラストであり、表の幾何学的値を置き換えません。
 
-[![図8:相一貫性と波形遅延](/assets/microphone-array-test/figure-08.png)](/assets/microphone-array-test/figure-08.png)
+[![図8:相一貫性と波形遅延](/assets/microphone-array-test/figure-08.webp)](/assets/microphone-array-test/figure-08.webp)
 
 *図8:相一貫性と波形遅延*
 

@@ -130,7 +130,7 @@ A6: ベンダーは fio を使用しました。 静的にリンクされてい�
 ./fio -filename=/dev/block/nvme0n1 -direct=1 -iodepth 4 -thread=1 -rw=write -ioengine=libaio -bs=1M -size=200G -numjobs=30 -runtime=60 -group_reporting -name=my
 ```
 
-![ベンダーテストテーブル(中国語オリジナル)](/docs/rockchip-rk3399-pcie/assets/cn-p006-figure-01.png)
+![ベンダーテストテーブル(中国語オリジナル)](/docs/rockchip-rk3399-pcie/assets/cn-p006-figure-01.webp)
 
 フィオ・RK3399 EVB3・PCIe1.0×4・ペイロード:256・SSD: Samsung SM961 MZVPW256HEGL
 
@@ -145,7 +145,7 @@ A6: ベンダーは fio を使用しました。 静的にリンクされてい�
 | 8Kランダム読み込み | 64 | 6 | ライバリオ |  | 93934 |
 | 16Kランダム読み込み | 64 | 6 | ライバリオ |  | 44893 |
 
-![ベンダーテストテーブル(中国語オリジナル)](/docs/rockchip-rk3399-pcie/assets/cn-p006-figure-02.png)
+![ベンダーテストテーブル(中国語オリジナル)](/docs/rockchip-rk3399-pcie/assets/cn-p006-figure-02.webp)
 
 フィオ・RK3399 EVB3・PCIe2.0×4・ペイロード:256・SSD: Samsung SM961 MZVPW256HEGL
 

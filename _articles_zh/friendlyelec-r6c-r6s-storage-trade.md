@@ -14,7 +14,7 @@ tags:
 - 友善之臂
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 先把数据保存的位置、是否同时承担路由和换盘方式说明白，才能解释为什么选择其中一款，或改用 ArmSoM Sige7。
@@ -41,7 +41,7 @@ image: /assets/rk3588/sige7.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPi R6C 手册](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6C)

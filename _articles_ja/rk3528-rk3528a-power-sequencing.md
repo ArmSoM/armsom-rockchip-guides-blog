@@ -14,7 +14,7 @@ tags:
 - RK3528
 - RK3528A
 - ハードウェア設計
-image: /assets/localized/figures/en/fc2a27e566328cd7a7d8.png
+image: /assets/localized/figures/en/fc2a27e566328cd7a7d8.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -86,35 +86,35 @@ translation_method: machine-assisted; editorial review pending
 
 対応する英語の原本は供給されません。 中国語PDFは、以下の4つの言語で、チップと物理的なページごとにラベルを付けて使用しています。 RK3528の画像はRK3528Aイメージとして提示されていません。
 
-[![RK3528・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 48](/assets/localized/figures/en/fc2a27e566328cd7a7d8.png)](/assets/localized/figures/en/fc2a27e566328cd7a7d8.png)
+[![RK3528・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 48](/assets/localized/figures/en/fc2a27e566328cd7a7d8.webp)](/assets/localized/figures/en/fc2a27e566328cd7a7d8.webp)
 
 RK3528・CN・PDF 48
 
-[![RK3528・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 49](/assets/localized/figures/en/56e9527911a793524e2c.png)](/assets/localized/figures/en/56e9527911a793524e2c.png)
+[![RK3528・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 49](/assets/localized/figures/en/56e9527911a793524e2c.webp)](/assets/localized/figures/en/56e9527911a793524e2c.webp)
 
 RK3528・CN・PDF 49
 
-[![RK3528・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 41](/assets/localized/figures/en/378a9b3926ccec9ab85a.png)](/assets/localized/figures/en/378a9b3926ccec9ab85a.png)
+[![RK3528・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 41](/assets/localized/figures/en/378a9b3926ccec9ab85a.webp)](/assets/localized/figures/en/378a9b3926ccec9ab85a.webp)
 
 RK3528・CN・PDF 41
 
-[![RK3528・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 43](/assets/localized/figures/en/02641122d6b48bb6e5b7.png)](/assets/localized/figures/en/02641122d6b48bb6e5b7.png)
+[![RK3528・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 43](/assets/localized/figures/en/02641122d6b48bb6e5b7.webp)](/assets/localized/figures/en/02641122d6b48bb6e5b7.webp)
 
 RK3528・CN・PDF 43
 
-[![RK3528A・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 48](/assets/localized/figures/en/a7896686e9f7a71b851c.png)](/assets/localized/figures/en/a7896686e9f7a71b851c.png)
+[![RK3528A・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 48](/assets/localized/figures/en/a7896686e9f7a71b851c.webp)](/assets/localized/figures/en/a7896686e9f7a71b851c.webp)
 
 RK3528A・CN・PDF 48
 
-[![RK3528A・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 49](/assets/localized/figures/en/f1fd106282e9c9e64595.png)](/assets/localized/figures/en/f1fd106282e9c9e64595.png)
+[![RK3528A・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 49](/assets/localized/figures/en/f1fd106282e9c9e64595.webp)](/assets/localized/figures/en/f1fd106282e9c9e64595.webp)
 
 RK3528A・CN・PDF 49
 
-[![RK3528A・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 41](/assets/localized/figures/en/078317b732ec901a968e.png)](/assets/localized/figures/en/078317b732ec901a968e.png)
+[![RK3528A・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 41](/assets/localized/figures/en/078317b732ec901a968e.webp)](/assets/localized/figures/en/078317b732ec901a968e.webp)
 
 RK3528A・CN・PDF 41
 
-[![RK3528A・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 43](/assets/localized/figures/en/7d7649f37a29db142299.png)](/assets/localized/figures/en/7d7649f37a29db142299.png)
+[![RK3528A・RK3528/RK3528A パワーデザイン: レールを分離し、シーケンスし、ロードチェック・PDF 43](/assets/localized/figures/en/7d7649f37a29db142299.webp)](/assets/localized/figures/en/7d7649f37a29db142299.webp)
 
 RK3528A・CN・PDF 43
 

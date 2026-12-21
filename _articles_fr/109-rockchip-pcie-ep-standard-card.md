@@ -193,7 +193,7 @@ done &
 
 Windows RC fournit des pilotes qui ne prennent en charge que les systèmes sous Windows 10 version 2004. Les systèmes de version plus élevés nécessitent la construction d'un environnement de compilation de pilotes pour compiler les pilotes de leur propre chef. Consultez la section Environnement du pilote de Windows pour configurer l'environnement de test, en se concentrant uniquement sur la version système et les étapes d'application de signature du pilote invalidant. Après avoir confirmé l'environnement du système, insérer la carte EP et la puissance sur le PC. Vous pouvez voir le périphérique PCI dans Gestionnaire de périphériques, faites un clic droit sur le périphérique et sélectionnez "Mise à jour du pilote" -> "Parcourez mon ordinateur pour le logiciel du pilote" -> défini dans le répertoire du pilote fourni (Win-Driver-RC) -> Suivant pour installer le pilote. Après l'installation, vous pouvez voir le pilote Rockchip RC PCIE pour le périphérique carte rk35xx Accelerator dans le Gestionnaire de périphériques. Exécutez l'outil de test avec les privilèges de l'administrateur. L'outil est montré dans la figure ci-dessous, qui supporte actuellement le téléchargement de micrologiciels, les tests de vitesse et les tests de détection d'objets de décodage vidéo. Si l'outil signale une erreur, reportez-vous à la Section de traitement des problèmes courants.
 
-![Figure technique originale, page 13](/assets/localized/figures/en/de376f90c20c23af3931.png)
+![Figure technique originale, page 13](/assets/localized/figures/en/de376f90c20c23af3931.webp)
 
 * Figure technique originale, page 13*
 
@@ -241,7 +241,7 @@ Remarque : Si la carte EP entre directement dans le système, cela signifie que 
 
 Étape 2: Copiez le clip de test dans le répertoire de l'outil et renommez-le en sortie1.h264 . L'outil actuel corrige le clip de test sous forme de flux brut h264. Définissez le temps de test, puis cliquez sur le bouton de test vidéo pour exécuter le test. Écran d'essai comme suit:
 
-![Figure technique originale, page 15](/assets/localized/figures/en/4fde2f3591660b080af1.png)
+![Figure technique originale, page 15](/assets/localized/figures/en/4fde2f3591660b080af1.webp)
 
 * Figure technique originale, page 15*
 
@@ -317,7 +317,7 @@ Explication : Espace réservé : L'alignement minimal de BAR est 1MB et il est g
 
 Schéma de bloc du système PCIE RC et EP
 
-![Figure technique originale, page 19](/assets/localized/figures/en/f60bbf1ac0885d264cf8.png)
+![Figure technique originale, page 19](/assets/localized/figures/en/f60bbf1ac0885d264cf8.webp)
 
 * Figure technique originale, page 19*
 
@@ -325,7 +325,7 @@ Schéma de bloc du système PCIE RC et EP
 
 Gestion du BUFF
 
-![Figure technique originale, page 19](/assets/localized/figures/en/75d227be36faf1d3eedf.png)
+![Figure technique originale, page 19](/assets/localized/figures/en/75d227be36faf1d3eedf.webp)
 
 * Figure technique originale, page 19*
 
@@ -399,13 +399,13 @@ if(node) {
 
 RC Envoi de données au principe du PE :
 
-![Figure technique originale, page 22](/docs/rockchip-pcie-ep-standard-card/assets/en-p022-vector-01.png)
+![Figure technique originale, page 22](/docs/rockchip-pcie-ep-standard-card/assets/en-p022-vector-01.webp)
 
 * Figure technique originale, page 22*
 
 EP Envoi de données au RC Principe :
 
-![Figure technique originale, page 23](/docs/rockchip-pcie-ep-standard-card/assets/en-p023-vector-02.png)
+![Figure technique originale, page 23](/docs/rockchip-pcie-ep-standard-card/assets/en-p023-vector-02.webp)
 
 * Figure technique originale, page 23*
 
@@ -431,13 +431,13 @@ if(node) {
 
 Principe de réception des données du PE :
 
-![Figure technique originale, page 24](/docs/rockchip-pcie-ep-standard-card/assets/en-p024-vector-03.png)
+![Figure technique originale, page 24](/docs/rockchip-pcie-ep-standard-card/assets/en-p024-vector-03.webp)
 
 * Figure technique originale, page 24*
 
 Principe de réception des données du RC :
 
-![Figure technique originale, page 24](/docs/rockchip-pcie-ep-standard-card/assets/en-p024-vector-04.png)
+![Figure technique originale, page 24](/docs/rockchip-pcie-ep-standard-card/assets/en-p024-vector-04.webp)
 
 * Figure technique originale, page 24*
 
@@ -509,7 +509,7 @@ struct task_user_cmd_st {
 
 5. Les messages de demande d'EP, y compris la demande/renonciation de la tâche
 
-![Figure technique originale, page 27](/docs/rockchip-pcie-ep-standard-card/assets/en-p027-vector-05.png)
+![Figure technique originale, page 27](/docs/rockchip-pcie-ep-standard-card/assets/en-p027-vector-05.webp)
 
 * Figure technique originale, page 27*
 
@@ -551,7 +551,7 @@ Configuration recommandée Scénario EP unique : Il est recommandé d'activer us
 
 La carte d'accélération vidéo transfère le flux vidéo de RC à EP via le bus PCIE pour le décodage et le traitement, puis la transmet à la puce principale pour l'affichage via le bus PCIE. Le traitement de base des flux de données est illustré dans la figure ci-dessous:
 
-![Figure technique originale, page 29](/assets/localized/figures/en/278cd2d99a70ed3a32c6.png)
+![Figure technique originale, page 29](/assets/localized/figures/en/278cd2d99a70ed3a32c6.webp)
 
 * Figure technique originale, page 29*
 
@@ -846,7 +846,7 @@ répondre aux interruptions, si petit transfert de données granularité maintie
 
 Compter les scénarios typiques d'envoi et de réception des paquets, et mesurer la durée du temps de réponse du processus série.
 
-![Figure technique originale, page 38](/docs/rockchip-pcie-ep-standard-card/assets/en-p038-vector-06.png)
+![Figure technique originale, page 38](/docs/rockchip-pcie-ep-standard-card/assets/en-p038-vector-06.webp)
 
 * Figure technique originale, page 38*
 

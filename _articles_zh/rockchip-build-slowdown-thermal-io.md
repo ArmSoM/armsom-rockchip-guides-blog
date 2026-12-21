@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 内存压力、交换和存储队列也会拉长同一项任务。应记录随时间变化的指标，让速度变化与温度、频率或等待时间对应上。
@@ -41,7 +41,7 @@ cat /sys/class/thermal/thermal_zone*/temp
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Linux 内核温控接口](https://docs.kernel.org/driver-api/thermal/sysfs-api.html)

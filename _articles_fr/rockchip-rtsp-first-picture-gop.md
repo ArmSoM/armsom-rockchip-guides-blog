@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Si l'aperçu est accessible au milieu du flux vidéo, le décodeur devra peut-être attendre que l'image et les paramètres associés commencent le décodage de manière indépendante. Mesurez d'abord l'intervalle entre chaque étape, puis décidez d'ajuster l'encodeur ou le lecteur.
@@ -33,7 +33,7 @@ Correction de la même scène de mouvement et comparaison du premier retard d'é
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Exemples de MPP et de codecs Rockchip](https://github.com/rockchip-linux/mpp)

@@ -399,15 +399,15 @@ Windows の UAC2 では、c_feature_unit と p_feature_unit を 0 に設定す�
 
 UAC1 と UAC2 は、同一のテスト手順を使用します。 UAC1 は例です。 成功した構成の後で、USBをPCに接続して下さい。 図2-1(Windows)、2-2(Ubuntu出力)、2-3(Ubuntu入力)に示すようにUSBオーディオを認識する必要があります。
 
-![ソースコード — PDF p16](/docs/rockchip-usb-gadget-uac/assets/cn-p016-figure-01.png)
+![ソースコード — PDF p16](/docs/rockchip-usb-gadget-uac/assets/cn-p016-figure-01.webp)
 
 図2-1. Windows USB の可聴周波クラス 1.
 
-![ソースコード — PDF p17](/assets/localized/figures/en/8903b8389a72e376f41b.png)
+![ソースコード — PDF p17](/assets/localized/figures/en/8903b8389a72e376f41b.webp)
 
 図2-2. Ubuntu USB オーディオ クラス 1 出力。
 
-![ソースコード — PDF p17](/assets/localized/figures/en/9b5367fec920c54b5cf8.png)
+![ソースコード — PDF p17](/assets/localized/figures/en/9b5367fec920c54b5cf8.webp)
 
 図2〜3〜3 Ubuntu USB オーディオ クラス 1 入力。 RK3308 UARTは、次の通り、UAC1の列挙を成功させました。
 
@@ -447,7 +447,7 @@ controlC2  pcmC0D0p   pcmC2D0c   pcmC7D0p   timer
 
 Windows の健全な設定を開け、図2-4 のように出力および入出力/マイクロフォンとして USB 可聴周波を、選ぶ。
 
-![ソースコード — PDF p19](/assets/localized/figures/en/4a960f1f9c8be3d48c89.png)
+![ソースコード — PDF p19](/assets/localized/figures/en/4a960f1f9c8be3d48c89.webp)
 
 図2-4. Windows のオーディオ設定。 Windows UAC1の再生をテストするために、RK3308 UARTを使用して次のコマンドを実行します。
 
@@ -471,15 +471,15 @@ aplay /tmp/test.wav -c 2 -r 48000 -D hw:2,0
 
 その後、内蔵のWindowsボイスレコーダーを使用して、図2-5のように録画を保存します。
 
-![ソースコード — PDF p20](/assets/localized/figures/en/97b25989ff7244d475c7.png)
+![ソースコード — PDF p20](/assets/localized/figures/en/97b25989ff7244d475c7.webp)
 
 図2-5. Windows の音声レコーダー。 あるいは、録音をリアルタイムで監視します。サウンド設定→サウンドコントロールパネル→録画→プロパティ→リスニング→聴取→聴取→聴取→再生スピーカーを選択して下さい。 図6～2～7を参照。
 
-![ソースコード — PDF p21](/docs/rockchip-usb-gadget-uac/assets/cn-p021-figure-01.png)
+![ソースコード — PDF p21](/docs/rockchip-usb-gadget-uac/assets/cn-p021-figure-01.webp)
 
 図2-6. Windowsの録音のモニター、ステップ1。
 
-![ソースコード — PDF p22](/docs/rockchip-usb-gadget-uac/assets/cn-p022-figure-01.png)
+![ソースコード — PDF p22](/docs/rockchip-usb-gadget-uac/assets/cn-p022-figure-01.webp)
 
 図2-7. Windowsの録音のモニター、ステップ2。
 
@@ -487,11 +487,11 @@ aplay /tmp/test.wav -c 2 -r 48000 -D hw:2,0
 
 Ubuntu のサウンド設定を開き、出力と入力/マイクの両方で USB オーディオを選択します。 図 2-8 と 2-9 を参照してください。
 
-![ソースコード — PDF p23](/assets/localized/figures/en/8903b8389a72e376f41b.png)
+![ソースコード — PDF p23](/assets/localized/figures/en/8903b8389a72e376f41b.webp)
 
 図2-8. Ubuntu のオーディオ出力設定。
 
-![ソースコード — PDF p23](/assets/localized/figures/en/9b5367fec920c54b5cf8.png)
+![ソースコード — PDF p23](/assets/localized/figures/en/9b5367fec920c54b5cf8.webp)
 
 図2-9. Ubuntu のオーディオ入力設定。 UAC1の再生をテストするには、このコマンドをRK3308 UARTで実行します。
 
@@ -519,7 +519,7 @@ sudo apt install audacity
 
 図2-10は、audacity録画インターフェースを表示します。
 
-![ソースコード — PDF p24](/docs/rockchip-usb-gadget-uac/assets/cn-p024-figure-01.png)
+![ソースコード — PDF p24](/docs/rockchip-usb-gadget-uac/assets/cn-p024-figure-01.webp)
 
 図2-10. Ubuntuの無機性。
 
@@ -569,7 +569,7 @@ echo ff400000.usb > ../../UDC
 
 idProductは製品定義が行われるかもしれませんが、他のUSB機能と衝突してはならない。 UDCは、/sys/class/udc/ の下のコントローラー名です。 Windows はドライバーをキャッシュします。設定が変更した後、ドライバを赤切ってアンインストールします。 セットアップが成功したら、USBをPCに接続します。図3-1でUSBオーディオを認識します。
 
-![ソースコード — PDF p26](/assets/localized/figures/en/933f41a67e7fbefdd890.png)
+![ソースコード — PDF p26](/assets/localized/figures/en/933f41a67e7fbefdd890.webp)
 
 図3-1. Windows USB の可聴周波クラス 1 の足場。 RK3308 UARTの成功の列挙のログ:
 
@@ -663,11 +663,11 @@ echo ff400000.usb > ../../UDC
 
 idProductは、他のUSB機能と競合することなく製品定義できます。 UDCは、/sys/class/udc/ の下のコントローラー名です。 変更後、キャッシュされたWindowsドライバをデバイスを再検出します。 設定したら、USB:PCは図4-1と4-2でUSBオーディオを認識します。
 
-![ソースコード — PDF p29](/assets/localized/figures/en/10c0cbab7993c3feab93.png)
+![ソースコード — PDF p29](/assets/localized/figures/en/10c0cbab7993c3feab93.webp)
 
 図4-1. Windows USB の可聴周波源。
 
-![ソースコード — PDF p29](/assets/localized/figures/en/bf61213d8eeb72db6d65.png)
+![ソースコード — PDF p29](/assets/localized/figures/en/bf61213d8eeb72db6d65.webp)
 
 図4-2. Ubuntu USBオーディオソース。 通常のオーディオソース列挙のRK3308 UARTログ:
 
@@ -711,7 +711,7 @@ aplay /tmp/test.wav -r 44100 -c 2 -D hw:2,0
 
 test.wav は、録画と同じサンプルレートを持っている必要があります。そうしないとノイズやサイレンスが生じることがあります。 パソコンは、15のレートで動的に選択できます。 サウンド設定 → サウンドコントロールパネル → 録画 → プロパティ → アドバンスト、速度(図4-3)を選択します。
 
-![ソースコード — PDF p31](/docs/rockchip-usb-gadget-uac/assets/cn-p031-figure-01.png)
+![ソースコード — PDF p31](/docs/rockchip-usb-gadget-uac/assets/cn-p031-figure-01.webp)
 
 図4-3. Windows USB オーディオ ソースの設定。
 

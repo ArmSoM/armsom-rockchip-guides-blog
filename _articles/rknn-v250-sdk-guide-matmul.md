@@ -85,7 +85,7 @@ Flexible: No need to load an RKNN model. It supports int4, int8 and float16, the
 
 #### 4.1.1.2 MATMUL API FLOW CHART
 
-![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p090-vector-929.png)
+![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p090-vector-929.webp)
 
 Figure 4-1 The flow chart of basic Matmul API
 
@@ -165,7 +165,7 @@ Each quantization method can be either symmetric quantization or asymmetric quan
 
 ##### 4.1.1.3.2 Matrix multiplication of dynamic shape input
 
-![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p095-vector-973.png)
+![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p095-vector-973.webp)
 
 Figure 4-2 Matmul API calling process for dynamic shape input
 
@@ -209,7 +209,7 @@ The data layouts in the table above are the high-performance shapes for the "sam
 
 Taking the RK3566/RK3568 platform and the int8 data type as an example, the element correspondence of matrix A transformed from [M,K] to [K/8,M,8] is shown in the figure below:
 
-![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p097-vector-1012.png)
+![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p097-vector-1012.webp)
 
 Figure 4-3 The element correspondence diagram of int8 type matrix A transformed from [M,K] to [K/8,M,8]
 
@@ -245,7 +245,7 @@ subK){
 
 Taking the RK3566/RK3568 platform and the int8 data type as an example, the element correspondence of matrix B transformed from [K,N] to [N/16,K/32,16,32] is shown in the figure below:
 
-![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p099-vector-1026.png)
+![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p099-vector-1026.webp)
 
 Figure 4-4 The element correspondence diagram of the int8 type matrix B transformed from [K, N] to [N/16, K/32, 16, 32]
 

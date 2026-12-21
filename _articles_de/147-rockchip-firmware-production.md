@@ -47,7 +47,7 @@ Chinesisch verwendet chinesische, EN/RU/DE die entsprechenden englischen Bilder.
 
 ### 2.1 Serien-Flashen mit FactoryTool
 
-![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p004-figure-01.png)
+![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p004-figure-01.webp)
 
 *Werkzeug-Screenshot der englischen Quelle*
 
@@ -59,7 +59,7 @@ Ablauf:
 
 ### 2.2 OemTool: Demo-Abbild erstellen
 
-![Werkzeug-Screenshot der englischen Quelle](/assets/localized/figures/en/eb6f90a9ee6f0790ed28.png)
+![Werkzeug-Screenshot der englischen Quelle](/assets/localized/figures/en/eb6f90a9ee6f0790ed28.webp)
 
 *Werkzeug-Screenshot der englischen Quelle*
 
@@ -75,7 +75,7 @@ Schritte zur Demo-Abbilderstellung:
 
 ### 2.3 SD_Firmware_Tool: SD-Aktualisierungskarten
 
-![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p006-figure-01.png)
+![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p006-figure-01.webp)
 
 *Werkzeug-Screenshot der englischen Quelle*
 
@@ -91,7 +91,7 @@ Erstellen der SD-Aktualisierungskarte:
 
 ### 2.4 SpiImageTool: Programmiergeräte-Abbilder
 
-![Werkzeug-Screenshot der englischen Quelle](/assets/localized/figures/en/983578382c2aab2e5af9.png)
+![Werkzeug-Screenshot der englischen Quelle](/assets/localized/figures/en/983578382c2aab2e5af9.webp)
 
 *Werkzeug-Screenshot der englischen Quelle*
 
@@ -113,7 +113,7 @@ Erstellen der Programmiergeräte-Abbilder:
 
 2. In AndroidTool/rockdev mkupdate.bat zum Erzeugen von update.img ausführen; unter Ubuntu mkupdate.sh. Der Screenshot zeigt mkupdate.bat:
 
-![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p007-figure-01.png)
+![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p007-figure-01.webp)
 
 *Werkzeug-Screenshot der englischen Quelle*
 
@@ -124,13 +124,13 @@ RKImageMaker.exe -RK31 RK3188Loader(L)_V2.10.bin Image\update.img update.img -os
 
 Besonders -RK31 beachten: Es muss zum Gerät passen. Falls unbekannt, AndroidTool öffnen, Advanced Functions wählen, die Loader-Datei der Plattform auswählen und Download anklicken.
 
-![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p007-figure-02.png)
+![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p007-figure-02.webp)
 
 *Werkzeug-Screenshot der englischen Quelle*
 
 Unten Read Chip Info anklicken. Rechts erscheinen die Informationen; Image Chip Flag ist der gesuchte Parameter.
 
-![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p007-figure-03.png)
+![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p007-figure-03.webp)
 
 *Werkzeug-Screenshot der englischen Quelle*
 
@@ -160,13 +160,13 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.1 Boot-Download fehlgeschlagen: Fall 1
 
-![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p008-figure-01.png)
+![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p008-figure-01.webp)
 
 *Werkzeug-Screenshot der englischen Quelle*
 
 Protokollmeldung:
 
-![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p009-figure-01.png)
+![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p009-figure-01.webp)
 
 *Werkzeug-Screenshot der englischen Quelle*
 
@@ -178,7 +178,7 @@ Mögliche Ursachen:
 
 ### 5.2 Boot-Download fehlgeschlagen: Fall 2
 
-![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p009-figure-02.png)
+![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p009-figure-02.webp)
 
 *Werkzeug-Screenshot der englischen Quelle*
 
@@ -186,7 +186,7 @@ Mögliche Ursache: DDR-Bausteine oder Leiterbahnführung.
 
 ### 5.3 IDB-Vorbereitung fehlgeschlagen
 
-![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p009-figure-03.png)
+![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p009-figure-03.webp)
 
 *Werkzeug-Screenshot der englischen Quelle*
 
@@ -194,7 +194,7 @@ Mögliche Ursache: schlechte Flash-Lötstellen oder nicht unterstützter Baustei
 
 ### 5.4 IDB-Download fehlgeschlagen
 
-![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p010-figure-01.png)
+![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p010-figure-01.webp)
 
 *Werkzeug-Screenshot der englischen Quelle*
 
@@ -206,7 +206,7 @@ Mögliche Ursachen:
 
 ### 5.5 Firmware-Download fehlgeschlagen
 
-![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p010-figure-02.png)
+![Werkzeug-Screenshot der englischen Quelle](/docs/rockchip-firmware-production/assets/en-p010-figure-02.webp)
 
 *Werkzeug-Screenshot der englischen Quelle*
 

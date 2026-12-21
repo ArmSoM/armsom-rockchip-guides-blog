@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 For conference terminals and sound source localization, channel order, sampling rate and gain will affect subsequent algorithms. When porting a Raspberry Pi project, you should preserve the original multi-channel samples before enabling noise reduction or automatic gain.
@@ -40,7 +40,7 @@ arecord -L
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [ALSA Project Command Line Audio Tool](https://github.com/alsa-project/alsa-utils)

@@ -95,7 +95,7 @@ RKNN 模型的输入输出通过张量(Tensor)管理。板端部署前需通过 
 
 其中 NHWC 和 NCHW 的数据排布为深度学习常见数据排列方式,本章节不做额外说明,重点讲述RKNPU硬件专用的 NC1HWC2 数据格式的存储以及转换。
 
-![图3-1 RKNPU NC1HWC2数据排布与存储 ](/assets/images/rknn-v250/sdk-guide/en/p064-figure-01.png)
+![图3-1 RKNPU NC1HWC2数据排布与存储 ](/assets/images/rknn-v250/sdk-guide/en/p064-figure-01.webp)
 
 图3-1 RKNPU NC1HWC2数据排布与存储
 
@@ -114,19 +114,19 @@ RKNN 模型的输入输出通过张量(Tensor)管理。板端部署前需通过 
 
 2) 对应的 NC1HWC2 为(1, 2, 2, 2,8) , NC1HWC2 的存储如下图所示,红色部分为额外对齐的无效数据。
 
-![图3-2 NC1HWC2数据排布展开 ](/assets/images/rknn-v250/sdk-guide/en/p065-figure-01.png)
+![图3-2 NC1HWC2数据排布展开 ](/assets/images/rknn-v250/sdk-guide/en/p065-figure-01.webp)
 
 图3-2 NC1HWC2数据排布展开
 
 移除无效数据转成 NCHW 即 (1, 13, 2, 2)数据,在内存中的排布如下:
 
-![图3-3 NCHW 数据排布 ](/assets/images/rknn-v250/sdk-guide/en/p066-figure-01.png)
+![图3-3 NCHW 数据排布 ](/assets/images/rknn-v250/sdk-guide/en/p066-figure-01.webp)
 
 图3-3 NCHW 数据排布
 
 移除无效数据转成 NHWC 即 (1, 2, 2, 13)数据,在内存中的排布如下:
 
-![图3-4 NHWC 数据排布 ](/assets/images/rknn-v250/sdk-guide/en/p067-figure-01.png)
+![图3-4 NHWC 数据排布 ](/assets/images/rknn-v250/sdk-guide/en/p067-figure-01.webp)
 
 图3-4 NHWC 数据排布
 

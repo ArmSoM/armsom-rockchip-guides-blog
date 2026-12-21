@@ -13,7 +13,7 @@ tags:
 - RK3568
 - ハードウェア設計
 - PCB
-image: /assets/localized/figures/en/8ff50f4845dc0ce13337.png
+image: /assets/localized/figures/en/8ff50f4845dc0ce13337.webp
 excerpt: 'RK3568 ブートストレージ: eMMC、FSPI、NAND、SDMMC回路 — ソースベースの回路、インターフェイスの制約、PCBおよび検証境界。'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -55,15 +55,15 @@ eMMC D0とCMDは、外部10kΩのプルアップを使用し、CLKはSoCで22Ω�
 
 ソースページスクリーンショットは、回路ラベルとコンテキストを保存します。 記事のテキストとパラメータテーブルは編集可能になります。 中国語ガイドの英語版は付属していませんので、その数字は中国語を4つの言語で残しています。 別々の英語PCBガイドからのイメージはそれに応じて分類されます。 ページの参照は、物理的なPDFページです。
 
-[![RK3568のブートの貯蔵:eMMC、FSPI、NANDおよびSDMMC回路—中国のハードウェア ガイド、PDF 38](/assets/localized/figures/en/8ff50f4845dc0ce13337.png)](/assets/localized/figures/en/8ff50f4845dc0ce13337.png)
+[![RK3568のブートの貯蔵:eMMC、FSPI、NANDおよびSDMMC回路—中国のハードウェア ガイド、PDF 38](/assets/localized/figures/en/8ff50f4845dc0ce13337.webp)](/assets/localized/figures/en/8ff50f4845dc0ce13337.webp)
 
 中国語のハードウェアガイド・PDF 38
 
-[![RK3568のブートの貯蔵:eMMC、FSPI、NANDおよびSDMMC回路—中国のハードウェア ガイド、PDF 41](/assets/localized/figures/en/0cc49a791422ffdfb809.png)](/assets/localized/figures/en/0cc49a791422ffdfb809.png)
+[![RK3568のブートの貯蔵:eMMC、FSPI、NANDおよびSDMMC回路—中国のハードウェア ガイド、PDF 41](/assets/localized/figures/en/0cc49a791422ffdfb809.webp)](/assets/localized/figures/en/0cc49a791422ffdfb809.webp)
 
 中国語のハードウェアガイド・PDF 41
 
-[![RK3568ブートストレージ:eMMC、FSPI、NANDおよびSDMMC回路 - 中国ハードウェアガイド、PDF 68](/assets/localized/figures/en/745be56fb19e5159f21a.png)](/assets/localized/figures/en/745be56fb19e5159f21a.png)
+[![RK3568ブートストレージ:eMMC、FSPI、NANDおよびSDMMC回路 - 中国ハードウェアガイド、PDF 68](/assets/localized/figures/en/745be56fb19e5159f21a.webp)](/assets/localized/figures/en/745be56fb19e5159f21a.webp)
 
 中国語のハードウェアガイド・PDF 68
 

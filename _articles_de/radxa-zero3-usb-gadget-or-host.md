@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Der USB-Peripheriemodus erfordert eine Kombination aus dem richtigen Board-Port, dem richtigen Datenkabel, der richtigen Controller-Rolle und der konfigurierten Gerätefunktionalität. Die unterschiedlichen Schnittstellennutzungen von ZERO 3 sollten anhand des spezifischen Platinendiagramms überprüft werden.
@@ -33,7 +33,7 @@ Wenn das Ziel ein USB-Netzwerk ist, überprüfen Sie die Netzwerkschnittstellen 
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Hardware-Schnittstelle der Radxa ZERO 3-Serie](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

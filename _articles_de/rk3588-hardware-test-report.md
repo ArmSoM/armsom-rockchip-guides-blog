@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/61b2f9c8eb7249aa504e.png"
+image: "/assets/localized/figures/en/61b2f9c8eb7249aa504e.webp"
 ---
 
 Dieser thematische Leitfaden erläutert das Quelldokument mit wichtigen Daten, Grenzen und Originalabbildungen. Er ist keine seitenweise Übersetzung und kein vollständiges Pin- oder Registerhandbuch. Herstellerbeispiele sind keine ArmSoM-Messungen. Vor der Anwendung sind Platinenrevision, Schaltplan, SDK/BSP, Kernel und Treiber zu prüfen; für diesen Artikel wurden keine neuen Hardwaretests durchgeführt.
@@ -39,7 +39,7 @@ Mit Versorgung und Boot beginnen, dann Speicher, Einzelschnittstellen und schlie
 
 
 
-[![Herstellertest zu Versorgungsripple und Bedingungen](/assets/localized/figures/en/61b2f9c8eb7249aa504e.png)](/assets/localized/figures/en/61b2f9c8eb7249aa504e.png)
+[![Herstellertest zu Versorgungsripple und Bedingungen](/assets/localized/figures/en/61b2f9c8eb7249aa504e.webp)](/assets/localized/figures/en/61b2f9c8eb7249aa504e.webp)
 
 *Herstellertest zu Versorgungsripple und Bedingungen — Chinesische Originalabbildung; in dieser Auswahl liegt keine entsprechende englische Abbildung vor. `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`, PDF p. 6.*
 
@@ -53,7 +53,7 @@ Masseleitungslänge, Messpunkt, Bandbreite, Spitze-Spitze-Wert, Mittelspannung u
 
 
 
-[![Einschaltbeispiel RK3588 NVR DEMO](/assets/hardware-reference-20261110/rk3588-test-p07.png)](/assets/hardware-reference-20261110/rk3588-test-p07.png)
+[![Einschaltbeispiel RK3588 NVR DEMO](/assets/hardware-reference-20261110/rk3588-test-p07.webp)](/assets/hardware-reference-20261110/rk3588-test-p07.webp)
 
 *Einschaltbeispiel RK3588 NVR DEMO — Chinesische Originalabbildung; in dieser Auswahl liegt keine entsprechende englische Abbildung vor. `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`, PDF p. 7.*
 
@@ -73,7 +73,7 @@ Getestete LPDDR4/LPDDR5 und Modi bedeuten keine identische Bestückung aller Arm
 
 
 
-[![Originale RGMII-Prüftabelle mit Hinweis](/assets/hardware-reference-20261110/rk3588-test-p44.png)](/assets/hardware-reference-20261110/rk3588-test-p44.png)
+[![Originale RGMII-Prüftabelle mit Hinweis](/assets/hardware-reference-20261110/rk3588-test-p44.webp)](/assets/hardware-reference-20261110/rk3588-test-p44.webp)
 
 *Originale RGMII-Prüftabelle mit Hinweis — Chinesische Originalabbildung; in dieser Auswahl liegt keine entsprechende englische Abbildung vor. `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`, PDF p. 44.*
 

@@ -76,7 +76,7 @@ Les fonctions RK806 se divisent en trois groupes :
 
 <!-- cn PDF p.5 -->
 
-![Figure originale du PDF chinois — p.5](/docs/rockchip-rk806-pmic/assets/cn-p005-figure-01.png)
+![Figure originale du PDF chinois — p.5](/docs/rockchip-rk806-pmic/assets/cn-p005-figure-01.webp)
 
 * Figure originale tirée du PDF chinois — p.5*
 
@@ -86,13 +86,13 @@ Faites une attention particulière au SLEEP et à l'INT dans la description suiv
 
 <!-- cn PDF p.6 -->
 
-![Figure originale du PDF chinois — p.6](/docs/rockchip-rk806-pmic/assets/cn-p006-figure-01.png)
+![Figure originale du PDF chinois — p.6](/docs/rockchip-rk806-pmic/assets/cn-p006-figure-01.webp)
 
 * Figure originale tirée du PDF chinois — p.6*
 
 <!-- cn PDF p.7 -->
 
-![Figure originale du PDF chinois — p.7](/docs/rockchip-rk806-pmic/assets/cn-p007-figure-01.png)
+![Figure originale du PDF chinois — p.7](/docs/rockchip-rk806-pmic/assets/cn-p007-figure-01.webp)
 
 * Figure originale tirée du PDF chinois — p.7*
 
@@ -613,7 +613,7 @@ La logique du pilote PMIC est simple; les paramètres finals du registre sont ce
 
 <!-- cn PDF p.15 -->
 
-![Figure originale du PDF chinois — p.15](/docs/rockchip-rk806-pmic/assets/cn-p015-figure-01.png)
+![Figure originale du PDF chinois — p.15](/docs/rockchip-rk806-pmic/assets/cn-p015-figure-01.webp)
 
 Transcription du contenu lisible source-image (exemple source; fragments de bords clippés illisibles ne sont pas devinés):
 
@@ -649,7 +649,7 @@ vcc5v0_host               vdd_0v75_pll_s0        vddq_ddr_s0
 
 <!-- cn PDF p.16 -->
 
-![Figure originale du PDF chinois — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-01.png)
+![Figure originale du PDF chinois — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-01.webp)
 
 Transcription du contenu lisible source-image (exemple source; fragments de bords clippés illisibles ne sont pas devinés):
 
@@ -720,7 +720,7 @@ Chaque fonction d'alimentation et chaque tension peuvent être trouvées dans le
 
 <!-- cn PDF p.16 -->
 
-![Figure originale du PDF chinois — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-02.png)
+![Figure originale du PDF chinois — p.16](/docs/rockchip-rk806-pmic/assets/cn-p016-figure-02.webp)
 
 Transcription du contenu lisible source-image (exemple source; fragments de bords clippés illisibles ne sont pas devinés):
 

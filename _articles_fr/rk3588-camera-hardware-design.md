@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p118.png
+image: /assets/rk3588-hardware-series/rk3588-en-p118.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ CIF couvre VCCIO5/VCCIO6; les deux fournitures doivent être en accord avec le c
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Caméras RK3588 : CSI, D/C PHY et CIF planification · 2-110](/assets/rk3588-hardware-series/rk3588-en-p118.png)](/assets/rk3588-hardware-series/rk3588-en-p118.png)
+[![Caméras RK3588 : CSI, D/C PHY et CIF planification · 2-110](/assets/rk3588-hardware-series/rk3588-en-p118.webp)](/assets/rk3588-hardware-series/rk3588-en-p118.webp)
 
 Original anglais · PDF 118 · 2-110
 
-[![Caméras RK3588 : CSI, D/C PHY et CIF planification · 2-117](/assets/rk3588-hardware-series/rk3588-en-p124.png)](/assets/rk3588-hardware-series/rk3588-en-p124.png)
+[![Caméras RK3588 : CSI, D/C PHY et CIF planification · 2-117](/assets/rk3588-hardware-series/rk3588-en-p124.webp)](/assets/rk3588-hardware-series/rk3588-en-p124.webp)
 
 Original anglais · PDF 124 · 2-117
 

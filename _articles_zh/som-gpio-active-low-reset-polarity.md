@@ -13,8 +13,8 @@ tags:
 - GPIO
 - SoM
 - RESET_N
-image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png
-social_image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png
+image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.webp
+social_image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.webp
 social_image_alt: 低有效复位在逻辑有效和释放两种状态下对应的引脚电平
 ---
 
@@ -32,7 +32,7 @@ gpioinfo --help
 gpioinfo
 ```
 
-![低有效复位在逻辑有效和释放两种状态下对应的引脚电平](/assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png)
+![低有效复位在逻辑有效和释放两种状态下对应的引脚电平](/assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.webp)
 
 ## 只观察一次正常启动
 

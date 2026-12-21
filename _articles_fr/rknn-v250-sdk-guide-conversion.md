@@ -80,7 +80,7 @@ Sources et correction: le chinois suit le chinois V2.5.0 (182 pages); l'anglais,
 
 RKNN-Toolkit2 offre de riches fonctionnalités, y compris la conversion de modèles, l'analyse des performances, le déploiement et le débogage, etc. Cette section est consacrée à la fonction de conversion du modèle RKNN- Toolkit2. La conversion de modèles est l'une des fonctions principales de RKNN-Toolkit2. Il permet aux utilisateurs de convertir des modèles d'apprentissage profond de différents cadres en format RKNN pour fonctionner sur RKNPU. Le flux de travail global est : préparation du modèle → configuration des paramètres de conversion → chargement et construction du modèle → exportation du modèle RKNN → vérification du résultat de conversion. Les utilisateurs peuvent se référer au diagramme de flux suivant pour comprendre comment effectuer la conversion du modèle.
 
-![Figure 2-1 Le diagramme de conversion du modèle](/assets/images/rknn-v250/sdk-guide/en/p029-figure-01.png)
+![Figure 2-1 Le diagramme de conversion du modèle](/assets/images/rknn-v250/sdk-guide/en/p029-figure-01.webp)
 
 Figure 2-1 Le diagramme de conversion du modèle
 

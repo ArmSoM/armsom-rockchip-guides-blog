@@ -202,7 +202,7 @@ HAL                 | Kernel                             | Hardware
                     |                                    |
 ```
 
-![Audio](/docs/rockchip-android-3a-module/assets/cn-diagram-27.png)
+![Audio](/docs/rockchip-android-3a-module/assets/cn-diagram-27.webp)
 
 <!-- source:cn p5 unit:28 -->
 
@@ -228,9 +228,9 @@ HAL                 | Kernel                             | Hardware
                     |                     +------------+ |
 ```
 
-![Audio](/docs/rockchip-android-3a-module/assets/cn-diagram-28.png)
+![Audio](/docs/rockchip-android-3a-module/assets/cn-diagram-28.webp)
 
-![Audio](/docs/rockchip-android-3a-module/assets/cn-diagram-29.png)
+![Audio](/docs/rockchip-android-3a-module/assets/cn-diagram-29.webp)
 
 <!-- source:cn p6 unit:30 -->
 
@@ -284,7 +284,7 @@ HAL                 | Kernel                             | Hardware
                     |                      +----------+  |
 ```
 
-![Audio](/docs/rockchip-android-3a-module/assets/cn-diagram-35.png)
+![Audio](/docs/rockchip-android-3a-module/assets/cn-diagram-35.webp)
 
 <!-- source:cn p6 unit:36 -->
 
@@ -432,7 +432,7 @@ Step#4| ^ Step#3    |                                    |
   <Far End Out>     |                                    |
 ```
 
-![Audio](/docs/rockchip-android-3a-module/assets/cn-diagram-49.png)
+![Audio](/docs/rockchip-android-3a-module/assets/cn-diagram-49.webp)
 
 <!-- source:cn p9 unit:50 -->
 

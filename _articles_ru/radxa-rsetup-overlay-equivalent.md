@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Лист передачи, в котором написано «проверьте третий пункт», трудно использовать после замены систем или плат. Контроллеры, контакты, устройства и драйверы, фактически активированные этими опциями, должны быть записаны и сопоставлены с методами конфигурации, поддерживаемыми целевой платой.
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [rsetup Руководство для Radxa OS](https://docs.radxa.com/en/rock5/rock5b/radxa-os/rsetup)

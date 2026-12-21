@@ -15,8 +15,8 @@ tags:
 - RK3576
 - H.264
 - MBAFF
-image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.png
-social_image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.png
+image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.webp
+social_image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.webp
 social_image_alt: Decoding, retaining the original stream and encoding again have different requirements.
 ---
 
@@ -38,7 +38,7 @@ ffmpeg -hide_banner -loglevel info -i sample.mp4 -map 0:v:0 \
   grep -E 'frame_mbs_only_flag|mb_adaptive_frame_field_flag'
 ```
 
-![Decoding, retaining the original stream and encoding again have different requirements.](/assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.png)
+![Decoding, retaining the original stream and encoding again have different requirements.](/assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.webp)
 
 *Decoding, retaining the original stream and encoding again have different requirements.*
 

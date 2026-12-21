@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 When checking Raspberry Pi container migration, check the image architecture, host device and business data volume separately to locate the problem to a clear boundary.
@@ -33,7 +33,7 @@ Let the service process a fixed input, compare the output to the old deployment,
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Docker multi-platform image description](https://docs.docker.com/build/building/multi-platform/)

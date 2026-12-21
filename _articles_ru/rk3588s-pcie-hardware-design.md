@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/72991c9352ea159c3129.png"
+image: "/assets/localized/figures/en/72991c9352ea159c3129.webp"
 ---
 
 
@@ -45,11 +45,11 @@ CLKREQn/WAKEn требуют функциональных выводов одн�
 
 Соответствующее английское руководство для этой партии не найдено. Все четыре версии используют снимки китайского оригинала с локализованными подписями. Откройте изображение в полном разрешении; текст и таблицы можно копировать. Номера относятся к физическим страницам PDF.
 
-[![PCIe RK3588S: линии, опорные такты и питание · 2-94](/assets/localized/figures/en/72991c9352ea159c3129.png)](/assets/localized/figures/en/72991c9352ea159c3129.png)
+[![PCIe RK3588S: линии, опорные такты и питание · 2-94](/assets/localized/figures/en/72991c9352ea159c3129.webp)](/assets/localized/figures/en/72991c9352ea159c3129.webp)
 
 Китайский оригинал · PDF 94 · 2-94
 
-[![PCIe RK3588S: линии, опорные такты и питание · 2-95](/assets/localized/figures/en/b984a2a1014d2e038198.png)](/assets/localized/figures/en/b984a2a1014d2e038198.png)
+[![PCIe RK3588S: линии, опорные такты и питание · 2-95](/assets/localized/figures/en/b984a2a1014d2e038198.webp)](/assets/localized/figures/en/b984a2a1014d2e038198.webp)
 
 Китайский оригинал · PDF 96 · 2-95
 

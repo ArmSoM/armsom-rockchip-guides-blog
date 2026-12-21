@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Le chargeur de démarrage, le noyau et le système de fichiers racine peuvent chacun provenir de supports différents, et un clone de disque complet peut copier le même ID de partition. Après avoir terminé la migration du stockage Orange Pi ou ArmSoM, vous devez confirmer couche par couche.
@@ -41,7 +41,7 @@ cat /proc/cmdline
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Code source manuel lsblk d'util-linux](https://github.com/util-linux/util-linux/blob/master/lsblk-cmd/lsblk.8.adoc)

@@ -14,8 +14,8 @@ tags:
 - AIM7
 - RK3588
 - V4L2
-image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png
-social_image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png
+image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.webp
+social_image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.webp
 social_image_alt: Two illustrative nodes deliver different payloads. Device numbers depend on enumeration.
 ---
 
@@ -27,7 +27,7 @@ With `v4l-utils` installed on AIM7, list nodes by device. Replace `/dev/media0` 
 
 If Capabilities in `VIDIOC_QUERYCAP` includes the Device Capabilities flag, use Device Caps. Video Capture and Video Capture Multiplanar can both carry images. A metadata-only endpoint supplies data such as statistics. Video Output takes data from the application.
 
-![Two illustrative nodes deliver different payloads. Device numbers depend on enumeration.](/assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png)
+![Two illustrative nodes deliver different payloads. Device numbers depend on enumeration.](/assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.webp)
 
 *Two illustrative nodes deliver different payloads. Device numbers depend on enumeration.*
 

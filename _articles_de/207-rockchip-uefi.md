@@ -86,7 +86,7 @@ Die Verfahren für eMMC und SPI Nor Flash unterscheiden sich.
 
 #### Booten von eMMC
 
-![Flash-Dialog der englischen Quelle](/docs/rockchip-uefi/assets/en-p005-figure-01.png)
+![Flash-Dialog der englischen Quelle](/docs/rockchip-uefi/assets/en-p005-figure-01.webp)
 
 Für eMMC wird eine parameter-Datei benötigt; mindestens folgende drei Dateien sind zu schreiben:
 
@@ -116,7 +116,7 @@ uuid:boot=7A3F0000-0000-446A-8000-702F00006273
 
 #### Booten von SPI Nor Flash
 
-![Flash-Dialog der englischen Quelle](/docs/rockchip-uefi/assets/en-p006-figure-01.png)
+![Flash-Dialog der englischen Quelle](/docs/rockchip-uefi/assets/en-p006-figure-01.webp)
 
 SPI Nor Flash benötigt anders als eMMC keine parameter-Datei:
 

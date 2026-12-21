@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Das Signal ist am Arbeitsplatz sehr gut und kann die Akzeptanz der gesamten Maschine nicht ersetzen. Wenn Sie ein Gehäuse für Orange Pi 5B oder ArmSoM mit drahtloser Erweiterung entwerfen, bestätigen Sie zunächst die Antennenverbindungsmethode des jeweiligen drahtlosen Moduls und berücksichtigen Sie dann die Antennenposition als Teil des Gesamtdesigns.
@@ -33,7 +33,7 @@ Notieren Sie die Befestigungsposition der Antenne, die Kabelrichtung und die Fot
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Offizielle Konfiguration auf Platinenebene des Orange Pi 5B](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

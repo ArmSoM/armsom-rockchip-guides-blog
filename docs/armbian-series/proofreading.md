@@ -25,7 +25,7 @@
 - https://www.armsom.org/cm5
 
 ## 图片
-复用仓库已有官方英文产品图：assets/rk3576/sige5.png、cm5.png和assets/rk3588/sige7.png。出处为相应ArmSoM硬件文档，原始记录见docs/rk3576/EDITORIAL-NOTES.md及docs/rk3588/proofreading.md。
+复用仓库已有官方英文产品图：assets/rk3576/sige5.webp、cm5.png和assets/rk3588/sige7.webp。出处为相应ArmSoM硬件文档，原始记录见docs/rk3576/EDITORIAL-NOTES.md及docs/rk3588/proofreading.md。
 新增四语SVG流程示意图assets/armbian-series/workflow-{lang}.svg，为原创流程图，不是运行截图。未把AI概念板卡当实物或实测截图。
 
 ## 边界与校对

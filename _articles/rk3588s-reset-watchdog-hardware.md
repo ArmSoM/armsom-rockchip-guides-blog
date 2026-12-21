@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/8de503ba6508cd956b31.png"
+image: "/assets/localized/figures/en/8de503ba6508cd956b31.webp"
 ---
 
 
@@ -43,11 +43,11 @@ RK806-1/2 releases RESETB after startup delay; pulling it low during operation o
 
 No corresponding English design guide was found for this batch. All four editions use Chinese source screenshots with localized captions. Open an image for full resolution; the article text and parameter tables remain copyable. Page references are physical PDF pages.
 
-[![RK3588S reset, watchdog and thermal protection · 2-3](/assets/localized/figures/en/8de503ba6508cd956b31.png)](/assets/localized/figures/en/8de503ba6508cd956b31.png)
+[![RK3588S reset, watchdog and thermal protection · 2-3](/assets/localized/figures/en/8de503ba6508cd956b31.webp)](/assets/localized/figures/en/8de503ba6508cd956b31.webp)
 
 Chinese original · PDF 24 · 2-3
 
-[![RK3588S reset, watchdog and thermal protection · 2-5](/assets/localized/figures/en/f225692d83a8a4ecf86c.png)](/assets/localized/figures/en/f225692d83a8a4ecf86c.png)
+[![RK3588S reset, watchdog and thermal protection · 2-5](/assets/localized/figures/en/f225692d83a8a4ecf86c.webp)](/assets/localized/figures/en/f225692d83a8a4ecf86c.webp)
 
 Chinese original · PDF 25 · 2-5
 

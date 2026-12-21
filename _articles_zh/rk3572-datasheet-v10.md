@@ -13,7 +13,7 @@ tags:
 - RK3572
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk3572-v11-block.png
+image: /assets/rk3572-hardware-20261119/rk3572-v11-block.webp
 last_modified_at: '2026-11-19'
 ---
 
@@ -33,7 +33,7 @@ RK3572 的选型价值在于 CPU、NPU、多媒体和接口的组合。设计前
 
 本次依据为 `Rockchip RK3572 Datasheet V1.1-20260413.pdf`，共 47 页。旧文章依据 V1.0（2026-03-24，51 页）；页数变化不代表芯片功能被等比例删减。新版本的数值和适用条件优先，旧地址中的 v10 仅作为历史 URL 保留。
 
-[![RK3572 芯片功能框图](/assets/rk3572-hardware-20261119/rk3572-v11-block.png)](/assets/rk3572-hardware-20261119/rk3572-v11-block.png)
+[![RK3572 芯片功能框图](/assets/rk3572-hardware-20261119/rk3572-v11-block.webp)](/assets/rk3572-hardware-20261119/rk3572-v11-block.webp)
 
 *RK3572 芯片功能框图*
 

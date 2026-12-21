@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "interfaces"
 products: ["P2pro"]
 tags: ["P2 Pro", "RK3308B-S", "ALSA", "аудио"]
-image: "/assets/rk3308bs/p2pro-layout.png"
-social_image: "/assets/rk3308bs/p2pro-layout.png"
+image: "/assets/rk3308bs/p2pro-layout.webp"
+social_image: "/assets/rk3308bs/p2pro-layout.webp"
 social_image_alt: "Компоновка ArmSoM P2 Pro и расположение разъёмов"
 ---
 
 До формирования луча или оценки направления на источник выясните, какой микрофон записан в каждом канале WAV. Индикаторы могут реагировать на звук даже при перепутанных каналах. Для P2 Pro сохраните ревизию платы, распиновку разъёма и обозначение жгута. На аудиоразъём выведены микрофонные входы, а состав массива определяется подключением. [Аудиоинтерфейсы P2 Pro](https://docs.armsom.org/armsom-p2pro)
 
 
-![Компоновка ArmSoM P2 Pro и расположение разъёмов](/assets/rk3308bs/p2pro-layout.png)
+![Компоновка ArmSoM P2 Pro и расположение разъёмов](/assets/rk3308bs/p2pro-layout.webp)
 
 ## Узнайте параметры устройства захвата
 

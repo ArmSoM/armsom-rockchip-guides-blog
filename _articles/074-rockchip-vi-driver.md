@@ -116,7 +116,7 @@ Linux Kernel-4.19
 
 For the RV1126/RV1109 and RK356X platforms, VICAP and ISP are two independent image processing IPs. If the images collected by VICAP are processed by ISP, the v4l2 sub device of the VICAP corresponding interface needs to be generated at the driver level to link to the node corresponding to the ISP. , To provide parameters for the ISP driver to use. Please refer to RKISP driver for ISP driver description and RKVICAP driver for VICAP driver description. The overall block diagram of the specific VICAP interfaces and the ISP link is as follows:
 
-![Original English figure 1, PDF page 7](/docs/rockchip-vi-driver/assets/en-p7-X177.jpg)
+![Original English figure 1, PDF page 7](/docs/rockchip-vi-driver/assets/en-p7-X177.webp)
 
 *Original English figure 1, PDF page 7*
 
@@ -163,11 +163,11 @@ The following block diagram describes the topology of the RKISP driver:
 
 RKISP2 supports receiving MIPI sensor to output HDR 3 frames or 2 frames mode, the hardware collects data to DDR through 3 or 2 dmatx, and then reads the ISP through 3 or 2 dmarx, and the ISP does 3 or 2 frames synthesis, drive chain The road is as follows:
 
-![Original English figure 3, PDF page 10](/docs/rockchip-vi-driver/assets/en-p10-X190.png)
+![Original English figure 3, PDF page 10](/docs/rockchip-vi-driver/assets/en-p10-X190.webp)
 
 *Original English figure 3, PDF page 10*
 
-![Original English figure 4, PDF page 10](/docs/rockchip-vi-driver/assets/en-p10-X191.png)
+![Original English figure 4, PDF page 10](/docs/rockchip-vi-driver/assets/en-p10-X191.webp)
 
 *Original English figure 4, PDF page 10*
 
@@ -201,7 +201,7 @@ Please refer to the specific dts link method of each interface CIS Device Regist
 
 The following figure describes the topology of the device driven by RKVICAP:
 
-![Original English figure 5, PDF page 12](/docs/rockchip-vi-driver/assets/en-p12-X201.jpg)
+![Original English figure 5, PDF page 12](/docs/rockchip-vi-driver/assets/en-p12-X201.webp)
 
 *Original English figure 5, PDF page 12*
 
@@ -3797,7 +3797,7 @@ remove function
 
 1.2) Obtain the pwm configuration. According to the control method of the motor, the phase difference of AB phase is 90 degrees. This can be achieved by aligning the center of the PWM setting of the B phase. Configure center-aligned at the dts pwm node. For details, seeMP6507 device registration(DTS);
 
-![Original English figure 6, PDF page 85](/docs/rockchip-vi-driver/assets/en-p85-X457.png)
+![Original English figure 6, PDF page 85](/docs/rockchip-vi-driver/assets/en-p85-X457.webp)
 
 *Original English figure 6, PDF page 85*
 
@@ -3878,7 +3878,7 @@ This callback mainly implements RK private control commands, involving:
 
 3.1 Trapezoidal curve You can simply accelerate and decelerate at equal intervals and speeds as shown in the figure.
 
-![Original English figure 7, PDF page 86](/docs/rockchip-vi-driver/assets/en-p86-X460.png)
+![Original English figure 7, PDF page 86](/docs/rockchip-vi-driver/assets/en-p86-X460.webp)
 
 *Original English figure 7, PDF page 86*
 
@@ -3886,7 +3886,7 @@ This callback mainly implements RK private control commands, involving:
 
 If the trapezoidal acceleration is not ideal, you can consider the S-shaped acceleration, you can refer to the following formula: Speed = Vmin + ((Vmax-Vmin) / (1 + exp(-fac * (i-Num) / Num)));    among them, Vmin refers to the motor starting speed Vmax refers to the target speed of the motor fac is the curve coefficient, generally in the range of 4~6, the larger the value, the steeper the middle of the curve i is the speed segment number, if it is divided into 32 segments to accelerate, the value is 0~31 Num is half of the number of speed segments. If divided into 32 segments, num is 16
 
-![Original English figure 8, PDF page 87](/docs/rockchip-vi-driver/assets/en-p87-X463.png)
+![Original English figure 8, PDF page 87](/docs/rockchip-vi-driver/assets/en-p87-X463.webp)
 
 *Original English figure 8, PDF page 87*
 
@@ -5294,7 +5294,7 @@ Note:
 
 Non-compact type refers to storing raw10 and raw12 data output by the sensor in 16 bits, aligned with high bits. Regarding the storage arrangement of raw12 data in the memory, taking a 4-byte memory segment as an example, the data storage method is as follows:
 
-![Original English figure 9, PDF page 120](/docs/rockchip-vi-driver/assets/en-p120-X579.png)
+![Original English figure 9, PDF page 120](/docs/rockchip-vi-driver/assets/en-p120-X579.webp)
 
 *Original English figure 9, PDF page 120*
 
@@ -5302,7 +5302,7 @@ Non-compact type refers to storing raw10 and raw12 data output by the sensor in 
 
 Regarding the storage arrangement of raw12 data in the memory, taking a 4-byte memory segment as an example, the data storage method is as follows:
 
-![Original English figure 10, PDF page 120](/docs/rockchip-vi-driver/assets/en-p120-X580.png)
+![Original English figure 10, PDF page 120](/docs/rockchip-vi-driver/assets/en-p120-X580.webp)
 
 *Original English figure 10, PDF page 120*
 

@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 SQM の目標の 1 つは、負荷がかかった状態でのキュー遅延を制御することです。 NanoPi ゲートウェイを有効にする価値があるかどうかを評価するには、無負荷時と全負荷時の遅延の両方を測定し、CPU 全体がシェーピング作業を処理できるかどうかを測定する必要があります。
@@ -33,7 +33,7 @@ SQM の目標の 1 つは、負荷がかかった状態でのキュー遅延を�
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [OpenWrt intelligent queue management](https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm)

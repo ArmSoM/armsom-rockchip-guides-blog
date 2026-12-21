@@ -14,8 +14,8 @@ tags:
 - SPI NAND
 - MTD
 - UBI
-image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png
-social_image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png
+image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.webp
+social_image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.webp
 social_image_alt: Из 128 блоков после резерва остаётся 123, а образу нужно 124.
 ---
 
@@ -32,7 +32,7 @@ cat /proc/mtd
 cat /sys/class/mtd/mtd0/erasesize
 ```
 
-![Из 128 блоков после резерва остаётся 123, а образу нужно 124.](/assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png)
+![Из 128 блоков после резерва остаётся 123, а образу нужно 124.](/assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.webp)
 
 *Из 128 блоков после резерва остаётся 123, а образу нужно 124.*
 

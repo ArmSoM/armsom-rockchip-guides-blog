@@ -83,7 +83,7 @@ RK3588は高性能、低電力の塗布プロセッサの破片です。 4つの
 
 ### 1.2 RK3588の破片のブロック図 {#12-rk3588-chip-block-diagram}
 
-![RK3588 EVB1オリジナルフィギュア — 1](/docs/rockchip-rk3588-evb1/assets/en-p012-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 1](/docs/rockchip-rk3588-evb1/assets/en-p012-figure-01.webp)
 
 図1-1 RK3588の破片のブロック図
 
@@ -93,7 +93,7 @@ RK3588は高性能、低電力の塗布プロセッサの破片です。 4つの
 
 RK3588 EVB1システムは、システムの中心チップとしてRK3588を使用し、2つの電源スキーム、RK806-2デュアルPMICまたはRK806-1シングルPMICを選択することができます。 LPDDR4X、eMMC、MIPI TX、SATA/PCIeなどの機能外部デバイスインターフェイスを使用して、安定した量産ソリューションを統合します。 詳細なシステムブロック図は以下の通りです。
 
-![RK3588 EVB1オリジナルフィギュア — 2](/docs/rockchip-rk3588-evb1/assets/en-p013-system-block.png)
+![RK3588 EVB1オリジナルフィギュア — 2](/docs/rockchip-rk3588-evb1/assets/en-p013-system-block.webp)
 
 図1-2 RK3588 EVB1システムブロック図
 
@@ -169,11 +169,11 @@ RK3588 EVB1には、以下の機能が含まれています。
 
 EVB1の機能インターフェイス配分図:
 
-![RK3588 EVB1オリジナルフィギュア — 3](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 3](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-01.webp)
 
 図1-3 EVB1機能インタフェース分布図(前)
 
-![RK3588 EVB1オリジナルフィギュア — 4](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 4](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-02.webp)
 
 図1-4 EVB1機能インタフェース分布図(バック)
 
@@ -207,7 +207,7 @@ EVB1 の電源、電源遮断およびスタンバイ方法は次の通り導入
 
 EVB1ドライバがアップグレードされる前にドライバをインストールする必要があります。 以下は、Windowsシステム下にあるドライバのインストールプロセスについて説明します。 提供されたツールフォルダにあるDriverAssitant_v5.1.1を見つけて、DriverInstall.exeをクリックして次のインターフェイスをポップアップします。 「ドライバのインストール」をクリックし、ドライバーを正常にインストールするプロンプトを待ちます。 古いドライバがインストールされている場合は、「ドライバのアンインストール」をクリックし、ドライバを再インストールしてください。
 
-![RK3588 EVB1オリジナルフィギュア — 5](/assets/localized/figures/en/4517bf2bb55ded10b633.png)
+![RK3588 EVB1オリジナルフィギュア — 5](/assets/localized/figures/en/4517bf2bb55ded10b633.webp)
 
 図1-5. ドライバーの設置が成功
 
@@ -227,9 +227,9 @@ RK3588 EVB1ファームウェアをアップグレードする方法は2つあ�
 
 5. [実行] をクリックしてアップグレード状態を入力します。 ツールの右側は、ダウンロード進捗状況と検証ステータスを表示する進行状況表示バーです。
 
-![RK3588 EVB1オリジナルフィギュア — 6](/assets/localized/figures/en/5299183841e28e860a94.png)
+![RK3588 EVB1オリジナルフィギュア — 6](/assets/localized/figures/en/5299183841e28e860a94.webp)
 
-![RK3588 EVB1オリジナルフィギュア — 7](/docs/rockchip-rk3588-evb1/assets/en-p017-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 7](/docs/rockchip-rk3588-evb1/assets/en-p017-figure-02.webp)
 
 図1-6 積込み機プログラミングモードの入力の回路図
 
@@ -247,9 +247,9 @@ RK3588 EVB1ファームウェアをアップグレードする方法は2つあ�
 
 5. [実行] をクリックしてアップグレード状態を入力します。 ツールの右側は、ダウンロード進捗状況と検証ステータスを表示する進行状況表示バーです。
 
-![RK3588 EVB1オリジナルフィギュア - 8](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア - 8](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-01.webp)
 
-![RK3588 EVB1オリジナルフィギュア — 9](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 9](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-02.webp)
 
 図1-7 MASKROMプログラミングモードの入力の回路図
 
@@ -259,19 +259,19 @@ RK3588 EVB1ファームウェアをアップグレードする方法は2つあ�
 
 開発ボードのMINI USB Debugデバッグインターフェイスをコンピュータに接続し、PCエンドのデバイスマネージャで現在のポートCOM番号を取得します。
 
-![RK3588 EVB1オリジナルフィギュア — 10](/docs/rockchip-rk3588-evb1/assets/en-p019-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 10](/docs/rockchip-rk3588-evb1/assets/en-p019-figure-01.webp)
 
 図1-8 現在のポートCOM番号を取得する
 
 シリアルポートツールを開き、「クイックコネクト」インターフェイスの下に、最初にシリアルポートを選択し、対応するシリアルポート番号を選択し、バウドレートを1.5Mに変更します(RK3588はデフォルトで1.5Mバウドレートをサポートしています)、およびシリアルでフロー制御を閉じます。 最後に、シリアルポートデバッグインターフェイスに「オープン」ボタンを押してください。
 
-![RK3588 EVB1オリジナルフィギュア — 11](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 11](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-01.webp)
 
-![RK3588 EVB1オリジナルフィギュア — 12](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 12](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-02.webp)
 
 図1-9 シリアルポートツール構成インターフェイス
 
-![RK3588 EVB1オリジナルフィギュア — 13](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 13](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-01.webp)
 
 図1-10 シリアルポートツールデバッグインターフェイス
 
@@ -285,7 +285,7 @@ RK3588 EVB1ファームウェアをアップグレードする方法は2つあ�
 
 4. 保存先のデバッグに「`adb shell`」を入力。
 
-![RK3588 EVB1オリジナルフィギュア — 14](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 14](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-02.webp)
 
 図1-11 ADB 接続は正常
 
@@ -293,13 +293,13 @@ RK3588 EVB1ファームウェアをアップグレードする方法は2つあ�
 
 ### 2.1 写真 {#21-the-pictures}
 
-![RK3588 EVB1オリジナルフィギュア — 15](/docs/rockchip-rk3588-evb1/assets/en-p022-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 15](/docs/rockchip-rk3588-evb1/assets/en-p022-figure-01.webp)
 
 図2-1 RK3588 EVB 1Picture
 
 ### 2.2 パワーブロック図 {#22-power-block-diagram}
 
-![RK3588 EVB1オリジナルフィギュア — 16](/docs/rockchip-rk3588-evb1/assets/en-p023-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 16](/docs/rockchip-rk3588-evb1/assets/en-p023-figure-01.webp)
 
 図2-2 RK3588 EVB1のブロック図
 
@@ -329,11 +329,11 @@ RK3588 EVB1ファームウェアをアップグレードする方法は2つあ�
 
 実際の利用では、拡張ボードを作ることができます。 開発ボードコネクタのモデルは、U4600とU4700は、0.3mmピンと0.8mmスパッシングを備えた垂直ダブルロー80PINカードソケットです。 寸法は以下です。
 
-![RK3588 EVB1オリジナルフィギュア — 17](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 17](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-01.webp)
 
-![RK3588 EVB1オリジナルフィギュア — 18](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 18](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-02.webp)
 
-![RK3588 EVB1オリジナルフィギュア — 19](/docs/rockchip-rk3588-evb1/assets/en-p025-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 19](/docs/rockchip-rk3588-evb1/assets/en-p025-figure-01.webp)
 
 図2-3ピッチ0.8mm縦の二重列80 PIN PCBのパッケージ
 
@@ -351,9 +351,9 @@ EVB1に対応した参考図とPCB設計情報は以下の通りです。
 
 電源アダプタは、フロントエンドのバックコンバーター電源を通過した後、12V/3A電源を入力し、システム電源VCC5V0_SYSが取得され、システム電圧はPMICパワーマネジメントチップに提供され、異なる電圧はシステム使用のために出力されます。 力のアダプターの入力港、フロントエンドのバック・コンバーターおよびPMICの破片:
 
-![RK3588 EVB1オリジナルフィギュア - 20](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア - 20](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-01.webp)
 
-![RK3588 EVB1オリジナルフィギュア — 21](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 21](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-02.webp)
 
 図3-1 DC12V入力、フロントエンドバックコンバータとPMICチップ
 
@@ -365,15 +365,15 @@ EVB1に対応した参考図とPCB設計情報は以下の通りです。
 
 - DDR:開発板DDRは4GB LPDDR4xの2部分を、8GBの総容量と採用します。
 
-![RK3588 EVB1オリジナルフィギュア — 22](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 22](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-01.webp)
 
 図3-2 LPDDR4xとeMMCのロケーション
 
-![RK3588 EVB1オリジナルフィギュア - 23](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア - 23](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-02.webp)
 
 図 3-3 SPI フラッシュの保存場所 EVB1 のキー位置 MASKROM プログラミング:
 
-![RK3588 EVB1オリジナルフィギュア - 24](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-03.png)
+![RK3588 EVB1オリジナルフィギュア - 24](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-03.webp)
 
 図3-4 MASKROMプログラミングにEVB1のキー位置
 
@@ -381,7 +381,7 @@ EVB1に対応した参考図とPCB設計情報は以下の通りです。
 
 RTC回路は、開発ボードまたは独自のボタンバッテリー(デフォルトでは含まれていません)によって供給できるHYM8563TSチップを採用し、CR1220-3Vボタン電池を自分で購入する必要があります)、ボードが電源オフにしても正確な時間を提供し続けることができることを確認し、I2C信号を介してマスターと通信する必要があります。
 
-![RK3588 EVB1オリジナルフィギュア — 25](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 25](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-01.webp)
 
 図3-5 RTC回路
 
@@ -389,7 +389,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 開発ボードは、RECOVERの検出ポートとしてSARADC_IN1を使用し、12ビット解像度をサポートし、V + /RECボタンを介してLOADERプログラミングモードを入力することができます。 また、ボードには、ハードウェアを介してマシンをリセットし、再起動するのに便利なRESETボタンもあります。 ほかにも、一般的にはいくつかのボタン:V +、V-、ESC、MENU、PWRON。 鍵の位置は次の通りです。
 
-![RK3588 EVB1オリジナルフィギュア — 26](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 26](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-02.webp)
 
 図3-6 主位置
 
@@ -397,7 +397,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 開発ボード出力12V/5Vによって使用されるSATA装置電源ポートはそれぞれ。
 
-![RK3588 EVB1オリジナルフィギュア - 27](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア - 27](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-01.webp)
 
 図3-7 スタタ出力 12V/5V 出力
 
@@ -411,7 +411,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 - 100MHzクロックは、外部クロックチップPI6C557-05BLEによって提供されます。
 
-![RK3588 EVB1オリジナルフィギュア — 28](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 28](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-02.webp)
 
 図 3-8 PCIex4ソケット
 
@@ -425,7 +425,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 - インターフェイスは分離の変圧器および表示燈が付いているRJ45インターフェイスの組合せを採用します。
 
-![RK3588 EVB1オリジナルフィギュア — 29](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 29](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-01.webp)
 
 図3-9ギガビットネットワークインターフェイス
 
@@ -433,7 +433,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 開発ボードは、7P SATAポートを2個用意しています。
 
-![RK3588 EVB1オリジナルフィギュア30](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア30](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-02.webp)
 
 図3-10 UARTデバッグインターフェイス
 
@@ -441,7 +441,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 開発板は標準的なVGAインターフェイスのビデオ出力を支え、デフォルトでRTD2166の破片と貼られます。
 
-![RK3588 EVB1オリジナルフィギュア - 31](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア - 31](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-01.webp)
 
 図3-11 VGAのビデオ出力インターフェイス
 
@@ -457,7 +457,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 - WIFIデータがPCIeのデータバスを採用しています。 RK3588 EVB1は、デフォルトで2つの2.4GHz / 5GHzデュアルモードアンテナが装備されています。
 
-![RK3588 EVB1オリジナルフィギュア — 32](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 32](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-02.webp)
 
 図3-12 BT/WIFIのアンテナ インターフェイス
 
@@ -465,7 +465,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 開発ボードは、TYPECとMINI USBデバッグインターフェースをサポートしています。
 
-![RK3588 EVB1オリジナルフィギュア — 33](/docs/rockchip-rk3588-evb1/assets/en-p032-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 33](/docs/rockchip-rk3588-evb1/assets/en-p032-figure-01.webp)
 
 図3-13 Debugインターフェイス
 
@@ -473,11 +473,11 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 開発ボードは2xJTAGインタフェースを保有しており、下記の図の予約インターフェイスはARM JTAGです。 標準のJTAGソケットは、DIPスイッチで切り替えることができるARM/MCU JTAGをサポートしています。スイッチ1/2がオンになって3/4がオフになっていると、ARM JTAGをサポートし、スイッチ1/2がオフになったとき、そして3/4がオンになったときにMCU JTAGをサポートしています。
 
-![RK3588 EVB1オリジナルフィギュア — 34](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 34](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-01.webp)
 
 図3-14 JTAGソケット
 
-![RK3588 EVB1オリジナルフィギュア — 35](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 35](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-02.webp)
 
 図3-15 DIPスイッチ
 
@@ -485,7 +485,7 @@ RTC回路は、開発ボードまたは独自のボタンバッテリー(デフ�
 
 MIPI D/CPHY の入力インターフェイスは 0.8mm のピッチが付いている縦 80pin ソケット (61082-081402LF のセクション 2.4 を、見ます)採用し、二重 MIPI D/CPHY インターフェイスの入力を支えます。 2方向4Lane DPHYモジュール入力または双方向3trio CPHYモジュール入力をサポートできます。 MIPI DPHY/CPHY は 4.5Gbps/Lane および 5.7Gbps/Trio までそれぞれ対応します。 この80pinソケットのためのソケットモデルは61083-081402LFです。 パッケージサイズ仕様は、第2.4章をご参照ください。 拡張ボードは必要に応じて作ることができます。
 
-![RK3588 EVB1オリジナルフィギュア — 36](/docs/rockchip-rk3588-evb1/assets/en-p034-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 36](/docs/rockchip-rk3588-evb1/assets/en-p034-figure-01.webp)
 
 図3-16 MIPI D/CPHY RX 入力インターフェイス MIPI D/CPHY_RXインターフェイス信号のシーケンスは次のとおりです。表3-1 MIPID/CPHY_RX信号の定義テーブル
 
@@ -536,7 +536,7 @@ MIPI D/CPHY の入力インターフェイスは 0.8mm のピッチが付いて�
 
 MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで縦80pinソケットを採用し、仕様については2.4節参照)。 2方向4Lane MIPI DPHYモジュール入力または4つの2Lane MIPI DPHY信号入力をサポートできます。 MIPI DPHYは、それぞれ2.5Gbps/Laneまで対応しています。 MIPI D/CPHY と共に、最大 6 つのモジュールの入力を形作ることができます。 この80pinソケットのためのソケットモデルは61083-081402LFです。 パッケージサイズ仕様は、第2.4章をご参照ください。
 
-![RK3588 EVB1オリジナルフィギュア — 37](/docs/rockchip-rk3588-evb1/assets/en-p036-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 37](/docs/rockchip-rk3588-evb1/assets/en-p036-figure-01.webp)
 
 図3-17 MIPI DPHYビデオ入力インターフェイス
 
@@ -595,7 +595,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 - DP1.4の出力を支えて下さい
 
-![RK3588 EVB1オリジナルフィギュア — 38](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 38](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-01.webp)
 
 図3-18 TYPECインターフェイス
 
@@ -603,7 +603,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 開発ボードは、USB3.0 OTGインタフェースをサポートしています。インターフェイスは、開発者がUSB3.0 Uディスクやその他のUSB3.0デバイスにアクセスするのに便利です。
 
-![RK3588 EVB1オリジナルフィギュア — 39](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 39](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-02.webp)
 
 図3-19 USB3.0 OTGインターフェイス
 
@@ -611,7 +611,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 開発ボードは、USB2.0の2つのチャネルをサポートしています。それは二重層USBデバイスに統合され、マウス、Uディスク、およびBluetoothなどのUSBデバイスの接続をサポートすることができます。
 
-![RK3588 EVB1オリジナルフィギュア — 40](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 40](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-01.webp)
 
 図3-20 USB2.0ホストインターフェイス
 
@@ -619,7 +619,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 開発板は2つのHDMI標準A出力インターフェイス、HDMI2.1までのおよび8K@60fpsのビデオ出力まで支えます。
 
-![RK3588 EVB1オリジナルフィギュア — 41](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 41](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-02.webp)
 
 図3-21 HDMI TXインターフェイス
 
@@ -627,7 +627,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 開発板はHDMI2.0のビデオ入力までの1つのHDMIの入力インターフェイスを、支えます。
 
-![RK3588 EVB1オリジナルフィギュア — 42](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 42](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-01.webp)
 
 図3-22 HDMI RXインターフェイス
 
@@ -635,7 +635,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 開発板はファン インターフェイスを、サポートします12V/5Vファンを予約し、調節可能な速度を支えます。 開発ボードは、デフォルトで12Vファンと装備しています。 左から右へ続くインターフェイスラインは、GND、12V、センサー、制御です。
 
-![RK3588 EVB1オリジナルフィギュア — 43](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-02.png)
+![RK3588 EVB1オリジナルフィギュア — 43](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-02.webp)
 
 図3-23ファンの電源インターフェイス
 
@@ -651,7 +651,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 - 必要に応じてステレオビジョンアプリケーションに拡張できるモジュールに24pin MIPIインターフェースの1セットが予約されます。
 
-![RK3588 EVB1オリジナルフィギュア - 44](/docs/rockchip-rk3588-evb1/assets/en-p041-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア - 44](/docs/rockchip-rk3588-evb1/assets/en-p041-figure-01.webp)
 
 図3-24 IMX415モジュールボードIMX415モジュール拡張インターフェース信号シーケンスは次のとおりです。表3-3 IMX415モジュール拡張インターフェイス信号定義テーブル
 
@@ -686,7 +686,7 @@ MIPI DPHY入力インターフェースは、0.8mm(61082-081402LFのピッチで
 
 開発ボードは2つのスピーカーポートを保有しています。
 
-![RK3588 EVB1オリジナルフィギュア — 45](/docs/rockchip-rk3588-evb1/assets/en-p042-figure-01.png)
+![RK3588 EVB1オリジナルフィギュア — 45](/docs/rockchip-rk3588-evb1/assets/en-p042-figure-01.webp)
 
 図3-25 SPKソケット
 

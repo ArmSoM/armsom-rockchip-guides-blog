@@ -671,7 +671,7 @@ Voice Activity Detection (VAD). VAD receives data from the DAI, performs statist
 
 <!-- source-page: 20; block: en-0133 -->
 
-![Source technical illustration: 1.2.6 VAD (p. 20)](assets/en-p020-fig01.png)
+![Source technical illustration: 1.2.6 VAD (p. 20)](assets/en-p020-fig01.webp)
 
 <!-- source-page: 20; block: en-0134 -->
 
@@ -739,7 +739,7 @@ The RK platform supports the combined use of any DAI, reorganizing DAI to genera
 
 <!-- source-page: 21; block: en-0150 -->
 
-![Source technical illustration: 1.3 Combo DAI (p. 21)](assets/en-p021-fig01.png)
+![Source technical illustration: 1.3 Combo DAI (p. 21)](assets/en-p021-fig01.webp)
 
 <!-- source-page: 21; block: en-0151 -->
 
@@ -763,7 +763,7 @@ This section introduces the basic composition of a sound card, as shown in Figur
 
 <!-- source-page: 22; block: en-0156 -->
 
-![Source technical illustration: 2.1 Basic Sound Card Composition (p. 22)](assets/en-p022-fig01.png)
+![Source technical illustration: 2.1 Basic Sound Card Composition (p. 22)](assets/en-p022-fig01.webp)
 
 <!-- source-page: 22; block: en-0157 -->
 
@@ -871,7 +871,7 @@ Example 1: FSYNC = 1 x SCLK, SFT = 2 x 0.5 SCLK, rising edge receive data, falli
 
 <!-- source-page: 23; block: en-0175 -->
 
-![Source technical illustration: 2.3.1.1 Protocol Format Settings (p. 23)](assets/en-p023-vector04.png)
+![Source technical illustration: 2.3.1.1 Protocol Format Settings (p. 23)](assets/en-p023-vector04.webp)
 
 <!-- source-page: 23; block: en-0176 -->
 
@@ -883,7 +883,7 @@ Example 2: FSYNC = 1 x SCLK, SFT = 2 x 0.5 SCLK, falling edge receive data, risi
 
 <!-- source-page: 24; block: en-0178 -->
 
-![Source technical illustration: 2.3.1.1 Protocol Format Settings (p. 24)](assets/en-p024-vector01.png)
+![Source technical illustration: 2.3.1.1 Protocol Format Settings (p. 24)](assets/en-p024-vector01.webp)
 
 <!-- source-page: 24; block: en-0179 -->
 
@@ -899,7 +899,7 @@ Common formats listed below are all constructed from the timing shown in the abo
 
 <!-- source-page: 24; block: en-0182 -->
 
-![Source technical illustration: 2.3.1.1.1 AUDIO_FMT_I2S (p. 24)](assets/en-p024-vector02.png)
+![Source technical illustration: 2.3.1.1.1 AUDIO_FMT_I2S (p. 24)](assets/en-p024-vector02.webp)
 
 <!-- source-page: 24; block: en-0183 -->
 
@@ -907,7 +907,7 @@ Common formats listed below are all constructed from the timing shown in the abo
 
 <!-- source-page: 24; block: en-0184 -->
 
-![Source technical illustration: 2.3.1.1.2 AUDIO_FMT_LEFT_J (p. 24)](assets/en-p024-vector03.png)
+![Source technical illustration: 2.3.1.1.2 AUDIO_FMT_LEFT_J (p. 24)](assets/en-p024-vector03.webp)
 
 <!-- source-page: 25; block: en-0185 -->
 
@@ -915,7 +915,7 @@ Common formats listed below are all constructed from the timing shown in the abo
 
 <!-- source-page: 25; block: en-0186 -->
 
-![Source technical illustration: 2.3.1.1.3 AUDIO_FMT_RIGHT_J (p. 25)](assets/en-p025-vector01.png)
+![Source technical illustration: 2.3.1.1.3 AUDIO_FMT_RIGHT_J (p. 25)](assets/en-p025-vector01.webp)
 
 <!-- source-page: 25; block: en-0187 -->
 
@@ -923,7 +923,7 @@ Common formats listed below are all constructed from the timing shown in the abo
 
 <!-- source-page: 25; block: en-0188 -->
 
-![Source technical illustration: 2.3.1.1.4 AUDIO_FMT_DSP_A (p. 25)](assets/en-p025-vector02.png)
+![Source technical illustration: 2.3.1.1.4 AUDIO_FMT_DSP_A (p. 25)](assets/en-p025-vector02.webp)
 
 <!-- source-page: 25; block: en-0189 -->
 
@@ -931,7 +931,7 @@ Common formats listed below are all constructed from the timing shown in the abo
 
 <!-- source-page: 25; block: en-0190 -->
 
-![Source technical illustration: 2.3.1.1.5 AUDIO_FMT_DSP_B (p. 25)](assets/en-p025-vector03.png)
+![Source technical illustration: 2.3.1.1.5 AUDIO_FMT_DSP_B (p. 25)](assets/en-p025-vector03.webp)
 
 <!-- source-page: 25; block: en-0191 -->
 
@@ -939,7 +939,7 @@ Common formats listed below are all constructed from the timing shown in the abo
 
 <!-- source-page: 25; block: en-0192 -->
 
-![Source technical illustration: 2.3.1.1.6 AUDIO_FMT_TDM_I2S (p. 25)](assets/en-p025-vector04.png)
+![Source technical illustration: 2.3.1.1.6 AUDIO_FMT_TDM_I2S (p. 25)](assets/en-p025-vector04.webp)
 
 <!-- source-page: 26; block: en-0193 -->
 
@@ -947,7 +947,7 @@ Common formats listed below are all constructed from the timing shown in the abo
 
 <!-- source-page: 26; block: en-0194 -->
 
-![Source technical illustration: 2.3.1.1.7 AUDIO_FMT_TDM_I2S_INV (p. 26)](assets/en-p026-vector01.png)
+![Source technical illustration: 2.3.1.1.7 AUDIO_FMT_TDM_I2S_INV (p. 26)](assets/en-p026-vector01.webp)
 
 <!-- source-page: 26; block: en-0195 -->
 
@@ -955,7 +955,7 @@ Common formats listed below are all constructed from the timing shown in the abo
 
 <!-- source-page: 26; block: en-0196 -->
 
-![Source technical illustration: 2.3.1.1.8 AUDIO_FMT_TDM_LEFT_J (p. 26)](assets/en-p026-vector02.png)
+![Source technical illustration: 2.3.1.1.8 AUDIO_FMT_TDM_LEFT_J (p. 26)](assets/en-p026-vector02.webp)
 
 <!-- source-page: 26; block: en-0197 -->
 
@@ -963,7 +963,7 @@ Common formats listed below are all constructed from the timing shown in the abo
 
 <!-- source-page: 26; block: en-0198 -->
 
-![Source technical illustration: 2.3.1.1.9 AUDIO_FMT_TDM_DSP_A (p. 26)](assets/en-p026-vector03.png)
+![Source technical illustration: 2.3.1.1.9 AUDIO_FMT_TDM_DSP_A (p. 26)](assets/en-p026-vector03.webp)
 
 <!-- source-page: 26; block: en-0199 -->
 
@@ -971,7 +971,7 @@ Common formats listed below are all constructed from the timing shown in the abo
 
 <!-- source-page: 26; block: en-0200 -->
 
-![Source technical illustration: 2.3.1.1.10 AUDIO_FMT_TDM_DSP_B (p. 26)](assets/en-p026-vector04.png)
+![Source technical illustration: 2.3.1.1.10 AUDIO_FMT_TDM_DSP_B (p. 26)](assets/en-p026-vector04.webp)
 
 <!-- source-page: 27; block: en-0201 -->
 
@@ -991,7 +991,7 @@ The following describes the channel arrangement relationship of Multi Lanes usin
 
 <!-- source-page: 27; block: en-0205 -->
 
-![Source technical illustration: 2.3.1.2.1 TDM16 x 1 (p. 27)](assets/en-p027-vector01.png)
+![Source technical illustration: 2.3.1.2.1 TDM16 x 1 (p. 27)](assets/en-p027-vector01.webp)
 
 <!-- source-page: 27; block: en-0206 -->
 
@@ -999,7 +999,7 @@ The following describes the channel arrangement relationship of Multi Lanes usin
 
 <!-- source-page: 27; block: en-0207 -->
 
-![Source technical illustration: 2.3.1.2.2 TDM16 x 2 (p. 27)](assets/en-p027-vector02.png)
+![Source technical illustration: 2.3.1.2.2 TDM16 x 2 (p. 27)](assets/en-p027-vector02.webp)
 
 <!-- source-page: 27; block: en-0209 -->
 
@@ -1007,7 +1007,7 @@ The following describes the channel arrangement relationship of Multi Lanes usin
 
 <!-- source-page: 27; block: en-0210 -->
 
-![Source technical illustration: 2.3.1.2.3 TDM16 x 3 (p. 27)](assets/en-p027-vector05.png)
+![Source technical illustration: 2.3.1.2.3 TDM16 x 3 (p. 27)](assets/en-p027-vector05.webp)
 
 <!-- source-page: 28; block: en-0212 -->
 
@@ -1015,7 +1015,7 @@ The following describes the channel arrangement relationship of Multi Lanes usin
 
 <!-- source-page: 28; block: en-0213 -->
 
-![Source technical illustration: 2.3.1.2.4 TDM16 x 4 (p. 28)](assets/en-p028-vector01.png)
+![Source technical illustration: 2.3.1.2.4 TDM16 x 4 (p. 28)](assets/en-p028-vector01.webp)
 
 <!-- source-page: 28; block: en-0215 -->
 
@@ -1031,7 +1031,7 @@ As shown in the figure, the signal transmitted from the peer is arranged sequent
 
 <!-- source-page: 28; block: en-0218 -->
 
-![Source technical illustration: 2.3.1.2.5 Order vs Interleaved (p. 28)](assets/en-p028-vector06.png)
+![Source technical illustration: 2.3.1.2.5 Order vs Interleaved (p. 28)](assets/en-p028-vector06.webp)
 
 <!-- source-page: 28; block: en-0220 -->
 
@@ -1045,7 +1045,7 @@ Figure 2-4 Order vs Interleaved
 
 <!-- source-page: 28; block: en-0222 -->
 
-![Source technical illustration: 2.3.1.2.5 Order vs Interleaved (p. 28)](assets/en-p028-vector11.png)
+![Source technical illustration: 2.3.1.2.5 Order vs Interleaved (p. 28)](assets/en-p028-vector11.webp)
 
 <!-- source-page: 28; block: en-0223 -->
 
@@ -1083,7 +1083,7 @@ Example: SAI0 + SAI1 + SAI2 form I2S 8TX
 
 <!-- source-page: 29; block: en-0231 -->
 
-![Source technical illustration: 2.3.1.3 Multi SAI Combined (p. 29)](assets/en-p029-vector04.png)
+![Source technical illustration: 2.3.1.3 Multi SAI Combined (p. 29)](assets/en-p029-vector04.webp)
 
 <!-- source-page: 29; block: en-0232 -->
 
@@ -1099,7 +1099,7 @@ Example 1: TDM16 x 1 with Mask last 2 slot
 
 <!-- source-page: 29; block: en-0235 -->
 
-![Source technical illustration: 2.3.1.4 Slot Mask (p. 29)](assets/en-p029-vector05.png)
+![Source technical illustration: 2.3.1.4 Slot Mask (p. 29)](assets/en-p029-vector05.webp)
 
 <!-- source-page: 29; block: en-0236 -->
 
@@ -1107,7 +1107,7 @@ Example 2: TDM16 x 2 with Mask last 2 slot
 
 <!-- source-page: 29; block: en-0237 -->
 
-![Source technical illustration: 2.3.1.4 Slot Mask (p. 29)](assets/en-p029-vector06.png)
+![Source technical illustration: 2.3.1.4 Slot Mask (p. 29)](assets/en-p029-vector06.webp)
 
 <!-- source-page: 29; block: en-0238 -->
 
@@ -2091,7 +2091,7 @@ The hardware reference is shown in Figure 2-2:
 
 <!-- source-page: 44; block: en-0393 -->
 
-![Source technical illustration: 2.3.6.2 DSM output Mode (p. 44)](assets/en-p044-fig01.png)
+![Source technical illustration: 2.3.6.2 DSM output Mode (p. 44)](assets/en-p044-fig01.webp)
 
 <!-- source-page: 44; block: en-0394 -->
 
@@ -2773,7 +2773,7 @@ When Simple Card does not meet the requirements, it is necessary to write the co
 
 <!-- source-page: 55; block: en-0495 -->
 
-![Source technical illustration: 2.6.2 Multi Codecs Machine Driver (p. 55)](assets/en-p055-fig01.png)
+![Source technical illustration: 2.6.2 Multi Codecs Machine Driver (p. 55)](assets/en-p055-fig01.webp)
 
 <!-- source-page: 55; block: en-0496 -->
 
@@ -3424,7 +3424,7 @@ Example: RV1126 EVB, RK817 connected to I2S0, CODEC operates at 1.8V; the multim
 
 <!-- source-page: 66; block: en-0584 -->
 
-![Source technical illustration: 3.1.1 Multimeter (p. 66)](assets/en-p066-fig01.png)
+![Source technical illustration: 3.1.1 Multimeter (p. 66)](assets/en-p066-fig01.webp)
 
 <!-- source-page: 66; block: en-0585 -->
 
@@ -3982,7 +3982,7 @@ Control the internal path switches of the codec, and implement audio stream rout
 
 <!-- source-page: 75; block: en-0659 -->
 
-![Source technical illustration: 3.2.4.4 amixer (p. 75)](assets/en-p075-fig01.png)
+![Source technical illustration: 3.2.4.4 amixer (p. 75)](assets/en-p075-fig01.webp)
 
 <!-- source-page: 75; block: en-0660 -->
 

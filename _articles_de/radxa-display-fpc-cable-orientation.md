@@ -14,7 +14,7 @@ tags:
 - Radxa
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Die Trägerplatinen der ROCK 5-Serie und ArmSoM verfügen jeweils über Schnittstellendefinitionen. Bevor Sie einen Ersatzbildschirm kaufen, ermitteln Sie zunächst anhand der Kontaktrichtungen an beiden Enden des Steckers und des Kabels, wie Pin 1 das Panel erreicht.
@@ -33,7 +33,7 @@ Fotografieren Sie die Richtung beider Enden nach der Montage und notieren Sie si
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-cm5) · [CM5 · Produktseite](https://www.armsom.org/cm5)
 - [Hardware-Schnittstelle der Radxa ROCK 5B-Serie](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

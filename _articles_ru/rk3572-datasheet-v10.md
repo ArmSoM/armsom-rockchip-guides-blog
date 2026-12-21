@@ -13,7 +13,7 @@ tags:
 - RK3572
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk3572-v11-block.png
+image: /assets/rk3572-hardware-20261119/rk3572-v11-block.webp
 last_modified_at: '2026-11-19'
 ---
 
@@ -33,7 +33,7 @@ last_modified_at: '2026-11-19'
 
 Источник — 47-страничный `Rockchip RK3572 Datasheet V1.1-20260413.pdf`. Ранее использовалась V1.0 (2026-03-24, 51 страница). Изменение объёма не означает пропорционального сокращения функций. Приоритет имеют новые значения и условия; v10 в URL сохранён для совместимости ссылок.
 
-[![Функциональная схема RK3572](/assets/rk3572-hardware-20261119/rk3572-v11-block.png)](/assets/rk3572-hardware-20261119/rk3572-v11-block.png)
+[![Функциональная схема RK3572](/assets/rk3572-hardware-20261119/rk3572-v11-block.webp)](/assets/rk3572-hardware-20261119/rk3572-v11-block.webp)
 
 *Функциональная схема RK3572*
 

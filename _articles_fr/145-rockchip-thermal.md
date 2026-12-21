@@ -48,7 +48,7 @@ Quatre langues suivent le chinois V1.2.0 (19 pages), complété par des détails
 
 Thermique est un modèle de cadre défini par les développeurs de noyaux qui prennent en charge le contrôle de la température du système selon le régulateur spécifique afin d'éviter la surchauffe du chipset. Le cadre thermique est constitué de régulateur, de cœur, de dispositif de refroidissement et de pilote de capteur. L'architecture du logiciel est la suivante:
 
-![Architecture du logiciel thermique (original anglais)](/docs/rockchip-thermal/assets/en-p005-figure-01.png)
+![Architecture du logiciel thermique (original anglais)](/docs/rockchip-thermal/assets/en-p005-figure-01.webp)
 
 Architecture du logiciel thermique (original anglais)
 

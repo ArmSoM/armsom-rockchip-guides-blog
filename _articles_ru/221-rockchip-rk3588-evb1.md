@@ -75,7 +75,7 @@ RK3588 — высокопроизводительный прикладной п�
 
 ### 1.2 Блок-схема RK3588
 
-![Исходный рисунок RK3588 EVB1 — 1](/docs/rockchip-rk3588-evb1/assets/en-p012-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 1](/docs/rockchip-rk3588-evb1/assets/en-p012-figure-01.webp)
 
 Рисунок 1-1. Блок-схема RK3588
 
@@ -85,7 +85,7 @@ RK3588 — высокопроизводительный прикладной п�
 
 В основе RK3588 EVB1 находится RK3588. Можно выбрать питание от двух PMIC RK806-2 либо одного RK806-1. LPDDR4X, eMMC, MIPI TX, SATA/PCIe и другие интерфейсы внешних устройств объединены в стабильное решение для серийного производства. Подробная блок-схема приведена ниже.
 
-![Исходный рисунок RK3588 EVB1 — 2](/docs/rockchip-rk3588-evb1/assets/en-p013-system-block.png)
+![Исходный рисунок RK3588 EVB1 — 2](/docs/rockchip-rk3588-evb1/assets/en-p013-system-block.webp)
 
 Рисунок 1-2. Блок-схема системы RK3588 EVB1
 
@@ -161,11 +161,11 @@ RK3588 EVB1 предоставляет следующие функции:
 
 Расположение интерфейсов EVB1:
 
-![Исходный рисунок RK3588 EVB1 — 3](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 3](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-01.webp)
 
 Рисунок 1-3. Расположение интерфейсов EVB1, лицевая сторона
 
-![Исходный рисунок RK3588 EVB1 — 4](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 4](/docs/rockchip-rk3588-evb1/assets/en-p015-figure-02.webp)
 
 Рисунок 1-4. Расположение интерфейсов EVB1, обратная сторона
 
@@ -199,7 +199,7 @@ RK3588 EVB1 предоставляет следующие функции:
 
 Перед обновлением EVB1 установите драйвер. В Windows найдите DriverAssitant_v5.1.1 в предоставленном каталоге инструментов и запустите DriverInstall.exe. Нажмите «Install Driver» и дождитесь сообщения об успешной установке. Если установлен старый драйвер, сначала нажмите «Uninstall Driver», затем установите драйвер заново.
 
-![Исходный рисунок RK3588 EVB1 — 5](/assets/localized/figures/en/4517bf2bb55ded10b633.png)
+![Исходный рисунок RK3588 EVB1 — 5](/assets/localized/figures/en/4517bf2bb55ded10b633.webp)
 
 Рисунок 1-5. Успешная установка драйвера
 
@@ -219,9 +219,9 @@ RK3588 EVB1 предоставляет следующие функции:
 
 5. Нажмите Execute для запуска обновления. Справа отображаются ход загрузки и состояние проверки.
 
-![Исходный рисунок RK3588 EVB1 — 6](/assets/localized/figures/en/5299183841e28e860a94.png)
+![Исходный рисунок RK3588 EVB1 — 6](/assets/localized/figures/en/5299183841e28e860a94.webp)
 
-![Исходный рисунок RK3588 EVB1 — 7](/docs/rockchip-rk3588-evb1/assets/en-p017-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 7](/docs/rockchip-rk3588-evb1/assets/en-p017-figure-02.webp)
 
 Рисунок 1-6. Вход в режим прошивки Loader
 
@@ -239,9 +239,9 @@ RK3588 EVB1 предоставляет следующие функции:
 
 5. Нажмите Execute для запуска обновления. Справа отображаются ход загрузки и состояние проверки.
 
-![Исходный рисунок RK3588 EVB1 — 8](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 8](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-01.webp)
 
-![Исходный рисунок RK3588 EVB1 — 9](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 9](/docs/rockchip-rk3588-evb1/assets/en-p018-figure-02.webp)
 
 Рисунок 1-7. Вход в режим прошивки MASKROM
 
@@ -251,19 +251,19 @@ RK3588 EVB1 предоставляет следующие функции:
 
 Соедините MINI USB Debug платы с компьютером и определите номер COM-порта в диспетчере устройств ПК.
 
-![Исходный рисунок RK3588 EVB1 — 10](/docs/rockchip-rk3588-evb1/assets/en-p019-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 10](/docs/rockchip-rk3588-evb1/assets/en-p019-figure-01.webp)
 
 Рисунок 1-8. Определение номера COM-порта
 
 Откройте терминальную программу. В «Quick Connect» выберите последовательный порт и нужный номер порта, задайте скорость 1.5M (RK3588 по умолчанию поддерживает 1.5M), отключите управление потоком в Serial и нажмите «Open» для входа в интерфейс последовательной отладки.
 
-![Исходный рисунок RK3588 EVB1 — 11](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 11](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-01.webp)
 
-![Исходный рисунок RK3588 EVB1 — 12](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 12](/docs/rockchip-rk3588-evb1/assets/en-p020-figure-02.webp)
 
 Рисунок 1-9. Настройка терминальной программы
 
-![Исходный рисунок RK3588 EVB1 — 13](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 13](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-01.webp)
 
 Рисунок 1-10. Интерфейс последовательной отладки
 
@@ -277,7 +277,7 @@ RK3588 EVB1 предоставляет следующие функции:
 
 4. Введите `adb shell` для входа в отладочную оболочку.
 
-![Исходный рисунок RK3588 EVB1 — 14](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 14](/docs/rockchip-rk3588-evb1/assets/en-p021-figure-02.webp)
 
 Рисунок 1-11. Успешное подключение ADB
 
@@ -285,13 +285,13 @@ RK3588 EVB1 предоставляет следующие функции:
 
 ### 2.1 Фотография платы
 
-![Исходный рисунок RK3588 EVB1 — 15](/docs/rockchip-rk3588-evb1/assets/en-p022-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 15](/docs/rockchip-rk3588-evb1/assets/en-p022-figure-01.webp)
 
 Рисунок 2-1. RK3588 EVB1
 
 ### 2.2 Схема питания
 
-![Исходный рисунок RK3588 EVB1 — 16](/docs/rockchip-rk3588-evb1/assets/en-p023-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 16](/docs/rockchip-rk3588-evb1/assets/en-p023-figure-01.webp)
 
 Рисунок 2-2. Блок-схема RK3588 EVB1
 
@@ -323,11 +323,11 @@ RK3588 EVB1 предоставляет следующие функции:
 
 При необходимости можно изготовить собственную плату расширения. U4600 и U4700 — вертикальные двухрядные разъёмы на 80 контактов, ширина контакта 0.3mm, шаг 0.8mm. Размеры приведены ниже.
 
-![Исходный рисунок RK3588 EVB1 — 17](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 17](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-01.webp)
 
-![Исходный рисунок RK3588 EVB1 — 18](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 18](/docs/rockchip-rk3588-evb1/assets/en-p024-figure-02.webp)
 
-![Исходный рисунок RK3588 EVB1 — 19](/docs/rockchip-rk3588-evb1/assets/en-p025-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 19](/docs/rockchip-rk3588-evb1/assets/en-p025-figure-01.webp)
 
 Рисунок 2-3. Посадочное место вертикального двухрядного 80-контактного разъёма с шагом 0.8mm
 
@@ -345,9 +345,9 @@ RK3588 EVB1 предоставляет следующие функции:
 
 Адаптер подаёт 12V/3A. Входной понижающий преобразователь формирует VCC5V0_SYS; это напряжение поступает на PMIC, который генерирует различные системные напряжения. Ниже показаны разъём питания, входной Buck-преобразователь и PMIC.
 
-![Исходный рисунок RK3588 EVB1 — 20](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 20](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-01.webp)
 
-![Исходный рисунок RK3588 EVB1 — 21](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 21](/docs/rockchip-rk3588-evb1/assets/en-p026-figure-02.webp)
 
 Рисунок 3-1. Вход DC12V, входной Buck-преобразователь и PMIC
 
@@ -359,17 +359,17 @@ RK3588 EVB1 предоставляет следующие функции:
 
 - DDR: два чипа LPDDR4x по 4GB, суммарно 8GB.
 
-![Исходный рисунок RK3588 EVB1 — 22](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 22](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-01.webp)
 
 Рисунок 3-2. Расположение LPDDR4x и eMMC
 
-![Исходный рисунок RK3588 EVB1 — 23](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 23](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-02.webp)
 
 Рисунок 3-3. Место для SPI Flash
 
 Кнопка входа EVB1 в режим программирования MASKROM:
 
-![Исходный рисунок RK3588 EVB1 — 24](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-03.png)
+![Исходный рисунок RK3588 EVB1 — 24](/docs/rockchip-rk3588-evb1/assets/en-p027-figure-03.webp)
 
 Рисунок 3-4. Кнопка входа EVB1 в MASKROM
 
@@ -377,7 +377,7 @@ RK3588 EVB1 предоставляет следующие функции:
 
 RTC выполнен на HYM8563TS и питается от платы либо отдельной батарейки. Батарейка в стандартный комплект не входит: приобретите CR1220-3V отдельно. Это позволяет сохранять точное время при выключенном питании платы. Связь с основным процессором осуществляется по I2C.
 
-![Исходный рисунок RK3588 EVB1 — 25](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 25](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-01.webp)
 
 Рисунок 3-5. Цепь RTC
 
@@ -385,7 +385,7 @@ RTC выполнен на HYM8563TS и питается от платы либо
 
 SARADC_IN1 используется для обнаружения RECOVER с 12-битным разрешением. Кнопка V+/REC позволяет войти в режим прошивки LOADER. Кнопка RESET обеспечивает аппаратный сброс и перезапуск. Также имеются V+, V-, ESC, MENU и PWRON. Расположение показано ниже.
 
-![Исходный рисунок RK3588 EVB1 — 26](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 26](/docs/rockchip-rk3588-evb1/assets/en-p028-figure-02.webp)
 
 Рисунок 3-6. Расположение кнопок
 
@@ -393,7 +393,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 Разъёмы питания устройств SATA на плате выдают 12V/5V соответственно.
 
-![Исходный рисунок RK3588 EVB1 — 27](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 27](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-01.webp)
 
 Рисунок 3-7. Выходы питания SATA 12V/5V
 
@@ -407,7 +407,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 - Тактовый сигнал 100MHz поступает от внешней микросхемы PI6C557-05BLE.
 
-![Исходный рисунок RK3588 EVB1 — 28](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 28](/docs/rockchip-rk3588-evb1/assets/en-p029-figure-02.webp)
 
 Рисунок 3-8. Разъём PCIex4
 
@@ -421,7 +421,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 - RJ45 объединён с развязывающим трансформатором и индикатором.
 
-![Исходный рисунок RK3588 EVB1 — 29](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 29](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-01.webp)
 
 Рисунок 3-9. Гигабитные сетевые интерфейсы
 
@@ -429,7 +429,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 Плата предоставляет два 7-контактных порта SATA.
 
-![Исходный рисунок RK3588 EVB1 — 30](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 30](/docs/rockchip-rk3588-evb1/assets/en-p030-figure-02.webp)
 
 Рисунок 3-10. «UART Debug Interface» — исходная подпись в разделе SATA
 
@@ -437,7 +437,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 Поддерживается стандартный видеовыход VGA; микросхема RTD2166 установлена по умолчанию.
 
-![Исходный рисунок RK3588 EVB1 — 31](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 31](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-01.webp)
 
 Рисунок 3-11. Видеовыход VGA
 
@@ -453,7 +453,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 - Данные WIFI передаются по PCIe. RK3588 EVB1 стандартно оснащён двумя двухдиапазонными антеннами 2.4GHz/5GHz.
 
-![Исходный рисунок RK3588 EVB1 — 32](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 32](/docs/rockchip-rk3588-evb1/assets/en-p031-figure-02.webp)
 
 Рисунок 3-12. Разъёмы антенн BT/WIFI
 
@@ -461,7 +461,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 Плата поддерживает отладочные интерфейсы TYPEC и MINI USB.
 
-![Исходный рисунок RK3588 EVB1 — 33](/docs/rockchip-rk3588-evb1/assets/en-p032-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 33](/docs/rockchip-rk3588-evb1/assets/en-p032-figure-01.webp)
 
 Рисунок 3-13. Интерфейсы Debug
 
@@ -469,11 +469,11 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 Предусмотрены 2 интерфейса JTAG; на рисунке показан ARM JTAG. Стандартный разъём поддерживает ARM/MCU JTAG с переключением DIP-переключателем. Положения 1/2 ON и 3/4 OFF выбирают ARM JTAG; 1/2 OFF и 3/4 ON выбирают MCU JTAG.
 
-![Исходный рисунок RK3588 EVB1 — 34](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 34](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-01.webp)
 
 Рисунок 3-14. Разъём JTAG
 
-![Исходный рисунок RK3588 EVB1 — 35](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 35](/docs/rockchip-rk3588-evb1/assets/en-p033-figure-02.webp)
 
 Рисунок 3-15. DIP-переключатель
 
@@ -481,7 +481,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 Вход MIPI D/CPHY выполнен на вертикальном 80-контактном разъёме 61082-081402LF с шагом 0.8mm (размеры см. 2.4). Поддерживаются два входа MIPI D/CPHY: два модуля DPHY по 4 Lane либо два модуля CPHY по 3 trio. Максимальная скорость MIPI DPHY/CPHY составляет соответственно 4.5Gbps/Lane и 5.7Gbps/Trio. Ответная часть разъёма — 61083-081402LF. Размеры посадочного места приведены в 2.4. При необходимости можно изготовить плату расширения.
 
-![Исходный рисунок RK3588 EVB1 — 36](/docs/rockchip-rk3588-evb1/assets/en-p034-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 36](/docs/rockchip-rk3588-evb1/assets/en-p034-figure-01.webp)
 
 Рисунок 3-16. Вход MIPI D/CPHY RX
 
@@ -536,7 +536,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 Вход MIPI DPHY использует вертикальный разъём 61082-081402LF на 80 контактов с шагом 0.8mm (см. 2.4). Поддерживаются два 4-полосных модуля MIPI DPHY либо четыре 2-полосных входа MIPI DPHY. Скорость достигает 2.5Gbps/Lane. Вместе с MIPI D/CPHY можно подключить до 6 модулей. Ответный разъём — 61083-081402LF; размеры посадочного места см. 2.4.
 
-![Исходный рисунок RK3588 EVB1 — 37](/docs/rockchip-rk3588-evb1/assets/en-p036-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 37](/docs/rockchip-rk3588-evb1/assets/en-p036-figure-01.webp)
 
 Рисунок 3-17. Видеовход MIPI DPHY
 
@@ -595,7 +595,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 - Выход DP1.4.
 
-![Исходный рисунок RK3588 EVB1 — 38](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 38](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-01.webp)
 
 Рисунок 3-18. Интерфейс TYPEC
 
@@ -603,7 +603,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 Плата предоставляет один USB3.0 OTG с разъёмом Standard-A для USB3.0-накопителей и других USB3.0-устройств.
 
-![Исходный рисунок RK3588 EVB1 — 39](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 39](/docs/rockchip-rk3588-evb1/assets/en-p038-figure-02.webp)
 
 Рисунок 3-19. Интерфейс USB3.0 OTG
 
@@ -611,7 +611,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 Два канала USB2.0 объединены в двухъярусном разъёме. Можно подключать мышь, USB-накопитель, Bluetooth и другие USB-устройства.
 
-![Исходный рисунок RK3588 EVB1 — 40](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 40](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-01.webp)
 
 Рисунок 3-20. Интерфейсы USB2.0 Host
 
@@ -619,7 +619,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 Два выхода HDMI Standard-A поддерживают HDMI2.1 и видео до 8K@60fps.
 
-![Исходный рисунок RK3588 EVB1 — 41](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 41](/docs/rockchip-rk3588-evb1/assets/en-p039-figure-02.webp)
 
 Рисунок 3-21. Интерфейсы HDMI TX
 
@@ -627,7 +627,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 Один вход HDMI поддерживает видеовход HDMI2.0.
 
-![Исходный рисунок RK3588 EVB1 — 42](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 42](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-01.webp)
 
 Рисунок 3-22. Интерфейс HDMI RX
 
@@ -635,7 +635,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 Разъём вентилятора поддерживает вентиляторы 12V/5V с регулировкой скорости. Стандартно установлен вентилятор 12V. Порядок сигналов слева направо: GND, 12V, SENSOR, CONTROL.
 
-![Исходный рисунок RK3588 EVB1 — 43](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-02.png)
+![Исходный рисунок RK3588 EVB1 — 43](/docs/rockchip-rk3588-evb1/assets/en-p040-figure-02.webp)
 
 Рисунок 3-23. Разъём питания вентилятора
 
@@ -651,7 +651,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 - Предусмотрен 24-контактный интерфейс MIPI, позволяющий при необходимости расширить систему для стереозрения.
 
-![Исходный рисунок RK3588 EVB1 — 44](/docs/rockchip-rk3588-evb1/assets/en-p041-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 44](/docs/rockchip-rk3588-evb1/assets/en-p041-figure-01.webp)
 
 Рисунок 3-24. Плата модуля IMX415
 
@@ -690,7 +690,7 @@ SARADC_IN1 используется для обнаружения RECOVER с 12-
 
 Плата имеет 2 разъёма для динамиков.
 
-![Исходный рисунок RK3588 EVB1 — 45](/docs/rockchip-rk3588-evb1/assets/en-p042-figure-01.png)
+![Исходный рисунок RK3588 EVB1 — 45](/docs/rockchip-rk3588-evb1/assets/en-p042-figure-01.webp)
 
 Рисунок 3-25. Разъём SPK
 

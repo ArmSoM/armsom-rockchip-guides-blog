@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 When establishing a recovery process for Orange Pi or ArmSoM, you should first specify whether the goal is to recover application files, recover the entire machine of the same model, or migrate to storage of a different capacity.
@@ -33,7 +33,7 @@ Measure the time consuming for preparing media, writing, first startup and busin
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Orange Pi official system build warehouse](https://github.com/orangepi-xunlong/orangepi-build)

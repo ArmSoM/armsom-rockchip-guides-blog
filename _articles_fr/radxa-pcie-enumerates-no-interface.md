@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Pour que Linux puisse générer une interface réseau, le pilote qui prend en charge le périphérique doit également être lié et initialisé avec succès. Lorsque la carte réseau d'extension ROCK ou ArmSoM n'apparaît pas, conservez d'abord deux ensembles de preuves du périphérique et du pilote.
@@ -41,7 +41,7 @@ journalctl -k -b
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Interface clé PCIe E du Radxa ROCK 5A](https://docs.radxa.com/en/rock5/rock5a/getting-started/interface-usage/pcie-e-key)

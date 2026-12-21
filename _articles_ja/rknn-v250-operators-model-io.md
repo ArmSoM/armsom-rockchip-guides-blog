@@ -120,7 +120,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## RK3566/RK3568 {#rk3566rk3568}
 
-![ソースPDFからモデル入力制約](/assets/localized/figures/en/9e7fce8fd887d17b6d1e.png)
+![ソースPDFからモデル入力制約](/assets/localized/figures/en/9e7fce8fd887d17b6d1e.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 
@@ -156,7 +156,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## RK3588 {#rk3588}
 
-![ソースPDFからモデル入力制約](/assets/localized/figures/en/b50420eb03e306bceffd.png)
+![ソースPDFからモデル入力制約](/assets/localized/figures/en/b50420eb03e306bceffd.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 
@@ -192,7 +192,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## RV1103/RV1106 {#rv1103rv1106}
 
-![ソースPDFからモデル入力制約](/assets/localized/figures/en/55dcc5a81691f0338d42.png)
+![ソースPDFからモデル入力制約](/assets/localized/figures/en/55dcc5a81691f0338d42.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 
@@ -214,7 +214,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## RK3562 {#rk3562}
 
-![ソースPDFからモデル入力制約](/assets/localized/figures/en/4e260903742a1124939b.png)
+![ソースPDFからモデル入力制約](/assets/localized/figures/en/4e260903742a1124939b.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 
@@ -250,7 +250,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## RK3576/RV1126B {#rk3576rv1126b}
 
-![ソースPDFからモデル入力制約](/assets/localized/figures/en/d4f97bf9b07277ebace1.png)
+![ソースPDFからモデル入力制約](/assets/localized/figures/en/d4f97bf9b07277ebace1.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 
@@ -286,7 +286,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## RK2118 {#rk2118}
 
-![ソースPDFからモデル入力制約](/assets/localized/figures/en/dde47a6f2a3dcfc0da65.png)
+![ソースPDFからモデル入力制約](/assets/localized/figures/en/dde47a6f2a3dcfc0da65.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 
@@ -307,7 +307,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## RV1103B {#rv1103b}
 
-![ソースPDFからモデル入力制約](/assets/localized/figures/en/8b6d874991154778cbf0.png)
+![ソースPDFからモデル入力制約](/assets/localized/figures/en/8b6d874991154778cbf0.webp)
 
 元の編集可能な転写(合併細胞が拡大)
 

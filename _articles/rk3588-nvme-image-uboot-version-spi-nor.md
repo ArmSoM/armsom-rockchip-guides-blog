@@ -15,8 +15,8 @@ tags:
 - NVMe
 - SPI NOR
 - U-Boot
-image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png
-social_image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png
+image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.webp
+social_image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.webp
 social_image_alt: The serial banner identifies the loader build while the mount table identifies the active root.
 ---
 
@@ -35,7 +35,7 @@ cat /proc/cmdline
 cat /proc/mtd
 ```
 
-![The serial banner identifies the loader build while the mount table identifies the active root.](/assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png)
+![The serial banner identifies the loader build while the mount table identifies the active root.](/assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.webp)
 
 *The serial banner identifies the loader build while the mount table identifies the active root.*
 

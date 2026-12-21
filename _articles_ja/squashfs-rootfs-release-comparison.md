@@ -14,7 +14,7 @@ tags:
 - rootfs
 - firmware
 image: /assets/engineering-notes-20261208/squashfs-rootfs-release-comparison.webp
-social_image: /assets/engineering-notes-20261208/squashfs-rootfs-release-comparison-share.png
+social_image: /assets/engineering-notes-20261208/squashfs-rootfs-release-comparison-share.webp
 social_image_alt: イメージ、ディレクトリー情報、ファイル本体の三段階で比較する流れ
 ---
 

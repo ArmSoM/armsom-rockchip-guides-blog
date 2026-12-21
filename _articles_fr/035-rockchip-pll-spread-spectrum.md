@@ -38,14 +38,14 @@ Source : *Explication détaillée de la fonction d'étalement de fréquence Roc
 
 Les fronts d'horloge sont souvent les signaux à la fréquence la plus élevée dans un système et une source courante d'interférences électromagnétiques. La génération d'horloge à spectre étalé (SSCG/SSG) module la fréquence d'horloge pour distribuer l'énergie qui autrement se concentrerait dans une bande de fréquence étroite ; cela réduit les pics fondamentaux et les harmoniques impaires. Il s'agit d'une technique au niveau du système car les données synchrones, les signaux d'adresse et de contrôle sont modulés avec la source d'horloge.
 
-![Diagramme de la source: principe SSG](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p5-X42.png)
+![Diagramme de la source: principe SSG](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p5-X42.webp)
 
 ### 1.1 Paramètres {#11-parameters}
 
 - **Taux de modulation** : la vitesse de sortie de la fréquence dans la plage configurée. Il devrait être bien inférieur à la fréquence de l'horloge source pour éviter les problèmes de configuration/d'attente, mais au-dessus de la région audible 20 Hz–20 kHz. La source indique une plage typique de 30–120 kHz.
 - **Profondeur de modulation** : écart de fréquence par rapport à la fréquence source, exprimé en pourcentage. Une plus grande profondeur réduit généralement les pics EMI mais doit rester dans les limites de ce que le système peut tolérer.
 
-![Diagramme de la source: pics EMI à différentes profondeurs de modulation](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p6-X48.png)
+![Diagramme de la source: pics EMI à différentes profondeurs de modulation](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p6-X48.webp)
 
 ## 2. Configuration des paramètres PLL {#2-pll-parameter-configuration}
 

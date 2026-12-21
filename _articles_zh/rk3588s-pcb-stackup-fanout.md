@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/074630295292d5e11b94.png"
+image: "/assets/localized/figures/en/074630295292d5e11b94.webp"
 ---
 
 
@@ -42,15 +42,15 @@ RK3588S 指南给出 10 层二阶 HDI 与 8 层二阶 HDI，不是 RK3588 的 8 
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S PCB 叠层与扇出：HDI 和通孔板选择 · 3-1](/assets/localized/figures/en/074630295292d5e11b94.png)](/assets/localized/figures/en/074630295292d5e11b94.png)
+[![RK3588S PCB 叠层与扇出：HDI 和通孔板选择 · 3-1](/assets/localized/figures/en/074630295292d5e11b94.webp)](/assets/localized/figures/en/074630295292d5e11b94.webp)
 
 中文原稿 · PDF 147 · 3-1
 
-[![RK3588S PCB 叠层与扇出：HDI 和通孔板选择 · 3-3](/assets/rk3588s-hardware-series/rk3588s-cn-p148.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p148.png)
+[![RK3588S PCB 叠层与扇出：HDI 和通孔板选择 · 3-3](/assets/rk3588s-hardware-series/rk3588s-cn-p148.webp)](/assets/rk3588s-hardware-series/rk3588s-cn-p148.webp)
 
 中文原稿 · PDF 148 · 3-3
 
-[![RK3588S PCB 叠层与扇出：HDI 和通孔板选择 · 3-5](/assets/localized/figures/en/44a0956bdd4eb8b7772a.png)](/assets/localized/figures/en/44a0956bdd4eb8b7772a.png)
+[![RK3588S PCB 叠层与扇出：HDI 和通孔板选择 · 3-5](/assets/localized/figures/en/44a0956bdd4eb8b7772a.webp)](/assets/localized/figures/en/44a0956bdd4eb8b7772a.webp)
 
 中文原稿 · PDF 149 · 3-5
 

@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "CM5", "Sige5", "Rockchip", "ArmSoM"]
-image: "/assets/rk3576/block-diagram.png"
+image: "/assets/rk3576/block-diagram.webp"
 ---
 
 RK3576 brings image processing, inference, display and connectivity into an edge device. Its appeal is not simply the CPU core count: map each stage of your application to the appropriate accelerator, then choose an ArmSoM board or module that exposes the interfaces you need.
 
-![RK3576 block diagram, Datasheet V1.0 page 22](/assets/rk3576/block-diagram.png)
+![RK3576 block diagram, Datasheet V1.0 page 22](/assets/rk3576/block-diagram.webp)
 
 ## CPU, GPU and NPU roles
 
@@ -43,7 +43,7 @@ Decoding, display output and concurrent streams are separate questions. Test fil
 
 ## From a Sige5 prototype to a CM5 product
 
-![ArmSoM CM5 compute module](/assets/rk3576/cm5.png)
+![ArmSoM CM5 compute module](/assets/rk3576/cm5.webp)
 
 Sige5 is an SBC for connecting peripherals directly and validating algorithms, networking and interaction. CM5 is a compute module for a carrier designed around an enclosure, connectors and specialised peripherals. Sharing RK3576 allows some application experience to carry over, but device trees, pin multiplexing, power and cooling still need review.
 

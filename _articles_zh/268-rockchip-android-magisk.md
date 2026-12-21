@@ -78,7 +78,7 @@ adb pull /storage/emulated/0/Download/boot_patched.img
 2. 安装后若 adb 不可用，在 **Settings → Settings → Magisk Hide** 中关闭 Magisk Hide，然后重启设备。
 3. 安装 MagiskManager 后必须连接网络，否则可能看不到安装按钮，如图 1。
 
-![图 1：缺少安装按钮的 MagiskManager；英文原稿第 5 页。](/docs/rockchip-android-magisk/images/magisk-manager.png)
+![图 1：缺少安装按钮的 MagiskManager；英文原稿第 5 页。](/docs/rockchip-android-magisk/images/magisk-manager.webp)
 
 图 1：缺少安装按钮的 MagiskManager；英文原稿第 5 页。
 

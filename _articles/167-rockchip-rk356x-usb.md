@@ -59,7 +59,7 @@ Note:
 
 It should be noted that USB3/SATA Combo PHY_0 and USB3/SATA/QSGMII Combo PHY_1 can only support one working mode at the same time, meaning that USB3 and SATA, QSGMII interfaces are mutually exclusive. Developers can flexibly configure the kernel DTS according to the product form to enable the corresponding peripheral interfaces. For the configuration method of USB DTS, please refer to RK356x USB DTS Configuration.
 
-![Original technical figure 1, English PDF page 6](/docs/rockchip-rk356x-usb/assets/en-p006-figure-01.png)
+![Original technical figure 1, English PDF page 6](/docs/rockchip-rk356x-usb/assets/en-p006-figure-01.webp)
 
 *Original technical figure 1, English PDF page 6*
 
@@ -69,7 +69,7 @@ Figure 1-1 Connection diagram of RK3568 USB controllers and PHYs
 
 This section primarily illustrates the various hardware circuit design schemes that RK356x USB can support in practical applications. As shown in Figure 2-1 below, the RK3568 USB interface diagram indicates that RK3568 USB supports a total of 4 USB peripheral interfaces, including 1 USB 3.0 OTG interface, 1 USB 3.0 Host interface, and 2 USB 2.0 Host interfaces. Similarly, RK3566 USB also supports 4 USB peripheral interfaces, including 1 USB 2.0 OTG interface, 1 USB 3.0 Host interface, and 2 USB 2.0 Host interfaces.
 
-![Original technical figure 2, English PDF page 7](/docs/rockchip-rk356x-usb/assets/en-p007-figure-01.png)
+![Original technical figure 2, English PDF page 7](/docs/rockchip-rk356x-usb/assets/en-p007-figure-01.webp)
 
 *Original technical figure 2, English PDF page 7*
 
@@ -120,13 +120,13 @@ RK356x includes 2 USB 2.0 Combo PHYs. Specifically, USB OTG and USB Host_1 utili
 | USB_AVDD_1V8 | 1.62 | 1.8 | 1.98 | V |
 | USB_AVDD_0V9 | 0.81 | 0.9 | 0.99 | V |
 
-![Original technical figure 3, English PDF page 8](/docs/rockchip-rk356x-usb/assets/en-p008-figure-01.png)
+![Original technical figure 3, English PDF page 8](/docs/rockchip-rk356x-usb/assets/en-p008-figure-01.webp)
 
 *Original technical figure 3, English PDF page 8*
 
 Figure 2-2 USB 2.0 Combo PHY_0 (for OTG and Host_1) Power Supply Circuit
 
-![Original technical figure 4, English PDF page 9](/docs/rockchip-rk356x-usb/assets/en-p009-figure-01.png)
+![Original technical figure 4, English PDF page 9](/docs/rockchip-rk356x-usb/assets/en-p009-figure-01.webp)
 
 *Original technical figure 4, English PDF page 9*
 
@@ -136,7 +136,7 @@ Figure 2-3 USB 2.0 Combo PHY_1 (for Host_2 and Host_3) Power Supply Circuit Afte
 
 2. Disconnect the power supply of USB 2.0 Combo PHY_1 As shown in Figure 2-4 of the hardware circuit, ground the three power rails of Combo PHY_1.
 
-![Original technical figure 5, English PDF page 10](/docs/rockchip-rk356x-usb/assets/en-p010-figure-01.png)
+![Original technical figure 5, English PDF page 10](/docs/rockchip-rk356x-usb/assets/en-p010-figure-01.webp)
 
 *Original technical figure 5, English PDF page 10*
 
@@ -178,7 +178,7 @@ RK3566 USB 3.0 Host_1 utilizes the USB3/SATA/QSGMII Combo PHY_1 (corresponding t
 | MULTI_PHY_AVDD_1V8 | 1.62 | 1.8 | 1.98 | V |
 | MULTI_PHY_AVDD_0V9 | 0.81 | 0.9 | 0.99 | V |
 
-![Original technical figure 6, English PDF page 11](/docs/rockchip-rk356x-usb/assets/en-p011-figure-01.png)
+![Original technical figure 6, English PDF page 11](/docs/rockchip-rk356x-usb/assets/en-p011-figure-01.webp)
 
 *Original technical figure 6, English PDF page 11*
 
@@ -196,19 +196,19 @@ The RK3566 USB 2.0 OTG Micro-B interface hardware circuit is shown in Figures 2-
 
 3. If USB Device dynamic plug detection and charging type detection functions are not required, it is permissible to fix the VBUSDET pin to 3.3V or leave it floating (it is recommended to pull up to 3.3V). Since the connection of RK356x Maskrom USB does not rely on the detection of the VBUSDET signal, even if the VBUSDET pin is left floating, Maskrom USB can still work normally and download firmware;
 
-![Original technical figure 7, English PDF page 12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-01.png)
+![Original technical figure 7, English PDF page 12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-01.webp)
 
 *Original technical figure 7, English PDF page 12*
 
 Figure 2-6 RK3566 USB2.0 OTG Pins
 
-![Original technical figure 8, English PDF page 12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-02.png)
+![Original technical figure 8, English PDF page 12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-02.webp)
 
 *Original technical figure 8, English PDF page 12*
 
 Figure 2-7 RK3566 USB2.0 OTG Micro-B Interface
 
-![Original technical figure 9, English PDF page 13](/docs/rockchip-rk356x-usb/assets/en-p013-figure-01.png)
+![Original technical figure 9, English PDF page 13](/docs/rockchip-rk356x-usb/assets/en-p013-figure-01.webp)
 
 *Original technical figure 9, English PDF page 13*
 
@@ -232,19 +232,19 @@ The hardware circuit design for RK3566 Type-C USB2 only is shown in Figures 2-9 
 
 through a resistor Rd (5.1 kΩ ± 20%);
 
-![Original technical figure 10, English PDF page 14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-01.png)
+![Original technical figure 10, English PDF page 14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-01.webp)
 
 *Original technical figure 10, English PDF page 14*
 
 Figure 2-9 RK3566 USB2.0 OTG Pins
 
-![Original technical figure 11, English PDF page 14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-02.png)
+![Original technical figure 11, English PDF page 14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-02.webp)
 
 *Original technical figure 11, English PDF page 14*
 
 Figure 2-10 RK3566 USB 2.0 OTG Type-C Interface
 
-![Original technical figure 12, English PDF page 14](/assets/localized/figures/en/99bf24fc0e061ec6e54d.png)
+![Original technical figure 12, English PDF page 14](/assets/localized/figures/en/99bf24fc0e061ec6e54d.webp)
 
 *Original technical figure 12, English PDF page 14*
 
@@ -268,19 +268,19 @@ The hardware circuit design for RK3566 Type-C USB2 + PD is shown in Figures 2-12
 
 4. Requirement for a Type-C VBUS 5V voltage regulation circuit (to support PD high-voltage high-current charging);
 
-![Original technical figure 13, English PDF page 15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-01.png)
+![Original technical figure 13, English PDF page 15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-01.webp)
 
 *Original technical figure 13, English PDF page 15*
 
 Figure 2-12 RK3566 Type-C USB 2.0 + PD Interface
 
-![Original technical figure 14, English PDF page 15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-02.png)
+![Original technical figure 14, English PDF page 15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-02.webp)
 
 *Original technical figure 14, English PDF page 15*
 
 Figure 2-13 RK3566 Type-C FUSB302 Circuit
 
-![Original technical figure 15, English PDF page 16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-01.png)
+![Original technical figure 15, English PDF page 16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-01.webp)
 
 *Original technical figure 15, English PDF page 16*
 
@@ -290,13 +290,13 @@ Figure 2-14 RK3566 Type-C VBUS 5V Voltage Regulation Circuit
 
 The RK356x USB 2.0 Host Type-A interface hardware circuit is shown in Figures 2-15 and 2-16, similar to the common USB 2.0 Host circuit design found in the SDKs of other Rockchip platforms. Therefore, the principles of the circuit design are not detailed here. It should be noted that if the USB 2.0 Host is not used in the product, it is recommended to disconnect the power supply of the USB 2.0 Host PHY. For specific methods, refer to the section RK356x USB 2.0 PHYs Power Supply and Power Consumption Control and the circuit design in Figure 5.
 
-![Original technical figure 16, English PDF page 16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-02.png)
+![Original technical figure 16, English PDF page 16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-02.webp)
 
 *Original technical figure 16, English PDF page 16*
 
 Figure 2-15 RK356x USB 2.0 Host pins
 
-![Original technical figure 17, English PDF page 17](/docs/rockchip-rk356x-usb/assets/en-p017-figure-01.png)
+![Original technical figure 17, English PDF page 17](/docs/rockchip-rk356x-usb/assets/en-p017-figure-01.webp)
 
 *Original technical figure 17, English PDF page 17*
 
@@ -314,19 +314,19 @@ The interface circuit design for RK3568 USB 3.0 OTG Type-A is shown in Figures 2
 
 4. USB3_OTG0_ID is not used, so it can be left floating, with the chip internally pulled up to 1.8V;
 
-![Original technical figure 18, English PDF page 18](/docs/rockchip-rk356x-usb/assets/en-p018-figure-01.png)
+![Original technical figure 18, English PDF page 18](/docs/rockchip-rk356x-usb/assets/en-p018-figure-01.webp)
 
 *Original technical figure 18, English PDF page 18*
 
 Figure 2-17 RK3568 USB 3.0 OTG Pins
 
-![Original technical figure 19, English PDF page 18](/docs/rockchip-rk356x-usb/assets/en-p018-figure-02.png)
+![Original technical figure 19, English PDF page 18](/docs/rockchip-rk356x-usb/assets/en-p018-figure-02.webp)
 
 *Original technical figure 19, English PDF page 18*
 
 Figure 2-18 RK3568 USB 3.0 OTG Type-A Interface
 
-![Original technical figure 20, English PDF page 19](/docs/rockchip-rk356x-usb/assets/en-p019-figure-01.png)
+![Original technical figure 20, English PDF page 19](/docs/rockchip-rk356x-usb/assets/en-p019-figure-01.webp)
 
 *Original technical figure 20, English PDF page 19*
 
@@ -340,19 +340,19 @@ The RK3568 SDK does not provide a hardware reference circuit for the USB 3.0 OTG
 
 The hardware circuit of the RK3566/RK3568 USB 3.0 HOST Type-A interface is essentially the same as the RK3568 USB 3.0 OTG Type-A Interface Hardware Circuit described in the previous sections, with the difference being that the RK3566/RK3568 USB 3.0 HOST lacks the VBUSDET pin and ID pin. For design considerations, please refer to the RK3568 USB 3.0 OTG Type-A Interface Hardware Circuit.
 
-![Original technical figure 21, English PDF page 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-01.png)
+![Original technical figure 21, English PDF page 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-01.webp)
 
 *Original technical figure 21, English PDF page 20*
 
 Figure 2-20 RK356x USB3.0 HOST1 Pins
 
-![Original technical figure 22, English PDF page 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-02.png)
+![Original technical figure 22, English PDF page 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-02.webp)
 
 *Original technical figure 22, English PDF page 20*
 
 Figure 2-21 RK356x USB3.0 HOST1 Type-A Interface
 
-![Original technical figure 23, English PDF page 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-03.png)
+![Original technical figure 23, English PDF page 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-03.webp)
 
 *Original technical figure 23, English PDF page 20*
 

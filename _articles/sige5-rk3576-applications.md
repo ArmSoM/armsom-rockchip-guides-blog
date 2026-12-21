@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "CM5", "Sige5", "Rockchip", "ArmSoM"]
-image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
 ---
 
 Sige5 packages RK3576 as an SBC that can connect directly to peripherals. These six development concepts describe the intended data flow, required integration and measurements needed before turning a prototype into a product.
 
-![ArmSoM Sige5 single-board computer](/assets/rk3576/sige5.png)
+![ArmSoM Sige5 single-board computer](/assets/rk3576/sige5.webp)
 
 ## 1. Vision inspection and workstation assistance
 

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Получение драйвера, предварительная обработка, отображение и кодирование могут иметь свои собственные буферные очереди. При выборе памяти для устройства краевого обзора Sige5 сначала укажите фактическое количество кадров, хранящихся на каждом этапе.
@@ -41,7 +41,7 @@ image: /assets/rk3576/sige5.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Воспроизводимый камерный конвейер с V4L2 и GStreamer](https://blog.armsom.org/ru/articles/005-v4l2-gstreamer-camera-pipeline/)

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p68.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p68.webp"
 ---
 
 
@@ -42,11 +42,11 @@ If either PCIe3.0 port is used, both ports require 0.75V and 1.8V. PCIe2.0 Combo
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 rails: startup requirements and unused PHYs · 2-49](/assets/rk3588-hardware-series/rk3588-en-p68.png)](/assets/rk3588-hardware-series/rk3588-en-p68.png)
+[![RK3588 rails: startup requirements and unused PHYs · 2-49](/assets/rk3588-hardware-series/rk3588-en-p68.webp)](/assets/rk3588-hardware-series/rk3588-en-p68.webp)
 
 English original · PDF 68 · 2-49
 
-[![RK3588 rails: startup requirements and unused PHYs · 2-51](/assets/rk3588-hardware-series/rk3588-en-p70.png)](/assets/rk3588-hardware-series/rk3588-en-p70.png)
+[![RK3588 rails: startup requirements and unused PHYs · 2-51](/assets/rk3588-hardware-series/rk3588-en-p70.webp)](/assets/rk3588-hardware-series/rk3588-en-p70.webp)
 
 English original · PDF 70 · 2-51
 

@@ -14,8 +14,8 @@ tags:
 - UART
 - RTS
 - CTS
-image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png
+image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.webp
 social_image_alt: Gekreuzte Handshake-Leitungen geben die jeweilige Senderichtung frei.
 ---
 
@@ -34,7 +34,7 @@ cat /proc/cmdline
 cat /proc/tty/driver/serial
 ```
 
-![Gekreuzte Handshake-Leitungen geben die jeweilige Senderichtung frei.](/assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png)
+![Gekreuzte Handshake-Leitungen geben die jeweilige Senderichtung frei.](/assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.webp)
 
 *Gekreuzte Handshake-Leitungen geben die jeweilige Senderichtung frei.*
 

@@ -36,7 +36,7 @@ Source : Rockchip_RK3588_Developer_Guide_Vsync_Adjust_CN.pdf, V1.2.0, 11 pages. 
 
 Une trame est normalement envoyée à l'écran en utilisant le timing de numérisation illustré ci-dessous :
 
-![Réglage des balayages et zone d'affichage active](/docs/rockchip-vsync-adjust/assets/cn-p4-1.png)
+![Réglage des balayages et zone d'affichage active](/docs/rockchip-vsync-adjust/assets/cn-p4-1.webp)
 
 *Minutage de numérisation et zone d'affichage active*
 
@@ -72,7 +72,7 @@ La discussion suivante sur l'ajustement de la période Vsync couvre uniquement l
 
 Les chemins d'affichage RK3588 sont affichés ci-dessous :
 
-![RK3588 voies d'affichage et DSC optionnel](/docs/rockchip-vsync-adjust/assets/cn-p5-1.png)
+![RK3588 voies d'affichage et DSC optionnel](/docs/rockchip-vsync-adjust/assets/cn-p5-1.webp)
 
 *RK3588 voies d'affichage et DSC optionnelle*
 
@@ -88,7 +88,7 @@ La modification de la période Vsync via le taux dclk présente les restrictions
 
 2\. VP0 peut basculer entre dclk0 et dclk1; VP2 peut basculer entre dclk2 et dclk1.
 
-![commutation de source dclk pour VP0/VP2](/docs/rockchip-vsync-adjust/assets/cn-p5-2.png)
+![commutation de source dclk pour VP0/VP2](/docs/rockchip-vsync-adjust/assets/cn-p5-2.webp)
 
 *Contrôle de source de cclk pour VP0/VP2*
 
@@ -159,7 +159,7 @@ En mode manuel, lorsque l'interruption Vsync arrive, modifiez les registres VFP 
 
 Pour obtenir un VFP plus grand, il est possible de modifier uniquement les registres VFP de VOP et DSC (si la compression DSC est utilisée). Cependant, laisser DSI VFP inchangé affecte la transmission de paquets pendant VFP, comme indiqué ci-dessous:
 
-![Forme d'onde source: paquets manquants de synchronisation lorsque DSI VFP est inchangé](/docs/rockchip-vsync-adjust/assets/cn-p7-1.png)
+![Forme d'onde source: paquets manquants de synchronisation lorsque DSI VFP est inchangé](/docs/rockchip-vsync-adjust/assets/cn-p7-1.webp)
 
 *Forme d'onde source : paquets de synchronisation manquants lorsque DSI VFP est inchangé*
 
@@ -175,13 +175,13 @@ Les registres de synchronisation DSC prennent effet immédiatement, contrairemen
 
 La forme d'onde anormale MIPI DPHY suivante montre une erreur DSC sans données transmises :
 
-![Aucune transmission de données MIPI DPHY après une erreur DSC](/docs/rockchip-vsync-adjust/assets/cn-p8-1.png)
+![Aucune transmission de données MIPI DPHY après une erreur DSC](/docs/rockchip-vsync-adjust/assets/cn-p8-1.webp)
 
 *Aucune transmission de données MIPI DPHY après une erreur DSC*
 
 En mode manuel, RK3588 DSI ne supporte pas actuellement le changement de Vsync par HFP. Le test local en mode DSC de la source a produit l'anomalie d'affichage ci-dessous; ce n'est pas un test ArmSoM.
 
-![Photographie source d'une anomalie d'affichage après réglage HFP en mode DSC](/docs/rockchip-vsync-adjust/assets/cn-p8-2.png)
+![Photographie source d'une anomalie d'affichage après réglage HFP en mode DSC](/docs/rockchip-vsync-adjust/assets/cn-p8-2.webp)
 
 *Photo source d'une anomalie d'affichage après réglage HFP en mode DSC*
 
@@ -195,7 +195,7 @@ Le mode de calcul automatique prend en charge l'ajustement de la période Vsync 
 
 Les deux jeux de timing 120/60 ips A/B dans le rectangle rouge ci-dessous illustrent la commutation de fréquence d'images :
 
-![Deux ensembles de temps 120/60fps; rectangle rouge: 10 bits 3,75x A/B](/assets/localized/figures/en/e0cbcf9e1830503be9a4.png)
+![Deux ensembles de temps 120/60fps; rectangle rouge: 10 bits 3,75x A/B](/assets/localized/figures/en/e0cbcf9e1830503be9a4.webp)
 
 *Deux jeux de synchronisation 120/60 ips ; rectangle rouge : 10 bits 3,75x A/B*
 
@@ -218,19 +218,19 @@ Les deux jeux de timing 120/60 ips A/B dans le rectangle rouge ci-dessous illust
 
 Dans la figure ci-dessous, le signal rouge représente les informations HSYNC décodées à l'intérieur du circuit intégré du panneau. Un changement de fréquence d'images basé sur dclk prend effet à une limite de trame. A la transition, après avoir compté 26 lignes VFP de la trame précédente, le panneau attend VSYNC, suivi de 140+2 lignes de VBP+VSA avant DATA. Le panneau IC utilise la largeur moyenne des 4 premières lignes après VSYNC et le temps de transition pour déterminer le commutateur de fréquence d'images.
 
-![Source 60→120fps forme d'onde. Les étiquettes vertes identifient le HSYNC interne, une bascule par hsync, 26 lignes du cadre précédent, 142 lignes avant DATA, et la largeur moyenne de la ligne sur quatre lignes.](/docs/rockchip-vsync-adjust/assets/cn-p9-2.png)
+![Source 60→120fps forme d'onde. Les étiquettes vertes identifient le HSYNC interne, une bascule par hsync, 26 lignes du cadre précédent, 142 lignes avant DATA, et la largeur moyenne de la ligne sur quatre lignes.](/docs/rockchip-vsync-adjust/assets/cn-p9-2.webp)
 
 *Source 60→120fps forme d'onde. Les étiquettes vertes identifient le HSYNC interne, un basculement par hsync, 26 lignes du cadre précédent, 142 lignes avant DATA et la largeur moyenne de la ligne sur quatre lignes.*
 
 #### 5.3.2 De 120 ips à 60 ips {#532-from-120fps-to-60fps}
 
-![120→60fps: interrupteur réel de fréquence externe et interrupteur détecté par le IC interne](/docs/rockchip-vsync-adjust/assets/cn-p10-1.png)
+![120→60fps: interrupteur réel de fréquence externe et interrupteur détecté par le IC interne](/docs/rockchip-vsync-adjust/assets/cn-p10-1.webp)
 
 *120 → 60 ips : commutateur de fréquence externe réel et commutateur détecté par le circuit intégré interne*
 
 #### 5.3.3 De 60 ips à 120 ips {#533-from-60fps-to-120fps}
 
-![60→120fps: interrupteur réel de fréquence externe et interrupteur détecté par le CI interne](/docs/rockchip-vsync-adjust/assets/cn-p10-2.png)
+![60→120fps: interrupteur réel de fréquence externe et interrupteur détecté par le CI interne](/docs/rockchip-vsync-adjust/assets/cn-p10-2.webp)
 
 *60 → 120 ips : commutateur de fréquence externe réel et commutateur détecté par le circuit intégré interne*
 
@@ -244,7 +244,7 @@ Les paquets MSA contiennent des informations sur le calendrier utilisées par l'
 
 la Source a besoin de cette fonctionnalité, le texte source se réfère à MSA_TIMING_PAR_IGNORE_EN dans DOWNSPREAD_CTRL (adresse DPCD 00107h, bit7) ; la Sink ignore les paramètres MSA indiqués ci-dessous. La phrase originale omet l'opération/la valeur exacte d'écriture ; elle n'est pas fournie par inférence ici.
 
-![Tableau original des paramètres de chronométrage MSA qui peuvent être ignorés](/docs/rockchip-vsync-adjust/assets/cn-p11-1.png)
+![Tableau original des paramètres de chronométrage MSA qui peuvent être ignorés](/docs/rockchip-vsync-adjust/assets/cn-p11-1.webp)
 
 *Tableau original des paramètres de synchronisation MSA qui peuvent être ignorés*
 
@@ -256,7 +256,7 @@ la Source a besoin de cette fonctionnalité, le texte source se réfère à MSA_
 
 EDID définit le descripteur de limite de plage d'affichage pour décrire la prise en charge du VRR, comme indiqué ci-dessous :
 
-![Extrait de descripteur des limites d'affichage d'origine; les octets ultérieurs ne sont pas entièrement visibles au bas de l'image source](/docs/rockchip-vsync-adjust/assets/cn-p11-2.png)
+![Extrait de descripteur des limites d'affichage d'origine; les octets ultérieurs ne sont pas entièrement visibles au bas de l'image source](/docs/rockchip-vsync-adjust/assets/cn-p11-2.webp)
 
 *Extrait du descripteur des limites de plage d'affichage d'origine ; les octets ultérieurs ne sont pas entièrement visibles au bas de l'image source*
 

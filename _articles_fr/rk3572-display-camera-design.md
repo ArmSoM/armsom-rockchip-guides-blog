@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-98.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-98.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -36,11 +36,11 @@ RK3572 fournit deux groupes MIPI D-PHY CSI RX, D-PHY 1.2 à 2,5 Gbit/s/lane. Cha
 | CSI2 D0/D1 | CSI2 D0/D1 + CLK2 |
 | CSI2 D2/D3 | CSI3 D0/D1 + CLK3 |
 
-[![Répartition des voies CSI0/CSI1](/assets/rk3572-hardware-20261119/guide-en-2-95.png)](/assets/rk3572-hardware-20261119/guide-en-2-95.png)
+[![Répartition des voies CSI0/CSI1](/assets/rk3572-hardware-20261119/guide-en-2-95.webp)](/assets/rk3572-hardware-20261119/guide-en-2-95.webp)
 
 *CSI0/CSI1 répartition des voies*
 
-[![Répartition des voies CSI2/CSI3](/assets/rk3572-hardware-20261119/guide-en-2-96.png)](/assets/rk3572-hardware-20261119/guide-en-2-96.png)
+[![Répartition des voies CSI2/CSI3](/assets/rk3572-hardware-20261119/guide-en-2-96.webp)](/assets/rk3572-hardware-20261119/guide-en-2-96.webp)
 
 *CSI2/CSI3 répartition des voies*
 
@@ -56,7 +56,7 @@ CIF supporte BT.601 RAW 8/10/12-bit et 8-bit YCbCr422, BT.656 8-bit et BT.1120 1
 
 ## 4. Sorties VOP et multiplexage HDMI/eDP {#4-vop-outputs-and-hdmiedp-multiplexing}
 
-[![VOP et carte d'interface](/assets/rk3572-hardware-20261119/guide-en-2-98.png)](/assets/rk3572-hardware-20261119/guide-en-2-98.png)
+[![VOP et carte d'interface](/assets/rk3572-hardware-20261119/guide-en-2-98.webp)](/assets/rk3572-hardware-20261119/guide-en-2-98.webp)
 
 *VOP et carte d'interface avec l'affichage*
 
@@ -64,15 +64,15 @@ HDMI et eDP partagent un PHY Combo et ne sont pas deux sorties simultanées ind�
 
 ## 5. HDMI: REXT, couplage et biais TMDS {#5-hdmi-rext-coupling-and-tmds-bias}
 
-[![Résistance de référence REXT HDMI](/assets/rk3572-hardware-20261119/guide-en-2-100.png)](/assets/rk3572-hardware-20261119/guide-en-2-100.png)
+[![Résistance de référence REXT HDMI](/assets/rk3572-hardware-20261119/guide-en-2-100.webp)](/assets/rk3572-hardware-20261119/guide-en-2-100.webp)
 
 *Résistance de référence REXT HDMI*
 
-[![Raccord différentiel HDMI](/assets/rk3572-hardware-20261119/guide-en-2-101.png)](/assets/rk3572-hardware-20261119/guide-en-2-101.png)
+[![Raccord différentiel HDMI](/assets/rk3572-hardware-20261119/guide-en-2-101.webp)](/assets/rk3572-hardware-20261119/guide-en-2-101.webp)
 
 *Causes différentielles de l'IMDTS*
 
-[![Circuit de biais et de commutation TMDS](/assets/rk3572-hardware-20261119/guide-en-2-102.png)](/assets/rk3572-hardware-20261119/guide-en-2-102.png)
+[![Circuit de biais et de commutation TMDS](/assets/rk3572-hardware-20261119/guide-en-2-102.webp)](/assets/rk3572-hardware-20261119/guide-en-2-102.webp)
 
 * Circuit de biais et de commutation de la MTD*
 
@@ -80,11 +80,11 @@ Utilisez 8,2 k., 1 % de REXT à la terre près des condensateurs SoC et 220 nF d
 
 ## 6. Correspondance de tension HDMI-pin {#6-hdmi-control-pin-voltage-matching}
 
-[![Référence de l'isolement CCE](/assets/rk3572-hardware-20261119/guide-en-2-107.png)](/assets/rk3572-hardware-20261119/guide-en-2-107.png)
+[![Référence de l'isolement CCE](/assets/rk3572-hardware-20261119/guide-en-2-107.webp)](/assets/rk3572-hardware-20261119/guide-en-2-107.webp)
 
 *Référence de la CCE pour l'isolement*
 
-[![Traduction au niveau DDC](/assets/rk3572-hardware-20261119/guide-en-2-108.png)](/assets/rk3572-hardware-20261119/guide-en-2-108.png)
+[![Traduction au niveau DDC](/assets/rk3572-hardware-20261119/guide-en-2-108.webp)](/assets/rk3572-hardware-20261119/guide-en-2-108.webp)
 
 * Traduction au niveau du CDD*
 
@@ -92,11 +92,11 @@ Correspondez HPD au domaine VCCIO6 ou PMUIO1 sélectionné. La CEC utilise 3.3 V
 
 ## 7. eDP, DSI et contrôle de panneau {#7-edp-dsi-and-panel-control}
 
-[![Raccordement à courant alternatif à liaison principale eDP](/assets/rk3572-hardware-20261119/guide-en-2-110.png)](/assets/rk3572-hardware-20261119/guide-en-2-110.png)
+[![Raccordement à courant alternatif à liaison principale eDP](/assets/rk3572-hardware-20261119/guide-en-2-110.webp)](/assets/rk3572-hardware-20261119/guide-en-2-110.webp)
 
 *Raccordement secteur eDP à liaison principale*
 
-[![Connexion de référence eDP AUX](/assets/rk3572-hardware-20261119/guide-en-2-111.png)](/assets/rk3572-hardware-20261119/guide-en-2-111.png)
+[![Connexion de référence eDP AUX](/assets/rk3572-hardware-20261119/guide-en-2-111.webp)](/assets/rk3572-hardware-20261119/guide-en-2-111.webp)
 
 *eDP connection de référence aux AUX*
 

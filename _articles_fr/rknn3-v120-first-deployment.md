@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-first-deployment-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-first-deployment-en.png
+image: /assets/rknn3-v120/rknn3-v120-first-deployment-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-first-deployment-en.webp
 social_image_alt: 'Premier déploiement : Vérifier l''environnement → Vérifier la connexion → Lancer un modèle de base → Enregistrer les entrées et sorties'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ Un premier déploiement devrait avoir un objectif précis: obtenir une sortie v�
 
 > Il s'agit d'un guide original d'interprétation et de mise en oeuvre technique basé sur la documentation officielle. Ce workflow n'a pas été vérifié sur le matériel ArmSoM. Correspond à la puce cible, SDK, Runtime, pilote et firmware avant le déploiement.
 
-[![Premier déploiement : Vérifier l'environnement → Vérifier la connexion → Lancer un modèle de base → Enregistrer les entrées et sorties](/assets/rknn3-v120/rknn3-v120-first-deployment-en.png)](/assets/rknn3-v120/rknn3-v120-first-deployment-en.svg)
+[![Premier déploiement : Vérifier l'environnement → Vérifier la connexion → Lancer un modèle de base → Enregistrer les entrées et sorties](/assets/rknn3-v120/rknn3-v120-first-deployment-en.webp)](/assets/rknn3-v120/rknn3-v120-first-deployment-en.svg)
 
 *Exemple de flux de travail original ArmSoM; il ne représente pas les résultats des tests matériels. Ouvrez l'image pour sa version vectorisée.*
 

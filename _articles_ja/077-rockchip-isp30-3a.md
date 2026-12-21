@@ -66,7 +66,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- Source EN PDF p.5, block 5 -->
 
-![英語版のソースコードからPDFファイルまで](/docs/rockchip-isp30-3a/assets/en-p05-figure1.png)
+![英語版のソースコードからPDFファイルまで](/docs/rockchip-isp30-3a/assets/en-p05-figure1.webp)
 
 *英語ソースの技術図、PDF p.5.*
 
@@ -88,7 +88,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- Source EN PDF p.6, block 10 -->
 
-![英語版のソースからの技術図、PDF p.6](/docs/rockchip-isp30-3a/assets/en-p06-figure1.png)
+![英語版のソースからの技術図、PDF p.6](/docs/rockchip-isp30-3a/assets/en-p06-figure1.webp)
 
 *英語ソースの技術図、PDF p.6.*
 
@@ -215,7 +215,7 @@ AIQ の内部動作を次の図に示します。
 
 <!-- Source EN PDF p.9, block 26 -->
 
-![英語版のソースからの技術図、PDF p.9](/assets/localized/figures/en/e2c197fe395106ff4da0.png)
+![英語版のソースからの技術図、PDF p.9](/assets/localized/figures/en/e2c197fe395106ff4da0.webp)
 
 *英語ソースの技術図、PDF p.9.*
 
@@ -1295,7 +1295,7 @@ typedef struct rk_aiq_customAwb_single_hw_cfg_t {
 
 <!-- Source EN PDF p.30, block 225 -->
 
-![英語版のソースからの技術図、PDF p.30](/docs/rockchip-isp30-3a/assets/en-p30-figure1.png)
+![英語版のソースからの技術図、PDF p.30](/docs/rockchip-isp30-3a/assets/en-p30-figure1.webp)
 
 *英語ソースの技術図、PDF p.30.*
 
@@ -1391,7 +1391,7 @@ Rockchip_Color_Optimization_Guide_ISP30「AWB/RGB2XY」セクションに基づ�
 
 <!-- Source EN PDF p.31, block 244 -->
 
-![英語版のソースからの技術図、PDF p.31](/docs/rockchip-isp30-3a/assets/en-p31-figure1.png)
+![英語版のソースからの技術図、PDF p.31](/docs/rockchip-isp30-3a/assets/en-p31-figure1.webp)
 
 *英語ソースの技術図、PDF p.31.*
 
@@ -1483,7 +1483,7 @@ typedef struct rk_aiq_awb_rt3dyuv_range_para_s {
 
 <!-- Source EN PDF p.33, block 259 -->
 
-![英語版のソースからの技術図、PDF p.33](/docs/rockchip-isp30-3a/assets/en-p33-figure1.png)
+![英語版のソースからの技術図、PDF p.33](/docs/rockchip-isp30-3a/assets/en-p33-figure1.webp)
 
 *英語ソースの技術図、PDF p.33.*
 
@@ -1575,7 +1575,7 @@ RK AFアルゴリズムライブラリを使用しない場合は、3A統計値�
 
 <!-- Source EN PDF p.35, block 278 -->
 
-![英語版のソースからの技術図、PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure1.png)
+![英語版のソースからの技術図、PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure1.webp)
 
 *英語ソースの技術図、PDF p.35.*
 
@@ -1585,7 +1585,7 @@ RK AFアルゴリズムライブラリを使用しない場合は、3A統計値�
 
 <!-- Source EN PDF p.35, block 280 -->
 
-![英語版のソースからの技術図、PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure2.png)
+![英語版のソースからの技術図、PDF p.35](/docs/rockchip-isp30-3a/assets/en-p35-figure2.webp)
 
 *英語ソースの技術図、PDF p.35.*
 
@@ -1619,7 +1619,7 @@ RK AFアルゴリズムライブラリを使用しない場合は、3A統計値�
 
 <!-- Source EN PDF p.36, block 288 -->
 
-![英語版のソースからの技術図、PDF p.36](/assets/localized/figures/en/3f02f164fb8d4a83893a.png)
+![英語版のソースからの技術図、PDF p.36](/assets/localized/figures/en/3f02f164fb8d4a83893a.webp)
 
 *英語ソースの技術図、PDF p.36.*
 
@@ -1633,7 +1633,7 @@ RK AFアルゴリズムライブラリを使用しない場合は、3A統計値�
 
 <!-- Source EN PDF p.36, block 291 -->
 
-![英語版のソースからの技術図、PDF p.36](/docs/rockchip-isp30-3a/assets/en-p36-figure2.png)
+![英語版のソースからの技術図、PDF p.36](/docs/rockchip-isp30-3a/assets/en-p36-figure2.webp)
 
 *英語ソースの技術図、PDF p.36.*
 
@@ -1651,7 +1651,7 @@ V1/V2/H1/H2 フィルターの周波数帯域は調整でき、フィルター �
 
 <!-- Source EN PDF p.37, block 295 -->
 
-![英語版のソースからの技術図、PDF p.37](/docs/rockchip-isp30-3a/assets/en-p37-figure1.png)
+![英語版のソースからの技術図、PDF p.37](/docs/rockchip-isp30-3a/assets/en-p37-figure1.webp)
 
 *英語ソースの技術図、PDF p.37.*
 
@@ -1681,7 +1681,7 @@ FV 値は光源に容易に影響され、フォーカスが膨らんでいる�
 
 <!-- Source EN PDF p.38, block 302 -->
 
-![英語版のソースからの技術図、PDF p.38](/docs/rockchip-isp30-3a/assets/en-p38-figure1.png)
+![英語版のソースからの技術図、PDF p.38](/docs/rockchip-isp30-3a/assets/en-p38-figure1.webp)
 
 *英語ソースの技術図、PDF p.38.*
 
@@ -1719,7 +1719,7 @@ Fv値を算出する際、Fv値がFv閾値情報未満の場合は最終出力�
 
 <!-- Source EN PDF p.39, block 311 -->
 
-![英語版のソースからの技術図、PDF p.39](/docs/rockchip-isp30-3a/assets/en-p39-figure1.png)
+![英語版のソースからの技術図、PDF p.39](/docs/rockchip-isp30-3a/assets/en-p39-figure1.webp)
 
 *英語ソースからの技術図、PDF p.39.*
 
@@ -1757,7 +1757,7 @@ Fv値は絶対値モードと2乗モードに対応しており、2乗モード�
 
 <!-- Source EN PDF p.40, block 321 -->
 
-![英語版のソースからの技術図、PDF p.40](/docs/rockchip-isp30-3a/assets/en-p40-figure1.png)
+![英語版のソースからの技術図、PDF p.40](/docs/rockchip-isp30-3a/assets/en-p40-figure1.webp)
 
 *英語ソースの技術図、PDF p.40.*
 

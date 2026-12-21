@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "CM5", "Sige5", "Rockchip", "ArmSoM"]
-image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
 ---
 
 Sige5 把 RK3576 放进可直接连接外设的单板计算机，适合从可运行的原型开始。下列六种方案围绕实际数据流展开：每种都说明可以做什么、需要接入什么，以及在成为产品前要测什么。
 
-![ArmSoM Sige5 单板计算机](/assets/rk3576/sige5.png)
+![ArmSoM Sige5 单板计算机](/assets/rk3576/sige5.webp)
 
 ## 1. 视觉检测与工位辅助
 

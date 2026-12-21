@@ -13,8 +13,8 @@ tags:
 - Android
 - ramoops
 - pstore
-image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png
-social_image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png
+image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp
+social_image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp
 social_image_alt: A preserved crash record and the next kernel log belong to separate boot timelines
 ---
 
@@ -33,7 +33,7 @@ adb shell ls -la /sys/fs/pstore
 adb pull /sys/fs/pstore ./pstore-capture
 ```
 
-![A preserved crash record and the next kernel log belong to separate boot timelines](/assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png)
+![A preserved crash record and the next kernel log belong to separate boot timelines](/assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.webp)
 
 ## Interpret an empty directory
 

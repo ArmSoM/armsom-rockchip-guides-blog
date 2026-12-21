@@ -934,7 +934,7 @@ When the device rebooting, the registers in the GRF may not reset(second global 
 
 <!-- en PDF p.19 -->
 
-![Original English PDF figure — p.19](/docs/rockchip-linux-pwm/assets/en-p019-figure-01.png)
+![Original English PDF figure — p.19](/docs/rockchip-linux-pwm/assets/en-p019-figure-01.webp)
 
 Legible schematic pin and net labels (blank means no net label in the figure):
 

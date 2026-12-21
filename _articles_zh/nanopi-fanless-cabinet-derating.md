@@ -14,7 +14,7 @@ tags:
 - 友善之臂
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 选 NanoPi 或 ArmSoM 工业终端时，先掌握柜内温度、相邻热源、安装方向与连续工作时间，再设定长时负载测试。
@@ -33,7 +33,7 @@ image: /assets/rk3506/forge1.jpg
 
 ## 板卡与技术资料
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 硬件与接口手册](https://docs.armsom.org/zh/armsom-forge1) · [Forge1 产品页](https://www.armsom.org/product-page/forge1)
 - [FriendlyELEC NanoPi R6S 手册](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

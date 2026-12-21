@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p92.png
+image: /assets/rk3588-hardware-series/rk3588-en-p92.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,7 +53,7 @@ SARADC est 12 bits, 1MS/s, 0–1.8V avec huit entrées; IN0_BOOT est dédié et 
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3588 GPIO et SARADC : entrées de domaines et de boutons · 2-71](/assets/rk3588-hardware-series/rk3588-en-p92.png)](/assets/rk3588-hardware-series/rk3588-en-p92.png)
+[![RK3588 GPIO et SARADC : entrées de domaines et de boutons · 2-71](/assets/rk3588-hardware-series/rk3588-en-p92.webp)](/assets/rk3588-hardware-series/rk3588-en-p92.webp)
 
 Original anglais · PDF 92 · 2-71
 

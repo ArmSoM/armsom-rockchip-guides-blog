@@ -84,7 +84,7 @@ adb pull /storage/emulated/0/Download/boot_patched.img
 2. インストール後に adb が利用できなくなった場合は、**Settings → Settings → Magisk Hide** を無効にし、再起動します。
 3. MagiskManager をインストールした後、ネットワークに接続します。 ネットワークアクセスがなければ、インストールボタンは図1のように欠落するかもしれません。
 
-![図1. インストールボタンのないMagiskManager。 元のPDF、ページ5。](/docs/rockchip-android-magisk/images/magisk-manager.png)
+![図1. インストールボタンのないMagiskManager。 元のPDF、ページ5。](/docs/rockchip-android-magisk/images/magisk-manager.webp)
 
 図1. インストールボタンのないMagiskManager。 元のPDF、ページ5。
 

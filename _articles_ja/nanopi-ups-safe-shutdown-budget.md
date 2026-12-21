@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 システムに主電源障害を検出させ、新しい書き込みを終了させ、データベースとファイル システムのラップアップを完了させ、バッテリーが切れる前にシャットダウンさせます。バッテリーの銘板と実機の負荷との間には、変換損失や経年変化もあります。
@@ -42,7 +42,7 @@ UPSとボードおよびシステムサービスとの接続方法を確認し�
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [ネットワーク UPS ツール ユーザー マニュアル](https://networkupstools.org/docs/user-manual.chunked/index.html)

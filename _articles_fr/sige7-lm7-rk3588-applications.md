@@ -19,7 +19,7 @@ tags:
 - LM7
 - Rockchip
 - ArmSoM
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -27,7 +27,7 @@ translation_method: machine-assisted; editorial review pending
 
 Sige7 et LM7 partagent RK3588 mais prennent en charge différentes routes de développement. Sige7 est un SBC avec des ports prêts à fonctionner pour les applications. LM7 est un module LGA pour une base de données personnalisée. Ils ne sont pas simplement différents niveaux de performance.
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 ## Choisissez d'abord le facteur de forme {#choose-the-form-factor-first}
 
@@ -61,7 +61,7 @@ Utilisez RK3588 pour la perception, les cartes et la planification des tâches, 
 
 ## 6. Terminaux commerciaux personnalisés {#6-custom-commercial-terminals}
 
-![Module LGA ArmSoM LM7](/assets/rk3588/lm7.png)
+![Module LGA ArmSoM LM7](/assets/rk3588/lm7.webp)
 
 Une fois l'application fonctionnelle, LM7 peut prendre en charge un support conçu autour de l'enceinte, des ports spécialisés et des points d'essai de production. Planifier le séquençage de la puissance, l'acheminement, la fabrication, la soudure/retravail et la programmation. La documentation LM7 spécifie l'alimentation du module 4V±5%: ne pas transférer directement la configuration de puissance de la carte de Sige7 vers LM7.
 

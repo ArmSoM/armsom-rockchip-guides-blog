@@ -45,7 +45,7 @@ For-All также разделён на Display и HDMI IN. Драйвер Disp
 
 <!-- source: CN V2.7 p10; unit 4 -->
 
-![Оригинальный технический рисунок — EN V2.3, p9](/docs/rockchip-rk628-porting/assets/en-p9-X182.png)
+![Оригинальный технический рисунок — EN V2.3, p9](/docs/rockchip-rk628-porting/assets/en-p9-X182.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p9.*
 
@@ -55,7 +55,7 @@ For-All также разделён на Display и HDMI IN. Драйвер Disp
 
 <!-- source: CN V2.7 p11; unit 6 -->
 
-![Оригинальный технический рисунок — EN V2.3, p9](/assets/localized/figures/en/ad5c21dd5283554c4f93.png)
+![Оригинальный технический рисунок — EN V2.3, p9](/assets/localized/figures/en/ad5c21dd5283554c4f93.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p9.*
 
@@ -505,7 +505,7 @@ SoC обменивается данными с RK628 по I2C. Типовой 7-
 
 <!-- source: CN V2.7 p20; unit 57 -->
 
-![Оригинальный технический рисунок — EN V2.3, p13](/docs/rockchip-rk628-porting/assets/en-p13-X201.png)
+![Оригинальный технический рисунок — EN V2.3, p13](/docs/rockchip-rk628-porting/assets/en-p13-X201.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p13.*
 
@@ -523,13 +523,13 @@ SoC обменивается данными с RK628 по I2C. Типовой 7-
 
 <!-- source: CN V2.7 p20; unit 59 -->
 
-![Оригинальный технический рисунок — EN V2.3, p13](/docs/rockchip-rk628-porting/assets/en-p13-X202.png)
+![Оригинальный технический рисунок — EN V2.3, p13](/docs/rockchip-rk628-porting/assets/en-p13-X202.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p13.*
 
 <!-- source: CN V2.7 p20; unit 60 -->
 
-![Оригинальный технический рисунок — EN V2.3, p13](/docs/rockchip-rk628-porting/assets/en-p13-X203.png)
+![Оригинальный технический рисунок — EN V2.3, p13](/docs/rockchip-rk628-porting/assets/en-p13-X203.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p13.*
 
@@ -2053,7 +2053,7 @@ rk628_gvi *gvi)
 
 <!-- source: CN V2.7 p47; unit 241 -->
 
-![Оригинальный технический рисунок — EN V2.3, p37](/docs/rockchip-rk628-porting/assets/en-p37-X290.png)
+![Оригинальный технический рисунок — EN V2.3, p37](/docs/rockchip-rk628-porting/assets/en-p37-X290.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p37.*
 
@@ -2738,7 +2738,7 @@ rk628_misc_pinctrl_set_mux(rk628, GPIO0_A6, I2SM0D2);
 
 <!-- source: CN V2.7 p56; unit 346 -->
 
-![Оригинальный технический рисунок — EN V2.3, p46](/docs/rockchip-rk628-porting/assets/en-p46-X330.png)
+![Оригинальный технический рисунок — EN V2.3, p46](/docs/rockchip-rk628-porting/assets/en-p46-X330.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p46.*
 
@@ -2927,7 +2927,7 @@ Rockchip_Developer_Guide_Android12+_HDMI_IN_Bridge_CN
 
 <!-- source: CN V2.7 p59; unit 378 -->
 
-![Оригинальный технический рисунок — EN V2.3, p49](/docs/rockchip-rk628-porting/assets/en-p49-X343.png)
+![Оригинальный технический рисунок — EN V2.3, p49](/docs/rockchip-rk628-porting/assets/en-p49-X343.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p49.*
 
@@ -2953,19 +2953,19 @@ Rockchip_Developer_Guide_Android12+_HDMI_IN_Bridge_CN
 
 <!-- source: CN V2.7 p60; unit 384 -->
 
-![Оригинальный технический рисунок — EN V2.3, p51](/docs/rockchip-rk628-porting/assets/en-p51-X351.png)
+![Оригинальный технический рисунок — EN V2.3, p51](/docs/rockchip-rk628-porting/assets/en-p51-X351.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p51.*
 
 <!-- source: CN V2.7 p60; unit 385 -->
 
-![Оригинальный технический рисунок — EN V2.3, p50](/docs/rockchip-rk628-porting/assets/en-p50-X348.png)
+![Оригинальный технический рисунок — EN V2.3, p50](/docs/rockchip-rk628-porting/assets/en-p50-X348.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p50.*
 
 <!-- source: CN V2.7 p61; unit 386 -->
 
-![Оригинальный технический рисунок — EN V2.3, p52](/docs/rockchip-rk628-porting/assets/en-p52-X354.png)
+![Оригинальный технический рисунок — EN V2.3, p52](/docs/rockchip-rk628-porting/assets/en-p52-X354.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p52.*
 
@@ -3055,7 +3055,7 @@ hpd-output-inverted: инверсия выхода HPD. Включите, есл
 
 <!-- source: CN V2.7 p62; unit 398 -->
 
-![Оригинальный технический рисунок — EN V2.3, p54](/docs/rockchip-rk628-porting/assets/en-p54-X361.png)
+![Оригинальный технический рисунок — EN V2.3, p54](/docs/rockchip-rk628-porting/assets/en-p54-X361.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p54.*
 
@@ -3065,7 +3065,7 @@ plugin-det-gpios: GPIO обнаружения подключения HDMI. Пр�
 
 <!-- source: CN V2.7 p63; unit 400 -->
 
-![Оригинальный технический рисунок — EN V2.3, p54](/docs/rockchip-rk628-porting/assets/en-p54-X362.png)
+![Оригинальный технический рисунок — EN V2.3, p54](/docs/rockchip-rk628-porting/assets/en-p54-X362.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p54.*
 
@@ -4237,7 +4237,7 @@ RK628F/H может внутри разделить изображение HDMIR
 
 <!-- source: CN V2.7 p80; unit 494 -->
 
-![Оригинальный технический рисунок — EN V2.3, p72](/docs/rockchip-rk628-porting/assets/en-p72-X413.png)
+![Оригинальный технический рисунок — EN V2.3, p72](/docs/rockchip-rk628-porting/assets/en-p72-X413.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p72.*
 
@@ -4247,7 +4247,7 @@ RK628F/H может внутри разделить изображение HDMIR
 
 <!-- source: CN V2.7 p80; unit 496 -->
 
-![Оригинальный технический рисунок — EN V2.3, p72](/docs/rockchip-rk628-porting/assets/en-p72-X414.png)
+![Оригинальный технический рисунок — EN V2.3, p72](/docs/rockchip-rk628-porting/assets/en-p72-X414.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p72.*
 
@@ -4645,7 +4645,7 @@ moduleId: должен совпадать с index в DTS драйвера.
 
 <!-- source: CN V2.7 p85; unit 548 -->
 
-![Оригинальный технический рисунок — EN V2.3, p78](/docs/rockchip-rk628-porting/assets/en-p78-X436.png)
+![Оригинальный технический рисунок — EN V2.3, p78](/docs/rockchip-rk628-porting/assets/en-p78-X436.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p78.*
 
@@ -4660,7 +4660,7 @@ moduleId: должен совпадать с index в DTS драйвера.
 
 <!-- source: CN V2.7 p86; unit 549 -->
 
-![Оригинальный технический рисунок — EN V2.3, p78](/docs/rockchip-rk628-porting/assets/en-p78-X437.png)
+![Оригинальный технический рисунок — EN V2.3, p78](/docs/rockchip-rk628-porting/assets/en-p78-X437.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p78.*
 
@@ -4688,7 +4688,7 @@ scaler.availableStreamConfigurations/scaler.availableMinFrameDurations/scaler.av
 
 <!-- source: CN V2.7 p86; unit 551 -->
 
-![Оригинальный технический рисунок — EN V2.3, p79](/docs/rockchip-rk628-porting/assets/en-p79-X441.png)
+![Оригинальный технический рисунок — EN V2.3, p79](/docs/rockchip-rk628-porting/assets/en-p79-X441.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p79.*
 
@@ -4738,7 +4738,7 @@ sensor.orientation: поворот изображения; поддержива�
 
 <!-- source: CN V2.7 p87; unit 553 -->
 
-![Оригинальный технический рисунок — EN V2.3, p79](/docs/rockchip-rk628-porting/assets/en-p79-X442.png)
+![Оригинальный технический рисунок — EN V2.3, p79](/docs/rockchip-rk628-porting/assets/en-p79-X442.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p79.*
 
@@ -4826,7 +4826,7 @@ rkCamera2/jni/native.cpp
 
 <!-- source: CN V2.7 p88; unit 567 -->
 
-![Оригинальный технический рисунок — EN V2.3, p81](/docs/rockchip-rk628-porting/assets/en-p81-X452.png)
+![Оригинальный технический рисунок — EN V2.3, p81](/docs/rockchip-rk628-porting/assets/en-p81-X452.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p81.*
 
@@ -4857,7 +4857,7 @@ static void openDevice(JNIEnv *env, jobject thiz)
 
 <!-- source: CN V2.7 p88; unit 569 -->
 
-![Оригинальный технический рисунок — EN V2.3, p81](/docs/rockchip-rk628-porting/assets/en-p81-X453.png)
+![Оригинальный технический рисунок — EN V2.3, p81](/docs/rockchip-rk628-porting/assets/en-p81-X453.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p81.*
 
@@ -4897,7 +4897,7 @@ static void getDeviceFormat(int *format)
 
 <!-- source: CN V2.7 p88; unit 571 -->
 
-![Оригинальный технический рисунок — EN V2.3, p81](/docs/rockchip-rk628-porting/assets/en-p81-X454.png)
+![Оригинальный технический рисунок — EN V2.3, p81](/docs/rockchip-rk628-porting/assets/en-p81-X454.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p81.*
 
@@ -4922,7 +4922,7 @@ Permissive
 
 <!-- source: CN V2.7 p89; unit 574 -->
 
-![Оригинальный технический рисунок — EN V2.3, p82](/docs/rockchip-rk628-porting/assets/en-p82-X457.png)
+![Оригинальный технический рисунок — EN V2.3, p82](/docs/rockchip-rk628-porting/assets/en-p82-X457.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p82.*
 
@@ -5441,7 +5441,7 @@ HDMIRX обычно инициализирует звук при загрузк�
 
 <!-- source: CN V2.7 p95; unit 653 -->
 
-![Оригинальный технический рисунок — EN V2.3, p86](/docs/rockchip-rk628-porting/assets/en-p86-X477.png)
+![Оригинальный технический рисунок — EN V2.3, p86](/docs/rockchip-rk628-porting/assets/en-p86-X477.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p86.*
 
@@ -6232,7 +6232,7 @@ m00_b_rk628-csi 1-0051: hdmi rxphy power on failed
 
 <!-- source: CN V2.7 p106; unit 740 -->
 
-![Оригинальный технический рисунок — EN V2.3, p100](/docs/rockchip-rk628-porting/assets/en-p100-X525.png)
+![Оригинальный технический рисунок — EN V2.3, p100](/docs/rockchip-rk628-porting/assets/en-p100-X525.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p100.*
 
@@ -6252,7 +6252,7 @@ m00_b_rk628-csi rk628-csi: enable_stream: disable
 
 <!-- source: CN V2.7 p106; unit 742 -->
 
-![Оригинальный технический рисунок — EN V2.3, p100](/docs/rockchip-rk628-porting/assets/en-p100-X526.png)
+![Оригинальный технический рисунок — EN V2.3, p100](/docs/rockchip-rk628-porting/assets/en-p100-X526.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p100.*
 
@@ -6286,7 +6286,7 @@ rk3288:/ # cat /vendor/ueventd.rc | grep subdev
 
 <!-- source: CN V2.7 p106; unit 746 -->
 
-![Оригинальный технический рисунок — EN V2.3, p100](/docs/rockchip-rk628-porting/assets/en-p100-X527.png)
+![Оригинальный технический рисунок — EN V2.3, p100](/docs/rockchip-rk628-porting/assets/en-p100-X527.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p100.*
 
@@ -6756,7 +6756,7 @@ setprop persist.vendor.camera.hal.debug 5
 
 <!-- source: CN V2.7 p112; unit 815 -->
 
-![Оригинальный технический рисунок — EN V2.3, p107](/docs/rockchip-rk628-porting/assets/en-p107-X551.png)
+![Оригинальный технический рисунок — EN V2.3, p107](/docs/rockchip-rk628-porting/assets/en-p107-X551.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p107.*
 
@@ -7344,7 +7344,7 @@ moduleId должен совпадать с index в DTS.
 
 <!-- source: CN V2.7 p120; unit 878 -->
 
-![Оригинальный технический рисунок — EN V2.3, p115](/docs/rockchip-rk628-porting/assets/en-p115-X581.png)
+![Оригинальный технический рисунок — EN V2.3, p115](/docs/rockchip-rk628-porting/assets/en-p115-X581.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p115.*
 
@@ -7364,7 +7364,7 @@ moduleId должен совпадать с index в DTS.
 
 <!-- source: CN V2.7 p120; unit 880 -->
 
-![Оригинальный технический рисунок — EN V2.3, p115](/docs/rockchip-rk628-porting/assets/en-p115-X582.png)
+![Оригинальный технический рисунок — EN V2.3, p115](/docs/rockchip-rk628-porting/assets/en-p115-X582.webp)
 
 *Оригинальный технический рисунок: EN V2.3, p115.*
 

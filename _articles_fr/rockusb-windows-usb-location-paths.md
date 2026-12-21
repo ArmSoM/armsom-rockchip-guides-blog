@@ -14,8 +14,8 @@ tags:
 - RockUSB
 - Windows
 - USB
-image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png
-social_image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png
+image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.webp
+social_image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.webp
 social_image_alt: Deux prises du même hôte, avec des chemins illustratifs se terminant par USB(1) et USB(2).
 ---
 
@@ -27,7 +27,7 @@ Deux cartes dans le même mode de téléchargement peuvent utiliser le même pil
 
 En l’absence de toute écriture, déplacez la carte de A vers B et relevez de nouveau les propriétés. Les terminaisons USB(1) et USB(2) illustrent le principe. Conservez les chemins complets sur votre poste. Branchez la seconde carte en A, puis associez chaque instance présente à sa prise.
 
-![Deux prises du même hôte, avec des chemins illustratifs se terminant par USB(1) et USB(2).](/assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png)
+![Deux prises du même hôte, avec des chemins illustratifs se terminant par USB(1) et USB(2).](/assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.webp)
 
 *Deux prises du même hôte, avec des chemins illustratifs se terminant par USB(1) et USB(2).*
 

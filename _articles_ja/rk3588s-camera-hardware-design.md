@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/f7da2f3899a25d9831c4.png
+image: /assets/localized/figures/en/f7da2f3899a25d9831c4.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -50,11 +50,11 @@ CIF は VCCIO5/VCCIO6 に及びます; 供給は I2C の引きups を含むセ�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588Sカメラ:CSI、D/C PHY、CIF計画・2-100](/assets/localized/figures/en/f7da2f3899a25d9831c4.png)](/assets/localized/figures/en/f7da2f3899a25d9831c4.png)
+[![RK3588Sカメラ:CSI、D/C PHY、CIF計画・2-100](/assets/localized/figures/en/f7da2f3899a25d9831c4.webp)](/assets/localized/figures/en/f7da2f3899a25d9831c4.webp)
 
 中国語オリジナル・PDF 99・2-100
 
-[![RK3588Sカメラ:CSI、D/C PHY、CIFの計画・2-102](/assets/localized/figures/en/08e8d6ef9762d1654e67.png)](/assets/localized/figures/en/08e8d6ef9762d1654e67.png)
+[![RK3588Sカメラ:CSI、D/C PHY、CIFの計画・2-102](/assets/localized/figures/en/08e8d6ef9762d1654e67.webp)](/assets/localized/figures/en/08e8d6ef9762d1654e67.webp)
 
 中国語オリジナル・PDF 100・2-102
 

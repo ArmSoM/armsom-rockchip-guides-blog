@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-54.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-54.webp
 ---
 
 ## Geltungsbereich
@@ -27,13 +27,13 @@ Die Versorgung des RK3572 umfasst mehr als passende Spannungen: Domänenreihenfo
 
 Das Paket empfiehlt RK806-5/RK806S-5 für übliche AIoT-Geräte ohne Akku und den Zweig RK809C-8 plus RK805B-8 für Akkuanwendungen. Entsprechende -5-Varianten werden als kompatibel beschrieben; Hersteller, Eingangsempfehlung und OTP-Konfiguration sind dennoch zu prüfen. RK806-2 ersetzt RK806-5 nicht direkt. Die Grundbezeichnung RK806 legt die Einschaltfolge nicht fest.
 
-[![Typische RK806-Beschaltung](/assets/rk3572-hardware-20261119/guide-en-2-50.png)](/assets/rk3572-hardware-20261119/guide-en-2-50.png)
+[![Typische RK806-Beschaltung](/assets/rk3572-hardware-20261119/guide-en-2-50.webp)](/assets/rk3572-hardware-20261119/guide-en-2-50.webp)
 
 *Typische RK806-Beschaltung*
 
 ## 2. Versorgungsbaum und lokale Schnittstellenfolgen
 
-[![RK3572-Versorgungsbaum](/assets/rk3572-hardware-20261119/guide-en-2-54.png)](/assets/rk3572-hardware-20261119/guide-en-2-54.png)
+[![RK3572-Versorgungsbaum](/assets/rk3572-hardware-20261119/guide-en-2-54.webp)](/assets/rk3572-hardware-20261119/guide-en-2-54.webp)
 
 *RK3572-Versorgungsbaum*
 

@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/074630295292d5e11b94.png
+image: /assets/localized/figures/en/074630295292d5e11b94.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -50,15 +50,15 @@ Les deux rangées de boules extérieures peuvent s'échapper sur la couche supé
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![empilement et ventilateur RK3588S : HDI versus trou de travers · 3-1](/assets/localized/figures/en/074630295292d5e11b94.png)](/assets/localized/figures/en/074630295292d5e11b94.png)
+[![empilement et ventilateur RK3588S : HDI versus trou de travers · 3-1](/assets/localized/figures/en/074630295292d5e11b94.webp)](/assets/localized/figures/en/074630295292d5e11b94.webp)
 
 Original chinois · PDF 147 · 3-1
 
-[![Empilement et ventilateur RK3588S : HDI versus trou de travers · 3-3](/assets/rk3588s-hardware-series/rk3588s-cn-p148.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p148.png)
+[![Empilement et ventilateur RK3588S : HDI versus trou de travers · 3-3](/assets/rk3588s-hardware-series/rk3588s-cn-p148.webp)](/assets/rk3588s-hardware-series/rk3588s-cn-p148.webp)
 
 Original chinois · PDF 148 · 3-3
 
-[![empilement et ventilateur RK3588S : HDI versus trou de travers · 3-5](/assets/localized/figures/en/44a0956bdd4eb8b7772a.png)](/assets/localized/figures/en/44a0956bdd4eb8b7772a.png)
+[![empilement et ventilateur RK3588S : HDI versus trou de travers · 3-5](/assets/localized/figures/en/44a0956bdd4eb8b7772a.webp)](/assets/localized/figures/en/44a0956bdd4eb8b7772a.webp)
 
 Original chinois · PDF 149 · 3-5
 

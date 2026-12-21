@@ -10,10 +10,10 @@ author: "ArmSoM"
 category: "linux"
 products: ["Sige5", "Sige7"]
 tags: ["Armbian", "Linux", "ArmSoM", "Rockchip", "Debian", "Ubuntu"]
-image: "/assets/rk3576/sige5.png"
+image: "/assets/rk3576/sige5.webp"
 ---
 
-![Sige5 / Sige7 mit Armbian: sechs Linux-Projekte für die Praxis](/assets/rk3576/sige5.png)
+![Sige5 / Sige7 mit Armbian: sechs Linux-Projekte für die Praxis](/assets/rk3576/sige5.webp)
 
 *Offizielle ArmSoM-Produktabbildung; Chipfunktionen belegen nicht die vollständige Beschleunigungsunterstützung eines Armbian-Images.*
 
@@ -33,7 +33,7 @@ Das sind Hardwaremerkmale, keine Durchsatzgarantien unter Armbian. Speicher, Kü
 Armbian führt getrennte Einträge für [Sige5](https://armbian.com/boards/armsom-sige5) und [Sige7](https://armbian.com/boards/armsom-sige7). Ähnliche Platinenformen machen Images nicht austauschbar. Die Einträge haben derzeit Community-Status; Image-Auswahl und erster Start stehen im Einstiegsartikel dieser Reihe.
 
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 *Offizielle ArmSoM-Produktabbildung; Chipfunktionen belegen nicht die vollständige Beschleunigungsunterstützung eines Armbian-Images.*
 

@@ -13,7 +13,7 @@ tags:
 - RK3568
 - conception matérielle
 - PCB
-image: /assets/localized/figures/en/2a4b543f2cd1aa1d3d5f.png
+image: /assets/localized/figures/en/2a4b543f2cd1aa1d3d5f.webp
 excerpt: 'Conception de PCB RK3568: empilement, écoulement d''échappement et chemins de retour — Circuits basés sur la source, contraintes d''interface, limites de PCB et de validation.'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -55,15 +55,15 @@ Les chemins de retour, les boucles de commutation PMIC, la rétroaction SoC et l
 
 Les captures d'écran de la page source conservent les étiquettes et le contexte des circuits; les tableaux de texte et de paramètres des articles restent modifiables. Aucune édition en anglais du guide principal chinois n'a été fournie, de sorte que ses chiffres restent en chinois dans les quatre langues. Les images du guide des PCB anglais sont étiquetées en conséquence. Les références de page sont des pages PDF physiques.
 
-[![Conception de PCB RK3568: empilage, évasion et chemins de retour — Guide matériel chinois, PDF 137](/assets/localized/figures/en/2a4b543f2cd1aa1d3d5f.png)](/assets/localized/figures/en/2a4b543f2cd1aa1d3d5f.png)
+[![Conception de PCB RK3568: empilage, évasion et chemins de retour — Guide matériel chinois, PDF 137](/assets/localized/figures/en/2a4b543f2cd1aa1d3d5f.webp)](/assets/localized/figures/en/2a4b543f2cd1aa1d3d5f.webp)
 
 Guide matériel chinois · PDF 137
 
-[![Conception de PCB RK3568: empilement, évasion et chemins de retour — Guide matériel chinois, PDF 138](/assets/localized/figures/en/cb2be08f0bda97dd66b6.png)](/assets/localized/figures/en/cb2be08f0bda97dd66b6.png)
+[![Conception de PCB RK3568: empilement, évasion et chemins de retour — Guide matériel chinois, PDF 138](/assets/localized/figures/en/cb2be08f0bda97dd66b6.webp)](/assets/localized/figures/en/cb2be08f0bda97dd66b6.webp)
 
 Guide matériel chinois · PDF 138
 
-[![Conception de PCB RK3568: empilement, évasion et chemins de retour — Guide matériel chinois, PDF 141](/assets/localized/figures/en/4774ab7c28f6392e77f3.png)](/assets/localized/figures/en/4774ab7c28f6392e77f3.png)
+[![Conception de PCB RK3568: empilement, évasion et chemins de retour — Guide matériel chinois, PDF 141](/assets/localized/figures/en/4774ab7c28f6392e77f3.webp)](/assets/localized/figures/en/4774ab7c28f6392e77f3.webp)
 
 Guide matériel chinois · PDF 141
 

@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 NanoPi または ArmSoM ゲートウェイのトラブルシューティングを行う場合は、まずクライアントがクエリを送信している相手を確認し、次にそのリゾルバーによって提供されたレコードを確認します。ブラウザのキャッシュまたは暗号化された DNS により、実際のパスが変更される場合があります。
@@ -33,7 +33,7 @@ NanoPi または ArmSoM ゲートウェイのトラブルシューティング�
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [OpenWrt DHCP および DNS 構成](https://openwrt.org/docs/guide-user/base-system/dhcp)

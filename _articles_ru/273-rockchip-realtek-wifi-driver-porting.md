@@ -63,11 +63,11 @@ Endif
 3. Закомментируйте `module_init(rtw_drv_entry);` и `module_exit(rtw_drv_halt);`.
 4. Добавьте входные обёртки Rockchip.
 
-![Входные функции до изменения (двуязычный оригинал)](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p07-1.png)
+![Входные функции до изменения (двуязычный оригинал)](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p07-1.webp)
 
 Входные функции до изменения (двуязычный оригинал)
 
-![Обёртки после изменения (правый край строк журнала обрезан в оригинале)](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p08-2.png)
+![Обёртки после изменения (правый край строк журнала обрезан в оригинале)](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p08-2.webp)
 
 Обёртки после изменения (правый край строк журнала обрезан в оригинале)
 
@@ -130,7 +130,7 @@ EXPORT_SYMBOL(rockchip_wifi_exit_module_rtkwifi);
 
 По требованиям проекта измените `rtl8723cs/core/rtw_ieee80211.c`: добавьте `#include <linux/rfkill-wlan.h>` и поддержку `rockchip_wifi_mac_addr(mac)` в `void rtw_macaddr_cfg(u8 *out, const u8 *hw_mac_addr)`.
 
-![Изменение MAC-адреса](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p09-3.png)
+![Изменение MAC-адреса](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p09-3.webp)
 
 Изменение MAC-адреса
 
@@ -149,7 +149,7 @@ if (!rockchip_wifi_mac_addr(mac)) {
 
 При необходимости измените `CONFIG_WOWLAN = n` и `CONFIG_GPIO_WAKEUP = n` на `y` в `Makefile` драйвера. Добавьте поддержку `rockchip_wifi_get_oob_irq()` в `platform/platform_ops.c`:
 
-![Изменения прерывания пробуждения](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p10-4.png)
+![Изменения прерывания пробуждения](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p10-4.webp)
 
 Изменения прерывания пробуждения
 

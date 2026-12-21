@@ -46,25 +46,25 @@ Aus Anwendersicht werden die RK818-Funktionen als vier Bereiche beschrieben:
 
 ### 1.3 Pinfunktionen
 
-![Original des chinesischen PDFs · p5](/docs/rockchip-rk818-pmic/assets/cn-p005-figure-01.png)
+![Original des chinesischen PDFs · p5](/docs/rockchip-rk818-pmic/assets/cn-p005-figure-01.webp)
 
 *Original des chinesischen PDFs · p5*
 
 Bei den folgenden Beschreibungen besonders auf die Pins SLEEP und INT achten.
 
-![Original des chinesischen PDFs · p5](/docs/rockchip-rk818-pmic/assets/cn-p005-figure-02.png)
+![Original des chinesischen PDFs · p5](/docs/rockchip-rk818-pmic/assets/cn-p005-figure-02.webp)
 
 *Original des chinesischen PDFs · p5*
 
-![Original des chinesischen PDFs · p6](/docs/rockchip-rk818-pmic/assets/cn-p006-figure-01.png)
+![Original des chinesischen PDFs · p6](/docs/rockchip-rk818-pmic/assets/cn-p006-figure-01.webp)
 
 *Original des chinesischen PDFs · p6*
 
-![Original des chinesischen PDFs · p6](/docs/rockchip-rk818-pmic/assets/cn-p006-figure-02.png)
+![Original des chinesischen PDFs · p6](/docs/rockchip-rk818-pmic/assets/cn-p006-figure-02.webp)
 
 *Original des chinesischen PDFs · p6*
 
-![Original des chinesischen PDFs · p7](/docs/rockchip-rk818-pmic/assets/cn-p007-figure-01.png)
+![Original des chinesischen PDFs · p7](/docs/rockchip-rk818-pmic/assets/cn-p007-figure-01.webp)
 
 *Original des chinesischen PDFs · p7*
 
@@ -181,11 +181,11 @@ Bearbeitbare Abschrift der Originaltabellen oben.
 
 2. Einschaltsequenz: SoC-Plattformen können unterschiedliche Reihenfolgen der Versorgungsschienen verlangen. Die Sequenzen sind unten dargestellt; Einzelheiten dem aktuellen passenden Datenblatt entnehmen.
 
-![Original des chinesischen PDFs · p9](/assets/localized/figures/en/5b5b2b2721a244f0ec48.png)
+![Original des chinesischen PDFs · p9](/assets/localized/figures/en/5b5b2b2721a244f0ec48.webp)
 
 *Original des chinesischen PDFs · p9*
 
-![Original des chinesischen PDFs · p9](/docs/rockchip-rk818-pmic/assets/cn-p009-figure-02.png)
+![Original des chinesischen PDFs · p9](/docs/rockchip-rk818-pmic/assets/cn-p009-figure-02.webp)
 
 *Original des chinesischen PDFs · p9*
 

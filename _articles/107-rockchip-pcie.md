@@ -159,7 +159,7 @@ The RK3588 features five PCIe controllers, which share the same hardware IP but 
 
 <!-- en PDF p.14 -->
 
-![Original English figure — 14](/docs/rockchip-pcie/assets/en-p014-figure-01.png)
+![Original English figure — 14](/docs/rockchip-pcie/assets/en-p014-figure-01.webp)
 
 *Original English figure — 14*
 
@@ -841,7 +841,7 @@ Schematic diagrams describe hardware from the perspective of IO signals, which a
 
 <!-- en PDF p.30 -->
 
-![Original English figure — 30](/docs/rockchip-pcie/assets/en-p030-figure-01.png)
+![Original English figure — 30](/docs/rockchip-pcie/assets/en-p030-figure-01.webp)
 
 *Original English figure — 30*
 
@@ -851,7 +851,7 @@ The following figure is the RK3588 comboPHY and its possible controllers, with t
 
 <!-- en PDF p.31 -->
 
-![Original English figure — 31](/docs/rockchip-pcie/assets/en-p031-figure-01.png)
+![Original English figure — 31](/docs/rockchip-pcie/assets/en-p031-figure-01.webp)
 
 *Original English figure — 31*
 
@@ -861,7 +861,7 @@ The following figure shows the PCIe3.0 interface power supply of RK3588 evb1, wh
 
 <!-- en PDF p.32 -->
 
-![Original English figure — 32](/docs/rockchip-pcie/assets/en-p032-figure-01.png)
+![Original English figure — 32](/docs/rockchip-pcie/assets/en-p032-figure-01.webp)
 
 *Original English figure — 32*
 
@@ -879,7 +879,7 @@ Due to the Wi-Fi module generally connecting to the PCIe2.0 interface, its combp
 
 <!-- en PDF p.33 -->
 
-![Original English figure — 33](/docs/rockchip-pcie/assets/en-p033-figure-01.png)
+![Original English figure — 33](/docs/rockchip-pcie/assets/en-p033-figure-01.webp)
 
 *Original English figure — 33*
 
@@ -1028,7 +1028,7 @@ Notice The RK PCIe L1SS feature has a Tpower_on timing of less than 10us, which 
 
 <!-- en PDF p.36 -->
 
-![Original English figure — 36](/docs/rockchip-pcie/assets/en-p036-figure-01.png)
+![Original English figure — 36](/docs/rockchip-pcie/assets/en-p036-figure-01.webp)
 
 *Original English figure — 36*
 
@@ -1602,7 +1602,7 @@ Since each Lane has the same events, to avoid generating a large amount of redun
 
 <!-- en PDF p.48 -->
 
-![Original English figure — 48](/docs/rockchip-pcie/assets/en-p048-figure-01.png)
+![Original English figure — 48](/docs/rockchip-pcie/assets/en-p048-figure-01.webp)
 
 *Original English figure — 48*
 
@@ -1640,19 +1640,19 @@ The input clock modes for the PHY of PCIe 3.0 can be HCSL, LPHCSL, or other diff
 
 <!-- en PDF p.49 -->
 
-![Original English figure — 49](/docs/rockchip-pcie/assets/en-p049-figure-01.png)
+![Original English figure — 49](/docs/rockchip-pcie/assets/en-p049-figure-01.webp)
 
 *Original English figure — 49*
 
 <!-- en PDF p.49 -->
 
-![Original English figure — 49](/docs/rockchip-pcie/assets/en-p049-figure-02.png)
+![Original English figure — 49](/docs/rockchip-pcie/assets/en-p049-figure-02.webp)
 
 *Original English figure — 49*
 
 <!-- en PDF p.50 -->
 
-![Original English figure — 50](/docs/rockchip-pcie/assets/en-p050-figure-01.png)
+![Original English figure — 50](/docs/rockchip-pcie/assets/en-p050-figure-01.webp)
 
 *Original English figure — 50*
 
@@ -4027,7 +4027,7 @@ The gold fingers of Key B+M can utilize the slot of the Key B or Key M adapter b
 
 <!-- en PDF p.102 -->
 
-![Original English figure — 102](/docs/rockchip-pcie/assets/en-p102-figure-01.png)
+![Original English figure — 102](/docs/rockchip-pcie/assets/en-p102-figure-01.webp)
 
 *Original English figure — 102*
 
@@ -4037,7 +4037,7 @@ The gold fingers of Key B+M can utilize the slot of the Key B or Key M adapter b
 
 <!-- en PDF p.102 -->
 
-![Original English figure — 102](/docs/rockchip-pcie/assets/en-p102-figure-02.png)
+![Original English figure — 102](/docs/rockchip-pcie/assets/en-p102-figure-02.webp)
 
 *Original English figure — 102*
 

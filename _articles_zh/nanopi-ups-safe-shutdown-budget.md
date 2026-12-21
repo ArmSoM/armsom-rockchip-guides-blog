@@ -14,7 +14,7 @@ tags:
 - 友善之臂
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 要让系统发现市电故障、结束新写入、完成数据库和文件系统收尾，并在电池耗尽前关机。电池铭牌与真实整机负载之间还隔着转换损耗和老化。
@@ -42,7 +42,7 @@ image: /assets/rk3588/sige7.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Network UPS Tools 用户手册](https://networkupstools.org/docs/user-manual.chunked/index.html)

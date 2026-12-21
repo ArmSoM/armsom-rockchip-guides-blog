@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 The high-speed physical channels of Rockchip SoC may be reused, and the traces, jumpers and device tree on the board jointly determine what can be enabled in the end. The chip block diagram can only answer the first level.
@@ -41,7 +41,7 @@ Provide a verified connector combination to the outside world, such as "This con
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [RK3576 vs RK3588: choosing an ArmSoM board for edge Linux](https://blog.armsom.org/articles/002-rk3576-vs-rk3588-edge-linux/)

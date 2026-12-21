@@ -52,7 +52,7 @@ Startton:WAV;Abschaltton:WAV oder OGG. Bilder:PNG,Farbbittiefe8,Abmessungen pass
 
 Animation besteht aus einzelnen PNG-Frames,nicht einem GIF. bootanimation.zip mit ZIP Store (unkomprimiert) packen. desc.txt in ANSI definiert Größe,Bildrate,Wiederholungen und Verzeichnisse. part0 enthält erste,part1 zweite Phase. Screenshot enthält zusätzlich part2,obwohl Beispiel nur part0/part1 beschreibt.
 
-![Archivinhalt:chinesische UI der zweisprachigen Quelle](/assets/localized/figures/en/59ec24ec427c389cfaac.png)
+![Archivinhalt:chinesische UI der zweisprachigen Quelle](/assets/localized/figures/en/59ec24ec427c389cfaac.webp)
 
 Archivinhalt:chinesische UI der zweisprachigen Quelle - Originalabbildung;PDF-Seite 7 (BILINGUAL).
 
@@ -66,7 +66,7 @@ Zeile1:Breite480,Höhe427,30Bilder/s. Danach:Marker,Wiederholungen,Pause in Fram
 
 Zusammenhängende Sequenz vorbereiten,Frames stapelweise aufs Panel skalieren,PNG mit fortlaufenden Namen0000.png,0001.png exportieren. In part0/part1 ablegen,desc.txt anpassen. Screenshot zeigt nummerierte PNG.
 
-![Fortlaufende PNG-Frames (kein ZIP-Einstellungsdialog)](/docs/rockchip-android-boot-shutdown-animation/images/zip-store.png)
+![Fortlaufende PNG-Frames (kein ZIP-Einstellungsdialog)](/docs/rockchip-android-boot-shutdown-animation/images/zip-store.webp)
 
 Fortlaufende PNG-Frames (kein ZIP-Einstellungsdialog) - Originalabbildung;PDF-Seite 9 (BILINGUAL).
 

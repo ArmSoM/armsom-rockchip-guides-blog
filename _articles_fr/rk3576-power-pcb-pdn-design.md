@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p195.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p195.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ Les cibles d'impédance de référence CPU_BIG sont 0,025/0,035/0,111-di par ban
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3576 puissance PCB et PDN: RK806S-5, retour d'information et boucles à haut courant · 3-48](/assets/rk3576-hardware-series-2/rk3576-en-p195.png)](/assets/rk3576-hardware-series-2/rk3576-en-p195.png)
+[![RK3576 puissance PCB et PDN: RK806S-5, retour d'information et boucles à haut courant · 3-48](/assets/rk3576-hardware-series-2/rk3576-en-p195.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p195.webp)
 
 Original anglais · PDF 195 · 3-48
 
-[![RK3576 puissance PCB et PDN: RK806S-5, retour d'information et boucles à haut courant · 3-59](/assets/localized/figures/en/c79a9b07f345124b063d.png)](/assets/localized/figures/en/c79a9b07f345124b063d.png)
+[![RK3576 puissance PCB et PDN: RK806S-5, retour d'information et boucles à haut courant · 3-59](/assets/localized/figures/en/c79a9b07f345124b063d.webp)](/assets/localized/figures/en/c79a9b07f345124b063d.webp)
 
 Original anglais · PDF 202 · 3-59
 

@@ -750,7 +750,7 @@ Zwei Fälle: Bildteilung beim Start entsteht, wenn das Gerät vor der Aufnahme n
 
 <!-- en PDF p.21; unit 131 -->
 
-![Originalabbildung · EN PDF p.21](/docs/rockchip-linux510-camera-troubleshooting/assets/en-p021-figure-01.png)
+![Originalabbildung · EN PDF p.21](/docs/rockchip-linux510-camera-troubleshooting/assets/en-p021-figure-01.webp)
 
 ```c
 ret = rn6752_write(client, 0x80, 0x31);

@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/2e8609f2b7e56131be4d.png
+image: /assets/localized/figures/en/2e8609f2b7e56131be4d.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ EMMCIO et le dispositif à double alimentation sont des préoccupations différe
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S eMMC: horloge, pull-ups et strobe · 2-21](/assets/localized/figures/en/2e8609f2b7e56131be4d.png)](/assets/localized/figures/en/2e8609f2b7e56131be4d.png)
+[![RK3588S eMMC: horloge, pull-ups et strobe · 2-21](/assets/localized/figures/en/2e8609f2b7e56131be4d.webp)](/assets/localized/figures/en/2e8609f2b7e56131be4d.webp)
 
 Original chinois · PDF 40 · 2-21
 
-[![RK3588S eMMC: horloge, pull-ups et strobe · 2-22](/assets/localized/figures/en/4c0086464b1ea91fdeb2.png)](/assets/localized/figures/en/4c0086464b1ea91fdeb2.png)
+[![RK3588S eMMC: horloge, pull-ups et strobe · 2-22](/assets/localized/figures/en/4c0086464b1ea91fdeb2.webp)](/assets/localized/figures/en/4c0086464b1ea91fdeb2.webp)
 
 Original chinois · PDF 41 · 2-22
 

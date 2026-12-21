@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-68.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-68.webp
 ---
 
 ## Область применения
@@ -27,19 +27,19 @@ USB RK3572 требует согласования роли данных и пи
 
 У RK3572 два пути USB3 DRD. USB2 и SuperSpeed одного пути должны иметь общую роль HOST/DEVICE. Combo PHY0 выбирает USB3 DRD0, PCIe0 M0 либо SATA0 M0; PHY1 — USB3 DRD1, PCIe0 M1 либо SATA0 M1. Разные названия не позволяют одновременно использовать один PHY.
 
-[![Мультиплексирование Combo PHY0](/assets/rk3572-hardware-20261119/guide-en-2-63.png)](/assets/rk3572-hardware-20261119/guide-en-2-63.png)
+[![Мультиплексирование Combo PHY0](/assets/rk3572-hardware-20261119/guide-en-2-63.webp)](/assets/rk3572-hardware-20261119/guide-en-2-63.webp)
 
 *Мультиплексирование Combo PHY0*
 
-[![Опорное подключение USB3 DRD0](/assets/rk3572-hardware-20261119/guide-en-2-68.png)](/assets/rk3572-hardware-20261119/guide-en-2-68.png)
+[![Опорное подключение USB3 DRD0](/assets/rk3572-hardware-20261119/guide-en-2-68.webp)](/assets/rk3572-hardware-20261119/guide-en-2-68.webp)
 
 *Опорное подключение USB3 DRD0*
 
-[![Мультиплексирование Combo PHY1](/assets/rk3572-hardware-20261119/guide-en-2-69.png)](/assets/rk3572-hardware-20261119/guide-en-2-69.png)
+[![Мультиплексирование Combo PHY1](/assets/rk3572-hardware-20261119/guide-en-2-69.webp)](/assets/rk3572-hardware-20261119/guide-en-2-69.webp)
 
 *Мультиплексирование Combo PHY1*
 
-[![Опорное подключение USB3 DRD1](/assets/rk3572-hardware-20261119/guide-en-2-74.png)](/assets/rk3572-hardware-20261119/guide-en-2-74.png)
+[![Опорное подключение USB3 DRD1](/assets/rk3572-hardware-20261119/guide-en-2-74.webp)](/assets/rk3572-hardware-20261119/guide-en-2-74.webp)
 
 *Опорное подключение USB3 DRD1*
 
@@ -47,7 +47,7 @@ USB RK3572 требует согласования роли данных и пи
 
 Даже устройству с основной ролью Host нужен сервисный доступ к DRD0 DP/DM, VBUSDET и Maskrom. Опорные схемы допускают USB2 DRD0 вместе с PHY, выбранным для PCIe/SATA, но нужно соблюдать конкретную схему MUX, а не подключать неактивный SuperSpeed. Номера DRD0/DRD1 в схеме и device tree должны совпадать.
 
-[![USB2 DRD0 и сервисное подключение](/assets/rk3572-hardware-20261119/guide-en-2-75.png)](/assets/rk3572-hardware-20261119/guide-en-2-75.png)
+[![USB2 DRD0 и сервисное подключение](/assets/rk3572-hardware-20261119/guide-en-2-75.webp)](/assets/rk3572-hardware-20261119/guide-en-2-75.webp)
 
 *USB2 DRD0 и сервисное подключение*
 
@@ -60,7 +60,7 @@ USB RK3572 требует согласования роли данных и пи
 | DP / DM | Последовательные резисторы 2.2 Ω |
 | SuperSpeed TX / RX | TX: 100 nF, 0201; RX: 0 Ω |
 
-[![Делитель обнаружения VBUS](/assets/rk3572-hardware-20261119/guide-en-2-76.png)](/assets/rk3572-hardware-20261119/guide-en-2-76.png)
+[![Делитель обнаружения VBUS](/assets/rk3572-hardware-20261119/guide-en-2-76.webp)](/assets/rk3572-hardware-20261119/guide-en-2-76.webp)
 
 *Делитель обнаружения VBUS*
 
@@ -68,7 +68,7 @@ USB RK3572 требует согласования роли данных и пи
 
 ## 4. Ограничение тока Host и обнаружение CC
 
-[![Опорная схема ограничения тока USB Host](/assets/rk3572-hardware-20261119/guide-en-2-80.png)](/assets/rk3572-hardware-20261119/guide-en-2-80.png)
+[![Опорная схема ограничения тока USB Host](/assets/rk3572-hardware-20261119/guide-en-2-80.webp)](/assets/rk3572-hardware-20261119/guide-en-2-80.webp)
 
 *Опорная схема ограничения тока USB Host*
 
@@ -76,7 +76,7 @@ USB RK3572 требует согласования роли данных и пи
 
 ## 5. Совместный выбор ESD и PCB
 
-[![Защита интерфейса Type-C](/assets/rk3572-hardware-20261119/guide-en-2-81.png)](/assets/rk3572-hardware-20261119/guide-en-2-81.png)
+[![Защита интерфейса Type-C](/assets/rk3572-hardware-20261119/guide-en-2-81.webp)](/assets/rk3572-hardware-20261119/guide-en-2-81.webp)
 
 *Защита интерфейса Type-C*
 

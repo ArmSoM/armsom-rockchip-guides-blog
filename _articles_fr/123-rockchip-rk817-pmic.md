@@ -60,25 +60,25 @@ Du point de vue utilisateur, les fonctions RK817 sont décrites comme quatre par
 
 ### 1.3 Fonctions de broche {#13-pin-functions}
 
-![Original chinois-PDF · p6](/docs/rockchip-rk817-pmic/assets/cn-p006-figure-01.png)
+![Original chinois-PDF · p6](/docs/rockchip-rk817-pmic/assets/cn-p006-figure-01.webp)
 
 * Original chinois-PDF · p6*
 
 Faites une attention particulière au SLEEP et à l'INT; l'épingle de sommeil offre également une fonctionnalité GPIO étendue.
 
-![Original chinois-PDF · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-01.png)
+![Original chinois-PDF · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-01.webp)
 
 * Original chinois-PDF · p7*
 
-![Original chinois-PDF · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-02.png)
+![Original chinois-PDF · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-02.webp)
 
 * Original chinois-PDF · p7*
 
-![Original chinois-PDF · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-01.png)
+![Original chinois-PDF · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-01.webp)
 
 * Original chinois-PDF · p8*
 
-![Original chinois-PDF · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-02.png)
+![Original chinois-PDF · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-02.webp)
 
 * Original chinois-PDF · p8*
 
@@ -208,7 +208,7 @@ Adresse I2C : adresse esclave 7 bits `0x20`. Le PICM a trois modes d'exploitatio
 
 2. Séquence de mise en marche : Les plateformes SoC peuvent nécessiter différentes séquences de rail. Les séquences actuelles sont indiquées ci-dessous ; consultez la dernière fiche technique applicable pour connaître les détails.
 
-![Original chinois-PDF · p10](/docs/rockchip-rk817-pmic/assets/cn-p010-figure-01.png)
+![Original chinois-PDF · p10](/docs/rockchip-rk817-pmic/assets/cn-p010-figure-01.webp)
 
 * Original chinois-PDF · p10*
 

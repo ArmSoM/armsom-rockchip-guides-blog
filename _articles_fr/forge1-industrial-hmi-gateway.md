@@ -19,12 +19,12 @@ tags:
 - Forge1
 - Rockchip
 - ArmSoM
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![Illustration originale — ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![Illustration originale — ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 Le développement industriel commence par faire fonctionner les écrans, les équipements de communication et les logiciels d'application de manière fiable. ArmSoM Forge1 intègre RK3506J avec des interfaces communes pour HMI, passerelles et terminaux d'acquisition. Un produit personnalisé ultérieur peut être évalué autour de CM1.
 
@@ -68,7 +68,7 @@ La page 12 distingue RK3506G2, RK3506B et RK3506J. G2 a intégré 128MB DDR3L, t
 
 
 
-[![Diagramme d'application de RK3506](/assets/hardware-reference-20261110/rk3506-applications-p05.png)](/assets/hardware-reference-20261110/rk3506-applications-p05.png)
+[![Diagramme d'application de RK3506](/assets/hardware-reference-20261110/rk3506-applications-p05.webp)](/assets/hardware-reference-20261110/rk3506-applications-p05.webp)
 
 *RK3506 schéma d'application — Figure originale chinoise; aucune figure anglaise correspondante n'a été trouvée dans ce lot. `RK3506 产品应用方案介绍_V1.2.2_20240903(1).pdf`, PDF p. 5.*
 
@@ -89,7 +89,7 @@ Ce sont des directions de développement, pas des applications garanties dans l'
 
 
 
-[![Schéma d'application de contrôle RK3506](/assets/localized/figures/en/ad1b1ddeb3a5402b1a4c.png)](/assets/localized/figures/en/ad1b1ddeb3a5402b1a4c.png)
+[![Schéma d'application de contrôle RK3506](/assets/localized/figures/en/ad1b1ddeb3a5402b1a4c.webp)](/assets/localized/figures/en/ad1b1ddeb3a5402b1a4c.webp)
 
 *RK3506 diagramme d'application de contrôle — Figure originale chinoise; aucune figure anglaise correspondante n'a été trouvée dans ce lot. `RK3506 产品应用方案介绍_V1.2.2_20240903(1).pdf`, PDF p. 6.*
 
@@ -105,7 +105,7 @@ La présentation énumère le noyau Linux 6.1, RT-Thread 4.1, LVGL et l'accélé
 
 
 
-[![Exemple d'allocation des tâches RK3506 AMP](/assets/localized/figures/en/9f4a9aecef9f4b9b8f61.png)](/assets/localized/figures/en/9f4a9aecef9f4b9b8f61.png)
+[![Exemple d'allocation des tâches RK3506 AMP](/assets/localized/figures/en/9f4a9aecef9f4b9b8f61.webp)](/assets/localized/figures/en/9f4a9aecef9f4b9b8f61.webp)
 
 *RK3506 exemple d'attribution de tâches AMP — Chiffre original chinois; aucune figure anglaise correspondante n'a été trouvée dans ce lot. `RK3506 产品应用方案介绍_V1.2.2_20240903(1).pdf`, PDF p. 22.*
 
@@ -119,7 +119,7 @@ La latence chargée de 62µs Preempt-RT approximativement sur p. 23 utilise le t
 
 
 
-[![Conditions de charge et limites de mesure du fournisseur](/assets/localized/figures/en/dc41c83c51af98e6012a.png)](/assets/localized/figures/en/dc41c83c51af98e6012a.png)
+[![Conditions de charge et limites de mesure du fournisseur](/assets/localized/figures/en/dc41c83c51af98e6012a.webp)](/assets/localized/figures/en/dc41c83c51af98e6012a.webp)
 
 * Conditions de puissance de charge et limites de mesure du moteur — Chiffre original chinois; aucun chiffre correspondant en anglais n'a été trouvé dans ce lot. `RK3506 产品应用方案介绍_V1.2.2_20240903(1).pdf`, PDF p. 29.*
 

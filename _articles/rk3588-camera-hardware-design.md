@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p118.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p118.webp"
 ---
 
 
@@ -42,11 +42,11 @@ CIF spans VCCIO5/VCCIO6; both supplies must agree with sensor IO, including I2C 
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 cameras: CSI, D/C PHY and CIF planning · 2-110](/assets/rk3588-hardware-series/rk3588-en-p118.png)](/assets/rk3588-hardware-series/rk3588-en-p118.png)
+[![RK3588 cameras: CSI, D/C PHY and CIF planning · 2-110](/assets/rk3588-hardware-series/rk3588-en-p118.webp)](/assets/rk3588-hardware-series/rk3588-en-p118.webp)
 
 English original · PDF 118 · 2-110
 
-[![RK3588 cameras: CSI, D/C PHY and CIF planning · 2-117](/assets/rk3588-hardware-series/rk3588-en-p124.png)](/assets/rk3588-hardware-series/rk3588-en-p124.png)
+[![RK3588 cameras: CSI, D/C PHY and CIF planning · 2-117](/assets/rk3588-hardware-series/rk3588-en-p124.webp)](/assets/rk3588-hardware-series/rk3588-en-p124.webp)
 
 English original · PDF 124 · 2-117
 

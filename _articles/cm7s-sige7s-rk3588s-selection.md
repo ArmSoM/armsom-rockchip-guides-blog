@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["CM7S", "Sige7S"]
 tags: ["RK3588S", "CM7S", "Sige7S", "ArmSoM", "Rockchip"]
-image: "/assets/rk3588s/cm7s.jpg"
+image: "/assets/rk3588s/cm7s.webp"
 ---
 
 Choosing an RK3588S platform starts with the product format: do you need an assembled board with external connectors, or a compute module inside your own hardware? **Sige7S supports a quick application start; CM7S supports carrier customization.** This is not a ranking of computing performance.
 
-![ArmSoM CM7S module](/assets/rk3588s/cm7s.jpg)
+![ArmSoM CM7S module](/assets/rk3588s/cm7s.webp)
 
 ## Choose the development route
 
@@ -29,7 +29,7 @@ CM7S documentation specifies a 55 × 40 × 1.6 mm module and three 100-pin board
 
 ## Sige7S: focus first on the application
 
-![ArmSoM Sige7S single-board computer](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S single-board computer](/assets/rk3588s/sige7s.webp)
 
 The Sige7S documentation lists Gigabit Ethernet, Wi-Fi 6, HDMI, USB and an expansion header. This makes it a candidate for an edge inference terminal, display controller or Linux prototype. Select cameras and displays from the board connector and driver requirements, not the silicon maximum.
 

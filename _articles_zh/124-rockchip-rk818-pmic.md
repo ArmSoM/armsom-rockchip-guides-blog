@@ -62,25 +62,25 @@ PWM 模式:纹波瞬态响应好,效率低;PFM 模式:效率高,但是负载能�
 
 ### 1.3 芯片引脚功能
 
-![中文PDF原图 · p5](/docs/rockchip-rk818-pmic/assets/cn-p005-figure-01.png)
+![中文PDF原图 · p5](/docs/rockchip-rk818-pmic/assets/cn-p005-figure-01.webp)
 
 *中文PDF原图 · p5*
 
 下面描述中,SLEEP 和 INT 引脚需要重点关注:
 
-![中文PDF原图 · p5](/docs/rockchip-rk818-pmic/assets/cn-p005-figure-02.png)
+![中文PDF原图 · p5](/docs/rockchip-rk818-pmic/assets/cn-p005-figure-02.webp)
 
 *中文PDF原图 · p5*
 
-![中文PDF原图 · p6](/docs/rockchip-rk818-pmic/assets/cn-p006-figure-01.png)
+![中文PDF原图 · p6](/docs/rockchip-rk818-pmic/assets/cn-p006-figure-01.webp)
 
 *中文PDF原图 · p6*
 
-![中文PDF原图 · p6](/docs/rockchip-rk818-pmic/assets/cn-p006-figure-02.png)
+![中文PDF原图 · p6](/docs/rockchip-rk818-pmic/assets/cn-p006-figure-02.webp)
 
 *中文PDF原图 · p6*
 
-![中文PDF原图 · p7](/docs/rockchip-rk818-pmic/assets/cn-p007-figure-01.png)
+![中文PDF原图 · p7](/docs/rockchip-rk818-pmic/assets/cn-p007-figure-01.webp)
 
 *中文PDF原图 · p7*
 
@@ -211,11 +211,11 @@ DCDC 和 LDO 的运行时电压调节范围
 
 2. 上电时序每款 SOC 平台对各路电源上电时序要求可能不一样,目前上电时序有如下情况,具体请参考最新的datasheet:
 
-![中文PDF原图 · p9](/assets/localized/figures/en/5b5b2b2721a244f0ec48.png)
+![中文PDF原图 · p9](/assets/localized/figures/en/5b5b2b2721a244f0ec48.webp)
 
 *中文PDF原图 · p9*
 
-![中文PDF原图 · p9](/docs/rockchip-rk818-pmic/assets/cn-p009-figure-02.png)
+![中文PDF原图 · p9](/docs/rockchip-rk818-pmic/assets/cn-p009-figure-02.webp)
 
 *中文PDF原图 · p9*
 

@@ -120,7 +120,7 @@ Pages sources: CN 368-374; EN 378-384.
 
 ## RK3566/RK3568 {#rk3566rk3568}
 
-![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/9e7fce8fd887d17b6d1e.png)
+![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/9e7fce8fd887d17b6d1e.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 
@@ -156,7 +156,7 @@ Pour chaque type de convolution, la largeur/kernel_h/kernel_w doit satisfaire au
 
 ## RK3588 {#rk3588}
 
-![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/b50420eb03e306bceffd.png)
+![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/b50420eb03e306bceffd.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 
@@ -192,7 +192,7 @@ Pour chaque type de convolution, la largeur/kernel_h/kernel_w doit satisfaire au
 
 ## RV1103/RV1106 {#rv1103rv1106}
 
-![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/55dcc5a81691f0338d42.png)
+![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/55dcc5a81691f0338d42.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 
@@ -214,7 +214,7 @@ Pour chaque type de convolution, la largeur/kernel_h/kernel_w doit satisfaire au
 
 ## RK3562 {#rk3562}
 
-![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/4e260903742a1124939b.png)
+![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/4e260903742a1124939b.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 
@@ -250,7 +250,7 @@ Pour chaque type de convolution, la largeur/kernel_h/kernel_w doit satisfaire au
 
 ## RK3576/RV1126B {#rk3576rv1126b}
 
-![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/d4f97bf9b07277ebace1.png)
+![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/d4f97bf9b07277ebace1.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 
@@ -286,7 +286,7 @@ Pour chaque type de convolution, la largeur/kernel_h/kernel_w doit satisfaire au
 
 ## RK2118 {#rk2118}
 
-![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/dde47a6f2a3dcfc0da65.png)
+![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/dde47a6f2a3dcfc0da65.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 
@@ -307,7 +307,7 @@ Pour chaque type de convolution, la largeur/kernel_h/kernel_w doit satisfaire au
 
 ## RV1103B {#rv1103b}
 
-![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/8b6d874991154778cbf0.png)
+![Contraintes d'entrée de modèle à partir du PDF source](/assets/localized/figures/en/8b6d874991154778cbf0.webp)
 
 Transcription modifiable de l'original (cellules fusionnées élargies):
 

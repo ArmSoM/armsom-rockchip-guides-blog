@@ -769,7 +769,7 @@ echo N > /sys/kernel/debug/mmc1/mmc1:aaaa/test
 
 <!-- Source CN PDF p.15; unit 117 -->
 
-![SD 卡布线与检测脚原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p018-X101.png)
+![SD 卡布线与检测脚原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p018-X101.webp)
 
 *SD 卡布线与检测脚原图 — 原图来源: CN PDF p.15.*
 
@@ -831,19 +831,19 @@ DATA2
 
 <!-- Source CN PDF p.16; unit 132 -->
 
-![SDIO 数据及命令线电路原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X108.png)
+![SDIO 数据及命令线电路原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X108.webp)
 
 *SDIO 数据及命令线电路原图 — 原图来源: CN PDF p.16.*
 
 <!-- Source CN PDF p.16; unit 133 -->
 
-![WiFi IO 电源和控制电路原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X109.png)
+![WiFi IO 电源和控制电路原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X109.webp)
 
 *WiFi IO 电源和控制电路原图 — 原图来源: CN PDF p.16.*
 
 <!-- Source CN PDF p.17; unit 134 -->
 
-![WiFi 晶振及供电电路原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X110.png)
+![WiFi 晶振及供电电路原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p019-X110.webp)
 
 *WiFi 晶振及供电电路原图 — 原图来源: CN PDF p.17.*
 
@@ -889,7 +889,7 @@ WIFI_REG_ON: 正常工作时为 3.3v，WiFi 关闭时为 0v；
 
 <!-- Source CN PDF p.17; unit 145 -->
 
-![eMMC 电路与电源原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X113.png)
+![eMMC 电路与电源原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X113.webp)
 
 *eMMC 电路与电源原图 — 原图来源: CN PDF p.17.*
 
@@ -899,7 +899,7 @@ eMMC 有效电压的组合：
 
 <!-- Source CN PDF p.17; unit 147 -->
 
-![eMMC 有效电压组合原表](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X114.png)
+![eMMC 有效电压组合原表](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p020-X114.webp)
 
 *eMMC 有效电压组合原表 — 原图来源: CN PDF p.17.*
 
@@ -944,13 +944,13 @@ VCC_IO 对应 VCCQ；
 
 <!-- Source CN PDF p.18; unit 156 -->
 
-![命令与响应时序原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X118.png)
+![命令与响应时序原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X118.webp)
 
 *命令与响应时序原图 — 原图来源: CN PDF p.18.*
 
 <!-- Source CN PDF p.18; unit 157 -->
 
-![主控命令和卡端响应示波器原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X119.png)
+![主控命令和卡端响应示波器原图](/docs/rockchip-sdmmc-sdio-emmc/assets/en-p021-X119.webp)
 
 *主控命令和卡端响应示波器原图 — 原图来源: CN PDF p.18.*
 

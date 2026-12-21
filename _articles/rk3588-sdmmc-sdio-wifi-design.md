@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p88.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p88.webp"
 ---
 
 
@@ -45,7 +45,7 @@ Check module IO, UART/PCM direction and 32.768kHz amplitude; reserve antenna π 
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 SDMMC and SDIO Wi-Fi: voltage switching and protection · 2-67](/assets/rk3588-hardware-series/rk3588-en-p88.png)](/assets/rk3588-hardware-series/rk3588-en-p88.png)
+[![RK3588 SDMMC and SDIO Wi-Fi: voltage switching and protection · 2-67](/assets/rk3588-hardware-series/rk3588-en-p88.webp)](/assets/rk3588-hardware-series/rk3588-en-p88.webp)
 
 English original · PDF 88 · 2-67
 

@@ -23,8 +23,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: プラットフォームの参照
-image: /assets/engineering-guides-20261117/android-trust-en.png
-social_image: /assets/engineering-guides-20261117/android-trust-en.png
+image: /assets/engineering-guides-20261117/android-trust-en.webp
+social_image: /assets/engineering-guides-20261117/android-trust-en.webp
 social_image_alt: 'Android TLS: 確認するための4つのパス'
 last_modified_at: '2026-12-01'
 translation_status: draft

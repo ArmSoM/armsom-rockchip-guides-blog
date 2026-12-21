@@ -18,13 +18,13 @@ tags:
 - Rockchip
 - デビアン
 - ユーチューブ
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![Sige5 / sige7 with Armbian: 6つのLinuxプロジェクトは、ビルドする価値があります](/assets/rk3576/sige5.png)
+![Sige5 / sige7 with Armbian: 6つのLinuxプロジェクトは、ビルドする価値があります](/assets/rk3576/sige5.webp)
 
 ※公式 ArmSoM 製品イメージ; 説明チップ機能がArmbianイメージで完全な加速サポートを確立しません。*
 
@@ -44,7 +44,7 @@ translation_method: machine-assisted; editorial review pending
 Armbian は [Sige5](https://armbian.com/boards/armsom-sige5) と [Sige7](https://armbian.com/boards/armsom-sige7) のエントリを分離しています。 同様のボード形状は、画像が変更できないようにします。 現在、コミュニティステータスが記載されているエントリ。コンパニオン導入はイメージ選択と最初の起動をカバーします。
 
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 ※公式 ArmSoM 製品イメージ; 説明チップ機能がArmbianイメージで完全な加速サポートを確立しません。*
 

@@ -15,7 +15,7 @@ tags:
 - RK3576
 - ハードウェア設計
 - ArmSoM
-image: /assets/hardware-reference-20261110/rk3576-evb-p12.png
+image: /assets/hardware-reference-20261110/rk3576-evb-p12.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -31,7 +31,7 @@ translation_method: machine-assisted; editorial review pending
 
 
 
-[![RK3576 EVB1システム図](/assets/hardware-reference-20261110/rk3576-evb-p12.png)](/assets/hardware-reference-20261110/rk3576-evb-p12.png)
+[![RK3576 EVB1システム図](/assets/hardware-reference-20261110/rk3576-evb-p12.webp)](/assets/hardware-reference-20261110/rk3576-evb-p12.webp)
 
 ※RK3576 EVB1システム図 — 中国語のオリジナル図形、対応する英語図はこのバッチに見つかりませんでした。 `Rockchip_RK3576_EVB1_User_Guide_V1.0_CN.pdf`、PDF p。 日 時
 
@@ -43,7 +43,7 @@ Type-C は、ダウンロードと DP Alt モードの処理をします。別�
 
 
 
-[![RK3576 EVB1インターフェイスレイアウト](/assets/localized/figures/en/1002bd9a0aab9fc17048.png)](/assets/localized/figures/en/1002bd9a0aab9fc17048.png)
+[![RK3576 EVB1インターフェイスレイアウト](/assets/localized/figures/en/1002bd9a0aab9fc17048.webp)](/assets/localized/figures/en/1002bd9a0aab9fc17048.webp)
 
 *RK3576 EVB1インターフェイスレイアウト — 元の中国図; 対応する英語図は、このバッチで発見されていません。 `Rockchip_RK3576_EVB1_User_Guide_V1.0_CN.pdf`、PDF p。 日 時
 
@@ -72,7 +72,7 @@ USB3_TRANSFER=TRUE
 
 
 
-[![RK3576 EVB1の力木](/assets/hardware-reference-20261110/rk3576-evb-p23.png)](/assets/hardware-reference-20261110/rk3576-evb-p23.png)
+[![RK3576 EVB1の力木](/assets/hardware-reference-20261110/rk3576-evb-p23.webp)](/assets/hardware-reference-20261110/rk3576-evb-p23.webp)
 
 ※RK3576 EVB1 の電源ツリー — 元の中国図; 対応する英語図は、このバッチで見つかりませんでした。 `Rockchip_RK3576_EVB1_User_Guide_V1.0_CN.pdf`、PDF p。 日 時 分
 

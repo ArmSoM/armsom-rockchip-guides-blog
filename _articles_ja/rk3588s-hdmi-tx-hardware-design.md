@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/7d46f292ae2b09098913.png
+image: /assets/localized/figures/en/7d46f292ae2b09098913.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -55,11 +55,11 @@ TMDS テキスト 108 ページとレイアウト 220 で 590Ω を指定し、�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S HDMI TX:FRL、TMDS、互換性回路・2-112](/assets/localized/figures/en/7d46f292ae2b09098913.png)](/assets/localized/figures/en/7d46f292ae2b09098913.png)
+[![RK3588S HDMI TX:FRL、TMDS、互換性回路・2-112](/assets/localized/figures/en/7d46f292ae2b09098913.webp)](/assets/localized/figures/en/7d46f292ae2b09098913.webp)
 
 中国語オリジナル・PDF 108・2-112
 
-[![RK3588S HDMI TX:FRL、TMDS、互換性回路・2-119](/assets/localized/figures/en/162a13751e943b77b4ef.png)](/assets/localized/figures/en/162a13751e943b77b4ef.png)
+[![RK3588S HDMI TX:FRL、TMDS、互換性回路・2-119](/assets/localized/figures/en/162a13751e943b77b4ef.webp)](/assets/localized/figures/en/162a13751e943b77b4ef.webp)
 
 中国語オリジナル・PDF 112・2-119
 

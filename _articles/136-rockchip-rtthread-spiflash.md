@@ -63,7 +63,7 @@ To adapt FSPI/SFC/SPI, the framework abstracts a controller layer. NOR has four 
 
 <!-- cn PDF p.6 -->
 
-![Chinese source figure (p.6)](/assets/localized/figures/en/a38f485f1af22e0febf2.png)
+![Chinese source figure (p.6)](/assets/localized/figures/en/a38f485f1af22e0febf2.webp)
 
 *Chinese source figure (p.6)*
 
@@ -534,7 +534,7 @@ Can partitions be mounted without a flash partition table? No; the table must be
 
 <!-- cn PDF p.15 -->
 
-![Chinese source figure (p.15)](/docs/rockchip-rtthread-spiflash/assets/cn-p015-figure-01.png)
+![Chinese source figure (p.15)](/docs/rockchip-rtthread-spiflash/assets/cn-p015-figure-01.webp)
 
 *Chinese source figure (p.15)*
 
@@ -701,7 +701,7 @@ Whether separate or packed images, NAND is ultimately updated partition by parti
 
 <!-- cn PDF p.19 -->
 
-![Chinese source figure (p.19)](/assets/localized/figures/en/a3ebe823eb205928fb1e.png)
+![Chinese source figure (p.19)](/assets/localized/figures/en/a3ebe823eb205928fb1e.webp)
 
 *Chinese source figure (p.19)*
 
@@ -1029,7 +1029,7 @@ To validate timing, run power_lost_test in the real product/workload and capture
 
 <!-- cn PDF p.25 -->
 
-![Chinese source figure (p.25)](/docs/rockchip-rtthread-spiflash/assets/cn-p025-figure-01.png)
+![Chinese source figure (p.25)](/docs/rockchip-rtthread-spiflash/assets/cn-p025-figure-01.webp)
 
 *Chinese source figure (p.25)*
 

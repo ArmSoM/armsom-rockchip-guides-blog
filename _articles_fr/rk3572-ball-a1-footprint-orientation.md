@@ -13,8 +13,8 @@ tags:
 - RK3572
 - BGA
 - PCB
-image: /assets/rk3572-datasheet/marking-top.png
-social_image: /assets/rk3572-datasheet/marking-top.png
+image: /assets/rk3572-datasheet/marking-top.webp
+social_image: /assets/rk3572-datasheet/marking-top.webp
 social_image_alt: Marquage du RK3572 et vue de dessus du boîtier dans la fiche constructeur
 ---
 
@@ -24,7 +24,7 @@ Le repère apparaît en bas à gauche sur l’illustration du marquage et A1 en 
 
 La figure 2-1 décrit le marquage, la figure 2-2 le dessus du boîtier et la figure 2-3 le dessous, billes face au lecteur. Dans la vue de profil de la figure 2-4, A1 désigne une cote mécanique.
 
-![Marquage du RK3572 et vue de dessus du boîtier dans la fiche constructeur](/assets/rk3572-datasheet/marking-top.png)
+![Marquage du RK3572 et vue de dessus du boîtier dans la fiche constructeur](/assets/rk3572-datasheet/marking-top.webp)
 
 ## Comparer trois points dans la CAO
 
@@ -32,7 +32,7 @@ Repérer A1 sur une vue de dessus de la carte. Choisir dans la table de brochage
 
 Les numéros de figures renvoient à la V1.0. Pour une bibliothèque V1.1 ou ultérieure, appliquer le même contrôle à trois points au dessin et au brochage de la révision cible, en consultant son historique.
 
-![Vue côté billes et cotes de profil du RK3572](/assets/rk3572-datasheet/package-bottom-side.png)
+![Vue côté billes et cotes de profil du RK3572](/assets/rk3572-datasheet/package-bottom-side.webp)
 
 ## Transmettre l’orientation au fabricant
 

@@ -13,8 +13,8 @@ tags:
 - RockUSB
 - Windows
 - PnPUtil
-image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png
-social_image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png
+image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.webp
+social_image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.webp
 social_image_alt: この例ではランク値の小さい旧パッケージが選ばれます。
 ---
 
@@ -32,7 +32,7 @@ pnputil /enum-devices /instanceid "$id" /drivers
 
 `oem14.inf` と `oem37.inf` があり、後者の日付が新しくても、前者のランク値が小さければ前者が選ばれます。図の値は順位の説明用です。調査記録には元の 16 進数を残します。
 
-![この例ではランク値の小さい旧パッケージが選ばれます。](/assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png)
+![この例ではランク値の小さい旧パッケージが選ばれます。](/assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.webp)
 
 *この例ではランク値の小さい旧パッケージが選ばれます。*
 

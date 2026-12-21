@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 日志、数据库事务、临时文件和上传缓存都可能成为主要写入来源。先在目标板按典型班次采样，再与具体存储器件的耐久信息对照。
@@ -33,7 +33,7 @@ image: /assets/rk3576/cm5.png
 
 ## 板卡与技术资料
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 硬件与接口手册](https://docs.armsom.org/zh/armsom-cm5) · [CM5 产品页](https://www.armsom.org/cm5)
 - [ArmSoM CM5 载板设计：从 Raspberry Pi 原型走向产品](https://blog.armsom.org/zh/articles/019-cm5-carrier-production/)

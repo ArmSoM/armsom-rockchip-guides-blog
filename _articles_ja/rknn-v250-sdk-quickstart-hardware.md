@@ -64,7 +64,7 @@ translation_method: machine-assisted; editorial review pending
 
 RK3562の開発板:
 
-![英語版のソースコード・PDF 8](/assets/images/rknn-v250/sdkquick/en/p008-figure-01.png)
+![英語版のソースコード・PDF 8](/assets/images/rknn-v250/sdkquick/en/p008-figure-01.webp)
 
 *英語のソース図・PDF 8*
 
@@ -72,7 +72,7 @@ RK3562の開発板:
 
 RK3566の開発板:
 
-![英語版のソースコード・PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-01.png)
+![英語版のソースコード・PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-01.webp)
 
 *英語のソース図・PDF 9*
 
@@ -80,7 +80,7 @@ RK3566の開発板:
 
 RK3568の開発板:
 
-![英語版のソースコード・PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-02.png)
+![英語版のソースコード・PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-02.webp)
 
 *英語のソース図・PDF 9*
 
@@ -88,7 +88,7 @@ RK3568の開発板:
 
 RK3588の開発板:
 
-![英語版のソースコード・PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-03.png)
+![英語版のソースコード・PDF 9](/assets/images/rknn-v250/sdkquick/en/p009-figure-03.webp)
 
 *英語のソース図・PDF 9*
 
@@ -96,7 +96,7 @@ RK3588の開発板:
 
 RK3576の開発板:
 
-![英語版のソースコード・PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-01.png)
+![英語版のソースコード・PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-01.webp)
 
 *英語のソース図・PDF 10*
 
@@ -104,7 +104,7 @@ RK3576の開発板:
 
 RV1126Bの開発板:
 
-![英語版のソースコード・PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-02.png)
+![英語版のソースコード・PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-02.webp)
 
 *英語のソース図・PDF 10*
 
@@ -112,7 +112,7 @@ RV1126Bの開発板:
 
 RV1126Bの開発板(側面図):
 
-![英語版のソースコード・PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-03.png)
+![英語版のソースコード・PDF 10](/assets/images/rknn-v250/sdkquick/en/p010-figure-03.webp)
 
 *英語のソース図・PDF 10*
 
@@ -122,7 +122,7 @@ RV1126Bの開発板(側面図):
 
 USB-Aのデータ ケーブル(RK3562/RK3568の開発板のため):
 
-![英語版のソースコード・PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-01.png)
+![英語版のソースコード・PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-01.webp)
 
 *英語のソース図・PDF 11*
 
@@ -130,7 +130,7 @@ USB-Aのデータ ケーブル(RK3562/RK3568の開発板のため):
 
 マイクロUSBデータケーブル(RK3566開発ボード用):
 
-![英語版のソースコード・PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-02.png)
+![英語版のソースコード・PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-02.webp)
 
 *英語のソース図・PDF 11*
 
@@ -138,7 +138,7 @@ USB-Aのデータ ケーブル(RK3562/RK3568の開発板のため):
 
 USB-Cデータケーブル(RK3576/RK3588開発ボード用)
 
-![英語版のソースコード・PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-03.png)
+![英語版のソースコード・PDF 11](/assets/images/rknn-v250/sdkquick/en/p011-figure-03.webp)
 
 *英語のソース図・PDF 11*
 
@@ -148,7 +148,7 @@ USB-Cデータケーブル(RK3576/RK3588開発ボード用)
 
 12V-2A出力付き電源アダプタ(RK3562/RK3566/RK3568開発ボード用)
 
-![英語版のソースコード・PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-01.png)
+![英語版のソースコード・PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-01.webp)
 
 *英語のソース図・PDF 12*
 
@@ -156,7 +156,7 @@ USB-Cデータケーブル(RK3576/RK3588開発ボード用)
 
 12V-3A出力付き電源アダプタ(RK3576/RK3588開発ボード用)
 
-![英語版のソースコード・PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-02.png)
+![英語版のソースコード・PDF 12](/assets/images/rknn-v250/sdkquick/en/p012-figure-02.webp)
 
 *英語のソース図・PDF 12*
 

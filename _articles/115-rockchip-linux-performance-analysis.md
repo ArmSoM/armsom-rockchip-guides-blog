@@ -334,11 +334,11 @@ ls -l /path/to/my_trace.html
 
 In the workflow described by the source, open Chrome and enter `chrome://tracing/` in the address bar. The following interface should appear:
 
-![Chinese-source interface, page 10](/docs/rockchip-linux-performance-analysis/assets/cn-p010-figure-01.png)
+![Chinese-source interface, page 10](/docs/rockchip-linux-performance-analysis/assets/cn-p010-figure-01.webp)
 
 Click Load and choose the HTML file converted earlier to display the standard Android Systrace interface:
 
-![Chinese-source interface, page 11](/docs/rockchip-linux-performance-analysis/assets/cn-p011-figure-01.png)
+![Chinese-source interface, page 11](/docs/rockchip-linux-performance-analysis/assets/cn-p011-figure-01.webp)
 
 The source does not describe the Android Systrace UI in detail, noting that many explanations are available online.
 

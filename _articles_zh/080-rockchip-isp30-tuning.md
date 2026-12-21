@@ -73,7 +73,7 @@ ISP30 支持标准传感器图像处理，包括自动白平衡、自动曝光�
 
 <!-- source: EN PDF p10; unit 10 -->
 
-![英文 PDF 原图 10](/assets/localized/figures/en/adddb2080ded32a8611d.png)
+![英文 PDF 原图 10](/assets/localized/figures/en/adddb2080ded32a8611d.webp)
 
 <!-- source: EN PDF p10; unit 11 -->
 
@@ -149,7 +149,7 @@ IPC 线性模式图像调优的整体流程如下（图 3-1）：
 
 <!-- source: EN PDF p13; unit 21 -->
 
-![英文 PDF 原图 13](/assets/localized/figures/en/a30b1c246b781e7e4dcc.png)
+![英文 PDF 原图 13](/assets/localized/figures/en/a30b1c246b781e7e4dcc.webp)
 
 <!-- source: EN PDF p13; unit 22 -->
 
@@ -177,7 +177,7 @@ IPC 线性模式图像调优的整体流程如下（图 3-1）：
 
 <!-- source: EN PDF p13; unit 29 -->
 
-![英文 PDF 原图 13](/assets/localized/figures/en/50110fdb465cedb7aef5.png)
+![英文 PDF 原图 13](/assets/localized/figures/en/50110fdb465cedb7aef5.webp)
 
 <!-- source: EN PDF p14; unit 30 -->
 
@@ -199,7 +199,7 @@ IPC 线性模式图像调优的整体流程如下（图 3-1）：
 
 <!-- source: EN PDF p14; unit 35 -->
 
-![英文 PDF 原图 14](/assets/localized/figures/en/76f0b847552671d61be2.png)
+![英文 PDF 原图 14](/assets/localized/figures/en/76f0b847552671d61be2.webp)
 
 <!-- source: EN PDF p14; unit 36 -->
 
@@ -211,7 +211,7 @@ IPC 线性模式图像调优的整体流程如下（图 3-1）：
 
 <!-- source: EN PDF p15; unit 38 -->
 
-![英文 PDF 原图 15](/assets/localized/figures/en/6cd861594816fd908f64.png)
+![英文 PDF 原图 15](/assets/localized/figures/en/6cd861594816fd908f64.webp)
 
 <!-- source: EN PDF p15; unit 39 -->
 
@@ -231,7 +231,7 @@ IPC 线性模式图像调优的整体流程如下（图 3-1）：
 
 <!-- source: EN PDF p15; unit 43 -->
 
-![英文 PDF 原图 15](/docs/rockchip-isp30-tuning/assets/en-p015-X365.png)
+![英文 PDF 原图 15](/docs/rockchip-isp30-tuning/assets/en-p015-X365.webp)
 
 原截图的可编辑转录：AecGridWeight，GridWeightMode: NightGridWeight。
 
@@ -257,7 +257,7 @@ IPC 线性模式图像调优的整体流程如下（图 3-1）：
 
 <!-- source: EN PDF p16; unit 47 -->
 
-![英文 PDF 原图 16](/docs/rockchip-isp30-tuning/assets/en-p016-X368.png)
+![英文 PDF 原图 16](/docs/rockchip-isp30-tuning/assets/en-p016-X368.webp)
 
 <!-- source: EN PDF p16; unit 48 -->
 
@@ -297,7 +297,7 @@ AE 具体参数见本文 AE 模块章节。注意 LSC 也影响图像亮度，�
 
 <!-- source: EN PDF p17; unit 57 -->
 
-![英文 PDF 原图 17](/docs/rockchip-isp30-tuning/assets/en-p017-X371.png)
+![英文 PDF 原图 17](/docs/rockchip-isp30-tuning/assets/en-p017-X371.webp)
 
 <!-- source: EN PDF p17; unit 58 -->
 
@@ -337,7 +337,7 @@ AWB/CCM 具体调优参见 Rockchip_Color_Optimization_Guide_ISP30。
 
 <!-- source: EN PDF p18; unit 67 -->
 
-![英文 PDF 原图 18](/docs/rockchip-isp30-tuning/assets/en-p018-X374.png)
+![英文 PDF 原图 18](/docs/rockchip-isp30-tuning/assets/en-p018-X374.webp)
 
 <!-- source: EN PDF p18; unit 68 -->
 
@@ -351,7 +351,7 @@ AWB/CCM 具体调优参见 Rockchip_Color_Optimization_Guide_ISP30。
 
 <!-- source: EN PDF p19; unit 70 -->
 
-![英文 PDF 原图 19](/docs/rockchip-isp30-tuning/assets/en-p019-X377.png)
+![英文 PDF 原图 19](/docs/rockchip-isp30-tuning/assets/en-p019-X377.webp)
 
 <!-- source: EN PDF p19; unit 71 -->
 
@@ -397,7 +397,7 @@ AWB/CCM 具体调优参见 Rockchip_Color_Optimization_Guide_ISP30。
 
 <!-- source: EN PDF p20; unit 82 -->
 
-![英文 PDF 原图 20](/docs/rockchip-isp30-tuning/assets/en-p020-X380.png)
+![英文 PDF 原图 20](/docs/rockchip-isp30-tuning/assets/en-p020-X380.webp)
 
 <!-- source: EN PDF p20; unit 83 -->
 
@@ -425,7 +425,7 @@ Bayer NR 属于前级降噪，强度不宜过大，否则损失清晰度。原�
 
 <!-- source: EN PDF p21; unit 89 -->
 
-![英文 PDF 原图 21](/docs/rockchip-isp30-tuning/assets/en-p021-X383.png)
+![英文 PDF 原图 21](/docs/rockchip-isp30-tuning/assets/en-p021-X383.webp)
 
 <!-- source: EN PDF p21; unit 90 -->
 
@@ -441,7 +441,7 @@ Bayer NR 属于前级降噪，强度不宜过大，否则损失清晰度。原�
 
 <!-- source: EN PDF p21; unit 93 -->
 
-![英文 PDF 原图 21](/docs/rockchip-isp30-tuning/assets/en-p021-X384.png)
+![英文 PDF 原图 21](/docs/rockchip-isp30-tuning/assets/en-p021-X384.webp)
 
 <!-- source: EN PDF p21; unit 94 -->
 
@@ -465,7 +465,7 @@ HDR 关注动态范围、亮度、清晰度与噪声、通透性、色彩及运�
 
 <!-- source: EN PDF p22; unit 99 -->
 
-![英文 PDF 原图 22](/assets/localized/figures/en/9353722e53403a6ce65d.png)
+![英文 PDF 原图 22](/assets/localized/figures/en/9353722e53403a6ce65d.webp)
 
 <!-- source: EN PDF p22; unit 100 -->
 
@@ -533,7 +533,7 @@ HDR 亮区优先短帧、暗区使用长帧。逆光人脸处于暗区，提亮�
 
 <!-- source: EN PDF p23; unit 118 -->
 
-![英文 PDF 原图 23](/docs/rockchip-isp30-tuning/assets/en-p023-X392.png)
+![英文 PDF 原图 23](/docs/rockchip-isp30-tuning/assets/en-p023-X392.webp)
 
 <!-- source: EN PDF p23; unit 119 -->
 
@@ -567,7 +567,7 @@ HDR 合成区分别使用长短帧信息。运动拖影原则上由长短帧曝�
 
 <!-- source: EN PDF p24; unit 128 -->
 
-![英文 PDF 原图 24](/docs/rockchip-isp30-tuning/assets/en-p024-X396.png)
+![英文 PDF 原图 24](/docs/rockchip-isp30-tuning/assets/en-p024-X396.webp)
 
 <!-- source: EN PDF p24; unit 129 -->
 
@@ -587,7 +587,7 @@ HDR 动态范围涉及 AE 曝光比、HDR DRC 和 Gamma。调试 DRC 前需黑�
 
 <!-- source: EN PDF p25; unit 133 -->
 
-![英文 PDF 原图 25](/docs/rockchip-isp30-tuning/assets/en-p025-X399.png)
+![英文 PDF 原图 25](/docs/rockchip-isp30-tuning/assets/en-p025-X399.webp)
 
 <!-- source: EN PDF p25; unit 134 -->
 
@@ -653,7 +653,7 @@ AE 算法比较输入亮度统计与目标亮度，计算新曝光，再自动�
 
 <!-- source: EN PDF p26; unit 150 -->
 
-![英文 PDF 原图 26](/docs/rockchip-isp30-tuning/assets/en-p026-X403.png)
+![英文 PDF 原图 26](/docs/rockchip-isp30-tuning/assets/en-p026-X403.webp)
 
 <!-- source: EN PDF p26; unit 151 -->
 
@@ -1222,7 +1222,7 @@ LinearAE
 
 <!-- source: EN PDF p36; unit 278 -->
 
-![英文 PDF 原图 36](/docs/rockchip-isp30-tuning/assets/en-p036-X449.png)
+![英文 PDF 原图 36](/docs/rockchip-isp30-tuning/assets/en-p036-X449.webp)
 
 <!-- source: EN PDF p36; unit 279 -->
 
@@ -1646,7 +1646,7 @@ DC 光圈占空比初值仅 DC 光圈有效，默认 MaxPwmValue，使 DC-iris �
 
 <!-- source: EN PDF p44; unit 372 -->
 
-![英文 PDF 原图 44](/docs/rockchip-isp30-tuning/assets/en-p044-X449.png)
+![英文 PDF 原图 44](/docs/rockchip-isp30-tuning/assets/en-p044-X449.webp)
 
 <!-- source: EN PDF p44; unit 373 -->
 
@@ -2194,7 +2194,7 @@ s5kgm1sp
 
 <!-- source: EN PDF p59; unit 480 -->
 
-![英文 PDF 原图 59](/docs/rockchip-isp30-tuning/assets/en-p059-X518.png)
+![英文 PDF 原图 59](/docs/rockchip-isp30-tuning/assets/en-p059-X518.webp)
 
 SMIA 增益寄存器接口支持粗调及 1/256 单位的小数增益。四个 Bayer 通道数字增益分别由四个参数控制；应用数字增益时，结果的 LSB(s) 应补零。表 15：数字增益示例。
 
@@ -2548,7 +2548,7 @@ AEC 测光统计模块可统计直方图及分块亮度。将画面等间隔划�
 
 <!-- source: EN PDF p68; unit 554 -->
 
-![英文 PDF 原图 68](/docs/rockchip-isp30-tuning/assets/en-p068-X550.png)
+![英文 PDF 原图 68](/docs/rockchip-isp30-tuning/assets/en-p068-X550.webp)
 
 原始 15×15 AecGridWeight 示例的可编辑转录（225 个值）。
 
@@ -2624,7 +2624,7 @@ ISP 锐化包含 SHARP 模块。
 
 <!-- source: EN PDF p69; unit 568 -->
 
-![英文 PDF 原图 69](/docs/rockchip-isp30-tuning/assets/en-p069-X556.png)
+![英文 PDF 原图 69](/docs/rockchip-isp30-tuning/assets/en-p069-X556.webp)
 
 <!-- source: EN PDF p69; unit 569 -->
 
@@ -4730,7 +4730,7 @@ Sharp 可在增强细节的同时抑制噪声，但最终仍不可避免地增�
 
 <!-- source: EN PDF p102; unit 1066 -->
 
-![英文 PDF 原图 102](/docs/rockchip-isp30-tuning/assets/en-p102-X759.png)
+![英文 PDF 原图 102](/docs/rockchip-isp30-tuning/assets/en-p102-X759.webp)
 
 <!-- source: EN PDF p102; unit 1067 -->
 
@@ -5038,7 +5038,7 @@ OECurve 由 OECurve_smooth、OECurve_offset 决定（如下图），并根据不
 
 <!-- source: EN PDF p107; unit 1131 -->
 
-![英文 PDF 原图 107](/docs/rockchip-isp30-tuning/assets/en-p107-X781.png)
+![英文 PDF 原图 107](/docs/rockchip-isp30-tuning/assets/en-p107-X781.webp)
 
 <!-- source: EN PDF p107; unit 1132 -->
 
@@ -5069,7 +5069,7 @@ OECurve 示意图
 
 <!-- source: EN PDF p108; unit 1138 -->
 
-![英文 PDF 原图 108](/docs/rockchip-isp30-tuning/assets/en-p108-X786.png)
+![英文 PDF 原图 108](/docs/rockchip-isp30-tuning/assets/en-p108-X786.webp)
 
 <!-- source: EN PDF p108; unit 1139 -->
 
@@ -5089,7 +5089,7 @@ OECurve_smooth 示意图
 
 <!-- source: EN PDF p109; unit 1143 -->
 
-![英文 PDF 原图 109](/docs/rockchip-isp30-tuning/assets/en-p109-X789.png)
+![英文 PDF 原图 109](/docs/rockchip-isp30-tuning/assets/en-p109-X789.webp)
 
 <!-- source: EN PDF p109; unit 1144 -->
 
@@ -5109,7 +5109,7 @@ OECurve_offset 示意图
 
 <!-- source: EN PDF p110; unit 1148 -->
 
-![英文 PDF 原图 110](/docs/rockchip-isp30-tuning/assets/en-p110-X793.png)
+![英文 PDF 原图 110](/docs/rockchip-isp30-tuning/assets/en-p110-X793.webp)
 
 <!-- source: EN PDF p110; unit 1149 -->
 
@@ -5144,7 +5144,7 @@ MDCurve 示意图
 
 <!-- source: EN PDF p111; unit 1156 -->
 
-![英文 PDF 原图 111](/docs/rockchip-isp30-tuning/assets/en-p111-X796.png)
+![英文 PDF 原图 111](/docs/rockchip-isp30-tuning/assets/en-p111-X796.webp)
 
 <!-- source: EN PDF p111; unit 1157 -->
 
@@ -5160,7 +5160,7 @@ MDCurve_smooth 示意图
 
 <!-- source: EN PDF p112; unit 1160 -->
 
-![英文 PDF 原图 112](/docs/rockchip-isp30-tuning/assets/en-p112-X799.png)
+![英文 PDF 原图 112](/docs/rockchip-isp30-tuning/assets/en-p112-X799.webp)
 
 <!-- source: EN PDF p112; unit 1161 -->
 
@@ -5180,7 +5180,7 @@ MDCurve_offset 示意图
 
 <!-- source: EN PDF p113; unit 1165 -->
 
-![英文 PDF 原图 113](/docs/rockchip-isp30-tuning/assets/en-p113-X793.png)
+![英文 PDF 原图 113](/docs/rockchip-isp30-tuning/assets/en-p113-X793.webp)
 
 <!-- source: EN PDF p113; unit 1166 -->
 
@@ -5733,7 +5733,7 @@ DrcGain 曲线由 DrcGain、Alpha、Clip 三个参数构成，近似形状如下
 
 <!-- source: EN PDF p121; unit 1293 -->
 
-![英文 PDF 原图 121](/docs/rockchip-isp30-tuning/assets/en-p121-X844.png)
+![英文 PDF 原图 121](/docs/rockchip-isp30-tuning/assets/en-p121-X844.webp)
 
 <!-- source: EN PDF p121; unit 1294 -->
 
@@ -5747,7 +5747,7 @@ DrcGain：
 
 DrcGain 确定最大增益倍数，受两个条件限制：
 
-![DRC 原始约束公式](/docs/rockchip-isp30-tuning/assets/en-p121-vector-drc-constraints.png)
+![DRC 原始约束公式](/docs/rockchip-isp30-tuning/assets/en-p121-vector-drc-constraints.webp)
 
 `1 <= DrcGain <= 8`
 
@@ -5767,7 +5767,7 @@ DrcGain 确定最大增益倍数，受两个条件限制：
 
 <!-- source: EN PDF p122; unit 1300 -->
 
-![英文 PDF 原图 122](/docs/rockchip-isp30-tuning/assets/en-p122-X847.png)
+![英文 PDF 原图 122](/docs/rockchip-isp30-tuning/assets/en-p122-X847.webp)
 
 <!-- source: EN PDF p122; unit 1301 -->
 
@@ -5779,7 +5779,7 @@ Alpha 确定 DrcGain 曲线斜率，下图比较 Alpha 为 0（红线）与 0.9�
 
 <!-- source: EN PDF p123; unit 1303 -->
 
-![英文 PDF 原图 123](/docs/rockchip-isp30-tuning/assets/en-p123-X850.png)
+![英文 PDF 原图 123](/docs/rockchip-isp30-tuning/assets/en-p123-X850.webp)
 
 <!-- source: EN PDF p123; unit 1304 -->
 
@@ -5793,7 +5793,7 @@ Clip：
 
 <!-- source: EN PDF p124; unit 1307 -->
 
-![英文 PDF 原图 124](/docs/rockchip-isp30-tuning/assets/en-p124-X853.png)
+![英文 PDF 原图 124](/docs/rockchip-isp30-tuning/assets/en-p124-X853.webp)
 
 <!-- source: EN PDF p124; unit 1308 -->
 
@@ -5827,11 +5827,11 @@ Stength 值越大，高光压缩后细节越好，但高光边界越容易产生
 
 <!-- source: EN PDF p125; unit 1315 -->
 
-![英文 PDF 原图 125](/docs/rockchip-isp30-tuning/assets/en-p125-X857.png)
+![英文 PDF 原图 125](/docs/rockchip-isp30-tuning/assets/en-p125-X857.webp)
 
 <!-- source: EN PDF p125; unit 1316 -->
 
-![英文 PDF 原图 125](/docs/rockchip-isp30-tuning/assets/en-p125-X858.png)
+![英文 PDF 原图 125](/docs/rockchip-isp30-tuning/assets/en-p125-X858.webp)
 
 <!-- source: EN PDF p125; unit 1317 -->
 
@@ -5885,11 +5885,11 @@ GlobalContrast：值越大，整体对比度越强（不含暗区）。下图左
 
 <!-- source: EN PDF p126; unit 1328 -->
 
-![英文 PDF 原图 126](/docs/rockchip-isp30-tuning/assets/en-p126-X863.png)
+![英文 PDF 原图 126](/docs/rockchip-isp30-tuning/assets/en-p126-X863.webp)
 
 <!-- source: EN PDF p126; unit 1329 -->
 
-![英文 PDF 原图 126](/docs/rockchip-isp30-tuning/assets/en-p126-X864.png)
+![英文 PDF 原图 126](/docs/rockchip-isp30-tuning/assets/en-p126-X864.webp)
 
 <!-- source: EN PDF p126; unit 1330 -->
 
@@ -5897,11 +5897,11 @@ LoLitContrast：值越大，暗区对比度越强。下图左侧为 0，右侧�
 
 <!-- source: EN PDF p127; unit 1331 -->
 
-![英文 PDF 原图 127](/docs/rockchip-isp30-tuning/assets/en-p127-X867.png)
+![英文 PDF 原图 127](/docs/rockchip-isp30-tuning/assets/en-p127-X867.webp)
 
 <!-- source: EN PDF p127; unit 1332 -->
 
-![英文 PDF 原图 127](/docs/rockchip-isp30-tuning/assets/en-p127-X868.png)
+![英文 PDF 原图 127](/docs/rockchip-isp30-tuning/assets/en-p127-X868.webp)
 
 <!-- source: EN PDF p127; unit 1333 -->
 
@@ -5925,11 +5925,11 @@ LoLitContrast：值越大，暗区对比度越强。下图左侧为 0，右侧�
 
 <!-- source: EN PDF p128; unit 1338 -->
 
-![英文 PDF 原图 128](/docs/rockchip-isp30-tuning/assets/en-p128-X872.png)
+![英文 PDF 原图 128](/docs/rockchip-isp30-tuning/assets/en-p128-X872.webp)
 
 <!-- source: EN PDF p128; unit 1339 -->
 
-![英文 PDF 原图 128](/docs/rockchip-isp30-tuning/assets/en-p128-X873.png)
+![英文 PDF 原图 128](/docs/rockchip-isp30-tuning/assets/en-p128-X873.webp)
 
 <!-- source: EN PDF p128; unit 1340 -->
 
@@ -5953,7 +5953,7 @@ LoLitContrast：值越大，暗区对比度越强。下图左侧为 0，右侧�
 
 <!-- source: EN PDF p129; unit 1345 -->
 
-![英文 PDF 原图 129](/docs/rockchip-isp30-tuning/assets/en-p129-X878.png)
+![英文 PDF 原图 129](/docs/rockchip-isp30-tuning/assets/en-p129-X878.webp)
 
 <!-- source: EN PDF p129; unit 1346 -->
 
@@ -6295,7 +6295,7 @@ hist_min：值越大，直方图统计值越大，整体亮度越高。
 
 <!-- source: EN PDF p135; unit 1408 -->
 
-![英文 PDF 原图 135](/docs/rockchip-isp30-tuning/assets/en-p135-X898.png)
+![英文 PDF 原图 135](/docs/rockchip-isp30-tuning/assets/en-p135-X898.webp)
 
 <!-- source: EN PDF p135; unit 1409 -->
 
@@ -6311,7 +6311,7 @@ cfg_wt 对比图
 
 <!-- source: EN PDF p136; unit 1412 -->
 
-![英文 PDF 原图 136](/docs/rockchip-isp30-tuning/assets/en-p136-X903.png)
+![英文 PDF 原图 136](/docs/rockchip-isp30-tuning/assets/en-p136-X903.webp)
 
 <!-- source: EN PDF p136; unit 1413 -->
 
@@ -6327,7 +6327,7 @@ cfg_tmax 为 0.1 时景深方向雾去除较干净，已可见部分细节；为
 
 <!-- source: EN PDF p136; unit 1416 -->
 
-![英文 PDF 原图 136](/docs/rockchip-isp30-tuning/assets/en-p136-X904.png)
+![英文 PDF 原图 136](/docs/rockchip-isp30-tuning/assets/en-p136-X904.webp)
 
 <!-- source: EN PDF p136; unit 1417 -->
 
@@ -6367,7 +6367,7 @@ cfg_tmax 对比图
 
 <!-- source: EN PDF p137; unit 1425 -->
 
-![英文 PDF 原图 137](/docs/rockchip-isp30-tuning/assets/en-p137-X908.png)
+![英文 PDF 原图 137](/docs/rockchip-isp30-tuning/assets/en-p137-X908.webp)
 
 <!-- source: EN PDF p137; unit 1426 -->
 
@@ -6379,7 +6379,7 @@ enhance_value 对比图
 
 <!-- source: EN PDF p137; unit 1428 -->
 
-![英文 PDF 原图 137](/docs/rockchip-isp30-tuning/assets/en-p137-X909.png)
+![英文 PDF 原图 137](/docs/rockchip-isp30-tuning/assets/en-p137-X909.webp)
 
 <!-- source: EN PDF p137; unit 1429 -->
 
@@ -6421,7 +6421,7 @@ cfg_gratio：与 WT 相关。原文关于 WT、Gratio、GT 的大小关系表述
 
 <!-- source: EN PDF p138; unit 1438 -->
 
-![英文 PDF 原图 138](/docs/rockchip-isp30-tuning/assets/en-p138-X913.png)
+![英文 PDF 原图 138](/docs/rockchip-isp30-tuning/assets/en-p138-X913.webp)
 
 <!-- source: EN PDF p138; unit 1439 -->
 
@@ -6441,7 +6441,7 @@ DPCC 包含 ISP DPCC 和 Sensor DPCC。
 
 <!-- source: EN PDF p138; unit 1443 -->
 
-![英文 PDF 原图 138](/docs/rockchip-isp30-tuning/assets/en-p138-X914.png)
+![英文 PDF 原图 138](/docs/rockchip-isp30-tuning/assets/en-p138-X914.webp)
 
 <!-- source: EN PDF p138; unit 1444 -->
 
@@ -6459,7 +6459,7 @@ ISP DPCC 硬件提供 RK、LC、PG、RND、RG、RO 六种坏点判定算法，�
 
 <!-- source: EN PDF p139; unit 1448 -->
 
-![英文 PDF 原图 139](/docs/rockchip-isp30-tuning/assets/en-p139-X921.png)
+![英文 PDF 原图 139](/docs/rockchip-isp30-tuning/assets/en-p139-X921.webp)
 
 <!-- source: EN PDF p139; unit 1449 -->
 
@@ -6467,7 +6467,7 @@ ISP DPCC 最多支持三个可配置方案 Set1~3，以及一个仅能开关、�
 
 <!-- source: EN PDF p139; unit 1450 -->
 
-![英文 PDF 原图 139](/assets/localized/figures/en/cd459b250334e8730729.png)
+![英文 PDF 原图 139](/assets/localized/figures/en/cd459b250334e8730729.webp)
 
 <!-- source: EN PDF p139; unit 1451 -->
 
@@ -6505,7 +6505,7 @@ Triple_leve：适用于邻域内三个或更多像素的坏点簇。启用 Set3 
 
 <!-- source: EN PDF p140; unit 1460 -->
 
-![英文 PDF 原图 140](/docs/rockchip-isp30-tuning/assets/en-p140-X929.png)
+![英文 PDF 原图 140](/docs/rockchip-isp30-tuning/assets/en-p140-X929.webp)
 
 <!-- source: EN PDF p140; unit 1461 -->
 
@@ -6680,7 +6680,7 @@ Expert_mode 的四个方案开关。
 
 <!-- source: EN PDF p143; unit 1498 -->
 
-![英文 PDF 原图 143](/docs/rockchip-isp30-tuning/assets/en-p143-X944.png)
+![英文 PDF 原图 143](/docs/rockchip-isp30-tuning/assets/en-p143-X944.webp)
 
 <!-- source: EN PDF p143; unit 1499 -->
 
@@ -7280,7 +7280,7 @@ level_single 和 level_multiple 不能超过 max_level。
 
 <!-- source: EN PDF p151; unit 1627 -->
 
-![英文 PDF 原图 151](/docs/rockchip-isp30-tuning/assets/en-p151-X977.png)
+![英文 PDF 原图 151](/docs/rockchip-isp30-tuning/assets/en-p151-X977.webp)
 
 <!-- source: EN PDF p151; unit 1628 -->
 
@@ -7393,7 +7393,7 @@ Gamma 曲线 X 轴固定为以下 49 点：
 
 <!-- source: EN PDF p153; unit 1654 -->
 
-![英文 PDF 原图 153](/docs/rockchip-isp30-tuning/assets/en-p153-X991.png)
+![英文 PDF 原图 153](/docs/rockchip-isp30-tuning/assets/en-p153-X991.webp)
 
 <!-- source: EN PDF p153; unit 1655 -->
 

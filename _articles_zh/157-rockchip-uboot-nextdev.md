@@ -453,7 +453,7 @@ U-Boot 由前级 Loader 加载到 CONFIG_SYS_TEXT_BASE 地址,初始化时会探
 
 RK linux方案的存储布局如下,Android方案除了boot/rootfs的定义跟linux平台有差异,其它基本一致,可借鉴参考。
 
-![图1：中文原稿第27页](/docs/rockchip-uboot-nextdev/assets/en-p028-figure-01.png)
+![图1：中文原稿第27页](/docs/rockchip-uboot-nextdev/assets/en-p028-figure-01.webp)
 
 *图1：中文原稿第27页*
 
@@ -1427,7 +1427,7 @@ dfu 0 $devtype $devnum
 
 其中,devtype 可以是 mmc 或 mtd,此时在 PC 上会发现一个 USB download gadget 设备,使用 Zadig 替换设备驱动,替换成功后的截图如下所示
 
-![图2：中文原稿第52页](/docs/rockchip-uboot-nextdev/assets/en-p056-figure-01.png)
+![图2：中文原稿第52页](/docs/rockchip-uboot-nextdev/assets/en-p056-figure-01.webp)
 
 *图2：中文原稿第52页*
 
@@ -1510,7 +1510,7 @@ Resetting USB to switch back to runtime mode
 
 DTO(Devcie Tree Overlay) 是 Android P 后引入且必须强制启用的功能,可让次设备树 Blob(DTBO) 叠加在已有的主设备树 Blob 上。DTO 可以维护系统芯片 SoC 设备树,并动态叠加针对特定设备的设备树,从而向树中添加节点并对现有树中的属性进行更改。主设备树 Blob(*.dtb)一般由 Vendor 厂商提供,次设备树 Blob(*.dtbo)可由 ODM/OEM 等厂商提供,最后通过 bootloader 合并后再传递给 kernel。如下图:
 
-![图3：中文原稿第55页](/docs/rockchip-uboot-nextdev/assets/en-p058-figure-01.png)
+![图3：中文原稿第55页](/docs/rockchip-uboot-nextdev/assets/en-p058-figure-01.webp)
 
 *图3：中文原稿第55页*
 
@@ -2113,13 +2113,13 @@ RK平台的U-Boot支持检测硬件上的GPIO或者ADC状态动态加载不同�
 
 目前支持 ADC 和 GPIO 两种方式确定硬件版本。ADC 参考设计RK3326-EVB/PX30-EVB 主板上有预留分压电阻,不同的电阻分压有不同的 ADC 值,这样可以确定不同硬件版本:
 
-![图4：中文原稿第70页](/docs/rockchip-uboot-nextdev/assets/en-p074-figure-01.png)
+![图4：中文原稿第70页](/docs/rockchip-uboot-nextdev/assets/en-p074-figure-01.webp)
 
 *图4：中文原稿第70页*
 
 配套使用的 MIPI 屏小板预留有另外一颗下拉电阻:
 
-![图5：中文原稿第70页](/docs/rockchip-uboot-nextdev/assets/en-p075-figure-01.png)
+![图5：中文原稿第70页](/docs/rockchip-uboot-nextdev/assets/en-p075-figure-01.webp)
 
 *图5：中文原稿第70页*
 
@@ -2228,7 +2228,7 @@ Using kernel dtb
 
 RK平台上的SD和U盘启动卡、升级卡的制作流程是完全一致的,仅需两个步骤:使用SDK目录下的工具生成 update.img。RKTools/linux/Linux_Pack_Firmware/rockdev/使用SDDiskTool 工具把update.img 烧录到SD或U盘。如图:选择可移动磁盘选择 固件升级 或者 SD启动点击 开始创建
 
-![图6：中文原稿第74页](/docs/rockchip-uboot-nextdev/assets/en-p079-figure-01.png)
+![图6：中文原稿第74页](/docs/rockchip-uboot-nextdev/assets/en-p079-figure-01.webp)
 
 *图6：中文原稿第74页*
 
@@ -6866,7 +6866,7 @@ AVB : Android Verified BootOTP &amp; efuse : One Time ProgrammableProduct RootKe
 
 10.Bob 将收到的信息摘要和新产生的信息摘要进行比较,如果一致,说明收到的信息没有被修改过。上面提及的 DES 算法可以更换其他算法,如 AES 加密算法,公私钥算法可以采用 RSA 算法,流程如下:
 
-![图7：中文原稿第186页](/assets/localized/figures/en/b1348964df2e4d566c6c.png)
+![图7：中文原稿第186页](/assets/localized/figures/en/b1348964df2e4d566c6c.webp)
 
 *图7：中文原稿第186页*
 
@@ -6931,7 +6931,7 @@ testkey_psk.pem  --output vbmeta.img
 
 最终把生成的 vbmeta.img 烧写到对应的分区,如 vbmeta 分区。通过 SecureBootTool 生成 PrivateKey.pem 和 PublicKey.pem。
 
-![图8：中文原稿第188页](/docs/rockchip-uboot-nextdev/assets/en-p198-figure-01.png)
+![图8：中文原稿第188页](/docs/rockchip-uboot-nextdev/assets/en-p198-figure-01.webp)
 
 *图8：中文原稿第188页*
 
@@ -6960,7 +6960,7 @@ fastboot oem fuse at-perm-attr
 
 整个签名流程:
 
-![图9：中文原稿第189页](/docs/rockchip-uboot-nextdev/assets/en-p199-figure-01.png)
+![图9：中文原稿第189页](/docs/rockchip-uboot-nextdev/assets/en-p199-figure-01.webp)
 
 *图9：中文原稿第189页*
 
@@ -7015,13 +7015,13 @@ fastboot oem at-unlock-vboot
 
 最后 OTP 设备解锁流程:
 
-![图10：中文原稿第191页](/assets/localized/figures/en/6ff2c3cc0736b0715d27.png)
+![图10：中文原稿第191页](/assets/localized/figures/en/6ff2c3cc0736b0715d27.webp)
 
 *图10：中文原稿第191页*
 
 最后 efuse 设备解锁流程:
 
-![图11：中文原稿第192页](/assets/localized/figures/en/cac1b8dcd78a6eebe6f7.png)
+![图11：中文原稿第192页](/assets/localized/figures/en/cac1b8dcd78a6eebe6f7.webp)
 
 *图11：中文原稿第192页*
 
@@ -7490,13 +7490,13 @@ finished. total time: 0.636s
 
 如下是windows固件烧写工具:
 
-![图12：中文原稿第203页](/docs/rockchip-uboot-nextdev/assets/en-p213-figure-01.png)
+![图12：中文原稿第203页](/docs/rockchip-uboot-nextdev/assets/en-p213-figure-01.webp)
 
 *图12：中文原稿第203页*
 
 A/B System 烧写
 
-![图13：中文原稿第204页](/docs/rockchip-uboot-nextdev/assets/en-p214-figure-01.png)
+![图13：中文原稿第204页](/docs/rockchip-uboot-nextdev/assets/en-p214-figure-01.webp)
 
 *图13：中文原稿第204页*
 
@@ -7504,7 +7504,7 @@ A/B System 烧写
 
 参⻅《Rockchip-Secure-Boot-Application-Note.md》
 
-![图14：中文原稿第205页](/docs/rockchip-uboot-nextdev/assets/en-p215-figure-01.png)
+![图14：中文原稿第205页](/docs/rockchip-uboot-nextdev/assets/en-p215-figure-01.webp)
 
 *图14：中文原稿第205页*
 
@@ -7516,7 +7516,7 @@ efuse设备校验流程:
 
 #### 6.4.11 系统校验启动
 
-![图15：中文原稿第210页](/docs/rockchip-uboot-nextdev/assets/en-p220-figure-02.png)
+![图15：中文原稿第210页](/docs/rockchip-uboot-nextdev/assets/en-p220-figure-02.webp)
 
 *图15：中文原稿第210页*
 
@@ -7620,7 +7620,7 @@ fastboot oem fuse at-rsa-perm-attr
 
 1. efuse 烧写(efuse 工具目前只有 windows 版本),选择特定的 loader,选择对应的设备,点击启动烧写。
 
-![图16：中文原稿第213页](/assets/localized/figures/en/f8b8688f7278799a58ac.png)
+![图16：中文原稿第213页](/assets/localized/figures/en/f8b8688f7278799a58ac.webp)
 
 *图16：中文原稿第213页*
 
@@ -7776,13 +7776,13 @@ SD 卡作为各种不同功能的卡,会在 sd 卡内做一些标志。在 SD �
 
 SD 卡的 boot 流程可分为 pre-loader 启动流程与 uboot 启动流程,这两个流程都需要加载检测 SD 卡及 SD 卡内 IDBBlock 内 Startup Flag 标志,并且会依据这些标志执行不同的功能。流程如下:
 
-![图17：中文原稿第219页](/assets/localized/figures/en/ccf38edba5f60e5e1241.png)
+![图17：中文原稿第219页](/assets/localized/figures/en/ccf38edba5f60e5e1241.webp)
 
 *图17：中文原稿第219页*
 
 ##### 6.5.4.1 pre-loader 启动
 
-![图18：中文原稿第220页](/assets/localized/figures/en/789c5045b14de5d43b7b.png)
+![图18：中文原稿第220页](/assets/localized/figures/en/789c5045b14de5d43b7b.webp)
 
 *图18：中文原稿第220页*
 
@@ -7790,11 +7790,11 @@ maskrom 首先先找到一份可用的 miniloader 固件(可以从 TRM 确定 Ma
 
 ##### 6.5.4.2 U-Boot 启动
 
-![U-Boot启动流程：中文原稿第222页（跨页图）](/docs/rockchip-uboot-nextdev/assets/en-p232-uboot-flow-vector.png)
+![U-Boot启动流程：中文原稿第222页（跨页图）](/docs/rockchip-uboot-nextdev/assets/en-p232-uboot-flow-vector.webp)
 
 *U-Boot启动流程：中文原稿第222页（跨页图）*
 
-![U-Boot启动流程：中文原稿第223页（跨页图）](/docs/rockchip-uboot-nextdev/assets/en-p233-uboot-flow-vector.png)
+![U-Boot启动流程：中文原稿第223页（跨页图）](/docs/rockchip-uboot-nextdev/assets/en-p233-uboot-flow-vector.webp)
 
 *U-Boot启动流程：中文原稿第223页（跨页图）*
 

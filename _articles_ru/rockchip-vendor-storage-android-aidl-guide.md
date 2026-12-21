@@ -26,8 +26,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Справочник по платформе
-image: /assets/engineering-guides-20261117/vendor-storage-en.png
-social_image: /assets/engineering-guides-20261117/vendor-storage-en.png
+image: /assets/engineering-guides-20261117/vendor-storage-en.webp
+social_image: /assets/engineering-guides-20261117/vendor-storage-en.webp
 social_image_alt: 'VendorStorage: определить путь данных'
 ---
 

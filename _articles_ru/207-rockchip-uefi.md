@@ -86,7 +86,7 @@ $cp kernel/arch/arm64/boot/dts/rockchip/rk3588-evb1-lp4-v10-linux.dtb uefi/edk2-
 
 #### Загрузка с eMMC
 
-![Окно прошивки английского оригинала](/docs/rockchip-uefi/assets/en-p005-figure-01.png)
+![Окно прошивки английского оригинала](/docs/rockchip-uefi/assets/en-p005-figure-01.webp)
 
 Для eMMC нужен parameter-файл, поэтому необходимо записать как минимум три файла:
 
@@ -116,7 +116,7 @@ uuid:boot=7A3F0000-0000-446A-8000-702F00006273
 
 #### Загрузка с SPI Nor Flash
 
-![Окно прошивки английского оригинала](/docs/rockchip-uefi/assets/en-p006-figure-01.png)
+![Окно прошивки английского оригинала](/docs/rockchip-uefi/assets/en-p006-figure-01.webp)
 
 Для SPI Nor Flash parameter-файл, в отличие от eMMC, не нужен:
 

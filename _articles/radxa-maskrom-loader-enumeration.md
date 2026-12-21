@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Maskrom and Loader are in different stages, and the status in the host tool is more judgmental than "the board light is on". When dealing with your own ROCK 5B, record the current situation and the data you want to retain before choosing the official recovery process.
@@ -33,7 +33,7 @@ Record the silk screen on the board, photos of the data port used, host tool ver
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B Official Maskrom Recovery Instructions](https://docs.radxa.com/en/rock5/rock5b/low-level-dev/install-os/rkdevtool_maskrom)

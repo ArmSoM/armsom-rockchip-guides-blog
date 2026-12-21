@@ -35,7 +35,7 @@ translation_method: machine-assisted; editorial review pending
 
 図1は、Linux 4.19 で UVC のデータフローを示します。 左側はUSBデバイスUVCモジュールとカーネルコードパスを識別します。右側はUSBホストの同等物を示しています。 USBデバイス側のトラブルシューティングに問題が起きている。 その方法は、Rockchip Linux 4.19に基づいており、すべてのカーネルバージョンに適用されず、UVCアプリケーショントラブルシューティングをカバーしていません。
 
-![中国産の原料からの技術図](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p004-figure-01.png)
+![中国産の原料からの技術図](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p004-figure-01.webp)
 
 図1. Linux 4.19 UVC通信フロー
 
@@ -45,7 +45,7 @@ translation_method: machine-assisted; editorial review pending
 
 USBプロトコルアナライザは、パケットとプロトコル解析のリアルタイムでバストラフィックをキャプチャします。 図2は、一般的なUSB 2.0接続を示しています。USBデバイスとホスト間でのアナライザーを差し込み、コンピュータ上で解析ソフトウェアをインストールします。 障害がデバイスやホスト側で発生しているかどうかを判断するための最も直接かつ効果的な方法です。
 
-![中国産の原料からの技術図](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p005-figure-01.png)
+![中国産の原料からの技術図](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p005-figure-01.webp)
 
 図2. USBの検光子の関係。 アナライザは、これらの一般的なUVCの問題を調査するのに役立ちます。
 
@@ -273,7 +273,7 @@ streaming  streaming_interval  streaming_maxpacket
 
 2. プローブ制御/コミット制御による帯域幅の交渉が適切でない。 プレビュー、ホスト、デバイスの前に、図3に示すように帯域幅[6]を交渉します。
 
-![中国産の原料からの技術図](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p012-figure-01.png)
+![中国産の原料からの技術図](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p012-figure-01.webp)
 
 図3. UVCパラメータ交渉。 (1) ホストは、目的の設定(PROBE)を送信します。 (2) デバイスは、その機能と返信(PROBE)に調整します。 (3) ホストはCOMMITでそれらを受け入れます。 (4) デバイスセットの形式、解像度、および、および、約束された値から帯域幅を設定します。
 

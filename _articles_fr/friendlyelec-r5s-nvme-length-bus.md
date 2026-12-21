@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Lors de l'ajout de stockage à NanoPi R5S, vérifiez d'abord la version révisée correspondante de la carte du protocole de slot, la taille prise en charge et la position fixe, puis vérifiez les informations matérielles du disque. Le passage à ArmSoM nécessite également une révision.
@@ -33,7 +33,7 @@ Exécutez des charges de lecture et d'écriture typiques dans le châssis final 
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Manuel FriendlyELEC NanoPi R5S](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R5S)

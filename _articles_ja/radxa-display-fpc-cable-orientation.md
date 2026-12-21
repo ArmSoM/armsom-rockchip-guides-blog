@@ -14,7 +14,7 @@ tags:
 - Radxa
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 ROCK 5 シリーズと ArmSoM キャリア ボードにはそれぞれインターフェイス定義があります。交換用スクリーンを購入する前に、まずコネクタとケーブルの両端の接触方向からピン 1 がどのようにパネルに到達するかを推測してください。
@@ -33,7 +33,7 @@ ROCK 5 シリーズと ArmSoM キャリア ボードにはそれぞれインタ�
 
 ## ボードの技術資料
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-cm5) · [CM5 · 製品ページ](https://www.armsom.org/cm5)
 - [Radxa ROCK 5B シリーズ ハードウェア インターフェイス](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

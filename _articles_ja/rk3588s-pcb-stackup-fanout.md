@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/074630295292d5e11b94.png
+image: /assets/localized/figures/en/074630295292d5e11b94.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -50,15 +50,15 @@ RK3588Sガイドは10層と8層の2次HDIを提示します。RK3588 8層の貫�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588Sの積み重ねおよびfanout:HDIは穴を通る/3-1をversus](/assets/localized/figures/en/074630295292d5e11b94.png)](/assets/localized/figures/en/074630295292d5e11b94.png)
+[![RK3588Sの積み重ねおよびfanout:HDIは穴を通る/3-1をversus](/assets/localized/figures/en/074630295292d5e11b94.webp)](/assets/localized/figures/en/074630295292d5e11b94.webp)
 
 中国語オリジナル・PDF 147・3-1
 
-[![RK3588Sの積み重ねおよびfanout:HDIは穴を通る・ 3-3をversus](/assets/rk3588s-hardware-series/rk3588s-cn-p148.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p148.png)
+[![RK3588Sの積み重ねおよびfanout:HDIは穴を通る・ 3-3をversus](/assets/rk3588s-hardware-series/rk3588s-cn-p148.webp)](/assets/rk3588s-hardware-series/rk3588s-cn-p148.webp)
 
 中国語オリジナル・PDF 148・3-3
 
-[![RK3588Sの積み重ねおよびfanout:HDIは穴を通る・3-5をversus](/assets/localized/figures/en/44a0956bdd4eb8b7772a.png)](/assets/localized/figures/en/44a0956bdd4eb8b7772a.png)
+[![RK3588Sの積み重ねおよびfanout:HDIは穴を通る・3-5をversus](/assets/localized/figures/en/44a0956bdd4eb8b7772a.webp)](/assets/localized/figures/en/44a0956bdd4eb8b7772a.webp)
 
 中国語オリジナル・PDF 149・3-5
 

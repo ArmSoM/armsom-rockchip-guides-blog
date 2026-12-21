@@ -56,11 +56,11 @@ excerpt: "Rockchip DRM V5.9.0 完整技术参考：U-Boot 与内核显示驱动�
 
 整个显示系统的硬件框架如下图所示：
 
-![原图: 1. Rockchip 平台显示子系统（DSS） 概述; PDF p. 7](/docs/rockchip-drm-display-driver/assets/en-p7-X148.png)
+![原图: 1. Rockchip 平台显示子系统（DSS） 概述; PDF p. 7](/docs/rockchip-drm-display-driver/assets/en-p7-X148.webp)
 
 VOP 1.0 显示子系统架构
 
-![原图: 1. Rockchip 平台显示子系统（DSS） 概述; PDF p. 7](/docs/rockchip-drm-display-driver/assets/en-p7-X150.png)
+![原图: 1. Rockchip 平台显示子系统（DSS） 概述; PDF p. 7](/docs/rockchip-drm-display-driver/assets/en-p7-X150.webp)
 
 VOP 2.0 显示子系统架构
 
@@ -108,11 +108,11 @@ Rockchip 平台从 Linux 4.4 内核开始，显示驱动全部切到 DRM 显示�
 
 ### 2.2 显示通路
 
-![原图: 2.2 显示通路; PDF p. 9](/docs/rockchip-drm-display-driver/assets/en-p9-X162.png)
+![原图: 2.2 显示通路; PDF p. 9](/docs/rockchip-drm-display-driver/assets/en-p9-X162.webp)
 
 ### 2.3 DRM 驱动和 libdrm 的交互过程
 
-![原图: 2.3 DRM 驱动和 libdrm 的交互过程; PDF p. 9](/docs/rockchip-drm-display-driver/assets/en-p10-X166.png)
+![原图: 2.3 DRM 驱动和 libdrm 的交互过程; PDF p. 9](/docs/rockchip-drm-display-driver/assets/en-p10-X166.webp)
 
 ## 3. 软件驱动
 
@@ -122,11 +122,11 @@ Rockchip 平台从 Linux 4.4 内核开始，显示驱动全部切到 DRM 显示�
 
 在 Rockchip 平台上，开机 logo 一般分为两个阶段：显示 U-Boot logo 和 显示 Kernel logo。
 
-![原图: 3.1 U-Boot 驱动; PDF p. 10](/docs/rockchip-drm-display-driver/assets/en-p10-X167.png)
+![原图: 3.1 U-Boot 驱动; PDF p. 10](/docs/rockchip-drm-display-driver/assets/en-p10-X167.webp)
 
 默认 U-Boot logo
 
-![原图: 3.1 U-Boot 驱动; PDF p. 10](/docs/rockchip-drm-display-driver/assets/en-p11-X173.png)
+![原图: 3.1 U-Boot 驱动; PDF p. 10](/docs/rockchip-drm-display-driver/assets/en-p11-X173.webp)
 
 默认 Kernel logo
 
@@ -199,7 +199,7 @@ logo 默认是居中（center）显示，如果需要全屏显示，修改对应
 
 比如需要把 DSI0 上输出的 logo 全屏显示，则修改 route_dis0 的 logo,mode 属性为 “fullscreen”。
 
-![原图: 3.1.4 Logo Display 应用说明; PDF p. 12](/docs/rockchip-drm-display-driver/assets/en-p13-X187.png)
+![原图: 3.1.4 Logo Display 应用说明; PDF p. 12](/docs/rockchip-drm-display-driver/assets/en-p13-X187.webp)
 
 3\. logo 图片要求
 
@@ -474,13 +474,13 @@ rockchip-drm display-subsystem: failed to show loader logo
 
 在 dts 文件中，找到 chosen 节点，在 bootargs 末尾加上 clk_ignore_unused：如 bootargs = "xxxx clk_ignore_unused”；
 
-![原图: 3.1.6 分析 U-Boot logo 过渡到 Linux Kernel logo 过程中出现的闪屏或者无法显示的问题; PDF p. 16](/docs/rockchip-drm-display-driver/assets/en-p18-X212.png)
+![原图: 3.1.6 分析 U-Boot logo 过渡到 Linux Kernel logo 过程中出现的闪屏或者无法显示的问题; PDF p. 16](/docs/rockchip-drm-display-driver/assets/en-p18-X212.webp)
 
 5\. U-Boot logo 图片和 kernel logo 图片大小不一致
 
 rockchip 平台有要求 U-Boot logo 和 kernel logo 的图片分辨率大小一样，如果出现 U-Boot logo 显示正常，到内核阶段显示异常，可以确认下 kernel 目录下 logo.bmp 和 logo_kernel.bmp 分辨率是否一致；
 
-![原图: 3.1.6 分析 U-Boot logo 过渡到 Linux Kernel logo 过程中出现的闪屏或者无法显示的问题; PDF p. 16](/docs/rockchip-drm-display-driver/assets/en-p18-X213.png)
+![原图: 3.1.6 分析 U-Boot logo 过渡到 Linux Kernel logo 过程中出现的闪屏或者无法显示的问题; PDF p. 16](/docs/rockchip-drm-display-driver/assets/en-p18-X213.webp)
 
 6\. 内核初始化过程一些电源 GPIO 被重新初始化
 
@@ -525,7 +525,7 @@ drivers/phy/rockchip/
 
 #### 3.2.3 驱动加载流程
 
-![原图: 3.2.3 驱动加载流程; PDF p. 18](/docs/rockchip-drm-display-driver/assets/en-p20-X221.png)
+![原图: 3.2.3 驱动加载流程; PDF p. 18](/docs/rockchip-drm-display-driver/assets/en-p20-X221.webp)
 
 需要注意的是，DRM 驱动是一系列显示相关模块的驱动的结合，他包含了 backlight、panel、rgb、lvds、dsi、edp、lvds、hdmi、vop等等显示通路上的依赖模块。只有这些相互依赖的模块都加载起来，整个 drm 系统才能启动成功。
 
@@ -742,7 +742,7 @@ vop_out: ports {
 
 该节点描述 VOP 硬件资源，控制着 vop 驱动的加载 rockchip_drm_vop.c/rockchip_drm_vop2.c ， 它描述了如下的显示通路连接关系：
 
-![原图: 3.2.4.1 基础配置; PDF p. 22](/docs/rockchip-drm-display-driver/assets/en-p25-X236.png)
+![原图: 3.2.4.1 基础配置; PDF p. 22](/docs/rockchip-drm-display-driver/assets/en-p25-X236.webp)
 
 vop_out: ports 节点描述 VOP 的输出通道，vp0/1/2 对应 VOP 上 Video Port0/1/2 三个独立的输出通路。
 
@@ -1204,31 +1204,31 @@ Note:
 
 #### 4.3.1 RK3528 VP 和各显示接口的连接关系
 
-![原图: 4.3.1 RK3528 VP 和各显示接口的连接关系; PDF p. 33](/docs/rockchip-drm-display-driver/assets/en-p36-X280.png)
+![原图: 4.3.1 RK3528 VP 和各显示接口的连接关系; PDF p. 33](/docs/rockchip-drm-display-driver/assets/en-p36-X280.webp)
 
 其中， VP0 的 4K 分辨率为 4096x2304 ，VP1 的 576i 分辨率为 720x576 ，更详细的内容请参考 《Rockchip RK3528 datasheet》Display Interface 和 Video Output Processor 章节。
 
 #### 4.3.2 RK3562 VP 和各显示接口的连接关系
 
-![原图: 4.3.2 RK3562 VP 和各显示接口的连接关系; PDF p. 33](/docs/rockchip-drm-display-driver/assets/en-p37-X285.png)
+![原图: 4.3.2 RK3562 VP 和各显示接口的连接关系; PDF p. 33](/docs/rockchip-drm-display-driver/assets/en-p37-X285.webp)
 
 其中， VP0 的 2K 分辨率为 2048x1080 ，更详细的内容请参考 《Rockchip RK3562 datasheet》 Display Interface 和 Video OutputProcessor 章节。
 
 #### 4.3.3 RK3568 VP 和各显示接口的连接关系
 
-![原图: 4.3.3 RK3568 VP 和各显示接口的连接关系; PDF p. 34](/docs/rockchip-drm-display-driver/assets/en-p37-X236.png)
+![原图: 4.3.3 RK3568 VP 和各显示接口的连接关系; PDF p. 34](/docs/rockchip-drm-display-driver/assets/en-p37-X236.webp)
 
 更详细的内容请参考 《Rockchip RK3568 datasheet》 Display Interface 和 Video Output Processor 章节。
 
 #### 4.3.4 RK3576 VP 和各显示接口的连接关系
 
-![原图: 4.3.4 RK3576 VP 和各显示接口的连接关系; PDF p. 34](/docs/rockchip-drm-display-driver/assets/en-p38-X290.png)
+![原图: 4.3.4 RK3576 VP 和各显示接口的连接关系; PDF p. 34](/docs/rockchip-drm-display-driver/assets/en-p38-X290.webp)
 
 需要注意的是，上图 VP1 的 2K 对应的分辨率是2560x1600，更详细的内容请参考 《Rockchip RK3576 datasheet》 Display Interface 和Video Output Processor 章节。
 
 #### 4.3.5 RK3588 VP 和各显示接口的连接关系
 
-![原图: 4.3.5 RK3588 VP 和各显示接口的连接关系; PDF p. 35](/docs/rockchip-drm-display-driver/assets/en-p38-X291.png)
+![原图: 4.3.5 RK3588 VP 和各显示接口的连接关系; PDF p. 35](/docs/rockchip-drm-display-driver/assets/en-p38-X291.webp)
 
 需要注意的是，RK3588 的 HDMI 和 DP 支持 8K 输出，但是在 8K 输出模式下，一个显示接口需要同时占用 VP0 和 VP1 。所以如果产品上需要支持 8K 显示输出，VP1 上要注意不要连接其他显示接口。
 
@@ -1291,7 +1291,7 @@ RK3399 有两个 VOP，分别是 VOPB[VOP0] 和 VOPL[VOP1]，两个 VOP 可以�
 
 RK3528 有 2 个 Video Port, Video Port 的 dclk tree 如下图所示：
 
-![原图: 4.5.2.1 RK3528 DCLK 概述; PDF p. 37](/docs/rockchip-drm-display-driver/assets/en-p40-X305.png)
+![原图: 4.5.2.1 RK3528 DCLK 概述; PDF p. 37](/docs/rockchip-drm-display-driver/assets/en-p40-X305.webp)
 
 对于 Video Port0 上的 dclk，可以指定 hdmi_phy_pll 或者 dclk_vp0_src 作为其 parent clock。对于 dclk_vp0_src，可以指定 CPLL， GPLL中的一个作为其 parent clock。
 
@@ -1315,7 +1315,7 @@ CPLL，GPLL 具有以下特点：
 
 RK3562 只有 1 个 Video Port, Video Port 的 dclk tree 如下图所示：
 
-![原图: 4.5.3.1 RK3562 DCLK 概述; PDF p. 37](/docs/rockchip-drm-display-driver/assets/en-p41-X310.png)
+![原图: 4.5.3.1 RK3562 DCLK 概述; PDF p. 37](/docs/rockchip-drm-display-driver/assets/en-p41-X310.webp)
 
 dclk 可以指定 VPLL，GPLL，APLL 中的一个作为其 parent clock。HPLL 当前分配给 audio 进行独占使用， VOP 不可使用。
 
@@ -1341,7 +1341,7 @@ GPLL，APLL 具有以下特点：
 
 RK3568 有 3 个 Video Port, 每个 Video Port 的 dclk tree 如下图所示：
 
-![原图: 4.5.4.1 RK3568 DCLK 概述; PDF p. 38](/docs/rockchip-drm-display-driver/assets/en-p41-X311.png)
+![原图: 4.5.4.1 RK3568 DCLK 概述; PDF p. 38](/docs/rockchip-drm-display-driver/assets/en-p41-X311.webp)
 
 对于所有 Video Port 上的 dclk ，均可以指定 VPLL，GPLL，CPLL，HPLL 中的一个作为其 parent clock。
 
@@ -1370,7 +1370,7 @@ GPLL，CPLL 具有以下特点：
 
 RK3576 有 3 个 Video Port, 每个 Video Port 的 dclk tree 如下图所示：
 
-![原图: 4.5.5.1 RK3576 DCLK 概述; PDF p. 39](/docs/rockchip-drm-display-driver/assets/en-p42-X318.png)
+![原图: 4.5.5.1 RK3576 DCLK 概述; PDF p. 39](/docs/rockchip-drm-display-driver/assets/en-p42-X318.webp)
 
 对于所有 Video Port 上的 dclk ，可以指定 hdmi_phy_pll 或者 dclk_vpx_src0/1/2 作为其 parent clock。 对于 dclk_vpx_src0/1/2，可以指定 VPLL， CPLL， GPLL， BPLL， LPLL 中的一个作为其 parent clock。
 
@@ -1403,7 +1403,7 @@ dclk_vp0/1/ 默认与 GPLL 绑定
 
 各个 Video Port 的默认 parent clock 的绑定关系如下：
 
-![原图: 4.5.5.1 RK3576 DCLK 概述; PDF p. 39](/docs/rockchip-drm-display-driver/assets/en-p43-X323.png)
+![原图: 4.5.5.1 RK3576 DCLK 概述; PDF p. 39](/docs/rockchip-drm-display-driver/assets/en-p43-X323.webp)
 
 hdmi_phy_pll 的特点如下：
 
@@ -1689,7 +1689,7 @@ dts 配置如下：
 
 RK3588 有 4 个 Video Port, 每个 Video Port 的 dclk tree 如下图所示：
 
-![原图: 4.5.6.1 RK3588 DCLK 概述; PDF p. 45](/docs/rockchip-drm-display-driver/assets/en-p48-X338.png)
+![原图: 4.5.6.1 RK3588 DCLK 概述; PDF p. 45](/docs/rockchip-drm-display-driver/assets/en-p48-X338.webp)
 
 对于 dclk_vp0/1/2， 可以指定 hdmi_phy0_pll, hdmi_phy1_pll, dclk_vpx_src0/1/2 中的一个作为其 parent clock, 对 dclk_vpx_src0/1/2，可以指定
 
@@ -1724,7 +1724,7 @@ CPLL, GPLL, AUPLL 的特点如下：
 
 各个 Video Port 的默认 parent clock 的绑定关系如下：
 
-![原图: 4.5.6.1 RK3588 DCLK 概述; PDF p. 46](/docs/rockchip-drm-display-driver/assets/en-p49-X343.png)
+![原图: 4.5.6.1 RK3588 DCLK 概述; PDF p. 46](/docs/rockchip-drm-display-driver/assets/en-p49-X343.webp)
 
 hdmi_phy0_pll, hdmi_phy1_pll 的特点如下：
 
@@ -2195,7 +2195,7 @@ kernel 6.1 及以上版本 dts 配置如下：
 
 VOP2 的 Connector-mirror 技术支持一个 Video Port 同时驱动多路显示接口，输出相同的显示时序并显示相同的内容。
 
-![原图: 5.1 Connector-mirror; PDF p. 54](/docs/rockchip-drm-display-driver/assets/en-p58-X366.png)
+![原图: 5.1 Connector-mirror; PDF p. 54](/docs/rockchip-drm-display-driver/assets/en-p58-X366.webp)
 
 如图所示，在 RK3588 上，通过 connector-mirror 技术，把两路 HDMI/eDP 连接在 VP0 上，把两路 DP 连接在 VP1 上，把两路 MIPI DSI连接在 VP2 上，VP3 通过 BT656，BT1120 可以同时输出 7 路，四组独立的显示输出，其中每一组（同一个 VIdeo Port 上的两个显示接口）输出的显示时序相同，且显示内容相同。
 
@@ -2242,7 +2242,7 @@ VOP2 的 Connector-mirror 技术支持一个 Video Port 同时驱动多路显示
 
 VOP2 提供的 Connector-split 功能是一种类似 mipi 双通道模式的技术，可以让一路 Video Port 输出按照水平方向平分成左右两路，同时驱动两个显示接口，显示时序相同，内容独立的画面。
 
-![原图: 5.2 Connector-split; PDF p. 55](/docs/rockchip-drm-display-driver/assets/en-p60-X374.png)
+![原图: 5.2 Connector-split; PDF p. 55](/docs/rockchip-drm-display-driver/assets/en-p60-X374.webp)
 
 如上图所示，如果在 VP0 上开启 split 模式，则 VP0 的输出可以同时驱动两个显示接口(HDMI0/1、eDP0/1 或者其他能与 VP0 连接的显示接口)，两个显示接口上显示的内容为 VP0 输出的内容水平方向左右平分，比如 VP0 以 3840x1080 的分辨率输出，则两个显示接口各显示1920x1080 的输出。
 
@@ -2360,27 +2360,27 @@ VOP2 提供的 Connector-split 功能是一种类似 mipi 双通道模式的技�
 
 2\. 对于 SOC 支持 24bit RGB 输出的硬件连接方式
 
-![原图: 6.1.1 VOP 1.0 RGB 接口硬件连接方式; PDF p. 58](/docs/rockchip-drm-display-driver/assets/en-p62-X379.png)
+![原图: 6.1.1 VOP 1.0 RGB 接口硬件连接方式; PDF p. 58](/docs/rockchip-drm-display-driver/assets/en-p62-X379.webp)
 
 3\. 对于 SOC 支持 18bit RGB 输出的硬件连接方式
 
-![原图: 6.1.1 VOP 1.0 RGB 接口硬件连接方式; PDF p. 58](/docs/rockchip-drm-display-driver/assets/en-p63-X385.png)
+![原图: 6.1.1 VOP 1.0 RGB 接口硬件连接方式; PDF p. 58](/docs/rockchip-drm-display-driver/assets/en-p63-X385.webp)
 
 4\. 对于 VOP 1.0 中 MCU 接口 DATA 线连接方式和 RGB parallel 的连接方式一致，需要注意的是，RGB parallel 中的 4 个 时钟信号复用成 MCU 接口的控制信号，以下是具体的对应关系：
 
-![原图: 6.1.1 VOP 1.0 RGB 接口硬件连接方式; PDF p. 58](/docs/rockchip-drm-display-driver/assets/en-p63-X386.png)
+![原图: 6.1.1 VOP 1.0 RGB 接口硬件连接方式; PDF p. 58](/docs/rockchip-drm-display-driver/assets/en-p63-X386.webp)
 
 #### 6.1.2 VOP 2.0 及之后的版本 RGB 接口硬件连接方式
 
-![原图: 6.1.2 VOP 2.0 及之后的版本 RGB 接口硬件连接方式; PDF p. 59](/docs/rockchip-drm-display-driver/assets/en-p64-X389.png)
+![原图: 6.1.2 VOP 2.0 及之后的版本 RGB 接口硬件连接方式; PDF p. 59](/docs/rockchip-drm-display-driver/assets/en-p64-X389.webp)
 
 #### 6.1.3 不同 display mode index 对应的软件配置
 
-![原图: 6.1.3 不同 display mode index 对应的软件配置; PDF p. 59](/docs/rockchip-drm-display-driver/assets/en-p64-X390.png)
+![原图: 6.1.3 不同 display mode index 对应的软件配置; PDF p. 59](/docs/rockchip-drm-display-driver/assets/en-p64-X390.webp)
 
 #### 6.1.4 BT.656 和 BT.1120 的硬件连接方式
 
-![原图: 6.1.4 BT.656 和 BT.1120 的硬件连接方式; PDF p. 59](/docs/rockchip-drm-display-driver/assets/en-p64-X391.png)
+![原图: 6.1.4 BT.656 和 BT.1120 的硬件连接方式; PDF p. 59](/docs/rockchip-drm-display-driver/assets/en-p64-X391.webp)
 
 根据接收端的 Y/U/V 处理顺序不同，如果出现显示颜色不对，还可以在 DTS 中调整不同的 bus_format 来适配，BT.656 和 BT.1120 分别有以下四种配置：
 
@@ -2410,27 +2410,27 @@ MEDIA_BUS_FMT 的定义可以参考：
 
 ### 6.2 LVDS Data Mapping
 
-![原图: 6.2 LVDS Data Mapping; PDF p. 60](/docs/rockchip-drm-display-driver/assets/en-p65-X397.png)
+![原图: 6.2 LVDS Data Mapping; PDF p. 60](/docs/rockchip-drm-display-driver/assets/en-p65-X397.webp)
 
 ## 7. 扫描时序说明
 
 ### 7.1 常见的扫描时序图
 
-![原图: 7.1 常见的扫描时序图; PDF p. 61](/docs/rockchip-drm-display-driver/assets/en-p66-X403.png)
+![原图: 7.1 常见的扫描时序图; PDF p. 61](/docs/rockchip-drm-display-driver/assets/en-p66-X403.webp)
 
 ### 7.2 DRM 对扫描时序的定义
 
-![原图: 7.2 DRM 对扫描时序的定义; PDF p. 61](/docs/rockchip-drm-display-driver/assets/en-p66-X405.png)
+![原图: 7.2 DRM 对扫描时序的定义; PDF p. 61](/docs/rockchip-drm-display-driver/assets/en-p66-X405.webp)
 
 ### 7.3 软件配置的对应关系和转换
 
-![原图: 7.3 软件配置的对应关系和转换; PDF p. 62](/docs/rockchip-drm-display-driver/assets/en-p67-X409.png)
+![原图: 7.3 软件配置的对应关系和转换; PDF p. 62](/docs/rockchip-drm-display-driver/assets/en-p67-X409.webp)
 
-![原图: 7.3 软件配置的对应关系和转换; PDF p. 62](/docs/rockchip-drm-display-driver/assets/en-p67-X411.png)
+![原图: 7.3 软件配置的对应关系和转换; PDF p. 62](/docs/rockchip-drm-display-driver/assets/en-p67-X411.webp)
 
 ### 7.4 查看当前配置的时序
 
-![原图: 7.4 查看当前配置的时序; PDF p. 62](/docs/rockchip-drm-display-driver/assets/en-p67-X412.png)
+![原图: 7.4 查看当前配置的时序; PDF p. 62](/docs/rockchip-drm-display-driver/assets/en-p67-X412.webp)
 
 ## 8. 带宽的计算方法
 
@@ -2438,7 +2438,7 @@ MEDIA_BUS_FMT 的定义可以参考：
 
 以 1080P ARGB 格式的图像数据为例：
 
-![原图: 8.1 图像的带宽; PDF p. 63](/docs/rockchip-drm-display-driver/assets/en-p68-X418.png)
+![原图: 8.1 图像的带宽; PDF p. 63](/docs/rockchip-drm-display-driver/assets/en-p68-X418.webp)
 
 ARGB 格式一个像素占用的内存大小：4 Byte
 
@@ -2448,7 +2448,7 @@ ARGB 格式一个像素占用的内存大小：4 Byte
 
 如果数据格式改成 YUV420SP(NV12):
 
-![原图: 8.1 图像的带宽; PDF p. 63](/docs/rockchip-drm-display-driver/assets/en-p68-X419.png)
+![原图: 8.1 图像的带宽; PDF p. 63](/docs/rockchip-drm-display-driver/assets/en-p68-X419.webp)
 
 NV12 格式一个像素占用的内存大小：1.5 Byte
 
@@ -2458,7 +2458,7 @@ NV12 格式一个像素占用的内存大小：1.5 Byte
 
 ### 8.2 显示接口的带宽
 
-![原图: 8.2 显示接口的带宽; PDF p. 63](/docs/rockchip-drm-display-driver/assets/en-p68-X420.png)
+![原图: 8.2 显示接口的带宽; PDF p. 63](/docs/rockchip-drm-display-driver/assets/en-p68-X420.webp)
 
 以上面这张图配置的时序为例，当前这个时序下，按 60 帧刷新需要的 dclk 是：131994240 hz，dts 实际按取整 132000000 hz 配置：
 
@@ -2494,7 +2494,7 @@ x8(bpc)：是每一个分量的位深是 8bit；
 cat /sys/kernel/debug/dri/0/summary
 ```
 
-![原图: 9.1.1 使用命令; PDF p. 65](/docs/rockchip-drm-display-driver/assets/en-p70-X431.png)
+![原图: 9.1.1 使用命令; PDF p. 65](/docs/rockchip-drm-display-driver/assets/en-p70-X431.webp)
 
 需要注意的是该命令依赖内核的 debugfs 功能，如果内核没有开启 debugfs 功能或者系统没有挂载 debugfs 节点，需要确保内核打开CONFIG_DEBUG_FS 选项，并通过如下命令手动挂载：
 
@@ -2512,13 +2512,13 @@ mount -t debugfs none /sys/kernel/debug
 
 4\. 蓝色部分是 VOP 图层信息，第一个显示设备打开 win0 图层，大小为 1536x2048 格式为 XRGB 第二个显示设备打开 win0 图层，大小 1280x720 格式为 XRGB， src 和 dst 表示源数据和显示的大小和位置，如果 src 和 dst 的大小不一致，VOP 会进行缩放处理，如下图所示:
 
-![原图: 9.1.2 参数说明; PDF p. 66](/docs/rockchip-drm-display-driver/assets/en-p71-X437.png)
+![原图: 9.1.2 参数说明; PDF p. 66](/docs/rockchip-drm-display-driver/assets/en-p71-X437.webp)
 
 5\. 橙色部分为 VOP HDR、CSC 的一些状态信息；SDR 表示应用送下来的是 SDR 格式的数据，如果是 HDR 格式的数据，会看到 HDR的关键字。
 
 6\. VOP2 平台的 summary 信息基本和之前平台的一致，只是把之前 VOP 改成了 Video Port，图层名字从原来的 winx， 变成了Cluster-winx 或者 Esmart-winx:
 
-![原图: 9.1.2 参数说明; PDF p. 66](/docs/rockchip-drm-display-driver/assets/en-p71-X438.png)
+![原图: 9.1.2 参数说明; PDF p. 66](/docs/rockchip-drm-display-driver/assets/en-p71-X438.webp)
 
 7\. 每个图层下边有一个 format 属性，他可能是 AB24、XR24、NV12 之类的标准 fourcc 值，表示的是这个图层所显示的 framebuffer中数据的格式，具体的含义可以参考 [drm fourcc](https://elixir.bootlin.com/linux/latest/source/include/uapi/drm/drm_fourcc.h)。
 
@@ -2558,7 +2558,7 @@ cat /sys/kernel/debug/dri/0/regs
 
 首选需要确保 Linux kernel make menuconfig 打开 CONFIG_ROCKCHIP_DRM_DEBUG 选项。
 
-![原图: 9.2.1 使用说明; PDF p. 67](/docs/rockchip-drm-display-driver/assets/en-p72-X443.png)
+![原图: 9.2.1 使用说明; PDF p. 67](/docs/rockchip-drm-display-driver/assets/en-p72-X443.webp)
 
 1\. dump 一帧当前显示的 buffer
 
@@ -2591,11 +2591,11 @@ Disable color bar:
 
 1\. color_bar 设置为 1 显示效果
 
-![原图: 9.3 使用 VP 自测模式显示彩条; PDF p. 68](/docs/rockchip-drm-display-driver/assets/en-p73-X451.png)
+![原图: 9.3 使用 VP 自测模式显示彩条; PDF p. 68](/docs/rockchip-drm-display-driver/assets/en-p73-X451.webp)
 
 2\. color_bar 设置为 2 显示效果
 
-![原图: 9.3 使用 VP 自测模式显示彩条; PDF p. 68](/docs/rockchip-drm-display-driver/assets/en-p73-X452.png)
+![原图: 9.3 使用 VP 自测模式显示彩条; PDF p. 68](/docs/rockchip-drm-display-driver/assets/en-p73-X452.webp)
 
 对于产品中遇到屏幕无法显示或者显示异常的场景，可以使用 VP 自测模式按以下流程调试：
 
@@ -2679,7 +2679,7 @@ fdd90000.vop: [drm:vop2_crtc_atomic_enable] set dclk_vop2 to 533280000, get 5332
 cat /sys/kernel/debug/dri/0/mm_dump
 ```
 
-![原图: 9.7 查看 DRM buffer 使用情况; PDF p. 69](/docs/rockchip-drm-display-driver/assets/en-p75-X460.png)
+![原图: 9.7 查看 DRM buffer 使用情况; PDF p. 69](/docs/rockchip-drm-display-driver/assets/en-p75-X460.webp)
 
 ### 9.8 查看 GPIO 状态
 
@@ -2689,7 +2689,7 @@ cat /sys/kernel/debug/dri/0/mm_dump
 cat /sys/kernel/debug/gpio
 ```
 
-![原图: 9.8 查看 GPIO 状态; PDF p. 70](/docs/rockchip-drm-display-driver/assets/en-p75-X461.png)
+![原图: 9.8 查看 GPIO 状态; PDF p. 70](/docs/rockchip-drm-display-driver/assets/en-p75-X461.webp)
 
 ### 9.9 modetest 的使用
 
@@ -2898,13 +2898,13 @@ modetest -M rockchip -s 156@71:1920x1080
 
 通过上述命令，可以在 HDMI-A-1 上显示类似下边的 smpte 彩条，其中 156 是 HDMI-A-1 的 id，71 是 VP0 的 id。
 
-![原图: 9.9 modetest 的使用; PDF p. 73](/docs/rockchip-drm-display-driver/assets/en-p79-X475.jpg)
+![原图: 9.9 modetest 的使用; PDF p. 73](/docs/rockchip-drm-display-driver/assets/en-p79-X475.webp)
 
 3\. 需要临时手动修改 drm 一些属性的值
 
 更多的使用方式，可以参考以下使用说明：
 
-![原图: 9.9 modetest 的使用; PDF p. 74](/docs/rockchip-drm-display-driver/assets/en-p80-X478.png)
+![原图: 9.9 modetest 的使用; PDF p. 74](/docs/rockchip-drm-display-driver/assets/en-p80-X478.webp)
 
 这里需要说明的是，modetest 是通过 id 来指定 plane，crtc，connector 等 Drm 资源的，这些 id 可以通过 modetest 查询，也可以通过如下命令来查询：
 
@@ -3002,7 +3002,7 @@ cat /sys/class/drm/card0-HDMI-A-1/edid > /data/edid.bin
 cat /sys/kernel/debug/dw-hdmi/status
 ```
 
-![原图: 9.13 查看 HDMI 状态; PDF p. 75](/docs/rockchip-drm-display-driver/assets/en-p81-X484.png)
+![原图: 9.13 查看 HDMI 状态; PDF p. 75](/docs/rockchip-drm-display-driver/assets/en-p81-X484.webp)
 
 ## 10. FAQ
 
@@ -3010,7 +3010,7 @@ cat /sys/kernel/debug/dw-hdmi/status
 
 可能会出现类似以下 log：
 
-![原图: 10.1 VOP POST_BUF_EMPTY; PDF p. 76](/docs/rockchip-drm-display-driver/assets/en-p82-X490.png)
+![原图: 10.1 VOP POST_BUF_EMPTY; PDF p. 76](/docs/rockchip-drm-display-driver/assets/en-p82-X490.webp)
 
 可能原因有：
 
@@ -3026,7 +3026,7 @@ cat /sys/kernel/debug/dw-hdmi/status
 
 确认是否如下图所示的 iommu pagefault 错误，如果有，请先尝试更新到最新代码测试，如果最新代码还存在该问题，请提交remine 系统，并附上相关 log；
 
-![原图: 10.1 VOP POST_BUF_EMPTY; PDF p. 76](/docs/rockchip-drm-display-driver/assets/en-p82-X492.png)
+![原图: 10.1 VOP POST_BUF_EMPTY; PDF p. 76](/docs/rockchip-drm-display-driver/assets/en-p82-X492.webp)
 
 3\. Logic 电压太低
 
@@ -3148,7 +3148,7 @@ make ARCH=arm rv1106_defconfig rv1106-evb.config
 
 关闭 vop iommu 后通过 DRM 申请的内存会从 CMA 内存分配，系统默认 CMA 内存大小 16M，需要根据场景需求调整到对应的大小，否则会出现分配内存失败。
 
-![原图: 10.5 关闭 iommu 的方法; PDF p. 78](/docs/rockchip-drm-display-driver/assets/en-p84-X502.png)
+![原图: 10.5 关闭 iommu 的方法; PDF p. 78](/docs/rockchip-drm-display-driver/assets/en-p84-X502.webp)
 
 ### 10.6 各种接口应用参考文档
 
@@ -3227,7 +3227,7 @@ RK3588 有 2 个 DSC，HDMI0 和 DSI0 使用 DSC0(DSC_8K)，可以支持的 slic
 
 对于 RV1106 和 RV1103 平台，dclk_vop 的时钟源可以为 GPLL 或 CPLL，两者的默认频率分别是 1188000 KHz 和 1000000 KHz，而 CRU模块在设计上 dclk_vop 支持的最大分频系数为 32：
 
-![原图: 10.12 RV1106/RV1103 小分辨率屏无法点亮/显示异常问题; PDF p. 80](/docs/rockchip-drm-display-driver/assets/en-p86-X513.png)
+![原图: 10.12 RV1106/RV1103 小分辨率屏无法点亮/显示异常问题; PDF p. 80](/docs/rockchip-drm-display-driver/assets/en-p86-X513.webp)
 
 因此，dclk_vop 在两个 PLL 下的最小频率默认为 37125 KHz 和 31250 KHz，若屏端支持分辨率的 pixel clock 小于上述频率，可能会导致无法点亮或显示异常问题。若需支持较小分辨率的显示设备（比如 pixel clock 为 27000 KHz 的分辨率 720x480p60/720x576p60），只能通过修改时钟源 GPLL 或 CPLL 的频率以降低 dclk_vop 支持的的最小频率：
 

@@ -157,7 +157,7 @@ sh /rockchip-test/video/test_gst_multivideo.sh
 
 Вставьте SD-карту в ПК, запустите SD_Firmware_Tool.exe, выберите обновление прошивки/загрузку с SD и файл update.img, затем создайте карту. Источник предписывает перевести устройство в maskrom, стереть flash и выключить питание. Вставьте подготовленную карту и включите устройство: прошивка будет записана автоматически. Стирание уничтожает данные; сначала проверьте плату и резервные копии.
 
-![Руководство по тестированию ПО и системы Rockchip Linux — en 6](/docs/rockchip-linux-software-test/assets/en-p006-figure-01.png)
+![Руководство по тестированию ПО и системы Rockchip Linux — en 6](/docs/rockchip-linux-software-test/assets/en-p006-figure-01.webp)
 
 #### 1.1.9 Поиск файла
 
@@ -233,7 +233,7 @@ su linaro-c "DISPLAY=:0 xrandr--output HDMI-1--above DSI-1"
 
 Способ 1: в нижнем левом углу откройте Sound&amp;Video → PulseAudio Volume Control; китайский источник уточняет вкладку Playback.
 
-![Руководство по тестированию ПО и системы Rockchip Linux — en 7](/assets/localized/figures/en/d8716d33a4874489035d.png)
+![Руководство по тестированию ПО и системы Rockchip Linux — en 7](/assets/localized/figures/en/d8716d33a4874489035d.webp)
 
 Способ 2: командой aplay определите звуковую карту и выберите её для воспроизведения.
 

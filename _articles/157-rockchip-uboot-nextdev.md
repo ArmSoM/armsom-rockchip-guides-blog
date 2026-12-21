@@ -476,7 +476,7 @@ The Start Addr Offset column in the above table indicates the address offset bas
 
 The storage layout of the RK linux program is as follows, and the Android program is basically the same except that the definition of boot/rootfs is different from that of the linux platform, which can be used for reference.
 
-![Source figure, English PDF p28](/docs/rockchip-uboot-nextdev/assets/en-p028-figure-01.png)
+![Source figure, English PDF p28](/docs/rockchip-uboot-nextdev/assets/en-p028-figure-01.webp)
 
 Picture reference: http://opensource.rock-chips.com/wiki_Partitions
 
@@ -1481,7 +1481,7 @@ dfu 0 $devtype $devnum
 
 where devtype can be mmc or mtd, at this point you will find a USB download gadget device on your PC, use Zadig to replace the device driver, the screenshot after successful replacement is as follows
 
-![Source figure, English PDF p56](/docs/rockchip-uboot-nextdev/assets/en-p056-figure-01.png)
+![Source figure, English PDF p56](/docs/rockchip-uboot-nextdev/assets/en-p056-figure-01.webp)
 
 Execute the followings from the Windows command line using the host computer software
 
@@ -1562,7 +1562,7 @@ In order to facilitate the user's understanding of the contents of this chapter,
 
 DTO (Devcie Tree Overlay) is a mandatory feature introduced with Android P that allows a secondary device tree Blob (DTBO) to be overlayed on top of an existing primary device tree Blob. DTO maintains the system- on-chip SoC device tree and dynamically overlays device-specific device trees to add nodes to the tree and make changes to properties in the existing tree. The Primary Device Tree Blob (*.dtb) is usually provided by the Vendor, while the Secondary Device Tree Blob (*.dtbo) can be provided by ODM/OEM, etc., and finally merged by the bootloader before passing to the kernel. as shown in the figure below:
 
-![Source figure, English PDF p58](/docs/rockchip-uboot-nextdev/assets/en-p058-figure-01.png)
+![Source figure, English PDF p58](/docs/rockchip-uboot-nextdev/assets/en-p058-figure-01.webp)
 
 Image from: https://source.android.google.cn/devices/architecture/dto Note: The compilation of DTB and DTBO for DTO operations is different from the normal DTB compilation, and there is a special syntax difference: When compiling .dts with dtc, you must add the option -@ to add the _symbols_ node to the resulting .dtbo. The _symbols_ node contains a list of all nodes with labels that the DTO library can use the list as a reference. The following is an example:
 
@@ -2186,11 +2186,11 @@ The user packages all these dtb files corresponding to the hardware version into
 
 Both ADC and GPIO are currently supported to determine the hardware version. ADC reference design The RK3326-EVB/PX30-EVB motherboard has reserved voltage divider resistors, different resistor divider has different ADC value, so that you can determine the different hardware versions:.
 
-![Source figure, English PDF p74](/docs/rockchip-uboot-nextdev/assets/en-p074-figure-01.png)
+![Source figure, English PDF p74](/docs/rockchip-uboot-nextdev/assets/en-p074-figure-01.webp)
 
 The MIPI panel is equipped with an additional pull-down resistor.
 
-![Source figure, English PDF p75](/docs/rockchip-uboot-nextdev/assets/en-p075-figure-01.png)
+![Source figure, English PDF p75](/docs/rockchip-uboot-nextdev/assets/en-p075-figure-01.webp)
 
 Different mipi screens will be configured with different resistance values, and a unique ADC parameter value will be determined in conjunction with the EVB motherboard. ADC calculation method for current V1 version: the maximum value of the ADC parameter is 1024, which corresponds to the ADC_IN0 pin being pulled up directly to the supply voltage of 1.8V, and there is a 10K pull- down resistor on the MIPI screen, after successful connecting to the EVB board, the ADC = 1024*10K/(10K + 51K) = 167.8 . GPIO reference design There is currently no hardware reference design for GPIOs, which can be customized by the user.
 
@@ -2301,7 +2301,7 @@ The process of creating SD and USB disk boot cards and upgrade cards on the RK p
 
 Click Start Creating
 
-![Source figure, English PDF p79](/docs/rockchip-uboot-nextdev/assets/en-p079-figure-01.png)
+![Source figure, English PDF p79](/docs/rockchip-uboot-nextdev/assets/en-p079-figure-01.webp)
 
 #### 4.12.3 SD Configuration
 
@@ -7024,7 +7024,7 @@ The security verification initiation process of the device is similar to the dat
 
 10.Bob compares the summary of the received message with the summary of the newly generated message, and if it agrees, the received message has not been modified. The DES algorithm mentioned above can be replaced with other algorithms, such as AES encryption algorithm, and the public-private key algorithm can be replaced with RSA algorithm, the process is as follows:
 
-![Source figure, English PDF p196](/assets/localized/figures/en/b1348964df2e4d566c6c.png)
+![Source figure, English PDF p196](/assets/localized/figures/en/b1348964df2e4d566c6c.webp)
 
 #### 6.4.5 AVB
 
@@ -7087,7 +7087,7 @@ testkey_psk.pem  --output vbmeta.img
 
 The resulting vbmeta.img is eventually written to the corresponding partition, e.g. the vbmeta partition. Generate PrivateKey.pem and PublicKey.pem with SecureBootTool.
 
-![Source figure, English PDF p198](/docs/rockchip-uboot-nextdev/assets/en-p198-figure-01.png)
+![Source figure, English PDF p198](/docs/rockchip-uboot-nextdev/assets/en-p198-figure-01.webp)
 
 Sign permanent_attributes.bin:
 
@@ -7116,7 +7116,7 @@ fastboot oem fuse at-perm-attr
 
 The entire signature process:
 
-![Source figure, English PDF p199](/docs/rockchip-uboot-nextdev/assets/en-p199-figure-01.png)
+![Source figure, English PDF p199](/docs/rockchip-uboot-nextdev/assets/en-p199-figure-01.webp)
 
 ##### 6.4.5.3 AVB Lock
 
@@ -7167,11 +7167,11 @@ fastboot oem at-unlock-vboot
 
 Final OTP device unlocking process:
 
-![Source figure, English PDF p201](/assets/localized/figures/en/6ff2c3cc0736b0715d27.png)
+![Source figure, English PDF p201](/assets/localized/figures/en/6ff2c3cc0736b0715d27.webp)
 
 Final efuse device unlocking process:
 
-![Source figure, English PDF p202](/assets/localized/figures/en/cac1b8dcd78a6eebe6f7.png)
+![Source figure, English PDF p202](/assets/localized/figures/en/cac1b8dcd78a6eebe6f7.webp)
 
 The final operating procedure is as follows:
 
@@ -7648,17 +7648,17 @@ Example: fastboot oem at-disable-unlock-vboot
 
 The following is the windows firmware downloading tool
 
-![Source figure, English PDF p213](/docs/rockchip-uboot-nextdev/assets/en-p213-figure-01.png)
+![Source figure, English PDF p213](/docs/rockchip-uboot-nextdev/assets/en-p213-figure-01.webp)
 
 A/B System downloading
 
-![Source figure, English PDF p214](/docs/rockchip-uboot-nextdev/assets/en-p214-figure-01.png)
+![Source figure, English PDF p214](/docs/rockchip-uboot-nextdev/assets/en-p214-figure-01.webp)
 
 #### 6.4.9 Pre-loader Verified
 
 Please refer to《Rockchip-Secure-Boot-Application-Note.md》
 
-![Source figure, English PDF p215](/docs/rockchip-uboot-nextdev/assets/en-p215-figure-01.png)
+![Source figure, English PDF p215](/docs/rockchip-uboot-nextdev/assets/en-p215-figure-01.webp)
 
 #### 6.4.10 U-boot Verified
 
@@ -7668,7 +7668,7 @@ Efuse Device Verification Process:
 
 #### 6.4.11 System Verification Boot
 
-![Source figure, English PDF p220](/docs/rockchip-uboot-nextdev/assets/en-p220-figure-02.png)
+![Source figure, English PDF p220](/docs/rockchip-uboot-nextdev/assets/en-p220-figure-02.webp)
 
 he system boots to the kernel, which first parses the cmdline parameters passed by U-Boot to verify whether the system boots with dm-verify, then loads and enables the system fs_mgr service. fs_mgr verifies that the firmware is loaded based on the fsmgr_flags parameter. The firmware hash &amp; hash tree is stored in vbmeta.img with the following parameters avb: loads and verifies partition in avb mode slotselect: The slotselect is for A/B, and will be loaded with the parameter “androidboot.slot_suffix=_a” in the cmdline.
 
@@ -7770,7 +7770,7 @@ fastboot oem fuse at-rsa-perm-attr
 
 1. efuse downloading (efuse tool is only available in windows version at the moment), select a specific loader, select the corresponding device, and click start download.
 
-![Source figure, English PDF p223](/assets/localized/figures/en/f8b8688f7278799a58ac.png)
+![Source figure, English PDF p223](/assets/localized/figures/en/f8b8688f7278799a58ac.webp)
 
 1. OTP platform loader public key download Please refer to Rockchip-Secure-Boot-Application-Note.md
 
@@ -7928,19 +7928,19 @@ SD cards are used as a variety of different functions and will make some marking
 
 The boot process of SD card can be divided into pre-loader boot process and uboot boot process. Both processes need to load and detect the SD card and the Startup Flag in the IDB Block of the SD card, and will perform different functions according to these flags. The process is as follows:
 
-![Source figure, English PDF p229](/assets/localized/figures/en/ccf38edba5f60e5e1241.png)
+![Source figure, English PDF p229](/assets/localized/figures/en/ccf38edba5f60e5e1241.webp)
 
 ##### 6.5.4.1 Pre-loader Boot
 
-![Source figure, English PDF p230](/assets/localized/figures/en/789c5045b14de5d43b7b.png)
+![Source figure, English PDF p230](/assets/localized/figures/en/789c5045b14de5d43b7b.webp)
 
 maskrom first finds a copy of the available miniloader firmware (you can determine the boot storage media supported by Maskrom from the TRM and prioritize them, maskrom scans the available storage for firmware), then jumps to the miniloader. miniloader re-finds the storage device, and if it detects an SD card, it detects if the SD card contains IDB format firmware. If SD card is detected, check if SD card contains IDB format firmware. If yes, then determine the card flag. If the SD card is available and the flag bit is '0' or '1', then read the U-Boot firmware from the SD card and load and boot the U-Boot, if the flag is '2', then enter the process of repairing the card and update the firmware under the loader. The normal boot process is to scan for other storage and load and boot the next level loader.
 
 ##### 6.5.4.2 U-Boot Boot
 
-![U-Boot SD boot flow, English PDF p232](/docs/rockchip-uboot-nextdev/assets/en-p232-uboot-flow-vector.png)
+![U-Boot SD boot flow, English PDF p232](/docs/rockchip-uboot-nextdev/assets/en-p232-uboot-flow-vector.webp)
 
-![U-Boot SD boot flow continued, English PDF p233](/docs/rockchip-uboot-nextdev/assets/en-p233-uboot-flow-vector.png)
+![U-Boot SD boot flow continued, English PDF p233](/docs/rockchip-uboot-nextdev/assets/en-p233-uboot-flow-vector.webp)
 
 SD upgrade card: U-Boot re-search the storage device, if SD card is detected, check if SD card contains IDB format firmware. If yes, then determine if the card bias flag is 0, and add 'sdfwupdate' to the cmdline passed to the kernel. Finally, read the misc partition of the SD card, read the boot mode of the card, if it is recovery mode, load and start recovery. SD boot card: U-Boot re-search the storage device, if it detects SD card, it will check whether SD card contains IDB format firmware, if yes, then determine whether the card flag is 1. Finally, read the misc partition of the SD card and read the boot mode of the card, if it is recovery, load the boot recovery, if it is normal mode, load the boot kernel.
 

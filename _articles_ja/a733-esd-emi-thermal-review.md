@@ -13,7 +13,7 @@ tags:
 - A733
 - ハードウェア設計
 - オールウィンター
-image: /assets/localized/figures/en/b07b694f47cce402d723.png
+image: /assets/localized/figures/en/b07b694f47cce402d723.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -49,9 +49,9 @@ A733 ソースは V0.9 ドラフトです。パラメーターとソフトウェ
 
 これらは、元の中国図ラベルを保持するページキャプチャです。 マッチング英語のエディションが見つかりませんでした。中国語のオリジナルを4言語で使用しています。 テキストパラメータと手順はコピー可能であり、サポートチェックをキャプチャします。 ページの数字は、物理的なPDFページです。
 
-[![A733 信頼性:ESD、EMI、サージ、熱的レビュー・A733-design・PDF 113](/assets/localized/figures/en/b07b694f47cce402d723.png)](/assets/localized/figures/en/b07b694f47cce402d723.png)
+[![A733 信頼性:ESD、EMI、サージ、熱的レビュー・A733-design・PDF 113](/assets/localized/figures/en/b07b694f47cce402d723.webp)](/assets/localized/figures/en/b07b694f47cce402d723.webp)
 
-[![A733 信頼性:ESD、EMI、サージ、熱的レビュー・A733-design・PDF 115](/assets/localized/figures/en/5d109eb2a531c5b91a18.png)](/assets/localized/figures/en/5d109eb2a531c5b91a18.png)
+[![A733 信頼性:ESD、EMI、サージ、熱的レビュー・A733-design・PDF 115](/assets/localized/figures/en/5d109eb2a531c5b91a18.webp)](/assets/localized/figures/en/5d109eb2a531c5b91a18.webp)
 
 ## ArmSoMプラットフォームの選択 {#choosing-an-armsom-platform}
 

@@ -14,7 +14,7 @@ tags:
 - Radxa
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 ROCK 5 series and ArmSoM carrier boards each have interface definitions. Before purchasing a replacement screen, first deduce how pin 1 reaches the panel from the contact directions at both ends of the connector and cable.
@@ -33,7 +33,7 @@ Photograph the direction of both ends after assembly, and write down the cable m
 
 ## Board documentation and references
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · hardware and interface manual](https://docs.armsom.org/armsom-cm5) · [CM5 · product page](https://www.armsom.org/cm5)
 - [Radxa ROCK 5B series hardware interface](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

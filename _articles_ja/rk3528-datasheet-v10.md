@@ -14,7 +14,7 @@ tags:
 - RK3528
 - ハードウェア設計
 - ArmSoM
-image: /assets/datasheet-series-20261110/rk3528-datasheet-p14.png
+image: /assets/datasheet-series-20261110/rk3528-datasheet-p14.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -30,7 +30,7 @@ V1.0データシートは、IPTV、OTT、マルチメディア機器用のRK3528
 
 
 
-[![RK3528ベンダーブロック図](/assets/datasheet-series-20261110/rk3528-datasheet-p14.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p14.png)
+[![RK3528ベンダーブロック図](/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp)
 
 *RK3528 ベンダーブロック図 — オリジナル英語図 `Rockchip RK3528 Datasheet V1.0-20230522.pdf`、PDF p。 日 時
 

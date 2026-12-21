@@ -705,7 +705,7 @@ DSM出力をサポートし、PAを直接駆動します
 
 <!-- source-page: 20; block: en-0133 -->
 
-![ソース技術イラスト: 1.2.6 VAD (p.) 20) の](/docs/rockchip-audio/assets/en-p020-fig01.png)
+![ソース技術イラスト: 1.2.6 VAD (p.) 20) の](/docs/rockchip-audio/assets/en-p020-fig01.webp)
 
 <!-- source-page: 20; block: en-0134 -->
 
@@ -773,7 +773,7 @@ RK プラットフォームは、図 1-2 に示すように、DAI を再編成�
 
 <!-- source-page: 21; block: en-0150 -->
 
-![ソース技術イラスト:1.3コンボダイ(p) 21)](/docs/rockchip-audio/assets/en-p021-fig01.png)
+![ソース技術イラスト:1.3コンボダイ(p) 21)](/docs/rockchip-audio/assets/en-p021-fig01.webp)
 
 <!-- source-page: 21; block: en-0151 -->
 
@@ -797,7 +797,7 @@ RK プラットフォームは、図 1-2 に示すように、DAI を再編成�
 
 <!-- source-page: 22; block: en-0156 -->
 
-![ソース技術イラスト: 2.1 基本的なサウンドカード構成(p) 22) の](/docs/rockchip-audio/assets/en-p022-fig01.png)
+![ソース技術イラスト: 2.1 基本的なサウンドカード構成(p) 22) の](/docs/rockchip-audio/assets/en-p022-fig01.webp)
 
 <!-- source-page: 22; block: en-0157 -->
 
@@ -905,7 +905,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 23; block: en-0175 -->
 
-![ソース技術的なイラスト: 2.3.1.1 プロトコルフォーマット設定 (p.) 23) の](/docs/rockchip-audio/assets/en-p023-vector04.png)
+![ソース技術的なイラスト: 2.3.1.1 プロトコルフォーマット設定 (p.) 23) の](/docs/rockchip-audio/assets/en-p023-vector04.webp)
 
 <!-- source-page: 23; block: en-0176 -->
 
@@ -917,7 +917,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 24; block: en-0178 -->
 
-![ソース技術的なイラスト: 2.3.1.1 プロトコルフォーマット設定 (p.) 24)](/docs/rockchip-audio/assets/en-p024-vector01.png)
+![ソース技術的なイラスト: 2.3.1.1 プロトコルフォーマット設定 (p.) 24)](/docs/rockchip-audio/assets/en-p024-vector01.webp)
 
 <!-- source-page: 24; block: en-0179 -->
 
@@ -933,7 +933,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 24; block: en-0182 -->
 
-![ソース技術イラスト: 2.3.1.1.1 AUDIO_FMT_I2S (p.) 24)](/docs/rockchip-audio/assets/en-p024-vector02.png)
+![ソース技術イラスト: 2.3.1.1.1 AUDIO_FMT_I2S (p.) 24)](/docs/rockchip-audio/assets/en-p024-vector02.webp)
 
 <!-- source-page: 24; block: en-0183 -->
 
@@ -941,7 +941,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 24; block: en-0184 -->
 
-![ソース技術イラスト: 2.3.1.1.2 AUDIO_FMT_LEFT_J (p.) 24)](/docs/rockchip-audio/assets/en-p024-vector03.png)
+![ソース技術イラスト: 2.3.1.1.2 AUDIO_FMT_LEFT_J (p.) 24)](/docs/rockchip-audio/assets/en-p024-vector03.webp)
 
 <!-- source-page: 25; block: en-0185 -->
 
@@ -949,7 +949,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 25; block: en-0186 -->
 
-![ソース技術イラスト: 2.3.1.1.3 AUDIO_FMT_RIGHT_J (p.) 25) の](/docs/rockchip-audio/assets/en-p025-vector01.png)
+![ソース技術イラスト: 2.3.1.1.3 AUDIO_FMT_RIGHT_J (p.) 25) の](/docs/rockchip-audio/assets/en-p025-vector01.webp)
 
 <!-- source-page: 25; block: en-0187 -->
 
@@ -957,7 +957,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 25; block: en-0188 -->
 
-![ソース技術イラスト: 2.3.1.1.4 AUDIO_FMT_DSP_A (p.) 25) の](/docs/rockchip-audio/assets/en-p025-vector02.png)
+![ソース技術イラスト: 2.3.1.1.4 AUDIO_FMT_DSP_A (p.) 25) の](/docs/rockchip-audio/assets/en-p025-vector02.webp)
 
 <!-- source-page: 25; block: en-0189 -->
 
@@ -965,7 +965,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 25; block: en-0190 -->
 
-![ソース技術イラスト: 2.3.1.1.5 AUDIO_FMT_DSP_B (p.) 25) の](/docs/rockchip-audio/assets/en-p025-vector03.png)
+![ソース技術イラスト: 2.3.1.1.5 AUDIO_FMT_DSP_B (p.) 25) の](/docs/rockchip-audio/assets/en-p025-vector03.webp)
 
 <!-- source-page: 25; block: en-0191 -->
 
@@ -973,7 +973,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 25; block: en-0192 -->
 
-![ソース技術イラスト: 2.3.1.1.6 AUDIO_FMT_TDM_I2S (p.) 25) の](/docs/rockchip-audio/assets/en-p025-vector04.png)
+![ソース技術イラスト: 2.3.1.1.6 AUDIO_FMT_TDM_I2S (p.) 25) の](/docs/rockchip-audio/assets/en-p025-vector04.webp)
 
 <!-- source-page: 26; block: en-0193 -->
 
@@ -981,7 +981,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 26; block: en-0194 -->
 
-![ソース技術イラスト: 2.3.1.1.7 AUDIO_FMT_TDM_I2S_INV (p.) 26) 227 の](/docs/rockchip-audio/assets/en-p026-vector01.png)
+![ソース技術イラスト: 2.3.1.1.7 AUDIO_FMT_TDM_I2S_INV (p.) 26) 227 の](/docs/rockchip-audio/assets/en-p026-vector01.webp)
 
 <!-- source-page: 26; block: en-0195 -->
 
@@ -989,7 +989,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 26; block: en-0196 -->
 
-![ソース技術イラスト: 2.3.1.1.8 AUDIO_FMT_TDM_LEFT_J (p.) 26) 227 の](/docs/rockchip-audio/assets/en-p026-vector02.png)
+![ソース技術イラスト: 2.3.1.1.8 AUDIO_FMT_TDM_LEFT_J (p.) 26) 227 の](/docs/rockchip-audio/assets/en-p026-vector02.webp)
 
 <!-- source-page: 26; block: en-0197 -->
 
@@ -997,7 +997,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 26; block: en-0198 -->
 
-![ソース技術イラスト: 2.3.1.1.9 AUDIO_FMT_TDM_DSP_A (p.) 26) 227 の](/docs/rockchip-audio/assets/en-p026-vector03.png)
+![ソース技術イラスト: 2.3.1.1.9 AUDIO_FMT_TDM_DSP_A (p.) 26) 227 の](/docs/rockchip-audio/assets/en-p026-vector03.webp)
 
 <!-- source-page: 26; block: en-0199 -->
 
@@ -1005,7 +1005,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 26; block: en-0200 -->
 
-![ソース技術イラスト:2.3.1.1.10 AUDIO_FMT_TDM_DSP_B (p.) 26) 227 の](/docs/rockchip-audio/assets/en-p026-vector04.png)
+![ソース技術イラスト:2.3.1.1.10 AUDIO_FMT_TDM_DSP_B (p.) 26) 227 の](/docs/rockchip-audio/assets/en-p026-vector04.webp)
 
 <!-- source-page: 27; block: en-0201 -->
 
@@ -1025,7 +1025,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 27; block: en-0205 -->
 
-![ソース技術イラスト: 2.3.1.2.1 TDM16 x 1 (p.) 27)](/docs/rockchip-audio/assets/en-p027-vector01.png)
+![ソース技術イラスト: 2.3.1.2.1 TDM16 x 1 (p.) 27)](/docs/rockchip-audio/assets/en-p027-vector01.webp)
 
 <!-- source-page: 27; block: en-0206 -->
 
@@ -1033,7 +1033,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 27; block: en-0207 -->
 
-![ソース技術イラスト: 2.3.1.2.2 TDM16 x 2 (p.) 27)](/docs/rockchip-audio/assets/en-p027-vector02.png)
+![ソース技術イラスト: 2.3.1.2.2 TDM16 x 2 (p.) 27)](/docs/rockchip-audio/assets/en-p027-vector02.webp)
 
 <!-- source-page: 27; block: en-0209 -->
 
@@ -1041,7 +1041,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 27; block: en-0210 -->
 
-![ソース技術イラスト: 2.3.1.2.3 TDM16 x 3 (p.) 27)](/docs/rockchip-audio/assets/en-p027-vector05.png)
+![ソース技術イラスト: 2.3.1.2.3 TDM16 x 3 (p.) 27)](/docs/rockchip-audio/assets/en-p027-vector05.webp)
 
 <!-- source-page: 28; block: en-0212 -->
 
@@ -1049,7 +1049,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 28; block: en-0213 -->
 
-![ソース技術イラスト: 2.3.1.2.4 TDM16 x 4 (p.) 28) の](/docs/rockchip-audio/assets/en-p028-vector01.png)
+![ソース技術イラスト: 2.3.1.2.4 TDM16 x 4 (p.) 28) の](/docs/rockchip-audio/assets/en-p028-vector01.webp)
 
 <!-- source-page: 28; block: en-0215 -->
 
@@ -1065,7 +1065,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 28; block: en-0218 -->
 
-![ソース技術的なイラスト: 2.3.1.2.5 注文対Interleaved (p.) 28) の](/docs/rockchip-audio/assets/en-p028-vector06.png)
+![ソース技術的なイラスト: 2.3.1.2.5 注文対Interleaved (p.) 28) の](/docs/rockchip-audio/assets/en-p028-vector06.webp)
 
 <!-- source-page: 28; block: en-0220 -->
 
@@ -1079,7 +1079,7 @@ FSYNC/SCLK INVをサポート
 
 <!-- source-page: 28; block: en-0222 -->
 
-![ソース技術的なイラスト: 2.3.1.2.5 注文対Interleaved (p.) 28) の](/docs/rockchip-audio/assets/en-p028-vector11.png)
+![ソース技術的なイラスト: 2.3.1.2.5 注文対Interleaved (p.) 28) の](/docs/rockchip-audio/assets/en-p028-vector11.webp)
 
 <!-- source-page: 28; block: en-0223 -->
 
@@ -1117,7 +1117,7 @@ SAI V5 はオーディオ ストリームのマージをサポートしていま
 
 <!-- source-page: 29; block: en-0231 -->
 
-![ソース技術イラスト:2.3.1.3 複合SAI(p) 29)](/docs/rockchip-audio/assets/en-p029-vector04.png)
+![ソース技術イラスト:2.3.1.3 複合SAI(p) 29)](/docs/rockchip-audio/assets/en-p029-vector04.webp)
 
 <!-- source-page: 29; block: en-0232 -->
 
@@ -1133,7 +1133,7 @@ SAI はスロット マスクをサポートします。マスク ビットを�
 
 <!-- source-page: 29; block: en-0235 -->
 
-![ソース技術的なイラスト: 2.3.1.4 スロット マスク (p.) 29)](/docs/rockchip-audio/assets/en-p029-vector05.png)
+![ソース技術的なイラスト: 2.3.1.4 スロット マスク (p.) 29)](/docs/rockchip-audio/assets/en-p029-vector05.webp)
 
 <!-- source-page: 29; block: en-0236 -->
 
@@ -1141,7 +1141,7 @@ SAI はスロット マスクをサポートします。マスク ビットを�
 
 <!-- source-page: 29; block: en-0237 -->
 
-![ソース技術的なイラスト: 2.3.1.4 スロット マスク (p.) 29)](/docs/rockchip-audio/assets/en-p029-vector06.png)
+![ソース技術的なイラスト: 2.3.1.4 スロット マスク (p.) 29)](/docs/rockchip-audio/assets/en-p029-vector06.webp)
 
 <!-- source-page: 29; block: en-0238 -->
 
@@ -2125,7 +2125,7 @@ rk817_codec: codec {
 
 <!-- source-page: 44; block: en-0393 -->
 
-![ソース技術イラスト:2.3.6.2 DSM出力モード(p) (44)](/docs/rockchip-audio/assets/en-p044-fig01.png)
+![ソース技術イラスト:2.3.6.2 DSM出力モード(p) (44)](/docs/rockchip-audio/assets/en-p044-fig01.webp)
 
 <!-- source-page: 44; block: en-0394 -->
 
@@ -2807,7 +2807,7 @@ Simple Cardが要件を満たさない場合は、対応するMachine Driverを�
 
 <!-- source-page: 55; block: en-0495 -->
 
-![ソース技術的なイラスト: 2.6.2 マルチコーデックマシンドライバ(p.) スコア 55)](/docs/rockchip-audio/assets/en-p055-fig01.png)
+![ソース技術的なイラスト: 2.6.2 マルチコーデックマシンドライバ(p.) スコア 55)](/docs/rockchip-audio/assets/en-p055-fig01.webp)
 
 <!-- source-page: 55; block: en-0496 -->
 
@@ -3458,7 +3458,7 @@ Date:   Tue Aug 13 22:09:29 2024 +0800
 
 <!-- source-page: 66; block: en-0584 -->
 
-![ソース技術イラスト: 3.1.1 マルチメーター (p.) 66)](/docs/rockchip-audio/assets/en-p066-fig01.png)
+![ソース技術イラスト: 3.1.1 マルチメーター (p.) 66)](/docs/rockchip-audio/assets/en-p066-fig01.webp)
 
 <!-- source-page: 66; block: en-0585 -->
 
@@ -4016,7 +4016,7 @@ aplay -D hw:1,0 --period-size=1024 --buffer-size=4096 -r 48000 -c 2 -f s16_le -t
 
 <!-- source-page: 75; block: en-0659 -->
 
-![ソース技術イラスト:3.2.4.4 amixer (p.) 75) 74](/docs/rockchip-audio/assets/en-p075-fig01.png)
+![ソース技術イラスト:3.2.4.4 amixer (p.) 75) 74](/docs/rockchip-audio/assets/en-p075-fig01.webp)
 
 <!-- source-page: 75; block: en-0660 -->
 

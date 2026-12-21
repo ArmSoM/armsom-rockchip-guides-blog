@@ -88,7 +88,7 @@ SPI2APB は、RK2118 SPI0 (SPI2APB) の TRM SPI2APB の章および Rockchip_Dev
 
 <!-- cn PDF p.5 -->
 
-![中国のソース図(p.5)](/assets/localized/figures/en/30d4be675e78028c3a33.png)
+![中国のソース図(p.5)](/assets/localized/figures/en/30d4be675e78028c3a33.webp)
 
 *中国語のソース図(p.5)*
 
@@ -111,7 +111,7 @@ SPI2APB は、RK2118 SPI0 (SPI2APB) の TRM SPI2APB の章および Rockchip_Dev
 
 <!-- cn PDF p.6 -->
 
-![中国のソース図(p.6)](/docs/rockchip-rtthread-spi/assets/cn-p006-figure-01.png)
+![中国のソース図(p.6)](/docs/rockchip-rtthread-spi/assets/cn-p006-figure-01.webp)
 
 *中国語のソース図(p.6)*
 

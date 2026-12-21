@@ -47,7 +47,7 @@ Device Drivers --->
             [*] Rockchip Wireless LAN support --->
 ```
 
-![Технический рисунок 1, страница PDF 6 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p06-1.png)
+![Технический рисунок 1, страница PDF 6 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p06-1.webp)
 
 Технический рисунок 1, страница PDF 6 (двуязычный оригинал)
 
@@ -88,7 +88,7 @@ BOARD_VENDOR_KERNEL_MODULES += \
     $(foreach file, $(WIFI_KO_FILES), $(file))
 ```
 
-![Технический рисунок 1, страница PDF 7 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p07-2.png)
+![Технический рисунок 1, страница PDF 7 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p07-2.webp)
 
 Технический рисунок 1, страница PDF 7 (двуязычный оригинал)
 
@@ -152,7 +152,7 @@ static wifi_device supported_wifi_devices[] = {
 };
 ```
 
-![Технический рисунок 1, страница PDF 9 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p09-3.png)
+![Технический рисунок 1, страница PDF 9 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p09-3.webp)
 
 Технический рисунок 1, страница PDF 9 (двуязычный оригинал)
 
@@ -198,11 +198,11 @@ wifi_ko_file_name module_list[] в wifi_hal_common.cpp хранит пути и 
 #define DRIVER_MODULE_NAME_UNKNOW ""
 ```
 
-![Технический рисунок 1, страница PDF 10 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p10-4.png)
+![Технический рисунок 1, страница PDF 10 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p10-4.webp)
 
 Технический рисунок 1, страница PDF 10 (двуязычный оригинал)
 
-![Технический рисунок 2, страница PDF 10 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p10-5.png)
+![Технический рисунок 2, страница PDF 10 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p10-5.webp)
 
 Технический рисунок 2, страница PDF 10 (двуязычный оригинал)
 
@@ -234,7 +234,7 @@ wifi_ko_file_name module_list[] =
 };
 ```
 
-![Технический рисунок 1, страница PDF 11 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p11-6.png)
+![Технический рисунок 1, страница PDF 11 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p11-6.webp)
 
 Технический рисунок 1, страница PDF 11 (двуязычный оригинал)
 
@@ -305,15 +305,15 @@ int main(int argc, char *argv[])
 -g@android:wpa_wlan0
 ```
 
-![Технический рисунок 1, страница PDF 12 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p12-7.png)
+![Технический рисунок 1, страница PDF 12 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p12-7.webp)
 
 Технический рисунок 1, страница PDF 12 (двуязычный оригинал)
 
-![Технический рисунок 2, страница PDF 12 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p12-8.png)
+![Технический рисунок 2, страница PDF 12 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p12-8.webp)
 
 Технический рисунок 2, страница PDF 12 (двуязычный оригинал)
 
-![Технический рисунок 3, страница PDF 12 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p12-9.png)
+![Технический рисунок 3, страница PDF 12 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p12-9.webp)
 
 Технический рисунок 3, страница PDF 12 (двуязычный оригинал)
 
@@ -336,7 +336,7 @@ WIFI_BUILD_MODULE = n
 CONFIG_AP6XXX = y
 ```
 
-![Технический рисунок 1, страница PDF 14 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p14-10.png)
+![Технический рисунок 1, страница PDF 14 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p14-10.webp)
 
 Технический рисунок 1, страница PDF 14 (двуязычный оригинал)
 
@@ -361,11 +361,11 @@ SDIO_ID=02D0:A9BF
 MODALIAS=sdio:c02v02D0dA9BF
 ```
 
-![Технический рисунок 1, страница PDF 15 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p15-11.png)
+![Технический рисунок 1, страница PDF 15 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p15-11.webp)
 
 Технический рисунок 1, страница PDF 15 (двуязычный оригинал)
 
-![Технический рисунок 2, страница PDF 15 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p15-12.png)
+![Технический рисунок 2, страница PDF 15 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p15-12.webp)
 
 Технический рисунок 2, страница PDF 15 (двуязычный оригинал)
 
@@ -385,7 +385,7 @@ MODALIAS=sdio:c02v02D0dA9BF
 
 При ошибке/отсутствии вернитесь к1.1/1.2. На старом снимке /vendor/lib/modules/wifi, в тексте /vendor/lib/modules/; сверяйте SDK. Изменение сети без пересборки ko может вызвать kernel panic, см.5.
 
-![Технический рисунок 1, страница PDF 16 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p16-13.png)
+![Технический рисунок 1, страница PDF 16 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p16-13.webp)
 
 Технический рисунок 1, страница PDF 16 (двуязычный оригинал)
 
@@ -395,15 +395,15 @@ MODALIAS=sdio:c02v02D0dA9BF
 
 Проверьте зелёные рамки:
 
-![Технический рисунок 2, страница PDF 16 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p16-14.png)
+![Технический рисунок 2, страница PDF 16 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p16-14.webp)
 
 Технический рисунок 2, страница PDF 16 (двуязычный оригинал)
 
-![Технический рисунок 1, страница PDF 17 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p17-15.png)
+![Технический рисунок 1, страница PDF 17 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p17-15.webp)
 
 Технический рисунок 1, страница PDF 17 (двуязычный оригинал)
 
-![Технический рисунок 2, страница PDF 17 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p17-16.png)
+![Технический рисунок 2, страница PDF 17 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p17-16.webp)
 
 Технический рисунок 2, страница PDF 17 (двуязычный оригинал)
 
@@ -416,7 +416,7 @@ MODALIAS=sdio:c02v02D0dA9BF
 
 Сначала проверьте напряжения и генераторы. Постоянные VBAT_WL/VCCIO_WL могут проседать при общем питании, вызывая сбои; на схеме VCC_IO питает несколько устройств.
 
-![Технический рисунок 1, страница PDF 18 (двуязычный оригинал)](/assets/localized/figures/en/a2fd6de6a324e9f9f686.png)
+![Технический рисунок 1, страница PDF 18 (двуязычный оригинал)](/assets/localized/figures/en/a2fd6de6a324e9f9f686.webp)
 
 Технический рисунок 1, страница PDF 18 (двуязычный оригинал)
 
@@ -424,35 +424,35 @@ MODALIAS=sdio:c02v02D0dA9BF
 
 Команда/ответ содержит начало, передачу, данные, CRC и конец. Сохранены длинные ответы и все ширины шины.
 
-![Технический рисунок 2, страница PDF 18 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p18-18.png)
+![Технический рисунок 2, страница PDF 18 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p18-18.webp)
 
 Технический рисунок 2, страница PDF 18 (двуязычный оригинал)
 
-![Технический рисунок 3, страница PDF 18 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p18-19.png)
+![Технический рисунок 3, страница PDF 18 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p18-19.webp)
 
 Технический рисунок 3, страница PDF 18 (двуязычный оригинал)
 
-![Технический рисунок 1, страница PDF 19 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p19-20.png)
+![Технический рисунок 1, страница PDF 19 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p19-20.webp)
 
 Технический рисунок 1, страница PDF 19 (двуязычный оригинал)
 
-![Технический рисунок 2, страница PDF 19 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p19-21.png)
+![Технический рисунок 2, страница PDF 19 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p19-21.webp)
 
 Технический рисунок 2, страница PDF 19 (двуязычный оригинал)
 
 Источник указывает48 тактов/48 бит от хоста и карты; реальная длина зависит от команды. Выше идентификация, ниже многоблочные чтение/запись.
 
-![Технический рисунок 1, страница PDF 20 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p20-22.png)
+![Технический рисунок 1, страница PDF 20 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p20-22.webp)
 
 Технический рисунок 1, страница PDF 20 (двуязычный оригинал)
 
-![Технический рисунок 2, страница PDF 20 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p20-23.png)
+![Технический рисунок 2, страница PDF 20 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p20-23.webp)
 
 Технический рисунок 2, страница PDF 20 (двуязычный оригинал)
 
 Пример: зелёный SDMMC_CLK, жёлтый SDMMC_CMD, в покое высокий. По источнику высокий/низкий старт — команда хоста, два низких — ответ; сверяйте битовую диаграмму. Обычно48 бит/тактов; проверьте ответ карты. SDIO в DTS — okay, без конфликтов выводов.
 
-![Технический рисунок 1, страница PDF 21 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p21-24.png)
+![Технический рисунок 1, страница PDF 21 (двуязычный оригинал)](/docs/rockchip-wifi-configuration/images/pdf-p21-24.webp)
 
 Технический рисунок 1, страница PDF 21 (двуязычный оригинал)
 

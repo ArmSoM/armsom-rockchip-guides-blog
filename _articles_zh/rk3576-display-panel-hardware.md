@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p116.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p116.webp"
 ---
 
 
@@ -48,11 +48,11 @@ DPHY 按差分对管理，CPHY 按三线组管理，不能把三线组当普通�
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 屏幕硬件：MIPI、RGB、背光与触摸供电 · 2-118](/assets/rk3576-hardware-series-2/rk3576-en-p116.png)](/assets/rk3576-hardware-series-2/rk3576-en-p116.png)
+[![RK3576 屏幕硬件：MIPI、RGB、背光与触摸供电 · 2-118](/assets/rk3576-hardware-series-2/rk3576-en-p116.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p116.webp)
 
 中文原稿 · PDF 108 · 2-118
 
-[![RK3576 屏幕硬件：MIPI、RGB、背光与触摸供电 · 2-127](/assets/rk3576-hardware-series-2/rk3576-en-p123.png)](/assets/rk3576-hardware-series-2/rk3576-en-p123.png)
+[![RK3576 屏幕硬件：MIPI、RGB、背光与触摸供电 · 2-127](/assets/rk3576-hardware-series-2/rk3576-en-p123.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p123.webp)
 
 中文原稿 · PDF 114 · 2-127
 

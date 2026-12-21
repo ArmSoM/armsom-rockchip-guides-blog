@@ -11,10 +11,10 @@ author: "ArmSoM"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506J", "RK3506B", "CM1", "Forge1", "Rockchip", "ArmSoM"]
-image: "/assets/rk3506/forge1.jpg"
+image: "/assets/rk3506/forge1.webp"
 ---
 
-![Исходная иллюстрация — ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![Исходная иллюстрация — ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 Промышленный проект начинается с надёжной совместной работы дисплея, связи и приложения. ArmSoM Forge1 объединяет RK3506J с распространёнными интерфейсами для HMI, шлюзов и сбора данных. Позднее собственное исполнение можно разработать на CM1.
 
@@ -58,7 +58,7 @@ Forge1 удобен для ранней проверки интерфейсов 
 
 
 
-[![Применение RK3506 с дисплеем](/assets/hardware-reference-20261110/rk3506-applications-p05.png)](/assets/hardware-reference-20261110/rk3506-applications-p05.png)
+[![Применение RK3506 с дисплеем](/assets/hardware-reference-20261110/rk3506-applications-p05.webp)](/assets/hardware-reference-20261110/rk3506-applications-p05.webp)
 
 *Применение RK3506 с дисплеем — Оригинал на китайском; соответствующей английской иллюстрации в этой подборке нет. `RK3506 产品应用方案介绍_V1.2.2_20240903(1).pdf`, PDF p. 5.*
 
@@ -79,7 +79,7 @@ Forge1 удобен для ранней проверки интерфейсов 
 
 
 
-[![Применение RK3506 для управления](/assets/localized/figures/en/ad1b1ddeb3a5402b1a4c.png)](/assets/localized/figures/en/ad1b1ddeb3a5402b1a4c.png)
+[![Применение RK3506 для управления](/assets/localized/figures/en/ad1b1ddeb3a5402b1a4c.webp)](/assets/localized/figures/en/ad1b1ddeb3a5402b1a4c.webp)
 
 *Применение RK3506 для управления — Оригинал на китайском; соответствующей английской иллюстрации в этой подборке нет. `RK3506 产品应用方案介绍_V1.2.2_20240903(1).pdf`, PDF p. 6.*
 
@@ -95,7 +95,7 @@ Forge1 удобен для ранней проверки интерфейсов 
 
 
 
-[![Распределение задач AMP RK3506](/assets/localized/figures/en/9f4a9aecef9f4b9b8f61.png)](/assets/localized/figures/en/9f4a9aecef9f4b9b8f61.png)
+[![Распределение задач AMP RK3506](/assets/localized/figures/en/9f4a9aecef9f4b9b8f61.webp)](/assets/localized/figures/en/9f4a9aecef9f4b9b8f61.webp)
 
 *Распределение задач AMP RK3506 — Оригинал на китайском; соответствующей английской иллюстрации в этой подборке нет. `RK3506 产品应用方案介绍_V1.2.2_20240903(1).pdf`, PDF p. 22.*
 
@@ -109,7 +109,7 @@ Forge1 удобен для ранней проверки интерфейсов 
 
 
 
-[![Условия и границы измерения мощности производителя](/assets/localized/figures/en/dc41c83c51af98e6012a.png)](/assets/localized/figures/en/dc41c83c51af98e6012a.png)
+[![Условия и границы измерения мощности производителя](/assets/localized/figures/en/dc41c83c51af98e6012a.webp)](/assets/localized/figures/en/dc41c83c51af98e6012a.webp)
 
 *Условия и границы измерения мощности производителя — Оригинал на китайском; соответствующей английской иллюстрации в этой подборке нет. `RK3506 产品应用方案介绍_V1.2.2_20240903(1).pdf`, PDF p. 29.*
 

@@ -44,7 +44,7 @@ TTY 在本例中是本地文本控制台，登录后可以执行 Linux 命令。
 
 没有桌面并不妨碍本地执行命令，但 TTY 也不会自动提供浏览器或图形窗口。需要运行图形摄像头预览等程序时，应选择支持相应图形环境的镜像。
 
-[![视频中的 Debian 12 本地终端与 ArmSoM 系统信息](/assets/armsom-server-hdmi-tty-console/demo-still.png)](/assets/armsom-server-hdmi-tty-console/demo-still.png)
+[![视频中的 Debian 12 本地终端与 ArmSoM 系统信息](/assets/armsom-server-hdmi-tty-console/demo-still.webp)](/assets/armsom-server-hdmi-tty-console/demo-still.webp)
 
 *实拍中的 Debian 12 本地终端。屏幕显示的是该次演示环境，不代表所有板卡和镜像都采用同一内核、账户或状态数值。*
 

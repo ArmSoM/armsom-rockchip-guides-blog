@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 When preparing a NanoPi backup machine, you should define which business capabilities will be restored, and then verify that the corresponding system version, package, and configuration are available.
@@ -33,7 +33,7 @@ Timing starts from getting the blank standby machine until the business client c
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [OpenWrt backup and recovery](https://openwrt.org/docs/guide-user/troubleshooting/backup_restore)

@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp"
 social_image_alt: "Python 模型转换: 固定模型与配置 → 逐步检查返回值 → 成套导出产物 → 保存日志与校验值"
 ---
 
@@ -20,7 +20,7 @@ social_image_alt: "Python 模型转换: 固定模型与配置 → 逐步检查�
 
 > 本文为基于官方文档的原创技术解读与实施建议。尚未在 ArmSoM 硬件上验证本流程；具体支持范围需匹配目标芯片、SDK、Runtime、驱动和固件。
 
-[![Python 模型转换: 固定模型与配置 → 逐步检查返回值 → 成套导出产物 → 保存日志与校验值](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png)](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.svg)
+[![Python 模型转换: 固定模型与配置 → 逐步检查返回值 → 成套导出产物 → 保存日志与校验值](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp)](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.svg)
 
 *ArmSoM 原创流程图：实施步骤示意，不代表硬件测试结果。点击可查看矢量图。*
 

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 プロジェクト ディレクトリには、多くの場合、多数の短いファイル、メタデータ操作、およびリンク ステージが含まれます。 Raspberry Pi 5 拡張ストレージと Sige7 の NVMe 構成を比較する場合は、テスト チームが毎日実際に待っているタスクに優先順位を付けます。
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Raspberry Pi 5 製品仕様](https://www.raspberrypi.com/products/raspberry-pi-5/)

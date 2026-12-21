@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/rk3588s-hardware-series/rk3588s-cn-p17.png"
+image: "/assets/rk3588s-hardware-series/rk3588s-cn-p17.webp"
 ---
 # RK3588S-Hardwaredesign: 30 Themen zu Schaltung, PCB und Prüfung
 

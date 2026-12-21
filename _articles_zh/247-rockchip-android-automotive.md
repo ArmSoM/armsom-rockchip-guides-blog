@@ -29,7 +29,7 @@ Android Automotive是运行预装IVI应用及可选第二/第三方Android应用
 
 平板SDK用AOSP，车载SDK用AAOS，包含Google车载UI、驾驶员/乘客权限区分、多屏/触控/背光、多音区和仪表盘；部分Cluster补丁当时由Redmine提供，使驾驶员与多乘客独立操作。上层采用Google标准API，参考https://source.android.com/docs/devices/automotive。Car API含CarSensorManager，接口在packages/services/Car/car-lib；CarService在packages/services/Car/，Car APK在packages/apps/Car/，VHAL OEM属性接口在hardware/interfaces/automotive/vehicle/。
 
-![Vehicle HAL与AAOS架构](/docs/rockchip-android-automotive/images/aaos-architecture.png)
+![Vehicle HAL与AAOS架构](/docs/rockchip-android-automotive/images/aaos-architecture.webp)
 
 Vehicle HAL与AAOS架构 - 原稿技术图；PDF页 4 (CN).
 

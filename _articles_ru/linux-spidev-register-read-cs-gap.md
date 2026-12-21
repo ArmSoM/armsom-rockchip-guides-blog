@@ -15,8 +15,8 @@ tags:
 - SPI
 - spidev
 - CS
-image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png
-social_image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png
+image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.webp
+social_image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.webp
 social_image_alt: Сигнал CS остаётся активным при переходе от команды к ответу.
 ---
 
@@ -45,7 +45,7 @@ int read_id(int fd, uint8_t cmd, uint8_t *id)
 }
 ```
 
-![Сигнал CS остаётся активным при переходе от команды к ответу.](/assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png)
+![Сигнал CS остаётся активным при переходе от команды к ответу.](/assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.webp)
 
 *Сигнал CS остаётся активным при переходе от команды к ответу.*
 

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 ボード間で移植する場合は、最初に元の配線を物理ピンと信号名として書き込み、次に新しいボードのコントローラーと行オフセットを確認します。そうしないと、ソフトウェアが実行できても別の回線で動作する可能性があります。
@@ -41,7 +41,7 @@ gpioinfo --help
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Raspberry Pi ハードウェアと GPIO のドキュメント](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)

@@ -15,7 +15,7 @@ tags:
 - RK3506G
 - conception matérielle
 - ArmSoM
-image: /assets/hardware-reference-20261110/rk3506g-evb-p12.png
+image: /assets/hardware-reference-20261110/rk3506g-evb-p12.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -31,7 +31,7 @@ Le manuel cible `RK_EVB1_RK3506G_V10_20240511Pana.brd`. Sa table donne 128MB DDR
 
 
 
-[![RK3506G EVB1 schéma du système](/assets/hardware-reference-20261110/rk3506g-evb-p12.png)](/assets/hardware-reference-20261110/rk3506g-evb-p12.png)
+[![RK3506G EVB1 schéma du système](/assets/hardware-reference-20261110/rk3506g-evb-p12.webp)](/assets/hardware-reference-20261110/rk3506g-evb-p12.webp)
 
 *RK3506G EVB1 schéma système — figure originale chinoise; aucune figure anglaise correspondante n'a été trouvée dans ce lot. `Rockchip_RK3506G_EVB1_User_Guide_V1.0_20240719_CN.pdf`, PDF p. 12.*
 
@@ -50,7 +50,7 @@ Le manuel cible `RK_EVB1_RK3506G_V10_20240511Pana.brd`. Sa table donne 128MB DDR
 
 
 
-[![Mise en page de l'interface RK3506G EVB1](/assets/localized/figures/en/403248eb99b7bf940fbb.png)](/assets/localized/figures/en/403248eb99b7bf940fbb.png)
+[![Mise en page de l'interface RK3506G EVB1](/assets/localized/figures/en/403248eb99b7bf940fbb.webp)](/assets/localized/figures/en/403248eb99b7bf940fbb.webp)
 
 *RK3506G EVB1 interface layout — chiffre chinois original; aucun chiffre anglais correspondant n'a été trouvé dans ce lot. `Rockchip_RK3506G_EVB1_User_Guide_V1.0_20240719_CN.pdf`, PDF p. 14.*
 

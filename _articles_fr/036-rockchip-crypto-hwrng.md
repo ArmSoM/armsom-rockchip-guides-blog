@@ -397,7 +397,7 @@ La configuration est illustrée dans la figure suivante (les marques rouges indi
 
 <!-- Source EN PDF p.12, block 73 -->
 
-![Chiffre technique source — PDF 12](/docs/rockchip-crypto-hwrng/assets/en-p12-figure1.png)
+![Chiffre technique source — PDF 12](/docs/rockchip-crypto-hwrng/assets/en-p12-figure1.webp)
 
 <!-- Source EN PDF p.12, block 74 -->
 
@@ -562,7 +562,7 @@ Vous pouvez voir les éléments de configuration connexes de crypto matériel se
 
 <!-- Source EN PDF p.15, block 103 -->
 
-![Chiffre technique source — PDF 15](/docs/rockchip-crypto-hwrng/assets/en-p15-figure1.png)
+![Chiffre technique source — PDF 15](/docs/rockchip-crypto-hwrng/assets/en-p15-figure1.webp)
 
 <!-- Source EN PDF p.15, block 104 -->
 
@@ -3361,7 +3361,7 @@ Compte tenu de l'impact de la taille des blocs sur les performances de calcul, l
 
 <!-- Source EN PDF p.48, block 663 -->
 
-![Chiffre technique source — PDF 48](/docs/rockchip-crypto-hwrng/assets/en-p48-figure1.png)
+![Chiffre technique source — PDF 48](/docs/rockchip-crypto-hwrng/assets/en-p48-figure1.webp)
 
 | Bloc (octet) | (kB/s) | dma_fd (kB/s) |
 |---|---|---|
@@ -3450,7 +3450,7 @@ DES/3DES/AES/SM4 : Un total de 128M données sont testées, 4M données en texte
 
 <!-- Source EN PDF p.50, block 679 -->
 
-![Chiffre technique source — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure1.png)
+![Chiffre technique source — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure1.webp)
 
 | Algorithme | Mode | Source réelle (MB/s) | Théorique (MBps) |
 |---|---|---|---|
@@ -3488,7 +3488,7 @@ Déchiffrement de la clé privée : texte en clair = d^d % n
 
 <!-- Source EN PDF p.50, block 683 -->
 
-![Chiffre technique source — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure2.png)
+![Chiffre technique source — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure2.webp)
 
 | RSA | Fonctionnement | Temps source (ms) |
 |---|---|---|

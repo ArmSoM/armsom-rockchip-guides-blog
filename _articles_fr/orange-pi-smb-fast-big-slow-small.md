@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Si le NAS Orange Pi est lent uniquement lors de la navigation dans les photos, recherchez d'abord où se passe l'attente, puis décidez de mettre à niveau le réseau, le disque ou de remplacer la carte mère.
@@ -33,7 +33,7 @@ Enregistrez le temps nécessaire pour ouvrir la page d'accueil de l'album, passe
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Manuel de configuration Samba](https://www.samba.org/samba/docs/current/man-html/smb.conf.5.html)

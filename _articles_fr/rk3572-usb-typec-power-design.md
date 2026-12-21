@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-68.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-68.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -29,19 +29,19 @@ La conception USB RK3572 doit coordonner les données et les rôles de puissance
 
 RK3572 possède deux chemins DRD USB3. USB2 et SuperSpeed dans un chemin doivent utiliser le même rôle HOST/DEVICE, et non les mêmes rôles opposés. Combo PHY0 peut servir USB3 DRD0, PCIe0 M0 ou SATA0 M0; PHY1 peut servir USB3 DRD1, PCIe0 M1 ou SATA0 M1. Les différents noms d'interface ne permettent pas l'utilisation simultanée d'un PHY.
 
-[![Multiplexage Combo PHY0](/assets/rk3572-hardware-20261119/guide-en-2-63.png)](/assets/rk3572-hardware-20261119/guide-en-2-63.png)
+[![Multiplexage Combo PHY0](/assets/rk3572-hardware-20261119/guide-en-2-63.webp)](/assets/rk3572-hardware-20261119/guide-en-2-63.webp)
 
 *Combo PHY0 multiplexage*
 
-[![Connexion de référence USB3 DRD0](/assets/rk3572-hardware-20261119/guide-en-2-68.png)](/assets/rk3572-hardware-20261119/guide-en-2-68.png)
+[![Connexion de référence USB3 DRD0](/assets/rk3572-hardware-20261119/guide-en-2-68.webp)](/assets/rk3572-hardware-20261119/guide-en-2-68.webp)
 
 * connexion de référence USB3 DRD0*
 
-[![Multiplexage Combo PHY1](/assets/rk3572-hardware-20261119/guide-en-2-69.png)](/assets/rk3572-hardware-20261119/guide-en-2-69.png)
+[![Multiplexage Combo PHY1](/assets/rk3572-hardware-20261119/guide-en-2-69.webp)](/assets/rk3572-hardware-20261119/guide-en-2-69.webp)
 
 *Combo PHY1 multiplexage*
 
-[![Connexion de référence USB3 DRD1](/assets/rk3572-hardware-20261119/guide-en-2-74.png)](/assets/rk3572-hardware-20261119/guide-en-2-74.png)
+[![Connexion de référence USB3 DRD1](/assets/rk3572-hardware-20261119/guide-en-2-74.webp)](/assets/rk3572-hardware-20261119/guide-en-2-74.webp)
 
 * connexion de référence USB3 DRD1*
 
@@ -49,7 +49,7 @@ RK3572 possède deux chemins DRD USB3. USB2 et SuperSpeed dans un chemin doivent
 
 Même un produit principalement USB-host a besoin d'un accès au service à DRD0 DP/DM, VBUSDET et Maskrom forcé. Configurations de référence paire USB2 DRD0 avec un PHY haute vitesse assigné à PCIe/SATA, mais le diagramme mux sélectionné doit être suivi plutôt que de conserver une connexion SuperSpeed inactive. Conserver la numérotation DRD0/DRD1 cohérente entre l'arborescence schématique et l'arborescence des périphériques.
 
-[![USB2 DRD0 et connexion de service](/assets/rk3572-hardware-20261119/guide-en-2-75.png)](/assets/rk3572-hardware-20261119/guide-en-2-75.png)
+[![USB2 DRD0 et connexion de service](/assets/rk3572-hardware-20261119/guide-en-2-75.webp)](/assets/rk3572-hardware-20261119/guide-en-2-75.webp)
 
 *USB2 DRD0 et connexion de service*
 
@@ -62,7 +62,7 @@ Même un produit principalement USB-host a besoin d'un accès au service à DRD0
 | DP / DM | 2.2 Résistances série Φ |
 | SuperSpeed TX / RX | TX: 100 nF, 0201; RX: 0 ↓ |
 
-[![Référence du diviseur de détection VBUS](/assets/rk3572-hardware-20261119/guide-en-2-76.png)](/assets/rk3572-hardware-20261119/guide-en-2-76.png)
+[![Référence du diviseur de détection VBUS](/assets/rk3572-hardware-20261119/guide-en-2-76.webp)](/assets/rk3572-hardware-20261119/guide-en-2-76.webp)
 
 * Référence du diviseur de détection VBUS*
 
@@ -70,7 +70,7 @@ Ne pas appliquer directement 5 V VBUS sur VBUSDET. L'analyse du diviseur doit co
 
 ## 4. Limite du courant d'hôte et détection CC de type C {#4-host-current-limiting-and-type-c-cc-detection}
 
-[![Référence de limite actuelle de l'hôte USB](/assets/rk3572-hardware-20261119/guide-en-2-80.png)](/assets/rk3572-hardware-20261119/guide-en-2-80.png)
+[![Référence de limite actuelle de l'hôte USB](/assets/rk3572-hardware-20261119/guide-en-2-80.webp)](/assets/rk3572-hardware-20261119/guide-en-2-80.webp)
 
 *USB Hôte référence à la limite actuelle*
 
@@ -78,7 +78,7 @@ Route host 5 V via un commutateur de limite de courant et vérifier le contrôle
 
 ## 5. Choisir ensemble les contraintes ESD et PCB {#5-choose-esd-and-pcb-constraints-together}
 
-[![Référence de protection du type C](/assets/rk3572-hardware-20261119/guide-en-2-81.png)](/assets/rk3572-hardware-20261119/guide-en-2-81.png)
+[![Référence de protection du type C](/assets/rk3572-hardware-20261119/guide-en-2-81.webp)](/assets/rk3572-hardware-20261119/guide-en-2-81.webp)
 
 * Référence de protection du type C*
 

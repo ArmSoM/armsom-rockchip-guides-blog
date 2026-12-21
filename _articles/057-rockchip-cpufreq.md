@@ -29,7 +29,7 @@ This is a Rockchip CPUFreq platform reference, not an ArmSoM hardware-tested tut
 
 CPUFreq is a framework model defined by the kernel developer to dynamically change the CPU frequency and voltage according to the specified governor. It can be effective to lower power consumption of the CPU with taking into account the performance of the CPU. CPUFreq framework consists of governor, core, driver, stats. The software architecture is as below:
 
-![Architecture diagram from the English original, PDF p. 5](/docs/rockchip-cpufreq/assets/en-p5-1.png)
+![Architecture diagram from the English original, PDF p. 5](/docs/rockchip-cpufreq/assets/en-p5-1.webp)
 
 CPUFreq governor：It is used to determine when to change the CPU frequency and which frequency will be changed to. The kernel includes the following governor:
 

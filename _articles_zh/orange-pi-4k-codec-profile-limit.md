@@ -14,7 +14,7 @@ tags:
 - 香橙派
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 两部同尺寸视频给硬件和播放器的压力可能完全不同。做 Orange Pi 或 ArmSoM 播放终端，先为失败文件建立一张码流资料卡。
@@ -41,7 +41,7 @@ ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,profile,pix
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [FFmpeg 的 ffprobe 文档](https://ffmpeg.org/ffprobe.html)

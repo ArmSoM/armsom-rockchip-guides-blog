@@ -10,7 +10,7 @@ author: "ArmSoM"
 category: "production"
 products: ["CM7S", "Sige7S"]
 tags: ["RK3588S", "CM7S", "Sige7S", "ArmSoM", "Rockchip"]
-image: "/assets/rk3588s/block-diagram.png"
+image: "/assets/rk3588s/block-diagram.webp"
 ---
 
 This guide accompanies the supplied **Rockchip RK3588S Datasheet V1.3, dated 2022-03-10, 35 pages**. It is a silicon reference, not a replacement for CM7S or Sige7S schematics, mechanical files or current SDK documentation. It is not presented as the latest revision.
@@ -30,13 +30,13 @@ The technical reference covers PDF pages 6–35. Cover material, revision histor
 
 ## Block diagram and package drawings
 
-![RK3588S block diagram, PDF page 16](/assets/rk3588s/block-diagram.png)
+![RK3588S block diagram, PDF page 16](/assets/rk3588s/block-diagram.webp)
 
-![Top marking, PDF page 17](/assets/rk3588s/top-marking.png)
+![Top marking, PDF page 17](/assets/rk3588s/top-marking.webp)
 
-![Package top and bottom views, PDF page 18](/assets/rk3588s/package-top-bottom.png)
+![Package top and bottom views, PDF page 18](/assets/rk3588s/package-top-bottom.webp)
 
-![Package side view and dimensions, PDF page 19](/assets/rk3588s/package-side-dimensions.png)
+![Package side view and dimensions, PDF page 19](/assets/rk3588s/package-side-dimensions.webp)
 
 The English drawings retain their original dimensions. The source specifies FCCSP1253L, a 17 × 17 mm body, 0.26 mm balls and 0.4 mm pitch. These are chip package dimensions, not CM7S or Sige7S board dimensions.
 

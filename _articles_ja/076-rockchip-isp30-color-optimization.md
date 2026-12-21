@@ -99,7 +99,7 @@ ISP30 (RK3588) および ISP21 (RK3566/RK3568) CCM および 3DLUT モジュー�
 
 <!-- Source EN PDF p.10, block 15 -->
 
-![英語版のソースコード、PDF p.10、#15](/docs/rockchip-isp30-color-optimization/assets/en-p10-figure1.png)
+![英語版のソースコード、PDF p.10、#15](/docs/rockchip-isp30-color-optimization/assets/en-p10-figure1.webp)
 
 *英語のソース図、PDF p.10、#15.*
 
@@ -288,7 +288,7 @@ JSON の autoPara.blkMeasureMode 会員に相当
 
 <!-- Source EN PDF p.15, block 51 -->
 
-![英語版のソースコード、PDF p.15、#51](/docs/rockchip-isp30-color-optimization/assets/en-p15-figure1.png)
+![英語版のソースコード、PDF p.15、#51](/docs/rockchip-isp30-color-optimization/assets/en-p15-figure1.webp)
 
 *英語のソース図、PDF p.15、#51.*
 
@@ -333,7 +333,7 @@ XY ドメイン変換パラメータへの RGB ドメインは、キャリブレ
 
 <!-- Source EN PDF p.16, block 60 -->
 
-![英語版のソースコード、PDF p.16、#60](/docs/rockchip-isp30-color-optimization/assets/en-p16-figure1.png)
+![英語版のソースコード、PDF p.16、#60](/docs/rockchip-isp30-color-optimization/assets/en-p16-figure1.webp)
 
 *英語のソース図、PDF p.16、#60.*
 
@@ -358,7 +358,7 @@ XY ドメイン変換パラメータへの RGB ドメインは、キャリブレ
 
 <!-- Source EN PDF p.17, block 66 -->
 
-![英語版のソースコード、PDF p.17、#66](/docs/rockchip-isp30-color-optimization/assets/en-p17-figure1.png)
+![英語版のソースコード、PDF p.17、#66](/docs/rockchip-isp30-color-optimization/assets/en-p17-figure1.webp)
 
 *英語のソース図、PDF p.17、#66.*
 
@@ -410,7 +410,7 @@ y0,y1,y2,yoffset]
 
 <!-- Source EN PDF p.18, block 78 -->
 
-![英語版のソースコード、PDF p.18、#78](/docs/rockchip-isp30-color-optimization/assets/en-p18-figure1.png)
+![英語版のソースコード、PDF p.18、#78](/docs/rockchip-isp30-color-optimization/assets/en-p18-figure1.webp)
 
 *英語のソース図、PDF p.18、#78.*
 
@@ -449,7 +449,7 @@ JSON の autoPara.extraWpRange 変数に相当します、
 
 <!-- Source EN PDF p.19, block 87 -->
 
-![英語版のソースコード、PDF p.19、#87](/docs/rockchip-isp30-color-optimization/assets/en-p19-figure1.png)
+![英語版のソースコード、PDF p.19、#87](/docs/rockchip-isp30-color-optimization/assets/en-p19-figure1.webp)
 
 *英語のソース図、PDF p.19、#87.*
 
@@ -471,7 +471,7 @@ lumalimit モジュールでは、白色点の精度を向上させたい場合�
 
 <!-- Source EN PDF p.20, block 91 -->
 
-![英語版のソースコード、PDF p.20、#91](/docs/rockchip-isp30-color-optimization/assets/en-p20-figure1.png)
+![英語版のソースコード、PDF p.20、#91](/docs/rockchip-isp30-color-optimization/assets/en-p20-figure1.webp)
 
 *英語のソース図、PDF p.20、#91.*
 
@@ -527,7 +527,7 @@ JSON の autoPara.wpDiffLumaWeight パラメーターに相当
 
 <!-- Source EN PDF p.22, block 101 -->
 
-![英語版のソースコード、PDF p.22、#101](/docs/rockchip-isp30-color-optimization/assets/en-p22-figure1.png)
+![英語版のソースコード、PDF p.22、#101](/docs/rockchip-isp30-color-optimization/assets/en-p22-figure1.webp)
 
 *英語のソース図、PDF p.22、#101.*
 
@@ -662,7 +662,7 @@ WpType3のさまざまな光源に対する確率計算パラメータ
 
 <!-- Source EN PDF p.26, block 126 -->
 
-![英語版のソース図、PDF p.26、#126](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure1.png)
+![英語版のソース図、PDF p.26、#126](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure1.webp)
 
 *英語のソース図、PDF p.26、#126.*
 
@@ -672,7 +672,7 @@ Prob_i = probLV_i * probDis_i * probWP_i
 
 <!-- Source EN PDF p.26, block 127 -->
 
-![英語版のソース図、PDF p.26、#127](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure2.png)
+![英語版のソース図、PDF p.26、#127](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure2.webp)
 
 *英語のソース図、PDF p.26、#127.*
 
@@ -690,7 +690,7 @@ probDis_i
 
 <!-- Source EN PDF p.26, block 130 -->
 
-![英語版のソース図、PDF p.26、#130](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure3.png)
+![英語版のソース図、PDF p.26、#130](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure3.webp)
 
 *英語のソース図、PDF p.26、#130.*
 
@@ -707,7 +707,7 @@ JSON の autoExtPara.probCalcDis の構造に相当
 
 <!-- Source EN PDF p.26, block 133 -->
 
-![英語版のソース図、PDF p.26、#133](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure4.png)
+![英語版のソース図、PDF p.26、#133](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure4.webp)
 
 *英語のソース図、PDF p.26、#133.*
 
@@ -733,7 +733,7 @@ PD50 = max(pout、ピン) などの厳密に区別できない光源
 
 <!-- Source EN PDF p.27, block 138 -->
 
-![英語版のソースコード、PDF p.27、#138](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure1.png)
+![英語版のソースコード、PDF p.27、#138](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure1.webp)
 
 *英語のソース図、PDF p.27、#138.*
 
@@ -751,7 +751,7 @@ PD50 = max(pout、ピン) などの厳密に区別できない光源
 
 <!-- Source EN PDF p.27, block 141 -->
 
-![英語版のソースコード、PDF p.27、#141](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure2.png)
+![英語版のソースコード、PDF p.27、#141](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure2.webp)
 
 *英語のソース図、PDF p.27、#141.*
 
@@ -796,7 +796,7 @@ JSON の autoExtPara.chrAdpttAdj の構造に対応する時間に推奨され�
 
 <!-- Source EN PDF p.28, block 149 -->
 
-![英語版のソースコード、PDF p.28、#149](/docs/rockchip-isp30-color-optimization/assets/en-p28-figure1.png)
+![英語版のソースコード、PDF p.28、#149](/docs/rockchip-isp30-color-optimization/assets/en-p28-figure1.webp)
 
 *英語のソース図、PDF p.28、#149.*
 
@@ -867,7 +867,7 @@ JSON の autoExtPara.wbGainAdjust の構造に相当
 
 <!-- Source EN PDF p.31, block 161 -->
 
-![英語版のソース図、PDF p.31、#161](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure1.png)
+![英語版のソース図、PDF p.31、#161](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure1.webp)
 
 *英語のソース図、PDF p.31、#161.*
 
@@ -881,7 +881,7 @@ JSON の autoExtPara.wbGainAdjust の構造に相当
 
 <!-- Source EN PDF p.31, block 164 -->
 
-![英語版のソース図、PDF p.31、#164](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure2.png)
+![英語版のソース図、PDF p.31、#164](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure2.webp)
 
 *英語のソース図、PDF p.31、#164.*
 
@@ -891,7 +891,7 @@ JSON の autoExtPara.wbGainAdjust の構造に相当
 
 <!-- Source EN PDF p.32, block 166 -->
 
-![英語版のソースコード、PDF p.32、#166](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure1.png)
+![英語版のソースコード、PDF p.32、#166](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure1.webp)
 
 *英語のソース図、PDF p.32、#166.*
 
@@ -901,7 +901,7 @@ JSON の autoExtPara.wbGainAdjust の構造に相当
 
 <!-- Source EN PDF p.32, block 168 -->
 
-![英語版のソースコード、PDF p.32、#168](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure2.png)
+![英語版のソースコード、PDF p.32、#168](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure2.webp)
 
 *英語のソース図、PDF p.32、#168.*
 
@@ -911,7 +911,7 @@ JSON の autoExtPara.wbGainAdjust の構造に相当
 
 <!-- Source EN PDF p.33, block 170 -->
 
-![英語版のソースコード、PDF p.33、#170](/docs/rockchip-isp30-color-optimization/assets/en-p33-figure1.png)
+![英語版のソースコード、PDF p.33、#170](/docs/rockchip-isp30-color-optimization/assets/en-p33-figure1.webp)
 
 *英語のソース図、PDF p.33、#170.*
 
@@ -1140,7 +1140,7 @@ A、CWF、D50、D65、D75、HZ、TL84 光源の下の x rite 24 カラー カー
 
 <!-- Source EN PDF p.38, block 231 -->
 
-![英語版のソースコード、PDF p.38、#231](/docs/rockchip-isp30-color-optimization/assets/en-p38-figure1.png)
+![英語版のソースコード、PDF p.38、#231](/docs/rockchip-isp30-color-optimization/assets/en-p38-figure1.webp)
 
 *英語のソース図、PDF p.38、#231.*
 
@@ -1154,7 +1154,7 @@ A、CWF、D50、D65、D75、HZ、TL84 光源の下の x rite 24 カラー カー
 
 <!-- Source EN PDF p.39, block 234 -->
 
-![英語版のソースコード、PDF p.39、#234](/docs/rockchip-isp30-color-optimization/assets/en-p39-figure1.png)
+![英語版のソースコード、PDF p.39、#234](/docs/rockchip-isp30-color-optimization/assets/en-p39-figure1.webp)
 
 *英語のソース図、PDF p.39、#234.*
 
@@ -1164,13 +1164,13 @@ A、CWF、D50、D65、D75、HZ、TL84 光源の下の x rite 24 カラー カー
 
 <!-- Source EN PDF p.39, block 236 -->
 
-![英語版のソースコード、PDF p.39、#236](/assets/localized/figures/en/014c46032e77018a6696.png)
+![英語版のソースコード、PDF p.39、#236](/assets/localized/figures/en/014c46032e77018a6696.webp)
 
 *英語のソース図、PDF p.39、#236.*
 
 <!-- Source EN PDF p.40, block 237 -->
 
-![英語版のソースコード、PDF p.40、#237](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure1.png)
+![英語版のソースコード、PDF p.40、#237](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure1.webp)
 
 *英語のソース図、PDF p.40、#237.*
 
@@ -1188,7 +1188,7 @@ UV および XY ドメインでの白色点間隔を調整するための操作�
 
 <!-- Source EN PDF p.40, block 241 -->
 
-![英語版のソースコード、PDF p.40、#241](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure2.png)
+![英語版のソースコード、PDF p.40、#241](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure2.webp)
 
 *英語のソース図、PDF p.40、#241.*
 
@@ -1198,7 +1198,7 @@ UV および XY ドメインでの白色点間隔を調整するための操作�
 
 <!-- Source EN PDF p.41, block 243 -->
 
-![英語版のソースコード、PDF p.41、#243](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure1.png)
+![英語版のソースコード、PDF p.41、#243](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure1.webp)
 
 *英語のソース図、PDF p.41、#243.*
 
@@ -1208,13 +1208,13 @@ UV および XY ドメインでの白色点間隔を調整するための操作�
 
 <!-- Source EN PDF p.41, block 245 -->
 
-![英語版のソースコード、PDF p.41、#245](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure2.png)
+![英語版のソースコード、PDF p.41、#245](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure2.webp)
 
 *英語のソース図、PDF p.41、#245.*
 
 <!-- Source EN PDF p.42, block 246 -->
 
-![英語版のソースコード、PDF p.42、#246](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure1.png)
+![英語版のソースコード、PDF p.42、#246](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure1.webp)
 
 *英語のソース図、PDF p.42、#246.*
 
@@ -1236,7 +1236,7 @@ UV および XY ドメインでの白色点間隔を調整するための操作�
 
 <!-- Source EN PDF p.42, block 251 -->
 
-![英語版のソースコード、PDF p.42、#251](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure2.png)
+![英語版のソースコード、PDF p.42、#251](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure2.webp)
 
 *英語のソース図、PDF p.42、#251.*
 
@@ -1250,7 +1250,7 @@ UV および XY ドメインでの白色点間隔を調整するための操作�
 
 <!-- Source EN PDF p.43, block 254 -->
 
-![英語版のソースコード、PDF p.43、#254](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure1.png)
+![英語版のソースコード、PDF p.43、#254](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure1.webp)
 
 *英語のソース図、PDF p.43、#254.*
 
@@ -1260,7 +1260,7 @@ UV および XY ドメインでの白色点間隔を調整するための操作�
 
 <!-- Source EN PDF p.43, block 256 -->
 
-![英語版のソースコード、PDF p.43、#256](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure2.png)
+![英語版のソースコード、PDF p.43、#256](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure2.webp)
 
 *英語のソース図、PDF p.43、#256.*
 
@@ -1274,13 +1274,13 @@ UV および XY ドメインでの白色点間隔を調整するための操作�
 
 <!-- Source EN PDF p.44, block 259 -->
 
-![英語版のソースコード、PDF p.44、#259](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure1.png)
+![英語版のソースコード、PDF p.44、#259](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure1.webp)
 
 *英語のソース図、PDF p.44、#259.*
 
 <!-- Source EN PDF p.44, block 260 -->
 
-![英語版のソースコード、PDF p.44、#260](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure2.png)
+![英語版のソースコード、PDF p.44、#260](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure2.webp)
 
 *英語のソース図、PDF p.44、#260.*
 
@@ -1338,7 +1338,7 @@ UV および XY ドメインでの白色点間隔を調整するための操作�
 
 <!-- Source EN PDF p.45, block 269 -->
 
-![英語版のソースコード、PDF p.45、#269](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure1.png)
+![英語版のソースコード、PDF p.45、#269](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure1.webp)
 
 *英語のソース図、PDF p.45、#269.*
 
@@ -1348,7 +1348,7 @@ UV および XY ドメインでの白色点間隔を調整するための操作�
 
 <!-- Source EN PDF p.45, block 271 -->
 
-![英語版のソースコード、PDF p.45、#271](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure2.png)
+![英語版のソースコード、PDF p.45、#271](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure2.webp)
 
 *英語のソース図、PDF p.45、#271.*
 
@@ -1378,7 +1378,7 @@ UV および XY ドメインでの白色点間隔を調整するための操作�
 
 <!-- Source EN PDF p.46, block 278 -->
 
-![英語版のソースコード、PDF p.46、#278](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure1.png)
+![英語版のソースコード、PDF p.46、#278](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure1.webp)
 
 *英語のソース図、PDF p.46、#278.*
 
@@ -1388,7 +1388,7 @@ UV および XY ドメインでの白色点間隔を調整するための操作�
 
 <!-- Source EN PDF p.46, block 280 -->
 
-![英語版のソースコード、PDF p.46、#280](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure2.png)
+![英語版のソースコード、PDF p.46、#280](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure2.webp)
 
 *英語のソース図、PDF p.46、#280.*
 
@@ -1414,7 +1414,7 @@ UV および XY ドメインでの白色点間隔を調整するための操作�
 
 <!-- Source EN PDF p.47, block 286 -->
 
-![英語版のソースコード、PDF p.47、#286](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure1.png)
+![英語版のソースコード、PDF p.47、#286](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure1.webp)
 
 *英語のソース図、PDF p.47、#286.*
 
@@ -1428,7 +1428,7 @@ UV および XY ドメインでの白色点間隔を調整するための操作�
 
 <!-- Source EN PDF p.47, block 289 -->
 
-![英語版のソースコード、PDF p.47、#289](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure2.png)
+![英語版のソースコード、PDF p.47、#289](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure2.webp)
 
 *英語のソース図、PDF p.47、#289.*
 
@@ -1438,7 +1438,7 @@ CWF:
 
 <!-- Source EN PDF p.48, block 291 -->
 
-![英語版のソースコード、PDF p.48、#291](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure1.png)
+![英語版のソースコード、PDF p.48、#291](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure1.webp)
 
 *英語のソース図、PDF p.48、#291.*
 
@@ -1448,7 +1448,7 @@ D50
 
 <!-- Source EN PDF p.48, block 293 -->
 
-![英語版のソースコード、PDF p.48、#293](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure2.png)
+![英語版のソースコード、PDF p.48、#293](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure2.webp)
 
 *英語のソース図、PDF p.48、#293.*
 
@@ -1458,7 +1458,7 @@ D65
 
 <!-- Source EN PDF p.49, block 295 -->
 
-![英語版のソースコード、PDF p.49、#295](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure1.png)
+![英語版のソースコード、PDF p.49、#295](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure1.webp)
 
 *英語のソース図、PDF p.49、#295.*
 
@@ -1468,7 +1468,7 @@ D75
 
 <!-- Source EN PDF p.49, block 297 -->
 
-![英語版のソースコード、PDF p.49、#297](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure2.png)
+![英語版のソースコード、PDF p.49、#297](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure2.webp)
 
 *英語のソース図、PDF p.49、#297.*
 
@@ -1478,7 +1478,7 @@ HZ
 
 <!-- Source EN PDF p.50, block 299 -->
 
-![英語版のソースコード、PDF p.50、#299](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure1.png)
+![英語版のソースコード、PDF p.50、#299](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure1.webp)
 
 *英語のソース図、PDF p.50、#299.*
 
@@ -1488,7 +1488,7 @@ TL84
 
 <!-- Source EN PDF p.50, block 301 -->
 
-![英語版のソースコード、PDF p.50、#301](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure2.png)
+![英語版のソースコード、PDF p.50、#301](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure2.webp)
 
 *英語のソース図、PDF p.50、#301.*
 
@@ -1522,7 +1522,7 @@ TL84
 
 <!-- Source EN PDF p.51, block 309 -->
 
-![英語版のソースコード、PDF p.51、#309](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure1.png)
+![英語版のソースコード、PDF p.51、#309](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure1.webp)
 
 *英語のソース図、PDF p.51、#309.*
 
@@ -1566,7 +1566,7 @@ awb_gain_algo このモジュールの最終出力のwbgainを処理
 
 <!-- Source EN PDF p.51, block 317 -->
 
-![英語版のソースコード、PDF p.51、#317](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure2.png)
+![英語版のソースコード、PDF p.51、#317](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure2.webp)
 
 *英語のソース図、PDF p.51、#317.*
 
@@ -1641,7 +1641,7 @@ wbgain に対する許容誤差による分散変化がこの値より小さい�
 
 <!-- Source EN PDF p.52, block 332 -->
 
-![英語版のソースコード、PDF p.52、#332](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure1.png)
+![英語版のソースコード、PDF p.52、#332](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure1.webp)
 
 *英語のソース図、PDF p.52、#332.*
 
@@ -1717,7 +1717,7 @@ type0: ゲイン ==> stategy_result.gain ==> wbGainType1+wbGainType3 ==> wbgain_
 
 <!-- Source EN PDF p.52, block 336 -->
 
-![英語版のソースコード、PDF p.52、#336](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure2.png)
+![英語版のソースコード、PDF p.52、#336](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure2.webp)
 
 *英語のソース図、PDF p.52、#336.*
 
@@ -1822,7 +1822,7 @@ wbGainType3および重量のための2 temporalDefaultGain、それぞれtempor
 
 <!-- Source EN PDF p.54, block 357 -->
 
-![英語版のソースコード、PDF p.54、#357](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure1.png)
+![英語版のソースコード、PDF p.54、#357](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure1.webp)
 
 *英語のソース図、PDF p.54、#357.*
 
@@ -1844,7 +1844,7 @@ wbGainType3および重量のための2 temporalDefaultGain、それぞれtempor
 
 <!-- Source EN PDF p.54, block 362 -->
 
-![英語版のソースコード、PDF p.54、#362](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure2.png)
+![英語版のソースコード、PDF p.54、#362](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure2.webp)
 
 *英語のソース図、PDF p.54、#362.*
 
@@ -1854,7 +1854,7 @@ wbGainType3および重量のための2 temporalDefaultGain、それぞれtempor
 
 <!-- Source EN PDF p.55, block 364 -->
 
-![英語版のソースコード、PDF p.55、#364](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure1.png)
+![英語版のソースコード、PDF p.55、#364](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure1.webp)
 
 *英語のソース図、PDF p.55、#364.*
 
@@ -1864,7 +1864,7 @@ wbGainType3および重量のための2 temporalDefaultGain、それぞれtempor
 
 <!-- Source EN PDF p.55, block 366 -->
 
-![英語版のソースコード、PDF p.55、#366](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure2.png)
+![英語版のソースコード、PDF p.55、#366](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure2.webp)
 
 *英語のソース図、PDF p.55、#366.*
 
@@ -1894,7 +1894,7 @@ XYとUVの白色点範囲を変更した後の白色点検出は次のように�
 
 <!-- Source EN PDF p.56, block 373 -->
 
-![英語版のソースコード、PDF p.56、#373](/docs/rockchip-isp30-color-optimization/assets/en-p56-figure1.png)
+![英語版のソースコード、PDF p.56、#373](/docs/rockchip-isp30-color-optimization/assets/en-p56-figure1.webp)
 
 *英語のソース図、PDF p.56、#373.*
 
@@ -1912,7 +1912,7 @@ XYとUVの白色点範囲を変更した後の白色点検出は次のように�
 
 <!-- Source EN PDF p.57, block 377 -->
 
-![英語版のソースコード、PDF p.57、#377](/docs/rockchip-isp30-color-optimization/assets/en-p57-figure1.png)
+![英語版のソースコード、PDF p.57、#377](/docs/rockchip-isp30-color-optimization/assets/en-p57-figure1.webp)
 
 *英語のソース図、PDF p.57、#377.*
 
@@ -1954,7 +1954,7 @@ XYとUVの白色点範囲を変更した後の白色点検出は次のように�
 
 <!-- Source EN PDF p.58, block 388 -->
 
-![英語版のソースコード、PDF p.58、#388](/docs/rockchip-isp30-color-optimization/assets/en-p58-figure1.png)
+![英語版のソースコード、PDF p.58、#388](/docs/rockchip-isp30-color-optimization/assets/en-p58-figure1.webp)
 
 *英語のソース図、PDF p.58、#388.*
 
@@ -1964,7 +1964,7 @@ XYとUVの白色点範囲を変更した後の白色点検出は次のように�
 
 <!-- Source EN PDF p.59, block 390 -->
 
-![英語版のソースコード、PDF p.59、#390](/docs/rockchip-isp30-color-optimization/assets/en-p59-figure1.png)
+![英語版のソースコード、PDF p.59、#390](/docs/rockchip-isp30-color-optimization/assets/en-p59-figure1.webp)
 
 *英語のソース図、PDF p.59、#390.*
 
@@ -2046,7 +2046,7 @@ b. AWB シミュレーター インターフェイスから、光源の対応す
 
 <!-- Source EN PDF p.60, block 399 -->
 
-![英語版のソースコード、PDF p.60、#399](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure1.png)
+![英語版のソースコード、PDF p.60、#399](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure1.webp)
 
 *英語のソース図、PDF p.60、#399.*
 
@@ -2056,7 +2056,7 @@ b. AWB シミュレーター インターフェイスから、光源の対応す
 
 <!-- Source EN PDF p.60, block 401 -->
 
-![英語版のソースコード、PDF p.60、#401](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure2.png)
+![英語版のソースコード、PDF p.60、#401](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure2.webp)
 
 *英語のソース図、PDF p.60、#401.*
 
@@ -2082,7 +2082,7 @@ yuv th を使用して非白色点を削除する場合、操作手順は上記�
 
 <!-- Source EN PDF p.60, block 407 -->
 
-![英語版のソースコード、PDF p.60、#407](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure3.png)
+![英語版のソースコード、PDF p.60、#407](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure3.webp)
 
 *英語のソース図、PDF p.60、#407.*
 
@@ -2102,7 +2102,7 @@ yuv th を使用して非白色点を削除する場合、操作手順は上記�
 
 <!-- Source EN PDF p.61, block 410 -->
 
-![英語版のソースコード、PDF p.61、#410](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure1.png)
+![英語版のソースコード、PDF p.61、#410](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure1.webp)
 
 *英語のソース図、PDF p.61、#410.*
 
@@ -2112,7 +2112,7 @@ yuv th を使用して非白色点を削除する場合、操作手順は上記�
 
 <!-- Source EN PDF p.61, block 412 -->
 
-![英語版のソースコード、PDF p.61、#412](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure2.png)
+![英語版のソースコード、PDF p.61、#412](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure2.webp)
 
 *英語のソース図、PDF p.61、#412.*
 
@@ -2126,7 +2126,7 @@ yuv th を使用して非白色点を削除する場合、操作手順は上記�
 
 <!-- Source EN PDF p.61, block 415 -->
 
-![英語版のソースコード、PDF p.61、#415](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure3.png)
+![英語版のソースコード、PDF p.61、#415](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure3.webp)
 
 *英語のソース図、PDF p.61、#415.*
 
@@ -2201,7 +2201,7 @@ CCM キャリブレーション ツールは、24 色カードの 3x3 CCM (aij) 
 
 <!-- Source EN PDF p.62, block 422 -->
 
-![英語版のソースコード、PDF p.62、#422](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure1.png)
+![英語版のソースコード、PDF p.62、#422](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure1.webp)
 
 *英語のソース図、PDF p.62、#422.*
 
@@ -2215,7 +2215,7 @@ CCM キャリブレーション ツールは、24 色カードの 3x3 CCM (aij) 
 
 <!-- Source EN PDF p.62, block 424 -->
 
-![英語版のソースコード、PDF p.62、#424](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure2.png)
+![英語版のソースコード、PDF p.62、#424](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure2.webp)
 
 *英語のソース図、PDF p.62、#424.*
 
@@ -2273,7 +2273,7 @@ lumaCCMノードの下
 
 <!-- Source EN PDF p.63, block 435 -->
 
-![英語版のソースコード、PDF p.63、#435](/docs/rockchip-isp30-color-optimization/assets/en-p63-figure1.png)
+![英語版のソースコード、PDF p.63、#435](/docs/rockchip-isp30-color-optimization/assets/en-p63-figure1.webp)
 
 *英語のソース図、PDF p.63、#435.*
 
@@ -2322,7 +2322,7 @@ TuningPara ノードの下
 
 CCM モジュールには、次の 2 つの CCM マトリックス計算方法があります。 (1) 標準ホワイト バランス ゲインと、ユークリッド距離が最も小さい光源のホワイト バランス ゲイン統計 CCM パラメータを選択します。 （２）基準ホワイトバランスゲインと各光源のホワイトバランスゲイン統計値との距離確率を重みとしてＣＣＭマトリクスを重み付けし、ＣＣＭマトリクスを算出する。各光源の距離確率確率は次のように計算されます。
 
-![ソースベクトル距離確率式](/docs/rockchip-isp30-color-optimization/assets/en-p64-vector-formulas.png)
+![ソースベクトル距離確率式](/docs/rockchip-isp30-color-optimization/assets/en-p64-vector-formulas.webp)
 
 ```text
 dist = sqrt((Rgain-awbGain[0])^2 * wr + (Bgain-awbGain[1])^2 * wb)
@@ -2483,7 +2483,7 @@ aCcmCofノードの下
 
 <!-- Source EN PDF p.67, block 479 -->
 
-![英語版のソースコード、PDF p.67、#479](/docs/rockchip-isp30-color-optimization/assets/en-p67-figure1.png)
+![英語版のソースコード、PDF p.67、#479](/docs/rockchip-isp30-color-optimization/assets/en-p67-figure1.webp)
 
 *英語のソース図、PDF p.67、#479.*
 
@@ -2525,7 +2525,7 @@ aCcmCofノードの下
 
 <!-- Source EN PDF p.68, block 489 -->
 
-![英語版のソースコード、PDF p.68、#489](/docs/rockchip-isp30-color-optimization/assets/en-p68-figure1.png)
+![英語版のソースコード、PDF p.68、#489](/docs/rockchip-isp30-color-optimization/assets/en-p68-figure1.webp)
 
 *英語のソース図、PDF p.68、#489.*
 
@@ -2690,13 +2690,13 @@ SATが小さいほど彩度は低くなり、逆に彩度は高くなります�
 
 <!-- Source EN PDF p.70, block 526 -->
 
-![英語版のソースコード、PDF p.70、#526](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure1.png)
+![英語版のソースコード、PDF p.70、#526](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure1.webp)
 
 *英語のソース図、PDF p.70、#526.*
 
 <!-- Source EN PDF p.70, block 527 -->
 
-![英語版のソースコード、PDF p.70、#527](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure2.png)
+![英語版のソースコード、PDF p.70、#527](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure2.webp)
 
 *英語のソース図、PDF p.70、#527.*
 
@@ -2734,13 +2734,13 @@ faststone などのツールを使用して、色が一致すると予想され�
 
 <!-- Source EN PDF p.71, block 536 -->
 
-![英語版のソースコード、PDF p.71、#536](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure1.png)
+![英語版のソースコード、PDF p.71、#536](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure1.webp)
 
 *英語のソース図、PDF p.71、#536.*
 
 <!-- Source EN PDF p.71, block 537 -->
 
-![英語版のソースコード、PDF p.71、#537](/assets/localized/figures/en/74d049e6f97d86f85725.png)
+![英語版のソースコード、PDF p.71、#537](/assets/localized/figures/en/74d049e6f97d86f85725.webp)
 
 *英語のソース図、PDF p.71、#537.*
 
@@ -2750,7 +2750,7 @@ faststone などのツールを使用して、色が一致すると予想され�
 
 <!-- Source EN PDF p.71, block 539 -->
 
-![英語版のソースコード、PDF p.71、#539](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure3.png)
+![英語版のソースコード、PDF p.71、#539](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure3.webp)
 
 *英語のソース図、PDF p.71、#539.*
 
@@ -2764,7 +2764,7 @@ faststone などのツールを使用して、色が一致すると予想され�
 
 <!-- Source EN PDF p.72, block 542 -->
 
-![英語版のソースコード、PDF p.72、#542](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure1.png)
+![英語版のソースコード、PDF p.72、#542](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure1.webp)
 
 *英語のソース図、PDF p.72、#542.*
 
@@ -2813,7 +2813,7 @@ faststone などのツールを使用して、色が一致すると予想され�
 
 <!-- Source EN PDF p.72, block 547 -->
 
-![英語版のソースコード、PDF p.72、#547](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure2.png)
+![英語版のソースコード、PDF p.72、#547](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure2.webp)
 
 *英語のソース図、PDF p.72、#547.*
 
@@ -2827,7 +2827,7 @@ faststone などのツールを使用して、色が一致すると予想され�
 
 <!-- Source EN PDF p.72, block 549 -->
 
-![英語版のソースコード、PDF p.72、#549](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure3.png)
+![英語版のソースコード、PDF p.72、#549](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure3.webp)
 
 *英語のソース図、PDF p.72、#549.*
 
@@ -2841,7 +2841,7 @@ a_i1 + a_i2 + a_i3 = 1
 
 <!-- Source EN PDF p.72, block 551 -->
 
-![英語版のソースコード、PDF p.72、#551](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure4.png)
+![英語版のソースコード、PDF p.72、#551](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure4.webp)
 
 *英語のソース図、PDF p.72、#551.*
 
@@ -2855,7 +2855,7 @@ a_ii >= 1
 
 <!-- Source EN PDF p.72, block 553 -->
 
-![英語版のソースコード、PDF p.72、#553](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure5.png)
+![英語版のソースコード、PDF p.72、#553](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure5.webp)
 
 *英語のソース図、PDF p.72、#553.*
 
@@ -2865,7 +2865,7 @@ a13
 
 <!-- Source EN PDF p.72, block 554 -->
 
-![英語版のソースコード、PDF p.72、#554](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure6.png)
+![英語版のソースコード、PDF p.72、#554](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure6.webp)
 
 *英語のソース図、PDF p.72、#554.*
 
@@ -2879,7 +2879,7 @@ a13 が正の場合、彩度の高い赤は紫っぽくなります。 a31 が�
 
 <!-- Source EN PDF p.73, block 556 -->
 
-![英語版のソースコード、PDF p.73、#556](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure1.png)
+![英語版のソースコード、PDF p.73、#556](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure1.webp)
 
 *英語のソース図、PDF p.73、#556.*
 
@@ -2893,7 +2893,7 @@ a21
 
 <!-- Source EN PDF p.73, block 558 -->
 
-![英語版のソースコード、PDF p.73、#558](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure2.png)
+![英語版のソースコード、PDF p.73、#558](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure2.webp)
 
 *英語のソース図、PDF p.73、#558.*
 
@@ -2907,7 +2907,7 @@ a23
 
 <!-- Source EN PDF p.73, block 561 -->
 
-![英語版のソースコード、PDF p.73、#561](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure3.png)
+![英語版のソースコード、PDF p.73、#561](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure3.webp)
 
 *英語のソース図、PDF p.73、#561.*
 
@@ -2917,7 +2917,7 @@ a13
 
 <!-- Source EN PDF p.73, block 562 -->
 
-![英語版のソースコード、PDF p.73、#562](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure4.png)
+![英語版のソースコード、PDF p.73、#562](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure4.webp)
 
 *英語のソース図、PDF p.73、#562.*
 
@@ -2927,7 +2927,7 @@ a31
 
 <!-- Source EN PDF p.73, block 563 -->
 
-![英語版のソースコード、PDF p.73、#563](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure5.png)
+![英語版のソースコード、PDF p.73、#563](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure5.webp)
 
 *英語のソース図、PDF p.73、#563.*
 
@@ -2937,7 +2937,7 @@ a13
 
 <!-- Source EN PDF p.73, block 564 -->
 
-![英語版のソースコード、PDF p.73、#564](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure6.png)
+![英語版のソースコード、PDF p.73、#564](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure6.webp)
 
 *英語のソース図、PDF p.73、#564.*
 
@@ -2951,7 +2951,7 @@ a31
 
 <!-- Source EN PDF p.73, block 566 -->
 
-![英語版のソースコード、PDF p.73、#566](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure7.png)
+![英語版のソースコード、PDF p.73、#566](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure7.webp)
 
 *英語のソース図、PDF p.73、#566.*
 
@@ -2961,7 +2961,7 @@ a23
 
 <!-- Source EN PDF p.73, block 567 -->
 
-![英語版のソースコード、PDF p.73、#567](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure8.png)
+![英語版のソースコード、PDF p.73、#567](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure8.webp)
 
 *英語のソース図、PDF p.73、#567.*
 
@@ -2975,7 +2975,7 @@ a21
 
 <!-- Source EN PDF p.73, block 569 -->
 
-![英語版のソースコード、PDF p.73、#569](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure9.png)
+![英語版のソースコード、PDF p.73、#569](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure9.webp)
 
 *英語のソース図、PDF p.73、#569.*
 
@@ -2985,7 +2985,7 @@ a23
 
 <!-- Source EN PDF p.73, block 570 -->
 
-![英語版のソースコード、PDF p.73、#570](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure10.png)
+![英語版のソースコード、PDF p.73、#570](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure10.webp)
 
 *英語のソース図、PDF p.73、#570.*
 
@@ -2995,7 +2995,7 @@ a21
 
 <!-- Source EN PDF p.73, block 572 -->
 
-![英語版のソースコード、PDF p.73、#572](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure11.png)
+![英語版のソースコード、PDF p.73、#572](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure11.webp)
 
 *英語のソース図、PDF p.73、#572.*
 
@@ -3005,7 +3005,7 @@ a13
 
 <!-- Source EN PDF p.73, block 573 -->
 
-![英語版のソースコード、PDF p.73、#573](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure12.png)
+![英語版のソースコード、PDF p.73、#573](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure12.webp)
 
 *英語のソース図、PDF p.73、#573.*
 
@@ -3015,7 +3015,7 @@ a11
 
 <!-- Source EN PDF p.73, block 574 -->
 
-![英語版のソースコード、PDF p.73、#574](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure13.png)
+![英語版のソースコード、PDF p.73、#574](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure13.webp)
 
 *英語のソース図、PDF p.73、#574.*
 
@@ -3029,7 +3029,7 @@ a12
 
 <!-- Source EN PDF p.73, block 576 -->
 
-![英語版のソースコード、PDF p.73、#576](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure14.png)
+![英語版のソースコード、PDF p.73、#576](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure14.webp)
 
 *英語のソース図、PDF p.73、#576.*
 
@@ -3039,7 +3039,7 @@ a33
 
 <!-- Source EN PDF p.73, block 577 -->
 
-![英語版のソースコード、PDF p.73、#577](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure15.png)
+![英語版のソースコード、PDF p.73、#577](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure15.webp)
 
 *英語のソース図、PDF p.73、#577.*
 
@@ -3049,7 +3049,7 @@ a31
 
 <!-- Source EN PDF p.73, block 578 -->
 
-![英語版のソースコード、PDF p.73、#578](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure16.png)
+![英語版のソースコード、PDF p.73、#578](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure16.webp)
 
 *英語のソース図、PDF p.73、#578.*
 
@@ -3059,7 +3059,7 @@ a32
 
 <!-- Source EN PDF p.73, block 580 -->
 
-![英語版のソースコード、PDF p.73、#580](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure17.png)
+![英語版のソースコード、PDF p.73、#580](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure17.webp)
 
 *英語のソース図、PDF p.73、#580.*
 
@@ -3069,7 +3069,7 @@ a21
 
 <!-- Source EN PDF p.73, block 581 -->
 
-![英語版のソースコード、PDF p.73、#581](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure18.png)
+![英語版のソースコード、PDF p.73、#581](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure18.webp)
 
 *英語のソース図、PDF p.73、#581.*
 
@@ -3087,7 +3087,7 @@ a22
 
 <!-- Source EN PDF p.73, block 584 -->
 
-![英語版のソースコード、PDF p.73、#584](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure19.png)
+![英語版のソースコード、PDF p.73、#584](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure19.webp)
 
 *英語のソース図、PDF p.73、#584.*
 
@@ -3097,7 +3097,7 @@ a22
 
 <!-- Source EN PDF p.73, block 585 -->
 
-![英語版のソースコード、PDF p.73、#585](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure20.png)
+![英語版のソースコード、PDF p.73、#585](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure20.webp)
 
 *英語のソース図、PDF p.73、#585.*
 
@@ -3107,7 +3107,7 @@ a23
 
 <!-- Source EN PDF p.73, block 586 -->
 
-![英語版のソースコード、PDF p.73、#586](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure21.png)
+![英語版のソースコード、PDF p.73、#586](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure21.webp)
 
 *英語のソース図、PDF p.73、#586.*
 
@@ -3117,7 +3117,7 @@ a21
 
 <!-- Source EN PDF p.73, block 587 -->
 
-![英語版のソースコード、PDF p.73、#587](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure22.png)
+![英語版のソースコード、PDF p.73、#587](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure22.webp)
 
 *英語のソース図、PDF p.73、#587.*
 
@@ -3127,7 +3127,7 @@ a31
 
 <!-- Source EN PDF p.73, block 588 -->
 
-![英語版のソースコード、PDF p.73、#588](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure23.png)
+![英語版のソースコード、PDF p.73、#588](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure23.webp)
 
 *英語のソース図、PDF p.73、#588.*
 
@@ -3137,7 +3137,7 @@ a32
 
 <!-- Source EN PDF p.73, block 589 -->
 
-![英語版のソースコード、PDF p.73、#589](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure24.png)
+![英語版のソースコード、PDF p.73、#589](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure24.webp)
 
 *英語のソース図、PDF p.73、#589.*
 
@@ -3155,7 +3155,7 @@ a33
 
 <!-- Source EN PDF p.73, block 593 -->
 
-![英語版のソースコード、PDF p.73、#593](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure25.png)
+![英語版のソースコード、PDF p.73、#593](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure25.webp)
 
 *英語のソース図、PDF p.73、#593.*
 
@@ -3165,7 +3165,7 @@ Faststone を使用して RGB を調整したところ、G 成分を減らすこ
 
 <!-- Source EN PDF p.74, block 595 -->
 
-![英語版のソースコード、PDF p.74、#595](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure1.png)
+![英語版のソースコード、PDF p.74、#595](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure1.webp)
 
 *英語のソース図、PDF p.74、#595.*
 
@@ -3175,7 +3175,7 @@ Faststone を使用して RGB を調整したところ、G 成分を減らすこ
 
 <!-- Source EN PDF p.74, block 597 -->
 
-![英語版のソースコード、PDF p.74、#597](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure2.png)
+![英語版のソースコード、PDF p.74、#597](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure2.webp)
 
 *英語のソース図、PDF p.74、#597.*
 
@@ -3189,7 +3189,7 @@ G' = a21*R + a22*G + a23*B
 
 <!-- Source EN PDF p.74, block 599 -->
 
-![英語版のソースコード、PDF p.74、#599](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure3.png)
+![英語版のソースコード、PDF p.74、#599](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure3.webp)
 
 *英語のソース図、PDF p.74、#599.*
 
@@ -3203,7 +3203,7 @@ G' = a21*R + a22*G + a23*B
 
 <!-- Source EN PDF p.74, block 601 -->
 
-![英語版のソースコード、PDF p.74、#601](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure4.png)
+![英語版のソースコード、PDF p.74、#601](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure4.webp)
 
 *英語のソース図、PDF p.74、#601.*
 
@@ -3217,7 +3217,7 @@ a21
 
 <!-- Source EN PDF p.74, block 603 -->
 
-![英語版のソースコード、PDF p.74、#603](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure5.png)
+![英語版のソースコード、PDF p.74、#603](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure5.webp)
 
 *英語のソース図、PDF p.74、#603.*
 
@@ -3227,7 +3227,7 @@ a22
 
 <!-- Source EN PDF p.74, block 605 -->
 
-![英語版のソースコード、PDF p.74、#605](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure6.png)
+![英語版のソースコード、PDF p.74、#605](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure6.webp)
 
 *英語のソース図、PDF p.74、#605.*
 
@@ -3241,7 +3241,7 @@ a22
 
 <!-- Source EN PDF p.74, block 607 -->
 
-![英語版のソースコード、PDF p.74、#607](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure7.png)
+![英語版のソースコード、PDF p.74、#607](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure7.webp)
 
 *英語のソース図、PDF p.74、#607.*
 
@@ -3255,7 +3255,7 @@ a22
 
 <!-- Source EN PDF p.75, block 610 -->
 
-![英語版のソースコード、PDF p.75、#610](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure1.png)
+![英語版のソースコード、PDF p.75、#610](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure1.webp)
 
 *英語のソース図、PDF p.75、#610.*
 
@@ -3265,7 +3265,7 @@ a22
 
 <!-- Source EN PDF p.75, block 612 -->
 
-![英語版のソースコード、PDF p.75、#612](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure2.png)
+![英語版のソースコード、PDF p.75、#612](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure2.webp)
 
 *英語のソース図、PDF p.75、#612.*
 
@@ -3279,7 +3279,7 @@ a22
 
 <!-- Source EN PDF p.75, block 614 -->
 
-![英語版のソースコード、PDF p.75、#614](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure4.png)
+![英語版のソースコード、PDF p.75、#614](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure4.webp)
 
 *英語のソース図、PDF p.75、#614.*
 
@@ -3289,7 +3289,7 @@ a23
 
 <!-- Source EN PDF p.75, block 615 -->
 
-![英語版のソースコード、PDF p.75、#615](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure3.png)
+![英語版のソースコード、PDF p.75、#615](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure3.webp)
 
 *英語のソース図、PDF p.75、#615.*
 
@@ -3299,7 +3299,7 @@ a22
 
 <!-- Source EN PDF p.75, block 616 -->
 
-![英語版のソースコード、PDF p.75、#616](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure5.png)
+![英語版のソースコード、PDF p.75、#616](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure5.webp)
 
 *英語のソース図、PDF p.75、#616.*
 
@@ -3313,7 +3313,7 @@ a21
 
 <!-- Source EN PDF p.75, block 618 -->
 
-![英語版のソースコード、PDF p.75、#618](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure6.png)
+![英語版のソースコード、PDF p.75、#618](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure6.webp)
 
 *英語のソース図、PDF p.75、#618.*
 
@@ -3323,7 +3323,7 @@ a21
 
 <!-- Source EN PDF p.75, block 620 -->
 
-![英語版のソースコード、PDF p.75、#620](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure7.png)
+![英語版のソースコード、PDF p.75、#620](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure7.webp)
 
 *英語のソース図、PDF p.75、#620.*
 
@@ -3337,7 +3337,7 @@ Bを大きくするにはRが大きいのでa31を大幅に大きくします。
 
 <!-- Source EN PDF p.75, block 622 -->
 
-![英語版のソースコード、PDF p.75、#622](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure8.png)
+![英語版のソースコード、PDF p.75、#622](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure8.webp)
 
 *英語のソース図、PDF p.75、#622.*
 
@@ -3347,7 +3347,7 @@ a32
 
 <!-- Source EN PDF p.75, block 623 -->
 
-![英語版のソースコード、PDF p.75、#623](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure9.png)
+![英語版のソースコード、PDF p.75、#623](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure9.webp)
 
 *英語のソース図、PDF p.75、#623.*
 
@@ -3357,13 +3357,13 @@ a33
 
 <!-- Source EN PDF p.75, block 625 -->
 
-![英語版のソースコード、PDF p.75、#625](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure10.png)
+![英語版のソースコード、PDF p.75、#625](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure10.webp)
 
 *英語のソース図、PDF p.75、#625.*
 
 <!-- Source EN PDF p.76, block 626 -->
 
-![英語版のソースコード、PDF p.76、#626](/docs/rockchip-isp30-color-optimization/assets/en-p76-figure1.png)
+![英語版のソースコード、PDF p.76、#626](/docs/rockchip-isp30-color-optimization/assets/en-p76-figure1.webp)
 
 *英語のソース図、PDF p.76、#626.*
 
@@ -3412,7 +3412,7 @@ CCM のタスクは、さまざまな光源の下での色を人間の目に似�
 
 <!-- Source EN PDF p.77, block 636 -->
 
-![英語版のソースコード、PDF p.77、#636](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure1.png)
+![英語版のソースコード、PDF p.77、#636](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure1.webp)
 
 *英語のソース図、PDF p.77、#636.*
 
@@ -3426,7 +3426,7 @@ CCM のタスクは、さまざまな光源の下での色を人間の目に似�
 
 <!-- Source EN PDF p.77, block 639 -->
 
-![英語版のソースコード、PDF p.77、#639](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure2.png)
+![英語版のソースコード、PDF p.77、#639](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure2.webp)
 
 *英語のソース図、PDF p.77、#639.*
 
@@ -3502,13 +3502,13 @@ RKISP 3D-LutTool は、LAB カラー モデルに基づいて A-B (カラー チ
 
 <!-- Source EN PDF p.79, block 654 -->
 
-![英語版のソースコード、PDF p.79、#654](/docs/rockchip-isp30-color-optimization/assets/en-p79-figure1.png)
+![英語版のソースコード、PDF p.79、#654](/docs/rockchip-isp30-color-optimization/assets/en-p79-figure1.webp)
 
 *英語のソース図、PDF p.79、#654.*
 
 <!-- Source EN PDF p.80, block 655 -->
 
-![英語版のソースコード、PDF p.80、#655](/docs/rockchip-isp30-color-optimization/assets/en-p80-figure1.png)
+![英語版のソースコード、PDF p.80、#655](/docs/rockchip-isp30-color-optimization/assets/en-p80-figure1.webp)
 
 *英語のソース図、PDF p.80、#655.*
 
@@ -3518,13 +3518,13 @@ RKISP 3D-LutTool は、LAB カラー モデルに基づいて A-B (カラー チ
 
 <!-- Source EN PDF p.81, block 657 -->
 
-![英語版のソースコード、PDF p.81、#657](/docs/rockchip-isp30-color-optimization/assets/en-p81-figure1.png)
+![英語版のソースコード、PDF p.81、#657](/docs/rockchip-isp30-color-optimization/assets/en-p81-figure1.webp)
 
 *英語のソース図、PDF p.81、#657.*
 
 <!-- Source EN PDF p.82, block 658 -->
 
-![英語版のソースコード、PDF p.82、#658](/docs/rockchip-isp30-color-optimization/assets/en-p82-figure1.png)
+![英語版のソースコード、PDF p.82、#658](/docs/rockchip-isp30-color-optimization/assets/en-p82-figure1.webp)
 
 *英語のソース図、PDF p.82、#658.*
 
@@ -3582,7 +3582,7 @@ RKISP 3D-LutTool は、LAB カラー モデルに基づいて A-B (カラー チ
 
 <!-- Source EN PDF p.83, block 672 -->
 
-![英語版のソースコード、PDF p.83、#672](/docs/rockchip-isp30-color-optimization/assets/en-p83-figure1.png)
+![英語版のソースコード、PDF p.83、#672](/docs/rockchip-isp30-color-optimization/assets/en-p83-figure1.webp)
 
 *英語のソース図、PDF p.83、#672.*
 
@@ -3592,7 +3592,7 @@ RKISP 3D-LutTool は、LAB カラー モデルに基づいて A-B (カラー チ
 
 <!-- Source EN PDF p.84, block 674 -->
 
-![英語版のソースコード、PDF p.84、#674](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure1.png)
+![英語版のソースコード、PDF p.84、#674](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure1.webp)
 
 *英語のソース図、PDF p.84、#674.*
 
@@ -3602,7 +3602,7 @@ RKISP 3D-LutTool は、LAB カラー モデルに基づいて A-B (カラー チ
 
 <!-- Source EN PDF p.84, block 676 -->
 
-![英語版のソースコード、PDF p.84、#676](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure2.png)
+![英語版のソースコード、PDF p.84、#676](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure2.webp)
 
 *英語のソース図、PDF p.84、#676.*
 

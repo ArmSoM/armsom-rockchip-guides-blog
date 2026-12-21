@@ -14,7 +14,7 @@ tags:
 - RK3308
 - conception matérielle
 - ArmSoM
-image: /assets/localized/figures/en/7ba8e5527b097870542e.png
+image: /assets/localized/figures/en/7ba8e5527b097870542e.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,23 +52,23 @@ Seulement pour les conditions de la source: MSL3, épaisseur du corps du colis �
 
 Seuls les originaux chinois sont disponibles dans ce lot. Les quatre langues utilisent les mêmes images sources, conservant le contexte des figures; les étiquettes d'images ne sont pas traduites. La prose est modifiable. Les numéros de page sont des pages PDF physiques.
 
-[![RK3308 thermique, ESD et examen de la production · PDF 51](/assets/localized/figures/en/7ba8e5527b097870542e.png)](/assets/localized/figures/en/7ba8e5527b097870542e.png)
+[![RK3308 thermique, ESD et examen de la production · PDF 51](/assets/localized/figures/en/7ba8e5527b097870542e.webp)](/assets/localized/figures/en/7ba8e5527b097870542e.webp)
 
 PDF 51
 
-[![RK3308 thermique, ESD et examen de la production · PDF 54](/assets/localized/figures/en/1e3e29363043f6364a1b.png)](/assets/localized/figures/en/1e3e29363043f6364a1b.png)
+[![RK3308 thermique, ESD et examen de la production · PDF 54](/assets/localized/figures/en/1e3e29363043f6364a1b.webp)](/assets/localized/figures/en/1e3e29363043f6364a1b.webp)
 
 PDF 54
 
-[![RK3308 thermique, ESD et examen de la production · PDF 56](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.png)](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.png)
+[![RK3308 thermique, ESD et examen de la production · PDF 56](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.webp)](/assets/localized/figures/en/2a6997b762f6ebb8b8d4.webp)
 
 Les données sont disponibles dans le format PDF 56
 
-[![RK3308 thermique, ESD et examen de la production · PDF 58](/assets/localized/figures/en/00f8191074d7a65b8b88.png)](/assets/localized/figures/en/00f8191074d7a65b8b88.png)
+[![RK3308 thermique, ESD et examen de la production · PDF 58](/assets/localized/figures/en/00f8191074d7a65b8b88.webp)](/assets/localized/figures/en/00f8191074d7a65b8b88.webp)
 
 PDF 58
 
-[![RK3308 thermique, ESD et examen de la production · PDF 59](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.png)](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.png)
+[![RK3308 thermique, ESD et examen de la production · PDF 59](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.webp)](/assets/localized/figures/en/a8bb2d6cf2527537fd5a.webp)
 
 PDF 59
 

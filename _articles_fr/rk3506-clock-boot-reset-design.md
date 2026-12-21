@@ -15,7 +15,7 @@ tags:
 - RK3506
 - conception matérielle
 - ArmSoM
-image: /assets/localized/figures/en/21a76a0012720e82dfd6.png
+image: /assets/localized/figures/en/21a76a0012720e82dfd6.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -43,23 +43,23 @@ SARADC_IN0 est réservé à la sélection des démarrages, et non à une entrée
 
 Seuls les originaux chinois sont disponibles dans ce lot. Les quatre langues utilisent les mêmes images sources, conservant le contexte des figures; les étiquettes d'images ne sont pas traduites. La prose est modifiable. Les numéros de page sont des pages PDF physiques.
 
-[![Système minimum RK3506 : horloges, réinitialisation et récupération · PDF 20](/assets/localized/figures/en/21a76a0012720e82dfd6.png)](/assets/localized/figures/en/21a76a0012720e82dfd6.png)
+[![Système minimum RK3506 : horloges, réinitialisation et récupération · PDF 20](/assets/localized/figures/en/21a76a0012720e82dfd6.webp)](/assets/localized/figures/en/21a76a0012720e82dfd6.webp)
 
 PDF 20
 
-[![Système minimum RK3506 : horloges, réinitialisation et récupération · PDF 24](/assets/localized/figures/en/933351f5e3da0a514cee.png)](/assets/localized/figures/en/933351f5e3da0a514cee.png)
+[![Système minimum RK3506 : horloges, réinitialisation et récupération · PDF 24](/assets/localized/figures/en/933351f5e3da0a514cee.webp)](/assets/localized/figures/en/933351f5e3da0a514cee.webp)
 
 PDF 24
 
-[![Système minimum RK3506 : horloges, réinitialisation et récupération · PDF 25](/assets/localized/figures/en/a57d4c1073e93e4e0d93.png)](/assets/localized/figures/en/a57d4c1073e93e4e0d93.png)
+[![Système minimum RK3506 : horloges, réinitialisation et récupération · PDF 25](/assets/localized/figures/en/a57d4c1073e93e4e0d93.webp)](/assets/localized/figures/en/a57d4c1073e93e4e0d93.webp)
 
 PDF 25
 
-[![Système minimum RK3506 : horloges, réinitialisation et récupération · PDF 54](/assets/localized/figures/en/c6fdc238d23dfa8e2a8a.png)](/assets/localized/figures/en/c6fdc238d23dfa8e2a8a.png)
+[![Système minimum RK3506 : horloges, réinitialisation et récupération · PDF 54](/assets/localized/figures/en/c6fdc238d23dfa8e2a8a.webp)](/assets/localized/figures/en/c6fdc238d23dfa8e2a8a.webp)
 
 PDF 54
 
-[![Système minimum RK3506 : horloges, réinitialisation et récupération · PDF 100](/assets/localized/figures/en/a247c7b91490f3ecc044.png)](/assets/localized/figures/en/a247c7b91490f3ecc044.png)
+[![Système minimum RK3506 : horloges, réinitialisation et récupération · PDF 100](/assets/localized/figures/en/a247c7b91490f3ecc044.webp)](/assets/localized/figures/en/a247c7b91490f3ecc044.webp)
 
 PDF 100
 

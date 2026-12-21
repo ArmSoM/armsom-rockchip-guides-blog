@@ -13,7 +13,7 @@ tags:
 - RK3568
 - conception matérielle
 - PCB
-image: /assets/localized/figures/en/cf26b76c5584278ee111.png
+image: /assets/localized/figures/en/cf26b76c5584278ee111.webp
 excerpt: 'RK3568 examen de production: conception thermique, ESD, montage et stockage — circuits basés sur la source, contraintes d''interface, limites de PCB et de validation.'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -56,15 +56,15 @@ La source classe RK3568 comme MSL3, avec une référence d'exposition accumulée
 
 Les captures d'écran de la page source conservent les étiquettes et le contexte des circuits; les tableaux de texte et de paramètres des articles restent modifiables. Aucune édition en anglais du guide principal chinois n'a été fournie, de sorte que ses chiffres restent en chinois dans les quatre langues. Les images du guide des PCB anglais sont étiquetées en conséquence. Les références de page sont des pages PDF physiques.
 
-[![RK3568 examen de production: conception thermique, ESD, montage et stockage — Guide matériel chinois, PDF 190](/assets/localized/figures/en/cf26b76c5584278ee111.png)](/assets/localized/figures/en/cf26b76c5584278ee111.png)
+[![RK3568 examen de production: conception thermique, ESD, montage et stockage — Guide matériel chinois, PDF 190](/assets/localized/figures/en/cf26b76c5584278ee111.webp)](/assets/localized/figures/en/cf26b76c5584278ee111.webp)
 
 Guide matériel chinois · PDF 190
 
-[![RK3568 examen de la production: conception thermique, ESD, montage et stockage — Guide matériel chinois, PDF 195](/assets/localized/figures/en/47267b7be6084de8cb64.png)](/assets/localized/figures/en/47267b7be6084de8cb64.png)
+[![RK3568 examen de la production: conception thermique, ESD, montage et stockage — Guide matériel chinois, PDF 195](/assets/localized/figures/en/47267b7be6084de8cb64.webp)](/assets/localized/figures/en/47267b7be6084de8cb64.webp)
 
 Guide matériel chinois · PDF 195
 
-[![RK3568 examen de la production: conception thermique, ESD, montage et stockage — Guide matériel chinois, PDF 198](/assets/localized/figures/en/ee0c81b8ca11f6ca0b89.png)](/assets/localized/figures/en/ee0c81b8ca11f6ca0b89.png)
+[![RK3568 examen de la production: conception thermique, ESD, montage et stockage — Guide matériel chinois, PDF 198](/assets/localized/figures/en/ee0c81b8ca11f6ca0b89.webp)](/assets/localized/figures/en/ee0c81b8ca11f6ca0b89.webp)
 
 Guide matériel chinois · PDF 198
 

@@ -15,8 +15,8 @@ tags:
 - RK3308
 - ALSA
 - I2S
-image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png
-social_image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png
+image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.webp
+social_image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.webp
 social_image_alt: Storage width determines file size for ten seconds of 48 kHz stereo PCM.
 ---
 
@@ -28,7 +28,7 @@ Use headerless interleaved stereo at 48 kHz for exactly ten seconds. Each channe
 
 The packed file contains 2,880,000 bytes. The four-byte form uses 3,840,000 bytes, a difference of 960,000 bytes. With two 32-bit physical slots per frame, a 48 kHz LRCLK corresponds to a 3.072 MHz BCLK. A change to application-side packing alone tells you nothing conclusive about the pin clock.
 
-![Storage width determines file size for ten seconds of 48 kHz stereo PCM.](/assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png)
+![Storage width determines file size for ten seconds of 48 kHz stereo PCM.](/assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.webp)
 
 *Storage width determines file size for ten seconds of 48 kHz stereo PCM.*
 

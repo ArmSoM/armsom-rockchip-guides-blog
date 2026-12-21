@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-11.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-11.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -36,11 +36,11 @@ RK3572 DDRの設計はDRAMの構成、配線、PCBの型板およびDDRBINの調
 
 制限は、すべての容量、パッケージ、およびランクの組み合わせを検証しません。参照描画の「64ビットDRAM」は、メモリパッケージの構成と接続スキームを説明しています。RK3572コントローラ64ビットは作成しません。 2 デバイス参照は等しい容量を必要とします。 テンプレートとDDRBINに、部品、パッケージ、CS組織をマッチさせます。
 
-[![32ビットDRAMとのポイントツーポイント接続](/assets/rk3572-hardware-20261119/guide-en-2-11.png)](/assets/rk3572-hardware-20261119/guide-en-2-11.png)
+[![32ビットDRAMとのポイントツーポイント接続](/assets/rk3572-hardware-20261119/guide-en-2-11.webp)](/assets/rk3572-hardware-20261119/guide-en-2-11.webp)
 
 ※32ビットDRAM*とのポイントツーポイント接続
 
-[![代替DRAMパッケージトポロジ](/assets/rk3572-hardware-20261119/guide-en-2-12.png)](/assets/rk3572-hardware-20261119/guide-en-2-12.png)
+[![代替DRAMパッケージトポロジ](/assets/rk3572-hardware-20261119/guide-en-2-12.webp)](/assets/rk3572-hardware-20261119/guide-en-2-12.webp)
 
 *代替DRAMパッケージトポロジ*
 
@@ -67,11 +67,11 @@ RK3572 DDRの設計はDRAMの構成、配線、PCBの型板およびDDRBINの調
 
 表は、ガイドの供給例を反映しています。選択したDRAMデータシートは、そのデバイスに対して権限を付与します。 SoC ZQは120Ω、1%から DDRPHY_VDDQ_S0 . . . DRAM ZQは240Ω、1%を使用します: VDD2 のための LPDDR4 と VDDQ のための LPDDR4X/LPDDR5. LPDDR4 ODT_CA 接続する VDD2 . . . 抵抗と宛先ネットの両方をチェックします。2つのZQ回路は同一ではありません。
 
-[![RK3572 DDR ZQピン](/assets/rk3572-hardware-20261119/guide-en-2-9.png)](/assets/rk3572-hardware-20261119/guide-en-2-9.png)
+[![RK3572 DDR ZQピン](/assets/rk3572-hardware-20261119/guide-en-2-9.webp)](/assets/rk3572-hardware-20261119/guide-en-2-9.webp)
 
 *RK3572 DDR ZQピン*
 
-[![DRAM ZQとODTのリファレンス](/assets/rk3572-hardware-20261119/guide-en-2-10.png)](/assets/rk3572-hardware-20261119/guide-en-2-10.png)
+[![DRAM ZQとODTのリファレンス](/assets/rk3572-hardware-20261119/guide-en-2-10.webp)](/assets/rk3572-hardware-20261119/guide-en-2-10.webp)
 
 ※DRAM ZQ、ODT参照*
 
@@ -93,17 +93,17 @@ LPDDR5は、データクロックWCKからコマンドクロックCKを分離し
 
 ガイドはpsとmilの制約をリストします。それらは普遍的な変換因子を確立しません。 遅延は、スタックアップ、誘電およびビアスに依存します。 フライト時間をチェックする。 通常の間隔は、少なくとも2Wです。クロックやストロボが他のトレースと異なるトレースを優先的に使用する必要があります。 3W、2W 最小限に。 S を間隔をあけている Serpentine は少なくとも 3W です; しっかりと詰められた meanders はタイミングの分析のための代りではないです。
 
-[![サーペンタインスパッシング制約](/assets/rk3572-hardware-20261119/guide-en-3-113.png)](/assets/rk3572-hardware-20261119/guide-en-3-113.png)
+[![サーペンタインスパッシング制約](/assets/rk3572-hardware-20261119/guide-en-3-113.webp)](/assets/rk3572-hardware-20261119/guide-en-3-113.webp)
 
 *蛇口の間隔制約*
 
 ## 6. .. 参照平面、によるリターンおよび力の完全性 {#6-reference-planes-return-vias-and-power-integrity}
 
-[![レイヤー遷移付近で戻ります](/assets/rk3572-hardware-20261119/guide-en-3-109.png)](/assets/rk3572-hardware-20261119/guide-en-3-109.png)
+[![レイヤー遷移付近で戻ります](/assets/rk3572-hardware-20261119/guide-en-3-109.webp)](/assets/rk3572-hardware-20261119/guide-en-3-109.webp)
 
 *レイヤートランジション付近での戻り*
 
-[![信号と戻り込みの配置](/assets/rk3572-hardware-20261119/guide-en-3-110.png)](/assets/rk3572-hardware-20261119/guide-en-3-110.png)
+[![信号と戻り込みの配置](/assets/rk3572-hardware-20261119/guide-en-3-110.webp)](/assets/rk3572-hardware-20261119/guide-en-3-110.webp)
 
 *サイン・返却・手配*
 

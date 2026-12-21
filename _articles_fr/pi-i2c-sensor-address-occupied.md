@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Lors de la migration d'une sonde Raspberry Pi, le fait d'apporter le modèle exact du capteur, les cavaliers d'adresse et le nom du pilote sur la nouvelle carte peut réduire le temps passé à deviner les défauts sur la base d'une simple adresse hexadécimale.
@@ -40,7 +40,7 @@ ls /sys/bus/i2c/devices/
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Configuration matérielle et système du Raspberry Pi](https://www.raspberrypi.com/documentation/computers/configuration.html)

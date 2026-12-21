@@ -10,8 +10,8 @@ author: "ArmSoM"
 category: "storage"
 products: []
 tags: ["RK3576", "UFS", "YMTC", "AVL"]
-image: "/assets/guides-20261208/ymtc-ufs-rails.png"
-social_image: "/assets/guides-20261208/ymtc-ufs-rails.png"
+image: "/assets/guides-20261208/ymtc-ufs-rails.webp"
+social_image: "/assets/guides-20261208/ymtc-ufs-rails.webp"
 social_image_alt: "两款 YMTC UFS 的 VCC、VCCQ、VCCQ2 对照"
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: "两款 YMTC UFS 的 VCC、VCCQ、VCCQ2 对照"
 
 横线沿用参考表，表示该栏未列电压。给原理图签字前，仍要查该完整料号的数据手册和引脚定义。尤其要核对主电源与 I/O 电源分别连到哪一组球脚；两个料号都出现在同一 SoC 列，不足以证明能焊到同一版本 PCB 上。[Rockchip UFS 表及状态图例](/zh/articles/030-rockchip-ufs-avl/)
 
-![两款 YMTC UFS 的 VCC、VCCQ、VCCQ2 对照](/assets/guides-20261208/ymtc-ufs-rails.png)
+![两款 YMTC UFS 的 VCC、VCCQ、VCCQ2 对照](/assets/guides-20261208/ymtc-ufs-rails.webp)
 
 ## 把“支持 RK3576”落到具体板号
 

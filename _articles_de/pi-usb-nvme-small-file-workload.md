@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Projektverzeichnisse enthalten häufig eine große Anzahl kurzer Dateien, Metadatenoperationen und Verknüpfungsstufen. Priorisieren Sie beim Vergleich des Raspberry Pi 5-Erweiterungsspeichers mit der NVMe-Konfiguration von Sige7 die Aufgaben, auf die das Testteam tatsächlich täglich wartet.
@@ -33,7 +33,7 @@ Beispielsweise werden jeden Tag nur ein vollständiger Build und vierzig inkreme
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Raspberry Pi 5 Produktspezifikationen](https://www.raspberrypi.com/products/raspberry-pi-5/)

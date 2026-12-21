@@ -10,10 +10,10 @@ author: "ArmSoM"
 category: "production"
 products: ["P2pro"]
 tags: ["RK3308B-S", "RK3308", "P2pro", "Audio", "IoT", "ArmSoM"]
-image: "/assets/rk3308bs/block-diagram.png"
+image: "/assets/rk3308bs/block-diagram.webp"
 ---
 
-![Original illustration — RK3308B-S](/assets/rk3308bs/block-diagram.png)
+![Original illustration — RK3308B-S](/assets/rk3308bs/block-diagram.webp)
 
 RK3308B-S focuses on audio capture, playback and embedded connectivity. Four Cortex-A35 cores, an audio codec and digital audio interfaces make it a candidate for voice terminals, network audio nodes and equipment gateways. ArmSoM P2 Pro supplies board interfaces and Linux development resources for moving from chip capability to an application prototype.
 

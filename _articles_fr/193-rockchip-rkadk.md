@@ -2550,7 +2550,7 @@ RKADK_MUXER_BuildInThumb
 
 AOV (Always On Video) est un enregistrement continu à faible taux d'images basé sur sleep&amp;wake-up. Il peut revenir en mode de fréquence normale en cas d'événement, comme la détection d'IA, le déclencheur PIR, le réveil WIFI, etc. Il est recommandé d'activer la fonction cache de fichier lors de l'utilisation de AOV. Pour l'utilisation du cache de fichiers, veuillez consulter les API RKADK_RECORD_FileCacheInit et RKADK_RECORD_FileCacheDeInit dans le chapitre d'enregistrement de ce document. Afin de réduire la consommation d'énergie en mode d'enregistrement time-lapse AOV, il faut éteindre la sdcard après le sommeil et la sdcard doit être démontée avant que l'application ne s'endormisse. Lorsque le cache de fichier est activé, le cache de fichier essaiera de monter la sdcard lors de l'écriture des fichiers, et effectuera une protection d'écriture de fichier, pour s'assurer que la sdcard ne sera pas démontée pendant le processus d'écriture de fichier. Le processus d'AOV est représenté dans la figure ci-dessous:
 
-![AOV](/docs/rockchip-rkadk/assets/en-p068-figure-01.png)
+![AOV](/docs/rockchip-rkadk/assets/en-p068-figure-01.webp)
 
 ### 4.2 Référence API {#42-api-reference}
 

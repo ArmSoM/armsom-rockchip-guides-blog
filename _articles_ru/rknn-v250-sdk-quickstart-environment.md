@@ -157,7 +157,7 @@ dmesg | grep -i rknpu
 
 На следующем рисунке показан исходный пример: версия драйвера RKNPU2 — 0.8.8.
 
-![Рисунок английского оригинала · PDF 16](/assets/images/rknn-v250/sdkquick/en/p016-figure-01.png)
+![Рисунок английского оригинала · PDF 16](/assets/images/rknn-v250/sdkquick/en/p016-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 16*
 

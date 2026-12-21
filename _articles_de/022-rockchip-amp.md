@@ -63,15 +63,15 @@ Heterogene Mehrkernsysteme sind Rechensysteme, in denen unterschiedliche Plattfo
 
 In heterogenen Mehrkernsystemen werden die beiden Systeme herkömmlicher Plattformen zusammengeführt. Bei herkömmlichen Plattformen sind Linux und Echtzeitsystem normalerweise vollständig getrennt und benötigen zwei vollständige Prozessoren mit jeweils eigener Peripheriebeschaltung. Durch geeignete Zuweisung von Prozessorkernen, Peripherie und anderen Ressourcen können Linux und Echtzeitsystem dagegen unabhängig auf demselben SoC laufen. So lassen sich umfangreiche Systemsoftware und Hardwareperipherie mit den Echtzeitanforderungen des Systems verbinden.
 
-![Rockchip-AMP-Originalabbildung: 1.1.1 Einführung in heterogene Mehrkernsysteme — Seite 9](/docs/rockchip-amp/assets/en-p009-fig01.png)
+![Rockchip-AMP-Originalabbildung: 1.1.1 Einführung in heterogene Mehrkernsysteme — Seite 9](/docs/rockchip-amp/assets/en-p009-fig01.webp)
 
 Heterogene Mehrkernsysteme ermöglichen auch den gleichzeitigen unabhängigen Betrieb mehrerer Echtzeitsysteme auf demselben SoC.
 
-![Rockchip-AMP-Originalabbildung: 1.1.1 Einführung in heterogene Mehrkernsysteme — Seite 10](/docs/rockchip-amp/assets/en-p010-fig01.png)
+![Rockchip-AMP-Originalabbildung: 1.1.1 Einführung in heterogene Mehrkernsysteme — Seite 10](/docs/rockchip-amp/assets/en-p010-fig01.webp)
 
 Darüber hinaus unterstützen heterogene Mehrkernsysteme den gemeinsamen Betrieb von SMP und AMP auf demselben SoC.
 
-![Rockchip-AMP-Originalabbildung: 1.1.1 Einführung in heterogene Mehrkernsysteme — Seite 10](/docs/rockchip-amp/assets/en-p010-fig02.png)
+![Rockchip-AMP-Originalabbildung: 1.1.1 Einführung in heterogene Mehrkernsysteme — Seite 10](/docs/rockchip-amp/assets/en-p010-fig02.webp)
 
 Beim Produktentwurf bieten heterogene Mehrkernsysteme erhebliche Vorteile bei Kosten und Baugröße. Sie werden bereits breit in Energieversorgung, Industrieautomatisierung, Unterhaltungselektronik und Fahrzeugelektronik eingesetzt.
 
@@ -81,11 +81,11 @@ Das heterogene Mehrkernsystem von Rockchip ist eine universelle Lösung für het
 
 Als Betriebsplattform stellt Linux einen Standard-Linux-Kernel bereit, RTOS das quelloffene RT-Thread und Bare-metal eine Entwicklungsbibliothek auf Grundlage der Hardwareabstraktionsschicht RK HAL. Darüber hinaus können Anwender weitere Betriebsplattformen selbst anpassen, beispielsweise ein bestimmtes RTOS auf Grundlage von RK HAL.
 
-![Rockchip-AMP-Originalabbildung: 1.1.2 Heterogenes Mehrkernsystem von Rockchip — Seite 11](/docs/rockchip-amp/assets/en-p011-fig01.png)
+![Rockchip-AMP-Originalabbildung: 1.1.2 Heterogenes Mehrkernsystem von Rockchip — Seite 11](/docs/rockchip-amp/assets/en-p011-fig01.webp)
 
 Auf Prozessorebene unterstützt das heterogene Mehrkernsystem von Rockchip den unabhängigen Betrieb jedes gleichartigen ARM-Cortex-A-Kerns im SoC. Auch heterogene ARM-Cortex-M- oder RISC-V-Kerne können unabhängig laufen. Durch geeignete Aufteilung der Kernressourcen werden Aufgaben dem jeweils passendsten Kern zugewiesen, was Leistung und Energieeffizienz des SoC verbessert.
 
-![Rockchip-AMP-Originalabbildung: 1.1.2 Heterogenes Mehrkernsystem von Rockchip — Seite 11](/docs/rockchip-amp/assets/en-p011-fig02.png)
+![Rockchip-AMP-Originalabbildung: 1.1.2 Heterogenes Mehrkernsystem von Rockchip — Seite 11](/docs/rockchip-amp/assets/en-p011-fig02.webp)
 
 Derzeit verwendet das heterogene Mehrkernsystem von Rockchip hauptsächlich ein AMP-Konzept ohne übergeordneten Supervisor. Es verzichtet auf Virtualisierungsverwaltung und erreicht dadurch bei Echtzeitsystemen schnellere Interruptreaktionen, um die strengen Anforderungen harter Echtzeit beispielsweise in Energieversorgung und Industrieautomatisierung zu erfüllen.
 
@@ -219,7 +219,7 @@ MCU
 
 Schutzrelaisgeräte benötigen Echtzeitfähigkeit für die Erfassung und Auswertung elektrischer Größen sowie die Reaktion auf Schutzsteuersignale. Zugleich sind umfangreiche Softwarefunktionen und Hardwareperipherie wie Anzeigen, USB- und Ethernet-Geräte erforderlich. Das heterogene Mehrkernsystem von Rockchip führt die beiden Systeme einer herkömmlichen Plattform zusammen: Eine einzelne Platine kann Linux und Echtzeitsystem gleichzeitig unabhängig betreiben und alle genannten Funktionen bereitstellen.
 
-![Rockchip-AMP-Originalabbildung: 1.3.1 AP + AP: Schutzrelaisgerät für die Energieversorgung — Seite 15](/docs/rockchip-amp/assets/en-p015-fig01.png)
+![Rockchip-AMP-Originalabbildung: 1.3.1 AP + AP: Schutzrelaisgerät für die Energieversorgung — Seite 15](/docs/rockchip-amp/assets/en-p015-fig01.webp)
 
 Die hohe AP-Leistung ermöglicht außerdem eine effizientere Verarbeitung und höhere Rechenleistung für Echtzeitaufgaben.
 
@@ -227,7 +227,7 @@ Die hohe AP-Leistung ermöglicht außerdem eine effizientere Verarbeitung und h�
 
 Saugroboter benötigen Linux und komplexe Peripherie wie WiFi, Kamera und Audio für Netzwerkverbindungen, Kartenspeicherung und Algorithmen. Zusätzlich benötigen sie ein Echtzeitsystem mit einfacher Peripherie wie PWM, SPI, UART, ADC und GPIO für Umgebungserfassung, Bewegungssteuerung und Zustandsüberwachung. Das heterogene Mehrkernsystem von Rockchip führt diese beiden Systeme zusammen und ermöglicht alle genannten Funktionen ohne externe MCU.
 
-![Rockchip-AMP-Originalabbildung: 1.3.2 AP + MCU: Saugroboter — Seite 16](/docs/rockchip-amp/assets/en-p016-fig01.png)
+![Rockchip-AMP-Originalabbildung: 1.3.2 AP + MCU: Saugroboter — Seite 16](/docs/rockchip-amp/assets/en-p016-fig01.webp)
 
 Wird die interne MCU des SoC als Echtzeit- oder Koprozessor verwendet, kann Linux seine Rechenleistung zudem umfassender nutzen.
 
@@ -580,7 +580,7 @@ RK_PARAMETER="parameter.txt"                      # Partition table configuratio
 
 Für die Konfiguration des AMP SDK wird make menuconfig empfohlen. Dieses Verfahren ordnet Abhängigkeiten zwischen Build-Makros automatisch zu und verhindert ungültige Build-Konfigurationen.
 
-![Rockchip-AMP-Originalabbildung: 3.1.1 Allgemeine Build-Konfigurationsdatei — Seite 25](/docs/rockchip-amp/assets/en-p025-fig01.png)
+![Rockchip-AMP-Originalabbildung: 3.1.1 Allgemeine Build-Konfigurationsdatei — Seite 25](/docs/rockchip-amp/assets/en-p025-fig01.webp)
 
 #### 3.1.2 Konfigurationsdatei für das AMP-Firmwarepaket
 
@@ -982,15 +982,15 @@ Kapitel 5: Boot-Konzept
 
 Im heterogenen Mehrkernsystem von Rockchip gibt es zwei AP-+-AP-Architekturen: Linux + RTOS / Bare-metal und RTOS + Bare-metal. Bei Linux + RTOS / Bare-metal ist der Linux-Prozessorkern der Hauptkern (Master Core), während der RTOS-/Bare-metal-Kern der untergeordnete Kern (Remote Core) ist. Bei RTOS + Bare-metal ist der zuerst gestartete Prozessorkern der Hauptkern; alle weiteren sind Remote Cores. Der Hauptkern teilt die gemeinsamen Ressourcen des gesamten heterogenen Mehrkernsystems auf, verwaltet sie und führt das Dienstprogramm der Hauptstation aus.
 
-![Rockchip-AMP-Originalabbildung: 4.1.1 Systemarchitektur AP + AP — Seite 34](/docs/rockchip-amp/assets/en-p034-fig01.png)
+![Rockchip-AMP-Originalabbildung: 4.1.1 Systemarchitektur AP + AP — Seite 34](/docs/rockchip-amp/assets/en-p034-fig01.webp)
 
-![Rockchip-AMP-Originalabbildung: 4.1.1 Systemarchitektur AP + AP — Seite 35](/docs/rockchip-amp/assets/en-p035-fig01.png)
+![Rockchip-AMP-Originalabbildung: 4.1.1 Systemarchitektur AP + AP — Seite 35](/docs/rockchip-amp/assets/en-p035-fig01.webp)
 
 #### 4.1.2 Systemarchitektur AP + MCU
 
 Die AP-+-MCU-Architektur des heterogenen Mehrkernsystems von Rockchip verwendet Linux + MCU RTOS / Bare-metal. Der AP-Kern mit Linux ist der Hauptkern; der MCU-Kern mit RTOS / Bare-metal ist der Remote Core. Der Hauptkern übernimmt Aufteilung und Verwaltung der gemeinsamen Ressourcen des gesamten Systems und führt das Dienstprogramm der Hauptstation aus.
 
-![Rockchip-AMP-Originalabbildung: 4.1.2 Systemarchitektur AP + MCU — Seite 36](/docs/rockchip-amp/assets/en-p036-fig01.png)
+![Rockchip-AMP-Originalabbildung: 4.1.2 Systemarchitektur AP + MCU — Seite 36](/docs/rockchip-amp/assets/en-p036-fig01.webp)
 
 ### 4.2 Ressourcenkonfiguration des Linux-Kernels
 
@@ -1929,7 +1929,7 @@ AP-Kerne (Application Processor): normalerweise ARM-Cortex-A-Prozessorkerne.
 
 MCU-Kern (Micro Controller Unit): normalerweise ARM-Cortex-M- oder RISC-V-Prozessorkerne.
 
-![Rockchip-AMP-Originalabbildung: 5.1 Prozessorarchitektur der Rockchip-SoCs — Seite 58](/docs/rockchip-amp/assets/en-p058-fig01.png)
+![Rockchip-AMP-Originalabbildung: 5.1 Prozessorarchitektur der Rockchip-SoCs — Seite 58](/docs/rockchip-amp/assets/en-p058-fig01.webp)
 
 ### 5.2 Boot-Konzept für zwei AP-Systeme
 
@@ -1941,7 +1941,7 @@ Der RK3562 besitzt beispielsweise vier ARM-Cortex-A53-Kerne, hier als CPU0, CPU1
 
 Beim Boot-Konzept Kernel + RT-Thread / HAL läuft RTOS standardmäßig auf CPU3. Der Bootloader startet auf CPU0 und lädt zunächst U-Boot. U-Boot liest und startet die AMP-Firmware für CPU3. Anschließend lädt und startet U-Boot auf CPU0 den Linux-Kernel, der wiederum CPU1 und CPU2 startet. Das Ablaufdiagramm lautet:
 
-![Rockchip-AMP-Originalabbildung: 5.2.1.1 Beispielfirmware: Kernel + RT-Thread / HAL — Seite 59](/docs/rockchip-amp/assets/en-p059-fig01.png)
+![Rockchip-AMP-Originalabbildung: 5.2.1.1 Beispielfirmware: Kernel + RT-Thread / HAL — Seite 59](/docs/rockchip-amp/assets/en-p059-fig01.webp)
 
 Die Paketdatei amp_linux.its für Kernel + RT-Thread / HAL wird wie folgt konfiguriert:
 
@@ -2021,7 +2021,7 @@ Die Paketdatei amp_linux.its für Kernel + RT-Thread / HAL wird wie folgt konfig
 
 Beim Boot-Konzept Kernel + 3 * HAL läuft Linux standardmäßig auf CPU0. Dort startet der Bootloader und lädt zunächst U-Boot. U-Boot liest amp.img , lädt die Bare-metal-Firmware in der Reihenfolge loadables = "amp1", "amp2", "amp3"; und startet die zugehörigen Kerne CPU1, CPU2 und CPU3. Anschließend lädt U-Boot auf CPU0 den Linux-Kernel. Das Ablaufdiagramm lautet:
 
-![Rockchip-AMP-Originalabbildung: 5.2.1.2 Beispielfirmware: Kernel + 3 HAL — Seite 61](/docs/rockchip-amp/assets/en-p061-fig01.png)
+![Rockchip-AMP-Originalabbildung: 5.2.1.2 Beispielfirmware: Kernel + 3 HAL — Seite 61](/docs/rockchip-amp/assets/en-p061-fig01.webp)
 
 Die Paketdatei amp_linux.its für Kernel + 3 * HAL / RT-Thread wird wie folgt konfiguriert:
 
@@ -2113,7 +2113,7 @@ configurations {
 
 Beim Boot-Konzept HAL + HAL startet der primäre Bootloader auf CPU0 und lädt zunächst U-Boot. Dieses liest amp.img , lädt die Bare-metal-Firmwares cpu1.bin, cpu2.bin und cpu3.bin und startet die zugehörigen Kerne CPU1, CPU2 und CPU3. U-Boot läuft auf CPU0 weiter und lädt die verbleibende Bare-metal-Firmware cpu0.bin. Das Ablaufdiagramm lautet:
 
-![Rockchip-AMP-Originalabbildung: 5.2.2.1 Beispielfirmware: HAL + HAL — Seite 63](/docs/rockchip-amp/assets/en-p063-fig01.png)
+![Rockchip-AMP-Originalabbildung: 5.2.2.1 Beispielfirmware: HAL + HAL — Seite 63](/docs/rockchip-amp/assets/en-p063-fig01.webp)
 
 Die Paketdatei amp_linux.its für HAL + HAL wird wie folgt konfiguriert:
 
@@ -2193,7 +2193,7 @@ description = "FIT source file for Rockchip AMP";
 
 Beim Boot-Konzept RTOS + Bare-metal startet der vorgelagerte Bootloader auf CPU0 und lädt zunächst U-Boot. Dieses liest amp.img , lädt cpu1.bin (RTOS-Firmware) sowie die beiden Bare-metal-Firmwares cpu2.bin und cpu3.bin und startet CPU1, CPU2 und CPU3. U-Boot läuft auf CPU0 weiter und lädt und startet dort die Bare-metal-Firmware cpu0.bin. Das Ablaufdiagramm lautet:
 
-![Rockchip-AMP-Originalabbildung: 5.2.2.2 Beispielfirmware: RT-Thread + HAL — Seite 66](/docs/rockchip-amp/assets/en-p066-fig01.png)
+![Rockchip-AMP-Originalabbildung: 5.2.2.2 Beispielfirmware: RT-Thread + HAL — Seite 66](/docs/rockchip-amp/assets/en-p066-fig01.webp)
 
 Die Paketdatei amp_linux.its für RT-Thread + HAL wird wie folgt konfiguriert:
 
@@ -2277,7 +2277,7 @@ description = "FIT source file for Rockchip AMP";
 
 Beim Boot-Konzept Linux + 1 MCU startet der Bootloader auf CPU0 und lädt zunächst U-Boot. U-Boot liest und startet die AMP-Firmware der MCU. Anschließend lädt und startet es auf CPU0 den Linux-Kernel, der CPU1, CPU2 und CPU3 startet. Das Ablaufdiagramm lautet:
 
-![Rockchip-AMP-Originalabbildung: 5.3.1.1 Beispielfirmware: Kernel + MCU RT-Thread oder HAL — Seite 68](/docs/rockchip-amp/assets/en-p068-fig01.png)
+![Rockchip-AMP-Originalabbildung: 5.3.1.1 Beispielfirmware: Kernel + MCU RT-Thread oder HAL — Seite 68](/docs/rockchip-amp/assets/en-p068-fig01.webp)
 
 Die Paketdatei amp_linux.its für Kernel + MCU RT-Thread / HAL wird wie folgt konfiguriert:
 
@@ -2601,13 +2601,13 @@ RPMsg ist ein Nachrichtenmechanismus auf Grundlage von VirtIO, einer allgemeinen
 
 Das RPMsg-Framework besteht somit aus Inter-Core-Interrupts zwischen Hauptkern und Remote Core sowie drei gemeinsamen Speicherbereichen: vring0, vring1 und vdev buffer.
 
-![Rockchip-AMP-Originalabbildung: 6.3.1 Standard-Framework — Seite 76](/docs/rockchip-amp/assets/en-p076-fig01.png)
+![Rockchip-AMP-Originalabbildung: 6.3.1 Standard-Framework — Seite 76](/docs/rockchip-amp/assets/en-p076-fig01.webp)
 
 #### 6.3.2 Kommunikationsablauf
 
 Hauptkern und Remote Core kommunizieren bei RPMsg über Interrupts und gemeinsamen Speicher. Der Hauptkern verwaltet den Speicher. Pro Übertragungsrichtung gibt es zwei Puffer, USED und AVAIL. Sie lassen sich entsprechend dem RPMsg-Nachrichtenformat in Blöcke unterteilen und zu einem Ring verknüpfen.
 
-![Rockchip-AMP-Originalabbildung: 6.3.2 Kommunikationsablauf — Seite 77](/docs/rockchip-amp/assets/en-p077-fig01.png)
+![Rockchip-AMP-Originalabbildung: 6.3.2 Kommunikationsablauf — Seite 77](/docs/rockchip-amp/assets/en-p077-fig01.webp)
 
 Bei der Kommunikation zwischen Hauptkern und Remote Core gilt:
 
@@ -2617,7 +2617,7 @@ Bei der Kommunikation zwischen Hauptkern und Remote Core gilt:
 
 3. Ein Interrupt informiert den Remote Core über die zu verarbeitenden Daten.
 
-![Rockchip-AMP-Originalabbildung: 6.3.2 Kommunikationsablauf — Seite 77](/docs/rockchip-amp/assets/en-p077-fig02.png)
+![Rockchip-AMP-Originalabbildung: 6.3.2 Kommunikationsablauf — Seite 77](/docs/rockchip-amp/assets/en-p077-fig02.webp)
 
 Wenn der Remote Core mit dem Hauptkern kommunizieren möchte, gilt entsprechend:
 
@@ -2627,13 +2627,13 @@ Wenn der Remote Core mit dem Hauptkern kommunizieren möchte, gilt entsprechend:
 
 3. Ein Interrupt informiert den Hauptkern über die zu verarbeitenden Daten.
 
-![Rockchip-AMP-Originalabbildung: 6.3.2 Kommunikationsablauf — Seite 78](/docs/rockchip-amp/assets/en-p078-fig01.png)
+![Rockchip-AMP-Originalabbildung: 6.3.2 Kommunikationsablauf — Seite 78](/docs/rockchip-amp/assets/en-p078-fig01.webp)
 
 Nach der Nachrichtenübertragung wird der verwendete Puffer freigegeben und steht für die nächsten Daten bereit. Der Sendeablauf des Remote Core ist die Umkehrung des Sendeablaufs des Hauptkerns. Die gemeinsam genutzten Nutzdaten liegen im vdev buffer.
 
 Die maximal pro RPMsg-Übertragung mögliche Datenlänge hängt von der Payload-Länge ab, die im SDK standardmäßig 512 Bytes beträgt. Da RPMsg einen 16-Byte-Header benötigt, können maximal 496 Bytes Nutzdaten auf einmal übertragen werden. Einzelheiten stehen in drivers/rpmsg/virtio_rpmsg_bus.c.
 
-![Rockchip-AMP-Originalabbildung: 6.3.2 Kommunikationsablauf — Seite 78](/docs/rockchip-amp/assets/en-p078-fig02.png)
+![Rockchip-AMP-Originalabbildung: 6.3.2 Kommunikationsablauf — Seite 78](/docs/rockchip-amp/assets/en-p078-fig02.webp)
 
 #### 6.3.3 RPMsg-Anpassung
 
@@ -2641,7 +2641,7 @@ Die maximal pro RPMsg-Übertragung mögliche Datenlänge hängt von der Payload-
 
 Der Linux-Kernel-RPMsg-Code ist im Wesentlichen wie folgt aufgebaut:
 
-![Rockchip-AMP-Originalabbildung: 6.3.3.1 RPMsg-Anpassung im Linux-Kernel — Seite 79](/docs/rockchip-amp/assets/en-p079-fig01.png)
+![Rockchip-AMP-Originalabbildung: 6.3.3.1 RPMsg-Anpassung im Linux-Kernel — Seite 79](/docs/rockchip-amp/assets/en-p079-fig01.webp)
 
 kernel/drivers/rpmsg/rockchip_rpmsg_mbox.c ist ein am Platform Bus registrierter Treiber, der zugleich ein Gerät am VirtIO Bus registriert. Er implementiert die physische Schicht auf Grundlage von Mailbox-Inter-Core-Interrupts und den Treiberschnittstellen für gemeinsamen Speicher.
 
@@ -2698,7 +2698,7 @@ RPMsg-Lite ist eine quelloffene Drittanbieterlösung mit einer ähnlichen Strukt
 
 Der RPMsg-Lite-Code ist im Wesentlichen wie folgt aufgebaut:
 
-![Rockchip-AMP-Originalabbildung: 6.3.3.2 RPMsg-Lite-Anpassung — Seite 81](/docs/rockchip-amp/assets/en-p081-fig01.png)
+![Rockchip-AMP-Originalabbildung: 6.3.3.2 RPMsg-Lite-Anpassung — Seite 81](/docs/rockchip-amp/assets/en-p081-fig01.webp)
 
 RPMsg-Lite besteht aus drei Komponenten, von denen zwei optional sind. Die Kernkomponente liegt in rpmsg_lite.c. Die optionalen Komponenten implementieren die blockierende Empfangs-API in rpmsg_queue.c und den Name-Service-Endpoint zum Erstellen und Bekanntgeben von Endpoints in rpmsg_ns.c.
 
@@ -2706,7 +2706,7 @@ Der eigentliche Speicherzugriff erfolgt in virtqueue.c. Dort werden hauptsächli
 
 Die Portierung umfasst zwei Schichten: environment und platform. Für jede Umgebung gibt es eine eigene environment-Implementierung, beispielsweise rpmsg_env_bm.c für Bare-metal und rpmsg_env_rt_thread.c für RT-Thread. Auf dieser Grundlage können Entwickler weitere RTOS unterstützen. Die platform-Schicht liegt in rpmsg_platform.c und übernimmt hauptsächlich Interruptkonfiguration und -auslösung. Dabei sind wie zuvor beschrieben unterschiedliche Interrupts wie MailBox oder Software-Interrupts möglich. Falls Caches oder Adressoffsets des gemeinsamen Speichers zu berücksichtigen sind, erfolgt dies ebenfalls in platform. Siehe die folgende RPMsg-Lite-Darstellung:
 
-![Rockchip-AMP-Originalabbildung: 6.3.3.2 RPMsg-Lite-Anpassung — Seite 82](/docs/rockchip-amp/assets/en-p082-fig01.png)
+![Rockchip-AMP-Originalabbildung: 6.3.3.2 RPMsg-Lite-Anpassung — Seite 82](/docs/rockchip-amp/assets/en-p082-fig01.webp)
 
 ##### 6.3.3.3 RPMsg-Lite-Anpassung für die MCU
 
@@ -4560,7 +4560,7 @@ Der JTAG-Treiber liegt im Materialpaket unter /Environment Setup Software/zadig-
 
 FT232H ist ein SoC von "Future Technology Devices International Ltd". Er kommuniziert über USB mit dem Computer und stellt JTAG- und SWD-Funktionen bereit.
 
-![Rockchip-AMP-Originalabbildung: 9.2.1.2 Hardwareanschluss — Seite 125](/docs/rockchip-amp/assets/en-p125-fig01.png)
+![Rockchip-AMP-Originalabbildung: 9.2.1.2 Hardwareanschluss — Seite 125](/docs/rockchip-amp/assets/en-p125-fig01.webp)
 
 Die FT232H-Miniplatine ist oben abgebildet:
 
@@ -4596,7 +4596,7 @@ RT_Thread
 -c "adapter speed 15000"               # JTAG TCK rate, unit KHz
 ```
 
-![Rockchip-AMP-Originalabbildung: 9.2.2 Anwendungsbeispiel — Seite 126](/docs/rockchip-amp/assets/en-p126-fig01.png)
+![Rockchip-AMP-Originalabbildung: 9.2.2 Anwendungsbeispiel — Seite 126](/docs/rockchip-amp/assets/en-p126-fig01.webp)
 
 3. Öffnen Sie in "Debug Configurations" den Reiter Source und bearbeiten Sie "Path Mapping: New Mapping". Ergänzen oder ändern Sie den Projektpfad des RK356x AMP SDK:
 
@@ -4605,13 +4605,13 @@ RT_Thread
 D:<AMP_SDK>\hal        # Project path for source code debugging tracking under Windows
 ```
 
-![Rockchip-AMP-Originalabbildung: 9.2.2 Anwendungsbeispiel — Seite 126](/docs/rockchip-amp/assets/en-p126-fig02.png)
+![Rockchip-AMP-Originalabbildung: 9.2.2 Anwendungsbeispiel — Seite 126](/docs/rockchip-amp/assets/en-p126-fig02.webp)
 
 Die beiden Pfade verweisen tatsächlich auf dasselbe Verzeichnis. &lt;AMP_SDK&gt;/rk3562/hal/ ist die für die Symboltabellenauflösung benötigte Pfadangabe. D:&lt;AMP_SDK&gt;\hal\ ist der Pfad zum Laden des Quellcodes unter Windows. Stellen Sie außerdem sicher, dass die Firmware auf dem Entwicklungsboard mit dem Debug-Code übereinstimmt.
 
 4. Klicken Sie nach der Konfiguration in "Debug Configurations" auf "Debug". Die Debug-Ausgaben erscheinen im Fenster "Debugger Console":
 
-![Rockchip-AMP-Originalabbildung: 9.2.2 Anwendungsbeispiel — Seite 127](/docs/rockchip-amp/assets/en-p127-fig01.png)
+![Rockchip-AMP-Originalabbildung: 9.2.2 Anwendungsbeispiel — Seite 127](/docs/rockchip-amp/assets/en-p127-fig01.webp)
 
 Fügen Sie im Console-Fenster mit folgenden Befehlen die *.elf-Dateien der 4 CPUs hinzu:
 
@@ -4632,21 +4632,21 @@ Fügen Sie im Console-Fenster mit folgenden Befehlen die *.elf-Dateien der 4 CPU
 
 Ozone ist ein verbreitetes Embedded-Debugging-Werkzeug mit grafischer Oberfläche. Zusammen mit J-Link-Hardware ermöglicht es Echtzeit-Codeverfolgung, Einzelschritte und mehrere Haltepunkte. Offizielle Website: Ozone – The Performance Analyzer (segger.com). Der Anbieter unterscheidet kommerzielle und nicht kommerzielle Lizenzen. Wählen Sie die zur tatsächlichen Verwendung passende Lizenz.
 
-![Rockchip-AMP-Originalabbildung: 9.3.1 Windows-Umgebung einrichten — Seite 128](/docs/rockchip-amp/assets/en-p128-fig01.png)
+![Rockchip-AMP-Originalabbildung: 9.3.1 Windows-Umgebung einrichten — Seite 128](/docs/rockchip-amp/assets/en-p128-fig01.webp)
 
 Beispiel RK3562:
 
 1. Verbinden Sie J-Link mit dem Entwicklungsboard und öffnen Sie Ozone. Die Projektkonfiguration erscheint standardmäßig; alternativ wählen Sie File->New->New Project Wizard.
 
-![Rockchip-AMP-Originalabbildung: 9.3.1 Windows-Umgebung einrichten — Seite 129](/docs/rockchip-amp/assets/en-p129-fig01.png)
+![Rockchip-AMP-Originalabbildung: 9.3.1 Windows-Umgebung einrichten — Seite 129](/docs/rockchip-amp/assets/en-p129-fig01.webp)
 
-![Rockchip-AMP-Originalabbildung: 9.3.1 Windows-Umgebung einrichten — Seite 130](/docs/rockchip-amp/assets/en-p130-fig01.png)
+![Rockchip-AMP-Originalabbildung: 9.3.1 Windows-Umgebung einrichten — Seite 130](/docs/rockchip-amp/assets/en-p130-fig01.webp)
 
 Wählen Sie das angeschlossene J-Link-Gerät im roten Rahmen.
 
-![Rockchip-AMP-Originalabbildung: 9.3.1 Windows-Umgebung einrichten — Seite 131](/docs/rockchip-amp/assets/en-p131-fig01.png)
+![Rockchip-AMP-Originalabbildung: 9.3.1 Windows-Umgebung einrichten — Seite 131](/docs/rockchip-amp/assets/en-p131-fig01.webp)
 
-![Rockchip-AMP-Originalabbildung: 9.3.1 Windows-Umgebung einrichten — Seite 132](/docs/rockchip-amp/assets/en-p132-fig01.png)
+![Rockchip-AMP-Originalabbildung: 9.3.1 Windows-Umgebung einrichten — Seite 132](/docs/rockchip-amp/assets/en-p132-fig01.webp)
 
 2. Zieldatei laden: Laden Sie mit Ozone die Zieldatei, normalerweise das erzeugte ausführbare Programm, in den Debugger. Liegt das RK-HAL-Repository unter Linux und Ozone unter Windows, binden Sie zunächst den Linux-Pfad als Netzlaufwerk ein, beispielsweise "/home/xxx" als "Z:". Ordnen Sie dann über die Befehlszeile links unten in Ozone den Projektpfad mit folgendem Befehl zu. "/home/xxx" ist der unter Windows eingebundene Linux-Pfad und "Z:" der zugehörige Windows-Pfad.
 
@@ -4656,7 +4656,7 @@ Project.AddPathSubstitute "/home/xxx" "Z:"
 
 Nach diesen Schritten erscheint die folgende Ozone-Oberfläche.
 
-![Rockchip-AMP-Originalabbildung: 9.3.1 Windows-Umgebung einrichten — Seite 133](/docs/rockchip-amp/assets/en-p133-fig01.png)
+![Rockchip-AMP-Originalabbildung: 9.3.1 Windows-Umgebung einrichten — Seite 133](/docs/rockchip-amp/assets/en-p133-fig01.webp)
 
 Die Schaltflächen im roten Rahmen steuern das Debugging und ermöglichen Einzelschritte. Haltepunkte können direkt im Codefenster gesetzt werden.
 
@@ -4920,7 +4920,7 @@ Ein oder mehrere Echtzeitthreads laufen mit einer festen Zykluszeit. Jeder Threa
 
 Die Testausgabe enthält unter anderem die aktuelle und maximale Verzögerung pro Zyklus. Die Ergebnisse zeigt die folgende Abbildung:
 
-![Rockchip-AMP-Originalabbildung: 10.2.3 Testergebnisse — Seite 140](/docs/rockchip-amp/assets/en-p140-fig01.png)
+![Rockchip-AMP-Originalabbildung: 10.2.3 Testergebnisse — Seite 140](/docs/rockchip-amp/assets/en-p140-fig01.webp)
 
 Die Ausgabe enthält beispielsweise folgende Kennzahlen:
 

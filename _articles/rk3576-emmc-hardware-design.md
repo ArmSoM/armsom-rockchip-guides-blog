@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p39.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p39.webp"
 ---
 
 
@@ -49,11 +49,11 @@ Apply the constraints below and preserve ground return paths at layer changes. C
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 eMMC hardware: supplies, pull-ups and HS400 routing · 2-18](/assets/rk3576-hardware-series-2/rk3576-en-p39.png)](/assets/rk3576-hardware-series-2/rk3576-en-p39.png)
+[![RK3576 eMMC hardware: supplies, pull-ups and HS400 routing · 2-18](/assets/rk3576-hardware-series-2/rk3576-en-p39.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p39.webp)
 
 English original · PDF 39 · 2-18
 
-[![RK3576 eMMC hardware: supplies, pull-ups and HS400 routing · 2-19](/assets/rk3576-hardware-series-2/rk3576-en-p40.png)](/assets/rk3576-hardware-series-2/rk3576-en-p40.png)
+[![RK3576 eMMC hardware: supplies, pull-ups and HS400 routing · 2-19](/assets/rk3576-hardware-series-2/rk3576-en-p40.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p40.webp)
 
 English original · PDF 40 · 2-19
 

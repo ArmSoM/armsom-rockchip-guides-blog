@@ -35,11 +35,11 @@ BT.656 and BT.1120 define SDTV and HDTV interfaces respectively. EAV and SAV tim
 
 ### 1.1 Progressive (P) scan timing
 
-![Progressive scan: active video, blanking and EAV/SAV positions within a frame](/docs/rockchip-bt656-bt1120/assets/cn-p04-figure1.png)
+![Progressive scan: active video, blanking and EAV/SAV positions within a frame](/docs/rockchip-bt656-bt1120/assets/cn-p04-figure1.webp)
 
 ### 1.2 Interlaced (I) scan timing
 
-![Interlaced scan: active video, blanking and reference codes for two fields](/docs/rockchip-bt656-bt1120/assets/cn-p05-figure1.png)
+![Interlaced scan: active video, blanking and reference codes for two fields](/docs/rockchip-bt656-bt1120/assets/cn-p05-figure1.webp)
 
 ### 1.3 Timing-reference codes
 
@@ -52,7 +52,7 @@ Bit3 = F XOR V
 Bit2 = F XOR V XOR H
 ```
 
-![Reference-code bit assignment and progressive/interlaced definitions](/docs/rockchip-bt656-bt1120/assets/cn-p06-figure1.png)
+![Reference-code bit assignment and progressive/interlaced definitions](/docs/rockchip-bt656-bt1120/assets/cn-p06-figure1.webp)
 
 | Word | 9 (MSB) | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 (LSB) |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -63,7 +63,7 @@ Bit2 = F XOR V XOR H
 
 The source figure additionally defines F=1 in field/segment 2 and F=0 in field/segment 1 for interlaced/segmented-frame systems. V=1 during field/segment blanking and 0 elsewhere. In progressive systems F=0; V=1 during frame blanking and 0 elsewhere. In both cases H=1 for EAV and H=0 for SAV. Protection bits for each (F,V,H) combination follow.
 
-![SAV/EAV protection-bit table](/docs/rockchip-bt656-bt1120/assets/cn-p07-figure1.png)
+![SAV/EAV protection-bit table](/docs/rockchip-bt656-bt1120/assets/cn-p07-figure1.webp)
 
 | Bit9 | F | V | H | P3 | P2 | P1 | P0 | Bit1 | Bit0 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -105,7 +105,7 @@ Combining these definitions gives the following timing-reference codes for blank
 
 Three wiring arrangements are supported below. Set the matching `bus_format` in DTS or the converter driver according to the actual wiring.
 
-![BT.656 and two BT.1120 wiring arrangements with bus_format](/docs/rockchip-bt656-bt1120/assets/cn-p08-figure1.png)
+![BT.656 and two BT.1120 wiring arrangements with bus_format](/docs/rockchip-bt656-bt1120/assets/cn-p08-figure1.webp)
 
 | Interface | Clock | D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | bus_format |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -259,7 +259,7 @@ RV1126B default wiring corresponds to `ROCKCHIP_BT1120_DATA_MAP_DATA_WITH_DUMMY_
 
 To match earlier RV1126 wiring, RV1126B-P defaults to `ROCKCHIP_BT1120_DATA_MAP_DATA_PADLO` for BT.1120 and `ROCKCHIP_BT656_DATA_MAP_PADLO` for BT.656. Connections follow.
 
-![Default RV1126B-P wiring](/docs/rockchip-bt656-bt1120/assets/cn-p12-figure1.png)
+![Default RV1126B-P wiring](/docs/rockchip-bt656-bt1120/assets/cn-p12-figure1.webp)
 
 | Interface | Clock | D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | bus_format |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

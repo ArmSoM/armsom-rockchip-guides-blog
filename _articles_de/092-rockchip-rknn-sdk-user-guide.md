@@ -57,7 +57,7 @@ Der RKNN-Softwarestack ermöglicht die schnelle Bereitstellung von KI-Modellen a
 
 <!-- source: EN PDF p7; unit 4 -->
 
-![Abbildung 1-1: RKNN-Softwarestack](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-01.png)
+![Abbildung 1-1: RKNN-Softwarestack](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-01.webp)
 
 <!-- source: EN PDF p7; unit 5 -->
 
@@ -77,7 +77,7 @@ RKNN-Toolkit2 ist eine Entwicklungsumgebung für Modellkonvertierung, Inferenz u
 
 <!-- source: EN PDF p7; unit 9 -->
 
-![Abbildung 1-2: Softwarediagramm von RKNN-Toolkit2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-02.png)
+![Abbildung 1-2: Softwarediagramm von RKNN-Toolkit2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p007-figure-02.webp)
 
 <!-- source: EN PDF p7; unit 10 -->
 
@@ -125,7 +125,7 @@ Allgemeine API: Ein einfacher, leicht verwendbarer Satz von Inferenzschnittstell
 
 <!-- source: EN PDF p8; unit 21 -->
 
-![Abbildung 1-3: Datenverarbeitung der allgemeinen API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p008-figure-01.png)
+![Abbildung 1-3: Datenverarbeitung der allgemeinen API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p008-figure-01.webp)
 
 <!-- source: EN PDF p8; unit 22 -->
 
@@ -135,7 +135,7 @@ Zero-Copy-API: Der Ablauf in Abbildung 1-4 optimiert die Datenverarbeitung der a
 
 <!-- source: EN PDF p9; unit 23 -->
 
-![Abbildung 1-4: Datenverarbeitung der Zero-Copy-API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-02.png)
+![Abbildung 1-4: Datenverarbeitung der Zero-Copy-API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-02.webp)
 
 <!-- source: EN PDF p9; unit 24 -->
 
@@ -155,7 +155,7 @@ Das Flussdiagramm veranschaulicht die grundlegenden RKNN-Entwicklungsschritte: M
 
 <!-- source: EN PDF p9; unit 28 -->
 
-![Abbildung 1-5: RKNN-Entwicklungsablauf](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-01.png)
+![Abbildung 1-5: RKNN-Entwicklungsablauf](/docs/rockchip-rknn-sdk-user-guide/assets/en-p009-figure-01.webp)
 
 <!-- source: EN PDF p9; unit 29 -->
 
@@ -1161,7 +1161,7 @@ RKNN-Toolkit2 bietet Modellkonvertierung, Leistungsanalyse, Bereitstellung, Debu
 
 <!-- source: EN PDF p21; unit 228 -->
 
-![Abbildung 3-1: Ablauf der Modellkonvertierung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p021-figure-01.png)
+![Abbildung 3-1: Ablauf der Modellkonvertierung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p021-figure-01.webp)
 
 <!-- source: EN PDF p21; unit 229 -->
 
@@ -1845,7 +1845,7 @@ Ergebnisse der Genauigkeitsanalyse:
 
 <!-- source: EN PDF p30; unit 374 -->
 
-![Abbildung 3-2: Ergebnisse der Genauigkeitsanalyse](/docs/rockchip-rknn-sdk-user-guide/assets/en-p030-figure-01.png)
+![Abbildung 3-2: Ergebnisse der Genauigkeitsanalyse](/docs/rockchip-rknn-sdk-user-guide/assets/en-p030-figure-01.webp)
 
 ```text
 # simulator_error: calculate the output error of each layer of the simulator (compared to the 'golden' value).
@@ -1939,7 +1939,7 @@ Ergebnis der Leistungsbewertung:
 
 <!-- source: EN PDF p32; unit 387 -->
 
-![Abbildung 3-3: Ergebnisse der Leistungsbewertung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p032-figure-01.png)
+![Abbildung 3-3: Ergebnisse der Leistungsbewertung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p032-figure-01.webp)
 
 ```text
 Network Layer Information Table
@@ -2111,7 +2111,7 @@ Abbildung 3-4 zeigt den Ablauf. Die gelb beschrifteten Schritte kennzeichnen Ben
 
 <!-- source: EN PDF p34; unit 412 -->
 
-![Abbildung 3-4: Ablauf der allgemeinen API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p034-figure-01.png)
+![Abbildung 3-4: Ablauf der allgemeinen API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p034-figure-01.webp)
 
 <!-- source: EN PDF p34; unit 413 -->
 
@@ -2297,7 +2297,7 @@ Der grundlegende Ablauf zur Bereitstellung eines RKNN-Modells mit RKNN-Toolkit L
 
 <!-- source: EN PDF p37; unit 439 -->
 
-![Abbildung 3-5: Ablauf von RKNN-Toolkit Lite2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p037-figure-01.png)
+![Abbildung 3-5: Ablauf von RKNN-Toolkit Lite2](/docs/rockchip-rknn-sdk-user-guide/assets/en-p037-figure-01.webp)
 
 <!-- source: EN PDF p37; unit 440 -->
 
@@ -2597,7 +2597,7 @@ Binden Sie beim Kompilieren die Headerdatei rknn\_matmul\_api.h ein; sie enthäl
 
 <!-- source: EN PDF p42; unit 496 -->
 
-![Technische Originalabbildung (EN PDF p42)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p042-vector-01.png)
+![Technische Originalabbildung (EN PDF p42)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p042-vector-01.webp)
 
 <!-- source: EN PDF p42; unit 510 -->
 
@@ -2723,7 +2723,7 @@ Unterstützt werden symmetrische und asymmetrische Quantisierung. Bei symmetrisc
 
 <!-- source: EN PDF p47; unit 538 -->
 
-![Technische Originalabbildung (EN PDF p47)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p047-vector-01.png)
+![Technische Originalabbildung (EN PDF p47)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p047-vector-01.webp)
 
 <!-- source: EN PDF p47; unit 554 -->
 
@@ -2809,7 +2809,7 @@ Für RK3566/RK3568 und int8 zeigt die folgende Abbildung die Elementzuordnung vo
 
 <!-- source: EN PDF p50; unit 572 -->
 
-![Technische Originalabbildung (EN PDF p50)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p050-vector-01.png)
+![Technische Originalabbildung (EN PDF p50)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p050-vector-01.webp)
 
 <!-- source: EN PDF p50; unit 581 -->
 
@@ -2857,7 +2857,7 @@ Für RK3566/RK3568 zeigt die folgende Abbildung die Elementzuordnung der int8-Ma
 
 <!-- source: EN PDF p51; unit 587 -->
 
-![Technische Originalabbildung (EN PDF p51)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p051-vector-01.png)
+![Technische Originalabbildung (EN PDF p51)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p051-vector-01.webp)
 
 <!-- source: EN PDF p51; unit 595 -->
 
@@ -3474,7 +3474,7 @@ Das Standardeingabebild ist model/bus.jpg. Das Ergebnis ist nachfolgend dargeste
 
 <!-- source: EN PDF p59; unit 699 -->
 
-![Abbildung 4-1: RKNN-Ausgabebild des Python-Demos](/docs/rockchip-rknn-sdk-user-guide/assets/en-p059-figure-01.png)
+![Abbildung 4-1: RKNN-Ausgabebild des Python-Demos](/docs/rockchip-rknn-sdk-user-guide/assets/en-p059-figure-01.webp)
 
 <!-- source: EN PDF p59; unit 700 -->
 
@@ -3548,7 +3548,7 @@ Ausgabebild:
 
 <!-- source: EN PDF p60; unit 714 -->
 
-![Abbildung 4-2: RKNN-Ausgabebild des C-Demos](/docs/rockchip-rknn-sdk-user-guide/assets/en-p060-figure-01.png)
+![Abbildung 4-2: RKNN-Ausgabebild des C-Demos](/docs/rockchip-rknn-sdk-user-guide/assets/en-p060-figure-01.webp)
 
 <!-- source: EN PDF p60; unit 715 -->
 
@@ -3568,7 +3568,7 @@ RKNN verwendet vier Datenformate: NHWC, NCHW, NC1HWC2 und UNDEFINE. NHWC und NCH
 
 <!-- source: EN PDF p61; unit 719 -->
 
-![Abbildung 5-1: RKNPU-NC1HWC2-Datenformat und Speicherung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p061-figure-01.png)
+![Abbildung 5-1: RKNPU-NC1HWC2-Datenformat und Speicherung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p061-figure-01.webp)
 
 <!-- source: EN PDF p61; unit 720 -->
 
@@ -3595,7 +3595,7 @@ Nachfolgend wird die Konvertierung von NC1HWC2 in NCHW und NHWC im Speicher erl�
 
 <!-- source: EN PDF p62; unit 725 -->
 
-![Abbildung 5-2: Aufgeschlüsselte NC1HWC2-Datenanordnung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-01.png)
+![Abbildung 5-2: Aufgeschlüsselte NC1HWC2-Datenanordnung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-01.webp)
 
 <!-- source: EN PDF p62; unit 726 -->
 
@@ -3607,7 +3607,7 @@ Nach Entfernen der ungültigen Daten und Konvertierung nach NCHW, also (1, 13, 2
 
 <!-- source: EN PDF p62; unit 728 -->
 
-![Abbildung 5-3: NCHW-Layout](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-02.png)
+![Abbildung 5-3: NCHW-Layout](/docs/rockchip-rknn-sdk-user-guide/assets/en-p062-figure-02.webp)
 
 <!-- source: EN PDF p62; unit 729 -->
 
@@ -3619,7 +3619,7 @@ Nach Entfernen der ungültigen Daten und Konvertierung nach NHWC, also (1, 2, 2,
 
 <!-- source: EN PDF p63; unit 731 -->
 
-![Abbildung 5-4: NHWC-Layout](/docs/rockchip-rknn-sdk-user-guide/assets/en-p063-figure-01.png)
+![Abbildung 5-4: NHWC-Layout](/docs/rockchip-rknn-sdk-user-guide/assets/en-p063-figure-01.webp)
 
 <!-- source: EN PDF p63; unit 732 -->
 
@@ -3733,7 +3733,7 @@ Abbildung 5-5 und 5-6. Bei jeder Frame-Aktualisierung kopiert die allgemeine API
 
 <!-- source: EN PDF p65; unit 744 -->
 
-![Abbildung 5-5: Datenverarbeitung der allgemeinen API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-01.png)
+![Abbildung 5-5: Datenverarbeitung der allgemeinen API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-01.webp)
 
 <!-- source: EN PDF p65; unit 745 -->
 
@@ -3741,7 +3741,7 @@ Abbildung 5-5: Datenverarbeitung der allgemeinen API
 
 <!-- source: EN PDF p65; unit 746 -->
 
-![Abbildung 5-6: Datenverarbeitung der Zero-Copy-API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-02.png)
+![Abbildung 5-6: Datenverarbeitung der Zero-Copy-API](/docs/rockchip-rknn-sdk-user-guide/assets/en-p065-figure-02.webp)
 
 <!-- source: EN PDF p65; unit 747 -->
 
@@ -3793,7 +3793,7 @@ Die Zero-Copy-API verwendet rknn\_tensor\_memory. Die Struktur muss vor der Infe
 
 <!-- source: EN PDF p66; unit 758 -->
 
-![Abbildung 5-7: Zero-Copy-API mit intern allokiertem Ein- und Ausgabespeicher](/docs/rockchip-rknn-sdk-user-guide/assets/en-p066-figure-01.png)
+![Abbildung 5-7: Zero-Copy-API mit intern allokiertem Ein- und Ausgabespeicher](/docs/rockchip-rknn-sdk-user-guide/assets/en-p066-figure-01.webp)
 
 <!-- source: EN PDF p66; unit 759 -->
 
@@ -3813,7 +3813,7 @@ Die mit rknn\_create\_mem() erzeugte Struktur enthält Dateideskriptor und physi
 
 <!-- source: EN PDF p67; unit 763 -->
 
-![Abbildung 5-8: Zero-Copy-API mit extern allokiertem Ein- und Ausgabespeicher](/docs/rockchip-rknn-sdk-user-guide/assets/en-p067-figure-01.png)
+![Abbildung 5-8: Zero-Copy-API mit extern allokiertem Ein- und Ausgabespeicher](/docs/rockchip-rknn-sdk-user-guide/assets/en-p067-figure-01.webp)
 
 <!-- source: EN PDF p67; unit 764 -->
 
@@ -3829,7 +3829,7 @@ In Abbildung 5-8 wird externer Speicher mit rknn\_create\_mem\_from\_fd()/rknn\_
 
 <!-- source: EN PDF p68; unit 767 -->
 
-![Abbildung 5-9: Zero-Copy-API mit externem Ein-/Ausgabe-, Gewichts- und internem Tensorspeicher](/docs/rockchip-rknn-sdk-user-guide/assets/en-p068-figure-01.png)
+![Abbildung 5-9: Zero-Copy-API mit externem Ein-/Ausgabe-, Gewichts- und internem Tensorspeicher](/docs/rockchip-rknn-sdk-user-guide/assets/en-p068-figure-01.webp)
 
 <!-- source: EN PDF p68; unit 768 -->
 
@@ -4407,7 +4407,7 @@ Bereitstellungsablauf eines dynamischen Modells über die allgemeine API:
 
 <!-- source: EN PDF p79; unit 885 -->
 
-![Abbildung 5-10: Aufrufablauf der allgemeinen API für dynamische Eingabeformen](/docs/rockchip-rknn-sdk-user-guide/assets/en-p079-figure-01.png)
+![Abbildung 5-10: Aufrufablauf der allgemeinen API für dynamische Eingabeformen](/docs/rockchip-rknn-sdk-user-guide/assets/en-p079-figure-01.webp)
 
 <!-- source: EN PDF p79; unit 886 -->
 
@@ -4653,7 +4653,7 @@ Fragen Sie bei der Zero-Copy-API nach der Initialisierung die Formen mit rknn\_q
 
 <!-- source: EN PDF p84; unit 917 -->
 
-![Abbildung 5-11: Zero-Copy-API-Ablauf für dynamische Eingabeformen](/docs/rockchip-rknn-sdk-user-guide/assets/en-p084-figure-01.png)
+![Abbildung 5-11: Zero-Copy-API-Ablauf für dynamische Eingabeformen](/docs/rockchip-rknn-sdk-user-guide/assets/en-p084-figure-01.webp)
 
 <!-- source: EN PDF p84; unit 918 -->
 
@@ -4850,7 +4850,7 @@ Den Operator in C implementieren sowie über die RKNN-API laden, registrieren un
 
 <!-- source: EN PDF p89; unit 937 -->
 
-![Abbildung 5-12: Vollständiger Ablauf zur Registrierung benutzerdefinierter Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p089-figure-01.png)
+![Abbildung 5-12: Vollständiger Ablauf zur Registrierung benutzerdefinierter Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p089-figure-01.webp)
 
 <!-- source: EN PDF p89; unit 938 -->
 
@@ -5050,7 +5050,7 @@ Nach Erhalt des Modells mit benutzerdefinierten Operatoren erfolgt die Bereitste
 
 <!-- source: EN PDF p93; unit 972 -->
 
-![Abbildung 5-13: C-API-Aufrufablauf zur Registrierung benutzerdefinierter Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p093-figure-01.png)
+![Abbildung 5-13: C-API-Aufrufablauf zur Registrierung benutzerdefinierter Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p093-figure-01.webp)
 
 <!-- source: EN PDF p93; unit 973 -->
 
@@ -5800,7 +5800,7 @@ Die NPU des RK3588 besitzt drei Kerne, die des RK3576 zwei. Für effiziente Batc
 
 <!-- source: EN PDF p104; unit 1073 -->
 
-![Abbildung 5-14: Internes Multi-Batch-Prinzip](/docs/rockchip-rknn-sdk-user-guide/assets/en-p104-figure-01.png)
+![Abbildung 5-14: Internes Multi-Batch-Prinzip](/docs/rockchip-rknn-sdk-user-guide/assets/en-p104-figure-01.webp)
 
 <!-- source: EN PDF p104; unit 1074 -->
 
@@ -5842,7 +5842,7 @@ Bei aktiviertem Multi-Batch sind die abgefragten Ein- und Ausgabegrößen rknn\_
 
 <!-- source: EN PDF p105; unit 1083 -->
 
-![Abbildung 5-15: Interne Ein- und Ausgabeadressoffsets bei Multi-Batch](/docs/rockchip-rknn-sdk-user-guide/assets/en-p105-figure-01.png)
+![Abbildung 5-15: Interne Ein- und Ausgabeadressoffsets bei Multi-Batch](/docs/rockchip-rknn-sdk-user-guide/assets/en-p105-figure-01.webp)
 
 <!-- source: EN PDF p105; unit 1084 -->
 
@@ -6403,7 +6403,7 @@ Während des Trainings werden ausgewählte Gewichte nach einer benutzerdefiniert
 
 <!-- source: EN PDF p113; unit 1175 -->
 
-![Abbildung 5-16: Prinzip der 4:2-Ausdünnung in Eingaberichtung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p113-figure-01.png)
+![Abbildung 5-16: Prinzip der 4:2-Ausdünnung in Eingaberichtung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p113-figure-01.webp)
 
 <!-- source: EN PDF p113; unit 1176 -->
 
@@ -6548,7 +6548,7 @@ Bei Python-Inferenz aktiviert verbose=True beim Erzeugen des RKNN-Objekts die Pr
 
 <!-- source: EN PDF p116; unit 1200 -->
 
-![Abbildung 5-17: Python-Protokoll für 4:2-Ausdünnung in Eingaberichtung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-01.png)
+![Abbildung 5-17: Python-Protokoll für 4:2-Ausdünnung in Eingaberichtung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-01.webp)
 
 | Log prefix | ID | OpType | DataType | Target | InputShape | OutputShape | Cycles(DDR/NPU/Total) | SparseRatio | RW(KB) | FullName |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6587,7 +6587,7 @@ Abbildung 5-17: Python-Protokoll für 4:2-Ausdünnung in Eingaberichtung
 
 <!-- source: EN PDF p116; unit 1202 -->
 
-![Abbildung 5-18: C-API-Protokoll für 4:2-Ausdünnung in Eingaberichtung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-02.png)
+![Abbildung 5-18: C-API-Protokoll für 4:2-Ausdünnung in Eingaberichtung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p116-figure-02.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | Cycles(DDR/NPU/Total) | Time(us) | MacUsage(%) | WorkLoad(0/1) | SparseRatio | RW(KB) | FullName |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6832,7 +6832,7 @@ Modellquantisierung bezeichnet die Umwandlung der Gleitkommaparameter und -opera
 
 Am Beispiel der linearen asymmetrischen Quantisierung erfolgt die Umwandlung von Gleitkommazahlen in vorzeichenbehaftete Festkommazahlen nach folgendem Prinzip:
 
-![Gleichung (6-1)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-01.png)
+![Gleichung (6-1)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-01.webp)
 
 ```text
 x_int = clamp(round(x / s) + z; -2^(b-1), 2^(b-1) - 1)
@@ -6842,7 +6842,7 @@ x_int = clamp(round(x / s) + z; -2^(b-1), 2^(b-1) - 1)
 
 Dabei ist x die Gleitkommazahl, x\_int die quantisierte Festkommazahl, round(·) die Rundung, s der Quantisierungsskalierungsfaktor, z der Nullpunkt und b die Quantisierungsbitbreite, beispielsweise 8 für INT8. clamp ist die Begrenzungsoperation und wird wie folgt definiert:
 
-![Gleichung (6-2)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-02.png)
+![Gleichung (6-2)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-02.webp)
 
 ```text
 clamp(x; a, c) = a, if x < a
@@ -6854,7 +6854,7 @@ clamp(x; a, c) = a, if x < a
 
 Die Umwandlung von Festkommazahlen in Gleitkommazahlen heißt Dequantisierung und ist wie folgt definiert:
 
-![Gleichung (6-3)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-03.png)
+![Gleichung (6-3)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-03.webp)
 
 ```text
 x ≈ x_hat = s (x_int - z)
@@ -6864,13 +6864,13 @@ x ≈ x_hat = s (x_int - z)
 
 Bei gegebenem Quantisierungsbereich (q\_min) und Begrenzungsbereich (c\_min) werden die Quantisierungsparameter s und z mit folgenden Formeln berechnet:
 
-![Gleichung (6-4)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-04.png)
+![Gleichung (6-4)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-04.webp)
 
 ```text
 s = (q_max - q_min) / (c_max - c_min) = (q_max - q_min) / (2^b - 1)
 ```
 
-![Gleichung (6-5)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-05.png)
+![Gleichung (6-5)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p119-equation-05.webp)
 
 ```text
 z = c_max - round(q_max / s) OR z = c_min - round(q_min / s)
@@ -6902,7 +6902,7 @@ Die symmetrische Quantisierung ist eine vereinfachte Form der asymmetrischen. Th
 
 <!-- source: EN PDF p120; unit 1262 -->
 
-![Abbildung 6-1 Lineare symmetrische und asymmetrische Quantisierung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-01.png)
+![Abbildung 6-1 Lineare symmetrische und asymmetrische Quantisierung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-01.webp)
 
 <!-- source: EN PDF p120; unit 1263 -->
 
@@ -6918,7 +6918,7 @@ Bei der layerweisen Quantisierung (Per-Layer) werden alle Kanäle eines Layers g
 
 <!-- source: EN PDF p120; unit 1266 -->
 
-![Abbildung 6-2 Layerweise und kanalweise Quantisierung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-02.png)
+![Abbildung 6-2 Layerweise und kanalweise Quantisierung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p120-figure-02.webp)
 
 <!-- source: EN PDF p120; unit 1267 -->
 
@@ -6940,13 +6940,13 @@ Skalierungsfaktor und Nullpunkt sind entscheidend für den Quantisierungsfehler.
 
 Normal bestimmt die Bereichsgrenzen unmittelbar anhand des Maximums und Minimums der Gleitkommazahlen. Aus dem Prinzip in Abschnitt 6.1.2 folgt, dass Normal keinen Begrenzungsfehler verursacht, jedoch ausreißerempfindlich ist: Große Ausreißer können erhebliche Rundungsfehler bewirken.
 
-![Gleichung (6-6)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-06.png)
+![Gleichung (6-6)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-06.webp)
 
 ```text
 q_min = min V
 ```
 
-![Gleichung (6-7)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-07.png)
+![Gleichung (6-7)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-07.webp)
 
 ```text
 q_max = max V
@@ -6960,7 +6960,7 @@ Dabei ist V der Gleitkommatensor.
 
 KL-Divergence berechnet die Verteilungen der Gleitkomma- und Festkommazahlen, verändert sie durch unterschiedliche Schwellenwerte und bestimmt die Bereichsgrenzen durch Minimierung der KL-Divergenz, um die Ähnlichkeit zu maximieren. Die Verringerung der Verteilungsunterschiede ermöglicht eine bessere Anpassung an ungleichmäßige Daten und mindert den Einfluss einzelner Ausreißer.
 
-![Gleichung (6-8)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-08.png)
+![Gleichung (6-8)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-08.webp)
 
 ```text
 arg min_(q_min,q_max) H(Ψ(V), Ψ(V_int))
@@ -6974,7 +6974,7 @@ Dabei ist H(·) die Berechnungsformel der KL-Divergenz, Ψ(·) die Funktion zur 
 
 MMSE (Minimum Mean Square Error) bestimmt die Bereichsgrenzen durch Minimierung des mittleren quadratischen Fehlers zwischen den ursprünglichen Gleitkommazahlen und deren quantisierten und wieder dequantisierten Werten. Dadurch werden Genauigkeitsverluste durch große Ausreißer teilweise verringert. Die Näherungslösung wird iterativ durch Durchprobieren gesucht, was langsamer ist und mehr Speicher benötigt. Die Quantisierungsgenauigkeit ist jedoch gewöhnlich höher als bei Normal.
 
-![Gleichung (6-9)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-09.png)
+![Gleichung (6-9)](/docs/rockchip-rknn-sdk-user-guide/assets/en-p121-equation-09.webp)
 
 ```text
 arg min_(q_min,q_max) ||V - V_hat(q_min, q_max)||_F^2
@@ -7124,7 +7124,7 @@ Die Verwendung umfasst vier Schritte.
 
 <!-- source: EN PDF p123; unit 1310 -->
 
-![Abbildung 6-3 Schritt 1 der gemischten Quantisierung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p123-figure-01.png)
+![Abbildung 6-3 Schritt 1 der gemischten Quantisierung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p123-figure-01.webp)
 
 <!-- source: EN PDF p123; unit 1311 -->
 
@@ -7176,7 +7176,7 @@ Der Abschnitt "quantize\_parameters" enthält die Parameter jedes Tensors im For
 
 <!-- source: EN PDF p124; unit 1318 -->
 
-![Abbildung 6-4 Schritt 3 der gemischten Quantisierung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p124-figure-01.png)
+![Abbildung 6-4 Schritt 3 der gemischten Quantisierung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p124-figure-01.webp)
 
 <!-- source: EN PDF p124; unit 1319 -->
 
@@ -7414,7 +7414,7 @@ Kann ein Operator im QAT-Modell nicht quantisiert werden, wird mit Gleitkommazah
 
 <!-- source: EN PDF p129; unit 1365 -->
 
-![Abbildung 6-5 Quantisierbare Operatoren vor und nach dem QAT OP](/docs/rockchip-rknn-sdk-user-guide/assets/en-p129-figure-01.png)
+![Abbildung 6-5 Quantisierbare Operatoren vor und nach dem QAT OP](/docs/rockchip-rknn-sdk-user-guide/assets/en-p129-figure-01.webp)
 
 <!-- source: EN PDF p129; unit 1366 -->
 
@@ -7430,7 +7430,7 @@ Links arbeitet gelu im ursprünglichen Modell mit Gleitkommazahlen, während der
 
 <!-- source: EN PDF p130; unit 1369 -->
 
-![Abbildung 6-6 Nicht quantisierbare Operatoren vor und nach dem QAT OP](/docs/rockchip-rknn-sdk-user-guide/assets/en-p130-figure-01.png)
+![Abbildung 6-6 Nicht quantisierbare Operatoren vor und nach dem QAT OP](/docs/rockchip-rknn-sdk-user-guide/assets/en-p130-figure-01.webp)
 
 <!-- source: EN PDF p130; unit 1370 -->
 
@@ -7478,7 +7478,7 @@ Dieses Kapitel enthält Empfehlungen und Lösungen für beide Fälle. Die Abbild
 
 <!-- source: EN PDF p131; unit 1381 -->
 
-![Abbildung 7-1 Schritte der Genauigkeitsanalyse](/docs/rockchip-rknn-sdk-user-guide/assets/en-p131-figure-01.png)
+![Abbildung 7-1 Schritte der Genauigkeitsanalyse](/docs/rockchip-rknn-sdk-user-guide/assets/en-p131-figure-01.webp)
 
 <!-- source: EN PDF p131; unit 1382 -->
 
@@ -7925,7 +7925,7 @@ Es ergibt sich folgender Leistungsanalysebericht:
 
 <!-- source: EN PDF p138; unit 1489 -->
 
-![Abbildung 8-1 Leistungsanalysebericht](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-01.png)
+![Abbildung 8-1 Leistungsanalysebericht](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-01.webp)
 
 | OpType | CallNumber | CPUTime(us) | GPUTime(us) | NPUTime(us) | TotalTime(us) | TimeRatio(%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7944,7 +7944,7 @@ Abbildung 8-1 Leistungsanalysebericht
 
 <!-- source: EN PDF p138; unit 1491 -->
 
-![Abbildung 8-2 Leistungsanalysebericht](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-02.png)
+![Abbildung 8-2 Leistungsanalysebericht](/docs/rockchip-rknn-sdk-user-guide/assets/en-p138-figure-02.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | DDRCycles | NPUCycles | MaxCycles | Time(us) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7979,7 +7979,7 @@ In Times lassen sich zeitintensive Operatoren finden und zuerst optimieren. Op T
 
 <!-- source: EN PDF p139; unit 1496 -->
 
-![Abbildung 8-3 Leistungsanalyse zeitintensiver Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-01.png)
+![Abbildung 8-3 Leistungsanalyse zeitintensiver Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-01.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | DDRCycles | NPUCycles | MaxCycles | Time(us) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8014,7 +8014,7 @@ Die Abbildung zeigt einige zeitintensive Operatoren auf der CPU. Ihre Verlagerun
 
 <!-- source: EN PDF p139; unit 1501 -->
 
-![Abbildung 8-4 Leistungsanalyse von CPU-Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-02.png)
+![Abbildung 8-4 Leistungsanalyse von CPU-Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p139-figure-02.webp)
 
 | OpType | CallNumber | CPUTime(us) | GPUTime(us) | NPUTime(us) | TotalTime(us) | TimeRatio(%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8069,7 +8069,7 @@ Wie nachfolgend dargestellt:
 
 <!-- source: EN PDF p140; unit 1510 -->
 
-![Abbildung 8-5 Leistungsanalyse von NPU-Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p140-figure-01.png)
+![Abbildung 8-5 Leistungsanalyse von NPU-Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p140-figure-01.webp)
 
 | ID | OpType | DataType | Target | InputShape | OutputShape | DDR Cycles | NPU Cycles | Total Cycles | Time(us) | MacUsage(% [clipped] | Task Number | Regcmd Size | RW [clipped] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8149,7 +8149,7 @@ Am Beispiel shufflenetv2\_0.5 wird Channel-Shuffle durch eine Faltung ersetzt. G
 
 <!-- source: EN PDF p141; unit 1523 -->
 
-![Abbildung 8-6 Umordnung durch Faltung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p141-figure-01.png)
+![Abbildung 8-6 Umordnung durch Faltung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p141-figure-01.webp)
 
 <!-- source: EN PDF p141; unit 1524 -->
 
@@ -8173,7 +8173,7 @@ Beispielsweise ermöglicht eine Vertauschung von Transpose und Clip ohne Änderu
 
 <!-- source: EN PDF p142; unit 1529 -->
 
-![Abbildung 8-7 Graphoptimierung und Operatorfusion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p142-figure-01.png)
+![Abbildung 8-7 Graphoptimierung und Operatorfusion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p142-figure-01.webp)
 
 <!-- source: EN PDF p142; unit 1530 -->
 
@@ -8212,7 +8212,7 @@ Quelle des Ansatzes: https://github.com/ultralytics/yolov5/issues/4825
 
 <!-- source: EN PDF p143; unit 1537 -->
 
-![Abbildung 8-8 Äquivalente Graphumformung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-01.png)
+![Abbildung 8-8 Äquivalente Graphumformung](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-01.webp)
 
 <!-- source: EN PDF p143; unit 1538 -->
 
@@ -8232,7 +8232,7 @@ Im folgenden Beispiel werden gleichartige Operatoren durch eine einfache Umordnu
 
 <!-- source: EN PDF p143; unit 1542 -->
 
-![Abbildung 8-9 Zusammenfassen gleichartiger Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-02.png)
+![Abbildung 8-9 Zusammenfassen gleichartiger Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p143-figure-02.webp)
 
 <!-- source: EN PDF p143; unit 1543 -->
 
@@ -8248,7 +8248,7 @@ Beispielsweise lässt sich reshape durch Umordnung der Operatoren auslagern und 
 
 <!-- source: EN PDF p144; unit 1546 -->
 
-![Abbildung 8-10 Zusammenführen wiederholter Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p144-figure-01.png)
+![Abbildung 8-10 Zusammenführen wiederholter Operatoren](/docs/rockchip-rknn-sdk-user-guide/assets/en-p144-figure-01.webp)
 
 <!-- source: EN PDF p144; unit 1547 -->
 
@@ -8344,7 +8344,7 @@ Bei gleicher Größe sind Operatoren mit größerer Width und kleinerer Height D
 
 <!-- source: EN PDF p146; unit 1564 -->
 
-![Abbildung 8-11 Vergleich gleich großer Faltungen](/docs/rockchip-rknn-sdk-user-guide/assets/en-p146-figure-01.png)
+![Abbildung 8-11 Vergleich gleich großer Faltungen](/docs/rockchip-rknn-sdk-user-guide/assets/en-p146-figure-01.webp)
 
 <!-- source: EN PDF p146; unit 1565 -->
 
@@ -8433,7 +8433,7 @@ RKNN ordnet bestimmte Graphbeziehungen benutzerdefinierten Operatoren zu, wie un
 
 <!-- source: EN PDF p147; unit 1585 -->
 
-![Abbildung 8-12 Glu-Teilgraphfusion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p147-figure-01.png)
+![Abbildung 8-12 Glu-Teilgraphfusion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p147-figure-01.webp)
 
 <!-- source: EN PDF p147; unit 1586 -->
 
@@ -8441,7 +8441,7 @@ Abbildung 8-12 Glu-Teilgraphfusion
 
 <!-- source: EN PDF p148; unit 1587 -->
 
-![Abbildung 8-13 LayerNorm-Teilgraphfusion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p148-figure-01.png)
+![Abbildung 8-13 LayerNorm-Teilgraphfusion](/docs/rockchip-rknn-sdk-user-guide/assets/en-p148-figure-01.webp)
 
 <!-- source: EN PDF p148; unit 1588 -->
 
@@ -8684,7 +8684,7 @@ Im Quelldiagramm belegt Internal Tensor von Modell 1 mehr Speicher als Modell 2.
 
 <!-- source: EN PDF p152; unit 1621 -->
 
-![Abbildung 9-1: Internal Tensor zweier Modelle teilen denselben Speicheradressraum](/docs/rockchip-rknn-sdk-user-guide/assets/en-p152-figure-01.png)
+![Abbildung 9-1: Internal Tensor zweier Modelle teilen denselben Speicheradressraum](/docs/rockchip-rknn-sdk-user-guide/assets/en-p152-figure-01.webp)
 
 <!-- source: EN PDF p152; unit 1622 -->
 
@@ -8744,7 +8744,7 @@ Im folgenden Diagramm ist die Modellstruktur beider Kontexte identisch, wodurch 
 
 <!-- source: EN PDF p153; unit 1631 -->
 
-![Abbildung 9-2: Kontextwiederverwendung bei zwei identischen Modellen](/docs/rockchip-rknn-sdk-user-guide/assets/en-p153-figure-01.png)
+![Abbildung 9-2: Kontextwiederverwendung bei zwei identischen Modellen](/docs/rockchip-rknn-sdk-user-guide/assets/en-p153-figure-01.webp)
 
 <!-- source: EN PDF p153; unit 1632 -->
 
@@ -8764,7 +8764,7 @@ Im folgenden Diagramm sind die Gewichte der Modelle A und B vollständig identis
 
 <!-- source: EN PDF p154; unit 1636 -->
 
-![Abbildung 9-3: Gemeinsame Gewichte zweier Modelle mit unterschiedlichen Auflösungen](/docs/rockchip-rknn-sdk-user-guide/assets/en-p154-figure-01.png)
+![Abbildung 9-3: Gemeinsame Gewichte zweier Modelle mit unterschiedlichen Auflösungen](/docs/rockchip-rknn-sdk-user-guide/assets/en-p154-figure-01.webp)
 
 <!-- source: EN PDF p154; unit 1637 -->
 
@@ -8989,7 +8989,7 @@ Bei der Installation der bfloat16-Bibliothek ist folgender Fehler aufgetreten:
 
 <!-- source: EN PDF p157; unit 1686 -->
 
-![Abbildung 10-1 Fehlerprotokoll der Installation der bfloat16-Abhängigkeit](/docs/rockchip-rknn-sdk-user-guide/assets/en-p157-figure-01.png)
+![Abbildung 10-1 Fehlerprotokoll der Installation der bfloat16-Abhängigkeit](/docs/rockchip-rknn-sdk-user-guide/assets/en-p157-figure-01.webp)
 
 Der Original-Screenshot ist abgeschnitten; nur sichtbarer Text wurde übertragen. Unsichtbare Teile werden nicht ergänzt.
 

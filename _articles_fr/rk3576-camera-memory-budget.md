@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 L'acquisition, le prétraitement, l'affichage et le codage du pilote peuvent chacun avoir leurs propres files d'attente de tampon. Lors de la sélection de la mémoire pour le dispositif de vision Edge Sige5, indiquez d'abord le nombre réel d'images détenues par chaque étage.
@@ -41,7 +41,7 @@ Observez la valeur maximale de la mémoire lorsque deux canaux sont démarrés e
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Création d'un pipeline de caméras reproductible avec V4L2 et GStreamer](https://blog.armsom.org/fr/articles/005-v4l2-gstreamer-camera-pipeline/)

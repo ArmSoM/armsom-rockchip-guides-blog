@@ -75,7 +75,7 @@ Les tableaux ci-dessous suivent systématiquement le niveau de référence appro
 
 Au sens large, le flash inclut tout stockage non volatil basé sur la technologie flash NAND et NOR flash, comme EMMC et SPI flash couramment utilisé dans les appareils RK, ainsi que PCIe SSD, SATA SSD et UFS qui sont devenus plus familiers ces dernières années. L'introduction suivante explique leurs différences. Un périphérique de stockage comprend principalement deux parties: le die de stockage et le contrôleur d'interface, communément appelé die et controller.
 
-![2.1 Types de stockage Flash: source originale en anglais, page 7](/docs/rockchip-storage-application/assets/en-p007-figure-01.png)
+![2.1 Types de stockage Flash: source originale en anglais, page 7](/docs/rockchip-storage-application/assets/en-p007-figure-01.webp)
 
 *2.1 Types de stockage Flash: source originale en anglais, page 7*
 
@@ -104,7 +104,7 @@ Remarques :
 
 La figure suivante explique la relation entre les fabricants, les marques de stockage et les contrôleurs RK:
 
-![2.1 Types de stockage Flash: source originale en anglais, page 9](/assets/localized/figures/en/12081e517cbda9f2f76f.png)
+![2.1 Types de stockage Flash: source originale en anglais, page 9](/assets/localized/figures/en/12081e517cbda9f2f76f.webp)
 
 *2.1 Types de stockage Flash: source originale en anglais, page 9*
 
@@ -143,11 +143,11 @@ Comparaison de plusieurs paquets:
 
 <!-- Chinese baseline PDF p.9 -->
 
-![2.4 Paquets flash communs: source originale en anglais, page 10](/docs/rockchip-storage-application/assets/en-p010-figure-01.png)
+![2.4 Paquets flash communs: source originale en anglais, page 10](/docs/rockchip-storage-application/assets/en-p010-figure-01.webp)
 
 *2.4 Paquets flash communs: source originale en anglais, page 10*
 
-![2.4 Paquets flash communs: source originale en anglais, page 11](/docs/rockchip-storage-application/assets/en-p011-figure-01.png)
+![2.4 Paquets flash communs: source originale en anglais, page 11](/docs/rockchip-storage-application/assets/en-p011-figure-01.webp)
 
 *2.4 Paquets flash communs: source originale en anglais, page 11*
 
@@ -155,7 +155,7 @@ Paquets flash SLC NAND / SPI communs:
 
 <!-- Chinese baseline PDF p.10 -->
 
-![2.4 Paquets flash communs: source originale en anglais, page 11](/assets/localized/figures/en/863be94ba17a71405814.png)
+![2.4 Paquets flash communs: source originale en anglais, page 11](/assets/localized/figures/en/863be94ba17a71405814.webp)
 
 *2.4 Paquets flash communs: source originale en anglais, page 11*
 
@@ -195,7 +195,7 @@ Remarques :
 
 Structure physique d'un tableau flash NAND, utilisant comme exemple une structure commune SLC NAND:
 
-![2.6 Principes de base de la NAND: source originale en anglais, page 13](/docs/rockchip-storage-application/assets/en-p013-figure-01.png)
+![2.6 Principes de base de la NAND: source originale en anglais, page 13](/docs/rockchip-storage-application/assets/en-p013-figure-01.webp)
 
 *2.6 Principes de base de la NAND : source originale en anglais, page 13*
 
@@ -211,7 +211,7 @@ L'exemple suivant utilise la NAND SLC implémentée avec une porte flottante :
 
 <!-- Chinese baseline PDF p.13 -->
 
-![2.6 Principes de base de la NAND: source originale en anglais, page 14](/docs/rockchip-storage-application/assets/en-p014-figure-01.png)
+![2.6 Principes de base de la NAND: source originale en anglais, page 14](/docs/rockchip-storage-application/assets/en-p014-figure-01.webp)
 
 *2.6 Principes de base de NAND: source originale en anglais, page 14*
 
@@ -226,11 +226,11 @@ Conception Wordline et Bitline : pour charger/décharger efficacement des millie
 
 <!-- Chinese baseline PDF p.14 -->
 
-![2.6 Principes de base de la NAND: source originale en anglais, page 15](/docs/rockchip-storage-application/assets/en-p015-figure-01.png)
+![2.6 Principes de base de la NAND: source originale en anglais, page 15](/docs/rockchip-storage-application/assets/en-p015-figure-01.webp)
 
 *2.6 Principes de base de NAND: source originale en anglais, page 15*
 
-![2.6 Principes de base de la NAND: source originale en anglais, page 15](/docs/rockchip-storage-application/assets/en-p015-figure-02.png)
+![2.6 Principes de base de la NAND: source originale en anglais, page 15](/docs/rockchip-storage-application/assets/en-p015-figure-02.webp)
 
 *2.6 Principes de base de NAND: source originale en anglais, page 15*
 
@@ -243,7 +243,7 @@ Source d'image bitline. Principes de base SLC/MLC/TLC/QLC : Bitline contrôle la
 - TLC: 3 bits, huit niveaux 0–7.
 - QLC : 4 bits, seize niveaux 0-15.
 
-![2.6 Principes de base de NAND: source originale en anglais, page 16](/docs/rockchip-storage-application/assets/en-p016-figure-01.png)
+![2.6 Principes de base de NAND: source originale en anglais, page 16](/docs/rockchip-storage-application/assets/en-p016-figure-01.webp)
 
 *2.6 Principes de base de la NAND : source originale en anglais, page 16*
 
@@ -460,7 +460,7 @@ Les nouveaux composants flash, en particulier le flash SPI, nécessitent normale
 
 Le processus de démarrage est la séquence logicielle depuis le démarrage du système jusqu'au démarrage terminé. La figure suivante montre le démarrage de Linux :
 
-![4. Flux de démarrage du périphérique: source originale en anglais, page 24](/docs/rockchip-storage-application/assets/en-p024-vector-01.png)
+![4. Flux de démarrage du périphérique: source originale en anglais, page 24](/docs/rockchip-storage-application/assets/en-p024-vector-01.webp)
 
 *4. Flux de démarrage du périphérique: source originale en anglais, page 24*
 
@@ -536,11 +536,11 @@ Note : -Boot , dans une entrée de table SPIx ou SFC, BOOTROM peut démarrer à 
 
 Après l'activation d'une puce RK, le premier code exécuté est un code de masque immuable intégré à la puce : BOOTROM. Le PA et le MCU l'intègrent. BOOTROM fonctionne en premier, détecte le stockage périphérique et charge son code Loader. L'ordre des sondes diffère par puce. Le logigramme suivant est un exemple de démarrage BOOTROM:
 
-![4.3 Flux de BOOTROM: source originale en anglais, page 28](/docs/rockchip-storage-application/assets/en-p028-vector-01.png)
+![4.3 Flux de BOOTROM: source originale en anglais, page 28](/docs/rockchip-storage-application/assets/en-p028-vector-01.webp)
 
 *4.3 Flux de BOOTROM: source originale en anglais, page 28*
 
-![4.3 Flux de BOOTROM: source originale en anglais, page 29](/docs/rockchip-storage-application/assets/en-p029-vector-01.png)
+![4.3 Flux de BOOTROM: source originale en anglais, page 29](/docs/rockchip-storage-application/assets/en-p029-vector-01.webp)
 
 *4.3 Flux de BOOTROM: source originale en anglais, page 29*
 
@@ -598,7 +598,7 @@ Une construction RK SDK produit normalement une image MiniloaderAll.bin. Elle a 
 
 Introduction: miniloader est un firmware préchargeur RK à source fermée, normalement emballé avec ddr.bin et usbplug.bin comme loader.bin, avec la structure suivante:
 
-![4.4.1 Minichargeur: source originale en anglais, page 31](/docs/rockchip-storage-application/assets/en-p031-figure-01.png)
+![4.4.1 Minichargeur: source originale en anglais, page 31](/docs/rockchip-storage-application/assets/en-p031-figure-01.webp)
 
 *4.4.1 Minichargeur: source originale en anglais, page 31*
 
@@ -630,7 +630,7 @@ Nand、SPI Nand、SPI Nor）⽅案专⽤的 Pre Loader，内带rk ftl算法，�
 
 Comme BOOTROM, Pre Loader sonde différents périphériques de stockage pour prendre en charge différents types de stockage:
 
-![4.4.1 Minichargeur: source originale en anglais, page 32](/docs/rockchip-storage-application/assets/en-p032-vector-02.png)
+![4.4.1 Minichargeur: source originale en anglais, page 32](/docs/rockchip-storage-application/assets/en-p032-vector-02.webp)
 
 *4.4.1 Minichargeur: source originale en anglais, page 32*
 
@@ -638,7 +638,7 @@ Comme le code est une source fermée, les utilisateurs ne peuvent pas changer l'
 
 Flux de démarrage:
 
-![4.4.1 Minichargeur: source originale en anglais, page 33](/docs/rockchip-storage-application/assets/en-p033-vector-01.png)
+![4.4.1 Minichargeur: source originale en anglais, page 33](/docs/rockchip-storage-application/assets/en-p033-vector-01.webp)
 
 *4.4.1 Minichargeur: source originale en anglais, page 33*
 
@@ -650,7 +650,7 @@ Pour le support de puces, voir Rockchip-Developer-Guide-UBoot-nextdev-CN. Le sup
 
 Introduction:
 
-![4.4.2 u-boot spl: source originale en anglais, page 34](/assets/localized/figures/en/c65067f8aa2575333a5a.png)
+![4.4.2 u-boot spl: source originale en anglais, page 34](/assets/localized/figures/en/c65067f8aa2575333a5a.webp)
 
 *4.4.2 u-boot spl: source originale en anglais, page 34*
 
@@ -686,7 +686,7 @@ Certaines puces emballent également mcu.bin et PCIe.bin dans idblock avec un co
 
 Ordre de la sonde de stockage SPL:
 
-![4.4.2 u-boot spl: source originale en anglais, page 35](/docs/rockchip-storage-application/assets/en-p035-vector-01.png)
+![4.4.2 u-boot spl: source originale en anglais, page 35](/docs/rockchip-storage-application/assets/en-p035-vector-01.webp)
 
 *4.4.2 U-boot spl: source originale en anglais, page 35*
 
@@ -713,17 +713,17 @@ Trying fit image at 0x4000 sector
 
 Flux de démarrage:
 
-![4.4.2 u-boot spl: source originale en anglais, page 36](/docs/rockchip-storage-application/assets/en-p036-vector-01.png)
+![4.4.2 u-boot spl: source originale en anglais, page 36](/docs/rockchip-storage-application/assets/en-p036-vector-01.webp)
 
 *4.4.2 U-boot spl: source originale en anglais, page 36*
 
 > Ajout de source anglaise : les pages 36 à 37 contiennent une paire de sonde de charge supplémentaire et de flux de démarrage après le texte SPL, répété dans la section de charge ultérieure. La source chinoise n'a pas de chiffres à cette position. Ils sont conservés ci-dessous dans l'ordre source; leur placement ne permet pas d'établir qu'ils décrivent un flux SPL distinct.
 
-![4.4.2 u-boot spl: source originale en anglais, page 36](/docs/rockchip-storage-application/assets/en-p036-vector-02.png)
+![4.4.2 u-boot spl: source originale en anglais, page 36](/docs/rockchip-storage-application/assets/en-p036-vector-02.webp)
 
 *4.4.2 U-boot spl: source originale en anglais, page 36*
 
-![4.4.2 U-boot spl: source originale en anglais, page 37](/docs/rockchip-storage-application/assets/en-p037-vector-01.png)
+![4.4.2 U-boot spl: source originale en anglais, page 37](/docs/rockchip-storage-application/assets/en-p037-vector-01.webp)
 
 *4.4.2 U-boot spl: source originale en anglais, page 37*
 
@@ -744,13 +744,13 @@ Les plateformes supportées comprennent RV1107, RV1108, RK3036, RK3128 et RK3229
 
 Ordre de la sonde de stockage:
 
-![4.4.3 Chargeur: source originale en anglais, page 38](/docs/rockchip-storage-application/assets/en-p038-vector-02.png)
+![4.4.3 Chargeur: source originale en anglais, page 38](/docs/rockchip-storage-application/assets/en-p038-vector-02.webp)
 
 *4.4.3 chargeur: source originale en anglais, page 38*
 
 Flux de démarrage:
 
-![4.4.3 Chargeur: source originale en anglais, page 39](/docs/rockchip-storage-application/assets/en-p039-vector-01.png)
+![4.4.3 Chargeur: source originale en anglais, page 39](/docs/rockchip-storage-application/assets/en-p039-vector-01.webp)
 
 *4.4.3 chargeur: source originale en anglais, page 39*
 
@@ -764,7 +764,7 @@ Flux de démarrage:
 
 La plupart des périphériques de stockage ne sont pas planes : une adresse logique du secteur utilisateur (LBA) est traduite en une adresse physique du secteur flash (PBA). Cette cartographie est FTL (Flash Translation Layer), qui explique l'usure, les mauvais blocs et la collecte des ordures. Avec ou sans FTL, les utilisateurs et les fichiers doivent considérer uniquement les adresses logiques; logiciel gère la traduction. Pour un accès à l'adresse du secteur 0x4000, la relation est :
 
-![5.1.1 Introduction à la traduction de l'adresse: source originale en anglais, page 40](/docs/rockchip-storage-application/assets/en-p040-figure-01.png)
+![5.1.1 Introduction à la traduction de l'adresse: source originale en anglais, page 40](/docs/rockchip-storage-application/assets/en-p040-figure-01.webp)
 
 *5.1.1 Introduction à la traduction de l'adresse: source originale en anglais, page 40*
 
@@ -772,7 +772,7 @@ Pour un accès entre le système de fichiers et l'adresse secteur 0x4000, la tra
 
 <!-- Chinese baseline PDF p.36 -->
 
-![5.1.1 Introduction à la traduction de l'adresse: source originale en anglais, page 41](/docs/rockchip-storage-application/assets/en-p041-figure-01.png)
+![5.1.1 Introduction à la traduction de l'adresse: source originale en anglais, page 41](/docs/rockchip-storage-application/assets/en-p041-figure-01.webp)
 
 *5.1.1 Introduction à la traduction de l'adresse: source originale en anglais, page 41*
 
@@ -780,7 +780,7 @@ Pour un accès entre le système de fichiers et l'adresse secteur 0x4000, la tra
 
 #### 5.1.2 Partitions et adresses logiques des données {#512-partitions-and-logical-data-addresses}
 
-![5.1.2 Partitions et adresses logiques des données: source originale en anglais, page 42](/docs/rockchip-storage-application/assets/en-p042-figure-01.png)
+![5.1.2 Partitions et adresses logiques des données: source originale en anglais, page 42](/docs/rockchip-storage-application/assets/en-p042-figure-01.webp)
 
 *5.1.2 Partitions et adresses logiques des données : source originale en anglais, page 42*
 
@@ -944,7 +944,7 @@ L'outil de modification de partition-table modifie les partitions définies dans
 
 <!-- Chinese baseline PDF p.41 -->
 
-![5.3 outil de partition-table de modification de paramètres: source originale en anglais, page 47](/docs/rockchip-storage-application/assets/en-p047-figure-01.png)
+![5.3 outil de partition-table de modification de paramètres: source originale en anglais, page 47](/docs/rockchip-storage-application/assets/en-p047-figure-01.webp)
 
 *5.3 outil de partition-table de modification : source originale en anglais, page 47*
 
@@ -988,7 +988,7 @@ Les mises à jour USB utilisent deux protocoles : rockusb et fastboot. Ce docume
 
 #### 6.1.1 Schéma de flux {#611-flow-diagram}
 
-![6.1.1 Diagramme de flux: source originale en anglais, page 49](/docs/rockchip-storage-application/assets/en-p049-vector-01.png)
+![6.1.1 Diagramme de flux: source originale en anglais, page 49](/docs/rockchip-storage-application/assets/en-p049-vector-01.webp)
 
 *6.1.1 Diagramme de flux: source originale en anglais, page 49*
 
@@ -1008,13 +1008,13 @@ Pour les mises en page GPT/RKPartition, le SDK AP fournit des outils de dévelop
 
 <!-- Chinese baseline PDF p.44 -->
 
-![6.1.2 Windows: RKDevOutil: source originale en anglais, page 50](/docs/rockchip-storage-application/assets/en-p050-figure-01.png)
+![6.1.2 Windows: RKDevOutil: source originale en anglais, page 50](/docs/rockchip-storage-application/assets/en-p050-figure-01.webp)
 
 *6.1.2 Windows: RKDevOutil: source originale en anglais, page 50*
 
 Fonctions avancées :
 
-![6.1.2 Windows: RKDevOutil: source originale en anglais, page 50](/docs/rockchip-storage-application/assets/en-p050-figure-02.png)
+![6.1.2 Windows: RKDevOutil: source originale en anglais, page 50](/docs/rockchip-storage-application/assets/en-p050-figure-02.webp)
 
 *6.1.2 Windows: RKDevOutil: source originale en anglais, page 50*
 
@@ -1060,7 +1060,7 @@ Fonctions avancées :
 
 Certains AP soutiennent le système d'information sur les partitions ENV open-source. La table de partition et les bootargs sont écrits à ENV et passés au noyau à travers cmdline. Des outils dédiés de conditionnement d'images et de mise à niveau sont fournis. Interface de l'outil & #160;:
 
-![6.1.3 Windows: SocToolKit: source originale en anglais, page 51](/assets/localized/figures/en/e01de6ab5e53850621da.png)
+![6.1.3 Windows: SocToolKit: source originale en anglais, page 51](/assets/localized/figures/en/e01de6ab5e53850621da.webp)
 
 *6.1.3 Windows: SocToolKit: source originale en anglais, page 51*
 
@@ -1070,7 +1070,7 @@ L'outil Linux fournit des fonctions similaires à l'outil Android. Interface de 
 
 <!-- Chinese baseline PDF p.46 -->
 
-![6.1.4 Linux: upgrade_tool: source originale en anglais, page 52](/docs/rockchip-storage-application/assets/en-p052-figure-01.png)
+![6.1.4 Linux: upgrade_tool: source originale en anglais, page 52](/docs/rockchip-storage-application/assets/en-p052-figure-01.webp)
 
 *6.1.4 Linux: upgrade_tool: source originale en anglais, page 52*
 
@@ -1084,7 +1084,7 @@ L'outil de production prend en charge la programmation asynchrone de plusieurs a
 
 <!-- Chinese baseline PDF p.47 -->
 
-![6.1.6 Outil de production: source originale en anglais, page 53](/docs/rockchip-storage-application/assets/en-p053-figure-01.png)
+![6.1.6 Outil de production: source originale en anglais, page 53](/docs/rockchip-storage-application/assets/en-p053-figure-01.webp)
 
 *6.1.6 Outil de production: source originale en anglais, page 53*
 
@@ -1106,7 +1106,7 @@ SD_Firmware_Tool écrit update.img sur une carte de mise à niveau SD. Insérez-
 
 <!-- Chinese baseline PDF p.48 -->
 
-![6.2 Mise à jour de la carte SD : source originale en anglais, page 54](/docs/rockchip-storage-application/assets/en-p054-figure-01.png)
+![6.2 Mise à jour de la carte SD : source originale en anglais, page 54](/docs/rockchip-storage-application/assets/en-p054-figure-01.webp)
 
 *6.2 Mise à jour de la carte SD : source originale en anglais, page 54*
 
@@ -1124,7 +1124,7 @@ Des mises à niveau UART sur les puces prises en charge sont disponibles dans le
 
 <!-- Chinese baseline PDF p.49 -->
 
-![6.3 Mise à jour UART : source originale en anglais, page 55](/assets/localized/figures/en/436fcf823820db23b45b.png)
+![6.3 Mise à jour UART : source originale en anglais, page 55](/assets/localized/figures/en/436fcf823820db23b45b.webp)
 
 *6.3 Mise à jour UART : source originale en anglais, page 55*
 
@@ -1132,7 +1132,7 @@ Des mises à niveau UART sur les puces prises en charge sont disponibles dans le
 
 SpiImageTools convertit update.img en image pour un programmeur dédié. Interface de l'outil & #160;:
 
-![6.4 Programmation d'images EMMC: source originale en anglais, page 55](/assets/localized/figures/en/6f5fd99cacd62f14b8df.png)
+![6.4 Programmation d'images EMMC: source originale en anglais, page 55](/assets/localized/figures/en/6f5fd99cacd62f14b8df.webp)
 
 *6.4 Programmation d'images EMMC: source originale en anglais, page 55*
 

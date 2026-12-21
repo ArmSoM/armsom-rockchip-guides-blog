@@ -65,7 +65,7 @@ Die folgenden Tabellen verwenden einheitlich die freigegebene chinesische V2.2.0
 
 Im weiteren Sinne umfasst Flash alle nichtflüchtigen Speicher auf Basis von NAND- und NOR-Flash: etwa EMMC und SPI-Flash in RK-Geräten sowie die in den letzten Jahren bekannter gewordenen PCIe-SSDs, SATA-SSDs und UFS. Die folgende Einführung erläutert ihre Unterschiede. Ein Speicherbaustein besteht im Wesentlichen aus Speicher-Die und Schnittstellencontroller, üblicherweise die und controller genannt.
 
-![2.1 Flash-Speichertypen: Originalabbildung, englische Quelle, Seite 7](/docs/rockchip-storage-application/assets/en-p007-figure-01.png)
+![2.1 Flash-Speichertypen: Originalabbildung, englische Quelle, Seite 7](/docs/rockchip-storage-application/assets/en-p007-figure-01.webp)
 
 *2.1 Flash-Speichertypen: Originalabbildung, englische Quelle, Seite 7*
 
@@ -94,7 +94,7 @@ Hinweise:
 
 Die folgende Abbildung erklärt die Beziehung zwischen Die-Herstellern, Speicheranbietern und RK-Controllern:
 
-![2.1 Flash-Speichertypen: Originalabbildung, englische Quelle, Seite 9](/assets/localized/figures/en/12081e517cbda9f2f76f.png)
+![2.1 Flash-Speichertypen: Originalabbildung, englische Quelle, Seite 9](/assets/localized/figures/en/12081e517cbda9f2f76f.webp)
 
 *2.1 Flash-Speichertypen: Originalabbildung, englische Quelle, Seite 9*
 
@@ -133,11 +133,11 @@ Vergleich mehrerer Gehäuseformen:
 
 <!-- Chinese baseline PDF p.9 -->
 
-![2.4 Gängige Flash-Gehäuse: Originalabbildung, englische Quelle, Seite 10](/docs/rockchip-storage-application/assets/en-p010-figure-01.png)
+![2.4 Gängige Flash-Gehäuse: Originalabbildung, englische Quelle, Seite 10](/docs/rockchip-storage-application/assets/en-p010-figure-01.webp)
 
 *2.4 Gängige Flash-Gehäuse: Originalabbildung, englische Quelle, Seite 10*
 
-![2.4 Gängige Flash-Gehäuse: Originalabbildung, englische Quelle, Seite 11](/docs/rockchip-storage-application/assets/en-p011-figure-01.png)
+![2.4 Gängige Flash-Gehäuse: Originalabbildung, englische Quelle, Seite 11](/docs/rockchip-storage-application/assets/en-p011-figure-01.webp)
 
 *2.4 Gängige Flash-Gehäuse: Originalabbildung, englische Quelle, Seite 11*
 
@@ -145,7 +145,7 @@ Vergleich mehrerer Gehäuseformen:
 
 <!-- Chinese baseline PDF p.10 -->
 
-![2.4 Gängige Flash-Gehäuse: Originalabbildung, englische Quelle, Seite 11](/assets/localized/figures/en/863be94ba17a71405814.png)
+![2.4 Gängige Flash-Gehäuse: Originalabbildung, englische Quelle, Seite 11](/assets/localized/figures/en/863be94ba17a71405814.webp)
 
 *2.4 Gängige Flash-Gehäuse: Originalabbildung, englische Quelle, Seite 11*
 
@@ -185,7 +185,7 @@ Hinweise:
 
 Physischer Aufbau eines NAND-Flash-Arrays am Beispiel einer üblichen SLC-NAND-Struktur:
 
-![2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 13](/docs/rockchip-storage-application/assets/en-p013-figure-01.png)
+![2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 13](/docs/rockchip-storage-application/assets/en-p013-figure-01.webp)
 
 *2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 13*
 
@@ -201,7 +201,7 @@ Das folgende Beispiel zeigt SLC-NAND mit Floating-Gate-Technik:
 
 <!-- Chinese baseline PDF p.13 -->
 
-![2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 14](/docs/rockchip-storage-application/assets/en-p014-figure-01.png)
+![2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 14](/docs/rockchip-storage-application/assets/en-p014-figure-01.webp)
 
 *2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 14*
 
@@ -216,11 +216,11 @@ Wordline- und Bitline-Aufbau: Hilfsschaltungen ermöglichen das effiziente Laden
 
 <!-- Chinese baseline PDF p.14 -->
 
-![2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 15](/docs/rockchip-storage-application/assets/en-p015-figure-01.png)
+![2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 15](/docs/rockchip-storage-application/assets/en-p015-figure-01.webp)
 
 *2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 15*
 
-![2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 15](/docs/rockchip-storage-application/assets/en-p015-figure-02.png)
+![2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 15](/docs/rockchip-storage-application/assets/en-p015-figure-02.webp)
 
 *2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 15*
 
@@ -233,7 +233,7 @@ Quelle der Bitline-Abbildung. SLC/MLC/TLC/QLC-Grundlagen: Bitline steuert Laden 
 - TLC: 3 Bit, acht Pegel 0–7.
 - QLC: 4 Bit, sechzehn Pegel 0–15.
 
-![2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 16](/docs/rockchip-storage-application/assets/en-p016-figure-01.png)
+![2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 16](/docs/rockchip-storage-application/assets/en-p016-figure-01.webp)
 
 *2.6 NAND-Grundlagen: Originalabbildung, englische Quelle, Seite 16*
 
@@ -450,7 +450,7 @@ Neue Flash-Bausteine, insbesondere SPI-Flash, benötigen nach der Prüfung übli
 
 Der Bootprozess ist der Softwareablauf vom Einschalten bis zum abgeschlossenen Systemstart. Die folgende Abbildung zeigt den Linux-Start:
 
-![4. Gerätestartablauf: Originalabbildung, englische Quelle, Seite 24](/docs/rockchip-storage-application/assets/en-p024-vector-01.png)
+![4. Gerätestartablauf: Originalabbildung, englische Quelle, Seite 24](/docs/rockchip-storage-application/assets/en-p024-vector-01.webp)
 
 *4. Gerätestartablauf: Originalabbildung, englische Quelle, Seite 24*
 
@@ -526,11 +526,11 @@ Hinweis: „Boot“ bei SPIx oder SFC bedeutet, dass BOOTROM über diese SPI-/SF
 
 Nach dem Einschalten eines RK-Chips läuft zuerst der unveränderbare, im Chip integrierte Maskencode BOOTROM. Sowohl AP als auch MCU enthalten ihn. BOOTROM erkennt externe Speicher und lädt deren Loader-Code. Die Abfragereihenfolge unterscheidet sich je nach Chip. Das folgende Ablaufdiagramm zeigt ein BOOTROM-Startbeispiel:
 
-![4.3 BOOTROM-Ablauf: Originalabbildung, englische Quelle, Seite 28](/docs/rockchip-storage-application/assets/en-p028-vector-01.png)
+![4.3 BOOTROM-Ablauf: Originalabbildung, englische Quelle, Seite 28](/docs/rockchip-storage-application/assets/en-p028-vector-01.webp)
 
 *4.3 BOOTROM-Ablauf: Originalabbildung, englische Quelle, Seite 28*
 
-![4.3 BOOTROM-Ablauf: Originalabbildung, englische Quelle, Seite 29](/docs/rockchip-storage-application/assets/en-p029-vector-01.png)
+![4.3 BOOTROM-Ablauf: Originalabbildung, englische Quelle, Seite 29](/docs/rockchip-storage-application/assets/en-p029-vector-01.webp)
 
 *4.3 BOOTROM-Ablauf: Originalabbildung, englische Quelle, Seite 29*
 
@@ -588,7 +588,7 @@ Ein RK-SDK-Build erzeugt gewöhnlich MiniloaderAll.bin mit zwei Hauptfunktionen:
 
 Einführung: miniloader ist die geschlossene Pre-Loader-Firmware von RK und wird gewöhnlich zusammen mit ddr.bin und usbplug.bin als loader.bin gepackt. Der Aufbau folgt unten:
 
-![4.4.1 Miniloader: Originalabbildung, englische Quelle, Seite 31](/docs/rockchip-storage-application/assets/en-p031-figure-01.png)
+![4.4.1 Miniloader: Originalabbildung, englische Quelle, Seite 31](/docs/rockchip-storage-application/assets/en-p031-figure-01.webp)
 
 *4.4.1 Miniloader: Originalabbildung, englische Quelle, Seite 31*
 
@@ -620,7 +620,7 @@ Nand、SPI Nand、SPI Nor）⽅案专⽤的 Pre Loader，内带rk ftl算法，�
 
 Wie BOOTROM fragt Pre Loader zur Unterstützung verschiedener Speichertypen unterschiedliche Speichergeräte ab:
 
-![4.4.1 Miniloader: Originalabbildung, englische Quelle, Seite 32](/docs/rockchip-storage-application/assets/en-p032-vector-02.png)
+![4.4.1 Miniloader: Originalabbildung, englische Quelle, Seite 32](/docs/rockchip-storage-application/assets/en-p032-vector-02.webp)
 
 *4.4.1 Miniloader: Originalabbildung, englische Quelle, Seite 32*
 
@@ -628,7 +628,7 @@ Da der Code geschlossen ist, können Benutzer die Startreihenfolge nicht selbst 
 
 Bootablauf:
 
-![4.4.1 Miniloader: Originalabbildung, englische Quelle, Seite 33](/docs/rockchip-storage-application/assets/en-p033-vector-01.png)
+![4.4.1 Miniloader: Originalabbildung, englische Quelle, Seite 33](/docs/rockchip-storage-application/assets/en-p033-vector-01.webp)
 
 *4.4.1 Miniloader: Originalabbildung, englische Quelle, Seite 33*
 
@@ -640,7 +640,7 @@ Chipunterstützung siehe Rockchip-Developer-Guide-UBoot-nextdev-CN. NAND und SPI
 
 Einführung:
 
-![4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 34](/assets/localized/figures/en/c65067f8aa2575333a5a.png)
+![4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 34](/assets/localized/figures/en/c65067f8aa2575333a5a.webp)
 
 *4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 34*
 
@@ -676,7 +676,7 @@ Manche Chips packen auch mcu.bin und PCIe.bin mit ähnlichem Zweck in idblock: d
 
 SPL-Speicherabfragereihenfolge:
 
-![4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 35](/docs/rockchip-storage-application/assets/en-p035-vector-01.png)
+![4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 35](/docs/rockchip-storage-application/assets/en-p035-vector-01.webp)
 
 *4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 35*
 
@@ -703,17 +703,17 @@ Trying fit image at 0x4000 sector
 
 Bootablauf:
 
-![4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 36](/docs/rockchip-storage-application/assets/en-p036-vector-01.png)
+![4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 36](/docs/rockchip-storage-application/assets/en-p036-vector-01.webp)
 
 *4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 36*
 
 > Ergänzung aus dem englischen Original: Auf Seiten 36–37 stehen nach dem SPL-Text zusätzliche Loader-Abfrage- und Startdiagramme, die später im Loader-Abschnitt wiederholt werden. Das chinesische Original enthält hier keine Bilder. Sie bleiben in Quellreihenfolge erhalten; ihre Position belegt keinen eigenen SPL-spezifischen Ablauf.
 
-![4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 36](/docs/rockchip-storage-application/assets/en-p036-vector-02.png)
+![4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 36](/docs/rockchip-storage-application/assets/en-p036-vector-02.webp)
 
 *4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 36*
 
-![4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 37](/docs/rockchip-storage-application/assets/en-p037-vector-01.png)
+![4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 37](/docs/rockchip-storage-application/assets/en-p037-vector-01.webp)
 
 *4.4.2 u-boot spl: Originalabbildung, englische Quelle, Seite 37*
 
@@ -734,13 +734,13 @@ Unterstützte Plattformen sind RV1107, RV1108, RK3036, RK3128 und RK3229. Dieser
 
 Speicherabfragereihenfolge:
 
-![4.4.3 loader: Originalabbildung, englische Quelle, Seite 38](/docs/rockchip-storage-application/assets/en-p038-vector-02.png)
+![4.4.3 loader: Originalabbildung, englische Quelle, Seite 38](/docs/rockchip-storage-application/assets/en-p038-vector-02.webp)
 
 *4.4.3 loader: Originalabbildung, englische Quelle, Seite 38*
 
 Bootablauf:
 
-![4.4.3 loader: Originalabbildung, englische Quelle, Seite 39](/docs/rockchip-storage-application/assets/en-p039-vector-01.png)
+![4.4.3 loader: Originalabbildung, englische Quelle, Seite 39](/docs/rockchip-storage-application/assets/en-p039-vector-01.webp)
 
 *4.4.3 loader: Originalabbildung, englische Quelle, Seite 39*
 
@@ -754,7 +754,7 @@ Bootablauf:
 
 Die meisten Speicher sind nicht flach abgebildet: Eine logische Sektoradresse LBA wird in eine physische Flash-Sektoradresse PBA übersetzt. Diese FTL-Abbildung (Flash Translation Layer) berücksichtigt Verschleiß, Defektblöcke und Garbage Collection. Mit oder ohne FTL müssen Benutzer und Dateien nur logische Adressen beachten; die Übersetzung erledigt Software. Für Sektoradresse 0x4000 gilt folgende Beziehung:
 
-![5.1.1 Einführung in die Adressübersetzung: Originalabbildung, englische Quelle, Seite 40](/docs/rockchip-storage-application/assets/en-p040-figure-01.png)
+![5.1.1 Einführung in die Adressübersetzung: Originalabbildung, englische Quelle, Seite 40](/docs/rockchip-storage-application/assets/en-p040-figure-01.webp)
 
 *5.1.1 Einführung in die Adressübersetzung: Originalabbildung, englische Quelle, Seite 40*
 
@@ -762,7 +762,7 @@ Bei einem Dateisystemschnittstellenzugriff auf Sektoradresse 0x4000 erfolgt die 
 
 <!-- Chinese baseline PDF p.36 -->
 
-![5.1.1 Einführung in die Adressübersetzung: Originalabbildung, englische Quelle, Seite 41](/docs/rockchip-storage-application/assets/en-p041-figure-01.png)
+![5.1.1 Einführung in die Adressübersetzung: Originalabbildung, englische Quelle, Seite 41](/docs/rockchip-storage-application/assets/en-p041-figure-01.webp)
 
 *5.1.1 Einführung in die Adressübersetzung: Originalabbildung, englische Quelle, Seite 41*
 
@@ -770,7 +770,7 @@ Bei einem Dateisystemschnittstellenzugriff auf Sektoradresse 0x4000 erfolgt die 
 
 #### 5.1.2 Partitionen und logische Datenadressen
 
-![5.1.2 Partitionen und logische Datenadressen: Originalabbildung, englische Quelle, Seite 42](/docs/rockchip-storage-application/assets/en-p042-figure-01.png)
+![5.1.2 Partitionen und logische Datenadressen: Originalabbildung, englische Quelle, Seite 42](/docs/rockchip-storage-application/assets/en-p042-figure-01.webp)
 
 *5.1.2 Partitionen und logische Datenadressen: Originalabbildung, englische Quelle, Seite 42*
 
@@ -934,7 +934,7 @@ Das Partitionstabellenwerkzeug ändert die in parameter definierten Partitionen.
 
 <!-- Chinese baseline PDF p.41 -->
 
-![5.3 Werkzeug zum Bearbeiten der parameter-Partitionstabelle: Originalabbildung, englische Quelle, Seite 47](/docs/rockchip-storage-application/assets/en-p047-figure-01.png)
+![5.3 Werkzeug zum Bearbeiten der parameter-Partitionstabelle: Originalabbildung, englische Quelle, Seite 47](/docs/rockchip-storage-application/assets/en-p047-figure-01.webp)
 
 *5.3 Werkzeug zum Bearbeiten der parameter-Partitionstabelle: Originalabbildung, englische Quelle, Seite 47*
 
@@ -978,7 +978,7 @@ USB-Upgrades verwenden die Protokolle rockusb und fastboot. Dieses Dokument besc
 
 #### 6.1.1 Ablaufdiagramm
 
-![6.1.1 Ablaufdiagramm: Originalabbildung, englische Quelle, Seite 49](/docs/rockchip-storage-application/assets/en-p049-vector-01.png)
+![6.1.1 Ablaufdiagramm: Originalabbildung, englische Quelle, Seite 49](/docs/rockchip-storage-application/assets/en-p049-vector-01.webp)
 
 *6.1.1 Ablaufdiagramm: Originalabbildung, englische Quelle, Seite 49*
 
@@ -998,13 +998,13 @@ Für GPT/RKPartition stellt das AP SDK Entwicklungswerkzeuge zum Konfigurieren u
 
 <!-- Chinese baseline PDF p.44 -->
 
-![6.1.2 Windows: RKDevTool: Originalabbildung, englische Quelle, Seite 50](/docs/rockchip-storage-application/assets/en-p050-figure-01.png)
+![6.1.2 Windows: RKDevTool: Originalabbildung, englische Quelle, Seite 50](/docs/rockchip-storage-application/assets/en-p050-figure-01.webp)
 
 *6.1.2 Windows: RKDevTool: Originalabbildung, englische Quelle, Seite 50*
 
 Erweiterte Funktionen:
 
-![6.1.2 Windows: RKDevTool: Originalabbildung, englische Quelle, Seite 50](/docs/rockchip-storage-application/assets/en-p050-figure-02.png)
+![6.1.2 Windows: RKDevTool: Originalabbildung, englische Quelle, Seite 50](/docs/rockchip-storage-application/assets/en-p050-figure-02.webp)
 
 *6.1.2 Windows: RKDevTool: Originalabbildung, englische Quelle, Seite 50*
 
@@ -1050,7 +1050,7 @@ Erweiterte Funktionen:
 
 Einige APs unterstützen das offene ENV-Schema für Partitionsinformationen. Partitionstabelle und bootargs werden in ENV geschrieben und über cmdline an den Kernel übergeben. Dafür gibt es eigene Image-Pack- und Upgradewerkzeuge. Oberfläche:
 
-![6.1.3 Windows: SocToolKit: Originalabbildung, englische Quelle, Seite 51](/assets/localized/figures/en/e01de6ab5e53850621da.png)
+![6.1.3 Windows: SocToolKit: Originalabbildung, englische Quelle, Seite 51](/assets/localized/figures/en/e01de6ab5e53850621da.webp)
 
 *6.1.3 Windows: SocToolKit: Originalabbildung, englische Quelle, Seite 51*
 
@@ -1060,7 +1060,7 @@ Das Linux-Werkzeug bietet ähnliche Funktionen wie das Android-Werkzeug. Oberfl�
 
 <!-- Chinese baseline PDF p.46 -->
 
-![6.1.4 Linux: upgrade_tool: Originalabbildung, englische Quelle, Seite 52](/docs/rockchip-storage-application/assets/en-p052-figure-01.png)
+![6.1.4 Linux: upgrade_tool: Originalabbildung, englische Quelle, Seite 52](/docs/rockchip-storage-application/assets/en-p052-figure-01.webp)
 
 *6.1.4 Linux: upgrade_tool: Originalabbildung, englische Quelle, Seite 52*
 
@@ -1074,7 +1074,7 @@ Das Produktionswerkzeug unterstützt das asynchrone Flashen mehrerer Geräte. Na
 
 <!-- Chinese baseline PDF p.47 -->
 
-![6.1.6 Produktionswerkzeug: Originalabbildung, englische Quelle, Seite 53](/docs/rockchip-storage-application/assets/en-p053-figure-01.png)
+![6.1.6 Produktionswerkzeug: Originalabbildung, englische Quelle, Seite 53](/docs/rockchip-storage-application/assets/en-p053-figure-01.webp)
 
 *6.1.6 Produktionswerkzeug: Originalabbildung, englische Quelle, Seite 53*
 
@@ -1096,7 +1096,7 @@ SD_Firmware_Tool schreibt update.img auf eine SD-Upgrade-Karte. Die Karte in den
 
 <!-- Chinese baseline PDF p.48 -->
 
-![6.2 SD-Karten-Upgrade: Originalabbildung, englische Quelle, Seite 54](/docs/rockchip-storage-application/assets/en-p054-figure-01.png)
+![6.2 SD-Karten-Upgrade: Originalabbildung, englische Quelle, Seite 54](/docs/rockchip-storage-application/assets/en-p054-figure-01.webp)
 
 *6.2 SD-Karten-Upgrade: Originalabbildung, englische Quelle, Seite 54*
 
@@ -1114,7 +1114,7 @@ UART-Upgrades für unterstützte Chips sind in den Linux-, Windows- und Produkti
 
 <!-- Chinese baseline PDF p.49 -->
 
-![6.3 UART-Upgrade: Originalabbildung, englische Quelle, Seite 55](/assets/localized/figures/en/436fcf823820db23b45b.png)
+![6.3 UART-Upgrade: Originalabbildung, englische Quelle, Seite 55](/assets/localized/figures/en/436fcf823820db23b45b.webp)
 
 *6.3 UART-Upgrade: Originalabbildung, englische Quelle, Seite 55*
 
@@ -1122,7 +1122,7 @@ UART-Upgrades für unterstützte Chips sind in den Linux-, Windows- und Produkti
 
 SpiImageTools wandelt update.img in ein Image für einen dedizierten Programmer um. Oberfläche:
 
-![6.4 EMMC-Image-Programmierung: Originalabbildung, englische Quelle, Seite 55](/assets/localized/figures/en/6f5fd99cacd62f14b8df.png)
+![6.4 EMMC-Image-Programmierung: Originalabbildung, englische Quelle, Seite 55](/assets/localized/figures/en/6f5fd99cacd62f14b8df.webp)
 
 *6.4 EMMC-Image-Programmierung: Originalabbildung, englische Quelle, Seite 55*
 

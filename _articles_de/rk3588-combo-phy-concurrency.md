@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Die physikalischen Hochgeschwindigkeitskanäle des Rockchip SoC können wiederverwendet werden, und die Leiterbahnen, Jumper und der Gerätebaum auf der Platine bestimmen gemeinsam, was am Ende aktiviert werden kann. Das Chipblockdiagramm kann nur die erste Ebene beantworten.
@@ -41,7 +41,7 @@ Stellen Sie der Außenwelt eine verifizierte Anschlusskombination zur Verfügung
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [RK3576 oder RK3588: ArmSoM-Boards für Edge-Linux auswählen](https://blog.armsom.org/de/articles/002-rk3576-vs-rk3588-edge-linux/)

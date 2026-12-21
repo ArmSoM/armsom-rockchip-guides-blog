@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Wenn Sie den Orange Pi 5 Plus für die Konferenzaufzeichnung verwenden, besteht der erste Schritt darin, den HDMI-Eingang anhand des Platinendiagramms zu identifizieren. Beim Wechsel zu einer anderen Rockchip-Platine müssen Sie außerdem prüfen, ob dieses Modell tatsächlich zum Empfänger führt.
@@ -41,7 +41,7 @@ Behalten Sie das Quellgerät, den Ausgabemodus, die Zeilenlänge, die Treibererk
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Offizielle Konfiguration auf Platinenebene des Orange Pi 5 Plus](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5plus.conf)

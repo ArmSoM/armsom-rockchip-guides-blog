@@ -15,13 +15,13 @@ tags:
 - RK730
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-block.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-block.webp
 last_modified_at: '2026-11-19'
 ---
 
 Nach RK730 Datasheet V1.2 aktualisiert. Die Werte sind Herstellerspezifikationen, keine ArmSoM-Hardwaremessungen. Chiprevision, Platinenanschlüsse, SDK/BSP und Treiber müssen zusammenpassen. Alle Abbildungen stammen aus dem bereitgestellten englischen Original.
 
-[![RK730-Audiocodec: Mikrofone, I2S-Takte und differenzielle Ausgänge](/assets/rk3572-hardware-20261119/rk730-v12-block.png)](/assets/rk3572-hardware-20261119/rk730-v12-block.png)
+[![RK730-Audiocodec: Mikrofone, I2S-Takte und differenzielle Ausgänge](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)
 
 *RK730-Audiocodec: Mikrofone, I2S-Takte und differenzielle Ausgänge*
 
@@ -31,7 +31,7 @@ RK730 enthält zwei ADC- und zwei DAC-Kanäle, Mikrofonverstärkung und Kopfhör
 
 
 
-[![RK730-Blockdiagramm und normale Ausgangsbeschaltung](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)
+[![RK730-Blockdiagramm und normale Ausgangsbeschaltung](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)
 
 
 ## Daten als Signalkette verstehen
@@ -63,7 +63,7 @@ Mono-ADC-Replikation und Sidetone-Mischung sind möglich. Für Gegensprechanlage
 
 
 
-[![RK730-Referenzschaltung mit differenziellen Ausgängen](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)](/assets/rk3572-hardware-20261119/rk730-v12-differential.png)
+[![RK730-Referenzschaltung mit differenziellen Ausgängen](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)](/assets/rk3572-hardware-20261119/rk730-v12-differential.webp)
 
 
 ## Referenzschaltung und Revisionsprüfung

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Сначала подтвердите модель датчика, контакты кабеля, направление, канал и напряжение, а затем узнайте, как заменить команду камеры Raspberry Pi. Интерфейсы с одинаковым количеством контактов могут подключать питание и сигналы к разным местам.
@@ -40,7 +40,7 @@ media-ctl -p
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Программное обеспечение камеры Raspberry Pi и инструкции по подключению](https://www.raspberrypi.com/documentation/accessories/camera-software.html)

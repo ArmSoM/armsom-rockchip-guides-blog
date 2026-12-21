@@ -14,8 +14,8 @@ tags:
 - P2 Pro
 - RK3308
 - ALSA
-image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png
-social_image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png
+image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp
+social_image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp
 social_image_alt: 首标记对齐后，B 在第二个标记处比 A 多 144 帧。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 首标记对齐后，B 在第二个标记处比 A 多 144 帧�
 
 示例中 A 的标记在第 4,800 和 2,884,800 帧，B 在第 7,200 和 2,887,344 帧。两路首标记差 2,400 帧。比较各自间隔后，B 比 A 多了 144 帧。按 48 kHz 折合 3 ms，以 A 为参考，相对偏差为 +50 ppm。
 
-![首标记对齐后，B 在第二个标记处比 A 多 144 帧。](/assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png)
+![首标记对齐后，B 在第二个标记处比 A 多 144 帧。](/assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp)
 
 *首标记对齐后，B 在第二个标记处比 A 多 144 帧。*
 

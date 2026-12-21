@@ -56,7 +56,7 @@ hdcp1: HDMIRX, HDMITX0 et HDMITX1
 
 <!-- Source EN PDF p.4, block 5 -->
 
-![Chiffre technique source — PDF 4](/docs/rockchip-rk3588-hdcp/assets/en-p04-figure1.png)
+![Chiffre technique source — PDF 4](/docs/rockchip-rk3588-hdcp/assets/en-p04-figure1.webp)
 
 Transcription modifiable de la figure :
 
@@ -461,7 +461,7 @@ Si vous n'utilisez pas les outils fournis par RK pour flasher/écrire, la clé d
 
 <!-- Source EN PDF p.10, block 71 -->
 
-![Chiffre technique source — PDF 10](/assets/localized/figures/en/8df7dc1554493cc4c6fe.png)
+![Chiffre technique source — PDF 10](/assets/localized/figures/en/8df7dc1554493cc4c6fe.webp)
 
 <!-- Source EN PDF p.10, block 72 -->
 
@@ -473,7 +473,7 @@ Remarque : L'outil passe automatiquement à la clé suivante après avoir termi
 
 <!-- Source EN PDF p.11, block 74 -->
 
-![Chiffre technique source — PDF 11](/assets/localized/figures/en/428d270705a34aa20939.png)
+![Chiffre technique source — PDF 11](/assets/localized/figures/en/428d270705a34aa20939.webp)
 
 <!-- Source EN PDF p.11, block 75 -->
 
@@ -497,7 +497,7 @@ Pour une utilisation normale, la CLÉ doit d'abord être divisée et convertie. 
 
 <!-- Source EN PDF p.12, block 80 -->
 
-![Chiffre technique source — PDF 12](/assets/localized/figures/en/8562a086d7825d64208e.png)
+![Chiffre technique source — PDF 12](/assets/localized/figures/en/8562a086d7825d64208e.webp)
 
 <!-- Source EN PDF p.12, block 81 -->
 
@@ -533,7 +533,7 @@ Les outils utilisés pour clignoter le KEY sont les mêmes que ceux de HDMI RX. 
 
 <!-- Source EN PDF p.13, block 89 -->
 
-![Chiffre technique source — PDF 13](/assets/localized/figures/en/74bed926fbb6a86b7ef5.png)
+![Chiffre technique source — PDF 13](/assets/localized/figures/en/74bed926fbb6a86b7ef5.webp)
 
 <!-- Source EN PDF p.13, block 90 -->
 
@@ -649,7 +649,7 @@ Flash de clé du récepteur HDCP2.3
 
 <!-- Source EN PDF p.15, block 111 -->
 
-![Chiffre technique source — PDF 15](/assets/localized/figures/en/08d6daa794734ae41ae1.png)
+![Chiffre technique source — PDF 15](/assets/localized/figures/en/08d6daa794734ae41ae1.webp)
 
 <!-- Source EN PDF p.15, block 112 -->
 

@@ -29,7 +29,7 @@ Android Automotive führt vorinstallierte IVI- und optionale Second-/Third-Party
 
 Tablet-SDK:AOSP; Automotive-SDK:AAOS mit Google-UI, Fahrer-/Passagierrechten, Displays/Touch/Backlight, Audiozonen/Cluster. Einige Clusterpatches über Redmine. Fahrer/Passagiere bedienen unabhängig. Standard-Google-API:https://source.android.com/docs/devices/automotive. CarSensorManager/API:packages/services/Car/car-lib; CarService:packages/services/Car/; APK:packages/apps/Car/; VHAL-OEM-Eigenschaften:hardware/interfaces/automotive/vehicle/.
 
-![Vehicle-HAL-/AAOS-Architektur](/docs/rockchip-android-automotive/images/aaos-architecture.png)
+![Vehicle-HAL-/AAOS-Architektur](/docs/rockchip-android-automotive/images/aaos-architecture.webp)
 
 Vehicle-HAL-/AAOS-Architektur - Originalabbildung;PDF-Seite 4 (CN).
 

@@ -60,9 +60,9 @@ Eclipse 需要 JRE，原稿安装文件为 `RK\tools\jdk_8.0.1310.11_64.exe`。
 
 Telnet 用于 OpenOCD 命令行模式。不同 Windows 版本入口可能不同，原图演示 Windows 10 的启用方法。
 
-![Windows 10 启用 Telnet 客户端](/docs/rockchip-openocd/assets/cn-p07-figure1.png)
+![Windows 10 启用 Telnet 客户端](/docs/rockchip-openocd/assets/cn-p07-figure1.webp)
 
-![Windows 10 启用 Telnet 客户端](/docs/rockchip-openocd/assets/cn-p07-figure2.png)
+![Windows 10 启用 Telnet 客户端](/docs/rockchip-openocd/assets/cn-p07-figure2.webp)
 
 ### 2.2 Ubuntu 64 位
 
@@ -112,17 +112,17 @@ Ubuntu 与 Windows 的 UI 基本一致，原稿主要使用 Windows 演示。
 
 #### 3.1.1 ARM 20PIN 标准 JTAG 接口
 
-![ARM 20PIN JTAG 连接图](/docs/rockchip-openocd/assets/cn-p09-figure1.png)
+![ARM 20PIN JTAG 连接图](/docs/rockchip-openocd/assets/cn-p09-figure1.webp)
 
 #### 3.1.2 TF 转 JTAG 小板
 
-![TF 转 JTAG 连接](/docs/rockchip-openocd/assets/cn-p10-figure1.png)
+![TF 转 JTAG 连接](/docs/rockchip-openocd/assets/cn-p10-figure1.webp)
 
 原图接线标注为 TMS、TCK、GND，并注明 RK 架构芯片采用 SWD 接口、RISC-V 架构芯片采用 JTAG 接口；这是原图所示工具/芯片配置的说明，不能替代目标板原理图核对。
 
 #### 3.1.3 UART2 与 JTAG 复用
 
-![UART2/JTAG 复用连接](/docs/rockchip-openocd/assets/cn-p10-figure2.png)
+![UART2/JTAG 复用连接](/docs/rockchip-openocd/assets/cn-p10-figure2.webp)
 
 ### 3.2 软件连接
 
@@ -130,29 +130,29 @@ Ubuntu 与 Windows 的 UI 基本一致，原稿主要使用 Windows 演示。
 
 运行 `Eclipse_for_OpenOCD V1.0.exe`。
 
-![Eclipse 启动与工作区](/docs/rockchip-openocd/assets/cn-p11-figure1.png)
+![Eclipse 启动与工作区](/docs/rockchip-openocd/assets/cn-p11-figure1.webp)
 
 #### 3.2.2 导入芯片配置（可选）
 
 常规软件包已包含芯片配置；若更新、修改或增加配置，则按图导入。
 
-![导入芯片配置入口](/docs/rockchip-openocd/assets/cn-p11-figure2.png)
+![导入芯片配置入口](/docs/rockchip-openocd/assets/cn-p11-figure2.webp)
 
-![选择并导入芯片配置](/docs/rockchip-openocd/assets/cn-p12-figure1.png)
+![选择并导入芯片配置](/docs/rockchip-openocd/assets/cn-p12-figure1.webp)
 
-![选择并导入芯片配置](/docs/rockchip-openocd/assets/cn-p12-figure2.png)
+![选择并导入芯片配置](/docs/rockchip-openocd/assets/cn-p12-figure2.webp)
 
 #### 3.2.3 在支持列表中选择目标芯片
 
-![选择待连接芯片](/docs/rockchip-openocd/assets/cn-p13-figure1.png)
+![选择待连接芯片](/docs/rockchip-openocd/assets/cn-p13-figure1.webp)
 
-![在 Debug Configurations 选择芯片并连接](/docs/rockchip-openocd/assets/cn-p13-figure2.png)
+![在 Debug Configurations 选择芯片并连接](/docs/rockchip-openocd/assets/cn-p13-figure2.webp)
 
 #### 3.2.4 连接成功
 
 连接成功并停止 CPU 后的界面如下。
 
-![连接成功、CPU 停止后的完整调试界面](/docs/rockchip-openocd/assets/cn-p14-figure1.png)
+![连接成功、CPU 停止后的完整调试界面](/docs/rockchip-openocd/assets/cn-p14-figure1.webp)
 
 #### 3.2.5 连接失败
 
@@ -160,7 +160,7 @@ Ubuntu 与 Windows 的 UI 基本一致，原稿主要使用 Windows 演示。
 
 确认适配器驱动和硬件正常，参考 `Rockchip_Developer_Guide_FT232H_USB2JTAG.pdf`。原文 OpenOCD 默认自动识别 FT232H、FT2232H、J-Link 三种适配器。
 
-![JTAG 适配器检测失败日志](/docs/rockchip-openocd/assets/cn-p14-figure2.png)
+![JTAG 适配器检测失败日志](/docs/rockchip-openocd/assets/cn-p14-figure2.webp)
 
 ##### 3.2.5.2 无法识别芯片
 
@@ -177,7 +177,7 @@ please check hardware, make sure swd/jtag iomux is correct, and the pins connect
 please check hardware, the swdio(tms) pin is low level
 ```
 
-![连接或 SWDIO/TMS 电平异常](/docs/rockchip-openocd/assets/cn-p15-figure1.png)
+![连接或 SWDIO/TMS 电平异常](/docs/rockchip-openocd/assets/cn-p15-figure1.webp)
 
 出现以下日志时，降低 JTAG 速率后重试。
 
@@ -191,13 +191,13 @@ Please, adapter speed 1000 set clk 1MHz to try again
 
 若硬件限制导致通信失败，可降低 TCK，例如 1000 KHz。原文最大值为 30000 KHz，建议 15000 KHz 或 7500 KHz；实际值仍取决于板级连接和适配器。
 
-![配置 SWD/JTAG 速率](/docs/rockchip-openocd/assets/cn-p15-figure2.png)
+![配置 SWD/JTAG 速率](/docs/rockchip-openocd/assets/cn-p15-figure2.webp)
 
 ### 4.2 静态加载符号表
 
 在连接前设置，只能静态加载一个符号表。
 
-![静态符号表设置](/docs/rockchip-openocd/assets/cn-p16-figure1.png)
+![静态符号表设置](/docs/rockchip-openocd/assets/cn-p16-figure1.webp)
 
 ### 4.3 动态加载符号表
 
@@ -212,55 +212,55 @@ Debugger Console 是 GDB 命令窗口，可用 `add-symbol-file` 同时加载多
  加载uboot符号表：add-symbol-file T:/work/uboot/u-boot/u-boot
 ```
 
-![Debugger Console 动态加载符号](/docs/rockchip-openocd/assets/cn-p16-figure2.png)
+![Debugger Console 动态加载符号](/docs/rockchip-openocd/assets/cn-p16-figure2.webp)
 
 ### 4.4 设置源代码路径
 
 方法一通过源代码查找界面设置；方法二进入 Debug Configurations 设置，见两张原图。
 
-![两种源代码路径设置方法](/docs/rockchip-openocd/assets/cn-p17-figure1.png)
+![两种源代码路径设置方法](/docs/rockchip-openocd/assets/cn-p17-figure1.webp)
 
-![两种源代码路径设置方法](/docs/rockchip-openocd/assets/cn-p17-figure2.png)
+![两种源代码路径设置方法](/docs/rockchip-openocd/assets/cn-p17-figure2.webp)
 
 ### 4.5 查看反汇编
 
 可以查看调用栈函数、指定地址或某个函数的反汇编；按函数查看的前提是已经导入符号表。
 
-![按地址或函数查看反汇编](/docs/rockchip-openocd/assets/cn-p18-figure1.png)
+![按地址或函数查看反汇编](/docs/rockchip-openocd/assets/cn-p18-figure1.webp)
 
-![按地址或函数查看反汇编](/docs/rockchip-openocd/assets/cn-p18-figure2.png)
+![按地址或函数查看反汇编](/docs/rockchip-openocd/assets/cn-p18-figure2.webp)
 
 ### 4.6 查看调用栈函数的局部变量
 
-![调用栈函数的局部变量](/docs/rockchip-openocd/assets/cn-p19-figure1.png)
+![调用栈函数的局部变量](/docs/rockchip-openocd/assets/cn-p19-figure1.webp)
 
 ### 4.7 查看全局变量
 
 在 Expressions 窗口点击 Add new expression，输入全局变量名；也可以输入指针形式的表达式。
 
-![添加全局变量表达式](/docs/rockchip-openocd/assets/cn-p19-figure2.png)
+![添加全局变量表达式](/docs/rockchip-openocd/assets/cn-p19-figure2.webp)
 
-![以变量或指针表达式查看数据](/docs/rockchip-openocd/assets/cn-p20-figure1.png)
+![以变量或指针表达式查看数据](/docs/rockchip-openocd/assets/cn-p20-figure1.webp)
 
-![以变量或指针表达式查看数据](/docs/rockchip-openocd/assets/cn-p20-figure2.png)
+![以变量或指针表达式查看数据](/docs/rockchip-openocd/assets/cn-p20-figure2.webp)
 
 ### 4.8 单步调试
 
-![单步调试工具栏与控制](/docs/rockchip-openocd/assets/cn-p21-figure1.png)
+![单步调试工具栏与控制](/docs/rockchip-openocd/assets/cn-p21-figure1.webp)
 
 ### 4.9 设置断点
 
 可在源代码窗口或 Disassembly 窗口设置断点。
 
-![源代码窗口设置断点](/docs/rockchip-openocd/assets/cn-p21-figure2.png)
+![源代码窗口设置断点](/docs/rockchip-openocd/assets/cn-p21-figure2.webp)
 
-![Disassembly 窗口设置断点](/docs/rockchip-openocd/assets/cn-p22-figure1.png)
+![Disassembly 窗口设置断点](/docs/rockchip-openocd/assets/cn-p22-figure1.webp)
 
 ### 4.10 查看内存数据
 
 原文 Memory Browser 只正常支持 32 位地址，访问 64 位地址有问题。64 位地址请进入 OpenOCD 命令行，使用 `mdw`、`mww`、`smdw`、`smww`、`io` 等命令。
 
-![Memory Browser 内存查看](/docs/rockchip-openocd/assets/cn-p22-figure2.png)
+![Memory Browser 内存查看](/docs/rockchip-openocd/assets/cn-p22-figure2.webp)
 
 ## 5. 高级调试功能
 
@@ -268,25 +268,25 @@ Debugger Console 是 GDB 命令窗口，可用 `add-symbol-file` 同时加载多
 
 寄存器较多时，分组可简化查看。
 
-![寄存器分组配置与显示](/docs/rockchip-openocd/assets/cn-p23-figure1.png)
+![寄存器分组配置与显示](/docs/rockchip-openocd/assets/cn-p23-figure1.webp)
 
-![寄存器分组配置与显示](/assets/localized/figures/en/c576dbd94528c761d559.png)
+![寄存器分组配置与显示](/assets/localized/figures/en/c576dbd94528c761d559.webp)
 
 ### 5.2 指定连接的 CPU
 
-![选择目标 CPU](/docs/rockchip-openocd/assets/cn-p24-figure1.png)
+![选择目标 CPU](/docs/rockchip-openocd/assets/cn-p24-figure1.webp)
 
 ### 5.3 安全调试
 
 若产品启用安全策略，JTAG 调试需要输入授权 key。此处仅说明工具的认证入口，不绕过安全策略。
 
-![安全调试 key 配置](/docs/rockchip-openocd/assets/cn-p24-figure2.png)
+![安全调试 key 配置](/docs/rockchip-openocd/assets/cn-p24-figure2.webp)
 
 ### 5.4 命令行终端中的 OpenOCD
 
 在 cmd 窗口打开 OpenOCD 获取帮助；更多命令见 [OpenOCD User’s Guide](https://openocd.org/doc/html/General-Commands.html#General-Commands)。原稿 `openocd.exe -r` 用于连接芯片。
 
-![OpenOCD 命令行帮助](/docs/rockchip-openocd/assets/cn-p25-figure1.png)
+![OpenOCD 命令行帮助](/docs/rockchip-openocd/assets/cn-p25-figure1.webp)
 
 ```text
   http://openocd.org/doc/html/General-Commands.html#General-Commands
@@ -294,39 +294,39 @@ Debugger Console 是 GDB 命令窗口，可用 `add-symbol-file` 同时加载多
 
 另开 cmd 窗口，执行 `telnet localhost 4444` 建立连接；也可用 SecureCRT 建立 Telnet 会话，配置见图。
 
-![cmd 终端建立本地 Telnet 连接](/docs/rockchip-openocd/assets/cn-p26-figure1.png)
+![cmd 终端建立本地 Telnet 连接](/docs/rockchip-openocd/assets/cn-p26-figure1.webp)
 
-![cmd 终端建立本地 Telnet 连接](/docs/rockchip-openocd/assets/cn-p26-figure2.png)
+![cmd 终端建立本地 Telnet 连接](/docs/rockchip-openocd/assets/cn-p26-figure2.webp)
 
-![SecureCRT 建立 Telnet 连接](/docs/rockchip-openocd/assets/cn-p27-figure1.png)
+![SecureCRT 建立 Telnet 连接](/docs/rockchip-openocd/assets/cn-p27-figure1.webp)
 
-![SecureCRT 建立 Telnet 连接](/assets/localized/figures/en/36c5a5225544cdc8b3aa.png)
+![SecureCRT 建立 Telnet 连接](/assets/localized/figures/en/36c5a5225544cdc8b3aa.webp)
 
-![SecureCRT 中查看与切换 CPU](/docs/rockchip-openocd/assets/cn-p28-figure1.png)
+![SecureCRT 中查看与切换 CPU](/docs/rockchip-openocd/assets/cn-p28-figure1.webp)
 
 ### 5.5 Eclipse 中的 OpenOCD 命令行
 
 某些信息不便在 UI 查看或操作，可打开本地终端，输入 `telnet localhost 4444`。若命令无法识别，按 §2.1.3 启用 Windows Telnet。
 
-![Eclipse 本地终端与 OpenOCD 命令行](/docs/rockchip-openocd/assets/cn-p28-figure2.png)
+![Eclipse 本地终端与 OpenOCD 命令行](/docs/rockchip-openocd/assets/cn-p28-figure2.webp)
 
-![Eclipse 终端中的 OpenOCD 命令输出](/docs/rockchip-openocd/assets/cn-p29-figure1.png)
+![Eclipse 终端中的 OpenOCD 命令输出](/docs/rockchip-openocd/assets/cn-p29-figure1.webp)
 
 ### 5.6 可视化查看外设寄存器
 
 连接前选择 SVD 格式文件，再按图查看寄存器。
 
-![SVD 外设寄存器文件与可视化视图](/docs/rockchip-openocd/assets/cn-p29-figure2.png)
+![SVD 外设寄存器文件与可视化视图](/docs/rockchip-openocd/assets/cn-p29-figure2.webp)
 
-![SVD 外设寄存器文件与可视化视图](/docs/rockchip-openocd/assets/cn-p29-figure3.png)
+![SVD 外设寄存器文件与可视化视图](/docs/rockchip-openocd/assets/cn-p29-figure3.webp)
 
 ### 5.7 可视化查看系统控制寄存器
 
 同样需要在连接前选择 SVD 文件。
 
-![系统控制寄存器 SVD 与视图](/docs/rockchip-openocd/assets/cn-p30-figure1.png)
+![系统控制寄存器 SVD 与视图](/docs/rockchip-openocd/assets/cn-p30-figure1.webp)
 
-![系统控制寄存器 SVD 与视图](/docs/rockchip-openocd/assets/cn-p30-figure2.png)
+![系统控制寄存器 SVD 与视图](/docs/rockchip-openocd/assets/cn-p30-figure2.webp)
 
 ### 5.8 从内存导出到文件
 
@@ -634,7 +634,7 @@ verify_image filename [offset [type]]
  -c "cpu0 configure -rtos RT_Thread"
 ```
 
-![RT-Thread 多线程调试配置](/docs/rockchip-openocd/assets/cn-p36-figure1.png)
+![RT-Thread 多线程调试配置](/docs/rockchip-openocd/assets/cn-p36-figure1.webp)
 
 ### 6.3 单步调试 Linux
 
@@ -656,7 +656,7 @@ verify_image filename [offset [type]]
   }
 ```
 
-![跳过 b . 自循环进行单步](/docs/rockchip-openocd/assets/cn-p37-figure1.png)
+![跳过 b . 自循环进行单步](/docs/rockchip-openocd/assets/cn-p37-figure1.webp)
 
 #### 6.3.2 内核多核阶段
 
@@ -679,7 +679,7 @@ verify_image filename [offset [type]]
  }
 ```
 
-![多核启动阶段单步调试](/docs/rockchip-openocd/assets/cn-p37-figure2.png)
+![多核启动阶段单步调试](/docs/rockchip-openocd/assets/cn-p37-figure2.webp)
 
 ### 6.4 裸机调试
 
@@ -687,15 +687,15 @@ verify_image filename [offset [type]]
 
 按 Eclipse 标准流程创建工程，配置编译器参数及交叉编译器。
 
-![裸机工程的编译器与交叉编译器配置](/docs/rockchip-openocd/assets/cn-p38-figure1.png)
+![裸机工程的编译器与交叉编译器配置](/docs/rockchip-openocd/assets/cn-p38-figure1.webp)
 
 #### 6.4.2 加载并运行固件
 
 先复制目标芯片的配置，再在副本上修改调试设置。
 
-![复制芯片调试配置后修改](/docs/rockchip-openocd/assets/cn-p38-figure2.png)
+![复制芯片调试配置后修改](/docs/rockchip-openocd/assets/cn-p38-figure2.webp)
 
-![复制芯片配置并设置固件加载](/docs/rockchip-openocd/assets/cn-p39-figure1.png)
+![复制芯片配置并设置固件加载](/docs/rockchip-openocd/assets/cn-p39-figure1.webp)
 
 ### 6.5 KGDB 使用
 
@@ -770,7 +770,7 @@ verify_image filename [offset [type]]
 
 #### 6.5.3 KGDB 配置
 
-![KGDB 远程调试连接设置](/docs/rockchip-openocd/assets/cn-p40-figure1.png)
+![KGDB 远程调试连接设置](/docs/rockchip-openocd/assets/cn-p40-figure1.webp)
 
 ### 6.6 AArch64 的 32 位模式调试
 
@@ -778,7 +778,7 @@ verify_image filename [offset [type]]
 -c "cpu0 aarch64_32 "
 ```
 
-![AArch64 32 位模式选项](/docs/rockchip-openocd/assets/cn-p41-figure1.png)
+![AArch64 32 位模式选项](/docs/rockchip-openocd/assets/cn-p41-figure1.webp)
 
 ## 校对与环境限制
 

@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 一份写着“把第三项勾上”的交接单，在换系统或换板后很难使用。应记录选项实际启用的控制器、引脚、设备和驱动，再映射到目标板支持的配置方式。
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [Radxa OS 的 rsetup 手册](https://docs.radxa.com/en/rock5/rock5b/radxa-os/rsetup)

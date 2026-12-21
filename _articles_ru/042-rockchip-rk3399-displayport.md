@@ -47,7 +47,7 @@ excerpt: "Полные параметры DP RK3399, конфигурация д
 
 Связь между DP, VOP и PHY показана на следующей схеме:
 
-![Техническая иллюстрация из оригинала (EN, 6)](/docs/rockchip-rk3399-displayport/assets/en-p6-1.png)
+![Техническая иллюстрация из оригинала (EN, 6)](/docs/rockchip-rk3399-displayport/assets/en-p6-1.webp)
 
 RK3399 содержит два VOP: VOPB и VOPL. Источником входных данных DP может быть любой из них. При выборе VOPB максимальное разрешение составляет 4096x2160@60Hz, при выборе VOPL — 2650x1600@60Hz. Выход DP можно направить на UPHY0 или UPHY1, но одновременно использовать оба невозможно.
 
@@ -1026,11 +1026,11 @@ CONFIG_EXTCON_PD_VIRTUAL=y
 
 В примере используется только UPHY0. Для показанной аппаратной схемы распределение линий DP приведено на рисунке:
 
-![Техническая иллюстрация из оригинала (EN, 24)](/docs/rockchip-rk3399-displayport/assets/en-p24-1.png)
+![Техническая иллюстрация из оригинала (EN, 24)](/docs/rockchip-rk3399-displayport/assets/en-p24-1.webp)
 
-![Техническая иллюстрация из оригинала (EN, 25)](/docs/rockchip-rk3399-displayport/assets/en-p25-1.png)
+![Техническая иллюстрация из оригинала (EN, 25)](/docs/rockchip-rk3399-displayport/assets/en-p25-1.webp)
 
-![Техническая иллюстрация из оригинала (EN, 25)](/docs/rockchip-rk3399-displayport/assets/en-p25-2.png)
+![Техническая иллюстрация из оригинала (EN, 25)](/docs/rockchip-rk3399-displayport/assets/en-p25-2.webp)
 
 2.2.3.1 Kernel 5.10 и более новые версии
 

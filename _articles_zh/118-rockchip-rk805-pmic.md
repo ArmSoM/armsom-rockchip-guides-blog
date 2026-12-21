@@ -68,7 +68,7 @@ RK805 是一款高性能 PMIC,RK805 集成 4 个大电流 DCDC、3 个 LDO、1 �
 
 <!-- cn PDF p.5 -->
 
-![中文 PDF 原图 — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-01.png)
+![中文 PDF 原图 — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-01.webp)
 
 *中文 PDF 原图 — p.5*
 
@@ -78,13 +78,13 @@ RK805 是一款高性能 PMIC,RK805 集成 4 个大电流 DCDC、3 个 LDO、1 �
 
 <!-- cn PDF p.5 -->
 
-![中文 PDF 原图 — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-02.png)
+![中文 PDF 原图 — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-02.webp)
 
 *中文 PDF 原图 — p.5*
 
 <!-- cn PDF p.6 -->
 
-![中文 PDF 原图 — p.6](/docs/rockchip-rk805-pmic/assets/cn-p006-figure-01.png)
+![中文 PDF 原图 — p.6](/docs/rockchip-rk805-pmic/assets/cn-p006-figure-01.webp)
 
 *中文 PDF 原图 — p.6*
 
@@ -186,7 +186,7 @@ DCDC3 这路电源比较特殊,不能通过寄存器修改电压,只能通过外
 
 <!-- cn PDF p.7 -->
 
-![中文 PDF 原图 — p.7](/docs/rockchip-rk805-pmic/assets/cn-p007-figure-01.png)
+![中文 PDF 原图 — p.7](/docs/rockchip-rk805-pmic/assets/cn-p007-figure-01.webp)
 
 *中文 PDF 原图 — p.7*
 
@@ -582,7 +582,7 @@ regulator_put(rdev_logic);                              // 释放vdd_logic
 
 <!-- cn PDF p.14 -->
 
-![中文 PDF 原图 — p.14](/docs/rockchip-rk805-pmic/assets/cn-p014-figure-01.png)
+![中文 PDF 原图 — p.14](/docs/rockchip-rk805-pmic/assets/cn-p014-figure-01.webp)
 
 原图可读内容转录（原厂示例；图像边缘被截断的不可读字符不补猜）：
 
@@ -606,7 +606,7 @@ echo w 0x2f 0x9c > /sys/rk816/rk816_test // 设置0x2f寄存器的值为0x9c
 
 <!-- cn PDF p.15 -->
 
-![中文 PDF 原图 — p.15](/docs/rockchip-rk805-pmic/assets/cn-p015-figure-01.png)
+![中文 PDF 原图 — p.15](/docs/rockchip-rk805-pmic/assets/cn-p015-figure-01.webp)
 
 原图可读内容转录（原厂示例；图像边缘被截断的不可读字符不补猜）：
 

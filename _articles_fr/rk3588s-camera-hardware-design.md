@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/f7da2f3899a25d9831c4.png
+image: /assets/localized/figures/en/f7da2f3899a25d9831c4.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -50,11 +50,11 @@ CIF couvre VCCIO5/VCCIO6; les deux fournitures doivent être en accord avec le c
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![Caméras RK3588S : CSI, D/C PHY et CIF planification · 2-100](/assets/localized/figures/en/f7da2f3899a25d9831c4.png)](/assets/localized/figures/en/f7da2f3899a25d9831c4.png)
+[![Caméras RK3588S : CSI, D/C PHY et CIF planification · 2-100](/assets/localized/figures/en/f7da2f3899a25d9831c4.webp)](/assets/localized/figures/en/f7da2f3899a25d9831c4.webp)
 
 Original chinois · PDF 99 · 2-100
 
-[![Caméras RK3588S : CSI, D/C PHY et CIF planification · 2-102](/assets/localized/figures/en/08e8d6ef9762d1654e67.png)](/assets/localized/figures/en/08e8d6ef9762d1654e67.png)
+[![Caméras RK3588S : CSI, D/C PHY et CIF planification · 2-102](/assets/localized/figures/en/08e8d6ef9762d1654e67.webp)](/assets/localized/figures/en/08e8d6ef9762d1654e67.webp)
 
 Original chinois · PDF 100 · 2-102
 

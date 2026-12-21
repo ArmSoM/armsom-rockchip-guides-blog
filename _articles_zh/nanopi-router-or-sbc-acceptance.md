@@ -14,7 +14,7 @@ tags:
 - 友善之臂
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 前者关注链路数量和转发，后者还要核对物理总线、接线、安全停机和恢复。先把交付任务写成可演示的动作。
@@ -42,7 +42,7 @@ image: /assets/rk3506/forge1.jpg
 
 ## 板卡与技术资料
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 硬件与接口手册](https://docs.armsom.org/zh/armsom-forge1) · [Forge1 产品页](https://www.armsom.org/product-page/forge1)
 - [FriendlyELEC NanoPi R6S 手册](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

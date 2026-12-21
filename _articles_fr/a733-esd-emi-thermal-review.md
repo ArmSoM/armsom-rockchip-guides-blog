@@ -13,7 +13,7 @@ tags:
 - A733
 - conception matérielle
 - Allwinner
-image: /assets/localized/figures/en/b07b694f47cce402d723.png
+image: /assets/localized/figures/en/b07b694f47cce402d723.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -49,9 +49,9 @@ Choisissez TVS Vrwm au-dessus de la tension de fonctionnement normale la plus é
 
 Ces captures de pages de référence conservent les étiquettes de figures chinoises originales. Aucune édition correspondante en anglais n'a été trouvée; les quatre langues utilisent les originaux chinois. Les paramètres et les étapes du texte restent copiables; capture la vérification de support. Les numéros de page sont des pages PDF physiques.
 
-[![Fiabilité A733: ESD, EMI, surtension et examen thermique · A733-design · PDF 113](/assets/localized/figures/en/b07b694f47cce402d723.png)](/assets/localized/figures/en/b07b694f47cce402d723.png)
+[![Fiabilité A733: ESD, EMI, surtension et examen thermique · A733-design · PDF 113](/assets/localized/figures/en/b07b694f47cce402d723.webp)](/assets/localized/figures/en/b07b694f47cce402d723.webp)
 
-[![Fiabilité A733: ESD, EMI, surtension et examen thermique · Conception A733 · PDF 115](/assets/localized/figures/en/5d109eb2a531c5b91a18.png)](/assets/localized/figures/en/5d109eb2a531c5b91a18.png)
+[![Fiabilité A733: ESD, EMI, surtension et examen thermique · Conception A733 · PDF 115](/assets/localized/figures/en/5d109eb2a531c5b91a18.webp)](/assets/localized/figures/en/5d109eb2a531c5b91a18.webp)
 
 ## Choisir une plateforme ArmSoM {#choosing-an-armsom-platform}
 

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 La lecture des tampons vidéo Rockchip alignés comme une seule image continue et serrée peut entraîner un désalignement du côté droit ou des décalages du plan de couleur. Obtenez d’abord la mise en page à partir de l’interface du tampon de production, plutôt que de simplement la déduire de la taille de l’écran.
@@ -43,7 +43,7 @@ champ
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Exemples de MPP et de codecs Rockchip](https://github.com/rockchip-linux/mpp)

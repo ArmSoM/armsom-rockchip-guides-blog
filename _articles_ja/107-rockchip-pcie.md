@@ -167,7 +167,7 @@ RK3588 は、同じハードウェア IP を共有している 5 つの PCIe コ
 
 <!-- en PDF p.14 -->
 
-![オリジナル英語図 — 14](/docs/rockchip-pcie/assets/en-p014-figure-01.png)
+![オリジナル英語図 — 14](/docs/rockchip-pcie/assets/en-p014-figure-01.webp)
 
 *オリジナル英語図 — 14*
 
@@ -849,7 +849,7 @@ PCIeモジュールのチップ信号接続、データラインと参照クロ�
 
 <!-- en PDF p.30 -->
 
-![オリジナル英語図 — 30](/docs/rockchip-pcie/assets/en-p030-figure-01.png)
+![オリジナル英語図 — 30](/docs/rockchip-pcie/assets/en-p030-figure-01.webp)
 
 *オリジナル英語図30*
 
@@ -859,7 +859,7 @@ PCIeモジュールのチップ信号接続、データラインと参照クロ�
 
 <!-- en PDF p.31 -->
 
-![オリジナル英語図 — 31](/docs/rockchip-pcie/assets/en-p031-figure-01.png)
+![オリジナル英語図 — 31](/docs/rockchip-pcie/assets/en-p031-figure-01.webp)
 
 *オリジナル英語図 — 31*
 
@@ -869,7 +869,7 @@ PCIeモジュールのチップ信号接続、データラインと参照クロ�
 
 <!-- en PDF p.32 -->
 
-![オリジナル英語図 — 32](/docs/rockchip-pcie/assets/en-p032-figure-01.png)
+![オリジナル英語図 — 32](/docs/rockchip-pcie/assets/en-p032-figure-01.webp)
 
 *オリジナル英語図 — 32*
 
@@ -887,7 +887,7 @@ Wi-Fi モジュールは一般に、PCIe2.0 インターフェイスに接続し
 
 <!-- en PDF p.33 -->
 
-![オリジナル英語図 — 33](/docs/rockchip-pcie/assets/en-p033-figure-01.png)
+![オリジナル英語図 — 33](/docs/rockchip-pcie/assets/en-p033-figure-01.webp)
 
 *オリジナル英語図 — 33*
 
@@ -1036,7 +1036,7 @@ RK の主なコントローラーと接続された周辺機器が PCIe PM L1 �
 
 <!-- en PDF p.36 -->
 
-![オリジナル英語図 — 36](/docs/rockchip-pcie/assets/en-p036-figure-01.png)
+![オリジナル英語図 — 36](/docs/rockchip-pcie/assets/en-p036-figure-01.webp)
 
 *オリジナル英語図 — 36*
 
@@ -1610,7 +1610,7 @@ Since each Lane has the same events, to avoid generating a large amount of redun
 
 <!-- en PDF p.48 -->
 
-![オリジナル英語図 — 48](/docs/rockchip-pcie/assets/en-p048-figure-01.png)
+![オリジナル英語図 — 48](/docs/rockchip-pcie/assets/en-p048-figure-01.webp)
 
 *オリジナル英語図 — 48*
 
@@ -1648,19 +1648,19 @@ PCIe 3.0 の PHY の入力クロックモードは、HCSL、LPHCSL、または�
 
 <!-- en PDF p.49 -->
 
-![オリジナル英語の数字 — 49](/docs/rockchip-pcie/assets/en-p049-figure-01.png)
+![オリジナル英語の数字 — 49](/docs/rockchip-pcie/assets/en-p049-figure-01.webp)
 
 *オリジナル英語の数字 — 49*
 
 <!-- en PDF p.49 -->
 
-![オリジナル英語の数字 — 49](/docs/rockchip-pcie/assets/en-p049-figure-02.png)
+![オリジナル英語の数字 — 49](/docs/rockchip-pcie/assets/en-p049-figure-02.webp)
 
 *オリジナル英語の数字 — 49*
 
 <!-- en PDF p.50 -->
 
-![オリジナル英語図 — 50](/docs/rockchip-pcie/assets/en-p050-figure-01.png)
+![オリジナル英語図 — 50](/docs/rockchip-pcie/assets/en-p050-figure-01.webp)
 
 *オリジナル英語図 — 50*
 
@@ -4035,7 +4035,7 @@ DTSのPCIeアドレス空間の詳細な構成については、以下のリン�
 
 <!-- en PDF p.102 -->
 
-![原文英数字 — 102](/docs/rockchip-pcie/assets/en-p102-figure-01.png)
+![原文英数字 — 102](/docs/rockchip-pcie/assets/en-p102-figure-01.webp)
 
 *オリジナル英語図 — 102*
 
@@ -4045,7 +4045,7 @@ DTSのPCIeアドレス空間の詳細な構成については、以下のリン�
 
 <!-- en PDF p.102 -->
 
-![原文英数字 — 102](/docs/rockchip-pcie/assets/en-p102-figure-02.png)
+![原文英数字 — 102](/docs/rockchip-pcie/assets/en-p102-figure-02.webp)
 
 *オリジナル英語図 — 102*
 

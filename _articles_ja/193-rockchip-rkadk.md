@@ -2550,7 +2550,7 @@ RKADK_MUXER_BuildInThumb
 
 AOV(ビデオの横)は、スリープ&amp;wake-upに基づいて低フレームレート連続録画です。 AI 検出、PIR トリガー、WIFI のウェイクアップ、等のようなでき事があるとき正常なフレーム率モードに転換できます。 AOV を使用する場合は、ファイルキャッシュ機能を有効にすることをお勧めします。 ファイルのキャッシュ使用については、このドキュメントの記録章のRKADK_RECORD_FileCacheInitとRKADK_RECORD_FileCacheDeInit APIを参照してください。 AOVのタイムラプス録画モードで消費電力を削減するために、スダカードは睡眠後に電源オフする必要があります。また、アプリケーションが眠る前にスダカードはアンマウントされなければなりません。 ファイルがキャッシュが有効になっている場合、ファイルを作成するときには、sdcard をマウントし、ファイル書き込み保護を実行して、ファイル書き込み処理中にsdcardがアンマウントされないことを保証します。 AOVプロセスは、以下の図に示されます。
 
-![AOV](/docs/rockchip-rkadk/assets/en-p068-figure-01.png)
+![AOV](/docs/rockchip-rkadk/assets/en-p068-figure-01.webp)
 
 ### 4.2 API リファレンス {#42-api-reference}
 

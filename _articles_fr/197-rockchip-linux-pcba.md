@@ -38,7 +38,7 @@ L'outil de test PCBA est utilisé pour identifier les caractéristiques du produ
 
 Exécutez l'installation de l'outil PCBA PCBATool_Setup_xxxx.exe, lorsque cela sera réussi, il générera un programme exécutable et les fichiers de configuration connexes et d'autres programmes et fichiers de bibliothèque utilisés dans l'outil dans le répertoire spécifié.
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 6](/docs/rockchip-linux-pcba/assets/en-p006-figure-01.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 6](/docs/rockchip-linux-pcba/assets/en-p006-figure-01.webp)
 
 Figure 1-1 Installation de l'outil PCBA Note : Le répertoire -CamData est utilisé pour stocker les images à image unique capturées à des moments précis lors des essais de la caméra. Ces images sont enregistrées au format BMP. Actuellement inutilisé. Le répertoire -language : stocke le fichier de configuration de l'outil. Le répertoire -Log: stockez différents fichiers journaux pendant le processus de test d'outil pour faciliter le dépannage plus tard. Le --Config.ini: fichier de configuration d'outil qui enregistre les informations de configuration, la configuration de langue et d'autres informations de configuration de l'outil. Remarque : Si vous spécifiez un répertoire d'installation personnalisé, assurez-vous que le chemin utilise le nom anglais complet pour éviter le problème d'utilisation de l'outil ADB avec le chemin non anglais.
 
@@ -46,7 +46,7 @@ Figure 1-1 Installation de l'outil PCBA Note : Le répertoire -CamData est utili
 
 La figure 1-2 montre l'interface principale de l'outil d'essai PCBA
 
-![Guide de développement de test PCBA Linux Rockchip — fr 7](/assets/localized/figures/en/833cd136afb75f0e1ecf.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 7](/assets/localized/figures/en/833cd136afb75f0e1ecf.webp)
 
 Figure 1-2 Interface de l'outil PCBA Comme le montre la figure ci-dessus, l'outil PCBA comprenait principalement quatre parties. La partie 1 affiche les informations relatives au dispositif. Après le début des tests, il récupère le nom de l'appareil et l'adresse MAC. Les paramètres de test préconfigurés peuvent être chargés en sélectionnant des éléments de test. Voici les commandes pour configurer les éléments de test, les tests de démarrage/arrêt et la détermination manuelle des résultats de réussite/échec. La deuxième partie présente une liste des éléments d'essai, avec les catégories d'essais et les résultats. La troisième partie est la case de liste d'information pour chaque élément d'essai, qui indique l'avancement et les résultats de l'essai. La partie 4 affiche l'état de connexion du périphérique et les résultats de la réussite de test. Si l'outil détecte le périphérique disponible (reconnu comme un périphérique ADB), une icône de bouton vert est affichée; sinon, une icône de bouton orange est affichée. Les résultats des essais seront publiés dans ce domaine une fois terminés.
 
@@ -239,11 +239,11 @@ Cliquez sur le bouton -...- sur l'interface principale de l'outil pour charger d
 
 Voici un exemple de fichier JSON, divisé en trois sections : meta : Attributs de base. Le champ de version contient des informations sur la version; l'auteur contient des informations sur l'auteur; la description contient une description détaillée du test; needreboot indique si un redémarrage est nécessaire après la fin du test. test_group : attributs d'élément de test. test_item identifie l'élément de test pour la reconnaissance du programme; test_bin_name spécifie le nom du programme exécutable exécuté sur le tableau de test, associé à l'application d'outil PC pour exécuter le test; le nom est le nom de l'élément de test; la description fournit une description détaillée de l'élément de test; test_type indique le type d'élément de test, actuellement manuel ou automatique. manuel désigne un élément de test manuel nécessitant une vérification manuelle de réussite/échec via le bouton d'interface principal de l'outil de test, alors que l'auto indique un élément de test automatisé où l'outil de test détermine et affiche automatiquement le statut de passe/échec; is_loop_test , is_first , is_last , is_check_sn sont des champs de test personnalisables. Réglé à faux pour non-utilisation. mes_config: paramètres du serveur MES. Champ de test personnalisable pour télécharger les résultats de test dans le cloud. Définir use_mes à false pour non-utilisation. Modifier au besoin pour le développement personnalisé. Les éléments de configuration publique actuellement pris en charge comprennent : test de carte SD, test de bouton, test Wi-Fi, test Bluetooth, test de lecture audio, test d'enregistrement audio, test d'hôte USB, test RTC, test de caméra, etc. D'autres tests publics seront ajoutés dans les mises à jour futures. Les éléments de configuration pris en charge pour la plate-forme RK3308 comprennent : test de carte SD, test Wi-Fi, test Bluetooth, test DDR, test de boucle de microphone, test d'hôte USB, test LED, test de lecture audio, test d'enregistrement audio, test par bouton, test micro PDM, test audio en ligne, test SPDIF IN/OUT, etc. Des éléments supplémentaires d'essai prolongés pourront être ajoutés à l'avenir. Les puces sur d'autres plateformes Rockchip peuvent être configurées avec des éléments de test correspondants en fonction des besoins et de la disponibilité du matériel de développement.
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 12](/assets/localized/figures/en/b4c005ea3cb6937f7f11.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 12](/assets/localized/figures/en/b4c005ea3cb6937f7f11.webp)
 
 Dialogue de configuration des éléments d'essai de PCBA
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 13](/assets/localized/figures/en/92de8ba58e8d054e6d3d.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 13](/assets/localized/figures/en/92de8ba58e8d054e6d3d.webp)
 
 Figure 1-4 Configuration de l'APBC terminée
 
@@ -285,11 +285,11 @@ Figure 1-4 Configuration de l'APBC terminée
 
 Étape 3 : Après avoir cliqué sur le bouton [Démarrer l'essai], tous les éléments de test automatisés et le premier élément de test manuel seront testés simultanément. Les éléments de test automatisés ne nécessitent pas de cliquer sur [Pass] ou [Fail]. Comme le montrent les figures 1 à 5 ci-dessous.
 
-![Guide de développement de test PCBA Linux Rockchip — fr 15](/assets/localized/figures/en/6739bd2010eee9603665.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 15](/assets/localized/figures/en/6739bd2010eee9603665.webp)
 
 Figure 1-5 Essais de démarrage de PCBA Étape4 : les essais manuels sont des essais à un seul élément. Une fois chaque test terminé, vous devez cliquer sur [pass] ou [ne pas passer] pour terminer l'élément de test actuel, puis entrer l'élément suivant. Sauf le test de bouton, dans lequel le nom détaillé du bouton sera affiché dans la fenêtre d'invite d'information (nécessite d'être spécifié par le programme de l'appareil). Une fois le test terminé, une fenêtre vous invite, et d'autres éléments de test doivent être jugés manuellement pour réussir ou non.
 
-![Guide de développement de test PCBA Linux Rockchip — fr 16](/assets/localized/figures/en/d24dcc2ed71f1b310eba.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 16](/assets/localized/figures/en/d24dcc2ed71f1b310eba.webp)
 
 Figure 1-6 Essai au bouton PCBA
 
@@ -297,7 +297,7 @@ Figure 1-6 Essai au bouton PCBA
 
 Le test de caméra est un élément spécial, donc il sera introduit dans les détails ici. En raison des différences entre les plates-formes, les essais de caméras sont supportés différemment selon les plates-formes. L'outil de test PCBA a déjà évalué cet élément en fonction de la situation de la plate-forme. Si la plate-forme actuelle ne supporte pas l'élément de test de la caméra, le bouton -Camera Test-de-la-Camera du côté droit de l'interface de l'outil sera grisé et invalide. Cette section peut être ignorée; si elle est prise en charge, le bouton s'affiche normalement.
 
-![Guide de développement de test PCBA Linux Rockchip — fr 16](/docs/rockchip-linux-pcba/assets/en-p016-figure-02.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 16](/docs/rockchip-linux-pcba/assets/en-p016-figure-02.webp)
 
 La variable Dev_Plateform dans le fichier Config.ini fournit la définition de plate-forme. Si la variable n'est pas attribuée, le bouton -Camera test-- est affiché normalement, mais appuyer sur le bouton peut entraîner une erreur due à une plate-forme non prise en charge, et la fonction n'est pas disponible. Il va décrire les programmes de bin associés sont utilisés dans le test de la caméra: V4l2_test: utilisé pour capturer un cadre de données du flux de la caméra et écrire dans un fichier. Le code source correspondant est dans le répertoire ./external/rk_pcba_test/camera_api. nv12_to_bmp_main: il est utilisé pour convertir le fichier de format de données nv12 enregistré par le programme de bin V4l2_test en format bmp pour l'affichage des outils PCBA sur PC. Il faut qu'il travaille avec la bibliothèque statique libyuv. Le code source correspondant est dans ./externe/libyuv .
 
@@ -324,39 +324,39 @@ Il est plus facile que si l'outil de test PCBA doit faire plus de développement
 
 Installez l'environnement de développement logiciel VS2022 (choisir l'option de développement de bureau C++ par défaut et assurez-vous que l'outil C++ MFC sous les outils de construction v143 est coché), comme le montre la figure 1-8.
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 17](/docs/rockchip-linux-pcba/assets/en-p017-figure-01.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 17](/docs/rockchip-linux-pcba/assets/en-p017-figure-01.webp)
 
 Figure 1-8 Environnement de développement d'applications PCCA Desktop Ouvrez le projet de code source, ajoutez un nouvel élément de test dans la boîte de dialogue IDD_SETTING_DIALOG dans les vues des ressources, ajoutez un contrôle CheckBox et renommez l'ID et la légende.
 
 Ajouter une variable de chaîne d'éléments de test et sélectionner une variable booléenne dans le fichier d'en-tête SettingBase.h. Défini dans la classe CIniSettingBase :
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-01.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-01.webp)
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-02.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-02.webp)
 
 Figure 1-8 Ajouter une variable de chaîne d'éléments de test et si vous sélectionnez une variable booléenne L'attribution d'initialisation de ces deux variables est ajoutée à l'interface LoadToolSetting dans le fichier de code source SettingBase.cpp. Veuillez vous référer à l'attribution d'autres variables de l'élément de test.
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-03.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-03.webp)
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-04.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-04.webp)
 
 Figure 1-9 Initialisation Attribution de variables Ajoutez le nom de l'élément de test et indiquez si celui-ci est configuré par défaut dans le fichier Config.ini. Prenez l'élément de test de la carte SD comme exemple, comme le montre la figure 1-8. SdcardName est le nom variable de l'élément de test de la carte SD, echo_sdcard_test est le nom du programme de bin exécuté sur le tableau. La variable SdcardTest indique l'état de sélection par défaut, 0 signifie non sélectionné par défaut et 1 signifie sélectionné par défaut. Les valeurs de ces deux variables seront analysées dans le code.
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-05.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-05.webp)
 
 Figure 1-10 Variable PCBA config.ini Les caractères chinois et anglais des éléments de test correspondants sont ajoutés au fichier de configuration de langue Chinese.ini /English.ini pour afficher dans l'interface du logiciel. Prenez également l'élément de test de carte SD comme exemple : Ajoutez l'affichage chinois à l'élément de test en fonction du numéro d'identification de l'élément de test nouvellement ajouté. [DIALOG_129] : 129 indique l'identifiant de la ressource de dialogue IDD_SETTING_DIALOG. BUTTON_1010: 1010 indique l'ID de la ressource de l'élément de test de carte SD, le contenu après le signe égal va afficher le nom - - Carte SD - sur l'interface du logiciel. Remarque:
 
 L'ID de la ressource se trouve dans le projet VS : ouvrez resource.h pour obtenir le numéro d'ID d'une boîte de dialogue ou d'une case à cocher spécifique. La echo_sdcard_test est compatible avec la valeur de la variable SdcardName dans config.ini . Le contenu après le signe égal est la chaîne affichée sur la boîte de liste des éléments de test de l'interface du logiciel.
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-01.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-01.webp)
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-02.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-02.webp)
 
 Figure 1-11 PCBA Chinese.ini Variable PcbaTest.cpp fichier source et PcbaTest.h : ajouter des interfaces de test pour les nouveaux éléments de test.
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-03.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-03.webp)
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-04.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-04.webp)
 
 Figure 1-12 Ajouter des interfaces de test pour le nouveau fichier de code source IPSearchDlg.cpp : L'interface initTestCase ajoute le code pour sélectionner le nouvel élément de test, veuillez consulter d'autres codes de l'élément de test. Par exemple:
 
@@ -381,7 +381,7 @@ else if (strTestName.compare(m_Configs.strCpuTest) == 0)
 
 Note: La structure du scénario est définie comme suit:
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 20](/docs/rockchip-linux-pcba/assets/en-p020-figure-01.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 20](/docs/rockchip-linux-pcba/assets/en-p020-figure-01.webp)
 
 Figure 1-13 Définition détaillée de la structure de l'élément d'essai Dans le code source de ConfigDlg.cpp : Ajouter l'état sélectionné pour obtenir l'élément d'essai dans la case BOOL CConfigDlg::OnInitDialog() . Par exemple:
 
@@ -405,11 +405,11 @@ Installer Inno Setup Inno Setup est un logiciel exécutable gratuit sous les fen
 
 PCBATool_package est le répertoire où les outils de paquet sont stockés. Le programme exécutable PCBA et le fichier de configuration ini à publier après une compilation réussie, les fichiers de configuration de langue pris en charge et la bibliothèque dynamique dll de l'outil utilisée par l'outil sont stockés dans ce répertoire. Ouvrez pcbatool_setup.iss qui est le fichier de configuration de la configuration Inno Setup. Après avoir modifié les informations nécessaires de l'APP, exécutez -Run. Après avoir fonctionné correctement, il générera des fichiers d'installation emballés dans le même répertoire de sortie de niveau du répertoire PCBATool_package. Et il exécutera le processus d'installation en même temps, si vous n'avez pas besoin d'installer, cliquez sur le bouton d'annulation; si nécessaire, exécutez le processus d'installation.
 
-![Guide de développement de test PCBA Linux Rockchip — fr 21](/assets/localized/figures/en/05c951919c1442106444.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 21](/assets/localized/figures/en/05c951919c1442106444.webp)
 
 Figure 1-14 Liste du répertoire PCBATool_package
 
-![Guide de développement de test PCBA Linux Rockchip — fr 21](/docs/rockchip-linux-pcba/assets/en-p021-figure-02.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 21](/docs/rockchip-linux-pcba/assets/en-p021-figure-02.webp)
 
 Figure 1-15 Détails du compilateur de configuration d'information Modifier l'outil empaquetable
 
@@ -425,7 +425,7 @@ git clone ssh://10.10.10.29:29418/linux/rk_pcba_tool
 
 ### 2.1 Schéma de la conception des blocs {#21-design-block-diagram}
 
-![Guide de développement de test PCBA Linux Rockchip — fr 22](/docs/rockchip-linux-pcba/assets/en-p022-figure-01.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 22](/docs/rockchip-linux-pcba/assets/en-p022-figure-01.webp)
 
 Figure 2-1 Variables du diagramme de calcul des blocs de PCBA
 
@@ -435,7 +435,7 @@ Figure 2-1 Variables du diagramme de calcul des blocs de PCBA
 
 ### 2.2 Processus de conception {#22-design-process}
 
-![Guide de développement de test PCBA Linux Rockchip — fr 23](/docs/rockchip-linux-pcba/assets/en-p023-figure-01.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 23](/docs/rockchip-linux-pcba/assets/en-p023-figure-01.webp)
 
 Figure 2-2 Variables du diagramme de débit d'essai de PCBA
 
@@ -706,7 +706,7 @@ Le code de test PCBA est un programme binaire de certains éléments de test ex�
 
 Lorsqu'un appareil est en essai PCBA, le périphérique est utilisé comme serveur dans TCP, et le PC est utilisé comme client; l'interaction entre le périphérique et le PC est principalement montrée dans le code echo_pcbatest_server.c. Le processus d'interaction entre l'appareil et le PC dans echo_pcbatest_server.c est illustré par la figure suivante:
 
-![Guide de développement de test PCBA Linux Rockchip — fr 30](/docs/rockchip-linux-pcba/assets/en-p030-figure-01.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 30](/docs/rockchip-linux-pcba/assets/en-p030-figure-01.webp)
 
 Figure 3-1 Cadre du code d'essai sur le côté de l'appareil PCBA
 
@@ -739,7 +739,7 @@ Recommandations de configuration: En fonction des exigences d'essai réelles, aj
 #include "wifibt/wireless.config"
 ```
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 32](/docs/rockchip-linux-pcba/assets/en-p032-figure-01.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 32](/docs/rockchip-linux-pcba/assets/en-p032-figure-01.webp)
 
 Figure 3-2 Configuration spécifique de PCBA dans le système de fichiers racine
 
@@ -799,11 +799,11 @@ Comme pour d'autres plateformes, ajouter rockchip_ rkxxxx_ PCBA suffit.
 
 Afin de faciliter l'essai et la finition de PCBA test en clignotant firmware une seule fois et la machine peut être redémarrée pour entrer dans le système normal après le test est terminé. Le programme d'essai PCBA peut être intégré au mode de récupération pour les essais. Si vous devez mettre à jour la partition misc pour la première fois (il y a une commande spéciale pour entrer le test PCBA dans la partition misc), démarrez le test PCBA, les commandes détaillées sont indiquées dans la figure 3-7, le contenu misc.img peut être modifié par l'UE ou un autre éditeur de hexagones. Le programme de test PCBA de RK3308 EVB est compilé comme suit : Le fichier de configuration PCBA détaillé est illustré à la figure 3-3 ci-dessous. Le fichier de configuration se trouve dans le répertoire racine /buildroot/configs/rockchip/pcba_test.config.
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-01.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-01.webp)
 
 Figure 3-3 Configurations PCBA détaillées dans la récupération Note : Les éléments de cette configuration peuvent être adaptés uniquement au projet de plateforme RK3308, si c'est une autre plate-forme, certaines des configurations peuvent être ajoutées ou supprimées en fonction des besoins de la plate-forme, afin d'adapter la configuration matérielle et logicielle de la plate-forme. Configuration de récupération: (récupérer le répertoire de configuration: buildroot/configs/rockchip_rk3308_recovery_defconfig )
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-02.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-02.webp)
 
 Figure 3-4 Configuration détaillée de la récupération Comme le montre la figure ci-dessus, la configuration détaillée de PCBA est incluse dans le fichier de configuration de la récupération. Exécuter dans le répertoire racine du projet :
 
@@ -813,7 +813,7 @@ Figure 3-4 Configuration détaillée de la récupération Comme le montre la fig
 
 Le fichier exécutable après compilation est affiché ci-dessous:
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-03.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-03.webp)
 
 Figure 3-5 Résultats de compilation du code d'essai PCBA
 
@@ -842,7 +842,7 @@ asound.conf  init.d  inittab  profile.d
 
 3. Vous devez modifier buildroot/package/rockchip/pcba/Config.in et pcba.mk comme suit:
 
-![Guide du développeur de test PCBA Linux Rockchip — fr 35](/docs/rockchip-linux-pcba/assets/en-p035-figure-01.png)
+![Guide du développeur de test PCBA Linux Rockchip — fr 35](/docs/rockchip-linux-pcba/assets/en-p035-figure-01.webp)
 
 Figure 3-6 Modification de la configuration et du fichier Makefile de pcba
 
@@ -852,7 +852,7 @@ La modification supprime le lien mou du répertoire de données aux données uti
 
 5. Comme le montre la figure 3-7, le format de commande de pcba dans le misc:
 
-![Guide de développement de test PCBA Linux Rockchip — fr 36](/docs/rockchip-linux-pcba/assets/en-p036-figure-01.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 36](/docs/rockchip-linux-pcba/assets/en-p036-figure-01.webp)
 
 Figure 3-7 Format de commande pour le test PCBA en misc.img
 
@@ -869,7 +869,7 @@ Figure 3-7 Format de commande pour le test PCBA en misc.img
 
 6. Modifier echo_pcbatest_server.c. Lorsque le test est réussi, préparez-vous à redémarrer l'appareil. L'interface exit_pcba_test_mode comme indiqué ci-dessous, ajouter le jugement du mode de récupération et réinitialiser la commande d'usine (écrire la commande wipe_all en misc), prêt à redémarrer puis entrer dans le mode de récupération pour formater la partition utilisateur et entrer dans le système normal.
 
-![Guide de développement de test PCBA Linux Rockchip — fr 36](/docs/rockchip-linux-pcba/assets/en-p036-figure-02.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 36](/docs/rockchip-linux-pcba/assets/en-p036-figure-02.webp)
 
 Figure 3-9 Modification de la echo_pcbatest_server.c
 
@@ -1035,11 +1035,11 @@ Mettez RkLunch.sh dans le script d'initialisation du démarrage pour exécuter p
 
 Comme le montre la figure 5-1, l'erreur suivante -Initialize RKupdate dll échoué est déclenchée lorsque l'outil est ouvert.
 
-![Guide de développement de test PCBA Linux Rockchip — fr 41](/docs/rockchip-linux-pcba/assets/en-p041-figure-01.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 41](/docs/rockchip-linux-pcba/assets/en-p041-figure-01.webp)
 
 Figure 5-1 Ouverture de l'outil PCBA Analyse d'erreur : Cette erreur est causée par une mauvaise configuration du chemin du fichier lors de l'installation de l'outil. Solution : Comme indiqué dans la figure ci-dessous, dans le répertoire d'installation d'outils, ouvrez config.ini et modifiez le chemin LogPath et TestPath comme répertoire d'installation d'outils en cours. Par exemple, le chemin d'installation de l'outil est dans le répertoire D:\ROCKCHIP\PCBATool. Définir LogPath= D:\ROCKCHIP\PCBAToo\Log\ Définir TestPath=D:\ROCKCHIP\PCBAToo\test\
 
-![Guide de développement de test PCBA Linux Rockchip — fr 41](/docs/rockchip-linux-pcba/assets/en-p041-figure-02.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 41](/docs/rockchip-linux-pcba/assets/en-p041-figure-02.webp)
 
 Figure 5-2 fichier de configuration pcba config.ini
 
@@ -1047,7 +1047,7 @@ Figure 5-2 fichier de configuration pcba config.ini
 
 Comme le montre la figure 5-3, l'outil invite -adb à faire une défaillance en avant -après avoir ouvert l'outil :
 
-![Guide de développement de test PCBA Linux Rockchip — fr 42](/docs/rockchip-linux-pcba/assets/en-p042-figure-01.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 42](/docs/rockchip-linux-pcba/assets/en-p042-figure-01.webp)
 
 Figure 5-3 Adb Forward Fail Analysis: La raison de ce problème peut être que la BAD reconnaît plusieurs appareils, ce qui fait que l'outil ne démarre pas correctement le programme de la BAD pour démarrer le service. Solution : Ouvrez une fenêtre de commande sur PC, et cd vers le chemin d'installation de l'outil adb sur la fenêtre CMD. Exécuter la commande -devices adb pour vérifier s'il y a plusieurs périphériques connectés. S'il y a plusieurs appareils connectés au PC, débranchez d'autres appareils pour résoudre ces problèmes. Ou tuez le service de la pub et rouvrez-le. Exécuter la commande suivante en ligne de commande CMD :
 
@@ -1062,7 +1062,7 @@ Essaie encore plus tard.
 
 Si vous lancez l'outil de test PCBA sous la fenêtre 10, vous pouvez rencontrer un périphérique ADB qui n'est pas correctement connecté à l'appareil. La raison de ce problème est le programme est incompatibilité avec le système. La solution est que essayer d'ouvrir le programme de test en utilisant le mode de compatibilité win7. Cliquez-droit sur l'icône de l'outil --&gt; Propriétés --&gt; Compatibilité Tab --&gt; -Désactiver ce programme en mode compatibilité.
 
-![Guide de développement de test PCBA Linux Rockchip — fr 43](/docs/rockchip-linux-pcba/assets/en-p043-figure-01.png)
+![Guide de développement de test PCBA Linux Rockchip — fr 43](/docs/rockchip-linux-pcba/assets/en-p043-figure-01.webp)
 
 Figure 5-4 Impossible de connecter correctement l'appareil sous le système Win 10
 

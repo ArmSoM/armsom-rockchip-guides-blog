@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 LCD が画像を表示するには、コントローラーの初期化、リセットのタイミング、データとコマンドの選択ピン、およびバックライトにも依存します。 Raspberry Pi の小さな画面を移植する場合は、まずパネル制御チップの正確なモデルを見つけます。
@@ -33,7 +33,7 @@ LCD が画像を表示するには、コントローラーの初期化、リセ�
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Raspberry Pi ハードウェアとシステム構成](https://www.raspberrypi.com/documentation/computers/configuration.html)

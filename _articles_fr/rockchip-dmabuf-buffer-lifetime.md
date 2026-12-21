@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Lorsque la caméra, le RGA et l'écran fonctionnent en parallèle, le retour anticipé du tampon dans la file d'attente d'acquisition peut écraser les données qui sont encore affichées dans l'image suivante.
@@ -33,7 +33,7 @@ Si un consommateur lent n'enregistre des captures d'écran qu'occasionnellement,
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Synchronisation et partage DMA-BUF du noyau Linux](https://docs.kernel.org/driver-api/dma-buf.html)

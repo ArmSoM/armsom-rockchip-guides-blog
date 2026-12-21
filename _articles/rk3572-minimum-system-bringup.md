@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-1.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-1.webp
 ---
 
 ## Applicability
@@ -25,7 +25,7 @@ When an RK3572 first board produces no UART output, check power, the main clock,
 
 ## 1. The 24 MHz clock and load capacitors
 
-[![24 MHz crystal reference circuit](/assets/rk3572-hardware-20261119/guide-en-2-1.png)](/assets/rk3572-hardware-20261119/guide-en-2-1.png)
+[![24 MHz crystal reference circuit](/assets/rk3572-hardware-20261119/guide-en-2-1.webp)](/assets/rk3572-hardware-20261119/guide-en-2-1.webp)
 
 *24 MHz crystal reference circuit*
 
@@ -51,7 +51,7 @@ The external RTC clock specification is 32.768 kHz, ±30 ppm and 45%–55% duty 
 
 ## 3. Reset pulse width and power-settling delay differ
 
-[![RK3572 reset circuit](/assets/rk3572-hardware-20261119/guide-en-2-3.png)](/assets/rk3572-hardware-20261119/guide-en-2-3.png)
+[![RK3572 reset circuit](/assets/rk3572-hardware-20261119/guide-en-2-3.webp)](/assets/rk3572-hardware-20261119/guide-en-2-3.webp)
 
 *RK3572 reset circuit*
 
@@ -59,7 +59,7 @@ NPOR_u is on P32 and is active low. The guide specifies at least 100 cycles of t
 
 Pull RESET_L up to PMUIO0_VCC1V8; the reference debounce capacitor is 100 nF. Prefer an open-drain external watchdog output to avoid contention with the PMIC’s bidirectional RESETB. Thermal protection can act through TSADC, RST_OUT and the reset chain; do not repurpose this path as ordinary debug GPIO.
 
-[![Reset and thermal-protection paths](/assets/rk3572-hardware-20261119/guide-en-2-4.png)](/assets/rk3572-hardware-20261119/guide-en-2-4.png)
+[![Reset and thermal-protection paths](/assets/rk3572-hardware-20261119/guide-en-2-4.webp)](/assets/rk3572-hardware-20261119/guide-en-2-4.webp)
 
 *Reset and thermal-protection paths*
 
@@ -81,7 +81,7 @@ SARADC_IN0_BOOT selects the boot order; pulling it low enters USB Maskrom. The r
 | 10 | 10 kΩ | 88.7 kΩ | 3680 | EMMC → SDMMC0_m0 → USB |
 | 11 | 10 kΩ | NC | 4095 | EMMC → USB |
 
-[![Boot ADC resistor configurations](/assets/rk3572-hardware-20261119/guide-en-2-5.png)](/assets/rk3572-hardware-20261119/guide-en-2-5.png)
+[![Boot ADC resistor configurations](/assets/rk3572-hardware-20261119/guide-en-2-5.webp)](/assets/rk3572-hardware-20261119/guide-en-2-5.webp)
 
 *Boot ADC resistor configurations*
 

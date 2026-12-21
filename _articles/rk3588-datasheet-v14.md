@@ -11,7 +11,7 @@ author: "ArmSoM"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "AIM7", "Sige7", "LM7", "Rockchip", "ArmSoM"]
-image: "/assets/rk3588/block-diagram.png"
+image: "/assets/rk3588/block-diagram.webp"
 ---
 
 **RK3588 Datasheet V1.4, revised 2022-05-24, contains 34 pages** on features, package, pins, electrical conditions and thermal management. This is a reading and design guide, not a line-by-line translation. The complete original file remains available.
@@ -32,7 +32,7 @@ image: "/assets/rk3588/block-diagram.png"
 
 ## Architecture and compute
 
-![RK3588 V1.4 block diagram](/assets/rk3588/block-diagram.png)
+![RK3588 V1.4 block diagram](/assets/rk3588/block-diagram.webp)
 
 Four A76 and four A55 cores share 3MB L3; each A76 has 512KB L2 and each A55 128KB L2. Four 16-bit channels support LPDDR4/4X/5 with up to 32GB address space. The three-core NPU is rated up to 6 TOPS, with INT4/INT8/INT16, FP16, BF16 and TF32 listed. Chip formats do not guarantee every operator combination in every tool version.
 
@@ -44,11 +44,11 @@ The JPEG Decoder subsection on page 9 ends with “Embedded four encoder units�
 
 ## Package and dimensions
 
-![Marking and top view, page 17](/assets/rk3588/marking-top.png)
+![Marking and top view, page 17](/assets/rk3588/marking-top.webp)
 
-![Bottom and side views, page 18](/assets/rk3588/package-bottom-side.png)
+![Bottom and side views, page 18](/assets/rk3588/package-bottom-side.webp)
 
-![Package dimension table, page 19](/assets/rk3588/package-dimensions.png)
+![Package dimension table, page 19](/assets/rk3588/package-dimensions.webp)
 
 FCBGA1088L has a 23×23mm body, nominal 0.36mm ball diameter and 0.65mm pitch, MSL3 and SnAgCu ball material. V1.4's technical revisions include package dimensions and the diagram. Build a PCB footprint from full tolerances and official design files, not just nominal dimensions.
 

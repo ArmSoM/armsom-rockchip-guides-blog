@@ -36,7 +36,7 @@ PulseAudio (anciennement Polypaulio) est un service audio multiplateforme compat
 
 pavucontrol sélectionne les entrées/sorties et contrôle le volume et d'autres paramètres.
 
-![Figure technique originale](/assets/localized/figures/en/07fc4d38f44402b3f833.png)
+![Figure technique originale](/assets/localized/figures/en/07fc4d38f44402b3f833.webp)
 
 ## 3. Configuration PulseAudio {#3-pulseaudio-configuration}
 

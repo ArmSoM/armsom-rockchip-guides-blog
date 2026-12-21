@@ -19,7 +19,7 @@ tags:
 - LM7
 - Rockchip
 - ArmSoM
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -27,7 +27,7 @@ translation_method: machine-assisted; editorial review pending
 
 Sige7とLM7はRK3588を共有していますが、異なる開発ルートをサポートしています。 Sige7は、アプリケーションを実行するための既製のポートを備えたSBCです。 LM7はカスタムベースボード用のLGAモジュールです。 性能は異なるため、性能は異なる。
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 ## フォームファクターを最初に選択する {#choose-the-form-factor-first}
 
@@ -61,7 +61,7 @@ RK3588 は、認識、地図、タスクの計画を専用のモーションコ�
 
 ## 6. .. カスタム商用端末 {#6-custom-commercial-terminals}
 
-![ArmSoM LM7 LGAモジュール](/assets/rk3588/lm7.png)
+![ArmSoM LM7 LGAモジュール](/assets/rk3588/lm7.webp)
 
 アプリケーションが機能したら、LM7はエンクロージャ、専門ポートおよび生産テスト ポイントのまわりで設計されている基板を支えることができます。 電力シーケンシング、ルーティング、製造性、はんだ付け/作業とプログラミングを計画する。 LM7 の文書は 4V±5% モジュールの供給を規定します: Sige7 のボードレベルの電力整理を LM7 に直接転送しません。
 

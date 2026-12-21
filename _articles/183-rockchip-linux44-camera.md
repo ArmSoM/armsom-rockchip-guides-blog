@@ -1011,7 +1011,7 @@ As shown above, first stop service, set environment variables, and then manually
 
 <!-- en PDF p.24; unit 167 -->
 
-![Source technical figure · EN PDF p.24](/docs/rockchip-linux44-camera/assets/en-p024-vector-01.png)
+![Source technical figure · EN PDF p.24](/docs/rockchip-linux44-camera/assets/en-p024-vector-01.webp)
 
 ### 4.3 XML Loading Acceleration Function
 
@@ -1379,7 +1379,7 @@ The code for Mipi Dphy is located in drivers/phy/rockchip/phy-rockchip-mipi-rx.c
 
 <!-- en PDF p.31; unit 216 -->
 
-![Source technical figure · EN PDF p.31](/docs/rockchip-linux44-camera/assets/en-p031-vector-01.png)
+![Source technical figure · EN PDF p.31](/docs/rockchip-linux44-camera/assets/en-p031-vector-01.webp)
 
 Userspace Application
 

@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/5b98d5a0abc864d81397.png
+image: /assets/localized/figures/en/5b98d5a0abc864d81397.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -50,11 +50,11 @@ RK3588SはPCIe2.0/SATA3.0 PHY0およびPCIe2.0/SATA3.0/USB3.0 PHY2、それぞ�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S レール: 起動要件と未使用 PHYs · 2-46](/assets/localized/figures/en/5b98d5a0abc864d81397.png)](/assets/localized/figures/en/5b98d5a0abc864d81397.png)
+[![RK3588S レール: 起動要件と未使用 PHYs · 2-46](/assets/localized/figures/en/5b98d5a0abc864d81397.webp)](/assets/localized/figures/en/5b98d5a0abc864d81397.webp)
 
 中国語オリジナル・PDF 60・2-46
 
-[![RK3588S レール: 起動要件と未使用 PHYs · 2-47](/assets/localized/figures/en/14b57e59025cf409746c.png)](/assets/localized/figures/en/14b57e59025cf409746c.png)
+[![RK3588S レール: 起動要件と未使用 PHYs · 2-47](/assets/localized/figures/en/14b57e59025cf409746c.webp)](/assets/localized/figures/en/14b57e59025cf409746c.webp)
 
 中国語オリジナル・PDF 61・2-47
 

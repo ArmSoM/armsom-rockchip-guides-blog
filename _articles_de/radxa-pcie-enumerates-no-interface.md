@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Damit Linux eine Netzwerkschnittstelle generieren kann, muss auch der Treiber, der das Gerät unterstützt, erfolgreich gebunden und initialisiert werden. Wenn die ROCK- oder ArmSoM-Erweiterungsnetzwerkkarte nicht angezeigt wird, bewahren Sie zunächst zwei Nachweissätze für das Gerät und den Treiber auf.
@@ -41,7 +41,7 @@ journalctl -k -b
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [PCIe E Key-Schnittstelle des Radxa ROCK 5A](https://docs.radxa.com/en/rock5/rock5a/getting-started/interface-usage/pcie-e-key)

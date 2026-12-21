@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/fa2416e5c1bf8ddcd498.png
+image: /assets/localized/figures/en/fa2416e5c1bf8ddcd498.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,11 +51,11 @@ SoCでTX上で0Ωをリザーブし、PHYと1.5〜1.8kΩ MDIOプルアップでR
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588Sのイーサネット ハードウェア:GMAC、PHYおよびクロック方向・ 2-139](/assets/localized/figures/en/fa2416e5c1bf8ddcd498.png)](/assets/localized/figures/en/fa2416e5c1bf8ddcd498.png)
+[![RK3588Sのイーサネット ハードウェア:GMAC、PHYおよびクロック方向・ 2-139](/assets/localized/figures/en/fa2416e5c1bf8ddcd498.webp)](/assets/localized/figures/en/fa2416e5c1bf8ddcd498.webp)
 
 中国語オリジナル・PDF 133・2-139
 
-[![RK3588Sのイーサネット ハードウェア:GMAC、PHYおよびクロック方向・ 2-140](/assets/localized/figures/en/7dc3ee07d8e3751d65b6.png)](/assets/localized/figures/en/7dc3ee07d8e3751d65b6.png)
+[![RK3588Sのイーサネット ハードウェア:GMAC、PHYおよびクロック方向・ 2-140](/assets/localized/figures/en/7dc3ee07d8e3751d65b6.webp)](/assets/localized/figures/en/7dc3ee07d8e3751d65b6.webp)
 
 中国語オリジナル・PDF 135・2-140
 

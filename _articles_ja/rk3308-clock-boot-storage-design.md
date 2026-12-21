@@ -14,7 +14,7 @@ tags:
 - RK3308
 - ハードウェア設計
 - ArmSoM
-image: /assets/localized/figures/en/96aca57fba4eadca2baf.png
+image: /assets/localized/figures/en/96aca57fba4eadca2baf.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -42,23 +42,23 @@ RK3308ハードウェア設計ガイドV1.0(2018-09-14)に基づいて、2023 V1
 
 中国語のみのオリジナルは、このバッチでご利用いただけます。 同じソースイメージを4言語で使用し、図文を保持する。画像ラベルは翻訳されていない。 編集可能。 ページの数字は、物理的なPDFページです。
 
-[![RK3308 ブートとストレージ: クロック, FLASH_SEL と回復 · PDF 17](/assets/localized/figures/en/96aca57fba4eadca2baf.png)](/assets/localized/figures/en/96aca57fba4eadca2baf.png)
+[![RK3308 ブートとストレージ: クロック, FLASH_SEL と回復 · PDF 17](/assets/localized/figures/en/96aca57fba4eadca2baf.webp)](/assets/localized/figures/en/96aca57fba4eadca2baf.webp)
 
 PDF 17 データシート
 
-[![RK3308のブートおよび貯蔵:時計、FLASH_SELおよび回復・PDF 18](/assets/localized/figures/en/10f6bee487be0ad98bae.png)](/assets/localized/figures/en/10f6bee487be0ad98bae.png)
+[![RK3308のブートおよび貯蔵:時計、FLASH_SELおよび回復・PDF 18](/assets/localized/figures/en/10f6bee487be0ad98bae.webp)](/assets/localized/figures/en/10f6bee487be0ad98bae.webp)
 
 PDF 18 データシート
 
-[![RK3308のブートおよび貯蔵:時計、FLASH_SELおよび回復・PDF 20](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.png)](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.png)
+[![RK3308のブートおよび貯蔵:時計、FLASH_SELおよび回復・PDF 20](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.webp)](/assets/localized/figures/en/5a0b0deabb4d4b0bec0d.webp)
 
 PDF 20 データシート
 
-[![RK3308 ブートとストレージ: クロック, FLASH_SEL と回復 · PDF 49](/assets/localized/figures/en/3956c0dee2d634fd79fa.png)](/assets/localized/figures/en/3956c0dee2d634fd79fa.png)
+[![RK3308 ブートとストレージ: クロック, FLASH_SEL と回復 · PDF 49](/assets/localized/figures/en/3956c0dee2d634fd79fa.webp)](/assets/localized/figures/en/3956c0dee2d634fd79fa.webp)
 
 PDF 49 データシート
 
-[![RK3308のブートおよび貯蔵:時計、FLASH_SELおよび回復・PDF 50](/assets/localized/figures/en/8ce5d565399a957c8778.png)](/assets/localized/figures/en/8ce5d565399a957c8778.png)
+[![RK3308のブートおよび貯蔵:時計、FLASH_SELおよび回復・PDF 50](/assets/localized/figures/en/8ce5d565399a957c8778.webp)](/assets/localized/figures/en/8ce5d565399a957c8778.webp)
 
 PDF 50 データシート
 

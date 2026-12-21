@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Base de référence avec deux vidéos fixes et la même fréquence d'images cible avant de considérer le contexte de concurrence ou l'allocation de base. La valeur des paramètres de base dépend de la bibliothèque d'exécution actuelle et de la plage de prise en charge de la puce.
@@ -33,7 +33,7 @@ Enregistrez les pires performances d'un canal lorsque deux canaux sont démarré
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

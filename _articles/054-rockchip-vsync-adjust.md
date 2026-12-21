@@ -27,7 +27,7 @@ Source: Rockchip_RK3588_Developer_Guide_Vsync_Adjust_CN.pdf, V1.2.0, 11 pages. O
 
 A frame is normally sent to the screen using the scan timing illustrated below:
 
-![Scan timing and active display area](/docs/rockchip-vsync-adjust/assets/cn-p4-1.png)
+![Scan timing and active display area](/docs/rockchip-vsync-adjust/assets/cn-p4-1.webp)
 
 *Scan timing and active display area*
 
@@ -63,7 +63,7 @@ The following discussion of Vsync-period adjustment covers only VFP, HFP and dcl
 
 The RK3588 display paths are shown below:
 
-![RK3588 display paths and optional DSC](/docs/rockchip-vsync-adjust/assets/cn-p5-1.png)
+![RK3588 display paths and optional DSC](/docs/rockchip-vsync-adjust/assets/cn-p5-1.webp)
 
 *RK3588 display paths and optional DSC*
 
@@ -79,7 +79,7 @@ Changing the Vsync period through dclk rate has these restrictions:
 
 2\. VP0 can switch between dclk0 and dclk1; VP2 can switch between dclk2 and dclk1.
 
-![dclk source switching for VP0/VP2](/docs/rockchip-vsync-adjust/assets/cn-p5-2.png)
+![dclk source switching for VP0/VP2](/docs/rockchip-vsync-adjust/assets/cn-p5-2.webp)
 
 *dclk source switching for VP0/VP2*
 
@@ -150,7 +150,7 @@ In Manual mode, when the Vsync interrupt arrives, change the VFP registers of VO
 
 To obtain a larger VFP, it is possible to change only the VFP registers of VOP and DSC (if DSC compression is used). However, leaving DSI VFP unchanged affects packet transmission during VFP, as shown below:
 
-![Source waveform: missing synchronization packets when DSI VFP is unchanged](/docs/rockchip-vsync-adjust/assets/cn-p7-1.png)
+![Source waveform: missing synchronization packets when DSI VFP is unchanged](/docs/rockchip-vsync-adjust/assets/cn-p7-1.webp)
 
 *Source waveform: missing synchronization packets when DSI VFP is unchanged*
 
@@ -166,13 +166,13 @@ DSC timing registers take effect immediately, unlike VOP's frame-boundary mechan
 
 The following abnormal MIPI DPHY waveform shows a DSC error with no data transmitted:
 
-![No MIPI DPHY data transmission after a DSC error](/docs/rockchip-vsync-adjust/assets/cn-p8-1.png)
+![No MIPI DPHY data transmission after a DSC error](/docs/rockchip-vsync-adjust/assets/cn-p8-1.webp)
 
 *No MIPI DPHY data transmission after a DSC error*
 
 In Manual mode, RK3588 DSI currently does not support changing Vsync through HFP. The source's local DSC-mode test produced the display anomaly shown below; this is not an ArmSoM test.
 
-![Source photograph of a display anomaly after HFP adjustment in DSC mode](/docs/rockchip-vsync-adjust/assets/cn-p8-2.png)
+![Source photograph of a display anomaly after HFP adjustment in DSC mode](/docs/rockchip-vsync-adjust/assets/cn-p8-2.webp)
 
 *Source photograph of a display anomaly after HFP adjustment in DSC mode*
 
@@ -186,7 +186,7 @@ Auto-Calculation mode supports Vsync-period adjustment through dclk rate whether
 
 The two 120/60fps timing sets A/B in the red rectangle below illustrate frame-rate switching:
 
-![Two 120/60fps timing sets; red rectangle: 10 bit 3.75x A/B](/assets/localized/figures/en/e0cbcf9e1830503be9a4.png)
+![Two 120/60fps timing sets; red rectangle: 10 bit 3.75x A/B](/assets/localized/figures/en/e0cbcf9e1830503be9a4.webp)
 
 *Two 120/60fps timing sets; red rectangle: 10 bit 3.75x A/B*
 
@@ -209,19 +209,19 @@ The two 120/60fps timing sets A/B in the red rectangle below illustrate frame-ra
 
 In the figure below, the red signal represents HSYNC information decoded inside the panel IC. A dclk-based frame-rate change takes effect at a frame boundary. At the transition, after counting 26 VFP lines from the preceding frame, the panel expects VSYNC, followed by 140+2 lines of VBP+VSA before DATA. The panel IC uses the average width of the first 4 lines after VSYNC and the transition time to determine the frame-rate switch.
 
-![Source 60→120fps waveform. Green labels identify internal HSYNC, one toggle per hsync, 26 lines of the preceding frame, 142 lines before DATA, and mean line width over four lines.](/docs/rockchip-vsync-adjust/assets/cn-p9-2.png)
+![Source 60→120fps waveform. Green labels identify internal HSYNC, one toggle per hsync, 26 lines of the preceding frame, 142 lines before DATA, and mean line width over four lines.](/docs/rockchip-vsync-adjust/assets/cn-p9-2.webp)
 
 *Source 60→120fps waveform. Green labels identify internal HSYNC, one toggle per hsync, 26 lines of the preceding frame, 142 lines before DATA, and mean line width over four lines.*
 
 #### 5.3.2 From 120fps to 60fps
 
-![120→60fps: actual external-frequency switch and the switch detected by the internal IC](/docs/rockchip-vsync-adjust/assets/cn-p10-1.png)
+![120→60fps: actual external-frequency switch and the switch detected by the internal IC](/docs/rockchip-vsync-adjust/assets/cn-p10-1.webp)
 
 *120→60fps: actual external-frequency switch and the switch detected by the internal IC*
 
 #### 5.3.3 From 60fps to 120fps
 
-![60→120fps: actual external-frequency switch and the switch detected by the internal IC](/docs/rockchip-vsync-adjust/assets/cn-p10-2.png)
+![60→120fps: actual external-frequency switch and the switch detected by the internal IC](/docs/rockchip-vsync-adjust/assets/cn-p10-2.webp)
 
 *60→120fps: actual external-frequency switch and the switch detected by the internal IC*
 
@@ -235,7 +235,7 @@ MSA packets contain timing information used by the Sink to reconstruct video-str
 
 the Source needs this feature, the source text refers to MSA_TIMING_PAR_IGNORE_EN in DOWNSPREAD_CTRL (DPCD address 00107h, bit7); the Sink ignores the MSA parameters shown below. The original sentence omits the exact write operation/value; it is not supplied by inference here.
 
-![Original table of MSA timing parameters that may be ignored](/docs/rockchip-vsync-adjust/assets/cn-p11-1.png)
+![Original table of MSA timing parameters that may be ignored](/docs/rockchip-vsync-adjust/assets/cn-p11-1.webp)
 
 *Original table of MSA timing parameters that may be ignored*
 
@@ -247,7 +247,7 @@ the Source needs this feature, the source text refers to MSA_TIMING_PAR_IGNORE_E
 
 EDID defines the Display Range Limit Descriptor to describe VRR support, as shown below:
 
-![Original Display Range Limits descriptor excerpt; later bytes are not fully visible at the bottom of the source image](/docs/rockchip-vsync-adjust/assets/cn-p11-2.png)
+![Original Display Range Limits descriptor excerpt; later bytes are not fully visible at the bottom of the source image](/docs/rockchip-vsync-adjust/assets/cn-p11-2.webp)
 
 *Original Display Range Limits descriptor excerpt; later bytes are not fully visible at the bottom of the source image*
 

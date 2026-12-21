@@ -941,7 +941,7 @@ Lorsque le périphérique redémarre, les registres du GRF ne peuvent pas se ré
 
 <!-- en PDF p.19 -->
 
-![Figure PDF originale en anglais — p.19](/docs/rockchip-linux-pwm/assets/en-p019-figure-01.png)
+![Figure PDF originale en anglais — p.19](/docs/rockchip-linux-pwm/assets/en-p019-figure-01.webp)
 
 Étiquettes schématiques et nettes lisibles (le blanc signifie qu'aucune étiquette nette dans la figure) :
 

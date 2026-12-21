@@ -178,7 +178,7 @@ Support programmable negative volume gain and positive volume gain
 
 <!-- source-page: 6; block: en-0038 -->
 
-![Source technical illustration: 2.2 ACodec Block Diagram (p. 6)](/docs/rockchip-rv-acodec/assets/en-p006-fig01.png)
+![Source technical illustration: 2.2 ACodec Block Diagram (p. 6)](/docs/rockchip-rv-acodec/assets/en-p006-fig01.webp)
 
 <!-- source-page: 6; block: en-0039 -->
 
@@ -190,7 +190,7 @@ From the block diagram, it can be found that both RV1106 and RV1103 support 2 AD
 
 <!-- source-page: 7; block: en-0041 -->
 
-![Source technical illustration: 2.2 ACodec Block Diagram (p. 7)](/docs/rockchip-rv-acodec/assets/en-p007-fig01.png)
+![Source technical illustration: 2.2 ACodec Block Diagram (p. 7)](/docs/rockchip-rv-acodec/assets/en-p007-fig01.webp)
 
 <!-- source-page: 7; block: en-0042 -->
 
@@ -206,7 +206,7 @@ The RV1126B/RV1126BP supports two low-power, high-performance ADCs by default, a
 
 <!-- source-page: 8; block: en-0045 -->
 
-![Source technical illustration: 2.2 ACodec Block Diagram (p. 8)](/docs/rockchip-rv-acodec/assets/en-p008-fig01.png)
+![Source technical illustration: 2.2 ACodec Block Diagram (p. 8)](/docs/rockchip-rv-acodec/assets/en-p008-fig01.webp)
 
 <!-- source-page: 8; block: en-0046 -->
 
@@ -801,7 +801,7 @@ RV1106B/RV1103B 2-channel capture example, the left channel is MIC, and the righ
 
 <!-- source-page: 16; block: en-0150 -->
 
-![Source technical illustration: 3.4 RV1106B/RV1103B ACodec User Level Configuration (p. 16)](/docs/rockchip-rv-acodec/assets/en-p016-fig01.png)
+![Source technical illustration: 3.4 RV1106B/RV1103B ACodec User Level Configuration (p. 16)](/docs/rockchip-rv-acodec/assets/en-p016-fig01.webp)
 
 <!-- source-page: 16; block: en-0151 -->
 
@@ -1063,7 +1063,7 @@ The expected arrangement of MIC0/MIC1/Loopback0 data is as follows. The followin
 
 <!-- source-page: 21; block: en-0173 -->
 
-![Source technical illustration: 3.5 RV1126B/RV1126BP ACodec User-Level Configuration (p. 21)](/docs/rockchip-rv-acodec/assets/en-p021-fig01.png)
+![Source technical illustration: 3.5 RV1126B/RV1126BP ACodec User-Level Configuration (p. 21)](/docs/rockchip-rv-acodec/assets/en-p021-fig01.webp)
 
 <!-- source-page: 22; block: en-0174 -->
 

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Logs, database transactions, temporary files, and upload caches can all be primary write sources. First, sample the target board according to typical shifts, and then compare it with the endurance information of the specific memory device.
@@ -33,7 +33,7 @@ Preserve startup exceptions, key configuration changes and the latest fault cont
 
 ## Board documentation and references
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · hardware and interface manual](https://docs.armsom.org/armsom-cm5) · [CM5 · product page](https://www.armsom.org/cm5)
 - [ArmSoM CM5 Carrier-Board Design: From Raspberry Pi Prototype to Product](https://blog.armsom.org/articles/019-cm5-carrier-production/)

@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/ddrbin-config-6.png
+image: /assets/rk3572-hardware-20261119/ddrbin-config-6.webp
 ---
 
 ## 适用范围
@@ -55,7 +55,7 @@ DDRBIN 配置不是把同一组参数复制给所有内存。RK3572 的 DDR 模�
 
 依次确认平台为 rk3572、配置文件属于实际 PCB 模板、DRAM 类型为本次目标类型、ADC Config 与硬件电阻一致。工具输出的位置和命名规则以该版本工具说明为准；核对返回信息和修改后的文件，再交给对应 SDK 打包流程使用。对没有 ADC 配置表的平台，原说明要求省略 DRAM 类型和 ADC 参数，不能照搬 RK3572 示例到所有平台。
 
-[![DDRBIN 配置工具与配置项](/assets/rk3572-hardware-20261119/ddrbin-config-5.png)](/assets/rk3572-hardware-20261119/ddrbin-config-5.png)
+[![DDRBIN 配置工具与配置项](/assets/rk3572-hardware-20261119/ddrbin-config-5.webp)](/assets/rk3572-hardware-20261119/ddrbin-config-5.webp)
 
 *DDRBIN 配置工具与配置项*
 
@@ -63,7 +63,7 @@ DDRBIN 配置不是把同一组参数复制给所有内存。RK3572 的 DDR 模�
 
 原文使用 `rk_ddrBin_tool_windows`。选择平台后，设置 DramType（示例为 LPDDR4）和 ADC Config（示例为 2），导入目标 DDRBIN，再按模板逐项填写参数。Linux 配置文件中的项目不能只靠截图猜测对应关系；最终以工具同版本说明、模板和输出检查为准。不要把截图中的示例容量或 timing 参数直接用于不同颗粒。
 
-[![Windows DDR 参数配置界面](/assets/rk3572-hardware-20261119/ddrbin-config-6.png)](/assets/rk3572-hardware-20261119/ddrbin-config-6.png)
+[![Windows DDR 参数配置界面](/assets/rk3572-hardware-20261119/ddrbin-config-6.webp)](/assets/rk3572-hardware-20261119/ddrbin-config-6.webp)
 
 *Windows DDR 参数配置界面*
 

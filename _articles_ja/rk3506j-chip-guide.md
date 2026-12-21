@@ -18,13 +18,13 @@ tags:
 - Forge1
 - Rockchip
 - ArmSoM
-image: /assets/rk3506/rk3506j.png
+image: /assets/rk3506/rk3506j.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![オリジナルイラスト — RK3506J](/assets/rk3506/rk3506j.png)
+![オリジナルイラスト — RK3506J](/assets/rk3506/rk3506j.webp)
 
 RK3506Jは、ディスプレイ、機器の通信および制御ソフトウェアをコンパクトな組み込み端末に持ち込むことができます。 ArmSoM CM1は、カスタム製品用のモジュールルートを提供しています。Forge1は、ディスプレイ、プロトコル、アプリケーションを評価するための完全な開発ボードを提供します。 CPU の頻度だけよりデータの流れそしてインターフェイス条件を始めて下さい。
 

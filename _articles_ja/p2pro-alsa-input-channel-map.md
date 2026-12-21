@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "interfaces"
 products: ["P2pro"]
 tags: ["P2 Pro", "RK3308B-S", "ALSA", "音声"]
-image: "/assets/rk3308bs/p2pro-layout.png"
-social_image: "/assets/rk3308bs/p2pro-layout.png"
+image: "/assets/rk3308bs/p2pro-layout.webp"
+social_image: "/assets/rk3308bs/p2pro-layout.webp"
 social_image_alt: "ArmSoM P2 Pro の基板とコネクターの配置"
 ---
 
 ビームフォーミングや到来方向推定を始める前に、録音した WAV の各チャンネルがどのマイクに対応するか確認します。順番を取り違えても全チャンネルのメーターは振れます。P2 Pro では基板リビジョン、コネクターのピン配置、ハーネスを結果と一緒に記録します。音声ヘッダーにマイク入力があり、実際のアレイ構成は接続によって決まります。 [P2 Pro のオーディオ端子](https://docs.armsom.org/armsom-p2pro)
 
 
-![ArmSoM P2 Pro の基板とコネクターの配置](/assets/rk3308bs/p2pro-layout.png)
+![ArmSoM P2 Pro の基板とコネクターの配置](/assets/rk3308bs/p2pro-layout.webp)
 
 ## 録音デバイスの対応形式を調べる
 

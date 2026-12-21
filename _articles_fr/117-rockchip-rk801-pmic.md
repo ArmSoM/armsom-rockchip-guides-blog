@@ -68,7 +68,7 @@ Du point de vue de l'utilisateur, les fonctions de RK801 peuvent être divisées
 
 <!-- en PDF p.6 -->
 
-![Figure originale anglaise — p.6](/docs/rockchip-rk801-pmic/assets/en-p006-figure-01.png)
+![Figure originale anglaise — p.6](/docs/rockchip-rk801-pmic/assets/en-p006-figure-01.webp)
 
 * Figure originale anglaise — p.6*
 
@@ -78,13 +78,13 @@ Dans la description suivante, les épingles PWRCTRL et INT doivent faire l'objet
 
 <!-- en PDF p.7 -->
 
-![Chiffre original en anglais — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-01.png)
+![Chiffre original en anglais — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-01.webp)
 
 * Figure originale anglaise — p.7*
 
 <!-- en PDF p.7 -->
 
-![Chiffre original en anglais — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-02.png)
+![Chiffre original en anglais — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-02.webp)
 
 * Figure originale anglaise — p.7*
 
@@ -284,7 +284,7 @@ La configuration DTS comprend: montage I2C, corps principal, régulateur et autr
 
 <!-- en PDF p.11 -->
 
-![Chiffre original en anglais — p.11](/docs/rockchip-rk801-pmic/assets/en-p011-figure-01.png)
+![Chiffre original en anglais — p.11](/docs/rockchip-rk801-pmic/assets/en-p011-figure-01.webp)
 
 * Chiffre original en anglais — p.11*
 

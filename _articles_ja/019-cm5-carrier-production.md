@@ -95,7 +95,7 @@ CM5 の演算機能とメモリーを活用すれば、独自のインターフ�
 
 ## ソースの図 {#source-illustration}
 
-[![ソースイラスト — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
+[![ソースイラスト — rk3576](/assets/hardware-design-series/rk3576-en.webp)](/assets/hardware-design-series/rk3576-en.webp)
 
 英語の原資料に掲載された図です。リファレンス設計を示すもので、ArmSoM ボードの回路図ではありません。
 

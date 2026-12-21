@@ -44,7 +44,7 @@ TTY bezeichnet hier eine lokale Textkonsole, in der Sie nach der Anmeldung Linux
 
 Lokale Befehle benötigen keinen Desktop. Umgekehrt stellt eine TTY nicht automatisch Browser oder grafische Fenster bereit. Für eine Kamera-Vorschau mit Fenstern wählen Sie ein Image mit der benötigten grafischen Umgebung.
 
-[![Lokales Debian-12-Terminal mit ArmSoM-Systeminformationen aus der Aufnahme](/assets/armsom-server-hdmi-tty-console/demo-still.png)](/assets/armsom-server-hdmi-tty-console/demo-still.png)
+[![Lokales Debian-12-Terminal mit ArmSoM-Systeminformationen aus der Aufnahme](/assets/armsom-server-hdmi-tty-console/demo-still.webp)](/assets/armsom-server-hdmi-tty-console/demo-still.webp)
 
 *Lokale Debian-12-Konsole aus der Originalaufnahme. Kernel, Konto und Statuswerte gehören zu dieser Demonstration und gelten nicht pauschal für alle Platinen oder Images.*
 

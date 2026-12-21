@@ -16,13 +16,13 @@ tags:
 - datasheet
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-block.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-block.webp
 last_modified_at: '2026-11-19'
 ---
 
 Updated against RK730 Datasheet V1.2. Parameters are vendor specifications, not ArmSoM hardware measurements. Match silicon revision, board connections, SDK/BSP and driver. All figures come from the supplied English original.
 
-[![RK730 clocks and audio paths: PLL, I2S, sidetone and I2C](/assets/rk3572-hardware-20261119/rk730-v12-block.png)](/assets/rk3572-hardware-20261119/rk730-v12-block.png)
+[![RK730 clocks and audio paths: PLL, I2S, sidetone and I2C](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)](/assets/rk3572-hardware-20261119/rk730-v12-block.webp)
 
 *RK730 clocks and audio paths: PLL, I2S, sidetone and I2C*
 
@@ -84,7 +84,7 @@ V1.2 Table 4-2 explicitly assigns the 24 MHz input for `1001–1011` to **MCLK**
 
 ## Sidetone signal path
 
-[![Digital mixing of ADC and I2S](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.png)](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.png)
+[![Digital mixing of ADC and I2S](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.webp)](/assets/rk3572-hardware-20261119/rk730-v12-sidetone.webp)
 
 *Digital mixing of ADC and I2S*
 
@@ -99,7 +99,7 @@ Addresses use 7-bit notation with the R/W bit separate. CE selects the bus slave
 
 
 
-[![I2C data-transfer timing](/assets/rk3572-hardware-20261119/rk730-v12-i2c.png)](/assets/rk3572-hardware-20261119/rk730-v12-i2c.png)
+[![I2C data-transfer timing](/assets/rk3572-hardware-20261119/rk730-v12-i2c.webp)](/assets/rk3572-hardware-20261119/rk730-v12-i2c.webp)
 
 *I2C data-transfer timing*
 
@@ -107,27 +107,27 @@ Addresses use 7-bit notation with the R/W bit separate. CE selects the bus slave
 
 V1.2 adds an SPI slave-controller description: low SPI_CSn selects the interface, the host generates SPI_CLK, and SPI_DIN is sampled on the rising edge. A write contains three 8-bit words: the 7-bit chip address plus R/W bit, register address and register data. No complete SPI mux mapping to the 28-pin table is provided, so interface names alone must not be used to infer wiring. Confirm the actual device and reference circuit first. Audio formats are I2S, left justified, right justified and DSP/PCM, with PCM A/B timing. Use the diagrams to check frame edges, first-bit delay relative to LRCLK and valid data width.
 
-[![SPI](/assets/rk3572-hardware-20261119/rk730-v12-spi.png)](/assets/rk3572-hardware-20261119/rk730-v12-spi.png)
+[![SPI](/assets/rk3572-hardware-20261119/rk730-v12-spi.webp)](/assets/rk3572-hardware-20261119/rk730-v12-spi.webp)
 
 *SPI*
 
-[![I2S](/assets/rk3572-hardware-20261119/rk730-v12-i2s.png)](/assets/rk3572-hardware-20261119/rk730-v12-i2s.png)
+[![I2S](/assets/rk3572-hardware-20261119/rk730-v12-i2s.webp)](/assets/rk3572-hardware-20261119/rk730-v12-i2s.webp)
 
 *I2S*
 
-[![Left justified](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.png)](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.png)
+[![Left justified](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.webp)](/assets/rk3572-hardware-20261119/rk730-v12-left-justified.webp)
 
 *Left justified*
 
-[![Right justified](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.png)](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.png)
+[![Right justified](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.webp)](/assets/rk3572-hardware-20261119/rk730-v12-right-justified.webp)
 
 *Right justified*
 
-[![DSP/PCM A](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.png)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.png)
+[![DSP/PCM A](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.webp)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-a.webp)
 
 *DSP/PCM A*
 
-[![DSP/PCM B](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.png)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.png)
+[![DSP/PCM B](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.webp)](/assets/rk3572-hardware-20261119/rk730-v12-pcm-b.webp)
 
 *DSP/PCM B*
 

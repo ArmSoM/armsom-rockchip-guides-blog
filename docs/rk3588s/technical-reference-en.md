@@ -617,7 +617,7 @@ configurable
 ### 1.3 Block Diagram
 
 
-![Original technical figure, PDF page 16](/assets/rk3588s/block-diagram.png)
+![Original technical figure, PDF page 16](/assets/rk3588s/block-diagram.webp)
 
 
 ## PDF page 17
@@ -627,7 +627,7 @@ configurable
 #### 2.1 Order Information and 2.2 Top Marking
 
 
-![Original technical figure, PDF page 17](/assets/rk3588s/top-marking.png)
+![Original technical figure, PDF page 17](/assets/rk3588s/top-marking.webp)
 
 
 | Orderable Device | RoHS status | Package | Package Q’ty | Device Feature |
@@ -642,13 +642,13 @@ configurable
 #### 2.3 Package Dimension
 
 
-![Original technical figure, PDF page 18](/assets/rk3588s/package-top-bottom.png)
+![Original technical figure, PDF page 18](/assets/rk3588s/package-top-bottom.webp)
 
 
 ## PDF page 19
 
 
-![Original technical figure, PDF page 19](/assets/rk3588s/package-side-dimensions.png)
+![Original technical figure, PDF page 19](/assets/rk3588s/package-side-dimensions.webp)
 
 
 ## PDF page 20

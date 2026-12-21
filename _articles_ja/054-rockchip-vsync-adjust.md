@@ -36,7 +36,7 @@ translation_method: machine-assisted; editorial review pending
 
 フレームは通常、以下に示すスキャン タイミングを使用して画面に送信されます。
 
-![スキャンのタイミングおよび活動的な表示区域](/docs/rockchip-vsync-adjust/assets/cn-p4-1.png)
+![スキャンのタイミングおよび活動的な表示区域](/docs/rockchip-vsync-adjust/assets/cn-p4-1.webp)
 
 *スキャンタイミングとアクティブな表示領域*
 
@@ -72,7 +72,7 @@ Vsync 周期調整に関する以下の説明では、VFP、HFP、および dclk
 
 RK3588表示パスは以下の通りです。
 
-![RK3588の表示道および任意DSC](/docs/rockchip-vsync-adjust/assets/cn-p5-1.png)
+![RK3588の表示道および任意DSC](/docs/rockchip-vsync-adjust/assets/cn-p5-1.webp)
 
 *RK3588の表示道および任意DSC*
 
@@ -88,7 +88,7 @@ dclk レートによる Vsync 期間の変更には、次の制限がありま�
 
 2\. VP0はdclk0とdclk1の間で切り替えることができます。 VP2はdclk2とdclk1の間で切り替えることができます。
 
-![VP0/VP2のためのdclkの源の転換](/docs/rockchip-vsync-adjust/assets/cn-p5-2.png)
+![VP0/VP2のためのdclkの源の転換](/docs/rockchip-vsync-adjust/assets/cn-p5-2.webp)
 
 ※VP0/VP2*用dclkソース切り替え
 
@@ -159,7 +159,7 @@ DSI は、VFP を調整することで Vsync 周期を変更できます。
 
 より大きな VFP を取得するには、VOP と DSC (DSC 圧縮が使用されている場合) の VFP レジスタのみを変更できます。ただし、DSI VFP を変更しないままにすると、次に示すように、VFP 中のパケット送信に影響します。
 
-![ソース波形: DSI VFPが変更されていないときに同期パケットを欠落させる](/docs/rockchip-vsync-adjust/assets/cn-p7-1.png)
+![ソース波形: DSI VFPが変更されていないときに同期パケットを欠落させる](/docs/rockchip-vsync-adjust/assets/cn-p7-1.webp)
 
 *ソース波形: DSI VFP が変更されていない場合に同期パケットが失われる*
 
@@ -175,13 +175,13 @@ DSC タイミング レジスタは、VOP のフレーム境界メカニズム�
 
 次の異常な MIPI DPHY 波形は、データが送信されていない DSC エラーを示しています。
 
-![DSC エラー後の MIPI DPHY データ伝送なし](/docs/rockchip-vsync-adjust/assets/cn-p8-1.png)
+![DSC エラー後の MIPI DPHY データ伝送なし](/docs/rockchip-vsync-adjust/assets/cn-p8-1.webp)
 
 *DSC エラー後に MIPI DPHY データ送信が行われない*
 
 マニュアルモードでは、RK3588 DSIは現在、HFPを介してVsyncを変更することはできません。 ソースのローカルDSCモードテストは、以下に示すディスプレイ異常を生成しました。 これはArmSoMテストではありません。
 
-![DSCモードのHFP調整後のディスプレイ異常のソース写真](/docs/rockchip-vsync-adjust/assets/cn-p8-2.png)
+![DSCモードのHFP調整後のディスプレイ異常のソース写真](/docs/rockchip-vsync-adjust/assets/cn-p8-2.webp)
 
 *DSC モードでの HFP 調整後の表示異常のソース写真*
 
@@ -195,7 +195,7 @@ DSC を使用しない自動計算モードでは、VOP HFP のみを変更す�
 
 以下の赤い四角形の 2 つの 120/60fps タイミング セット A/B は、フレーム レートの切り替えを示しています。
 
-![2つの120/60fpsのタイミング セット;赤い長方形:10ビット3.75x A/B](/assets/localized/figures/en/e0cbcf9e1830503be9a4.png)
+![2つの120/60fpsのタイミング セット;赤い長方形:10ビット3.75x A/B](/assets/localized/figures/en/e0cbcf9e1830503be9a4.webp)
 
 * 2 つの 120/60fps タイミング セット;赤い長方形: 10 ビット 3.75x A/B*
 
@@ -218,19 +218,19 @@ DSC を使用しない自動計算モードでは、VOP HFP のみを変更す�
 
 下図の赤い信号は、パネル IC 内でデコードされた HSYNC 情報を表します。 dclk ベースのフレーム レートの変更は、フレーム境界で有効になります。遷移時、前のフレームから 26 VFP ラインをカウントした後、パネルは VSYNC を予期し、その後 DATA の前に 140+2 ラインの VBP+VSA が続きます。パネル IC は、VSYNC 後の最初の 4 ラインの平均幅と遷移時間を使用して、フレーム レートの切り替えを決定します。
 
-![ソース60→120fpsの波形。緑色ラベルは内部HSYNC、hsyncごとの1つ、前フレームの26行、データの前に142行、および4行にわたる線幅を意味します。](/docs/rockchip-vsync-adjust/assets/cn-p9-2.png)
+![ソース60→120fpsの波形。緑色ラベルは内部HSYNC、hsyncごとの1つ、前フレームの26行、データの前に142行、および4行にわたる線幅を意味します。](/docs/rockchip-vsync-adjust/assets/cn-p9-2.webp)
 
 ※ソース60→120fps波形。緑色のラベルは、内部 HSYNC、Hsync ごとに 1 つのトグル、前のフレームの 26 ライン、DATA の前の 142 ライン、および 4 ラインにわたる平均ライン幅を識別します。*
 
 #### 5.3.2 120fps から 60fps へ {#532-from-120fps-to-60fps}
 
-![120→60fps: 実際の外部周波数スイッチおよび内部ICによって検出されるスイッチ](/docs/rockchip-vsync-adjust/assets/cn-p10-1.png)
+![120→60fps: 実際の外部周波数スイッチおよび内部ICによって検出されるスイッチ](/docs/rockchip-vsync-adjust/assets/cn-p10-1.webp)
 
 *120→60fps: 実際の外部周波数スイッチと内部 IC によって検出されたスイッチ*
 
 #### 5.3.3 60fps から 120fps へ {#533-from-60fps-to-120fps}
 
-![60→120fps: 実際の外部周波数スイッチと内部ICによって検出されたスイッチ](/docs/rockchip-vsync-adjust/assets/cn-p10-2.png)
+![60→120fps: 実際の外部周波数スイッチと内部ICによって検出されたスイッチ](/docs/rockchip-vsync-adjust/assets/cn-p10-2.webp)
 
 *60→120fps:実際の外部周波数スイッチと内部ICによって検出されたスイッチ*
 
@@ -244,7 +244,7 @@ MSAパケットは、Sink が動画ストリームのタイミングを再構築
 
 ソースは、この機能を必要とします, ソーステキストは、DOWNSPREAD_CTRLのMSA_TIMING_PAR_IGNORE_ENを参照します (DPCDアドレス00107h, bit7); Sinkは、以下に示すMSAパラメータを無視します. 元の文は、正確な書き込み操作/値を省略します; これは、ここでは、推論によって供給されていません.
 
-![無視される可能性のあるMSAタイミングパラメータの元のテーブル](/docs/rockchip-vsync-adjust/assets/cn-p11-1.png)
+![無視される可能性のあるMSAタイミングパラメータの元のテーブル](/docs/rockchip-vsync-adjust/assets/cn-p11-1.webp)
 
 *無視できる MSA タイミング パラメータの元の表*
 
@@ -256,7 +256,7 @@ MSAパケットは、Sink が動画ストリームのタイミングを再構築
 
 EDID は、次に示すように、VRR サポートを記述する表示範囲制限記述子を定義します。
 
-![元の表示範囲は記述子のexcerptを限ります;後バイトは源イメージの底で十分に見られません](/docs/rockchip-vsync-adjust/assets/cn-p11-2.png)
+![元の表示範囲は記述子のexcerptを限ります;後バイトは源イメージの底で十分に見られません](/docs/rockchip-vsync-adjust/assets/cn-p11-2.webp)
 
 *オリジナルの表示範囲制限記述子の抜粋。後のバイトはソース画像の下部に完全には表示されません*
 

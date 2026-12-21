@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Считывание выровненных видеобуферов Rockchip как одного непрерывного плотного изображения может привести к смещению правой стороны или сдвигу цветовой плоскости. Сначала получите макет из интерфейса производственного буфера, а не просто извлекайте его из размера экрана.
@@ -43,7 +43,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Rockchip MPP и примеры кодеков](https://github.com/rockchip-linux/mpp)

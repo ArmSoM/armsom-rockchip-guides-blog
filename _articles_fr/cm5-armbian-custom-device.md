@@ -17,13 +17,13 @@ tags:
 - Rockchip
 - Debian
 - Ubuntu
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![CM5 avec Armbian : du prototype de module de calcul à un appareil Linux personnalisé](/assets/rk3576/cm5.png)
+![CM5 avec Armbian : du prototype de module de calcul à un appareil Linux personnalisé](/assets/rk3576/cm5.webp)
 
 *Image officielle du produit ArmSoM; les capacités illustrées de puce n'établissent pas un support complet d'accélération dans une image Armbian.*
 

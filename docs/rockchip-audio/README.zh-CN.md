@@ -495,7 +495,7 @@ RK 平台支持数字 CODEC 接口,可对接支持该协议的模拟 CODEC,比�
 
 <!-- source-page: 18; block: zh-0089 -->
 
-![原文技术配图: 1.2.6 VAD (p. 18)](assets/zh-p018-fig01.png)
+![原文技术配图: 1.2.6 VAD (p. 18)](assets/en-p020-fig01.webp)
 
 <!-- source-page: 19; block: zh-0090 -->
 
@@ -535,7 +535,7 @@ RK 平台支持任意 DAI 的组合使用,重组 DAI 生成 Combo DAI,如图 1-2
 
 <!-- source-page: 19; block: zh-0099 -->
 
-![原文技术配图: 1.3 Combo DAI (p. 19)](assets/zh-p019-fig01.png)
+![原文技术配图: 1.3 Combo DAI (p. 19)](assets/en-p021-fig01.webp)
 
 <!-- source-page: 19; block: zh-0100 -->
 
@@ -559,7 +559,7 @@ RK 平台支持任意 DAI 的组合使用,重组 DAI 生成 Combo DAI,如图 1-2
 
 <!-- source-page: 20; block: zh-0105 -->
 
-![原文技术配图: 2.1 声卡基本构成 (p. 20)](assets/zh-p020-fig01.png)
+![原文技术配图: 2.1 声卡基本构成 (p. 20)](assets/en-p022-fig01.webp)
 
 <!-- source-page: 20; block: zh-0106 -->
 
@@ -659,7 +659,7 @@ SAI支持灵活的协议时序,如图所示:
 
 <!-- source-page: 22; block: zh-0122 -->
 
-![原文技术配图: 2.3.1.1 协议格式设置 (p. 22)](assets/zh-p022-vector01.png)
+![原文技术配图: 2.3.1.1 协议格式设置 (p. 22)](assets/en-p023-vector04.webp)
 
 <!-- source-page: 22; block: zh-0123 -->
 
@@ -671,7 +671,7 @@ SAI支持灵活的协议时序,如图所示:
 
 <!-- source-page: 22; block: zh-0125 -->
 
-![原文技术配图: 2.3.1.1 协议格式设置 (p. 22)](assets/zh-p022-vector02.png)
+![原文技术配图: 2.3.1.1 协议格式设置 (p. 22)](assets/en-p024-vector01.webp)
 
 <!-- source-page: 22; block: zh-0126 -->
 
@@ -687,7 +687,7 @@ SAI支持灵活的协议时序,如图所示:
 
 <!-- source-page: 22; block: zh-0129 -->
 
-![原文技术配图: 2.3.1.1.1 AUDIO_FMT_I2S (p. 22)](assets/zh-p022-vector03.png)
+![原文技术配图: 2.3.1.1.1 AUDIO_FMT_I2S (p. 22)](assets/en-p024-vector02.webp)
 
 <!-- source-page: 23; block: zh-0130 -->
 
@@ -695,7 +695,7 @@ SAI支持灵活的协议时序,如图所示:
 
 <!-- source-page: 23; block: zh-0131 -->
 
-![原文技术配图: 2.3.1.1.2 AUDIO_FMT_LEFT_J (p. 23)](assets/zh-p023-vector01.png)
+![原文技术配图: 2.3.1.1.2 AUDIO_FMT_LEFT_J (p. 23)](assets/en-p024-vector03.webp)
 
 <!-- source-page: 23; block: zh-0132 -->
 
@@ -703,7 +703,7 @@ SAI支持灵活的协议时序,如图所示:
 
 <!-- source-page: 23; block: zh-0133 -->
 
-![原文技术配图: 2.3.1.1.3 AUDIO_FMT_RIGHT_J (p. 23)](assets/zh-p023-vector02.png)
+![原文技术配图: 2.3.1.1.3 AUDIO_FMT_RIGHT_J (p. 23)](assets/en-p025-vector01.webp)
 
 <!-- source-page: 23; block: zh-0134 -->
 
@@ -711,7 +711,7 @@ SAI支持灵活的协议时序,如图所示:
 
 <!-- source-page: 23; block: zh-0135 -->
 
-![原文技术配图: 2.3.1.1.4 AUDIO_FMT_DSP_A (p. 23)](assets/zh-p023-vector03.png)
+![原文技术配图: 2.3.1.1.4 AUDIO_FMT_DSP_A (p. 23)](assets/en-p025-vector02.webp)
 
 <!-- source-page: 23; block: zh-0136 -->
 
@@ -719,7 +719,7 @@ SAI支持灵活的协议时序,如图所示:
 
 <!-- source-page: 23; block: zh-0137 -->
 
-![原文技术配图: 2.3.1.1.5 AUDIO_FMT_DSP_B (p. 23)](assets/zh-p023-vector04.png)
+![原文技术配图: 2.3.1.1.5 AUDIO_FMT_DSP_B (p. 23)](assets/en-p025-vector03.webp)
 
 <!-- source-page: 24; block: zh-0138 -->
 
@@ -727,7 +727,7 @@ SAI支持灵活的协议时序,如图所示:
 
 <!-- source-page: 24; block: zh-0139 -->
 
-![原文技术配图: 2.3.1.1.6 AUDIO_FMT_TDM_I2S (p. 24)](assets/zh-p024-vector01.png)
+![原文技术配图: 2.3.1.1.6 AUDIO_FMT_TDM_I2S (p. 24)](assets/en-p025-vector04.webp)
 
 <!-- source-page: 24; block: zh-0140 -->
 
@@ -735,7 +735,7 @@ SAI支持灵活的协议时序,如图所示:
 
 <!-- source-page: 24; block: zh-0141 -->
 
-![原文技术配图: 2.3.1.1.7 AUDIO_FMT_TDM_I2S_INV (p. 24)](assets/zh-p024-vector02.png)
+![原文技术配图: 2.3.1.1.7 AUDIO_FMT_TDM_I2S_INV (p. 24)](assets/en-p026-vector01.webp)
 
 <!-- source-page: 24; block: zh-0142 -->
 
@@ -743,7 +743,7 @@ SAI支持灵活的协议时序,如图所示:
 
 <!-- source-page: 24; block: zh-0143 -->
 
-![原文技术配图: 2.3.1.1.8 AUDIO_FMT_TDM_LEFT_J (p. 24)](assets/zh-p024-vector03.png)
+![原文技术配图: 2.3.1.1.8 AUDIO_FMT_TDM_LEFT_J (p. 24)](assets/en-p026-vector02.webp)
 
 <!-- source-page: 24; block: zh-0144 -->
 
@@ -751,7 +751,7 @@ SAI支持灵活的协议时序,如图所示:
 
 <!-- source-page: 24; block: zh-0145 -->
 
-![原文技术配图: 2.3.1.1.9 AUDIO_FMT_TDM_DSP_A (p. 24)](assets/zh-p024-vector04.png)
+![原文技术配图: 2.3.1.1.9 AUDIO_FMT_TDM_DSP_A (p. 24)](assets/en-p026-vector03.webp)
 
 <!-- source-page: 25; block: zh-0146 -->
 
@@ -759,7 +759,7 @@ SAI支持灵活的协议时序,如图所示:
 
 <!-- source-page: 25; block: zh-0147 -->
 
-![原文技术配图: 2.3.1.1.10 AUDIO_FMT_TDM_DSP_B (p. 25)](assets/zh-p025-vector01.png)
+![原文技术配图: 2.3.1.1.10 AUDIO_FMT_TDM_DSP_B (p. 25)](assets/en-p026-vector04.webp)
 
 <!-- source-page: 25; block: zh-0148 -->
 
@@ -779,7 +779,7 @@ Multi Lanes情况下的声道排列存在交织,交织粒度是2个CH为一个�
 
 <!-- source-page: 25; block: zh-0152 -->
 
-![原文技术配图: 2.3.1.2.1 TDM16 x 1 (p. 25)](assets/zh-p025-vector02.png)
+![原文技术配图: 2.3.1.2.1 TDM16 x 1 (p. 25)](assets/en-p027-vector01.webp)
 
 <!-- source-page: 25; block: zh-0153 -->
 
@@ -787,7 +787,7 @@ Multi Lanes情况下的声道排列存在交织,交织粒度是2个CH为一个�
 
 <!-- source-page: 25; block: zh-0154 -->
 
-![原文技术配图: 2.3.1.2.2 TDM16 x 2 (p. 25)](assets/zh-p025-vector03.png)
+![原文技术配图: 2.3.1.2.2 TDM16 x 2 (p. 25)](assets/en-p027-vector02.webp)
 
 <!-- source-page: 26; block: zh-0156 -->
 
@@ -795,7 +795,7 @@ Multi Lanes情况下的声道排列存在交织,交织粒度是2个CH为一个�
 
 <!-- source-page: 26; block: zh-0157 -->
 
-![原文技术配图: 2.3.1.2.3 TDM16 x 3 (p. 26)](assets/zh-p026-vector01.png)
+![原文技术配图: 2.3.1.2.3 TDM16 x 3 (p. 26)](assets/en-p027-vector05.webp)
 
 <!-- source-page: 26; block: zh-0159 -->
 
@@ -803,7 +803,7 @@ Multi Lanes情况下的声道排列存在交织,交织粒度是2个CH为一个�
 
 <!-- source-page: 26; block: zh-0160 -->
 
-![原文技术配图: 2.3.1.2.4 TDM16 x 4 (p. 26)](assets/zh-p026-vector05.png)
+![原文技术配图: 2.3.1.2.4 TDM16 x 4 (p. 26)](assets/en-p028-vector01.webp)
 
 <!-- source-page: 26; block: zh-0162 -->
 
@@ -819,7 +819,7 @@ Multi Lanes情况下的声道排列存在交织,交织粒度是2个CH为一个�
 
 <!-- source-page: 26; block: zh-0165 -->
 
-![原文技术配图: 2.3.1.2.5 Order vs Interleaved (p. 26)](assets/zh-p026-vector10.png)
+![原文技术配图: 2.3.1.2.5 Order vs Interleaved (p. 26)](assets/en-p028-vector06.webp)
 
 <!-- source-page: 26; block: zh-0167 -->
 
@@ -833,7 +833,7 @@ Multi Lanes情况下的声道排列存在交织,交织粒度是2个CH为一个�
 
 <!-- source-page: 27; block: zh-0169 -->
 
-![原文技术配图: 2.3.1.2.5 Order vs Interleaved (p. 27)](assets/zh-p027-vector01.png)
+![原文技术配图: 2.3.1.2.5 Order vs Interleaved (p. 27)](assets/en-p028-vector11.webp)
 
 <!-- source-page: 27; block: zh-0170 -->
 
@@ -863,7 +863,7 @@ Multi Lanes情况下的声道排列存在交织,交织粒度是2个CH为一个�
 
 <!-- source-page: 27; block: zh-0176 -->
 
-![原文技术配图: 2.3.1.3 Multi SAI Combined (p. 27)](assets/zh-p027-vector05.png)
+![原文技术配图: 2.3.1.3 Multi SAI Combined (p. 27)](assets/en-p029-vector04.webp)
 
 <!-- source-page: 27; block: zh-0177 -->
 
@@ -879,7 +879,7 @@ SAI支持 slot mask,可以通过配置mask bit忽略相应slot的数据。
 
 <!-- source-page: 27; block: zh-0180 -->
 
-![原文技术配图: 2.3.1.4 Slot Mask (p. 27)](assets/zh-p027-vector06.png)
+![原文技术配图: 2.3.1.4 Slot Mask (p. 27)](assets/en-p029-vector05.webp)
 
 <!-- source-page: 27; block: zh-0181 -->
 
@@ -887,7 +887,7 @@ SAI支持 slot mask,可以通过配置mask bit忽略相应slot的数据。
 
 <!-- source-page: 28; block: zh-0182 -->
 
-![原文技术配图: 2.3.1.4 Slot Mask (p. 28)](assets/zh-p028-vector01.png)
+![原文技术配图: 2.3.1.4 Slot Mask (p. 28)](assets/en-p029-vector06.webp)
 
 <!-- source-page: 28; block: zh-0184 -->
 
@@ -913,7 +913,7 @@ slot mask同时作用于所有Lane,所以在Multi Lanes情况下需要注意使�
 
 <!-- source-page: 28; block: zh-0189 -->
 
-![原文技术配图: 2.3.1.5 slot width 设置 (p. 28)](assets/zh-p028-vector04.png)
+![原文技术配图: 2.3.1.5 slot width 设置 (p. 28)](assets/zh-p028-vector04.webp)
 
 <!-- source-page: 28; block: zh-0190 -->
 
@@ -936,7 +936,7 @@ slot mask同时作用于所有Lane,所以在Multi Lanes情况下需要注意使�
 
 <!-- source-page: 28; block: zh-0194 -->
 
-![原文技术配图: 2.3.1.6 data line 全映射设置 (p. 28)](assets/zh-p028-vector05.png)
+![原文技术配图: 2.3.1.6 data line 全映射设置 (p. 28)](assets/zh-p028-vector05.webp)
 
 <!-- source-page: 28; block: zh-0195 -->
 
@@ -1863,7 +1863,7 @@ rk817_codec: codec {
 
 <!-- source-page: 42; block: zh-0338 -->
 
-![原文技术配图: 2.3.6.2 DSM 输出模式设置 (p. 42)](assets/zh-p042-fig01.png)
+![原文技术配图: 2.3.6.2 DSM 输出模式设置 (p. 42)](assets/en-p044-fig01.webp)
 
 <!-- source-page: 42; block: zh-0339 -->
 
@@ -2541,7 +2541,7 @@ mclk 遵循 “谁使用谁申请” 原则。当 codec 需要使用外部 mclk 
 
 <!-- source-page: 52; block: zh-0439 -->
 
-![原文技术配图: 2.6.2 Multi Codecs Machine Driver (p. 52)](assets/zh-p052-fig01.png)
+![原文技术配图: 2.6.2 Multi Codecs Machine Driver (p. 52)](assets/en-p055-fig01.webp)
 
 <!-- source-page: 52; block: zh-0440 -->
 
@@ -3188,7 +3188,7 @@ Date:   Tue Aug 13 22:09:29 2024 +0800
 
 <!-- source-page: 62; block: zh-0528 -->
 
-![原文技术配图: 3.1.1 万用表 (p. 62)](assets/zh-p062-fig01.png)
+![原文技术配图: 3.1.1 万用表 (p. 62)](assets/en-p066-fig01.webp)
 
 <!-- source-page: 62; block: zh-0529 -->
 
@@ -3734,7 +3734,7 @@ aplay -D hw:1,0 --period-size=1024 --buffer-size=4096 -r 48000 -c 2 -f s16_le -t
 
 <!-- source-page: 71; block: zh-0601 -->
 
-![原文技术配图: 3.2.4.4 amixer (p. 71)](assets/zh-p071-fig01.png)
+![原文技术配图: 3.2.4.4 amixer (p. 71)](assets/en-p075-fig01.webp)
 
 <!-- source-page: 71; block: zh-0602 -->
 

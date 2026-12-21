@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Les terminaux ordinaires se connectent généralement à un réseau par défaut. Un seul fil entre une passerelle et un commutateur géré peut transporter plusieurs VLAN. Le menu réel dépend de la version et du matériel cibles de FriendlyWrt.
@@ -41,7 +41,7 @@ Essayez d'abord lorsqu'il existe un périphérique de sauvegarde ou une console 
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Configuration OpenWrt DSA et VLAN](https://openwrt.org/docs/guide-user/network/dsa/dsa-mini-tutorial)

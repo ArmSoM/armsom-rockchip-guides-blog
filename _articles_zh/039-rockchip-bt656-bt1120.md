@@ -35,11 +35,11 @@ BT.656、BT.1120 分别定义 SDTV、HDTV 接口协议，在消隐期传输 EAV�
 
 ### 1.1 P 制逐行扫描时序
 
-![逐行扫描：一帧内的有效视频、消隐区及 EAV/SAV 位置](/docs/rockchip-bt656-bt1120/assets/cn-p04-figure1.png)
+![逐行扫描：一帧内的有效视频、消隐区及 EAV/SAV 位置](/docs/rockchip-bt656-bt1120/assets/cn-p04-figure1.webp)
 
 ### 1.2 I 制隔行扫描时序
 
-![隔行扫描：两场的有效视频、消隐区及定位码](/docs/rockchip-bt656-bt1120/assets/cn-p05-figure1.png)
+![隔行扫描：两场的有效视频、消隐区及定位码](/docs/rockchip-bt656-bt1120/assets/cn-p05-figure1.webp)
 
 ### 1.3 定位基准码
 
@@ -52,7 +52,7 @@ Bit3 = F XOR V
 Bit2 = F XOR V XOR H
 ```
 
-![定位码的位分配与逐行、隔行模式定义](/docs/rockchip-bt656-bt1120/assets/cn-p06-figure1.png)
+![定位码的位分配与逐行、隔行模式定义](/docs/rockchip-bt656-bt1120/assets/cn-p06-figure1.webp)
 
 | 字 | 9 (MSB) | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 (LSB) |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -63,7 +63,7 @@ Bit2 = F XOR V XOR H
 
 原图补充：隔行/分段帧系统第 2 场/段 F=1，第 1 场/段 F=0；场/段消隐时 V=1，其它位置 V=0。逐行系统 F=0，帧消隐时 V=1，其它位置 V=0。两者均为 EAV 时 H=1、SAV 时 H=0。各 (F,V,H) 对应的保护位如下。
 
-![SAV/EAV 的保护位表](/docs/rockchip-bt656-bt1120/assets/cn-p07-figure1.png)
+![SAV/EAV 的保护位表](/docs/rockchip-bt656-bt1120/assets/cn-p07-figure1.webp)
 
 | Bit9 | F | V | H | P3 | P2 | P1 | P0 | Bit1 | Bit0 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -105,7 +105,7 @@ Bit2 = F XOR V XOR H
 
 支持以下三种连接方式。根据硬件连接，在 DTS 或转换芯片驱动中设置对应 `bus_format`。
 
-![BT.656 与两种 BT.1120 硬件连接和 bus_format](/docs/rockchip-bt656-bt1120/assets/cn-p08-figure1.png)
+![BT.656 与两种 BT.1120 硬件连接和 bus_format](/docs/rockchip-bt656-bt1120/assets/cn-p08-figure1.webp)
 
 | 接口 | 时钟 | D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | bus_format |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -259,7 +259,7 @@ RV1126B 默认连接分别对应 `ROCKCHIP_BT1120_DATA_MAP_DATA_WITH_DUMMY_0` �
 
 RV1126B-P 为保持与早期 RV1126 一致，BT.1120 默认使用 `ROCKCHIP_BT1120_DATA_MAP_DATA_PADLO`，BT.656 默认使用 `ROCKCHIP_BT656_DATA_MAP_PADLO`，连接如下。
 
-![RV1126B-P 默认连接方式](/docs/rockchip-bt656-bt1120/assets/cn-p12-figure1.png)
+![RV1126B-P 默认连接方式](/docs/rockchip-bt656-bt1120/assets/cn-p12-figure1.webp)
 
 | 接口 | 时钟 | D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | bus_format |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

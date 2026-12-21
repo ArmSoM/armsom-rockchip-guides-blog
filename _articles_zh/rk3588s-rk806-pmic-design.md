@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/beb0e28f882f7793981c.png"
+image: "/assets/localized/figures/en/beb0e28f882f7793981c.webp"
 ---
 
 
@@ -43,11 +43,11 @@ RK806-2 双 PMIC 与 RK806-1 单 PMIC 加外部电源是不同架构，不能直
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S 与 RK806：单、双 PMIC 电源树 · 2-58](/assets/localized/figures/en/beb0e28f882f7793981c.png)](/assets/localized/figures/en/beb0e28f882f7793981c.png)
+[![RK3588S 与 RK806：单、双 PMIC 电源树 · 2-58](/assets/localized/figures/en/beb0e28f882f7793981c.webp)](/assets/localized/figures/en/beb0e28f882f7793981c.webp)
 
 中文原稿 · PDF 70 · 2-58
 
-[![RK3588S 与 RK806：单、双 PMIC 电源树 · 2-61](/assets/localized/figures/en/80c5f132a1200296fac2.png)](/assets/localized/figures/en/80c5f132a1200296fac2.png)
+[![RK3588S 与 RK806：单、双 PMIC 电源树 · 2-61](/assets/localized/figures/en/80c5f132a1200296fac2.webp)](/assets/localized/figures/en/80c5f132a1200296fac2.webp)
 
 中文原稿 · PDF 73 · 2-61
 

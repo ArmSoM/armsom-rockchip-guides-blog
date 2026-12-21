@@ -21,7 +21,7 @@ tags:
 - RV1103
 date: '2026-11-23'
 last_modified_at: '2026-11-23'
-image: /assets/audio-effect-tuning/figure-01.png
+image: /assets/audio-effect-tuning/figure-01.webp
 ---
 
 Audiotuning beginnt bei Akustik, Aufnahme und Wiedergabe und erst danach bei den Algorithmen. Übersteuerter Eingang, eine unpassende Echoreferenz oder ein verzerrender Lautsprecher lassen sich nicht zuverlässig durch immer neue Rauschfilterparameter beheben. Dieser Leitfaden führt von Produktanforderungen über Ausgangskalibrierung und Sweep-Aufnahme zu ADC-Gain, VQE und Diagnosedaten.
@@ -45,7 +45,7 @@ Die Bevorzugung analoger Mikrofone im Fernfeld ist eine Anwendungserfahrung der 
 
 ## 2. AEC verstehen: Nahseite, Fernseite und Referenz
 
-[![Abbildung 1: Ablauf der akustischen Echokompensation](/assets/audio-effect-tuning/figure-01.png)](/assets/audio-effect-tuning/figure-01.png)
+[![Abbildung 1: Ablauf der akustischen Echokompensation](/assets/audio-effect-tuning/figure-01.webp)](/assets/audio-effect-tuning/figure-01.webp)
 
 *Abbildung 1: Ablauf der akustischen Echokompensation*
 
@@ -94,7 +94,7 @@ tinyplay /data/sine1000_16khz_2ch.wav -D 0 -d 0
 
 ### 3.2 Leistung aus der Differenzspannung berechnen
 
-[![Abbildung 3: maximaler unverzerrter Sinus nach RC-Filterung](/assets/audio-effect-tuning/figure-03.png)](/assets/audio-effect-tuning/figure-03.png)
+[![Abbildung 3: maximaler unverzerrter Sinus nach RC-Filterung](/assets/audio-effect-tuning/figure-03.webp)](/assets/audio-effect-tuning/figure-03.webp)
 
 *Abbildung 3: maximaler unverzerrter Sinus nach RC-Filterung*
 
@@ -147,11 +147,11 @@ rk_mpi_ao_test -i /data/sweep_16k_20_8000_16b_2ch.wav --sound_card_name=hw:0,0 \
 
 Die Beispielaufnahme hat **2ch**: links MIC, rechts digitaler Loopback. In dieser Konfiguration entspricht die Referenz dem zur Wiedergabe gesendeten PCM. Diese Reihenfolge gilt für das Beispiel, andere Images benötigen eine eigene Prüfung.
 
-[![Abbildung 5: Clipping in der Sweep-Aufnahme](/assets/audio-effect-tuning/figure-05.png)](/assets/audio-effect-tuning/figure-05.png)
+[![Abbildung 5: Clipping in der Sweep-Aufnahme](/assets/audio-effect-tuning/figure-05.webp)](/assets/audio-effect-tuning/figure-05.webp)
 
 *Abbildung 5: Clipping in der Sweep-Aufnahme*
 
-[![Abbildung 6: vergrößerte übersteuerte Wellenform](/assets/audio-effect-tuning/figure-06.png)](/assets/audio-effect-tuning/figure-06.png)
+[![Abbildung 6: vergrößerte übersteuerte Wellenform](/assets/audio-effect-tuning/figure-06.webp)](/assets/audio-effect-tuning/figure-06.webp)
 
 *Abbildung 6: vergrößerte übersteuerte Wellenform*
 

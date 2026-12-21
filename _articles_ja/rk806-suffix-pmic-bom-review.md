@@ -16,8 +16,8 @@ tags:
 - PMIC
 - RK3576
 - RK3588
-image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png
-social_image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png
+image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.webp
+social_image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.webp
 social_image_alt: 各行は独立した構成例です。代替の可否は別途確認します。
 ---
 
@@ -29,7 +29,7 @@ social_image_alt: 各行は独立した構成例です。代替の可否は別�
 
 RK3588 の一例は RK806-2 を 2 個使います。別の RK3588/J/S の行では RK806-1 と外部 RK860 を組み合わせています。数量だけを 1 個にすると外部へ移した電源系統を追えません。
 
-![各行は独立した構成例です。代替の可否は別途確認します。](/assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png)
+![各行は独立した構成例です。代替の可否は別途確認します。](/assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.webp)
 
 *各行は独立した構成例です。代替の可否は別途確認します。*
 

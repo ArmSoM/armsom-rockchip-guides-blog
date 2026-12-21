@@ -17,13 +17,13 @@ tags:
 - オーディオ
 - クラウド
 - ArmSoM
-image: /assets/rk3308bs/block-diagram.png
+image: /assets/rk3308bs/block-diagram.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![オリジナルイラスト — RK3308B-S](/assets/rk3308bs/block-diagram.png)
+![オリジナルイラスト — RK3308B-S](/assets/rk3308bs/block-diagram.webp)
 
 RK3308B-Sは、オーディオキャプチャ、再生、および埋め込まれた接続に焦点を当てています。 四Cortex-A35コア、オーディオコーデック、デジタルオーディオインターフェイスにより、音声端末、ネットワークオーディオノード、機器ゲートウェイの候補が作成されます。 ArmSoM P2 Pro は、チップ機能からアプリケーションプロトタイプに移行するためのボードインターフェイスとLinux開発リソースを供給します。
 

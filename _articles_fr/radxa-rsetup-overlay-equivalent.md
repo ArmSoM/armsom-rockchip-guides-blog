@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Une feuille de transfert indiquant « vérifiez le troisième élément » est difficile à utiliser après un changement de système ou de carte. Les contrôleurs, broches, périphériques et pilotes réellement activés par les options doivent être enregistrés et mappés aux méthodes de configuration prises en charge par la carte cible.
@@ -33,7 +33,7 @@ Arrêtez-vous normalement, démarrez après une panne de courant et revérifiez 
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Manuel rsetup pour Radxa OS](https://docs.radxa.com/en/rock5/rock5b/radxa-os/rsetup)

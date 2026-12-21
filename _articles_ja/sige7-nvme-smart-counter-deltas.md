@@ -15,7 +15,7 @@ tags:
 - NVMe
 - SMART
 image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas.webp
-social_image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas-share.png
+social_image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas-share.webp
 social_image_alt: 同じ NVMe コントローラーで取得した 2 回の SMART の差分例
 ---
 
@@ -48,7 +48,7 @@ before と after は時間を空けて取得し、その都度対象を確認し
 
 対象期間の再起動と NVMe タイムアウトをカーネルログで確認します。エラーログにはコマンドのエラーも含まれます。重要ファイルは既知のチェックサムと比較し、正常な停止と起動の後に次回の基準値を保存します。
 
-![ArmSoMNAS の事例で紹介した Sige7 ポータブル NAS](/assets/armsomnas-case/compact-desktop.png)
+![ArmSoMNAS の事例で紹介した Sige7 ポータブル NAS](/assets/armsomnas-case/compact-desktop.webp)
 
 ## 技術資料と関連記事
 

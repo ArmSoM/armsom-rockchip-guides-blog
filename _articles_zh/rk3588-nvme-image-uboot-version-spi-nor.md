@@ -15,8 +15,8 @@ tags:
 - NVMe
 - SPI NOR
 - U-Boot
-image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png
-social_image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png
+image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.webp
+social_image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.webp
 social_image_alt: 双存储启动中，串口横幅与 Linux 根挂载分别回答两个问题。
 ---
 
@@ -35,7 +35,7 @@ cat /proc/cmdline
 cat /proc/mtd
 ```
 
-![双存储启动中，串口横幅与 Linux 根挂载分别回答两个问题。](/assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png)
+![双存储启动中，串口横幅与 Linux 根挂载分别回答两个问题。](/assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.webp)
 
 *双存储启动中，串口横幅与 Linux 根挂载分别回答两个问题。*
 

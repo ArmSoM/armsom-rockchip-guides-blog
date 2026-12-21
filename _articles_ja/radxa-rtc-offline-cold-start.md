@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 電源を切るタイミングや起動時の時刻読み取りに問題がある可能性があります。 ROCK シリーズまたは ArmSoM 産業用ターゲットを検討する場合、ハードウェア クロッキング、システム クロッキング、およびネットワーク タイミングを個別に評価する必要があります。
@@ -41,7 +41,7 @@ cat /sys/class/rtc/rtc0/name
 
 ## ボードの技術資料
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-forge1) · [Forge1 · 製品ページ](https://www.armsom.org/product-page/forge1)
 - [Radxa ROCK 5B シリーズ ハードウェア インターフェイス](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

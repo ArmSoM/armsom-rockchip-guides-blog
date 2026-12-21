@@ -49,7 +49,7 @@ Common PTP1588 synchronization process Delay Request-Response Mechanism:
 
 <!-- Source EN PDF p.4, unit 4 -->
 
-![Delay Request-Response timing diagram](/assets/localized/figures/en/7119b22d10c59c249e63.png)
+![Delay Request-Response timing diagram](/assets/localized/figures/en/7119b22d10c59c249e63.webp)
 
 *Delay Request-Response timing diagram — English PDF, p.4.*
 
@@ -81,7 +81,7 @@ The slave clock can obtain the master-slave clock skew offset and transmission d
 
 <!-- Source EN PDF p.5, unit 16 -->
 
-![Delay and offset equations](/docs/rockchip-gmac-ptp1588/assets/en-p05-figure1.png)
+![Delay and offset equations](/docs/rockchip-gmac-ptp1588/assets/en-p05-figure1.webp)
 
 *Delay and offset equations — English PDF, p.5.*
 
@@ -164,7 +164,7 @@ If only the system time is updated, this method has a relatively large jitter er
 
 <!-- Source EN PDF p.7, unit 32 -->
 
-![GMAC system-time accumulator and increment registers](/docs/rockchip-gmac-ptp1588/assets/en-p07-figure1.png)
+![GMAC system-time accumulator and increment registers](/docs/rockchip-gmac-ptp1588/assets/en-p07-figure1.webp)
 
 *GMAC system-time accumulator and increment registers — English PDF, p.7.*
 
@@ -190,7 +190,7 @@ From the perspective of the PTP1588 delay response mechanism's message transmiss
 
 <!-- Source EN PDF p.8, unit 38 -->
 
-![TX descriptor timestamp layout](/docs/rockchip-gmac-ptp1588/assets/en-p08-figure1.png)
+![TX descriptor timestamp layout](/docs/rockchip-gmac-ptp1588/assets/en-p08-figure1.webp)
 
 *TX descriptor timestamp layout — English PDF, p.8.*
 
@@ -493,7 +493,7 @@ PPS: Pulse-Per-Second; By default, GMAC operates in a fixed pulse-per-second out
 
 <!-- Source EN PDF p.13, unit 79 -->
 
-![Source oscilloscope capture of PPS residual jitter](/docs/rockchip-gmac-ptp1588/assets/en-p13-figure1.png)
+![Source oscilloscope capture of PPS residual jitter](/docs/rockchip-gmac-ptp1588/assets/en-p13-figure1.webp)
 
 *Source oscilloscope capture of PPS residual jitter — English PDF, p.13.*
 
@@ -550,7 +550,7 @@ It should be noted that when `PPSCTRL` >= 1, the PPS signal here starts from a l
 
 <!-- Source EN PDF p.14, unit 96 -->
 
-![Source waveform showing PPS falling-edge alignment](/docs/rockchip-gmac-ptp1588/assets/en-p14-figure1.png)
+![Source waveform showing PPS falling-edge alignment](/docs/rockchip-gmac-ptp1588/assets/en-p14-figure1.webp)
 
 *Source waveform showing PPS falling-edge alignment — English PDF, p.14.*
 

@@ -49,7 +49,7 @@ Gängiger PTP1588-Synchronisationsablauf: Delay-Request-Response-Verfahren.
 
 <!-- Source EN PDF p.4, unit 4 -->
 
-![Zeitdiagramm des Delay-Request-Response-Verfahrens](/assets/localized/figures/en/7119b22d10c59c249e63.png)
+![Zeitdiagramm des Delay-Request-Response-Verfahrens](/assets/localized/figures/en/7119b22d10c59c249e63.webp)
 
 *Zeitdiagramm des Delay-Request-Response-Verfahrens — englisches PDF, S.4.*
 
@@ -81,7 +81,7 @@ Aus den vier präzisen Zeitstempeln t1, t2, t3 und t4 kann die Slave-Uhr den Mas
 
 <!-- Source EN PDF p.5, unit 16 -->
 
-![Gleichungen für Verzögerung und Zeitversatz](/docs/rockchip-gmac-ptp1588/assets/en-p05-figure1.png)
+![Gleichungen für Verzögerung und Zeitversatz](/docs/rockchip-gmac-ptp1588/assets/en-p05-figure1.webp)
 
 *Gleichungen für Verzögerung und Zeitversatz — englisches PDF, S.5.*
 
@@ -164,7 +164,7 @@ Wird nur die Systemzeit aktualisiert, weist dieses Verfahren einen relativ groß
 
 <!-- Source EN PDF p.7, unit 32 -->
 
-![GMAC-Systemzeitakkumulator und Inkrementregister](/docs/rockchip-gmac-ptp1588/assets/en-p07-figure1.png)
+![GMAC-Systemzeitakkumulator und Inkrementregister](/docs/rockchip-gmac-ptp1588/assets/en-p07-figure1.webp)
 
 *GMAC-Systemzeitakkumulator und Inkrementregister — englisches PDF, S.7.*
 
@@ -190,7 +190,7 @@ Für das Senden und Empfangen beim PTP1588-Delay-Response-Verfahren ist der gena
 
 <!-- Source EN PDF p.8, unit 38 -->
 
-![Zeitstempelbelegung des TX-Deskriptors](/docs/rockchip-gmac-ptp1588/assets/en-p08-figure1.png)
+![Zeitstempelbelegung des TX-Deskriptors](/docs/rockchip-gmac-ptp1588/assets/en-p08-figure1.webp)
 
 *Zeitstempelbelegung des TX-Deskriptors — englisches PDF, S.8.*
 
@@ -493,7 +493,7 @@ PPS bedeutet Pulse-Per-Second. Standardmäßig arbeitet GMAC mit einer festen Pu
 
 <!-- Source EN PDF p.13, unit 79 -->
 
-![Oszilloskopaufnahme des verbleibenden PPS-Jitters aus der Quelle](/docs/rockchip-gmac-ptp1588/assets/en-p13-figure1.png)
+![Oszilloskopaufnahme des verbleibenden PPS-Jitters aus der Quelle](/docs/rockchip-gmac-ptp1588/assets/en-p13-figure1.webp)
 
 *Oszilloskopaufnahme des verbleibenden PPS-Jitters aus der Quelle — englisches PDF, S.13.*
 
@@ -550,7 +550,7 @@ Beachten Sie, dass bei `PPSCTRL` >= 1 das PPS-Signal hier mit einem Low-Pegel be
 
 <!-- Source EN PDF p.14, unit 96 -->
 
-![Originalsignalverlauf zur Ausrichtung an der fallenden PPS-Flanke](/docs/rockchip-gmac-ptp1588/assets/en-p14-figure1.png)
+![Originalsignalverlauf zur Ausrichtung an der fallenden PPS-Flanke](/docs/rockchip-gmac-ptp1588/assets/en-p14-figure1.webp)
 
 *Originalsignalverlauf zur Ausrichtung an der fallenden PPS-Flanke — englisches PDF, S.14.*
 

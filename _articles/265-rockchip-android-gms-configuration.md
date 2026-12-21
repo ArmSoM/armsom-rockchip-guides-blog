@@ -160,7 +160,7 @@ index 7be1f37..01ccba9 100644
 
 Android 12+ prebuilts must match mainline or compilation fails. Example: both use `T1003604/mainline_m_2022_feb_preload_5`.
 
-![Build-error example for mismatched mainline/prebuilts, Chinese PDF p.9; no English counterpart.](/docs/rockchip-android-gms-configuration/images/cn-p009-1.png)
+![Build-error example for mismatched mainline/prebuilts, Chinese PDF p.9; no English counterpart.](/docs/rockchip-android-gms-configuration/images/cn-p009-1.webp)
 
 Build-error example for mismatched mainline/prebuilts, Chinese PDF p.9; no English counterpart.
 

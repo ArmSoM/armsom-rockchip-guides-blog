@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Orange Pi から ArmSoM に移行する準備をするときは、まず変更が行われた場所を見つけます。ユーザー、サービス、ビジネス パッケージ、およびデフォルト構成は多くの場合再利用できますが、ブート チェーン、デバイス ツリー、カーネル パッチはターゲット ボードに応じて個別に処理する必要があります。
@@ -33,7 +33,7 @@ Orange Pi から ArmSoM に移行する準備をするときは、まず変更�
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Orange Pi公式システム構築倉庫](https://github.com/orangepi-xunlong/orangepi-build)

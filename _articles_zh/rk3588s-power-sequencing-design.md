@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/rk3588s-hardware-series/rk3588s-cn-p72.png"
+image: "/assets/rk3588s-hardware-series/rk3588s-cn-p72.webp"
 ---
 
 
@@ -42,7 +42,7 @@ image: "/assets/rk3588s-hardware-series/rk3588s-cn-p72.png"
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S 上下电时序：RESETn 与 S0/S3 · 2-60](/assets/rk3588s-hardware-series/rk3588s-cn-p72.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p72.png)
+[![RK3588S 上下电时序：RESETn 与 S0/S3 · 2-60](/assets/rk3588s-hardware-series/rk3588s-cn-p72.webp)](/assets/rk3588s-hardware-series/rk3588s-cn-p72.webp)
 
 中文原稿 · PDF 72 · 2-60
 

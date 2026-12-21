@@ -53,11 +53,11 @@ Secure Boot は、デバイス上で実行されるファームウェアの完�
 
 ### 1.1 Linux セキュア ブート プロセス {#11-linux-secure-boot-process}
 
-![RockchipLinuxセキュアブート開発者ガイド — en 6](/docs/rockchip-linux-secure-boot/assets/en-p006-figure-01.png)
+![RockchipLinuxセキュアブート開発者ガイド — en 6](/docs/rockchip-linux-secure-boot/assets/en-p006-figure-01.webp)
 
 上記のフローチャートは、ローダーを検証するブートロームのプロセスを記述し、他のファームウェアの検証プロセスは似ています。 要約すると、署名されたファームウェアパッケージは、ファームウェア(OBMコード)+デジタル署名+公開鍵で構成されています。 署名ツールで、Digital SignatureとPublic Keyの両方が追加されます。 ストレージの面では、署名されたファームウェアはeMMCまたはFlashに置き、パブリックキーハッシュは、チップのOTP(eFuse)に保存されます。 起動時に、ファームウェアの公開鍵は OTP のハッシュを使用して検証され、パブリックキーを使用してデジタル署名が確認されます。 このプロセスは署名されたコードと破片の結合を保障します。 詳細は「Rockchip-Secure-Boot-Application-Note-V1.9.pdf」をご覧ください。
 
-![RockchipLinuxセキュアブート開発者ガイド — en 7](/docs/rockchip-linux-secure-boot/assets/en-p007-figure-01.png)
+![RockchipLinuxセキュアブート開発者ガイド — en 7](/docs/rockchip-linux-secure-boot/assets/en-p007-figure-01.webp)
 
 注: Trust ファームウェアは Uboot ファームウェアと同じレベルで、SPL または loader によって検証されたものと同じレベルの Uboot と同じ検証プロセスです。 新規チッププラットフォームでは、TrustファームウェアがUbootファームウェアに統合されています。 上記の規則に基づいて、各ファームウェアは署名のためのキーの同じセットを利用します。それはパブリックキーハッシュを OTP/eFuse に書き込むだけです。 その後、各ファームウェアは、パブリックキーハッシュを使用して、その後のファームウェアをキャッシュする方法で検証し、信頼できるチェーンを形成して、チェーン内のファームウェアが不正確で正当なものであることを確認します。 Secure Boot のプライマリコードは U-boot によって提供され、U-boot の背後にあるファームウェアのセキュリティを確保します。 システムの検証や暗号化は、Ramdisk(システムセキュリティセクションを参照してください)によって処理されます。
 
@@ -307,7 +307,7 @@ AVB(Android Verified Boot)は、主にAndroidシステムで使用され、U-Boo
 
 ロードダからUボットへの検証は、RKの独自ソリューションによって完了します。RSAキーペアのセットを生成する必要があります。FITソリューションと同じsaは、FITキー生成を参照してください。 これに加えて、AVBには、製品ルートキー(PRK):eFuseデバイスでベースセキュアブートのキーによって検証されたAVBのルートキー:次の4つのキーが含まれています。 OTPデバイスでは、OTPで保存されているPRK-Hash情報から直接読み出します。 製品中間キー(PIK): 仲介ロールの中間キー。 製品の署名キー(PSK):ファームウェアの署名に使用されます。 製品ロック解除キー(PUK):デバイスをロック解除するために使用。
 
-![RockchipLinuxセキュアブート開発者ガイド — en 15](/docs/rockchip-linux-secure-boot/assets/en-p015-figure-01.png)
+![RockchipLinuxセキュアブート開発者ガイド — en 15](/docs/rockchip-linux-secure-boot/assets/en-p015-figure-01.webp)
 
 AVBは、上記の画像に示すように、これらの4つのキーに基づいて一連のファイルを導き出します。 詳細は、Google AVBのオープンソースのドキュメントを参照してください。https://android.googlesource.com/platform/ext ernal/avb/+/master/README.md. オリジナルのAVBと比較して、Linuxでは主にAVBのコアファームウェア検証機能の抽出に重点を置いています。 eFuse デバイス上でRockchipプラットフォームに適応させるには、permanent_attributes_cer.bin を追加生成しました。 これにより、eFuse のスペースを直接検証することで、ローダーの公開鍵を使用して permanent_attributes.bin 情報を直接検証し、eFuse に保存する必要はありません。 テスト証明書とキーのセットは、ツール/linux/Linux_SecurityAVB/avb_keys の下に既に利用可能です。 デバッグフェーズ中に、利便性を発揮します。 ただし、最終製品の場合は、専用の鍵で交換してください。 以下に示す手順で生成できます。
 
@@ -732,7 +732,7 @@ AVB U-boot の設定を続けて、署名された U-boot をコンパイルし�
 
 ## 3. . システムセキュリティ {#3-system-security}
 
-![RockchipLinuxセキュアブート開発者ガイド — en 24](/docs/rockchip-linux-secure-boot/assets/en-p024-figure-01.png)
+![RockchipLinuxセキュアブート開発者ガイド — en 24](/docs/rockchip-linux-secure-boot/assets/en-p024-figure-01.webp)
 
 上記の図は、boot.imgがシステムを検証または復号化する方法を大体示しています。
 
@@ -748,7 +748,7 @@ AVB U-boot の設定を続けて、署名された U-boot をコンパイルし�
 
 システムの仕切りは、一般的にはボリュームではるかに大きいです。 起動時にパーティション全体にハッシュを計算すると、多くの時間を消費します。 そのため、システムパーティションの検証は、デバイスマッパー機能を有効にすることでカーネルで行われる必要があります。これにより、起動時間をを大幅に削減できます。 Crypt と Device-Mapper テクノロジーを組み合わせることで、大きなファームウェアの迅速な検証や暗号化/復号化を実現できます。 導入事例として迅速な検証をしましょう。 Device-Mapper-Verity メカニズムは、検証ファームウェアを 4K チャンクに分割し、4K データチャンクごとにハッシュを計算し、複数のレイヤーで反復し、対応するハッシュマップとルートハッシュを生成します。
 
-![RockchipLinuxセキュアブート開発者ガイド — en 25](/docs/rockchip-linux-secure-boot/assets/en-p025-figure-01.png)
+![RockchipLinuxセキュアブート開発者ガイド — en 25](/docs/rockchip-linux-secure-boot/assets/en-p025-figure-01.webp)
 
 Root-Hashは、最初にHash-Mapを検証して、その精度を確保し、仮想パーティションがDevice-Mapper-Verityとマウントされたことにより作成されます。 パーティションを使用するときは、カーネルはアクセスI/Oが発生した4Kパーティションに別々にハッシュ検証を実行し、Hash-Mapと比較します。 検証中にエラーが検出されると、ファイルシステム破損の症状に似ているI/Oエラーを返します。 同様に、暗号化と復号化は、ハッシュアルゴリズムを対称暗号化アルゴリズムに変更することです。 デバイスマッパーの利点は、高速検証、ファームウェアの大きいほど、効果が顕著になります。 不利な点は、記憶読み込み速度が若干影響を受ける可能性があることです。 詳細は、ドキュメンテーション/デバイスマップ/またはhttps://source.android.google.cn/security/verifiedboot/dm-verity.のカーネルのドキュメントを参照できます。
 
@@ -846,7 +846,7 @@ dd if="$MISC" of=security-misc.img seek=$skip skip=$skip bs=1
 
 ラムディスクでは、キー処理プロセスが図に描かれています。
 
-![RockchipLinuxセキュアブート開発者ガイド — en 28](/docs/rockchip-linux-secure-boot/assets/en-p028-figure-01.png)
+![RockchipLinuxセキュアブート開発者ガイド — en 28](/docs/rockchip-linux-secure-boot/assets/en-p028-figure-01.webp)
 
 図では、RPMBからキーを読み書きするための操作は、KeyBoxソフトウェアを介して行われます。 また、KeyBoxが無許可使用のためにRamdiskから抽出されるのを防ぐため、特定のランタイム制限が実装されています。 例えば、PID=1 でプログラム内で実行し、Ramdisk で実行する必要があります。 KeyBox の詳細については、KeyBox セクションを参照できます。
 
@@ -858,7 +858,7 @@ Linux SDK では、Ramdisk は Buildroot によって生成される小さなシ
 
 Ramdisk では、全てのタスクは /init (buildroot/output/rockchip_${chip}_ramboot/target/init) スクリプトで実行されます。 初期スクリプトは、システムのパッケージタイプに基づいてシステムを解読または検証し、vrootデバイスを均一に生成します。 一般的なプロセスは、A/Bシステム、システム検証、システム暗号化に対応している図で示されます。
 
-![RockchipLinuxセキュアブート開発者ガイド — en 29](/docs/rockchip-linux-secure-boot/assets/en-p029-figure-01.png)
+![RockchipLinuxセキュアブート開発者ガイド — en 29](/docs/rockchip-linux-secure-boot/assets/en-p029-figure-01.webp)
 
 [1] 暗号化されたシステムでは、システムパーティションの実際のサイズに応じてシステムスペースが拡大されます。
 
@@ -1046,17 +1046,17 @@ KeyBox セクションでは、キーストレージの一般的な操作をリ�
 
 チップがセキュアブート機能を有効にするには、チップのOTPピンがローダーフェーズ中に電源が入っていることを確認してください。 AndroidTool(Windows)/ upgrade_tool(Linux)を使用してファームウェアをダウンロードします。 最初に再起動すると、LoaderはキーのハッシュをOTPに書き込む責任があり、セキュアブートを有効にします。 次回の再起動時にファームウェアは保護モードになります。
 
-![RockchipLinuxセキュアブート開発者ガイド — en 35](/docs/rockchip-linux-secure-boot/assets/en-p035-figure-01.png)
+![RockchipLinuxセキュアブート開発者ガイド — en 35](/docs/rockchip-linux-secure-boot/assets/en-p035-figure-01.webp)
 
 #### 5.1.2 eFuse {#512-efuse}
 
 チップがeFuseを使用してセキュアブート機能を有効にすると、VCC_IOはSomasRom状態(デフォルトハードウェア状態)で電源を持っていることを確認し、VCC_EFUSEは、次の電力制御回路が必要です。
 
-![RockchipLinuxセキュアブート開発者ガイド — en 35](/docs/rockchip-linux-secure-boot/assets/en-p035-figure-02.png)
+![RockchipLinuxセキュアブート開発者ガイド — en 35](/docs/rockchip-linux-secure-boot/assets/en-p035-figure-02.webp)
 
 ツール/ウィンドウ/ eFusetool_vXX.zip を使用して、ボードを MaskRom 状態にします。 署名されたupdate.imgまたはMiniloader.binを選択し、「スタート」をクリックしてeFuseを焼く。
 
-![RockchipLinuxセキュアブート開発者ガイド — en 36](/docs/rockchip-linux-secure-boot/assets/en-p036-figure-01.png)
+![RockchipLinuxセキュアブート開発者ガイド — en 36](/docs/rockchip-linux-secure-boot/assets/en-p036-figure-01.webp)
 
 正常にeFuseを燃焼した後、電源遮断し、ボードを再起動し、SomasRomモードに入り、他の署名済みのファームウェアをボードにダウンロードします。
 
@@ -1074,7 +1074,7 @@ KeyBox セクションでは、キーストレージの一般的な操作をリ�
 
 SDK のルートディレクトリでは、SDK コンパイル設定用のメニュー設定を行えます。 RK_SECURITY でセキュリティ関連の構成が一元化されます:
 
-![RockchipLinuxセキュアブート開発者ガイド — en 37](/docs/rockchip-linux-secure-boot/assets/en-p037-figure-01.png)
+![RockchipLinuxセキュアブート開発者ガイド — en 37](/docs/rockchip-linux-secure-boot/assets/en-p037-figure-01.webp)
 
 sdetailed の設定は次の通りです:
 

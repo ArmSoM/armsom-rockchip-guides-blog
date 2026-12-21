@@ -35,7 +35,7 @@ excerpt: "Полный материал ISP30 V1.2.5: управление RkAiq
 
 <!-- Source EN PDF p.16; unit 2 -->
 
-![Технический рисунок английского оригинала — PDF p.16](/assets/localized/figures/en/6d8627df1431a044139e.png)
+![Технический рисунок английского оригинала — PDF p.16](/assets/localized/figures/en/6d8627df1431a044139e.webp)
 
 <!-- Source EN PDF p.16; unit 3 -->
 
@@ -167,7 +167,7 @@ RkAiq получает статистику изображения от драй
 
 <!-- Source EN PDF p.18; unit 32 -->
 
-![Технический рисунок английского оригинала — PDF p.18](/docs/rockchip-isp30-development/assets/en-p018-X701.png)
+![Технический рисунок английского оригинала — PDF p.18](/docs/rockchip-isp30-development/assets/en-p018-X701.webp)
 
 <!-- Source EN PDF p.18; unit 33 -->
 
@@ -183,7 +183,7 @@ RkAiq получает статистику изображения от драй
 
 <!-- Source EN PDF p.19; unit 36 -->
 
-![Технический рисунок английского оригинала — PDF p.19](/docs/rockchip-isp30-development/assets/en-p019-X706.png)
+![Технический рисунок английского оригинала — PDF p.19](/docs/rockchip-isp30-development/assets/en-p019-X706.webp)
 
 <!-- Source EN PDF p.19; unit 37 -->
 
@@ -215,7 +215,7 @@ RkAiq получает статистику изображения от драй
 
 <!-- Source EN PDF p.20; unit 44 -->
 
-![Технический рисунок английского оригинала — PDF p.20](/docs/rockchip-isp30-development/assets/en-p020-X710.png)
+![Технический рисунок английского оригинала — PDF p.20](/docs/rockchip-isp30-development/assets/en-p020-X710.webp)
 
 <!-- Source EN PDF p.20; unit 45 -->
 
@@ -251,7 +251,7 @@ RkAiq получает статистику изображения от драй
 
 <!-- Source EN PDF p.22; unit 53 -->
 
-![Технический рисунок английского оригинала — PDF p.22](/docs/rockchip-isp30-development/assets/en-p022-X717.png)
+![Технический рисунок английского оригинала — PDF p.22](/docs/rockchip-isp30-development/assets/en-p022-X717.webp)
 
 <!-- Source EN PDF p.23; unit 54 -->
 
@@ -1937,7 +1937,7 @@ RKAIQ поддерживает офлайновую обработку кадр�
 
 <!-- Source EN PDF p.46; unit 380 -->
 
-![Технический рисунок английского оригинала — PDF p.46](/docs/rockchip-isp30-development/assets/en-p046-X802.png)
+![Технический рисунок английского оригинала — PDF p.46](/docs/rockchip-isp30-development/assets/en-p046-X802.webp)
 
 <!-- Source EN PDF p.46; unit 381 -->
 
@@ -6483,7 +6483,7 @@ AlterExp
 
 <!-- Source EN PDF p.115; unit 1212 -->
 
-![Технический рисунок английского оригинала — PDF p.115](/docs/rockchip-isp30-development/assets/en-p115-X1039.png)
+![Технический рисунок английского оригинала — PDF p.115](/docs/rockchip-isp30-development/assets/en-p115-X1039.webp)
 
 <!-- Source EN PDF p.115; unit 1213 -->
 
@@ -6499,7 +6499,7 @@ AlterExp
 
 <!-- Source EN PDF p.115; unit 1216 -->
 
-![Технический рисунок английского оригинала — PDF p.115](/docs/rockchip-isp30-development/assets/en-p115-X1040.png)
+![Технический рисунок английского оригинала — PDF p.115](/docs/rockchip-isp30-development/assets/en-p115-X1040.webp)
 
 <!-- Source EN PDF p.115; unit 1217 -->
 
@@ -6515,7 +6515,7 @@ AlterExp
 
 <!-- Source EN PDF p.116; unit 1220 -->
 
-![Технический рисунок английского оригинала — PDF p.116](/docs/rockchip-isp30-development/assets/en-p116-X1044.png)
+![Технический рисунок английского оригинала — PDF p.116](/docs/rockchip-isp30-development/assets/en-p116-X1044.webp)
 
 <!-- Source EN PDF p.116; unit 1221 -->
 
@@ -6523,7 +6523,7 @@ AlterExp
 
 <!-- Source EN PDF p.116; unit 1222 -->
 
-![Технический рисунок английского оригинала — PDF p.116](/docs/rockchip-isp30-development/assets/en-p116-X1045.png)
+![Технический рисунок английского оригинала — PDF p.116](/docs/rockchip-isp30-development/assets/en-p116-X1045.webp)
 
 <!-- Source EN PDF p.116; unit 1223 -->
 
@@ -6531,7 +6531,7 @@ AlterExp
 
 <!-- Source EN PDF p.116; unit 1224 -->
 
-![Технический рисунок английского оригинала — PDF p.116](/docs/rockchip-isp30-development/assets/en-p116-X1046.png)
+![Технический рисунок английского оригинала — PDF p.116](/docs/rockchip-isp30-development/assets/en-p116-X1046.webp)
 
 <!-- Source EN PDF p.117; unit 1225 -->
 
@@ -8956,7 +8956,7 @@ AF состоит из статистики и алгоритма управле
 
 <!-- Source EN PDF p.147; unit 1720 -->
 
-![Технический рисунок английского оригинала — PDF p.147](/docs/rockchip-isp30-development/assets/en-p147-X1161.png)
+![Технический рисунок английского оригинала — PDF p.147](/docs/rockchip-isp30-development/assets/en-p147-X1161.webp)
 
 <!-- Source EN PDF p.147; unit 1721 -->
 
@@ -8976,7 +8976,7 @@ windowB выводит главным образом одно значение F
 
 <!-- Source EN PDF p.148; unit 1725 -->
 
-![Технический рисунок английского оригинала — PDF p.148](/docs/rockchip-isp30-development/assets/en-p148-X1167.png)
+![Технический рисунок английского оригинала — PDF p.148](/docs/rockchip-isp30-development/assets/en-p148-X1167.webp)
 
 <!-- Source EN PDF p.148; unit 1726 -->
 
@@ -23388,7 +23388,7 @@ ISP30 обрабатывает данные изображения, получа
 
 <!-- Source EN PDF p.387; unit 4259 -->
 
-![Технический рисунок английского оригинала — PDF p.387](/assets/localized/figures/en/e0061909610ccb7d02e2.png)
+![Технический рисунок английского оригинала — PDF p.387](/assets/localized/figures/en/e0061909610ccb7d02e2.webp)
 
 <!-- Source EN PDF p.387; unit 4260 -->
 
@@ -24210,7 +24210,7 @@ channely_xy в структуре вычисляется программно: �
 
 <!-- Source EN PDF p.399; unit 4415 -->
 
-![Технический рисунок английского оригинала — PDF p.399](/docs/rockchip-isp30-development/assets/en-p399-X2080.png)
+![Технический рисунок английского оригинала — PDF p.399](/docs/rockchip-isp30-development/assets/en-p399-X2080.webp)
 
 <!-- Source EN PDF p.399; unit 4416 -->
 
@@ -24702,7 +24702,7 @@ AE LOG линейного режима
 
 <!-- Source EN PDF p.409; unit 4487 -->
 
-![Технический рисунок английского оригинала — PDF p.409](/docs/rockchip-isp30-development/assets/en-p409-X2117.png)
+![Технический рисунок английского оригинала — PDF p.409](/docs/rockchip-isp30-development/assets/en-p409-X2117.webp)
 
 <!-- Source EN PDF p.409; unit 4488 -->
 
@@ -24835,7 +24835,7 @@ calc result:SetPoint=22.000000,gain=6.023529,time=0.029987,piris=0,reggain=854,r
 
 <!-- Source EN PDF p.411; unit 4510 -->
 
-![Технический рисунок английского оригинала — PDF p.411](/docs/rockchip-isp30-development/assets/en-p411-X2122.png)
+![Технический рисунок английского оригинала — PDF p.411](/docs/rockchip-isp30-development/assets/en-p411-X2122.webp)
 
 <!-- Source EN PDF p.411; unit 4511 -->
 
@@ -25102,7 +25102,7 @@ calc result:piris=0,sgain=1.000000,stime=0.005081,mgain=1.862087,mtime=0.025000,
 
 <!-- Source EN PDF p.417; unit 4559 -->
 
-![Технический рисунок английского оригинала — PDF p.417](/docs/rockchip-isp30-development/assets/en-p417-X2143.png)
+![Технический рисунок английского оригинала — PDF p.417](/docs/rockchip-isp30-development/assets/en-p417-X2143.webp)
 
 <!-- Source EN PDF p.417; unit 4560 -->
 
@@ -25110,7 +25110,7 @@ calc result:piris=0,sgain=1.000000,stime=0.005081,mgain=1.862087,mtime=0.025000,
 
 <!-- Source EN PDF p.417; unit 4561 -->
 
-![Технический рисунок английского оригинала — PDF p.417](/docs/rockchip-isp30-development/assets/en-p417-X2144.png)
+![Технический рисунок английского оригинала — PDF p.417](/docs/rockchip-isp30-development/assets/en-p417-X2144.webp)
 
 <!-- Source EN PDF p.418; unit 4562 -->
 
@@ -25137,7 +25137,7 @@ calc result:piris=0,sgain=1.000000,stime=0.005081,mgain=1.862087,mtime=0.025000,
 
 <!-- Source EN PDF p.418; unit 4564 -->
 
-![Технический рисунок английского оригинала — PDF p.418](/docs/rockchip-isp30-development/assets/en-p418-X2148.png)
+![Технический рисунок английского оригинала — PDF p.418](/docs/rockchip-isp30-development/assets/en-p418-X2148.webp)
 
 <!-- Source EN PDF p.419; unit 4565 -->
 
@@ -25194,7 +25194,7 @@ calc result:piris=0,sgain=1.000000,stime=0.005081,mgain=1.862087,mtime=0.025000,
 
 <!-- Source EN PDF p.420; unit 4573 -->
 
-![Технический рисунок английского оригинала — PDF p.420](/docs/rockchip-isp30-development/assets/en-p420-X2155.png)
+![Технический рисунок английского оригинала — PDF p.420](/docs/rockchip-isp30-development/assets/en-p420-X2155.webp)
 
 <!-- Source EN PDF p.421; unit 4574 -->
 
@@ -25286,7 +25286,7 @@ calc result:piris=0,sgain=1.000000,stime=0.005081,mgain=1.862087,mtime=0.025000,
 
 <!-- Source EN PDF p.423; unit 4588 -->
 
-![Технический рисунок английского оригинала — PDF p.423](/docs/rockchip-isp30-development/assets/en-p423-X2168.png)
+![Технический рисунок английского оригинала — PDF p.423](/docs/rockchip-isp30-development/assets/en-p423-X2168.webp)
 
 <!-- Source EN PDF p.423; unit 4589 -->
 
@@ -25311,7 +25311,7 @@ calc result:piris=0,sgain=1.000000,stime=0.005081,mgain=1.862087,mtime=0.025000,
 
 <!-- Source EN PDF p.424; unit 4591 -->
 
-![Технический рисунок английского оригинала — PDF p.424](/docs/rockchip-isp30-development/assets/en-p424-X2172.png)
+![Технический рисунок английского оригинала — PDF p.424](/docs/rockchip-isp30-development/assets/en-p424-X2172.webp)
 
 <!-- Source EN PDF p.424; unit 4592 -->
 
@@ -25337,7 +25337,7 @@ calc result:piris=0,sgain=1.000000,stime=0.005081,mgain=1.862087,mtime=0.025000,
 
 <!-- Source EN PDF p.424; unit 4594 -->
 
-![Технический рисунок английского оригинала — PDF p.424](/docs/rockchip-isp30-development/assets/en-p424-X2173.png)
+![Технический рисунок английского оригинала — PDF p.424](/docs/rockchip-isp30-development/assets/en-p424-X2173.webp)
 
 <!-- Source EN PDF p.425; unit 4595 -->
 
@@ -25362,7 +25362,7 @@ calc result:piris=0,sgain=1.000000,stime=0.005081,mgain=1.862087,mtime=0.025000,
 
 <!-- Source EN PDF p.425; unit 4597 -->
 
-![Технический рисунок английского оригинала — PDF p.425](/docs/rockchip-isp30-development/assets/en-p425-X2176.png)
+![Технический рисунок английского оригинала — PDF p.425](/docs/rockchip-isp30-development/assets/en-p425-X2176.webp)
 
 <!-- Source EN PDF p.426; unit 4598 -->
 
@@ -25431,7 +25431,7 @@ calc result:piris=0,sgain=1.000000,stime=0.005081,mgain=1.862087,mtime=0.025000,
 
 <!-- Source EN PDF p.428; unit 4606 -->
 
-![Технический рисунок английского оригинала — PDF p.428](/docs/rockchip-isp30-development/assets/en-p428-X2185.png)
+![Технический рисунок английского оригинала — PDF p.428](/docs/rockchip-isp30-development/assets/en-p428-X2185.webp)
 
 <!-- Source EN PDF p.428; unit 4607 -->
 
@@ -25439,7 +25439,7 @@ calc result:piris=0,sgain=1.000000,stime=0.005081,mgain=1.862087,mtime=0.025000,
 
 <!-- Source EN PDF p.428; unit 4608 -->
 
-![Технический рисунок английского оригинала — PDF p.428](/docs/rockchip-isp30-development/assets/en-p428-X2186.png)
+![Технический рисунок английского оригинала — PDF p.428](/docs/rockchip-isp30-development/assets/en-p428-X2186.webp)
 
 <!-- Source EN PDF p.429; unit 4609 -->
 
@@ -25456,7 +25456,7 @@ LOG выше показывает новые параметры HWI для др�
 
 <!-- Source EN PDF p.429; unit 4611 -->
 
-![Технический рисунок английского оригинала — PDF p.429](/docs/rockchip-isp30-development/assets/en-p429-X2190.png)
+![Технический рисунок английского оригинала — PDF p.429](/docs/rockchip-isp30-development/assets/en-p429-X2190.webp)
 
 <!-- Source EN PDF p.429; unit 4612 -->
 
@@ -25468,7 +25468,7 @@ LOG показывает новые параметры HWI для ISPP, такж
 
 <!-- Source EN PDF p.429; unit 4614 -->
 
-![Технический рисунок английского оригинала — PDF p.429](/docs/rockchip-isp30-development/assets/en-p429-X2191.png)
+![Технический рисунок английского оригинала — PDF p.429](/docs/rockchip-isp30-development/assets/en-p429-X2191.webp)
 
 <!-- Source EN PDF p.429; unit 4615 -->
 
@@ -25485,7 +25485,7 @@ LOG выводится при запуске обратного чтения к�
 
 <!-- Source EN PDF p.429; unit 4617 -->
 
-![Технический рисунок английского оригинала — PDF p.429](/docs/rockchip-isp30-development/assets/en-p429-X2192.png)
+![Технический рисунок английского оригинала — PDF p.429](/docs/rockchip-isp30-development/assets/en-p429-X2192.webp)
 
 <!-- Source EN PDF p.429; unit 4618 -->
 
@@ -25505,7 +25505,7 @@ LOG показывает оборот RAW buf в режиме обратного
 
 <!-- Source EN PDF p.430; unit 4621 -->
 
-![Технический рисунок английского оригинала — PDF p.430](/docs/rockchip-isp30-development/assets/en-p430-X2195.png)
+![Технический рисунок английского оригинала — PDF p.430](/docs/rockchip-isp30-development/assets/en-p430-X2195.webp)
 
 <!-- Source EN PDF p.430; unit 4622 -->
 
@@ -25552,7 +25552,7 @@ Raw — выход CIS без обработки изображения. Для 
 
 <!-- Source EN PDF p.431; unit 4630 -->
 
-![Технический рисунок английского оригинала — PDF p.431](/docs/rockchip-isp30-development/assets/en-p431-X2199.png)
+![Технический рисунок английского оригинала — PDF p.431](/docs/rockchip-isp30-development/assets/en-p431-X2199.webp)
 
 Редактируемая расшифровка (в оригинальном рисунке уже есть китайские подписи):
 
@@ -25573,7 +25573,7 @@ Raw — выход CIS без обработки изображения. Для 
 
 <!-- Source EN PDF p.431; unit 4633 -->
 
-![Технический рисунок английского оригинала — PDF p.431](/docs/rockchip-isp30-development/assets/en-p431-X2200.png)
+![Технический рисунок английского оригинала — PDF p.431](/docs/rockchip-isp30-development/assets/en-p431-X2200.webp)
 
 Редактируемая расшифровка (в оригинальном рисунке уже есть китайские подписи):
 
@@ -25589,7 +25589,7 @@ Raw — выход CIS без обработки изображения. Для 
 
 <!-- Source EN PDF p.431; unit 4635 -->
 
-![Технический рисунок английского оригинала — PDF p.431](/assets/localized/figures/en/6254985e26f279e667fd.png)
+![Технический рисунок английского оригинала — PDF p.431](/assets/localized/figures/en/6254985e26f279e667fd.webp)
 
 Редактируемая расшифровка (в оригинальном рисунке уже есть китайские подписи):
 
@@ -25628,7 +25628,7 @@ RK-RAW V2.0 состоит из начального идентификатор�
 
 <!-- Source EN PDF p.432; unit 4640 -->
 
-![Технический рисунок английского оригинала — PDF p.432](/docs/rockchip-isp30-development/assets/en-p432-X2208.png)
+![Технический рисунок английского оригинала — PDF p.432](/docs/rockchip-isp30-development/assets/en-p432-X2208.webp)
 
 Редактируемая расшифровка (в оригинальном рисунке уже есть китайские подписи):
 
@@ -25681,7 +25681,7 @@ RK-RAW V2.0 состоит из начального идентификатор�
 
 <!-- Source EN PDF p.432; unit 4643 -->
 
-![Технический рисунок английского оригинала — PDF p.432](/assets/localized/figures/en/0ecbb9704eaf13f314a9.png)
+![Технический рисунок английского оригинала — PDF p.432](/assets/localized/figures/en/0ecbb9704eaf13f314a9.webp)
 
 Редактируемая расшифровка (в оригинальном рисунке уже есть китайские подписи):
 
@@ -25711,7 +25711,7 @@ RK-RAW V2.0 состоит из начального идентификатор�
 
 <!-- Source EN PDF p.433; unit 4646 -->
 
-![Технический рисунок английского оригинала — PDF p.433](/assets/localized/figures/en/fcb113aaa154735815ed.png)
+![Технический рисунок английского оригинала — PDF p.433](/assets/localized/figures/en/fcb113aaa154735815ed.webp)
 
 Редактируемая расшифровка (в оригинальном рисунке уже есть китайские подписи):
 
@@ -25725,7 +25725,7 @@ RK-RAW V2.0 состоит из начального идентификатор�
 
 <!-- Source EN PDF p.433; unit 4648 -->
 
-![Технический рисунок английского оригинала — PDF p.433](/docs/rockchip-isp30-development/assets/en-p433-X2214.png)
+![Технический рисунок английского оригинала — PDF p.433](/docs/rockchip-isp30-development/assets/en-p433-X2214.webp)
 
 Редактируемая расшифровка (в оригинальном рисунке уже есть китайские подписи):
 
@@ -25758,7 +25758,7 @@ RK-RAW V2.0 состоит из начального идентификатор�
 
 <!-- Source EN PDF p.433; unit 4650 -->
 
-![Технический рисунок английского оригинала — PDF p.433](/docs/rockchip-isp30-development/assets/en-p433-X2215.png)
+![Технический рисунок английского оригинала — PDF p.433](/docs/rockchip-isp30-development/assets/en-p433-X2215.webp)
 
 Редактируемая расшифровка (в оригинальном рисунке уже есть китайские подписи):
 
@@ -25776,7 +25776,7 @@ RK-RAW V2.0 состоит из начального идентификатор�
 
 <!-- Source EN PDF p.433; unit 4652 -->
 
-![Технический рисунок английского оригинала — PDF p.433](/assets/localized/figures/en/301e0dc72e840eaec30b.png)
+![Технический рисунок английского оригинала — PDF p.433](/assets/localized/figures/en/301e0dc72e840eaec30b.webp)
 
 Редактируемая расшифровка (в оригинальном рисунке уже есть китайские подписи):
 
@@ -25790,7 +25790,7 @@ RK-RAW V2.0 состоит из начального идентификатор�
 
 <!-- Source EN PDF p.433; unit 4654 -->
 
-![Технический рисунок английского оригинала — PDF p.433](/assets/localized/figures/en/2229d989f447b5210308.png)
+![Технический рисунок английского оригинала — PDF p.433](/assets/localized/figures/en/2229d989f447b5210308.webp)
 
 Редактируемая расшифровка (в оригинальном рисунке уже есть китайские подписи):
 

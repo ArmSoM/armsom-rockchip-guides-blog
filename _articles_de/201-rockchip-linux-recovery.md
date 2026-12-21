@@ -82,13 +82,13 @@ tools/linux/Linux_Pack_Firmware/rockdev/package-file entsprechend den zu aktuali
 
 Die in package-file angegebenen Partitionsabbilder werden zu update.img unter rockdev/ gepackt; diese Datei dient zur Aktualisierung. “Error!imageHead.uiTag !=0x57464B52” weist auf fehlerhafte Paketierung hin. update.img wie beschrieben erneut erstellen und wiederholen.
 
-![Fehlerprotokoll des Updatepakets](/docs/rockchip-linux-recovery/assets/en-p006-figure-01.png)
+![Fehlerprotokoll des Updatepakets](/docs/rockchip-linux-recovery/assets/en-p006-figure-01.webp)
 
 #### 1.3.2 Aktualisierung ausführen
 
 update.img im Hauptverzeichnis der SD-Karte oder des USB-Datenträgers bzw. unter /userdata ablegen. Im normalen System update ota /xxx/update.img ausführen: Das Gerät wechselt zu recovery und startet die Aktualisierung. Einhängepunkte: USB /udisk; SD /mnt/sdcard/ oder /sdcard; Flash /userdata/. Nach Erfolg startet das normale System erneut. Der Ablauf ist unten dargestellt.
 
-![OTA-Aktualisierungsablauf](/docs/rockchip-linux-recovery/assets/en-p007-figure-01.png)
+![OTA-Aktualisierungsablauf](/docs/rockchip-linux-recovery/assets/en-p007-figure-01.webp)
 
 ### 1.4 Werkseinstellungen wiederherstellen
 
@@ -110,7 +110,7 @@ touch .rkdebug
 
 Das recovery-Aktualisierungsprotokoll wird über die serielle Schnittstelle ausgegeben:
 
-![recovery-Protokolle aktivieren](/docs/rockchip-linux-recovery/assets/en-p009-figure-01.png)
+![recovery-Protokolle aktivieren](/docs/rockchip-linux-recovery/assets/en-p009-figure-01.webp)
 
 Alternativ nach erfolgreicher Aktualisierung die Protokolldatei unter userdata/recovery auf dem Gerät lesen. Der Quelltext schreibt Log, der Befehl log; Groß-/Kleinschreibung beachten.
 
@@ -137,7 +137,7 @@ vim recovery.mk
 
 recovery.mk unter buildroot/package/rockchip/recovery wie abgebildet öffnen.
 
-![Kompilierung ohne Bildschirm](/docs/rockchip-linux-recovery/assets/en-p010-figure-01.png)
+![Kompilierung ohne Bildschirm](/docs/rockchip-linux-recovery/assets/en-p010-figure-01.webp)
 
 Bei BR2_PACKAGE_RECOVERY_NO_UI wird RecoveryNoUi auf true gesetzt; andernfalls werden Anzeigebibliotheken eingebunden.
 
@@ -191,7 +191,7 @@ root@linaro-alip :~# ls /dev/block/
 
 Dieser Abschnitt beschreibt die Erstellung einer bootfähigen SD-Karte und die Aktualisierung eines noch unprogrammierten Chips. Das Werkzeug unter tools\windows\SDDiskTool im Projektverzeichnis verwenden.
 
-![SD-Aktualisierungskarte erstellen](/docs/rockchip-linux-recovery/assets/en-p012-figure-01.png)
+![SD-Aktualisierungskarte erstellen](/docs/rockchip-linux-recovery/assets/en-p012-figure-01.webp)
 
 Das vorbereitete update.img auswählen und die Erstellung starten; bei Erfolg erscheint eine Meldung. Im SD-Hauptverzeichnis liegen zwei Dateien; update.img wird in sdupdate.img umbenannt. Karte einsetzen und das Gerät erneut einschalten. Das folgende Protokoll zeigt einen erfolgreichen SD-Start.
 
@@ -256,11 +256,11 @@ misc sind die ersten vier Buchstaben von miscellaneous („Verschiedenes“). Di
 
 2. Recovery: Im recovery-Modus wird der recovery-Bereich von misc gelesen, der Aktualisierung, Löschen von Benutzerdaten und andere Aktionen bestimmt. Die Struktur von misc ist unten dargestellt.
 
-![Aufbau von misc BootLoader Msg](/docs/rockchip-linux-recovery/assets/en-p014-figure-01.png)
+![Aufbau von misc BootLoader Msg](/docs/rockchip-linux-recovery/assets/en-p014-figure-01.webp)
 
 Beispiel RK3308: misc.img in WinHex oder UltraEdit binär öffnen. Die Struktur BootLoader Msg beginnt bei Offset 16K (16384 Byte) ab Dateianfang.
 
-![Binäres misc-Offset-Beispiel](/docs/rockchip-linux-recovery/assets/en-p014-figure-02.png)
+![Binäres misc-Offset-Beispiel](/docs/rockchip-linux-recovery/assets/en-p014-figure-02.webp)
 
 Unterstützte recovery-Befehle stehen in OPTIONS in external/recovery/recovery.c.
 
@@ -284,7 +284,7 @@ cd device/rockchip/rkxxxx
 vim BoardConfig.mk
 ```
 
-![misc in BoardConfig.mk wählen](/docs/rockchip-linux-recovery/assets/en-p015-figure-01.png)
+![misc in BoardConfig.mk wählen](/docs/rockchip-linux-recovery/assets/en-p015-figure-01.webp)
 
 Die Abbildung zeigt standardmäßig wipe_all-misc.img. Nach dem Flashen werden Benutzerpartition /userdata oder /data und die angepasste Partition /oem formatiert. Für den direkten normalen Start misc image in BoardConfig.mk auf blank-misc.img setzen und die Firmware neu erstellen.
 
@@ -410,7 +410,7 @@ choice the update bin of recovery. (rkupdate)  --->
 
 Dann kompiliert external/recovery/Makefile keinen Anzeigecode.
 
-![Von RecoveryNoUi gesteuerte Objektdateien](/docs/rockchip-linux-recovery/assets/en-p018-figure-01.png)
+![Von RecoveryNoUi gesteuerte Objektdateien](/docs/rockchip-linux-recovery/assets/en-p018-figure-01.webp)
 
 4. recovery-Paket neu bauen.
 
@@ -434,7 +434,7 @@ make recovery-dirclean && make recovery
 
 Zum Packen anderer recovery-Befehle in misc oder für ein leeres misc mkfirmware.sh im Projekt-Hauptverzeichnis wie abgebildet ändern.
 
-![misc in mkfirmware.sh wählen](/docs/rockchip-linux-recovery/assets/en-p019-figure-01.png)
+![misc in mkfirmware.sh wählen](/docs/rockchip-linux-recovery/assets/en-p019-figure-01.webp)
 
 #### 4.3.3 vfat-Dateisystem für userdata
 
@@ -523,7 +523,7 @@ export RK_USERDATA_FS_TYPE=vfat
 
 Ist wipe_all-misc.img in BoardConfig.mk gewählt, sollen userdata/oem aber erhalten bleiben, empfiehlt die Quelle eine Änderung von main in external/recovery/reocvery.c (Pfadfehler; richtig recovery.c). Chinesisch verlangt Auskommentieren, Englisch Entfernen des rot markierten Codes. Danach recovery neu bauen und flashen. Diese Änderung des Rücksetzverhaltens muss projektspezifisch geprüft werden.
 
-![wipe_all-Zweig](/docs/rockchip-linux-recovery/assets/en-p021-figure-01.png)
+![wipe_all-Zweig](/docs/rockchip-linux-recovery/assets/en-p021-figure-01.webp)
 
 #### 4.3.5 Probleme bei SD-Aktualisierung
 
@@ -545,7 +545,7 @@ rk1808_ddr_933MHz_v1.04.bin muss dem tatsächlichen Dateinamen in SDK/rkbin/bin/
 
 4. Kernel-DTS ändern. Für einen anderen Debug-UART genügt ddr.bin nicht; auch der Kernel muss angepasst werden.
 
-![UART-Konfiguration des FIQ-Debuggers](/docs/rockchip-linux-recovery/assets/en-p022-figure-01.png)
+![UART-Konfiguration des FIQ-Debuggers](/docs/rockchip-linux-recovery/assets/en-p022-figure-01.webp)
 
 5. cmdline in kernel/arch/arm64/boot/dts/rockchip/rk1808-evb-v10.dts ändern.
 
@@ -559,7 +559,7 @@ snd_aloop.index=7";
 
 0xff550000 an den gewählten UART anpassen. Adressen stehen in arch/arm64/boot/dts/rockchip/rk1808.dtsi bzw. im passenden Gerätebaum anderer Plattformen. RK1808: uart2 — serial@ff550000, uart1 — serial@ff540000.
 
-![RK1808-UART-Registeradressen](/docs/rockchip-linux-recovery/assets/en-p022-figure-02.png)
+![RK1808-UART-Registeradressen](/docs/rockchip-linux-recovery/assets/en-p022-figure-02.webp)
 
 6. Firmware bauen. U-Boot: ./build.sh uboot oder im Verzeichnis u-boot ./make.sh rk1808. Die erzeugten Dateien liegen unter u-boot:
 

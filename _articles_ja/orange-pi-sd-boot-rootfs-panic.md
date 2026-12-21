@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 ルート ファイル システムをマウントできない場合は、まず起動パラメータで指定されたオブジェクトとカーネルが実際に認識するストレージを比較します。この判断は、同じアプリケーションを ArmSoM にデプロイする際の同様の障害にも適用されます。
@@ -40,7 +40,7 @@ cat /proc/cmdline
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Orange Pi公式システム構築倉庫](https://github.com/orangepi-xunlong/orangepi-build)

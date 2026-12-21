@@ -1347,7 +1347,7 @@ wpa_cli -i wlan0 -p /var/run/wpa_supplicant scan_results
 
 <!-- source:en p29 unit:100 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p029-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p029-figure-01.webp)
 
 <!-- source:en p29 unit:101 -->
 
@@ -1670,7 +1670,7 @@ Bcm44338a1.hcd обозначает прошивку соответствующ�
 
 <!-- source:en p34 unit:125 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p034-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p034-figure-01.webp)
 
 <!-- source:en p34 unit:126 -->
 
@@ -1678,7 +1678,7 @@ Bcm44338a1.hcd обозначает прошивку соответствующ�
 
 <!-- source:en p35 unit:127 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p035-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p035-figure-01.webp)
 
 <!-- source:en p35 unit:128 -->
 
@@ -1909,7 +1909,7 @@ echo "1" > /proc/sys/net/ipv4/ip_forward
 
 <!-- source:en p38 unit:158 -->
 
-![Wi-Fi / BT](/assets/localized/figures/en/d998a58ba4e3b69522b0.png)
+![Wi-Fi / BT](/assets/localized/figures/en/d998a58ba4e3b69522b0.webp)
 
 802.11b / 20 MHz / 11 Mbps / Antenna 0
 
@@ -1932,7 +1932,7 @@ echo "1" > /proc/sys/net/ipv4/ip_forward
 
 <!-- source:en p39 unit:161 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p039-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p039-figure-01.webp)
 
 Wi-Fi 2G TRP
 
@@ -2226,7 +2226,7 @@ mmcx: new ultra high speed SDR104 SDIO card at address 0001
 
 <!-- source:en p44 unit:207 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p044-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p044-figure-01.webp)
 
 <!-- source:en p44 unit:208 -->
 
@@ -2242,7 +2242,7 @@ mmcx: new ultra high speed SDR104 SDIO card at address 0001
 
 <!-- source:en p45 unit:211 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p045-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p045-figure-01.webp)
 
 <!-- source:en p45 unit:212 -->
 
@@ -3742,7 +3742,7 @@ echo "88518 118025 177036" > /proc/sys/net/ipv4/udp_mem
 
 <!-- source:en p71 unit:396 -->
 
-![Wi-Fi / BT](/assets/localized/figures/en/d9e1fd87a12fd5c16ea8.png)
+![Wi-Fi / BT](/assets/localized/figures/en/d9e1fd87a12fd5c16ea8.webp)
 
 <!-- source:en p71 unit:397 -->
 

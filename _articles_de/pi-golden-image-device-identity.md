@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Wenn Sie ein Bereitstellungsimage für einen Raspberry Pi oder ArmSoM erstellen, unterscheiden Sie zunächst zwischen den vom Betriebssystem gemeinsam genutzten Konfigurationen und der eindeutigen Identität jedes Geräts.
@@ -33,7 +33,7 @@ Wenn die Systemfestplatte, nur die Trägerplatine oder die gesamte Maschine ausg
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-cm5) · [CM5 · Produktseite](https://www.armsom.org/cm5)
 - [machine-id von systemd und Spiegelinitialisierung](https://www.freedesktop.org/software/systemd/man/latest/machine-id.html)

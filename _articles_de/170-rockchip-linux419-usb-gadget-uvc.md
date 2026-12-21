@@ -26,7 +26,7 @@ Voraussetzungen: Entfernen/Neuverknüpfen in ConfigFS und bind/unbind unterbrech
 
 Abbildung 1 zeigt den UVC-Datenfluss unter Linux 4.19. Links stehen die UVC-Module der USB-Device-Seite mit ihren Kernel-Codepfaden, rechts die entsprechenden USB-Host-Module. Dieses Handbuch behandelt die Fehlersuche auf der Device-Seite. Die Verfahren basieren auf Rockchip Linux 4.19, gelten nicht für jede Kernelversion und behandeln keine Fehler in UVC-Anwendungen.
 
-![Technische Abbildung der chinesischen Quelle](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p004-figure-01.png)
+![Technische Abbildung der chinesischen Quelle](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p004-figure-01.webp)
 
 Abbildung 1. UVC-Kommunikationsablauf unter Linux 4.19.
 
@@ -36,7 +36,7 @@ Abbildung 1. UVC-Kommunikationsablauf unter Linux 4.19.
 
 Ein USB-Protokollanalysator erfasst den Busverkehr in Echtzeit zur Paket- und Protokollanalyse. Abbildung 2 zeigt eine typische USB-2.0-Verbindung: Analysator zwischen Device und Host einschleifen und die zugehörige Software auf dem Rechner installieren. Dies ist die direkteste und wirksamste Methode zur Eingrenzung auf Device oder Host.
 
-![Technische Abbildung der chinesischen Quelle](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p005-figure-01.png)
+![Technische Abbildung der chinesischen Quelle](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p005-figure-01.webp)
 
 Abbildung 2. Anschluss des USB-Analysators. Er hilft bei folgenden UVC-Problemen:
 
@@ -264,7 +264,7 @@ Fünf häufige Ursachen:
 
 2. Fehlerhafte Bandbreitenaushandlung per probe control/commit control. Vor der Vorschau handeln Host und Device die Bandbreite aus [6], siehe Abbildung 3.
 
-![Technische Abbildung der chinesischen Quelle](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p012-figure-01.png)
+![Technische Abbildung der chinesischen Quelle](/docs/rockchip-linux419-usb-gadget-uvc/assets/cn-p012-figure-01.webp)
 
 Abbildung 3. Parameteraushandlung: (1) Host sendet gewünschte Einstellungen (PROBE). (2) Device passt sie an seine Fähigkeiten an und antwortet (PROBE). (3) Host bestätigt mit COMMIT. (4) Device setzt Format, Auflösung und Bandbreite.
 

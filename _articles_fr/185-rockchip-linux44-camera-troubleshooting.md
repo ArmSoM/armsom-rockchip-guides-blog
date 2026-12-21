@@ -952,7 +952,7 @@ Par exemple, ouvrez le journal de débogage des FSI et des AWB :
 
 <!-- en PDF p.20; unit 189 -->
 
-![Chiffre technique source · EN PDF p.20](/docs/rockchip-linux44-camera-troubleshooting/assets/en-p020-vector-01.png)
+![Chiffre technique source · EN PDF p.20](/docs/rockchip-linux44-camera-troubleshooting/assets/en-p020-vector-01.webp)
 
 ## 5. Développement des applications {#5-application-development}
 

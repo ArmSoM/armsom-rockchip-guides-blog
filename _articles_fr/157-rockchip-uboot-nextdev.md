@@ -484,7 +484,7 @@ La colonne Démarrer Addr Offset dans le tableau ci-dessus indique l'offset d'ad
 
 La disposition de stockage du programme RK linux est la suivante, et le programme Android est fondamentalement la même, sauf que la définition de boot/rootfs est différente de celle de la plate-forme linux, qui peut être utilisée pour la référence.
 
-![Figure source, anglais PDF p28](/docs/rockchip-uboot-nextdev/assets/en-p028-figure-01.png)
+![Figure source, anglais PDF p28](/docs/rockchip-uboot-nextdev/assets/en-p028-figure-01.webp)
 
 Référence de l'image: http://opensource.rock-chips.com/wiki_Partitions
 
@@ -1489,7 +1489,7 @@ dfu 0 $devtype $devnum
 
 où devtype peut être mmc ou mtd, à ce stade vous trouverez un appareil de téléchargement USB gadget sur votre PC, utiliser Zadig pour remplacer le pilote de périphérique, la capture d'écran après le remplacement réussi est comme suit
 
-![Figure source, anglais PDF p56](/docs/rockchip-uboot-nextdev/assets/en-p056-figure-01.png)
+![Figure source, anglais PDF p56](/docs/rockchip-uboot-nextdev/assets/en-p056-figure-01.webp)
 
 Exécuter les éléments suivants de la ligne de commande Windows en utilisant le logiciel d'ordinateur hôte
 
@@ -1570,7 +1570,7 @@ Afin de faciliter la compréhension du contenu de ce chapitre par l'utilisateur,
 
 DTO (Devcie Tree Overlay) est une fonctionnalité obligatoire introduite avec Android P qui permet à un arbre de périphérique secondaire Blob (DTBO) d'être superpositionné sur le dessus d'un arbre de périphérique primaire existant Blob. DTO maintient l'arborescence des périphériques SoC sur puce et superpose dynamiquement les arbres des périphériques spécifiques aux périphériques pour ajouter des nœuds à l'arbre et apporter des modifications aux propriétés de l'arbre existant. Le Blob de l'arbre primaire de périphérique (*.dtb) est habituellement fourni par le fournisseur, tandis que le Blob de l'arbre secondaire de périphérique (*.dtbo) peut être fourni par ODM/OEM, etc., et finalement fusionné par le chargeur de démarrage avant de passer au noyau. comme le montre la figure ci-dessous:
 
-![Chiffre source, anglais PDF p58](/docs/rockchip-uboot-nextdev/assets/en-p058-figure-01.png)
+![Chiffre source, anglais PDF p58](/docs/rockchip-uboot-nextdev/assets/en-p058-figure-01.webp)
 
 Image de : https://source.android.google.cn/devices/architecture/dto Note : La compilation de DTB et DTBO pour les opérations DTO est différente de la compilation normale de DTB, et il y a une différence de syntaxe spéciale : Lorsque vous compilez .dts avec dtc, vous devez ajouter l'option -@ pour ajouter le noeud _symbols_ au .dtbo résultant. Le noeud _symbols_ contient une liste de tous les nœuds avec des étiquettes que la bibliothèque DTO peut utiliser comme référence. Voici un exemple :
 
@@ -2194,11 +2194,11 @@ L'utilisateur emballe tous ces fichiers dtb correspondant à la version matérie
 
 ADC et GPIO sont tous deux pris en charge pour déterminer la version matérielle. Conception de référence ADC La carte mère RK3326-EVB/PX30-EVB a des résistances de diviseurs de tension réservées, différentes résistances de diviseurs ont une valeur ADC différente, afin que vous puissiez déterminer les différentes versions matérielles:.
 
-![Chiffre source, anglais PDF p74](/docs/rockchip-uboot-nextdev/assets/en-p074-figure-01.png)
+![Chiffre source, anglais PDF p74](/docs/rockchip-uboot-nextdev/assets/en-p074-figure-01.webp)
 
 Le panneau MIPI est équipé d'une résistance à la traction supplémentaire.
 
-![Chiffre source, anglais PDF p75](/docs/rockchip-uboot-nextdev/assets/en-p075-figure-01.png)
+![Chiffre source, anglais PDF p75](/docs/rockchip-uboot-nextdev/assets/en-p075-figure-01.webp)
 
 Différents écrans mipi seront configurés avec différentes valeurs de résistance, et une valeur de paramètre ADC unique sera déterminée en conjonction avec la carte mère EVB. Méthode de calcul ADC pour la version V1 actuelle : la valeur maximale du paramètre ADC est 1024, ce qui correspond à la broche ADC_IN0 étant tirée directement à la tension d'alimentation de 1.8V, et il y a une résistance 10K vers le bas sur l'écran MIPI, après une connexion réussie avec la carte EVB, l'ADC = 1024*10K/(10K + 51K) = 167.8 . Conception de référence GPIO Il n'existe actuellement aucune conception de référence matérielle pour les GPIO, qui peut être personnalisée par l'utilisateur.
 
@@ -2309,7 +2309,7 @@ Le processus de création des cartes de démarrage et de mise à niveau du disqu
 
 Cliquez sur Démarrer la création
 
-![Figure source, anglais PDF p79](/docs/rockchip-uboot-nextdev/assets/en-p079-figure-01.png)
+![Figure source, anglais PDF p79](/docs/rockchip-uboot-nextdev/assets/en-p079-figure-01.webp)
 
 #### 4.12.3 Configuration SD {#4123-sd-configuration}
 
@@ -7032,7 +7032,7 @@ Le processus d'initiation à la vérification de sécurité du périphérique es
 
 10.Bob compare le résumé du message reçu avec le résumé du nouveau message généré, et si celui-ci est d'accord, le message reçu n'a pas été modifié. L'algorithme DES mentionné ci-dessus peut être remplacé par d'autres algorithmes, comme l'algorithme de chiffrement AES, et l'algorithme clé public-privé peut être remplacé par un algorithme RSA, le processus est le suivant:
 
-![Chiffre source, anglais PDF p196](/assets/localized/figures/en/b1348964df2e4d566c6c.png)
+![Chiffre source, anglais PDF p196](/assets/localized/figures/en/b1348964df2e4d566c6c.webp)
 
 #### 6.4.5 AVB {#645-avb}
 
@@ -7095,7 +7095,7 @@ testkey_psk.pem  --output vbmeta.img
 
 La vbmeta.img résultante est finalement écrite sur la partition correspondante, par exemple la partition vbmeta. Générer PrivateKey.pem et PublicKey.pem avec SecureBootTool.
 
-![Chiffre d'origine, anglais PDF p198](/docs/rockchip-uboot-nextdev/assets/en-p198-figure-01.png)
+![Chiffre d'origine, anglais PDF p198](/docs/rockchip-uboot-nextdev/assets/en-p198-figure-01.webp)
 
 Signe permanent_attributes.bin :
 
@@ -7124,7 +7124,7 @@ fastboot oem fuse at-perm-attr
 
 L'ensemble du processus de signature:
 
-![Chiffre source, anglais PDF p199](/docs/rockchip-uboot-nextdev/assets/en-p199-figure-01.png)
+![Chiffre source, anglais PDF p199](/docs/rockchip-uboot-nextdev/assets/en-p199-figure-01.webp)
 
 ##### 6.4.5.3 Verrouillage AVB {#6453-avb-lock}
 
@@ -7175,11 +7175,11 @@ fastboot oem at-unlock-vboot
 
 Processus final de déverrouillage du périphérique OTP:
 
-![Chiffre source, anglais PDF p201](/assets/localized/figures/en/6ff2c3cc0736b0715d27.png)
+![Chiffre source, anglais PDF p201](/assets/localized/figures/en/6ff2c3cc0736b0715d27.webp)
 
 Processus de déverrouillage final du périphérique effusé:
 
-![Figure source, anglais PDF p202](/assets/localized/figures/en/cac1b8dcd78a6eebe6f7.png)
+![Figure source, anglais PDF p202](/assets/localized/figures/en/cac1b8dcd78a6eebe6f7.webp)
 
 La procédure de fonctionnement finale est la suivante:
 
@@ -7656,17 +7656,17 @@ Exemple : fastboot oem at-disable-unlock-vboot
 
 Voici l'outil de téléchargement du firmware de Windows
 
-![Chiffre source, anglais PDF p213](/docs/rockchip-uboot-nextdev/assets/en-p213-figure-01.png)
+![Chiffre source, anglais PDF p213](/docs/rockchip-uboot-nextdev/assets/en-p213-figure-01.webp)
 
 A/B Téléchargement du système
 
-![Chiffre source, anglais PDF p214](/docs/rockchip-uboot-nextdev/assets/en-p214-figure-01.png)
+![Chiffre source, anglais PDF p214](/docs/rockchip-uboot-nextdev/assets/en-p214-figure-01.webp)
 
 #### 6.4.9 Préchargeur vérifié {#649-pre-loader-verified}
 
 Veuillez vous référer à la rubrique «Rockchip-Secure-Boot-Application-Note.md»
 
-![Chiffre d'origine, anglais PDF p215](/docs/rockchip-uboot-nextdev/assets/en-p215-figure-01.png)
+![Chiffre d'origine, anglais PDF p215](/docs/rockchip-uboot-nextdev/assets/en-p215-figure-01.webp)
 
 #### 6.4.10 Bouton en U vérifié {#6410-u-boot-verified}
 
@@ -7676,7 +7676,7 @@ Processus de vérification de l'appareil d'effusage :
 
 #### 6.4.11 Démarrement de vérification du système {#6411-system-verification-boot}
 
-![Chiffre source, anglais PDF p220](/docs/rockchip-uboot-nextdev/assets/en-p220-figure-02.png)
+![Chiffre source, anglais PDF p220](/docs/rockchip-uboot-nextdev/assets/en-p220-figure-02.webp)
 
 e système se met en marche vers le noyau, qui analyse d'abord les paramètres de la ligne cmd passés par U-Boot pour vérifier si les boots système avec dm-vérify, puis charge et permet le service du système fs_mgr. fs_mgr vérifie que le firmware est chargé en fonction du paramètre fsmgr_flags. L'arborescence de hachage du firmware &amp; est stockée dans vbmeta.img avec les paramètres suivants avb: charge et vérifie la partition en mode avb slotselect: Le slotselect est pour A/B, et sera chargé avec le paramètre -.slot_suffix=_a-_a- dans la ligne cmd.
 
@@ -7778,7 +7778,7 @@ fastboot oem fuse at-rsa-perm-attr
 
 1. téléchargement d'efuse (l'outil d'efuse est disponible uniquement dans la version de windows pour le moment), sélectionnez un chargeur spécifique, sélectionnez l'appareil correspondant et cliquez sur Démarrer le téléchargement.
 
-![Chiffre source, anglais PDF p223](/assets/localized/figures/en/f8b8688f7278799a58ac.png)
+![Chiffre source, anglais PDF p223](/assets/localized/figures/en/f8b8688f7278799a58ac.webp)
 
 1. Téléchargement de la clé publique de la plate-forme OTP Veuillez vous référer à Rockchip-Secure-Boot-Application-Note.md
 
@@ -7936,19 +7936,19 @@ Les cartes SD sont utilisées comme une variété de fonctions différentes et f
 
 Le processus de démarrage de la carte SD peut être divisé en processus de démarrage pré-chargeur et processus de démarrage uboot. Les deux processus doivent charger et détecter la carte SD et le drapeau Startup dans le bloc IDB de la carte SD, et effectuera différentes fonctions selon ces drapeaux. Le processus est le suivant :
 
-![Chiffre source, anglais PDF p229](/assets/localized/figures/en/ccf38edba5f60e5e1241.png)
+![Chiffre source, anglais PDF p229](/assets/localized/figures/en/ccf38edba5f60e5e1241.webp)
 
 ##### 6.5.4.1 Démarrage du préchargeur {#6541-pre-loader-boot}
 
-![Chiffre source, anglais PDF p230](/assets/localized/figures/en/789c5045b14de5d43b7b.png)
+![Chiffre source, anglais PDF p230](/assets/localized/figures/en/789c5045b14de5d43b7b.webp)
 
 Maskrom trouve d'abord une copie du micrologiciel miniloader disponible (vous pouvez déterminer le support de stockage de démarrage supporté par Maskrom à partir du TRM et les prioriser, maskrom scanne le stockage disponible pour le micrologiciel), puis saute au miniloader. miniloader ré-aligne le périphérique de stockage, et s'il détecte une carte SD, il détecte si la carte SD contient le firmware format IDB. Si la carte SD est détectée, vérifiez si la carte SD contient le firmware au format IDB. Si oui, déterminez le drapeau de la carte. Si la carte SD est disponible et que le bit de drapeau est '0' ou '1', alors lisez le firmware U-Boot de la carte SD et chargez et démarrez le U-Boot, si le drapeau est '2', puis entrez le processus de réparation de la carte et mettez à jour le firmware sous le chargeur. Le processus normal de démarrage est de scanner pour d'autres stockages et charger et démarrer le prochain niveau de chargeur.
 
 ##### 6.5.4.2 Boot U-Boot {#6542-u-boot-boot}
 
-![U-Boot flux de démarrage SD, PDF français p232](/docs/rockchip-uboot-nextdev/assets/en-p232-uboot-flow-vector.png)
+![U-Boot flux de démarrage SD, PDF français p232](/docs/rockchip-uboot-nextdev/assets/en-p232-uboot-flow-vector.webp)
 
-![U-Boot SD flux de démarrage continue, PDF anglais p233](/docs/rockchip-uboot-nextdev/assets/en-p233-uboot-flow-vector.png)
+![U-Boot SD flux de démarrage continue, PDF anglais p233](/docs/rockchip-uboot-nextdev/assets/en-p233-uboot-flow-vector.webp)
 
 Carte de mise à jour SD : U-Boot re-recherche le périphérique de stockage, si la carte SD est détectée, vérifiez si la carte SD contient le firmware au format IDB. Si oui, alors déterminez si le drapeau de biais de carte est 0 et ajoutez 'sdfwupdate' à la ligne cmd passée au noyau. Enfin, lisez la partition de la carte SD, lisez le mode de démarrage de la carte, si c'est le mode de récupération, chargez et commencez la récupération. Carte de démarrage SD : U-Boot re-recherche le périphérique de stockage, si elle détecte la carte SD, il vérifiera si la carte SD contient le firmware au format IDB, si oui, alors déterminera si le drapeau de la carte est 1. Enfin, lisez la partition de la carte SD et lisez le mode de démarrage de la carte, si c'est la récupération, chargez la récupération de démarrage, si c'est le mode normal, chargez le noyau de démarrage.
 

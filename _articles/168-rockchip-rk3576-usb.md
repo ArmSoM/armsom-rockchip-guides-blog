@@ -75,7 +75,7 @@ The internal connection relationship of the RK3576 USB controller and PHY, as we
 
 <!-- en PDF p.6; unit 12 -->
 
-![English-source technical figure · PDF p.6](/docs/rockchip-rk3576-usb/assets/en-p006-figure-01.png)
+![English-source technical figure · PDF p.6](/docs/rockchip-rk3576-usb/assets/en-p006-figure-01.webp)
 
 <!-- en PDF p.6; unit 13 -->
 
@@ -107,7 +107,7 @@ The two independent USB controllers of RK3576 can support various product forms 
 
 <!-- en PDF p.7; unit 20 -->
 
-![English-source technical figure · PDF p.7](/docs/rockchip-rk3576-usb/assets/en-p007-figure-01.png)
+![English-source technical figure · PDF p.7](/docs/rockchip-rk3576-usb/assets/en-p007-figure-01.webp)
 
 <!-- en PDF p.7; unit 21 -->
 
@@ -115,7 +115,7 @@ Figure 2 RK3576 USB Path Map
 
 <!-- en PDF p.8; unit 22 -->
 
-![English-source technical figure · PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-01.png)
+![English-source technical figure · PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-01.webp)
 
 <!-- en PDF p.8; unit 23 -->
 
@@ -123,7 +123,7 @@ Figure 3 RK3576 OTG0 USBDP Path Map
 
 <!-- en PDF p.8; unit 24 -->
 
-![English-source technical figure · PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-02.png)
+![English-source technical figure · PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-02.webp)
 
 <!-- en PDF p.8; unit 25 -->
 
@@ -171,7 +171,7 @@ RK3576 supports two independent USB 2.0 PHYs. Internally, all USB 2.0 PHYs belon
 
 <!-- en PDF p.9; unit 36 -->
 
-![English-source technical figure · PDF p.9](/docs/rockchip-rk3576-usb/assets/en-p009-figure-01.png)
+![English-source technical figure · PDF p.9](/docs/rockchip-rk3576-usb/assets/en-p009-figure-01.webp)
 
 <!-- en PDF p.9; unit 37 -->
 
@@ -259,7 +259,7 @@ RK3576 USB3.1 OTG0 utilizes the USB 3.1/DP Combo PHY. Internally within the chip
 
 <!-- en PDF p.11; unit 57 -->
 
-![English-source technical figure · PDF p.11](/docs/rockchip-rk3576-usb/assets/en-p011-figure-01.png)
+![English-source technical figure · PDF p.11](/docs/rockchip-rk3576-usb/assets/en-p011-figure-01.webp)
 
 <!-- en PDF p.11; unit 58 -->
 
@@ -341,7 +341,7 @@ The RK3576 USB3.1 OTG1 utilizes a USB3.1/PCIe/SATA Combo PHY1. Internally within
 
 <!-- en PDF p.13; unit 75 -->
 
-![English-source technical figure · PDF p.13](/docs/rockchip-rk3576-usb/assets/en-p013-figure-01.png)
+![English-source technical figure · PDF p.13](/docs/rockchip-rk3576-usb/assets/en-p013-figure-01.webp)
 
 <!-- en PDF p.13; unit 76 -->
 
@@ -515,7 +515,7 @@ Taking the hardware circuit design of RK3576 EVB1 USB 3.1 OTG0 Type-C as an exam
 
 <!-- en PDF p.16; unit 116 -->
 
-![English-source technical figure · PDF p.16](/docs/rockchip-rk3576-usb/assets/en-p016-figure-01.png)
+![English-source technical figure · PDF p.16](/docs/rockchip-rk3576-usb/assets/en-p016-figure-01.webp)
 
 <!-- en PDF p.17; unit 117 -->
 
@@ -523,7 +523,7 @@ Figure 8 RK3576 Type-C Circuit
 
 <!-- en PDF p.17; unit 118 -->
 
-![English-source technical figure · PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-01.png)
+![English-source technical figure · PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-01.webp)
 
 <!-- en PDF p.17; unit 119 -->
 
@@ -531,7 +531,7 @@ Figure 9 RK3576 Type-C Interface
 
 <!-- en PDF p.17; unit 120 -->
 
-![English-source technical figure · PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-02.png)
+![English-source technical figure · PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-02.webp)
 
 <!-- en PDF p.17; unit 121 -->
 
@@ -563,7 +563,7 @@ This solution is applicable to RK3576 USB 3.1 OTG0 Type-C, which can be split in
 
 <!-- en PDF p.18; unit 129 -->
 
-![English-source technical figure · PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-01.png)
+![English-source technical figure · PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-01.webp)
 
 <!-- en PDF p.18; unit 130 -->
 
@@ -571,7 +571,7 @@ Figure 11 RK3576 Type-A USB 3.1/DP Circuit
 
 <!-- en PDF p.18; unit 131 -->
 
-![English-source technical figure · PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-02.png)
+![English-source technical figure · PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-02.webp)
 
 <!-- en PDF p.18; unit 132 -->
 
@@ -603,7 +603,7 @@ This solution is applicable for RK3576 USB 3.1 OTG0 Type-C which can be split in
 
 <!-- en PDF p.19; unit 139 -->
 
-![English-source technical figure · PDF p.19](/docs/rockchip-rk3576-usb/assets/en-p019-figure-01.png)
+![English-source technical figure · PDF p.19](/docs/rockchip-rk3576-usb/assets/en-p019-figure-01.webp)
 
 <!-- en PDF p.19; unit 140 -->
 
@@ -611,7 +611,7 @@ Figure 13 RK3576 Type-A USB 2.0/DP Circuit
 
 <!-- en PDF p.20; unit 141 -->
 
-![English-source technical figure · PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-01.png)
+![English-source technical figure · PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-01.webp)
 
 <!-- en PDF p.20; unit 142 -->
 
@@ -627,7 +627,7 @@ As previously mentioned, the key difference between RK3576 USB3.1 OTG0 and OTG1 
 
 <!-- en PDF p.20; unit 145 -->
 
-![English-source technical figure · PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-02.png)
+![English-source technical figure · PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-02.webp)
 
 <!-- en PDF p.20; unit 146 -->
 
@@ -2355,7 +2355,7 @@ VBUSDET has about 40kΩ internal pull-down. Device-mode high level is 2.7–3.3V
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 design-guide reference · 2-71 / 2-72](/assets/rk3576-hardware-series/rk3576-en-p90.png)](/assets/rk3576-hardware-series/rk3576-en-p90.png)
+[![RK3576 design-guide reference · 2-71 / 2-72](/assets/rk3576-hardware-series/rk3576-en-p90.webp)](/assets/rk3576-hardware-series/rk3576-en-p90.webp)
 
 English original · PDF 90 · 2-71 / 2-72
 

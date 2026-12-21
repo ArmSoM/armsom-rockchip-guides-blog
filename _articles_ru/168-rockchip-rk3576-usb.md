@@ -75,7 +75,7 @@ RK3576 поддерживает 2 независимых контроллера 
 
 <!-- en PDF p.6; unit 12 -->
 
-![Рисунок английского оригинала · PDF p.6](/docs/rockchip-rk3576-usb/assets/en-p006-figure-01.png)
+![Рисунок английского оригинала · PDF p.6](/docs/rockchip-rk3576-usb/assets/en-p006-figure-01.webp)
 
 <!-- en PDF p.6; unit 13 -->
 
@@ -115,7 +115,7 @@ RK3576 поддерживает 2 независимых контроллера 
 
 <!-- en PDF p.7; unit 20 -->
 
-![Рисунок английского оригинала · PDF p.7](/docs/rockchip-rk3576-usb/assets/en-p007-figure-01.png)
+![Рисунок английского оригинала · PDF p.7](/docs/rockchip-rk3576-usb/assets/en-p007-figure-01.webp)
 
 <!-- en PDF p.7; unit 21 -->
 
@@ -123,7 +123,7 @@ RK3576 поддерживает 2 независимых контроллера 
 
 <!-- en PDF p.8; unit 22 -->
 
-![Рисунок английского оригинала · PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-01.png)
+![Рисунок английского оригинала · PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-01.webp)
 
 <!-- en PDF p.8; unit 23 -->
 
@@ -131,7 +131,7 @@ RK3576 поддерживает 2 независимых контроллера 
 
 <!-- en PDF p.8; unit 24 -->
 
-![Рисунок английского оригинала · PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-02.png)
+![Рисунок английского оригинала · PDF p.8](/docs/rockchip-rk3576-usb/assets/en-p008-figure-02.webp)
 
 <!-- en PDF p.8; unit 25 -->
 
@@ -179,7 +179,7 @@ RK3576 имеет два независимых USB 2.0 PHY. Внутри чип
 
 <!-- en PDF p.9; unit 36 -->
 
-![Рисунок английского оригинала · PDF p.9](/docs/rockchip-rk3576-usb/assets/en-p009-figure-01.png)
+![Рисунок английского оригинала · PDF p.9](/docs/rockchip-rk3576-usb/assets/en-p009-figure-01.webp)
 
 <!-- en PDF p.9; unit 37 -->
 
@@ -267,7 +267,7 @@ USB3.1 OTG0 RK3576 использует USB 3.1/DP Combo PHY. Внутри чи�
 
 <!-- en PDF p.11; unit 57 -->
 
-![Рисунок английского оригинала · PDF p.11](/docs/rockchip-rk3576-usb/assets/en-p011-figure-01.png)
+![Рисунок английского оригинала · PDF p.11](/docs/rockchip-rk3576-usb/assets/en-p011-figure-01.webp)
 
 <!-- en PDF p.11; unit 58 -->
 
@@ -349,7 +349,7 @@ USB3.1 OTG1 RK3576 использует Combo PHY1 USB3.1/PCIe/SATA. Внутр�
 
 <!-- en PDF p.13; unit 75 -->
 
-![Рисунок английского оригинала · PDF p.13](/docs/rockchip-rk3576-usb/assets/en-p013-figure-01.png)
+![Рисунок английского оригинала · PDF p.13](/docs/rockchip-rk3576-usb/assets/en-p013-figure-01.webp)
 
 <!-- en PDF p.13; unit 76 -->
 
@@ -523,7 +523,7 @@ USB2 может пробуждать систему через DP/DM. Для в�
 
 <!-- en PDF p.16; unit 116 -->
 
-![Рисунок английского оригинала · PDF p.16](/docs/rockchip-rk3576-usb/assets/en-p016-figure-01.png)
+![Рисунок английского оригинала · PDF p.16](/docs/rockchip-rk3576-usb/assets/en-p016-figure-01.webp)
 
 <!-- en PDF p.17; unit 117 -->
 
@@ -531,7 +531,7 @@ USB2 может пробуждать систему через DP/DM. Для в�
 
 <!-- en PDF p.17; unit 118 -->
 
-![Рисунок английского оригинала · PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-01.png)
+![Рисунок английского оригинала · PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-01.webp)
 
 <!-- en PDF p.17; unit 119 -->
 
@@ -539,7 +539,7 @@ USB2 может пробуждать систему через DP/DM. Для в�
 
 <!-- en PDF p.17; unit 120 -->
 
-![Рисунок английского оригинала · PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-02.png)
+![Рисунок английского оригинала · PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p017-figure-02.webp)
 
 <!-- en PDF p.17; unit 121 -->
 
@@ -571,7 +571,7 @@ OTG0 Type-C можно разделить на независимые Type-A USB
 
 <!-- en PDF p.18; unit 129 -->
 
-![Рисунок английского оригинала · PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-01.png)
+![Рисунок английского оригинала · PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-01.webp)
 
 <!-- en PDF p.18; unit 130 -->
 
@@ -579,7 +579,7 @@ OTG0 Type-C можно разделить на независимые Type-A USB
 
 <!-- en PDF p.18; unit 131 -->
 
-![Рисунок английского оригинала · PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-02.png)
+![Рисунок английского оригинала · PDF p.18](/docs/rockchip-rk3576-usb/assets/en-p018-figure-02.webp)
 
 <!-- en PDF p.18; unit 132 -->
 
@@ -611,7 +611,7 @@ OTG0 Type-C разделяется на независимые Type-A USB 2.0 и
 
 <!-- en PDF p.19; unit 139 -->
 
-![Рисунок английского оригинала · PDF p.19](/docs/rockchip-rk3576-usb/assets/en-p019-figure-01.png)
+![Рисунок английского оригинала · PDF p.19](/docs/rockchip-rk3576-usb/assets/en-p019-figure-01.webp)
 
 <!-- en PDF p.19; unit 140 -->
 
@@ -619,7 +619,7 @@ OTG0 Type-C разделяется на независимые Type-A USB 2.0 и
 
 <!-- en PDF p.20; unit 141 -->
 
-![Рисунок английского оригинала · PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-01.png)
+![Рисунок английского оригинала · PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-01.webp)
 
 <!-- en PDF p.20; unit 142 -->
 
@@ -635,7 +635,7 @@ OTG0 Type-C разделяется на независимые Type-A USB 2.0 и
 
 <!-- en PDF p.20; unit 145 -->
 
-![Рисунок английского оригинала · PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-02.png)
+![Рисунок английского оригинала · PDF p.20](/docs/rockchip-rk3576-usb/assets/en-p020-figure-02.webp)
 
 <!-- en PDF p.20; unit 146 -->
 
@@ -2369,7 +2369,7 @@ USB3 OTG0 делит Combo PHY с DP. USB2 имеет отдельный PHY, н
 
 Ниже страницы источника со схемами или временными диаграммами; нажмите для полного разрешения. Обозначения и номиналы относятся к эталонной схеме, не к схеме изделия ArmSoM.
 
-[![Рисунок руководства RK3576 · 2-71 / 2-72](/assets/rk3576-hardware-series/rk3576-en-p90.png)](/assets/rk3576-hardware-series/rk3576-en-p90.png)
+[![Рисунок руководства RK3576 · 2-71 / 2-72](/assets/rk3576-hardware-series/rk3576-en-p90.webp)](/assets/rk3576-hardware-series/rk3576-en-p90.webp)
 
 Английский оригинал · PDF 90 · 2-71 / 2-72
 

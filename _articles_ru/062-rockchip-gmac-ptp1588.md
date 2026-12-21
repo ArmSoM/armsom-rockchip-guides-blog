@@ -49,7 +49,7 @@ PTP1588, стандарт точного времени для сетевых с
 
 <!-- Source EN PDF p.4, unit 4 -->
 
-![Временная диаграмма запроса и ответа задержки](/assets/localized/figures/en/7119b22d10c59c249e63.png)
+![Временная диаграмма запроса и ответа задержки](/assets/localized/figures/en/7119b22d10c59c249e63.webp)
 
 *Временная диаграмма запроса и ответа задержки — Английский PDF, p.4.*
 
@@ -81,7 +81,7 @@ PTP1588, стандарт точного времени для сетевых с
 
 <!-- Source EN PDF p.5, unit 16 -->
 
-![Формулы задержки сети и смещения часов](/docs/rockchip-gmac-ptp1588/assets/en-p05-figure1.png)
+![Формулы задержки сети и смещения часов](/docs/rockchip-gmac-ptp1588/assets/en-p05-figure1.webp)
 
 *Формулы задержки сети и смещения часов — Английский PDF, p.5.*
 
@@ -164,7 +164,7 @@ offset = ((t2 - t1) - (t4 - t3)) / 2
 
 <!-- Source EN PDF p.7, unit 32 -->
 
-![Аккумулятор системного времени и регистры приращения GMAC](/docs/rockchip-gmac-ptp1588/assets/en-p07-figure1.png)
+![Аккумулятор системного времени и регистры приращения GMAC](/docs/rockchip-gmac-ptp1588/assets/en-p07-figure1.webp)
 
 *Аккумулятор системного времени и регистры приращения GMAC — Английский PDF, p.7.*
 
@@ -190,7 +190,7 @@ offset = ((t2 - t1) - (t4 - t3)) / 2
 
 <!-- Source EN PDF p.8, unit 38 -->
 
-![Размещение временной метки в TX-дескрипторе](/docs/rockchip-gmac-ptp1588/assets/en-p08-figure1.png)
+![Размещение временной метки в TX-дескрипторе](/docs/rockchip-gmac-ptp1588/assets/en-p08-figure1.webp)
 
 *Размещение временной метки в TX-дескрипторе — Английский PDF, p.8.*
 
@@ -493,7 +493,7 @@ PPS означает Pulse-Per-Second, импульс в секунду. По у
 
 <!-- Source EN PDF p.13, unit 79 -->
 
-![Осциллограмма остаточного джиттера PPS из исходника](/docs/rockchip-gmac-ptp1588/assets/en-p13-figure1.png)
+![Осциллограмма остаточного джиттера PPS из исходника](/docs/rockchip-gmac-ptp1588/assets/en-p13-figure1.webp)
 
 *Осциллограмма остаточного джиттера PPS из исходника — Английский PDF, p.13.*
 
@@ -550,7 +550,7 @@ PPS означает Pulse-Per-Second, импульс в секунду. По у
 
 <!-- Source EN PDF p.14, unit 96 -->
 
-![Осциллограмма выравнивания PPS по спадающему фронту из исходника](/docs/rockchip-gmac-ptp1588/assets/en-p14-figure1.png)
+![Осциллограмма выравнивания PPS по спадающему фронту из исходника](/docs/rockchip-gmac-ptp1588/assets/en-p14-figure1.webp)
 
 *Осциллограмма выравнивания PPS по спадающему фронту из исходника — Английский PDF, p.14.*
 

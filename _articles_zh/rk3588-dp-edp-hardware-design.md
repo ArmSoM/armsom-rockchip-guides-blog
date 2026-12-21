@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p146.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p146.webp"
 ---
 
 
@@ -44,11 +44,11 @@ TYPEC0_DP0 的三路电源和 8.2kΩ、1% REXT 即使不使用 TYPEC0 也要按�
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3588 DP 与 eDP：PHY 复用、AUX 与耦合 · 2-151](/assets/rk3588-hardware-series/rk3588-en-p146.png)](/assets/rk3588-hardware-series/rk3588-en-p146.png)
+[![RK3588 DP 与 eDP：PHY 复用、AUX 与耦合 · 2-151](/assets/rk3588-hardware-series/rk3588-en-p146.webp)](/assets/rk3588-hardware-series/rk3588-en-p146.webp)
 
 中文原稿 · PDF 134 · 2-151
 
-[![RK3588 DP 与 eDP：PHY 复用、AUX 与耦合 · 2-160](/assets/rk3588-hardware-series/rk3588-en-p152.png)](/assets/rk3588-hardware-series/rk3588-en-p152.png)
+[![RK3588 DP 与 eDP：PHY 复用、AUX 与耦合 · 2-160](/assets/rk3588-hardware-series/rk3588-en-p152.webp)](/assets/rk3588-hardware-series/rk3588-en-p152.webp)
 
 中文原稿 · PDF 139 · 2-160
 

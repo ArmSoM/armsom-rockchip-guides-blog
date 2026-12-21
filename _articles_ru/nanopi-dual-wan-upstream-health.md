@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 На месте происшествия чаще встречается ситуация, когда и оптический модем, и сетевой порт включены, но доступ к восходящей бизнес-службе невозможен. Принимая шлюз нескольких глобальных сетей NanoPi, проверьте сбой канала, сбой восходящего канала и состояние после восстановления основной линии.
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [OpenWrt Multi-WAN и политика маршрутизации](https://openwrt.org/docs/guide-user/network/wan/multiwan/mwan3)

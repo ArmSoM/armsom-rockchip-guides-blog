@@ -49,7 +49,7 @@ SN、MAC、その他のベンダーデータを保存するための Vendor ス�
 
 ## 2 ベンダーストレージアーキテクチャ {#2-vendor-storage-architecture}
 
-![ベンダーストレージアーキテクチャ — PDF p.5](/docs/rockchip-vendor-storage/assets/en-original-p005-figure-01.png)
+![ベンダーストレージアーキテクチャ — PDF p.5](/docs/rockchip-vendor-storage/assets/en-original-p005-figure-01.webp)
 
 図は、PC → USB → UBOOT と Linux アプリケーション → IOCTL NODE を Vendor ストレージ API に接続します。ストレージ API は、EMMC、SPI NOR、NAND の低層を提供します。
 
@@ -59,7 +59,7 @@ SN、MAC、その他のベンダーデータを保存するための Vendor ス�
 
 ### 3.1 SPI NORおよびEMMC {#31-spi-nor-and-emmc}
 
-![SPI NORとEMMCのデータレイアウト — PDF p.6](/docs/rockchip-vendor-storage/assets/en-original-p006-figure-01.png)
+![SPI NORとEMMCのデータレイアウト — PDF p.6](/docs/rockchip-vendor-storage/assets/en-original-p006-figure-01.webp)
 
 元の図は、各ベンダーブロック内のヘッダ/インデックス/データを展開します。 SPI NORラベルは、28K領域前の4Kを示し、拡張されたベンダーエリアの4Kブロックラベルを備えています。 EMMCラベルは、256K領域前に3.5Mを表示し、4つの64Kブロックに拡大しました。 これらのソースラベルを保ち、実際のブート/ストレージレイアウトに対するアプリビリティを検証してください。 図はユニバーサルパーティションコマンドではありません。
 
@@ -67,7 +67,7 @@ SN、MAC、その他のベンダーデータを保存するための Vendor ス�
 
 ### 3.2 SPI の NAND/SLC の NAND {#32-spi-nand--slc-nand}
 
-![MTDとFTL NANDのデータレイアウト — PDF p.7](/docs/rockchip-vendor-storage/assets/en-original-p007-figure-01.png)
+![MTDとFTL NANDのデータレイアウト — PDF p.7](/docs/rockchip-vendor-storage/assets/en-original-p007-figure-01.webp)
 
 - MTD: ベンダーのストレージを有効にするために512KB以上の`vnvm`パーティションを定義します。 図は4Kブロックとヘッダー/インデックス/データが`vnvm`領域内の4Kブロックを示しています。
 - FTL: 図は、SPI/SLC NAND(FTL)の予約エリアにある4Kブロックを4つ配置します。このシステム APIは、この予約エリアにアクセスできません。
@@ -210,7 +210,7 @@ int rk_vendor_write(u32 id, void *pbuf, u32 size);
 
 ### メイキングファイル {#makefile}
 
-![オリジナルメイクファイル構成 — PDF p.14](/docs/rockchip-vendor-storage/assets/en-original-p014-figure-01.png)
+![オリジナルメイクファイル構成 — PDF p.14](/docs/rockchip-vendor-storage/assets/en-original-p014-figure-01.webp)
 
 ```makefile
 #
@@ -222,7 +222,7 @@ obj-$(CONFIG_ROCKCHIP_VENDOR_STORAGE) += rk_vendor_storage.o
 
 ### メニュー設定 {#menuconfig}
 
-![オリジナルメニュー設定ヘルプ — PDF p.14](/docs/rockchip-vendor-storage/assets/en-original-p014-figure-02.png)
+![オリジナルメニュー設定ヘルプ — PDF p.14](/docs/rockchip-vendor-storage/assets/en-original-p014-figure-02.webp)
 
 ```text
 CONFIG_ROCKCHIP_VENDOR_STORAGE:
@@ -248,25 +248,25 @@ SN、MAC、BT ADDR、類似データに対するベンダーストレージの�
 
 **1.********SN**オプションを選択し、SN値を入力し、**ENTER**を押して、SN項目を書き込みリクエストリストに追加します。 例では、`123SN`を使用します。スクリーンショットの状態は`Not found rockusb`です。
 
-![SN をリクエストリストに追加 — PDF p.15](/docs/rockchip-vendor-storage/assets/en-original-p015-figure-01.png)
+![SN をリクエストリストに追加 — PDF p.15](/docs/rockchip-vendor-storage/assets/en-original-p015-figure-01.webp)
 
 <!-- PDF p.16 -->
 
 **2.**プレス**Burning** は、データがベンダーストレージに書き込むようにします。 ソースは、`Burning OK.` と `Found one loader` を示しています。
 
-![原本で作業結果を記述 — PDF p.16](/docs/rockchip-vendor-storage/assets/en-original-p016-figure-01.png)
+![原本で作業結果を記述 — PDF p.16](/docs/rockchip-vendor-storage/assets/en-original-p016-figure-01.webp)
 
 <!-- PDF p.17 -->
 
 **3.** 選択**SN** ベンダーのストレージからデータを読み込むために**Read**を押します。例は、`123SN`、`Reading OK.`、`Found one loader`を示しています。
 
-![オリジナルで作業結果を読み込み — PDF p.17](/docs/rockchip-vendor-storage/assets/en-original-p017-figure-01.png)
+![オリジナルで作業結果を読み込み — PDF p.17](/docs/rockchip-vendor-storage/assets/en-original-p017-figure-01.webp)
 
 <!-- PDF p.18 -->
 
 ## 9 PCツールソースコード {#9-pc-tool-source-code}
 
-![オリジナルPCプロジェクトファイルリスト — PDF p.18](/docs/rockchip-vendor-storage/assets/en-original-p018-figure-01.png)
+![オリジナルPCプロジェクトファイルリスト — PDF p.18](/docs/rockchip-vendor-storage/assets/en-original-p018-figure-01.webp)
 
 ソースは、これらのソースファイルのコンテンツではなく、プロジェクトディレクトリのスクリーンショットを提供します。 下のtruncated名はtuncatedのままであり、隠されているサフィックスは再構築されていません。
 

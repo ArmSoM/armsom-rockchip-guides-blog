@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Raspberry Pi または ArmSoM の配信イメージを作成するときは、オペレーティング システムによって共有される構成と各デバイスの一意の ID を区別することから始めます。
@@ -33,7 +33,7 @@ Raspberry Pi または ArmSoM の配信イメージを作成するときは、�
 
 ## ボードの技術資料
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-cm5) · [CM5 · 製品ページ](https://www.armsom.org/cm5)
 - [systemd の machine-id とミラーの初期化](https://www.freedesktop.org/software/systemd/man/latest/machine-id.html)

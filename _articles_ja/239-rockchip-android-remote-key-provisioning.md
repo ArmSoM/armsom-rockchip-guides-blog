@@ -39,7 +39,7 @@ ArmSoMプラットフォーム参照:中国のRockchipAndroidリモートキー�
 
 リモートキープロビジョニング(RKP)は、工場から空気を上回るまでプロビジョニングを動かすキー管理を導入しています。 工場の公共キー抽出、ワイヤレス証明書のプロビジョニングと短命証明書を組み合わせます。 Androidの認証インフラの一環として、信頼チェーンを強化し、脆弱性後にデバイスをより回復可能にします。
 
-![RKP 2 の特長](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p002-figure-01.png)
+![RKP 2 の特長](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p002-figure-01.webp)
 
 図1. RKPワークフロー
 
@@ -153,19 +153,19 @@ Date:   Sat May 6 15:48:30 2023 +0800
 
 2. `RKTools\windows\KeyboxWriter-v1.55.7z`からKeyboxWriter-v1.55を開き、Googleキーを選択して書きます。
 
-![rkp 5](/assets/localized/figures/en/7c63755cdfab75b11bd3.png)
+![rkp 5](/assets/localized/figures/en/7c63755cdfab75b11bd3.webp)
 
 3. RKP CSR が保存される PC ディレクトリーをオープンし、選択します。
 
-![rkp 5](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p005-figure-02.png)
+![rkp 5](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p005-figure-02.webp)
 
 4. デバイスをローダーの書き込みモードにしてから、[スタート]をクリックします。
 
-![RKP 6の特長](/assets/localized/figures/en/2d5e93bf177e61640859.png)
+![RKP 6の特長](/assets/localized/figures/en/2d5e93bf177e61640859.webp)
 
 下記のように、RKP CSR は構成されたフォルダに保存されます。
 
-![RKP 6の特長](/assets/localized/figures/en/0a85456cd6642ac0c980.png)
+![RKP 6の特長](/assets/localized/figures/en/0a85456cd6642ac0c980.webp)
 
 CSRファイル名の形式:
 
@@ -175,7 +175,7 @@ CSRファイル名の形式:
 
 1. シリアル番号を書く前にGoogleキーを書くと、RKP CSRが読み取れないためエラーが発生します。
 
-![RKP 7の特長](/assets/localized/figures/en/ce5f34abc47bf28a85ba.png)
+![RKP 7の特長](/assets/localized/figures/en/ce5f34abc47bf28a85ba.webp)
 
 2. シリアル番号を記述した後、通常再起動し、リブートローダーモードを繰り返し、キーボックスライターでRKP CSRを取得。
 
@@ -195,7 +195,7 @@ pip3 install google-auth==2.13.0 requests==2.28
 
 3. アップロードコマンドで`COMPANY_ID`を検索:Androidパートナーの承認に署名し、ビルド>メタデータの下で会社のメタデータを検査します。 以下に例を示します。
 
-![RKP 7の特長](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p007-figure-02.png)
+![RKP 7の特長](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p007-figure-02.webp)
 
 図2. パートナー承認における会社ID
 
@@ -225,13 +225,13 @@ pip3 install google-auth==2.13.0 requests==2.28
 
 3. 新規ブラウザタブにURLをコピーして、Googleのサインインを開きます。 御社の企業アカウントを、`android-partner-api@company.com`形式で選択してください。
 
-![rkp 8 の](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p008-figure-01.png)
+![rkp 8 の](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p008-figure-01.webp)
 
 図3. 口座を選択
 
 4. 選択 パートナーデバイス情報の表示および管理にテストアプリケーションへのアクセスを許可します。
 
-![RKP 9の特長](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p009-figure-01.png)
+![RKP 9の特長](/docs/rockchip-android-remote-key-provisioning/assets/unspecified-p009-figure-01.webp)
 
 図4. Googleアカウントへのアクセスを許可する
 

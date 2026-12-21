@@ -14,7 +14,7 @@ tags:
 - RK3308
 - conception matérielle
 - ArmSoM
-image: /assets/localized/figures/en/fd38e082e1b92bb7e1d3.png
+image: /assets/localized/figures/en/fd38e082e1b92bb7e1d3.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -55,23 +55,23 @@ Source: tableau 2-9, PDF31. Fournisseur RK3308 EVB, CPU jusqu'à 1.3GHz, DDR fix
 
 Seuls les originaux chinois sont disponibles dans ce lot. Les quatre langues utilisent les mêmes images sources, conservant le contexte des figures; les étiquettes d'images ne sont pas traduites. La prose est modifiable. Les numéros de page sont des pages PDF physiques.
 
-[![Puissance et DDR RK3308 : rails, variantes de veille et de S · PDF 19](/assets/localized/figures/en/fd38e082e1b92bb7e1d3.png)](/assets/localized/figures/en/fd38e082e1b92bb7e1d3.png)
+[![Puissance et DDR RK3308 : rails, variantes de veille et de S · PDF 19](/assets/localized/figures/en/fd38e082e1b92bb7e1d3.webp)](/assets/localized/figures/en/fd38e082e1b92bb7e1d3.webp)
 
 PDF 19
 
-[![Puissance et DDR RK3308 : rails, variantes de veille et S · PDF 22](/assets/localized/figures/en/b7d45fe279bbd4fa9d01.png)](/assets/localized/figures/en/b7d45fe279bbd4fa9d01.png)
+[![Puissance et DDR RK3308 : rails, variantes de veille et S · PDF 22](/assets/localized/figures/en/b7d45fe279bbd4fa9d01.webp)](/assets/localized/figures/en/b7d45fe279bbd4fa9d01.webp)
 
 PDF 22
 
-[![RK3308 puissance et DDR: rails, versions de veille et S · PDF 25](/assets/localized/figures/en/f27e8b62b883a0e1fc47.png)](/assets/localized/figures/en/f27e8b62b883a0e1fc47.png)
+[![RK3308 puissance et DDR: rails, versions de veille et S · PDF 25](/assets/localized/figures/en/f27e8b62b883a0e1fc47.webp)](/assets/localized/figures/en/f27e8b62b883a0e1fc47.webp)
 
 PDF 25
 
-[![RK3308 puissance et DDR: rails, variantes de veille et S · PDF 27](/assets/localized/figures/en/a8f7bbe42a5b601e0abc.png)](/assets/localized/figures/en/a8f7bbe42a5b601e0abc.png)
+[![RK3308 puissance et DDR: rails, variantes de veille et S · PDF 27](/assets/localized/figures/en/a8f7bbe42a5b601e0abc.webp)](/assets/localized/figures/en/a8f7bbe42a5b601e0abc.webp)
 
 PDF 27
 
-[![RK3308 puissance et DDR: rails, variantes de veille et S · PDF 29](/assets/localized/figures/en/8871130bc5e39bc66653.png)](/assets/localized/figures/en/8871130bc5e39bc66653.png)
+[![RK3308 puissance et DDR: rails, variantes de veille et S · PDF 29](/assets/localized/figures/en/8871130bc5e39bc66653.webp)](/assets/localized/figures/en/8871130bc5e39bc66653.webp)
 
 PDF 29
 

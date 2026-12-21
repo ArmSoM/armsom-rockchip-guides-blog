@@ -47,7 +47,7 @@ PCIe Boot est la logique de chargement du firmware PCIe intégrée au code ROM. 
 
 <!-- Source PDF p.6 -->
 
-![Diagramme des sources chinoises, page 6](/docs/rockchip-pcie-ep/assets/cn-p006-figure-01.png)
+![Diagramme des sources chinoises, page 6](/docs/rockchip-pcie-ep/assets/cn-p006-figure-01.webp)
 
 * Diagramme de flux des sources chinoises, page 6*
 
@@ -59,7 +59,7 @@ Flash Boot est le schéma de démarrage flash RK SOC SPI. En plus du démarrage 
 
 <!-- Source PDF p.7 -->
 
-![Diagramme des sources chinoises, page 7](/docs/rockchip-pcie-ep/assets/cn-p007-figure-01.png)
+![Diagramme des sources chinoises, page 7](/docs/rockchip-pcie-ep/assets/cn-p007-figure-01.webp)
 
 * Diagramme de flux des sources chinoises, page 7*
 
@@ -75,7 +75,7 @@ Flash Boot est le schéma de démarrage flash RK SOC SPI. Dans sa phase Loader, 
 
 firmware est chargé. Voir Rockchip_Developer_Guide_Dual_Storage_CN.pdf pour plus de détails. Le diagramme de flux suit.
 
-![Diagramme source chinois, page 8](/docs/rockchip-pcie-ep/assets/cn-p008-figure-01.png)
+![Diagramme source chinois, page 8](/docs/rockchip-pcie-ep/assets/cn-p008-figure-01.webp)
 
 * Diagramme de flux des sources chinoises, page 8*
 
@@ -87,7 +87,7 @@ Common Boot est le schéma général de démarrage RK SOC : initialisation et é
 
 <!-- Source PDF p.9 -->
 
-![Diagramme des sources chinoises, page 9](/docs/rockchip-pcie-ep/assets/cn-p009-figure-01.png)
+![Diagramme des sources chinoises, page 9](/docs/rockchip-pcie-ep/assets/cn-p009-figure-01.webp)
 
 * Diagramme de flux des sources chinoises, page 9*
 

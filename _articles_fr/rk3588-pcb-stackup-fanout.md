@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p184.png
+image: /assets/rk3588-hardware-series/rk3588-en-p184.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,15 +53,15 @@ Les deux rangées de boules extérieures illustrent 4mil traces d'évasion, pas 
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![empilement et ventilateur RK3588 : HDI versus trou de travers · 3-1](/assets/rk3588-hardware-series/rk3588-en-p184.png)](/assets/rk3588-hardware-series/rk3588-en-p184.png)
+[![empilement et ventilateur RK3588 : HDI versus trou de travers · 3-1](/assets/rk3588-hardware-series/rk3588-en-p184.webp)](/assets/rk3588-hardware-series/rk3588-en-p184.webp)
 
 Original anglais · PDF 184 · 3-1
 
-[![empilement et ventilateur RK3588 : HDI versus trou de travers · 3-5](/assets/rk3588-hardware-series/rk3588-en-p186.png)](/assets/rk3588-hardware-series/rk3588-en-p186.png)
+[![empilement et ventilateur RK3588 : HDI versus trou de travers · 3-5](/assets/rk3588-hardware-series/rk3588-en-p186.webp)](/assets/rk3588-hardware-series/rk3588-en-p186.webp)
 
 Original anglais · PDF 186 · 3-5
 
-[![Empilement et ventilateur RK3588 : HDI versus trou de travers · 3-9](/assets/rk3588-hardware-series/rk3588-en-p188.png)](/assets/rk3588-hardware-series/rk3588-en-p188.png)
+[![Empilement et ventilateur RK3588 : HDI versus trou de travers · 3-9](/assets/rk3588-hardware-series/rk3588-en-p188.webp)](/assets/rk3588-hardware-series/rk3588-en-p188.webp)
 
 Original anglais · PDF 188 · 3-9
 

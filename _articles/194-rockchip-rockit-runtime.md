@@ -30,7 +30,7 @@ Based on the supplied Rockchip Chinese and English V2.28.0 documents (2025-04-27
 
 In order to facilitate Rockit porting, a new runtime libraries has been developed in the kernel. Hereinafter referred to as RRT. The block diagram of RRT in the kernel is as follows:
 
-![Rockchip Rockit Runtime Library Developer Guide - RRT](/docs/rockchip-rockit-runtime/assets/en-p004-figure-01.png)
+![Rockchip Rockit Runtime Library Developer Guide - RRT](/docs/rockchip-rockit-runtime/assets/en-p004-figure-01.webp)
 
 
 

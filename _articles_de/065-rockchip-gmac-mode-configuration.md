@@ -55,7 +55,7 @@ Die PLL des Hauptcontrollers liefert den für TXCLK benötigten Takt; der 25M-Ta
 
 <!-- source: EN PDF p6; unit 5 -->
 
-![Originales Anschlussdiagramm, englisches PDF S.6](/docs/rockchip-gmac-mode-configuration/assets/en-p6-X116.png)
+![Originales Anschlussdiagramm, englisches PDF S.6](/docs/rockchip-gmac-mode-configuration/assets/en-p6-X116.webp)
 
 *Originales Anschlussdiagramm: englisches PDF S.6.*
 
@@ -69,7 +69,7 @@ Die Controller-PLL liefert den Takt für TXCLK; auch der 25M-Takt des PHY wird v
 
 <!-- source: EN PDF p7; unit 8 -->
 
-![Originales Anschlussdiagramm, englisches PDF S.7](/docs/rockchip-gmac-mode-configuration/assets/en-p7-X121.png)
+![Originales Anschlussdiagramm, englisches PDF S.7](/docs/rockchip-gmac-mode-configuration/assets/en-p7-X121.webp)
 
 *Originales Anschlussdiagramm: englisches PDF S.7.*
 
@@ -83,7 +83,7 @@ Der PHY liefert den für TXCLK benötigten Takt; der Hauptcontroller liefert den
 
 <!-- source: EN PDF p8; unit 11 -->
 
-![Originales Anschlussdiagramm, englisches PDF S.8](/docs/rockchip-gmac-mode-configuration/assets/en-p8-X125.png)
+![Originales Anschlussdiagramm, englisches PDF S.8](/docs/rockchip-gmac-mode-configuration/assets/en-p8-X125.webp)
 
 *Originales Anschlussdiagramm: englisches PDF S.8.*
 
@@ -97,7 +97,7 @@ Der PHY liefert den für TXCLK benötigten Takt; der 25M-Takt des PHY stammt vom
 
 <!-- source: EN PDF p9; unit 14 -->
 
-![Originales Anschlussdiagramm, englisches PDF S.9](/docs/rockchip-gmac-mode-configuration/assets/en-p9-X129.png)
+![Originales Anschlussdiagramm, englisches PDF S.9](/docs/rockchip-gmac-mode-configuration/assets/en-p9-X129.webp)
 
 *Originales Anschlussdiagramm: englisches PDF S.9.*
 
@@ -115,7 +115,7 @@ Der Controller liefert den für RMII benötigten Takt.
 
 <!-- source: EN PDF p10; unit 18 -->
 
-![Originales Anschlussdiagramm, englisches PDF S.10](/docs/rockchip-gmac-mode-configuration/assets/en-p10-X134.png)
+![Originales Anschlussdiagramm, englisches PDF S.10](/docs/rockchip-gmac-mode-configuration/assets/en-p10-X134.webp)
 
 *Originales Anschlussdiagramm: englisches PDF S.10.*
 
@@ -129,7 +129,7 @@ Der PHY liefert den für RMII benötigten Takt.
 
 <!-- source: EN PDF p11; unit 21 -->
 
-![Originales Anschlussdiagramm, englisches PDF S.11](/docs/rockchip-gmac-mode-configuration/assets/en-p11-X138.png)
+![Originales Anschlussdiagramm, englisches PDF S.11](/docs/rockchip-gmac-mode-configuration/assets/en-p11-X138.webp)
 
 *Originales Anschlussdiagramm: englisches PDF S.11.*
 

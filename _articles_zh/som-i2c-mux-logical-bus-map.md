@@ -14,7 +14,7 @@ tags:
 - sysfs
 - SoM
 image: /assets/engineering-notes-20261208/som-i2c-mux-logical-bus-map.webp
-social_image: /assets/engineering-notes-20261208/som-i2c-mux-logical-bus-map-share.png
+social_image: /assets/engineering-notes-20261208/som-i2c-mux-logical-bus-map-share.webp
 social_image_alt: 父 I²C 总线、0x71 复用器与逻辑子适配器的对应关系
 ---
 

@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Insbesondere bei Firmware- oder Platinenwechseln kann es erfahrungsgemäß bei der Verwendung von eth0 als WAN dazu kommen, dass der Verwaltungsdienst in das falsche Netzwerk gelangt. Stellen Sie zunächst die entsprechende Beziehung auf dem vom Produktionsnetzwerk getrennten Prototyp her.
@@ -40,7 +40,7 @@ ip monitor link
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPi R6S Handbuch](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

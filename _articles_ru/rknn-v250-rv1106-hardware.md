@@ -50,7 +50,7 @@ tags: ["RKNN", "Toolkit2", "RV1103", "RV1106", "Mini Runtime"]
 
 Отладочная плата RV1103
 
-![Рисунок английского оригинала · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-01.png)
+![Рисунок английского оригинала · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 10*
 
@@ -58,7 +58,7 @@ tags: ["RKNN", "Toolkit2", "RV1103", "RV1106", "Mini Runtime"]
 
 Отладочная плата RV1103B
 
-![Рисунок английского оригинала · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-02.png)
+![Рисунок английского оригинала · PDF 10](/assets/images/rknn-v250/rv1106/en/p010-figure-02.webp)
 
 *Рисунок английского оригинала · PDF 10*
 
@@ -66,7 +66,7 @@ tags: ["RKNN", "Toolkit2", "RV1103", "RV1106", "Mini Runtime"]
 
 Отладочная плата RV1106
 
-![Рисунок английского оригинала · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-01.png)
+![Рисунок английского оригинала · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 11*
 
@@ -74,7 +74,7 @@ tags: ["RKNN", "Toolkit2", "RV1103", "RV1106", "Mini Runtime"]
 
 Кабель Micro USB
 
-![Рисунок английского оригинала · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-02.png)
+![Рисунок английского оригинала · PDF 11](/assets/images/rknn-v250/rv1106/en/p011-figure-02.webp)
 
 *Рисунок английского оригинала · PDF 11*
 
@@ -82,7 +82,7 @@ tags: ["RKNN", "Toolkit2", "RV1103", "RV1106", "Mini Runtime"]
 
 Адаптер питания
 
-![Рисунок английского оригинала · PDF 12](/assets/images/rknn-v250/rv1106/en/p012-figure-01.png)
+![Рисунок английского оригинала · PDF 12](/assets/images/rknn-v250/rv1106/en/p012-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 12*
 
@@ -100,7 +100,7 @@ tags: ["RKNN", "Toolkit2", "RV1103", "RV1106", "Mini Runtime"]
 
 4. Включите питание и дождитесь запуска системы платы.
 
-![Рисунок английского оригинала · PDF 13](/assets/images/rknn-v250/rv1106/en/p013-figure-01.png)
+![Рисунок английского оригинала · PDF 13](/assets/images/rknn-v250/rv1106/en/p013-figure-01.webp)
 
 *Рисунок английского оригинала · PDF 13*
 

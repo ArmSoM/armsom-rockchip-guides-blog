@@ -353,7 +353,7 @@ msk ARCH=arm64 rockchip_defconfig android-14.config rk356x.config && msk ARCH=ar
 
 ## Инструменты прошивки и файлы
 
-![Интерфейс инструмента прошивки](/docs/rockchip-android14-sdk/images/flash-tool-en.png)
+![Интерфейс инструмента прошивки](/docs/rockchip-android14-sdk/images/flash-tool-en.webp)
 
 Интерфейс инструмента прошивки - Оригинальная иллюстрация;страница PDF 18 (EN).
 
@@ -430,7 +430,7 @@ fastboot flash odm odm.img
 adb reboot bootloader
 ```
 
-![Экран fastbootd](/docs/rockchip-android14-sdk/images/fastbootd-en.png)
+![Экран fastbootd](/docs/rockchip-android14-sdk/images/fastbootd-en.webp)
 
 Экран fastbootd - Оригинальная иллюстрация;страница PDF 20 (EN).
 
@@ -570,15 +570,15 @@ rk3562_u-user \
 
 Важные патчи:https://redmine.rock-chips.com/projects/rockchip_patch/issues. Для подписки войдите зарегистрированным Rockchip Redmine-аккаунтом → My account → все уведомления выбранных проектов → проект выпуска патчей → Save. Письма придут на зарегистрированный адрес. Здесь подписка/изменение аккаунта не выполнялись.
 
-![Открыть My account](/docs/rockchip-android14-sdk/images/redmine-account-en.png)
+![Открыть My account](/docs/rockchip-android14-sdk/images/redmine-account-en.webp)
 
 Открыть My account - Оригинальная иллюстрация;страница PDF 26 (EN).
 
-![Выбор уведомлений](/docs/rockchip-android14-sdk/images/redmine-notifications-en.png)
+![Выбор уведомлений](/docs/rockchip-android14-sdk/images/redmine-notifications-en.webp)
 
 Выбор уведомлений - Оригинальная иллюстрация;страница PDF 26 (EN).
 
-![Выбрать проект патчей и сохранить](/docs/rockchip-android14-sdk/images/redmine-project-en.png)
+![Выбрать проект патчей и сохранить](/docs/rockchip-android14-sdk/images/redmine-project-en.webp)
 
 Выбрать проект патчей и сохранить - Оригинальная иллюстрация;страница PDF 27 (EN).
 
@@ -987,13 +987,13 @@ PCBA выявляет производственные дефекты:LCD, Wi-Fi
 
 DeviceTest проверяет периферию собранного изделия; код калькулятора000.=. TEST CHECKED последовательно проверяет выбранные пункты; отмечайте pass/failed. Красный — ошибка, остальные пройдены; ремонт по результатам. Для изменения инструмента запросите исходники у FAE.
 
-![Выбор/результаты DeviceTest](/docs/rockchip-android14-sdk/images/devicetest-start-en.png)
+![Выбор/результаты DeviceTest](/docs/rockchip-android14-sdk/images/devicetest-start-en.webp)
 
 Выбор/результаты DeviceTest - Оригинальная иллюстрация;страница PDF 36 (EN).
 
 ## Инструменты хоста
 
-![Windows-инструмент прошивки](/docs/rockchip-android14-sdk/images/windows-tool-en.png)
+![Windows-инструмент прошивки](/docs/rockchip-android14-sdk/images/windows-tool-en.webp)
 
 Windows-инструмент прошивки - Оригинальная иллюстрация;страница PDF 37 (EN).
 
@@ -1473,7 +1473,7 @@ index 29b9e98..c1b21cf 100644
 
 SN начинается буквой, максимум14байт. Ошибка LZ4 ядра может означать старую версию; требуется1.8.3+, проверка lz4 -v. Источник предлагает заменить /usr/bin/lz4 бинарником Android; это системный инструмент, проверьте совместимость/восстановление. Вывод также содержит refusing to read from a console.
 
-![Ошибка сборки LZ4](/docs/rockchip-android14-sdk/images/lz4-error-en.png)
+![Ошибка сборки LZ4](/docs/rockchip-android14-sdk/images/lz4-error-en.webp)
 
 Ошибка сборки LZ4 - Оригинальная иллюстрация;страница PDF 56 (EN).
 
@@ -1560,11 +1560,11 @@ B-1:создайте RSA-ключ, заменив user@host своим email. id
 ssh-keygen -t rsa -C "user@host"
 ```
 
-![Пример создания RSA](/docs/rockchip-android14-sdk/images/keygen-en.png)
+![Пример создания RSA](/docs/rockchip-android14-sdk/images/keygen-en.webp)
 
 Пример создания RSA - Оригинальная иллюстрация;страница PDF 60 (EN).
 
-![Имена файлов ключей](/docs/rockchip-android14-sdk/images/public-key-en.png)
+![Имена файлов ключей](/docs/rockchip-android14-sdk/images/public-key-en.webp)
 
 Имена файлов ключей - Оригинальная иллюстрация;страница PDF 60 (EN).
 
@@ -1579,11 +1579,11 @@ eval `keychain --eval ~/.ssh/id_rsa`
 
 B-3:источник описывает одну идентичность на нескольких разрешённых машинах через безопасное копирование id_rsa в ~/.ssh/id_rsa. Это распространяет один секрет; не передавайте третьим лицам/недоверенным машинам. Неверный ключ даёт ошибку, правильный позволяет clone. При исходном “Agent admitted failture to sign using the key” выполните ssh-add ~/.ssh/id_rsa.
 
-![Ошибка идентичности/аутентификации](/docs/rockchip-android14-sdk/images/wrong-key-en.png)
+![Ошибка идентичности/аутентификации](/docs/rockchip-android14-sdk/images/wrong-key-en.webp)
 
 Ошибка идентичности/аутентификации - Оригинальная иллюстрация;страница PDF 61 (EN).
 
-![Клонирование с верным ключом](/docs/rockchip-android14-sdk/images/clone-success-en.png)
+![Клонирование с верным ключом](/docs/rockchip-android14-sdk/images/clone-success-en.webp)
 
 Клонирование с верным ключом - Оригинальная иллюстрация;страница PDF 61 (EN).
 
@@ -1601,11 +1601,11 @@ vi .ssh/config
 IdentityFile ~/.ssh1/id_rsa
 ```
 
-![Руководство ssh_config](/docs/rockchip-android14-sdk/images/ssh-manual-en.png)
+![Руководство ssh_config](/docs/rockchip-android14-sdk/images/ssh-manual-en.webp)
 
 Руководство ssh_config - Оригинальная иллюстрация;страница PDF 62 (EN).
 
-![Другой IdentityFile](/docs/rockchip-android14-sdk/images/ssh-config-en.png)
+![Другой IdentityFile](/docs/rockchip-android14-sdk/images/ssh-config-en.webp)
 
 Другой IdentityFile - Оригинальная иллюстрация;страница PDF 62 (EN).
 

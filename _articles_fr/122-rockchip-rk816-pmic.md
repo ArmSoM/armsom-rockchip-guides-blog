@@ -57,17 +57,17 @@ Du point de vue utilisateur, les fonctions RK816 sont décrites comme quatre par
 
 ### 1.3 Fonctions de broche {#13-pin-functions}
 
-![Original chinois PDF · p5](/docs/rockchip-rk816-pmic/assets/cn-p005-figure-01.png)
+![Original chinois PDF · p5](/docs/rockchip-rk816-pmic/assets/cn-p005-figure-01.webp)
 
 * Original chinois PDF · p5*
 
 Faites une attention particulière aux épingles SLEEP et INT dans les descriptions suivantes.
 
-![Original chinois PDF · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-01.png)
+![Original chinois PDF · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-01.webp)
 
 * Original chinois PDF · p6*
 
-![Original chinois PDF · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-02.png)
+![Original chinois PDF · p6](/docs/rockchip-rk816-pmic/assets/cn-p006-figure-02.webp)
 
 * Original chinois PDF · p6*
 
@@ -167,7 +167,7 @@ Normalement bas, garder le CMI en mode normal; le lever passe au sommeil ou à l
 
 2. Séquence de mise en marche : Les plateformes SoC peuvent nécessiter différentes séquences de rail. Les séquences actuelles sont indiquées ci-dessous ; consultez la dernière fiche technique applicable pour connaître les détails.
 
-![Original chinois PDF · p8](/docs/rockchip-rk816-pmic/assets/cn-p008-figure-01.png)
+![Original chinois PDF · p8](/docs/rockchip-rk816-pmic/assets/cn-p008-figure-01.webp)
 
 * Original chinois en PDF · p8*
 
@@ -600,13 +600,13 @@ Lire: `echo r [addr] > /sys/rk816/rk816_test`
 
 Exemple : `echo r 0x2f > /sys/rk816/rk816_test` lit le registre 0x2f; le résultat source est 0x9b.
 
-![Original chinois PDF · p16](/docs/rockchip-rk816-pmic/assets/cn-p016-figure-01.png)
+![Original chinois PDF · p16](/docs/rockchip-rk816-pmic/assets/cn-p016-figure-01.webp)
 
 * Original chinois PDF · p16*
 
 `echo w 0x2f 0x9c > /sys/rk816/rk816_test` set register 0x2f à 0x9c. Après avoir écrit, relisez pour vérifier le succès.
 
-![Original chinois PDF · p17](/docs/rockchip-rk816-pmic/assets/cn-p017-figure-01.png)
+![Original chinois PDF · p17](/docs/rockchip-rk816-pmic/assets/cn-p017-figure-01.webp)
 
 * Original chinois PDF · p17*
 

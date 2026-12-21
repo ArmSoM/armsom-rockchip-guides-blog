@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 The difficult thing is how to restore the historical curve after the network is disconnected. Determine the unique identifier of each sampling record first, and then design the local queue and server-side confirmation to avoid duplicate points or missing segments.
@@ -33,7 +33,7 @@ The capacity is estimated based on the actual disk size, sampling frequency and 
 
 ## Board documentation and references
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · hardware and interface manual](https://docs.armsom.org/armsom-forge1) · [Forge1 · product page](https://www.armsom.org/product-page/forge1)
 - [Orange Pi official system build warehouse](https://github.com/orangepi-xunlong/orangepi-build)

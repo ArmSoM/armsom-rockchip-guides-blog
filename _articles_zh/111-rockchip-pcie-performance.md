@@ -100,7 +100,7 @@ Linux PCIe 支持 sysfs 接口,主要提供以下资源:
 
 <!-- cn PDF p.8 -->
 
-![配图（中文稿对应位置） — 8](/docs/rockchip-pcie-performance/assets/en-p008-figure-01.png)
+![配图（中文稿对应位置） — 8](/docs/rockchip-pcie-performance/assets/en-p008-figure-01.webp)
 
 *配图（中文稿对应位置） — 8*
 
@@ -917,7 +917,7 @@ PCIe 支持从 RC 侧通过 Bar Interface 发起 CPU 访问行为来读写外设
 
 <!-- cn PDF p.23 -->
 
-![配图（中文稿对应位置） — 23](/docs/rockchip-pcie-performance/assets/en-p024-figure-01.png)
+![配图（中文稿对应位置） — 23](/docs/rockchip-pcie-performance/assets/en-p024-figure-01.webp)
 
 *配图（中文稿对应位置） — 23*
 

@@ -63,11 +63,11 @@ Fügen Sie zum Aktivieren von HDMI Folgendes hinzu:
 
 Auf Rockchip-Plattformen stammen die Bilddaten für Anzeigeschnittstellen wie HDMI, DP und CVBS vom VOP:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 5](/docs/rockchip-hdmi/assets/cn-p5-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 5](/docs/rockchip-hdmi/assets/cn-p5-1.webp)
 
 Plattformen mit zwei VOPs, etwa RK3288 und RK3399, besitzen VOPB (4K) und VOPL (nur 2K). Diese lassen sich zwei Anzeigeschnittstellen zuordnen; die Zuordnungen sind austauschbar. Jede Anzeigeschnittstelle kann jedoch nur einem VOP zugeordnet sein:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 6](/docs/rockchip-hdmi/assets/cn-p6-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 6](/docs/rockchip-hdmi/assets/cn-p6-1.webp)
 
 Durch Aktivieren des Anzeigeknotens im DTS werden beide Ports VOPB und VOPL für diese Schnittstelle aktiviert. Deaktivieren Sie den nicht verwendeten VOP-Port. Fügen Sie beispielsweise bei Zuordnung von HDMI zu VOPB Folgendes hinzu:
 
@@ -91,7 +91,7 @@ Ab VOP2 besitzt die Plattform statt mehrerer VOPs einen einzigen VOP mit mehrere
 
 Die Verbindungen zwischen VOP und HDMI auf RK356X sind nachfolgend dargestellt:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 6](/docs/rockchip-hdmi/assets/cn-p6-2.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 6](/docs/rockchip-hdmi/assets/cn-p6-2.webp)
 
 HDMI lässt sich VP0 oder VP1 zuordnen. Für 4K-Ausgabe wird VP0 empfohlen:
 
@@ -108,7 +108,7 @@ HDMI lässt sich VP0 oder VP1 zuordnen. Für 4K-Ausgabe wird VP0 empfohlen:
 
 Die Verbindungen zwischen VOP und HDMI auf RK3588 sind nachfolgend dargestellt:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 7](/docs/rockchip-hdmi/assets/cn-p7-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 7](/docs/rockchip-hdmi/assets/cn-p7-1.webp)
 
 RK3588 besitzt zwei HDMITX-Instanzen mit identischer Leistungsfähigkeit. Jede lässt sich VP0, VP1 oder VP2 zuordnen.
 
@@ -1124,7 +1124,7 @@ HWC filtert die ursprüngliche Liste mit dieser Konfigurationsdatei, bevor es si
 
 Die Timing-Definitionen sind nachfolgend dargestellt:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 31](/docs/rockchip-hdmi/assets/cn-p31-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 31](/docs/rockchip-hdmi/assets/cn-p31-1.webp)
 
 #### 2.2.5 HDMI-Einstellungsoptionen
 
@@ -1154,7 +1154,7 @@ Prüfen Sie den VOP-Status mit:
 cat /sys/kenrel/debug/dri/0/summary
 ```
 
-![Technische Abbildung aus der chinesischen Quelle, S. 32](/docs/rockchip-hdmi/assets/cn-p32-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 32](/docs/rockchip-hdmi/assets/cn-p32-1.webp)
 
 Das obige Protokoll stammt aus der Quelle und zeigt einen RK3399 mit angeschlossenem HDMI. Es enthält drei Arten von Informationen:
 
@@ -1192,7 +1192,7 @@ Ebenenkonfiguration: win0 und win2 sind aktiviert. win2 verwendet einen ARGB-Puf
 
 /sys/class/drm listet die vom Treiber registrierten Grafikgeräte auf. Das folgende Verzeichnisbeispiel des RK3399 BOX enthält card0-HDMI-A-1 und card0-DP-1 für HDMI beziehungsweise DP.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 33](/docs/rockchip-hdmi/assets/cn-p33-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 33](/docs/rockchip-hdmi/assets/cn-p33-1.webp)
 
 card0-HDMI-A-1 enthält beispielsweise:
 
@@ -1227,9 +1227,9 @@ Lesen Sie den aktuellen HDMI-Ausgabestatus mit:
 cat /sys/kernel/debug/dw-hdmi/status
 ```
 
-![Technische Abbildung aus der chinesischen Quelle, S. 33](/docs/rockchip-hdmi/assets/cn-p33-2.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 33](/docs/rockchip-hdmi/assets/cn-p33-2.webp)
 
-![Technische Abbildung aus der chinesischen Quelle, S. 34](/docs/rockchip-hdmi/assets/cn-p34-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 34](/docs/rockchip-hdmi/assets/cn-p34-1.webp)
 
 HDMI Output Status zeigt den PHY-Zustand an. Weitere Einzelheiten erscheinen nur bei aktivierter PHY.
 
@@ -1288,7 +1288,7 @@ Lesen Sie den HDMI-CEC-Status mit:
 cat /sys/kernel/debug/cec/cec0/status
 ```
 
-![Technische Abbildung aus der chinesischen Quelle, S. 35](/docs/rockchip-hdmi/assets/cn-p35-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 35](/docs/rockchip-hdmi/assets/cn-p35-1.webp)
 
 Bedeutung der obigen Ausgabe:
 
@@ -1790,7 +1790,7 @@ Mit diesen Commits können Sie die benötigte Auflösung und das Farbformat dire
 
 Fehlen diese Commits, nehmen Sie folgende Änderungen vor:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 46](/docs/rockchip-hdmi/assets/cn-p46-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 46](/docs/rockchip-hdmi/assets/cn-p46-1.webp)
 
 Übertragung des lesbaren Quellcodes. Der Screenshot selbst ist beschnitten; dies ist kein vollständiger anwendbarer Patch.
 
@@ -1846,7 +1846,7 @@ Prüfen Sie beim Erzwingen von HDMI-2.0-Auflösungen oberhalb von 4K30 oder höh
 
 Recovery unterstützt weder zwei Anzeigen noch Hotplug. Ergänzen Sie für HDMI-Ausgabe die folgende Änderung, falls sie fehlt, und starten Sie mit bereits angeschlossenem HDMI.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 46](/docs/rockchip-hdmi/assets/cn-p46-2.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 46](/docs/rockchip-hdmi/assets/cn-p46-2.webp)
 
 Übertragung des lesbaren Quellcodes. Der Screenshot selbst ist beschnitten; dies ist kein vollständiger anwendbarer Patch.
 
@@ -1873,7 +1873,7 @@ index 03e33b7..f4d5fc7 100644
 
 (3) Android 9.x und neuer erfordern RkOutputManager. Aktualisieren Sie den RK3399-Code auf diesen Commit:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 47](/docs/rockchip-hdmi/assets/cn-p47-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 47](/docs/rockchip-hdmi/assets/cn-p47-1.webp)
 
 Übertragung des lesbaren Quellcodes. Der Screenshot selbst ist beschnitten; dies ist kein vollständiger anwendbarer Patch.
 
@@ -1961,17 +1961,17 @@ HDMI-Zertifizierungsstellen stellen normalerweise ein Antragsformular bereit, me
 
 Prüfen Sie zunächst die Tabellenblattregister am unteren Rand, beispielsweise:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 48](/docs/rockchip-hdmi/assets/cn-p48-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 48](/docs/rockchip-hdmi/assets/cn-p48-1.webp)
 
 Jede HDMI-Funktion erfordert Angaben im jeweiligen Tabellenblatt. Blätter zu nicht unterstützten Funktionen müssen nicht ausgefüllt werden. Häufige Blätter sind:
 
 General ist normalerweise verpflichtend und enthält grundlegende Geräteinformationen: Anzahl der HDMI-Ein-/Ausgänge und HDCP-/CEC-Unterstützung. Diese Angaben bestimmen, welche weiteren Blätter erforderlich sind. Beispielsweise bedeutet HDMI_input_count=0, dass kein HDMI-Eingang vorhanden ist; Sink CDF ist dann nicht nötig.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 49](/docs/rockchip-hdmi/assets/cn-p49-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 49](/docs/rockchip-hdmi/assets/cn-p49-1.webp)
 
 Source CDF ist für Geräte mit HDMI-Ausgängen erforderlich; deren Anzahl wird in General eingetragen. Gefragt sind üblicherweise unterstützte Ausgabeauflösungen, Farbformate und zugehörige Fähigkeiten.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 49](/docs/rockchip-hdmi/assets/cn-p49-2.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 49](/docs/rockchip-hdmi/assets/cn-p49-2.webp)
 
 Sink CDF ist für Geräte mit HDMI-Eingängen erforderlich. Gefragt sind normalerweise unterstützte Eingabeauflösungen, Farbformate und EDID-Informationen.
 
@@ -1979,7 +1979,7 @@ Repeater CDF ist erforderlich, wenn das Gerät als HDMI-Repeater arbeitet. Die Q
 
 Jedes Blatt enthält normalerweise mehrere Tabellen, die wie gewöhnliche Excel-Tabellen ausgefüllt werden. Beispiel: die Tabelle Video in Source CDF:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 50](/docs/rockchip-hdmi/assets/cn-p50-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 50](/docs/rockchip-hdmi/assets/cn-p50-1.webp)
 
 Füllen Sie jedes Feld gemäß dem tatsächlichen Gerät aus. Bei Source_HDMI_YCbCr oben bezeichnen die Spalten Feldname, Beschreibung, zulässige Werte und Antwort des Antragstellers. Gefragt wird, ob HDMI YCbCr ausgeben kann. Wählen Sie bei Unterstützung Y, andernfalls N.
 

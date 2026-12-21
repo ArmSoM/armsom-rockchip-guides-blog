@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/2e8609f2b7e56131be4d.png
+image: /assets/localized/figures/en/2e8609f2b7e56131be4d.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ EMMCIOとデバイスデュアルサプライは異なる懸念事項です。�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S eMMC:クロック、プルアップ、ストロボ・・・2-21](/assets/localized/figures/en/2e8609f2b7e56131be4d.png)](/assets/localized/figures/en/2e8609f2b7e56131be4d.png)
+[![RK3588S eMMC:クロック、プルアップ、ストロボ・・・2-21](/assets/localized/figures/en/2e8609f2b7e56131be4d.webp)](/assets/localized/figures/en/2e8609f2b7e56131be4d.webp)
 
 中国語オリジナル・PDF 40・2-21
 
-[![RK3588S eMMC:クロック、プルアップ、ストロボ・・・2-22](/assets/localized/figures/en/4c0086464b1ea91fdeb2.png)](/assets/localized/figures/en/4c0086464b1ea91fdeb2.png)
+[![RK3588S eMMC:クロック、プルアップ、ストロボ・・・2-22](/assets/localized/figures/en/4c0086464b1ea91fdeb2.webp)](/assets/localized/figures/en/4c0086464b1ea91fdeb2.webp)
 
 中国語オリジナル・PDF 41・2-22
 

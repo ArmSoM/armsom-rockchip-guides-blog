@@ -69,11 +69,11 @@ Endif
 3. `module_init(rtw_drv_entry);`と`module_exit(rtw_drv_halt);`のコメントを受け付けていません。
 4. Rockchip エントリーのラッパーを追加します。
 
-![変更前のエントリー関数(バイリンガルソース)](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p07-1.png)
+![変更前のエントリー関数(バイリンガルソース)](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p07-1.webp)
 
 変更前のエントリー関数(バイリンガルソース)
 
-![変更後のエントリーラッパー(ログラインはソースの右に既にクリップされています)](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p08-2.png)
+![変更後のエントリーラッパー(ログラインはソースの右に既にクリップされています)](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p08-2.webp)
 
 変更後のエントリーラッパー(ログラインはソースの右に既にクリップされています)
 
@@ -136,7 +136,7 @@ EXPORT_SYMBOL(rockchip_wifi_exit_module_rtkwifi);
 
 プロジェクトの必要があれば、`rtl8723cs/core/rtw_ieee80211.c`: `#include <linux/rfkill-wlan.h>` の `rockchip_wifi_mac_addr(mac)` のサポートを `void rtw_macaddr_cfg(u8 *out, const u8 *hw_mac_addr)` で加えて下さい。
 
-![MACアドレス変更](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p09-3.png)
+![MACアドレス変更](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p09-3.webp)
 
 MACアドレス変更
 
@@ -155,7 +155,7 @@ if (!rockchip_wifi_mac_addr(mac)) {
 
 必要に応じてプロジェクトを切り替える `CONFIG_WOWLAN = n` とりあえず `CONFIG_GPIO_WAKEUP = n` に へ へ へ `y` ドライバー `Makefile` . . . アクセサリー `rockchip_wifi_get_oob_irq()` サポート `platform/platform_ops.c`:
 
-![ウェイク割込みの変更](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p10-4.png)
+![ウェイク割込みの変更](/docs/rockchip-realtek-wifi-driver-porting/images/pdf-p10-4.webp)
 
 ウェイク割込みの変更
 

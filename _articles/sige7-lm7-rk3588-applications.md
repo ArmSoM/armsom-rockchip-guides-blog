@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "AIM7", "Sige7", "LM7", "Rockchip", "ArmSoM"]
-image: "/assets/rk3588/sige7.png"
+image: "/assets/rk3588/sige7.webp"
 ---
 
 Sige7 and LM7 share RK3588 but support different development routes. Sige7 is an SBC with ready-made ports for getting applications running. LM7 is an LGA module for a custom baseboard. They are not simply different performance tiers.
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 ## Choose the form factor first
 
@@ -49,7 +49,7 @@ Use RK3588 for perception, maps and task planning alongside a dedicated motion c
 
 ## 6. Custom commercial terminals
 
-![ArmSoM LM7 LGA module](/assets/rk3588/lm7.png)
+![ArmSoM LM7 LGA module](/assets/rk3588/lm7.webp)
 
 Once the application works, LM7 can support a baseboard designed around the enclosure, specialist ports and production test points. Plan power sequencing, routing, manufacturability, soldering/rework and programming. LM7 documentation specifies 4V±5% module supply: do not transfer Sige7's board-level power arrangement directly to LM7.
 

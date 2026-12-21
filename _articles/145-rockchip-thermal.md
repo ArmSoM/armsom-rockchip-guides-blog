@@ -27,7 +27,7 @@ Four languages follow Chinese V1.2.0 (19 pages), supplemented with unique Englis
 
 Thermal is a framework model defined by kernel developers supporting to control the system temperature according to the specific governor in order to prevent the chipset from overheating. Thermal framework consists of governor, core, cooling device and sensor driver. The software architecture is as below:
 
-![Thermal software architecture (English original)](/docs/rockchip-thermal/assets/en-p005-figure-01.png)
+![Thermal software architecture (English original)](/docs/rockchip-thermal/assets/en-p005-figure-01.webp)
 
 Thermal software architecture (English original)
 

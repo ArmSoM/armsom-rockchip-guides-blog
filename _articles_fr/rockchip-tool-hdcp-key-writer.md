@@ -28,7 +28,7 @@ translation_method: machine-assisted; editorial review pending
 Les dispositions d'outil sous licence clés HDCP à partir d'un fichier `.skf` spécialement emballé. Le manuel V1.0.1 diffère du colis 1.0.5. Cette section conserve chaque réglage, l'exemple HdcpKeyPack et l'illustration KeyConvertor. Les noms de fichiers et les journaux d'exemples sont affichés, pas les clés réelles.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.png" alt="HDCP Key Writer fenêtre principale et écrire journal" width="894" height="569" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.webp" alt="HDCP Key Writer fenêtre principale et écrire journal" width="894" height="569" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 1: Fenêtre principale de l'auteur de clé HDCP et journal d'écriture</strong></figcaption>
 </figure>
 
@@ -46,12 +46,12 @@ Les dispositions d'outil sous licence clés HDCP à partir d'un fichier `.skf` s
 | HDCP / AES | Activer chaque élément HDCP séparément; pour RK3588, le chiffrement AES transport est activé indépendamment par clé |
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.png" alt="Paramètres généraux et options d'écriture HDCP" width="894" height="566" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.webp" alt="Paramètres généraux et options d'écriture HDCP" width="894" height="566" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 2: Paramètres généraux et options d'écriture HDCP</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.png" alt="Activer le chiffrement du transfert AES pour une clé HDCP" width="849" height="364" style="width:100%;max-width:849px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.webp" alt="Activer le chiffrement du transfert AES pour une clé HDCP" width="849" height="364" style="width:100%;max-width:849px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 3: Activer le chiffrement du transfert AES pour une clé HDCP</strong></figcaption>
 </figure>
 
@@ -87,7 +87,7 @@ La dernière page source explique les paramètres de sélection et de conversion
 La figure KeyConvertor sélectionne un `.bin` original, définit la plage d'extraction et les touches par fichier de sortie, puis clique sur Extraire. Son exemple divise dix clés à trois par fichier en `1-3`, `4-6`, `7-9` et `10-10`, convertissant chaque bin résultant en skf dans le répertoire `separate_key` illustré. Ces chiffres sont des exemples, et non des quotas de production.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.png" alt="Résultats d'extraction, de regroupement et de conversion de KeyConvertor" width="894" height="693" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.webp" alt="Résultats d'extraction, de regroupement et de conversion de KeyConvertor" width="894" height="693" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Figure 4: Résultats de l'extraction, du regroupement et de la conversion des convertisseurs clés</strong></figcaption>
 </figure>
 

@@ -90,7 +90,7 @@ RKNN-Toolkit2 を使用して、カスタム演算子を登録し、RKNN モデ�
 
 全体的なプロセスは、次の図で示されます。
 
-![図4-12 カスタム演算子を登録するプロセスの完成](/assets/images/rknn-v250/sdk-guide/en/p134-figure-01.png)
+![図4-12 カスタム演算子を登録するプロセスの完成](/assets/images/rknn-v250/sdk-guide/en/p134-figure-01.webp)
 
 図4-12 カスタム演算子を登録するプロセスの完成
 
@@ -220,7 +220,7 @@ rknn.reg_custom_op() は rknn.config() と rknn.load_xxx() の間に呼び出さ
 
 カスタム演算子でRKNNモデルを取得した後、デプロイメント用のC APIを呼び出します。 まず、カスタム演算子の構造とインターフェイスはrknn_custom_op.hヘッダーファイルにあり、開発者プログラムはこのヘッダファイルを含める必要があります。 カスタム演算子の登録と使用のプロセスは、以下の図に示されます。
 
-![図4-13 カスタム演算子を登録するためのC API呼び出しプロセス](/assets/images/rknn-v250/sdk-guide/en/p138-figure-01.png)
+![図4-13 カスタム演算子を登録するためのC API呼び出しプロセス](/assets/images/rknn-v250/sdk-guide/en/p138-figure-01.webp)
 
 図4-13 カスタム演算子を登録するためのC API呼び出しプロセス
 

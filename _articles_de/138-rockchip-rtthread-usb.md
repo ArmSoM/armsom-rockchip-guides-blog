@@ -154,7 +154,7 @@ Basiert auf RT-Threads I/O-Gerätemodell. Von oben: I/O-Verwaltung, RTT-USB-Komp
 
 <!-- cn PDF p.7 -->
 
-![Abbildung des chinesischen Originals (p.7)](/assets/localized/figures/en/3c9f689349e71ed9bdfd.png)
+![Abbildung des chinesischen Originals (p.7)](/assets/localized/figures/en/3c9f689349e71ed9bdfd.webp)
 
 *Abbildung des chinesischen Originals (p.7)*
 
@@ -271,7 +271,7 @@ rt_device_register() registriert den Controller in RT-Thread-I/O. Nur Klassen wi
 
 <!-- cn PDF p.9 -->
 
-![Abbildung des chinesischen Originals (p.9)](/docs/rockchip-rtthread-usb/assets/cn-p009-figure-01.png)
+![Abbildung des chinesischen Originals (p.9)](/docs/rockchip-rtthread-usb/assets/cn-p009-figure-01.webp)
 
 *Abbildung des chinesischen Originals (p.9)*
 
@@ -316,7 +316,7 @@ Host registriert per rt_device_register(). Ein USBHub-Thread überwacht Ports un
 
 <!-- cn PDF p.10 -->
 
-![Abbildung des chinesischen Originals (p.10)](/docs/rockchip-rtthread-usb/assets/cn-p010-figure-01.png)
+![Abbildung des chinesischen Originals (p.10)](/docs/rockchip-rtthread-usb/assets/cn-p010-figure-01.webp)
 
 *Abbildung des chinesischen Originals (p.10)*
 
@@ -415,7 +415,7 @@ HID-Erzeugung/-Registrierung:
 
 <!-- cn PDF p.12 -->
 
-![Abbildung des chinesischen Originals (p.12)](/docs/rockchip-rtthread-usb/assets/cn-p012-figure-01.png)
+![Abbildung des chinesischen Originals (p.12)](/docs/rockchip-rtthread-usb/assets/cn-p012-figure-01.webp)
 
 *Abbildung des chinesischen Originals (p.12)*
 
@@ -443,7 +443,7 @@ Abbildung 4. HID-Anwendungszugriff:
 
 <!-- cn PDF p.13 -->
 
-![Abbildung des chinesischen Originals (p.13)](/docs/rockchip-rtthread-usb/assets/cn-p013-figure-01.png)
+![Abbildung des chinesischen Originals (p.13)](/docs/rockchip-rtthread-usb/assets/cn-p013-figure-01.webp)
 
 *Abbildung des chinesischen Originals (p.13)*
 
@@ -1026,7 +1026,7 @@ Hinweis:
 
 <!-- cn PDF p.23 -->
 
-![Abbildung des chinesischen Originals (p.23)](/assets/localized/figures/en/8be9f0480af8629f726c.png)
+![Abbildung des chinesischen Originals (p.23)](/assets/localized/figures/en/8be9f0480af8629f726c.webp)
 
 *Abbildung des chinesischen Originals (p.23)*
 
@@ -1415,7 +1415,7 @@ Host-MSC-Registrierung/Enumeration:
 
 <!-- cn PDF p.31 -->
 
-![Abbildung des chinesischen Originals (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-01.png)
+![Abbildung des chinesischen Originals (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-01.webp)
 
 *Abbildung des chinesischen Originals (p.31)*
 
@@ -1443,7 +1443,7 @@ Abbildung 7. MSC-Anwendungszugriff:
 
 <!-- cn PDF p.31 -->
 
-![Abbildung des chinesischen Originals (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-02.png)
+![Abbildung des chinesischen Originals (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-02.webp)
 
 *Abbildung des chinesischen Originals (p.31)*
 

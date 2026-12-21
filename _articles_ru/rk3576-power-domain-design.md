@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p77.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p77.webp"
 ---
 
 
@@ -50,7 +50,7 @@ NPU требуется при первом включении даже без AI
 
 Ниже страницы источника со схемами или временными диаграммами; нажмите для полного разрешения. Обозначения и номиналы относятся к эталонной схеме, не к схеме изделия ArmSoM.
 
-[![Рисунок руководства RK3576 · 2-53](/assets/rk3576-hardware-series/rk3576-en-p77.png)](/assets/rk3576-hardware-series/rk3576-en-p77.png)
+[![Рисунок руководства RK3576 · 2-53](/assets/rk3576-hardware-series/rk3576-en-p77.webp)](/assets/rk3576-hardware-series/rk3576-en-p77.webp)
 
 Английский оригинал · PDF 77 · 2-53
 

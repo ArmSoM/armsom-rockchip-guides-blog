@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-1-2.png
+image: /assets/rk3572-hardware-20261119/guide-en-1-2.webp
 ---
 
 ## 适用范围
@@ -23,11 +23,11 @@ image: /assets/rk3572-hardware-20261119/guide-en-1-2.png
 
 RK3572 设计资料包含数据手册、硬件设计指南、EVB 手册、DDR 模板、参考原理图和测试报告。最容易造成返工的不是缺一份文件，而是把不同用途、不同修订的文件拼成一套设计。本系列按工程决策拆分，让每个接口专题都能回到匹配的硬件版本。
 
-[![RK3572 EVB 参考应用框图](/assets/rk3572-hardware-20261119/guide-en-1-2.png)](/assets/rk3572-hardware-20261119/guide-en-1-2.png)
+[![RK3572 EVB 参考应用框图](/assets/rk3572-hardware-20261119/guide-en-1-2.webp)](/assets/rk3572-hardware-20261119/guide-en-1-2.webp)
 
 *RK3572 EVB 参考应用框图*
 
-[![RK3572 功能与接口框图](/assets/rk3572-hardware-20261119/guide-en-1-1.png)](/assets/rk3572-hardware-20261119/guide-en-1-1.png)
+[![RK3572 功能与接口框图](/assets/rk3572-hardware-20261119/guide-en-1-1.webp)](/assets/rk3572-hardware-20261119/guide-en-1-1.webp)
 
 *RK3572 功能与接口框图*
 

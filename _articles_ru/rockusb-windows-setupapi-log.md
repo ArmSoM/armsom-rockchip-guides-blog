@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: []
 tags: ["Rockusb", "Windows", "RKDevTool", "SetupAPI"]
-image: "/assets/guides-20261208/rockusb-en.png"
-social_image: "/assets/guides-20261208/rockusb-en.png"
+image: "/assets/guides-20261208/rockusb-en.webp"
+social_image: "/assets/guides-20261208/rockusb-en.webp"
 social_image_alt: "Установка драйвера и обнаружение платы"
 ---
 
 Если список устройств RKDevTool пуст, до прошивки стоит ответить на три вопроса. Заметила ли Windows подключение? Какой драйвер она выбрала? Вошла ли плата в нужный режим загрузки? Подключите только одну плату и запишите время.
 
-![Установка драйвера и обнаружение платы](/assets/guides-20261208/rockusb-en.png)
+![Установка драйвера и обнаружение платы](/assets/guides-20261208/rockusb-en.webp)
 
 ## Проследите за одним подключением в диспетчере устройств
 

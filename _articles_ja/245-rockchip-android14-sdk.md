@@ -359,7 +359,7 @@ msk ARCH=arm64 rockchip_defconfig android-14.config rk356x.config && msk ARCH=ar
 
 ## ツールと出力ファイルの書き込み {#flashing-tools-and-output-files}
 
-![ソース書き込みツールインターフェイス](/docs/rockchip-android14-sdk/images/flash-tool-en.png)
+![ソース書き込みツールインターフェイス](/docs/rockchip-android14-sdk/images/flash-tool-en.webp)
 
 ソース書き込みツールインターフェイス - 元のソース図; PDFページ 18 (EN).
 
@@ -436,7 +436,7 @@ fastboot flash odm odm.img
 adb reboot bootloader
 ```
 
-![fastbootd デバイス画面](/docs/rockchip-android14-sdk/images/fastbootd-en.png)
+![fastbootd デバイス画面](/docs/rockchip-android14-sdk/images/fastbootd-en.webp)
 
 クイックブートデバイス画面 - 元のソース図、PDFページ20(EN)。
 
@@ -576,15 +576,15 @@ rk3562_u-user \
 
 重要なパッチは、https://redmine.rock-chips.com/projects/rockchip_patch/issues. で公開されています。購読するには、Rockchip登録Redmineアカウントを使用してサインインし、マイアカウントを開き、選択したプロジェクトのすべての通知に電子メール通知を設定し、パッチリリースプロジェクトを選択し、保存します。 パッチが公開されたときに通知が登録されたメールに届きます。 サブスクリプションや外部アカウントの変更は、ここで行いません。
 
-![口座開設](/docs/rockchip-android14-sdk/images/redmine-account-en.png)
+![口座開設](/docs/rockchip-android14-sdk/images/redmine-account-en.webp)
 
 口座開設 - 元のソース図、PDFページ26(EN)。
 
-![通知スコープの選択](/docs/rockchip-android14-sdk/images/redmine-notifications-en.png)
+![通知スコープの選択](/docs/rockchip-android14-sdk/images/redmine-notifications-en.webp)
 
 通知スコープ - 元のソース図、PDFページ26(EN)を選択します。
 
-![パッチプロジェクトを選択し、保存](/docs/rockchip-android14-sdk/images/redmine-project-en.png)
+![パッチプロジェクトを選択し、保存](/docs/rockchip-android14-sdk/images/redmine-project-en.webp)
 
 パッチプロジェクトを選択し、保存 - 元のソース図; PDFページ27(EN)。
 
@@ -993,13 +993,13 @@ PCBAは製造の欠陥をすぐに識別します。 リストされた項目は
 
 デバイステストは、完全なアセンブリの後に周辺機器をチェックします。 計算機に Enter000.= を入力します。 生産ラインでは、選択した項目を順次テストCHECKEDを選択します。 マークパスまたは失敗。 赤いアイテムは故障を示します。結果に基づいて修理します。 カスタマイズには、ソースコードのFAEコンタクトを依頼してください。
 
-![デバイステスト選択/結果](/docs/rockchip-android14-sdk/images/devicetest-start-en.png)
+![デバイステスト選択/結果](/docs/rockchip-android14-sdk/images/devicetest-start-en.webp)
 
 デバイステスト選択/結果 - 元のソース図、PDFページ36(EN)。
 
 ## ホストツール {#host-tools}
 
-![Windows の書き込み用具](/docs/rockchip-android14-sdk/images/windows-tool-en.png)
+![Windows の書き込み用具](/docs/rockchip-android14-sdk/images/windows-tool-en.webp)
 
 Windows の書き込み用具-元の源図; PDF ページ 37 (EN)。
 
@@ -1479,7 +1479,7 @@ index 29b9e98..c1b21cf 100644
 
 SNは、文字で始まり、ほとんどの14バイトでなければならない。 カーネルビルドの LZ4 エラーは、ホスト LZ4 が古いことを意味することができます。 ソースは必須1.8.3+ です。 lz4 -v をチェックします。 アンドロイドビルドバイナリで上書き/usr/bin/lz4を提案します。これにより、システム管理ツールが変更されるため、コンパイル性を見直し、適用する前に回復オプションを保存します。 ソースバージョンの出力は「コンソールから読み込む影響」とも言います。
 
-![LZ4ビルドエラー](/docs/rockchip-android14-sdk/images/lz4-error-en.png)
+![LZ4ビルドエラー](/docs/rockchip-android14-sdk/images/lz4-error-en.webp)
 
 LZ4ビルドエラー - 元のソース図; PDFページ56(EN)。
 
@@ -1566,11 +1566,11 @@ B-1: ユーザ@hostをメールに置き換えるRSAキーを生成します。 
 ssh-keygen -t rsa -C "user@host"
 ```
 
-![RSAキー生成例](/docs/rockchip-android14-sdk/images/keygen-en.png)
+![RSAキー生成例](/docs/rockchip-android14-sdk/images/keygen-en.webp)
 
 RSAキー生成例 - 元のソース図、PDFページ60(EN)。
 
-![生成されたキーファイル名](/docs/rockchip-android14-sdk/images/public-key-en.png)
+![生成されたキーファイル名](/docs/rockchip-android14-sdk/images/public-key-en.webp)
 
 生成されたキーファイル名 - 元のソース図、PDFページ60(EN)。
 
@@ -1585,11 +1585,11 @@ eval `keychain --eval ~/.ssh/id_rsa`
 
 B-3: ソースは、ターゲットのid_rsaを~/.ssh/id_rsaに安全にコピーすることにより、複数の認定マシン上の同じアイデンティティを使用して説明しています。 同じ秘密の資格を広め、第三者や信頼できない機械に送らないでください。 間違った秘密鍵は、示された認証障害を生成します。正しいアイデンティティはクローニングを許可します。 ソースエラー「キーを使用して署名するエージェントの許可された失敗」(ソースのスペル)については、ssh-add ~/.ssh/id_rsaを実行します。
 
-![間違ったアイデンティティ/認証エラー](/docs/rockchip-android14-sdk/images/wrong-key-en.png)
+![間違ったアイデンティティ/認証エラー](/docs/rockchip-android14-sdk/images/wrong-key-en.webp)
 
 間違ったアイデンティティ/認証エラー - 元のソース図; PDFページ61(EN)。
 
-![正しいアイデンティティでクローンする](/docs/rockchip-android14-sdk/images/clone-success-en.png)
+![正しいアイデンティティでクローンする](/docs/rockchip-android14-sdk/images/clone-success-en.webp)
 
 正しいアイデンティティでクローン - 元のソース図、PDFページ61(EN)。
 
@@ -1607,11 +1607,11 @@ vi .ssh/config
 IdentityFile ~/.ssh1/id_rsa
 ```
 
-![ssh_configマニュアル](/docs/rockchip-android14-sdk/images/ssh-manual-en.png)
+![ssh_configマニュアル](/docs/rockchip-android14-sdk/images/ssh-manual-en.webp)
 
 ssh_configマニュアル - 元のソース図; PDFページ62(EN)。
 
-![代替IDファイル](/docs/rockchip-android14-sdk/images/ssh-config-en.png)
+![代替IDファイル](/docs/rockchip-android14-sdk/images/ssh-config-en.webp)
 
 代替IDファイル - 元のソース図、PDFページ62(EN)。
 

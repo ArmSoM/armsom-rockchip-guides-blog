@@ -18,13 +18,13 @@ tags:
 - Forge1
 - Rockchip
 - ArmSoM
-image: /assets/rk3506/rk3506j.png
+image: /assets/rk3506/rk3506j.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![Illustration originale — RK3506J](/assets/rk3506/rk3506j.png)
+![Illustration originale — RK3506J](/assets/rk3506/rk3506j.webp)
 
 RK3506J apporte des logiciels d'affichage, de communication et de contrôle d'équipement dans des terminaux intégrés compacts. ArmSoM CM1 offre une route de module pour les produits personnalisés, tandis que Forge1 fournit une carte de développement complète pour évaluer les écrans, protocoles et applications. Commencez par les flux de données et les exigences d'interface plutôt que la fréquence CPU seule.
 

@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p31.png
+image: /assets/rk3588-hardware-series/rk3588-en-p31.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ SDMMC_DET doit être stable avant la fin de la remise à zéro : faible pour le 
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Boot et récupération RK3588 : Maskrom, JTAG et UART · 2-6](/assets/rk3588-hardware-series/rk3588-en-p31.png)](/assets/rk3588-hardware-series/rk3588-en-p31.png)
+[![Boot et récupération RK3588 : Maskrom, JTAG et UART · 2-6](/assets/rk3588-hardware-series/rk3588-en-p31.webp)](/assets/rk3588-hardware-series/rk3588-en-p31.webp)
 
 Original anglais · PDF 31 · 2-6
 
-[![Boot et récupération RK3588: Maskrom, JTAG et UART · 2-10](/assets/rk3588-hardware-series/rk3588-en-p34.png)](/assets/rk3588-hardware-series/rk3588-en-p34.png)
+[![Boot et récupération RK3588: Maskrom, JTAG et UART · 2-10](/assets/rk3588-hardware-series/rk3588-en-p34.webp)](/assets/rk3588-hardware-series/rk3588-en-p34.webp)
 
 Original anglais · PDF 34 · 2-10
 

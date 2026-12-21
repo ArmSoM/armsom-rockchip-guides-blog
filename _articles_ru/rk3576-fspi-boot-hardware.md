@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p45.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p45.webp"
 ---
 
 
@@ -48,11 +48,11 @@ image: "/assets/rk3576-hardware-series-2/rk3576-en-p45.png"
 
 Ниже страницы источника со схемами или временными диаграммами; нажмите для полного разрешения. Обозначения и номиналы относятся к эталонной схеме, не к схеме изделия ArmSoM.
 
-[![Загрузка RK3576 через FSPI: NOR/NAND, напряжение и состояние CS · 2-24](/assets/rk3576-hardware-series-2/rk3576-en-p45.png)](/assets/rk3576-hardware-series-2/rk3576-en-p45.png)
+[![Загрузка RK3576 через FSPI: NOR/NAND, напряжение и состояние CS · 2-24](/assets/rk3576-hardware-series-2/rk3576-en-p45.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p45.webp)
 
 Английский оригинал · PDF 45 · 2-24
 
-[![Загрузка RK3576 через FSPI: NOR/NAND, напряжение и состояние CS · 2-25](/assets/rk3576-hardware-series-2/rk3576-en-p47.png)](/assets/rk3576-hardware-series-2/rk3576-en-p47.png)
+[![Загрузка RK3576 через FSPI: NOR/NAND, напряжение и состояние CS · 2-25](/assets/rk3576-hardware-series-2/rk3576-en-p47.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p47.webp)
 
 Английский оригинал · PDF 47 · 2-25
 

@@ -10,11 +10,11 @@ author: "ArmSoM"
 category: "production"
 products: ["P2pro"]
 tags: ["RK3308B-S", "RK3308", "P2pro", "Audio", "IoT", "ArmSoM"]
-image: "/assets/rk3308bs/p2pro-layout.png"
+image: "/assets/rk3308bs/p2pro-layout.webp"
 last_modified_at: '2026-11-23'
 ---
 
-![Originalabbildung — ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.png)
+![Originalabbildung — ArmSoM P2 Pro](/assets/rk3308bs/p2pro-layout.webp)
 
 Eine Sprachentwicklungsplatine verbindet Mikrofone, Ausgabe, Netzwerk und Linux. ArmSoM P2 Pro mit RK3308B-S eignet sich für Sprachprototypen, Netzwerkaudio und Mehrkanalaufnahme. Zuerst eine stabile Signalkette aufbauen, danach komplexe Algorithmen ergänzen.
 

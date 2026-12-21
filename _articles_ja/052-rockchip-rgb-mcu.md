@@ -38,7 +38,7 @@ translation_method: machine-assisted; editorial review pending
 
 RGB は DPI (ディスプレイ ピクセル インターフェイス) とも呼ばれます。 Vsync、Hsync、Den (イネーブル)、および DCLK (Dotclk) の 4 つの同期信号を使用します。同期方法により、DE モードと SYNC モードが区別されます。 Rockchip RGB 出力タイミングは両方をサポートできます。
 
-![DEモードタイミング](/docs/rockchip-rgb-mcu/assets/cn-p4-1.png)
+![DEモードタイミング](/docs/rockchip-rgb-mcu/assets/cn-p4-1.webp)
 
 *DEモードのタイミング*
 
@@ -48,7 +48,7 @@ DB[23:0] の有効性は Den にのみ依存します。ソースには、デー
 
 #### 1.1.2 同期モード {#112-sync-mode}
 
-![SYNCモードタイミング](/docs/rockchip-rgb-mcu/assets/cn-p5-1.png)
+![SYNCモードタイミング](/docs/rockchip-rgb-mcu/assets/cn-p5-1.webp)
 
 *SYNCモードのタイミング*
 
@@ -60,7 +60,7 @@ MCU は DBI または 8080 インタフェースとも呼ばれます。 これ�
 
 #### 1.2.1 書き込みタイミング {#121-write-timing}
 
-![MCU の書き込みタイミング](/docs/rockchip-rgb-mcu/assets/cn-p6-1.png)
+![MCU の書き込みタイミング](/docs/rockchip-rgb-mcu/assets/cn-p6-1.webp)
 
 *MCU書き込みタイミング*
 
@@ -68,7 +68,7 @@ CSX、D/CX、WRX は順番に Low に駆動されます。 DB[23:0] が有効で
 
 #### 1.2.2 読み出しタイミング {#122-read-timing}
 
-![MCU はタイミングと初期ダミーデータの読み込み](/docs/rockchip-rgb-mcu/assets/cn-p6-2.png)
+![MCU はタイミングと初期ダミーデータの読み込み](/docs/rockchip-rgb-mcu/assets/cn-p6-2.webp)
 
 *MCUリードタイミングと初期ダミーデータ*
 
@@ -383,7 +383,7 @@ RV1126B-P は、MCU ハードウェア出力が以前の RV1126 にマッチす�
 
 ### 4.1 パスの表示 {#41-display-paths}
 
-![VOP 1.0/2.0 の RGB/MCU パス](/docs/rockchip-rgb-mcu/assets/cn-p15-1.png)
+![VOP 1.0/2.0 の RGB/MCU パス](/docs/rockchip-rgb-mcu/assets/cn-p15-1.webp)
 
 *VOP 1.0/2.0 の RGB/MCU パス*
 
@@ -467,7 +467,7 @@ RGB パネルドライバーについては、drivers/gpu/drm/panel/panel-simple
 
 パネルのデータシートでは、表示タイミングの値が推奨されています。これらは、アプリケーションに指定された最小/最大制限内で微調整できます。次のデータシートは、パネル ノードの例に対応します。
 
-![元の例のパネルのタイミングのテーブル](/docs/rockchip-rgb-mcu/assets/cn-p17-1.png)
+![元の例のパネルのタイミングのテーブル](/docs/rockchip-rgb-mcu/assets/cn-p17-1.webp)
 
 *オリジナルサンプルパネルタイミングテーブル*
 
@@ -614,7 +614,7 @@ EXPORT_SYMBOL(drm_mode_vrefresh);
 
 一部の RGB パネルでは、SPI を介した初期化コマンドが必要です。 drivers/gpu/drm/panel/panel-simple.c は、3 線式 9 ビット シリアル インターフェイス プロトコルをサポートしています。
 
-![3線式9ビットSPI初期化プロトコル](/docs/rockchip-rgb-mcu/assets/cn-p20-1.png)
+![3線式9ビットSPI初期化プロトコル](/docs/rockchip-rgb-mcu/assets/cn-p20-1.webp)
 
 *3 線式 9 ビット SPI 初期化プロトコル*
 
@@ -1017,7 +1017,7 @@ MCUパネルは、ディスプレイモード、ピクセル形式、フレー�
 
 フレーム レートは通常、シーケンスの初期化中に設定され、パネル設定で計算されたレートと一致する必要があります。ドライバー IC のマニュアルの例には次のように記載されています。
 
-![元のFRMCTR1フレームレート制御の登録テーブル](/docs/rockchip-rgb-mcu/assets/cn-p27-1.png)
+![元のFRMCTR1フレームレート制御の登録テーブル](/docs/rockchip-rgb-mcu/assets/cn-p27-1.webp)
 
 ※オリジナルFRMCTR1フレームレートコントロールレジスタテーブル*
 
@@ -1027,7 +1027,7 @@ MCUパネルは、ディスプレイモード、ピクセル形式、フレー�
 | 第1パラメータ | 1 | 1 | ↑ | XX | FRS[3:0] / 0 / 0 / ディーバ[1:0] | B0h |
 | 2番目のパラメータ | 1 | 1 | ↑ | XX | 0 / 0 / 0 / RTNA[4:0] | 11h |
 
-![FRS/フレームレートマッピングのオリジナルエクセル](/docs/rockchip-rgb-mcu/assets/cn-p27-2.png)
+![FRS/フレームレートマッピングのオリジナルエクセル](/docs/rockchip-rgb-mcu/assets/cn-p27-2.webp)
 
 *FRS/フレームレート マッピングのオリジナルの抜粋*
 
@@ -1050,15 +1050,15 @@ MCUパネルは、ディスプレイモード、ピクセル形式、フレー�
 
 mcu-timing は、ノーマルモード制御信号 CSN/WEN/REN を設定します。そのプロパティは以下の間隔に対応します。詳細なタイミングと間隔の要件は、DTS の例で使用されているパネルのデータシートから得られます。以下に、display-timing での mcu-timing と Clock-frequency の設定方法を説明します。
 
-![MCU の正常なモード制御信号のタイミング](/docs/rockchip-rgb-mcu/assets/cn-p28-1.png)
+![MCU の正常なモード制御信号のタイミング](/docs/rockchip-rgb-mcu/assets/cn-p28-1.webp)
 
 *MCU ノーマルモード制御信号のタイミング*
 
-![パネル書き込み/読み取りタイミング](/docs/rockchip-rgb-mcu/assets/cn-p28-2.png)
+![パネル書き込み/読み取りタイミング](/docs/rockchip-rgb-mcu/assets/cn-p28-2.webp)
 
 *パネル書き込み/読み出しタイミング*
 
-![元のパネルのドライバーICのタイミングの条件](/docs/rockchip-rgb-mcu/assets/cn-p29-1.png)
+![元のパネルのドライバーICのタイミングの条件](/docs/rockchip-rgb-mcu/assets/cn-p29-1.webp)
 
 *オリジナルのパネルドライバーICのタイミング要件*
 
@@ -1262,13 +1262,13 @@ static void mcu_interframe_work_func(struct work_struct *work)
 
 上記のハードウェア接続。
 
-![事例 RGB/MCU ピン接続](/docs/rockchip-rgb-mcu/assets/cn-p33-1.png)
+![事例 RGB/MCU ピン接続](/docs/rockchip-rgb-mcu/assets/cn-p33-1.webp)
 
 *RGB/MCUピン接続例*
 
 2\。パネル データシートを使用して、イネーブル/リセット極性、電源シーケンス、およびバックライト PWM チャネルを構成します。 MCU パネルの場合は、正しい初期化シーケンスも設定します。
 
-![設定例のリセット、有効化、バックライトのPWM接続](/docs/rockchip-rgb-mcu/assets/cn-p33-2.png)
+![設定例のリセット、有効化、バックライトのPWM接続](/docs/rockchip-rgb-mcu/assets/cn-p33-2.webp)
 
 *リセット、イネーブル、バックライト PWM 接続の例*
 

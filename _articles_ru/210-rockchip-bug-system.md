@@ -26,7 +26,7 @@ tags: [ArmSoM, Rockchip, SDK, Redmine, Linux]
 
 Учётная запись на https://redmine.rock-chips.com создаётся системой после оформления заявки. Схема ниже показывает процесс заявки на SDK.
 
-![Процесс заявки на SDK](/docs/rockchip-bug-system/assets/en-p005-flowchart.png)
+![Процесс заявки на SDK](/docs/rockchip-bug-system/assets/en-p005-flowchart.webp)
 
 Обычно предоставляется одна учётная запись. Для особых случаев — нескольких проектов или крупных подразделений — несколько записей допускаются после согласования.
 
@@ -34,7 +34,7 @@ tags: [ArmSoM, Rockchip, SDK, Redmine, Linux]
 
 После завершения коммерческого оформления система отправляет письмо о создании учётной записи.
 
-![Интерфейс из оригинала — 6](/docs/rockchip-bug-system/assets/en-p006-figure-01.png)
+![Интерфейс из оригинала — 6](/docs/rockchip-bug-system/assets/en-p006-figure-01.webp)
 
 В письме указаны имя входа, первоначальный пароль и связанный адрес электронной почты. Откройте сайт для входа.
 
@@ -42,7 +42,7 @@ tags: [ArmSoM, Rockchip, SDK, Redmine, Linux]
 
 Введите имя входа и первоначальный пароль, чтобы активировать учётную запись.
 
-![Интерфейс из оригинала — 6](/docs/rockchip-bug-system/assets/en-p006-figure-02.png)
+![Интерфейс из оригинала — 6](/docs/rockchip-bug-system/assets/en-p006-figure-02.webp)
 
 После активации и входа можно пользоваться системой.
 
@@ -54,23 +54,23 @@ tags: [ArmSoM, Rockchip, SDK, Redmine, Linux]
 
 Выберите проект FAE в раскрывающемся списке справа вверху.
 
-![Интерфейс из оригинала — 7](/docs/rockchip-bug-system/assets/en-p007-figure-01.png)
+![Интерфейс из оригинала — 7](/docs/rockchip-bug-system/assets/en-p007-figure-01.webp)
 
 #### 1.4.2 Новое обращение
 
 a. Нажмите кнопку создания нового обращения.
 
-![Интерфейс из оригинала — 7](/docs/rockchip-bug-system/assets/en-p007-figure-02.png)
+![Интерфейс из оригинала — 7](/docs/rockchip-bug-system/assets/en-p007-figure-02.webp)
 
 b. Прочитайте уведомление Redmine и указания, затем нажмите «确认» (подтвердить).
 
-![Интерфейс из оригинала — 8](/docs/rockchip-bug-system/assets/en-p008-figure-01.png)
+![Интерфейс из оригинала — 8](/docs/rockchip-bug-system/assets/en-p008-figure-01.webp)
 
 #### 1.4.3 Заполнение обращения
 
 Подробно опишите проблему, чтобы инженеры могли понять запрос и требования.
 
-![Интерфейс из оригинала — 9](/docs/rockchip-bug-system/assets/en-p009-figure-01.png)
+![Интерфейс из оригинала — 9](/docs/rockchip-bug-system/assets/en-p009-figure-01.webp)
 
 ### 1.5 Атрибуты обращения
 
@@ -110,11 +110,11 @@ b. Прочитайте уведомление Redmine и указания, за
 
 В личных настройках доступны основные сведения, язык, адреса электронной почты и уведомления. Нажмите My account справа вверху.
 
-![Интерфейс из оригинала — 11](/docs/rockchip-bug-system/assets/en-p011-figure-01.png)
+![Интерфейс из оригинала — 11](/docs/rockchip-bug-system/assets/en-p011-figure-01.webp)
 
 Откроется страница My account.
 
-![Интерфейс из оригинала — 11](/docs/rockchip-bug-system/assets/en-p011-figure-02.png)
+![Интерфейс из оригинала — 11](/docs/rockchip-bug-system/assets/en-p011-figure-02.webp)
 
 ### 2.2 Использование
 
@@ -122,7 +122,7 @@ b. Прочитайте уведомление Redmine и указания, за
 
 В нижней части страницы укажите имя, фамилию и электронную почту.
 
-![Интерфейс из оригинала — 12](/docs/rockchip-bug-system/assets/en-p012-figure-01.png)
+![Интерфейс из оригинала — 12](/docs/rockchip-bug-system/assets/en-p012-figure-01.webp)
 
 Используйте наименование компании и рабочий адрес электронной почты для идентификации.
 
@@ -130,91 +130,91 @@ b. Прочитайте уведомление Redmine и указания, за
 
 a. Нажмите Language.
 
-![Интерфейс из оригинала — 12](/docs/rockchip-bug-system/assets/en-p012-figure-02.png)
+![Интерфейс из оригинала — 12](/docs/rockchip-bug-system/assets/en-p012-figure-02.webp)
 
 b. Выберите язык и сохраните настройки.
 
-![Интерфейс из оригинала — 13](/docs/rockchip-bug-system/assets/en-p013-figure-01.png)
+![Интерфейс из оригинала — 13](/docs/rockchip-bug-system/assets/en-p013-figure-01.webp)
 
 #### 2.2.3 Уведомления
 
 Настройте уведомления по потребностям проекта с помощью раскрывающегося списка справа.
 
-![Интерфейс из оригинала — 14](/docs/rockchip-bug-system/assets/en-p014-figure-01.png)
+![Интерфейс из оригинала — 14](/docs/rockchip-bug-system/assets/en-p014-figure-01.webp)
 
 Доступны шесть вариантов: все события моих проектов; все события выбранных проектов; наблюдаемые события или события с моим участием; наблюдаемые или назначенные мне; наблюдаемые или созданные мной; не уведомлять.
 
-![Интерфейс из оригинала — 15](/docs/rockchip-bug-system/assets/en-p015-figure-01.png)
+![Интерфейс из оригинала — 15](/docs/rockchip-bug-system/assets/en-p015-figure-01.webp)
 
 c. Можно отключить уведомления об изменениях, внесённых вами самостоятельно.
 
-![Интерфейс из оригинала — 15](/docs/rockchip-bug-system/assets/en-p015-figure-02.png)
+![Интерфейс из оригинала — 15](/docs/rockchip-bug-system/assets/en-p015-figure-02.webp)
 
 #### 2.2.4 Несколько пользователей
 
 При совместном использовании учётной записи несколько адресов могут получать обновления. Нажмите Emails справа вверху.
 
-![Интерфейс из оригинала — 16](/docs/rockchip-bug-system/assets/en-p016-figure-01.png)
+![Интерфейс из оригинала — 16](/docs/rockchip-bug-system/assets/en-p016-figure-01.webp)
 
 b. Введите дополнительный адрес и нажмите Add.
 
-![Интерфейс из оригинала — 16](/docs/rockchip-bug-system/assets/en-p016-figure-02.png)
+![Интерфейс из оригинала — 16](/docs/rockchip-bug-system/assets/en-p016-figure-02.webp)
 
 c. Основной и дополнительные адреса получают изменения состояния обращений.
 
-![Интерфейс из оригинала — 17](/docs/rockchip-bug-system/assets/en-p017-figure-01.png)
+![Интерфейс из оригинала — 17](/docs/rockchip-bug-system/assets/en-p017-figure-01.webp)
 
 d. На основной адрес из §2.2.1 придёт уведомление.
 
-![Интерфейс из оригинала — 17](/docs/rockchip-bug-system/assets/en-p017-figure-02.png)
+![Интерфейс из оригинала — 17](/docs/rockchip-bug-system/assets/en-p017-figure-02.webp)
 
 e. Удаляйте адреса ушедших сотрудников, чтобы не занимать список рассылки и не раскрывать конфиденциальные сведения.
 
-![Интерфейс из оригинала — 18](/docs/rockchip-bug-system/assets/en-p018-figure-01.png)
+![Интерфейс из оригинала — 18](/docs/rockchip-bug-system/assets/en-p018-figure-01.webp)
 
 f. Об удалении сообщается на основной адрес.
 
-![Интерфейс из оригинала — 18](/docs/rockchip-bug-system/assets/en-p018-figure-02.png)
+![Интерфейс из оригинала — 18](/docs/rockchip-bug-system/assets/en-p018-figure-02.webp)
 
 #### 2.2.5 Смена пароля
 
 a. Справа нажмите Change password.
 
-![Интерфейс из оригинала — 18](/docs/rockchip-bug-system/assets/en-p018-figure-03.png)
+![Интерфейс из оригинала — 18](/docs/rockchip-bug-system/assets/en-p018-figure-03.webp)
 
 b. Введите текущий и новый пароль, затем примените изменение.
 
-![Интерфейс из оригинала — 19](/docs/rockchip-bug-system/assets/en-p019-figure-01.png)
+![Интерфейс из оригинала — 19](/docs/rockchip-bug-system/assets/en-p019-figure-01.webp)
 
 c. Система отправляет уведомление о смене пароля.
 
-![Интерфейс из оригинала — 19](/docs/rockchip-bug-system/assets/en-p019-figure-02.png)
+![Интерфейс из оригинала — 19](/docs/rockchip-bug-system/assets/en-p019-figure-02.webp)
 
 #### 2.2.6 Забытый пароль
 
 Используйте основной адрес электронной почты для восстановления. Откройте https://redmine.rock-chips.com/login и нажмите Lost password.
 
-![Интерфейс из оригинала — 20](/docs/rockchip-bug-system/assets/en-p020-figure-01.png)
+![Интерфейс из оригинала — 20](/docs/rockchip-bug-system/assets/en-p020-figure-01.webp)
 
 b. Введите электронную почту и отправьте запрос.
 
-![Интерфейс из оригинала — 20](/docs/rockchip-bug-system/assets/en-p020-figure-02.png)
+![Интерфейс из оригинала — 20](/docs/rockchip-bug-system/assets/en-p020-figure-02.webp)
 
 c. Появится сообщение об успешной отправке.
 
-![Интерфейс из оригинала — 20](/docs/rockchip-bug-system/assets/en-p020-figure-03.png)
+![Интерфейс из оригинала — 20](/docs/rockchip-bug-system/assets/en-p020-figure-03.webp)
 
 d. Письмо содержит ссылку для сброса и имя входа. Ниже приведена обезличенная копия: вся ссылка с токеном закрыта. Используйте только собственное разрешённое письмо.
 
-![Письмо сброса пароля: обезличенная копия английского оригинала; URL полностью закрыт](/docs/rockchip-bug-system/assets/en-p021-figure-01-redacted.png)
+![Письмо сброса пароля: обезличенная копия английского оригинала; URL полностью закрыт](/docs/rockchip-bug-system/assets/en-p021-figure-01-redacted.webp)
 
 e. Откройте ссылку и задайте новый пароль.
 
-![Интерфейс из оригинала — 21](/docs/rockchip-bug-system/assets/en-p021-figure-02.png)
+![Интерфейс из оригинала — 21](/docs/rockchip-bug-system/assets/en-p021-figure-02.webp)
 
 g. После смены снова войдите; основной адрес получает уведомление. Буква f отсутствует в оригинале.
 
-![Интерфейс из оригинала — 21](/docs/rockchip-bug-system/assets/en-p021-figure-03.png)
+![Интерфейс из оригинала — 21](/docs/rockchip-bug-system/assets/en-p021-figure-03.webp)
 
 ## 3. Материалы
 

@@ -15,8 +15,8 @@ tags:
 - RK3588
 - CPUFreq
 - Linux
-image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png
-social_image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png
+image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.webp
+social_image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.webp
 social_image_alt: Das Zeitverhältnis 1 zu 4 ergibt einen gewichteten Mittelwert von 1,56 GHz.
 ---
 
@@ -28,7 +28,7 @@ Auf einem RK3588-Board wie dem Sige7 zeigt related_cpus, welche CPUs sich die Fr
 
 Ist time_in_state verfügbar, die Tabelle unmittelbar vor und nach dem Test speichern. Zeilen anhand der Frequenz zuordnen und die Zähler subtrahieren. Gewinnt 600 MHz 200 Ticks und 1,8 GHz 800 Ticks, ergeben sich bei zwei Stufen 20% und 80%. Der zeitgewichtete Mittelwert liegt bei 1,56 GHz. Die Tickeinheit kürzt sich heraus.
 
-![Das Zeitverhältnis 1 zu 4 ergibt einen gewichteten Mittelwert von 1,56 GHz.](/assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png)
+![Das Zeitverhältnis 1 zu 4 ergibt einen gewichteten Mittelwert von 1,56 GHz.](/assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.webp)
 
 *Das Zeitverhältnis 1 zu 4 ergibt einen gewichteten Mittelwert von 1,56 GHz.*
 

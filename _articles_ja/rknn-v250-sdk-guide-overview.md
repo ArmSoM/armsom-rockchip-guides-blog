@@ -84,7 +84,7 @@ RKNN2 SDK V2.5.0・1/22**
 
 RKNN ソフトウェア スタックを使用すると、ユーザーは AI モデルを Rockchip チップに迅速に展開できます。全体的な枠組みは次のとおりです。
 
-![図1-1 RKNNソフトウェアスタック](/assets/images/rknn-v250/sdk-guide/en/p010-figure-01.png)
+![図1-1 RKNNソフトウェアスタック](/assets/images/rknn-v250/sdk-guide/en/p010-figure-01.webp)
 
 図 1-1 RKNN ソフトウェア スタック
 
@@ -94,7 +94,7 @@ RKNPU を使用するには、ユーザーはまずコンピューター上で R
 
 RKNN-Toolkit2 は、ユーザーがコンピュータ上でモデルを変換、推論、評価できるようにする開発スイートです。 RKNN-Toolkit2 のメイン図は次のとおりです。
 
-![図1-2 RKNN-Toolkit2ソフトウェア図](/assets/images/rknn-v250/sdk-guide/en/p011-figure-01.png)
+![図1-2 RKNN-Toolkit2ソフトウェア図](/assets/images/rknn-v250/sdk-guide/en/p011-figure-01.webp)
 
 図 1-2 RKNN-Toolkit2 ソフトウェア図
 
@@ -118,13 +118,13 @@ RKNN Runtimeは、RKモデルをロードし、NPUドライバを呼び出すこ
 
 一般的な API のインフェレンス: 使いやすく、低バリアの API をシンプルに提供します。 図1-3に示す処理は、図1-3で示します。 データ正規化、量子化、データレイアウトフォーマット変換、および解体はCPU上で実行され、モデルがNPUで実行されます。
 
-![図1-3 汎用APIのデータ処理フロー](/assets/images/rknn-v250/sdk-guide/en/p012-figure-01.png)
+![図1-3 汎用APIのデータ処理フロー](/assets/images/rknn-v250/sdk-guide/en/p012-figure-01.webp)
 
 図1-3 汎用APIのデータ処理フロー
 
 ゼロコピー API の推論: プロセスは図1-4で示されます。 一般的なAPIのデータの処理フローを最適化します。 NPU 出力のデータレイアウトフォーマット変換と CPU や NPU 上での解体処理が実行される間、正規化、およびモデルの推論はすべて NPU で行われます。 ゼロコピーAPIは、入力データフローを処理する一般的なAPIよりも効率的です。 さまざまなIPコア間でデータをコピーすることなく、CPUとDDR帯域幅の消費を削減するデータをサポートしています。 例えば、カメラで取得したデータやデコードから取得したデータは、ゼロコピーでNPUにインポートできます。
 
-![図1-4 ゼロコピーAPIのデータ処理フロー](/assets/images/rknn-v250/sdk-guide/en/p012-figure-02.png)
+![図1-4 ゼロコピーAPIのデータ処理フロー](/assets/images/rknn-v250/sdk-guide/en/p012-figure-02.webp)
 
 図1-4 ゼロコピーAPIのデータ処理フロー
 

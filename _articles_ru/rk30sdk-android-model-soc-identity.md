@@ -13,8 +13,8 @@ tags:
 - Android
 - rk30sdk
 - Device Tree
-image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png
-social_image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png
+image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.webp
+social_image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.webp
 social_image_alt: Имя изделия, дерево устройств и перечень установленных компонентов как источники идентификации
 ---
 
@@ -34,7 +34,7 @@ adb shell getprop ro.build.fingerprint
 adb exec-out cat /sys/firmware/devicetree/base/compatible | tr '\000' '\n'
 ```
 
-![Имя изделия, дерево устройств и перечень установленных компонентов как источники идентификации](/assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png)
+![Имя изделия, дерево устройств и перечень установленных компонентов как источники идентификации](/assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.webp)
 
 ## Сопоставьте со сборочной документацией
 

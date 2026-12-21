@@ -48,7 +48,7 @@ Der RK3399 besitzt sechs VD:
 
 Das Blockdiagramm folgt unten.
 
-![Spannungs- und Leistungsdomänen des RK3399](/docs/rockchip-power-analysis/assets/en-p005-figure-01.png)
+![Spannungs- und Leistungsdomänen des RK3399](/docs/rockchip-power-analysis/assets/en-p005-figure-01.webp)
 
 *Spannungs- und Leistungsdomänen des RK3399*
 
@@ -58,7 +58,7 @@ Die externe SoC-Versorgung verwendet hauptsächlich DCDC und LDO. DCDC bezeichne
 
 Beispiel RK3126+RK816: Die vier BUCK-Kanäle des RK816 versorgen ARM, LOG, DDR und IO des RK3126, da dort relativ große Ströme fließen. BUCK ist ein abwärtswandelnder DCDC-Wandler. Die sechs LDOs versorgen PLL, PHY und einige Peripheriemodule mit normalerweise kleinen Strömen. Das Versorgungsdiagramm folgt unten.
 
-![Versorgung von RK3126 und RK816](/docs/rockchip-power-analysis/assets/en-p006-figure-01.png)
+![Versorgung von RK3126 und RK816](/docs/rockchip-power-analysis/assets/en-p006-figure-01.webp)
 
 *Versorgung von RK3126 und RK816*
 
@@ -91,7 +91,7 @@ cat /sys/class/thermal/thermal_zone0/temp
 
 Einen Widerstand R in Reihe schalten und den Spannungsabfall U messen: I=U/R. Üblich sind 0.01 Ohm; der Widerstand ist jedoch an den Strom anzupassen. Beim RK3399 EVB liegen an den Ausgängen VDD_CPU_B, VDD_CPU_L, VCC_1V8 und VCC_DDR jeweils 0.01-Ohm-Reihenwiderstände zur Spannungsmessung, wie unten dargestellt.
 
-![Strommessschaltung des RK3399 EVB](/docs/rockchip-power-analysis/assets/en-p007-figure-01.png)
+![Strommessschaltung des RK3399 EVB](/docs/rockchip-power-analysis/assets/en-p007-figure-01.webp)
 
 *Strommessschaltung des RK3399 EVB*
 
@@ -99,13 +99,13 @@ Einen Widerstand R in Reihe schalten und den Spannungsabfall U messen: I=U/R. Ü
 
 Bei vielen Versorgungsschienen erhöht eine mehrkanalige Spannungs- und Stromerfassung die Messeffizienz. Das von Rockchip entwickelte Werkzeug PowerMeterage erfasst gleichzeitig Verbrauchsdaten von 20 Kanälen. Die Oberfläche ist unten abgebildet.
 
-![PowerMeterage-Oberfläche aus der Quelle](/docs/rockchip-power-analysis/assets/en-p008-figure-01.png)
+![PowerMeterage-Oberfläche aus der Quelle](/docs/rockchip-power-analysis/assets/en-p008-figure-01.webp)
 
 *PowerMeterage-Oberfläche aus der Quelle*
 
 Hardwareanschluss von PowerMeterage:
 
-![PowerMeterage-Hardwareanschluss](/assets/localized/figures/en/53535584b41b635e6817.png)
+![PowerMeterage-Hardwareanschluss](/assets/localized/figures/en/53535584b41b635e6817.webp)
 
 *PowerMeterage-Hardwareanschluss*
 

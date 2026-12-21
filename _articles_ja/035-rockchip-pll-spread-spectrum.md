@@ -38,14 +38,14 @@ translation_method: machine-assisted; editorial review pending
 
 多くの場合、クロック エッジはシステム内で最も高い周波数の信号であり、EMI の一般的な発生源となります。スペクトラム拡散クロック生成 (SSCG/SSG) は、クロック周波数を変調して、狭い周波数帯域に集中するエネルギーを分散します。これにより、基本波と奇数高調波のピークが低くなります。同期データ、アドレス、および制御信号がクロック ソースで変調されるため、これはシステム レベルの技術です。
 
-![ソース図: SSG の原則](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p5-X42.png)
+![ソース図: SSG の原則](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p5-X42.webp)
 
 ### 1.1 パラメータ {#11-parameters}
 
 - **変調率**: 設定範囲を横断して、出力頻度が急速に変化する。 セットアップ/ホールドの問題を回避するために、ソースクロック周波数のはるかに下回るはずであり、まだ、可聴性20 Hz〜20 kHz領域上。 ソースは典型的な30〜120 kHz範囲を状態にします。
 - **変調度**: ソース周波数からの周波数偏差。パーセンテージで表されます。一般に、深さが深いほど EMI ピークは低くなりますが、システムが許容できる範囲内に留める必要があります。
 
-![出典:EMIは異なる変調深さでピークをピーク](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p6-X48.png)
+![出典:EMIは異なる変調深さでピークをピーク](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p6-X48.webp)
 
 ## 2. . PLLパラメータ構成 {#2-pll-parameter-configuration}
 

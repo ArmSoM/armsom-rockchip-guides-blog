@@ -34,7 +34,7 @@ GStreamer ist ein quelloffenes Multimediaframework. In den Linux-SDKs (außer IP
 
 Die folgende Abbildung zeigt anhand der Videowiedergabe den grundlegenden Ablauf von Codierung, Decodierung und Anzeige auf der Rockchip-Plattform.
 
-![Benutzerhandbuch für Rockchip Linux GStreamer](/docs/rockchip-linux-gstreamer/assets/en-p005-figure-01.png)
+![Benutzerhandbuch für Rockchip Linux GStreamer](/docs/rockchip-linux-gstreamer/assets/en-p005-figure-01.webp)
 
 Ein Demuxer zerlegt die Videodatei, etwa mp4, zunächst in einen Videostream (beispielsweise H264/H265) und einen Audiostream. Ein Videodecoder wie mppvideodec oder mppjpegdec decodiert das Video; ein Audiodecoder decodiert den Ton. Anzeigeplugins wie xvimagesink oder waylandsink geben die decodierten Videodaten aus; Audioplugins wie alsasink übertragen die decodierten Audiodaten zur Soundkarte. Rockchip implementiert die Hardwarebeschleunigung durch rockchipmpp, einschließlich der Decoder mppvideodec und mppjpegdec sowie der Encoder mpph264enc, mppvp8enc, mppjpegenc und weiterer. GStreamer bevorzugt rockchipmpp bei der Videodecodierung. Plugins wie mppvideodec rufen die MPP-API auf; diese Videocodec-Middleware von Rockchip verwendet den VPU-Treiber vpu_service. Hardwarecodecs können auch direkt mit den MPP-Testprogrammen, etwa mpi_dec_test und mpi_enc_test, geprüft werden. Anzeigeplugins übertragen die decodierten Daten zum Anzeigegerät. Sie verwenden jeweils die passende Grafik-API: xvimagesink verwendet X11, waylandsink verwendet Wayland.
 
@@ -1249,7 +1249,7 @@ gst_mpp_dec_handle_frame: holt über get_mpp_packet ein MPP-Paket, füllt dessen
 
 rotation: Drehwinkel 0°, 90°, 180° oder 270°. width: 0 deaktiviert die Skalierung. height: 0 deaktiviert die Skalierung. crop-rectangle: Bereich &lt;x, y, w, h&gt;; ab &lt;x, y&gt; wird ein Bild der Größe w*h für das nächste Plugin ausgeschnitten. Die Skalierung erfolgt vor dem Zuschnitt; dessen Parameter sind daher aus den skalierten Abmessungen zu berechnen. Die Abbildung zeigt den Ablauf für crop-rectangle='&lt;1920,0,1920,1080&gt;' width=3840 height=1080.
 
-![Benutzerhandbuch für Rockchip Linux GStreamer](/docs/rockchip-linux-gstreamer/assets/en-p030-figure-01.png)
+![Benutzerhandbuch für Rockchip Linux GStreamer](/docs/rockchip-linux-gstreamer/assets/en-p030-figure-01.webp)
 
 arm-afbc: ARM Frame Buffer Compression, standardmäßig deaktiviert. Einige Plattformen, etwa RK3399, unterstützen AFBC nicht. Aktivierung reduziert die DDR-Bandbreitennutzung und verbessert die Decodierleistung mancher Chips deutlich. format: Ausgabeformat; bei einem anderen Wert als 0-"auto" wird konvertiert. fast-mode: schneller MPP-Modus, standardmäßig aktiviert. Beispielsweise können auf RK3588 Teile der Decodierung parallel laufen. ignore-error: ignoriert MPP-Decoderfehler und erzwingt die Ausgabe des decodierten Frames; standardmäßig aktiviert.
 

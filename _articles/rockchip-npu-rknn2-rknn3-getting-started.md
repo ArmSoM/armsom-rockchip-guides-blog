@@ -27,8 +27,8 @@ tags:
 - ArmSoM
 - Zero5
 content_type: platform-reference
-image: /assets/npu-rknn2-rknn3/route-en.png
-social_image: /assets/npu-rknn2-rknn3/route-en.png
+image: /assets/npu-rknn2-rknn3/route-en.webp
+social_image: /assets/npu-rknn2-rknn3/route-en.webp
 social_image_alt: RKNN2 for RK3588 and RK3576; RKNN3 for RK3572
 last_modified_at: '2026-11-26'
 ---

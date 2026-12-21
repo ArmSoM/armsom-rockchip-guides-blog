@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 在树莓派和 Sige5 上各留一份启动时间线，看采集服务打开串口或摄像头时，系统是否已经创建了对应设备。
@@ -42,7 +42,7 @@ journalctl -b -u your-collector.service -o short-monotonic
 
 ## 板卡与技术资料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige5) · [Sige5 产品页](https://www.armsom.org/sige5)
 - [systemd 单元依赖与启动顺序](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)

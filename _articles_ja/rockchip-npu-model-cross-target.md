@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 ONNX、キャリブレーション サンプル、変換スクリプトをソース アセットとして使用して、各ターゲットの明確な変換結果を保存します。このようにして、Sige7 で引き継がれた検出モデルを順番に Sige5 に移植することができます。
@@ -33,7 +33,7 @@ ONNX、キャリブレーション サンプル、変換スクリプトをソー
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2)

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Каталоги проектов часто содержат большое количество коротких файлов, операций с метаданными и этапов связывания. Сравнивая хранилище расширения Raspberry Pi 5 с конфигурацией NVMe Sige7, расставьте приоритеты задач, которые команда тестировщиков фактически ожидает ежедневно.
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Технические характеристики Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)

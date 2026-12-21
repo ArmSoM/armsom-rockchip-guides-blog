@@ -19,12 +19,12 @@ tags:
 - Forge1
 - Rockchip
 - ArmSoM
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![オリジナルイラスト — ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![オリジナルイラスト — ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 ディスプレイ、機器通信、アプリケーションソフトウェアを安心して操作することで、産業開発が始まります。 ArmSoM Forge1 は、RK3506J と HMI、ゲートウェイ、および取得端末の共通ボードインターフェースを統合しています。 CM1 の周りで、後ほどカスタム製品の評価ができます。
 
@@ -68,7 +68,7 @@ Forge1は、初期のボードインターフェイスとアプリケーショ�
 
 
 
-[![RK3506 ディスプレイ・アプリケーション図](/assets/hardware-reference-20261110/rk3506-applications-p05.png)](/assets/hardware-reference-20261110/rk3506-applications-p05.png)
+[![RK3506 ディスプレイ・アプリケーション図](/assets/hardware-reference-20261110/rk3506-applications-p05.webp)](/assets/hardware-reference-20261110/rk3506-applications-p05.webp)
 
 ※RK3506 ディスプレイ・アプリケーション図 — 元の中国図; 対応する英語図は、このバッチに見つかりませんでした。 `RK3506 产品应用方案介绍_V1.2.2_20240903(1).pdf`、PDF p。 .* .*
 
@@ -89,7 +89,7 @@ Forge1は、初期のボードインターフェイスとアプリケーショ�
 
 
 
-[![RK3506制御応用図](/assets/localized/figures/en/ad1b1ddeb3a5402b1a4c.png)](/assets/localized/figures/en/ad1b1ddeb3a5402b1a4c.png)
+[![RK3506制御応用図](/assets/localized/figures/en/ad1b1ddeb3a5402b1a4c.webp)](/assets/localized/figures/en/ad1b1ddeb3a5402b1a4c.webp)
 
 ※RK3506 制御応用図 — 元の中国図; 対応する英語図は、このバッチに見つかりませんでした。 `RK3506 产品应用方案介绍_V1.2.2_20240903(1).pdf`、PDF p。 必須項目
 
@@ -105,7 +105,7 @@ Forge1は、初期のボードインターフェイスとアプリケーショ�
 
 
 
-[![RK3506 AMPタスク割り当て例](/assets/localized/figures/en/9f4a9aecef9f4b9b8f61.png)](/assets/localized/figures/en/9f4a9aecef9f4b9b8f61.png)
+[![RK3506 AMPタスク割り当て例](/assets/localized/figures/en/9f4a9aecef9f4b9b8f61.webp)](/assets/localized/figures/en/9f4a9aecef9f4b9b8f61.webp)
 
 ※RK3506 AMP タスク割り当て例 — 元の中国図; 対応する英語図はこのバッチで見つかりませんでした。 `RK3506 产品应用方案介绍_V1.2.2_20240903(1).pdf`、PDF p。 日 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 時 分 分 時 分 時 分 時 分 時 分 時 分 分 時 分 時 時 時 時 分 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 分 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時 時
 
@@ -119,7 +119,7 @@ Forge1は、初期のボードインターフェイスとアプリケーショ�
 
 
 
-[![ベンダーの負荷電力条件と測定境界](/assets/localized/figures/en/dc41c83c51af98e6012a.png)](/assets/localized/figures/en/dc41c83c51af98e6012a.png)
+[![ベンダーの負荷電力条件と測定境界](/assets/localized/figures/en/dc41c83c51af98e6012a.webp)](/assets/localized/figures/en/dc41c83c51af98e6012a.webp)
 
 ※元中国図、対応する英数字は、このバッチに見つかりませんでした。 `RK3506 产品应用方案介绍_V1.2.2_20240903(1).pdf`、PDF p。 日 時 分
 

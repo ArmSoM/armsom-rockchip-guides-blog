@@ -71,7 +71,7 @@ Une fois le code de l'étape précédente confirmé et compilé, il générera p
 
 <!-- Source EN PDF p.5, unit 8 -->
 
-![Nœuds de sysfs de la ligne de retard RGMII — source FR PDF p.5](/docs/rockchip-rgmii-delayline/assets/en-p05-figure1.png)
+![Nœuds de sysfs de la ligne de retard RGMII — source FR PDF p.5](/docs/rockchip-rgmii-delayline/assets/en-p05-figure1.webp)
 
 *Nœuds sysfs RGMII delayline — source EN PDF p.5.*
 
@@ -123,7 +123,7 @@ L'axe horizontal représente la ligne de retard dans la direction TX (intervalle
 
 <!-- Source EN PDF p.6, unit 15 -->
 
-![Fenêtre de balayage de retour en boucle TX/RX — source FR PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure1.png)
+![Fenêtre de balayage de retour en boucle TX/RX — source FR PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure1.webp)
 
 *Fenêtre d'analyse de bouclage TX/RX — source EN PDF p.6.*
 
@@ -133,7 +133,7 @@ Et le point central des coordonnées sera imprimé après la fenêtre de numéri
 
 <!-- Source EN PDF p.6, unit 17 -->
 
-![Coordonnées du centre de balayage de ligne de retard — source FR PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure2.png)
+![Coordonnées du centre de balayage de ligne de retard — source FR PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure2.webp)
 
 *Coordonnées du centre du scan Delayline — source EN PDF p.6.*
 
@@ -169,7 +169,7 @@ echo 1000 > phy_lb
 
 <!-- Source EN PDF p.7, unit 22 -->
 
-![Ligne de retard configurée et résultat de boucle PHY — source FR PDF p.7](/docs/rockchip-rgmii-delayline/assets/en-p07-figure1.png)
+![Ligne de retard configurée et résultat de boucle PHY — source FR PDF p.7](/docs/rockchip-rgmii-delayline/assets/en-p07-figure1.webp)
 
 *Ligne de retard configurée et résultat du bouclage PHY — source EN PDF p.7.*
 
@@ -260,7 +260,7 @@ Lorsque le matériel permet le retard RX du PHY, comme RTL8211F :
 
 <!-- Source EN PDF p.8, unit 35 -->
 
-![Sélection interne de retard RX/TX PHY — source FR PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure1.png)
+![Sélection interne de retard RX/TX PHY — source FR PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure1.webp)
 
 *Sélection du délai RX/TX interne PHY — source EN PDF p.8.*
 
@@ -285,7 +285,7 @@ Parcourez la méthode ci-dessus pour obtenir :
 
 <!-- Source EN PDF p.8, unit 39 -->
 
-![Scannage TX seulement en mode rgmii-rxid — source FR PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure2.png)
+![Scannage TX seulement en mode rgmii-rxid — source FR PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure2.webp)
 
 *Scan TX uniquement en mode rgmii-rxid — source EN PDF p.8.*
 
@@ -336,7 +336,7 @@ Selon le dernier protocole RGMII, vous devez respecter les exigences de timing s
 
 <!-- Source EN PDF p.9, unit 45 -->
 
-![Exigences et notes relatives au calendrier de la MRII — source FR PDF p.9](/docs/rockchip-rgmii-delayline/assets/en-p09-figure1.png)
+![Exigences et notes relatives au calendrier de la MRII — source FR PDF p.9](/docs/rockchip-rgmii-delayline/assets/en-p09-figure1.webp)
 
 *Exigences et notes de timing RGMII — source EN PDF p.9.*
 
@@ -423,7 +423,7 @@ Figure de forme d'onde de phase TXC&TXD :
 
 <!-- Source EN PDF p.11, unit 61 -->
 
-![Forme d'onde de mesure de phase TXC/TXD — source FR PDF p.11](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png)
+![Forme d'onde de mesure de phase TXC/TXD — source FR PDF p.11](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp)
 
 *Forme d'onde de mesure de phase TXC/TXD — source EN PDF p.11.*
 

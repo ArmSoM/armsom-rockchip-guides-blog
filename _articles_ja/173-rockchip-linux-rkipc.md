@@ -32,7 +32,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## 1. . フレームワーク全体 {#1-overall-framework}
 
-![総合的ソースアーキテクチャ](/docs/rockchip-linux-rkipc/assets/en-p007-figure-01.png)
+![総合的ソースアーキテクチャ](/docs/rockchip-linux-rkipc/assets/en-p007-figure-01.webp)
 
 ## 2. . 製品の種類 {#2-types-of-product}
 
@@ -64,85 +64,85 @@ translation_method: machine-assisted; editorial review pending
 
 ### 2.1 RV1103 パソコン {#21-rv1103-ipc}
 
-![2.1 RV1103 IPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-1.png)
+![2.1 RV1103 IPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-1.webp)
 
 ### 2.2 RV1106 IPC {#22-rv1106-ipc}
 
-![2.2 RV1106 IPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-2.png)
+![2.2 RV1106 IPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-2.webp)
 
 ### 2.3 RV1106電池IPCの顧客 {#23-rv1106-battery-ipc-client}
 
-![2.3 RV1106電池IPCの顧客 — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-3.png)
+![2.3 RV1106電池IPCの顧客 — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-3.webp)
 
 ### 2.4 RV1106電池IPC Tuya {#24-rv1106-battery-ipc-tuya}
 
-![2.4 RV1106バッテリーIPC Tuya — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-4.png)
+![2.4 RV1106バッテリーIPC Tuya — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-4.webp)
 
 ### 2.5 RV1106の二重IPC {#25-rv1106-dual-ipc}
 
-![2.5 RV1106デュアルIPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-5.png)
+![2.5 RV1106デュアルIPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-5.webp)
 
 ### 2.6 RV1106 AIISP {#26-rv1106-aiisp}
 
-![2.6 RV1106 AIISP — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-6.png)
+![2.6 RV1106 AIISP — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-6.webp)
 
 ### 2.7 RK3588 IPC {#27-rk3588-ipc}
 
-![2.7 RK3588 IPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-7.png)
+![2.7 RK3588 IPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-7.webp)
 
 ### 2.8 RK3588マルチIPC {#28-rk3588-multi-ipc}
 
-![2.8 RK3588マルチIPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-8.png)
+![2.8 RK3588マルチIPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-8.webp)
 
 ### 2.9 RV1126 IPC Rkmedia {#29-rv1126-ipc-rkmedia}
 
-![2.9 RV1126 IPC Rkmedia — ソース・データフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-9.png)
+![2.9 RV1126 IPC Rkmedia — ソース・データフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-9.webp)
 
 ### 2.10 RV1126 IPCのRockit {#210-rv1126-ipc-rockit}
 
-![2.10 RV1126 IPC Rockit — ソース・データフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-10.png)
+![2.10 RV1126 IPC Rockit — ソース・データフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-10.webp)
 
 ### 2.11 RV1126電池IPC {#211-rv1126-battery-ipc}
 
-![2.11 RV1126電池IPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-11.png)
+![2.11 RV1126電池IPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-11.webp)
 
 ### 2.12 RV1126の二重IPC {#212-rv1126-dual-ipc}
 
-![2.12 RV1126 デュアルIPC — ソース・データフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-12.png)
+![2.12 RV1126 デュアルIPC — ソース・データフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-12.webp)
 
 ### 2.13 RV1126のスナップショット {#213-rv1126-snapshot}
 
-![2.13 RV1126スナップショット — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-13.png)
+![2.13 RV1126スナップショット — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-13.webp)
 
 ### 2.14 RV1126 AIISP {#214-rv1126-aiisp}
 
-![2.14 RV1126 AIISP — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-14.png)
+![2.14 RV1126 AIISP — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-14.webp)
 
 ### 2.15 RK3576 IPC {#215-rk3576-ipc}
 
-![2.15 RK3576 IPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-15.png)
+![2.15 RK3576 IPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-15.webp)
 
 ### 2.16 RK3576の多IPC {#216-rk3576-multi-ipc}
 
-![2.16 RK3576マルチIPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-16.png)
+![2.16 RK3576マルチIPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-16.webp)
 
 ### 2.17 RK3576 DVの {#217-rk3576-dv}
 
-![2.17 RK3576 DV — ソース・データフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-17.png)
+![2.17 RK3576 DV — ソース・データフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-17.webp)
 
 ### 2.18 RV1126B IPC {#218-rv1126b-ipc}
 
-![2.18 RV1126B IPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-18.png)
+![2.18 RV1126B IPC — ソースデータフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-18.webp)
 
 isp.0.enhancement: distortion_correction=FEC がデフォルトで「FEC close」で、異なるデータフローに従います。
 
 ### 2.19 RV1126Bの二重IPC {#219-rv1126b-dual-ipc}
 
-![2.19 RV1126B デュアルIPC — ソース・データフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-19.png)
+![2.19 RV1126B デュアルIPC — ソース・データフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-19.webp)
 
 ### 2.20 RV1126B DVの {#220-rv1126b-dv}
 
-![2.20 RV1126B DV — ソース・データフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-20.png)
+![2.20 RV1126B DV — ソース・データフロー](/docs/rockchip-linux-rkipc/assets/en-flow-2-20.webp)
 
 ## 3. . コード構造 {#3-code-structure}
 

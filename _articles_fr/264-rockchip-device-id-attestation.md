@@ -51,13 +51,13 @@ Tous les appareils Android ont les six premiers identifiants, qui sont nécessai
 
 ### 2.2 Séquence de programmation {#22-programming-sequence}
 
-![Clavier typique et séquence de configuration de l'attestation d'identité](/assets/localized/figures/en/68a2679e5f62b51854c1.png)
+![Clavier typique et séquence de configuration de l'attestation d'identité](/assets/localized/figures/en/68a2679e5f62b51854c1.webp)
 
 *Clavier classique et séquence de configuration de l'attestation d'identité — source chinoise PDF; figure originale, p. 4.*
 
 Le numéro de série écrit avec `RKDevInfoWriteTool` et le numéro de série configuré dans l'attestation d'identité doivent être identiques sur le même périphérique. Les clients peuvent personnaliser les outils en utilisant les interfaces Rockchip correspondantes. La figure suivante est une séquence de programmation de référence.
 
-![Séquence de programmation de production de référence](/assets/localized/figures/en/ac76666c3fd4425683dc.png)
+![Séquence de programmation de production de référence](/assets/localized/figures/en/ac76666c3fd4425683dc.webp)
 
 *Séquence de programmation de production de référence — source chinoise PDF; figure originale, p. 5.*
 
@@ -72,7 +72,7 @@ La génération RKP CSR est déclenchée lorsque le numéro de série de stockag
 
 Utilisez `RKDevInfoTool-for-IDATTE-V1.0.0` ou `rk_vendor_storage`.
 
-![Boîte de dialogue d'attestation d'identification d'outil RKDevInfo](/assets/localized/figures/en/4cc10f35d2cb1c59bbe7.png)
+![Boîte de dialogue d'attestation d'identification d'outil RKDevInfo](/assets/localized/figures/en/4cc10f35d2cb1c59bbe7.webp)
 
 * Boîte de dialogue d'attestation d'identité d'outil RKDevInfo — PDF source chinois; figure originale, p. 6.*
 

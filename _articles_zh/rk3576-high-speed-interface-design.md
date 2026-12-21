@@ -53,7 +53,7 @@ last_modified_at: "2026-11-09"
 
 ## 原文配图
 
-[![原文配图 — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
+[![原文配图 — rk3576](/assets/hardware-design-series/rk3576-en.webp)](/assets/hardware-design-series/rk3576-en.webp)
 
 中文稿原图。 参考设计，不是 ArmSoM 板卡原理图。
 
@@ -110,11 +110,11 @@ PCIe 数据参考 85Ω、PCIe REFCLK 100Ω、eDP 90Ω，DP 专用 100Ω而共享
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 高速接口设计：阻抗、回流、残桩与整链路检查 · 3-16](/assets/rk3576-hardware-series-2/rk3576-en-p180.png)](/assets/rk3576-hardware-series-2/rk3576-en-p180.png)
+[![RK3576 高速接口设计：阻抗、回流、残桩与整链路检查 · 3-16](/assets/rk3576-hardware-series-2/rk3576-en-p180.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p180.webp)
 
 中文原稿 · PDF 165 · 3-16
 
-[![RK3576 高速接口设计：阻抗、回流、残桩与整链路检查 · 3-27](/assets/rk3576-hardware-series-2/rk3576-en-p184.png)](/assets/rk3576-hardware-series-2/rk3576-en-p184.png)
+[![RK3576 高速接口设计：阻抗、回流、残桩与整链路检查 · 3-27](/assets/rk3576-hardware-series-2/rk3576-en-p184.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p184.webp)
 
 中文原稿 · PDF 168 · 3-27
 

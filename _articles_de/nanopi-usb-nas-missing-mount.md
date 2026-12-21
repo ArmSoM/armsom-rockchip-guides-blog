@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Wenn die USB-Festplatte, die ursprünglich in diesem Pfad hing, getrennt wird, schlägt die Anwendung möglicherweise fehl oder sie wird beim Neustart auf die Systemfestplatte in ein normales Verzeichnis mit demselben Namen geschrieben. Bei einem kleinen NanoPi- oder ArmSoM-NAS reicht es nicht aus, zu überprüfen, ob das Verzeichnis vorhanden ist.
@@ -42,7 +42,7 @@ Ersetzen Sie /srv/share durch das tatsächliche freigegebene Verzeichnis.
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [systemd-Einheitsabhängigkeit und Startsequenz](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)

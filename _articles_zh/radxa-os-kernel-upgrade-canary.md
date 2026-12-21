@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 带摄像头的终端依赖内核驱动、设备树、固件和用户空间工具。给 ROCK 5B 或 ArmSoM 设备升级时，先用一台相同硬件的小样运行完整业务回归。
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Radxa OS 的 rsetup 手册](https://docs.radxa.com/en/rock5/rock5b/radxa-os/rsetup)

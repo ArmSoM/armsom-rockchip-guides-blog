@@ -15,8 +15,8 @@ tags:
 - RK628H
 - HDMI IN
 - EDID
-image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.png
-social_image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.png
+image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.webp
+social_image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.webp
 social_image_alt: 有效宽度同为 1920，两个时序的行后肩分别为 148 和 560 像素。
 ---
 
@@ -37,7 +37,7 @@ B   2600 − 1920 − 80 − 40 = 560
 VFP = Vsync_start − Vactive
 ```
 
-![有效宽度同为 1920，两个时序的行后肩分别为 148 和 560 像素。](/assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.png)
+![有效宽度同为 1920，两个时序的行后肩分别为 148 和 560 像素。](/assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.webp)
 
 *有效宽度同为 1920，两个时序的行后肩分别为 148 和 560 像素。*
 

@@ -28,7 +28,7 @@ translation_method: machine-assisted; editorial review pending
 ツールの規定は、特別にパッケージされた`.skf`ファイルからHDCPキーをライセンスしました。 マニュアルV1.0.1はパッケージ1.0.5と異なる。 このセクションでは、HdcpKeyPack の例と KeyConvertor のイラストがすべて保存されます。 ファイル名と例のログは、実際のキーではなく表示されます。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.png" alt="HDCPキーライターメインウィンドウとログを書きます" width="894" height="569" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.webp" alt="HDCPキーライターメインウィンドウとログを書きます" width="894" height="569" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図1:HDCPキーライターメインウィンドウとログを書きます</strong></figcaption>
 </figure>
 
@@ -46,12 +46,12 @@ translation_method: machine-assisted; editorial review pending
 | HDCP / AES | 各HDCP項目を別々に有効化します。 RK3588 では、AES の輸送暗号化はキーごとに独立して有効になります |
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.png" alt="一般的な設定とHDCP書き込みオプション" width="894" height="566" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.webp" alt="一般的な設定とHDCP書き込みオプション" width="894" height="566" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図2:一般的な設定とHDCP書き込みオプション</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.png" alt="AES 転送暗号化を有効にして HDCP キーを転送" width="849" height="364" style="width:100%;max-width:849px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.webp" alt="AES 転送暗号化を有効にして HDCP キーを転送" width="849" height="364" style="width:100%;max-width:849px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図3: AES 転送暗号化を有効にして HDCP キーを転送</strong></figcaption>
 </figure>
 
@@ -87,7 +87,7 @@ file D:\rktools\002-windows\003-hdcp\RKDevInfoTool\bin\.\hdcpkeys\fw_hdcp_receiv
 KeyConvertor の数値は元のものを選択します。 `.bin` 、出力ファイルごとの抽出の範囲そしてキーを置き、そしてエキスをかちりと鳴らして下さい。 その例は、ファイルごとに3つのキーを分割します `1-3`, `4-6`, `7-9` とりあえず `10-10` , それぞれの結果のビンをスケフに変換して、 `separate_key` ディレクトリ。 これらは、生産のクォータではなく、例です。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.png" alt="KeyConvertor抽出、グループ化および変換結果" width="894" height="693" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.webp" alt="KeyConvertor抽出、グループ化および変換結果" width="894" height="693" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図4: KeyConvertor抽出、グループ化および変換結果</strong></figcaption>
 </figure>
 

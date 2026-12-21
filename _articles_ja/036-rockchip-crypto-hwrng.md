@@ -397,7 +397,7 @@ HWRNG ドライバーはデフォルトでカーネルにコンパイルされ�
 
 <!-- Source EN PDF p.12, block 73 -->
 
-![ソース技術図 — PDF 12](/docs/rockchip-crypto-hwrng/assets/en-p12-figure1.png)
+![ソース技術図 — PDF 12](/docs/rockchip-crypto-hwrng/assets/en-p12-figure1.webp)
 
 <!-- Source EN PDF p.12, block 74 -->
 
@@ -562,7 +562,7 @@ CONFIG_CRYPTO_HWが有効になっていることを保証するのちに、ハ�
 
 <!-- Source EN PDF p.15, block 103 -->
 
-![ソース技術図 - PDF 15](/docs/rockchip-crypto-hwrng/assets/en-p15-figure1.png)
+![ソース技術図 - PDF 15](/docs/rockchip-crypto-hwrng/assets/en-p15-figure1.webp)
 
 <!-- Source EN PDF p.15, block 104 -->
 
@@ -3361,7 +3361,7 @@ export rkcrypto_trace_level=1/2/3/4
 
 <!-- Source EN PDF p.48, block 663 -->
 
-![ソース技術図 - PDF 48](/docs/rockchip-crypto-hwrng/assets/en-p48-figure1.png)
+![ソース技術図 - PDF 48](/docs/rockchip-crypto-hwrng/assets/en-p48-figure1.webp)
 
 | ブロック(バイト) | ベルト(kB/s) | dma_fd (kB/s) |
 |---|---|---|
@@ -3450,7 +3450,7 @@ DES/3DES/AES/SM4:128Mのデータ合計がテストされ、4Mのプレーンテ
 
 <!-- Source EN PDF p.50, block 679 -->
 
-![ソース技術図 — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure1.png)
+![ソース技術図 — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure1.webp)
 
 | アルゴリズム | モード | ソース実際 (MBps) | 理論値 (MBps) |
 |---|---|---|---|
@@ -3488,7 +3488,7 @@ RSA テスト: n、e、d を含む rsa キーを生成し、公開キー暗号�
 
 <!-- Source EN PDF p.50, block 683 -->
 
-![ソース技術図 — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure2.png)
+![ソース技術図 — PDF 50](/docs/rockchip-crypto-hwrng/assets/en-p50-figure2.webp)
 
 | RSA | 操作 | ソース時間 (ミリ秒) |
 |---|---|---|

@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 When preparing to move from Orange Pi to ArmSoM, first find where the modifications occurred. Users, services, business packages and default configurations can often be reused, while boot chains, device trees and kernel patches need to be processed separately according to the target board.
@@ -33,7 +33,7 @@ Save the upstream submission number, software package version, image verificatio
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Orange Pi official system build warehouse](https://github.com/orangepi-xunlong/orangepi-build)

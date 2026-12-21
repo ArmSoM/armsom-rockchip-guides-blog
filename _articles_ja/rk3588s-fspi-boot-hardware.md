@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/23822ffb467533cdddb0.png
+image: /assets/localized/figures/en/23822ffb467533cdddb0.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,7 +56,7 @@ PDF ページ 42 は FSPI_M0 と FSPI_M2 だけをリストしますが、3 つ�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588S FSPI フラッシュ: ブート, 供給とマッチング · 2-23](/assets/localized/figures/en/23822ffb467533cdddb0.png)](/assets/localized/figures/en/23822ffb467533cdddb0.png)
+[![RK3588S FSPI フラッシュ: ブート, 供給とマッチング · 2-23](/assets/localized/figures/en/23822ffb467533cdddb0.webp)](/assets/localized/figures/en/23822ffb467533cdddb0.webp)
 
 中国語オリジナル・PDF 42・2-23
 

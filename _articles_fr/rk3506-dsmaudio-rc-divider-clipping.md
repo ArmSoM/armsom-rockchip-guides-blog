@@ -14,8 +14,8 @@ tags:
 - RK3506G
 - DSMAudio
 - RC
-image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png
-social_image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png
+image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.webp
+social_image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.webp
 social_image_alt: Sur une branche, R2 détermine à la fois l’atténuation et la constante de temps.
 ---
 
@@ -33,7 +33,7 @@ R_eq = (R1 × R2) / (R1 + R2) ≈ 848 Ω
 f_c = 1 / (2π × R_eq × C) ≈ 33.5 kHz
 ```
 
-![Sur une branche, R2 détermine à la fois l’atténuation et la constante de temps.](/assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png)
+![Sur une branche, R2 détermine à la fois l’atténuation et la constante de temps.](/assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.webp)
 
 *Sur une branche, R2 détermine à la fois l’atténuation et la constante de temps.*
 

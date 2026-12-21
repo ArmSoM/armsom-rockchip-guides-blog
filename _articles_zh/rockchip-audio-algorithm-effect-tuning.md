@@ -21,7 +21,7 @@ tags:
 - RV1103
 date: '2026-11-23'
 last_modified_at: '2026-11-23'
-image: /assets/audio-effect-tuning/figure-01.png
+image: /assets/audio-effect-tuning/figure-01.webp
 ---
 
 音频调试应先修好声学结构与采集、播放链路，再调整算法。输入已经削顶、回采不匹配或扬声器失真时，反复修改降噪参数很难得到稳定结果。本指南从产品需求出发，依次完成最大不失真输出、扫频录放、ADC 增益标定、VQE 配置与调试数据分析。
@@ -45,7 +45,7 @@ image: /assets/audio-effect-tuning/figure-01.png
 
 ## 2. 理解 AEC：近端、远端与回采参考
 
-[![图 1：回声消除工作流](/assets/audio-effect-tuning/figure-01.png)](/assets/audio-effect-tuning/figure-01.png)
+[![图 1：回声消除工作流](/assets/audio-effect-tuning/figure-01.webp)](/assets/audio-effect-tuning/figure-01.webp)
 
 *图 1：回声消除工作流*
 
@@ -94,7 +94,7 @@ tinyplay /data/sine1000_16khz_2ch.wav -D 0 -d 0
 
 ### 3.2 从差分电压计算功率
 
-[![图 3：RC 滤波后的最大不失真正弦波](/assets/audio-effect-tuning/figure-03.png)](/assets/audio-effect-tuning/figure-03.png)
+[![图 3：RC 滤波后的最大不失真正弦波](/assets/audio-effect-tuning/figure-03.webp)](/assets/audio-effect-tuning/figure-03.webp)
 
 *图 3：RC 滤波后的最大不失真正弦波*
 
@@ -147,11 +147,11 @@ rk_mpi_ao_test -i /data/sweep_16k_20_8000_16b_2ch.wav --sound_card_name=hw:0,0 \
 
 原例录音为 **2ch**：左声道是 MIC 采集，右声道是数字回采；在这个数字回采设置中，回采 PCM 与实际发送的播放 PCM 内容一致。此顺序属于原例，其他镜像要重新核对通道映射。
 
-[![图 5：扫频录音中的截幅异常](/assets/audio-effect-tuning/figure-05.png)](/assets/audio-effect-tuning/figure-05.png)
+[![图 5：扫频录音中的截幅异常](/assets/audio-effect-tuning/figure-05.webp)](/assets/audio-effect-tuning/figure-05.webp)
 
 *图 5：扫频录音中的截幅异常*
 
-[![图 6：放大后的截幅波形](/assets/audio-effect-tuning/figure-06.png)](/assets/audio-effect-tuning/figure-06.png)
+[![图 6：放大后的截幅波形](/assets/audio-effect-tuning/figure-06.webp)](/assets/audio-effect-tuning/figure-06.webp)
 
 *图 6：放大后的截幅波形*
 

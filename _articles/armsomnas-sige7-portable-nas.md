@@ -10,14 +10,14 @@ author: "ArmSoM Editorial"
 category: "projects"
 products: ["Sige7"]
 tags: ["ArmSoMNAS", "Sige7", "RK3588", "NAS", "NVMe", "Armbian", "OpenMediaVault", "User Story"]
-image: "/assets/armsomnas-case/compact-desktop.png"
+image: "/assets/armsomnas-case/compact-desktop.webp"
 ---
 
 Portable storage can be more than a drive attached to a laptop. Developers in the UberNAS community wanted a small NAS that could travel with its owner, share files over a network and accept battery and display modules as needed. They chose ArmSoM Sige7 as the computing platform, combining dual NVMe expansion, a UPS and an OLED in a modular prototype.
 
 This user story is based on the supplied project material and uses **ArmSoMNAS** as the project name. It focuses on the Sige7-based design. The modules and photographs belong to the user project; they are not accessories supplied as standard with Sige7.
 
-[![The compact prototype in a desktop setup, photographed by the project team.](/assets/armsomnas-case/compact-desktop.png)](/assets/armsomnas-case/compact-desktop.png)
+[![The compact prototype in a desktop setup, photographed by the project team.](/assets/armsomnas-case/compact-desktop.webp)](/assets/armsomnas-case/compact-desktop.webp)
 
 *The compact prototype in a desktop setup, photographed by the project team.*
 
@@ -44,7 +44,7 @@ Interface specifications are not file-transfer benchmarks. The material contains
 
 Twin NVMe is an expansion PCB with two M.2 NVMe slots, connected to the M.2 interface on the back of Sige7. Treating storage as a module creates room to refine SSD selection, assembly height and cooling.
 
-[![Twin NVMe prototype with one SSD installed and a second slot visible.](/assets/armsomnas-case/twin-nvme-module.png)](/assets/armsomnas-case/twin-nvme-module.png)
+[![Twin NVMe prototype with one SSD installed and a second slot visible.](/assets/armsomnas-case/twin-nvme-module.webp)](/assets/armsomnas-case/twin-nvme-module.webp)
 
 *Twin NVMe prototype with one SSD installed and a second slot visible.*
 
@@ -56,7 +56,7 @@ RAID 0 provides striping and capacity use without single-drive fault redundancy.
 
 The UPS uses two LiFePO4 cells in the 18650 form factor and a smart battery controller based on RP2040, with USB HID communication. The source writes “RPi 2040”; this article uses the conventional chip name, subject to confirmation against the module documentation.
 
-[![UPS module and battery holders from the supplied project material.](/assets/armsomnas-case/ups-module.png)](/assets/armsomnas-case/ups-module.png)
+[![UPS module and battery holders from the supplied project material.](/assets/armsomnas-case/ups-module.webp)](/assets/armsomnas-case/ups-module.webp)
 
 *UPS module and battery holders from the supplied project material.*
 
@@ -68,7 +68,7 @@ A next revision should validate power handover, battery reporting and low-batter
 
 The display module combines an OLED with two software-defined buttons. On a NAS without a permanently attached monitor, this provides a place for local status and simple interaction.
 
-[![OLED and two-button module above the network and USB connectors.](/assets/armsomnas-case/oled-buttons.png)](/assets/armsomnas-case/oled-buttons.png)
+[![OLED and two-button module above the network and USB connectors.](/assets/armsomnas-case/oled-buttons.webp)](/assets/armsomnas-case/oled-buttons.webp)
 
 *OLED and two-button module above the network and USB connectors.*
 
@@ -78,16 +78,16 @@ Network address, battery state and storage state are useful interface directions
 
 Sige7 plus Twin NVMe forms the smaller desktop-storage prototype. Adding the UPS, OLED and buttons creates a more fully equipped mobile system. Users can select the modules that fit their task instead of always carrying every component.
 
-[![Network, USB and display panel of the fully equipped prototype.](/assets/armsomnas-case/assembled-front.png)](/assets/armsomnas-case/assembled-front.png)
+[![Network, USB and display panel of the fully equipped prototype.](/assets/armsomnas-case/assembled-front.webp)](/assets/armsomnas-case/assembled-front.webp)
 
 *Network, USB and display panel of the fully equipped prototype.*
-[![The other connector panel and enclosure of the fully equipped prototype.](/assets/armsomnas-case/assembled-rear.png)](/assets/armsomnas-case/assembled-rear.png)
+[![The other connector panel and enclosure of the fully equipped prototype.](/assets/armsomnas-case/assembled-rear.webp)](/assets/armsomnas-case/assembled-rear.webp)
 
 *The other connector panel and enclosure of the fully equipped prototype.*
 
 The prototype uses a finned aluminium enclosure. The case describes passive cooling and also mentions active cooling as a configuration option. Fan requirements depend on SSDs, sustained load, ambient temperature and enclosure design; no thermal test covering those conditions is supplied.
 
-[![Prototype and cables in a carrying case, illustrating the portable format.](/assets/armsomnas-case/travel-kit.png)](/assets/armsomnas-case/travel-kit.png)
+[![Prototype and cables in a carrying case, illustrating the portable format.](/assets/armsomnas-case/travel-kit.webp)](/assets/armsomnas-case/travel-kit.webp)
 
 *Prototype and cables in a carrying case, illustrating the portable format.*
 
@@ -99,7 +99,7 @@ The project uses Armbian as its Linux base and OpenMediaVault for NAS management
 
 [OpenMediaVault](https://www.openmediavault.org/) provides web-based storage and sharing management. Bringing disks, services and status into one interface helps turn a Linux board into a manageable NAS. RAID, UPS integration and extra features still depend on version and configuration.
 
-[![OpenMediaVault reference screenshot supplied with the case. Its multiple drives, capacities, temperatures and uptime are not measurements of this dual-drive prototype.](/assets/armsomnas-case/omv-reference-dashboard.png)](/assets/armsomnas-case/omv-reference-dashboard.png)
+[![OpenMediaVault reference screenshot supplied with the case. Its multiple drives, capacities, temperatures and uptime are not measurements of this dual-drive prototype.](/assets/armsomnas-case/omv-reference-dashboard.webp)](/assets/armsomnas-case/omv-reference-dashboard.webp)
 
 *OpenMediaVault reference screenshot supplied with the case. Its multiple drives, capacities, temperatures and uptime are not measurements of this dual-drive prototype.*
 

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 40-контактный разъем выглядит аналогично, а это значит, что его стоит проверить. Сравнивая чертежи Raspberry Pi и целевой платы, фактическую проверку можно начать с вида сверху, распечатанного в масштабе.
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Документация по оборудованию Raspberry Pi и GPIO](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)

@@ -91,17 +91,17 @@ Procédure de base:
 
 2. Ouvrez l'outil, sélectionnez Appareil, puis cliquez sur ESSAI (Figure 1).
 
-![Chiffre source — PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-01.png)
+![Chiffre source — PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-01.webp)
 
 Graphique 1. Sélectionnez le type d'essai.
 
 3. Sélectionnez le dispositif cible et le PACKET D'ESSAI, puis EXECUTE (figure 2). Le contrôleur entre en mode Packet Test et envoie des paquets périodiques avec la forme d'onde indiquée à la figure 3.
 
-![Chiffre source — PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-02.png)
+![Chiffre source — PDF p9](/docs/rockchip-usb-sq-test/assets/cn-p009-figure-02.webp)
 
 Graphique 2. Sélectionnez l'appareil et la commande de test.
 
-![Chiffre source — PDF p10](/docs/rockchip-usb-sq-test/assets/cn-p010-figure-01.png)
+![Chiffre source — PDF p10](/docs/rockchip-usb-sq-test/assets/cn-p010-figure-01.webp)
 
 Graphique 3. Forme d'onde d'essai.
 
@@ -177,7 +177,7 @@ Utilisez un oscilloscope avec un logiciel de test USB, comme Agilent 9000/90000,
 
 1. Construisez l'installation. Pour Agilent, suivez l'option de test de conformité N5416A USB 2.0 et le test SQ de périphérique haute vitesse USB2.0 Agilent. Pour Tektronix/LeCroy, obtenir des instructions sur leurs sites officiels. La figure 4 montre une configuration de SQ de périphérique Agilent USB2.
 
-![Chiffre source — PDF p14](/docs/rockchip-usb-sq-test/assets/cn-p014-figure-01.png)
+![Chiffre source — PDF p14](/docs/rockchip-usb-sq-test/assets/cn-p014-figure-01.webp)
 
 Graphique 4. Configuration de la SQ de USB2 agile.
 
@@ -187,7 +187,7 @@ Graphique 4. Configuration de la SQ de USB2 agile.
 
 Connectez l'hôte en test à une extrémité du montage et un dispositif haute vitesse comme un lecteur flash à l'autre (figure 5), puis exécutez la commande test.
 
-![Chiffre source — PDF p15](/docs/rockchip-usb-sq-test/assets/cn-p015-figure-01.png)
+![Chiffre source — PDF p15](/docs/rockchip-usb-sq-test/assets/cn-p015-figure-01.webp)
 
 Graphique 5. Connexions de fixations USB2 Agilent.
 
@@ -195,7 +195,7 @@ Graphique 5. Connexions de fixations USB2 Agilent.
 
 3. Analysez la forme d'onde avec un logiciel USB automatisé. En mode test, des modèles périodiques continus de paquets d'essai sont visibles sur l'oscilloscope (figure 6). Son logiciel les analyse et génère le rapport de test complet.
 
-![Chiffre source — PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-01.png)
+![Chiffre source — PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-01.webp)
 
 Graphique 6. Analyse de la qualité du signal USB2.
 
@@ -205,11 +205,11 @@ Graphique 6. Analyse de la qualité du signal USB2.
 
 USB2 utilise des masques oculaires de proximité et de fin lointaine. Pour les LS haute vitesse, les câbles de moins de 10 cm entre le port et le montage utilisent le point de départ; de plus de 10 cm utilisent le point de départ. Pour une qualité fiable de Rockchip USB2, la source recommande le masque Near End plus strict comme référence commune. Les figures 7/8 montrent des yeux standard avec chaque masque.
 
-![Chiffre source — PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-02.png)
+![Chiffre source — PDF p16](/docs/rockchip-usb-sq-test/assets/cn-p016-figure-02.webp)
 
 Graphique 7. Schéma de l'œil de USB2 à vitesse élevée près de la fin.
 
-![Chiffre source — PDF p17](/docs/rockchip-usb-sq-test/assets/cn-p017-figure-01.png)
+![Chiffre source — PDF p17](/docs/rockchip-usb-sq-test/assets/cn-p017-figure-01.webp)
 
 Graphique 8. USB2 Diagramme de l'œil de la pointe de la vitesse élevée. Un œil standard a de fines traces claires et une large ouverture. L'interférence intersymbole déforme les formes d'onde, empêche les symboles de s'aligner et brouille/ferme l'œil. Le bruit ajouté brouille les traces et rétrécit l'ouverture. L'ouverture des yeux indique donc une distorsion et une sévérité de l'interférence intersymbole.
 
@@ -219,23 +219,23 @@ Graphique 8. USB2 Diagramme de l'œil de la pointe de la vitesse élevée. Un œ
 
 2. Une distorsion grave, telle qu'une erreur d'amplitude ou un effondrement, indique généralement une procédure d'essai incorrecte. Dans la figure 9, l'amplitude est deux fois normale; avec Agilent, cela signifie généralement que les terminaisons de SMA de 50 ohms sont manquantes sur D+/D-. L'effondrement de la figure 10 signifie généralement que l'interrupteur de montage Agilent n'est pas allumé.
 
-![Chiffre source — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-01.png)
+![Chiffre source — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-01.webp)
 
 Graphique 9. Distorsion de l'amplitude des yeux.
 
-![Chiffre source — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-02.png)
+![Chiffre source — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-02.webp)
 
 Graphique 10. Le signal oculaire s'effondre.
 
 3. Oeil fermé : La figure 11 croise le masque. Vérifier le DP/DM pour les dispositifs ESD ou les commutateurs électroniques à haute capacité; les retirer pour les retester s'il y a lieu. Régler la force de l'entraînement PHY et les bords de montée/d'arrivée dans le logiciel avec support d'ingénierie USB-driver.
 
-![Chiffre source — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-03.png)
+![Chiffre source — PDF p18](/docs/rockchip-usb-sq-test/assets/cn-p018-figure-03.webp)
 
 Graphique 11. Oeil USB fermé.
 
 4. Un œil flou ou à rayures denses (figure 12) indique un crosstalk sévère, peut-être un mauvais ajustement de l'impédance ou un bruit. Premier contrôle/suppression des pièces ESD à haute capacité ou des commutateurs sur DP/DM et retest. Vérifiez ensuite l'impédance du câble ou remplacez le câble. Enfin, inspecter le routage des PCB, la source d'horloge USB 24 MHz et l'ondulation de l'alimentation PHY.
 
-![Chiffre source — PDF p19](/docs/rockchip-usb-sq-test/assets/cn-p019-figure-01.png)
+![Chiffre source — PDF p19](/docs/rockchip-usb-sq-test/assets/cn-p019-figure-01.webp)
 
 Graphique 12. Un œil USB flou.
 
@@ -282,15 +282,15 @@ Avant d'émettre des commandes, connectez DUT à travers le fixture à un PC Hos
 
 1. Connectez DUT à travers le dispositif de sensibilité au générateur et à l'oscilloscope Tektronix comme dans la figure 13.
 
-![Chiffre source — PDF p22](/docs/rockchip-usb-sq-test/assets/cn-p022-figure-01.png)
+![Chiffre source — PDF p22](/docs/rockchip-usb-sq-test/assets/cn-p022-figure-01.webp)
 
 Graphique 13. Connexions Rx Tektronix USB2 Rx.
 
-![Chiffre source — PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-01.png)
+![Chiffre source — PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-01.webp)
 
 Graphique 14. Générateur de signal Tektronix.
 
-![Chiffre source — PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-02.png)
+![Chiffre source — PDF p23](/docs/rockchip-usb-sq-test/assets/cn-p023-figure-02.webp)
 
 Graphique 15. Fixation de sensibilité pour appareil USB2 Rx.
 
@@ -306,11 +306,11 @@ Graphique 15. Fixation de sensibilité pour appareil USB2 Rx.
 
 La figure 16 montre l'oscilloscope qui échantillonne le générateur IN et la réponse DUT NAK en temps réel et qui produit le rapport de test illustré.
 
-![Chiffre source — PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-01.png)
+![Chiffre source — PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-01.webp)
 
 Graphique 16. Signaux USB2 Rx.
 
-![Chiffre source — PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-02.png)
+![Chiffre source — PDF p24](/docs/rockchip-usb-sq-test/assets/cn-p024-figure-02.webp)
 
 Graphique 17. Rapport USB2 Rx. Si EL_16/EL_17 échoue, essayez de régler le paramètre USB2 PHY Squelch; voir l'outil Rockchip USB SQ.
 
@@ -348,7 +348,7 @@ Type 'q' to stop the test: q (退出测试脚本)
 
 USB3 possède une architecture bibus, ajoutant SuperSpeed à USB2. Le bus SuperSpeed fonctionne à 5 Gbps avec un codage ANSI 8b/10b, un duplex complet et une longueur de câble jusqu'à 3 m. La figure 18 montre une architecture typique.
 
-![Chiffre source — PDF p26](/docs/rockchip-usb-sq-test/assets/cn-p026-figure-01.png)
+![Chiffre source — PDF p26](/docs/rockchip-usb-sq-test/assets/cn-p026-figure-01.webp)
 
 Graphique 18. Architecture de bus USB3.
 
@@ -364,11 +364,11 @@ Les essais électriques USB3 comprennent des essais de conformité Tx, Rx Tolera
 
 L'émetteur doit émettre des modèles spécifiés. Une portée en temps réel analyse l'œil, l'amplitude, les embrouillements, le taux moyen de données et le temps d'élévation/d'automne. Contrairement à USB2, 5 Gbps USB3 avec une amplitude inférieure a besoin d'une portée supérieure à 12 GHz et de bruit faible. Le point d'essai spécifié est la fin du canal de conformité, et non une mesure directe de montage. Les modèles de canal Hôte câble 3 m + PCB 5 pouces ou Device 3 m + PCB 11 pouces. USB3 fournit des modèles de paramètres S. En pratique, connectez DUT directement à travers le fixture et intégrez le canal dans la portée en utilisant des paramètres S. TP1 dans la figure 19 est le point de mesure.
 
-![Chiffre source — PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-01.png)
+![Chiffre source — PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-01.webp)
 
 Graphique 19. Modèle d'essai USB3 Tx.
 
-![Chiffre source — PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-02.png)
+![Chiffre source — PDF p27](/docs/rockchip-usb-sq-test/assets/cn-p027-figure-02.webp)
 
 Graphique 20. USB3 Tx exigences oculaires.
 
@@ -381,7 +381,7 @@ transcription modifiable de la table d'images (les textes de notes référencés
 | Rj |  |  | 0.23 | UI | 1, 2, 3, 5 |
 | Tj |  |  | 0.66 | UI | 1, 2, 3 |
 
-![Chiffre source — PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-01.png)
+![Chiffre source — PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-01.webp)
 
 Graphique 21. USB3 Tx exigences électriques.
 
@@ -398,7 +398,7 @@ transcription modifiable de la table d'images (les textes de notes référencés
 
 LFPS (End proche); SSC (End proche); Tx (End proche/End arrière): diagramme oculaire, Tj/Rj/Dj et amplitude.
 
-![Chiffre source — PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-02.png)
+![Chiffre source — PDF p28](/docs/rockchip-usb-sq-test/assets/cn-p028-figure-02.webp)
 
 Graphique 22. Options de Tx Agilent USB3.
 
@@ -406,7 +406,7 @@ Graphique 22. Options de Tx Agilent USB3.
 
 USB3 nécessite le mode de conformité avant les tests d'intégrité des signaux Tx. Après la première sortie du LFPS pendant le scrutin, le contrôleur quitte le système de vote.LFPS pour le mode de conformité (figure 23).
 
-![Chiffre source — PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-01.png)
+![Chiffre source — PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-01.webp)
 
 Graphique 23. Entrée du mode de conformité USB3.
 
@@ -414,21 +414,21 @@ Graphique 23. Entrée du mode de conformité USB3.
 
 Agilent recommande sa portée de la série 90000 (jusqu'à 13 GHz), son logiciel de conformité automatisé U7243A et son appareil de montage U7242A pour les tests d'émetteurs USB3.
 
-![Chiffre source — PDF p29](/assets/localized/figures/en/cf59f9f56625be5d6c61.png)
+![Chiffre source — PDF p29](/assets/localized/figures/en/cf59f9f56625be5d6c61.webp)
 
 Graphique 24. Configuration de Tx Agilent USB3.
 
-![Chiffre source — PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-03.png)
+![Chiffre source — PDF p29](/docs/rockchip-usb-sq-test/assets/cn-p029-figure-03.webp)
 
 Graphique 25. Support pour le montage de USB3 Tx U7242.
 
 Agilent offre également N7015A pour USB3.1 Gen1 Type-C (figure 26), en utilisant le même logiciel que U7242A. Pour les essais d'intégrité des signaux de type C USB3/3.1, voir la trousse d'essai de type C Keysight N7015A-16A.
 
-![Chiffre source — PDF p30](/docs/rockchip-usb-sq-test/assets/cn-p030-figure-01.png)
+![Chiffre source — PDF p30](/docs/rockchip-usb-sq-test/assets/cn-p030-figure-01.webp)
 
 Graphique 26. Support de type C de l'Agilent N7015A. La configuration de Tektronix est illustrée à la figure 27. USB-Tx sur DPO/MSO70000 fournit des mesures automatisées d'émetteur USB3: https://www.tek.com.cn/datasheet/usb3-transmitter-and-receiver-solutions-datasheet .
 
-![Chiffre source — PDF p31](/docs/rockchip-usb-sq-test/assets/cn-p031-figure-01.png)
+![Chiffre source — PDF p31](/docs/rockchip-usb-sq-test/assets/cn-p031-figure-01.webp)
 
 Graphique 27. Connexions Tektronix USB3 Tx.
 
@@ -455,29 +455,29 @@ Cochez d'abord le tableau 6. Le périphérique entre normalement en mode de conf
 
 Étape 1: configurer le logiciel de test automatisé.
 
-![Chiffre source — PDF p32](/docs/rockchip-usb-sq-test/assets/cn-p032-figure-01.png)
+![Chiffre source — PDF p32](/docs/rockchip-usb-sq-test/assets/cn-p032-figure-01.webp)
 
 La figure 28 montre le logiciel V2.01. Le nouveau V3.00.0001 a une interface différente ; configurer le canal comme indiqué ci-dessous.
 
-![Chiffre source — PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-01.png)
+![Chiffre source — PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-01.webp)
 
 Graphique 29. Par défaut, le canal normal intègre un câble de 3 m et un modèle PCB de 5 pouces. Connectez le montage directement au DUT. Un câble physique de plus de 10 cm peut échouer à l'essai Far End; sélectionnez None ou utilisez un câble de moins de 10 cm.
 
 Étape 2: sélectionnez Tous les essais USB3.
 
-![Chiffre source — PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-02.png)
+![Chiffre source — PDF p33](/docs/rockchip-usb-sq-test/assets/cn-p033-figure-02.webp)
 
 Graphique 30. Sélection des éléments de test.
 
 Étape 3: définissez Automate Test Pattern Change to Auto; laissez d'autres paramètres à leurs valeurs par défaut.
 
-![Chiffre source — PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-01.png)
+![Chiffre source — PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-01.webp)
 
 Graphique 31. Configuration d'essai.
 
 Étape 4: Connectez la portée, le montage et le périphérique comme demandé, y compris l'alimentation 5 V VBUS.
 
-![Chiffre source — PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-02.png)
+![Chiffre source — PDF p34](/docs/rockchip-usb-sq-test/assets/cn-p034-figure-02.webp)
 
 Graphique 32. Connexions Tx de périphérique.
 
@@ -485,45 +485,45 @@ Graphique 32. Connexions Tx de périphérique.
 
 5.1 Instructions pour l ' essai du système de retenue pour enfants à risque.
 
-![Chiffre source — PDF p35](/docs/rockchip-usb-sq-test/assets/cn-p035-figure-01.png)
+![Chiffre source — PDF p35](/docs/rockchip-usb-sq-test/assets/cn-p035-figure-01.webp)
 
 Graphique 33. Avant le test LFPS, déconnectez le montage USB3 du DUT, cliquez sur OK, puis reconnectez-le.
 
-![Chiffre source — PDF p35](/assets/localized/figures/en/5285c7fadd7ea460f9b4.png)
+![Chiffre source — PDF p35](/assets/localized/figures/en/5285c7fadd7ea460f9b4.webp)
 
 Graphique 34. Forme d'onde de référence du LFPS.
 
 5.2 Après le LFPS, modifier les connexions comme demandé pour les essais SSC.
 
-![Chiffre source — PDF p36](/assets/localized/figures/en/c1a38e286095c6b2bd1b.png)
+![Chiffre source — PDF p36](/assets/localized/figures/en/c1a38e286095c6b2bd1b.webp)
 
 Graphique 35. Connexions SSC.
 
 5.3 Après SSC, modifier les connexions pour les tests de diagramme et de jitter.
 
-![Chiffre source — PDF p36](/docs/rockchip-usb-sq-test/assets/cn-p036-figure-02.png)
+![Chiffre source — PDF p36](/docs/rockchip-usb-sq-test/assets/cn-p036-figure-02.webp)
 
 Graphique 36. Connexions avec un diagramme et un jitter.
 
 5.4 Examiner le rapport d'essai généré automatiquement.
 
-![Chiffre source — PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-01.png)
+![Chiffre source — PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-01.webp)
 
 Graphique 37. Procès-verbal d'essai.
 
-![Chiffre source — PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-02.png)
+![Chiffre source — PDF p37](/docs/rockchip-usb-sq-test/assets/cn-p037-figure-02.webp)
 
 Graphique 38. Largeur de la boucle.
 
-![Chiffre source — PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-01.png)
+![Chiffre source — PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-01.webp)
 
 Graphique 39. LFPS Répéter l'intervalle de temps.
 
-![Chiffre source — PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-02.png)
+![Chiffre source — PDF p38](/docs/rockchip-usb-sq-test/assets/cn-p038-figure-02.webp)
 
 Graphique 40. L'œil à canaux courts.
 
-![Chiffre source — PDF p39](/docs/rockchip-usb-sq-test/assets/cn-p039-figure-01.png)
+![Chiffre source — PDF p39](/docs/rockchip-usb-sq-test/assets/cn-p039-figure-01.webp)
 
 Graphique 41. L'œil d'extrême fin.
 
@@ -585,7 +585,7 @@ Le test électrique USB3 Rx est le test de tolérance du récepteur Jitter. Aucu
 
 Loopback entrée: pendant le sondage.Configuration dans la formation de liaison, détection du bit Loopback dans le testeur , T2 modèle configure automatiquement le USB3 PHY pour le mode Loopback (Figure 42).
 
-![Chiffre source — PDF p42](/docs/rockchip-usb-sq-test/assets/cn-p042-figure-01.png)
+![Chiffre source — PDF p42](/docs/rockchip-usb-sq-test/assets/cn-p042-figure-01.webp)
 
 Graphique 42. USB3 Entrée de retour de boucle. Pour les procédures de test de tolérance au jitter récepteur, voir la spécification de test de conformité électrique pour SuperSpeed USB Rev.
 

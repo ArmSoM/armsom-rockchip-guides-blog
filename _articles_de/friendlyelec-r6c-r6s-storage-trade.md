@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 R6C ist mit integriertem M.2 NVMe, einem 2,5-GbE- und einem Gigabit-Netzwerkport ausgestattet, und R6S bietet zwei 2,5-GbE- und einen Gigabit-Netzwerkport. Nur indem wir erklären, wo die Daten gespeichert sind und ob er sowohl für das Routing als auch für den Festplattenaustausch verantwortlich ist, können wir erklären, warum wir uns für einen dieser Speicherorte entschieden oder auf ArmSoM Sige7 umgestiegen sind.
@@ -41,7 +41,7 @@ Lassen Sie einen Client große Dateien sichern, während ein anderer Fotos durch
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [FriendlyELEC NanoPi R6C Handbuch](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6C)

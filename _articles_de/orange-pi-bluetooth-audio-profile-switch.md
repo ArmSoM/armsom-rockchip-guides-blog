@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Um eine Änderung der Klangqualität festzustellen, überprüfen Sie zunächst den ausgewählten Modus vor und nach der Aktivierung des Mikrofons und untersuchen Sie dann die Kodierungs- und Audiodienste auf der Orange Pi- oder ArmSoM-Seite. Eine einfache Erhöhung der Abtastrate ändert nicht unbedingt die drahtlose Verbindung.
@@ -40,7 +40,7 @@ bluetoothctl show
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Offizielle Konfiguration auf Platinenebene des Orange Pi 5B](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

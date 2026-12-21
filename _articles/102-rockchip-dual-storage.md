@@ -45,7 +45,7 @@ To use non-bootable main storage, pair it with a bootable device, for example NO
 
 <!-- Chinese baseline PDF p.4 -->
 
-![2.1 General RK dual-storage boot scheme: English original, page 5](/docs/rockchip-dual-storage/assets/en-p005-figure-01.png)
+![2.1 General RK dual-storage boot scheme: English original, page 5](/docs/rockchip-dual-storage/assets/en-p005-figure-01.webp)
 
 *2.1 General RK dual-storage boot scheme: English original, page 5*
 
@@ -76,7 +76,7 @@ Some RK SoCs support PCIe EP and can form standard PCIe endpoint cards for gener
 
 <!-- Chinese baseline PDF p.5 -->
 
-![2.2 RK PCIe EP dual-storage boot scheme: English original, page 6](/docs/rockchip-dual-storage/assets/en-p006-figure-01.png)
+![2.2 RK PCIe EP dual-storage boot scheme: English original, page 6](/docs/rockchip-dual-storage/assets/en-p006-figure-01.webp)
 
 *2.2 RK PCIe EP dual-storage boot scheme: English original, page 6*
 
@@ -447,7 +447,7 @@ Program both in one operation:
 
 <!-- Chinese baseline PDF p.12 -->
 
-![5. Firmware programming: English original, page 13](/docs/rockchip-dual-storage/assets/en-p013-figure-01.png)
+![5. Firmware programming: English original, page 13](/docs/rockchip-dual-storage/assets/en-p013-figure-01.webp)
 
 *5. Firmware programming: English original, page 13*
 
@@ -592,7 +592,7 @@ By default, NOR Loader upgrades automatically place IDB images, including their 
 
 <!-- Chinese baseline PDF p.15 -->
 
-![8.1 Trimming the NOR firmware partition layout: English original, page 16](/docs/rockchip-dual-storage/assets/en-p016-figure-01.png)
+![8.1 Trimming the NOR firmware partition layout: English original, page 16](/docs/rockchip-dual-storage/assets/en-p016-figure-01.webp)
 
 *8.1 Trimming the NOR firmware partition layout: English original, page 16*
 
@@ -602,7 +602,7 @@ Modify the AndroidTool configuration file:
 
 <!-- Chinese baseline PDF p.15 -->
 
-![8.1 Trimming the NOR firmware partition layout: English original, page 17](/docs/rockchip-dual-storage/assets/en-p017-figure-01.png)
+![8.1 Trimming the NOR firmware partition layout: English original, page 17](/docs/rockchip-dual-storage/assets/en-p017-figure-01.webp)
 
 *8.1 Trimming the NOR firmware partition layout: English original, page 17*
 

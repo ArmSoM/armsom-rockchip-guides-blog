@@ -28,21 +28,21 @@ RK806 —сложная ИС управления питанием, обеспе
 
 ## 1.3 Блок-схема
 
-![Рис.1-1 Функциональная схема](/docs/rockchip-rk806-datasheet/images/figure-1-1.png)
+![Рис.1-1 Функциональная схема](/docs/rockchip-rk806-datasheet/images/figure-1-1.webp)
 
 Рис.1-1 Функциональная схема — Английский оригинал,Rev1.3,страница PDF 9.
 
 ## 1.4 Типовые применения
 
-![Схема одного RK806](/docs/rockchip-rk806-datasheet/images/figure-1-2.png)
+![Схема одного RK806](/docs/rockchip-rk806-datasheet/images/figure-1-2.webp)
 
 Схема одного RK806 — Английский оригинал,Rev1.3,страница PDF 10.
 
-![Два RK806,I2C](/docs/rockchip-rk806-datasheet/images/figure-1-3.png)
+![Два RK806,I2C](/docs/rockchip-rk806-datasheet/images/figure-1-3.webp)
 
 Два RK806,I2C — Английский оригинал,Rev1.3,страница PDF 11.
 
-![Два RK806,SPI](/docs/rockchip-rk806-datasheet/images/figure-1-4.png)
+![Два RK806,SPI](/docs/rockchip-rk806-datasheet/images/figure-1-4.webp)
 
 Два RK806,SPI — Английский оригинал,Rev1.3,страница PDF 11.
 
@@ -56,19 +56,19 @@ RK806-1/-2/-3: RoHS,QFN68(7×7),2000 штук на ленту,5 лент в ко
 | RK806-2 | RoHS | QFN68 (7×7) | 2000 шт./лента;5 лент/коробка;катушки |
 | RK806-3 | RoHS | QFN68 (7×7) | 2000 шт./лента;5 лент/коробка;катушки |
 
-![Маркировка RK806-1](/docs/rockchip-rk806-datasheet/images/figure-mark-1.png)
+![Маркировка RK806-1](/docs/rockchip-rk806-datasheet/images/figure-mark-1.webp)
 
 Маркировка RK806-1 — Английский оригинал,Rev1.3,страница PDF 12.
 
-![Маркировка RK806-2](/docs/rockchip-rk806-datasheet/images/figure-mark-2.png)
+![Маркировка RK806-2](/docs/rockchip-rk806-datasheet/images/figure-mark-2.webp)
 
 Маркировка RK806-2 — Английский оригинал,Rev1.3,страница PDF 12.
 
-![Маркировка RK806-3](/docs/rockchip-rk806-datasheet/images/figure-mark-3.png)
+![Маркировка RK806-3](/docs/rockchip-rk806-datasheet/images/figure-mark-3.webp)
 
 Маркировка RK806-3 — Английский оригинал,Rev1.3,страница PDF 13.
 
-![Рис.2-1 Размеры QFN68](/docs/rockchip-rk806-datasheet/images/figure-2-1.png)
+![Рис.2-1 Размеры QFN68](/docs/rockchip-rk806-datasheet/images/figure-2-1.webp)
 
 Рис.2-1 Размеры QFN68 — Английский оригинал,Rev1.3,страница PDF 13.
 
@@ -100,7 +100,7 @@ RK806-1/-2/-3: RoHS,QFN68(7×7),2000 штук на ленту,5 лент в ко
 
 Единственные REF/BSC и геометрические допуски занимают все три исходных столбца; значение показано один раз, не как отдельный минимум.
 
-![Рис.2-2 Выводы,шаг0.35mm](/docs/rockchip-rk806-datasheet/images/figure-2-2.png)
+![Рис.2-2 Выводы,шаг0.35mm](/docs/rockchip-rk806-datasheet/images/figure-2-2.webp)
 
 Рис.2-2 Выводы,шаг0.35mm — Английский оригинал,Rev1.3,страница PDF 14.
 
@@ -396,15 +396,15 @@ RK806-1/-2/-3: RoHS,QFN68(7×7),2000 штук на ленту,5 лент в ко
 
 Состояния: OFF, ACTIVE, SLEEP; переходы включения/выключения, сброса и входа/выхода сна. Три способа включения: (1) VCCA,VCC1,VCC2 выше VB_OK и PWRON низкий500/20ms; время программируется I2C/SPI. Каналы запускаются с исходными напряжениями по заданной очереди с интервалами1ms. После стабилизации шин RESETB становится высоким. T1 проверяет внешнее питание; на рисунке3.5ms<T1<100ms, условия должны выполниться за100ms. Также отмечены интервалы10ms/≤16ms. (2) При тех же напряжениях VDC высокий более2ms включает PMIC; T1 аналогичен. (3) При0x5F<7>=0 неисправности OVP/UVLO после включения вызывают автоматический перезапуск; нормальный запуск после восстановления напряжения.
 
-![Рис.4-1 Состояния/включение](/docs/rockchip-rk806-datasheet/images/figure-4-1.png)
+![Рис.4-1 Состояния/включение](/docs/rockchip-rk806-datasheet/images/figure-4-1.webp)
 
 Рис.4-1 Состояния/включение — Английский оригинал,Rev1.3,страница PDF 25.
 
-![Рис.4-2 Состояния/включение](/docs/rockchip-rk806-datasheet/images/figure-4-2.png)
+![Рис.4-2 Состояния/включение](/docs/rockchip-rk806-datasheet/images/figure-4-2.webp)
 
 Рис.4-2 Состояния/включение — Английский оригинал,Rev1.3,страница PDF 25.
 
-![Рис.4-3 Состояния/включение](/docs/rockchip-rk806-datasheet/images/figure-4-3.png)
+![Рис.4-3 Состояния/включение](/docs/rockchip-rk806-datasheet/images/figure-4-3.webp)
 
 Рис.4-3 Состояния/включение — Английский оригинал,Rev1.3,страница PDF 26.
 
@@ -412,7 +412,7 @@ RK806-1/-2/-3: RoHS,QFN68(7×7),2000 штук на ленту,5 лент в ко
 
 Семь способов выключения из ON/SLEEP: (1)0x76<6>=0, PWRON низкий6/8/10/12s; подавление дребезга программируется I2C. RESETB падает, через1ms каналы выключаются по заданной очереди; рисунок показывает шаг1ms и6ms перед EXT_EN. (2)Запись0x72<0>=1, та же очередь. (3)При0x5F<7>=1 любое VCCA/VCC1/VCC2 ниже VB_UV (тип.2.7V) либо выше VB_OV (тип.6.0V) опускает SYNC и немедленно выключает. (4)При0x5E<3>=0 питание ниже VB_LO (тип.3.2V) в течение1ms выключает по способу1. (5)PWRCTRLn_FUN=010 и активный PWRCTRLn с программируемой полярностью: способ1. (6)Температура выше TSD (тип.140°C): способ1. (7)При0x5F<7>=0 контролируемое питание ниже VB_UV/выше VB_OV выключает немедленно; источник также называет очередь способа1, обе формулировки сохранены.
 
-![Рис.4-4 Выключение PWRON](/docs/rockchip-rk806-datasheet/images/figure-4-4.png)
+![Рис.4-4 Выключение PWRON](/docs/rockchip-rk806-datasheet/images/figure-4-4.webp)
 
 Рис.4-4 Выключение PWRON — Английский оригинал,Rev1.3,страница PDF 26.
 
@@ -420,7 +420,7 @@ RK806-1/-2/-3: RoHS,QFN68(7×7),2000 штук на ленту,5 лент в ко
 
 Источник заявляет четыре способа сброса, но перечисляет пять.0x72<7:6>=00 перезапускает PMIC;01 сбрасывает регистры и все каналы к исходному состоянию. В ON/SLEEP: (1)0x76<6>=1 и PWRON низкий6/8/10/12s перезапускают; время задаётся I2C/SPI. На диаграмме интервалы1ms и244ms. (2)PWRCTRLn_FUN=011 и активный PWRCTRLn, полярность PWRCTRLn_POL: та же очередь перезапуска. (3)RESETB низкий: немедленный перезапуск, та же очередь. (4)Активный WDT при0x73<4:3>=11: тот же перезапуск. (5)Запись0x72<7:5>=001: тот же перезапуск.
 
-![Рис.4-5 Перезапуск PWRON](/docs/rockchip-rk806-datasheet/images/figure-4-5.png)
+![Рис.4-5 Перезапуск PWRON](/docs/rockchip-rk806-datasheet/images/figure-4-5.webp)
 
 Рис.4-5 Перезапуск PWRON — Английский оригинал,Rev1.3,страница PDF 27.
 
@@ -563,31 +563,31 @@ RK806-1/-2/-3: RoHS,QFN68(7×7),2000 штук на ленту,5 лент в ко
 
 Каждая передача начинается с CMD, REG_L, REG_H. CMD: R/W[7] (0 чтение,1 запись), CRC_EN[6] (1 включить,0 выключить), Len[3:0]. При CRC Len=n−1, до16 байт; CRC передаётся в позиции Len+1. Без CRC Len игнорируется, адрес ведомого увеличивается в пределах0–255. REG_L —младшие8 бит адреса; REG_H —старшие8, но RK806 всегда считает их0. При трёхпроводном чтении на REG_H хост переводит MO во вход, предотвращая конфликт при переходе SI ведомого в SO; оба входа, ведомый принудительно принимает0. Полином CRC X⁸+X⁴+X+1, начало0x00. Первое описание говорит REG_L=REG_H=0 при вычислении, последующее включает REG_L,REG_H и данные; обе формулировки источника сохранены. После CRC записи нужен дополнительный пустой байт CRC_CLK_DATA для внутреннего вычисления/передачи; дальнейшие непонятные ведомому такты после этих8 бит устанавливают CRC_ERR и останавливают RK806. Чтение CRC не требует этого байта; такты после CRC дают отсутствие ответа или неверные данные. Диаграммы: запись одного байта без CRC увеличивает адрес после8 тактов независимо от Len; запись с CRC добавляет Dummy1; многобайтная запись CRC требует минимум один пустой пакет при≤8 байтах, два при>8. Четырёхпроводное чтение возвращает данные и CRC на MISO; трёхпроводное содержит пустой REG_H с принудительным0. Чтение без CRC увеличивает адрес каждые8 тактов. Эти количества пакетов сохранены отдельно от указания двух пустых байтов в4.1.8.
 
-![Диаграмма SPI: spi-command](/docs/rockchip-rk806-datasheet/images/figure-spi-command.png)
+![Диаграмма SPI: spi-command](/docs/rockchip-rk806-datasheet/images/figure-spi-command.webp)
 
 Диаграмма SPI: spi-command — Английский оригинал,Rev1.3,страница PDF 33.
 
-![Диаграмма SPI: spi-write-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-no-crc.png)
+![Диаграмма SPI: spi-write-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-no-crc.webp)
 
 Диаграмма SPI: spi-write-no-crc — Английский оригинал,Rev1.3,страница PDF 34.
 
-![Диаграмма SPI: spi-write-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-crc.png)
+![Диаграмма SPI: spi-write-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-crc.webp)
 
 Диаграмма SPI: spi-write-crc — Английский оригинал,Rev1.3,страница PDF 34.
 
-![Диаграмма SPI: spi-write-multi-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-multi-crc.png)
+![Диаграмма SPI: spi-write-multi-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-multi-crc.webp)
 
 Диаграмма SPI: spi-write-multi-crc — Английский оригинал,Rev1.3,страница PDF 34.
 
-![Диаграмма SPI: spi-read-four-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-four-wire.png)
+![Диаграмма SPI: spi-read-four-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-four-wire.webp)
 
 Диаграмма SPI: spi-read-four-wire — Английский оригинал,Rev1.3,страница PDF 34.
 
-![Диаграмма SPI: spi-read-three-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-three-wire.png)
+![Диаграмма SPI: spi-read-three-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-three-wire.webp)
 
 Диаграмма SPI: spi-read-three-wire — Английский оригинал,Rev1.3,страница PDF 35.
 
-![Диаграмма SPI: spi-read-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-read-no-crc.png)
+![Диаграмма SPI: spi-read-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-read-no-crc.webp)
 
 Диаграмма SPI: spi-read-no-crc — Английский оригинал,Rev1.3,страница PDF 35.
 
@@ -595,51 +595,51 @@ RK806-1/-2/-3: RoHS,QFN68(7×7),2000 штук на ленту,5 лент в ко
 
 Десять синхронных BUCK обеспечивают до6.5A,5A или3A. Улучшенное управление постоянным временем включения COT улучшает переходную характеристику;2MHz и архитектура уменьшают требуемые внешние L/C. DVS обеспечивает плавное линейное изменение напряжения во время работы. Есть защита от короткого замыкания. Пример источника: BUCK1,Vout=0.8V,Vin=5V,L=0.22uH,Cout=66uF,нагрузка0.065→6.5A,скорость3A/uS через MOSFET; провал при нарастании около38mV. Другие BUCK имеют ту же архитектуру. Электрическая таблица отдельно указывает0.65→6.5A и1A/uS; это другие условия источника, не измерения ArmSoM. Далее оригинальные диаграммы фронтов нагрузки и КПД сохраняют указанные условия.
 
-![Рис.4-6 Переходный процесс BUCK1](/docs/rockchip-rk806-datasheet/images/figure-4-6.png)
+![Рис.4-6 Переходный процесс BUCK1](/docs/rockchip-rk806-datasheet/images/figure-4-6.webp)
 
 Рис.4-6 Переходный процесс BUCK1 — Английский оригинал,Rev1.3,страница PDF 35.
 
-![Рис.4-7 Переходный процесс BUCK1](/docs/rockchip-rk806-datasheet/images/figure-4-7.png)
+![Рис.4-7 Переходный процесс BUCK1](/docs/rockchip-rk806-datasheet/images/figure-4-7.webp)
 
 Рис.4-7 Переходный процесс BUCK1 — Английский оригинал,Rev1.3,страница PDF 36.
 
-![Рис.4-8 КПД BUCK1](/docs/rockchip-rk806-datasheet/images/figure-4-8.png)
+![Рис.4-8 КПД BUCK1](/docs/rockchip-rk806-datasheet/images/figure-4-8.webp)
 
 Рис.4-8 КПД BUCK1 — Английский оригинал,Rev1.3,страница PDF 36.
 
-![Рис.4-9 КПД BUCK2](/docs/rockchip-rk806-datasheet/images/figure-4-9.png)
+![Рис.4-9 КПД BUCK2](/docs/rockchip-rk806-datasheet/images/figure-4-9.webp)
 
 Рис.4-9 КПД BUCK2 — Английский оригинал,Rev1.3,страница PDF 36.
 
-![Рис.4-10 КПД BUCK3](/docs/rockchip-rk806-datasheet/images/figure-4-10.png)
+![Рис.4-10 КПД BUCK3](/docs/rockchip-rk806-datasheet/images/figure-4-10.webp)
 
 Рис.4-10 КПД BUCK3 — Английский оригинал,Rev1.3,страница PDF 37.
 
-![Рис.4-11 КПД BUCK4](/docs/rockchip-rk806-datasheet/images/figure-4-11.png)
+![Рис.4-11 КПД BUCK4](/docs/rockchip-rk806-datasheet/images/figure-4-11.webp)
 
 Рис.4-11 КПД BUCK4 — Английский оригинал,Rev1.3,страница PDF 37.
 
-![Рис.4-12 КПД BUCK5](/docs/rockchip-rk806-datasheet/images/figure-4-12.png)
+![Рис.4-12 КПД BUCK5](/docs/rockchip-rk806-datasheet/images/figure-4-12.webp)
 
 Рис.4-12 КПД BUCK5 — Английский оригинал,Rev1.3,страница PDF 37.
 
-![Рис.4-13 КПД BUCK6](/docs/rockchip-rk806-datasheet/images/figure-4-13.png)
+![Рис.4-13 КПД BUCK6](/docs/rockchip-rk806-datasheet/images/figure-4-13.webp)
 
 Рис.4-13 КПД BUCK6 — Английский оригинал,Rev1.3,страница PDF 38.
 
-![Рис.4-14 КПД BUCK7](/docs/rockchip-rk806-datasheet/images/figure-4-14.png)
+![Рис.4-14 КПД BUCK7](/docs/rockchip-rk806-datasheet/images/figure-4-14.webp)
 
 Рис.4-14 КПД BUCK7 — Английский оригинал,Rev1.3,страница PDF 38.
 
-![Рис.4-15 КПД BUCK8](/docs/rockchip-rk806-datasheet/images/figure-4-15.png)
+![Рис.4-15 КПД BUCK8](/docs/rockchip-rk806-datasheet/images/figure-4-15.webp)
 
 Рис.4-15 КПД BUCK8 — Английский оригинал,Rev1.3,страница PDF 38.
 
-![Рис.4-16 КПД BUCK9](/docs/rockchip-rk806-datasheet/images/figure-4-16.png)
+![Рис.4-16 КПД BUCK9](/docs/rockchip-rk806-datasheet/images/figure-4-16.webp)
 
 Рис.4-16 КПД BUCK9 — Английский оригинал,Rev1.3,страница PDF 39.
 
-![Рис.4-17 КПД BUCK10](/docs/rockchip-rk806-datasheet/images/figure-4-17.png)
+![Рис.4-17 КПД BUCK10](/docs/rockchip-rk806-datasheet/images/figure-4-17.webp)
 
 Рис.4-17 КПД BUCK10 — Английский оригинал,Rev1.3,страница PDF 39.
 

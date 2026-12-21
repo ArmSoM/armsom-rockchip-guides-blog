@@ -14,8 +14,8 @@ tags:
 - Armbian
 - systemd
 - CM5
-image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png
-social_image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png
+image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.webp
+social_image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.webp
 social_image_alt: 同一个相对路径从两个工作目录解析到了不同文件。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 同一个相对路径从两个工作目录解析到了不同�
 
 把示例中的 `vision.service` 换成自己的系统服务名。检查主文件和覆盖配置。在没有额外根目录设置时，系统级服务默认从 / 开始，因而会尝试 `/config/cam.ini`。若进程还在，可用下方命令读取当前目录。
 
-![同一个相对路径从两个工作目录解析到了不同文件。](/assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png)
+![同一个相对路径从两个工作目录解析到了不同文件。](/assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.webp)
 
 *同一个相对路径从两个工作目录解析到了不同文件。*
 

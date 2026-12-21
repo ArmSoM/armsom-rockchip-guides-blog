@@ -14,8 +14,8 @@ tags:
 - MEMS
 - P2 Pro
 - PCB
-image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png
-social_image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png
+image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.webp
+social_image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.webp
 social_image_alt: Check alignment and sealing along the bottom-port path.
 ---
 
@@ -27,7 +27,7 @@ Clamp the source and microphone in place. Fix gain, distance and angle. Bypass a
 
 Trace the panel opening, silicone seal and PCB hole to the bottom port. A narrow neck feeding a large cavity can resonate. A shifted gasket may obstruct the port. An open via inside the seal can admit sound from the enclosure. If peaks move between assemblies, check leakage and compression.
 
-![Check alignment and sealing along the bottom-port path.](/assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png)
+![Check alignment and sealing along the bottom-port path.](/assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.webp)
 
 *Check alignment and sealing along the bottom-port path.*
 

@@ -15,7 +15,7 @@ tags:
 - NVMe
 - SMART
 image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas.webp
-social_image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas-share.png
+social_image: /assets/engineering-notes-20261208/sige7-nvme-smart-counter-deltas-share.webp
 social_image_alt: Exemple de variation entre deux relevés SMART du même contrôleur NVMe
 ---
 
@@ -48,7 +48,7 @@ Exécuter les deux relevés à des moments différents et vérifier le contrôle
 
 Chercher redémarrages et délais NVMe dépassés dans les journaux du noyau. Certaines entrées du journal d’erreurs concernent les commandes. Pour les fichiers importants, comparer avec des sommes de contrôle connues. Garder un nouveau relevé après un arrêt normal.
 
-![NAS portable sur Sige7 du projet ArmSoMNAS](/assets/armsomnas-case/compact-desktop.png)
+![NAS portable sur Sige7 du projet ArmSoMNAS](/assets/armsomnas-case/compact-desktop.webp)
 
 ## Références techniques et lectures complémentaires
 

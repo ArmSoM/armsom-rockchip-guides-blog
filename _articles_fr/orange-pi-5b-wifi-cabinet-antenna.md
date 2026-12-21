@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Le signal est très bon lorsqu'il est placé au poste de travail et ne peut remplacer l'acceptation de l'ensemble de la machine. Lors de la conception d'un châssis pour Orange Pi 5B ou ArmSoM avec extension sans fil, confirmez d'abord la méthode de connexion de l'antenne du module sans fil spécifique, puis considérez la position de l'antenne dans le cadre de la conception globale.
@@ -33,7 +33,7 @@ Notez la position de fixation de l'antenne, la direction du câble et les photos
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Configuration officielle au niveau de la carte Orange Pi 5B](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf)

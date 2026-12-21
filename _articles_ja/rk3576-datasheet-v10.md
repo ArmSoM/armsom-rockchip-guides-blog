@@ -18,7 +18,7 @@ tags:
 - Sige5
 - Rockchip
 - ArmSoM
-image: /assets/rk3576/block-diagram.png
+image: /assets/rk3576/block-diagram.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -40,7 +40,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## 建築と記憶 {#architecture-and-memory}
 
-![RK3576 V1.0ブロック図](/assets/rk3576/block-diagram.png)
+![RK3576 V1.0ブロック図](/assets/rk3576/block-diagram.webp)
 
 V1.0は、それぞれ1MBと512KBの4つのCortex-A72および4つのCortex-A53コアをそれぞれ共有しました。 16ビットのメモリチャネルはLPDDR4/4X-4266およびLPDDR5-4800を16GBアドレス空間までサポートします。 ストレージオプションには、eMMC 5.1、UFS 2.0、シリアルフラッシュ、ボード接続は設計によって異なります。
 
@@ -52,11 +52,11 @@ V1.0は、それぞれ1MBと512KBの4つのCortex-A72および4つのCortex-A53�
 
 ## パッケージおよびピン {#package-and-pins}
 
-![マーク・パッケージトップビュー、23ページ](/assets/rk3576/marking-top.png)
+![マーク・パッケージトップビュー、23ページ](/assets/rk3576/marking-top.webp)
 
-![パッケージの底および側面の眺め、ページ24](/assets/rk3576/package-bottom-side.png)
+![パッケージの底および側面の眺め、ページ24](/assets/rk3576/package-bottom-side.webp)
 
-![パッケージ次元、ページ 25](/assets/rk3576/package-dimensions.png)
+![パッケージ次元、ページ 25](/assets/rk3576/package-dimensions.webp)
 
 V1.0はFCCSP698L、16.1の× 17.2mmボディ、0.30mmの球および混合された0.55/0.60/0.65mmピッチを指定します。 MSLは3つであり、球材料はSnAgCuです。 単純化された単一ピッチの説明からフットプリントを生成しないでください。元の寸法表と公式のデザインファイルを使用します。
 

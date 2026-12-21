@@ -149,7 +149,7 @@ After obtaining the dynamic shape RKNN model, use the RKNPU2 C API to deploy it.
 
 The process of deploying a dynamic shape RKNN model using the general API is shown in the figure below:
 
-![Figure 4-5 General API calling process of dynamic shape input interface ](/assets/images/rknn-v250/sdk-guide/en/p110-figure-01.png)
+![Figure 4-5 General API calling process of dynamic shape input interface ](/assets/images/rknn-v250/sdk-guide/en/p110-figure-01.webp)
 
 Figure 4-5 General API calling process of dynamic shape input interface
 
@@ -330,7 +330,7 @@ ret = rknn_outputs_release(ctx, io_num.n_output, outputs);
 
 For the zero-copy API, after successful initialization, the list of input shapes supported by the RKNN model can be queried through rknn_query() , and the input and output memory are allocated by calling the rknn_create_mem() interface. Next, by calling the rknn_set_input_shapes() interface and passing in the rknn_tensor_attr array pointer containing the shape information of each input, the shape used for the current inference can be set. After setting the input shape, rknn_query() can be called again to query the input and output shapes after the successful setting. Finally, call the rknn_set_io_mem() interface to set the required input and output memory. Each time the input shape is switched, a new shape needs to be set again, data of the new shape size prepared, and the rknn_set_io_mem() interface called again. If there is no need to switch the input shape before inference, there is no need to call the rknn_set_input_shapes() interface repeatedly. The typical usage process is shown in the figure below:
 
-![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p116-vector-1172.png)
+![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p116-vector-1172.webp)
 
 Figure 4-6 Zero-copy API calling process of dynamic shape input interface
 

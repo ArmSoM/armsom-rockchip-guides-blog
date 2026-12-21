@@ -13,8 +13,8 @@ tags:
 - GPIO
 - SoM
 - RESET_N
-image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png
-social_image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png
+image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.webp
+social_image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.webp
 social_image_alt: Pin levels corresponding to asserted and released active-low reset
 ---
 
@@ -32,7 +32,7 @@ gpioinfo --help
 gpioinfo
 ```
 
-![Pin levels corresponding to asserted and released active-low reset](/assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png)
+![Pin levels corresponding to asserted and released active-low reset](/assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.webp)
 
 ## Watch an ordinary start
 

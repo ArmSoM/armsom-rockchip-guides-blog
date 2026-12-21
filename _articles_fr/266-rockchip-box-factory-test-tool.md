@@ -30,7 +30,7 @@ L'outil contrôle les appareils de production et la stabilité du vieillissement
 
 ### 2.1 Aperçu de l'interface {#21-interface-preview}
 
-![Interface d'essai fonctionnel, source chinoise p. 6.](/assets/localized/figures/en/73324c48a2f225386c22.png)
+![Interface d'essai fonctionnel, source chinoise p. 6.](/assets/localized/figures/en/73324c48a2f225386c22.webp)
 
 Interface d'essai fonctionnel, source chinoise p. 6.
 
@@ -75,7 +75,7 @@ Paramètres WIFI : `wifi_ap` est le nom AP, `password` est son mot de passe et `
 
 Exécutez `EncryptTool` dans le répertoire `EncryptTool`, cliquez sur Chiffrer et sélectionnez `Factory_Test.ini`. L'outil crée `Factory_Test_Signed.bin` dans le même répertoire ; le renommer en `Factory_Test.bin`.
 
-![EncrypterTool, source chinoise p. 8.](/assets/localized/figures/en/013e1d85290c0491827e.png)
+![EncrypterTool, source chinoise p. 8.](/assets/localized/figures/en/013e1d85290c0491827e.webp)
 
 EncrypterTool, source chinoise p. 8.
 
@@ -104,7 +104,7 @@ L'adresse Mac affichée est par défaut à l'adresse Ethernet.
 
 ### 3.1 Aperçu de l'interface {#31-interface-preview}
 
-![Interface test-vieillissement, source chinoise p. 11.](/docs/rockchip-box-factory-test-tool/images/cn-p011-1.png)
+![Interface test-vieillissement, source chinoise p. 11.](/docs/rockchip-box-factory-test-tool/images/cn-p011-1.webp)
 
 Interface test-vieillissement, source chinoise p. 11.
 

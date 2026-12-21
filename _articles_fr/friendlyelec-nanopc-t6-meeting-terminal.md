@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Lors de l'évaluation du NanoPC-T6 et du Sige7, divisez l'entrée, l'affichage, l'audio et le réseau en quatre chemins, puis vérifiez les connecteurs et la prise en charge du système conformément aux manuels de la carte respective.
@@ -33,7 +33,7 @@ Frappez l'objet produisant du son dans l'écran et comparez la valeur maximale d
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Manuel FriendlyELEC NanoPC-T6](https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T6)

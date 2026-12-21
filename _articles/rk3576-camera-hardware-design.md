@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p102.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p102.webp"
 ---
 
 
@@ -48,11 +48,11 @@ CIF is assigned to VCCIO4 in its section but VCCIO6 in camera notes: CN PDF page
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 camera hardware: CSI grouping, DCPHY modes and power sequencing · 2-98](/assets/rk3576-hardware-series-2/rk3576-en-p102.png)](/assets/rk3576-hardware-series-2/rk3576-en-p102.png)
+[![RK3576 camera hardware: CSI grouping, DCPHY modes and power sequencing · 2-98](/assets/rk3576-hardware-series-2/rk3576-en-p102.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p102.webp)
 
 English original · PDF 102 · 2-98
 
-[![RK3576 camera hardware: CSI grouping, DCPHY modes and power sequencing · 2-101](/assets/rk3576-hardware-series-2/rk3576-en-p104.png)](/assets/rk3576-hardware-series-2/rk3576-en-p104.png)
+[![RK3576 camera hardware: CSI grouping, DCPHY modes and power sequencing · 2-101](/assets/rk3576-hardware-series-2/rk3576-en-p104.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p104.webp)
 
 English original · PDF 104 · 2-101
 

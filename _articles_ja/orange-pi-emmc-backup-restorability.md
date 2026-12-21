@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Orange Pi または ArmSoM の回復プロセスを確立するときは、まず、目的がアプリケーション ファイルの回復であるか、同じモデルのマシン全体を回復することであるか、または別の容量のストレージに移行することであるかを指定する必要があります。
@@ -33,7 +33,7 @@ Orange Pi または ArmSoM の回復プロセスを確立するときは、ま�
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Orange Pi公式システム構築倉庫](https://github.com/orangepi-xunlong/orangepi-build)

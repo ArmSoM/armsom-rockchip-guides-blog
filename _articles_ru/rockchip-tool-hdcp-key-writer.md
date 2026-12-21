@@ -21,7 +21,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "HDCP Key Writer"]
 Инструмент записывает лицензированные HDCP-ключи из специального `.skf`. Руководство V1.0.1 отличается от пакета 1.0.5. Сохранены все настройки, пример HdcpKeyPack и схема KeyConvertor. Показаны имена файлов и пример журнала, не реальные ключи.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.png" alt="Главное окно HDCP Key Writer и журнал записи" width="894" height="569" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f01.webp" alt="Главное окно HDCP Key Writer и журнал записи" width="894" height="569" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 1: Главное окно HDCP Key Writer и журнал записи</strong></figcaption>
 </figure>
 
@@ -39,12 +39,12 @@ tags: ["ArmSoM", "Rockchip", "Tools", "HDCP Key Writer"]
 | HDCP / AES | Включить пункты HDCP отдельно; для RK3588 AES передачи настраивается для каждого ключа |
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.png" alt="Общие настройки и параметры записи HDCP" width="894" height="566" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p02-f02.webp" alt="Общие настройки и параметры записи HDCP" width="894" height="566" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 2: Общие настройки и параметры записи HDCP</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.png" alt="Включение AES-шифрования передачи ключа HDCP" width="849" height="364" style="width:100%;max-width:849px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p03-f01.webp" alt="Включение AES-шифрования передачи ключа HDCP" width="849" height="364" style="width:100%;max-width:849px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 3: Включение AES-шифрования передачи ключа HDCP</strong></figcaption>
 </figure>
 
@@ -80,7 +80,7 @@ file D:\rktools\002-windows\003-hdcp\RKDevInfoTool\bin\.\hdcpkeys\fw_hdcp_receiv
 На схеме KeyConvertor выбирается исходный `.bin`, диапазон и число KEY на файл, затем Extract. Десять ключей по три разбиваются на `1-3`, `4-6`, `7-9`, `10-10`; каждый bin преобразуется в skf в `separate_key`. Количества — пример, не производственная квота.
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.png" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.png" alt="Извлечение, группировка и результаты преобразования KeyConvertor" width="894" height="693" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.webp" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере"><img src="/assets/rockchip-tools/manuals/e1ef88b767b1/p05-f01.webp" alt="Извлечение, группировка и результаты преобразования KeyConvertor" width="894" height="693" style="width:100%;max-width:894px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>Рисунок 4: Извлечение, группировка и результаты преобразования KeyConvertor</strong></figcaption>
 </figure>
 

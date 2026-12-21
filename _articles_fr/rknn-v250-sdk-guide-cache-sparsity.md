@@ -124,7 +124,7 @@ Cette fonction est utilisée par le modèle Torch pour éparpiller automatiqueme
 
 Les poids du modèle sont esparsifiés (fixés à zéro) de manière définie par l'utilisateur pendant la phase d'entraînement. Les méthodes spécifiques comprennent la sparsification de direction d'entrée 4:2, la sparsification de direction de sortie 4:2, la sparsification d'entrée et de sortie 16:4, et la sparsification de sortie et d'entrée 16:4. Le principe de mise en œuvre de la sparsification de la direction d'entrée 4:2 est illustré à la figure 4-9: le long de la direction d'entrée des poids du modèle, deux des quatre valeurs consécutives sont sélectionnées et réglées à zéro. Notez que lorsque la direction spécifiée des poids du modèle n'est pas alignée à 4 points, une opération de rembourrage sera effectuée.
 
-![Figure 4-9 4:2 Schéma de principe de la sparsité de direction d'entrée](/assets/images/rknn-v250/sdk-guide/en/p130-figure-01.png)
+![Figure 4-9 4:2 Schéma de principe de la sparsité de direction d'entrée](/assets/images/rknn-v250/sdk-guide/en/p130-figure-01.webp)
 
 Figure 4-9 4:2 Schéma de principe de la sparsité de direction d'entrée
 
@@ -226,11 +226,11 @@ Lors du déploiement avec l'API C, utilisez d'abord RKNN-Toolkit2 pour définir 
 
 Lorsque vous utilisez le code Python pour l'inférence, vous pouvez définir verbose=True lors de la construction de l'objet RKNN pour activer le journal qui imprime l'état de sparsification de chaque calque; lorsque vous utilisez l'API C pour l'inférence, définissez la variable d'environnement RKNN_LOG_LEVEL=4 pour activer le journal qui imprime l'état de sparsification de chaque calque. Les renseignements du journal sont les suivants :
 
-![Figure 4-10 4:2 sparsification direction d'entrée Log d'impression Python](/assets/images/rknn-v250/sdk-guide/en/p132-figure-01.png)
+![Figure 4-10 4:2 sparsification direction d'entrée Log d'impression Python](/assets/images/rknn-v250/sdk-guide/en/p132-figure-01.webp)
 
 Figure 4-10 4:2 sparsification direction d'entrée Log d'impression Python
 
-![Figure 4-11 4:2 sparsification de direction d'entrée C](/assets/images/rknn-v250/sdk-guide/en/p133-figure-01.png)
+![Figure 4-11 4:2 sparsification de direction d'entrée C](/assets/images/rknn-v250/sdk-guide/en/p133-figure-01.webp)
 
 Figure 4-11 4:2 sparsification de direction d'entrée C
 

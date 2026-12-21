@@ -14,7 +14,7 @@ tags:
 - 香橙派
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 5 与 5B 采用 RK3588S，5 Plus 采用 RK3588。选镜像时应从实物型号找官方板级配置。想在 ArmSoM 上复用应用，也应按自己的板型重新选择系统。
@@ -41,7 +41,7 @@ Orange Pi 构建仓库为 orangepi5、orangepi5b 和 orangepi5plus 分别提供�
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Orange Pi 5 官方板级配置](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

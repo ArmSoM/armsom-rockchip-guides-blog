@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/localized/figures/en/f72c6f61806e02f034c7.png
+image: /assets/localized/figures/en/f72c6f61806e02f034c7.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,7 +52,7 @@ Les broches 1.8V fixes et les broches à tension sélectionnable d'un domaine do
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Séquence de puissance RK3588: RESETn et S0/S3 · 2-61](/assets/localized/figures/en/f72c6f61806e02f034c7.png)](/assets/localized/figures/en/f72c6f61806e02f034c7.png)
+[![Séquence de puissance RK3588: RESETn et S0/S3 · 2-61](/assets/localized/figures/en/f72c6f61806e02f034c7.webp)](/assets/localized/figures/en/f72c6f61806e02f034c7.webp)
 
 Original anglais · PDF 81 · 2-61
 

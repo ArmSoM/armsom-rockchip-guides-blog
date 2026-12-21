@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 正式にサポートされている PoE アクセサリを選択する場合は、ボード番号、受電モジュール、スイッチの電源供給能力、およびアクセサリの取り付け位置を確認する必要があります。 ArmSoM ソリューションに切り替える場合は、外部スプリッタまたは他の電源設計が必要かどうかを個別に検証する必要もあります。
@@ -33,7 +33,7 @@ SSD ブート、USB 周辺機器、ファン、プロセッサ負荷をテスト
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B シリーズ ハードウェア インターフェイス](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

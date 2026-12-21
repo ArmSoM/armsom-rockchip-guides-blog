@@ -32,7 +32,7 @@ Dieser Artikel bewahrt den vollständigen technischen Text des chinesischen RK-P
 
 <!-- Chinese PDF p.6 -->
 
-![1.1 Rolle des Loaders beim Flashen: chinesische Originalabbildung, Seite 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-01.png)
+![1.1 Rolle des Loaders beim Flashen: chinesische Originalabbildung, Seite 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-01.webp)
 
 *1.1 Rolle des Loaders beim Flashen: chinesische Originalabbildung, Seite 6*
 
@@ -46,7 +46,7 @@ Werkzeugoberfläche:
 
 <!-- Chinese PDF p.6 -->
 
-![1.2 Fehler des Flash-Werkzeugs: chinesische Originalabbildung, Seite 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-02.png)
+![1.2 Fehler des Flash-Werkzeugs: chinesische Originalabbildung, Seite 6](/docs/rockchip-storage-faq/assets/cn-p006-figure-02.webp)
 
 *1.2 Fehler des Flash-Werkzeugs: chinesische Originalabbildung, Seite 6*
 
@@ -238,7 +238,7 @@ Android tool: Firmware im maskrom-Modus exportieren:
 
 <!-- Chinese PDF p.9 -->
 
-![1.7.1 Export Image: chinesische Originalabbildung, Seite 9](/docs/rockchip-storage-faq/assets/cn-p009-figure-01.png)
+![1.7.1 Export Image: chinesische Originalabbildung, Seite 9](/docs/rockchip-storage-faq/assets/cn-p009-figure-01.webp)
 
 *1.7.1 Export Image: chinesische Originalabbildung, Seite 9*
 
@@ -273,7 +273,7 @@ Toolskit:
 
 <!-- Chinese PDF p.10 -->
 
-![1.7.1 Export Image: chinesische Originalabbildung, Seite 10](/assets/localized/figures/en/3007267b7d3b037cd7ae.png)
+![1.7.1 Export Image: chinesische Originalabbildung, Seite 10](/assets/localized/figures/en/3007267b7d3b037cd7ae.webp)
 
 *1.7.1 Export Image: chinesische Originalabbildung, Seite 10*
 
@@ -287,7 +287,7 @@ Ein spezieller Loader mit Endung dump_all.bin exportiert RK-FTL-spezifische Flas
 
 <!-- Chinese PDF p.11 -->
 
-![1.7.2 Dump All: chinesische Originalabbildung, Seite 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-01.png)
+![1.7.2 Dump All: chinesische Originalabbildung, Seite 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-01.webp)
 
 *1.7.2 Dump All: chinesische Originalabbildung, Seite 11*
 
@@ -301,7 +301,7 @@ Ein spezieller Loader mit Endung stress_test.bin führt einen einfachen Flash-Le
 
 <!-- Chinese PDF p.11 -->
 
-![1.7.3 Flash Stress Test: chinesische Originalabbildung, Seite 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-02.png)
+![1.7.3 Flash Stress Test: chinesische Originalabbildung, Seite 11](/docs/rockchip-storage-faq/assets/cn-p011-figure-02.webp)
 
 *1.7.3 Flash Stress Test: chinesische Originalabbildung, Seite 11*
 
@@ -315,7 +315,7 @@ Ein spezieller Loader mit Endung erase_all.bin löscht sämtliche Flash-Daten.
 
 <!-- Chinese PDF p.12 -->
 
-![1.7.4 Flash Erase All: chinesische Originalabbildung, Seite 12](/docs/rockchip-storage-faq/assets/cn-p012-figure-01.png)
+![1.7.4 Flash Erase All: chinesische Originalabbildung, Seite 12](/docs/rockchip-storage-faq/assets/cn-p012-figure-01.webp)
 
 *1.7.4 Flash Erase All: chinesische Originalabbildung, Seite 12*
 
@@ -1121,7 +1121,7 @@ Android tool:
 
 <!-- Chinese PDF p.25 -->
 
-![3.3 EMMC-Schaden oder Firmwareverlust nach Nutzung: chinesische Originalabbildung, Seite 25](/docs/rockchip-storage-faq/assets/cn-p025-figure-01.png)
+![3.3 EMMC-Schaden oder Firmwareverlust nach Nutzung: chinesische Originalabbildung, Seite 25](/docs/rockchip-storage-faq/assets/cn-p025-figure-01.webp)
 
 *3.3 EMMC-Schaden oder Firmwareverlust nach Nutzung: chinesische Originalabbildung, Seite 25*
 
@@ -1185,7 +1185,7 @@ PCB-Problem: Sind alle Muster betroffen, die Platine prüfen, etwa Datenleitunge
 
 <!-- Chinese PDF p.27 -->
 
-![3.4 EMMC bleibt nach Upgrade in maskrom: chinesische Originalabbildung, Seite 27](/docs/rockchip-storage-faq/assets/cn-p027-figure-01.png)
+![3.4 EMMC bleibt nach Upgrade in maskrom: chinesische Originalabbildung, Seite 27](/docs/rockchip-storage-faq/assets/cn-p027-figure-01.webp)
 
 *3.4 EMMC bleibt nach Upgrade in maskrom: chinesische Originalabbildung, Seite 27*
 
@@ -1323,7 +1323,7 @@ Hilft niedrigere Geschwindigkeit oder einleitige Übertragung, Signalqualität u
 
 <!-- Chinese PDF p.30 -->
 
-![4.8 U-Boot-MTD- und mtd_block-Schnittstellen: chinesische Originalabbildung, Seite 30](/assets/localized/figures/en/e198efb8bae5d31e1463.png)
+![4.8 U-Boot-MTD- und mtd_block-Schnittstellen: chinesische Originalabbildung, Seite 30](/assets/localized/figures/en/e198efb8bae5d31e1463.webp)
 
 *4.8 U-Boot-MTD- und mtd_block-Schnittstellen: chinesische Originalabbildung, Seite 30*
 
@@ -1391,7 +1391,7 @@ Hintergrund:
 
 <!-- Chinese PDF p.31 -->
 
-![5.3 FSPI-Setup-/Hold-Timing wird nicht gemessen: chinesische Originalabbildung, Seite 31](/docs/rockchip-storage-faq/assets/cn-p031-figure-01.png)
+![5.3 FSPI-Setup-/Hold-Timing wird nicht gemessen: chinesische Originalabbildung, Seite 31](/docs/rockchip-storage-faq/assets/cn-p031-figure-01.webp)
 
 *5.3 FSPI-Setup-/Hold-Timing wird nicht gemessen: chinesische Originalabbildung, Seite 31*
 
@@ -1598,7 +1598,7 @@ Angenommen, das „Image“ enthält nur data:
 
 <!-- Chinese PDF p.35 -->
 
-![7.3 SLC-NAND-Programmer unterstützt keine Mastergeräteimages: chinesische Originalabbildung, Seite 35](/docs/rockchip-storage-faq/assets/cn-p035-figure-01.png)
+![7.3 SLC-NAND-Programmer unterstützt keine Mastergeräteimages: chinesische Originalabbildung, Seite 35](/docs/rockchip-storage-faq/assets/cn-p035-figure-01.webp)
 
 *7.3 SLC-NAND-Programmer unterstützt keine Mastergeräteimages: chinesische Originalabbildung, Seite 35*
 
@@ -1616,7 +1616,7 @@ OOB (Metadaten und BCH) wird bei der Imageerstellung ergänzt. Das Programmerima
 
 <!-- Chinese PDF p.36 -->
 
-![7.4 SLC-NAND-Programmerimages enthalten Daten und OOB: chinesische Originalabbildung, Seite 36](/assets/localized/figures/en/04fe51724e6183e4d7bc.png)
+![7.4 SLC-NAND-Programmerimages enthalten Daten und OOB: chinesische Originalabbildung, Seite 36](/assets/localized/figures/en/04fe51724e6183e4d7bc.webp)
 
 *7.4 SLC-NAND-Programmerimages enthalten Daten und OOB: chinesische Originalabbildung, Seite 36*
 
@@ -1630,7 +1630,7 @@ OOB (Metadaten und BCH) ergänzt der Controller; das Benutzerimage enthält nur 
 
 <!-- Chinese PDF p.37 -->
 
-![7.5 SLC-NAND-SDK-Images enthalten Daten ohne OOB: chinesische Originalabbildung, Seite 37](/assets/localized/figures/en/371bfa6a27194ec1ba0f.png)
+![7.5 SLC-NAND-SDK-Images enthalten Daten ohne OOB: chinesische Originalabbildung, Seite 37](/assets/localized/figures/en/371bfa6a27194ec1ba0f.webp)
 
 *7.5 SLC-NAND-SDK-Images enthalten Daten ohne OOB: chinesische Originalabbildung, Seite 37*
 
@@ -1644,7 +1644,7 @@ Paralleles SLC-NAND im RK SDK verwendet das Hostcontroller-BCH-Modul für ECC mi
 
 <!-- Chinese PDF p.37 -->
 
-![7.6 SLC-NAND-ECC-Layout in Software: chinesische Originalabbildung, Seite 37](/docs/rockchip-storage-faq/assets/cn-p037-figure-02.png)
+![7.6 SLC-NAND-ECC-Layout in Software: chinesische Originalabbildung, Seite 37](/docs/rockchip-storage-faq/assets/cn-p037-figure-02.webp)
 
 *7.6 SLC-NAND-ECC-Layout in Software: chinesische Originalabbildung, Seite 37*
 
@@ -1945,7 +1945,7 @@ Optimierung: Instabiles SPI-NAND kann BBT zerstören, selbst wenn deren Logik ni
 
 <!-- Chinese PDF p.43 -->
 
-![8.5 Schutz für SPI-NAND-BBT im Flash: chinesische Originalabbildung, Seite 43](/docs/rockchip-storage-faq/assets/cn-p043-figure-01.png)
+![8.5 Schutz für SPI-NAND-BBT im Flash: chinesische Originalabbildung, Seite 43](/docs/rockchip-storage-faq/assets/cn-p043-figure-01.webp)
 
 *8.5 Schutz für SPI-NAND-BBT im Flash: chinesische Originalabbildung, Seite 43*
 
@@ -2025,7 +2025,7 @@ Grund: Der SPI-Flash-Controller besitzt keinen integrierten ECC und ist auf baus
 
 <!-- Chinese PDF p.45 -->
 
-![8.7 SPI-NAND-SDK-Images enthalten Daten ohne OOB: chinesische Originalabbildung, Seite 45](/assets/localized/figures/en/4c460ba5971c7f506519.png)
+![8.7 SPI-NAND-SDK-Images enthalten Daten ohne OOB: chinesische Originalabbildung, Seite 45](/assets/localized/figures/en/4c460ba5971c7f506519.webp)
 
 *8.7 SPI-NAND-SDK-Images enthalten Daten ohne OOB: chinesische Originalabbildung, Seite 45*
 

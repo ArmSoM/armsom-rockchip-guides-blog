@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Der 40-polige Stecker sieht ähnlich aus, was bedeutet, dass es sich lohnt, ihn zu überprüfen. Durch den Vergleich der Zeichnungen des Raspberry Pi und der Zielplatine kann die eigentliche Überprüfung mit einer maßstabsgetreu gedruckten Draufsicht beginnen.
@@ -33,7 +33,7 @@ Notieren Sie „kann direkt installiert werden“, „erweitern Sie den Pin-Head
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Raspberry Pi-Hardware und GPIO-Dokumentation](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 Les journaux, les transactions de base de données, les fichiers temporaires et les caches de téléchargement peuvent tous être des sources d'écriture principales. Tout d'abord, échantillonnez la carte cible en fonction des décalages typiques, puis comparez-la avec les informations d'endurance du périphérique de mémoire spécifique.
@@ -33,7 +33,7 @@ Préserver les exceptions de démarrage, les modifications de configuration clé
 
 ## Documentation de la carte et références
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-cm5) · [CM5 · Fiche produit](https://www.armsom.org/cm5)
 - [Concevoir une carte porteuse ArmSoM CM5 : du prototype Raspberry Pi au produit](https://blog.armsom.org/fr/articles/019-cm5-carrier-production/)

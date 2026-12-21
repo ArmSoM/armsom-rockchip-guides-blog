@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-first-deployment-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-first-deployment-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-first-deployment-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-first-deployment-en.webp"
 social_image_alt: "First deployment: Check environment → Verify connection → Run a baseline model → Save inputs and outputs"
 ---
 
@@ -20,7 +20,7 @@ A first deployment should have a precise goal: obtain a verifiable output for a 
 
 > This is an original technical interpretation and implementation guide based on official documentation. This workflow has not been verified on ArmSoM hardware. Match the target chip, SDK, Runtime, driver and firmware before deployment.
 
-[![First deployment: Check environment → Verify connection → Run a baseline model → Save inputs and outputs](/assets/rknn3-v120/rknn3-v120-first-deployment-en.png)](/assets/rknn3-v120/rknn3-v120-first-deployment-en.svg)
+[![First deployment: Check environment → Verify connection → Run a baseline model → Save inputs and outputs](/assets/rknn3-v120/rknn3-v120-first-deployment-en.webp)](/assets/rknn3-v120/rknn3-v120-first-deployment-en.svg)
 
 *Original ArmSoM workflow illustration; it does not represent hardware test results. Open the image for its vector version.*
 

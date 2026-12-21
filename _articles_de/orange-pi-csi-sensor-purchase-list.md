@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Die Verfügbarkeit von Kameramodulen umfasst Sensoren, Objektive, Kabel, Platinenschnittstellen und Treiber. Wenn Sie möchten, dass ein Modul Orange Pi und ArmSoM abdeckt, müssen Sie unabhängige Kombinationen für jede Plattform auflisten und beobachtbare Ergebnisse für den Versand von Mustern festlegen.
@@ -42,7 +42,7 @@ Speichern Sie das Musteretikett, die Treiberversion, die Brennweite des Objektiv
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Offizielle Konfiguration auf Platinenebene des Orange Pi 5](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

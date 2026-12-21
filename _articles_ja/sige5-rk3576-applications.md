@@ -17,7 +17,7 @@ tags:
 - Sige5
 - Rockchip
 - ArmSoM
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -25,7 +25,7 @@ translation_method: machine-assisted; editorial review pending
 
 Sige5は、RK3576をSBCとしてパッケージ化し、周辺機器に直接接続することができます。 これら6つの開発コンセプトは、試作を製品に変える前に必要となる、意図したデータフロー、必要な統合および測定を記述します。
 
-![ArmSoM Sige5 シングルボードコンピューター](/assets/rk3576/sige5.png)
+![ArmSoM Sige5 シングルボードコンピューター](/assets/rk3576/sige5.webp)
 
 ## 1. . ビジョン検査・ワークステーション支援 {#1-vision-inspection-and-workstation-assistance}
 

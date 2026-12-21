@@ -101,7 +101,7 @@ Autres caractéristiques. Plusieurs groupes GPIO supportent les interruptions su
 
 ## 1.3 Diagramme de bloc {#13-block-diagram}
 
-![1-1. Diagramme de bloc (original anglais).](/docs/rockchip-rk3588m-datasheet/images/figure-1-1.png)
+![1-1. Diagramme de bloc (original anglais).](/docs/rockchip-rk3588m-datasheet/images/figure-1-1.webp)
 
 1-1. Diagramme de bloc (original anglais).
 
@@ -117,25 +117,25 @@ RK3588M: RoHS, FCBGA1088L, 600PCS par plateau, processeur d'application.
 
 Rockchip = marque; RKXXXX = nom de la puce; ABC = code du sous-traitant; XXXXXX = numéro de lot; DEFG = code de date; NXXXXXX FXX = renseignements sur le sous-lot OSAT. Le marqueur d'angle identifie la première broche.
 
-![2-1. Marques de colis (original anglais).](/docs/rockchip-rk3588m-datasheet/images/figure-2-1.png)
+![2-1. Marques de colis (original anglais).](/docs/rockchip-rk3588m-datasheet/images/figure-2-1.webp)
 
 2-1. Marques de colis (original anglais).
 
-![2-2. Vue en haut du paquet (original anglais).](/docs/rockchip-rk3588m-datasheet/images/figure-2-2.png)
+![2-2. Vue en haut du paquet (original anglais).](/docs/rockchip-rk3588m-datasheet/images/figure-2-2.webp)
 
 2-2. Vue en haut du paquet (original anglais).
 
 ### 2.3 Dimensions {#23-dimensions}
 
-![2-3. Vue en bas du paquet (original anglais).](/docs/rockchip-rk3588m-datasheet/images/figure-2-3.png)
+![2-3. Vue en bas du paquet (original anglais).](/docs/rockchip-rk3588m-datasheet/images/figure-2-3.webp)
 
 2-3. Vue en bas du paquet (original anglais).
 
-![2-4. Vue de côté du paquet (original anglais).](/docs/rockchip-rk3588m-datasheet/images/figure-2-4.png)
+![2-4. Vue de côté du paquet (original anglais).](/docs/rockchip-rk3588m-datasheet/images/figure-2-4.webp)
 
 2-4. Vue de côté du paquet (original anglais).
 
-![2-5. Dimensions de l'emballage (original anglais).](/docs/rockchip-rk3588m-datasheet/images/figure-2-5.png)
+![2-5. Dimensions de l'emballage (original anglais).](/docs/rockchip-rk3588m-datasheet/images/figure-2-5.webp)
 
 2-5. Dimensions de l'emballage (original anglais).
 

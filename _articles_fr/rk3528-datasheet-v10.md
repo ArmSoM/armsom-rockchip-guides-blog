@@ -14,7 +14,7 @@ tags:
 - RK3528
 - conception matérielle
 - ArmSoM
-image: /assets/datasheet-series-20261110/rk3528-datasheet-p14.png
+image: /assets/datasheet-series-20261110/rk3528-datasheet-p14.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -30,7 +30,7 @@ La fiche technique V1.0 positionne RK3528 pour les équipements IPTV, OTT et mul
 
 
 
-[![Schéma de bloc du fournisseur RK3528](/assets/datasheet-series-20261110/rk3528-datasheet-p14.png)](/assets/datasheet-series-20261110/rk3528-datasheet-p14.png)
+[![Schéma de bloc du fournisseur RK3528](/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp)](/assets/datasheet-series-20261110/rk3528-datasheet-p14.webp)
 
 *RK3528 diagramme de bloc du fournisseur — figure originale en anglais. `Rockchip RK3528 Datasheet V1.0-20230522.pdf`, PDF p. 14.*
 

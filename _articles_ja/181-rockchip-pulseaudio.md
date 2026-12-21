@@ -36,7 +36,7 @@ PulseAudio (旧 Polypaudio) は、Linux および FreeBSD で一般的に使用�
 
 pavucontrol は、デバイス入力/出力を選択し、ボリュームやその他の設定を制御します。
 
-![元の技術的な図](/assets/localized/figures/en/07fc4d38f44402b3f833.png)
+![元の技術的な図](/assets/localized/figures/en/07fc4d38f44402b3f833.webp)
 
 ## 3. . パルスアウディオ構成 {#3-pulseaudio-configuration}
 

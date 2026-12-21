@@ -65,11 +65,11 @@ RK3576 имеет один физический интерфейс DP, но в �
 
 RK3576 содержит три Video Port в VOP и один контроллер DP. В режиме MST контроллер DP принимает до трёх потоков от VOP. Каждый Stream-0/1/2 может получать данные от Video Port0/1/2. В режиме SST используется только Stream-0, в MST доступны Stream-0/1/2.
 
-![Соединения VOP и потоков DP RK3576](/docs/rockchip-displayport/assets/en-p6-1.png)
+![Соединения VOP и потоков DP RK3576](/docs/rockchip-displayport/assets/en-p6-1.webp)
 
 RK3588 содержит четыре Video Port в VOP и два контроллера DP. Вывод на DP0/1 возможен только с Video Port 0/1/2, как показано ниже.
 
-![Соединения VOP и двух DP RK3588](/docs/rockchip-displayport/assets/en-p7-1.png)
+![Соединения VOP и двух DP RK3588](/docs/rockchip-displayport/assets/en-p7-1.webp)
 
 Два интерфейса DP RK3588 не поддерживают MST и внутри принимают только Stream-0. На платформах без MST Video Port по умолчанию выводит данные в Stream-0 интерфейса DP.
 
@@ -77,17 +77,17 @@ RK3588 содержит четыре Video Port в VOP и два контрол�
 
 В зависимости от задачи вывод DP реализуется через Type-C, стандартный разъём DP или дополнительную микросхему преобразователя.
 
-![Варианты интерфейса вывода DP](/docs/rockchip-displayport/assets/en-p8-1.png)
+![Варианты интерфейса вывода DP](/docs/rockchip-displayport/assets/en-p8-1.webp)
 
 В режиме MST RK3576 поддерживает до трёх мониторов, соединённых последовательно через MST:
 
-![Последовательное подключение мониторов MST](/docs/rockchip-displayport/assets/en-p8-2.png)
+![Последовательное подключение мониторов MST](/docs/rockchip-displayport/assets/en-p8-2.webp)
 
 Только последний монитор последовательной цепочки может быть SST; все предыдущие должны поддерживать MST.
 
 Другой вариант — подключение через MST HUB:
 
-![Соединения MST HUB](/docs/rockchip-displayport/assets/en-p9-1.png)
+![Соединения MST HUB](/docs/rockchip-displayport/assets/en-p9-1.webp)
 
 При использовании MST HUB подключённые мониторы DP могут поддерживать как SST, так и MST.
 
@@ -315,7 +315,7 @@ DP и USB3.0 совместно используют PHY. Настройка л�
 
 DisplayPort Alt Mode взаимодействует с монитором через автомат состояний PD (Power Delivery), назначая линии и передавая состояние HPD. На схеме показан переход в DP Mode через PD и передача HPD командами attention.
 
-![Переход PD в DP Alt Mode и уведомление HPD](/docs/rockchip-displayport/assets/en-p14-1.png)
+![Переход PD в DP Alt Mode и уведомление HPD](/docs/rockchip-displayport/assets/en-p14-1.webp)
 
 2.3.1.1 Настройка контроллера SST
 
@@ -395,7 +395,7 @@ DisplayPort Alt Mode взаимодействует с монитором чер
 
 Контакты Type-C SBU1 и SBU2 мультиплексируются с DP AUX_CH. В обычной ориентации AUX_CH_P использует SBU1, AUX_CH_N — SBU2 (в оригинале опечатка SUB2); в обратной AUX_CH_P использует SBU2, AUX_CH_N — SBU1. DP требует подтяжки AUX_CH_P вниз, AUX_CH_N вверх. Назначение меняется с ориентацией разъёма. В решении Rockchip состояния подтяжек SBU1/SBU2 управляются двумя GPIO, указанными в DTS как sbu1-dc-gpios и sbu2-dc-gpios. Настройте их по схеме платы, например TYPEC0_SBU1_DC и TYPEC0_SBU2_DC ниже. Драйвер PHY выбирает уровни в соответствии с ориентацией.
 
-![Схема подтяжек SBU1/SBU2](/docs/rockchip-displayport/assets/en-p16-1.png)
+![Схема подтяжек SBU1/SBU2](/docs/rockchip-displayport/assets/en-p16-1.webp)
 
 `svid`:
 
@@ -614,7 +614,7 @@ rockchip,dp-lane-mux = <x x>；
 
 Для аппаратной схемы с двумя или четырьмя линиями обычно выбирают OPTION1 либо OPTION2 ниже.
 
-![Распределение линий PHY OPTION1/OPTION2](/docs/rockchip-displayport/assets/en-p20-1.png)
+![Распределение линий PHY OPTION1/OPTION2](/docs/rockchip-displayport/assets/en-p20-1.webp)
 
 Редактируемая расшифровка таблицы назначения контактов выше:
 
@@ -898,7 +898,7 @@ panel-timing задаёт поддерживаемые тайминги. Нас�
 
 В connector-split изображение делится на равные левую и правую половины, передаваемые через DP0 и DP1. На схеме DP0 соответствует левой, DP1 — правой половине.
 
-![Отображение DP connector-split](/docs/rockchip-displayport/assets/en-p26-1.png)
+![Отображение DP connector-split](/docs/rockchip-displayport/assets/en-p26-1.webp)
 
 Конфигурация:
 
@@ -953,7 +953,7 @@ HDCP2.2 использует отдельный контроллер HDCP2 дл�
 
 В RK3588 DP0/DP1 соединены с HDCP0:
 
-![HDCP0 и DP0/DP1 RK3588](/docs/rockchip-displayport/assets/en-p27-1.png)
+![HDCP0 и DP0/DP1 RK3588](/docs/rockchip-displayport/assets/en-p27-1.webp)
 
 Для DP HDCP2.2 включите эти узлы:
 
@@ -966,7 +966,7 @@ HDCP2.2 использует отдельный контроллер HDCP2 дл�
 
 В RK3576 DP соединён с HDCP1:
 
-![DP и HDCP1 RK3576](/docs/rockchip-displayport/assets/en-p28-1.png)
+![DP и HDCP1 RK3576](/docs/rockchip-displayport/assets/en-p28-1.webp)
 
 Для DP HDCP2.2 включите эти узлы:
 
@@ -1313,7 +1313,7 @@ cat /sys/kernel/debug/dri/0/summary
 
 Полученное состояние VOP показано ниже:
 
-![Пример состояния VOP из оригинала](/docs/rockchip-displayport/assets/en-p33-1.png)
+![Пример состояния VOP из оригинала](/docs/rockchip-displayport/assets/en-p33-1.webp)
 
 Video Portx: текущее состояние Video Port.
 
@@ -1809,7 +1809,7 @@ conn: 0000000000000000
 
 Как описано в разделе о выводе DP (в оригинале ссылка 1.1.3), MST RK3576 требует MST HUB или MST-монитор. Каждый вход и выход имеет собственный номер. На схеме HUB имеет один вход и три выхода; оригинал ошибочно называет обе группы выходами.
 
-![Нумерация физических портов MST HUB](/docs/rockchip-displayport/assets/en-p39-1.png)
+![Нумерация физических портов MST HUB](/docs/rockchip-displayport/assets/en-p39-1.webp)
 
 Это физические порты для внешних устройств. По DP им назначаются номера 0–7, причём номер входа меньше номеров выходов. MST HUB обычно начинает с 0. Здесь четыре порта: Port0 — вход, Port1/2/3 — выходы. К Port2 подключён SST-монитор; получаем следующую топологию:
 
@@ -1828,7 +1828,7 @@ conn: 0000000000000000
 
 MST-монитор обычно имеет вход DP и выход DP, как на схеме; оригинал дважды пишет «вход».
 
-![Физические и логические порты MST-монитора](/docs/rockchip-displayport/assets/en-p40-1.png)
+![Физические и логические порты MST-монитора](/docs/rockchip-displayport/assets/en-p40-1.webp)
 
 Здесь Port0 — вход, Port1 — выход, Port8 — внутренний выход монитора. Такие внутренние порты являются логическими и имеют номера 8–15. Без следующего монитора в цепочке топология выглядит так:
 
@@ -1847,7 +1847,7 @@ conn: 0000000000000000
 
 В MST базовый пакет DP называется Multi-Stream Transport Packet (MTP). Он содержит 64 символа линии, или временных слота, с номерами 0–63. Слот 0 — MTPH, остальные передают данные потоков изображения. Формат MTP показан ниже.
 
-![Пакет MTP и временные слоты](/docs/rockchip-displayport/assets/en-p41-1.png)
+![Пакет MTP и временные слоты](/docs/rockchip-displayport/assets/en-p41-1.webp)
 
 В payload info поле port — номер порта MST-устройства, vcpi — номер потока, slots — занятые потоком временные слоты, pbn — выделенная полоса, sink name — имя монитора.
 
@@ -2193,7 +2193,7 @@ DP RK3588 не поддерживает DP dual mode. Кабель dual mode м�
 
 VOP ACLK RK3588 по умолчанию равна 500M. Вывод с высокой пиксельной частотой, например 4K 120Hz, может превысить производительность и вызвать следующие искажения:
 
-![Фото ошибки изображения при высокой пиксельной частоте из оригинала](/docs/rockchip-displayport/assets/en-p48-1.png)
+![Фото ошибки изображения при высокой пиксельной частоте из оригинала](/docs/rockchip-displayport/assets/en-p48-1.webp)
 
 Для этой проблемы оригинал повышает VOP ACLK до 800M:
 
@@ -2410,7 +2410,7 @@ bandwidth_per_lane_total = 4.46 + 2.23 + 1.12 = 7.81 Gbps < 7.97 Gbps
 
 В Linux DRM MST Connector регистрируются динамически, а DP Stream-0/1/2 представлены тремя Encoder. При подключении Connector ещё неизвестно, какой Encoder будет использован. В конфигурации независимых экранов выше разрешение фильтруется лишь тогда, когда его не поддерживает ни один из трёх потоков:
 
-![Схема фильтрации разрешений MST](/docs/rockchip-displayport/assets/en-p53-1.png)
+![Схема фильтрации разрешений MST](/docs/rockchip-displayport/assets/en-p53-1.webp)
 
 Из-за разных возможностей потоков DP и Video Port VOP некоторые разрешения недоступны на отдельных трактах. Например, 3840x2160@60Hz не может нормально выводиться по Video Port2 -> DP Stream-2.
 

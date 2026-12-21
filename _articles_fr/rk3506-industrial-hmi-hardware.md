@@ -61,7 +61,7 @@ Pour CM1, établir le logiciel et l'opération périphérique sur sa carte IO. P
 
 ## Illustration source {#source-illustration}
 
-[![Illustration des sources — rk3506](/assets/localized/figures/en/eeef761f533f9e46fd1a.png)](/assets/localized/figures/en/eeef761f533f9e46fd1a.png)
+[![Illustration des sources — rk3506](/assets/localized/figures/en/eeef761f533f9e46fd1a.webp)](/assets/localized/figures/en/eeef761f533f9e46fd1a.webp)
 
 Original chinois; aucun chiffre correspondant en anglais n'a été trouvé dans les matériaux fournis. RK3506G EVB - - RK3506J / CM1 / Forge1. Conception de référence, pas un schéma de tableau ArmSoM.
 

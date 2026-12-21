@@ -14,8 +14,8 @@ tags:
 - SPI NAND
 - ECC
 - MTD
-image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png
-social_image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png
+image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.webp
+social_image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.webp
 social_image_alt: За этот интервал MTD только счётчик исправленных битов вырос на шесть.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: За этот интервал MTD только счётчик
 
 В пределах одной загрузки запишите раздел, диапазон и объём чтения, время обоих замеров. Если corrected_bits вырос с 17 до 23, ecc_failures остался нулевым, а bad_blocks равен двум в обоих замерах, за интервал исправлены шесть битов. Два блока уже были учтены раньше.
 
-![За этот интервал MTD только счётчик исправленных битов вырос на шесть.](/assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png)
+![За этот интервал MTD только счётчик исправленных битов вырос на шесть.](/assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.webp)
 
 *За этот интервал MTD только счётчик исправленных битов вырос на шесть.*
 

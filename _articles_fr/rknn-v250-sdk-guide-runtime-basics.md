@@ -102,7 +102,7 @@ Actuellement, il existe quatre formats de mise en page de données de RKNN: NHWC
 
 Les schémas de données du NHWC et du NCHW sont des schémas de données communs dans le cadre d'un apprentissage approfondi, et aucune explication supplémentaire n'est donnée dans cette section. Cette section est consacrée au stockage et à la conversion du format de données NC1HWC2 dédié au matériel RKNPU.
 
-![Figure 3-1 Mise en page et stockage des données RKNPU NC1HWC2](/assets/images/rknn-v250/sdk-guide/en/p064-figure-01.png)
+![Figure 3-1 Mise en page et stockage des données RKNPU NC1HWC2](/assets/images/rknn-v250/sdk-guide/en/p064-figure-01.webp)
 
 Figure 3-1 Mise en page et stockage des données RKNPU NC1HWC2
 
@@ -119,19 +119,19 @@ Ensuite, le processus de conversion en mémoire des données NC1HWC2 en NCHW et 
 
 En prenant la fonction (1, 13, 2, 2) sur RK3568 comme exemple, pour la conversion des données dans la mise en page de mémoire, selon les exigences d'alignement ci-dessus, le NC1HWC2 correspondant à la fonction (1, 13, 2, 2) est (1, 2, 2, 8). Le stockage de NC1HWC2 est indiqué dans la figure ci-dessous, où les parties rouges sont des données non valides ajoutées pour l'alignement.
 
-![Figure 3-2 Extension de la disposition des données NC1HWC2](/assets/images/rknn-v250/sdk-guide/en/p065-figure-01.png)
+![Figure 3-2 Extension de la disposition des données NC1HWC2](/assets/images/rknn-v250/sdk-guide/en/p065-figure-01.webp)
 
 Figure 3-2 Extension de la disposition des données NC1HWC2
 
 Enlever les données invalides et les convertir en données NCHW , c'est-à-dire (1, 13, 2, 2), qui est arrangé en mémoire comme suit:
 
-![Figure 3-3 Mise en page des données NCHW](/assets/images/rknn-v250/sdk-guide/en/p066-figure-01.png)
+![Figure 3-3 Mise en page des données NCHW](/assets/images/rknn-v250/sdk-guide/en/p066-figure-01.webp)
 
 Figure 3-3 Mise en page des données NCHW
 
 Enlever les données invalides et les convertir en NHWC , c'est-à-dire (1, 2, 2, 13) des données, qui est disposée en mémoire comme suit:
 
-![Figure 3-4 Présentation des données de la NHWC](/assets/images/rknn-v250/sdk-guide/en/p067-figure-01.png)
+![Figure 3-4 Présentation des données de la NHWC](/assets/images/rknn-v250/sdk-guide/en/p067-figure-01.webp)
 
 Figure 3-4 Présentation des données de la NHWC
 

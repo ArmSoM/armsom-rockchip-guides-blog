@@ -71,7 +71,7 @@ Quellen und Prüfung: Chinesisch folgt der chinesischen V2.5.0 (182 Seiten); Eng
 
 Nach korrekter Ausführung eines bereitgestellten Modells besteht meist weiterer Optimierungsbedarf. Dieser Abschnitt erläutert die Abstimmung im vollständigen Optimierungsprozess und danach die häufigsten Maßnahmen: Leistungsanalyse, Graphoptimierung und Operatoroptimierung. Der gesamte Ablauf ist nachfolgend dargestellt:
 
-![Abbildung 5-2. Ablauf der Modellleistungsoptimierung ](/assets/localized/figures/en/d1af845bc2adbdbbbddd.png)
+![Abbildung 5-2. Ablauf der Modellleistungsoptimierung ](/assets/localized/figures/en/d1af845bc2adbdbbbddd.webp)
 
 Abbildung 5-2. Ablauf der Modellleistungsoptimierung
 
@@ -162,11 +162,11 @@ rknn.eval_perf()
 
 Der Analysebericht ist nachfolgend dargestellt; gezeigt werden nur die leistungsbezogenen Teile.
 
-![Abbildung 5-3. Leistungsanalysebericht ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-01.png)
+![Abbildung 5-3. Leistungsanalysebericht ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-01.webp)
 
 Abbildung 5-3. Leistungsanalysebericht
 
-![Abbildung 5-4. Leistungsanalysebericht ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-02.png)
+![Abbildung 5-4. Leistungsanalysebericht ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-02.webp)
 
 Abbildung 5-4. Leistungsanalysebericht
 
@@ -176,7 +176,7 @@ Gesamt- und Layerprofil liefern schnell die gesuchten Daten und helfen, Optimier
 
 In der Spalte Time lassen sich besonders zeitaufwendige Operatoren erkennen und zuerst optimieren. Anhand von Op Type prüfen Sie, ob sie demselben OpType angehören und gemeinsam optimiert werden können.
 
-![Abbildung 5-5. Analyse zeitaufwendiger Operatoren ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-03.png)
+![Abbildung 5-5. Analyse zeitaufwendiger Operatoren ](/assets/images/rknn-v250/sdk-guide/en/p164-figure-03.webp)
 
 Abbildung 5-5. Analyse zeitaufwendiger Operatoren
 
@@ -186,7 +186,7 @@ Ein zeitaufwendiger Operator ist nicht zwangsläufig ineffizient; manche benöti
 
 Die Abbildung zeigt zeitaufwendige CPU-Operatoren. Eine Verlagerung auf die NPU kann deren Einfluss deutlich reduzieren. Viele Leistungsprobleme lassen sich bereits dadurch lösen; achten Sie daher besonders auf die Laufzeiten von CPU-Operatoren.
 
-![Abbildung 5-6. Leistungsanalyse der CPU-Operatoren ](/assets/images/rknn-v250/sdk-guide/en/p165-figure-01.png)
+![Abbildung 5-6. Leistungsanalyse der CPU-Operatoren ](/assets/images/rknn-v250/sdk-guide/en/p165-figure-01.webp)
 
 Abbildung 5-6. Leistungsanalyse der CPU-Operatoren
 
@@ -204,7 +204,7 @@ Bei zeitaufwendigen NPU-Operatoren zeigen DDR Cycles/NPU Cycles/Total Cycles, ob
 
 Wie nachfolgend dargestellt:
 
-![Abbildung 5-7. Engpassanalyse der NPU-Operatoren ](/assets/images/rknn-v250/sdk-guide/en/p166-figure-01.png)
+![Abbildung 5-7. Engpassanalyse der NPU-Operatoren ](/assets/images/rknn-v250/sdk-guide/en/p166-figure-01.webp)
 
 Abbildung 5-7. Engpassanalyse der NPU-Operatoren
 
@@ -230,7 +230,7 @@ Nicht-NPU-Operatoren können durch äquivalente Graphtransformationen durch unte
 
 Beispielsweise ersetzt im dargestellten shufflenetv2_0.5-Modell eine angenäherte Faltung mit Gewichten 0/1 die channel-shuffle-Operation und ordnet die Daten um. Sind Transpose und Reshape auf der NPU nicht ausführbar, können sie zu einem Conv für diese Umordnung zusammengefasst werden.
 
-![Abbildung 5-8. Datenumordnung durch Faltung ](/assets/images/rknn-v250/sdk-guide/en/p167-figure-01.png)
+![Abbildung 5-8. Datenumordnung durch Faltung ](/assets/images/rknn-v250/sdk-guide/en/p167-figure-01.webp)
 
 Abbildung 5-8. Datenumordnung durch Faltung
 
@@ -242,7 +242,7 @@ Der RKNN-Softwarestack optimiert den Graphen, kann aber nicht alle Fälle abdeck
 
 Beispielsweise lassen sich durch Vertauschen von Transpose und Clip bei unverändertem Ergebnis Conv und Clip fusionieren und die Leistung verbessern.
 
-![Abbildung 5-9. Graphoptimierung und Operatorfusion ](/assets/images/rknn-v250/sdk-guide/en/p168-figure-01.png)
+![Abbildung 5-9. Graphoptimierung und Operatorfusion ](/assets/images/rknn-v250/sdk-guide/en/p168-figure-01.webp)
 
 Abbildung 5-9. Graphoptimierung und Operatorfusion
 
@@ -265,7 +265,7 @@ Die Abbildung zeigt eine äquivalente Transformation von Yolov5-nano: Mehrere ko
 
 Quelle des Ansatzes: https://github.com/ultralytics/yolov5/issues/4825
 
-![Abbildung 5-10. Äquivalente Operatorgraphtransformation ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-01.png)
+![Abbildung 5-10. Äquivalente Operatorgraphtransformation ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-01.webp)
 
 Abbildung 5-10. Äquivalente Operatorgraphtransformation
 
@@ -275,7 +275,7 @@ Mehrere aufeinanderfolgende Berechnungen bestimmter Operatoren können vereinfac
 
 In der Abbildung lassen sich gleichartige Operatoren durch eine einfache Umordnung des Graphen zusammenfassen.
 
-![Abbildung 5-11. Zusammenfassen gleichartiger Operatoren ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-02.png)
+![Abbildung 5-11. Zusammenfassen gleichartiger Operatoren ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-02.webp)
 
 Abbildung 5-11. Zusammenfassen gleichartiger Operatoren
 
@@ -283,7 +283,7 @@ Manche Graphen enthalten gemeinsame Teile mit gleichartigen Operationen, die umg
 
 Durch Ändern der Operatorreihenfolge können in der Abbildung wiederholte gleichartige Operatoren herausgezogen werden, sodass die Operation nur einmal ausgeführt wird.
 
-![Abbildung 5-12. Zusammenfassen wiederholter Operatoren ](/assets/images/rknn-v250/sdk-guide/en/p170-figure-01.png)
+![Abbildung 5-12. Zusammenfassen wiederholter Operatoren ](/assets/images/rknn-v250/sdk-guide/en/p170-figure-01.webp)
 
 Abbildung 5-12. Zusammenfassen wiederholter Operatoren
 
@@ -348,7 +348,7 @@ Tabelle 5-4. RK3562
 
 Bei gleichem Berechnungsumfang sind größere Width und kleinere Height günstiger für DDR-Zugriffe. Die Faltung rechts ist in der Abbildung effizienter als die links.
 
-![Abbildung 5-13. Vergleich von Faltungen gleichen Umfangs ](/assets/images/rknn-v250/sdk-guide/en/p172-figure-01.png)
+![Abbildung 5-13. Vergleich von Faltungen gleichen Umfangs ](/assets/images/rknn-v250/sdk-guide/en/p172-figure-01.webp)
 
 Abbildung 5-13. Vergleich von Faltungen gleichen Umfangs
 
@@ -395,11 +395,11 @@ Oben wurden die Größeneinflüsse einzeln betrachtet. Die tatsächliche MAC-Aus
 
 Der RKNN-Softwarestack erkennt bestimmte Graphbeziehungen und bildet daraus benutzerdefinierte Operatoren, wie nachfolgend gezeigt. Erfolgt die Fusion nicht, prüfen Sie abweichende Verbindungen, die einen Treffer verhindern können.
 
-![Abbildung 5-14. Fusion des Glu-Teilgraphen ](/assets/images/rknn-v250/sdk-guide/en/p173-figure-01.png)
+![Abbildung 5-14. Fusion des Glu-Teilgraphen ](/assets/images/rknn-v250/sdk-guide/en/p173-figure-01.webp)
 
 Abbildung 5-14. Fusion des Glu-Teilgraphen
 
-![Abbildung 5-15. Fusion des LayerNorm-Teilgraphen ](/assets/images/rknn-v250/sdk-guide/en/p174-figure-01.png)
+![Abbildung 5-15. Fusion des LayerNorm-Teilgraphen ](/assets/images/rknn-v250/sdk-guide/en/p174-figure-01.webp)
 
 Abbildung 5-15. Fusion des LayerNorm-Teilgraphen
 

@@ -51,7 +51,7 @@ hdcp1: HDMIRX, HDMITX0 und HDMITX1
 
 <!-- Source EN PDF p.4, block 5 -->
 
-![Technische Originalabbildung — PDF S. 4](/docs/rockchip-rk3588-hdcp/assets/en-p04-figure1.png)
+![Technische Originalabbildung — PDF S. 4](/docs/rockchip-rk3588-hdcp/assets/en-p04-figure1.webp)
 
 Editierbare Übertragung der Abbildung:
 
@@ -456,7 +456,7 @@ Werden zum Programmieren/Schreiben nicht die RK-Werkzeuge verwendet, müssen die
 
 <!-- Source EN PDF p.10, block 71 -->
 
-![Technische Originalabbildung — PDF S. 10](/assets/localized/figures/en/8df7dc1554493cc4c6fe.png)
+![Technische Originalabbildung — PDF S. 10](/assets/localized/figures/en/8df7dc1554493cc4c6fe.webp)
 
 <!-- Source EN PDF p.10, block 72 -->
 
@@ -468,7 +468,7 @@ Hinweis: Nach Abschluss eines Schlüssels springt das Werkzeug automatisch zum n
 
 <!-- Source EN PDF p.11, block 74 -->
 
-![Technische Originalabbildung — PDF S. 11](/assets/localized/figures/en/428d270705a34aa20939.png)
+![Technische Originalabbildung — PDF S. 11](/assets/localized/figures/en/428d270705a34aa20939.webp)
 
 <!-- Source EN PDF p.11, block 75 -->
 
@@ -492,7 +492,7 @@ Für den normalen Betrieb muss der Schlüssel zunächst aufgeteilt und konvertie
 
 <!-- Source EN PDF p.12, block 80 -->
 
-![Technische Originalabbildung — PDF S. 12](/assets/localized/figures/en/8562a086d7825d64208e.png)
+![Technische Originalabbildung — PDF S. 12](/assets/localized/figures/en/8562a086d7825d64208e.webp)
 
 <!-- Source EN PDF p.12, block 81 -->
 
@@ -528,7 +528,7 @@ Die zur Schlüsselprogrammierung verwendeten Werkzeuge sind dieselben wie für H
 
 <!-- Source EN PDF p.13, block 89 -->
 
-![Technische Originalabbildung — PDF S. 13](/assets/localized/figures/en/74bed926fbb6a86b7ef5.png)
+![Technische Originalabbildung — PDF S. 13](/assets/localized/figures/en/74bed926fbb6a86b7ef5.webp)
 
 <!-- Source EN PDF p.13, block 90 -->
 
@@ -644,7 +644,7 @@ Programmierung des HDCP2.3-Empfängerschlüssels
 
 <!-- Source EN PDF p.15, block 111 -->
 
-![Technische Originalabbildung — PDF S. 15](/assets/localized/figures/en/08d6daa794734ae41ae1.png)
+![Technische Originalabbildung — PDF S. 15](/assets/localized/figures/en/08d6daa794734ae41ae1.webp)
 
 <!-- Source EN PDF p.15, block 112 -->
 

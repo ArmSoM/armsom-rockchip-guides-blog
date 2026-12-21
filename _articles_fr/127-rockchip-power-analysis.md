@@ -43,7 +43,7 @@ En général, tous les modules de SoC ont une partie logique numérique et une p
 
 VD_GPU: y compris GPU, la consommation d'énergie est relativement grande, donc séparer un domaine de tension. VD_PMU: y compris PMU, SRAM, GPIO, PVTM et autres modules relatifs au processus de suspension et de reprise. Le diagramme de bloc est comme ci-dessous:
 
-![RK3399 domaines tension et puissance](/docs/rockchip-power-analysis/assets/en-p005-figure-01.png)
+![RK3399 domaines tension et puissance](/docs/rockchip-power-analysis/assets/en-p005-figure-01.webp)
 
 *RK3399 domaines de tension et d'alimentation*
 
@@ -51,7 +51,7 @@ VD_GPU: y compris GPU, la consommation d'énergie est relativement grande, donc 
 
 Les alimentations extérieures de la SoC comprennent principalement DCDC et LDO. DCDC signifie généralement une alimentation de commutation avec un haut rendement de conversion; la source imprime son efficacité à 80%90% sans séparateur clair. Utilisez DCDC pour améliorer l'efficacité à des courants élevés. Avec LDO, le courant d'entrée est égal au courant de sortie, donc l'efficacité est la tension de sortie/entrée. Pour les entrées 3.8V et 1.0V, l'efficacité est de 1V/3.8V=26,3%, ce qui est faible. Dans le système RK3126+RK816, les quatre sorties RK816 BUCK fournissent ARM, LOG, DDR et IO parce que ces courants sont relativement importants (BUCK est un DCDC progressif). Ses six AMT fournissent des PLL, des PHY et des périphériques avec des courants généralement plus petits. Le diagramme suit.
 
-![Alimentation en RK3126 et RK816](/docs/rockchip-power-analysis/assets/en-p006-figure-01.png)
+![Alimentation en RK3126 et RK816](/docs/rockchip-power-analysis/assets/en-p006-figure-01.webp)
 
 * Alimentation en RK3126 et RK816*
 
@@ -84,7 +84,7 @@ cat /sys/class/thermal/thermal_zone0/temp
 
 Série brancher une résistance R dans le circuit pour mesurer la différence de tension U entre les deux côtés de la résistance, puis le courant I=U/R. Généralement ici nous utilisons la résistance avec 0,01 ohm, mais vous devez ajuster la résistance en fonction du courant. Prenez RK3399 EVB board par exemple, par cette méthode, la série relie 0,01 ohm résistance à la sortie de VDD_CPU_B, VDD_CPU_L, VCC_1V8 et VCC_DDR, comme indiqué dans l'image ci-dessous:
 
-![Circuit de mesure du courant de l'EVB RK3399](/docs/rockchip-power-analysis/assets/en-p007-figure-01.png)
+![Circuit de mesure du courant de l'EVB RK3399](/docs/rockchip-power-analysis/assets/en-p007-figure-01.webp)
 
 * Circuit de mesure du courant de RK3399 EVB*
 
@@ -92,13 +92,13 @@ Série brancher une résistance R dans le circuit pour mesurer la différence de
 
 Comme il y a de nombreux canaux de puissance nécessaires pour être mesurés, utiliser un capteur de tension/courant multicanaux peut améliorer efficacement l'efficacité des essais. PowerMeterage est l'outil de collecte de tension/courant développé par RockChip et il peut mesurer 20 canaux de données de consommation d'énergie en même temps. L'interface est la suivante:
 
-![Exemple d'interface source PowerMeterage](/docs/rockchip-power-analysis/assets/en-p008-figure-01.png)
+![Exemple d'interface source PowerMeterage](/docs/rockchip-power-analysis/assets/en-p008-figure-01.webp)
 
 *Exemple d'interface source PowerMeterage*
 
 La connexion matérielle de PowerMeterage est la suivante :
 
-![Connexion matérielle PowerMeterage](/assets/localized/figures/en/53535584b41b635e6817.png)
+![Connexion matérielle PowerMeterage](/assets/localized/figures/en/53535584b41b635e6817.webp)
 
 * Connexion matérielle PowerMeterage
 

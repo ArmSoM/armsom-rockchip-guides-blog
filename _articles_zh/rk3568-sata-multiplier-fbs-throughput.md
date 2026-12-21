@@ -14,8 +14,8 @@ tags:
 - RK3568
 - SATA
 - FBS
-image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.png
-social_image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.png
+image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.webp
+social_image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.webp
 social_image_alt: 四路同时读取按同一时间窗口求和，单盘峰值之和只作参照。
 ---
 
@@ -32,7 +32,7 @@ lsblk -d -o NAME,TRAN,MODEL
 dmesg | grep -Ei 'ahci|pmp|fbs|sata link|reset'
 ```
 
-![四路同时读取按同一时间窗口求和，单盘峰值之和只作参照。](/assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.png)
+![四路同时读取按同一时间窗口求和，单盘峰值之和只作参照。](/assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.webp)
 
 *四路同时读取按同一时间窗口求和，单盘峰值之和只作参照。*
 

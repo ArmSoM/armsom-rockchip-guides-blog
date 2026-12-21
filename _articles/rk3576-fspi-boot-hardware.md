@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p45.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p45.webp"
 ---
 
 
@@ -48,11 +48,11 @@ Reserve 0Ω on CLK at the SoC. Check 50Ω single-ended routing, clock/data misma
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 FSPI boot hardware: NOR/NAND, voltage and chip-select defaults · 2-24](/assets/rk3576-hardware-series-2/rk3576-en-p45.png)](/assets/rk3576-hardware-series-2/rk3576-en-p45.png)
+[![RK3576 FSPI boot hardware: NOR/NAND, voltage and chip-select defaults · 2-24](/assets/rk3576-hardware-series-2/rk3576-en-p45.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p45.webp)
 
 English original · PDF 45 · 2-24
 
-[![RK3576 FSPI boot hardware: NOR/NAND, voltage and chip-select defaults · 2-25](/assets/rk3576-hardware-series-2/rk3576-en-p47.png)](/assets/rk3576-hardware-series-2/rk3576-en-p47.png)
+[![RK3576 FSPI boot hardware: NOR/NAND, voltage and chip-select defaults · 2-25](/assets/rk3576-hardware-series-2/rk3576-en-p47.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p47.webp)
 
 English original · PDF 47 · 2-25
 

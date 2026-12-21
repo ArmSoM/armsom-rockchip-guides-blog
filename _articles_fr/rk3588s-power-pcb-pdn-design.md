@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/b9ee73105bea554d0c21.png
+image: /assets/localized/figures/en/b9ee73105bea554d0c21.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,7 +51,7 @@ Le tableau 3-7 définit les cibles PDN BIG dépendantes de la fréquence, et non
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S puissance PCB et PDN: cuivre, retours et découplage · 3-53](/assets/localized/figures/en/b9ee73105bea554d0c21.png)](/assets/localized/figures/en/b9ee73105bea554d0c21.png)
+[![RK3588S puissance PCB et PDN: cuivre, retours et découplage · 3-53](/assets/localized/figures/en/b9ee73105bea554d0c21.webp)](/assets/localized/figures/en/b9ee73105bea554d0c21.webp)
 
 Original chinois · PDF 178 · 3-53
 

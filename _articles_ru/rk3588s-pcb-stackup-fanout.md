@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/074630295292d5e11b94.png"
+image: "/assets/localized/figures/en/074630295292d5e11b94.webp"
 ---
 
 
@@ -42,15 +42,15 @@ image: "/assets/localized/figures/en/074630295292d5e11b94.png"
 
 Соответствующее английское руководство для этой партии не найдено. Все четыре версии используют снимки китайского оригинала с локализованными подписями. Откройте изображение в полном разрешении; текст и таблицы можно копировать. Номера относятся к физическим страницам PDF.
 
-[![Стек и fanout RK3588S: HDI и сквозные переходы · 3-1](/assets/localized/figures/en/074630295292d5e11b94.png)](/assets/localized/figures/en/074630295292d5e11b94.png)
+[![Стек и fanout RK3588S: HDI и сквозные переходы · 3-1](/assets/localized/figures/en/074630295292d5e11b94.webp)](/assets/localized/figures/en/074630295292d5e11b94.webp)
 
 Китайский оригинал · PDF 147 · 3-1
 
-[![Стек и fanout RK3588S: HDI и сквозные переходы · 3-3](/assets/rk3588s-hardware-series/rk3588s-cn-p148.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p148.png)
+[![Стек и fanout RK3588S: HDI и сквозные переходы · 3-3](/assets/rk3588s-hardware-series/rk3588s-cn-p148.webp)](/assets/rk3588s-hardware-series/rk3588s-cn-p148.webp)
 
 Китайский оригинал · PDF 148 · 3-3
 
-[![Стек и fanout RK3588S: HDI и сквозные переходы · 3-5](/assets/localized/figures/en/44a0956bdd4eb8b7772a.png)](/assets/localized/figures/en/44a0956bdd4eb8b7772a.png)
+[![Стек и fanout RK3588S: HDI и сквозные переходы · 3-5](/assets/localized/figures/en/44a0956bdd4eb8b7772a.webp)](/assets/localized/figures/en/44a0956bdd4eb8b7772a.webp)
 
 Китайский оригинал · PDF 149 · 3-5
 

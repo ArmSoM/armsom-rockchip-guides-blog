@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Raspberry Pi 5 と Sige7 の電源要件はそれぞれマニュアルで確認する必要があり、デバッグ中に同じ一連の制御実験を使用できます。まず、マシンの再起動、USB バスのリセット、ファイル システムのエラーを区別します。
@@ -41,7 +41,7 @@ Raspberry Pi 5 と Sige7 の電源要件はそれぞれマニュアルで確認�
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Raspberry Pi 5 製品仕様](https://www.raspberrypi.com/products/raspberry-pi-5/)

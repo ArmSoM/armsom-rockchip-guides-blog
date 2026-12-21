@@ -31,7 +31,7 @@ I2C Rockchip передаёт данные по SDA и SCL. Каждое уст�
 
 [Редакционные примечания](/docs/rockchip-i2c/EDITORIAL-NOTES.md) · [ArmSoM documentation](https://docs.armsom.org/) · [Rockchip Linux](https://github.com/rockchip-linux)
 
-![Подключение подтяжки SDA/SCL I2C — источник EN PDF p.2](/docs/rockchip-i2c/assets/en-p02-bus.png)
+![Подключение подтяжки SDA/SCL I2C — источник EN PDF p.2](/docs/rockchip-i2c/assets/en-p02-bus.webp)
 
 *Подключение подтяжки SDA/SCL I2C — источник EN PDF p.2.*
 
@@ -49,7 +49,7 @@ I2C Rockchip передаёт данные по SDA и SCL. Каждое уст�
 
 <!-- Source EN PDF p.6, unit 3 -->
 
-![Алгоритм I2C только передачи — источник EN PDF p.6](/docs/rockchip-i2c/assets/en-p06-figure1.png)
+![Алгоритм I2C только передачи — источник EN PDF p.6](/docs/rockchip-i2c/assets/en-p06-figure1.webp)
 
 *Алгоритм I2C только передачи — источник EN PDF p.6.*
 
@@ -59,7 +59,7 @@ I2C Rockchip передаёт данные по SDA и SCL. Каждое уст�
 
 <!-- Source EN PDF p.7, unit 5 -->
 
-![Алгоритм смешанного режима I2C — источник EN PDF p.7](/docs/rockchip-i2c/assets/en-p07-figure1.png)
+![Алгоритм смешанного режима I2C — источник EN PDF p.7](/docs/rockchip-i2c/assets/en-p07-figure1.webp)
 
 *Алгоритм смешанного режима I2C — источник EN PDF p.7.*
 
@@ -69,7 +69,7 @@ I2C Rockchip передаёт данные по SDA и SCL. Каждое уст�
 
 <!-- Source EN PDF p.8, unit 7 -->
 
-![Алгоритм I2C только приёма — источник EN PDF p.8](/docs/rockchip-i2c/assets/en-p08-figure1.png)
+![Алгоритм I2C только приёма — источник EN PDF p.8](/docs/rockchip-i2c/assets/en-p08-figure1.webp)
 
 *Алгоритм I2C только приёма — источник EN PDF p.8.*
 
@@ -87,7 +87,7 @@ I2C Rockchip передаёт данные по SDA и SCL. Каждое уст�
 
 <!-- Source EN PDF p.9, unit 11 -->
 
-![Частота I2C и пределы фронтов — источник EN PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure1.png)
+![Частота I2C и пределы фронтов — источник EN PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure1.webp)
 
 *Частота I2C и пределы фронтов — источник EN PDF p.9.*
 
@@ -105,7 +105,7 @@ I2C Rockchip передаёт данные по SDA и SCL. Каждое уст�
 
 <!-- Source EN PDF p.9, unit 13 -->
 
-![Измерение фронтов I2C осциллографом — источник EN PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure2.png)
+![Измерение фронтов I2C осциллографом — источник EN PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure2.webp)
 
 *Измерение фронтов I2C осциллографом — источник EN PDF p.9.*
 

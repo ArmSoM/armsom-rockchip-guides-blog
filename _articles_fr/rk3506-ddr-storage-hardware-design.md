@@ -15,7 +15,7 @@ tags:
 - RK3506
 - conception matérielle
 - ArmSoM
-image: /assets/localized/figures/en/64993f05322c0f0d4cc5.png
+image: /assets/localized/figures/en/64993f05322c0f0d4cc5.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -116,23 +116,23 @@ Source: tableau 2-4, PDF28-30. Les orthographes de broches comme `1N13` et `1M9`
 
 Seuls les originaux chinois sont disponibles dans ce lot. Les quatre langues utilisent les mêmes images sources, conservant le contexte des figures; les étiquettes d'images ne sont pas traduites. La prose est modifiable. Les numéros de page sont des pages PDF physiques.
 
-[![RK3506 DDR, eMMC et FSPI : circuits et routage · PDF 28](/assets/localized/figures/en/64993f05322c0f0d4cc5.png)](/assets/localized/figures/en/64993f05322c0f0d4cc5.png)
+[![RK3506 DDR, eMMC et FSPI : circuits et routage · PDF 28](/assets/localized/figures/en/64993f05322c0f0d4cc5.webp)](/assets/localized/figures/en/64993f05322c0f0d4cc5.webp)
 
 PDF 28
 
-[![RK3506 DDR, eMMC et FSPI : circuits et routage · PDF 30](/assets/localized/figures/en/f7080a0d32f506552ed1.png)](/assets/localized/figures/en/f7080a0d32f506552ed1.png)
+[![RK3506 DDR, eMMC et FSPI : circuits et routage · PDF 30](/assets/localized/figures/en/f7080a0d32f506552ed1.webp)](/assets/localized/figures/en/f7080a0d32f506552ed1.webp)
 
 PDF 30
 
-[![RK3506 DDR, eMMC et FSPI : circuits et routage · PDF 32](/assets/localized/figures/en/07f73b678aebefd2aa07.png)](/assets/localized/figures/en/07f73b678aebefd2aa07.png)
+[![RK3506 DDR, eMMC et FSPI : circuits et routage · PDF 32](/assets/localized/figures/en/07f73b678aebefd2aa07.webp)](/assets/localized/figures/en/07f73b678aebefd2aa07.webp)
 
 PDF 32
 
-[![RK3506 DDR, eMMC et FSPI : circuits et routage · PDF 34](/assets/localized/figures/en/1e8bd6999aa07ed02d22.png)](/assets/localized/figures/en/1e8bd6999aa07ed02d22.png)
+[![RK3506 DDR, eMMC et FSPI : circuits et routage · PDF 34](/assets/localized/figures/en/1e8bd6999aa07ed02d22.webp)](/assets/localized/figures/en/1e8bd6999aa07ed02d22.webp)
 
 PDF 34
 
-[![RK3506 DDR, eMMC et FSPI : circuits et routage · PDF 130](/assets/localized/figures/en/a8e251b7e372be2fb891.png)](/assets/localized/figures/en/a8e251b7e372be2fb891.png)
+[![RK3506 DDR, eMMC et FSPI : circuits et routage · PDF 130](/assets/localized/figures/en/a8e251b7e372be2fb891.webp)](/assets/localized/figures/en/a8e251b7e372be2fb891.webp)
 
 PDF 130
 

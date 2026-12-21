@@ -101,7 +101,7 @@ person @ (79 354 122 516) 0.339
 
 デフォルト入力イメージはモデル/bus.jpgで、結果画像は以下に示す通りです。
 
-![英語版のソースコード・PDF 27](/assets/images/rknn-v250/sdkquick/en/p027-figure-01.png)
+![英語版のソースコード・PDF 27](/assets/images/rknn-v250/sdkquick/en/p027-figure-01.webp)
 
 *英語のソース図・PDF 27*
 
@@ -165,7 +165,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 出力イメージは次のとおりです。
 
-![英語版のソースコード・PDF 29](/assets/images/rknn-v250/sdkquick/en/p029-figure-01.png)
+![英語版のソースコード・PDF 29](/assets/images/rknn-v250/sdkquick/en/p029-figure-01.webp)
 
 *英語のソース図・PDF 29*
 

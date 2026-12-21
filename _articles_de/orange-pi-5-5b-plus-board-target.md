@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Das 5 und 5B verwenden RK3588S und das 5 Plus verwendet RK3588. Bei der Auswahl eines Bildes sollten Sie anhand des physischen Modells auf die offizielle Konfiguration auf Platinenebene achten. Wenn Sie Anwendungen auf ArmSoM wiederverwenden möchten, sollten Sie das System auch entsprechend Ihrem eigenen Board-Typ neu auswählen.
@@ -41,7 +41,7 @@ Starten Sie zunächst das offizielle Image des genauen Modells, überprüfen Sie
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Offizielle Konfiguration auf Platinenebene des Orange Pi 5](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

@@ -65,7 +65,7 @@ After the code in the previous step is confirmed and compiled, it will generate 
 
 <!-- Source EN PDF p.5, unit 8 -->
 
-![RGMII delayline sysfs nodes — source EN PDF p.5](/docs/rockchip-rgmii-delayline/assets/en-p05-figure1.png)
+![RGMII delayline sysfs nodes — source EN PDF p.5](/docs/rockchip-rgmii-delayline/assets/en-p05-figure1.webp)
 
 *RGMII delayline sysfs nodes — source EN PDF p.5.*
 
@@ -117,7 +117,7 @@ The horizontal axis represents the delayline in the TX direction (coordinate ran
 
 <!-- Source EN PDF p.6, unit 15 -->
 
-![TX/RX loopback scan window — source EN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure1.png)
+![TX/RX loopback scan window — source EN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure1.webp)
 
 *TX/RX loopback scan window — source EN PDF p.6.*
 
@@ -127,7 +127,7 @@ And the center point of coordinate will be printed after the scanning window:
 
 <!-- Source EN PDF p.6, unit 17 -->
 
-![Delayline scan center coordinates — source EN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure2.png)
+![Delayline scan center coordinates — source EN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p06-figure2.webp)
 
 *Delayline scan center coordinates — source EN PDF p.6.*
 
@@ -163,7 +163,7 @@ echo 1000 > phy_lb
 
 <!-- Source EN PDF p.7, unit 22 -->
 
-![Configured delayline and PHY loopback result — source EN PDF p.7](/docs/rockchip-rgmii-delayline/assets/en-p07-figure1.png)
+![Configured delayline and PHY loopback result — source EN PDF p.7](/docs/rockchip-rgmii-delayline/assets/en-p07-figure1.webp)
 
 *Configured delayline and PHY loopback result — source EN PDF p.7.*
 
@@ -254,7 +254,7 @@ When the hardware enables the RX delay of the PHY, such as RTL8211F:
 
 <!-- Source EN PDF p.8, unit 35 -->
 
-![PHY internal RX/TX delay selection — source EN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure1.png)
+![PHY internal RX/TX delay selection — source EN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure1.webp)
 
 *PHY internal RX/TX delay selection — source EN PDF p.8.*
 
@@ -279,7 +279,7 @@ Scan through the above method to get:
 
 <!-- Source EN PDF p.8, unit 39 -->
 
-![TX-only scan in rgmii-rxid mode — source EN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure2.png)
+![TX-only scan in rgmii-rxid mode — source EN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p08-figure2.webp)
 
 *TX-only scan in rgmii-rxid mode — source EN PDF p.8.*
 
@@ -330,7 +330,7 @@ According to the latest RGMII protocol, you need to meet the following timing re
 
 <!-- Source EN PDF p.9, unit 45 -->
 
-![RGMII timing requirements and notes — source EN PDF p.9](/docs/rockchip-rgmii-delayline/assets/en-p09-figure1.png)
+![RGMII timing requirements and notes — source EN PDF p.9](/docs/rockchip-rgmii-delayline/assets/en-p09-figure1.webp)
 
 *RGMII timing requirements and notes — source EN PDF p.9.*
 
@@ -417,7 +417,7 @@ TXC&TXD phase waveform figure：
 
 <!-- Source EN PDF p.11, unit 61 -->
 
-![TXC/TXD phase measurement waveform — source EN PDF p.11](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png)
+![TXC/TXD phase measurement waveform — source EN PDF p.11](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp)
 
 *TXC/TXD phase measurement waveform — source EN PDF p.11.*
 

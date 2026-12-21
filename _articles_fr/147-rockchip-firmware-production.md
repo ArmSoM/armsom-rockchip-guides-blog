@@ -55,7 +55,7 @@ Le chinois utilise des chiffres chinois; EN/RU/DE utilise des chiffres anglais c
 
 ### 2.1 Flashing par lots d'outils d'usine {#21-factorytool-batch-flashing}
 
-![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p004-figure-01.png)
+![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p004-figure-01.webp)
 
 * Capture d'écran d'un outil source en anglais*
 
@@ -67,7 +67,7 @@ Utilisation :
 
 ### 2.2 OemTool: Création d'image de démonstration {#22-oemtool-demo-image-creation}
 
-![Capture d'écran d'outil source anglaise](/assets/localized/figures/en/eb6f90a9ee6f0790ed28.png)
+![Capture d'écran d'outil source anglaise](/assets/localized/figures/en/eb6f90a9ee6f0790ed28.webp)
 
 * Capture d'écran d'un outil source en anglais*
 
@@ -83,7 +83,7 @@ Démonter les étapes de création d'images :
 
 ### 2.3 SD_Firmware_Tool: cartes de mise à niveau SD {#23-sd_firmware_tool-sd-upgrade-cards}
 
-![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p006-figure-01.png)
+![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p006-figure-01.webp)
 
 * Capture d'écran d'un outil source en anglais*
 
@@ -99,7 +99,7 @@ Création de carte de mise à niveau SD :
 
 ### 2.4 SpiImageTool: images programmatrices {#24-spiimagetool-programmer-images}
 
-![Capture d'écran d'outil source anglaise](/assets/localized/figures/en/983578382c2aab2e5af9.png)
+![Capture d'écran d'outil source anglaise](/assets/localized/figures/en/983578382c2aab2e5af9.webp)
 
 * Capture d'écran d'un outil source en anglais*
 
@@ -121,7 +121,7 @@ Création d'image de programmeur :
 
 2. Dans AndroidTool/rockdev, exécutez mkupdate.bat pour générer update.img; sur Ubuntu exécuter mkupdate.sh. La capture d'écran montre mkupdate.bat:
 
-![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p007-figure-01.png)
+![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p007-figure-01.webp)
 
 * Capture d'écran d'un outil source en anglais*
 
@@ -132,13 +132,13 @@ RKImageMaker.exe -RK31 RK3188Loader(L)_V2.10.bin Image\update.img update.img -os
 
 Faites une attention particulière à -RK31: il doit correspondre à l'appareil. Si inconnu, ouvrir AndroidTool, entrer fonctions avancées, sélectionnez le fichier de chargeur de plate-forme et cliquez sur Télécharger.
 
-![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p007-figure-02.png)
+![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p007-figure-02.webp)
 
 * Capture d'écran d'un outil source en anglais*
 
 Cliquez sur Lire l'information sur les puces ci-dessous. L'information apparaît à droite; Image Chip Flag est le paramètre requis.
 
-![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p007-figure-03.png)
+![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p007-figure-03.webp)
 
 * Capture d'écran d'un outil source en anglais*
 
@@ -168,13 +168,13 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.1 Télécharger Défaut de démarrage: cas 1 {#51-download-boot-failure-case-1}
 
-![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p008-figure-01.png)
+![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p008-figure-01.webp)
 
 * Capture d'écran d'un outil source en anglais*
 
 Message de journal & #160;:
 
-![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p009-figure-01.png)
+![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p009-figure-01.webp)
 
 * Capture d'écran d'un outil source en anglais*
 
@@ -186,7 +186,7 @@ Causes possibles:
 
 ### 5.2 Télécharger Défaut de démarrage: cas 2 {#52-download-boot-failure-case-2}
 
-![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p009-figure-02.png)
+![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p009-figure-02.webp)
 
 * Capture d'écran d'un outil source en anglais*
 
@@ -194,7 +194,7 @@ Cause possible : Composants de DDR ou routage.
 
 ### 5.3 Préparer la défaillance de la BID {#53-prepare-idb-failure}
 
-![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p009-figure-03.png)
+![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p009-figure-03.webp)
 
 * Capture d'écran d'un outil source en anglais*
 
@@ -202,7 +202,7 @@ Cause possible : mauvaises articulations de soudure Flash ou une puce non souten
 
 ### 5.4 Télécharger la BID {#54-download-idb-failure}
 
-![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p010-figure-01.png)
+![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p010-figure-01.webp)
 
 * Capture d'écran d'un outil source en anglais*
 
@@ -214,7 +214,7 @@ Causes possibles:
 
 ### 5.5 Défaut de téléchargement du logiciel {#55-firmware-download-failure}
 
-![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p010-figure-02.png)
+![Capture d'écran d'outil source anglaise](/docs/rockchip-firmware-production/assets/en-p010-figure-02.webp)
 
 * Capture d'écran d'un outil source en anglais*
 

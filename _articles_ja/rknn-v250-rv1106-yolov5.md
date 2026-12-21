@@ -116,7 +116,7 @@ python yolov5.py --model_path ../model/yolov5s_relu.onnx --img_show
 
 デフォルト入力イメージはモデル/バス.jpg です。 出力は以下に示します:
 
-![英語版のソースコード・PDF 22](/assets/images/rknn-v250/rv1106/en/p022-figure-01.png)
+![英語版のソースコード・PDF 22](/assets/images/rknn-v250/rv1106/en/p022-figure-01.webp)
 
 *英語のソース図・PDF 22*
 
@@ -200,7 +200,7 @@ adb pull /data/rknn_yolov5_demo/out.png .
 
 出力イメージは以下に示します:
 
-![英語版のソースコード・PDF 25](/assets/images/rknn-v250/rv1106/en/p025-figure-01.png)
+![英語版のソースコード・PDF 25](/assets/images/rknn-v250/rv1106/en/p025-figure-01.webp)
 
 *英語のソース図・PDF 25*
 

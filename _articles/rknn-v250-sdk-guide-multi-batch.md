@@ -73,7 +73,7 @@ Sources and proofreading: Chinese follows Chinese V2.5.0 (182 pages); English, R
 
 There are 3 cores inside the RK3588 NPU and 2 cores inside the RK3576 NPU. In order to utilize the multi-core performance more efficiently, a multi-batch inference function is provided. When multi-batch inference is enabled, rknn_dup_context is called internally to copy the context ( rknn_dup_context only copies the Internal of the context , and the Weight is reused). When rknn_batch_size=2 , one copy is made; when rknn_batch_size &gt;=3 , two copies are made (at most 3 cores work at the same time, and only two copies are made to avoid memory waste). Each context core_mask will be set to 0 to allow automatic scheduling inside the multiple cores. When rknn_run() is executed, a thread pool is created internally, and 3 threads are called at the same time to perform inference on the 3 contexts .
 
-![Figure 4-7 Multi-batch internal principle diagram ](/assets/images/rknn-v250/sdk-guide/en/p121-figure-01.png)
+![Figure 4-7 Multi-batch internal principle diagram ](/assets/images/rknn-v250/sdk-guide/en/p121-figure-01.webp)
 
 Figure 4-7 Multi-batch internal principle diagram
 
@@ -95,7 +95,7 @@ In order to achieve optimal performance, it is recommended that rknn_batch_size 
 
 When the multi-batch function is enabled, the queried input and output sizes are rknn_batch_size times those when it is not enabled. Each internal context calculates its own input offset, takes the input data for inference according to this input offset, then calculates its own output offset, and writes to its own output according to this output offset. Taking the second batch as an example, the input offset is the queried input_size divided by rknn_batch_size , and the output offset is the queried output_size divided by rknn_batch_size .
 
-![Figure 4-8 Multi-batch internal input and output address offset diagram ](/assets/images/rknn-v250/sdk-guide/en/p122-figure-01.png)
+![Figure 4-8 Multi-batch internal input and output address offset diagram ](/assets/images/rknn-v250/sdk-guide/en/p122-figure-01.webp)
 
 Figure 4-8 Multi-batch internal input and output address offset diagram
 

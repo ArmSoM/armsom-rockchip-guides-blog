@@ -14,8 +14,8 @@ tags:
 - DRM
 - KMS
 - page flip
-image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png
-social_image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png
+image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp
+social_image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp
 social_image_alt: 通常のフリップで A から B に切り替わり、対応する完了イベントの後に A を再利用します。
 ---
 
@@ -27,7 +27,7 @@ A を表示中で B の描画が完了したとします。DRM_MODE_PAGE_FLIP_EV
 
 要求にフレーム番号を対応付け、対象要求と CRTC の完了イベントを処理します。この例では B が表示元になり、A を描画用に戻せます。二枚が独立したメモリであることが前提です。他の CRTC やプレーン、処理機器が使っていればそちらの解放も待ちます。
 
-![通常のフリップで A から B に切り替わり、対応する完了イベントの後に A を再利用します。](/assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png)
+![通常のフリップで A から B に切り替わり、対応する完了イベントの後に A を再利用します。](/assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.webp)
 
 *通常のフリップで A から B に切り替わり、対応する完了イベントの後に A を再利用します。*
 

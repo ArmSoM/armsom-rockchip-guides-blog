@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Mesa の llvmpipe はソフトウェア ラスタライザーです。ターゲット アプリケーションが元々 GPU を必要とする場合は、最初に読み取りレンダラーがどのセッションおよびグラフィックス API に属しているかを確認する必要があります。 SSH 転送ウィンドウとローカル デスクトップは異なるパスを使用する場合があります。
@@ -41,7 +41,7 @@ glxinfo -B
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Mesa llvmpipe ドライバーのドキュメント](https://docs.mesa3d.org/drivers/llvmpipe.html)

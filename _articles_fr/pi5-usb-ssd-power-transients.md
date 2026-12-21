@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Les exigences d'alimentation électrique du Raspberry Pi 5 et Sige7 doivent être vérifiées respectivement dans les manuels, et le même ensemble d'expériences de contrôle peut être utilisé pendant le débogage. Tout d’abord, faites la distinction entre le redémarrage de la machine, la réinitialisation du bus USB et l’erreur du système de fichiers.
@@ -41,7 +41,7 @@ Utilisez la charge de travail d'origine pour exécuter du démarrage à froid à
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Spécifications du produit Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)

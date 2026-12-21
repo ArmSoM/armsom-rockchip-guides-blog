@@ -53,7 +53,7 @@ Device Drivers --->
             [*] Rockchip Wireless LAN support --->
 ```
 
-![Figure technique 1, source PDF page 6 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p06-1.png)
+![Figure technique 1, source PDF page 6 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p06-1.webp)
 
 Figure technique 1, source PDF page 6 (original bilingue)
 
@@ -94,7 +94,7 @@ BOARD_VENDOR_KERNEL_MODULES += \
     $(foreach file, $(WIFI_KO_FILES), $(file))
 ```
 
-![Figure technique 1, source PDF page 7 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p07-2.png)
+![Figure technique 1, source PDF page 7 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p07-2.webp)
 
 Figure technique 1, source PDF page 7 (original bilingue)
 
@@ -158,7 +158,7 @@ static wifi_device supported_wifi_devices[] = {
 };
 ```
 
-![Figure technique 1, source PDF page 9 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p09-3.png)
+![Figure technique 1, source PDF page 9 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p09-3.webp)
 
 Figure technique 1, source PDF page 9 (original bilingue)
 
@@ -204,11 +204,11 @@ wifi_ko_file_name module_list[] dans wifi_hal_common.cpp stocke des chemins et d
 #define DRIVER_MODULE_NAME_UNKNOW ""
 ```
 
-![Figure technique 1, source PDF page 10 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p10-4.png)
+![Figure technique 1, source PDF page 10 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p10-4.webp)
 
 Figure technique 1, source PDF page 10 (original bilingue)
 
-![Figure technique 2, source PDF page 10 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p10-5.png)
+![Figure technique 2, source PDF page 10 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p10-5.webp)
 
 Figure technique 2, source PDF page 10 (original bilingue)
 
@@ -240,7 +240,7 @@ wifi_ko_file_name module_list[] =
 };
 ```
 
-![Figure technique 1, source PDF page 11 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p11-6.png)
+![Figure technique 1, source PDF page 11 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p11-6.webp)
 
 Figure technique 1, source PDF page 11 (original bilingue)
 
@@ -311,15 +311,15 @@ int main(int argc, char *argv[])
 -g@android:wpa_wlan0
 ```
 
-![Figure technique 1, source PDF page 12 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p12-7.png)
+![Figure technique 1, source PDF page 12 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p12-7.webp)
 
 Figure technique 1, source PDF page 12 (original bilingue)
 
-![Figure technique 2, source PDF page 12 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p12-8.png)
+![Figure technique 2, source PDF page 12 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p12-8.webp)
 
 Figure technique 2, source PDF page 12 (original bilingue)
 
-![Figure technique 3, source PDF page 12 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p12-9.png)
+![Figure technique 3, source PDF page 12 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p12-9.webp)
 
 Figure technique 3, source PDF page 12 (original bilingue)
 
@@ -342,7 +342,7 @@ WIFI_BUILD_MODULE = n
 CONFIG_AP6XXX = y
 ```
 
-![Figure technique 1, source PDF page 14 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p14-10.png)
+![Figure technique 1, source PDF page 14 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p14-10.webp)
 
 Figure technique 1, source PDF page 14 (original bilingue)
 
@@ -367,11 +367,11 @@ SDIO_ID=02D0:A9BF
 MODALIAS=sdio:c02v02D0dA9BF
 ```
 
-![Figure technique 1, source PDF page 15 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p15-11.png)
+![Figure technique 1, source PDF page 15 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p15-11.webp)
 
 Figure technique 1, source PDF page 15 (original bilingue)
 
-![Figure technique 2, source PDF page 15 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p15-12.png)
+![Figure technique 2, source PDF page 15 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p15-12.webp)
 
 Figure technique 2, source PDF page 15 (original bilingue)
 
@@ -391,7 +391,7 @@ Après identification vérifier le chargement; la figure ne montre pas prêt à 
 
 Pour les erreurs d'appariement/faible revisite1.1/1.2. L'ancienne capture d'écran utilise /vendor/lib/modules/wifi versus /vendor/lib/modules/ en prose; vérifiez l'emballage SDK réel. Les changements de réseau sans rebâtir ko peuvent provoquer une panique du noyau ; voir5.
 
-![Figure technique 1, source PDF page 16 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p16-13.png)
+![Figure technique 1, source PDF page 16 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p16-13.webp)
 
 Figure technique 1, source PDF page 16 (original bilingue)
 
@@ -401,15 +401,15 @@ Figure technique 1, source PDF page 16 (original bilingue)
 
 Focus sur les boîtes vertes :
 
-![Figure technique 2, source PDF page 16 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p16-14.png)
+![Figure technique 2, source PDF page 16 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p16-14.webp)
 
 Figure technique 2, source PDF page 16 (original bilingue)
 
-![Figure technique 1, source PDF page 17 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p17-15.png)
+![Figure technique 1, source PDF page 17 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p17-15.webp)
 
 Figure technique 1, source PDF page 17 (original bilingue)
 
-![Figure technique 2, source PDF page 17 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p17-16.png)
+![Figure technique 2, source PDF page 17 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p17-16.webp)
 
 Figure technique 2, source PDF page 17 (original bilingue)
 
@@ -422,7 +422,7 @@ Figure technique 2, source PDF page 17 (original bilingue)
 
 Vérifiez d'abord la tension et les oscillateurs. Toujours sur VBAT_WL/VCCIO_WL peut s'enregistrer lorsqu'il est partagé, ce qui provoque des défauts; VCC_IO alimente plusieurs périphériques dans le diagramme.
 
-![Figure technique 1, source PDF page 18 (original bilingue)](/assets/localized/figures/en/a2fd6de6a324e9f9f686.png)
+![Figure technique 1, source PDF page 18 (original bilingue)](/assets/localized/figures/en/a2fd6de6a324e9f9f686.webp)
 
 Figure technique 1, source PDF page 18 (original bilingue)
 
@@ -430,35 +430,35 @@ Figure technique 1, source PDF page 18 (original bilingue)
 
 Les formats de commande/réponse comprennent le démarrage, la transmission, le contenu, le CRC et les bits finaux. Les réponses longues et tous les diagrammes de la largeur du bus sont conservés.
 
-![Figure technique 2, source PDF page 18 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p18-18.png)
+![Figure technique 2, source PDF page 18 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p18-18.webp)
 
 Figure technique 2, source PDF page 18 (original bilingue)
 
-![Figure technique 3, source PDF page 18 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p18-19.png)
+![Figure technique 3, source PDF page 18 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p18-19.webp)
 
 Figure technique 3, source PDF page 18 (original bilingue)
 
-![Figure technique 1, source PDF page 19 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p19-20.png)
+![Figure technique 1, source PDF page 19 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p19-20.webp)
 
 Figure technique 1, source PDF page 19 (original bilingue)
 
-![Figure technique 2, source PDF page 19 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p19-21.png)
+![Figure technique 2, source PDF page 19 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p19-21.webp)
 
 Figure technique 2, source PDF page 19 (original bilingue)
 
 La source résume48 horloges/48 bits de l'hôte et de la carte; la longueur réelle dépend de la commande, pas de toutes les réponses. Au-dessus de l'identification, sous les lectures/écritures multiblocs.
 
-![Figure technique 1, source PDF page 20 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p20-22.png)
+![Figure technique 1, source PDF page 20 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p20-22.webp)
 
 Figure technique 1, source PDF page 20 (original bilingue)
 
-![Figure technique 2, source PDF page 20 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p20-23.png)
+![Figure technique 2, source PDF page 20 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p20-23.webp)
 
 Figure technique 2, source PDF page 20 (original bilingue)
 
 Exemple : vert SDMMC_CLK, jaune SDMMC_CMD, haut au ralenti. La source identifie haut/bas démarrage comme commande hôte et deux bas comme réponse de carte; interpréter avec bit timing. Les paquets affichés sont généralement 48 bits/heures; confirmer la réponse de la carte. DTS SDIO doit être d'accord avec aucun conflit pin-mux.
 
-![Figure technique 1, source PDF page 21 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p21-24.png)
+![Figure technique 1, source PDF page 21 (original bilingue)](/docs/rockchip-wifi-configuration/images/pdf-p21-24.webp)
 
 Figure technique 1, source PDF page 21 (original bilingue)
 

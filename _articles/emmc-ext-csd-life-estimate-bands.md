@@ -13,8 +13,8 @@ tags:
 - eMMC
 - EXT_CSD
 - PRE_EOL_INFO
-image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png
-social_image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png
+image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.webp
+social_image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.webp
 social_image_alt: Two independent wear bands alongside the spare-block condition reported by eMMC
 ---
 
@@ -33,7 +33,7 @@ cat /sys/block/mmcblk0/device/cid
 sudo mmc extcsd read /dev/mmcblk0 | grep -Ei 'life.*time|pre.?eol'
 ```
 
-![Two independent wear bands alongside the spare-block condition reported by eMMC](/assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png)
+![Two independent wear bands alongside the spare-block condition reported by eMMC](/assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.webp)
 
 ## Write a useful inspection record
 

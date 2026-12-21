@@ -541,7 +541,7 @@ Android14 requires to update the USB driver DriverAssitant to V5.1.1 version. Yo
 RKTools/windows/AndroidTool/AndroidTool_Release_v3.28
 ```
 
-![Original technical figure 1](/docs/rockchip-rk3576-android14-sdk/assets/en-p014-figure-01.png)
+![Original technical figure 1](/docs/rockchip-rk3576-android14-sdk/assets/en-p014-figure-01.webp)
 
 Linux flashing tool: firmware flashing on the RK3576 platform requires Linux Upgrade Tool version 2.30 or later. Tool location: `RKTools/linux/Linux_Upgrade_Tool/Linux_Upgrade_Tool_v2.30`.
 
@@ -631,7 +631,7 @@ fastboot flash odm odm.img
 
 Note: After entering fastbootd mode, relative information of the device will be displayed on the screen, as shown below:
 
-![Original technical figure 2](/docs/rockchip-rk3576-android14-sdk/assets/en-p016-figure-01.png)
+![Original technical figure 2](/docs/rockchip-rk3576-android14-sdk/assets/en-p016-figure-01.webp)
 
 Note: please enter bootloader when using fastboot in the non-dynamic partition:
 
@@ -851,15 +851,15 @@ You can subscribe to receive real-time email notification of patch release in th
 
 Step 2: access my account
 
-![Original technical figure 3](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-01.png)
+![Original technical figure 3](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-01.webp)
 
 Step 3: Select an email notification type In the following figure, select the mail notification drop-down to receive all notifications for the selected items
 
-![Original technical figure 4](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-02.png)
+![Original technical figure 4](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-02.webp)
 
 Step 4: Select the project Check the patch release item as shown below and click Save
 
-![Original technical figure 5](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-03.png)
+![Original technical figure 5](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-03.webp)
 
 Done: After a successful subscription, Rockchip can receive email notifications when patches are released through the email address registered on redmine.
 
@@ -1322,7 +1322,7 @@ df。
 
 DeviceTest is used for the whole device test in factory, which mainly test whether the peripheral components work normally after assembling. SDK will enter DeviceTest by entering “000.=” code in the calculator, as shown below:
 
-![Original technical figure 6](/docs/rockchip-rk3576-android14-sdk/assets/en-p030-figure-01.png)
+![Original technical figure 6](/docs/rockchip-rk3576-android14-sdk/assets/en-p030-figure-01.webp)
 
 In factory, you can test the corresponding peripheral according to this interface. Click “TEST CHECKED” to test the items one by one. If succeed, click pass, if fail, click failed, the final result will display on the screen, as shown below. Red means failed item, others are pass, and the factory can repair accordingly based on the test result. Besides, if customers need to customize the tool, please contact FAE to apply for the corresponding source code.
 
@@ -1340,7 +1340,7 @@ RKTools\windows\DriverAssitant_v5.1.1.zip
 
 RKTools/windows/AndroidTool/AndroidTool_Release_v3.28.zip The tool version will update time by time, please synchronize and update in time.
 
-![Original technical figure 7](/docs/rockchip-rk3576-android14-sdk/assets/en-p031-figure-01.png)
+![Original technical figure 7](/docs/rockchip-rk3576-android14-sdk/assets/en-p031-figure-01.webp)
 
 ##### Linux version
 
@@ -2279,7 +2279,7 @@ The SN must begin with a letter and be no more than 14 bytes.
 
 kernel compiling fail log as:
 
-![Original technical figure 8](/docs/rockchip-rk3576-android14-sdk/assets/en-p050-figure-01.png)
+![Original technical figure 8](/docs/rockchip-rk3576-android14-sdk/assets/en-p050-figure-01.webp)
 
 problem: The LZ4 version of the system is too low, and the version 1.8.3 or above is required
 
@@ -2444,11 +2444,11 @@ ssh-keygen -t rsa -C "user@host"
 
 Please replace user@host with your email address.
 
-![Original technical figure 9](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-01.png)
+![Original technical figure 9](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-01.webp)
 
 It will generate the key file in your directory after the command is executed successfully.
 
-![Original technical figure 10](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-02.png)
+![Original technical figure 10](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-02.webp)
 
 Please keep carefully the generated private key file id_rsa and password, and send id_rsa.pub to SDK release server admin through email.
 
@@ -2482,7 +2482,7 @@ otherwise it will cause the authority and key management problems.
 
 In order to use on different devices, you can copy ssh private key file id_rsa to the target device “~/.ssh/id_rsa”. Below hint will show up if using the wrong private key. Please replace with the correct private key.
 
-![Original technical figure 11](/docs/rockchip-rk3576-android14-sdk/assets/en-p055-figure-01.png)
+![Original technical figure 11](/docs/rockchip-rk3576-android14-sdk/assets/en-p055-figure-01.webp)
 
 After adding the correct private key, you can use git to clone code, shown as below picture:
 
@@ -2508,7 +2508,7 @@ You can refer to ssh_config document to configure ssh.
 ~$ man ssh_config
 ```
 
-![Original technical figure 13](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-01.png)
+![Original technical figure 13](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-01.webp)
 
 Use the following commands to configure ssh for current user.
 
@@ -2519,7 +2519,7 @@ Use the following commands to configure ssh for current user.
 
 As below picture, identify another directory ssh file ”~/.ssh1/id_rsa” as certificate private key. In this way, you can switch different keys.
 
-![Original technical figure 14](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-02.png)
+![Original technical figure 14](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-02.webp)
 
 ### APPENDIX B-5 Key authority management
 

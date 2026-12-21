@@ -24,14 +24,14 @@ Quelle: *Rockchip PLL Frequency Spreading Function Detailed Explanation*, V1.8.0
 
 Taktflanken gehören häufig zu den höchstfrequenten Signalen eines Systems und sind eine verbreitete EMI-Quelle. Spread-Spectrum Clock Generation (SSCG/SSG) moduliert die Taktfrequenz und verteilt dadurch Energie, die sich sonst in einem schmalen Frequenzband konzentrieren würde. Das senkt Spitzen der Grundfrequenz und ungeradzahliger Oberwellen. Die Technik wirkt auf Systemebene, da synchrone Daten-, Adress- und Steuersignale mit der Taktquelle moduliert werden.
 
-![Originaldiagramm: SSG-Prinzip](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p5-X42.png)
+![Originaldiagramm: SSG-Prinzip](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p5-X42.webp)
 
 ### 1.1 Parameter
 
 - **Modulationsfrequenz**: Geschwindigkeit, mit der die Ausgangsfrequenz den eingestellten Bereich durchläuft. Sie sollte deutlich unter der Quelltaktfrequenz liegen, um Setup-/Hold-Probleme zu vermeiden, zugleich aber oberhalb des hörbaren Bereichs von 20 Hz–20 kHz. Die Quelle nennt typisch 30–120 kHz.
 - **Modulationstiefe**: prozentuale Frequenzabweichung von der Quellfrequenz. Eine größere Tiefe senkt im Allgemeinen EMI-Spitzen, muss jedoch innerhalb der Systemtoleranz bleiben.
 
-![Originaldiagramm: EMI-Spitzen bei unterschiedlichen Modulationstiefen](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p6-X48.png)
+![Originaldiagramm: EMI-Spitzen bei unterschiedlichen Modulationstiefen](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p6-X48.webp)
 
 ## 2. PLL-Parameter konfigurieren
 

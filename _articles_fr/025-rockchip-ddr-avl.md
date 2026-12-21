@@ -83,7 +83,7 @@ Sur RK3399, utilisez rk3399_ddr_XXXMHz_v1.22.bin et rk3399_bl31_v1.28.elf ou ver
 
 Seules les pièces produites après le code de semaine 1937 (2019, semaine 37) peuvent être utilisées. Les pièces antérieures peuvent provoquer des plantages ou une instabilité.
 
-![Photographie de marquage partiel de source \[5\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure01.png)
+![Photographie de marquage partiel de source \[5\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure01.webp)
 
 *Photographie de marquage de la pièce source [5]*
 
@@ -99,7 +99,7 @@ Sur RK3568/RK3566, mettez à jour le chargeur en rk3568_ddr_xxxMHz_v1.09.bin / r
 
 Seules les pièces après le code de semaine 2101 (2021, semaine 01) peuvent être utilisées ; les pièces antérieures peuvent provoquer des plantages ou une instabilité.
 
-![Photographie de marquage partiel de source \[8\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure02.png)
+![Photographie de marquage partiel de source \[8\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure02.webp)
 
 *Photographie de marquage de la pièce source [8]*
 
@@ -107,7 +107,7 @@ Seules les pièces après le code de semaine 2101 (2021, semaine 01) peuvent êt
 
 Seules les pièces après le code semaine 2118 peuvent être utilisées. Les quatre premiers chiffres de la troisième ligne de marquage signifient 2021, semaine 18. Les pièces antérieures peuvent provoquer des crashs ou une instabilité.
 
-![Photographie de marquage partiel de source \[9\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure03.png)
+![Photographie de marquage partiel de source \[9\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure03.webp)
 
 *Photographie de marquage de la pièce source [9]*
 
@@ -115,7 +115,7 @@ Seules les pièces après le code semaine 2118 peuvent être utilisées. Les qua
 
 Seules les pièces après le code semaine 022 peuvent être utilisées. Les trois premiers chiffres de la quatrième ligne de marquage signifient 2020, semaine 22. Les pièces antérieures peuvent provoquer des crashs ou une instabilité.
 
-![Photographie de marquage partiel de source \[10\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure04.png)
+![Photographie de marquage partiel de source \[10\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure04.webp)
 
 *Photographie de marquage de la pièce source [10]*
 
@@ -131,7 +131,7 @@ Pour le mode LPDDR4X sur RK3568/RK3566, mettez à jour la bin DDR en V1.13 ou pl
 
 Seules les pièces après le code semaine 201 peuvent être utilisées. La source décrit les trois premiers chiffres de la quatrième ligne comme étant 2022, semaine 2 ; les pièces antérieures peuvent tomber en panne. L'interprétation du code/date nécessite une confirmation.
 
-![Photographie de marquage partiel de source \[13\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure05.png)
+![Photographie de marquage partiel de source \[13\]](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure05.webp)
 
 *Photographie de marquage de la pièce source [13]*
 
@@ -155,11 +155,11 @@ Sur RK3588, mettre à jour les versions rk3588_ddr_lp4_2112MHz_lp5_2736MHz_v1.10
 
 Dans la comparaison de l'échantillon source, l'échantillon de gauche peut ne pas démarrer ; le bon échantillon a réussi le test de source.
 
-![Photo de marquage partiel source \[18\] — FAIL](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure06.png)
+![Photo de marquage partiel source \[18\] — FAIL](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure06.webp)
 
 *Photographie de marquage de la pièce source [18] — ÉCHEC*
 
-![Photo de marquage partiel source \[18\] — PASS](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure07.png)
+![Photo de marquage partiel source \[18\] — PASS](/docs/rockchip-avl-ddr-approved/assets/en-p04-figure07.webp)
 
 *Photographie de marquage de la pièce source [18] — PASS*
 
@@ -171,7 +171,7 @@ Le RK3576, mettez à jour le bac DDR vers la version 1.04 ou ultérieure.
 
 Seuls les produits après le code de semaine 2328 sont marqués S/A ; les produits antérieurs à 2328 sont N/A et peuvent ne pas fonctionner dans les applications client. La source décrit également les quatre derniers chiffres de la troisième ligne comme 2024, semaine 11, tandis qu'une autre phrase indique 2023, semaine 28. Cette contradiction est retenue pour confirmation.
 
-![Photo de marquage de la partie source \[20\]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure01.png)
+![Photo de marquage de la partie source \[20\]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure01.webp)
 
 *Photographie de marquage de la pièce source [20]*
 
@@ -187,7 +187,7 @@ Désactivez l'auto-rafraîchissement automatique, la commutation de fréquence e
 
 Les produits portant les codes hebdomadaires 2333, 2409, 2417, 2419, 2427 et 2431 ne répondent pas aux exigences. L'exemple utilise les quatre premiers chiffres de la troisième ligne ; 2333 signifie 2023, semaine 33.
 
-![Photographie de marquage partiel de la source \[23\]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure02.png)
+![Photographie de marquage partiel de la source \[23\]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure02.webp)
 
 *Photographie de marquage de la pièce source [23]*
 
@@ -227,7 +227,7 @@ Sur RK3576, utilisez rk3576_ddr_lp4_2112MHz_lp5_2736MHz_v1.10.bin ou une version
 
 BWMYAX32P8A-64G après la semaine code 2514 est S/A; la production antérieure est S/A et ne peut pas fonctionner correctement dans l'application client citée. La source appelle 2514 -2025, semaine 4-, mais dit également -semaine 14- ; confirmer la limite de lot. BWMYAX32P8A-32G après la semaine code 2502 est S/A; la production antérieure est S/A et a la défaillance de l'application client déclarée avant la semaine 2 de 2025.
 
-![Source photographie de marquage partiel \[32\]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure03.png)
+![Source photographie de marquage partiel \[32\]](/docs/rockchip-avl-ddr-approved/assets/en-p05-figure03.webp)
 
 *Photographie de marquage de la pièce source [32]*
 

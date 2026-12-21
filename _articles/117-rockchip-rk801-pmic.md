@@ -60,7 +60,7 @@ From the user's perspective, the functions of RK801 can be divided into 2 parts:
 
 <!-- en PDF p.6 -->
 
-![Original English figure — p.6](/docs/rockchip-rk801-pmic/assets/en-p006-figure-01.png)
+![Original English figure — p.6](/docs/rockchip-rk801-pmic/assets/en-p006-figure-01.webp)
 
 *Original English figure — p.6*
 
@@ -70,13 +70,13 @@ In the following description, PWRCTRL and INT pins need special attention:
 
 <!-- en PDF p.7 -->
 
-![Original English figure — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-01.png)
+![Original English figure — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-01.webp)
 
 *Original English figure — p.7*
 
 <!-- en PDF p.7 -->
 
-![Original English figure — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-02.png)
+![Original English figure — p.7](/docs/rockchip-rk801-pmic/assets/en-p007-figure-02.webp)
 
 *Original English figure — p.7*
 
@@ -276,7 +276,7 @@ DTS configuration includes: I2C mounting, main body, regulator and other parts. 
 
 <!-- en PDF p.11 -->
 
-![Original English figure — p.11](/docs/rockchip-rk801-pmic/assets/en-p011-figure-01.png)
+![Original English figure — p.11](/docs/rockchip-rk801-pmic/assets/en-p011-figure-01.webp)
 
 *Original English figure — p.11*
 

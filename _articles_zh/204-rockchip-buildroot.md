@@ -314,7 +314,7 @@ configs/rockchip/
 
 Buildroot默认使用基于wayland协议的weston drm来作为显示后端。如下图:
 
-![中文原稿技术配图](/docs/rockchip-buildroot/assets/en-p013-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-buildroot/assets/en-p013-figure-01.webp)
 
 这些 Weston 应用提供了一些状态栏和背景等基础功能配置,如Chromium浏览器、Terminal终端、Launchers配置,摄像头预览,多路视频,GPU,鼠标等demo。如需更多Demo可以通过/etc/xdg/weston/weston.ini.d/* 配置添加即可。更多Weston参数配置和使用参考 Weston 开发。注意: 第三方UI框架在未经商业授权的情况下可能涉及侵权⻛险。如果在Rockchip平台上使用Buildroot QT/Enlightenment/Minigui/LVGL等UI框架,需要获得第三方授权和技术支持,因为Rockchip官方不提供相关技术支持和维护。
 
@@ -370,7 +370,7 @@ BR2_PACKAGE_EFL_WAYLAND=y
 
 实际运行如下图:
 
-![中文原稿技术配图](/docs/rockchip-buildroot/assets/en-p014-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-buildroot/assets/en-p014-figure-01.webp)
 
 ### 11.3 LVGL桌面应用
 
@@ -387,7 +387,7 @@ BR2_PACKAGE_LVGL_DEMO_USE_DRM=y
 BR2_PACKAGE_FREETYPE=y
 ```
 
-![中文原稿技术配图](/docs/rockchip-buildroot/assets/en-p015-figure-01.png)
+![中文原稿技术配图](/docs/rockchip-buildroot/assets/en-p015-figure-01.webp)
 
 ## 12. 用戶和密码
 

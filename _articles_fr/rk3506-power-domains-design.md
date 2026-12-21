@@ -15,7 +15,7 @@ tags:
 - RK3506
 - conception matérielle
 - ArmSoM
-image: /assets/localized/figures/en/7774ca24073f73b1a7c4.png
+image: /assets/localized/figures/en/7774ca24073f73b1a7c4.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -77,19 +77,19 @@ Source: tableau 2-12, PDF51. L'appareil est RK3506G2 à la température de jonct
 
 Seuls les originaux chinois sont disponibles dans ce lot. Les quatre langues utilisent les mêmes images sources, conservant le contexte des figures; les étiquettes d'images ne sont pas traduites. La prose est modifiable. Les numéros de page sont des pages PDF physiques.
 
-[![Domaines de puissance RK3506 : limites G2, B/J et porteuse · PDF 36](/assets/localized/figures/en/7774ca24073f73b1a7c4.png)](/assets/localized/figures/en/7774ca24073f73b1a7c4.png)
+[![Domaines de puissance RK3506 : limites G2, B/J et porteuse · PDF 36](/assets/localized/figures/en/7774ca24073f73b1a7c4.webp)](/assets/localized/figures/en/7774ca24073f73b1a7c4.webp)
 
 PDF 36
 
-[![Domaines de puissance RK3506 : limites G2, B/J et porteuse · PDF 42](/assets/localized/figures/en/c2dede1529b50bb4b5d3.png)](/assets/localized/figures/en/c2dede1529b50bb4b5d3.png)
+[![Domaines de puissance RK3506 : limites G2, B/J et porteuse · PDF 42](/assets/localized/figures/en/c2dede1529b50bb4b5d3.webp)](/assets/localized/figures/en/c2dede1529b50bb4b5d3.webp)
 
 PDF 42
 
-[![Domaines de puissance RK3506 : limites G2, B/J et porteuses · PDF 47](/assets/localized/figures/en/8014cca5d2f05952e85f.png)](/assets/localized/figures/en/8014cca5d2f05952e85f.png)
+[![Domaines de puissance RK3506 : limites G2, B/J et porteuses · PDF 47](/assets/localized/figures/en/8014cca5d2f05952e85f.webp)](/assets/localized/figures/en/8014cca5d2f05952e85f.webp)
 
 PDF 47
 
-[![Domaines de puissance RK3506 : limites G2, B/J et porteuse · PDF 49](/assets/localized/figures/en/cd5a9031883008e548cc.png)](/assets/localized/figures/en/cd5a9031883008e548cc.png)
+[![Domaines de puissance RK3506 : limites G2, B/J et porteuse · PDF 49](/assets/localized/figures/en/cd5a9031883008e548cc.webp)](/assets/localized/figures/en/cd5a9031883008e548cc.webp)
 
 PDF 49
 

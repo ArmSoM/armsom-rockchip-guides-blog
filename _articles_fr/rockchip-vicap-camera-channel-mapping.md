@@ -14,8 +14,8 @@ tags:
 - VICAP
 - V4L2
 - Camera
-image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png
+image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.webp
 social_image_alt: Un repère physique permet de reconnaître le flux malgré un changement de numéro.
 ---
 
@@ -36,7 +36,7 @@ v4l2-ctl -d /dev/video3 --all
 v4l2-ctl -d /dev/video3 --list-formats-ext
 ```
 
-![Un repère physique permet de reconnaître le flux malgré un changement de numéro.](/assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png)
+![Un repère physique permet de reconnaître le flux malgré un changement de numéro.](/assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.webp)
 
 *Un repère physique permet de reconnaître le flux malgré un changement de numéro.*
 

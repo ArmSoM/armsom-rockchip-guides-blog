@@ -29,7 +29,7 @@ Quelle: Rockchip_Developer_Guide_RGB_MCU_CN.pdf, V1.7.1, 34 Seiten. Nur die chin
 
 RGB wird auch DPI (Display Pixel Interface) genannt. Es verwendet vier Synchronisationssignale: Vsync, Hsync, Den (Enable) und DCLK (Dotclk). Nach dem Synchronisationsverfahren werden DE- und SYNC-Modus unterschieden. Das RGB-Ausgabetiming von Rockchip kann beide unterstützen.
 
-![Timing im DE-Modus](/docs/rockchip-rgb-mcu/assets/cn-p4-1.png)
+![Timing im DE-Modus](/docs/rockchip-rgb-mcu/assets/cn-p4-1.webp)
 
 *Timing im DE-Modus*
 
@@ -39,7 +39,7 @@ Die Gültigkeit von DB[23:0] hängt ausschließlich von Den ab. Laut Quelle sind
 
 #### 1.1.2 SYNC-Modus
 
-![Timing im SYNC-Modus](/docs/rockchip-rgb-mcu/assets/cn-p5-1.png)
+![Timing im SYNC-Modus](/docs/rockchip-rgb-mcu/assets/cn-p5-1.webp)
 
 *Timing im SYNC-Modus*
 
@@ -51,7 +51,7 @@ MCU wird auch DBI oder 8080-Schnittstelle genannt. Es unterstützt bidirektional
 
 #### 1.2.1 Schreibtiming
 
-![MCU-Schreibtiming](/docs/rockchip-rgb-mcu/assets/cn-p6-1.png)
+![MCU-Schreibtiming](/docs/rockchip-rgb-mcu/assets/cn-p6-1.webp)
 
 *MCU-Schreibtiming*
 
@@ -59,7 +59,7 @@ CSX, D/CX und WRX werden nacheinander auf Low gesetzt. Während DB[23:0] gültig
 
 #### 1.2.2 Lesetiming
 
-![MCU-Lesetiming und anfängliche Dummy-Daten](/docs/rockchip-rgb-mcu/assets/cn-p6-2.png)
+![MCU-Lesetiming und anfängliche Dummy-Daten](/docs/rockchip-rgb-mcu/assets/cn-p6-2.webp)
 
 *MCU-Lesetiming und anfängliche Dummy-Daten*
 
@@ -374,7 +374,7 @@ Das folgende Beispiel konfiguriert RV1126B für die bisherigen RV1126-Hardwareve
 
 ### 4.1 Anzeigepfade
 
-![RGB-/MCU-Pfade für VOP 1.0/2.0](/docs/rockchip-rgb-mcu/assets/cn-p15-1.png)
+![RGB-/MCU-Pfade für VOP 1.0/2.0](/docs/rockchip-rgb-mcu/assets/cn-p15-1.webp)
 
 *RGB-/MCU-Pfade für VOP 1.0/2.0*
 
@@ -458,7 +458,7 @@ Optional: Konfigurieren Sie enable-delay-ms/reset-delay-ms/prepare-delay-ms/unpr
 
 Das Panel-Datenblatt empfiehlt Werte für display-timings. Diese dürfen innerhalb der angegebenen Minimal-/Maximalgrenzen an die Anwendung angepasst werden. Das folgende Datenblatt gehört zum Beispiel-Panel-Knoten:
 
-![Original-Timingtabelle des Beispielpanels](/docs/rockchip-rgb-mcu/assets/cn-p17-1.png)
+![Original-Timingtabelle des Beispielpanels](/docs/rockchip-rgb-mcu/assets/cn-p17-1.webp)
 
 *Original-Timingtabelle des Beispielpanels*
 
@@ -605,7 +605,7 @@ EXPORT_SYMBOL(drm_mode_vrefresh);
 
 Manche RGB-Panels benötigen Initialisierungsbefehle über SPI. drivers/gpu/drm/panel/panel-simple.c unterstützt das serielle Dreidrahtprotokoll mit 9 Bit:
 
-![Dreidraht-SPI-Initialisierungsprotokoll mit 9 Bit](/docs/rockchip-rgb-mcu/assets/cn-p20-1.png)
+![Dreidraht-SPI-Initialisierungsprotokoll mit 9 Bit](/docs/rockchip-rgb-mcu/assets/cn-p20-1.webp)
 
 *Dreidraht-SPI-Initialisierungsprotokoll mit 9 Bit*
 
@@ -1008,7 +1008,7 @@ Jede Sequenzzeile enthält von links nach rechts: Befehlstyp cmd/data, Wartezeit
 
 Die Bildrate wird normalerweise während der Sequenzinitialisierung konfiguriert und muss zur im Abschnitt Panel-Konfiguration berechneten Rate passen. Das Beispielhandbuch des Treiber-ICs nennt:
 
-![Originaltabelle des FRMCTR1-Registers zur Bildratensteuerung](/docs/rockchip-rgb-mcu/assets/cn-p27-1.png)
+![Originaltabelle des FRMCTR1-Registers zur Bildratensteuerung](/docs/rockchip-rgb-mcu/assets/cn-p27-1.webp)
 
 *Originaltabelle des FRMCTR1-Registers zur Bildratensteuerung*
 
@@ -1018,7 +1018,7 @@ Die Bildrate wird normalerweise während der Sequenzinitialisierung konfiguriert
 | 1. Parameter | 1 | 1 | ↑ | XX | FRS[3:0] / 0 / 0 / DIVA[1:0] | B0h |
 | 2. Parameter | 1 | 1 | ↑ | XX | 0 / 0 / 0 / RTNA[4:0] | 11h |
 
-![Originalauszug zur Zuordnung von FRS und Bildrate](/docs/rockchip-rgb-mcu/assets/cn-p27-2.png)
+![Originalauszug zur Zuordnung von FRS und Bildrate](/docs/rockchip-rgb-mcu/assets/cn-p27-2.webp)
 
 *Originalauszug zur Zuordnung von FRS und Bildrate*
 
@@ -1041,15 +1041,15 @@ Die Bildrate wird normalerweise während der Sequenzinitialisierung konfiguriert
 
 mcu-timing konfiguriert die Normalmodus-Steuersignale CSN/WEN/REN. Seine Eigenschaften entsprechen den folgenden Zeitintervallen. Die detaillierten Timing- und Intervallanforderungen stammen aus dem Datenblatt des im DTS-Beispiel verwendeten Panels. Nachfolgend wird die Konfiguration von mcu-timing und clock-frequency in display-timings erläutert.
 
-![Steuersignaltiming im normalen MCU-Modus](/docs/rockchip-rgb-mcu/assets/cn-p28-1.png)
+![Steuersignaltiming im normalen MCU-Modus](/docs/rockchip-rgb-mcu/assets/cn-p28-1.webp)
 
 *Steuersignaltiming im normalen MCU-Modus*
 
-![Schreib-/Lesetiming des Panels](/docs/rockchip-rgb-mcu/assets/cn-p28-2.png)
+![Schreib-/Lesetiming des Panels](/docs/rockchip-rgb-mcu/assets/cn-p28-2.webp)
 
 *Schreib-/Lesetiming des Panels*
 
-![Original-Timinganforderungen des Panel-Treiber-ICs](/docs/rockchip-rgb-mcu/assets/cn-p29-1.png)
+![Original-Timinganforderungen des Panel-Treiber-ICs](/docs/rockchip-rgb-mcu/assets/cn-p29-1.webp)
 
 *Original-Timinganforderungen des Panel-Treiber-ICs*
 
@@ -1253,13 +1253,13 @@ Passen Sie für spezielle Anwendungsanforderungen die Implementierung des obigen
 
 den obigen Abschnitt Hardwareverbindungen.
 
-![Beispielhafte RGB-/MCU-Pinverbindungen](/docs/rockchip-rgb-mcu/assets/cn-p33-1.png)
+![Beispielhafte RGB-/MCU-Pinverbindungen](/docs/rockchip-rgb-mcu/assets/cn-p33-1.webp)
 
 *Beispielhafte RGB-/MCU-Pinverbindungen*
 
 2\. Konfigurieren Sie anhand des Panel-Datenblatts Enable-/Reset-Polarität, Einschaltreihenfolge und PWM-Kanal der Hintergrundbeleuchtung. Stellen Sie bei MCU-Panels zusätzlich die richtige Initialisierungssequenz ein.
 
-![Beispielverbindungen für Reset, Enable und Hintergrundbeleuchtungs-PWM](/docs/rockchip-rgb-mcu/assets/cn-p33-2.png)
+![Beispielverbindungen für Reset, Enable und Hintergrundbeleuchtungs-PWM](/docs/rockchip-rgb-mcu/assets/cn-p33-2.webp)
 
 *Beispielverbindungen für Reset, Enable und Hintergrundbeleuchtungs-PWM*
 

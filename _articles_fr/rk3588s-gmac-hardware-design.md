@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/fa2416e5c1bf8ddcd498.png
+image: /assets/localized/figures/en/fa2416e5c1bf8ddcd498.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,11 +51,11 @@ Réserve 0.- sur TX au SoC, utilisez 22.- sur RX au PHY et 1,5 à 1,8k.--MDIO. E
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![Matériel Ethernet RK3588S : GCAC, PHY et direction de l'horloge · 2-139](/assets/localized/figures/en/fa2416e5c1bf8ddcd498.png)](/assets/localized/figures/en/fa2416e5c1bf8ddcd498.png)
+[![Matériel Ethernet RK3588S : GCAC, PHY et direction de l'horloge · 2-139](/assets/localized/figures/en/fa2416e5c1bf8ddcd498.webp)](/assets/localized/figures/en/fa2416e5c1bf8ddcd498.webp)
 
 Original chinois · PDF 133 · 2-139
 
-[![Matériel Ethernet RK3588S : GCAC, PHY et direction de l'horloge · 2-140](/assets/localized/figures/en/7dc3ee07d8e3751d65b6.png)](/assets/localized/figures/en/7dc3ee07d8e3751d65b6.png)
+[![Matériel Ethernet RK3588S : GCAC, PHY et direction de l'horloge · 2-140](/assets/localized/figures/en/7dc3ee07d8e3751d65b6.webp)](/assets/localized/figures/en/7dc3ee07d8e3751d65b6.webp)
 
 Original chinois · PDF 135 · 2-140
 

@@ -690,7 +690,7 @@ Voice Activity Detection (VAD) empfängt DAI-Daten, wertet sie statistisch aus u
 
 <!-- source-page: 20; block: en-0133 -->
 
-![Technische Originalabbildung: 1.2.6 VAD (Seite 20)](/docs/rockchip-audio/assets/en-p020-fig01.png)
+![Technische Originalabbildung: 1.2.6 VAD (Seite 20)](/docs/rockchip-audio/assets/en-p020-fig01.webp)
 
 <!-- source-page: 20; block: en-0134 -->
 
@@ -758,7 +758,7 @@ Die RK-Plattform kann beliebige DAI-Schnittstellen zu einem Combo DAI zusammenfa
 
 <!-- source-page: 21; block: en-0150 -->
 
-![Technische Originalabbildung: 1.3 Combo DAI (Seite 21)](/docs/rockchip-audio/assets/en-p021-fig01.png)
+![Technische Originalabbildung: 1.3 Combo DAI (Seite 21)](/docs/rockchip-audio/assets/en-p021-fig01.webp)
 
 <!-- source-page: 21; block: en-0151 -->
 
@@ -782,7 +782,7 @@ Dieser Abschnitt erläutert den Grundaufbau einer Soundkarte gemäß Abbildung 2
 
 <!-- source-page: 22; block: en-0156 -->
 
-![Technische Originalabbildung: 2.1 Grundaufbau einer Soundkarte (Seite 22)](/docs/rockchip-audio/assets/en-p022-fig01.png)
+![Technische Originalabbildung: 2.1 Grundaufbau einer Soundkarte (Seite 22)](/docs/rockchip-audio/assets/en-p022-fig01.webp)
 
 <!-- source-page: 22; block: en-0157 -->
 
@@ -890,7 +890,7 @@ Beispiel 1: FSYNC = 1 x SCLK, SFT = 2 x 0.5 SCLK; Empfang an der steigenden, Sen
 
 <!-- source-page: 23; block: en-0175 -->
 
-![Technische Originalabbildung: 2.3.1.1 Protokollformat einstellen (Seite 23)](/docs/rockchip-audio/assets/en-p023-vector04.png)
+![Technische Originalabbildung: 2.3.1.1 Protokollformat einstellen (Seite 23)](/docs/rockchip-audio/assets/en-p023-vector04.webp)
 
 <!-- source-page: 23; block: en-0176 -->
 
@@ -902,7 +902,7 @@ Beispiel 2: FSYNC = 1 x SCLK, SFT = 2 x 0.5 SCLK; Empfang an der fallenden, Send
 
 <!-- source-page: 24; block: en-0178 -->
 
-![Technische Originalabbildung: 2.3.1.1 Protokollformat einstellen (Seite 24)](/docs/rockchip-audio/assets/en-p024-vector01.png)
+![Technische Originalabbildung: 2.3.1.1 Protokollformat einstellen (Seite 24)](/docs/rockchip-audio/assets/en-p024-vector01.webp)
 
 <!-- source-page: 24; block: en-0179 -->
 
@@ -918,7 +918,7 @@ Die nachfolgend aufgeführten gängigen Formate werden aus den oben gezeigten Ze
 
 <!-- source-page: 24; block: en-0182 -->
 
-![Technische Originalabbildung: 2.3.1.1.1 AUDIO_FMT_I2S (Seite 24)](/docs/rockchip-audio/assets/en-p024-vector02.png)
+![Technische Originalabbildung: 2.3.1.1.1 AUDIO_FMT_I2S (Seite 24)](/docs/rockchip-audio/assets/en-p024-vector02.webp)
 
 <!-- source-page: 24; block: en-0183 -->
 
@@ -926,7 +926,7 @@ Die nachfolgend aufgeführten gängigen Formate werden aus den oben gezeigten Ze
 
 <!-- source-page: 24; block: en-0184 -->
 
-![Technische Originalabbildung: 2.3.1.1.2 AUDIO_FMT_LEFT_J (Seite 24)](/docs/rockchip-audio/assets/en-p024-vector03.png)
+![Technische Originalabbildung: 2.3.1.1.2 AUDIO_FMT_LEFT_J (Seite 24)](/docs/rockchip-audio/assets/en-p024-vector03.webp)
 
 <!-- source-page: 25; block: en-0185 -->
 
@@ -934,7 +934,7 @@ Die nachfolgend aufgeführten gängigen Formate werden aus den oben gezeigten Ze
 
 <!-- source-page: 25; block: en-0186 -->
 
-![Technische Originalabbildung: 2.3.1.1.3 AUDIO_FMT_RIGHT_J (Seite 25)](/docs/rockchip-audio/assets/en-p025-vector01.png)
+![Technische Originalabbildung: 2.3.1.1.3 AUDIO_FMT_RIGHT_J (Seite 25)](/docs/rockchip-audio/assets/en-p025-vector01.webp)
 
 <!-- source-page: 25; block: en-0187 -->
 
@@ -942,7 +942,7 @@ Die nachfolgend aufgeführten gängigen Formate werden aus den oben gezeigten Ze
 
 <!-- source-page: 25; block: en-0188 -->
 
-![Technische Originalabbildung: 2.3.1.1.4 AUDIO_FMT_DSP_A (Seite 25)](/docs/rockchip-audio/assets/en-p025-vector02.png)
+![Technische Originalabbildung: 2.3.1.1.4 AUDIO_FMT_DSP_A (Seite 25)](/docs/rockchip-audio/assets/en-p025-vector02.webp)
 
 <!-- source-page: 25; block: en-0189 -->
 
@@ -950,7 +950,7 @@ Die nachfolgend aufgeführten gängigen Formate werden aus den oben gezeigten Ze
 
 <!-- source-page: 25; block: en-0190 -->
 
-![Technische Originalabbildung: 2.3.1.1.5 AUDIO_FMT_DSP_B (Seite 25)](/docs/rockchip-audio/assets/en-p025-vector03.png)
+![Technische Originalabbildung: 2.3.1.1.5 AUDIO_FMT_DSP_B (Seite 25)](/docs/rockchip-audio/assets/en-p025-vector03.webp)
 
 <!-- source-page: 25; block: en-0191 -->
 
@@ -958,7 +958,7 @@ Die nachfolgend aufgeführten gängigen Formate werden aus den oben gezeigten Ze
 
 <!-- source-page: 25; block: en-0192 -->
 
-![Technische Originalabbildung: 2.3.1.1.6 AUDIO_FMT_TDM_I2S (Seite 25)](/docs/rockchip-audio/assets/en-p025-vector04.png)
+![Technische Originalabbildung: 2.3.1.1.6 AUDIO_FMT_TDM_I2S (Seite 25)](/docs/rockchip-audio/assets/en-p025-vector04.webp)
 
 <!-- source-page: 26; block: en-0193 -->
 
@@ -966,7 +966,7 @@ Die nachfolgend aufgeführten gängigen Formate werden aus den oben gezeigten Ze
 
 <!-- source-page: 26; block: en-0194 -->
 
-![Technische Originalabbildung: 2.3.1.1.7 AUDIO_FMT_TDM_I2S_INV (Seite 26)](/docs/rockchip-audio/assets/en-p026-vector01.png)
+![Technische Originalabbildung: 2.3.1.1.7 AUDIO_FMT_TDM_I2S_INV (Seite 26)](/docs/rockchip-audio/assets/en-p026-vector01.webp)
 
 <!-- source-page: 26; block: en-0195 -->
 
@@ -974,7 +974,7 @@ Die nachfolgend aufgeführten gängigen Formate werden aus den oben gezeigten Ze
 
 <!-- source-page: 26; block: en-0196 -->
 
-![Technische Originalabbildung: 2.3.1.1.8 AUDIO_FMT_TDM_LEFT_J (Seite 26)](/docs/rockchip-audio/assets/en-p026-vector02.png)
+![Technische Originalabbildung: 2.3.1.1.8 AUDIO_FMT_TDM_LEFT_J (Seite 26)](/docs/rockchip-audio/assets/en-p026-vector02.webp)
 
 <!-- source-page: 26; block: en-0197 -->
 
@@ -982,7 +982,7 @@ Die nachfolgend aufgeführten gängigen Formate werden aus den oben gezeigten Ze
 
 <!-- source-page: 26; block: en-0198 -->
 
-![Technische Originalabbildung: 2.3.1.1.9 AUDIO_FMT_TDM_DSP_A (Seite 26)](/docs/rockchip-audio/assets/en-p026-vector03.png)
+![Technische Originalabbildung: 2.3.1.1.9 AUDIO_FMT_TDM_DSP_A (Seite 26)](/docs/rockchip-audio/assets/en-p026-vector03.webp)
 
 <!-- source-page: 26; block: en-0199 -->
 
@@ -990,7 +990,7 @@ Die nachfolgend aufgeführten gängigen Formate werden aus den oben gezeigten Ze
 
 <!-- source-page: 26; block: en-0200 -->
 
-![Technische Originalabbildung: 2.3.1.1.10 AUDIO_FMT_TDM_DSP_B (Seite 26)](/docs/rockchip-audio/assets/en-p026-vector04.png)
+![Technische Originalabbildung: 2.3.1.1.10 AUDIO_FMT_TDM_DSP_B (Seite 26)](/docs/rockchip-audio/assets/en-p026-vector04.webp)
 
 <!-- source-page: 27; block: en-0201 -->
 
@@ -1010,7 +1010,7 @@ Die Kanalzuordnung mehrerer Leitungen wird nachfolgend anhand von TDM16 erläute
 
 <!-- source-page: 27; block: en-0205 -->
 
-![Technische Originalabbildung: 2.3.1.2.1 TDM16 x 1 (Seite 27)](/docs/rockchip-audio/assets/en-p027-vector01.png)
+![Technische Originalabbildung: 2.3.1.2.1 TDM16 x 1 (Seite 27)](/docs/rockchip-audio/assets/en-p027-vector01.webp)
 
 <!-- source-page: 27; block: en-0206 -->
 
@@ -1018,7 +1018,7 @@ Die Kanalzuordnung mehrerer Leitungen wird nachfolgend anhand von TDM16 erläute
 
 <!-- source-page: 27; block: en-0207 -->
 
-![Technische Originalabbildung: 2.3.1.2.2 TDM16 x 2 (Seite 27)](/docs/rockchip-audio/assets/en-p027-vector02.png)
+![Technische Originalabbildung: 2.3.1.2.2 TDM16 x 2 (Seite 27)](/docs/rockchip-audio/assets/en-p027-vector02.webp)
 
 <!-- source-page: 27; block: en-0209 -->
 
@@ -1026,7 +1026,7 @@ Die Kanalzuordnung mehrerer Leitungen wird nachfolgend anhand von TDM16 erläute
 
 <!-- source-page: 27; block: en-0210 -->
 
-![Technische Originalabbildung: 2.3.1.2.3 TDM16 x 3 (Seite 27)](/docs/rockchip-audio/assets/en-p027-vector05.png)
+![Technische Originalabbildung: 2.3.1.2.3 TDM16 x 3 (Seite 27)](/docs/rockchip-audio/assets/en-p027-vector05.webp)
 
 <!-- source-page: 28; block: en-0212 -->
 
@@ -1034,7 +1034,7 @@ Die Kanalzuordnung mehrerer Leitungen wird nachfolgend anhand von TDM16 erläute
 
 <!-- source-page: 28; block: en-0213 -->
 
-![Technische Originalabbildung: 2.3.1.2.4 TDM16 x 4 (Seite 28)](/docs/rockchip-audio/assets/en-p028-vector01.png)
+![Technische Originalabbildung: 2.3.1.2.4 TDM16 x 4 (Seite 28)](/docs/rockchip-audio/assets/en-p028-vector01.webp)
 
 <!-- source-page: 28; block: en-0215 -->
 
@@ -1050,7 +1050,7 @@ Die Gegenstelle überträgt das Signal wie dargestellt in fortlaufender Reihenfo
 
 <!-- source-page: 28; block: en-0218 -->
 
-![Technische Originalabbildung: 2.3.1.2.5 Geordnete und verschachtelte Anordnung (Seite 28)](/docs/rockchip-audio/assets/en-p028-vector06.png)
+![Technische Originalabbildung: 2.3.1.2.5 Geordnete und verschachtelte Anordnung (Seite 28)](/docs/rockchip-audio/assets/en-p028-vector06.webp)
 
 <!-- source-page: 28; block: en-0220 -->
 
@@ -1064,7 +1064,7 @@ Abbildung 2-4: Geordnete und verschachtelte Anordnung
 
 <!-- source-page: 28; block: en-0222 -->
 
-![Technische Originalabbildung: 2.3.1.2.5 Geordnete und verschachtelte Anordnung (Seite 28)](/docs/rockchip-audio/assets/en-p028-vector11.png)
+![Technische Originalabbildung: 2.3.1.2.5 Geordnete und verschachtelte Anordnung (Seite 28)](/docs/rockchip-audio/assets/en-p028-vector11.webp)
 
 <!-- source-page: 28; block: en-0223 -->
 
@@ -1102,7 +1102,7 @@ Beispiel: SAI0 + SAI1 + SAI2 bilden I2S 8TX
 
 <!-- source-page: 29; block: en-0231 -->
 
-![Technische Originalabbildung: 2.3.1.3 Mehrere SAI kombinieren (Seite 29)](/docs/rockchip-audio/assets/en-p029-vector04.png)
+![Technische Originalabbildung: 2.3.1.3 Mehrere SAI kombinieren (Seite 29)](/docs/rockchip-audio/assets/en-p029-vector04.webp)
 
 <!-- source-page: 29; block: en-0232 -->
 
@@ -1118,7 +1118,7 @@ Beispiel 1: TDM16 x 1, letzte 2 Slots maskiert
 
 <!-- source-page: 29; block: en-0235 -->
 
-![Technische Originalabbildung: 2.3.1.4 Slot-Maske (Seite 29)](/docs/rockchip-audio/assets/en-p029-vector05.png)
+![Technische Originalabbildung: 2.3.1.4 Slot-Maske (Seite 29)](/docs/rockchip-audio/assets/en-p029-vector05.webp)
 
 <!-- source-page: 29; block: en-0236 -->
 
@@ -1126,7 +1126,7 @@ Beispiel 2: TDM16 x 2, letzte 2 Slots maskiert
 
 <!-- source-page: 29; block: en-0237 -->
 
-![Technische Originalabbildung: 2.3.1.4 Slot-Maske (Seite 29)](/docs/rockchip-audio/assets/en-p029-vector06.png)
+![Technische Originalabbildung: 2.3.1.4 Slot-Maske (Seite 29)](/docs/rockchip-audio/assets/en-p029-vector06.webp)
 
 <!-- source-page: 29; block: en-0238 -->
 
@@ -2110,7 +2110,7 @@ Die Referenzschaltung ist in Abbildung 2-2 dargestellt:
 
 <!-- source-page: 44; block: en-0393 -->
 
-![Technische Originalabbildung: 2.3.6.2 DSM-Ausgabemodus (Seite 44)](/docs/rockchip-audio/assets/en-p044-fig01.png)
+![Technische Originalabbildung: 2.3.6.2 DSM-Ausgabemodus (Seite 44)](/docs/rockchip-audio/assets/en-p044-fig01.webp)
 
 <!-- source-page: 44; block: en-0394 -->
 
@@ -2792,7 +2792,7 @@ Reicht Simple Card nicht aus, muss ein passender Machine-Treiber geschrieben wer
 
 <!-- source-page: 55; block: en-0495 -->
 
-![Technische Originalabbildung: 2.6.2 Multi-Codecs-Machine-Treiber (Seite 55)](/docs/rockchip-audio/assets/en-p055-fig01.png)
+![Technische Originalabbildung: 2.6.2 Multi-Codecs-Machine-Treiber (Seite 55)](/docs/rockchip-audio/assets/en-p055-fig01.webp)
 
 <!-- source-page: 55; block: en-0496 -->
 
@@ -3443,7 +3443,7 @@ Beispiel RV1126 EVB: RK817 ist mit I2S0 verbunden, der CODEC arbeitet mit 1.8V. 
 
 <!-- source-page: 66; block: en-0584 -->
 
-![Technische Originalabbildung: 3.1.1 Multimeter (Seite 66)](/docs/rockchip-audio/assets/en-p066-fig01.png)
+![Technische Originalabbildung: 3.1.1 Multimeter (Seite 66)](/docs/rockchip-audio/assets/en-p066-fig01.webp)
 
 <!-- source-page: 66; block: en-0585 -->
 
@@ -4001,7 +4001,7 @@ Steuert interne Codec-Pfadschalter, Audiorouting und Lautstärke. Verwenden Sie 
 
 <!-- source-page: 75; block: en-0659 -->
 
-![Technische Originalabbildung: 3.2.4.4 amixer (Seite 75)](/docs/rockchip-audio/assets/en-p075-fig01.png)
+![Technische Originalabbildung: 3.2.4.4 amixer (Seite 75)](/docs/rockchip-audio/assets/en-p075-fig01.webp)
 
 <!-- source-page: 75; block: en-0660 -->
 

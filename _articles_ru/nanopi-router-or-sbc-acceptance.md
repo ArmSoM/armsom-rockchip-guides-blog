@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 Первый фокусируется на подсчете и пересылке каналов, а второй также проверяет физические шины, проводку, безопасное завершение работы и восстановление. Начните с описания задач доставки в наглядных действиях.
@@ -42,7 +42,7 @@ image: /assets/rk3506/forge1.jpg
 
 ## Документация платы и источники
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-forge1) · [Forge1 · Страница продукта](https://www.armsom.org/product-page/forge1)
 - [Инструкция по эксплуатации FriendlyELEC NanoPi R6S](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

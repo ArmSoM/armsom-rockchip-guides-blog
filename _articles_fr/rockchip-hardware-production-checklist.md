@@ -68,7 +68,7 @@ Contrôles séparés de l'approvisionnement, démarrage, fonction d'interface et
 
 ## Illustration source {#source-illustration}
 
-[![Graphique des sources — production](/assets/localized/figures/en/c970b520b90854bb7042.png)](/assets/localized/figures/en/c970b520b90854bb7042.png)
+[![Graphique des sources — production](/assets/localized/figures/en/c970b520b90854bb7042.webp)](/assets/localized/figures/en/c970b520b90854bb7042.webp)
 
 Original chinois; aucun chiffre correspondant en anglais n'a été trouvé dans les matériaux fournis. Conception de référence, pas un schéma de tableau ArmSoM.
 
@@ -92,7 +92,7 @@ Trempage, temps au-dessus du liquide et épaisseur du pochoir diffèrent. Choisi
 
 
 
-[![Illustration de profil de reflux du fournisseur RK3588](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.png)](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.png)
+[![Illustration de profil de reflux du fournisseur RK3588](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.webp)](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.webp)
 
 *RK3588 fournisseur reflow-profile illustration — chiffre original chinois; aucun chiffre correspondant en anglais n'a été trouvé dans ce lot. `RK3588 Production Process Requirements V1.0_20230215.pdf`, PDF p. 6.*
 
@@ -108,7 +108,7 @@ Ensemble, poids en cuivre, épaisseur de la carte, densité et chauffage thermiq
 
 
 
-[![Illustration originale de pochoir-ouverture RK3588](/assets/localized/figures/en/17fbb0e2adb1f2f05738.png)](/assets/localized/figures/en/17fbb0e2adb1f2f05738.png)
+[![Illustration originale de pochoir-ouverture RK3588](/assets/localized/figures/en/17fbb0e2adb1f2f05738.webp)](/assets/localized/figures/en/17fbb0e2adb1f2f05738.webp)
 
 *RK3588 illustration originale pochoir-ouverture — figure originale chinoise; aucune figure anglaise correspondante n'a été trouvée dans ce lot. `RK3588 Production Process Requirements V1.0_20230215.pdf`, PDF p. 8.*
 

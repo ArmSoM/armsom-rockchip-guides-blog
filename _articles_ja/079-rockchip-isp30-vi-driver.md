@@ -132,7 +132,7 @@ Linux カーネル 4.19
 
 RV1126/RV1109 および RK356X プラットフォームでは、VICAP と ISP は 2 つの独立したイメージ処理 IP です。VICAP によって収集された画像が ISP によって処理されている場合は、VICAP 対応するインタフェースの v4l2 サブデバイスは、ISP に対応するノードへのリンクをドライバーレベルで生成する必要があります。 、 ISP ドライバーにパラメーターを提供するには、ISP ドライバが使用するためのパラメーターを提供します。ISP ドライバーの説明と RKISP ドライバーのドライバーの RCAP 説明と、ICAP ガイドの構成図は、ISP の特定のブロックとして参照してください。
 
-![ISPとVICAP接続トポロジー — オリジナル英語図, PDFページ 10](/docs/rockchip-isp30-vi-driver/assets/en-p10-X243.jpg)
+![ISPとVICAP接続トポロジー — オリジナル英語図, PDFページ 10](/docs/rockchip-isp30-vi-driver/assets/en-p10-X243.webp)
 
 *ISP と VICAP の接続トポロジ — オリジナルの英語図、PDF ページ 10*
 
@@ -184,11 +184,11 @@ RKISP ドライバーは、主に v4l2/メディア フレームワークに基�
 
 RKISP2はHDR 3フレームまたは2フレーム モードを出力するためにMIPIセンサーを受信するサポートします、ハードウェアは3か2のdmatxを通してDDRにデータを収集し、そして3か2のdmarxを通してISPを読み、ISPは3か2フレームの統合を、ドライブ チェーンします道は次のとおりです:
 
-![3フレームHDRパス — オリジナル英語図, PDFページ 13](/docs/rockchip-isp30-vi-driver/assets/en-p13-X256.png)
+![3フレームHDRパス — オリジナル英語図, PDFページ 13](/docs/rockchip-isp30-vi-driver/assets/en-p13-X256.webp)
 
 *3 フレーム HDR パス — オリジナルの英語図、PDF ページ 13*
 
-![2フレームHDRパス — オリジナル英語図, PDFページ 13](/docs/rockchip-isp30-vi-driver/assets/en-p13-X257.png)
+![2フレームHDRパス — オリジナル英語図, PDFページ 13](/docs/rockchip-isp30-vi-driver/assets/en-p13-X257.webp)
 
 *2 フレーム HDR パス — オリジナルの英語図、PDF ページ 13*
 
@@ -222,7 +222,7 @@ RK356Xチップでは、VICAPは1つのコアしかなく、2つのインター�
 
 次の図は、RKVICAP によって駆動されるデバイスのトポロジを示しています。
 
-![VICAPインターフェイストポロジー — オリジナルの英語図、PDFページ 15](/docs/rockchip-isp30-vi-driver/assets/en-p15-X267.jpg)
+![VICAPインターフェイストポロジー — オリジナルの英語図、PDFページ 15](/docs/rockchip-isp30-vi-driver/assets/en-p15-X267.webp)
 
 *VICAP インターフェイス トポロジ — オリジナルの英語図、PDF ページ 15*
 
@@ -230,7 +230,7 @@ RK356Xチップでは、VICAPは1つのコアしかなく、2つのインター�
 
 ## 7. . ハードウェアブロック {#7-hardware-block}
 
-![RK3588 VIハードウェアブロック — オリジナルの英語図, PDF ページ 16](/docs/rockchip-isp30-vi-driver/assets/en-p16-X270.png)
+![RK3588 VIハードウェアブロック — オリジナルの英語図, PDF ページ 16](/docs/rockchip-isp30-vi-driver/assets/en-p16-X270.webp)
 
 ※RK3588 VI ハードウェアブロック — オリジナル英語図、PDF ページ 16*
 
@@ -244,7 +244,7 @@ RK356Xチップでは、VICAPは1つのコアしかなく、2つのインター�
 
 ハードウェアは、最大 7 つのセンサー (6MIPI + 1DVP) の取得をサポートしており、マルチセンサー ソフトウェア パスは次のとおりです。
 
-![RK3588マルチセンサーパス — オリジナル英語図, PDFページ 16](/docs/rockchip-isp30-vi-driver/assets/en-p16-X271.png)
+![RK3588マルチセンサーパス — オリジナル英語図, PDFページ 16](/docs/rockchip-isp30-vi-driver/assets/en-p16-X271.webp)
 
 ※RK3588マルチセンサーパス — オリジナル英語図, PDFページ 16*
 
@@ -256,7 +256,7 @@ RK356Xチップでは、VICAPは1つのコアしかなく、2つのインター�
 
 VICAP はセンサー 8K データを収集し、左右の画像を 2 つの ISP に送信して処理し、DDR に出力します。そのプロセスは次のとおりです。
 
-![デュアルISP 8K合成 — オリジナル英語図, PDFページ 18](/docs/rockchip-isp30-vi-driver/assets/en-p18-X281.png)
+![デュアルISP 8K合成 — オリジナル英語図, PDFページ 18](/docs/rockchip-isp30-vi-driver/assets/en-p18-X281.webp)
 
 *デュアル ISP 8K 合成 — オリジナルの英語図、PDF ページ 18*
 
@@ -7245,7 +7245,7 @@ SPI 制御ドライバーチップでは、デバイスドライバの移植に 
 
 1.2) pwm の設定を取得します。モーターの制御方法によると、AB フェーズの相差は 90 度です。これは B フェーズの PWM 設定の中心を一直線に並べることによって達成することができます。 dts pwm ノードで中心整列を設定します。 詳細は、seeMP6507 デバイス登録(DTS)。
 
-![モータ励起シーケンスと風化接続 — オリジナル英語図, PDFページ 163](/docs/rockchip-isp30-vi-driver/assets/en-p163-X756.png)
+![モータ励起シーケンスと風化接続 — オリジナル英語図, PDFページ 163](/docs/rockchip-isp30-vi-driver/assets/en-p163-X756.webp)
 
 *モーターの励磁シーケンスと巻線の接続 — オリジナルの英語図、PDF ページ 163*
 
@@ -7326,7 +7326,7 @@ v4l2 サブデバイス: v4l2_i2c_subdev_init は、ドライバは、ユーザ�
 
 3.1 台形曲線 図のように、単純に等間隔・等速度で加減速することができます。
 
-![台形モーター加速 — 原画、PDF 165](/docs/rockchip-isp30-vi-driver/assets/en-p165-X763.png)
+![台形モーター加速 — 原画、PDF 165](/docs/rockchip-isp30-vi-driver/assets/en-p165-X763.webp)
 
 *台形モーターの加速度 — オリジナルの英語図、PDF ページ 165*
 
@@ -7336,7 +7336,7 @@ v4l2 サブデバイス: v4l2_i2c_subdev_init は、ドライバは、ユーザ�
 
 Vmin はモーターの開始速度を指します。 Vmax はモーターの目標速度を指します。 fac は曲線係数で、通常 4 ～ 6 の範囲で、値が大きいほど曲線の中央が急になります。 i は速度セグメント番号です。加速するために 32 セグメントに分割する場合、値は 0 ～ 31 です。 Num は速度セグメント数の半分です。 32 セグメントに分割すると、num は 16
 
-![モータSカーブ加速 — 原文英図, PDFページ 165](/docs/rockchip-isp30-vi-driver/assets/en-p165-X764.png)
+![モータSカーブ加速 — 原文英図, PDFページ 165](/docs/rockchip-isp30-vi-driver/assets/en-p165-X764.webp)
 
 *モーターの S 字加速度 — 英語の原図、PDF ページ 165*
 
@@ -9102,7 +9102,7 @@ drivers/media/rockchip/cif/Kconfig は、異常検出の構成を追加します
 
 非コンパクトタイプとは、センサーから出力された raw10 および raw12 データを 16 ビットで上位ビットに揃えて保存することを指します。メモリ内の raw12 データの格納配置については、4 バイトのメモリ セグメントを例として、データの格納方法は次のとおりです。
 
-![ノンコンパクトRAWメモリレイアウト — オリジナル英語図、PDFページ 207](/docs/rockchip-isp30-vi-driver/assets/en-p207-X900.png)
+![ノンコンパクトRAWメモリレイアウト — オリジナル英語図、PDFページ 207](/docs/rockchip-isp30-vi-driver/assets/en-p207-X900.webp)
 
 *非コンパクト RAW メモリ レイアウト — オリジナルの英語図、PDF ページ 207*
 
@@ -9110,7 +9110,7 @@ drivers/media/rockchip/cif/Kconfig は、異常検出の構成を追加します
 
 メモリ内の raw12 データの格納配置については、4 バイトのメモリ セグメントを例として、データの格納方法は次のとおりです。
 
-![コンパクトRAWメモリレイアウト — オリジナル英語図、PDFページ207](/docs/rockchip-isp30-vi-driver/assets/en-p207-X901.png)
+![コンパクトRAWメモリレイアウト — オリジナル英語図、PDFページ207](/docs/rockchip-isp30-vi-driver/assets/en-p207-X901.webp)
 
 *コンパクトな RAW メモリ レイアウト — オリジナルの英語図、PDF ページ 207*
 
@@ -9559,7 +9559,7 @@ AE ログの印刷は次のようにオンになります。
 
 AEログには、MeanLuma（明るさ統計）、TmoMeanLuma（TMO後の明るさ統計）、露出パラメータなどの情報が含まれています。これらのパラメータ情報により、フリッカーの原因を事前に解析できます。
 
-![AE露出ログ例 — 原文英図, PDF ページ 217](/docs/rockchip-isp30-vi-driver/assets/en-p217-X940.png)
+![AE露出ログ例 — 原文英図, PDF ページ 217](/docs/rockchip-isp30-vi-driver/assets/en-p217-X940.webp)
 
 *AE 曝露ログの例 — オリジナルの英語の図、PDF ページ 217*
 
@@ -9580,7 +9580,7 @@ AEログには、MeanLuma（明るさ統計）、TmoMeanLuma（TMO後の明る�
 
 1\。 TMO合成によるちらつきは下図のとおりです。ログをフィルタリングした後、ショート フレームとミディアム フレームの統計値 (2 フレーム モードでの中フレームの統計値はロング フレームの統計値です) は安定していることが明確にわかりますが、TMO 後の統計値にはジャンプがあり、TMO の関連パラメーターが一部のシナリオでは適用できないことを示しています。このステップでは、チューニングガイドドキュメントを参照してパラメータを調整できます。それでも解決できない場合は、RK の IQ エンジニアにお問い合わせください。
 
-![TMOの明るさはログの例をジャンプします — 元の英語図、PDFページ217](/docs/rockchip-isp30-vi-driver/assets/en-p217-X941.png)
+![TMOの明るさはログの例をジャンプします — 元の英語図、PDFページ217](/docs/rockchip-isp30-vi-driver/assets/en-p217-X941.webp)
 
 *TMO 輝度ジャンプ ログの例 — オリジナルの英語図、PDF ページ 217*
 
@@ -9785,7 +9785,7 @@ CISHdrTimeRegSumFac=1.00 6.00
 
 Sony DOL ドキュメントには次のような説明があります。
 
-![DOL2フレームの設定と露出の式 — オリジナル英語図, PDFページ 222](/docs/rockchip-isp30-vi-driver/assets/en-p222-X957.png)
+![DOL2フレームの設定と露出の式 — オリジナル英語図, PDFページ 222](/docs/rockchip-isp30-vi-driver/assets/en-p222-X957.webp)
 
 *DOL の 2 フレーム設定と露出公式 — オリジナルの英語図、PDF ページ 222*
 

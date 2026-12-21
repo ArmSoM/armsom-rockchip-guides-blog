@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-1-2.png
+image: /assets/rk3572-hardware-20261119/guide-en-1-2.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -25,11 +25,11 @@ Ce guide prend en charge la conception et l'évaluation de panneaux RK3572 pour 
 
 Le paquet RK3572 contient des fiches techniques, un guide matériel, des manuels EVB, des modèles de DDR, des schémas de référence et des rapports de test. La retravailleuse est souvent le fruit de la combinaison de révisions et de dessins de référence destinés à des fins différentes. Cette série suit les décisions d'ingénierie et maintient chaque sujet d'interface lié à son contexte matériel.
 
-[![Demande de référence EVB RK3572](/assets/rk3572-hardware-20261119/guide-en-1-2.png)](/assets/rk3572-hardware-20261119/guide-en-1-2.png)
+[![Demande de référence EVB RK3572](/assets/rk3572-hardware-20261119/guide-en-1-2.webp)](/assets/rk3572-hardware-20261119/guide-en-1-2.webp)
 
 * Demande de référence pour la norme EVB RK3572
 
-[![Fonction RK3572 et diagramme d'interface](/assets/rk3572-hardware-20261119/guide-en-1-1.png)](/assets/rk3572-hardware-20261119/guide-en-1-1.png)
+[![Fonction RK3572 et diagramme d'interface](/assets/rk3572-hardware-20261119/guide-en-1-1.webp)](/assets/rk3572-hardware-20261119/guide-en-1-1.webp)
 
 *Fonction RK3572 et diagramme d'interface*
 

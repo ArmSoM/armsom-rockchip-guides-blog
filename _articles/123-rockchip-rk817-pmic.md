@@ -52,25 +52,25 @@ From the user perspective, RK817 functions are described as four parts:
 
 ### 1.3 Pin functions
 
-![Chinese-PDF original · p6](/docs/rockchip-rk817-pmic/assets/cn-p006-figure-01.png)
+![Chinese-PDF original · p6](/docs/rockchip-rk817-pmic/assets/cn-p006-figure-01.webp)
 
 *Chinese-PDF original · p6*
 
 Pay particular attention to SLEEP and INT; the sleep pin also provides extended GPIO functionality.
 
-![Chinese-PDF original · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-01.png)
+![Chinese-PDF original · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-01.webp)
 
 *Chinese-PDF original · p7*
 
-![Chinese-PDF original · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-02.png)
+![Chinese-PDF original · p7](/docs/rockchip-rk817-pmic/assets/cn-p007-figure-02.webp)
 
 *Chinese-PDF original · p7*
 
-![Chinese-PDF original · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-01.png)
+![Chinese-PDF original · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-01.webp)
 
 *Chinese-PDF original · p8*
 
-![Chinese-PDF original · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-02.png)
+![Chinese-PDF original · p8](/docs/rockchip-rk817-pmic/assets/cn-p008-figure-02.webp)
 
 *Chinese-PDF original · p8*
 
@@ -200,7 +200,7 @@ I2C address: 7-bit slave address `0x20`. The PMIC has three operating modes.
 
 2. Power-up sequencing: SoC platforms can require different rail sequences. The current sequences are shown below; consult the latest applicable datasheet for specifics.
 
-![Chinese-PDF original · p10](/docs/rockchip-rk817-pmic/assets/cn-p010-figure-01.png)
+![Chinese-PDF original · p10](/docs/rockchip-rk817-pmic/assets/cn-p010-figure-01.webp)
 
 *Chinese-PDF original · p10*
 

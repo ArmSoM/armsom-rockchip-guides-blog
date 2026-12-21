@@ -35,11 +35,11 @@ BT.656 und BT.1120 definieren Schnittstellen für SDTV beziehungsweise HDTV. Die
 
 ### 1.1 Timing bei progressiver Abtastung (P)
 
-![Progressive Abtastung: aktives Bild, Austastung und EAV-/SAV-Positionen innerhalb eines Frames](/docs/rockchip-bt656-bt1120/assets/cn-p04-figure1.png)
+![Progressive Abtastung: aktives Bild, Austastung und EAV-/SAV-Positionen innerhalb eines Frames](/docs/rockchip-bt656-bt1120/assets/cn-p04-figure1.webp)
 
 ### 1.2 Timing bei Zeilensprungabtastung (I)
 
-![Zeilensprungabtastung: aktives Bild, Austastung und Referenzcodes für zwei Halbbilder](/docs/rockchip-bt656-bt1120/assets/cn-p05-figure1.png)
+![Zeilensprungabtastung: aktives Bild, Austastung und Referenzcodes für zwei Halbbilder](/docs/rockchip-bt656-bt1120/assets/cn-p05-figure1.webp)
 
 ### 1.3 Timing-Referenzcodes
 
@@ -52,7 +52,7 @@ Bit3 = F XOR V
 Bit2 = F XOR V XOR H
 ```
 
-![Bitbelegung der Referenzcodes und Definitionen für progressive und Zeilensprungabtastung](/docs/rockchip-bt656-bt1120/assets/cn-p06-figure1.png)
+![Bitbelegung der Referenzcodes und Definitionen für progressive und Zeilensprungabtastung](/docs/rockchip-bt656-bt1120/assets/cn-p06-figure1.webp)
 
 | Wort | 9 (MSB) | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 (LSB) |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -63,7 +63,7 @@ Bit2 = F XOR V XOR H
 
 Die Originalabbildung definiert zusätzlich F=1 im Halbbild/Segment 2 und F=0 im Halbbild/Segment 1 für Zeilensprung- bzw. segmentierte Framesysteme. Während der Halbbild-/Segmentaustastung gilt V=1, sonst 0. Bei progressiven Systemen gilt F=0; während der Frameaustastung ist V=1, sonst 0. In beiden Fällen gilt H=1 für EAV und H=0 für SAV. Nachfolgend stehen die Schutzbits für jede Kombination aus F, V und H.
 
-![Tabelle der SAV-/EAV-Schutzbits](/docs/rockchip-bt656-bt1120/assets/cn-p07-figure1.png)
+![Tabelle der SAV-/EAV-Schutzbits](/docs/rockchip-bt656-bt1120/assets/cn-p07-figure1.webp)
 
 | Bit9 | F | V | H | P3 | P2 | P1 | P0 | Bit1 | Bit0 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -105,7 +105,7 @@ Aus diesen Definitionen ergeben sich folgende Timing-Referenzcodes für die Aust
 
 Die folgenden drei Verdrahtungsvarianten werden unterstützt. Stellen Sie entsprechend der tatsächlichen Verdrahtung das passende `bus_format` in DTS oder im Wandler-Treiber ein.
 
-![BT.656- und zwei BT.1120-Verdrahtungsvarianten mit bus_format](/docs/rockchip-bt656-bt1120/assets/cn-p08-figure1.png)
+![BT.656- und zwei BT.1120-Verdrahtungsvarianten mit bus_format](/docs/rockchip-bt656-bt1120/assets/cn-p08-figure1.webp)
 
 | Schnittstelle | Takt | D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | bus_format |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -259,7 +259,7 @@ Die Standardverdrahtung des RV1126B entspricht `ROCKCHIP_BT1120_DATA_MAP_DATA_WI
 
 Zur Anpassung an die bisherige RV1126-Verdrahtung verwendet RV1126B-P standardmäßig `ROCKCHIP_BT1120_DATA_MAP_DATA_PADLO` für BT.1120 und `ROCKCHIP_BT656_DATA_MAP_PADLO` für BT.656. Die Verbindungen sind nachfolgend dargestellt.
 
-![Standardverdrahtung des RV1126B-P](/docs/rockchip-bt656-bt1120/assets/cn-p12-figure1.png)
+![Standardverdrahtung des RV1126B-P](/docs/rockchip-bt656-bt1120/assets/cn-p12-figure1.webp)
 
 | Schnittstelle | Takt | D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | bus_format |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

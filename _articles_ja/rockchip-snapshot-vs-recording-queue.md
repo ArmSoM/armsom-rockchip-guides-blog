@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 ネットワークの速度が低下すると、収集リンク全体が停止します。録画は継続的に行う必要があり、アップロードの遅延は許容されます。この 2 つには、異なるバッファリングと障害戦略を採用する必要があります。設計時には、まず各種類のデータの待機時間を書き留めます。
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Rockchip MPP とコーデックの例](https://github.com/rockchip-linux/mpp)

@@ -22,7 +22,7 @@ tags: ["ArmSoM","Rockchip","Android"]
 
 GKI（Generic Kernel Image，通用内核映像）通过统一核心内核并将SoC及板级驱动移入可加载模块来解决内核碎片化。核心提供稳定模块接口，使驱动与核心能独立更新；接口可通过upstream扩展。厂商开发应使用已定义接口，新核心接口须提交Google，周期可能较长，应提前准备。原稿将Android14 GMS/EDLA认证强制GKI列为难点。
 
-![GKI架构](/docs/rockchip-android14-gki/images/architecture-en.png)
+![GKI架构](/docs/rockchip-android14-gki/images/architecture-en.webp)
 
 GKI架构 - 原稿技术图；PDF页 4 (CN).
 
@@ -136,15 +136,15 @@ make installclean;make vendorbootimage -j12
 
 可用瑞芯微开发工具烧录rockdev/Image-rk3562_ugo/update.img完整包，或散包烧录。散包在工具空白处右键→导入配置→选择TXT→parameter.txt，再依次选择对应img，A/B使用同一镜像。原说明路径为rockdev/Image-rk3588_t/，目录树却为rk3562_ugo，应核实实际产品，勿混用示例。
 
-![完整包烧录](/docs/rockchip-android14-gki/images/flash-complete-en.png)
+![完整包烧录](/docs/rockchip-android14-gki/images/flash-complete-en.webp)
 
 完整包烧录 - 原稿技术图；PDF页 8 (CN).
 
-![导入分区配置](/docs/rockchip-android14-gki/images/flash-import-en.png)
+![导入分区配置](/docs/rockchip-android14-gki/images/flash-import-en.webp)
 
 导入分区配置 - 原稿技术图；PDF页 9 (CN).
 
-![散包烧录](/docs/rockchip-android14-gki/images/flash-parts-en.png)
+![散包烧录](/docs/rockchip-android14-gki/images/flash-parts-en.webp)
 
 散包烧录 - 原稿技术图；PDF页 9 (CN).
 
@@ -514,11 +514,11 @@ kernel_kobj
 
 AOSP定期发布boot.img及配套受保护KO。打开https://source.android.com/docs/core/architecture/kernel/gki-android14-6_1-release-builds，选择目标Android14-6.1发布版，下载boot-6.1.img并复制到mkcombinedroot/prebuilts/boot-6.1.img。Android14开始须同时下载受保护模块，必须与boot.img匹配才能加载。通过kernel链接下载system_dlkm_staging_archive.tar.gz，解压后将flatten/lib/modules/下KO复制到kernel/prebuilts/6.1/arm64/。不要更新其中modules.load，替换可能造成加载失败；解压复制后务必检查未被覆盖。
 
-![AOSP boot发布下载](/docs/rockchip-android14-gki/images/aosp-boot-en.png)
+![AOSP boot发布下载](/docs/rockchip-android14-gki/images/aosp-boot-en.webp)
 
 AOSP boot发布下载 - 原稿技术图；PDF页 19 (CN).
 
-![配套受保护模块](/docs/rockchip-android14-gki/images/aosp-modules-en.png)
+![配套受保护模块](/docs/rockchip-android14-gki/images/aosp-modules-en.webp)
 
 配套受保护模块 - 原稿技术图；PDF页 19 (CN).
 

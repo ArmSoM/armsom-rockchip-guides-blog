@@ -14,8 +14,8 @@ tags:
 - Sige7
 - NAS
 - Linux
-image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png
-social_image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png
+image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.webp
+social_image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.webp
 social_image_alt: 两份示例镜像长度都是 8 GiB，目标分配了额外的 6 GiB。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 两份示例镜像长度都是 8 GiB，目标分配了额外�
 
 稀疏镜像里的空洞读出来是零，文件系统通常无需为它们分配数据块。假设源文件逻辑长度为 8 GiB，实际只占 2 GiB。复制时若把空洞写成普通零数据，目标可能占满 8 GiB。两份文件的 SHA-256 仍可相同。
 
-![两份示例镜像长度都是 8 GiB，目标分配了额外的 6 GiB。](/assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png)
+![两份示例镜像长度都是 8 GiB，目标分配了额外的 6 GiB。](/assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.webp)
 
 *两份示例镜像长度都是 8 GiB，目标分配了额外的 6 GiB。*
 

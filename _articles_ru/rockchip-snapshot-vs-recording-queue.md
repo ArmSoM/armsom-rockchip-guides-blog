@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Когда сеть замедляется, вся линия сбора данных будет остановлена. Запись должна быть непрерывной, а загрузка может быть отложена. Для этих двух случаев следует использовать разные стратегии буферизации и отказа. При проектировании сначала запишите, как долго каждому типу данных разрешено ждать.
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Rockchip MPP и примеры кодеков](https://github.com/rockchip-linux/mpp)

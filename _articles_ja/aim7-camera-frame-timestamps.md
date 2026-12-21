@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "interfaces"
 products: ["AIM7"]
 tags: ["AIM7", "RK3588", "V4L2", "カメラ同期"]
-image: "/assets/armsom-aim7-four-camera-preview/demo-still.png"
-social_image: "/assets/armsom-aim7-four-camera-preview/demo-still.png"
+image: "/assets/armsom-aim7-four-camera-preview/demo-still.webp"
+social_image: "/assets/armsom-aim7-four-camera-preview/demo-still.webp"
 social_image_alt: "AIM7 と AIM-IO の 4 カメラ同時プレビュー"
 ---
 
 ArmSoM の AIM7 と AIM-IO のデモは、IMX219 が 2 台、OV13850 が 2 台の映像を同時に表示します。四つの作業場所を見守る用途なら全景の確認で足りる場合があります。動く部品の計測では、各視点の露光時刻が十分近いことも必要です。用途ごとに合格条件を決めます。 [AIM7 ボード資料](https://docs.armsom.org/armsom-aim7)
 
 
-![AIM7 と AIM-IO の 4 カメラ同時プレビュー](/assets/armsom-aim7-four-camera-preview/demo-still.png)
+![AIM7 と AIM-IO の 4 カメラ同時プレビュー](/assets/armsom-aim7-four-camera-preview/demo-still.webp)
 
 ## 全カメラの視野に同じイベントを入れる
 

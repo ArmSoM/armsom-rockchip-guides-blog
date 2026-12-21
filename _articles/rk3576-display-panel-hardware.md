@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p116.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p116.webp"
 ---
 
 
@@ -48,11 +48,11 @@ Route DPHY as pairs and CPHY as trios, not ordinary differential pairs. Include 
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 display hardware: MIPI, RGB, backlight and touch power · 2-118](/assets/rk3576-hardware-series-2/rk3576-en-p116.png)](/assets/rk3576-hardware-series-2/rk3576-en-p116.png)
+[![RK3576 display hardware: MIPI, RGB, backlight and touch power · 2-118](/assets/rk3576-hardware-series-2/rk3576-en-p116.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p116.webp)
 
 English original · PDF 116 · 2-118
 
-[![RK3576 display hardware: MIPI, RGB, backlight and touch power · 2-127](/assets/rk3576-hardware-series-2/rk3576-en-p123.png)](/assets/rk3576-hardware-series-2/rk3576-en-p123.png)
+[![RK3576 display hardware: MIPI, RGB, backlight and touch power · 2-127](/assets/rk3576-hardware-series-2/rk3576-en-p123.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p123.webp)
 
 English original · PDF 123 · 2-127
 

@@ -13,7 +13,7 @@ tags:
 - RK3568
 - conception matérielle
 - PCB
-image: /assets/localized/figures/en/1d618f8653d54f5299b2.png
+image: /assets/localized/figures/en/1d618f8653d54f5299b2.webp
 excerpt: 'Affichage et caméras RK3568 : VOP, MIPI, HDMI et puissance — Circuits basés sur la source, contraintes d''interface, limites PCB et validation.'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -55,15 +55,15 @@ RK3568 ne fournit pas de VGA natif; la source utilise un pont externe tel que RT
 
 Les captures d'écran de la page source conservent les étiquettes et le contexte des circuits; les tableaux de texte et de paramètres des articles restent modifiables. Aucune édition en anglais du guide principal chinois n'a été fournie, de sorte que ses chiffres restent en chinois dans les quatre langues. Les images du guide des PCB anglais sont étiquetées en conséquence. Les références de page sont des pages PDF physiques.
 
-[![Affichage et caméras RK3568: VOP, MIPI, HDMI et puissance — Guide matériel chinois, PDF 91](/assets/localized/figures/en/1d618f8653d54f5299b2.png)](/assets/localized/figures/en/1d618f8653d54f5299b2.png)
+[![Affichage et caméras RK3568: VOP, MIPI, HDMI et puissance — Guide matériel chinois, PDF 91](/assets/localized/figures/en/1d618f8653d54f5299b2.webp)](/assets/localized/figures/en/1d618f8653d54f5299b2.webp)
 
 Guide du matériel chinois · PDF 91
 
-[![Affichage et caméras RK3568: VOP, MIPI, HDMI et puissance — Guide matériel chinois, PDF 95](/assets/localized/figures/en/150a613d8cc7cc01aecc.png)](/assets/localized/figures/en/150a613d8cc7cc01aecc.png)
+[![Affichage et caméras RK3568: VOP, MIPI, HDMI et puissance — Guide matériel chinois, PDF 95](/assets/localized/figures/en/150a613d8cc7cc01aecc.webp)](/assets/localized/figures/en/150a613d8cc7cc01aecc.webp)
 
 Guide du matériel chinois · PDF 95
 
-[![Affichage et caméras RK3568: VOP, MIPI, HDMI et puissance — Guide matériel chinois, PDF 98](/assets/localized/figures/en/b32dbd3797614bf3b422.png)](/assets/localized/figures/en/b32dbd3797614bf3b422.png)
+[![Affichage et caméras RK3568: VOP, MIPI, HDMI et puissance — Guide matériel chinois, PDF 98](/assets/localized/figures/en/b32dbd3797614bf3b422.webp)](/assets/localized/figures/en/b32dbd3797614bf3b422.webp)
 
 Guide matériel chinois · PDF 98
 

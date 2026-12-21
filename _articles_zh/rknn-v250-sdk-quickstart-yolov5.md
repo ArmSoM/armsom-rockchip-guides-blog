@@ -93,7 +93,7 @@ person @ (79 354 122 516) 0.339
 
 默认输入图片是 model/bus.jpg ,结果图片如下所示:
 
-![中文原稿配图 · PDF 25](/assets/images/rknn-v250/sdkquick/en/p027-figure-01.png)
+![中文原稿配图 · PDF 25](/assets/images/rknn-v250/sdkquick/en/p027-figure-01.webp)
 
 *中文原稿配图 · PDF 25*
 
@@ -157,7 +157,7 @@ adb pull /userdata/rknn_yolov5_demo/out.png .
 
 输出结果图片如下所示:
 
-![中文原稿配图 · PDF 27](/assets/images/rknn-v250/sdkquick/en/p029-figure-01.png)
+![中文原稿配图 · PDF 27](/assets/images/rknn-v250/sdkquick/en/p029-figure-01.webp)
 
 *中文原稿配图 · PDF 27*
 

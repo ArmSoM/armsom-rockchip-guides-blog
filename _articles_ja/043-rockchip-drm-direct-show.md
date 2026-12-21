@@ -117,7 +117,7 @@ int rockchip_drm_direct_show_commit(struct drm_device *drm,
 | src_x/src_y/src_w/src_h | 表示に使用されるバッファ領域のオフセットとサイズ。下の図を参照してください |
 | dst_x/dst_y/dst_w/dst_h | 画面上の現在のプレーンの位置とサイズ。下の図を参照してください |
 
-![元の中国語-PDF図: ソースフレームバッファ領域と目的地の画面オフセットと寸法](/docs/rockchip-drm-direct-show/assets/cn-p6-X55.png)
+![元の中国語-PDF図: ソースフレームバッファ領域と目的地の画面オフセットと寸法](/docs/rockchip-drm-direct-show/assets/cn-p6-X55.webp)
 
 #### 1.1.6 飛行機を無効にする {#116-disable-the-plane}
 

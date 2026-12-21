@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-54.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-54.webp
 ---
 
 ## Область применения
@@ -27,13 +27,13 @@ image: /assets/rk3572-hardware-20261119/guide-en-2-54.png
 
 Комплект рекомендует RK806-5/RK806S-5 для обычных AIoT-устройств без батареи, а RK809C-8 + RK805B-8 — для батарейных. Соответствующие варианты -5 представлены как совместимые, однако нужно сверять производителя, входное питание и OTP. RK806-2 не является прямой заменой RK806-5. Базовое имя RK806 не определяет последовательность включения.
 
-[![Типовое подключение RK806](/assets/rk3572-hardware-20261119/guide-en-2-50.png)](/assets/rk3572-hardware-20261119/guide-en-2-50.png)
+[![Типовое подключение RK806](/assets/rk3572-hardware-20261119/guide-en-2-50.webp)](/assets/rk3572-hardware-20261119/guide-en-2-50.webp)
 
 *Типовое подключение RK806*
 
 ## 2. Дерево питания и последовательности интерфейсов
 
-[![Дерево питания RK3572](/assets/rk3572-hardware-20261119/guide-en-2-54.png)](/assets/rk3572-hardware-20261119/guide-en-2-54.png)
+[![Дерево питания RK3572](/assets/rk3572-hardware-20261119/guide-en-2-54.webp)](/assets/rk3572-hardware-20261119/guide-en-2-54.webp)
 
 *Дерево питания RK3572*
 

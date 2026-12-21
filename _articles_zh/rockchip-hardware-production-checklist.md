@@ -58,7 +58,7 @@ RK3576 生产工艺要求 V1.0 的 §1.3 给出以下建议，供工艺工程师
 
 ## 原文配图
 
-[![原文配图 — production](/assets/localized/figures/en/c970b520b90854bb7042.png)](/assets/localized/figures/en/c970b520b90854bb7042.png)
+[![原文配图 — production](/assets/localized/figures/en/c970b520b90854bb7042.webp)](/assets/localized/figures/en/c970b520b90854bb7042.webp)
 
 中文稿原图。 参考设计，不是 ArmSoM 板卡原理图。
 
@@ -82,7 +82,7 @@ RK3576 生产工艺要求 V1.0 的 §1.3 给出以下建议，供工艺工程师
 
 
 
-[![RK3588 原厂回流曲线示意](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.png)](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.png)
+[![RK3588 原厂回流曲线示意](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.webp)](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.webp)
 
 *RK3588 原厂回流曲线示意 — 配图（中文稿对应位置）；本批未找到对应英文图. `RK3588 Production Process Requirements V1.0_20230215.pdf`, PDF p. 6.*
 
@@ -98,7 +98,7 @@ RK3588 原文还给出焊膏冷藏 2–10℃、回温 3–4h 的参考。实际�
 
 
 
-[![RK3588 钢网开窗原图](/assets/localized/figures/en/17fbb0e2adb1f2f05738.png)](/assets/localized/figures/en/17fbb0e2adb1f2f05738.png)
+[![RK3588 钢网开窗原图](/assets/localized/figures/en/17fbb0e2adb1f2f05738.webp)](/assets/localized/figures/en/17fbb0e2adb1f2f05738.webp)
 
 *RK3588 钢网开窗原图 — 配图（中文稿对应位置）；本批未找到对应英文图. `RK3588 Production Process Requirements V1.0_20230215.pdf`, PDF p. 8.*
 

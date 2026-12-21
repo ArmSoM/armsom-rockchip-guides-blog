@@ -214,7 +214,7 @@ UVC IR: /dev/video9: draw in (640, 480)[640 x 480]
 
 <!-- cn PDF p.7; unit 30 -->
 
-![RMSL · cn PDF p.7](/docs/rockchip-linux-rmsl/assets/en-p007-figure-01.png)
+![RMSL · cn PDF p.7](/docs/rockchip-linux-rmsl/assets/en-p007-figure-01.webp)
 
 <!-- cn PDF p.7; unit 31 -->
 
@@ -401,7 +401,7 @@ vpu_decode_jpeg_done(&ctx->decoder);
 
 彩色Camera MJPG帧 红外Camera MJPG帧
 
-![RMSL · cn PDF p.11](/docs/rockchip-linux-rmsl/assets/en-p011-vector-01.png)
+![RMSL · cn PDF p.11](/docs/rockchip-linux-rmsl/assets/en-p011-vector-01.webp)
 
 <!-- cn PDF p.11; unit 65 -->
 

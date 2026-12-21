@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png
+image: /assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp
 social_image_alt: Pythonモデル変換:モデルを凍結し、コンフィグ→すべての戻り値をチェック → 一致するアーティファクトをエクスポート → ログとハッシュを保存
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ translation_method: machine-assisted; editorial review pending
 
 > 正式な文書に基づくオリジナルの技術解釈と実装ガイドです。 このワークフローはArmSoMハードウェアで検証されていない。 展開前にターゲットチップ、SDK、ランタイム、ドライバー、ファームウェアをマッチング。
 
-[![Pythonモデル変換:モデルを凍結し、コンフィグ→すべての戻り値をチェック → 一致するアーティファクトをエクスポート → ログとハッシュを保存](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png)](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.svg)
+[![Pythonモデル変換:モデルを凍結し、コンフィグ→すべての戻り値をチェック → 一致するアーティファクトをエクスポート → ログとハッシュを保存](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp)](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.svg)
 
 ※原本ArmSoMワークフローイラストはハードウェアテスト結果ではありません。 ベクトル版のイメージを開きます。*
 

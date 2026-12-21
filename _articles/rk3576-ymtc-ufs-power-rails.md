@@ -10,8 +10,8 @@ author: "ArmSoM"
 category: "storage"
 products: []
 tags: ["RK3576", "UFS", "YMTC", "AVL"]
-image: "/assets/guides-20261208/ymtc-ufs-rails.png"
-social_image: "/assets/guides-20261208/ymtc-ufs-rails.png"
+image: "/assets/guides-20261208/ymtc-ufs-rails.webp"
+social_image: "/assets/guides-20261208/ymtc-ufs-rails.webp"
 social_image_alt: "VCC, VCCQ and VCCQ2 for the two YMTC UFS parts"
 ---
 
@@ -27,7 +27,7 @@ A purchasing request for “256 GB YMTC UFS” leaves out a board-level decision
 
 A dash preserves the source table's empty voltage entry. Use the full device datasheet to determine ball functions and the handling of each supply. The T/A entry refers to Rockchip's platform assessment. It cannot establish that your current board routes or powers either part correctly. [Rockchip UFS table and status legend](/articles/030-rockchip-ufs-avl/)
 
-![VCC, VCCQ and VCCQ2 for the two YMTC UFS parts](/assets/guides-20261208/ymtc-ufs-rails.png)
+![VCC, VCCQ and VCCQ2 for the two YMTC UFS parts](/assets/guides-20261208/ymtc-ufs-rails.webp)
 
 ## Take the candidate from the BOM to the schematic
 

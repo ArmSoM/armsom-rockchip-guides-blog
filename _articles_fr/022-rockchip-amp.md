@@ -77,15 +77,15 @@ Les systèmes multicœurs hétérogènes sont des systèmes informatiques qui ex
 
 Dans les systèmes multicœurs hétérogènes, les deux systèmes des plates-formes traditionnelles sont fusionnés en un seul. Sur les plates-formes traditionnelles, les systèmes Linux et les systèmes temps réel sont généralement deux systèmes complètement distincts, nécessitant deux processeurs complets et deux ensembles de circuits périphériques. Cependant, dans les systèmes multicœurs hétérogènes, en allouant correctement les cœurs de processeur, les périphériques et autres ressources, la même puce SoC peut exécuter indépendamment à la fois Linux et les systèmes temps réel. Cela répond aux exigences en matière de fonctionnalités logicielles système riches et de périphériques matériels tout en répondant aux exigences en temps réel du système.
 
-![Illustration originale de Rockchip AMP: 1.1.1 Introduction aux systèmes hétérogéniques multi-cœurs — 9](/docs/rockchip-amp/assets/en-p009-fig01.png)
+![Illustration originale de Rockchip AMP: 1.1.1 Introduction aux systèmes hétérogéniques multi-cœurs — 9](/docs/rockchip-amp/assets/en-p009-fig01.webp)
 
 Les systèmes multicœurs hétérogènes prennent également en charge le fonctionnement indépendant et simultané de plusieurs systèmes en temps réel sur la même puce SoC.
 
-![Illustration originale de l'AMP Rockchip: 1.1.1 Introduction aux systèmes multicœurs hétérogéniques — 10](/docs/rockchip-amp/assets/en-p010-fig01.png)
+![Illustration originale de l'AMP Rockchip: 1.1.1 Introduction aux systèmes multicœurs hétérogéniques — 10](/docs/rockchip-amp/assets/en-p010-fig01.webp)
 
 De plus, les systèmes multicœurs hétérogènes prennent en charge le fonctionnement de la même puce SoC dans les deux modes SMP + AMP.
 
-![Illustration originale de l'AMP Rockchip: 1.1.1 Introduction aux systèmes multicœurs hétérogéniques — 10](/docs/rockchip-amp/assets/en-p010-fig02.png)
+![Illustration originale de l'AMP Rockchip: 1.1.1 Introduction aux systèmes multicœurs hétérogéniques — 10](/docs/rockchip-amp/assets/en-p010-fig02.webp)
 
 Lorsqu'ils sont appliqués à la conception de produits, les systèmes multicœurs hétérogènes offrent des avantages significatifs en termes de rentabilité et de taille du produit. Ils sont désormais largement utilisés dans des produits de divers secteurs tels que l’énergie, le contrôle industriel, l’électronique grand public et l’électronique automobile.
 
@@ -95,11 +95,11 @@ Le système multicœur hétérogène Rockchip est une solution de système hét�
 
 En termes de plate-forme d'exploitation, Linux propose un noyau Linux standard, RTOS fournit le RT-Thread open source et Bare-metal propose une bibliothèque de développement bare-metal basée sur la couche d'abstraction matérielle RK HAL. Dans le même temps, le système multicœur hétérogène Rockchip aide les clients à s'adapter eux-mêmes à davantage de plates-formes d'exploitation, par exemple en adaptant un RTOS spécifié basé sur la couche d'abstraction matérielle RK HAL.
 
-![Illustration originale de Rockchip AMP: 1.1.2 Rockchip Système multicœur hétérogénique — 11](/docs/rockchip-amp/assets/en-p011-fig01.png)
+![Illustration originale de Rockchip AMP: 1.1.2 Rockchip Système multicœur hétérogénique — 11](/docs/rockchip-amp/assets/en-p011-fig01.webp)
 
 En termes de cœur de processeur, le système multicœur hétérogène Rockchip prend en charge chaque cœur de processeur ARM Cortex-A homogène du SoC pour fonctionner indépendamment. Il prend également en charge les cœurs de processeur ARM Cortex-M ou RISC-V hétérogènes dans le SoC pour fonctionner de manière indépendante. Grâce à une allocation raisonnable des ressources du cœur du processeur, le système hétérogène multicœur Rockchip attribue des tâches spécifiques au cœur du processeur le plus approprié pour le traitement, permettant ainsi au SoC d'afficher des performances et une efficacité énergétique supérieures.
 
-![Illustration originale de Rockchip AMP: 1.1.2 Rockchip Système multicœur hétérogénique — 11](/docs/rockchip-amp/assets/en-p011-fig02.png)
+![Illustration originale de Rockchip AMP: 1.1.2 Rockchip Système multicœur hétérogénique — 11](/docs/rockchip-amp/assets/en-p011-fig02.webp)
 
 Actuellement, le système hétérogène multicœur Rockchip adopte principalement un schéma AMP non supervisé. Il n'utilise pas de gestion de virtualisation, ce qui permet d'obtenir une réponse aux interruptions plus rapide lors de l'exécution de systèmes en temps réel afin de répondre aux exigences strictes en temps réel des applications industrielles telles que l'alimentation et le contrôle industriel.
 
@@ -233,7 +233,7 @@ MCU
 
 Dans les dispositifs de protection de relais de puissance, il existe des exigences à la fois pour les capacités en temps réel du système, telles que la collecte et l'analyse de données en temps réel de diverses grandeurs électriques, et pour la réponse en temps réel aux signaux de commande de protection. Il existe également une demande pour la richesse du système, nécessitant l'utilisation de fonctions logicielles complexes et de périphériques matériels, tels que des périphériques d'affichage, des périphériques USB, des périphériques Ethernet, etc. En utilisant le système hétérogène multicœur de Rockchip, les deux systèmes de la plate-forme traditionnelle sont fusionnés en un seul, et une seule carte peut exécuter indépendamment le système Linux et le système en temps réel simultanément, réalisant ainsi toutes les fonctions susmentionnées.
 
-![Illustration originale de l'AMP Rockchip: 1.3.1 AP + AP Case: Power Relay Protection Device — 15](/docs/rockchip-amp/assets/en-p015-fig01.png)
+![Illustration originale de l'AMP Rockchip: 1.3.1 AP + AP Case: Power Relay Protection Device — 15](/docs/rockchip-amp/assets/en-p015-fig01.webp)
 
 De plus, grâce aux caractéristiques de haute performance de l'AP, lorsqu'il est utilisé pour des tâches de traitement système en temps réel, un fonctionnement plus efficace et une expérience de puissance de calcul plus forte peuvent également être obtenus.
 
@@ -241,7 +241,7 @@ De plus, grâce aux caractéristiques de haute performance de l'AP, lorsqu'il es
 
 Pour les robots aspirateurs, il est nécessaire d'exploiter un système Linux et d'utiliser des périphériques complexes tels que le WiFi, la caméra et l'audio pour obtenir des fonctionnalités telles que la connectivité réseau, le stockage de cartes et le traitement d'algorithmes. De plus, un système en temps réel doit fonctionner avec des périphériques simples tels que PWM, SPI, UART, ADC et GPIO pour mettre en œuvre la perception environnementale, le contrôle de mouvement et la surveillance de l'état. En utilisant le système hétérogène multicœur Rockchip, les deux systèmes de la plate-forme traditionnelle sont fusionnés en un seul, éliminant ainsi le besoin d'un MCU externe et réalisant toutes les fonctions susmentionnées.
 
-![Illustration originale de Rockchip AMP: 1.3.2 AP + boîtier MCU: Robot Vacuum Cleaner — 16](/docs/rockchip-amp/assets/en-p016-fig01.png)
+![Illustration originale de Rockchip AMP: 1.3.2 AP + boîtier MCU: Robot Vacuum Cleaner — 16](/docs/rockchip-amp/assets/en-p016-fig01.webp)
 
 De plus, l'utilisation du MCU interne du SoC comme processeur ou coprocesseur temps réel permet également au système Linux d'obtenir une version de performances plus complète.
 
@@ -594,7 +594,7 @@ RK_PARAMETER="parameter.txt"                      # Partition table configuratio
 
 Il est recommandé d'utiliser la méthode make menuconfig pour configurer le SDK AMP, car cette méthode peut organiser automatiquement les relations de dépendance entre les macros de compilation, empêchant ainsi la génération de configurations de compilation non valides.
 
-![Illustration originale de Rockchip AMP: 3.1.1 Fichier de configuration de compilation commune — 25](/docs/rockchip-amp/assets/en-p025-fig01.png)
+![Illustration originale de Rockchip AMP: 3.1.1 Fichier de configuration de compilation commune — 25](/docs/rockchip-amp/assets/en-p025-fig01.webp)
 
 #### 3.1.2 Fichier de configuration du packaging du micrologiciel AMP {#312-amp-firmware-packaging-configuration-file}
 
@@ -996,15 +996,15 @@ Chapitre 5 Solutions de démarrage
 
 Dans le système hétérogène multicœur Rockchip, l'architecture système AP + AP est divisée en deux types : Linux + RTOS / Bare-metal et RTOS + Bare-metal. Dans l'architecture système Linux + RTOS / Bare-metal, le cœur du processeur exécutant Linux fait office de Master Core. Le cœur du processeur exécutant RTOS/Bare-metal fait office de cœur distant. Dans l'architecture système RTOS + Bare-metal, le premier cœur de processeur à démarrer fait office de Master Core. D'autres cœurs de processeur font office de Remote Core. Le noyau maître est responsable de la division et de la gestion des ressources partagées dans l'ensemble du système hétérogène multicœur et exécute le programme de service de la station principale.
 
-![Illustration originale de la puce de roche AMP: 4.1.1 AP + AP Architecture système — 34](/docs/rockchip-amp/assets/en-p034-fig01.png)
+![Illustration originale de la puce de roche AMP: 4.1.1 AP + AP Architecture système — 34](/docs/rockchip-amp/assets/en-p034-fig01.webp)
 
-![Illustration originale de la puce de roche AMP: 4.1.1 AP + AP Architecture système — 35](/docs/rockchip-amp/assets/en-p035-fig01.png)
+![Illustration originale de la puce de roche AMP: 4.1.1 AP + AP Architecture système — 35](/docs/rockchip-amp/assets/en-p035-fig01.webp)
 
 #### 4.1.2 Architecture du système AP + MCU {#412-ap--mcu-system-architecture}
 
 Dans le système hétérogène multicœur Rockchip, l'architecture système AP + MCU est Linux + MCU RTOS / Bare-metal. Le cœur du processeur AP exécutant Linux sert de cœur maître. Le cœur du processeur MCU exécutant RTOS/Bare-metal sert de cœur distant. Le cœur maître est responsable de l'allocation et de la gestion des ressources partagées dans l'ensemble du système hétérogène multicœur et exécute le programme de service de la station maître.
 
-![Illustration originale de la puce de roche AMP: 4.1.2 AP + Architecture système MCU — 36](/docs/rockchip-amp/assets/en-p036-fig01.png)
+![Illustration originale de la puce de roche AMP: 4.1.2 AP + Architecture système MCU — 36](/docs/rockchip-amp/assets/en-p036-fig01.webp)
 
 ### 4.2 Configuration des ressources du noyau Linux {#42-resource-configuration-of-the-linux-kernel}
 
@@ -1943,7 +1943,7 @@ Cœurs AP (processeur d'application), généralement des cœurs de processeur AR
 
 MCU Core (Micro Controller Unit), généralement des cœurs de processeur ARM Cortex-M ou RISC-V.
 
-![Illustration originale de Rockchip AMP: 5.1 Architecture du processeur SoC Rockchip — 58](/docs/rockchip-amp/assets/en-p058-fig01.png)
+![Illustration originale de Rockchip AMP: 5.1 Architecture du processeur SoC Rockchip — 58](/docs/rockchip-amp/assets/en-p058-fig01.webp)
 
 ### 5.2 Solution de démarrage double AP {#52-dual-ap-boot-solution}
 
@@ -1955,7 +1955,7 @@ En prenant le RK3562 comme exemple, le RK3562 est un processeur quad-core ARM Co
 
 Lorsque vous utilisez la solution de démarrage Kernel + RT-Thread / HAL, le RTOS par défaut fonctionne sur CPU3. Pendant le démarrage, le Bootloader fonctionne sur CPU0, en chargeant d'abord dans U-Boot. Dans U-Boot, il lit et démarre le firmware AMP sous CPU3. U-Boot continue à fonctionner sur CPU0, en chargeant et en commençant le noyau Linux, qui démarre à son tour CPU1 et CPU2. Le diagramme de processus est le suivant:
 
-![Illustration originale de la puce de roche AMP: 5.2.1.1 Exemple de logiciel: Amandes + RT-Thread / HAL — 59](/docs/rockchip-amp/assets/en-p059-fig01.png)
+![Illustration originale de la puce de roche AMP: 5.2.1.1 Exemple de logiciel: Amandes + RT-Thread / HAL — 59](/docs/rockchip-amp/assets/en-p059-fig01.webp)
 
 Le fichier d'emballage amp_linux.its pour Kernel + RT-Thread / HAL, est configuré comme suit:
 
@@ -2035,7 +2035,7 @@ Le fichier d'emballage amp_linux.its pour Kernel + RT-Thread / HAL, est configur
 
 Lorsque vous utilisez la solution de démarrage Kernel + 3 * HAL, Linux fonctionne par défaut sur CPU0. Pendant le démarrage, le Bootloader fonctionne sur CPU0 et se charge d'abord dans U-Boot. Dans U-Boot, il lit le firmware amp.img et charge le firmware Bare-metal dans l'ordre des charges = "amp1", "amp2", "amp3" ; , et démarre les noyaux CPU1, CPU2 correspondants et CPU3. U-Boot continue à fonctionner sur CPU0 et continue de charger le noyau Linux. Le diagramme de processus est le suivant:
 
-![Illustration originale de la puce de roche AMP: 5.2.1.2 Exemple de logiciel firmware: Amandes + 3 HAL — 61](/docs/rockchip-amp/assets/en-p061-fig01.png)
+![Illustration originale de la puce de roche AMP: 5.2.1.2 Exemple de logiciel firmware: Amandes + 3 HAL — 61](/docs/rockchip-amp/assets/en-p061-fig01.webp)
 
 La configuration du fichier d'emballage amp_linux.its du noyau + 3 * HAL / RT-Thread est la suivante:
 
@@ -2127,7 +2127,7 @@ configurations {
 
 Lorsque l'on utilise la solution de démarrage HAL + HAL, le chargeur de démarrage primaire fonctionne sur CPU0, charge d'abord en U-Boot, lit le firmware amp.img, charge les firmwares métalliques nus cpu1.bin, cpu2.bin, cpu3.bin, et démarre les noyaux correspondants CPU1, CPU2, et les noyaux CPU3. U-Boot continue à fonctionner sur CPU0, en chargeant le firmware cpu0.bin en métal nu restant. Le diagramme de processus est le suivant:
 
-![Illustration originale de la puce de roche AMP: 5.2.2.1 Exemple de logiciel: HAL + HAL — 63](/docs/rockchip-amp/assets/en-p063-fig01.png)
+![Illustration originale de la puce de roche AMP: 5.2.2.1 Exemple de logiciel: HAL + HAL — 63](/docs/rockchip-amp/assets/en-p063-fig01.webp)
 
 Le fichier d'emballage amp_linux.its pour HAL + HAL est configuré comme suit:
 
@@ -2207,7 +2207,7 @@ description = "FIT source file for Rockchip AMP";
 
 Lorsque vous utilisez la solution de démarrage RTOS + Bare-metal, le chargeur de démarrage préliminaire fonctionne sur CPU0, charge d'abord en U-Boot, lit le firmware amp.img, charge le firmware cpu1.bin (firmware RTOS) et cpu2.bin, cpu3.bin 2 Bare-metal firmwares, et démarre le firmware correspondant CPU1, CPU2, Noyaux CPU3. U-Boot continue de fonctionner sur CPU0, continuant à charger et à démarrer le firmware Bare-metal, c'est-à-dire cpu0.bin. Le diagramme de flux est le suivant:
 
-![Illustration originale de la puce de roche AMP: 5.2.2.2 Exemple de logiciel: RT-Thread + HAL — 66](/docs/rockchip-amp/assets/en-p066-fig01.png)
+![Illustration originale de la puce de roche AMP: 5.2.2.2 Exemple de logiciel: RT-Thread + HAL — 66](/docs/rockchip-amp/assets/en-p066-fig01.webp)
 
 Le fichier d'emballage pour RT-Thread + HAL, amp_linux.its, est configuré comme suit:
 
@@ -2291,7 +2291,7 @@ description = "FIT source file for Rockchip AMP";
 
 En utilisant une solution de démarrage Linux + 1 MCU, au démarrage, le Bootloader fonctionne sur CPU0, d'abord en chargeant dans U-Boot. En U-Boot, il lit et lance le micrologiciel AMP du MCU. U-Boot continue à fonctionner sur CPU0, continue à charger et démarrer le noyau Linux, et le noyau Linux démarre ensuite CPU1, CPU2 et CPU3. Le diagramme de processus est le suivant:
 
-![Illustration originale de la puce de roche AMP: 5.3.1.1 Exemple de logiciel: Amandes + MCU RT-fil ou HAL — 68](/docs/rockchip-amp/assets/en-p068-fig01.png)
+![Illustration originale de la puce de roche AMP: 5.3.1.1 Exemple de logiciel: Amandes + MCU RT-fil ou HAL — 68](/docs/rockchip-amp/assets/en-p068-fig01.webp)
 
 Le fichier d'emballage pour Kernel + MCU RT-Thread / HAL, amp_linux.its, est configuré comme suit:
 
@@ -2613,13 +2613,13 @@ RPMsg est un mécanisme de messagerie implémenté sur VirtIO, qui est une archi
 
 Par conséquent, du point de vue global du framework, RPMsg est composé d'interruptions inter-cœurs entre le Master Core et le Remote Core, ainsi que de trois segments de mémoire partagée : vring0, vring1 et le tampon vdev.
 
-![Illustration originale de la PMO Rockchip: 6.3.1 Cadre standard — 76](/docs/rockchip-amp/assets/en-p076-fig01.png)
+![Illustration originale de la PMO Rockchip: 6.3.1 Cadre standard — 76](/docs/rockchip-amp/assets/en-p076-fig01.webp)
 
 #### 6.3.2 Processus de communication {#632-communication-process}
 
 Dans RPMsg, les cœurs maître et distant communiquent via des interruptions et de la mémoire partagée, le cœur maître étant responsable de la gestion de la mémoire. Il existe deux tampons, USED et AVAIL, pour chaque sens de communication, qui peuvent être divisés en segments selon le format du message RPMsg, et ces blocs mémoire peuvent être liés pour former un anneau.
 
-![Illustration originale de la PMO Rockchip: 6.3.2 Processus de communication — 77](/docs/rockchip-amp/assets/en-p077-fig01.png)
+![Illustration originale de la PMO Rockchip: 6.3.2 Processus de communication — 77](/docs/rockchip-amp/assets/en-p077-fig01.webp)
 
 Ainsi, lorsque le coeur maître et le coeur distant communiquent :
 
@@ -2629,7 +2629,7 @@ Ainsi, lorsque le coeur maître et le coeur distant communiquent :
 
 3. Une interruption est déclenchée pour informer le Remote Core qu'il y a des données à traiter.
 
-![Illustration originale de la PMO Rockchip: 6.3.2 Processus de communication — 77](/docs/rockchip-amp/assets/en-p077-fig02.png)
+![Illustration originale de la PMO Rockchip: 6.3.2 Processus de communication — 77](/docs/rockchip-amp/assets/en-p077-fig02.webp)
 
 De même, lorsque le core distant a besoin de communiquer avec le core maître :
 
@@ -2639,13 +2639,13 @@ De même, lorsque le core distant a besoin de communiquer avec le core maître :
 
 3. Une interruption est déclenchée pour informer le Master Core qu'il y a des données à traiter.
 
-![Illustration originale de la PMO Rockchip: 6.3.2 Processus de communication — 78](/docs/rockchip-amp/assets/en-p078-fig01.png)
+![Illustration originale de la PMO Rockchip: 6.3.2 Processus de communication — 78](/docs/rockchip-amp/assets/en-p078-fig01.webp)
 
 Une fois le transfert du message terminé, le tampon utilisé est libéré et attend l'envoi des données suivantes. Lorsque le core distant envoie, le processus est à l'opposé du processus d'envoi du core maître. Les données partagées pendant la communication sont placées dans le tampon vdev.
 
 La longueur maximale des données que RPMsg peut envoyer à la fois dépend de la longueur de la charge utile, qui est de 512 octets par défaut dans le SDK. Étant donné que RPMsg dispose également d'un en-tête de données de 16 octets, le volume de données maximum pouvant être transféré en une seule fois est de 496 octets. Pour plus de détails, reportez-vous à drivers/rpmsg/virtio_rpmsg_bus.c.
 
-![Illustration originale de la PMO Rockchip: 6.3.2 Processus de communication — 78](/docs/rockchip-amp/assets/en-p078-fig02.png)
+![Illustration originale de la PMO Rockchip: 6.3.2 Processus de communication — 78](/docs/rockchip-amp/assets/en-p078-fig02.webp)
 
 #### 6.3.3 Adaptation des messages RPM {#633-rpmsg-adaptation}
 
@@ -2653,7 +2653,7 @@ La longueur maximale des données que RPMsg peut envoyer à la fois dépend de l
 
 La structure principale du code de Linux Kernel RPMsg est la suivante :
 
-![Illustration originale de Rockchip AMP: 6.3.3.1 Adaptation du noyau Linux RPMsg — 79](/docs/rockchip-amp/assets/en-p079-fig01.png)
+![Illustration originale de Rockchip AMP: 6.3.3.1 Adaptation du noyau Linux RPMsg — 79](/docs/rockchip-amp/assets/en-p079-fig01.webp)
 
 kernel/drivers/rpmsg/rockchip_rpmsg_mbox.c est un pilote enregistré sur le Platform Bus, enregistrant également un périphérique sur le VirtIO Bus. Il implémente la couche physique basée sur l'interruption intercœur de la boîte aux lettres et l'interface du pilote sous-jacente à la mémoire partagée.
 
@@ -2710,7 +2710,7 @@ RPMsg-Lite est une solution open source tierce avec une structure similaire à L
 
 La structure principale du code de RPMsg-Lite est la suivante :
 
-![Illustration originale de la puce de roche AMP: 6.3.3.2 Adaptation RPMsg-Lite — 81](/docs/rockchip-amp/assets/en-p081-fig01.png)
+![Illustration originale de la puce de roche AMP: 6.3.3.2 Adaptation RPMsg-Lite — 81](/docs/rockchip-amp/assets/en-p081-fig01.webp)
 
 L'implémentation de RPMsg-Lite peut être divisée en trois composants, dont deux sont facultatifs. Le composant principal est situé en rpmsg_lite.c. Les deux composants facultatifs sont utilisés pour implémenter l'API de blocage de réception (dans rpmsg_queue.c) et le point de terminaison du service de noms, qui est utilisé pour créer et déclarer des nœuds de point de terminaison (dans rpmsg_ns.c).
 
@@ -2718,7 +2718,7 @@ L'accès mémoire réel est implémenté en virtqueue.c, qui définit principale
 
 La partie portage se compose de deux couches : environnement et plate-forme. L'environnement sera mis en œuvre séparément pour chaque environnement, comme l'environnement de métaux nus dans rpmsg_env_bm.c et l'environnement RT-Thread dans rpmsg_env_rt_thread.c. Bien sûr, les développeurs peuvent également se référer à cette partie du code pour mettre en œuvre le support d'un RTOS spécifié. La plate-forme est implémentée en rpmsg_platform.c, principalement pour interrompre la configuration et le déclenchement, comme introduit ci-dessus, différentes interruptions (MailBox ou soft interruptions) peuvent être utilisées à ce stade. S'il y a des décalages d'adresses cache ou mémoire partagée, des opérations spécifiques doivent également être effectuées dans la plateforme. RPMsg-Lite peut se référer à:
 
-![Illustration originale de la puce de roche AMP: 6.3.3.2 Adaptation RPMsg-Lite — 82](/docs/rockchip-amp/assets/en-p082-fig01.png)
+![Illustration originale de la puce de roche AMP: 6.3.3.2 Adaptation RPMsg-Lite — 82](/docs/rockchip-amp/assets/en-p082-fig01.webp)
 
 ##### 6.3.3.3 Adaptation RPMsg-Lite du MCU {#6333-mcu-rpmsg-lite-adaptation}
 
@@ -4572,7 +4572,7 @@ Le pilote JTAG se trouve dans le répertoire du package de matériel télécharg
 
 Le FT232H est un SoC de "Future Technology Devices International Ltd", qui peut communiquer avec un ordinateur via une interface USB et fournit des capacités étendues pour JTAG et SWD.
 
-![Illustration originale de Rockchip AMP: 9.2.1.2 Connexion matérielle — 125](/docs/rockchip-amp/assets/en-p125-fig01.png)
+![Illustration originale de Rockchip AMP: 9.2.1.2 Connexion matérielle — 125](/docs/rockchip-amp/assets/en-p125-fig01.webp)
 
 La carte mini FT232H est représentée dans la figure ci-dessus:
 
@@ -4608,7 +4608,7 @@ RT_Thread
 -c "adapter speed 15000"               # JTAG TCK rate, unit KHz
 ```
 
-![Illustration originale de la puce de roche AMP: 9.2.2 Exemple d'utilisation — 126](/docs/rockchip-amp/assets/en-p126-fig01.png)
+![Illustration originale de la puce de roche AMP: 9.2.2 Exemple d'utilisation — 126](/docs/rockchip-amp/assets/en-p126-fig01.webp)
 
 3. Saisissez l'élément de configuration "Déboguer les configurations", ouvrez l'onglet Source et modifiez l'élément "Cartographie des cartes: Nouvelle cartographie", ajoutez ou modifiez le chemin du projet du SDK AMP RK356x:
 
@@ -4617,13 +4617,13 @@ RT_Thread
 D:<AMP_SDK>\hal        # Project path for source code debugging tracking under Windows
 ```
 
-![Illustration originale de la puce de roche AMP: 9.2.2 Exemple d'utilisation — 126](/docs/rockchip-amp/assets/en-p126-fig02.png)
+![Illustration originale de la puce de roche AMP: 9.2.2 Exemple d'utilisation — 126](/docs/rockchip-amp/assets/en-p126-fig02.webp)
 
 Les deux chemins ci-dessus sont en fait les mêmes, &lt;AMP_SDK&gt;/rk3562/hal/ est l'information de chemin nécessaire pour la résolution de table de symboles. D:&lt;AMP_SDK&gt;\hal\ est le chemin pour charger le code source du projet sous Windows. Il est également nécessaire de s'assurer que le firmware téléchargé sur le panneau de développement est compatible avec le code de débogage.
 
 4. Une fois les configurations ci-dessus terminées, commencez à déboger en cliquant sur le bouton "Déboguer" sous "Déboguer les configurations". Pour l'instant, les informations de débogage seront affichées dans la fenêtre "Debugger Console" :
 
-![Illustration originale de la puce de roche AMP: 9.2.2 Exemple d'utilisation — 127](/docs/rockchip-amp/assets/en-p127-fig01.png)
+![Illustration originale de la puce de roche AMP: 9.2.2 Exemple d'utilisation — 127](/docs/rockchip-amp/assets/en-p127-fig01.webp)
 
 Dans la fenêtre Console, ajoutez les fichiers *.elf pour les 4 CPU respectivement avec les commandes suivantes :
 
@@ -4644,21 +4644,21 @@ Dans la fenêtre Console, ajoutez les fichiers *.elf pour les 4 CPU respectiveme
 
 L'outil Ozone est un outil de débogage intégré couramment utilisé avec une interface graphique pratique. Avec l'aide du matériel J-Link, il peut réaliser un suivi du code en temps réel, une exécution étape par étape et des fonctions de déclenchement multi-points d'arrêt. Site officiel : Ozone – L'analyseur de performances (segger.com). Le fonctionnaire propose deux modes de licence d'utilisation commerciale et de licence d'utilisation non commerciale. Les utilisateurs doivent choisir le mode de licence approprié en fonction des besoins réels afin de garantir une utilisation légale.
 
-![Illustration originale de Rockchip AMP: 9.3.1 Configuration de l'environnement Windows — 128](/docs/rockchip-amp/assets/en-p128-fig01.png)
+![Illustration originale de Rockchip AMP: 9.3.1 Configuration de l'environnement Windows — 128](/docs/rockchip-amp/assets/en-p128-fig01.webp)
 
 Prendre RK3562 comme exemple:
 
 1. Connectez le périphérique J-Link et la carte de débogage, ouvrez le logiciel Ozone, l'option de configuration du projet apparaît par défaut ou cliquez sur Fichier->Nouveau->Assistant Nouveau projet.
 
-![Illustration originale de Rockchip AMP: 9.3.1 Configuration de l'environnement Windows — 129](/docs/rockchip-amp/assets/en-p129-fig01.png)
+![Illustration originale de Rockchip AMP: 9.3.1 Configuration de l'environnement Windows — 129](/docs/rockchip-amp/assets/en-p129-fig01.webp)
 
-![Illustration originale de Rockchip AMP: 9.3.1 Configuration de l'environnement Windows — 130](/docs/rockchip-amp/assets/en-p130-fig01.png)
+![Illustration originale de Rockchip AMP: 9.3.1 Configuration de l'environnement Windows — 130](/docs/rockchip-amp/assets/en-p130-fig01.webp)
 
 Sélectionnez le périphérique J-Link connecté dans la case rouge.
 
-![Illustration originale de Rockchip AMP: 9.3.1 Configuration de l'environnement Windows — 131](/docs/rockchip-amp/assets/en-p131-fig01.png)
+![Illustration originale de Rockchip AMP: 9.3.1 Configuration de l'environnement Windows — 131](/docs/rockchip-amp/assets/en-p131-fig01.webp)
 
-![Illustration originale de Rockchip AMP: 9.3.1 Configuration de l'environnement Windows — 132](/docs/rockchip-amp/assets/en-p132-fig01.png)
+![Illustration originale de Rockchip AMP: 9.3.1 Configuration de l'environnement Windows — 132](/docs/rockchip-amp/assets/en-p132-fig01.webp)
 
 2. Charger le fichier cible : utilisez la fonction de chargement d'Ozone pour charger le fichier cible (généralement le fichier exécutable généré) dans le débogueur. Si le référentiel de code RK HAL se trouve dans l'environnement Linux et que l'outil de débogage Ozone est installé dans l'environnement Windows, vous devez d'abord mapper le chemin Linux vers un disque réseau dans le système Windows, par exemple, mapper « /home/xxx » dans le système Linux à « Z : » dans le système Windows. Ensuite, dans le coin inférieur gauche de l'interface du logiciel Ozone, utilisez la commande suivante dans la ligne de commande pour mapper le chemin du projet, où le paramètre « /home/xxx » est le chemin Linux monté sur Windows et « Z : » est le chemin Windows correspondant.
 
@@ -4668,7 +4668,7 @@ Project.AddPathSubstitute "/home/xxx" "Z:"
 
 Après avoir terminé cette série d’opérations, vous pouvez obtenir l’interface Ozone suivante.
 
-![Illustration originale de Rockchip AMP: 9.3.1 Configuration de l'environnement Windows — 133](/docs/rockchip-amp/assets/en-p133-fig01.png)
+![Illustration originale de Rockchip AMP: 9.3.1 Configuration de l'environnement Windows — 133](/docs/rockchip-amp/assets/en-p133-fig01.webp)
 
 Les boutons à l'intérieur de la boîte rouge sont des commutateurs de débogage, qui peuvent réaliser des fonctions de débogage étape par étape, et également ajouter des points d'arrêt directement sur la fenêtre de code pour le débogage.
 
@@ -4932,7 +4932,7 @@ Le principe du test consiste à créer un ou plusieurs threads temps réel qui f
 
 L'essai produira les résultats, y compris le temps de retard actuel et le temps de retard maximal pour chaque cycle, etc. Les résultats des essais sont présentés dans la figure suivante:
 
-![Illustration originale de la puce de roche: 10.2.3 Résultats des essais — 140](/docs/rockchip-amp/assets/en-p140-fig01.png)
+![Illustration originale de la puce de roche: 10.2.3 Résultats des essais — 140](/docs/rockchip-amp/assets/en-p140-fig01.webp)
 
 Le résultat du test comprend certains indicateurs clés, tels que les exemples suivants :
 

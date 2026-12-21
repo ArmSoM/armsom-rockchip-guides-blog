@@ -13,8 +13,8 @@ tags:
 - Armbian
 - SHA-256
 - OpenPGP
-image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png
-social_image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png
+image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.webp
+social_image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.webp
 social_image_alt: 同一个压缩镜像分别接受 SHA-256 摘要检查和发布签名检查
 ---
 
@@ -32,7 +32,7 @@ sha256sum -c "$image.sha"
 gpg --verify "$image.asc" "$image"
 ```
 
-![同一个压缩镜像分别接受 SHA-256 摘要检查和发布签名检查](/assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png)
+![同一个压缩镜像分别接受 SHA-256 摘要检查和发布签名检查](/assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.webp)
 
 ## 哪种情况应该重新下载？
 

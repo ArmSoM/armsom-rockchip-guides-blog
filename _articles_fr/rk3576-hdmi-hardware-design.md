@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p110.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p110.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -57,11 +57,11 @@ La référence d'alimentation du connecteur est 4.8–5.3V avec 1μF au connecte
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Matériel HDMI RK3576: FRL/TMDS, niveaux DDC et protection · 2-107](/assets/rk3576-hardware-series-2/rk3576-en-p110.png)](/assets/rk3576-hardware-series-2/rk3576-en-p110.png)
+[![Matériel HDMI RK3576: FRL/TMDS, niveaux DDC et protection · 2-107](/assets/rk3576-hardware-series-2/rk3576-en-p110.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p110.webp)
 
 Original anglais · PDF 110 · 2-107
 
-[![Matériel HDMI RK3576: FRL/TMDS, niveaux DDC et protection · 2-113](/assets/rk3576-hardware-series-2/rk3576-en-p113.png)](/assets/rk3576-hardware-series-2/rk3576-en-p113.png)
+[![Matériel HDMI RK3576: FRL/TMDS, niveaux DDC et protection · 2-113](/assets/rk3576-hardware-series-2/rk3576-en-p113.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p113.webp)
 
 Original anglais · PDF 113 · 2-113
 

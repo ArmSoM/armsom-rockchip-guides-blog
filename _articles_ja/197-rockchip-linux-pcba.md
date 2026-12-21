@@ -38,7 +38,7 @@ PCBAのテスト ツールは、生産の効率を改善するために、すぐ
 
 PCBAツールインストーラーPCBATool_Setup_xxxx.exeを実行します。, 正常に実行可能なプログラムと関連する構成ファイルや、指定されたディレクトリーでツールで使用される他のプログラムやライブラリファイルを生成するとき.
 
-![RockchipLinux PCBAテスト開発者ガイド — en 6](/docs/rockchip-linux-pcba/assets/en-p006-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 6](/docs/rockchip-linux-pcba/assets/en-p006-figure-01.webp)
 
 図1-1 PCBA ツールのインストールノート:カメラのテスト中に特定の瞬間にキャプチャされた単一フレーム画像を保存するために「CamData」ディレクトリが使用されます。 これらはBMP形式で保存されます。 現在は未使用です。 「言語」ディレクトリ: ツールの言語設定ファイルを保存します。 「ログ」ディレクトリ: ツールのテストプロセス中にさまざまなログファイルを保存して、後でトラブルシューティングを容易にします。 「Config.ini」: 設定情報、言語設定、その他の設定情報をツールの記録するツール構成ファイル。 注意:カスタムインストールディレクトリを指定すると、ADBツールの不具合が英語以外のパスで失敗するのを避けるために、パスの使用をフルイングリッシュ名で確認してください。
 
@@ -46,7 +46,7 @@ PCBAツールインストーラーPCBATool_Setup_xxxx.exeを実行します。, 
 
 図1-2はPCBAテスト ツールのメイン インターフェイスを示します
 
-![RockchipLinux PCBAテスト開発者ガイド — en 7](/assets/localized/figures/en/833cd136afb75f0e1ecf.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 7](/assets/localized/figures/en/833cd136afb75f0e1ecf.webp)
 
 図1-2 PCBAツールインターフェース 上記図に示すように、PCBAツールは主に4つの部品を含有しました。 パート1はデバイス情報を表示します。 試験開始後、デバイス名とMACアドレスを取得します。 事前設定されたテスト設定は、テスト項目を選択することで読み込むことができます。 以下は、テスト項目の設定、テスト開始/停止、および手動でパス/失敗の結果を決定するための制御です。 パート2は、テスト項目の一覧ビューを表示し、テストカテゴリと結果を表示します。 パート3は、各テスト項目のプロセスの情報表示リストボックスで、テスト進捗と結果を表示します。 パート4はデバイス接続状況とテストパス結果を表示します。 ツールがデバイスが利用できる(ADBデバイスとして認識)検出された場合、緑色のボタンアイコンが表示されます。そうしないと、オレンジ色のボタンアイコンが表示されます。 完成時にこのエリアに試験結果が表示されます。
 
@@ -239,11 +239,11 @@ PCBAツールインストーラーPCBATool_Setup_xxxx.exeを実行します。, 
 
 以下は、JSON ファイルの例で、メタ: Basic 属性の 3 つのセクションに分けられます。 バージョンフィールドにはバージョン情報が含まれています。 著者は作者情報を含みます。 説明には、テストの詳細な説明が含まれています。 必要性再起動は、テストが完了した後に再起動が必要かどうかを示します。 test_group: アイテムの属性をテストします。 test_itemは、プログラム認識のテスト項目を識別します。 test_bin_nameは、テストボード上で実行できるプログラム名を指定します。PCツールアプリケーションと組み合わせてテストを実行します。名前はテスト項目名です。説明は、テスト項目の詳細な説明を提供します。 test_typeは、テスト項目タイプを示します。 現在マニュアルまたは自動 . 手動テスト項目は、テストツールのメインインターフェイスボタンを介して手動パス/失敗判定を必要とするマニュアルテスト項目を記述します, 自動は、テストツールが自動的にパス/失敗ステータスを決定し、表示する自動化されたテスト項目を記述します; is_loop_test , is_first , is_last , is_check_sn はカスタマイズ可能なテスト項目フィールドです. 不使用時は false に設定します。 mes_config: MESサーバーの設定。 試験結果をクラウドにアップロードするためのカスタマイズ可能なテスト項目フィールド。 利用しないでuse_mesを偽装する。 カスタム開発に必要なように変更します。 現在、サポートされているパブリック構成項目は次のとおりです。SDカードテスト、ボタンテスト、Wi-Fiテスト、Bluetoothテスト、オーディオ再生テスト、オーディオ録音テスト、USBホストテスト、RTCテスト、カメラテストなど。 今後のアップデートで公開テストを追加 RK3308プラットフォームでサポートされている構成項目には、SDカードテスト、Wi-Fiテスト、Bluetoothテスト、DDRテスト、マイクループバックテスト、USBホストテスト、LEDテスト、オーディオ再生テスト、音声録音テスト、ボタンテスト、PDMマイクテスト、オーディオラインインテスト、SPDIFイン/アウトテストなどが含まれます。 今後追加で延長された試験項目を追加することができます。 他のRockchipプラットフォーム上のチップは、要件とハードウェア開発ボードの可用性に基づいて、対応するテスト項目で構成できます。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 12](/assets/localized/figures/en/b4c005ea3cb6937f7f11.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 12](/assets/localized/figures/en/b4c005ea3cb6937f7f11.webp)
 
 図1-3 PCBAテスト項目の構成ダイアログ
 
-![RockchipLinux PCBAテスト開発者ガイド — en 13](/assets/localized/figures/en/92de8ba58e8d054e6d3d.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 13](/assets/localized/figures/en/92de8ba58e8d054e6d3d.webp)
 
 図1-4 PCBA 構成が完了
 
@@ -285,11 +285,11 @@ PCBAツールインストーラーPCBATool_Setup_xxxx.exeを実行します。, 
 
 ステップ3: [テストを開始]ボタンをクリックすると、すべての自動テスト項目と最初の手動テスト項目が同時にテストされます。 自動テスト項目は[Pass]をクリックするか、[Fail]を入力する必要はありません。 下記の図1-5に示すように。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 15](/assets/localized/figures/en/6739bd2010eee9603665.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 15](/assets/localized/figures/en/6739bd2010eee9603665.webp)
 
 図1-5 PCBA 開始試験 Step4: 手動テスト項目は単一項目のテストです。 各テストが完了したら、[pass] または [not pass] をクリックして、現在のテスト項目を終了し、次のテスト項目を入力します。 ボタンテストを除き、詳細ボタン名が情報プロンプトウィンドウ(デバイスプログラムによって指定される必要があります)に表示されます。 試験完了後、窓が急増し、他の試験項目は手動でパスするか否かを判断する必要があります。
 
-![RockchipLinux PCBAテスト開発者ガイド — ja 16](/assets/localized/figures/en/d24dcc2ed71f1b310eba.png)
+![RockchipLinux PCBAテスト開発者ガイド — ja 16](/assets/localized/figures/en/d24dcc2ed71f1b310eba.webp)
 
 図1-6 PCBAボタンテスト
 
@@ -297,7 +297,7 @@ PCBAツールインストーラーPCBATool_Setup_xxxx.exeを実行します。, 
 
 カメラテストは特別なアイテムなので、こちらで紹介します。 プラットフォームの差異により、プラットフォームによってはカメラのテストが異なるようにサポートされます。 PCBAテストツールは、プラットフォームの状況に応じてこの項目を既に判断しています。 現在のプラットフォームがカメラテスト項目をサポートしていない場合、ツールインターフェイスの右側にある「カメラテスト」ボタンはグレー化され無効になります。 このセクションは省略できます。サポートされている場合、ボタンは通常表示されます。
 
-![RockchipLinux PCBAテスト開発者ガイド — ja 16](/docs/rockchip-linux-pcba/assets/en-p016-figure-02.png)
+![RockchipLinux PCBAテスト開発者ガイド — ja 16](/docs/rockchip-linux-pcba/assets/en-p016-figure-02.webp)
 
 Config.iniファイル内のDev_Plateform変数はプラットフォーム定義を提供します。 変数が割り当てられていない場合、「カメラテスト」ボタンは普通に表示されますが、ボタンを押しているとサポートされていないプラットフォームによるエラーが発生し、機能が利用できなくなります。 関連するビンプログラムをカメラテストで使用している:V4l2_test:カメラストリームからデータをキャプチャし、ファイルに書き込むために使用されます。 関連するソースコードは ./external/rk_pcba_test/camera_api ディレクトリにあります。 nv12_to_bmp_main:それはPCのPCBA用具の表示のためのbmpフォーマットにV4l2_testのビン プログラムによって貯えられるnv12のデータ フォーマット ファイルを変換するのに使用されています。 libyuv.a 静的ライブラリと共同作業する必要があります。 関連するソースコードは ./external/libyuv にあります。
 
@@ -324,39 +324,39 @@ PCBAテストツールがさらなる開発を行う必要がある場合、テ�
 
 ソフトウェア開発環境VS2022をインストールします(デフォルトC++デスクトップ開発オプションを選択し、V143ビルドツールのC++ MFCツールがチェックされていることを確認してください)。図1-8に示すように。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 17](/docs/rockchip-linux-pcba/assets/en-p017-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 17](/docs/rockchip-linux-pcba/assets/en-p017-figure-01.webp)
 
 図1-8 PCBAデスクトップアプリケーションツール開発環境 ソースコードプロジェクトを開き、リソースビューのIDD_SETTING_DIALOGダイアログに新しいテスト項目を追加し、チェックボックス制御を追加し、IDとキャプションの名前を変更します。
 
 文字列変数のテスト項目を追加し、Bolean 変数を SettingBase.h ヘッダーファイルへ選択するかどうかを指定します。 CIniSettingBase クラスで定義される:
 
-![RockchipLinux PCBAテスト開発者ガイド — ja 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — ja 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-01.webp)
 
-![RockchipLinux PCBAテスト開発者ガイド — ja 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-02.png)
+![RockchipLinux PCBAテスト開発者ガイド — ja 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-02.webp)
 
 図1-8 定義するテスト項目文字列変数を追加し、Boolean Variable を選択するかどうか。これらの2つの変数の初期化の割り当ては、SettingBase.cppソースコードファイルにあるLoadToolSettingインターフェイスに追加されます。 別のテスト項目変数の割り当てを参照してください。
 
-![RockchipLinux PCBAテスト開発者ガイド — ja 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-03.png)
+![RockchipLinux PCBAテスト開発者ガイド — ja 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-03.webp)
 
-![RockchipLinux PCBAテスト開発者ガイド — ja 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-04.png)
+![RockchipLinux PCBAテスト開発者ガイド — ja 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-04.webp)
 
 図1-9 変数の初期化 試験項目名と、Config.iniファイルでデフォルトで設定されているかを指定します。 図1-8に示すようにSDカードテスト項目を例に取ります。 SdcardName は、SD カードのテスト項目の変数名で、echo_sdcard_test は、ボード上で実行するビンプログラムの名前です。 SdcardTest 変数はデフォルト選択状態を表し、0 はデフォルトでは選択されていない、そして 1 はデフォルトで選択される。 これらの2つの変数の値は、コード内で解析されます。
 
-![RockchipLinux PCBAテスト開発者ガイド — ja 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-05.png)
+![RockchipLinux PCBAテスト開発者ガイド — ja 18](/docs/rockchip-linux-pcba/assets/en-p018-figure-05.webp)
 
 図 1-10 PCBA config.ini 変数 対応するテスト項目の中国語と英語の文字が、ソフトウェアインターフェイスに表示するために、言語設定ファイル Chinese.ini / English.ini に追加されます。 また、SDカードテスト項目を例に取ります。新たに追加されたテスト項目のID番号に従って、中国語表示を試験項目に追加します。 [DIALOG_129]:129は、IDD_SETTING_DIALOGダイアログリソースIDを示しています。 BUTTON_1010: 1010はSDカード テスト項目のリソースID、等しい印の後の内容はソフトウェア インターフェイスで「SDカード」の名前を表示しようとしています。 注意:
 
 リソース ID は VS プロジェクトで確認できます。resource.h を開き、特定のダイアログ ボックスの ID 番号またはチェック ボックスを取得します。 echo_sdcard_testは、config.ini の SdcardName 変数の値と一致しています。 等しい記号の後の内容はソフトウェア インターフェイスのテスト項目のリスト箱で示されるひもです。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-01.webp)
 
-![RockchipLinux PCBAテスト開発者ガイド — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-02.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-02.webp)
 
 図1-11 PCBA Chinese.ini 変数 PcbaTest.cpp ソースファイルと PcbaTest.h : 新しいテスト項目のテストインターフェイスを追加します。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-03.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-03.webp)
 
-![RockchipLinux PCBAテスト開発者ガイド — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-04.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 19](/docs/rockchip-linux-pcba/assets/en-p019-figure-04.webp)
 
 図1-12 新しいテスト項目のIPSearchDlg.cppソースコードファイル用のテストインターフェイスを追加します。 initTestCaseインターフェイスは、新しいテスト項目を選択するためのコードを追加します。他のテスト項目コードを参照してください。 たとえば:
 
@@ -381,7 +381,7 @@ else if (strTestName.compare(m_Configs.strCpuTest) == 0)
 
 Note: TestCase 構造は、以下に示すように定義されます。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 20](/docs/rockchip-linux-pcba/assets/en-p020-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 20](/docs/rockchip-linux-pcba/assets/en-p020-figure-01.webp)
 
 図1-13 ConfigDlg.cppのソースコードにおけるテスト項目構造の詳細な定義: BOOL CConfigDlgでテスト項目チェックボックスを取得する選択したステータスを追加します。:OnInitDialog() . たとえば:
 
@@ -405,11 +405,11 @@ Inno Setup Inno Setupをインストールすることは、小型でシンプ�
 
 PCBATool_packageはパッケージツールが保存されるディレクトリです。 コンパイル、サポートされている言語設定ファイル、およびツールが使用するツール動的ライブラリdllがこのディレクトリに保存されると、PCBA実行可能プログラムとini構成ファイルがリリースされます。 Inno Setupの構成ファイルであるpcbatool_setup.issを開きます。 必要なAPP情報を変更した後、実行する「実行」 (F9ショートカットキー) を実行します。 正しく実行した後、PCBATool_packageディレクトリの同じレベルの出力ディレクトリにパッケージ化されたインストールファイルを生成します。 インストール不要で、キャンセルボタンを押したまま、インストールプロセスを同時に実行します。必要に応じて、インストールプロセスを実行します。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 21](/assets/localized/figures/en/05c951919c1442106444.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 21](/assets/localized/figures/en/05c951919c1442106444.webp)
 
 図1-14 PCBATool_packageディレクトリのリスト
 
-![RockchipLinux PCBAテスト開発者ガイド — en 21](/docs/rockchip-linux-pcba/assets/en-p021-figure-02.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 21](/docs/rockchip-linux-pcba/assets/en-p021-figure-02.webp)
 
 図1-15 情報設定コンパイルの詳細は、パック可能なツールを編集します
 
@@ -425,7 +425,7 @@ git clone ssh://10.10.10.29:29418/linux/rk_pcba_tool
 
 ### 2.1 設計ブロック図 {#21-design-block-diagram}
 
-![RockchipLinux PCBAテスト開発者ガイド — en 22](/docs/rockchip-linux-pcba/assets/en-p022-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 22](/docs/rockchip-linux-pcba/assets/en-p022-figure-01.webp)
 
 図2-1 PCBAデザインブロック図の変数
 
@@ -435,7 +435,7 @@ git clone ssh://10.10.10.29:29418/linux/rk_pcba_tool
 
 ### 2.2 デザインプロセス {#22-design-process}
 
-![RockchipLinux PCBAテスト開発者ガイド — en 23](/docs/rockchip-linux-pcba/assets/en-p023-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 23](/docs/rockchip-linux-pcba/assets/en-p023-figure-01.webp)
 
 図2-2 PCBAテストフロー図の変数
 
@@ -706,7 +706,7 @@ PCBAのテストコードは、デバイス上で実行されるテスト項目�
 
 デバイスがPCBAテストに含まれている場合、デバイスはTCPのサーバーとして使用され、PCはクライアントとして使用されます。デバイスとPC間の相互作用は、主にecho_pcbatest_server.cコードで示されています。 echo_pcbatest_server.cのデバイスとPCの相互作用プロセスは、次の図に示されます。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 30](/docs/rockchip-linux-pcba/assets/en-p030-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 30](/docs/rockchip-linux-pcba/assets/en-p030-figure-01.webp)
 
 図3-1 PCBAデバイス側のテストコードフレームワーク
 
@@ -739,7 +739,7 @@ PCBAのテストコードは、デバイス上で実行されるテスト項目�
 #include "wifibt/wireless.config"
 ```
 
-![RockchipLinux PCBAテスト開発者ガイド — en 32](/docs/rockchip-linux-pcba/assets/en-p032-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 32](/docs/rockchip-linux-pcba/assets/en-p032-figure-01.webp)
 
 図3-2 ルートファイルシステムにおけるPCBAの特定構成
 
@@ -799,11 +799,11 @@ export RK_CFG_PCBA=rockchip_rk3308_pcba
 
 PCBAテストを容易にし、テストが完了した後に正常なシステムを書き入れるために一度ファームウェアを点滅することによってPCBAテストを終えるために機械が再起動することができます。 PCBAテストプログラムは、テストの回復モードに統合することができます。 初めてのミスックパーティションを更新する必要がある場合(誤ったパーティションにPCBAテストを入力するための特別なコマンドです)、PCBAテストを開始します。詳細なコマンドは図3-7で表示されます。 misc.imgコンテンツはUEまたは他の六角エディタによって変更できます。 RK3308 EVBボードのPCBAテストプログラムは以下の通りです。詳細なPCBA設定ファイルは、以下の図3-3で示します。 設定ファイルは、: /buildroot/configs/rockchip/pcba_test.config rootディレクトリにあります。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-01.webp)
 
 図 3-3 回復注の詳細な PCBA 構成: この設定の項目は、RK3308 プラットフォーム プロジェクトのみに適しています。他のプラットフォームの場合、設定の一部がプラットフォームのニーズに応じて追加または削除される可能性があるため、プラットフォームのハードウェアとソフトウェアの設定を適応させます。 回復構成:(回復構成のディレクトリ:buildroot/configs/rockchip_rk3308_recovery_defconfig)
 
-![RockchipLinux PCBAテスト開発者ガイド — en 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-02.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-02.webp)
 
 図3-4 上記の図から見たRecoveryの詳細な構成は、回復設定ファイルに含まれるPCBAの詳細な構成です。 プロジェクトルートディレクトリで実行します。
 
@@ -813,7 +813,7 @@ PCBAテストを容易にし、テストが完了した後に正常なシステ�
 
 コンパイル後の実行ファイルは以下のようになります。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-03.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 34](/docs/rockchip-linux-pcba/assets/en-p034-figure-03.webp)
 
 図3-5 PCBAテスト項目コードのコンパイル結果
 
@@ -842,7 +842,7 @@ asound.conf  init.d  inittab  profile.d
 
 3. ビルドルート/パッケージ/ロックチップ/pcba/Config.in と pcba.mk を以下のように変更する必要があります。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 35](/docs/rockchip-linux-pcba/assets/en-p035-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 35](/docs/rockchip-linux-pcba/assets/en-p035-figure-01.webp)
 
 図3-6 pcba config と Makefile の修正
 
@@ -852,7 +852,7 @@ asound.conf  init.d  inittab  profile.d
 
 5. 図3-7 で示すように、誤りの pcba のコマンド形式:
 
-![RockchipLinux PCBAテスト開発者ガイド — en 36](/docs/rockchip-linux-pcba/assets/en-p036-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 36](/docs/rockchip-linux-pcba/assets/en-p036-figure-01.webp)
 
 図 3-7 misc.img で PCBA テストのコマンド フォーマット
 
@@ -869,7 +869,7 @@ asound.conf  init.d  inittab  profile.d
 
 6. echo_pcbatest_server.c を修正。 試験パスをするときは、デバイスを再起動するように準備します。 以下に示すようにexit_pcba_test_modeインターフェイスは、回復モードの判断を加え、工場コマンドをリセットします(socでwipe_allコマンドを書きます)、再起動し、ユーザーパーティションをフォーマットし、通常のシステムを入力するための回復モードを入力します。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 36](/docs/rockchip-linux-pcba/assets/en-p036-figure-02.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 36](/docs/rockchip-linux-pcba/assets/en-p036-figure-02.webp)
 
 図3-9 echo_pcbatest_server.cの修正
 
@@ -1035,11 +1035,11 @@ exit 0
 
 図5-1に示すように、ツールが開くと、次のエラー「RKupdate dllの初期化」がプロンプトされます。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 41](/docs/rockchip-linux-pcba/assets/en-p041-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 41](/docs/rockchip-linux-pcba/assets/en-p041-figure-01.webp)
 
 図5-1 PCBAツールエラー解析を開く:このエラーは、ツールをインストールするときに間違ったファイルパス構成によって引き起こされます。 ソリューション: ツールのインストールディレクトリの下の図のように、config.iniを開き、現在のツールインストールディレクトリとして、LogPathとTestPathのパスを変更します。 例えば、このツールのインストールパスはD:\ROCKCHIP\PCBAToolディレクトリにあります。 ログパス= D:\ROCKCHIP\PCBAToo\Log\ Set TestPath=D:\ROCKCHIP\PCBAToo\test\
 
-![RockchipLinux PCBAテスト開発者ガイド — en 41](/docs/rockchip-linux-pcba/assets/en-p041-figure-02.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 41](/docs/rockchip-linux-pcba/assets/en-p041-figure-02.webp)
 
 図 5-2 pcba config.ini 構成ファイル
 
@@ -1047,7 +1047,7 @@ exit 0
 
 図5-3に示すように、ツールはツールを開くと「前方失敗」を促します。
 
-![RockchipLinux PCBAテスト開発者ガイド — en 42](/docs/rockchip-linux-pcba/assets/en-p042-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 42](/docs/rockchip-linux-pcba/assets/en-p042-figure-01.webp)
 
 図5-3 adbフォワードフェイル分析:この問題の理由は、ADBが複数のデバイスを認識し、ツールが適切にADBプログラムを起動し、サービスを開始するのに失敗する可能性がある。 ソリューション: PC のコマンドウィンドウを開き、CMD ウィンドウの adb ツールのインストールパスに cd を開きます。 複数のデバイスが接続されているか確認するために「adb デバイス」コマンドを実行します。 PCに接続されている複数のデバイスがある場合、この問題を解決するために他のデバイスをプラグ解除します。 または adb サービスを終了し、それを再オープンします。 CMDコマンドラインで次のコマンドを実行します。
 
@@ -1062,7 +1062,7 @@ adb start-server
 
 Window 10 の PCBA テスト ツールを実行すると、デバイスに正しく接続されていない ADB デバイスに遭遇する場合があります。 この問題の理由は、システムとの互換性があります。 ソリューションは、win7 互換モードを使用してテストプログラムを開くことを試みることです。 ツールアイコンの右クリック --&gt; プロパティ -&gt; 互換性タブ --&gt; 「互換性モードでこのプログラムを実行します。」
 
-![RockchipLinux PCBAテスト開発者ガイド — en 43](/docs/rockchip-linux-pcba/assets/en-p043-figure-01.png)
+![RockchipLinux PCBAテスト開発者ガイド — en 43](/docs/rockchip-linux-pcba/assets/en-p043-figure-01.webp)
 
 図5-4 デバイスは、Win 10システムの下で適切に接続できません
 

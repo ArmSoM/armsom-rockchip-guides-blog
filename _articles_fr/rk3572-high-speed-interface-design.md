@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-84.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-84.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -33,17 +33,17 @@ Pour les SSD RK3572, les lecteurs SATA et les périphériques rapides, commencez
 | Combo PHY1 | PCIe0_M1 / SATA0_M1 / USB3_DRD1 |
 | Combo PHY2 | PCIe1 / SATA1 |
 
-[![PCIe map contrôleur-à-PHY](/assets/rk3572-hardware-20261119/guide-en-2-84.png)](/assets/rk3572-hardware-20261119/guide-en-2-84.png)
+[![PCIe map contrôleur-à-PHY](/assets/rk3572-hardware-20261119/guide-en-2-84.webp)](/assets/rk3572-hardware-20261119/guide-en-2-84.webp)
 
 * Carte du contrôleur PCIe à PHY
 
 Le Guide matériel V1.1 décrit explicitement deux contrôleurs PCIe 2.1 x1, RC seulement sans mode EP, et deux contrôleurs SATA. La fiche technique V1.1 énumère deux interfaces PCIe/SATA/USB Combo et une interface PCIe/SATA Combo : trois chemins PHY multiplexés. Les comptages des contrôleurs et les dénombrements des PHY décrivent différentes ressources. Ne pas ajouter d'autres voies de mux et revendiquer trois ports PCIe ou SATA indépendants; les interfaces exposées dépendent toujours de la conception du panneau.
 
-[![Combinaison de référence de USB2 et PCIe0](/assets/rk3572-hardware-20261119/guide-en-2-66.png)](/assets/rk3572-hardware-20261119/guide-en-2-66.png)
+[![Combinaison de référence de USB2 et PCIe0](/assets/rk3572-hardware-20261119/guide-en-2-66.webp)](/assets/rk3572-hardware-20261119/guide-en-2-66.webp)
 
 *Combinaison de référence de USB2 et PCIe0*
 
-[![Combinaison de référence de USB2 et SATA0](/assets/rk3572-hardware-20261119/guide-en-2-67.png)](/assets/rk3572-hardware-20261119/guide-en-2-67.png)
+[![Combinaison de référence de USB2 et SATA0](/assets/rk3572-hardware-20261119/guide-en-2-67.webp)](/assets/rk3572-hardware-20261119/guide-en-2-67.webp)
 
 *Combinaison de référence de USB2 et SATA0*
 
@@ -51,11 +51,11 @@ Le Guide matériel V1.1 décrit explicitement deux contrôleurs PCIe 2.1 x1, RC 
 
 PCIE0/1_REFCLKP/N peut être en entrée ou en sortie, par défaut pour une sortie externe EP. Identifier la source d'horloge 100 MHz; ne pas configurer les deux extrémités comme sorties. TX utilise des condensateurs de série 100 nF, de préférence 0201; RX et REFCLK se connectent directement comme spécifié. L'inversion de polarité TXP/TXN est prise en charge par protocole, pas la permission d'échanger d'autres horloges, voies ou commandes.
 
-[![Horloge de référence comme sortie](/assets/rk3572-hardware-20261119/guide-en-2-87.png)](/assets/rk3572-hardware-20261119/guide-en-2-87.png)
+[![Horloge de référence comme sortie](/assets/rk3572-hardware-20261119/guide-en-2-87.webp)](/assets/rk3572-hardware-20261119/guide-en-2-87.webp)
 
 * Horloge de référence en sortie*
 
-[![Horloge de référence en entrée](/assets/rk3572-hardware-20261119/guide-en-2-88.png)](/assets/rk3572-hardware-20261119/guide-en-2-88.png)
+[![Horloge de référence en entrée](/assets/rk3572-hardware-20261119/guide-en-2-88.webp)](/assets/rk3572-hardware-20261119/guide-en-2-88.webp)
 
 * Horloge de référence en entrée*
 
@@ -68,7 +68,7 @@ PCIE0/1_REFCLKP/N peut être en entrée ou en sortie, par défaut pour une sorti
 
 ## 3. Câblage SATA, prise chaude et multiplicateurs de port {#3-sata-wiring-hot-plug-and-port-multipliers}
 
-[![Contrôleurs SATA et PHY Combo](/assets/rk3572-hardware-20261119/guide-en-2-82.png)](/assets/rk3572-hardware-20261119/guide-en-2-82.png)
+[![Contrôleurs SATA et PHY Combo](/assets/rk3572-hardware-20261119/guide-en-2-82.webp)](/assets/rk3572-hardware-20261119/guide-en-2-82.webp)
 
 *Contrôleurs SATA et Combo PHYs*
 

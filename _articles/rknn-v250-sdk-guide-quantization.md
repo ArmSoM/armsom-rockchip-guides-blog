@@ -77,7 +77,7 @@ Model quantization refers to converting the floating-point parameters or activat
 
 According to the form of the mapping function between floating-point values and fixed-point numbers, quantization can be divided into linear quantization and non-linear quantization. Common non-linear quantization methods include exponential quantization, codebook quantization, and piecewise linear quantization. RKNN-Toolkit2 supports linear quantization only. In linear quantization, the intervals between fixed-point numbers are uniform; for example, INT8 linear quantization divides the quantization range evenly into 256 values, which is why it is also called uniform quantization. According to whether the quantization zero point is 0, linear quantization can be divided into symmetric quantization and asymmetric quantization. Symmetric quantization is a simplified form of asymmetric quantization; asymmetric quantization usually handles non-uniform data distributions better, so asymmetric quantization is more commonly used in practice.
 
-![Figure 2-2 Linear Symmetric Quantization and Linear Asymmetric Quantization ](/assets/images/rknn-v250/sdk-guide/en/p041-figure-01.png)
+![Figure 2-2 Linear Symmetric Quantization and Linear Asymmetric Quantization ](/assets/images/rknn-v250/sdk-guide/en/p041-figure-01.webp)
 
 Figure 2-2 Linear Symmetric Quantization and Linear Asymmetric Quantization
 
@@ -119,7 +119,7 @@ where the truncation range is determined by the quantized data type; for example
 
 Quantization granularity defines which parameters in a model's floating-point tensor are quantized as a whole. RKNN-Toolkit2 supports three quantization granularities: Per-Layer / Per- Channel / Group. Per-Layer quantization quantizes all channels of a layer's weights or activations as a whole, with all channels sharing the same quantization parameters. Per-Channel quantization quantizes each output channel of a layer's weights independently, with each channel having its own quantization parameters. Group quantization applies only to linear-layer weights; on top of Per-Channel quantization, the elements of each output channel are split into groups, and each group is quantized independently.
 
-![Figure 2-3 Per-Layer, Per-Channel and Group quantization ](/assets/images/rknn-v250/sdk-guide/en/p042-figure-01.png)
+![Figure 2-3 Per-Layer, Per-Channel and Group quantization ](/assets/images/rknn-v250/sdk-guide/en/p042-figure-01.webp)
 
 Figure 2-3 Per-Layer, Per-Channel and Group quantization
 
@@ -296,7 +296,7 @@ When using the hybrid quantization feature, it involves four specific steps.
 
 1. Load the original model and generate the quantization configuration file, temporary model file and data file. The specific interface calling process is as follows:
 
-![Figure 2-4 Hybrid quantization step 1 ](/assets/images/rknn-v250/sdk-guide/en/p047-figure-01.png)
+![Figure 2-4 Hybrid quantization step 1 ](/assets/images/rknn-v250/sdk-guide/en/p047-figure-01.webp)
 
 Figure 2-4 Hybrid quantization step 1
 
@@ -332,7 +332,7 @@ The "quantize_parameters" section contains the quantization parameters for each 
 
 1. Generate the RKNN model. The specific interface calling process is as follows:
 
-![Figure 2-5 Hybrid quantization step 3 ](/assets/images/rknn-v250/sdk-guide/en/p049-figure-01.png)
+![Figure 2-5 Hybrid quantization step 3 ](/assets/images/rknn-v250/sdk-guide/en/p049-figure-01.webp)
 
 Figure 2-5 Hybrid quantization step 3
 
@@ -476,7 +476,7 @@ In a QAT model, when an operator cannot be quantized, floating-point computation
 
 1. Preceded and followed by quantizable operators:
 
-![Figure 2-6 QAT OP preceded and followed by quantizable operators ](/assets/images/rknn-v250/sdk-guide/en/p054-figure-01.png)
+![Figure 2-6 QAT OP preceded and followed by quantizable operators ](/assets/images/rknn-v250/sdk-guide/en/p054-figure-01.webp)
 
 Figure 2-6 QAT OP preceded and followed by quantizable operators
 
@@ -484,7 +484,7 @@ As shown on the left of the figure above, the gelu operator in the original mode
 
 1. Non-quantizable operators exist before or after:
 
-![Figure 2-7 QAT OP preceded and followed by non-quantizable operators ](/assets/images/rknn-v250/sdk-guide/en/p055-figure-01.png)
+![Figure 2-7 QAT OP preceded and followed by non-quantizable operators ](/assets/images/rknn-v250/sdk-guide/en/p055-figure-01.webp)
 
 Figure 2-7 QAT OP preceded and followed by non-quantizable operators
 

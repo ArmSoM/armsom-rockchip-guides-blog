@@ -31,7 +31,7 @@ Rockchip I2C transfers data between external devices using SDA and SCL. Each dev
 
 [Editorial notes](/docs/rockchip-i2c/EDITORIAL-NOTES.md) · [ArmSoM documentation](https://docs.armsom.org/) · [Rockchip Linux](https://github.com/rockchip-linux)
 
-![I2C SDA/SCL pull-up wiring — source EN PDF p.2](/docs/rockchip-i2c/assets/en-p02-bus.png)
+![I2C SDA/SCL pull-up wiring — source EN PDF p.2](/docs/rockchip-i2c/assets/en-p02-bus.webp)
 
 *I2C SDA/SCL pull-up wiring — source EN PDF p.2.*
 
@@ -49,7 +49,7 @@ The flow of I2C is roughly the same on both drivers about kernel 4.4 and kernel 
 
 <!-- Source EN PDF p.6, unit 3 -->
 
-![I2C transmit-only controller flow — source EN PDF p.6](/docs/rockchip-i2c/assets/en-p06-figure1.png)
+![I2C transmit-only controller flow — source EN PDF p.6](/docs/rockchip-i2c/assets/en-p06-figure1.webp)
 
 *I2C transmit-only controller flow — source EN PDF p.6.*
 
@@ -59,7 +59,7 @@ The flow of I2C is roughly the same on both drivers about kernel 4.4 and kernel 
 
 <!-- Source EN PDF p.7, unit 5 -->
 
-![I2C mixed-mode controller flow — source EN PDF p.7](/docs/rockchip-i2c/assets/en-p07-figure1.png)
+![I2C mixed-mode controller flow — source EN PDF p.7](/docs/rockchip-i2c/assets/en-p07-figure1.webp)
 
 *I2C mixed-mode controller flow — source EN PDF p.7.*
 
@@ -69,7 +69,7 @@ The flow of I2C is roughly the same on both drivers about kernel 4.4 and kernel 
 
 <!-- Source EN PDF p.8, unit 7 -->
 
-![I2C receive-only controller flow — source EN PDF p.8](/docs/rockchip-i2c/assets/en-p08-figure1.png)
+![I2C receive-only controller flow — source EN PDF p.8](/docs/rockchip-i2c/assets/en-p08-figure1.webp)
 
 *I2C receive-only controller flow — source EN PDF p.8.*
 
@@ -87,7 +87,7 @@ The mainly part of parameter configuration I2C is the configuration of I2C frequ
 
 <!-- Source EN PDF p.9, unit 11 -->
 
-![I2C frequency and rise/fall limits — source EN PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure1.png)
+![I2C frequency and rise/fall limits — source EN PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure1.webp)
 
 *I2C frequency and rise/fall limits — source EN PDF p.9.*
 
@@ -105,7 +105,7 @@ The rising edge Tr and the falling edge Tf need to be measured with an oscillosc
 
 <!-- Source EN PDF p.9, unit 13 -->
 
-![I2C rise/fall oscilloscope measurement — source EN PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure2.png)
+![I2C rise/fall oscilloscope measurement — source EN PDF p.9](/docs/rockchip-i2c/assets/en-p09-figure2.webp)
 
 *I2C rise/fall oscilloscope measurement — source EN PDF p.9.*
 

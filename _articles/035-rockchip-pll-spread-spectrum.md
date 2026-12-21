@@ -24,14 +24,14 @@ Source: *Rockchip PLL Frequency Spreading Function Detailed Explanation*, V1.8.0
 
 Clock edges are often the highest-frequency signals in a system and a common source of EMI. Spread-spectrum clock generation (SSCG/SSG) modulates clock frequency to distribute energy that would otherwise concentrate in a narrow frequency band; this lowers fundamental and odd-harmonic peaks. It is a system-level technique because synchronous data, address and control signals are modulated with the clock source.
 
-![Source diagram: SSG principle](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p5-X42.png)
+![Source diagram: SSG principle](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p5-X42.webp)
 
 ### 1.1 Parameters
 
 - **Modulation rate**: how rapidly output frequency moves across the configured range. It should be far below source clock frequency to avoid setup/hold problems, yet above the audible 20 Hz–20 kHz region. The source states a typical 30–120 kHz range.
 - **Modulation depth**: frequency deviation from source frequency, expressed as a percentage. Greater depth generally lowers EMI peaks but must remain inside what the system can tolerate.
 
-![Source diagram: EMI peaks at different modulation depths](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p6-X48.png)
+![Source diagram: EMI peaks at different modulation depths](/docs/rockchip-pll-ssmod-clock/assets/Rockchip_Developer_Guide_Pll_Ssmod_Clock_EN-p6-X48.webp)
 
 ## 2. PLL parameter configuration
 

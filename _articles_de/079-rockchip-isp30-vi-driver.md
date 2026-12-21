@@ -123,7 +123,7 @@ Linux-Kernel 4.19
 
 Auf RV1126/RV1109 und RK356X sind VICAP und ISP unabhängige Bildverarbeitungs-IP-Blöcke. Sollen von VICAP erfasste Bilder im ISP verarbeitet werden, muss der Treiber ein V4L2-Subdevice für die entsprechende VICAP-Schnittstelle erzeugen und mit dem zugehörigen ISP-Knoten verknüpfen. Es stellt dem ISP-Treiber die benötigten Parameter bereit. Siehe die Abschnitte zu RKISP- und RKVICAP-Treibern. Das folgende Blockdiagramm zeigt die Verknüpfung der einzelnen VICAP-Schnittstellen mit dem ISP:
 
-![Verbindungstopologie von ISP und VICAP — englische Originalabbildung, PDF-Seite 10](/docs/rockchip-isp30-vi-driver/assets/en-p10-X243.jpg)
+![Verbindungstopologie von ISP und VICAP — englische Originalabbildung, PDF-Seite 10](/docs/rockchip-isp30-vi-driver/assets/en-p10-X243.webp)
 
 *Verbindungstopologie von ISP und VICAP — englische Originalabbildung, PDF-Seite 10*
 
@@ -175,11 +175,11 @@ Das folgende Blockdiagramm beschreibt die Topologie des RKISP-Treibers:
 
 RKISP2 unterstützt MIPI-Sensoren mit HDR-Ausgabe aus 3 oder 2 Bildern. Die Hardware erfasst die Daten über 3 beziehungsweise 2 dmatx in DDR und liest sie anschließend über 3 beziehungsweise 2 dmarx in den ISP. Dort werden die Bilder zusammengeführt. Treiberpipeline:
 
-![HDR-Pfad für drei Bilder — englische Originalabbildung, PDF-Seite 13](/docs/rockchip-isp30-vi-driver/assets/en-p13-X256.png)
+![HDR-Pfad für drei Bilder — englische Originalabbildung, PDF-Seite 13](/docs/rockchip-isp30-vi-driver/assets/en-p13-X256.webp)
 
 *HDR-Pfad für drei Bilder — englische Originalabbildung, PDF-Seite 13*
 
-![HDR-Pfad für zwei Bilder — englische Originalabbildung, PDF-Seite 13](/docs/rockchip-isp30-vi-driver/assets/en-p13-X257.png)
+![HDR-Pfad für zwei Bilder — englische Originalabbildung, PDF-Seite 13](/docs/rockchip-isp30-vi-driver/assets/en-p13-X257.webp)
 
 *HDR-Pfad für zwei Bilder — englische Originalabbildung, PDF-Seite 13*
 
@@ -213,7 +213,7 @@ Zur DTS-Verknüpfung der jeweiligen Schnittstelle siehe CIS-Geräteregistrierung
 
 Die folgende Abbildung beschreibt die Topologie des durch RKVICAP gesteuerten Geräts:
 
-![Topologie der VICAP-Schnittstellen — englische Originalabbildung, PDF-Seite 15](/docs/rockchip-isp30-vi-driver/assets/en-p15-X267.jpg)
+![Topologie der VICAP-Schnittstellen — englische Originalabbildung, PDF-Seite 15](/docs/rockchip-isp30-vi-driver/assets/en-p15-X267.webp)
 
 *Topologie der VICAP-Schnittstellen — englische Originalabbildung, PDF-Seite 15*
 
@@ -221,7 +221,7 @@ Die folgende Abbildung beschreibt die Topologie des durch RKVICAP gesteuerten Ge
 
 ## 7. Hardwareblöcke
 
-![VI-Hardwareblöcke des RK3588 — englische Originalabbildung, PDF-Seite 16](/docs/rockchip-isp30-vi-driver/assets/en-p16-X270.png)
+![VI-Hardwareblöcke des RK3588 — englische Originalabbildung, PDF-Seite 16](/docs/rockchip-isp30-vi-driver/assets/en-p16-X270.webp)
 
 *VI-Hardwareblöcke des RK3588 — englische Originalabbildung, PDF-Seite 16*
 
@@ -235,7 +235,7 @@ Drei- oder Vierfach-Multiplex: maximal 2560x1536; im DTS werden entsprechend dre
 
 Die Hardware erfasst bis zu 7 Sensoren: 6MIPI + 1DVP. Die Softwarepfade für mehrere Sensoren sind nachfolgend dargestellt:
 
-![Mehrsensor-Pfade des RK3588 — englische Originalabbildung, PDF-Seite 16](/docs/rockchip-isp30-vi-driver/assets/en-p16-X271.png)
+![Mehrsensor-Pfade des RK3588 — englische Originalabbildung, PDF-Seite 16](/docs/rockchip-isp30-vi-driver/assets/en-p16-X271.webp)
 
 *Mehrsensor-Pfade des RK3588 — englische Originalabbildung, PDF-Seite 16*
 
@@ -247,7 +247,7 @@ Erläuterung des Blockdiagramms:
 
 VICAP erfasst die 8K-Sensordaten und übergibt linke und rechte Bildhälfte an zwei ISPs. Nach deren Verarbeitung werden die Daten in DDR ausgegeben. Ablauf:
 
-![8K-Zusammenführung mit zwei ISP — englische Originalabbildung, PDF-Seite 18](/docs/rockchip-isp30-vi-driver/assets/en-p18-X281.png)
+![8K-Zusammenführung mit zwei ISP — englische Originalabbildung, PDF-Seite 18](/docs/rockchip-isp30-vi-driver/assets/en-p18-X281.webp)
 
 *8K-Zusammenführung mit zwei ISP — englische Originalabbildung, PDF-Seite 18*
 
@@ -7236,7 +7236,7 @@ remove-Funktion
 
 1.2) PWM-Konfiguration abrufen. Die Motorsteuerung verlangt 90 Grad Phasenverschiebung zwischen A und B. Dies lässt sich durch mittenausgerichtete PWM der B-Phase erreichen. Setzen Sie center-aligned am DTS-PWM-Knoten; siehe MP6507-Geräteregistrierung (DTS).
 
-![Erregungsfolge und Wicklungsanschlüsse des Motors — englische Originalabbildung, PDF-Seite 163](/docs/rockchip-isp30-vi-driver/assets/en-p163-X756.png)
+![Erregungsfolge und Wicklungsanschlüsse des Motors — englische Originalabbildung, PDF-Seite 163](/docs/rockchip-isp30-vi-driver/assets/en-p163-X756.webp)
 
 *Erregungsfolge und Wicklungsanschlüsse des Motors — englische Originalabbildung, PDF-Seite 163*
 
@@ -7317,7 +7317,7 @@ Dieser Callback implementiert vor allem folgende private RK-Steuerbefehle:
 
 3.1 Trapezkurve: Wie abgebildet kann mit gleichen Intervallen und Geschwindigkeitsänderungen beschleunigt und verzögert werden.
 
-![Trapezförmige Motorbeschleunigung — englische Originalabbildung, PDF-Seite 165](/docs/rockchip-isp30-vi-driver/assets/en-p165-X763.png)
+![Trapezförmige Motorbeschleunigung — englische Originalabbildung, PDF-Seite 165](/docs/rockchip-isp30-vi-driver/assets/en-p165-X763.webp)
 
 *Trapezförmige Motorbeschleunigung — englische Originalabbildung, PDF-Seite 165*
 
@@ -7327,7 +7327,7 @@ Dabei gilt:
 
 Vmin bezeichnet die Startgeschwindigkeit des Motors, Vmax seine Zielgeschwindigkeit. fac ist der Kurvenkoeffizient, normalerweise im Bereich 4~6; je größer der Wert, desto steiler die Kurve in der Mitte. i ist die Nummer des Geschwindigkeitssegments; bei einer Beschleunigung in 32 Segmenten liegt der Wert bei 0~31. Num ist die halbe Anzahl der Geschwindigkeitssegmente; bei 32 Segmenten beträgt num 16.
 
-![S-förmige Motorbeschleunigung — englische Originalabbildung, PDF-Seite 165](/docs/rockchip-isp30-vi-driver/assets/en-p165-X764.png)
+![S-förmige Motorbeschleunigung — englische Originalabbildung, PDF-Seite 165](/docs/rockchip-isp30-vi-driver/assets/en-p165-X764.webp)
 
 *S-förmige Motorbeschleunigung — englische Originalabbildung, PDF-Seite 165*
 
@@ -9093,7 +9093,7 @@ Hinweise:
 
 Im nicht kompakten Format werden raw10- und raw12-Sensordaten in 16 Bit gespeichert und an den höherwertigen Bits ausgerichtet. Die folgende Abbildung zeigt die RAW12-Anordnung am Beispiel eines 4-Byte-Speicherabschnitts:
 
-![Nicht kompaktes RAW-Speicherlayout — englische Originalabbildung, PDF-Seite 207](/docs/rockchip-isp30-vi-driver/assets/en-p207-X900.png)
+![Nicht kompaktes RAW-Speicherlayout — englische Originalabbildung, PDF-Seite 207](/docs/rockchip-isp30-vi-driver/assets/en-p207-X900.webp)
 
 *Nicht kompaktes RAW-Speicherlayout — englische Originalabbildung, PDF-Seite 207*
 
@@ -9101,7 +9101,7 @@ Im nicht kompakten Format werden raw10- und raw12-Sensordaten in 16 Bit gespeich
 
 Die folgende Abbildung zeigt die RAW12-Anordnung am Beispiel eines 4-Byte-Speicherabschnitts:
 
-![Kompaktes RAW-Speicherlayout — englische Originalabbildung, PDF-Seite 207](/docs/rockchip-isp30-vi-driver/assets/en-p207-X901.png)
+![Kompaktes RAW-Speicherlayout — englische Originalabbildung, PDF-Seite 207](/docs/rockchip-isp30-vi-driver/assets/en-p207-X901.webp)
 
 *Kompaktes RAW-Speicherlayout — englische Originalabbildung, PDF-Seite 207*
 
@@ -9550,7 +9550,7 @@ Die Ausgabe des AE-Protokolls wird wie folgt aktiviert:
 
 Das AE-Protokoll enthält unter anderem MeanLuma (Helligkeitsstatistik), TmoMeanLuma (Helligkeitsstatistik nach TMO) und Belichtungsparameter. Anhand dieser Angaben lässt sich die Flimmerursache vorläufig untersuchen.
 
-![Beispiel eines AE-Belichtungsprotokolls — englische Originalabbildung, PDF-Seite 217](/docs/rockchip-isp30-vi-driver/assets/en-p217-X940.png)
+![Beispiel eines AE-Belichtungsprotokolls — englische Originalabbildung, PDF-Seite 217](/docs/rockchip-isp30-vi-driver/assets/en-p217-X940.webp)
 
 *Beispiel eines AE-Belichtungsprotokolls — englische Originalabbildung, PDF-Seite 217*
 
@@ -9571,7 +9571,7 @@ Analyse des Flimmerns:
 
 1\. Durch die TMO-Zusammenführung verursachtes Flimmern zeigt die folgende Abbildung. Nach Filterung des Protokolls ist erkennbar, dass die Statistikwerte des kurzen und mittleren Bildes stabil bleiben; im Zwei-Bild-Modus entspricht der Statistikwert des mittleren Bildes dem des langen Bildes. Der Statistikwert nach TMO springt hingegen. Dies weist darauf hin, dass die betreffenden TMO-Parameter für bestimmte Szenarien ungeeignet sind. Die Parameter anhand des Tuning-Leitfadens anpassen. Bleibt das Problem bestehen, Unterstützung durch einen RK-IQ-Ingenieur anfordern.
 
-![Protokollbeispiel für einen TMO-Helligkeitssprung — englische Originalabbildung, PDF-Seite 217](/docs/rockchip-isp30-vi-driver/assets/en-p217-X941.png)
+![Protokollbeispiel für einen TMO-Helligkeitssprung — englische Originalabbildung, PDF-Seite 217](/docs/rockchip-isp30-vi-driver/assets/en-p217-X941.webp)
 
 *Protokollbeispiel für einen TMO-Helligkeitssprung — englische Originalabbildung, PDF-Seite 217*
 
@@ -9776,7 +9776,7 @@ CISHdrTimeRegSumFac=1.00 6.00
 
 Das Sony-DOL-Dokument enthält folgende Angaben:
 
-![DOL-Einstellungen für zwei Bilder und Belichtungsformeln — englische Originalabbildung, PDF-Seite 222](/docs/rockchip-isp30-vi-driver/assets/en-p222-X957.png)
+![DOL-Einstellungen für zwei Bilder und Belichtungsformeln — englische Originalabbildung, PDF-Seite 222](/docs/rockchip-isp30-vi-driver/assets/en-p222-X957.webp)
 
 *DOL-Einstellungen für zwei Bilder und Belichtungsformeln — englische Originalabbildung, PDF-Seite 222*
 

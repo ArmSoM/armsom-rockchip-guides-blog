@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Le mode périphérique USB nécessite une combinaison du port de carte, du câble de données, du rôle de contrôleur et des fonctionnalités du périphérique configurés. Les différentes utilisations de l'interface de ZERO 3 doivent être vérifiées selon le schéma spécifique de la carte.
@@ -33,7 +33,7 @@ Si la cible est un réseau USB, vérifiez les interfaces réseau et les adresses
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Interface matérielle de la série Radxa ZERO 3](https://docs.radxa.com/en/zero/zero3/hardware-design/hardware-interface)

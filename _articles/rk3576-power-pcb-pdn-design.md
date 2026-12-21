@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p195.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p195.webp"
 ---
 
 
@@ -48,11 +48,11 @@ CPU_BIG reference impedance targets are 0.025/0.035/0.11Ω by frequency band bel
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 power PCB and PDN: RK806S-5, feedback and high-current loops · 3-48](/assets/rk3576-hardware-series-2/rk3576-en-p195.png)](/assets/rk3576-hardware-series-2/rk3576-en-p195.png)
+[![RK3576 power PCB and PDN: RK806S-5, feedback and high-current loops · 3-48](/assets/rk3576-hardware-series-2/rk3576-en-p195.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p195.webp)
 
 English original · PDF 195 · 3-48
 
-[![RK3576 power PCB and PDN: RK806S-5, feedback and high-current loops · 3-59](/assets/localized/figures/en/c79a9b07f345124b063d.png)](/assets/localized/figures/en/c79a9b07f345124b063d.png)
+[![RK3576 power PCB and PDN: RK806S-5, feedback and high-current loops · 3-59](/assets/localized/figures/en/c79a9b07f345124b063d.webp)](/assets/localized/figures/en/c79a9b07f345124b063d.webp)
 
 English original · PDF 202 · 3-59
 

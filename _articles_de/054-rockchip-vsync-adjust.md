@@ -27,7 +27,7 @@ Quelle: Rockchip_RK3588_Developer_Guide_Vsync_Adjust_CN.pdf, V1.2.0, 11 Seiten. 
 
 Ein Bild wird normalerweise mit dem nachfolgend dargestellten Abtasttiming an den Bildschirm gesendet:
 
-![Abtasttiming und aktiver Anzeigebereich](/docs/rockchip-vsync-adjust/assets/cn-p4-1.png)
+![Abtasttiming und aktiver Anzeigebereich](/docs/rockchip-vsync-adjust/assets/cn-p4-1.webp)
 
 *Abtasttiming und aktiver Anzeigebereich*
 
@@ -63,7 +63,7 @@ Die folgende Erläuterung zur Anpassung der Vsync-Periode behandelt ausschließl
 
 Die Anzeigepfade des RK3588 sind nachfolgend dargestellt:
 
-![RK3588-Anzeigepfade und optionale DSC-Kompression](/docs/rockchip-vsync-adjust/assets/cn-p5-1.png)
+![RK3588-Anzeigepfade und optionale DSC-Kompression](/docs/rockchip-vsync-adjust/assets/cn-p5-1.webp)
 
 *RK3588-Anzeigepfade und optionale DSC-Kompression*
 
@@ -79,7 +79,7 @@ Für die Änderung der Vsync-Periode über die dclk-Frequenz gelten folgende Ein
 
 2\. VP0 kann zwischen dclk0 und dclk1 umschalten; VP2 zwischen dclk2 und dclk1.
 
-![Umschalten der dclk-Quelle für VP0/VP2](/docs/rockchip-vsync-adjust/assets/cn-p5-2.png)
+![Umschalten der dclk-Quelle für VP0/VP2](/docs/rockchip-vsync-adjust/assets/cn-p5-2.webp)
 
 *Umschalten der dclk-Quelle für VP0/VP2*
 
@@ -150,7 +150,7 @@ DSI kann seine Vsync-Periode durch Anpassung von VFP ändern.
 
 Um einen größeren VFP-Wert zu erreichen, können nur die VFP-Register von VOP und DSC (bei Verwendung der DSC-Kompression) geändert werden. Bleibt DSI VFP jedoch unverändert, beeinflusst dies die Paketübertragung während VFP, wie nachfolgend dargestellt:
 
-![Signalverlauf aus der Quelle: fehlende Synchronisationspakete bei unverändertem DSI VFP](/docs/rockchip-vsync-adjust/assets/cn-p7-1.png)
+![Signalverlauf aus der Quelle: fehlende Synchronisationspakete bei unverändertem DSI VFP](/docs/rockchip-vsync-adjust/assets/cn-p7-1.webp)
 
 *Signalverlauf aus der Quelle: fehlende Synchronisationspakete bei unverändertem DSI VFP*
 
@@ -166,13 +166,13 @@ DSC-Timingregister werden sofort wirksam, anders als der an Bildgrenzen gebunden
 
 Der folgende fehlerhafte MIPI-DPHY-Signalverlauf zeigt einen DSC-Fehler, bei dem keine Daten übertragen werden:
 
-![Keine MIPI-DPHY-Datenübertragung nach einem DSC-Fehler](/docs/rockchip-vsync-adjust/assets/cn-p8-1.png)
+![Keine MIPI-DPHY-Datenübertragung nach einem DSC-Fehler](/docs/rockchip-vsync-adjust/assets/cn-p8-1.webp)
 
 *Keine MIPI-DPHY-Datenübertragung nach einem DSC-Fehler*
 
 Im Modus Manual unterstützt RK3588 DSI derzeit keine Vsync-Änderung über HFP. Der lokale Test der Quelle im DSC-Modus verursachte den nachfolgend gezeigten Darstellungsfehler; dies ist kein ArmSoM-Test.
 
-![Originalfoto eines Darstellungsfehlers nach HFP-Anpassung im DSC-Modus](/docs/rockchip-vsync-adjust/assets/cn-p8-2.png)
+![Originalfoto eines Darstellungsfehlers nach HFP-Anpassung im DSC-Modus](/docs/rockchip-vsync-adjust/assets/cn-p8-2.webp)
 
 *Originalfoto eines Darstellungsfehlers nach HFP-Anpassung im DSC-Modus*
 
@@ -186,7 +186,7 @@ Der Modus Auto-Calculation unterstützt die Anpassung der Vsync-Periode über di
 
 Die beiden 120/60fps-Timingsätze A/B im roten Rechteck unten veranschaulichen die Bildratenumschaltung:
 
-![Zwei 120/60fps-Timingsätze; rotes Rechteck: 10 bit 3.75x A/B](/assets/localized/figures/en/e0cbcf9e1830503be9a4.png)
+![Zwei 120/60fps-Timingsätze; rotes Rechteck: 10 bit 3.75x A/B](/assets/localized/figures/en/e0cbcf9e1830503be9a4.webp)
 
 *Zwei 120/60fps-Timingsätze; rotes Rechteck: 10 bit 3.75x A/B*
 
@@ -209,19 +209,19 @@ Die beiden 120/60fps-Timingsätze A/B im roten Rechteck unten veranschaulichen d
 
 In der folgenden Abbildung stellt das rote Signal die im Panel-IC dekodierten HSYNC-Informationen dar. Eine dclk-basierte Bildratenänderung wird an einer Bildgrenze wirksam. Beim Übergang erwartet das Panel nach dem Zählen von 26 VFP-Zeilen des vorherigen Bildes VSYNC, gefolgt von 140+2 Zeilen VBP+VSA vor DATA. Der Panel-IC verwendet die durchschnittliche Breite der ersten 4 Zeilen nach VSYNC und den Übergangszeitpunkt, um die Bildratenumschaltung zu bestimmen.
 
-![Originalsignalverlauf 60→120fps. Grüne Beschriftungen kennzeichnen internes HSYNC, einen Pegelwechsel je hsync, 26 Zeilen des vorherigen Bildes, 142 Zeilen vor DATA und die mittlere Zeilenbreite über vier Zeilen.](/docs/rockchip-vsync-adjust/assets/cn-p9-2.png)
+![Originalsignalverlauf 60→120fps. Grüne Beschriftungen kennzeichnen internes HSYNC, einen Pegelwechsel je hsync, 26 Zeilen des vorherigen Bildes, 142 Zeilen vor DATA und die mittlere Zeilenbreite über vier Zeilen.](/docs/rockchip-vsync-adjust/assets/cn-p9-2.webp)
 
 *Originalsignalverlauf 60→120fps. Grüne Beschriftungen kennzeichnen internes HSYNC, einen Pegelwechsel je hsync, 26 Zeilen des vorherigen Bildes, 142 Zeilen vor DATA und die mittlere Zeilenbreite über vier Zeilen.*
 
 #### 5.3.2 Von 120fps auf 60fps
 
-![120→60fps: tatsächliche Umschaltung der externen Frequenz und vom internen IC erkannte Umschaltung](/docs/rockchip-vsync-adjust/assets/cn-p10-1.png)
+![120→60fps: tatsächliche Umschaltung der externen Frequenz und vom internen IC erkannte Umschaltung](/docs/rockchip-vsync-adjust/assets/cn-p10-1.webp)
 
 *120→60fps: tatsächliche Umschaltung der externen Frequenz und vom internen IC erkannte Umschaltung*
 
 #### 5.3.3 Von 60fps auf 120fps
 
-![60→120fps: tatsächliche Umschaltung der externen Frequenz und vom internen IC erkannte Umschaltung](/docs/rockchip-vsync-adjust/assets/cn-p10-2.png)
+![60→120fps: tatsächliche Umschaltung der externen Frequenz und vom internen IC erkannte Umschaltung](/docs/rockchip-vsync-adjust/assets/cn-p10-2.webp)
 
 *60→120fps: tatsächliche Umschaltung der externen Frequenz und vom internen IC erkannte Umschaltung*
 
@@ -235,7 +235,7 @@ MSA-Pakete enthalten Timinginformationen, anhand derer der Empfänger (Sink) das
 
 der Sender diese Funktion benötigt, verweist der Quelltext auf MSA_TIMING_PAR_IGNORE_EN in DOWNSPREAD_CTRL (DPCD-Adresse 00107h, bit7); der Empfänger ignoriert die nachfolgend gezeigten MSA-Parameter. Der Originalsatz lässt den genauen Schreibvorgang beziehungsweise Wert aus; dieser wird hier nicht durch Vermutungen ergänzt.
 
-![Originaltabelle der MSA-Timingparameter, die ignoriert werden können](/docs/rockchip-vsync-adjust/assets/cn-p11-1.png)
+![Originaltabelle der MSA-Timingparameter, die ignoriert werden können](/docs/rockchip-vsync-adjust/assets/cn-p11-1.webp)
 
 *Originaltabelle der MSA-Timingparameter, die ignoriert werden können*
 
@@ -247,7 +247,7 @@ der Sender diese Funktion benötigt, verweist der Quelltext auf MSA_TIMING_PAR_I
 
 EDID definiert den Display Range Limit Descriptor zur Beschreibung der VRR-Unterstützung, wie nachfolgend dargestellt:
 
-![Originalauszug des Display-Range-Limits-Deskriptors; spätere Bytes sind am unteren Rand des Quellbildes nicht vollständig sichtbar](/docs/rockchip-vsync-adjust/assets/cn-p11-2.png)
+![Originalauszug des Display-Range-Limits-Deskriptors; spätere Bytes sind am unteren Rand des Quellbildes nicht vollständig sichtbar](/docs/rockchip-vsync-adjust/assets/cn-p11-2.webp)
 
 *Originalauszug des Display-Range-Limits-Deskriptors; spätere Bytes sind am unteren Rand des Quellbildes nicht vollständig sichtbar*
 

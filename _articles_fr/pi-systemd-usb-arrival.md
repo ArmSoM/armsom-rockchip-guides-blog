@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Laissez une chronologie de démarrage sur chacun des Raspberry Pi et Sige5 pour voir si le système a créé le périphérique correspondant lorsque le service de collecte ouvre le port série ou la caméra.
@@ -42,7 +42,7 @@ Remplacez your-collector.service par le nom réel du service.
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Dépendance de l'unité systemd et séquence de démarrage](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)

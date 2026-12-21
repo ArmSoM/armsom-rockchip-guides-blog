@@ -15,7 +15,7 @@ tags:
 - RK3506G
 - ハードウェア設計
 - ArmSoM
-image: /assets/hardware-reference-20261110/rk3506g-evb-p12.png
+image: /assets/hardware-reference-20261110/rk3506g-evb-p12.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -31,7 +31,7 @@ translation_method: machine-assisted; editorial review pending
 
 
 
-[![RK3506G EVB1システム図](/assets/hardware-reference-20261110/rk3506g-evb-p12.png)](/assets/hardware-reference-20261110/rk3506g-evb-p12.png)
+[![RK3506G EVB1システム図](/assets/hardware-reference-20261110/rk3506g-evb-p12.webp)](/assets/hardware-reference-20261110/rk3506g-evb-p12.webp)
 
 ※RK3506G EVB1システム図 — 中国語のオリジナル図形、対応する英語図はこのバッチに見つかりませんでした。 `Rockchip_RK3506G_EVB1_User_Guide_V1.0_20240719_CN.pdf`、PDF p。 日 時
 
@@ -50,7 +50,7 @@ translation_method: machine-assisted; editorial review pending
 
 
 
-[![RK3506G EVB1インターフェイスレイアウト](/assets/localized/figures/en/403248eb99b7bf940fbb.png)](/assets/localized/figures/en/403248eb99b7bf940fbb.png)
+[![RK3506G EVB1インターフェイスレイアウト](/assets/localized/figures/en/403248eb99b7bf940fbb.webp)](/assets/localized/figures/en/403248eb99b7bf940fbb.webp)
 
 *RK3506G EVB1インターフェイスレイアウト — 元の中国図; 対応する英語図は、このバッチで発見されていません。 `Rockchip_RK3506G_EVB1_User_Guide_V1.0_20240719_CN.pdf`、PDF p。 日 時
 

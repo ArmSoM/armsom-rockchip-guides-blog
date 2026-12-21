@@ -10,8 +10,8 @@ author: "ArmSoM"
 category: "storage"
 products: []
 tags: ["RK3576", "UFS", "YMTC", "AVL"]
-image: "/assets/guides-20261208/ymtc-ufs-rails.png"
-social_image: "/assets/guides-20261208/ymtc-ufs-rails.png"
+image: "/assets/guides-20261208/ymtc-ufs-rails.webp"
+social_image: "/assets/guides-20261208/ymtc-ufs-rails.webp"
 social_image_alt: "YMTC 製 UFS 2 品種の VCC、VCCQ、VCCQ2 の比較"
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: "YMTC 製 UFS 2 品種の VCC、VCCQ、VCCQ2 の比較"
 
 ダッシュは元の表に電圧の記載がない欄です。各ボール端子の機能と電源の接続方法は、完全な型番に対応するデータシートで確認します。T/A は Rockchip によるプラットフォーム評価です。手元の基板の配線や電源が合うかは別に確認する必要があります。 [UFS 一覧と評価記号](/ja/articles/030-rockchip-ufs-avl/)
 
-![YMTC 製 UFS 2 品種の VCC、VCCQ、VCCQ2 の比較](/assets/guides-20261208/ymtc-ufs-rails.png)
+![YMTC 製 UFS 2 品種の VCC、VCCQ、VCCQ2 の比較](/assets/guides-20261208/ymtc-ufs-rails.webp)
 
 ## 発注型番から回路図まで照合する
 

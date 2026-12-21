@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png
+image: /assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp
 social_image_alt: 'Conversion du modèle Python : Geler le modèle et la configuration → Vérifiez chaque valeur de retour → Exporter des artefacts assortis → Stocker les journaux et les hashes'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ Un script de conversion est à la fois un outil de développement et un enregist
 
 > Il s'agit d'un guide original d'interprétation et de mise en oeuvre technique basé sur la documentation officielle. Ce workflow n'a pas été vérifié sur le matériel ArmSoM. Correspond à la puce cible, SDK, Runtime, pilote et firmware avant le déploiement.
 
-[![Conversion du modèle Python : Geler le modèle et la configuration → Vérifiez chaque valeur de retour → Exporter des artefacts assortis → Stocker les journaux et les hashes](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png)](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.svg)
+[![Conversion du modèle Python : Geler le modèle et la configuration → Vérifiez chaque valeur de retour → Exporter des artefacts assortis → Stocker les journaux et les hashes](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp)](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.svg)
 
 *Exemple de flux de travail original ArmSoM; il ne représente pas les résultats des tests matériels. Ouvrez l'image pour sa version vectorisée.*
 

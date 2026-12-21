@@ -14,8 +14,8 @@ tags:
 - VQE
 - AGC
 - Audio
-image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png
+image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.webp
 social_image_alt: Fixed intervals separate close speech, noise during pauses and soft speech.
 ---
 
@@ -36,7 +36,7 @@ for f in raw.wav agc-a.wav agc-b.wav; do
 done
 ```
 
-![Fixed intervals separate close speech, noise during pauses and soft speech.](/assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png)
+![Fixed intervals separate close speech, noise during pauses and soft speech.](/assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.webp)
 
 *Fixed intervals separate close speech, noise during pauses and soft speech.*
 

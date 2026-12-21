@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "ai"
 products: []
 tags: ["RK3668", "Rockchip", "ArmSoM", "NPU", "LPDDR6", "PDF"]
-image: "/assets/rk3668-rel02/en/page-8.png"
+image: "/assets/rk3668-rel02/en/page-8.webp"
 ---
 
 RK3668 verbindet allgemeine Rechenleistung, lokale KI, Video, Display und schnelle Erweiterung in einer geplanten Plattform. Die Unterlagen RK3668 Application zeigen Rockchips Richtung für einen neuen Flaggschiff-SoC und liefern Grundlagen für künftige ArmSoM-Hardware.
 
 Grundlage ist das bereitgestellte **REL02-PDF mit dem Dateinamensdatum 2026-10-09 und 9 Seiten**. Die Titelfolie und technischen Seiten sind als vergrößerbare Bilder enthalten; das unveränderte PDF steht unten zum Download. Die Abbildungen behalten das ursprüngliche Layout bei; die Texte wurden ins Englische übersetzt. Diagrammdaten, Modellnamen und Quellenkennzeichnungen bleiben erhalten. Dies ist eine redaktionelle Übersetzung, keine offizielle englische Rockchip-Ausgabe. Das Original-PDF bleibt zum Vergleich verfügbar. **Diagrammwerte stammen aus der Vorlage, nicht aus ArmSoM-Messungen. Erwartete Taktraten, Mustertermine und Schnittstellenplanung sind keine endgültigen Serienspezifikationen.**
 
-[![Englische Abbildung · Original-PDF, Seite 1: Titelfolie: RK3668 Application](/assets/rk3668-rel02/en/page-1.png)](/assets/rk3668-rel02/en/page-1.png)
+[![Englische Abbildung · Original-PDF, Seite 1: Titelfolie: RK3668 Application](/assets/rk3668-rel02/en/page-1.webp)](/assets/rk3668-rel02/en/page-1.webp)
 
 *Englische Abbildung · Original-PDF, Seite 1: Titelfolie: RK3668 Application.*
 
@@ -28,7 +28,7 @@ Seite 2 zeigt RK3668 als 6nm-Plattform mit 6× Cortex-A725 + 2× Cortex-A520, Ma
 
 Seite 3 nennt **Q1 2027** für Engineering Samples (ES). Das ist ein Planungsmeilenstein, kein Termin für Serienfertigung oder ArmSoM-Produkte. Das Gehäuse bleibt TBD, der Pitch ist mit 0.65 angegeben; endgültige Abmessungen fehlen. Historische Kurzangaben der Roadmap sollten bei der Auswahl anhand der jeweiligen Modelldokumentation geprüft werden.
 
-[![Englische Abbildung · Original-PDF, Seite 2: Roadmap der Flaggschiff-SoCs](/assets/rk3668-rel02/en/page-2.png)](/assets/rk3668-rel02/en/page-2.png)
+[![Englische Abbildung · Original-PDF, Seite 2: Roadmap der Flaggschiff-SoCs](/assets/rk3668-rel02/en/page-2.webp)](/assets/rk3668-rel02/en/page-2.webp)
 
 *Englische Abbildung · Original-PDF, Seite 2: Roadmap der Flaggschiff-SoCs.*
 
@@ -50,12 +50,12 @@ Die GPU heißt Mali G2 Pro MC4, mit **voraussichtlich maximal 1.1GHz**. Hardware
 
 Die CPU-Grafik verwendet **kDMIPS**, nicht DMIPS ohne Tausenderfaktor. Laut Vorlage wird der Mehrkernwert linear addiert; GB6 ist ein Einzelkerntest. MH30 nutzt OpenGL ES 3.0 und 1080P offscreen. Vollständige Testbedingungen fehlen, daher sind die Zahlen keine Produktgarantie.
 
-[![Englische Abbildung · Original-PDF, Seite 4: CPU-Architektur und Leistungsvergleiche](/assets/rk3668-rel02/en/page-4.png)](/assets/rk3668-rel02/en/page-4.png)
+[![Englische Abbildung · Original-PDF, Seite 4: CPU-Architektur und Leistungsvergleiche](/assets/rk3668-rel02/en/page-4.webp)](/assets/rk3668-rel02/en/page-4.webp)
 
 *Englische Abbildung · Original-PDF, Seite 4: CPU-Architektur und Leistungsvergleiche.*
 
 
-[![Englische Abbildung · Original-PDF, Seite 5: GPU, Leistung und Virtualisierung](/assets/rk3668-rel02/en/page-5.png)](/assets/rk3668-rel02/en/page-5.png)
+[![Englische Abbildung · Original-PDF, Seite 5: GPU, Leistung und Virtualisierung](/assets/rk3668-rel02/en/page-5.webp)](/assets/rk3668-rel02/en/page-5.webp)
 
 *Englische Abbildung · Original-PDF, Seite 5: GPU, Leistung und Virtualisierung.*
 
@@ -68,7 +68,7 @@ Integer-Formate: INT2/INT3/INT4/INT6/INT8/INT16. Gleitkomma: FP4/FP6/FP8/FP16. K
 
 Das eröffnet Evaluierungsrichtungen für Bild-/Sprachverarbeitung, Robotik und Edge-Inferenz. Unterstützung bestimmter Modelle, Quantisierungsgenauigkeit, Kontextlänge, tokens/s und Dauerleistungsaufnahme sind nicht belegt. Konvertierung, Operatoren, Speicherbedarf und Gesamtlatenz müssen mit SDK und Mustern geprüft werden.
 
-[![Englische Abbildung · Original-PDF, Seite 6: NPU-Formate, Funktionen und Sparse-Leistung](/assets/rk3668-rel02/en/page-6.png)](/assets/rk3668-rel02/en/page-6.png)
+[![Englische Abbildung · Original-PDF, Seite 6: NPU-Formate, Funktionen und Sparse-Leistung](/assets/rk3668-rel02/en/page-6.webp)](/assets/rk3668-rel02/en/page-6.webp)
 
 *Englische Abbildung · Original-PDF, Seite 6: NPU-Formate, Funktionen und Sparse-Leistung.*
 
@@ -81,7 +81,7 @@ Seite 3 nennt zusätzlich 64-bit LPDDR5x-8533, 96-bit LPDDR6-10667 und `128GB*0.
 
 Aufgeführt sind UFS 4.0, zwei Lanes, Gear5B (11.7 GB/s), eMMC 5.1, SDMMC und SPI. In der Übersicht stehen zusätzlich NVMe, SFC, eMMC HS400 und „SDIO 3.0 w/ HS200“. Letztere Formulierung bleibt im Originalbild erhalten; die Moduszuordnung muss anhand endgültiger Schnittstellenunterlagen geklärt werden. UFS-Spitzenbandbreite ist kein dauerhafter Dateisystemdurchsatz.
 
-[![Englische Abbildung · Original-PDF, Seite 7: Speicher und Bandbreite](/assets/rk3668-rel02/en/page-7.png)](/assets/rk3668-rel02/en/page-7.png)
+[![Englische Abbildung · Original-PDF, Seite 7: Speicher und Bandbreite](/assets/rk3668-rel02/en/page-7.webp)](/assets/rk3668-rel02/en/page-7.webp)
 
 *Englische Abbildung · Original-PDF, Seite 7: Speicher und Bandbreite.*
 
@@ -107,7 +107,7 @@ Bei PCIe 5.0 stehen „4 controllers“ und zugleich `1*4-lane+2*2-lane, 2*1-lan
 
 8K-Decoding, Encoding und mehrere Displays sind ebenfalls getrennte Maximalangaben. Gleichzeitiger Maximalbetrieb aller Formate, Ausgänge und KI-Lasten ist damit nicht belegt. Safety-Funktionen bestätigen keine bestimmte Zertifizierungsstufe.
 
-[![Englische Abbildung · Original-PDF, Seite 3: RK3668-Spezifikationsübersicht](/assets/rk3668-rel02/en/page-3.png)](/assets/rk3668-rel02/en/page-3.png)
+[![Englische Abbildung · Original-PDF, Seite 3: RK3668-Spezifikationsübersicht](/assets/rk3668-rel02/en/page-3.webp)](/assets/rk3668-rel02/en/page-3.webp)
 
 *Englische Abbildung · Original-PDF, Seite 3: RK3668-Spezifikationsübersicht.*
 
@@ -127,7 +127,7 @@ Seite 8 nennt Android-Server, interaktive Displays, NVR, CVR, Displaysteuerung, 
 
 Ausgangspunkt ist der Engpass der Anwendung. Beim NAS genügt die PCIe-Generation nicht: Netzwerk und SATA können Ressourcen teilen. Bei Robotern zählt neben TOPS die gesamte Latenz von der Erfassung bis zur Regelung.
 
-[![Englische Abbildung · Original-PDF, Seite 8: Zehn Anwendungsrichtungen](/assets/rk3668-rel02/en/page-8.png)](/assets/rk3668-rel02/en/page-8.png)
+[![Englische Abbildung · Original-PDF, Seite 8: Zehn Anwendungsrichtungen](/assets/rk3668-rel02/en/page-8.webp)](/assets/rk3668-rel02/en/page-8.webp)
 
 *Englische Abbildung · Original-PDF, Seite 8: Zehn Anwendungsrichtungen.*
 

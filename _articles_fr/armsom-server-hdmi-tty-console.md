@@ -54,7 +54,7 @@ Ici, TTY signifie une console de texte locale à partir de laquelle vous pouvez 
 
 Un bureau n'est pas nécessaire pour exécuter des commandes locales. Inversement, un ATS ne fournit pas automatiquement de navigateur ou de fenêtres graphiques. Pour un aperçu de la caméra fenêtrée, sélectionnez une image avec l'environnement graphique requis.
 
-[![Informations sur le terminal local Debian 12 et le système ArmSoM dans l'enregistrement](/assets/armsom-server-hdmi-tty-console/demo-still.png)](/assets/armsom-server-hdmi-tty-console/demo-still.png)
+[![Informations sur le terminal local Debian 12 et le système ArmSoM dans l'enregistrement](/assets/armsom-server-hdmi-tty-console/demo-still.webp)](/assets/armsom-server-hdmi-tty-console/demo-still.webp)
 
 *Debian 12 console locale dans l'enregistrement original. Les valeurs du noyau, du compte et du statut appartiennent à cette démonstration, plutôt qu'à chaque tableau ou image.*
 

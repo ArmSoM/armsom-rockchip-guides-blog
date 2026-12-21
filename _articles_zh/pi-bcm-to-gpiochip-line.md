@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 跨板移植时，先把原接线写成物理针脚和信号名，再查新板的控制器与行偏移，否则软件即使能运行，也可能操作另一根线。
@@ -41,7 +41,7 @@ gpioinfo --help
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Raspberry Pi 硬件与 GPIO 文档](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)

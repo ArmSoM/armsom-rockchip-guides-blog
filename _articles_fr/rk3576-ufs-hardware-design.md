@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p42.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p42.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -57,11 +57,11 @@ Connectez directement TX/RX. Utilisez 0 - sur REFCLK au SoC et réservez un cond
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Matériel UFS RK3576 : compatibilité des appareils, séquençage et routage différentiel · 2-22](/assets/rk3576-hardware-series-2/rk3576-en-p42.png)](/assets/rk3576-hardware-series-2/rk3576-en-p42.png)
+[![Matériel UFS RK3576 : compatibilité des appareils, séquençage et routage différentiel · 2-22](/assets/rk3576-hardware-series-2/rk3576-en-p42.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p42.webp)
 
 Original anglais · PDF 42 · 2-22
 
-[![Matériel UFS RK3576 : compatibilité des appareils, séquençage et routage différentiel · 2-23](/assets/rk3576-hardware-series-2/rk3576-en-p43.png)](/assets/rk3576-hardware-series-2/rk3576-en-p43.png)
+[![Matériel UFS RK3576 : compatibilité des appareils, séquençage et routage différentiel · 2-23](/assets/rk3576-hardware-series-2/rk3576-en-p43.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p43.webp)
 
 Original anglais · PDF 43 · 2-23
 

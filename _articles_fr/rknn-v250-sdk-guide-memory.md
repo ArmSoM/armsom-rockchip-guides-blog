@@ -271,7 +271,7 @@ Il est utilisé dans plusieurs scénarios de fonctionnement série, où la mémo
 
 Par exemple, il y a deux modèles dans la figure ci-dessous. L'occupation de la tension interne du modèle 1 est plus grande que celle du modèle 2. Si les modèles 1 et 2 sont exécutés de façon séquentielle, il suffit d'un seul bloc de mémoire à l'adresse 0x00000000~0x000c4000 pour que les modèles 1 et 2 puissent être partagés. Après l'inférence des finitions du modèle 1, cette mémoire peut être utilisée par le modèle 2 pour lire et écrire des données de Tensor Interne, sauvant ainsi la mémoire.
 
-![Figure 5-16 Exemple de deux modèles de Tenseurs internes partageant le même espace d'adresse mémoire](/assets/images/rknn-v250/sdk-guide/en/p179-figure-01.png)
+![Figure 5-16 Exemple de deux modèles de Tenseurs internes partageant le même espace d'adresse mémoire](/assets/images/rknn-v250/sdk-guide/en/p179-figure-01.webp)
 
 Figure 5-16 Exemple de deux modèles de Tenseurs internes partageant le même espace d'adresse mémoire
 
@@ -307,7 +307,7 @@ int rknn_dup_context(rknn_context* context_in,rknn_context* context_out)
 
 où context_in est le contexte déjà initialisé, et context_out est le contexte qui réutilise context_in. Comme le montre la figure ci-dessous, les structures modèles des deux contextes sont les mêmes, de sorte que les contextes peuvent être réutilisés.
 
-![Figure 5-17 Exemple de deux contextes identiques de réutilisation des modèles](/assets/images/rknn-v250/sdk-guide/en/p181-figure-01.png)
+![Figure 5-17 Exemple de deux contextes identiques de réutilisation des modèles](/assets/images/rknn-v250/sdk-guide/en/p181-figure-01.webp)
 
 Figure 5-17 Exemple de deux contextes identiques de réutilisation des modèles
 
@@ -317,7 +317,7 @@ Lorsque plusieurs modèles avec des résolutions différentes ont les mêmes poi
 
 Comme le montre la figure ci-dessous, les poids des modèles A et B sont exactement les mêmes.
 
-![Figure 5-18 Exemple de deux modèles avec des résolutions différentes partageant des poids](/assets/images/rknn-v250/sdk-guide/en/p182-figure-01.png)
+![Figure 5-18 Exemple de deux modèles avec des résolutions différentes partageant des poids](/assets/images/rknn-v250/sdk-guide/en/p182-figure-01.webp)
 
 Figure 5-18 Exemple de deux modèles avec des résolutions différentes partageant des poids
 

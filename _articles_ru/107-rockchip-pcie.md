@@ -155,7 +155,7 @@ RK3588 содержит пять контроллеров PCIe с одинако
 
 <!-- en PDF p.14 -->
 
-![Английский оригинал — 14](/docs/rockchip-pcie/assets/en-p014-figure-01.png)
+![Английский оригинал — 14](/docs/rockchip-pcie/assets/en-p014-figure-01.webp)
 
 *Английский оригинал — 14*
 
@@ -829,7 +829,7 @@ CLKREQN использует функцию PCIe и нужен только дл
 
 <!-- en PDF p.30 -->
 
-![Английский оригинал — 30](/docs/rockchip-pcie/assets/en-p030-figure-01.png)
+![Английский оригинал — 30](/docs/rockchip-pcie/assets/en-p030-figure-01.webp)
 
 *Английский оригинал — 30*
 
@@ -839,7 +839,7 @@ CLKREQN использует функцию PCIe и нужен только дл
 
 <!-- en PDF p.31 -->
 
-![Английский оригинал — 31](/docs/rockchip-pcie/assets/en-p031-figure-01.png)
+![Английский оригинал — 31](/docs/rockchip-pcie/assets/en-p031-figure-01.webp)
 
 *Английский оригинал — 31*
 
@@ -849,7 +849,7 @@ CLKREQN использует функцию PCIe и нужен только дл
 
 <!-- en PDF p.32 -->
 
-![Английский оригинал — 32](/docs/rockchip-pcie/assets/en-p032-figure-01.png)
+![Английский оригинал — 32](/docs/rockchip-pcie/assets/en-p032-figure-01.webp)
 
 *Английский оригинал — 32*
 
@@ -867,7 +867,7 @@ Wi-Fi обычно подключается к PCIe2.0, у которого сл
 
 <!-- en PDF p.33 -->
 
-![Английский оригинал — 33](/docs/rockchip-pcie/assets/en-p033-figure-01.png)
+![Английский оригинал — 33](/docs/rockchip-pcie/assets/en-p033-figure-01.webp)
 
 *Английский оригинал — 33*
 
@@ -1016,7 +1016,7 @@ Tpower_on RK PCIe L1SS меньше 10us и не регулируется; те�
 
 <!-- en PDF p.36 -->
 
-![Английский оригинал — 36](/docs/rockchip-pcie/assets/en-p036-figure-01.png)
+![Английский оригинал — 36](/docs/rockchip-pcie/assets/en-p036-figure-01.webp)
 
 *Английский оригинал — 36*
 
@@ -1588,7 +1588,7 @@ Since each Lane has the same events, to avoid generating a large amount of redun
 
 <!-- en PDF p.48 -->
 
-![Английский оригинал — 48](/docs/rockchip-pcie/assets/en-p048-figure-01.png)
+![Английский оригинал — 48](/docs/rockchip-pcie/assets/en-p048-figure-01.webp)
 
 *Английский оригинал — 48*
 
@@ -1626,19 +1626,19 @@ Since each Lane has the same events, to avoid generating a large amount of redun
 
 <!-- en PDF p.49 -->
 
-![Английский оригинал — 49](/docs/rockchip-pcie/assets/en-p049-figure-01.png)
+![Английский оригинал — 49](/docs/rockchip-pcie/assets/en-p049-figure-01.webp)
 
 *Английский оригинал — 49*
 
 <!-- en PDF p.49 -->
 
-![Английский оригинал — 49](/docs/rockchip-pcie/assets/en-p049-figure-02.png)
+![Английский оригинал — 49](/docs/rockchip-pcie/assets/en-p049-figure-02.webp)
 
 *Английский оригинал — 49*
 
 <!-- en PDF p.50 -->
 
-![Английский оригинал — 50](/docs/rockchip-pcie/assets/en-p050-figure-01.png)
+![Английский оригинал — 50](/docs/rockchip-pcie/assets/en-p050-figure-01.webp)
 
 *Английский оригинал — 50*
 
@@ -4005,7 +4005,7 @@ Key B+M совместим с адаптером Key B или Key M; Key A+E —
 
 <!-- en PDF p.102 -->
 
-![Английский оригинал — 102](/docs/rockchip-pcie/assets/en-p102-figure-01.png)
+![Английский оригинал — 102](/docs/rockchip-pcie/assets/en-p102-figure-01.webp)
 
 *Английский оригинал — 102*
 
@@ -4015,7 +4015,7 @@ Key B+M совместим с адаптером Key B или Key M; Key A+E —
 
 <!-- en PDF p.102 -->
 
-![Английский оригинал — 102](/docs/rockchip-pcie/assets/en-p102-figure-02.png)
+![Английский оригинал — 102](/docs/rockchip-pcie/assets/en-p102-figure-02.webp)
 
 *Английский оригинал — 102*
 

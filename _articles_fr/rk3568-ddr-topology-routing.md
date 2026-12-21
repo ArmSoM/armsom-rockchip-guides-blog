@@ -13,7 +13,7 @@ tags:
 - RK3568
 - conception matérielle
 - PCB
-image: /assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png
+image: /assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp
 excerpt: 'Conception de DDR RK3568: appareils, topologie, contraintes de CCE et de routage — Circuits basés sur la source, contraintes d''interface, limites PCB et validation.'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -166,31 +166,31 @@ Anglais PCB pages 32–43 données séparées, contrôle et routage de commande.
 
 Les captures d'écran de la page source conservent les étiquettes et le contexte des circuits; les tableaux de texte et de paramètres des articles restent modifiables. Aucune édition en anglais du guide principal chinois n'a été fournie, de sorte que ses chiffres restent en chinois dans les quatre langues. Les images du guide des PCB anglais sont étiquetées en conséquence. Les références de page sont des pages PDF physiques.
 
-[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes de routage — Guide matériel chinois, PDF 31](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png)](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png)
+[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes de routage — Guide matériel chinois, PDF 31](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp)](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp)
 
 Guide matériel chinois · PDF 31
 
-[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes de routage — Guide matériel chinois, PDF 34](/assets/localized/figures/en/6c280492fd9637669faa.png)](/assets/localized/figures/en/6c280492fd9637669faa.png)
+[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes de routage — Guide matériel chinois, PDF 34](/assets/localized/figures/en/6c280492fd9637669faa.webp)](/assets/localized/figures/en/6c280492fd9637669faa.webp)
 
 Guide du matériel chinois · PDF 34
 
-[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes d'acheminement — Guide anglais à haute vitesse PCB, PDF 44](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.png)
+[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes d'acheminement — Guide anglais à haute vitesse PCB, PDF 44](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.webp)
 
 Guide français pour PCB à grande vitesse · PDF 44
 
-[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes d'acheminement — Guide anglais à haute vitesse PCB, PDF 33](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.png)
+[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes d'acheminement — Guide anglais à haute vitesse PCB, PDF 33](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.webp)
 
 Guide français à haute vitesse pour PCB · PDF 33
 
-[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes d'acheminement — Guide anglais à haute vitesse PCB, PDF 34](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.png)
+[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes d'acheminement — Guide anglais à haute vitesse PCB, PDF 34](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.webp)
 
 Guide anglais à haute vitesse pour PCB · PDF 34
 
-[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes d'acheminement — Guide à haute vitesse en anglais sur PCB, PDF 36](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.png)
+[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes d'acheminement — Guide à haute vitesse en anglais sur PCB, PDF 36](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.webp)
 
 Guide anglais à haute vitesse pour PCB · PDF 36
 
-[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes de routage — Guide français à haute vitesse PCB, PDF 37](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.png)
+[![Conception de DDR RK3568: appareils, topologie, CEC et contraintes de routage — Guide français à haute vitesse PCB, PDF 37](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.webp)
 
 Guide français pour PCB à grande vitesse · PDF 37
 

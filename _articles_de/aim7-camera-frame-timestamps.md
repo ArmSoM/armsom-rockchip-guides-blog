@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "interfaces"
 products: ["AIM7"]
 tags: ["AIM7", "RK3588", "V4L2", "Kamerasynchronisation"]
-image: "/assets/armsom-aim7-four-camera-preview/demo-still.png"
-social_image: "/assets/armsom-aim7-four-camera-preview/demo-still.png"
+image: "/assets/armsom-aim7-four-camera-preview/demo-still.webp"
+social_image: "/assets/armsom-aim7-four-camera-preview/demo-still.webp"
 social_image_alt: "Vierkameravorschau auf AIM7 und AIM-IO"
 ---
 
 In der ArmSoM-Demo zeigen AIM7 und AIM-IO zwei IMX219 und zwei OV13850 gleichzeitig an. Für die Sichtkontrolle von vier Arbeitsplätzen können die vier Ansichten ausreichen. Für die Vermessung eines bewegten Teils müssen die Belichtungen hinreichend nah beieinanderliegen. Die Abnahme richtet sich nach der Anwendung. [AIM7-Dokumentation](https://docs.armsom.org/armsom-aim7)
 
 
-![Vierkameravorschau auf AIM7 und AIM-IO](/assets/armsom-aim7-four-camera-preview/demo-still.png)
+![Vierkameravorschau auf AIM7 und AIM-IO](/assets/armsom-aim7-four-camera-preview/demo-still.webp)
 
 ## Ein gemeinsames Ereignis in allen Sichtfeldern aufnehmen
 

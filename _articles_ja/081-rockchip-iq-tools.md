@@ -111,7 +111,7 @@ RKISP2.xチューナーはインストールする必要はありません。 �
 
 <!-- Source EN PDF p.5, unit 18 -->
 
-![英語版PDF、ページ5の技術的な図](/docs/rockchip-iq-tools/assets/en-p005-figure-01.png)
+![英語版PDF、ページ5の技術的な図](/docs/rockchip-iq-tools/assets/en-p005-figure-01.webp)
 
 <!-- Source EN PDF p.5, unit 19 -->
 
@@ -123,7 +123,7 @@ RKISP2.xチューナーはインストールする必要はありません。 �
 
 <!-- Source EN PDF p.5, unit 21 -->
 
-![英語版PDF、ページ5の技術的な図](/docs/rockchip-iq-tools/assets/en-p005-figure-02.png)
+![英語版PDF、ページ5の技術的な図](/docs/rockchip-iq-tools/assets/en-p005-figure-02.webp)
 
 <!-- Source EN PDF p.5, unit 22 -->
 
@@ -135,7 +135,7 @@ RKISP2.xチューナーはインストールする必要はありません。 �
 
 <!-- Source EN PDF p.6, unit 24 -->
 
-![英語版PDF、6ページ目からの技術図](/assets/localized/figures/en/1586249be68d35cd742a.png)
+![英語版PDF、6ページ目からの技術図](/assets/localized/figures/en/1586249be68d35cd742a.webp)
 
 <!-- Source EN PDF p.6, unit 25 -->
 
@@ -147,7 +147,7 @@ RKISP2.xチューナーはインストールする必要はありません。 �
 
 <!-- Source EN PDF p.6, unit 27 -->
 
-![英語版PDF、6ページ目からの技術図](/assets/localized/figures/en/d23379ededc7d5cb20f6.png)
+![英語版PDF、6ページ目からの技術図](/assets/localized/figures/en/d23379ededc7d5cb20f6.webp)
 
 <!-- Source EN PDF p.6, unit 28 -->
 
@@ -167,7 +167,7 @@ RKISP2.xチューナーはインストールする必要はありません。 �
 
 <!-- Source EN PDF p.7, unit 32 -->
 
-![英語版PDF、ページ7の技術的な図](/docs/rockchip-iq-tools/assets/en-p007-figure-01.png)
+![英語版PDF、ページ7の技術的な図](/docs/rockchip-iq-tools/assets/en-p007-figure-01.webp)
 
 <!-- Source EN PDF p.7, unit 33 -->
 
@@ -187,7 +187,7 @@ RAW キャプチャ、オンライン チューニング、パラメータの対
 
 <!-- Source EN PDF p.7, unit 37 -->
 
-![英語版PDF、ページ7の技術的な図](/docs/rockchip-iq-tools/assets/en-p007-figure-02.png)
+![英語版PDF、ページ7の技術的な図](/docs/rockchip-iq-tools/assets/en-p007-figure-02.webp)
 
 <!-- Source EN PDF p.7, unit 38 -->
 
@@ -203,7 +203,7 @@ RAW キャプチャ、オンライン チューニング、パラメータの対
 
 <!-- Source EN PDF p.8, unit 41 -->
 
-![英語版PDF、8ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p008-figure-01.png)
+![英語版PDF、8ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p008-figure-01.webp)
 
 <!-- Source EN PDF p.8, unit 42 -->
 
@@ -227,7 +227,7 @@ RAW キャプチャ、オンライン チューニング、パラメータの対
 
 <!-- Source EN PDF p.9, unit 47 -->
 
-![英語版PDF、ページ9の技術的な図](/docs/rockchip-iq-tools/assets/en-p009-figure-01.png)
+![英語版PDF、ページ9の技術的な図](/docs/rockchip-iq-tools/assets/en-p009-figure-01.webp)
 
 <!-- Source EN PDF p.9, unit 48 -->
 
@@ -259,7 +259,7 @@ RKISP Capture Tool のメイン UI を図 2-3-1 に示します。これには 3
 
 <!-- Source EN PDF p.10, unit 55 -->
 
-![英語版PDF、ページ10の技術的な図](/docs/rockchip-iq-tools/assets/en-p010-figure-01.png)
+![英語版PDF、ページ10の技術的な図](/docs/rockchip-iq-tools/assets/en-p010-figure-01.webp)
 
 <!-- Source EN PDF p.10, unit 56 -->
 
@@ -267,7 +267,7 @@ RKISP Capture Tool のメイン UI を図 2-3-1 に示します。これには 3
 
 <!-- Source EN PDF p.10, unit 57 -->
 
-![英語版PDF、ページ10の技術的な図](/docs/rockchip-iq-tools/assets/en-p010-figure-02.png)
+![英語版PDF、ページ10の技術的な図](/docs/rockchip-iq-tools/assets/en-p010-figure-02.webp)
 
 <!-- Source EN PDF p.10, unit 58 -->
 
@@ -287,7 +287,7 @@ GIC: グリーン チャネル バランス補正 (キャリブレーション�
 
 <!-- Source EN PDF p.11, unit 62 -->
 
-![英語版PDF、11ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p011-figure-01.png)
+![英語版PDF、11ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p011-figure-01.webp)
 
 <!-- Source EN PDF p.11, unit 63 -->
 
@@ -319,7 +319,7 @@ RKRAW ツールのメイン UI を図 2-5-1 に示します。 jpg/bmp/png、raw
 
 <!-- Source EN PDF p.12, unit 70 -->
 
-![英語PDF、ページ12の技術的な図](/docs/rockchip-iq-tools/assets/en-p012-figure-01.png)
+![英語PDF、ページ12の技術的な図](/docs/rockchip-iq-tools/assets/en-p012-figure-01.webp)
 
 <!-- Source EN PDF p.12, unit 71 -->
 
@@ -327,7 +327,7 @@ RKRAW ツールのメイン UI を図 2-5-1 に示します。 jpg/bmp/png、raw
 
 <!-- Source EN PDF p.12, unit 72 -->
 
-![英語PDF、ページ12の技術的な図](/docs/rockchip-iq-tools/assets/en-p012-figure-02.png)
+![英語PDF、ページ12の技術的な図](/docs/rockchip-iq-tools/assets/en-p012-figure-02.webp)
 
 <!-- Source EN PDF p.12, unit 73 -->
 
@@ -339,7 +339,7 @@ RKRAW ツールのメイン UI を図 2-5-1 に示します。 jpg/bmp/png、raw
 
 <!-- Source EN PDF p.13, unit 75 -->
 
-![英語版PDF、13ページからの技術図](/docs/rockchip-iq-tools/assets/en-p013-figure-01.png)
+![英語版PDF、13ページからの技術図](/docs/rockchip-iq-tools/assets/en-p013-figure-01.webp)
 
 <!-- Source EN PDF p.13, unit 76 -->
 
@@ -355,7 +355,7 @@ RKISP 3D-LutTool のメイン UI を図 2-6-1 に示します。これには 2 �
 
 <!-- Source EN PDF p.13, unit 79 -->
 
-![英語版PDF、13ページからの技術図](/docs/rockchip-iq-tools/assets/en-p013-figure-02.png)
+![英語版PDF、13ページからの技術図](/docs/rockchip-iq-tools/assets/en-p013-figure-02.webp)
 
 <!-- Source EN PDF p.13, unit 80 -->
 
@@ -363,11 +363,11 @@ RKISP 3D-LutTool のメイン UI を図 2-6-1 に示します。これには 2 �
 
 <!-- Source EN PDF p.14, unit 81 -->
 
-![英語PDF、14ページからの技術図](/docs/rockchip-iq-tools/assets/en-p014-figure-01.png)
+![英語PDF、14ページからの技術図](/docs/rockchip-iq-tools/assets/en-p014-figure-01.webp)
 
 <!-- Source EN PDF p.14, unit 82 -->
 
-![英語PDF、14ページからの技術図](/docs/rockchip-iq-tools/assets/en-p014-figure-02.png)
+![英語PDF、14ページからの技術図](/docs/rockchip-iq-tools/assets/en-p014-figure-02.webp)
 
 <!-- Source EN PDF p.14, unit 83 -->
 
@@ -379,7 +379,7 @@ IQ ファイルの保存: [IQ ファイルの保存] をクリックすると、
 
 <!-- Source EN PDF p.14, unit 85 -->
 
-![英語PDF、14ページからの技術図](/docs/rockchip-iq-tools/assets/en-p014-figure-03.png)
+![英語PDF、14ページからの技術図](/docs/rockchip-iq-tools/assets/en-p014-figure-03.webp)
 
 <!-- Source EN PDF p.14, unit 86 -->
 
@@ -391,7 +391,7 @@ IQ ファイルの保存: [IQ ファイルの保存] をクリックすると、
 
 <!-- Source EN PDF p.15, unit 88 -->
 
-![英語版PDF、ページ15の技術的な図](/docs/rockchip-iq-tools/assets/en-p015-figure-01.png)
+![英語版PDF、ページ15の技術的な図](/docs/rockchip-iq-tools/assets/en-p015-figure-01.webp)
 
 <!-- Source EN PDF p.15, unit 89 -->
 
@@ -403,7 +403,7 @@ IQ ファイルの保存: [IQ ファイルの保存] をクリックすると、
 
 <!-- Source EN PDF p.15, unit 91 -->
 
-![英語版PDF、ページ15の技術的な図](/docs/rockchip-iq-tools/assets/en-p015-figure-02.png)
+![英語版PDF、ページ15の技術的な図](/docs/rockchip-iq-tools/assets/en-p015-figure-02.webp)
 
 <!-- Source EN PDF p.15, unit 92 -->
 
@@ -411,7 +411,7 @@ IQ ファイルの保存: [IQ ファイルの保存] をクリックすると、
 
 <!-- Source EN PDF p.16, unit 93 -->
 
-![英語版PDF、16ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p016-figure-01.png)
+![英語版PDF、16ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p016-figure-01.webp)
 
 <!-- Source EN PDF p.16, unit 94 -->
 
@@ -435,7 +435,7 @@ IQ ファイルの保存: [IQ ファイルの保存] をクリックすると、
 
 <!-- Source EN PDF p.16, unit 99 -->
 
-![英語版PDF、16ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p016-figure-02.png)
+![英語版PDF、16ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p016-figure-02.webp)
 
 <!-- Source EN PDF p.16, unit 100 -->
 
@@ -447,7 +447,7 @@ IQ ファイルの保存: [IQ ファイルの保存] をクリックすると、
 
 <!-- Source EN PDF p.16, unit 102 -->
 
-![英語版PDF、16ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p016-figure-03.png)
+![英語版PDF、16ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p016-figure-03.webp)
 
 <!-- Source EN PDF p.16, unit 103 -->
 
@@ -459,7 +459,7 @@ IQ ファイルの保存: [IQ ファイルの保存] をクリックすると、
 
 <!-- Source EN PDF p.17, unit 105 -->
 
-![英語PDF、17ページからの技術図](/docs/rockchip-iq-tools/assets/en-p017-figure-01.png)
+![英語PDF、17ページからの技術図](/docs/rockchip-iq-tools/assets/en-p017-figure-01.webp)
 
 <!-- Source EN PDF p.17, unit 106 -->
 
@@ -483,7 +483,7 @@ AE ボタンをクリックして AE モジュールを開き、AE 統計ウィ�
 
 <!-- Source EN PDF p.18, unit 111 -->
 
-![英語版PDF、ページ18のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p018-figure-01.png)
+![英語版PDF、ページ18のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p018-figure-01.webp)
 
 <!-- Source EN PDF p.18, unit 112 -->
 
@@ -495,7 +495,7 @@ AE ボタンをクリックして AE モジュールを開き、AE 統計ウィ�
 
 <!-- Source EN PDF p.18, unit 114 -->
 
-![英語版PDF、ページ18のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p018-figure-02.png)
+![英語版PDF、ページ18のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p018-figure-02.webp)
 
 <!-- Source EN PDF p.18, unit 115 -->
 
@@ -842,7 +842,7 @@ reboot
 
 <!-- Source EN PDF p.23, unit 190 -->
 
-![英語PDF、23ページからの技術図](/docs/rockchip-iq-tools/assets/en-p023-figure-01.png)
+![英語PDF、23ページからの技術図](/docs/rockchip-iq-tools/assets/en-p023-figure-01.webp)
 
 <!-- Source EN PDF p.23, unit 191 -->
 
@@ -858,7 +858,7 @@ reboot
 
 <!-- Source EN PDF p.23, unit 194 -->
 
-![英語PDF、23ページからの技術図](/docs/rockchip-iq-tools/assets/en-p023-figure-02.png)
+![英語PDF、23ページからの技術図](/docs/rockchip-iq-tools/assets/en-p023-figure-02.webp)
 
 <!-- Source EN PDF p.23, unit 195 -->
 
@@ -874,7 +874,7 @@ reboot
 
 <!-- Source EN PDF p.24, unit 198 -->
 
-![英語版PDFからの技術図、ページ24](/docs/rockchip-iq-tools/assets/en-p024-figure-01.png)
+![英語版PDFからの技術図、ページ24](/docs/rockchip-iq-tools/assets/en-p024-figure-01.webp)
 
 <!-- Source EN PDF p.24, unit 199 -->
 
@@ -882,7 +882,7 @@ reboot
 
 <!-- Source EN PDF p.24, unit 200 -->
 
-![英語版PDFからの技術図、ページ24](/docs/rockchip-iq-tools/assets/en-p024-figure-02.png)
+![英語版PDFからの技術図、ページ24](/docs/rockchip-iq-tools/assets/en-p024-figure-02.webp)
 
 <!-- Source EN PDF p.24, unit 201 -->
 
@@ -894,7 +894,7 @@ reboot
 
 <!-- Source EN PDF p.24, unit 203 -->
 
-![英語版PDFからの技術図、ページ24](/docs/rockchip-iq-tools/assets/en-p024-figure-03.png)
+![英語版PDFからの技術図、ページ24](/docs/rockchip-iq-tools/assets/en-p024-figure-03.webp)
 
 <!-- Source EN PDF p.24, unit 204 -->
 
@@ -906,7 +906,7 @@ reboot
 
 <!-- Source EN PDF p.25, unit 206 -->
 
-![英語PDF、25ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p025-figure-01.png)
+![英語PDF、25ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p025-figure-01.webp)
 
 <!-- Source EN PDF p.25, unit 207 -->
 
@@ -918,7 +918,7 @@ reboot
 
 <!-- Source EN PDF p.25, unit 209 -->
 
-![英語PDF、25ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p025-figure-02.png)
+![英語PDF、25ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p025-figure-02.webp)
 
 <!-- Source EN PDF p.25, unit 210 -->
 
@@ -930,7 +930,7 @@ reboot
 
 <!-- Source EN PDF p.25, unit 212 -->
 
-![英語PDF、25ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p025-figure-03.png)
+![英語PDF、25ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p025-figure-03.webp)
 
 <!-- Source EN PDF p.25, unit 213 -->
 
@@ -950,7 +950,7 @@ reboot
 
 <!-- Source EN PDF p.25, unit 217 -->
 
-![英語PDF、25ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p025-figure-04.png)
+![英語PDF、25ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p025-figure-04.webp)
 
 <!-- Source EN PDF p.25, unit 218 -->
 
@@ -962,7 +962,7 @@ reboot
 
 <!-- Source EN PDF p.26, unit 220 -->
 
-![英語PDF、ページ26の技術的な図](/docs/rockchip-iq-tools/assets/en-p026-figure-01.png)
+![英語PDF、ページ26の技術的な図](/docs/rockchip-iq-tools/assets/en-p026-figure-01.webp)
 
 <!-- Source EN PDF p.26, unit 221 -->
 
@@ -974,7 +974,7 @@ reboot
 
 <!-- Source EN PDF p.26, unit 223 -->
 
-![英語PDF、ページ26の技術的な図](/docs/rockchip-iq-tools/assets/en-p026-figure-02.png)
+![英語PDF、ページ26の技術的な図](/docs/rockchip-iq-tools/assets/en-p026-figure-02.webp)
 
 <!-- Source EN PDF p.26, unit 224 -->
 
@@ -986,7 +986,7 @@ reboot
 
 <!-- Source EN PDF p.27, unit 226 -->
 
-![英語版PDF、27ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p027-figure-01.png)
+![英語版PDF、27ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p027-figure-01.webp)
 
 <!-- Source EN PDF p.27, unit 227 -->
 
@@ -994,7 +994,7 @@ reboot
 
 <!-- Source EN PDF p.27, unit 228 -->
 
-![英語版PDF、27ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p027-figure-02.png)
+![英語版PDF、27ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p027-figure-02.webp)
 
 <!-- Source EN PDF p.27, unit 229 -->
 
@@ -1014,7 +1014,7 @@ reboot
 
 <!-- Source EN PDF p.27, unit 233 -->
 
-![英語版PDF、27ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p027-figure-03.png)
+![英語版PDF、27ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p027-figure-03.webp)
 
 <!-- Source EN PDF p.27, unit 234 -->
 
@@ -1022,7 +1022,7 @@ reboot
 
 <!-- Source EN PDF p.28, unit 235 -->
 
-![英語版PDF、28ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p028-figure-01.png)
+![英語版PDF、28ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p028-figure-01.webp)
 
 <!-- Source EN PDF p.28, unit 236 -->
 
@@ -1034,7 +1034,7 @@ reboot
 
 <!-- Source EN PDF p.28, unit 238 -->
 
-![英語版PDF、28ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p028-figure-02.png)
+![英語版PDF、28ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p028-figure-02.webp)
 
 <!-- Source EN PDF p.28, unit 239 -->
 
@@ -1046,7 +1046,7 @@ reboot
 
 <!-- Source EN PDF p.28, unit 241 -->
 
-![英語版PDF、28ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p028-figure-03.png)
+![英語版PDF、28ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p028-figure-03.webp)
 
 <!-- Source EN PDF p.28, unit 242 -->
 
@@ -1078,7 +1078,7 @@ reboot
 
 <!-- Source EN PDF p.29, unit 249 -->
 
-![英語版PDF、29ページからの技術図](/docs/rockchip-iq-tools/assets/en-p029-figure-01.png)
+![英語版PDF、29ページからの技術図](/docs/rockchip-iq-tools/assets/en-p029-figure-01.webp)
 
 <!-- Source EN PDF p.29, unit 250 -->
 
@@ -1090,7 +1090,7 @@ reboot
 
 <!-- Source EN PDF p.29, unit 252 -->
 
-![英語版PDF、29ページからの技術図](/docs/rockchip-iq-tools/assets/en-p029-figure-02.png)
+![英語版PDF、29ページからの技術図](/docs/rockchip-iq-tools/assets/en-p029-figure-02.webp)
 
 <!-- Source EN PDF p.29, unit 253 -->
 
@@ -1114,7 +1114,7 @@ reboot
 
 <!-- Source EN PDF p.30, unit 258 -->
 
-![英語PDF、30ページからの技術図](/docs/rockchip-iq-tools/assets/en-p030-figure-01.png)
+![英語PDF、30ページからの技術図](/docs/rockchip-iq-tools/assets/en-p030-figure-01.webp)
 
 <!-- Source EN PDF p.30, unit 259 -->
 
@@ -1146,7 +1146,7 @@ reboot
 
 <!-- Source EN PDF p.31, unit 266 -->
 
-![英語PDF、31ページからの技術図](/docs/rockchip-iq-tools/assets/en-p031-figure-01.png)
+![英語PDF、31ページからの技術図](/docs/rockchip-iq-tools/assets/en-p031-figure-01.webp)
 
 <!-- Source EN PDF p.31, unit 267 -->
 
@@ -1178,7 +1178,7 @@ reboot
 
 <!-- Source EN PDF p.31, unit 274 -->
 
-![英語PDF、31ページからの技術図](/docs/rockchip-iq-tools/assets/en-p031-figure-02.png)
+![英語PDF、31ページからの技術図](/docs/rockchip-iq-tools/assets/en-p031-figure-02.webp)
 
 <!-- Source EN PDF p.31, unit 275 -->
 
@@ -1210,7 +1210,7 @@ reboot
 
 <!-- Source EN PDF p.32, unit 282 -->
 
-![英語版PDF、32ページからの技術図](/docs/rockchip-iq-tools/assets/en-p032-figure-01.png)
+![英語版PDF、32ページからの技術図](/docs/rockchip-iq-tools/assets/en-p032-figure-01.webp)
 
 <!-- Source EN PDF p.32, unit 283 -->
 
@@ -1226,7 +1226,7 @@ Rawオンライン撮影時の最大連続フレーム数について
 
 <!-- Source EN PDF p.33, unit 286 -->
 
-![英語PDF、33ページからの技術図](/docs/rockchip-iq-tools/assets/en-p033-figure-01.png)
+![英語PDF、33ページからの技術図](/docs/rockchip-iq-tools/assets/en-p033-figure-01.webp)
 
 パッチ画像を以下に完全に転写します。オリジナルは比較のために残されています。これはソースの断片であり、任意のカーネルへの適用が保証されたパッチではありません。
 
@@ -1360,7 +1360,7 @@ RV1106プラットフォーム:Bayer2DとBayer3Dノイズリダクション時�
 
 <!-- Source EN PDF p.35, unit 312 -->
 
-![英語版PDF、ページ35の技術的な図](/docs/rockchip-iq-tools/assets/en-p035-figure-01.png)
+![英語版PDF、ページ35の技術的な図](/docs/rockchip-iq-tools/assets/en-p035-figure-01.webp)
 
 <!-- Source EN PDF p.35, unit 313 -->
 
@@ -1372,7 +1372,7 @@ RV1106プラットフォーム:Bayer2DとBayer3Dノイズリダクション時�
 
 <!-- Source EN PDF p.36, unit 315 -->
 
-![英語PDF、ページ36の技術的な図](/docs/rockchip-iq-tools/assets/en-p036-figure-01.png)
+![英語PDF、ページ36の技術的な図](/docs/rockchip-iq-tools/assets/en-p036-figure-01.webp)
 
 <!-- Source EN PDF p.36, unit 316 -->
 
@@ -1434,7 +1434,7 @@ RV1106プラットフォーム:Bayer2DとBayer3Dノイズリダクション時�
 
 <!-- Source EN PDF p.37, unit 329 -->
 
-![英語PDF、ページ37の技術的な図](/docs/rockchip-iq-tools/assets/en-p037-figure-01.png)
+![英語PDF、ページ37の技術的な図](/docs/rockchip-iq-tools/assets/en-p037-figure-01.webp)
 
 <!-- Source EN PDF p.37, unit 330 -->
 
@@ -1466,7 +1466,7 @@ RV1106プラットフォーム:Bayer2DとBayer3Dノイズリダクション時�
 
 <!-- Source EN PDF p.37, unit 337 -->
 
-![英語PDF、ページ37の技術的な図](/docs/rockchip-iq-tools/assets/en-p037-figure-02.png)
+![英語PDF、ページ37の技術的な図](/docs/rockchip-iq-tools/assets/en-p037-figure-02.webp)
 
 <!-- Source EN PDF p.37, unit 338 -->
 
@@ -1498,7 +1498,7 @@ RV1106プラットフォーム:Bayer2DとBayer3Dノイズリダクション時�
 
 <!-- Source EN PDF p.38, unit 345 -->
 
-![英語版PDFからの技術図、ページ 38](/docs/rockchip-iq-tools/assets/en-p038-figure-01.png)
+![英語版PDFからの技術図、ページ 38](/docs/rockchip-iq-tools/assets/en-p038-figure-01.webp)
 
 <!-- Source EN PDF p.38, unit 346 -->
 
@@ -1542,7 +1542,7 @@ RV1106プラットフォーム:Bayer2DとBayer3Dノイズリダクション時�
 
 <!-- Source EN PDF p.39, unit 356 -->
 
-![英語PDF、39ページからの技術図](/docs/rockchip-iq-tools/assets/en-p039-figure-01.png)
+![英語PDF、39ページからの技術図](/docs/rockchip-iq-tools/assets/en-p039-figure-01.webp)
 
 <!-- Source EN PDF p.39, unit 357 -->
 
@@ -1550,7 +1550,7 @@ RV1106プラットフォーム:Bayer2DとBayer3Dノイズリダクション時�
 
 <!-- Source EN PDF p.39, unit 358 -->
 
-![英語PDF、39ページからの技術図](/docs/rockchip-iq-tools/assets/en-p039-figure-02.png)
+![英語PDF、39ページからの技術図](/docs/rockchip-iq-tools/assets/en-p039-figure-02.webp)
 
 <!-- Source EN PDF p.39, unit 359 -->
 
@@ -1634,7 +1634,7 @@ RAW 画像をキャプチャするための準備:
 
 <!-- Source EN PDF p.41, unit 379 -->
 
-![英語版PDF、41ページからの技術図](/docs/rockchip-iq-tools/assets/en-p041-figure-01.png)
+![英語版PDF、41ページからの技術図](/docs/rockchip-iq-tools/assets/en-p041-figure-01.webp)
 
 <!-- Source EN PDF p.41, unit 380 -->
 
@@ -1654,7 +1654,7 @@ RAW 画像をキャプチャするための準備:
 
 <!-- Source EN PDF p.41, unit 384 -->
 
-![英語版PDF、41ページからの技術図](/docs/rockchip-iq-tools/assets/en-p041-figure-02.png)
+![英語版PDF、41ページからの技術図](/docs/rockchip-iq-tools/assets/en-p041-figure-02.webp)
 
 <!-- Source EN PDF p.41, unit 385 -->
 
@@ -1670,7 +1670,7 @@ RAW 画像をキャプチャするための準備:
 
 <!-- Source EN PDF p.42, unit 388 -->
 
-![英語版PDF、42ページからの技術図](/docs/rockchip-iq-tools/assets/en-p042-figure-01.png)
+![英語版PDF、42ページからの技術図](/docs/rockchip-iq-tools/assets/en-p042-figure-01.webp)
 
 <!-- Source EN PDF p.42, unit 389 -->
 
@@ -1678,7 +1678,7 @@ RAW 画像をキャプチャするための準備:
 
 <!-- Source EN PDF p.42, unit 390 -->
 
-![英語版PDF、42ページからの技術図](/docs/rockchip-iq-tools/assets/en-p042-figure-02.png)
+![英語版PDF、42ページからの技術図](/docs/rockchip-iq-tools/assets/en-p042-figure-02.webp)
 
 <!-- Source EN PDF p.42, unit 391 -->
 
@@ -1710,7 +1710,7 @@ d) Exclude WPC Range パラメータは、非白色点領域と追加光源白�
 
 <!-- Source EN PDF p.43, unit 398 -->
 
-![英語版PDF、ページ43の技術的な図](/docs/rockchip-iq-tools/assets/en-p043-figure-01.png)
+![英語版PDF、ページ43の技術的な図](/docs/rockchip-iq-tools/assets/en-p043-figure-01.webp)
 
 <!-- Source EN PDF p.43, unit 399 -->
 
@@ -1722,7 +1722,7 @@ a) 以下に示すように、「LoadImage」をクリックして生画像を�
 
 <!-- Source EN PDF p.44, unit 401 -->
 
-![英語PDF、44ページからの技術図](/docs/rockchip-iq-tools/assets/en-p044-figure-01.png)
+![英語PDF、44ページからの技術図](/docs/rockchip-iq-tools/assets/en-p044-figure-01.webp)
 
 <!-- Source EN PDF p.44, unit 402 -->
 
@@ -1734,7 +1734,7 @@ b) 画像内の任意の位置 (下図の黒い矢印) をクリックすると�
 
 <!-- Source EN PDF p.45, unit 404 -->
 
-![英語版PDF、45ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p045-figure-01.png)
+![英語版PDF、45ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p045-figure-01.webp)
 
 <!-- Source EN PDF p.45, unit 405 -->
 
@@ -1742,7 +1742,7 @@ b) 画像内の任意の位置 (下図の黒い矢印) をクリックすると�
 
 <!-- Source EN PDF p.45, unit 406 -->
 
-![英語版PDF、45ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p045-figure-02.png)
+![英語版PDF、45ページ目からの技術図](/docs/rockchip-iq-tools/assets/en-p045-figure-02.webp)
 
 <!-- Source EN PDF p.45, unit 407 -->
 
@@ -1770,7 +1770,7 @@ b) 画像内の任意の位置 (下図の黒い矢印) をクリックすると�
 
 <!-- Source EN PDF p.46, unit 413 -->
 
-![英語版PDFからの技術図、ページ46](/docs/rockchip-iq-tools/assets/en-p046-figure-01.png)
+![英語版PDFからの技術図、ページ46](/docs/rockchip-iq-tools/assets/en-p046-figure-01.webp)
 
 <!-- Source EN PDF p.46, unit 414 -->
 
@@ -1786,7 +1786,7 @@ b) 図 4-4-4-2 に示すように、[FindChart] をクリックしてすべて�
 
 <!-- Source EN PDF p.47, unit 417 -->
 
-![英語PDF、ページ47の技術的な図](/docs/rockchip-iq-tools/assets/en-p047-figure-01.png)
+![英語PDF、ページ47の技術的な図](/docs/rockchip-iq-tools/assets/en-p047-figure-01.webp)
 
 <!-- Source EN PDF p.47, unit 418 -->
 
@@ -1798,7 +1798,7 @@ c) メニューから別の光源を選択し、カラーパッチの検出結�
 
 <!-- Source EN PDF p.47, unit 420 -->
 
-![英語PDF、ページ47の技術的な図](/docs/rockchip-iq-tools/assets/en-p047-figure-02.png)
+![英語PDF、ページ47の技術的な図](/docs/rockchip-iq-tools/assets/en-p047-figure-02.webp)
 
 <!-- Source EN PDF p.47, unit 421 -->
 
@@ -1806,7 +1806,7 @@ c) メニューから別の光源を選択し、カラーパッチの検出結�
 
 <!-- Source EN PDF p.48, unit 422 -->
 
-![英語版PDF、ページ48の技術的な図](/docs/rockchip-iq-tools/assets/en-p048-figure-01.png)
+![英語版PDF、ページ48の技術的な図](/docs/rockchip-iq-tools/assets/en-p048-figure-01.webp)
 
 <!-- Source EN PDF p.48, unit 423 -->
 
@@ -1822,7 +1822,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.48, unit 426 -->
 
-![英語版PDF、ページ48の技術的な図](/docs/rockchip-iq-tools/assets/en-p048-figure-02.png)
+![英語版PDF、ページ48の技術的な図](/docs/rockchip-iq-tools/assets/en-p048-figure-02.webp)
 
 <!-- Source EN PDF p.48, unit 427 -->
 
@@ -1830,7 +1830,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.49, unit 428 -->
 
-![英語PDF、ページ49の技術的な図](/docs/rockchip-iq-tools/assets/en-p049-figure-01.png)
+![英語PDF、ページ49の技術的な図](/docs/rockchip-iq-tools/assets/en-p049-figure-01.webp)
 
 <!-- Source EN PDF p.49, unit 429 -->
 
@@ -1866,7 +1866,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.50, unit 437 -->
 
-![英語版PDF、ページ50の技術的な図](/docs/rockchip-iq-tools/assets/en-p050-figure-01.png)
+![英語版PDF、ページ50の技術的な図](/docs/rockchip-iq-tools/assets/en-p050-figure-01.webp)
 
 <!-- Source EN PDF p.50, unit 438 -->
 
@@ -1874,7 +1874,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.50, unit 439 -->
 
-![英語版PDF、ページ50の技術的な図](/docs/rockchip-iq-tools/assets/en-p050-figure-02.png)
+![英語版PDF、ページ50の技術的な図](/docs/rockchip-iq-tools/assets/en-p050-figure-02.webp)
 
 <!-- Source EN PDF p.50, unit 440 -->
 
@@ -1902,7 +1902,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.51, unit 446 -->
 
-![英語版PDF、ページ51のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p051-figure-01.png)
+![英語版PDF、ページ51のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p051-figure-01.webp)
 
 <!-- Source EN PDF p.51, unit 447 -->
 
@@ -1910,7 +1910,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.51, unit 448 -->
 
-![英語版PDF、ページ51のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p051-figure-02.png)
+![英語版PDF、ページ51のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p051-figure-02.webp)
 
 <!-- Source EN PDF p.51, unit 449 -->
 
@@ -1930,7 +1930,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.52, unit 453 -->
 
-![英語PDF、ページ52の技術的な図](/docs/rockchip-iq-tools/assets/en-p052-figure-01.png)
+![英語PDF、ページ52の技術的な図](/docs/rockchip-iq-tools/assets/en-p052-figure-01.webp)
 
 <!-- Source EN PDF p.52, unit 454 -->
 
@@ -1942,7 +1942,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.52, unit 456 -->
 
-![英語PDF、ページ52の技術的な図](/docs/rockchip-iq-tools/assets/en-p052-figure-02.png)
+![英語PDF、ページ52の技術的な図](/docs/rockchip-iq-tools/assets/en-p052-figure-02.webp)
 
 <!-- Source EN PDF p.53, unit 457 -->
 
@@ -1950,7 +1950,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.53, unit 458 -->
 
-![英語PDF、ページ53の技術的な図](/docs/rockchip-iq-tools/assets/en-p053-figure-01.png)
+![英語PDF、ページ53の技術的な図](/docs/rockchip-iq-tools/assets/en-p053-figure-01.webp)
 
 <!-- Source EN PDF p.53, unit 459 -->
 
@@ -1958,7 +1958,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.53, unit 460 -->
 
-![英語PDF、ページ53の技術的な図](/docs/rockchip-iq-tools/assets/en-p053-figure-02.png)
+![英語PDF、ページ53の技術的な図](/docs/rockchip-iq-tools/assets/en-p053-figure-02.webp)
 
 <!-- Source EN PDF p.54, unit 461 -->
 
@@ -1966,7 +1966,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.54, unit 462 -->
 
-![英語PDF、ページ54の技術的な図](/docs/rockchip-iq-tools/assets/en-p054-figure-01.png)
+![英語PDF、ページ54の技術的な図](/docs/rockchip-iq-tools/assets/en-p054-figure-01.webp)
 
 <!-- Source EN PDF p.54, unit 463 -->
 
@@ -1974,7 +1974,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.54, unit 464 -->
 
-![英語PDF、ページ54の技術的な図](/docs/rockchip-iq-tools/assets/en-p054-figure-02.png)
+![英語PDF、ページ54の技術的な図](/docs/rockchip-iq-tools/assets/en-p054-figure-02.webp)
 
 <!-- Source EN PDF p.55, unit 465 -->
 
@@ -1982,7 +1982,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.55, unit 466 -->
 
-![英語版PDF、ページ55のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p055-figure-01.png)
+![英語版PDF、ページ55のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p055-figure-01.webp)
 
 <!-- Source EN PDF p.55, unit 467 -->
 
@@ -1990,7 +1990,7 @@ d) 保存ボタンをクリックして検出を完了します。
 
 <!-- Source EN PDF p.55, unit 468 -->
 
-![英語版PDF、ページ55のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p055-figure-02.png)
+![英語版PDF、ページ55のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p055-figure-02.webp)
 
 <!-- Source EN PDF p.55, unit 469 -->
 
@@ -2022,7 +2022,7 @@ RAW イメージの要件については、第 4.4 章を参照してくださ�
 
 <!-- Source EN PDF p.56, unit 476 -->
 
-![英語PDF、ページ56の技術的な図](/docs/rockchip-iq-tools/assets/en-p056-figure-01.png)
+![英語PDF、ページ56の技術的な図](/docs/rockchip-iq-tools/assets/en-p056-figure-01.webp)
 
 <!-- Source EN PDF p.56, unit 477 -->
 
@@ -2034,7 +2034,7 @@ RAW イメージの要件については、第 4.4 章を参照してくださ�
 
 <!-- Source EN PDF p.57, unit 479 -->
 
-![英語PDF、ページ57の技術的な図](/docs/rockchip-iq-tools/assets/en-p057-figure-01.png)
+![英語PDF、ページ57の技術的な図](/docs/rockchip-iq-tools/assets/en-p057-figure-01.webp)
 
 <!-- Source EN PDF p.57, unit 480 -->
 
@@ -2054,7 +2054,7 @@ RAW イメージの要件については、第 4.4 章を参照してくださ�
 
 <!-- Source EN PDF p.57, unit 484 -->
 
-![英語PDF、ページ57の技術的な図](/docs/rockchip-iq-tools/assets/en-p057-figure-02.png)
+![英語PDF、ページ57の技術的な図](/docs/rockchip-iq-tools/assets/en-p057-figure-02.webp)
 
 <!-- Source EN PDF p.57, unit 485 -->
 
@@ -2070,7 +2070,7 @@ RAW イメージの要件については、第 4.4 章を参照してくださ�
 
 <!-- Source EN PDF p.58, unit 488 -->
 
-![英語版PDF、ページ58のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p058-figure-01.png)
+![英語版PDF、ページ58のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p058-figure-01.webp)
 
 <!-- Source EN PDF p.58, unit 489 -->
 
@@ -2094,7 +2094,7 @@ RAW イメージの要件については、第 4.4 章を参照してくださ�
 
 <!-- Source EN PDF p.58, unit 494 -->
 
-![英語版PDF、ページ58のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p058-figure-02.png)
+![英語版PDF、ページ58のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p058-figure-02.webp)
 
 <!-- Source EN PDF p.58, unit 495 -->
 
@@ -2138,7 +2138,7 @@ NR モジュールの生画像キャプチャ手順:
 
 <!-- Source EN PDF p.59, unit 505 -->
 
-![英語PDF、ページ59の技術的な図](/docs/rockchip-iq-tools/assets/en-p059-figure-01.png)
+![英語PDF、ページ59の技術的な図](/docs/rockchip-iq-tools/assets/en-p059-figure-01.webp)
 
 <!-- Source EN PDF p.59, unit 506 -->
 
@@ -2210,7 +2210,7 @@ NR モジュールの生画像キャプチャ手順:
 
 <!-- Source EN PDF p.60, unit 523 -->
 
-![英語版PDF、ページ60の技術的な図](/docs/rockchip-iq-tools/assets/en-p060-figure-01.png)
+![英語版PDF、ページ60の技術的な図](/docs/rockchip-iq-tools/assets/en-p060-figure-01.webp)
 
 <!-- Source EN PDF p.60, unit 524 -->
 
@@ -2226,7 +2226,7 @@ NR モジュールの生画像キャプチャ手順:
 
 <!-- Source EN PDF p.60, unit 527 -->
 
-![英語版PDF、ページ60の技術的な図](/docs/rockchip-iq-tools/assets/en-p060-figure-02.png)
+![英語版PDF、ページ60の技術的な図](/docs/rockchip-iq-tools/assets/en-p060-figure-02.webp)
 
 <!-- Source EN PDF p.60, unit 528 -->
 
@@ -2242,7 +2242,7 @@ b) しきい値が図4-6-2-3に示すように、画像をキャプチャでき�
 
 <!-- Source EN PDF p.61, unit 531 -->
 
-![英語PDF、61ページからの技術図](/docs/rockchip-iq-tools/assets/en-p061-figure-01.png)
+![英語PDF、61ページからの技術図](/docs/rockchip-iq-tools/assets/en-p061-figure-01.webp)
 
 <!-- Source EN PDF p.61, unit 532 -->
 
@@ -2250,7 +2250,7 @@ b) しきい値が図4-6-2-3に示すように、画像をキャプチャでき�
 
 <!-- Source EN PDF p.61, unit 533 -->
 
-![英語PDF、61ページからの技術図](/docs/rockchip-iq-tools/assets/en-p061-figure-02.png)
+![英語PDF、61ページからの技術図](/docs/rockchip-iq-tools/assets/en-p061-figure-02.webp)
 
 <!-- Source EN PDF p.61, unit 534 -->
 
@@ -2262,7 +2262,7 @@ c) 条件を満たす閾値を見つけたら、再度「YNR キャプチャ開�
 
 <!-- Source EN PDF p.62, unit 536 -->
 
-![英語PDF、ページ62の技術的な図](/docs/rockchip-iq-tools/assets/en-p062-figure-01.png)
+![英語PDF、ページ62の技術的な図](/docs/rockchip-iq-tools/assets/en-p062-figure-01.webp)
 
 <!-- Source EN PDF p.62, unit 537 -->
 
@@ -2274,7 +2274,7 @@ c) 条件を満たす閾値を見つけたら、再度「YNR キャプチャ開�
 
 <!-- Source EN PDF p.63, unit 539 -->
 
-![英語版PDF、ページ63の技術的な図](/docs/rockchip-iq-tools/assets/en-p063-figure-01.png)
+![英語版PDF、ページ63の技術的な図](/docs/rockchip-iq-tools/assets/en-p063-figure-01.webp)
 
 <!-- Source EN PDF p.63, unit 540 -->
 
@@ -2290,7 +2290,7 @@ b) 図 4-6-2-7 に示すように、露出とゲインが最大に達しても�
 
 <!-- Source EN PDF p.63, unit 543 -->
 
-![英語版PDF、ページ63の技術的な図](/docs/rockchip-iq-tools/assets/en-p063-figure-02.png)
+![英語版PDF、ページ63の技術的な図](/docs/rockchip-iq-tools/assets/en-p063-figure-02.webp)
 
 <!-- Source EN PDF p.63, unit 544 -->
 
@@ -2298,7 +2298,7 @@ b) 図 4-6-2-7 に示すように、露出とゲインが最大に達しても�
 
 <!-- Source EN PDF p.64, unit 545 -->
 
-![英語版PDF、ページ64の技術的な図](/docs/rockchip-iq-tools/assets/en-p064-figure-01.png)
+![英語版PDF、ページ64の技術的な図](/docs/rockchip-iq-tools/assets/en-p064-figure-01.webp)
 
 <!-- Source EN PDF p.64, unit 546 -->
 
@@ -2334,7 +2334,7 @@ GIC および BayerNR モジュールと YNR および MFNR モジュールは�
 
 <!-- Source EN PDF p.65, unit 554 -->
 
-![英語版PDF、ページ65の技術的な図](/docs/rockchip-iq-tools/assets/en-p065-figure-01.png)
+![英語版PDF、ページ65の技術的な図](/docs/rockchip-iq-tools/assets/en-p065-figure-01.webp)
 
 <!-- Source EN PDF p.65, unit 555 -->
 
@@ -2350,7 +2350,7 @@ GIC および BayerNR モジュールと YNR および MFNR モジュールは�
 
 <!-- Source EN PDF p.65, unit 558 -->
 
-![英語版PDF、ページ65の技術的な図](/docs/rockchip-iq-tools/assets/en-p065-figure-02.png)
+![英語版PDF、ページ65の技術的な図](/docs/rockchip-iq-tools/assets/en-p065-figure-02.webp)
 
 <!-- Source EN PDF p.65, unit 559 -->
 
@@ -2382,7 +2382,7 @@ GIC および BayerNR モジュールと YNR および MFNR モジュールは�
 
 <!-- Source EN PDF p.66, unit 566 -->
 
-![英語版PDF、ページ66の技術的な図](/docs/rockchip-iq-tools/assets/en-p066-figure-01.png)
+![英語版PDF、ページ66の技術的な図](/docs/rockchip-iq-tools/assets/en-p066-figure-01.webp)
 
 <!-- Source EN PDF p.66, unit 567 -->
 
@@ -2426,19 +2426,19 @@ FEC/LDCH モジュールを使用するには、マップ テーブルが必要�
 
 <!-- Source EN PDF p.68, unit 577 -->
 
-![英語版PDF、ページ68の技術的な図](/docs/rockchip-iq-tools/assets/en-p068-figure-01.png)
+![英語版PDF、ページ68の技術的な図](/docs/rockchip-iq-tools/assets/en-p068-figure-01.webp)
 
 <!-- Source EN PDF p.68, unit 578 -->
 
-![英語版PDF、ページ68の技術的な図](/docs/rockchip-iq-tools/assets/en-p068-figure-02.png)
+![英語版PDF、ページ68の技術的な図](/docs/rockchip-iq-tools/assets/en-p068-figure-02.webp)
 
 <!-- Source EN PDF p.68, unit 579 -->
 
-![英語版PDF、ページ68の技術的な図](/docs/rockchip-iq-tools/assets/en-p068-figure-03.png)
+![英語版PDF、ページ68の技術的な図](/docs/rockchip-iq-tools/assets/en-p068-figure-03.webp)
 
 <!-- Source EN PDF p.69, unit 580 -->
 
-![英語PDF、ページ69の技術的な図](/docs/rockchip-iq-tools/assets/en-p069-figure-01.png)
+![英語PDF、ページ69の技術的な図](/docs/rockchip-iq-tools/assets/en-p069-figure-01.webp)
 
 <!-- Source EN PDF p.69, unit 581 -->
 
@@ -2450,7 +2450,7 @@ FEC/LDCH モジュールを使用するには、マップ テーブルが必要�
 
 <!-- Source EN PDF p.69, unit 583 -->
 
-![英語PDF、ページ69の技術的な図](/docs/rockchip-iq-tools/assets/en-p069-figure-02.png)
+![英語PDF、ページ69の技術的な図](/docs/rockchip-iq-tools/assets/en-p069-figure-02.webp)
 
 <!-- Source EN PDF p.69, unit 584 -->
 
@@ -2462,7 +2462,7 @@ FEC/LDCH モジュールを使用するには、マップ テーブルが必要�
 
 <!-- Source EN PDF p.70, unit 586 -->
 
-![英語版PDF、ページ70の技術的な図](/docs/rockchip-iq-tools/assets/en-p070-figure-01.png)
+![英語版PDF、ページ70の技術的な図](/docs/rockchip-iq-tools/assets/en-p070-figure-01.webp)
 
 <!-- Source EN PDF p.70, unit 587 -->
 
@@ -2514,7 +2514,7 @@ e) 正しい方向: マッピング テーブルが FEC モジュール用に生
 
 <!-- Source EN PDF p.71, unit 599 -->
 
-![英語版PDF、ページ71のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p071-figure-01.png)
+![英語版PDF、ページ71のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p071-figure-01.webp)
 
 <!-- Source EN PDF p.71, unit 600 -->
 
@@ -2570,7 +2570,7 @@ e) 正しい方向: マッピング テーブルが FEC モジュール用に生
 
 <!-- Source EN PDF p.72, unit 613 -->
 
-![英語版PDF、ページ72のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p072-figure-01.png)
+![英語版PDF、ページ72のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p072-figure-01.webp)
 
 <!-- Source EN PDF p.72, unit 614 -->
 
@@ -2586,7 +2586,7 @@ e) 正しい方向: マッピング テーブルが FEC モジュール用に生
 
 <!-- Source EN PDF p.73, unit 617 -->
 
-![英語版PDF、ページ73のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p073-figure-01.png)
+![英語版PDF、ページ73のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p073-figure-01.webp)
 
 <!-- Source EN PDF p.73, unit 618 -->
 
@@ -2642,7 +2642,7 @@ e) 正しい方向: マッピング テーブルが FEC モジュール用に生
 
 <!-- Source EN PDF p.74, unit 631 -->
 
-![英語版PDF、ページ74の技術的な図](/docs/rockchip-iq-tools/assets/en-p074-figure-01.png)
+![英語版PDF、ページ74の技術的な図](/docs/rockchip-iq-tools/assets/en-p074-figure-01.webp)
 
 <!-- Source EN PDF p.74, unit 632 -->
 
@@ -2674,7 +2674,7 @@ e) 正しい方向: マッピング テーブルが FEC モジュール用に生
 
 <!-- Source EN PDF p.75, unit 639 -->
 
-![英語版PDF、ページ75の技術的な図](/docs/rockchip-iq-tools/assets/en-p075-figure-01.png)
+![英語版PDF、ページ75の技術的な図](/docs/rockchip-iq-tools/assets/en-p075-figure-01.webp)
 
 <!-- Source EN PDF p.75, unit 640 -->
 
@@ -2686,7 +2686,7 @@ e) 正しい方向: マッピング テーブルが FEC モジュール用に生
 
 <!-- Source EN PDF p.75, unit 642 -->
 
-![英語版PDF、ページ75の技術的な図](/docs/rockchip-iq-tools/assets/en-p075-figure-02.png)
+![英語版PDF、ページ75の技術的な図](/docs/rockchip-iq-tools/assets/en-p075-figure-02.webp)
 
 <!-- Source EN PDF p.75, unit 643 -->
 
@@ -2698,7 +2698,7 @@ e) 正しい方向: マッピング テーブルが FEC モジュール用に生
 
 <!-- Source EN PDF p.75, unit 645 -->
 
-![英語版PDF、ページ75の技術的な図](/docs/rockchip-iq-tools/assets/en-p075-figure-03.png)
+![英語版PDF、ページ75の技術的な図](/docs/rockchip-iq-tools/assets/en-p075-figure-03.webp)
 
 <!-- Source EN PDF p.75, unit 646 -->
 
@@ -2710,7 +2710,7 @@ e) 正しい方向: マッピング テーブルが FEC モジュール用に生
 
 <!-- Source EN PDF p.75, unit 648 -->
 
-![英語版PDF、ページ75の技術的な図](/docs/rockchip-iq-tools/assets/en-p075-figure-04.png)
+![英語版PDF、ページ75の技術的な図](/docs/rockchip-iq-tools/assets/en-p075-figure-04.webp)
 
 <!-- Source EN PDF p.75, unit 649 -->
 
@@ -2730,7 +2730,7 @@ e) 正しい方向: マッピング テーブルが FEC モジュール用に生
 
 <!-- Source EN PDF p.76, unit 653 -->
 
-![英語版PDF、ページ76のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p076-figure-01.png)
+![英語版PDF、ページ76のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p076-figure-01.webp)
 
 <!-- Source EN PDF p.76, unit 654 -->
 
@@ -2766,7 +2766,7 @@ e) 正しい方向: マッピング テーブルが FEC モジュール用に生
 
 <!-- Source EN PDF p.77, unit 662 -->
 
-![英語版PDF、ページ77のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p077-figure-01.png)
+![英語版PDF、ページ77のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p077-figure-01.webp)
 
 <!-- Source EN PDF p.77, unit 663 -->
 
@@ -2782,7 +2782,7 @@ e) 正しい方向: マッピング テーブルが FEC モジュール用に生
 
 <!-- Source EN PDF p.77, unit 666 -->
 
-![英語版PDF、ページ77のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p077-figure-02.png)
+![英語版PDF、ページ77のテクニカルフィギュア](/docs/rockchip-iq-tools/assets/en-p077-figure-02.webp)
 
 <!-- Source EN PDF p.77, unit 667 -->
 
@@ -2794,7 +2794,7 @@ Curve Coeff の「Gamma Coeff」を 1.5 に変更し、「Enter」を押すと�
 
 <!-- Source EN PDF p.78, unit 669 -->
 
-![英語版PDFからの技術図、ページ78](/docs/rockchip-iq-tools/assets/en-p078-figure-01.png)
+![英語版PDFからの技術図、ページ78](/docs/rockchip-iq-tools/assets/en-p078-figure-01.webp)
 
 <!-- Source EN PDF p.78, unit 670 -->
 
@@ -2814,7 +2814,7 @@ Curve Coeff の「Gamma Coeff」を 1.5 に変更し、「Enter」を押すと�
 
 <!-- Source EN PDF p.79, unit 674 -->
 
-![英語版PDFからの技術図、ページ 79](/docs/rockchip-iq-tools/assets/en-p079-figure-01.png)
+![英語版PDFからの技術図、ページ 79](/docs/rockchip-iq-tools/assets/en-p079-figure-01.webp)
 
 <!-- Source EN PDF p.79, unit 675 -->
 
@@ -2822,7 +2822,7 @@ Curve Coeff の「Gamma Coeff」を 1.5 に変更し、「Enter」を押すと�
 
 <!-- Source EN PDF p.79, unit 676 -->
 
-![英語版PDFからの技術図、ページ 79](/docs/rockchip-iq-tools/assets/en-p079-figure-02.png)
+![英語版PDFからの技術図、ページ 79](/docs/rockchip-iq-tools/assets/en-p079-figure-02.webp)
 
 <!-- Source EN PDF p.79, unit 677 -->
 
@@ -2842,7 +2842,7 @@ Curve Coeff の「Gamma Coeff」を 1.5 に変更し、「Enter」を押すと�
 
 <!-- Source EN PDF p.80, unit 681 -->
 
-![英語版PDF、ページ80からの技術図](/docs/rockchip-iq-tools/assets/en-p080-figure-01.png)
+![英語版PDF、ページ80からの技術図](/docs/rockchip-iq-tools/assets/en-p080-figure-01.webp)
 
 <!-- Source EN PDF p.80, unit 682 -->
 
@@ -2854,7 +2854,7 @@ Curve Coeff の「Gamma Coeff」を 1.5 に変更し、「Enter」を押すと�
 
 <!-- Source EN PDF p.80, unit 684 -->
 
-![英語版PDF、ページ80からの技術図](/docs/rockchip-iq-tools/assets/en-p080-figure-02.png)
+![英語版PDF、ページ80からの技術図](/docs/rockchip-iq-tools/assets/en-p080-figure-02.webp)
 
 <!-- Source EN PDF p.80, unit 685 -->
 
@@ -2870,7 +2870,7 @@ Curve Coeff の「Gamma Coeff」を 1.5 に変更し、「Enter」を押すと�
 
 <!-- Source EN PDF p.81, unit 688 -->
 
-![英語版PDF、ページ 81 からの技術図](/docs/rockchip-iq-tools/assets/en-p081-figure-01.png)
+![英語版PDF、ページ 81 からの技術図](/docs/rockchip-iq-tools/assets/en-p081-figure-01.webp)
 
 <!-- Source EN PDF p.81, unit 689 -->
 

@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png
+image: /assets/rknn3-v120/rknn3-v120-lite-python-inference-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-lite-python-inference-en.webp
 social_image_alt: ターゲットのPython:マッチングアーティファクトをロード → パーセンシャル属性のインスペクト → 完了を提出して待って → 結果とリリースを読む
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ Pythonは、カメラ、キュー、プロトタイプに不本性を接続で�
 
 > 正式な文書に基づくオリジナルの技術解釈と実装ガイドです。 このワークフローはArmSoMハードウェアで検証されていない。 展開前にターゲットチップ、SDK、ランタイム、ドライバー、ファームウェアをマッチング。
 
-[![ターゲットのPython:マッチングアーティファクトをロード → パーセンシャル属性のインスペクト → 完了を提出して待って → 結果とリリースを読む](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png)](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.svg)
+[![ターゲットのPython:マッチングアーティファクトをロード → パーセンシャル属性のインスペクト → 完了を提出して待って → 結果とリリースを読む](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.webp)](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.svg)
 
 ※原本ArmSoMワークフローイラストはハードウェアテスト結果ではありません。 ベクトル版のイメージを開きます。*
 

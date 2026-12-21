@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/4da722179a66770027d1.png"
+image: "/assets/localized/figures/en/4da722179a66770027d1.webp"
 ---
 
 
@@ -42,11 +42,11 @@ V1.2 描述四个 16bit 通道、总线 64bit，每通道最大寻址 8GB、总�
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S DDR 原理图：LPDDR4/4X/5 与容量配置 · 2-12](/assets/localized/figures/en/4da722179a66770027d1.png)](/assets/localized/figures/en/4da722179a66770027d1.png)
+[![RK3588S DDR 原理图：LPDDR4/4X/5 与容量配置 · 2-12](/assets/localized/figures/en/4da722179a66770027d1.webp)](/assets/localized/figures/en/4da722179a66770027d1.webp)
 
 中文原稿 · PDF 35 · 2-12
 
-[![RK3588S DDR 原理图：LPDDR4/4X/5 与容量配置 · 2-18](/assets/localized/figures/en/161a0f5879d29f5f9bf3.png)](/assets/localized/figures/en/161a0f5879d29f5f9bf3.png)
+[![RK3588S DDR 原理图：LPDDR4/4X/5 与容量配置 · 2-18](/assets/localized/figures/en/161a0f5879d29f5f9bf3.webp)](/assets/localized/figures/en/161a0f5879d29f5f9bf3.webp)
 
 中文原稿 · PDF 38 · 2-18
 

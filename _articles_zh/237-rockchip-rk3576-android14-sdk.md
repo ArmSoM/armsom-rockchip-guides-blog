@@ -538,7 +538,7 @@ Android14的USB驱动DriverAssitant需要更新到V5.1.1版本,可以参考下�
 RKTools/windows/AndroidTool/AndroidTool_Release_v3.28
 ```
 
-![原稿技术图 1](/docs/rockchip-rk3576-android14-sdk/assets/en-p014-figure-01.png)
+![原稿技术图 1](/docs/rockchip-rk3576-android14-sdk/assets/en-p014-figure-01.webp)
 
 Linux烧写工具:RK3576平台Linux固件烧写工具必现使用V2.30及以上版本
 
@@ -632,7 +632,7 @@ fastboot flash odm odm.img
 
 注:进入fastbootd模式后,屏幕上会显示相关设备信息,如图所示:
 
-![原稿技术图 2](/docs/rockchip-rk3576-android14-sdk/assets/en-p016-figure-01.png)
+![原稿技术图 2](/docs/rockchip-rk3576-android14-sdk/assets/en-p016-figure-01.webp)
 
 注:非动态分区使用fastboot,请进入bootloader:
 
@@ -832,15 +832,15 @@ https://redmine.rock-chips.com/projects/rockchip_patch/issues
 
 可以通过订阅的方式实时获取补丁发布的邮件通知,订阅方式如下:第一步 登入redmine系统使用已经在Rockchip注册的redmine账号登入redmine系统。第二步 进入我的账号
 
-![原稿技术图 3](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-01.png)
+![原稿技术图 3](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-01.webp)
 
 第三步 选择邮件通知类型如下图在邮件通知中下拉选择收取选中项目的所有通知
 
-![原稿技术图 4](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-02.png)
+![原稿技术图 4](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-02.webp)
 
 第四步 选择项目如下图勾选补丁发布项目,并点击保存
 
-![原稿技术图 5](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-03.png)
+![原稿技术图 5](/docs/rockchip-rk3576-android14-sdk/assets/en-p021-figure-03.webp)
 
 以上操作即完成补丁发布的订阅。
 
@@ -1304,7 +1304,7 @@ df。
 
 DeviceTest 用于工厂整机测试,主要测试装成整机以后外围器件是否正常。SDK 通过打开计算器,输入暗码“000.=”进入 DeviceTest,如下所示:
 
-![原稿技术图 6](/docs/rockchip-rk3576-android14-sdk/assets/en-p030-figure-01.png)
+![原稿技术图 6](/docs/rockchip-rk3576-android14-sdk/assets/en-p030-figure-01.webp)
 
 在产线可以根据这个界面进行对应外设的测试,测试时点击“TEST CHECKED”对所测项目逐项进行测试,测试如果成功点击 pass,失败点击 failed,最终结果会显示在界面上,如下图所示,
 
@@ -1324,7 +1324,7 @@ RKTools\windows\DriverAssitant_v5.1.1.zip
 
 RKTools/windows/AndroidTool/AndroidTool_Release_v3.28.zip,工具版本会时刻更新,请及时同步更新
 
-![原稿技术图 7](/docs/rockchip-rk3576-android14-sdk/assets/en-p031-figure-01.png)
+![原稿技术图 7](/docs/rockchip-rk3576-android14-sdk/assets/en-p031-figure-01.webp)
 
 #### Linux版本
 
@@ -2267,7 +2267,7 @@ SN号必须以字母开头,长度14个字节以内。
 
 Kernel编译l的时候报如下错误:
 
-![原稿技术图 8](/docs/rockchip-rk3576-android14-sdk/assets/en-p050-figure-01.png)
+![原稿技术图 8](/docs/rockchip-rk3576-android14-sdk/assets/en-p050-figure-01.webp)
 
 问题原因:系统自带的lz4版本太低,要求1.8.3及以上版本
 
@@ -2434,11 +2434,11 @@ ssh-keygen -t rsa -C "user@host"
 
 请将user@host替换成您的邮箱地址。
 
-![原稿技术图 9](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-01.png)
+![原稿技术图 9](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-01.webp)
 
 命令运行完成会在你的目录下生成key文件。
 
-![原稿技术图 10](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-02.png)
+![原稿技术图 10](/docs/rockchip-rk3576-android14-sdk/assets/en-p054-figure-02.webp)
 
 请妥善保存生成的私钥文件id_rsa和密码,并将id_rsa.pub发邮件给SDK发布服务器的管理员。
 
@@ -2470,7 +2470,7 @@ eval `keychain --eval ~/.ssh/id_rsa`
 
 在不同机器使用,可以将你的ssh私钥文件id_rsa拷贝到要使用的机器的“~/.ssh/id_rsa”即可。在使用错误的私钥会出现如下提示,请注意替换成正确的私钥。
 
-![原稿技术图 11](/docs/rockchip-rk3576-android14-sdk/assets/en-p055-figure-01.png)
+![原稿技术图 11](/docs/rockchip-rk3576-android14-sdk/assets/en-p055-figure-01.webp)
 
 添加正确的私钥后,就可以使用git 克隆代码,如下图。
 
@@ -2496,7 +2496,7 @@ ssh-add ~/.ssh/id_rsa
 ~$ man ssh_config
 ```
 
-![原稿技术图 13](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-01.png)
+![原稿技术图 13](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-01.webp)
 
 通过如下命令,配置当前用户的ssh配置。
 
@@ -2507,7 +2507,7 @@ ssh-add ~/.ssh/id_rsa
 
 如图,将ssh使用另一个目录的文件“~/.ssh1/id_rsa”作为认证私钥。通过这种方法,可以切换不同的密钥。
 
-![原稿技术图 14](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-02.png)
+![原稿技术图 14](/docs/rockchip-rk3576-android14-sdk/assets/en-p056-figure-02.webp)
 
 ### 附录 B-5 密钥权限管理 Key authority management
 

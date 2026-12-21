@@ -14,8 +14,8 @@ tags:
 - RockUSB
 - Windows
 - USB
-image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png
-social_image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png
+image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.webp
+social_image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.webp
 social_image_alt: Zwei Prüfplätze am selben Host mit beispielhaften Pfadenden USB(1) und USB(2).
 ---
 
@@ -27,7 +27,7 @@ Zwei Boards im gleichen Downloadmodus können denselben Treiber und Gerätenamen
 
 Ohne laufenden Schreibvorgang dasselbe Board von A nach B umstecken und beide Eigenschaften erneut lesen. USB(1) und USB(2) zeigen in der Grafik nur beispielhafte Pfadenden. Im Protokoll die vollständigen Pfade speichern. Anschließend das zweite Board an A stecken und beide Geräte den Buchsen zuordnen.
 
-![Zwei Prüfplätze am selben Host mit beispielhaften Pfadenden USB(1) und USB(2).](/assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png)
+![Zwei Prüfplätze am selben Host mit beispielhaften Pfadenden USB(1) und USB(2).](/assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.webp)
 
 *Zwei Prüfplätze am selben Host mit beispielhaften Pfadenden USB(1) und USB(2).*
 

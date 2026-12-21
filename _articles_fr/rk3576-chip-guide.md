@@ -17,7 +17,7 @@ tags:
 - Sige5
 - Rockchip
 - ArmSoM
-image: /assets/rk3576/block-diagram.png
+image: /assets/rk3576/block-diagram.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -25,7 +25,7 @@ translation_method: machine-assisted; editorial review pending
 
 Le RK3576 réunit le traitement d’image, l’inférence, l’affichage et la connectivité dans un équipement embarqué. Son intérêt ne se limite pas au nombre de cœurs CPU : associez chaque étape de votre application à l’accélérateur adapté, puis choisissez une carte ou un module ArmSoM doté des interfaces nécessaires.
 
-![Schéma de bloc RK3576, feuille de données V1.0 page 22](/assets/rk3576/block-diagram.png)
+![Schéma de bloc RK3576, feuille de données V1.0 page 22](/assets/rk3576/block-diagram.webp)
 
 ## Rôles CPU, GPU et NPU {#cpu-gpu-and-npu-roles}
 
@@ -53,7 +53,7 @@ Décodage, affichage et flux simultanés sont des questions distinctes. Tester l
 
 ## D'un prototype Sige5 à un produit CM5 {#from-a-sige5-prototype-to-a-cm5-product}
 
-![Module de calcul ArmSoM CM5](/assets/rk3576/cm5.png)
+![Module de calcul ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 Sige5 est un SBC pour connecter les périphériques directement et valider les algorithmes, le réseautage et l'interaction. CM5 est un module de calcul pour un support conçu autour d'un boîtier, connecteurs et périphériques spécialisés. Le partage de RK3576 permet une certaine expérience d'application pour reporter, mais les arbres de dispositifs, le multiplexage des broches, la puissance et le refroidissement ont encore besoin d'être revus.
 

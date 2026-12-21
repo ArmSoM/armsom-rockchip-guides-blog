@@ -9,7 +9,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "PCB"]
-image: "/assets/localized/figures/en/1d618f8653d54f5299b2.png"
+image: "/assets/localized/figures/en/1d618f8653d54f5299b2.webp"
 excerpt: "RK3568-Display und Kamera: VOP, MIPI, HDMI und Versorgung — Schaltungen, Schnittstellenvorgaben, PCB und Prüfgrenzen anhand der Quellen."
 ---
 
@@ -48,15 +48,15 @@ RK3568 hat keinen nativen VGA-Ausgang; die Quelle nutzt etwa RTD2166. Aus der Di
 
 Die Quellenseiten erhalten Schaltungsbeschriftung und Kontext; Text und Tabellen bleiben editierbar. Eine passende englische Ausgabe des chinesischen Haupthandbuchs liegt nicht vor, daher bleiben dessen Abbildungen in allen Sprachen chinesisch. Bilder des separaten englischen PCB-Handbuchs sind entsprechend markiert. Seitenzahlen beziehen sich auf physische PDF-Seiten.
 
-[![RK3568-Display und Kamera: VOP, MIPI, HDMI und Versorgung — Chinesisches Hardwarehandbuch, PDF 91](/assets/localized/figures/en/1d618f8653d54f5299b2.png)](/assets/localized/figures/en/1d618f8653d54f5299b2.png)
+[![RK3568-Display und Kamera: VOP, MIPI, HDMI und Versorgung — Chinesisches Hardwarehandbuch, PDF 91](/assets/localized/figures/en/1d618f8653d54f5299b2.webp)](/assets/localized/figures/en/1d618f8653d54f5299b2.webp)
 
 Chinesisches Hardwarehandbuch · PDF 91
 
-[![RK3568-Display und Kamera: VOP, MIPI, HDMI und Versorgung — Chinesisches Hardwarehandbuch, PDF 95](/assets/localized/figures/en/150a613d8cc7cc01aecc.png)](/assets/localized/figures/en/150a613d8cc7cc01aecc.png)
+[![RK3568-Display und Kamera: VOP, MIPI, HDMI und Versorgung — Chinesisches Hardwarehandbuch, PDF 95](/assets/localized/figures/en/150a613d8cc7cc01aecc.webp)](/assets/localized/figures/en/150a613d8cc7cc01aecc.webp)
 
 Chinesisches Hardwarehandbuch · PDF 95
 
-[![RK3568-Display und Kamera: VOP, MIPI, HDMI und Versorgung — Chinesisches Hardwarehandbuch, PDF 98](/assets/localized/figures/en/b32dbd3797614bf3b422.png)](/assets/localized/figures/en/b32dbd3797614bf3b422.png)
+[![RK3568-Display und Kamera: VOP, MIPI, HDMI und Versorgung — Chinesisches Hardwarehandbuch, PDF 98](/assets/localized/figures/en/b32dbd3797614bf3b422.webp)](/assets/localized/figures/en/b32dbd3797614bf3b422.webp)
 
 Chinesisches Hardwarehandbuch · PDF 98
 

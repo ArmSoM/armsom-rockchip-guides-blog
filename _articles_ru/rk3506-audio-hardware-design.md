@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/12ba923d8ee01f719762.png"
+image: "/assets/localized/figures/en/12ba923d8ee01f719762.webp"
 ---
 
 # Аудиотракт RK3506: SAI, PDM, ASRC и DSM
@@ -35,19 +35,19 @@ PDM работает ведущим приёмником: четыре лини�
 
 В этой подборке доступны только китайские оригиналы. Все четыре языка используют одинаковые исходные изображения с контекстом; надписи внутри не переведены. Текст редактируемый. Указаны физические страницы PDF.
 
-[![Аудиотракт RK3506: SAI, PDM, ASRC и DSM · PDF 66](/assets/localized/figures/en/12ba923d8ee01f719762.png)](/assets/localized/figures/en/12ba923d8ee01f719762.png)
+[![Аудиотракт RK3506: SAI, PDM, ASRC и DSM · PDF 66](/assets/localized/figures/en/12ba923d8ee01f719762.webp)](/assets/localized/figures/en/12ba923d8ee01f719762.webp)
 
 PDF 66
 
-[![Аудиотракт RK3506: SAI, PDM, ASRC и DSM · PDF 71](/assets/localized/figures/en/22070cf75306415ef478.png)](/assets/localized/figures/en/22070cf75306415ef478.png)
+[![Аудиотракт RK3506: SAI, PDM, ASRC и DSM · PDF 71](/assets/localized/figures/en/22070cf75306415ef478.webp)](/assets/localized/figures/en/22070cf75306415ef478.webp)
 
 PDF 71
 
-[![Аудиотракт RK3506: SAI, PDM, ASRC и DSM · PDF 73](/assets/localized/figures/en/917b9361a188a0ad600f.png)](/assets/localized/figures/en/917b9361a188a0ad600f.png)
+[![Аудиотракт RK3506: SAI, PDM, ASRC и DSM · PDF 73](/assets/localized/figures/en/917b9361a188a0ad600f.webp)](/assets/localized/figures/en/917b9361a188a0ad600f.webp)
 
 PDF 73
 
-[![Аудиотракт RK3506: SAI, PDM, ASRC и DSM · PDF 74](/assets/localized/figures/en/0d88f175b9e04a94a93c.png)](/assets/localized/figures/en/0d88f175b9e04a94a93c.png)
+[![Аудиотракт RK3506: SAI, PDM, ASRC и DSM · PDF 74](/assets/localized/figures/en/0d88f175b9e04a94a93c.webp)](/assets/localized/figures/en/0d88f175b9e04a94a93c.webp)
 
 PDF 74
 

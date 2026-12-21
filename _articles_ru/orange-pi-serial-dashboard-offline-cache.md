@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 Трудность заключается в том, как восстановить историческую кривую после отключения сети. Сначала определите уникальный идентификатор каждой записи выборки, а затем спроектируйте локальную очередь и подтверждение на стороне сервера, чтобы избежать дублирования точек или пропущенных сегментов.
@@ -33,7 +33,7 @@ image: /assets/rk3506/forge1.jpg
 
 ## Документация платы и источники
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-forge1) · [Forge1 · Страница продукта](https://www.armsom.org/product-page/forge1)
 - [Официальный склад сборки системы Orange Pi](https://github.com/orangepi-xunlong/orangepi-build)

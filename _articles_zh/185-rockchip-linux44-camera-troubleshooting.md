@@ -814,7 +814,7 @@ DMA buffer 是一片由驱动分配的内存,该buffer 可以在多个内核模�
 
 <!-- cn PDF p.18; unit 154 -->
 
-![原稿技术图 · CN PDF p.18](/docs/rockchip-linux44-camera-troubleshooting/assets/en-p020-vector-01.png)
+![原稿技术图 · CN PDF p.18](/docs/rockchip-linux44-camera-troubleshooting/assets/en-p020-vector-01.webp)
 
 RKISP DMA buffer 共享 MPP编码
 

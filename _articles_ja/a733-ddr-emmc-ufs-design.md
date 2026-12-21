@@ -13,7 +13,7 @@ tags:
 - A733
 - ハードウェア設計
 - オールウィンター
-image: /assets/localized/figures/en/e7434ad6bbc713df60e2.png
+image: /assets/localized/figures/en/e7434ad6bbc713df60e2.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -54,11 +54,11 @@ HS200/HS400は、1.8V VCCQとモノトーンのスタートアップでPCドメ�
 
 これらは、元の中国図ラベルを保持するページキャプチャです。 マッチング英語のエディションが見つかりませんでした。中国語のオリジナルを4言語で使用しています。 テキストパラメータと手順はコピー可能であり、サポートチェックをキャプチャします。 ページの数字は、物理的なPDFページです。
 
-[![A733メモリ設計:LPDDR4/4X/5、eMMCおよびUFS・A733設計・PDF 43](/assets/localized/figures/en/e7434ad6bbc713df60e2.png)](/assets/localized/figures/en/e7434ad6bbc713df60e2.png)
+[![A733メモリ設計:LPDDR4/4X/5、eMMCおよびUFS・A733設計・PDF 43](/assets/localized/figures/en/e7434ad6bbc713df60e2.webp)](/assets/localized/figures/en/e7434ad6bbc713df60e2.webp)
 
-[![A733 メモリ設計: LPDDR4/4X/5、eMMC および UFS ・ A733-design ・ PDF 44](/assets/localized/figures/en/c46c547d0cd0aa3949b9.png)](/assets/localized/figures/en/c46c547d0cd0aa3949b9.png)
+[![A733 メモリ設計: LPDDR4/4X/5、eMMC および UFS ・ A733-design ・ PDF 44](/assets/localized/figures/en/c46c547d0cd0aa3949b9.webp)](/assets/localized/figures/en/c46c547d0cd0aa3949b9.webp)
 
-[![A733メモリ設計:LPDDR4/4X/5、eMMCおよびUFS・A733設計・PDF 64](/assets/allwinner-hardware-series/a733-design-p64.png)](/assets/allwinner-hardware-series/a733-design-p64.png)
+[![A733メモリ設計:LPDDR4/4X/5、eMMCおよびUFS・A733設計・PDF 64](/assets/allwinner-hardware-series/a733-design-p64.webp)](/assets/allwinner-hardware-series/a733-design-p64.webp)
 
 ## ArmSoMプラットフォームの選択 {#choosing-an-armsom-platform}
 

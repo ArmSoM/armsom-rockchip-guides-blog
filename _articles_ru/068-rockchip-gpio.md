@@ -68,7 +68,7 @@ io-domain — программная настройка регистров до�
 
 <!-- Source CN PDF p.5, block 9 -->
 
-![Технический рисунок китайского исходника, p.5](/docs/rockchip-gpio/assets/cn-p05-figure1.png)
+![Технический рисунок китайского исходника, p.5](/docs/rockchip-gpio/assets/cn-p05-figure1.webp)
 
 *Технический рисунок китайского исходника, PDF p.5.*
 
@@ -85,7 +85,7 @@ io-domain — программная настройка регистров до�
 
 <!-- Source CN PDF p.5, block 10 -->
 
-![Технический рисунок китайского исходника, p.5](/docs/rockchip-gpio/assets/cn-p05-figure2.png)
+![Технический рисунок китайского исходника, p.5](/docs/rockchip-gpio/assets/cn-p05-figure2.webp)
 
 *Технический рисунок китайского исходника, PDF p.5.*
 
@@ -99,7 +99,7 @@ io-domain — программная настройка регистров до�
 
 <!-- Source CN PDF p.6, block 12 -->
 
-![Технический рисунок китайского исходника, p.6](/docs/rockchip-gpio/assets/cn-p06-figure1.png)
+![Технический рисунок китайского исходника, p.6](/docs/rockchip-gpio/assets/cn-p06-figure1.webp)
 
 *Технический рисунок китайского исходника, PDF p.6.*
 
@@ -308,7 +308,7 @@ iomuxfunc определяет выбранную функцию; RK_FUNC_GPIO �
 
 <!-- Source CN PDF p.10, block 40 -->
 
-![Технический рисунок китайского исходника, p.10](/docs/rockchip-gpio/assets/cn-p10-figure1.png)
+![Технический рисунок китайского исходника, p.10](/docs/rockchip-gpio/assets/cn-p10-figure1.webp)
 
 *Технический рисунок китайского исходника, PDF p.10.*
 
@@ -1294,7 +1294,7 @@ gpio_to_desc(test->reset_gpio_index);
 
 <!-- Source CN PDF p.26, block 158 -->
 
-![Технический рисунок китайского исходника, p.26](/docs/rockchip-gpio/assets/cn-p26-figure1.png)
+![Технический рисунок китайского исходника, p.26](/docs/rockchip-gpio/assets/cn-p26-figure1.webp)
 
 *Технический рисунок китайского исходника, PDF p.26.*
 
@@ -1421,7 +1421,7 @@ GPIO4_B0/SDMMC0_D0/UART2A_RX_u
 
 <!-- Source CN PDF p.28, block 178 -->
 
-![Технический рисунок китайского исходника, p.28](/docs/rockchip-gpio/assets/cn-p28-figure1.png)
+![Технический рисунок китайского исходника, p.28](/docs/rockchip-gpio/assets/cn-p28-figure1.webp)
 
 *Технический рисунок китайского исходника, PDF p.28.*
 
@@ -1435,7 +1435,7 @@ TRM указывает базовую область GRF и смещение 0x0
 
 <!-- Source CN PDF p.28, block 180 -->
 
-![Технический рисунок китайского исходника, p.28](/docs/rockchip-gpio/assets/cn-p28-figure2.png)
+![Технический рисунок китайского исходника, p.28](/docs/rockchip-gpio/assets/cn-p28-figure2.webp)
 
 *Технический рисунок китайского исходника, PDF p.28.*
 
@@ -1447,13 +1447,13 @@ TRM указывает базовую область GRF и смещение 0x0
 
 <!-- Source CN PDF p.29, block 182 -->
 
-![Технический рисунок китайского исходника, p.29](/docs/rockchip-gpio/assets/cn-p29-figure1.png)
+![Технический рисунок китайского исходника, p.29](/docs/rockchip-gpio/assets/cn-p29-figure1.webp)
 
 *Технический рисунок китайского исходника, PDF p.29.*
 
 <!-- Source CN PDF p.29, block 183 -->
 
-![Технический рисунок китайского исходника, p.29](/docs/rockchip-gpio/assets/cn-p29-figure2.png)
+![Технический рисунок китайского исходника, p.29](/docs/rockchip-gpio/assets/cn-p29-figure2.webp)
 
 *Технический рисунок китайского исходника, PDF p.29.*
 
@@ -1529,7 +1529,7 @@ ff77e024: 00000555 0000855f 00000000 00000000
 
 <!-- Source CN PDF p.30, block 196 -->
 
-![Технический рисунок китайского исходника, p.30](/docs/rockchip-gpio/assets/cn-p30-figure1.png)
+![Технический рисунок китайского исходника, p.30](/docs/rockchip-gpio/assets/cn-p30-figure1.webp)
 
 *Технический рисунок китайского исходника, PDF p.30.*
 
@@ -1563,7 +1563,7 @@ ff77e024: 00000555 0000855f 00000000 00000000
 
 <!-- Source CN PDF p.31, block 203 -->
 
-![Технический рисунок китайского исходника, p.31](/docs/rockchip-gpio/assets/cn-p31-figure1.png)
+![Технический рисунок китайского исходника, p.31](/docs/rockchip-gpio/assets/cn-p31-figure1.webp)
 
 *Технический рисунок китайского исходника, PDF p.31.*
 
@@ -1587,7 +1587,7 @@ ff77e024: 00000555 0000855f 00000000 00000000
 
 <!-- Source CN PDF p.31, block 207 -->
 
-![Технический рисунок китайского исходника, p.31](/docs/rockchip-gpio/assets/cn-p31-figure2.png)
+![Технический рисунок китайского исходника, p.31](/docs/rockchip-gpio/assets/cn-p31-figure2.webp)
 
 *Технический рисунок китайского исходника, PDF p.31.*
 
@@ -1627,7 +1627,7 @@ ff7900f0: 00000000 00000000 00000000 00000000
 
 <!-- Source CN PDF p.32, block 212 -->
 
-![Технический рисунок китайского исходника, p.32](/docs/rockchip-gpio/assets/cn-p32-figure1.png)
+![Технический рисунок китайского исходника, p.32](/docs/rockchip-gpio/assets/cn-p32-figure1.webp)
 
 *Технический рисунок китайского исходника, PDF p.32.*
 
@@ -1666,7 +1666,7 @@ ff7900f0: 00000000 00000000 00000000 00000000
 
 <!-- Source CN PDF p.32, block 216 -->
 
-![Технический рисунок китайского исходника, p.32](/docs/rockchip-gpio/assets/cn-p32-figure2.png)
+![Технический рисунок китайского исходника, p.32](/docs/rockchip-gpio/assets/cn-p32-figure2.webp)
 
 *Технический рисунок китайского исходника, PDF p.32.*
 
@@ -1950,7 +1950,7 @@ ff7900f0: 42400000 42400000 42400000 42400000
 
 <!-- Source CN PDF p.36, block 262 -->
 
-![Технический рисунок китайского исходника, p.36](/docs/rockchip-gpio/assets/cn-p36-figure1.png)
+![Технический рисунок китайского исходника, p.36](/docs/rockchip-gpio/assets/cn-p36-figure1.webp)
 
 *Технический рисунок китайского исходника, PDF p.36.*
 
@@ -2165,7 +2165,7 @@ External Port Data Register: фактический уровень внешне�
 
 <!-- Source CN PDF p.39, block 291 -->
 
-![Технический рисунок китайского исходника, p.39](/docs/rockchip-gpio/assets/cn-p39-figure1.png)
+![Технический рисунок китайского исходника, p.39](/docs/rockchip-gpio/assets/cn-p39-figure1.webp)
 
 *Технический рисунок китайского исходника, PDF p.39.*
 
@@ -2232,7 +2232,7 @@ io -4 0x202283AC 0x000000fd #disable Data Lane，disable Clock Lane
 
 <!-- Source CN PDF p.41, block 304 -->
 
-![Технический рисунок китайского исходника, p.41](/docs/rockchip-gpio/assets/cn-p41-figure1.png)
+![Технический рисунок китайского исходника, p.41](/docs/rockchip-gpio/assets/cn-p41-figure1.webp)
 
 *Технический рисунок китайского исходника, PDF p.41.*
 

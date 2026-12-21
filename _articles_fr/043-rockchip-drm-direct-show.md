@@ -117,7 +117,7 @@ int rockchip_drm_direct_show_commit(struct drm_device *drm,
 | src_x/src_y/src_w/src_h | Décalage et taille de la région tampon utilisée pour l'affichage ; voir la figure ci-dessous |
 | dst_x/dst_y/dst_w/dst_h | Position et taille du plan actuel sur l'écran ; voir la figure ci-dessous |
 
-![Figure originale en chinois et en PDF : zones de tampon source et dimensions de l'écran de destination](/docs/rockchip-drm-direct-show/assets/cn-p6-X55.png)
+![Figure originale en chinois et en PDF : zones de tampon source et dimensions de l'écran de destination](/docs/rockchip-drm-direct-show/assets/cn-p6-X55.webp)
 
 #### 1.1.6 Désactiver l'avion {#116-disable-the-plane}
 

@@ -16,7 +16,7 @@ tags:
 - RK3588
 - ハードウェア設計
 - ArmSoM
-image: /assets/hardware-reference-20261110/rk3588-nvr-p12.png
+image: /assets/hardware-reference-20261110/rk3588-nvr-p12.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -32,7 +32,7 @@ translation_method: machine-assisted; editorial review pending
 
 
 
-[![RK3588 NVRシステム図](/assets/hardware-reference-20261110/rk3588-nvr-p12.png)](/assets/hardware-reference-20261110/rk3588-nvr-p12.png)
+[![RK3588 NVRシステム図](/assets/hardware-reference-20261110/rk3588-nvr-p12.webp)](/assets/hardware-reference-20261110/rk3588-nvr-p12.webp)
 
 ※RK3588 NVRシステム図 — 元の中国図; 対応する英語図は、このバッチに見つかりませんでした。 `Rockchip_RK3588_NVR_User_Guide_V1.0_CN_20220421.pdf`、PDF p。 日 時
 
@@ -52,7 +52,7 @@ translation_method: machine-assisted; editorial review pending
 
 
 
-[![RK3588 NVRの参照板レイアウト](/assets/localized/figures/en/814b19053a185327150b.png)](/assets/localized/figures/en/814b19053a185327150b.png)
+[![RK3588 NVRの参照板レイアウト](/assets/localized/figures/en/814b19053a185327150b.webp)](/assets/localized/figures/en/814b19053a185327150b.webp)
 
 ※RK3588 NVR リファレンスボードレイアウト — 元の中国図; 対応する英語図はこのバッチに見つかりませんでした。 `Rockchip_RK3588_NVR_User_Guide_V1.0_CN_20220421.pdf`、PDF p。 日 時
 

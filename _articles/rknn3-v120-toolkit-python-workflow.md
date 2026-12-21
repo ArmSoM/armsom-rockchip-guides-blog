@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp"
 social_image_alt: "Python model conversion: Freeze model and config → Check every return value → Export matching artifacts → Store logs and hashes"
 ---
 
@@ -20,7 +20,7 @@ A conversion script is both a development tool and a delivery record. A maintain
 
 > This is an original technical interpretation and implementation guide based on official documentation. This workflow has not been verified on ArmSoM hardware. Match the target chip, SDK, Runtime, driver and firmware before deployment.
 
-[![Python model conversion: Freeze model and config → Check every return value → Export matching artifacts → Store logs and hashes](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png)](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.svg)
+[![Python model conversion: Freeze model and config → Check every return value → Export matching artifacts → Store logs and hashes](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.webp)](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.svg)
 
 *Original ArmSoM workflow illustration; it does not represent hardware test results. Open the image for its vector version.*
 

@@ -14,8 +14,8 @@ tags:
 - P2 Pro
 - RK3308
 - ALSA
-image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png
-social_image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png
+image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp
+social_image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp
 social_image_alt: 最初の音をそろえると二つ目の音までに B が 144 フレーム多く記録しています。
 ---
 
@@ -27,7 +27,7 @@ P2 Pro の入力経路を A、独立した USB 録音機を B とし、どちら
 
 例では A の位置が 4,800 と 2,884,800、B が 7,200 と 2,887,344 フレームです。開始位置の差は 2,400 フレームです。それぞれの区間長を比較すると B が 144 フレーム多く、48 kHz 換算で 3 ms、A を基準にすると +50 ppm です。
 
-![最初の音をそろえると二つ目の音までに B が 144 フレーム多く記録しています。](/assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png)
+![最初の音をそろえると二つ目の音までに B が 144 フレーム多く記録しています。](/assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.webp)
 
 *最初の音をそろえると二つ目の音までに B が 144 フレーム多く記録しています。*
 

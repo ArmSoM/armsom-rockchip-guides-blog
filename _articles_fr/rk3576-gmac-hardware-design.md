@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p149.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p149.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ Le guide spécifie 3.3V pour la réinitialisation RTL8211F/FI avec 100nF à prox
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Matériel Ethernet RK3576 : délai RGMII, horloges PHY et protection · 2-144](/assets/rk3576-hardware-series-2/rk3576-en-p149.png)](/assets/rk3576-hardware-series-2/rk3576-en-p149.png)
+[![Matériel Ethernet RK3576 : délai RGMII, horloges PHY et protection · 2-144](/assets/rk3576-hardware-series-2/rk3576-en-p149.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p149.webp)
 
 Original anglais · PDF 149 · 2-144
 
-[![Matériel Ethernet RK3576 : retard RGMII, horloges PHY et protection · 2-149](/assets/rk3576-hardware-series-2/rk3576-en-p151.png)](/assets/rk3576-hardware-series-2/rk3576-en-p151.png)
+[![Matériel Ethernet RK3576 : retard RGMII, horloges PHY et protection · 2-149](/assets/rk3576-hardware-series-2/rk3576-en-p151.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p151.webp)
 
 Original anglais · PDF 151 · 2-149
 

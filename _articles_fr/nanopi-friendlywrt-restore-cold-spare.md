@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Lors de la préparation d'une machine de sauvegarde NanoPi, vous devez définir quelles fonctionnalités commerciales seront restaurées, puis vérifier que la version, le package et la configuration du système correspondants sont disponibles.
@@ -33,7 +33,7 @@ Le délai commence à partir de l'obtention de la machine de secours vierge jusq
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Sauvegarde et récupération OpenWrt](https://openwrt.org/docs/guide-user/troubleshooting/backup_restore)

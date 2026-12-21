@@ -356,7 +356,7 @@ cat /sys/kernel/debug/rknpu/version
 
 <!-- PDF p.13; extraction unit 58 -->
 
-![Техническая иллюстрация оригинала RKLLM — PDF p.13](/docs/rockchip-rkllm-sdk/assets/en-p013-figure-02.png)
+![Техническая иллюстрация оригинала RKLLM — PDF p.13](/docs/rockchip-rkllm-sdk/assets/en-p013-figure-02.webp)
 
 Копируемая расшифровка исходного журнала (не измерение ArmSoM; скрытая учётная запись не восстановлена):
 
@@ -1842,7 +1842,7 @@ export RKLLM_LOG_LEVEL=2
 
 <!-- PDF p.56; extraction unit 262 -->
 
-![Техническая иллюстрация оригинала RKLLM — PDF p.56](/docs/rockchip-rkllm-sdk/assets/en-p056-figure-02.png)
+![Техническая иллюстрация оригинала RKLLM — PDF p.56](/docs/rockchip-rkllm-sdk/assets/en-p056-figure-02.webp)
 
 Копируемая расшифровка исходного журнала (не измерение ArmSoM; скрытая учётная запись не восстановлена):
 
@@ -2048,7 +2048,7 @@ examples/rkllm_server_demo
 
 <!-- PDF p.60; extraction unit 292 -->
 
-![Техническая иллюстрация оригинала RKLLM — PDF p.60](/docs/rockchip-rkllm-sdk/assets/en-p060-figure-02.png)
+![Техническая иллюстрация оригинала RKLLM — PDF p.60](/docs/rockchip-rkllm-sdk/assets/en-p060-figure-02.webp)
 
 Копируемая расшифровка исходного журнала (не измерение ArmSoM; скрытая учётная запись не восстановлена):
 
@@ -2082,7 +2082,7 @@ Press CTRL+C to quit
 
 <!-- PDF p.61; extraction unit 296 -->
 
-![Техническая иллюстрация оригинала RKLLM — PDF p.61](/docs/rockchip-rkllm-sdk/assets/en-p061-figure-02.png)
+![Техническая иллюстрация оригинала RKLLM — PDF p.61](/docs/rockchip-rkllm-sdk/assets/en-p061-figure-02.webp)
 
 <!-- PDF p.61; extraction unit 297 -->
 
@@ -2547,7 +2547,7 @@ Gradio — простая Python-библиотека для быстрого п
 
 <!-- PDF p.72; extraction unit 345 -->
 
-![Техническая иллюстрация оригинала RKLLM — PDF p.72](/docs/rockchip-rkllm-sdk/assets/en-p072-figure-02.png)
+![Техническая иллюстрация оригинала RKLLM — PDF p.72](/docs/rockchip-rkllm-sdk/assets/en-p072-figure-02.webp)
 
 <!-- PDF p.72; extraction unit 346 -->
 
@@ -2618,7 +2618,7 @@ workshop задаёт рабочий каталог RKLLM-Server-Gradio на у�
 
 <!-- PDF p.74; extraction unit 360 -->
 
-![Техническая иллюстрация оригинала RKLLM — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-02.png)
+![Техническая иллюстрация оригинала RKLLM — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-02.webp)
 
 Копируемая расшифровка исходного журнала (не измерение ArmSoM; скрытая учётная запись не восстановлена):
 
@@ -2648,7 +2648,7 @@ To create a public link, set `share=True` in `launch()`.
 
 <!-- PDF p.74; extraction unit 364 -->
 
-![Техническая иллюстрация оригинала RKLLM — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-03.png)
+![Техническая иллюстрация оригинала RKLLM — PDF p.74](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-03.webp)
 
 <!-- PDF p.74; extraction unit 365 -->
 
@@ -2691,7 +2691,7 @@ client = Client("http://172.16.10.xx:8080/")
 
 <!-- PDF p.76; extraction unit 373 -->
 
-![Техническая иллюстрация оригинала RKLLM — PDF p.76](/assets/localized/figures/en/0593f27d5a192716617a.png)
+![Техническая иллюстрация оригинала RKLLM — PDF p.76](/assets/localized/figures/en/0593f27d5a192716617a.webp)
 
 Копируемая расшифровка исходного журнала (не измерение ArmSoM; скрытая учётная запись не восстановлена):
 

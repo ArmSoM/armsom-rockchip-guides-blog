@@ -14,8 +14,8 @@ tags:
 - SPI NAND
 - MTD
 - UBI
-image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png
-social_image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png
+image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.webp
+social_image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.webp
 social_image_alt: Five spares leave 123 of 128 blocks. The image needs 124.
 ---
 
@@ -32,7 +32,7 @@ cat /proc/mtd
 cat /sys/class/mtd/mtd0/erasesize
 ```
 
-![Five spares leave 123 of 128 blocks. The image needs 124.](/assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png)
+![Five spares leave 123 of 128 blocks. The image needs 124.](/assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.webp)
 
 *Five spares leave 123 of 128 blocks. The image needs 124.*
 

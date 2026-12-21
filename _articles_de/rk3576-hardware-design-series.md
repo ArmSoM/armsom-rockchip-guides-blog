@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p77.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p77.webp"
 ---
 # RK3576-Hardwaredesign: 30 Themen zu Schaltung, PCB und Prüfung
 

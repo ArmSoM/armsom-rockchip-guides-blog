@@ -47,7 +47,7 @@ gpio1b7_sel
 4'hb: PWM13_M2
 ```
 
-![Маршруты RK3588 I2C5, рисунок английского оригинала](/docs/rockchip-linux-pinctrl/assets/en-p006-figure-01.png)
+![Маршруты RK3588 I2C5, рисунок английского оригинала](/docs/rockchip-linux-pinctrl/assets/en-p006-figure-01.webp)
 
 *Маршруты RK3588 I2C5, рисунок английского оригинала*
 

@@ -14,8 +14,8 @@ tags:
 - MEMS
 - P2 Pro
 - PCB
-image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png
-social_image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png
+image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.webp
+social_image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.webp
 social_image_alt: 底面ポートまでの穴の位置と密閉面を確認します。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 底面ポートまでの穴の位置と密閉面を確認し�
 
 パネル、シリコーン、基板から底面ポートまでを描きます。細い入口の先に広い空洞があると共振することがあります。パッキンのずれは開口をふさぎ、シール内の開放ビアは筐体内の音を通します。組み直してピークが動けば隙間と圧縮量を調べます。
 
-![底面ポートまでの穴の位置と密閉面を確認します。](/assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png)
+![底面ポートまでの穴の位置と密閉面を確認します。](/assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.webp)
 
 *底面ポートまでの穴の位置と密閉面を確認します。*
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p170.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p170.webp"
 ---
 
 
@@ -48,11 +48,11 @@ The eight-layer reference is TOP-GND-POWER-POWER/SIGNAL-GND-SIGNAL-GND-BOTTOM; 1
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 PCB stackup and fanout: six/eight layers and mixed-pitch BGA · Table 3-1](/assets/rk3576-hardware-series-2/rk3576-en-p170.png)](/assets/rk3576-hardware-series-2/rk3576-en-p170.png)
+[![RK3576 PCB stackup and fanout: six/eight layers and mixed-pitch BGA · Table 3-1](/assets/rk3576-hardware-series-2/rk3576-en-p170.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p170.webp)
 
 English original · PDF 170 · Table 3-1
 
-[![RK3576 PCB stackup and fanout: six/eight layers and mixed-pitch BGA · 3-3 / 3-4](/assets/rk3576-hardware-series-2/rk3576-en-p173.png)](/assets/rk3576-hardware-series-2/rk3576-en-p173.png)
+[![RK3576 PCB stackup and fanout: six/eight layers and mixed-pitch BGA · 3-3 / 3-4](/assets/rk3576-hardware-series-2/rk3576-en-p173.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p173.webp)
 
 English original · PDF 173 · 3-3 / 3-4
 

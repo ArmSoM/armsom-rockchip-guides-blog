@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p222.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p222.webp"
 ---
 
 
@@ -43,7 +43,7 @@ Table 3-7 sets frequency-dependent BIG PDN targets, not one universal capacitor 
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 power PCB and PDN: copper, returns and decoupling · 3-60](/assets/rk3588-hardware-series/rk3588-en-p222.png)](/assets/rk3588-hardware-series/rk3588-en-p222.png)
+[![RK3588 power PCB and PDN: copper, returns and decoupling · 3-60](/assets/rk3588-hardware-series/rk3588-en-p222.webp)](/assets/rk3588-hardware-series/rk3588-en-p222.webp)
 
 English original · PDF 222 · 3-60
 

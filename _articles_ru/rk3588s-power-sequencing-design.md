@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/rk3588s-hardware-series/rk3588s-cn-p72.png"
+image: "/assets/rk3588s-hardware-series/rk3588s-cn-p72.webp"
 ---
 
 
@@ -42,7 +42,7 @@ image: "/assets/rk3588s-hardware-series/rk3588s-cn-p72.png"
 
 Соответствующее английское руководство для этой партии не найдено. Все четыре версии используют снимки китайского оригинала с локализованными подписями. Откройте изображение в полном разрешении; текст и таблицы можно копировать. Номера относятся к физическим страницам PDF.
 
-[![Порядок питания RK3588S: RESETn и S0/S3 · 2-60](/assets/rk3588s-hardware-series/rk3588s-cn-p72.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p72.png)
+[![Порядок питания RK3588S: RESETn и S0/S3 · 2-60](/assets/rk3588s-hardware-series/rk3588s-cn-p72.webp)](/assets/rk3588s-hardware-series/rk3588s-cn-p72.webp)
 
 Китайский оригинал · PDF 72 · 2-60
 

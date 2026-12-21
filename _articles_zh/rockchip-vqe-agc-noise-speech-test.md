@@ -14,8 +14,8 @@ tags:
 - VQE
 - AGC
 - Audio
-image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png
-social_image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png
+image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.webp
+social_image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.webp
 social_image_alt: 三段固定时间窗用于比较停顿噪声、近讲峰值和轻声清晰度。
 ---
 
@@ -36,7 +36,7 @@ for f in raw.wav agc-a.wav agc-b.wav; do
 done
 ```
 
-![三段固定时间窗用于比较停顿噪声、近讲峰值和轻声清晰度。](/assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png)
+![三段固定时间窗用于比较停顿噪声、近讲峰值和轻声清晰度。](/assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.webp)
 
 *三段固定时间窗用于比较停顿噪声、近讲峰值和轻声清晰度。*
 

@@ -15,7 +15,7 @@ tags:
 - RK3506
 - ハードウェア設計
 - ArmSoM
-image: /assets/localized/figures/en/afab3e8a30201a13f20f.png
+image: /assets/localized/figures/en/afab3e8a30201a13f20f.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -43,27 +43,27 @@ RM_IO0-31は、機能ID0-98を選択することができますが、特定の�
 
 中国語のみのオリジナルは、このバッチでご利用いただけます。 同じソースイメージを4言語で使用し、図文を保持する。画像ラベルは翻訳されていない。 編集可能。 ページの数字は、物理的なPDFページです。
 
-[![RK3506ディスプレイ、USB、RM_IO割り当て・PDF 56](/assets/localized/figures/en/afab3e8a30201a13f20f.png)](/assets/localized/figures/en/afab3e8a30201a13f20f.png)
+[![RK3506ディスプレイ、USB、RM_IO割り当て・PDF 56](/assets/localized/figures/en/afab3e8a30201a13f20f.webp)](/assets/localized/figures/en/afab3e8a30201a13f20f.webp)
 
 PDF 61 データシート
 
-[![RK3506の表示、USBおよびRM_IOの配分 · PDF 60](/assets/localized/figures/en/30a821c00eb65a90a38d.png)](/assets/localized/figures/en/30a821c00eb65a90a38d.png)
+[![RK3506の表示、USBおよびRM_IOの配分 · PDF 60](/assets/localized/figures/en/30a821c00eb65a90a38d.webp)](/assets/localized/figures/en/30a821c00eb65a90a38d.webp)
 
 PDF 60 データシート
 
-[![RK3506ディスプレイ、USB、RM_IOの割り当て・PDF 62](/assets/localized/figures/en/2a179311b4b2f4c9cf0e.png)](/assets/localized/figures/en/2a179311b4b2f4c9cf0e.png)
+[![RK3506ディスプレイ、USB、RM_IOの割り当て・PDF 62](/assets/localized/figures/en/2a179311b4b2f4c9cf0e.webp)](/assets/localized/figures/en/2a179311b4b2f4c9cf0e.webp)
 
 PDF 61 データシート
 
-[![RK3506ディスプレイ、USB、RM_IOの割り当て・PDF 64](/assets/localized/figures/en/8901a1ce89aed113b4f7.png)](/assets/localized/figures/en/8901a1ce89aed113b4f7.png)
+[![RK3506ディスプレイ、USB、RM_IOの割り当て・PDF 64](/assets/localized/figures/en/8901a1ce89aed113b4f7.webp)](/assets/localized/figures/en/8901a1ce89aed113b4f7.webp)
 
 PDF 64 データシート
 
-[![RK3506ディスプレイ、USB、RM_IOの割り当て・PDF 121](/assets/localized/figures/en/4d08103334eccd577975.png)](/assets/localized/figures/en/4d08103334eccd577975.png)
+[![RK3506ディスプレイ、USB、RM_IOの割り当て・PDF 121](/assets/localized/figures/en/4d08103334eccd577975.webp)](/assets/localized/figures/en/4d08103334eccd577975.webp)
 
 PDF 121 データシート
 
-[![RK3506ディスプレイ、USB、RM_IOの割り当て・PDF 122](/assets/localized/figures/en/2a26e94a35ce9050ca4a.png)](/assets/localized/figures/en/2a26e94a35ce9050ca4a.png)
+[![RK3506ディスプレイ、USB、RM_IOの割り当て・PDF 122](/assets/localized/figures/en/2a26e94a35ce9050ca4a.webp)](/assets/localized/figures/en/2a26e94a35ce9050ca4a.webp)
 
 PDF 122 データシート
 

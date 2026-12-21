@@ -20,8 +20,8 @@ tags:
 - Rockchip
 - ArmSoM
 - V1.2.0
-image: /assets/rknn3-v120/rknn3-v120-platform-guide-en.png
-social_image: /assets/rknn3-v120/rknn3-v120-platform-guide-en.png
+image: /assets/rknn3-v120/rknn3-v120-platform-guide-en.webp
+social_image: /assets/rknn3-v120/rknn3-v120-platform-guide-en.webp
 social_image_alt: 'プラットフォームと展開: ターゲットを識別 → デプロイメントロールを選択 → ピンソフトウェアバージョン → ベースラインを測定'
 last_modified_at: '2026-12-01'
 translation_status: draft
@@ -32,7 +32,7 @@ RKNN3は、アプリケーションが実行するシステムの一部として
 
 > 正式な文書に基づくオリジナルの技術解釈と実装ガイドです。 このワークフローはArmSoMハードウェアで検証されていない。 展開前にターゲットチップ、SDK、ランタイム、ドライバー、ファームウェアをマッチング。
 
-[![プラットフォームと展開: ターゲットを識別 → デプロイメントロールを選択 → ピンソフトウェアバージョン → ベースラインを測定](/assets/rknn3-v120/rknn3-v120-platform-guide-en.png)](/assets/rknn3-v120/rknn3-v120-platform-guide-en.svg)
+[![プラットフォームと展開: ターゲットを識別 → デプロイメントロールを選択 → ピンソフトウェアバージョン → ベースラインを測定](/assets/rknn3-v120/rknn3-v120-platform-guide-en.webp)](/assets/rknn3-v120/rknn3-v120-platform-guide-en.svg)
 
 ※原本ArmSoMワークフローイラストはハードウェアテスト結果ではありません。 ベクトル版のイメージを開きます。*
 

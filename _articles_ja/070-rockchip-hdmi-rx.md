@@ -59,7 +59,7 @@ I2S：2/4/6/8チャンネル出力
 
 ### 1.2 HDMI IN ブロック図 {#12-hdmi-in-block-diagram}
 
-![HDMI RXアーキテクチャ — 中国 PDF p. 5月5日](/docs/rockchip-hdmi-rx/assets/cn-p5-1.png)
+![HDMI RXアーキテクチャ — 中国 PDF p. 5月5日](/docs/rockchip-hdmi-rx/assets/cn-p5-1.webp)
 
 HDMI RXアーキテクチャ — 中国 PDF p. 5月5日
 
@@ -125,13 +125,13 @@ hdmi {
 
 hpd-trigger-level: HPD をトリガーするアクティブレベル。 `<1>` は、RK3588 制御ピンとHDMIポート HPD が同じレベルを持っていることを意味します。 `<0>` は、逆のレベルを意味します。
 
-![HPD制御回路 — 中国PDF p. 七五三十七](/assets/localized/figures/en/e4b1bb4e68e734b8b902.png)
+![HPD制御回路 — 中国PDF p. 七五三十七](/assets/localized/figures/en/e4b1bb4e68e734b8b902.webp)
 
 HPD制御回路 — 中国PDF p. 七五三十七
 
 hdmirx-det-gpios: HDMI プラグ検出ピン。ハードウェアに応じて GPIO とアクティブ レベルを設定します。アクティブロー動作の場合は、pinctrl で内部プルアップを構成します。
 
-![HDMI の挿切回路 — 中国 PDF p. 七五三十七](/docs/rockchip-hdmi-rx/assets/cn-p7-2.png)
+![HDMI の挿切回路 — 中国 PDF p. 七五三十七](/docs/rockchip-hdmi-rx/assets/cn-p7-2.webp)
 
 HDMI の挿切回路 — 中国 PDF p. 七五三十七
 
@@ -335,7 +335,7 @@ EDID は EDID エディタで編集してドライバーに置き換えること
 
 ### 3.1 HDMI IN ビデオワークフロー {#31-hdmi-in-video-workflow}
 
-![APK のオープン/クローズフロー — 中国 PDF p. 日 時 時](/assets/localized/figures/en/98a52d8f790f107a36c8.png)
+![APK のオープン/クローズフロー — 中国 PDF p. 日 時 時](/assets/localized/figures/en/98a52d8f790f107a36c8.webp)
 
 APK のオープン/クローズフロー — 中国 PDF p. 日 時 時
 
@@ -355,19 +355,19 @@ hdmirx_delayed_work_res_change: コントローラーを再構成し、HDMI RX �
 
 解像度変更の流れ：
 
-![解像度変更の流れ — 中国PDF p. 日 時 分](/assets/localized/figures/en/70eae6c8e641aa2f2a88.png)
+![解像度変更の流れ — 中国PDF p. 日 時 分](/assets/localized/figures/en/70eae6c8e641aa2f2a88.webp)
 
 解像度変更の流れ — 中国PDF p. 日 時 分
 
 ホットプラグの流れ:
 
-![Hotplug の流れ — 中国 PDF p. 日 時 時](/assets/localized/figures/en/6b9f4305e54a0f029fbd.png)
+![Hotplug の流れ — 中国 PDF p. 日 時 時](/assets/localized/figures/en/6b9f4305e54a0f029fbd.webp)
 
 Hotplug の流れ — 中国 PDF p. 日 時 時
 
 ### 3.3 画像バッファの回転 {#33-image-buffer-rotation}
 
-![画像バッファロー — 中国 PDF p. 日 時 分](/docs/rockchip-hdmi-rx/assets/cn-p15-1.png)
+![画像バッファロー — 中国 PDF p. 日 時 分](/docs/rockchip-hdmi-rx/assets/cn-p15-1.webp)
 
 画像バッファロー — 中国 PDF p. 日 時 分
 
@@ -416,7 +416,7 @@ RKTools/windows/Rockchip_HdcpKey_Writer_V1.0.1.7z
 
 Rockchip プログラミング ツールを使用しない場合は、各ファイルに 1 つのキーが含まれるようにキーを分割します。ツールのファイルごとのキー フィールドに 1 を入力し、ファイルを抽出します。 .skfへの変換は不要です。
 
-![HDCP のキー変換ツール — 中国 PDF p. 16 日](/assets/localized/figures/en/eae4c0b90f6adbae7599.png)
+![HDCP のキー変換ツール — 中国 PDF p. 16 日](/assets/localized/figures/en/eae4c0b90f6adbae7599.webp)
 
 HDCP のキー変換ツール — 中国 PDF p. 16 日
 
@@ -424,7 +424,7 @@ HDCP のキー変換ツール — 中国 PDF p. 16 日
 
 注: 1 つのキーをプログラムした後、ツールは自動的に次のキーに進みます。
 
-![HDCP 1.4プログラミング設定 — 中国語PDF p. 17 日](/assets/localized/figures/en/5a2bc2f83317f545a9cd.png)
+![HDCP 1.4プログラミング設定 — 中国語PDF p. 17 日](/assets/localized/figures/en/5a2bc2f83317f545a9cd.webp)
 
 HDCP 1.4プログラミング設定 — 中国語PDF p. 17 日
 
@@ -516,7 +516,7 @@ HDCP2.3 RXのキーをプログラミング:
 
 (3) HDCP2.3 キーはこのワークフローで AES の暗号化を必要としません。RK3588 と hdcp2x hdmirx のみを選択します。
 
-![HDCP 2.3プログラミング設定 — 中国語PDF p. 日 時](/assets/localized/figures/en/72b2fd93cd922a008e9c.png)
+![HDCP 2.3プログラミング設定 — 中国語PDF p. 日 時](/assets/localized/figures/en/72b2fd93cd922a008e9c.webp)
 
 HDCP 2.3プログラミング設定 — 中国語PDF p. 日 時
 

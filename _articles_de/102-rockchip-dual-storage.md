@@ -45,7 +45,7 @@ Für nicht startfähigen Hauptspeicher wird ein bootfähiger Baustein ergänzt, 
 
 <!-- Chinese baseline PDF p.4 -->
 
-![2.1 Allgemeiner RK-Zweispeicherstart: englisches Original, Seite 5](/docs/rockchip-dual-storage/assets/en-p005-figure-01.png)
+![2.1 Allgemeiner RK-Zweispeicherstart: englisches Original, Seite 5](/docs/rockchip-dual-storage/assets/en-p005-figure-01.webp)
 
 *2.1 Allgemeiner RK-Zweispeicherstart: englisches Original, Seite 5*
 
@@ -76,7 +76,7 @@ Einige RK-SoCs unterstützen PCIe EP und können als Standard-Endpoint-Karten f�
 
 <!-- Chinese baseline PDF p.5 -->
 
-![2.2 RK-PCIe-EP-Zweispeicherstart: englisches Original, Seite 6](/docs/rockchip-dual-storage/assets/en-p006-figure-01.png)
+![2.2 RK-PCIe-EP-Zweispeicherstart: englisches Original, Seite 6](/docs/rockchip-dual-storage/assets/en-p006-figure-01.webp)
 
 *2.2 RK-PCIe-EP-Zweispeicherstart: englisches Original, Seite 6*
 
@@ -447,7 +447,7 @@ Beide in einem Vorgang flashen:
 
 <!-- Chinese baseline PDF p.12 -->
 
-![5. Firmware flashen: englisches Original, Seite 13](/docs/rockchip-dual-storage/assets/en-p013-figure-01.png)
+![5. Firmware flashen: englisches Original, Seite 13](/docs/rockchip-dual-storage/assets/en-p013-figure-01.webp)
 
 *5. Firmware flashen: englisches Original, Seite 13*
 
@@ -592,7 +592,7 @@ NOR-Loader-Upgrades platzieren IDB standardmäßig automatisch, einschließlich 
 
 <!-- Chinese baseline PDF p.15 -->
 
-![8.1 NOR-Firmwarelayout verkleinern: englisches Original, Seite 16](/docs/rockchip-dual-storage/assets/en-p016-figure-01.png)
+![8.1 NOR-Firmwarelayout verkleinern: englisches Original, Seite 16](/docs/rockchip-dual-storage/assets/en-p016-figure-01.webp)
 
 *8.1 NOR-Firmwarelayout verkleinern: englisches Original, Seite 16*
 
@@ -602,7 +602,7 @@ AndroidTool-Konfigurationsdatei ändern:
 
 <!-- Chinese baseline PDF p.15 -->
 
-![8.1 NOR-Firmwarelayout verkleinern: englisches Original, Seite 17](/docs/rockchip-dual-storage/assets/en-p017-figure-01.png)
+![8.1 NOR-Firmwarelayout verkleinern: englisches Original, Seite 17](/docs/rockchip-dual-storage/assets/en-p017-figure-01.webp)
 
 *8.1 NOR-Firmwarelayout verkleinern: englisches Original, Seite 17*
 

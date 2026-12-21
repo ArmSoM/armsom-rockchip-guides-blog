@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Если целевому приложению изначально требуется графический процессор, сначала необходимо подтвердить, к какому сеансу и графическому API принадлежит средство рендеринга чтения. Окно пересылки SSH и локальный рабочий стол могут иметь разные пути.
@@ -41,7 +41,7 @@ glxinfo -B
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Документ драйвера Mesa llvmpipe](https://docs.mesa3d.org/drivers/llvmpipe.html)

@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Treibererfassung, Vorverarbeitung, Anzeige und Kodierung können jeweils über eigene Pufferwarteschlangen verfügen. Wenn Sie den Speicher für das Sige5-Edge-Vision-Gerät auswählen, listen Sie zunächst die tatsächliche Anzahl der von jeder Stufe gespeicherten Bilder auf.
@@ -41,7 +41,7 @@ Beobachten Sie den Speicherspitzenwert, wenn zwei Kanäle gleichzeitig gestartet
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige5) · [Sige5 · Produktseite](https://www.armsom.org/sige5)
 - [Eine reproduzierbare Kamerapipeline mit V4L2 und GStreamer aufbauen](https://blog.armsom.org/de/articles/005-v4l2-gstreamer-camera-pipeline/)

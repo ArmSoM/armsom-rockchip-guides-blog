@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/61b2f9c8eb7249aa504e.png"
+image: "/assets/localized/figures/en/61b2f9c8eb7249aa504e.webp"
 ---
 
 本文按选型和调试任务解读原稿，保留关键参数、边界和原图；不是逐页翻译或完整引脚／寄存器手册。原厂示例不是 ArmSoM 实测。应用前须核对具体板卡版本、原理图、SDK/BSP、内核及驱动；本文未新增硬件验证。
@@ -39,7 +39,7 @@ image: "/assets/localized/figures/en/61b2f9c8eb7249aa504e.png"
 
 
 
-[![原厂电源纹波测试与条件](/assets/localized/figures/en/61b2f9c8eb7249aa504e.png)](/assets/localized/figures/en/61b2f9c8eb7249aa504e.png)
+[![原厂电源纹波测试与条件](/assets/localized/figures/en/61b2f9c8eb7249aa504e.webp)](/assets/localized/figures/en/61b2f9c8eb7249aa504e.webp)
 
 *原厂电源纹波测试与条件 — 配图（中文稿对应位置）；本批未找到对应英文图. `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`, PDF p. 6.*
 
@@ -53,7 +53,7 @@ image: "/assets/localized/figures/en/61b2f9c8eb7249aa504e.png"
 
 
 
-[![RK3588 NVR DEMO 上电时序示例](/assets/hardware-reference-20261110/rk3588-test-p07.png)](/assets/hardware-reference-20261110/rk3588-test-p07.png)
+[![RK3588 NVR DEMO 上电时序示例](/assets/hardware-reference-20261110/rk3588-test-p07.webp)](/assets/hardware-reference-20261110/rk3588-test-p07.webp)
 
 *RK3588 NVR DEMO 上电时序示例 — 配图（中文稿对应位置）；本批未找到对应英文图. `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`, PDF p. 7.*
 
@@ -73,7 +73,7 @@ image: "/assets/localized/figures/en/61b2f9c8eb7249aa504e.png"
 
 
 
-[![RGMII 原始测试表与注释](/assets/hardware-reference-20261110/rk3588-test-p44.png)](/assets/hardware-reference-20261110/rk3588-test-p44.png)
+[![RGMII 原始测试表与注释](/assets/hardware-reference-20261110/rk3588-test-p44.webp)](/assets/hardware-reference-20261110/rk3588-test-p44.webp)
 
 *RGMII 原始测试表与注释 — 配图（中文稿对应位置）；本批未找到对应英文图. `RK3588_HW_Test_Report_Summary V1.3_20230215.pdf`, PDF p. 44.*
 

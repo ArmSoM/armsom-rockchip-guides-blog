@@ -26,7 +26,7 @@ Complete technical text of Chinese RK-KF-YF-076 V1.0.0, pages 6–9. The source 
 
 Ymodem transfers files over a serial port and evolved from Xmodem. Its usual data blocks contain 128 or 1024 bytes, producing packets of 133 or 1029 bytes. The source describes CRC16 checking and termination on a failed check. Chuck Forsberg considered optional packet sizes, checksum methods and error retransmission when designing Ymodem; the source attributes the many variants to these non-strict options. Software implementations may therefore be incompatible. RT-Thread primarily targets compatibility with SecureCRT. The sender/receiver exchange has three phases: handshake, transfer and termination.
 
-![Ymodem sender/receiver exchange](/docs/rockchip-rtthread-ymodem/assets/cn-p006-figure-01.png)
+![Ymodem sender/receiver exchange](/docs/rockchip-rtthread-ymodem/assets/cn-p006-figure-01.webp)
 
 Ymodem sender/receiver exchange
 
@@ -60,7 +60,7 @@ RT-Thread Components --->
 
 Reception uses the Console by default; a command argument selects another UART. Enter `ry`: the Console prints C while waiting for the host. In SecureCRT choose Transfer → Send Ymodem and select the file. Progress is displayed during reception. For another device, for example, enter `ry uart2`. During file transfer, all serial printing is temporarily disabled.
 
-![Original receive-file example](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-01.png)
+![Original receive-file example](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-01.webp)
 
 Original receive-file example
 
@@ -78,7 +78,7 @@ Received files are saved in the root directory by default. Change fpath in `_rym
 
 Sending also defaults to the Console; an argument selects another UART. Enter `sy file_path` and wait for the host. In SecureCRT choose Transfer → Receive Ymodem. Progress is displayed during transmission. Use `sy file_path uart2` for uart2. During file transfer all serial printing is temporarily disabled.
 
-![Original send-file example](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-02.png)
+![Original send-file example](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-02.webp)
 
 Original send-file example
 
@@ -104,7 +104,7 @@ At the time of the source, both protocol and application code had been upstreame
 
 4. Support more terminal applications.
 
-![Original RT-Thread merge-record screenshot](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-03.png)
+![Original RT-Thread merge-record screenshot](/docs/rockchip-rtthread-ymodem/assets/cn-p008-figure-03.webp)
 
 Original RT-Thread merge-record screenshot
 

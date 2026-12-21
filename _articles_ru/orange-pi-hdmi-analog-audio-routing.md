@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Тот факт, что плеер может воспроизводить звук, не означает, что звук отправляется на разъем для наушников. При устранении неполадок локального терминала Orange Pi или ArmSoM вам следует сначала убедиться, что целевая плата имеет соответствующий аналоговый выход, а затем записать путь воспроизведения по умолчанию.
@@ -42,7 +42,7 @@ wpctl подходит для систем, использующих PipeWire и
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Аудио инструмент командной строки проекта ALSA](https://github.com/alsa-project/alsa-utils)

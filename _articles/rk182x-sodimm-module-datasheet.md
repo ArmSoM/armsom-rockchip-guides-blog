@@ -9,7 +9,7 @@ date: "2026-11-02"
 author: "ArmSoM"
 category: "ai"
 tags: ["RK182X", "RK1820", "RK1828", "RKNN3", "AI"]
-image: "/assets/rk182x/sodimm-block.png"
+image: "/assets/rk182x/sodimm-block.webp"
 ---
 
 RK182X is an **AI coprocessor** for inference and machine vision. This guide uses the supplied RK182X SODIMM Module Datasheet Rev 1.1 for ArmSoM-host or custom-carrier evaluation. It is not a standalone general-purpose host, and a 260-pin SO-DIMM outline does not establish interchangeability with AIM7, Jetson or memory sockets.
@@ -43,7 +43,7 @@ RGA lists BT.601/709 conversion, dithering, 8192×8192 source/4096×4096 destina
 
 ## 3. Interfaces and multiplexing
 
-![USB/PCIe multiplexing, source Fig.1-1](/assets/rk182x/sodimm-mux.png)
+![USB/PCIe multiplexing, source Fig.1-1](/assets/rk182x/sodimm-mux.webp)
 
 Two Combo PHYs serve two PCIe2.1 controllers and one USB3.0 DRD controller; USB SuperSpeed is multiplexed to one PHY. Each PCIe link is x1, RC/EP, 2.5/5.0Gbps per direction. Do not count all USB/PCIe functions as unconditionally simultaneous ports.
 
@@ -63,9 +63,9 @@ Two Combo PHYs serve two PCIe2.1 controllers and one USB3.0 DRD controller; USB 
 
 ## 4. Typical host connections
 
-![Module block diagram, Fig.1-2](/assets/rk182x/sodimm-block.png)
-![PCIe connection, Fig.1-3](/assets/rk182x/sodimm-pcie.png)
-![USB3.0 connection, Fig.1-4](/assets/rk182x/sodimm-usb.png)
+![Module block diagram, Fig.1-2](/assets/rk182x/sodimm-block.webp)
+![PCIe connection, Fig.1-3](/assets/rk182x/sodimm-pcie.webp)
+![USB3.0 connection, Fig.1-4](/assets/rk182x/sodimm-usb.webp)
 
 The PCIe example uses host RC, module PCIe0 EP and12V/4A, with a2.7kΩ boot-selection resistor. The USB example selects USB0 with0Ω. Review reset, CLKREQ, optional WAKE/PERST, SMBus, debug UART/JTAG and fan PWM/tachometer against the diagrams and final reference design. Do not power an unverified carrier based on prose alone.
 
@@ -73,9 +73,9 @@ The PCIe example uses host RC, module PCIe0 EP and12V/4A, with a2.7kΩ boot-sele
 
 The module measures69.6×45mm with a260-pin SO-DIMM connector at0.5mm pitch. Bare-board drawings show1.20±0.12mm PCB thickness and2.40mm/1.25mm maximum component heights on the two sides. Allow for the heatsink and socket; dimensions are in mm.
 
-![Bare top and side, Fig.2-1/2-2](/assets/rk182x/sodimm-bare-top-side.png)
-![Bare bottom and heatsink top/side, Fig.2-3 to2-5](/assets/rk182x/sodimm-bottom-heatsink.png)
-![Heatsink bottom, Fig.2-6](/assets/rk182x/sodimm-heatsink-bottom.png)
+![Bare top and side, Fig.2-1/2-2](/assets/rk182x/sodimm-bare-top-side.webp)
+![Bare bottom and heatsink top/side, Fig.2-3 to2-5](/assets/rk182x/sodimm-bottom-heatsink.webp)
+![Heatsink bottom, Fig.2-6](/assets/rk182x/sodimm-heatsink-bottom.webp)
 
 Complete260-pin list; preserve mux names, RSVD, NC and the source double slash on pin195.
 

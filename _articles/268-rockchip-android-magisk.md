@@ -78,7 +78,7 @@ Source notes:
 2. If adb becomes unavailable after installation, disable **Settings → Settings → Magisk Hide**, then reboot.
 3. Connect to the network after installing MagiskManager. Without network access, the install button may be missing, as in Figure 1.
 
-![Figure 1. MagiskManager without the installation button; original English PDF, page 5.](/docs/rockchip-android-magisk/images/magisk-manager.png)
+![Figure 1. MagiskManager without the installation button; original English PDF, page 5.](/docs/rockchip-android-magisk/images/magisk-manager.webp)
 
 Figure 1. MagiskManager without the installation button; original English PDF, page 5.
 

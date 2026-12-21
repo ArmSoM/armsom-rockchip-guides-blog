@@ -57,7 +57,7 @@ Hinweise:
 
 4. USB 2.0 Host_2/Host_3 verwenden port0/port1 des USB 2.0 Comb PHY_1. Combo PHY_0 und Combo PHY_1 arbeiten jeweils nur in einem Modus: USB3, SATA und QSGMII schließen sich aus. Gewünschte Peripherie per DTS wählen; siehe RK356x-USB-DTS.
 
-![Originalabbildung 1, englisches PDF, Seite 6](/docs/rockchip-rk356x-usb/assets/en-p006-figure-01.png)
+![Originalabbildung 1, englisches PDF, Seite 6](/docs/rockchip-rk356x-usb/assets/en-p006-figure-01.webp)
 
 *Originalabbildung 1, englisches PDF, Seite 6*
 
@@ -67,7 +67,7 @@ Abbildung 1-1. Verbindungen der RK3568-USB-Controller und PHYs.
 
 RK356x erlaubt verschiedene Schaltungen. RK3568 besitzt vier USB-Schnittstellen: einmal USB 3.0 OTG, einmal USB 3.0 Host und zweimal USB 2.0 Host (Abbildung 2-1). RK3566 hat ebenfalls vier: einmal USB 2.0 OTG, einmal USB 3.0 Host und zweimal USB 2.0 Host.
 
-![Originalabbildung 2, englisches PDF, Seite 7](/docs/rockchip-rk356x-usb/assets/en-p007-figure-01.png)
+![Originalabbildung 2, englisches PDF, Seite 7](/docs/rockchip-rk356x-usb/assets/en-p007-figure-01.webp)
 
 *Originalabbildung 2, englisches PDF, Seite 7*
 
@@ -119,13 +119,13 @@ Zwei USB2-Combo-PHYs: PHY_0 für OTG/Host_1, PHY_1 für Host_2/Host_3. Jeder hat
 | USB_AVDD_1V8 | 1.62 | 1.8 | 1.98 | V |
 | USB_AVDD_0V9 | 0.81 | 0.9 | 0.99 | V |
 
-![Originalabbildung 3, englisches PDF, Seite 8](/docs/rockchip-rk356x-usb/assets/en-p008-figure-01.png)
+![Originalabbildung 3, englisches PDF, Seite 8](/docs/rockchip-rk356x-usb/assets/en-p008-figure-01.webp)
 
 *Originalabbildung 3, englisches PDF, Seite 8*
 
 Abbildung 2-2. Versorgung USB2 Comb PHY_0 für OTG/Host_1.
 
-![Originalabbildung 4, englisches PDF, Seite 9](/docs/rockchip-rk356x-usb/assets/en-p009-figure-01.png)
+![Originalabbildung 4, englisches PDF, Seite 9](/docs/rockchip-rk356x-usb/assets/en-p009-figure-01.webp)
 
 *Originalabbildung 4, englisches PDF, Seite 9*
 
@@ -137,7 +137,7 @@ für USB-2.0-PHY:
 
 2. PHY_1-Versorgung abschalten: Wie in Abbildung 2-4 seine drei Versorgungsanschlüsse an Masse legen.
 
-![Originalabbildung 5, englisches PDF, Seite 10](/docs/rockchip-rk356x-usb/assets/en-p010-figure-01.png)
+![Originalabbildung 5, englisches PDF, Seite 10](/docs/rockchip-rk356x-usb/assets/en-p010-figure-01.webp)
 
 *Originalabbildung 5, englisches PDF, Seite 10*
 
@@ -180,7 +180,7 @@ RK3566-Host_1 verwendet USB3/SATA/QSGMII Combo PHY_1 (MULTI_PHY1). RK3568-OTG nu
 | MULTI_PHY_AVDD_1V8 | 1.62 | 1.8 | 1.98 | V |
 | MULTI_PHY_AVDD_0V9 | 0.81 | 0.9 | 0.99 | V |
 
-![Originalabbildung 6, englisches PDF, Seite 11](/docs/rockchip-rk356x-usb/assets/en-p011-figure-01.png)
+![Originalabbildung 6, englisches PDF, Seite 11](/docs/rockchip-rk356x-usb/assets/en-p011-figure-01.webp)
 
 *Originalabbildung 6, englisches PDF, Seite 11*
 
@@ -198,19 +198,19 @@ RK3566-Micro-B-OTG in Abbildungen 2-6–2-8 entspricht anderen Rockchip-SDKs; da
 
 3. Ohne diese Funktionen VBUSDET auf 3.3V ziehen (empfohlen) oder offen lassen. RK356x-MaskROM benötigt VBUSDET nicht und kann auch bei offenem Pin Firmware herunterladen.
 
-![Originalabbildung 7, englisches PDF, Seite 12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-01.png)
+![Originalabbildung 7, englisches PDF, Seite 12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-01.webp)
 
 *Originalabbildung 7, englisches PDF, Seite 12*
 
 Abbildung 2-6. RK3566-USB2-OTG-Pins.
 
-![Originalabbildung 8, englisches PDF, Seite 12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-02.png)
+![Originalabbildung 8, englisches PDF, Seite 12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-02.webp)
 
 *Originalabbildung 8, englisches PDF, Seite 12*
 
 Abbildung 2-7. RK3566-USB2-OTG-Micro-B.
 
-![Originalabbildung 9, englisches PDF, Seite 13](/docs/rockchip-rk356x-usb/assets/en-p013-figure-01.png)
+![Originalabbildung 9, englisches PDF, Seite 13](/docs/rockchip-rk356x-usb/assets/en-p013-figure-01.webp)
 
 *Originalabbildung 9, englisches PDF, Seite 13*
 
@@ -232,19 +232,19 @@ RK3566-Type-C-USB2-only in Abbildungen 2-9–2-11 bietet:
 
 2. Type-C to USB 3.1 Standard-A Receptacle: A5 (CC) über Rd 5.1 kΩ ±20% an GND.
 
-![Originalabbildung 10, englisches PDF, Seite 14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-01.png)
+![Originalabbildung 10, englisches PDF, Seite 14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-01.webp)
 
 *Originalabbildung 10, englisches PDF, Seite 14*
 
 Abbildung 2-9. RK3566-USB2-OTG-Pins.
 
-![Originalabbildung 11, englisches PDF, Seite 14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-02.png)
+![Originalabbildung 11, englisches PDF, Seite 14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-02.webp)
 
 *Originalabbildung 11, englisches PDF, Seite 14*
 
 Abbildung 2-10. RK3566-USB2-OTG-Type-C-Anschluss.
 
-![Originalabbildung 12, englisches PDF, Seite 14](/assets/localized/figures/en/99bf24fc0e061ec6e54d.png)
+![Originalabbildung 12, englisches PDF, Seite 14](/assets/localized/figures/en/99bf24fc0e061ec6e54d.webp)
 
 *Originalabbildung 12, englisches PDF, Seite 14*
 
@@ -268,19 +268,19 @@ RK3566-Type-C-USB2 + PD in Abbildungen 2-12–2-14 bietet:
 
 4. Eine VBUS-5-V-Reglerschaltung ist für PD-Laden mit höherer Spannung und höherem Strom erforderlich.
 
-![Originalabbildung 13, englisches PDF, Seite 15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-01.png)
+![Originalabbildung 13, englisches PDF, Seite 15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-01.webp)
 
 *Originalabbildung 13, englisches PDF, Seite 15*
 
 Abbildung 2-12. RK3566 Type-C USB 2.0 + PD
 
-![Originalabbildung 14, englisches PDF, Seite 15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-02.png)
+![Originalabbildung 14, englisches PDF, Seite 15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-02.webp)
 
 *Originalabbildung 14, englisches PDF, Seite 15*
 
 Abbildung 2-13. RK3566-Type-C-FUSB302-Schaltung
 
-![Originalabbildung 15, englisches PDF, Seite 16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-01.png)
+![Originalabbildung 15, englisches PDF, Seite 16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-01.webp)
 
 *Originalabbildung 15, englisches PDF, Seite 16*
 
@@ -290,13 +290,13 @@ Abbildung 2-14. RK3566-Type-C-VBUS-5-V-Reglerschaltung
 
 Die USB-2.0-Host-Type-A-Schaltungen des RK356x sind in Abbildungen 2-15 und 2-16 dargestellt. Sie entsprechen üblichen USB-2.0-Host-Schaltungen anderer Rockchip-SDKs; das Prinzip wird deshalb nicht erneut erläutert. Wird USB 2.0 Host nicht benötigt, sollte dessen PHY-Versorgung getrennt werden; siehe den Abschnitt zur Versorgung und Leistungsaufnahme der RK356x-USB-2.0-PHYs und die Schaltung in Abbildung 5.
 
-![Originalabbildung 16, englisches PDF, Seite 16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-02.png)
+![Originalabbildung 16, englisches PDF, Seite 16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-02.webp)
 
 *Originalabbildung 16, englisches PDF, Seite 16*
 
 Abbildung 2-15. RK356x-USB-2.0-Host-Pins
 
-![Originalabbildung 17, englisches PDF, Seite 17](/docs/rockchip-rk356x-usb/assets/en-p017-figure-01.png)
+![Originalabbildung 17, englisches PDF, Seite 17](/docs/rockchip-rk356x-usb/assets/en-p017-figure-01.webp)
 
 *Originalabbildung 17, englisches PDF, Seite 17*
 
@@ -314,19 +314,19 @@ Die RK3568-USB-3.0-OTG-Type-A-Schaltung ist in Abbildungen 2-17–2-19 dargestel
 
 4. Der unbenutzte USB3_OTG0_ID kann offen bleiben; intern ist er auf 1.8 V hochgezogen.
 
-![Originalabbildung 18, englisches PDF, Seite 18](/docs/rockchip-rk356x-usb/assets/en-p018-figure-01.png)
+![Originalabbildung 18, englisches PDF, Seite 18](/docs/rockchip-rk356x-usb/assets/en-p018-figure-01.webp)
 
 *Originalabbildung 18, englisches PDF, Seite 18*
 
 Abbildung 2-17. RK3568-USB-3.0-OTG-Pins
 
-![Originalabbildung 19, englisches PDF, Seite 18](/docs/rockchip-rk356x-usb/assets/en-p018-figure-02.png)
+![Originalabbildung 19, englisches PDF, Seite 18](/docs/rockchip-rk356x-usb/assets/en-p018-figure-02.webp)
 
 *Originalabbildung 19, englisches PDF, Seite 18*
 
 Abbildung 2-18. RK3568-USB-3.0-OTG-Type-A-Schnittstelle
 
-![Originalabbildung 20, englisches PDF, Seite 19](/docs/rockchip-rk356x-usb/assets/en-p019-figure-01.png)
+![Originalabbildung 20, englisches PDF, Seite 19](/docs/rockchip-rk356x-usb/assets/en-p019-figure-01.webp)
 
 *Originalabbildung 20, englisches PDF, Seite 19*
 
@@ -340,19 +340,19 @@ Das beschriebene RK3568-SDK enthält keine USB-3.0-OTG-Type-C-Referenzschaltung.
 
 Die USB-3.0-HOST-Type-A-Schaltung für RK3566/RK3568 entspricht weitgehend der zuvor beschriebenen RK3568-USB-3.0-OTG-Type-A-Schaltung; USB 3.0 HOST besitzt jedoch weder VBUSDET noch ID. Hinweise zur Auslegung stehen im Abschnitt RK3568 USB 3.0 OTG Type-A.
 
-![Originalabbildung 21, englisches PDF, Seite 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-01.png)
+![Originalabbildung 21, englisches PDF, Seite 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-01.webp)
 
 *Originalabbildung 21, englisches PDF, Seite 20*
 
 Abbildung 2-20. RK356x-USB3.0-HOST1-Pins
 
-![Originalabbildung 22, englisches PDF, Seite 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-02.png)
+![Originalabbildung 22, englisches PDF, Seite 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-02.webp)
 
 *Originalabbildung 22, englisches PDF, Seite 20*
 
 Abbildung 2-21. RK356x-USB3.0-HOST1-Type-A-Schnittstelle
 
-![Originalabbildung 23, englisches PDF, Seite 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-03.png)
+![Originalabbildung 23, englisches PDF, Seite 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-03.webp)
 
 *Originalabbildung 23, englisches PDF, Seite 20*
 

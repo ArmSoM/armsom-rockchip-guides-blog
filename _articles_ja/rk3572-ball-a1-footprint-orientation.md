@@ -13,8 +13,8 @@ tags:
 - RK3572
 - BGA
 - PCB
-image: /assets/rk3572-datasheet/marking-top.png
-social_image: /assets/rk3572-datasheet/marking-top.png
+image: /assets/rk3572-datasheet/marking-top.webp
+social_image: /assets/rk3572-datasheet/marking-top.webp
 social_image_alt: メーカー図面に記載された RK3572 のマーキングとパッケージ上面図
 ---
 
@@ -24,7 +24,7 @@ social_image_alt: メーカー図面に記載された RK3572 のマーキング
 
 図 2-1 は表面のマーキング、図 2-2 は上面、図 2-3 ははんだボールを手前にした底面です。図 2-4 の側面図にある A1 は機械寸法を示す記号です。
 
-![メーカー図面に記載された RK3572 のマーキングとパッケージ上面図](/assets/rk3572-datasheet/marking-top.png)
+![メーカー図面に記載された RK3572 のマーキングとパッケージ上面図](/assets/rk3572-datasheet/marking-top.webp)
 
 ## CAD 上で 3 点を照合する
 
@@ -32,7 +32,7 @@ social_image_alt: メーカー図面に記載された RK3572 のマーキング
 
 図番号は V1.0 に対応します。V1.1 以降でライブラリーを作った場合は、採用リビジョンの図、端子表、変更履歴を使って同じ 3 点照合を行います。
 
-![RK3572 のボール面からの図と側面の機械寸法](/assets/rk3572-datasheet/package-bottom-side.png)
+![RK3572 のボール面からの図と側面の機械寸法](/assets/rk3572-datasheet/package-bottom-side.webp)
 
 ## 実装担当者に渡す資料
 

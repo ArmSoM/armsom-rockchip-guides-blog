@@ -154,7 +154,7 @@ Built on RT-Thread’s I/O device model. Top to bottom: I/O device management, R
 
 <!-- cn PDF p.7 -->
 
-![Chinese source figure (p.7)](/assets/localized/figures/en/3c9f689349e71ed9bdfd.png)
+![Chinese source figure (p.7)](/assets/localized/figures/en/3c9f689349e71ed9bdfd.webp)
 
 *Chinese source figure (p.7)*
 
@@ -271,7 +271,7 @@ rt_device_register() registers the controller in RT-Thread I/O management. Only 
 
 <!-- cn PDF p.9 -->
 
-![Chinese source figure (p.9)](/docs/rockchip-rtthread-usb/assets/cn-p009-figure-01.png)
+![Chinese source figure (p.9)](/docs/rockchip-rtthread-usb/assets/cn-p009-figure-01.webp)
 
 *Chinese source figure (p.9)*
 
@@ -316,7 +316,7 @@ Host registers through rt_device_register(). A USBHub thread monitors ports and 
 
 <!-- cn PDF p.10 -->
 
-![Chinese source figure (p.10)](/docs/rockchip-rtthread-usb/assets/cn-p010-figure-01.png)
+![Chinese source figure (p.10)](/docs/rockchip-rtthread-usb/assets/cn-p010-figure-01.webp)
 
 *Chinese source figure (p.10)*
 
@@ -415,7 +415,7 @@ HID creation/registration sequence:
 
 <!-- cn PDF p.12 -->
 
-![Chinese source figure (p.12)](/docs/rockchip-rtthread-usb/assets/cn-p012-figure-01.png)
+![Chinese source figure (p.12)](/docs/rockchip-rtthread-usb/assets/cn-p012-figure-01.webp)
 
 *Chinese source figure (p.12)*
 
@@ -443,7 +443,7 @@ Figure 4. Application HID access sequence:
 
 <!-- cn PDF p.13 -->
 
-![Chinese source figure (p.13)](/docs/rockchip-rtthread-usb/assets/cn-p013-figure-01.png)
+![Chinese source figure (p.13)](/docs/rockchip-rtthread-usb/assets/cn-p013-figure-01.webp)
 
 *Chinese source figure (p.13)*
 
@@ -1026,7 +1026,7 @@ Note:
 
 <!-- cn PDF p.23 -->
 
-![Chinese source figure (p.23)](/assets/localized/figures/en/8be9f0480af8629f726c.png)
+![Chinese source figure (p.23)](/assets/localized/figures/en/8be9f0480af8629f726c.webp)
 
 *Chinese source figure (p.23)*
 
@@ -1415,7 +1415,7 @@ Host MSC registration/enumeration sequence:
 
 <!-- cn PDF p.31 -->
 
-![Chinese source figure (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-01.png)
+![Chinese source figure (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-01.webp)
 
 *Chinese source figure (p.31)*
 
@@ -1443,7 +1443,7 @@ Figure 7. Application MSC access sequence:
 
 <!-- cn PDF p.31 -->
 
-![Chinese source figure (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-02.png)
+![Chinese source figure (p.31)](/docs/rockchip-rtthread-usb/assets/cn-p031-figure-02.webp)
 
 *Chinese source figure (p.31)*
 

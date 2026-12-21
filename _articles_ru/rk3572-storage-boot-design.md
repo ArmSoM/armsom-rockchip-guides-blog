@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-22.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-22.webp
 ---
 
 ## Область применения
@@ -36,7 +36,7 @@ image: /assets/rk3572-hardware-20261119/guide-en-2-22.png
 
 ## 2. eMMC: CMD, D0, CLK и STRB
 
-[![Опорное подключение eMMC](/assets/rk3572-hardware-20261119/guide-en-2-18.png)](/assets/rk3572-hardware-20261119/guide-en-2-18.png)
+[![Опорное подключение eMMC](/assets/rk3572-hardware-20261119/guide-en-2-18.webp)](/assets/rk3572-hardware-20261119/guide-en-2-18.webp)
 
 *Опорное подключение eMMC*
 
@@ -60,11 +60,11 @@ eMMC и FSPI0 используют общий домен. Поддержка 3.3
 | 2.1 / 2.2 | 3.3 V | — | 1.8 V |
 | 3.0 / 3.1 | 2.5 / 3.3 V | 1.2 V | — |
 
-[![I/O и питание UFS](/assets/rk3572-hardware-20261119/guide-en-2-20.png)](/assets/rk3572-hardware-20261119/guide-en-2-20.png)
+[![I/O и питание UFS](/assets/rk3572-hardware-20261119/guide-en-2-20.webp)](/assets/rk3572-hardware-20261119/guide-en-2-20.webp)
 
 *I/O и питание UFS*
 
-[![Опорное подключение UFS](/assets/rk3572-hardware-20261119/guide-en-2-22.png)](/assets/rk3572-hardware-20261119/guide-en-2-22.png)
+[![Опорное подключение UFS](/assets/rk3572-hardware-20261119/guide-en-2-22.webp)](/assets/rk3572-hardware-20261119/guide-en-2-22.webp)
 
 *Опорное подключение UFS*
 
@@ -72,11 +72,11 @@ TX/RX соединяются напрямую. REFCLK имеет 0 Ω у SoC и 
 
 ## 4. FSPI: не забывайте подтяжку выбора кристалла
 
-[![Четырёхбитная схема FSPI0](/assets/rk3572-hardware-20261119/guide-en-2-24.png)](/assets/rk3572-hardware-20261119/guide-en-2-24.png)
+[![Четырёхбитная схема FSPI0](/assets/rk3572-hardware-20261119/guide-en-2-24.webp)](/assets/rk3572-hardware-20261119/guide-en-2-24.webp)
 
 *Четырёхбитная схема FSPI0*
 
-[![Четырёхбитная схема FSPI1](/assets/rk3572-hardware-20261119/guide-en-2-25.png)](/assets/rk3572-hardware-20261119/guide-en-2-25.png)
+[![Четырёхбитная схема FSPI1](/assets/rk3572-hardware-20261119/guide-en-2-25.webp)](/assets/rk3572-hardware-20261119/guide-en-2-25.webp)
 
 *Четырёхбитная схема FSPI1*
 

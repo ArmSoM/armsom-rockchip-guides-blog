@@ -38,7 +38,7 @@ Conditions d'essai RK3399: CPU 4xA53+2xA72 jusqu'à 1.8GHz; DDR jusqu'à 856MHz;
 
 ### 1.1 Mesures des scénarios de construction {#11-buildroot-scenario-measurements}
 
-![Tableau de mesure des sources de buildroot (original chinois)](/docs/rockchip-linux-power-load-test/assets/cn-p4-1.png)
+![Tableau de mesure des sources de buildroot (original chinois)](/docs/rockchip-linux-power-load-test/assets/cn-p4-1.webp)
 
 Tableau de mesure des sources de buildroot (original chinois)
 
@@ -73,7 +73,7 @@ L'analyse de la source donne les valeurs suivantes (arrondi original retenu; non
 
 ### 1.2 Mesures des scénarios Debian 9 {#12-debian-9-scenario-measurements}
 
-![Tableau de mesure des sources de Debian 9 (original chinois)](/docs/rockchip-linux-power-load-test/assets/cn-p4-2.png)
+![Tableau de mesure des sources de Debian 9 (original chinois)](/docs/rockchip-linux-power-load-test/assets/cn-p4-2.webp)
 
 Tableau de mesure des sources de Debian 9 (original chinois)
 
@@ -118,7 +118,7 @@ Premièrement, comparez la puissance totale pour le même scénario afin d'éval
 
 Comprendre l'arbre de puissance du projet. La figure montre la carte d'excavateur RK3399. Dériver l'arbre du schéma, insérer une résistance série dans chaque circuit pertinent (la source recommande généralement 20mR), et mesurer le courant. La source sépare VCC3V3_SYS, VDD_CPU_B, VDD_CPU_L, VDD_GPU, VDD_LOG, VDD_0V9, VDD_CENTER, VCC_DDR et VCC_1V8. D'abord, comparez la consommation de gros/petits processeurs, de GPU et de DDR et l'échelle de fréquence. Si la tension est relevée, vérifiez si l'accroissement est un multiple entier de 12,5mv. Lorsque la politique de mise à l'échelle est normale, comparez d'autres périphériques.
 
-![RK3399 Arbre de puissance de l'excavateur (source chinoise)](/docs/rockchip-linux-power-load-test/assets/cn-p5-1.png)
+![RK3399 Arbre de puissance de l'excavateur (source chinoise)](/docs/rockchip-linux-power-load-test/assets/cn-p5-1.webp)
 
 RK3399 Arbre de puissance de l'excavateur (source chinoise)
 

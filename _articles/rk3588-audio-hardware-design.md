@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p158.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p158.webp"
 ---
 
 
@@ -43,11 +43,11 @@ Use daisy-chain clocks for multiple I2S/PDM devices and avoid long branches. The
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 audio hardware: I2S, PDM and microphone arrays · 2-165](/assets/rk3588-hardware-series/rk3588-en-p158.png)](/assets/rk3588-hardware-series/rk3588-en-p158.png)
+[![RK3588 audio hardware: I2S, PDM and microphone arrays · 2-165](/assets/rk3588-hardware-series/rk3588-en-p158.webp)](/assets/rk3588-hardware-series/rk3588-en-p158.webp)
 
 English original · PDF 158 · 2-165
 
-[![RK3588 audio hardware: I2S, PDM and microphone arrays · 2-171](/assets/rk3588-hardware-series/rk3588-en-p167.png)](/assets/rk3588-hardware-series/rk3588-en-p167.png)
+[![RK3588 audio hardware: I2S, PDM and microphone arrays · 2-171](/assets/rk3588-hardware-series/rk3588-en-p167.webp)](/assets/rk3588-hardware-series/rk3588-en-p167.webp)
 
 English original · PDF 167 · 2-171
 

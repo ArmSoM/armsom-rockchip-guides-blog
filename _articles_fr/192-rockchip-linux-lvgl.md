@@ -310,7 +310,7 @@ enum {
 
 Dans les coordonnées OpenGL, le centre de l'écran est l'origine (0, 0), la coordonnée X est positive à droite, la coordonnée Y est positive vers le haut, et la coordonnée Z est positive perpendiculaire à l'écran et vers l'extérieur. Par conséquent, lorsqu'un cube est créé sans rotation, la direction vers laquelle l'utilisateur se trouve est positive (CUBE_FRONT), et le reste des directions sont similaires, comme le montre la figure suivante (la ligne pointillée indique la partie invisible):
 
-![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p010-figure-01.png)
+![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p010-figure-01.webp)
 
 ### 6.3 Présentation de la structure {#63-structure-introduction}
 
@@ -683,11 +683,11 @@ Puisque lv_gl ne peut pas déclencher automatiquement le rendu, il est nécessai
 
 Animation Description Les deux photos sont commutées en tournant le cube, et le cube est correctement réduit pendant la rotation.
 
-![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p019-figure-01.png)
+![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p019-figure-01.webp)
 
 En tournant l'axe des X à 15 degrés, vous pouvez mieux observer cette animation
 
-![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p019-figure-02.png)
+![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p019-figure-02.webp)
 
 Code Introduction
 
@@ -745,7 +745,7 @@ void anim_cube_flip_end(lv_anim_t *a)
 
 Animation Description Rotation et présentation de l'image de toutes les surfaces.
 
-![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p021-figure-01.png)
+![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p021-figure-01.webp)
 
 Code Introduction
 
@@ -766,7 +766,7 @@ Description de l'animation
 
 Faites tourner le cube et montrez les six surfaces du cube en séquence, dessinez les caractères sur la surface actuellement affichée. Vous pouvez remplacer les personnages par des paroles pour obtenir l'affichage des paroles 3D en conjonction avec la musique.
 
-![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p022-figure-01.png)
+![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p022-figure-01.webp)
 
 Code Introduction
 
@@ -838,7 +838,7 @@ void anim_cube_lyric_end(lv_anim_t *a)
 
 Animation Description La première image se replie vers l'intérieur et sort, tandis que la seconde image est divisée en deux parties et se déplace vers l'intérieur de l'extérieur de l'écran.
 
-![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p024-figure-01.png)
+![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p024-figure-01.webp)
 
 Code Introduction
 
@@ -883,7 +883,7 @@ void anim_fold_end(lv_anim_t *a)
 
 Description de l'animation Six images forment une forme de baril, tournant pour afficher chaque image
 
-![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p025-figure-01.png)
+![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p025-figure-01.webp)
 
 Code Introduction
 
@@ -921,13 +921,13 @@ void anim_roller(void *var, int32_t v)
 void anim_roller_end(lv_anim_t *a)
 ```
 
-![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p026-figure-01.png)
+![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p026-figure-01.webp)
 
 #### 7.3.6 Essai de piquage {#736-stiker-test}
 
 Animation Description Sur l'image de fond, déplacez une petite grille à la fois, marchez une certaine distance et collez une petite image.
 
-![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p026-figure-02.png)
+![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p026-figure-02.webp)
 
 Code Introduction
 
@@ -961,7 +961,7 @@ void anim_stiker_end(lv_anim_t *a)
 
 Animation Description Une simple diapo-out DEMO, comme le montre la figure, la première image glisse progressivement de l'écran vers la gauche, tandis que la deuxième image glisse vers la gauche
 
-![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p027-figure-01.png)
+![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p027-figure-01.webp)
 
 Code Introduction
 
@@ -979,7 +979,7 @@ void anim_slide_out_end(lv_anim_t *a)
 
 Animation Description Un simple décoloration et décoloration DEMO, comme le montre la figure, la transparence de la première image diminue et s'efface progressivement hors de l'écran, tandis que la transparence de la deuxième image augmente et s'efface progressivement dans l'écran
 
-![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p028-figure-01.png)
+![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p028-figure-01.webp)
 
 Code Introduction
 
@@ -997,7 +997,7 @@ void anim_fade_out_end(lv_anim_t *a)
 
 Animation Description Combinez les deux animations. La première image glisse en réduisant sa transparence, tandis que la seconde image glisse dans l'écran.
 
-![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p029-figure-01.png)
+![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p029-figure-01.webp)
 
 Code Introduction
 
@@ -1016,7 +1016,7 @@ void anim_fade_slide_out_end(lv_anim_t *a)
 
 Animation Description 6 images défilent de haut en bas. Lorsque vous touchez l'écran, l'animation s'arrêtera et se déplacera avec le doigt. Lorsque vous la relâchez, l'animation se poursuivra.
 
-![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p030-figure-01.png)
+![Chiffre technique d'origine anglaise](/docs/rockchip-linux-lvgl/assets/en-p030-figure-01.webp)
 
 Code Introduction
 

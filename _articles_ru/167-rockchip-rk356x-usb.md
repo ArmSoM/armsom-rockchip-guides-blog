@@ -57,7 +57,7 @@ excerpt: "RK356x USB: контроллеры, PHY, интерфейсные сх
 
 4. USB 2.0 Host_2/Host_3 используют port0/port1 USB 2.0 Comb PHY_1. Combo PHY_0 и Combo PHY_1 одновременно работают только в одном режиме: USB3, SATA и QSGMII взаимно исключаются. Выберите нужную периферию через DTS; см. RK356x USB DTS.
 
-![Рисунок 1, английский PDF, с. 6](/docs/rockchip-rk356x-usb/assets/en-p006-figure-01.png)
+![Рисунок 1, английский PDF, с. 6](/docs/rockchip-rk356x-usb/assets/en-p006-figure-01.webp)
 
 *Рисунок 1, английский PDF, с. 6*
 
@@ -67,7 +67,7 @@ excerpt: "RK356x USB: контроллеры, PHY, интерфейсные сх
 
 RK356x допускает разные аппаратные схемы. RK3568 имеет четыре USB-интерфейса: один USB 3.0 OTG, один USB 3.0 Host и два USB 2.0 Host (рис. 2-1). RK3566 также имеет четыре: один USB 2.0 OTG, один USB 3.0 Host и два USB 2.0 Host.
 
-![Рисунок 2, английский PDF, с. 7](/docs/rockchip-rk356x-usb/assets/en-p007-figure-01.png)
+![Рисунок 2, английский PDF, с. 7](/docs/rockchip-rk356x-usb/assets/en-p007-figure-01.webp)
 
 *Рисунок 2, английский PDF, с. 7*
 
@@ -119,13 +119,13 @@ RK356x допускает разные аппаратные схемы. RK3568 �
 | USB_AVDD_1V8 | 1.62 | 1.8 | 1.98 | V |
 | USB_AVDD_0V9 | 0.81 | 0.9 | 0.99 | V |
 
-![Рисунок 3, английский PDF, с. 8](/docs/rockchip-rk356x-usb/assets/en-p008-figure-01.png)
+![Рисунок 3, английский PDF, с. 8](/docs/rockchip-rk356x-usb/assets/en-p008-figure-01.webp)
 
 *Рисунок 3, английский PDF, с. 8*
 
 Рисунок 2-2. Питание USB2 Comb PHY_0 для OTG/Host_1.
 
-![Рисунок 4, английский PDF, с. 9](/docs/rockchip-rk356x-usb/assets/en-p009-figure-01.png)
+![Рисунок 4, английский PDF, с. 9](/docs/rockchip-rk356x-usb/assets/en-p009-figure-01.webp)
 
 *Рисунок 4, английский PDF, с. 9*
 
@@ -137,7 +137,7 @@ USB 2.0 PHY:
 
 2. Отключите питание PHY_1: как на рис. 2-4, соедините три его питания с землёй.
 
-![Рисунок 5, английский PDF, с. 10](/docs/rockchip-rk356x-usb/assets/en-p010-figure-01.png)
+![Рисунок 5, английский PDF, с. 10](/docs/rockchip-rk356x-usb/assets/en-p010-figure-01.webp)
 
 *Рисунок 5, английский PDF, с. 10*
 
@@ -180,7 +180,7 @@ RK3566 Host_1 использует USB3/SATA/QSGMII Combo PHY_1 (MULTI_PHY1). RK
 | MULTI_PHY_AVDD_1V8 | 1.62 | 1.8 | 1.98 | V |
 | MULTI_PHY_AVDD_0V9 | 0.81 | 0.9 | 0.99 | V |
 
-![Рисунок 6, английский PDF, с. 11](/docs/rockchip-rk356x-usb/assets/en-p011-figure-01.png)
+![Рисунок 6, английский PDF, с. 11](/docs/rockchip-rk356x-usb/assets/en-p011-figure-01.webp)
 
 *Рисунок 6, английский PDF, с. 11*
 
@@ -198,19 +198,19 @@ Micro-B OTG RK3566, рис. 2-6–2-8, аналогичен другим SDK Roc
 
 3. Без этих функций VBUSDET можно подтянуть к 3.3V (рекомендуется) или оставить открытым. MaskROM RK356x не зависит от VBUSDET и может подключаться/загружать прошивку даже при открытом выводе.
 
-![Рисунок 7, английский PDF, с. 12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-01.png)
+![Рисунок 7, английский PDF, с. 12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-01.webp)
 
 *Рисунок 7, английский PDF, с. 12*
 
 Рисунок 2-6. Контакты USB2 OTG RK3566.
 
-![Рисунок 8, английский PDF, с. 12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-02.png)
+![Рисунок 8, английский PDF, с. 12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-02.webp)
 
 *Рисунок 8, английский PDF, с. 12*
 
 Рисунок 2-7. Micro-B USB2 OTG RK3566.
 
-![Рисунок 9, английский PDF, с. 13](/docs/rockchip-rk356x-usb/assets/en-p013-figure-01.png)
+![Рисунок 9, английский PDF, с. 13](/docs/rockchip-rk356x-usb/assets/en-p013-figure-01.webp)
 
 *Рисунок 9, английский PDF, с. 13*
 
@@ -232,19 +232,19 @@ Type-C USB2 only RK3566, рис. 2-9–2-11, имеет свойства:
 
 2. Type-C to USB 3.1 Standard-A Receptacle: A5 (CC) соединяется с GND через Rd 5.1 kΩ ±20%.
 
-![Рисунок 10, английский PDF, с. 14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-01.png)
+![Рисунок 10, английский PDF, с. 14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-01.webp)
 
 *Рисунок 10, английский PDF, с. 14*
 
 Рисунок 2-9. Контакты RK3566 USB2 OTG.
 
-![Рисунок 11, английский PDF, с. 14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-02.png)
+![Рисунок 11, английский PDF, с. 14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-02.webp)
 
 *Рисунок 11, английский PDF, с. 14*
 
 Рисунок 2-10. Разъём Type-C USB2 OTG RK3566.
 
-![Рисунок 12, английский PDF, с. 14](/assets/localized/figures/en/99bf24fc0e061ec6e54d.png)
+![Рисунок 12, английский PDF, с. 14](/assets/localized/figures/en/99bf24fc0e061ec6e54d.webp)
 
 *Рисунок 12, английский PDF, с. 14*
 
@@ -268,19 +268,19 @@ Type-C USB2 + PD RK3566, рис. 2-12–2-14, имеет свойства:
 
 4. Нужен стабилизатор VBUS 5 V для зарядки PD с высоким напряжением и током.
 
-![Рисунок 13, английский PDF, с. 15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-01.png)
+![Рисунок 13, английский PDF, с. 15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-01.webp)
 
 *Рисунок 13, английский PDF, с. 15*
 
 Рис. 2-12. Интерфейс RK3566 Type-C USB 2.0 + PD
 
-![Рисунок 14, английский PDF, с. 15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-02.png)
+![Рисунок 14, английский PDF, с. 15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-02.webp)
 
 *Рисунок 14, английский PDF, с. 15*
 
 Рис. 2-13. Схема Type-C FUSB302 RK3566
 
-![Рисунок 15, английский PDF, с. 16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-01.png)
+![Рисунок 15, английский PDF, с. 16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-01.webp)
 
 *Рисунок 15, английский PDF, с. 16*
 
@@ -290,13 +290,13 @@ Type-C USB2 + PD RK3566, рис. 2-12–2-14, имеет свойства:
 
 Схемы USB 2.0 Host Type-A RK356x показаны на рис. 2-15 и 2-16. Они аналогичны распространённым схемам USB 2.0 Host в SDK других платформ Rockchip, поэтому принцип здесь подробно не рассматривается. Если USB 2.0 Host не используется, рекомендуется отключить питание его PHY; см. раздел о питании и энергопотреблении USB 2.0 PHY RK356x и схему на рис. 5.
 
-![Рисунок 16, английский PDF, с. 16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-02.png)
+![Рисунок 16, английский PDF, с. 16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-02.webp)
 
 *Рисунок 16, английский PDF, с. 16*
 
 Рис. 2-15. Выводы USB 2.0 Host RK356x
 
-![Рисунок 17, английский PDF, с. 17](/docs/rockchip-rk356x-usb/assets/en-p017-figure-01.png)
+![Рисунок 17, английский PDF, с. 17](/docs/rockchip-rk356x-usb/assets/en-p017-figure-01.webp)
 
 *Рисунок 17, английский PDF, с. 17*
 
@@ -314,19 +314,19 @@ Type-C USB2 + PD RK3566, рис. 2-12–2-14, имеет свойства:
 
 4. Неиспользуемый USB3_OTG0_ID можно оставить неподключённым; внутри чипа он подтянут к 1.8 V.
 
-![Рисунок 18, английский PDF, с. 18](/docs/rockchip-rk356x-usb/assets/en-p018-figure-01.png)
+![Рисунок 18, английский PDF, с. 18](/docs/rockchip-rk356x-usb/assets/en-p018-figure-01.webp)
 
 *Рисунок 18, английский PDF, с. 18*
 
 Рис. 2-17. Выводы USB 3.0 OTG RK3568
 
-![Рисунок 19, английский PDF, с. 18](/docs/rockchip-rk356x-usb/assets/en-p018-figure-02.png)
+![Рисунок 19, английский PDF, с. 18](/docs/rockchip-rk356x-usb/assets/en-p018-figure-02.webp)
 
 *Рисунок 19, английский PDF, с. 18*
 
 Рис. 2-18. Интерфейс USB 3.0 OTG Type-A RK3568
 
-![Рисунок 20, английский PDF, с. 19](/docs/rockchip-rk356x-usb/assets/en-p019-figure-01.png)
+![Рисунок 20, английский PDF, с. 19](/docs/rockchip-rk356x-usb/assets/en-p019-figure-01.webp)
 
 *Рисунок 20, английский PDF, с. 19*
 
@@ -340,19 +340,19 @@ Type-C USB2 + PD RK3566, рис. 2-12–2-14, имеет свойства:
 
 Схема USB 3.0 HOST Type-A RK3566/RK3568 в основном совпадает с предыдущей схемой USB 3.0 OTG Type-A RK3568, но у USB 3.0 HOST нет VBUSDET и ID. Требования к проектированию см. в разделе USB 3.0 OTG Type-A RK3568.
 
-![Рисунок 21, английский PDF, с. 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-01.png)
+![Рисунок 21, английский PDF, с. 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-01.webp)
 
 *Рисунок 21, английский PDF, с. 20*
 
 Рис. 2-20. Выводы USB3.0 HOST1 RK356x
 
-![Рисунок 22, английский PDF, с. 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-02.png)
+![Рисунок 22, английский PDF, с. 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-02.webp)
 
 *Рисунок 22, английский PDF, с. 20*
 
 Рис. 2-21. Интерфейс USB3.0 HOST1 Type-A RK356x
 
-![Рисунок 23, английский PDF, с. 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-03.png)
+![Рисунок 23, английский PDF, с. 20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-03.webp)
 
 *Рисунок 23, английский PDF, с. 20*
 

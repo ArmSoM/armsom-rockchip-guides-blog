@@ -30,7 +30,7 @@ tags: [ArmSoM, Rockchip, Linux, Rockit, VENC]
 
 Для упрощения переноса Rockit в ядре разработана новая библиотека времени выполнения, далее RRT. Её структура показана ниже.
 
-![Руководство по библиотеке Rockchip Rockit Runtime - RRT](/docs/rockchip-rockit-runtime/assets/en-p004-figure-01.png)
+![Руководство по библиотеке Rockchip Rockit Runtime - RRT](/docs/rockchip-rockit-runtime/assets/en-p004-figure-01.webp)
 
 
 

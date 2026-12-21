@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Maskrom と Loader は異なる段階にあり、ホスト ツールのステータスは「ボードのライトが点灯している」よりも判断力が高くなります。自分の ROCK 5B を扱うときは、正式な回復プロセスを選択する前に、現在の状況と保持したいデータを記録してください。
@@ -33,7 +33,7 @@ Maskrom と Loader は異なる段階にあり、ホスト ツールのステー
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B 公式マスククロム回復手順](https://docs.radxa.com/en/rock5/rock5b/low-level-dev/install-os/rkdevtool_maskrom)

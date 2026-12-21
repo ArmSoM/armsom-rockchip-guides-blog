@@ -46,7 +46,7 @@ Rockchip distinguishes ordinary SD cards, SD upgrade cards, SD boot cards and SD
 
 Rockchip supplies a dedicated tool for creating `update.img`. In the Rockchip SDK, open `RKTools/linux/Linux_Pack_Firmware/rockdev/`, as shown below.
 
-![Firmware packaging directory — Chinese original, PDF p. 4](/assets/localized/figures/en/d19dee7a517df074199d.png)
+![Firmware packaging directory — Chinese original, PDF p. 4](/assets/localized/figures/en/d19dee7a517df074199d.webp)
 
 *Firmware packaging directory — Chinese original, PDF p. 4*
 
@@ -107,7 +107,7 @@ An ordinary SD card is used just as on a PC. It serves as ordinary storage in U-
 
 An RK tool creates an SD upgrade card to update the system in local storage, such as eMMC or NAND flash, without a PC or network. Boot code is written to the card's reserved area and firmware copied to its visible partition. When the controller boots from the card, the boot and upgrade code writes the firmware to local main storage. Upgrade cards also support PCBA tests and copying Demo files, enabling PC-independent updates and improving production efficiency. The creation procedure follows.
 
-![Upgrade-card creation dialog — Chinese original, PDF p. 6](/docs/rockchip-sd-card-boot/assets/cn-p06.png)
+![Upgrade-card creation dialog — Chinese original, PDF p. 6](/docs/rockchip-sd-card-boot/assets/cn-p06.webp)
 
 *Upgrade-card creation dialog — Chinese original, PDF p. 6*
 
@@ -162,7 +162,7 @@ Use the screenshot as a configuration reference. If an upgrade card already exis
 
 An RK tool creates an SD boot card so the device starts directly from the card. This makes newly compiled firmware easy to update without flashing device storage; the card can also serve as main storage. Its principal uses are SD boot and PCBA testing. PCBA testing is simply a recovery function and is available with both upgrade and boot cards. The creation procedure follows.
 
-![Boot-card creation dialog — Chinese original, PDF p. 8](/docs/rockchip-sd-card-boot/assets/cn-p08.png)
+![Boot-card creation dialog — Chinese original, PDF p. 8](/docs/rockchip-sd-card-boot/assets/cn-p08.webp)
 
 *Boot-card creation dialog — Chinese original, PDF p. 8*
 
@@ -217,7 +217,7 @@ Refer to the screenshot for the configuration.
 
 A repair card works similarly to an upgrade card, but firmware updating takes place in the SD upgrade code of pre-loader (miniloader). The tool first writes boot code to the reserved area and then copies firmware to the visible partition. When the controller boots from SD, the upgrade code updates local main storage. This primarily repairs devices with damaged firmware. The creation procedure follows.
 
-![Repair-card creation dialog — Chinese original, PDF p. 10](/docs/rockchip-sd-card-boot/assets/cn-p10.png)
+![Repair-card creation dialog — Chinese original, PDF p. 10](/docs/rockchip-sd-card-boot/assets/cn-p10.webp)
 
 *Repair-card creation dialog — Chinese original, PDF p. 10*
 
@@ -313,7 +313,7 @@ SD boot consists of the pre-loader/SPL stage and the U-Boot stage. Both pre-load
 
 ### 5.1 pre-loader boot flow
 
-![Original pre-loader flow — Chinese original, PDF p. 13](/assets/localized/figures/en/a8e55ee227fc3d36dad6.png)
+![Original pre-loader flow — Chinese original, PDF p. 13](/assets/localized/figures/en/a8e55ee227fc3d36dad6.webp)
 
 *Original pre-loader flow — Chinese original, PDF p. 13*
 
@@ -321,7 +321,7 @@ Editable explanation of the diagram: maskrom → pre-loader → find storage dev
 
 ### 5.2 SPL boot flow
 
-![SPL flow extracted from the original vector diagram — Chinese original, PDF p. 14](/assets/localized/figures/en/66cb5fc743393af77de5.png)
+![SPL flow extracted from the original vector diagram — Chinese original, PDF p. 14](/assets/localized/figures/en/66cb5fc743393af77de5.webp)
 
 *SPL flow extracted from the original vector diagram — Chinese original, PDF p. 14*
 
@@ -329,11 +329,11 @@ Start → SPL → find storage devices. If no SD card exists, look for other sto
 
 ### 5.3 U-Boot boot flow
 
-![U-Boot flow, first part — Chinese original, PDF p. 16](/assets/localized/figures/en/35afd9142cf27bd3e13a.png)
+![U-Boot flow, first part — Chinese original, PDF p. 16](/assets/localized/figures/en/35afd9142cf27bd3e13a.webp)
 
 *U-Boot flow, first part — Chinese original, PDF p. 16*
 
-![U-Boot flow, continuation on the next PDF page — Chinese original, PDF p. 17](/assets/localized/figures/en/04aba36daf1f84840448.png)
+![U-Boot flow, continuation on the next PDF page — Chinese original, PDF p. 17](/assets/localized/figures/en/04aba36daf1f84840448.webp)
 
 *U-Boot flow, continuation on the next PDF page — Chinese original, PDF p. 17*
 

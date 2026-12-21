@@ -10,14 +10,14 @@ author: "ArmSoM Editorial"
 category: "projects"
 products: ["Sige7"]
 tags: ["ArmSoM", "Sige7", "RK3588", "Linux", "Community", "NAS", "Edge AI"]
-image: "/assets/rk3588/sige7.png"
+image: "/assets/rk3588/sige7.webp"
 ---
 
 选择一块单板计算机，最终要回答的是：它能否接入项目需要的外设，能否运行合适的系统，以及遇到问题时有没有可追溯的资料。对开发者来说，公开讨论、清晰文档与实际应用，和硬件规格同样值得关注。
 
 ArmSoM Sige7 将 RK3588 计算平台、网络与存储接口放在一块紧凑主板上。本文从社区的公开记录出发，介绍如何把它用于自己的 Linux 项目，并连接到已有的 ArmSoMNAS 用户案例。
 
-![ArmSoM Sige7 官方产品示意图](/assets/rk3588/sige7.png)
+![ArmSoM Sige7 官方产品示意图](/assets/rk3588/sige7.webp)
 
 *Sige7 官方产品图。具体接口和配置请以对应硬件版本的产品说明为准。*
 
@@ -43,7 +43,7 @@ Jeff Geerling 于 2024 年 11 月建立 Sige7 测试条目，样机由 ArmSoM/BP
 
 便携 NAS 是观察平台如何落地的直观案例。我们发布的 **ArmSoMNAS 用户故事**介绍了开发者如何围绕 Sige7 组合双 NVMe 扩展、UPS、OLED 和模块化外壳，把计算平台变成可以携带的网络存储原型。
 
-![ArmSoMNAS 用户原型在桌面环境中连接显示器与键盘](/assets/armsomnas-case/compact-desktop.png)
+![ArmSoMNAS 用户原型在桌面环境中连接显示器与键盘](/assets/armsomnas-case/compact-desktop.webp)
 
 *来自已发布 ArmSoMNAS 用户案例的实物照片；扩展模块和外壳属于该项目，并非 Sige7 默认配件，也不是 Jeff 的测试设备照片。*
 

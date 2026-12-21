@@ -21,7 +21,7 @@ tags:
 - RV1103
 date: '2026-11-23'
 last_modified_at: '2026-12-01'
-image: /assets/audio-effect-tuning/figure-01.png
+image: /assets/audio-effect-tuning/figure-01.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -47,7 +47,7 @@ translation_method: machine-assisted; editorial review pending
 
 ## 2. . AEC の理解: 端、遠い端および参照の近くで {#2-understand-aec-near-end-far-end-and-reference}
 
-[![図1:音響エコー解除ワークフロー](/assets/audio-effect-tuning/figure-01.png)](/assets/audio-effect-tuning/figure-01.png)
+[![図1:音響エコー解除ワークフロー](/assets/audio-effect-tuning/figure-01.webp)](/assets/audio-effect-tuning/figure-01.webp)
 
 ※図1:音響エコー解除ワークフロー*
 
@@ -96,7 +96,7 @@ tinyplay /data/sine1000_16khz_2ch.wav -D 0 -d 0
 
 ### 3.2 差動電圧からの電力を計算する {#32-calculate-power-from-differential-voltage}
 
-[![図3:RCフィルタリング後の最大クリーンサイン波](/assets/audio-effect-tuning/figure-03.png)](/assets/audio-effect-tuning/figure-03.png)
+[![図3:RCフィルタリング後の最大クリーンサイン波](/assets/audio-effect-tuning/figure-03.webp)](/assets/audio-effect-tuning/figure-03.webp)
 
 ※ 火力3:RCフィルタリング後最大クリーンサイン波*
 
@@ -149,11 +149,11 @@ rk_mpi_ao_test -i /data/sweep_16k_20_8000_16b_2ch.wav --sound_card_name=hw:0,0 \
 
 レコードの例は**2ch**:左はMICキャプチャであり、右はデジタルループバックです。 この設定では、参照PCMは再生用に送信されたPCMと一致します。 この順序は、例に所属し、他の画像で再びマッピングを検証します。
 
-[![図5:スイープ録画でクリップする](/assets/audio-effect-tuning/figure-05.png)](/assets/audio-effect-tuning/figure-05.png)
+[![図5:スイープ録画でクリップする](/assets/audio-effect-tuning/figure-05.webp)](/assets/audio-effect-tuning/figure-05.webp)
 
 *図5:スイープ録画でクリップ*
 
-[![図6:拡大されたクリップされた波形](/assets/audio-effect-tuning/figure-06.png)](/assets/audio-effect-tuning/figure-06.png)
+[![図6:拡大されたクリップされた波形](/assets/audio-effect-tuning/figure-06.webp)](/assets/audio-effect-tuning/figure-06.webp)
 
 *図6:拡大されたクリッピング波形*
 

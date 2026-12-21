@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/f9cb32cffa6eda5d5014.png"
+image: "/assets/localized/figures/en/f9cb32cffa6eda5d5014.webp"
 ---
 
 # RK3506 热设计、ESD 与生产存储检查
@@ -45,27 +45,27 @@ image: "/assets/localized/figures/en/f9cb32cffa6eda5d5014.png"
 
 本批只有中文原稿，四语使用相同中文原图。以下为保留图表上下文的原稿截图，图片未翻译；正文可复制。页码为 PDF 物理页码。
 
-[![RK3506 热设计、ESD 与生产存储检查 · PDF 91](/assets/localized/figures/en/f9cb32cffa6eda5d5014.png)](/assets/localized/figures/en/f9cb32cffa6eda5d5014.png)
+[![RK3506 热设计、ESD 与生产存储检查 · PDF 91](/assets/localized/figures/en/f9cb32cffa6eda5d5014.webp)](/assets/localized/figures/en/f9cb32cffa6eda5d5014.webp)
 
 PDF 91
 
-[![RK3506 热设计、ESD 与生产存储检查 · PDF 95](/assets/localized/figures/en/4fdc1df707e8c66ab30f.png)](/assets/localized/figures/en/4fdc1df707e8c66ab30f.png)
+[![RK3506 热设计、ESD 与生产存储检查 · PDF 95](/assets/localized/figures/en/4fdc1df707e8c66ab30f.webp)](/assets/localized/figures/en/4fdc1df707e8c66ab30f.webp)
 
 PDF 95
 
-[![RK3506 热设计、ESD 与生产存储检查 · PDF 135](/assets/localized/figures/en/32bcc0952615d0f8dc3b.png)](/assets/localized/figures/en/32bcc0952615d0f8dc3b.png)
+[![RK3506 热设计、ESD 与生产存储检查 · PDF 135](/assets/localized/figures/en/32bcc0952615d0f8dc3b.webp)](/assets/localized/figures/en/32bcc0952615d0f8dc3b.webp)
 
 PDF 135
 
-[![RK3506 热设计、ESD 与生产存储检查 · PDF 143](/assets/localized/figures/en/92caea8d636655afc35f.png)](/assets/localized/figures/en/92caea8d636655afc35f.png)
+[![RK3506 热设计、ESD 与生产存储检查 · PDF 143](/assets/localized/figures/en/92caea8d636655afc35f.webp)](/assets/localized/figures/en/92caea8d636655afc35f.webp)
 
 PDF 143
 
-[![RK3506 热设计、ESD 与生产存储检查 · PDF 145](/assets/localized/figures/en/afc977d9f13f0b903195.png)](/assets/localized/figures/en/afc977d9f13f0b903195.png)
+[![RK3506 热设计、ESD 与生产存储检查 · PDF 145](/assets/localized/figures/en/afc977d9f13f0b903195.webp)](/assets/localized/figures/en/afc977d9f13f0b903195.webp)
 
 PDF 145
 
-[![RK3506 热设计、ESD 与生产存储检查 · PDF 146](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.png)](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.png)
+[![RK3506 热设计、ESD 与生产存储检查 · PDF 146](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.webp)](/assets/localized/figures/en/bf5fcdd97ec3c2caa3f0.webp)
 
 PDF 146
 

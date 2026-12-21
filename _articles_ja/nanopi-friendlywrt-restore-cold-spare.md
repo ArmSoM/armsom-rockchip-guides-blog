@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 NanoPi バックアップ マシンを準備するときは、どのビジネス機能を復元するかを定義し、対応するシステム バージョン、パッケージ、および構成が利用可能であることを確認する必要があります。
@@ -33,7 +33,7 @@ NanoPi バックアップ マシンを準備するときは、どのビジネス
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [OpenWrt のバックアップとリカバリ](https://openwrt.org/docs/guide-user/troubleshooting/backup_restore)

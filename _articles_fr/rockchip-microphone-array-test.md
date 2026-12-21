@@ -19,7 +19,7 @@ tags:
 - RK3308
 date: '2026-11-23'
 last_modified_at: '2026-12-01'
-image: /assets/microphone-array-test/figure-01.png
+image: /assets/microphone-array-test/figure-01.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -70,13 +70,13 @@ Sautez les tests d'enceinte si le produit n'a pas de fonction de lecture.
 3. À 100% de volume, jouer `white_noise.wav` et confirmer que la pression sonore au microphone ne dépasse pas 90 dB.
 4. Si le clippage se produit, identifiez le niveau auquel il commence et réduisez la puissance des haut-parleurs jusqu'à ce que la forme d'onde soit propre. Réduire également la puissance et répéter l'essai si la pression dépasse 90 dB.
 
-[![Figure 1: forme d'onde coupée (gauche) et forme d'onde normale (droite)](/assets/microphone-array-test/figure-01.png)](/assets/microphone-array-test/figure-01.png)
+[![Figure 1: forme d'onde coupée (gauche) et forme d'onde normale (droite)](/assets/microphone-array-test/figure-01.webp)](/assets/microphone-array-test/figure-01.webp)
 
 *Figure 1: forme d'onde clippée (gauche) et forme normale d'onde (droite)*
 
 Une seule fréquence ou un contrôle d'écoute peut manquer une surcharge dépendante de la fréquence. L'illustration de balayage montre comment l'amplitude enregistrée change avec le niveau de stimulus.
 
-[![Figure 2: Signalisations de balayage à différents niveaux](/assets/microphone-array-test/figure-02.png)](/assets/microphone-array-test/figure-02.png)
+[![Figure 2: Signalisations de balayage à différents niveaux](/assets/microphone-array-test/figure-02.webp)](/assets/microphone-array-test/figure-02.webp)
 
 *Figure 2 : signaux de balayage à différents niveaux*
 
@@ -111,7 +111,7 @@ THD = sqrt(10^((-64 − (-30))/10) + 10^((-46 − (-30))/10))
 
 C'est un exemple de calcul, pas un résultat de passage. Répéter à plusieurs fréquences et connecter les valeurs pour obtenir une courbe de THD et identifier les bandes gênantes.
 
-[![Figure 3: Analyse harmonique et spectre d'un balayage](/assets/microphone-array-test/figure-03.png)](/assets/microphone-array-test/figure-03.png)
+[![Figure 3: Analyse harmonique et spectre d'un balayage](/assets/microphone-array-test/figure-03.webp)](/assets/microphone-array-test/figure-03.webp)
 
 *Figure 3: analyse harmonique et spectre d'un balayage*
 
@@ -141,7 +141,7 @@ Cet essai évalue les conditions de capture du système assemblé. Son résultat
 3. Arrêtez la source et enregistrez une autre **10 s**.
 4. Comparer les énergies du segment actif et silencieux en Audition pour déterminer la bande complète SNR. La source nécessite une valeur **ci-dessus 20 dB**.
 
-[![Figure 4: Analyse SNR des segments actifs et silencieux](/assets/microphone-array-test/figure-04.png)](/assets/microphone-array-test/figure-04.png)
+[![Figure 4: Analyse SNR des segments actifs et silencieux](/assets/microphone-array-test/figure-04.webp)](/assets/microphone-array-test/figure-04.webp)
 
 *Figure 4: Analyse SNR des segments actifs et silencieux*
 
@@ -156,7 +156,7 @@ Ce test mesure la forte chute du signal reçu lorsque le port du microphone est 
 
 Identifier chaque port et son canal d'enregistrement. Bloquer l'ensemble de l'enceinte et enregistrer un résultat global ne remplace pas la vérification par microphone.
 
-[![Figure 5: Essai d'étanchéité avec des ports micro bloqués à leur tour](/assets/microphone-array-test/figure-05.png)](/assets/microphone-array-test/figure-05.png)
+[![Figure 5: Essai d'étanchéité avec des ports micro bloqués à leur tour](/assets/microphone-array-test/figure-05.webp)](/assets/microphone-array-test/figure-05.webp)
 
 *Figure 5: essai d'étanchéité avec des ports micro bloqués à leur tour*
 
@@ -166,13 +166,13 @@ Identifier chaque port et son canal d'enregistrement. Bloquer l'ensemble de l'en
 
 Les microphones recevant le même signal devraient produire des amplitudes approximativement égales. Jouez `swp_48k_16b.wav` au volume **100%** et comparez tous les canaux MIC simultanément. La figure 6 est un exemple défaillant de consistance d'amplitude.
 
-[![Figure 6: Exemple de cohérence d'amplitude défaillant](/assets/microphone-array-test/figure-06.png)](/assets/microphone-array-test/figure-06.png)
+[![Figure 6: Exemple de cohérence d'amplitude défaillant](/assets/microphone-array-test/figure-06.webp)](/assets/microphone-array-test/figure-06.webp)
 
 *Figure 6: exemple de cohérence d'amplitude défaillante*
 
 Si des bandes de fréquences particulières diffèrent, mesurer la réponse de chaque microphone. La source exige des différences entre les microphones pour rester dans **±1 dB**. Il s'agit d'une exigence de cohérence des canaux; la courbe d'exemple ci-dessous n'est pas une réponse cible complète pour chaque produit.
 
-[![Figure 7: exemple de réponse à la fréquence du microphone](/assets/microphone-array-test/figure-07.png)](/assets/microphone-array-test/figure-07.png)
+[![Figure 7: exemple de réponse à la fréquence du microphone](/assets/microphone-array-test/figure-07.webp)](/assets/microphone-array-test/figure-07.webp)
 
 *Figure 7: exemple de réponse à la fréquence du microphone*
 
@@ -189,7 +189,7 @@ La source utilise un tableau linéaire à deux micros avec un espacement **3,5 c
 
 Placez la source **1 m**loin, d'abord face au centre puis du côté. Jouer une onde sinusoïdale**1 kHz**et calculer les retards intercanaux. La figure 8 illustre comment lire un délai de la forme d'onde; ses intervalles d'échantillonnage marqués**4** sont illustratifs et ne remplacent pas les valeurs géométriques du tableau.
 
-[![Figure 8: consistance de la phase et retard de la forme d'onde](/assets/microphone-array-test/figure-08.png)](/assets/microphone-array-test/figure-08.png)
+[![Figure 8: consistance de la phase et retard de la forme d'onde](/assets/microphone-array-test/figure-08.webp)](/assets/microphone-array-test/figure-08.webp)
 
 *Figure 8: consistance de la phase et retard de la forme d'onde*
 

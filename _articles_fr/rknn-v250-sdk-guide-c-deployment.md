@@ -82,7 +82,7 @@ Le présent chapitre décrit le processus de déploiement de l'API générale C,
 
 La séquence d'appel typique pour déployer un modèle général avec l'API C est : initialisation du modèle → attributs d'entrée/sortie de requête → préparer et définir les entrées → exécuter l'inférence → obtenir des sorties → post-traitement → libérer des ressources. Le débit global est représenté dans la figure ci-dessous:
 
-![Figure 3-10 Processus d'appel général de l'API](/assets/images/rknn-v250/sdk-guide/en/p080-figure-01.png)
+![Figure 3-10 Processus d'appel général de l'API](/assets/images/rknn-v250/sdk-guide/en/p080-figure-01.webp)
 
 Figure 3-10 Processus d'appel général de l'API
 

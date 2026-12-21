@@ -43,7 +43,7 @@ The top two windows show the IMX219 cameras; the bottom two show the OV13850 cam
 
 AIM7 combines four Cortex-A76 and four Cortex-A55 CPU cores with an NPU rated at up to 6 TOPS (INT8). Connections are exposed through the carrier board. This article concerns the **AIM7 and AIM-IO combination**; wiring and image configuration cannot be assumed to apply to every carrier. [AIM7 product specifications](https://www.armsom.org/aim7)
 
-[![AIM7 and AIM-IO physical setup with four camera preview windows](/assets/armsom-aim7-four-camera-preview/demo-still.png)](/assets/armsom-aim7-four-camera-preview/demo-still.png)
+[![AIM7 and AIM-IO physical setup with four camera preview windows](/assets/armsom-aim7-four-camera-preview/demo-still.webp)](/assets/armsom-aim7-four-camera-preview/demo-still.webp)
 
 *The physical setup and four preview windows from the supplied material, retaining the original wiring and screen content.*
 

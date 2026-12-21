@@ -68,7 +68,7 @@ RK805 — высокопроизводительная PMIC с 4 сильнот�
 
 <!-- cn PDF p.5 -->
 
-![Рисунок из китайского PDF — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-01.png)
+![Рисунок из китайского PDF — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-01.webp)
 
 *Рисунок из китайского PDF — p.5*
 
@@ -78,13 +78,13 @@ RK805 — высокопроизводительная PMIC с 4 сильнот�
 
 <!-- cn PDF p.5 -->
 
-![Рисунок из китайского PDF — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-02.png)
+![Рисунок из китайского PDF — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-02.webp)
 
 *Рисунок из китайского PDF — p.5*
 
 <!-- cn PDF p.6 -->
 
-![Рисунок из китайского PDF — p.6](/docs/rockchip-rk805-pmic/assets/cn-p006-figure-01.png)
+![Рисунок из китайского PDF — p.6](/docs/rockchip-rk805-pmic/assets/cn-p006-figure-01.webp)
 
 *Рисунок из китайского PDF — p.6*
 
@@ -193,7 +193,7 @@ DCDC3 регулируется только внешними резистора�
 
 <!-- cn PDF p.7 -->
 
-![Рисунок из китайского PDF — p.7](/docs/rockchip-rk805-pmic/assets/cn-p007-figure-01.png)
+![Рисунок из китайского PDF — p.7](/docs/rockchip-rk805-pmic/assets/cn-p007-figure-01.webp)
 
 *Рисунок из китайского PDF — p.7*
 
@@ -612,7 +612,7 @@ regulator_put(rdev_logic);                              // 释放vdd_logic
 
 <!-- cn PDF p.14 -->
 
-![Рисунок из китайского PDF — p.14](/docs/rockchip-rk805-pmic/assets/cn-p014-figure-01.png)
+![Рисунок из китайского PDF — p.14](/docs/rockchip-rk805-pmic/assets/cn-p014-figure-01.webp)
 
 Расшифровка читаемого содержимого исходного изображения (пример источника; обрезанные неразборчивые фрагменты не восстанавливаются догадками):
 
@@ -636,7 +636,7 @@ regulator_put(rdev_logic);                              // 释放vdd_logic
 
 <!-- cn PDF p.15 -->
 
-![Рисунок из китайского PDF — p.15](/docs/rockchip-rk805-pmic/assets/cn-p015-figure-01.png)
+![Рисунок из китайского PDF — p.15](/docs/rockchip-rk805-pmic/assets/cn-p015-figure-01.webp)
 
 Расшифровка читаемого содержимого исходного изображения (пример источника; обрезанные неразборчивые фрагменты не восстанавливаются догадками):
 

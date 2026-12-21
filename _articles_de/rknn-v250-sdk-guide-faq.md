@@ -166,7 +166,7 @@ Installation der bfloat16-Abhängigkeit schlägt fehl
 
 Bei der Installation der bfloat16-Bibliothek tritt folgender Fehler auf:
 
-![Abbildung 5-19. Fehlerprotokoll der bfloat16-Installation ](/assets/images/rknn-v250/sdk-guide/en/p185-figure-01.png)
+![Abbildung 5-19. Fehlerprotokoll der bfloat16-Installation ](/assets/images/rknn-v250/sdk-guide/en/p185-figure-01.webp)
 
 Abbildung 5-19. Fehlerprotokoll der bfloat16-Installation
 

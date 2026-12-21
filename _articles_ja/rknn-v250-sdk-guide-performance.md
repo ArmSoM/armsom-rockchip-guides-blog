@@ -78,7 +78,7 @@ RKNN2 SDK V2.5.0・20/22**
 
 モデルをデプロイすると、正しく実行された結果を取得すると、パフォーマンスの最適化のニーズがさらに向上します。 今回のセクションでは、モデルのパフォーマンス最適化フローの観点からモデルをチューニングする方法について説明します。 ユーザーが最も一般的に使用される操作を詳しく説明します。モデルのパフォーマンス分析、グラフレベルの最適化、およびオペレータレベルの最適化。 完全な最適化フローは、次の図に示されます。
 
-![図5-2 性能最適化フロー](/assets/localized/figures/en/d1af845bc2adbdbbbddd.png)
+![図5-2 性能最適化フロー](/assets/localized/figures/en/d1af845bc2adbdbbbddd.webp)
 
 図5-2 性能最適化フロー
 
@@ -169,11 +169,11 @@ rknn.eval_perf()
 
 性能分析レポート情報は、以下の通りです(性能関連部品のみが抜粋)
 
-![図5-3 性能分析レポート](/assets/images/rknn-v250/sdk-guide/en/p164-figure-01.png)
+![図5-3 性能分析レポート](/assets/images/rknn-v250/sdk-guide/en/p164-figure-01.webp)
 
 図5-3 性能分析レポート
 
-![図5-4 性能分析レポート](/assets/images/rknn-v250/sdk-guide/en/p164-figure-02.png)
+![図5-4 性能分析レポート](/assets/images/rknn-v250/sdk-guide/en/p164-figure-02.webp)
 
 図5-4 性能分析レポート
 
@@ -183,7 +183,7 @@ rknn.eval_perf()
 
 下の図のように、Time 列から非常に時間のかかる演算子を見つけて、それらを最初に最適化することができます。 また、Op Type 列を調べて、非常に時間がかかる演算子が同じ OpType に属しているかどうかを確認することもできます。これにより、均一に最適化できます。
 
-![図 5-5 高度に時間かかるオペレータのパフォーマンス分析](/assets/images/rknn-v250/sdk-guide/en/p164-figure-03.png)
+![図 5-5 高度に時間かかるオペレータのパフォーマンス分析](/assets/images/rknn-v250/sdk-guide/en/p164-figure-03.webp)
 
 図 5-5 高度に時間かかるオペレータのパフォーマンス分析
 
@@ -193,7 +193,7 @@ rknn.eval_perf()
 
 下の図のように、CPU上での時間がかかる作業者が実行されていることを見ることができます。 これらの CPU 演算子を NPU 上で実行するには、その高い時間の消費の影響を大幅に軽減できます。 一般的に言えば、ほとんどのユーザーのパフォーマンスの最適化の問題は、CPU 演算子を NPU に変換した後に解決されます。 そのため、CPU オペレータの時間の消費に特別な注意を払って下さい。
 
-![図5-6 CPUオペレータのパフォーマンス分析](/assets/images/rknn-v250/sdk-guide/en/p165-figure-01.png)
+![図5-6 CPUオペレータのパフォーマンス分析](/assets/images/rknn-v250/sdk-guide/en/p165-figure-01.webp)
 
 図5-6 CPUオペレータのパフォーマンス分析
 
@@ -211,7 +211,7 @@ NPU 演算子の高時間消費量を考慮すると、オペレータの時間�
 
 下記の図に示すように:
 
-![図5-7 NPUオペレータ性能ネック分析](/assets/images/rknn-v250/sdk-guide/en/p166-figure-01.png)
+![図5-7 NPUオペレータ性能ネック分析](/assets/images/rknn-v250/sdk-guide/en/p166-figure-01.webp)
 
 図5-7 NPUオペレータ性能ネック分析
 
@@ -237,7 +237,7 @@ RKNN-Toolkit2 ツールチェーンでは、ソフトウェア スタックは�
 
 例えば、以下の図では、shufflenetv2_0.5モデルを例にとり、チャンネルシャッフル操作は近似のコンボリューションに置き換えられます。 重み値は0/1で、リアランシングデータの効果を発揮します。 トランスポーズとリシェプ操作がNPUで実装できない場合は、これらの演算子はコンブオペレータに統合してデータ配置を達成することができます。
 
-![図5-8 変化の配置](/assets/images/rknn-v250/sdk-guide/en/p167-figure-01.png)
+![図5-8 変化の配置](/assets/images/rknn-v250/sdk-guide/en/p167-figure-01.webp)
 
 図5-8 変化の配置
 
@@ -249,7 +249,7 @@ RKNNソフトウェアスタックは一定程度のグラフ最適化を実行�
 
 例えば、以下の図では、トランスポーズやクリップの操作の順番を調整することで、計算の正しい変更をすることなく、ConvとClipは動作中に溶かされ、パフォーマンスを改善します。
 
-![図5-9 オペレータグラフの最適化/融合](/assets/images/rknn-v250/sdk-guide/en/p168-figure-01.png)
+![図5-9 オペレータグラフの最適化/融合](/assets/images/rknn-v250/sdk-guide/en/p168-figure-01.webp)
 
 図5-9 オペレータグラフの最適化/融合
 
@@ -272,7 +272,7 @@ RKNNソフトウェアスタックは一定程度のグラフ最適化を実行�
 
 解決策のソース: https://github.com/ultralytics/yolov5/issues/4825
 
-![図5-10 オペレータ等価グラフ変換](/assets/images/rknn-v250/sdk-guide/en/p169-figure-01.png)
+![図5-10 オペレータ等価グラフ変換](/assets/images/rknn-v250/sdk-guide/en/p169-figure-01.webp)
 
 図5-10 オペレータ等価グラフ変換
 
@@ -282,7 +282,7 @@ RKNNソフトウェアスタックは一定程度のグラフ最適化を実行�
 
 例えば、下の図では、類似の演算子はグラフの順序を単に調整することによってマージすることができます。
 
-![図5-11 類似した用語のオペレータのマージ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-02.png)
+![図5-11 類似した用語のオペレータのマージ](/assets/images/rknn-v250/sdk-guide/en/p169-figure-02.webp)
 
 図5-11 類似した用語のオペレータのマージ
 
@@ -290,7 +290,7 @@ RKNNソフトウェアスタックは一定程度のグラフ最適化を実行�
 
 例えば、演算子の順序を調整することで、下の図では、同じタイプの繰り返し演算子は別々に抽出され、操作が一度だけ実行される。
 
-![図5-12 反復オペレータのマージ](/assets/images/rknn-v250/sdk-guide/en/p170-figure-01.png)
+![図5-12 反復オペレータのマージ](/assets/images/rknn-v250/sdk-guide/en/p170-figure-01.webp)
 
 図5-12 反復オペレータのマージ
 
@@ -353,7 +353,7 @@ RKNNソフトウェアスタックは一定程度のグラフ最適化を実行�
 
 同じスケールの演算子では、より大きな幅とより小さい高さを持つサイズは、DDR読書や書き込みにもっとフレンドリーです。 下の図のように、右図のコンボリューション効率は左図よりも高くなります
 
-![図5-13 同一仕様のコンボリューションの比較](/assets/images/rknn-v250/sdk-guide/en/p172-figure-01.png)
+![図5-13 同一仕様のコンボリューションの比較](/assets/images/rknn-v250/sdk-guide/en/p172-figure-01.webp)
 
 図5-13 同一仕様のコンボリューションの比較
 
@@ -400,11 +400,11 @@ Ksize/Kstrideの比率が大きいほど、利用率が高い。 例えば(Ksize
 
 RKNNソフトウェアスタックは、以下の図のように、特定のグラフ関係をカスタム演算子に一致します。 対応する演算子に溶かされていない場合、接続関係が異なるかどうかを確認でき、マッチしない。
 
-![図5-14 グルサブグラフの融合](/assets/images/rknn-v250/sdk-guide/en/p173-figure-01.png)
+![図5-14 グルサブグラフの融合](/assets/images/rknn-v250/sdk-guide/en/p173-figure-01.webp)
 
 図5-14 グルサブグラフの融合
 
-![図5-15 層ノルムサブグラフの融合](/assets/images/rknn-v250/sdk-guide/en/p174-figure-01.png)
+![図5-15 層ノルムサブグラフの融合](/assets/images/rknn-v250/sdk-guide/en/p174-figure-01.webp)
 
 図5-15 層ノルムサブグラフの融合
 

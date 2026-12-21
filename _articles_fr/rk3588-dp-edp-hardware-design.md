@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p146.png
+image: /assets/rk3588-hardware-series/rk3588-en-p146.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -54,11 +54,11 @@ Gardez les trois TYPEC0_DP0 et 8,2kш, 1% REXT comme indiqué même lorsque TYPE
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![RK3588 DP et eDP: PHYs partagés, AUX et couplage · 2-151](/assets/rk3588-hardware-series/rk3588-en-p146.png)](/assets/rk3588-hardware-series/rk3588-en-p146.png)
+[![RK3588 DP et eDP: PHYs partagés, AUX et couplage · 2-151](/assets/rk3588-hardware-series/rk3588-en-p146.webp)](/assets/rk3588-hardware-series/rk3588-en-p146.webp)
 
 Original anglais · PDF 146 · 2-151
 
-[![RK3588 DP et eDP: PHYs partagés, AUX et couplage · 2-160](/assets/rk3588-hardware-series/rk3588-en-p152.png)](/assets/rk3588-hardware-series/rk3588-en-p152.png)
+[![RK3588 DP et eDP: PHYs partagés, AUX et couplage · 2-160](/assets/rk3588-hardware-series/rk3588-en-p152.webp)](/assets/rk3588-hardware-series/rk3588-en-p152.webp)
 
 Original anglais · PDF 152 · 2-160
 

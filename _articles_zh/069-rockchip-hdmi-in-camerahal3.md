@@ -31,7 +31,7 @@ excerpt: "从 RK628D 驱动、CameraHAL3 数据流程到 DTS、XML、EDID、APK 
 
 ### 1.1   基于RK628D实现HDMI IN功能
 
-![RK AP 与 RK628D 框图 — 中文 PDF 第 4](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p4-1.png)
+![RK AP 与 RK628D 框图 — 中文 PDF 第 4](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p4-1.webp)
 
 RK AP 与 RK628D 框图 — 中文 PDF 第 4
 
@@ -88,7 +88,7 @@ HDMI IN video部分的软件实现方案是将RK628D模拟成一个MIPI SOC came
 
 ### 2.1   HDMI IN APK工作流程
 
-![APK 工作流程 — 中文 PDF 第 6](/assets/localized/figures/en/6a092b74c452a0cdfb23.png)
+![APK 工作流程 — 中文 PDF 第 6](/assets/localized/figures/en/6a092b74c452a0cdfb23.webp)
 
 APK 工作流程 — 中文 PDF 第 6
 
@@ -96,15 +96,15 @@ APK 工作流程 — 中文 PDF 第 6
 
 RK628D驱动需要重点关注的主要有三个部分：初始化、热拔插中断处理、分辨率切换中断处理。流程图参考如下：
 
-![驱动热插拔流程 — 中文 PDF 第 8](/assets/localized/figures/en/0ea578f6468dce01bbf2.png)
+![驱动热插拔流程 — 中文 PDF 第 8](/assets/localized/figures/en/0ea578f6468dce01bbf2.webp)
 
 驱动热插拔流程 — 中文 PDF 第 8
 
-![驱动初始化流程 — 中文 PDF 第 8](/assets/localized/figures/en/0602354d8379f3a0b009.png)
+![驱动初始化流程 — 中文 PDF 第 8](/assets/localized/figures/en/0602354d8379f3a0b009.webp)
 
 驱动初始化流程 — 中文 PDF 第 8
 
-![分辨率变更流程 — 中文 PDF 第 9](/assets/localized/figures/en/0861302c784db5e2cd69.png)
+![分辨率变更流程 — 中文 PDF 第 9](/assets/localized/figures/en/0861302c784db5e2cd69.webp)
 
 分辨率变更流程 — 中文 PDF 第 9
 
@@ -122,7 +122,7 @@ kernel/ 代码需要包含以下提交：
 git log drivers/gpu/drm/rockchip/rk628/
 ```
 
-![RK628 DRM 提交记录 — 中文 PDF 第 10](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p10-1.png)
+![RK628 DRM 提交记录 — 中文 PDF 第 10](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p10-1.webp)
 
 RK628 DRM 提交记录 — 中文 PDF 第 10
 
@@ -171,7 +171,7 @@ Date:   Mon Dec 14 15:25:19 2020 +0800
 git log drivers/media/i2c/rk628_csi.c
 ```
 
-![RK628 CSI 驱动提交记录 — 中文 PDF 第 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-1.png)
+![RK628 CSI 驱动提交记录 — 中文 PDF 第 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-1.webp)
 
 RK628 CSI 驱动提交记录 — 中文 PDF 第 11
 
@@ -211,7 +211,7 @@ Date:   Wed Apr 21 15:14:20 2021 +0800
 
 hardware/rockchip/camera/ 代码需要包含以下提交：
 
-![CameraHAL 配置提交 — 中文 PDF 第 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-2.png)
+![CameraHAL 配置提交 — 中文 PDF 第 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-2.webp)
 
 CameraHAL 配置提交 — 中文 PDF 第 11
 
@@ -238,7 +238,7 @@ Date:   Tue Apr 27 21:16:59 2021 +0800
 
 device/rockchip/common/ 代码需要包含以下提交：
 
-![设备权限提交 — 中文 PDF 第 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-3.png)
+![设备权限提交 — 中文 PDF 第 11](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p11-3.webp)
 
 设备权限提交 — 中文 PDF 第 11
 
@@ -257,7 +257,7 @@ Date:   Tue Apr 27 21:26:48 2021 +0800
 
 RKDocs/common/ 代码需要包含以下提交：
 
-![RKDocs APK 提交 — 中文 PDF 第 12](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p12-1.png)
+![RKDocs APK 提交 — 中文 PDF 第 12](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p12-1.webp)
 
 RKDocs APK 提交 — 中文 PDF 第 12
 
@@ -324,7 +324,7 @@ RK628D是I2C设备，需要配置在对应的I2C总线下，主要硬件连接�
 
 reg：I2C地址；RK628D典型的7bit I2C地址为0x50，使用多片RK628D时，可通过RK628D的GPIO改变I2C地址，参考如下：
 
-![I2C 从地址 GPIO 映射 — 中文 PDF 第 13](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p13-1.png)
+![I2C 从地址 GPIO 映射 — 中文 PDF 第 13](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p13-1.webp)
 
 I2C 从地址 GPIO 映射 — 中文 PDF 第 13
 
@@ -360,13 +360,13 @@ RK628_CSI功能模块也涉及一些硬件连接配置，参考如下：
 
 hpd-output-inverted：HPD输出取反配置，若HPD输出电平在电路上做了取反，则需要使能此配置项；
 
-![HPD 电路 — 中文 PDF 第 14](/assets/localized/figures/en/72bbece5154f7ecef299.png)
+![HPD 电路 — 中文 PDF 第 14](/assets/localized/figures/en/72bbece5154f7ecef299.webp)
 
 HPD 电路 — 中文 PDF 第 14
 
 plugin-det-gpios：HDMI插入检测GPIO引脚，注意电路上是否有对电平取反，有效电平需要配置正确；
 
-![插入检测电路 — 中文 PDF 第 14](/assets/localized/figures/en/dcba2c7185cb985127ba.png)
+![插入检测电路 — 中文 PDF 第 14](/assets/localized/figures/en/dcba2c7185cb985127ba.webp)
 
 插入检测电路 — 中文 PDF 第 14
 
@@ -805,7 +805,7 @@ name：需要与驱动名称一致，有大小写区别；
 
 moduleId：需要与驱动dts中配置的index一致；
 
-![Camera profile XML — 中文 PDF 第 19](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p19-1.png)
+![Camera profile XML — 中文 PDF 第 19](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p19-1.webp)
 
 Camera profile XML — 中文 PDF 第 19
 
@@ -818,7 +818,7 @@ Camera profile XML — 中文 PDF 第 19
         <hwType value="SUPPORTED_HW_RKISP1"/>
 ```
 
-![DTS 模块索引 — 中文 PDF 第 20](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-1.png)
+![DTS 模块索引 — 中文 PDF 第 20](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-1.webp)
 
 DTS 模块索引 — 中文 PDF 第 20
 
@@ -842,7 +842,7 @@ DTS 模块索引 — 中文 PDF 第 20
 
 scaler.availableStreamConfigurations/scaler.availableMinFrameDurations/scaler.availableStallDurations：需要正确配置驱动支持的分辨率和最小的帧间隔时间，若驱动中需要增加新的分辨率支持，在这里也要相应地增加配置；
 
-![XML 分辨率与帧时长 — 中文 PDF 第 20](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-2.png)
+![XML 分辨率与帧时长 — 中文 PDF 第 20](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p20-2.webp)
 
 XML 分辨率与帧时长 — 中文 PDF 第 20
 
@@ -888,7 +888,7 @@ XML 分辨率与帧时长 — 中文 PDF 第 20
 
 sensor.orientation：图像旋转⻆度，支持0、90、180、270；
 
-![Sensor orientation XML — 中文 PDF 第 21](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p21-1.png)
+![Sensor orientation XML — 中文 PDF 第 21](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p21-1.webp)
 
 Sensor orientation XML — 中文 PDF 第 21
 
@@ -1116,7 +1116,7 @@ APK通过ioctl的方式访问RK628D设备节点，获取当前的连接状态和
 rkCamera2/jni/native.cpp
 ```
 
-![打开设备 C++ 示例 — 中文 PDF 第 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-1.png)
+![打开设备 C++ 示例 — 中文 PDF 第 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-1.webp)
 
 打开设备 C++ 示例 — 中文 PDF 第 25
 
@@ -1143,7 +1143,7 @@ static void openDevice(JNIEnv *env, jobject thiz)
 
 获取当前的连接状态和分辨率代码如下：
 
-![查询信号与格式 C++ 示例 — 中文 PDF 第 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-2.png)
+![查询信号与格式 C++ 示例 — 中文 PDF 第 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-2.webp)
 
 查询信号与格式 C++ 示例 — 中文 PDF 第 25
 
@@ -1179,7 +1179,7 @@ static void getDeviceFormat(int *format)
 
 由于在APK访问了设备节点，所以需要确认是否关闭了selinux，可通过getenforce命令查看：
 
-![SELinux 调试示例 — 中文 PDF 第 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-3.png)
+![SELinux 调试示例 — 中文 PDF 第 25](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p25-3.webp)
 
 SELinux 调试示例 — 中文 PDF 第 25
 
@@ -1198,7 +1198,7 @@ Permissive
 
 APK调试前首先需要先将驱动调试完成，参考驱动调试方法章节。第二步需要确认camera设备是否正确注册到CameraHal，可通过以下命令查看，若未正确注册，则需要检查camera3_profiles.xml配置，参考camera3_profiles.xml配置文件说明章节。
 
-![Camera service 状态 — 中文 PDF 第 26](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p26-1.png)
+![Camera service 状态 — 中文 PDF 第 26](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p26-1.webp)
 
 Camera service 状态 — 中文 PDF 第 26
 
@@ -1485,7 +1485,7 @@ rk3288:/ # echo 0x000 0xffffffff > /d/regmap/1-0051-grf/registers
 
 RK628D是MFD设备，在刚上电时，由于父设备还没有probe完成，子设备如COMBRXPHY等probe有可能会报错，返回-517，会去重新probe，所以刚上电时的报错没有影响。
 
-![MFD probe 日志 — 中文 PDF 第 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-1.png)
+![MFD probe 日志 — 中文 PDF 第 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-1.webp)
 
 MFD probe 日志 — 中文 PDF 第 31
 
@@ -1512,7 +1512,7 @@ COMBRXPHY没有检测到信号，有可能是HDMI插入有效电平或是HPD有�
 
 注意异常时会进行retry，最多到retry 2。若retry后能够正常，则可认为信号正常。
 
-![clk det 重试日志 — 中文 PDF 第 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-2.png)
+![clk det 重试日志 — 中文 PDF 第 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-2.webp)
 
 clk det 重试日志 — 中文 PDF 第 31
 
@@ -1550,7 +1550,7 @@ hy phy-rk628-combrxphy.4: phy poweron failed --> -22
 
 COMBRXPHY正常锁定后，HDMI RX控制器能正常解析到Timing，Timing是计算出来，可能会有一些小误差，一般可能会差1。详细的Timing可参考CEA标准文档。
 
-![HDMI 正常时序日志 — 中文 PDF 第 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-3.png)
+![HDMI 正常时序日志 — 中文 PDF 第 31](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p31-3.webp)
 
 HDMI 正常时序日志 — 中文 PDF 第 31
 
@@ -1566,7 +1566,7 @@ m00_b_rk628-csi rk628-csi: enable_stream: disable
 
 ### 6.6   Open subdev 权限异常
 
-![设备权限错误日志 — 中文 PDF 第 32](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-1.png)
+![设备权限错误日志 — 中文 PDF 第 32](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-1.webp)
 
 设备权限错误日志 — 中文 PDF 第 32
 
@@ -1592,7 +1592,7 @@ rk3288:/ # cat /vendor/ueventd.rc | grep subdev
 
 目前SDK代码已经包含了本提交，若未包含，可在device/rockchip/common/参考如下修改：
 
-![ueventd 权限补丁 — 中文 PDF 第 32](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-2.png)
+![ueventd 权限补丁 — 中文 PDF 第 32](/docs/rockchip-hdmi-in-camerahal3/assets/cn-p32-2.webp)
 
 ueventd 权限补丁 — 中文 PDF 第 32
 

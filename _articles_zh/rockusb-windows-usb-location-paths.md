@@ -14,8 +14,8 @@ tags:
 - RockUSB
 - Windows
 - USB
-image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png
-social_image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png
+image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.webp
+social_image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.webp
 social_image_alt: 同一主机连接树下的两个 USB 工位，示意路径分别以 USB(1) 和 USB(2) 结束。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 同一主机连接树下的两个 USB 工位，示意路径分
 
 在未进行写入时，把同一块板从已标记的 A 口移到 B 口，重新读取两项属性。图中 USB(1) 和 USB(2) 仅示意路径末端；实际记录要保存完整路径列表。再把第二块板接回 A，检查当前的两个设备实例能否分别对应两个工位。
 
-![同一主机连接树下的两个 USB 工位，示意路径分别以 USB(1) 和 USB(2) 结束。](/assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png)
+![同一主机连接树下的两个 USB 工位，示意路径分别以 USB(1) 和 USB(2) 结束。](/assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.webp)
 
 *同一主机连接树下的两个 USB 工位，示意路径分别以 USB(1) 和 USB(2) 结束。*
 

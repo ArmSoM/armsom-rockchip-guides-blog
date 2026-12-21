@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/ddrbin-config-6.png
+image: /assets/rk3572-hardware-20261119/ddrbin-config-6.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -57,7 +57,7 @@ Lisez d'abord `rkbin/tools/ddrbin_tool_user_guide.txt` depuis la version corresp
 
 Vérifiez la plate-forme rk3572, la configuration réelle du modèle PCB, le type DRAM prévu et l'ADC Config sélectionné par les résistances matérielles. Emplacement de sortie et nom suivez les instructions d'outil installé. Inspectez son résultat et son fichier modifié avant d'utiliser le flux d'emballage SDK correspondant. La source dit d'omettre les arguments DRAM-type et ADC sur les plateformes sans table ADC ; n'appliquez pas cet exemple RK3572 à chaque plateforme.
 
-[![Outil DDRBIN et champs de configuration](/assets/rk3572-hardware-20261119/ddrbin-config-5.png)](/assets/rk3572-hardware-20261119/ddrbin-config-5.png)
+[![Outil DDRBIN et champs de configuration](/assets/rk3572-hardware-20261119/ddrbin-config-5.webp)](/assets/rk3572-hardware-20261119/ddrbin-config-5.webp)
 
 *Champs d'outil et de configuration de l'outil DDRBIN*
 
@@ -65,7 +65,7 @@ Vérifiez la plate-forme rk3572, la configuration réelle du modèle PCB, le typ
 
 La source utilise `rk_ddrBin_tool_windows`. Sélectionnez la plateforme, DramType (LPDDR4 dans l'exemple) et ADC Config (2 dans l'exemple), importez le DDRBIN cible, puis entrez le champ de paramètres de gabarit par champ. Ne pas déduire la cartographie de champ Linux-à-GUI uniquement à partir d'une capture d'écran; utiliser la documentation d'outil correspondant, le modèle et les vérifications de sortie. Les capacités et les timings de capture d'écran ne sont pas par défaut pour différentes parties DRAM.
 
-[![Configuration des paramètres de DDR de Windows](/assets/rk3572-hardware-20261119/ddrbin-config-6.png)](/assets/rk3572-hardware-20261119/ddrbin-config-6.png)
+[![Configuration des paramètres de DDR de Windows](/assets/rk3572-hardware-20261119/ddrbin-config-6.webp)](/assets/rk3572-hardware-20261119/ddrbin-config-6.webp)
 
 * Configuration des paramètres de DDR Windows*
 

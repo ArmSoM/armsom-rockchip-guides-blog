@@ -460,7 +460,7 @@ DDRタイプに応じて対応する4周波数を変更できます。 例えば
 
 <!-- Source EN PDF p.12, block 74 -->
 
-![ソース技術図 — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure1.png)
+![ソース技術図 — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure1.webp)
 
 編集可能なスクリーンショットの転写 (元のフィールドと値):
 
@@ -477,7 +477,7 @@ DDRタイプに応じて対応する4周波数を変更できます。 例えば
 
 <!-- Source EN PDF p.12, block 76 -->
 
-![ソース技術図 — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure2.png)
+![ソース技術図 — PDF 12](/docs/rockchip-ddr/assets/en-p12-figure2.webp)
 
 編集可能なスクリーンショットの転写 (元のフィールドと値):
 
@@ -491,7 +491,7 @@ DDRタイプに応じて対応する4周波数を変更できます。 例えば
 
 <!-- Source EN PDF p.13, block 78 -->
 
-![ソース技術図 — PDF 13](/docs/rockchip-ddr/assets/en-p13-figure1.png)
+![ソース技術図 — PDF 13](/docs/rockchip-ddr/assets/en-p13-figure1.webp)
 
 編集可能なスクリーンショットの転写 (元のフィールドと値):
 
@@ -571,7 +571,7 @@ U-Boot で DDR 周波数を変更する必要がある場合は、ローダー�
 
 <!-- Source EN PDF p.14, block 91 -->
 
-![ソース技術図 — PDF 14](/docs/rockchip-ddr/assets/en-p14-figure1.png)
+![ソース技術図 — PDF 14](/docs/rockchip-ddr/assets/en-p14-figure1.webp)
 
 編集可能なスクリーンショットの転写 (元のフィールドと値):
 
@@ -1048,7 +1048,7 @@ base:0x0, size:0x40000000
 
 <!-- Source EN PDF p.20, block 176 -->
 
-![ソース技術図 - PDF 20](/docs/rockchip-ddr/assets/en-p20-figure1.png)
+![ソース技術図 - PDF 20](/docs/rockchip-ddr/assets/en-p20-figure1.webp)
 
 <!-- Source EN PDF p.20, block 177 -->
 
@@ -1076,7 +1076,7 @@ Starting kernel ...
 
 <!-- Source EN PDF p.21, block 181 -->
 
-![ソース技術図 - PDF 21](/docs/rockchip-ddr/assets/en-p21-figure1.png)
+![ソース技術図 - PDF 21](/docs/rockchip-ddr/assets/en-p21-figure1.webp)
 
 <!-- Source EN PDF p.21, block 182 -->
 
@@ -2444,7 +2444,7 @@ memtesterはhttps://redmine.rock-chips.com/documents/49 -> DDR関連information_
 
 <!-- Source EN PDF p.42, block 366 -->
 
-![ソース技術図 — PDF 42](/docs/rockchip-ddr/assets/en-p42-figure1.png)
+![ソース技術図 — PDF 42](/docs/rockchip-ddr/assets/en-p42-figure1.webp)
 
 編集可能なスクリーンショットの転写 (元のフィールドと値):
 
@@ -2466,7 +2466,7 @@ DDR アイドル時間に応じてパワーダウンします。
 
 <!-- Source EN PDF p.43, block 369 -->
 
-![ソース技術図 - PDF 43](/docs/rockchip-ddr/assets/en-p43-figure1.png)
+![ソース技術図 - PDF 43](/docs/rockchip-ddr/assets/en-p43-figure1.webp)
 
 編集可能なスクリーンショットの転写 (元のフィールドと値):
 
@@ -3106,7 +3106,7 @@ M2 を測定点として使用することはできませんが、M3 を測定�
 
 <!-- Source EN PDF p.52, block 490 -->
 
-![ソース技術図 - PDF 52](/docs/rockchip-ddr/assets/en-p52-figure1.png)
+![ソース技術図 - PDF 52](/docs/rockchip-ddr/assets/en-p52-figure1.webp)
 
 <!-- Source EN PDF p.52, block 491 -->
 
@@ -3154,7 +3154,7 @@ DDR3 および DDR4 では、温度センサーがないので、必要なリフ
 
 <!-- Source EN PDF p.53, block 502 -->
 
-![ソース技術図 - PDF 53](/docs/rockchip-ddr/assets/en-p53-figure1.png)
+![ソース技術図 - PDF 53](/docs/rockchip-ddr/assets/en-p53-figure1.webp)
 
 編集可能なスクリーンショットの転写 (元のフィールドと値):
 
@@ -3356,7 +3356,7 @@ DDRの問題を解決する一般的な方法は、パターンを見つけて�
 
 <!-- Source EN PDF p.56, block 547 -->
 
-![ソース技術図 - PDF 56](/docs/rockchip-ddr/assets/en-p56-figure1.png)
+![ソース技術図 - PDF 56](/docs/rockchip-ddr/assets/en-p56-figure1.webp)
 
 編集可能なスクリーンショットの転写 (元のフィールドと値):
 
@@ -3397,7 +3397,7 @@ Boot1 Release Time: 2017-06-12, version: 2.37
 
 <!-- Source EN PDF p.57, block 554 -->
 
-![ソース技術図 - PDF 57](/docs/rockchip-ddr/assets/en-p57-figure1.png)
+![ソース技術図 - PDF 57](/docs/rockchip-ddr/assets/en-p57-figure1.webp)
 
 <!-- Source EN PDF p.57, block 555 -->
 
@@ -3405,7 +3405,7 @@ Boot1 Release Time: 2017-06-12, version: 2.37
 
 <!-- Source EN PDF p.58, block 556 -->
 
-![ソース技術図 - PDF 58](/docs/rockchip-ddr/assets/en-p58-figure1.png)
+![ソース技術図 - PDF 58](/docs/rockchip-ddr/assets/en-p58-figure1.webp)
 
 <!-- Source EN PDF p.58, block 557 -->
 
@@ -5913,7 +5913,7 @@ Maskrom モードに入り、RKDevTool を通じてローダーをダウンロ�
 
 <!-- Source EN PDF p.86, block 1076 -->
 
-![ソース技術図 - PDF 86](/docs/rockchip-ddr/assets/en-p86-figure1.png)
+![ソース技術図 - PDF 86](/docs/rockchip-ddr/assets/en-p86-figure1.webp)
 
 <!-- Source EN PDF p.86, block 1077 -->
 
@@ -5933,7 +5933,7 @@ Maskrom モードに入り、RKDevTool を通じてローダーをダウンロ�
 
 <!-- Source EN PDF p.87, block 1081 -->
 
-![ソース技術図 — PDF 87](/docs/rockchip-ddr/assets/en-p87-figure1.png)
+![ソース技術図 — PDF 87](/docs/rockchip-ddr/assets/en-p87-figure1.webp)
 
 <!-- Source EN PDF p.87, block 1082 -->
 
@@ -5951,7 +5951,7 @@ Maskrom モードに入り、RKDevTool を通じてローダーをダウンロ�
 
 <!-- Source EN PDF p.88, block 1085 -->
 
-![ソース技術図 - PDF 88](/docs/rockchip-ddr/assets/en-p88-figure1.png)
+![ソース技術図 - PDF 88](/docs/rockchip-ddr/assets/en-p88-figure1.webp)
 
 <!-- Source EN PDF p.88, block 1086 -->
 
@@ -5959,7 +5959,7 @@ Maskrom モードに入り、RKDevTool を通じてローダーをダウンロ�
 
 <!-- Source EN PDF p.88, block 1087 -->
 
-![ソース技術図 - PDF 88](/docs/rockchip-ddr/assets/en-p88-figure2.png)
+![ソース技術図 - PDF 88](/docs/rockchip-ddr/assets/en-p88-figure2.webp)
 
 <!-- Source EN PDF p.88, block 1088 -->
 
@@ -5967,7 +5967,7 @@ Maskrom モードに入り、RKDevTool を通じてローダーをダウンロ�
 
 <!-- Source EN PDF p.89, block 1089 -->
 
-![ソース技術図 — PDF 89](/docs/rockchip-ddr/assets/en-p89-figure1.png)
+![ソース技術図 — PDF 89](/docs/rockchip-ddr/assets/en-p89-figure1.webp)
 
 編集可能なスクリーンショットの転写 (元のフィールドと値):
 
@@ -6034,7 +6034,7 @@ RV1109, RV1126, RK3566, RK3568, RK3528, RK3562
 
 <!-- Source EN PDF p.90, block 1102 -->
 
-![ソース技術図 - PDF 90](/docs/rockchip-ddr/assets/en-p90-figure1.png)
+![ソース技術図 - PDF 90](/docs/rockchip-ddr/assets/en-p90-figure1.webp)
 
 編集可能なスクリーンショットの転写 (元のフィールドと値):
 
@@ -6054,7 +6054,7 @@ RV1109, RV1126, RK3566, RK3568, RK3528, RK3562
 
 <!-- Source EN PDF p.90, block 1105 -->
 
-![ソース技術図 - PDF 90](/docs/rockchip-ddr/assets/en-p90-figure2.png)
+![ソース技術図 - PDF 90](/docs/rockchip-ddr/assets/en-p90-figure2.webp)
 
 編集可能なスクリーンショットの転写 (元のフィールドと値):
 
@@ -6115,11 +6115,11 @@ ddr_dq_eye
 
 <!-- Source EN PDF p.91, block 1115 -->
 
-![ソース技術図 — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure1.png)
+![ソース技術図 — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure1.webp)
 
 <!-- Source EN PDF p.91, block 1116 -->
 
-![ソース技術図 — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure2.png)
+![ソース技術図 — PDF 91](/docs/rockchip-ddr/assets/en-p91-figure2.webp)
 
 <!-- Source EN PDF p.91, block 1117 -->
 
@@ -6458,11 +6458,11 @@ resource/config.iniを開き、"Selected=1"を"Selected=2"に変更して、言�
 
 <!-- Source EN PDF p.98, block 1178 -->
 
-![ソース技術図 - PDF 98](/docs/rockchip-ddr/assets/en-p98-figure1.png)
+![ソース技術図 - PDF 98](/docs/rockchip-ddr/assets/en-p98-figure1.webp)
 
 <!-- Source EN PDF p.99, block 1179 -->
 
-![ソース技術図 - PDF 99](/docs/rockchip-ddr/assets/en-p99-figure1.png)
+![ソース技術図 - PDF 99](/docs/rockchip-ddr/assets/en-p99-figure1.webp)
 
 編集可能なスクリーンショットの転写 (元のフィールドと値):
 
@@ -6500,7 +6500,7 @@ Lang2ENGTitle=English
 
 <!-- Source EN PDF p.100, block 1183 -->
 
-![ソース技術図 - PDF 100](/docs/rockchip-ddr/assets/en-p100-figure1.png)
+![ソース技術図 - PDF 100](/docs/rockchip-ddr/assets/en-p100-figure1.webp)
 
 <!-- Source EN PDF p.100, block 1184 -->
 
@@ -6532,7 +6532,7 @@ DDR3L では、DDR3 に対応した TestFile を使用します。
 
 <!-- Source EN PDF p.101, block 1191 -->
 
-![ソースコードのテクニカル図 — PDF 101](/docs/rockchip-ddr/assets/en-p101-figure1.png)
+![ソースコードのテクニカル図 — PDF 101](/docs/rockchip-ddr/assets/en-p101-figure1.webp)
 
 <!-- Source EN PDF p.101, block 1192 -->
 
@@ -6576,7 +6576,7 @@ SecureBootTool で TestFile に署名して、セキュアブートマシンを�
 
 <!-- Source EN PDF p.102, block 1202 -->
 
-![ソース技術図 - PDF 102](/docs/rockchip-ddr/assets/en-p102-figure1.png)
+![ソース技術図 - PDF 102](/docs/rockchip-ddr/assets/en-p102-figure1.webp)
 
 <!-- Source EN PDF p.102, block 1203 -->
 
@@ -6584,7 +6584,7 @@ SecureBootTool で TestFile に署名して、セキュアブートマシンを�
 
 <!-- Source EN PDF p.102, block 1204 -->
 
-![ソース技術図 - PDF 102](/docs/rockchip-ddr/assets/en-p102-figure2.png)
+![ソース技術図 - PDF 102](/docs/rockchip-ddr/assets/en-p102-figure2.webp)
 
 <!-- Source EN PDF p.103, block 1205 -->
 
@@ -6604,7 +6604,7 @@ SecureBootTool で TestFile に署名して、セキュアブートマシンを�
 
 <!-- Source EN PDF p.103, block 1209 -->
 
-![ソース技術図 — PDF 103](/docs/rockchip-ddr/assets/en-p103-figure1.png)
+![ソース技術図 — PDF 103](/docs/rockchip-ddr/assets/en-p103-figure1.webp)
 
 <!-- Source EN PDF p.103, block 1210 -->
 
@@ -6620,7 +6620,7 @@ SecureBootTool で TestFile に署名して、セキュアブートマシンを�
 
 <!-- Source EN PDF p.104, block 1213 -->
 
-![ソースコードのテクニカル図 — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure1.png)
+![ソースコードのテクニカル図 — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure1.webp)
 
 <!-- Source EN PDF p.104, block 1214 -->
 
@@ -6628,7 +6628,7 @@ SecureBootTool で TestFile に署名して、セキュアブートマシンを�
 
 <!-- Source EN PDF p.104, block 1215 -->
 
-![ソースコードのテクニカル図 — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure2.png)
+![ソースコードのテクニカル図 — PDF 104](/docs/rockchip-ddr/assets/en-p104-figure2.webp)
 
 <!-- Source EN PDF p.105, block 1216 -->
 
@@ -6668,7 +6668,7 @@ SecureBootTool で TestFile に署名して、セキュアブートマシンを�
 
 <!-- Source EN PDF p.106, block 1225 -->
 
-![ソースコードのテクニカル図 — PDF 106](/docs/rockchip-ddr/assets/en-p106-figure1.png)
+![ソースコードのテクニカル図 — PDF 106](/docs/rockchip-ddr/assets/en-p106-figure1.webp)
 
 <!-- Source EN PDF p.106, block 1226 -->
 
@@ -6744,7 +6744,7 @@ CA バスの交換は許可されておらず、対応関係は一般に明確�
 
 <!-- Source EN PDF p.108, block 1244 -->
 
-![ソースコードのテクニカル図 — PDF 108](/docs/rockchip-ddr/assets/en-p108-figure1.png)
+![ソースコードのテクニカル図 — PDF 108](/docs/rockchip-ddr/assets/en-p108-figure1.webp)
 
 <!-- Source EN PDF p.108, block 1245 -->
 

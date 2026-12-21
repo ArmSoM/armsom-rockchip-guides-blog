@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p158.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p158.webp"
 ---
 
 
@@ -43,11 +43,11 @@ Takte mehrerer I2S/PDM-Geräte als Daisy-Chain ohne lange Äste führen. Empfohl
 
 Die Referenzseiten enthalten die zugehörigen Schalt- oder Zeitdiagramme; für volle Auflösung anklicken. Bezeichner und Werte gehören zum Referenzentwurf, nicht zum Schaltplan eines ArmSoM-Produkts.
 
-[![RK3588-Audiohardware: I2S, PDM und Mikrofonarrays · 2-165](/assets/rk3588-hardware-series/rk3588-en-p158.png)](/assets/rk3588-hardware-series/rk3588-en-p158.png)
+[![RK3588-Audiohardware: I2S, PDM und Mikrofonarrays · 2-165](/assets/rk3588-hardware-series/rk3588-en-p158.webp)](/assets/rk3588-hardware-series/rk3588-en-p158.webp)
 
 Englisches Original · PDF 158 · 2-165
 
-[![RK3588-Audiohardware: I2S, PDM und Mikrofonarrays · 2-171](/assets/rk3588-hardware-series/rk3588-en-p167.png)](/assets/rk3588-hardware-series/rk3588-en-p167.png)
+[![RK3588-Audiohardware: I2S, PDM und Mikrofonarrays · 2-171](/assets/rk3588-hardware-series/rk3588-en-p167.webp)](/assets/rk3588-hardware-series/rk3588-en-p167.webp)
 
 Englisches Original · PDF 167 · 2-171
 

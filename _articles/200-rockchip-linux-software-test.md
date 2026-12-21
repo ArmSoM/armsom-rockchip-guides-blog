@@ -157,7 +157,7 @@ sh /rockchip-test/video/test_gst_multivideo.sh
 
 Insert the SD card into PC, execute the SD_Firmware_Tool.exe on PC, select firmware upgrade/SD boot, select firmware- update.img, and start creating. After the SDK enters the maskrom and erases the flash, power off. Insert the prepared SD card, power on the SDK, and it will automatically burn the firmware.
 
-![Rockchip Linux Software and System Test Guide — en 6](/docs/rockchip-linux-software-test/assets/en-p006-figure-01.png)
+![Rockchip Linux Software and System Test Guide — en 6](/docs/rockchip-linux-software-test/assets/en-p006-figure-01.webp)
 
 #### 1.1.9 Search the File
 
@@ -233,7 +233,7 @@ The --above can be replaced by right-of, left-of, below, same-as, preferred, off
 
 Method 1: Open the Sound&amp;Video----&gt;PulseAudio Volume Control in the bottom left corner:
 
-![Rockchip Linux Software and System Test Guide — en 7](/assets/localized/figures/en/d8716d33a4874489035d.png)
+![Rockchip Linux Software and System Test Guide — en 7](/assets/localized/figures/en/d8716d33a4874489035d.webp)
 
 Method 2: Use aplay to confirm the sound card and select the sound card to play:
 

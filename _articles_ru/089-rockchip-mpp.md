@@ -73,7 +73,7 @@ H.265/H.264/VP8/MJPEG
 
 <!-- source: EN PDF p7; unit 11 -->
 
-![Исходный технический рисунок, английский PDF, страница 7](/docs/rockchip-mpp/assets/en-p007-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 7](/docs/rockchip-mpp/assets/en-p007-figure-01.webp)
 
 <!-- source: EN PDF p7; unit 12 -->
 
@@ -197,7 +197,7 @@ MPP поддерживает различные версии Android и плат
 
 <!-- source: EN PDF p9; unit 42 -->
 
-![Исходный технический рисунок, английский PDF, страница 9](/docs/rockchip-mpp/assets/en-p009-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 9](/docs/rockchip-mpp/assets/en-p009-figure-01.webp)
 
 <!-- source: EN PDF p9; unit 43 -->
 
@@ -229,7 +229,7 @@ MppPacket и MapFrame позволяют просто и эффективно в
 
 <!-- source: EN PDF p10; unit 50 -->
 
-![Исходный технический рисунок, английский PDF, страница 10](/docs/rockchip-mpp/assets/en-p010-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 10](/docs/rockchip-mpp/assets/en-p010-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -300,7 +300,7 @@ MppBuffer описывает блоки памяти для аппаратуры
 
 <!-- source: EN PDF p11; unit 58 -->
 
-![Исходный технический рисунок, английский PDF, страница 11](/docs/rockchip-mpp/assets/en-p011-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 11](/docs/rockchip-mpp/assets/en-p011-figure-01.webp)
 
 <!-- source: EN PDF p11; unit 59 -->
 
@@ -312,7 +312,7 @@ MppBuffer описывает блоки памяти для аппаратуры
 
 <!-- source: EN PDF p11; unit 61 -->
 
-![Исходный технический рисунок, английский PDF, страница 11](/docs/rockchip-mpp/assets/en-p011-figure-02.png)
+![Исходный технический рисунок, английский PDF, страница 11](/docs/rockchip-mpp/assets/en-p011-figure-02.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -363,7 +363,7 @@ mpp_buffer_group_put(group);
 
 <!-- source: EN PDF p12; unit 64 -->
 
-![Исходный технический рисунок, английский PDF, страница 12](/docs/rockchip-mpp/assets/en-p012-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 12](/docs/rockchip-mpp/assets/en-p012-figure-01.webp)
 
 <!-- source: EN PDF p12; unit 65 -->
 
@@ -375,7 +375,7 @@ mpp_buffer_group_put(group);
 
 <!-- source: EN PDF p13; unit 67 -->
 
-![Исходный технический рисунок, английский PDF, страница 13](/docs/rockchip-mpp/assets/en-p013-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 13](/docs/rockchip-mpp/assets/en-p013-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -449,7 +449,7 @@ MppPacket описывает одномерные потоковые данны�
 
 <!-- source: EN PDF p14; unit 73 -->
 
-![Исходный технический рисунок, английский PDF, страница 14](/docs/rockchip-mpp/assets/en-p014-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 14](/docs/rockchip-mpp/assets/en-p014-figure-01.webp)
 
 <!-- source: EN PDF p14; unit 74 -->
 
@@ -479,7 +479,7 @@ MppPacket, описывающий одномерную память, долже�
 
 <!-- source: EN PDF p15; unit 79 -->
 
-![Исходный технический рисунок, английский PDF, страница 15](/docs/rockchip-mpp/assets/en-p015-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 15](/docs/rockchip-mpp/assets/en-p015-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -499,7 +499,7 @@ free(data);
 
 <!-- source: EN PDF p15; unit 81 -->
 
-![Исходный технический рисунок, английский PDF, страница 15](/docs/rockchip-mpp/assets/en-p015-figure-02.png)
+![Исходный технический рисунок, английский PDF, страница 15](/docs/rockchip-mpp/assets/en-p015-figure-02.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -523,7 +523,7 @@ free(data);
 
 <!-- source: EN PDF p15; unit 83 -->
 
-![Исходный технический рисунок, английский PDF, страница 15](/docs/rockchip-mpp/assets/en-p015-figure-03.png)
+![Исходный технический рисунок, английский PDF, страница 15](/docs/rockchip-mpp/assets/en-p015-figure-03.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -558,7 +558,7 @@ MppFrame задаёт сведения о двумерном буфере изо
 
 <!-- source: EN PDF p16; unit 87 -->
 
-![Исходный технический рисунок, английский PDF, страница 16](/docs/rockchip-mpp/assets/en-p016-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 16](/docs/rockchip-mpp/assets/en-p016-figure-01.webp)
 
 <!-- source: EN PDF p16; unit 88 -->
 
@@ -583,7 +583,7 @@ MppFrame задаёт сведения о двумерном буфере изо
 
 <!-- source: EN PDF p17; unit 91 -->
 
-![Исходный технический рисунок, английский PDF, страница 17](/docs/rockchip-mpp/assets/en-p017-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 17](/docs/rockchip-mpp/assets/en-p017-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -620,7 +620,7 @@ MppFrame задаёт сведения о двумерном буфере изо
 
 <!-- source: EN PDF p18; unit 93 -->
 
-![Исходный технический рисунок, английский PDF, страница 18](/docs/rockchip-mpp/assets/en-p018-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 18](/docs/rockchip-mpp/assets/en-p018-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -668,7 +668,7 @@ typedef enum {
 
 <!-- source: EN PDF p18; unit 94 -->
 
-![Исходный технический рисунок, английский PDF, страница 18](/docs/rockchip-mpp/assets/en-p018-figure-02.png)
+![Исходный технический рисунок, английский PDF, страница 18](/docs/rockchip-mpp/assets/en-p018-figure-02.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -702,7 +702,7 @@ typedef enum {
 
 <!-- source: EN PDF p19; unit 99 -->
 
-![Исходный технический рисунок, английский PDF, страница 19](/docs/rockchip-mpp/assets/en-p019-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 19](/docs/rockchip-mpp/assets/en-p019-figure-01.webp)
 
 <!-- source: EN PDF p19; unit 100 -->
 
@@ -714,7 +714,7 @@ MppTask расширяется парами ключ–значение MppMetaK
 
 <!-- source: EN PDF p19; unit 102 -->
 
-![Исходный технический рисунок, английский PDF, страница 19](/docs/rockchip-mpp/assets/en-p019-figure-02.png)
+![Исходный технический рисунок, английский PDF, страница 19](/docs/rockchip-mpp/assets/en-p019-figure-02.webp)
 
 <!-- source: EN PDF p19; unit 103 -->
 
@@ -738,7 +738,7 @@ MppCtx — дескриптор контекста экземпляра MPP, п�
 
 <!-- source: EN PDF p20; unit 108 -->
 
-![Исходный технический рисунок, английский PDF, страница 20](/docs/rockchip-mpp/assets/en-p020-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 20](/docs/rockchip-mpp/assets/en-p020-figure-01.webp)
 
 <!-- source: EN PDF p20; unit 109 -->
 
@@ -790,7 +790,7 @@ MppApi инкапсулирует API MPP. Пользователь реализ
 
 <!-- source: EN PDF p23; unit 117 -->
 
-![Исходный технический рисунок, английский PDF, страница 23](/docs/rockchip-mpp/assets/en-p023-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 23](/docs/rockchip-mpp/assets/en-p023-figure-01.webp)
 
 <!-- source: EN PDF p23; unit 118 -->
 
@@ -846,7 +846,7 @@ MppApi инкапсулирует API MPP. Пользователь реализ
 
 <!-- source: EN PDF p24; unit 130 -->
 
-![Исходный технический рисунок, английский PDF, страница 24](/docs/rockchip-mpp/assets/en-p024-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 24](/docs/rockchip-mpp/assets/en-p024-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -988,7 +988,7 @@ decode объединяет decode_put_packet и decode_get_frame в один в
 
 <!-- source: EN PDF p27; unit 161 -->
 
-![Исходный технический рисунок, английский PDF, страница 27](/docs/rockchip-mpp/assets/en-p027-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 27](/docs/rockchip-mpp/assets/en-p027-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -1143,11 +1143,11 @@ MPI декодера MPP потокобезопасен и допускает м
 
 <!-- source: EN PDF p29; unit 195 -->
 
-![Исходный технический рисунок, английский PDF, страница 29](/docs/rockchip-mpp/assets/en-p029-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 29](/docs/rockchip-mpp/assets/en-p029-figure-01.webp)
 
 <!-- source: EN PDF p29; unit 196 -->
 
-![Исходный технический рисунок, английский PDF, страница 29](/docs/rockchip-mpp/assets/en-p029-figure-02.png)
+![Исходный технический рисунок, английский PDF, страница 29](/docs/rockchip-mpp/assets/en-p029-figure-02.webp)
 
 <!-- source: EN PDF p29; unit 197 -->
 
@@ -1171,7 +1171,7 @@ MPI декодера MPP потокобезопасен и допускает м
 
 <!-- source: EN PDF p30; unit 202 -->
 
-![Исходный технический рисунок, английский PDF, страница 30](/docs/rockchip-mpp/assets/en-p030-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 30](/docs/rockchip-mpp/assets/en-p030-figure-01.webp)
 
 <!-- source: EN PDF p30; unit 203 -->
 
@@ -1187,7 +1187,7 @@ MPI декодера MPP потокобезопасен и допускает м
 
 <!-- source: EN PDF p30; unit 206 -->
 
-![Исходный технический рисунок, английский PDF, страница 30](/docs/rockchip-mpp/assets/en-p030-figure-02.png)
+![Исходный технический рисунок, английский PDF, страница 30](/docs/rockchip-mpp/assets/en-p030-figure-02.webp)
 
 <!-- source: EN PDF p30; unit 207 -->
 
@@ -1223,7 +1223,7 @@ MPI декодера MPP потокобезопасен и допускает м
 
 <!-- source: EN PDF p31; unit 215 -->
 
-![Исходный технический рисунок, английский PDF, страница 31](/docs/rockchip-mpp/assets/en-p031-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 31](/docs/rockchip-mpp/assets/en-p031-figure-01.webp)
 
 <!-- source: EN PDF p31; unit 216 -->
 
@@ -1255,7 +1255,7 @@ MPI декодера MPP потокобезопасен и допускает м
 
 <!-- source: EN PDF p31; unit 223 -->
 
-![Исходный технический рисунок, английский PDF, страница 31](/docs/rockchip-mpp/assets/en-p031-figure-02.png)
+![Исходный технический рисунок, английский PDF, страница 31](/docs/rockchip-mpp/assets/en-p031-figure-02.webp)
 
 <!-- source: EN PDF p31; unit 224 -->
 
@@ -1263,7 +1263,7 @@ MPI декодера MPP потокобезопасен и допускает м
 
 <!-- source: EN PDF p32; unit 225 -->
 
-![Исходный технический рисунок, английский PDF, страница 32](/docs/rockchip-mpp/assets/en-p032-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 32](/docs/rockchip-mpp/assets/en-p032-figure-01.webp)
 
 <!-- source: EN PDF p32; unit 226 -->
 
@@ -1454,7 +1454,7 @@ MPP_RET mpp_enc_cfg_get_st(MppEncCfg cfg, const char *name, void *val);
 
 <!-- source: EN PDF p36; unit 265 -->
 
-![Исходный технический рисунок, английский PDF, страница 36](/docs/rockchip-mpp/assets/en-p036-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 36](/docs/rockchip-mpp/assets/en-p036-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -1494,7 +1494,7 @@ typedef enum MppEncRcMode_e {
 
 <!-- source: EN PDF p38; unit 268 -->
 
-![Исходный технический рисунок, английский PDF, страница 38](/docs/rockchip-mpp/assets/en-p038-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 38](/docs/rockchip-mpp/assets/en-p038-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -1545,7 +1545,7 @@ typedef enum {
 
 <!-- source: EN PDF p38; unit 269 -->
 
-![Исходный технический рисунок, английский PDF, страница 38](/docs/rockchip-mpp/assets/en-p038-figure-02.png)
+![Исходный технический рисунок, английский PDF, страница 38](/docs/rockchip-mpp/assets/en-p038-figure-02.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -1563,7 +1563,7 @@ typedef enum {
 
 <!-- source: EN PDF p38; unit 270 -->
 
-![Исходный технический рисунок, английский PDF, страница 38](/docs/rockchip-mpp/assets/en-p038-figure-03.png)
+![Исходный технический рисунок, английский PDF, страница 38](/docs/rockchip-mpp/assets/en-p038-figure-03.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -1586,7 +1586,7 @@ typedef enum MppEncRotationCfg_t {
 
 <!-- source: EN PDF p38; unit 271 -->
 
-![Исходный технический рисунок, английский PDF, страница 38](/docs/rockchip-mpp/assets/en-p038-figure-04.png)
+![Исходный технический рисунок, английский PDF, страница 38](/docs/rockchip-mpp/assets/en-p038-figure-04.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -1613,7 +1613,7 @@ typedef enum MppEncRotationCfg_t {
 
 <!-- source: EN PDF p39; unit 273 -->
 
-![Исходный технический рисунок, английский PDF, страница 39](/docs/rockchip-mpp/assets/en-p039-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 39](/docs/rockchip-mpp/assets/en-p039-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -1647,7 +1647,7 @@ typedef enum {
 
 <!-- source: EN PDF p39; unit 274 -->
 
-![Исходный технический рисунок, английский PDF, страница 39](/docs/rockchip-mpp/assets/en-p039-figure-02.png)
+![Исходный технический рисунок, английский PDF, страница 39](/docs/rockchip-mpp/assets/en-p039-figure-02.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -1711,7 +1711,7 @@ typedef enum h264_profile_t {
 
 <!-- source: EN PDF p41; unit 277 -->
 
-![Исходный технический рисунок, английский PDF, страница 41](/docs/rockchip-mpp/assets/en-p041-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 41](/docs/rockchip-mpp/assets/en-p041-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -1737,7 +1737,7 @@ typedef enum MppEncSplitMode_e {
 
 <!-- source: EN PDF p42; unit 281 -->
 
-![Исходный технический рисунок, английский PDF, страница 42](/docs/rockchip-mpp/assets/en-p042-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 42](/docs/rockchip-mpp/assets/en-p042-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -1937,11 +1937,11 @@ MPP_ENC_SET_OSD_DATA_CFG
 
 <!-- source: EN PDF p44; unit 324 -->
 
-![Исходный технический рисунок, английский PDF, страница 44](/docs/rockchip-mpp/assets/en-p044-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 44](/docs/rockchip-mpp/assets/en-p044-figure-01.webp)
 
 <!-- source: EN PDF p45; unit 325 -->
 
-![Исходный технический рисунок, английский PDF, страница 45](/docs/rockchip-mpp/assets/en-p045-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 45](/docs/rockchip-mpp/assets/en-p045-figure-01.webp)
 
 <!-- source: EN PDF p45; unit 326 -->
 
@@ -2025,7 +2025,7 @@ MPP позволяет задавать собственную стратеги�
 
 <!-- source: EN PDF p47; unit 346 -->
 
-![Исходный технический рисунок, английский PDF, страница 47](/docs/rockchip-mpp/assets/en-p047-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 47](/docs/rockchip-mpp/assets/en-p047-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -2113,7 +2113,7 @@ mpi_dec_test -t 7 -i /data/ocrean.h264 -n 30
 
 <!-- source: EN PDF p48; unit 356 -->
 
-![Исходный технический рисунок, английский PDF, страница 48](/docs/rockchip-mpp/assets/en-p048-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 48](/docs/rockchip-mpp/assets/en-p048-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -2245,7 +2245,7 @@ I mpi_dec_test: test success max memory 19.92 MB
 
 <!-- source: EN PDF p50; unit 373 -->
 
-![Исходный технический рисунок, английский PDF, страница 50](/docs/rockchip-mpp/assets/en-p050-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 50](/docs/rockchip-mpp/assets/en-p050-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 
@@ -2417,7 +2417,7 @@ mpi_enc_test -w 1920 -h 1080 -t 7 -i /data/ocrean.yuv -o /data/out.h264 -n 30
 
 <!-- source: EN PDF p53; unit 393 -->
 
-![Исходный технический рисунок, английский PDF, страница 53](/docs/rockchip-mpp/assets/en-p053-figure-01.png)
+![Исходный технический рисунок, английский PDF, страница 53](/docs/rockchip-mpp/assets/en-p053-figure-01.webp)
 
 Копируемая транскрипция кода/журнала рисунка (исходный текст сохранён; готовность к запуску не утверждается):
 

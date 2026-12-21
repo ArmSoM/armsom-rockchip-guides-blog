@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 カメラを備えた端末は、カーネル ドライバー、デバイス ツリー、ファームウェア、およびユーザー スペース ツールに依存します。 ROCK 5B または ArmSoM デバイスをアップグレードする場合は、まず同じハードウェアのプロトタイプで完全なビジネス回帰を実行します。
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [rsetup Radxa OS マニュアル](https://docs.radxa.com/en/rock5/rock5b/radxa-os/rsetup)

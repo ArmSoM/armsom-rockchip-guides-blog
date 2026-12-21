@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-en-p23.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p23.webp"
 ---
 
 
@@ -49,7 +49,7 @@ Before stopping 24MHz, switch to PMU_PVTM or external 32.768kHz and verify that 
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 design-guide reference · 2-1 / 2-2](/assets/rk3576-hardware-series/rk3576-en-p23.png)](/assets/rk3576-hardware-series/rk3576-en-p23.png)
+[![RK3576 design-guide reference · 2-1 / 2-2](/assets/rk3576-hardware-series/rk3576-en-p23.webp)](/assets/rk3576-hardware-series/rk3576-en-p23.webp)
 
 English original · PDF 23 · 2-1 / 2-2
 

@@ -49,17 +49,17 @@ RK860 高効率な 2.4MHz 同時ステップ・ダウンDC/DCの調整装置は7
 
 ### 1.3 典型的な適用図 {#13-typical-application-diagrams}
 
-![図1-1. 一般申請(英語オリジナル)](/docs/rockchip-rk860-datasheet/images/p06-general.png)
+![図1-1. 一般申請(英語オリジナル)](/docs/rockchip-rk860-datasheet/images/p06-general.webp)
 
 図1-1. 一般申請(英語オリジナル)
 
-![図1-2. C1≥1uF、AP/CAPおよびPCBのrouting (英語の原物)が付いている特別な適用。](/docs/rockchip-rk860-datasheet/images/p07-special.png)
+![図1-2. C1≥1uF、AP/CAPおよびPCBのrouting (英語の原物)が付いている特別な適用。](/docs/rockchip-rk860-datasheet/images/p07-special.webp)
 
 図1-2. C1≥1uF、AP/CAPおよびPCBのrouting (英語の原物)が付いている特別な適用。
 
 ### 1.4 ピン代入 {#14-pin-assignment}
 
-![図1-3. ピン代入、トップビュー(英語原本)。](/docs/rockchip-rk860-datasheet/images/p07-pins.png)
+![図1-3. ピン代入、トップビュー(英語原本)。](/docs/rockchip-rk860-datasheet/images/p07-pins.webp)
 
 図1-3. ピン代入、トップビュー(英語原本)。
 
@@ -213,35 +213,35 @@ RK860 高効率な 2.4MHz 同時ステップ・ダウンDC/DCの調整装置は7
 
 下の曲線はすべて、ArmSoM測定ではなく、ソース例です。 通訳時に動作条件を守っておきましょう。
 
-![効率対負荷流れ: Vin=3.3V、4.2V、5.0V (英語の原物)。](/docs/rockchip-rk860-datasheet/images/p14-efficiency.png)
+![効率対負荷流れ: Vin=3.3V、4.2V、5.0V (英語の原物)。](/docs/rockchip-rk860-datasheet/images/p14-efficiency.webp)
 
 効率対負荷流れ: Vin=3.3V、4.2V、5.0V (英語の原物)。
 
-![Ripple 対負荷電流: Vin=3.8V (英語オリジナル)](/docs/rockchip-rk860-datasheet/images/p14-ripple.png)
+![Ripple 対負荷電流: Vin=3.8V (英語オリジナル)](/docs/rockchip-rk860-datasheet/images/p14-ripple.webp)
 
 Ripple 対負荷電流: Vin=3.8V (英語オリジナル)
 
-![有効からシャットダウン: Vin=3.8V、Vout=0.8V、Iout=7A(英語オリジナル)。](/docs/rockchip-rk860-datasheet/images/p14-shutdown.png)
+![有効からシャットダウン: Vin=3.8V、Vout=0.8V、Iout=7A(英語オリジナル)。](/docs/rockchip-rk860-datasheet/images/p14-shutdown.webp)
 
 有効からシャットダウン: Vin=3.8V、Vout=0.8V、Iout=7A(英語オリジナル)。
 
-![起動から有効: Vin=3.8V、Vout=0.8V、Iout=7A(英語オリジナル)。](/docs/rockchip-rk860-datasheet/images/p14-startup.png)
+![起動から有効: Vin=3.8V、Vout=0.8V、Iout=7A(英語オリジナル)。](/docs/rockchip-rk860-datasheet/images/p14-startup.webp)
 
 起動から有効: Vin=3.8V、Vout=0.8V、Iout=7A(英語オリジナル)。
 
-![負荷の一時的な: Vin=3.8V、Vout=0.8V、Iout=0.05~3A、1A/uS (英語の原物)。](/docs/rockchip-rk860-datasheet/images/p14-transient1.png)
+![負荷の一時的な: Vin=3.8V、Vout=0.8V、Iout=0.05~3A、1A/uS (英語の原物)。](/docs/rockchip-rk860-datasheet/images/p14-transient1.webp)
 
 負荷の一時的な: Vin=3.8V、Vout=0.8V、Iout=0.05~3A、1A/uS (英語の原物)。
 
-![負荷の一時的な: Vin=3.8V、Vout=0.8V、Iout=0.1~7A、1A/uS (英語の原物)。](/docs/rockchip-rk860-datasheet/images/p14-transient2.png)
+![負荷の一時的な: Vin=3.8V、Vout=0.8V、Iout=0.1~7A、1A/uS (英語の原物)。](/docs/rockchip-rk860-datasheet/images/p14-transient2.webp)
 
 負荷の一時的な: Vin=3.8V、Vout=0.8V、Iout=0.1~7A、1A/uS (英語の原物)。
 
-![短絡保護:Vin=3.8V、Vout=0.8V、Iout=7A~short (英語原本)。](/docs/rockchip-rk860-datasheet/images/p15-short1.png)
+![短絡保護:Vin=3.8V、Vout=0.8V、Iout=7A~short (英語原本)。](/docs/rockchip-rk860-datasheet/images/p15-short1.webp)
 
 短絡保護:Vin=3.8V、Vout=0.8V、Iout=7A~short (英語原本)。
 
-![短絡保護:Vin=3.8V、Vout=0.8V、Iout=short~7A (英語原本)。](/docs/rockchip-rk860-datasheet/images/p15-short2.png)
+![短絡保護:Vin=3.8V、Vout=0.8V、Iout=short~7A (英語原本)。](/docs/rockchip-rk860-datasheet/images/p15-short2.webp)
 
 短絡保護:Vin=3.8V、Vout=0.8V、Iout=short~7A (英語原本)。
 
@@ -258,13 +258,13 @@ Ripple 対負荷電流: Vin=3.8V (英語オリジナル)
 
 ### 6.2トップマーキング {#62-top-marking}
 
-![マークアップ(英語オリジナル) DX: デバイスマーク; YY: 日付コード; M: パッケージコード; XXXX: ロット番号を死ぬ, おそらく文字; 最初に示すピン. 図は、注文テーブルがD0/D1/D2/D3を使用するように、DA/DB/DC/DDをRK860-0/1/2/3に地図を、示します。 サプライヤーと確認して下さい。](/docs/rockchip-rk860-datasheet/images/p16-mark.png)
+![マークアップ(英語オリジナル) DX: デバイスマーク; YY: 日付コード; M: パッケージコード; XXXX: ロット番号を死ぬ, おそらく文字; 最初に示すピン. 図は、注文テーブルがD0/D1/D2/D3を使用するように、DA/DB/DC/DDをRK860-0/1/2/3に地図を、示します。 サプライヤーと確認して下さい。](/docs/rockchip-rk860-datasheet/images/p16-mark.webp)
 
 マークアップ(英語オリジナル) DX: デバイスマーク; YY: 日付コード; M: パッケージコード; XXXX: ロット番号を死ぬ, おそらく文字; 最初に示すピン. 図は、注文テーブルがD0/D1/D2/D3を使用するように、DA/DB/DC/DDをRK860-0/1/2/3に地図を、示します。 サプライヤーと確認して下さい。
 
 ### 6.3 次元 {#63-dimensions}
 
-![図6-1。 WLCSP20、0.4mmピッチ、mm(英語オリジナル)のすべての寸法。](/docs/rockchip-rk860-datasheet/images/p16-dimension.png)
+![図6-1。 WLCSP20、0.4mmピッチ、mm(英語オリジナル)のすべての寸法。](/docs/rockchip-rk860-datasheet/images/p16-dimension.webp)
 
 図6-1。 WLCSP20、0.4mmピッチ、mm(英語オリジナル)のすべての寸法。
 
@@ -283,11 +283,11 @@ PCB のルーティングは装置の性能に直接影響を与えます。
 - 同じ側にCIN、COUT、チップのGNDパッドをキープするか、または十分に閉じてください。
 - 長いフィードバック回路では、元のテキストは図6-2に従うと述べています。C1はCOUTの近くで置き、CAPからVOUTを接続します。 実際の特別なケースレイアウトは、本体に図6-4をラベル付けします。この番号付けの矛盾を保ち、ソースに相談してください。
 
-![図6-3. 一般PCBレイアウト(英語オリジナル)](/docs/rockchip-rk860-datasheet/images/p17-layout1.png)
+![図6-3. 一般PCBレイアウト(英語オリジナル)](/docs/rockchip-rk860-datasheet/images/p17-layout1.webp)
 
 図6-3. 一般PCBレイアウト(英語オリジナル)
 
-![図6-4. 特別なケース(英語オリジナル)のPCBレイアウト。](/docs/rockchip-rk860-datasheet/images/p17-layout2.png)
+![図6-4. 特別なケース(英語オリジナル)のPCBレイアウト。](/docs/rockchip-rk860-datasheet/images/p17-layout2.webp)
 
 図6-4. 特別なケース(英語オリジナル)のPCBレイアウト。
 
@@ -350,7 +350,7 @@ RK860の絶対最大接合温度は、150°Cの下のままにする必要があ
 3. 試験負荷の各コンポーネントは、分類プロファイルの要件を満たす必要があります。
 4. 既に、J-STD-020、JESD22-A112(rescinded)またはIPC-SM-786(rescinded)の初期の湿気感受性レベルに分類されるSMDパッケージは分類のレベルの変更かより高いピークの分類の温度が望まれる場合を除き、再分類されなかったです。
 
-![分類プロファイル(ソースキャプション:「図5-1」、英語オリジナル)。](/docs/rockchip-rk860-datasheet/images/p20-reflow.png)
+![分類プロファイル(ソースキャプション:「図5-1」、英語オリジナル)。](/docs/rockchip-rk860-datasheet/images/p20-reflow.webp)
 
 分類プロファイル(ソースキャプション:「図5-1」、英語オリジナル)。
 

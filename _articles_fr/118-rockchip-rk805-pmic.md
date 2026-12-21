@@ -76,7 +76,7 @@ Les fonctions RK805 peuvent être regroupées en quatre parties :
 
 <!-- cn PDF p.5 -->
 
-![Figure originale du PDF chinois — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-01.png)
+![Figure originale du PDF chinois — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-01.webp)
 
 * Figure originale tirée du PDF chinois — p.5*
 
@@ -86,13 +86,13 @@ Faites une attention particulière au SLEEP et à l'INT dans la description suiv
 
 <!-- cn PDF p.5 -->
 
-![Figure originale du PDF chinois — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-02.png)
+![Figure originale du PDF chinois — p.5](/docs/rockchip-rk805-pmic/assets/cn-p005-figure-02.webp)
 
 * Figure originale tirée du PDF chinois — p.5*
 
 <!-- cn PDF p.6 -->
 
-![Figure originale du PDF chinois — p.6](/docs/rockchip-rk805-pmic/assets/cn-p006-figure-01.png)
+![Figure originale du PDF chinois — p.6](/docs/rockchip-rk805-pmic/assets/cn-p006-figure-01.webp)
 
 * Figure originale tirée du PDF chinois — p.6*
 
@@ -201,7 +201,7 @@ La tension DCDC3 ne peut être modifiée par des registres, uniquement par des r
 
 <!-- cn PDF p.7 -->
 
-![Figure originale du PDF chinois — p.7](/docs/rockchip-rk805-pmic/assets/cn-p007-figure-01.png)
+![Figure originale du PDF chinois — p.7](/docs/rockchip-rk805-pmic/assets/cn-p007-figure-01.webp)
 
 * Figure originale tirée du PDF chinois — p.7*
 
@@ -620,7 +620,7 @@ La logique d'utilisation du pilote PICM est simple; la configuration finale du r
 
 <!-- cn PDF p.14 -->
 
-![Figure originale du PDF chinois — p.14](/docs/rockchip-rk805-pmic/assets/cn-p014-figure-01.png)
+![Figure originale du PDF chinois — p.14](/docs/rockchip-rk805-pmic/assets/cn-p014-figure-01.webp)
 
 Transcription du contenu lisible source-image (exemple source; fragments de bords clippés illisibles ne sont pas devinés):
 
@@ -644,7 +644,7 @@ Relisez après avoir écrit pour confirmer le succès.
 
 <!-- cn PDF p.15 -->
 
-![Figure originale du PDF chinois — p.15](/docs/rockchip-rk805-pmic/assets/cn-p015-figure-01.png)
+![Figure originale du PDF chinois — p.15](/docs/rockchip-rk805-pmic/assets/cn-p015-figure-01.webp)
 
 Transcription du contenu lisible source-image (exemple source; fragments de bords clippés illisibles ne sont pas devinés):
 

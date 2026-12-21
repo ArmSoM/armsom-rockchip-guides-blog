@@ -69,7 +69,7 @@ Kernel-3.10 补丁：Rockchip_RGMII_Delayline_Kernel3.10.tar.gz
 
 <!-- Source CN PDF p.4, unit 10 -->
 
-![RGMII delayline sysfs 节点 — 来源 CN PDF p.4](/docs/rockchip-rgmii-delayline/assets/en-p05-figure1.png)
+![RGMII delayline sysfs 节点 — 来源 CN PDF p.4](/docs/rockchip-rgmii-delayline/assets/en-p05-figure1.webp)
 
 *RGMII delayline sysfs 节点 — 来源 CN PDF p.4.*
 
@@ -121,7 +121,7 @@ echo 1000 > phy_lb_scan
 
 <!-- Source CN PDF p.5, unit 17 -->
 
-![TX/RX 回环扫描窗口 — 来源 CN PDF p.5](/docs/rockchip-rgmii-delayline/assets/en-p06-figure1.png)
+![TX/RX 回环扫描窗口 — 来源 CN PDF p.5](/docs/rockchip-rgmii-delayline/assets/en-p06-figure1.webp)
 
 *TX/RX 回环扫描窗口 — 来源 CN PDF p.5.*
 
@@ -131,7 +131,7 @@ echo 1000 > phy_lb_scan
 
 <!-- Source CN PDF p.5, unit 19 -->
 
-![Delayline 扫描中心坐标 — 来源 CN PDF p.5](/docs/rockchip-rgmii-delayline/assets/en-p06-figure2.png)
+![Delayline 扫描中心坐标 — 来源 CN PDF p.5](/docs/rockchip-rgmii-delayline/assets/en-p06-figure2.webp)
 
 *Delayline 扫描中心坐标 — 来源 CN PDF p.5.*
 
@@ -167,7 +167,7 @@ echo 1000 > phy_lb
 
 <!-- Source CN PDF p.6, unit 24 -->
 
-![Delayline 配置与 PHY 回环结果 — 来源 CN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p07-figure1.png)
+![Delayline 配置与 PHY 回环结果 — 来源 CN PDF p.6](/docs/rockchip-rgmii-delayline/assets/en-p07-figure1.webp)
 
 *Delayline 配置与 PHY 回环结果 — 来源 CN PDF p.6.*
 
@@ -258,7 +258,7 @@ Device Drivers →
 
 <!-- Source CN PDF p.7, unit 37 -->
 
-![PHY 内部 RX/TX 延迟选择 — 来源 CN PDF p.7](/docs/rockchip-rgmii-delayline/assets/en-p08-figure1.png)
+![PHY 内部 RX/TX 延迟选择 — 来源 CN PDF p.7](/docs/rockchip-rgmii-delayline/assets/en-p08-figure1.webp)
 
 *PHY 内部 RX/TX 延迟选择 — 来源 CN PDF p.7.*
 
@@ -283,7 +283,7 @@ Device Drivers →
 
 <!-- Source CN PDF p.7, unit 41 -->
 
-![rgmii-rxid 模式仅 TX 扫描 — 来源 CN PDF p.7](/docs/rockchip-rgmii-delayline/assets/en-p08-figure2.png)
+![rgmii-rxid 模式仅 TX 扫描 — 来源 CN PDF p.7](/docs/rockchip-rgmii-delayline/assets/en-p08-figure2.webp)
 
 *rgmii-rxid 模式仅 TX 扫描 — 来源 CN PDF p.7.*
 
@@ -334,7 +334,7 @@ Device Drivers →
 
 <!-- Source CN PDF p.8, unit 47 -->
 
-![RGMII 时序要求及注释 — 来源 CN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p09-figure1.png)
+![RGMII 时序要求及注释 — 来源 CN PDF p.8](/docs/rockchip-rgmii-delayline/assets/en-p09-figure1.webp)
 
 *RGMII 时序要求及注释 — 来源 CN PDF p.8.*
 
@@ -417,7 +417,7 @@ TXC&TXD 相位测试波形如下图：
 
 <!-- Source CN PDF p.9, unit 64 -->
 
-![TXC/TXD 相位测量波形 — 来源 CN PDF p.9](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.png)
+![TXC/TXD 相位测量波形 — 来源 CN PDF p.9](/docs/rockchip-rgmii-delayline/assets/en-p11-figure1.webp)
 
 *TXC/TXD 相位测量波形 — 来源 CN PDF p.9.*
 

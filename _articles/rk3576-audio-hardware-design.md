@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-en-p126.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p126.webp"
 ---
 
 
@@ -48,11 +48,11 @@ Use reference 22Ω clock resistors near the source and daisy chains for multiple
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 audio hardware: SAI, PDM, ASRC and microphone layout · 2-129](/assets/rk3576-hardware-series-2/rk3576-en-p126.png)](/assets/rk3576-hardware-series-2/rk3576-en-p126.png)
+[![RK3576 audio hardware: SAI, PDM, ASRC and microphone layout · 2-129](/assets/rk3576-hardware-series-2/rk3576-en-p126.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p126.webp)
 
 English original · PDF 126 · 2-129
 
-[![RK3576 audio hardware: SAI, PDM, ASRC and microphone layout · 2-137](/assets/rk3576-hardware-series-2/rk3576-en-p143.png)](/assets/rk3576-hardware-series-2/rk3576-en-p143.png)
+[![RK3576 audio hardware: SAI, PDM, ASRC and microphone layout · 2-137](/assets/rk3576-hardware-series-2/rk3576-en-p143.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p143.webp)
 
 English original · PDF 143 · 2-137
 

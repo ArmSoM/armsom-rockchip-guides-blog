@@ -76,27 +76,27 @@ Note : Dans les sections suivantes, la carte de développement RK_EVB1_RK2118G_V
 
 **1. Conseil du développement**
 
-![Figure 2-1 Tableau de développement RK_EVB1_RK2118G_V20](/assets/images/rknn-v250/rk2118/en/p005-figure-01.png)
+![Figure 2-1 Tableau de développement RK_EVB1_RK2118G_V20](/assets/images/rknn-v250/rk2118/en/p005-figure-01.webp)
 
 Figure 2-1 Tableau de développement RK_EVB1_RK2118G_V20
 
-![Figure 2-2 Tableau de développement RK_EVB1_RK2118G_V20](/assets/images/rknn-v250/rk2118/en/p005-figure-02.png)
+![Figure 2-2 Tableau de développement RK_EVB1_RK2118G_V20](/assets/images/rknn-v250/rk2118/en/p005-figure-02.webp)
 
 Figure 2-2 Tableau de développement RK_EVB1_RK2118G_V20
 
 **2. Câble de données pour la connexion carte de développement et ordinateur**
 
-![Figure 2-3 Câble de données USB-C](/assets/images/rknn-v250/rk2118/en/p006-figure-01.png)
+![Figure 2-3 Câble de données USB-C](/assets/images/rknn-v250/rk2118/en/p006-figure-01.webp)
 
 Figure 2-3 Câble de données USB-C
 
-![Figure 2-4 Câble de données USB-A](/assets/images/rknn-v250/rk2118/en/p006-figure-02.png)
+![Figure 2-4 Câble de données USB-A](/assets/images/rknn-v250/rk2118/en/p006-figure-02.webp)
 
 Figure 2-4 Câble de données USB-A
 
 **3. Adaptateur de puissance**
 
-![Figure 2-5 Adaptateur d'alimentation avec sortie 12V-2A](/assets/images/rknn-v250/rk2118/en/p006-figure-03.png)
+![Figure 2-5 Adaptateur d'alimentation avec sortie 12V-2A](/assets/images/rknn-v250/rk2118/en/p006-figure-03.webp)
 
 Figure 2-5 Adaptateur d'alimentation avec sortie 12V-2A
 

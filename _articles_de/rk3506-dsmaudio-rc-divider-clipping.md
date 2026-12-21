@@ -14,8 +14,8 @@ tags:
 - RK3506G
 - DSMAudio
 - RC
-image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png
-social_image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png
+image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.webp
+social_image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.webp
 social_image_alt: R2 bestimmt in einem Zweig sowohl die Dämpfung als auch die Zeitkonstante.
 ---
 
@@ -33,7 +33,7 @@ R_eq = (R1 × R2) / (R1 + R2) ≈ 848 Ω
 f_c = 1 / (2π × R_eq × C) ≈ 33.5 kHz
 ```
 
-![R2 bestimmt in einem Zweig sowohl die Dämpfung als auch die Zeitkonstante.](/assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png)
+![R2 bestimmt in einem Zweig sowohl die Dämpfung als auch die Zeitkonstante.](/assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.webp)
 
 *R2 bestimmt in einem Zweig sowohl die Dämpfung als auch die Zeitkonstante.*
 

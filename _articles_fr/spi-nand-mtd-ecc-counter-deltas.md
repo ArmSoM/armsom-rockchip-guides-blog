@@ -14,8 +14,8 @@ tags:
 - SPI NAND
 - ECC
 - MTD
-image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png
-social_image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png
+image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.webp
+social_image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.webp
 social_image_alt: Sur cet intervalle MTD, seul le nombre de bits corrigés augmente, de six.
 ---
 
@@ -27,7 +27,7 @@ Rapprochez le nom dans /proc/mtd des champs name et type de mtdX. L’entrée vo
 
 Pendant le même démarrage, notez la partition, la plage et le volume lus ainsi que les deux instants de mesure. Si corrected_bits passe de 17 à 23, que ecc_failures reste à zéro et bad_blocks à deux, six bits ont été corrigés sur l’intervalle. Les deux blocs étaient déjà comptés au départ.
 
-![Sur cet intervalle MTD, seul le nombre de bits corrigés augmente, de six.](/assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png)
+![Sur cet intervalle MTD, seul le nombre de bits corrigés augmente, de six.](/assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.webp)
 
 *Sur cet intervalle MTD, seul le nombre de bits corrigés augmente, de six.*
 

@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p160.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p160.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ CAN TX は、参照外面 4.7kΩ プルアップを使用します。 16 PWMチ�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3576 制御インタフェース: UART、I2C/I3C、SPI、CAN、PWM・ 2-155](/assets/rk3576-hardware-series-2/rk3576-en-p160.png)](/assets/rk3576-hardware-series-2/rk3576-en-p160.png)
+[![RK3576 制御インタフェース: UART、I2C/I3C、SPI、CAN、PWM・ 2-155](/assets/rk3576-hardware-series-2/rk3576-en-p160.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p160.webp)
 
 オリジナル・PDF 160・2-155
 
-[![RK3576 制御インタフェース: UART、I2C/I3C、SPI、CAN、PWM・ 2-156](/assets/rk3576-hardware-series-2/rk3576-en-p168.png)](/assets/rk3576-hardware-series-2/rk3576-en-p168.png)
+[![RK3576 制御インタフェース: UART、I2C/I3C、SPI、CAN、PWM・ 2-156](/assets/rk3576-hardware-series-2/rk3576-en-p168.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p168.webp)
 
 オリジナル・PDF 168・2-156
 

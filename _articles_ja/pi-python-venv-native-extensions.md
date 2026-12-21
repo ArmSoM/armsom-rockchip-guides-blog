@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 まず、Python のマイナー バージョン、システム ビット、依存関係ソースをソース ボードに記録し、次にターゲット イメージに新しい仮想環境を作成します。ソース コードとテスト入力はプロジェクトとともに移行できます。
@@ -42,7 +42,7 @@ python3 -m pip debug --verbose
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Raspberry Pi OS ソフトウェアのドキュメント](https://www.raspberrypi.com/documentation/computers/os.html)

@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/17b5d4e3f26ab06694ca.png
+image: /assets/localized/figures/en/17b5d4e3f26ab06694ca.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -53,11 +53,11 @@ Pour LPDDR5, l'erreur de DQ/DM à DQS/WCLK est ≤25mil, l'adresse/le contrôle 
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![Routement de DDR RK3588S : correspondance longueur et délai · 3-85](/assets/localized/figures/en/17b5d4e3f26ab06694ca.png)](/assets/localized/figures/en/17b5d4e3f26ab06694ca.png)
+[![Routement de DDR RK3588S : correspondance longueur et délai · 3-85](/assets/localized/figures/en/17b5d4e3f26ab06694ca.webp)](/assets/localized/figures/en/17b5d4e3f26ab06694ca.webp)
 
 Original chinois · PDF 200 · 3-85
 
-[![Routement RDR RK3588S : correspondance longueur et délai · 3-91](/assets/localized/figures/en/e98a377c14e581138ca4.png)](/assets/localized/figures/en/e98a377c14e581138ca4.png)
+[![Routement RDR RK3588S : correspondance longueur et délai · 3-91](/assets/localized/figures/en/e98a377c14e581138ca4.webp)](/assets/localized/figures/en/e98a377c14e581138ca4.webp)
 
 Original chinois · PDF 203 · 3-91
 

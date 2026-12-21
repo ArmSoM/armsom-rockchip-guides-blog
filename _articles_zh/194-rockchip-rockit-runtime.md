@@ -30,7 +30,7 @@ tags: [ArmSoM, Rockchip, Linux, Rockit, VENC]
 
 为了更好的移植rockit, 在内核中新开发一套runtime library, 下文简称RRT, 内核中的RRT框图如下:
 
-![Rockchip Rockit Runtime 运行库开发指南 - RRT](/docs/rockchip-rockit-runtime/assets/en-p004-figure-01.png)
+![Rockchip Rockit Runtime 运行库开发指南 - RRT](/docs/rockchip-rockit-runtime/assets/en-p004-figure-01.webp)
 
 
 

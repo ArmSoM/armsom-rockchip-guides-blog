@@ -116,7 +116,7 @@ Linux-Kernel 4.19
 
 Auf RV1126/RV1109 und RK356X sind VICAP und ISP unabhängige Bildverarbeitungs-IP-Blöcke. Sollen von VICAP erfasste Bilder im ISP verarbeitet werden, muss der Treiber ein V4L2-Subdevice für die entsprechende VICAP-Schnittstelle erzeugen und mit dem zugehörigen ISP-Knoten verknüpfen. Es stellt dem ISP-Treiber die benötigten Parameter bereit. Siehe die Abschnitte zu RKISP- und RKVICAP-Treibern. Das folgende Blockdiagramm zeigt die Verknüpfung der einzelnen VICAP-Schnittstellen mit dem ISP:
 
-![Englische Originalabbildung 1, PDF-Seite 7](/docs/rockchip-vi-driver/assets/en-p7-X177.jpg)
+![Englische Originalabbildung 1, PDF-Seite 7](/docs/rockchip-vi-driver/assets/en-p7-X177.webp)
 
 *Englische Originalabbildung 1, PDF-Seite 7*
 
@@ -163,11 +163,11 @@ Das folgende Blockdiagramm beschreibt die Topologie des RKISP-Treibers:
 
 RKISP2 unterstützt MIPI-Sensoren mit HDR-Ausgabe aus 3 oder 2 Bildern. Die Hardware erfasst die Daten über 3 beziehungsweise 2 dmatx in DDR und liest sie anschließend über 3 beziehungsweise 2 dmarx in den ISP. Dort werden die Bilder zusammengeführt. Treiberpipeline:
 
-![Englische Originalabbildung 3, PDF-Seite 10](/docs/rockchip-vi-driver/assets/en-p10-X190.png)
+![Englische Originalabbildung 3, PDF-Seite 10](/docs/rockchip-vi-driver/assets/en-p10-X190.webp)
 
 *Englische Originalabbildung 3, PDF-Seite 10*
 
-![Englische Originalabbildung 4, PDF-Seite 10](/docs/rockchip-vi-driver/assets/en-p10-X191.png)
+![Englische Originalabbildung 4, PDF-Seite 10](/docs/rockchip-vi-driver/assets/en-p10-X191.webp)
 
 *Englische Originalabbildung 4, PDF-Seite 10*
 
@@ -201,7 +201,7 @@ Zur DTS-Verknüpfung der jeweiligen Schnittstelle siehe CIS-Geräteregistrierung
 
 Die folgende Abbildung beschreibt die Topologie des durch RKVICAP gesteuerten Geräts:
 
-![Englische Originalabbildung 5, PDF-Seite 12](/docs/rockchip-vi-driver/assets/en-p12-X201.jpg)
+![Englische Originalabbildung 5, PDF-Seite 12](/docs/rockchip-vi-driver/assets/en-p12-X201.webp)
 
 *Englische Originalabbildung 5, PDF-Seite 12*
 
@@ -3797,7 +3797,7 @@ remove-Funktion
 
 1.2) PWM-Konfiguration abrufen. Die Motorsteuerung verlangt 90 Grad Phasenverschiebung zwischen A und B. Dies lässt sich durch mittenausgerichtete PWM der B-Phase erreichen. Setzen Sie center-aligned am DTS-PWM-Knoten; siehe MP6507-Geräteregistrierung (DTS).
 
-![Englische Originalabbildung 6, PDF-Seite 85](/docs/rockchip-vi-driver/assets/en-p85-X457.png)
+![Englische Originalabbildung 6, PDF-Seite 85](/docs/rockchip-vi-driver/assets/en-p85-X457.webp)
 
 *Englische Originalabbildung 6, PDF-Seite 85*
 
@@ -3878,7 +3878,7 @@ Dieser Callback implementiert vor allem folgende private RK-Steuerbefehle:
 
 3.1 Trapezkurve: Wie abgebildet kann mit gleichen Intervallen und Geschwindigkeitsänderungen beschleunigt und verzögert werden.
 
-![Englische Originalabbildung 7, PDF-Seite 86](/docs/rockchip-vi-driver/assets/en-p86-X460.png)
+![Englische Originalabbildung 7, PDF-Seite 86](/docs/rockchip-vi-driver/assets/en-p86-X460.webp)
 
 *Englische Originalabbildung 7, PDF-Seite 86*
 
@@ -3886,7 +3886,7 @@ Dieser Callback implementiert vor allem folgende private RK-Steuerbefehle:
 
 Liefert die trapezförmige Beschleunigung kein gutes Ergebnis, kann eine S-förmige verwendet werden. Referenzformel: Speed = Vmin + ((Vmax-Vmin) / (1 + exp(-fac * (i-Num) / Num))); dabei ist Vmin die Anlaufgeschwindigkeit, Vmax die Zielgeschwindigkeit und fac der Kurvenkoeffizient, üblicherweise 4~6. Größere Werte machen die Kurvenmitte steiler. i ist die Nummer der Geschwindigkeitsstufe; bei 32 Stufen liegt sie in 0~31. Num ist die halbe Stufenanzahl; bei 32 Stufen beträgt num 16.
 
-![Englische Originalabbildung 8, PDF-Seite 87](/docs/rockchip-vi-driver/assets/en-p87-X463.png)
+![Englische Originalabbildung 8, PDF-Seite 87](/docs/rockchip-vi-driver/assets/en-p87-X463.webp)
 
 *Englische Originalabbildung 8, PDF-Seite 87*
 
@@ -5294,7 +5294,7 @@ Hinweise:
 
 Im nicht kompakten Format werden raw10- und raw12-Sensordaten in 16 Bit gespeichert und an den höherwertigen Bits ausgerichtet. Die folgende Abbildung zeigt die RAW12-Anordnung am Beispiel eines 4-Byte-Speicherabschnitts:
 
-![Englische Originalabbildung 9, PDF-Seite 120](/docs/rockchip-vi-driver/assets/en-p120-X579.png)
+![Englische Originalabbildung 9, PDF-Seite 120](/docs/rockchip-vi-driver/assets/en-p120-X579.webp)
 
 *Englische Originalabbildung 9, PDF-Seite 120*
 
@@ -5302,7 +5302,7 @@ Im nicht kompakten Format werden raw10- und raw12-Sensordaten in 16 Bit gespeich
 
 Die folgende Abbildung zeigt die RAW12-Anordnung am Beispiel eines 4-Byte-Speicherabschnitts:
 
-![Englische Originalabbildung 10, PDF-Seite 120](/docs/rockchip-vi-driver/assets/en-p120-X580.png)
+![Englische Originalabbildung 10, PDF-Seite 120](/docs/rockchip-vi-driver/assets/en-p120-X580.webp)
 
 *Englische Originalabbildung 10, PDF-Seite 120*
 

@@ -57,7 +57,7 @@ Note:
 
 4. USB 2.0 Host_2 控制器与 USB 2.0 Host_3 控制器分别使用 USB 2.0 Comb PHY_1 的 port0 和port1;需要注意的是,USB3/SATA Combo PHY_0 和 USB3/SATA/QSGMII Combo PHY_1 在同一时刻,只能支持一种工作模式,也即 USB3 与SATA, QSGMII 接口是互斥的,开发者可以根据产品形态,灵活配置内核的 DTS, 使能对应的外设接口。USB 的 DTS 配置方法,请参考 RK356x USB DTS 配置。
 
-![原稿技术图1，中文PDF第5页](/docs/rockchip-rk356x-usb/assets/en-p006-figure-01.png)
+![原稿技术图1，中文PDF第5页](/docs/rockchip-rk356x-usb/assets/en-p006-figure-01.webp)
 
 *原稿技术图1，中文PDF第5页*
 
@@ -67,7 +67,7 @@ Note:
 
 本章节主要说明 RK356x USB 在实际应用中,可以支持不同硬件电路设计方案。如下图 2-1 是 RK3568USB 接口框图,可以看到,RK3568 USB 总共支持 4 个 USB 外设接口,包括 1 个 USB 3.0 OTG 接口,1个 USB 3.0 Host 接口,以及 2 个 USB 2.0 Host 接口。而 RK3566 USB 同样支持 4 个 USB 外设接口,包括 1 个 USB 2.0 OTG 接口,1 个 USB 3.0 Host 接口,以及 2 个 USB 2.0 Host 接口。
 
-![原稿技术图2，中文PDF第5页](/docs/rockchip-rk356x-usb/assets/en-p007-figure-01.png)
+![原稿技术图2，中文PDF第5页](/docs/rockchip-rk356x-usb/assets/en-p007-figure-01.webp)
 
 *原稿技术图2，中文PDF第5页*
 
@@ -119,13 +119,13 @@ RK356x 包含 2 个 USB 2.0 Combo PHY。其中,USB OTG 和 USB Host_1 使用USB 
 | USB_AVDD_1V8 | 1.62 | 1.8 | 1.98 | V |
 | USB_AVDD_0V9 | 0.81 | 0.9 | 0.99 | V |
 
-![原稿技术图3，中文PDF第7页](/docs/rockchip-rk356x-usb/assets/en-p008-figure-01.png)
+![原稿技术图3，中文PDF第7页](/docs/rockchip-rk356x-usb/assets/en-p008-figure-01.webp)
 
 *原稿技术图3，中文PDF第7页*
 
 图 2-2 USB 2.0 Comb PHY_0 (for OTG and Host_1) 供电电路
 
-![原稿技术图4，中文PDF第7页](/docs/rockchip-rk356x-usb/assets/en-p009-figure-01.png)
+![原稿技术图4，中文PDF第7页](/docs/rockchip-rk356x-usb/assets/en-p009-figure-01.webp)
 
 *原稿技术图4，中文PDF第7页*
 
@@ -137,7 +137,7 @@ RK356x 包含 2 个 USB 2.0 Combo PHY。其中,USB OTG 和 USB Host_1 使用USB 
 
 2. 断开 USB 2.0 Comb PHY_1 的供电如下图 2-4 的硬件电路所示,将 Comb PHY_1 的三路供电接地。
 
-![原稿技术图5，中文PDF第8页](/docs/rockchip-rk356x-usb/assets/en-p010-figure-01.png)
+![原稿技术图5，中文PDF第8页](/docs/rockchip-rk356x-usb/assets/en-p010-figure-01.webp)
 
 *原稿技术图5，中文PDF第8页*
 
@@ -180,7 +180,7 @@ RK3566 USB 3.0 Host_1 使用 USB3/SATA/QSGMII Combo PHY_1 (对应原理图中的
 | MULTI_PHY_AVDD_1V8 | 1.62 | 1.8 | 1.98 | V |
 | MULTI_PHY_AVDD_0V9 | 0.81 | 0.9 | 0.99 | V |
 
-![原稿技术图6，中文PDF第9页](/docs/rockchip-rk356x-usb/assets/en-p011-figure-01.png)
+![原稿技术图6，中文PDF第9页](/docs/rockchip-rk356x-usb/assets/en-p011-figure-01.webp)
 
 *原稿技术图6，中文PDF第9页*
 
@@ -198,19 +198,19 @@ RK3566 USB 2.0 OTG Micro-B 接口硬件电路如下图 2-6 ~ 图 2-8 所示,与 
 
 3. 如果不需要支持 USB Device 动态拔插检测和充电类型检测功能,可以允许 VBUSDET 脚固定拉高到 3.3V 或者悬空 (推荐拉高到 3.3V)。由于 RK356x Maskrom USB 的连接不依赖于 VBUSDET 信号的检测,所以即使 VBUSDET 脚悬空,Maskrom USB 仍然可以正常工作并下载固件;
 
-![原稿技术图7，中文PDF第10页](/docs/rockchip-rk356x-usb/assets/en-p012-figure-01.png)
+![原稿技术图7，中文PDF第10页](/docs/rockchip-rk356x-usb/assets/en-p012-figure-01.webp)
 
 *原稿技术图7，中文PDF第10页*
 
 图 2-6 RK3566 USB2.0 OTG Pins
 
-![原稿技术图8，中文PDF第10页](/docs/rockchip-rk356x-usb/assets/en-p012-figure-02.png)
+![原稿技术图8，中文PDF第10页](/docs/rockchip-rk356x-usb/assets/en-p012-figure-02.webp)
 
 *原稿技术图8，中文PDF第10页*
 
 图 2-7 RK3566 USB2.0 OTG Micro-B 接口
 
-![原稿技术图9，中文PDF第10页](/docs/rockchip-rk356x-usb/assets/en-p013-figure-01.png)
+![原稿技术图9，中文PDF第10页](/docs/rockchip-rk356x-usb/assets/en-p013-figure-01.webp)
 
 *原稿技术图9，中文PDF第10页*
 
@@ -232,19 +232,19 @@ RK3566 Type-C USB2 only 硬件电路设计如下图 2-9 ~ 图 2-11 所示。该�
 
 2. Type-C to USB 3.1 Standard-A Receptacle,Pin A5 (CC) of the USB Type-C plug shall beconnected to GND through a resistor Rd (5.1 kΩ ± 20%);
 
-![原稿技术图10，中文PDF第11页](/docs/rockchip-rk356x-usb/assets/en-p014-figure-01.png)
+![原稿技术图10，中文PDF第11页](/docs/rockchip-rk356x-usb/assets/en-p014-figure-01.webp)
 
 *原稿技术图10，中文PDF第11页*
 
 图 2-9 RK3566 USB2.0 OTG Pins
 
-![原稿技术图11，中文PDF第11页](/docs/rockchip-rk356x-usb/assets/en-p014-figure-02.png)
+![原稿技术图11，中文PDF第11页](/docs/rockchip-rk356x-usb/assets/en-p014-figure-02.webp)
 
 *原稿技术图11，中文PDF第11页*
 
 图 2-10 RK3566 USB 2.0 OTG Type-C 接口
 
-![原稿技术图12，中文PDF第12页](/assets/localized/figures/en/99bf24fc0e061ec6e54d.png)
+![原稿技术图12，中文PDF第12页](/assets/localized/figures/en/99bf24fc0e061ec6e54d.webp)
 
 *原稿技术图12，中文PDF第12页*
 
@@ -268,19 +268,19 @@ RK3566 Type-C USB2 + PD 的硬件电路设计如下图 2-12 ~ 图 2-14 所示。
 
 4. 需要 Type-C VBUS 5V 稳压电路(为了支持 PD 高压大电流充电);
 
-![原稿技术图13，中文PDF第12页](/docs/rockchip-rk356x-usb/assets/en-p015-figure-01.png)
+![原稿技术图13，中文PDF第12页](/docs/rockchip-rk356x-usb/assets/en-p015-figure-01.webp)
 
 *原稿技术图13，中文PDF第12页*
 
 图 2-12 RK3566 Type-C USB 2.0 + PD 接口
 
-![原稿技术图14，中文PDF第13页](/docs/rockchip-rk356x-usb/assets/en-p015-figure-02.png)
+![原稿技术图14，中文PDF第13页](/docs/rockchip-rk356x-usb/assets/en-p015-figure-02.webp)
 
 *原稿技术图14，中文PDF第13页*
 
 图 2-13 RK3566 Type-C FUSB302 电路
 
-![原稿技术图15，中文PDF第13页](/docs/rockchip-rk356x-usb/assets/en-p016-figure-01.png)
+![原稿技术图15，中文PDF第13页](/docs/rockchip-rk356x-usb/assets/en-p016-figure-01.webp)
 
 *原稿技术图15，中文PDF第13页*
 
@@ -290,13 +290,13 @@ RK3566 Type-C USB2 + PD 的硬件电路设计如下图 2-12 ~ 图 2-14 所示。
 
 RK356x USB 2.0 Host Type-A 接口硬件电路如下图 2-15 和图 2-16 所示,与 Rockchip 其他平台的 SDK中常⻅的 USB 2.0 Host 电路设计类似,因此,这里不详细介绍电路设计原理。需要注意的是,如果产品上不使用 USB 2.0 Host,建议断开 USB 2.0 Host PHY 的供电,具体方法参考章节RK356x USB 2.0 PHYs 供电及功耗控制和图 5 的电路设计。
 
-![原稿技术图16，中文PDF第14页](/docs/rockchip-rk356x-usb/assets/en-p016-figure-02.png)
+![原稿技术图16，中文PDF第14页](/docs/rockchip-rk356x-usb/assets/en-p016-figure-02.webp)
 
 *原稿技术图16，中文PDF第14页*
 
 图 2-15 RK356x USB 2.0 Host pins
 
-![原稿技术图17，中文PDF第14页](/docs/rockchip-rk356x-usb/assets/en-p017-figure-01.png)
+![原稿技术图17，中文PDF第14页](/docs/rockchip-rk356x-usb/assets/en-p017-figure-01.webp)
 
 *原稿技术图17，中文PDF第14页*
 
@@ -314,19 +314,19 @@ RK3568 USB 3.0 OTG Type-A 的接口电路设计如图 2-17 ~ 图 2-19 所示。�
 
 4. USB3_OTG0_ID 未使用,悬空即可,芯片内部拉高到 1.8V;
 
-![原稿技术图18，中文PDF第15页](/docs/rockchip-rk356x-usb/assets/en-p018-figure-01.png)
+![原稿技术图18，中文PDF第15页](/docs/rockchip-rk356x-usb/assets/en-p018-figure-01.webp)
 
 *原稿技术图18，中文PDF第15页*
 
 图 2-17 RK3568 USB 3.0 OTG Pins
 
-![原稿技术图19，中文PDF第15页](/docs/rockchip-rk356x-usb/assets/en-p018-figure-02.png)
+![原稿技术图19，中文PDF第15页](/docs/rockchip-rk356x-usb/assets/en-p018-figure-02.webp)
 
 *原稿技术图19，中文PDF第15页*
 
 图 2-18 RK3568 USB 3.0 OTG Type-A 接口
 
-![原稿技术图20，中文PDF第16页](/docs/rockchip-rk356x-usb/assets/en-p019-figure-01.png)
+![原稿技术图20，中文PDF第16页](/docs/rockchip-rk356x-usb/assets/en-p019-figure-01.webp)
 
 *原稿技术图20，中文PDF第16页*
 
@@ -340,19 +340,19 @@ RK3568 SDK 未提供 USB 3.0 OTG Type-C 接口的硬件参考电路。如果开�
 
 RK3566/RK3568 USB 3.0 HOST Type-A 接口硬件电路与前面章节 RK3568 USB 3.0 OTG Type-A 接口硬件电路 基本一样,不同点在于 RK3566/RK3568 USB 3.0 HOST 没有 VBUSDET pin 和 ID pin。电路设计的注意事项,请参考 RK3568 USB 3.0 OTG Type-A 接口硬件电路。
 
-![原稿技术图21，中文PDF第16页](/docs/rockchip-rk356x-usb/assets/en-p020-figure-01.png)
+![原稿技术图21，中文PDF第16页](/docs/rockchip-rk356x-usb/assets/en-p020-figure-01.webp)
 
 *原稿技术图21，中文PDF第16页*
 
 图 2-20 RK356x USB3.0 HOST1 Pins
 
-![原稿技术图22，中文PDF第17页](/docs/rockchip-rk356x-usb/assets/en-p020-figure-02.png)
+![原稿技术图22，中文PDF第17页](/docs/rockchip-rk356x-usb/assets/en-p020-figure-02.webp)
 
 *原稿技术图22，中文PDF第17页*
 
 图 2-21 RK356x USB3.0 HOST1 Type-A 接口
 
-![原稿技术图23，中文PDF第17页](/docs/rockchip-rk356x-usb/assets/en-p020-figure-03.png)
+![原稿技术图23，中文PDF第17页](/docs/rockchip-rk356x-usb/assets/en-p020-figure-03.webp)
 
 *原稿技术图23，中文PDF第17页*
 

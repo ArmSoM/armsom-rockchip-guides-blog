@@ -9,7 +9,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "PCB"]
-image: "/assets/rk3568-hardware-series/rk3568-cn-p113.png"
+image: "/assets/rk3568-hardware-series/rk3568-cn-p113.webp"
 excerpt: "RK3568 audio and control: I2S, UART, SPI, CAN and I2C — Source-based circuits, interface constraints, PCB and validation boundaries."
 ---
 
@@ -49,11 +49,11 @@ Page 134 lists CAN 2.0B together with 1Mbps and 8Mbps without clearly separating
 
 The source-page screenshots preserve circuit labels and context; article text and parameter tables remain editable. No matching English edition of the main Chinese guide was supplied, so its figures remain Chinese in all four languages. Images from the separate English PCB guide are labeled accordingly. Page references are physical PDF pages.
 
-[![RK3568 audio and control: I2S, UART, SPI, CAN and I2C — Chinese hardware guide, PDF 113](/assets/rk3568-hardware-series/rk3568-cn-p113.png)](/assets/rk3568-hardware-series/rk3568-cn-p113.png)
+[![RK3568 audio and control: I2S, UART, SPI, CAN and I2C — Chinese hardware guide, PDF 113](/assets/rk3568-hardware-series/rk3568-cn-p113.webp)](/assets/rk3568-hardware-series/rk3568-cn-p113.webp)
 
 Chinese hardware guide · PDF 113
 
-[![RK3568 audio and control: I2S, UART, SPI, CAN and I2C — Chinese hardware guide, PDF 135](/assets/localized/figures/en/164ddfe070305ef1e7cb.png)](/assets/localized/figures/en/164ddfe070305ef1e7cb.png)
+[![RK3568 audio and control: I2S, UART, SPI, CAN and I2C — Chinese hardware guide, PDF 135](/assets/localized/figures/en/164ddfe070305ef1e7cb.webp)](/assets/localized/figures/en/164ddfe070305ef1e7cb.webp)
 
 Chinese hardware guide · PDF 135
 

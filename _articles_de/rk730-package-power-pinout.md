@@ -16,13 +16,13 @@ tags:
 - datasheet
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-package.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-package.webp
 last_modified_at: '2026-11-19'
 ---
 
 Nach RK730 Datasheet V1.2 aktualisiert. Die Werte sind Herstellerspezifikationen, keine ArmSoM-Hardwaremessungen. Chiprevision, Platinenanschlüsse, SDK/BSP und Treiber müssen zusammenpassen. Alle Abbildungen stammen aus dem bereitgestellten englischen Original.
 
-[![RK730: QFN28-Gehäuse, Pinbelegung und Versorgung](/assets/rk3572-hardware-20261119/rk730-v12-package.png)](/assets/rk3572-hardware-20261119/rk730-v12-package.png)
+[![RK730: QFN28-Gehäuse, Pinbelegung und Versorgung](/assets/rk3572-hardware-20261119/rk730-v12-package.webp)](/assets/rk3572-hardware-20261119/rk730-v12-package.webp)
 
 *RK730: QFN28-Gehäuse, Pinbelegung und Versorgung*
 
@@ -128,7 +128,7 @@ ADC-Dynamikumfang: 100 dB in der Funktionsliste, 101 dB A-bewertet in der elektr
 ## Weitere Originalabbildungen
 
 
-[![RK730: QFN28-Gehäuse, Pinbelegung und Versorgung](/assets/rk3572-hardware-20261119/rk730-v12-pinout.png)](/assets/rk3572-hardware-20261119/rk730-v12-pinout.png)
+[![RK730: QFN28-Gehäuse, Pinbelegung und Versorgung](/assets/rk3572-hardware-20261119/rk730-v12-pinout.webp)](/assets/rk3572-hardware-20261119/rk730-v12-pinout.webp)
 
 
 ## ArmSoM-Produkte und Einsatzgrenzen

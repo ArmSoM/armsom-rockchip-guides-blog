@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Eines der Ziele von SQM ist die Kontrolle von Warteschlangenverzögerungen unter Last. Um zu beurteilen, ob es sich lohnt, das NanoPi-Gateway zu aktivieren, müssen Sie sowohl Leerlauf- als auch Volllastverzögerungen messen und prüfen, ob die gesamte CPU noch Shaping-Arbeit bewältigen kann.
@@ -33,7 +33,7 @@ Videokonferenzprojekte sind möglicherweise bereit, eine kleine Menge Spitzenban
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Intelligentes Warteschlangenmanagement von OpenWrt](https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm)

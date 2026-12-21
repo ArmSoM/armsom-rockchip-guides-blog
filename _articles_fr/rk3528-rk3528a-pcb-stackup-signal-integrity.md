@@ -14,7 +14,7 @@ tags:
 - RK3528
 - RK3528A
 - conception matérielle
-image: /assets/localized/figures/en/568370375255c495ad75.png
+image: /assets/localized/figures/en/568370375255c495ad75.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,19 +52,19 @@ Placez une protection à proximité des connecteurs pour que la décharge répon
 
 Aucun original anglais correspondant n'a été fourni. Les quatre langues utilisent les chiffres PDF chinois ci-dessous, étiquetés séparément par puce et page physique; les images RK3528 ne sont pas présentées sous forme d'images RK3528A.
 
-[![RK3528 · RK3528 / RK3528A Revue PCB : empilage, fanout, chemins de retour et protection · PDF 88](/assets/localized/figures/en/568370375255c495ad75.png)](/assets/localized/figures/en/568370375255c495ad75.png)
+[![RK3528 · RK3528 / RK3528A Revue PCB : empilage, fanout, chemins de retour et protection · PDF 88](/assets/localized/figures/en/568370375255c495ad75.webp)](/assets/localized/figures/en/568370375255c495ad75.webp)
 
 RK3528 · CN · PDF 88
 
-[![RK3528 · RK3528 / RK3528A Examen des PCB : empilement, fanout, chemins de retour et protection · PDF 89](/assets/localized/figures/en/20a6fa5aa0c34d20fe39.png)](/assets/localized/figures/en/20a6fa5aa0c34d20fe39.png)
+[![RK3528 · RK3528 / RK3528A Examen des PCB : empilement, fanout, chemins de retour et protection · PDF 89](/assets/localized/figures/en/20a6fa5aa0c34d20fe39.webp)](/assets/localized/figures/en/20a6fa5aa0c34d20fe39.webp)
 
 RK3528 · CN · PDF 89
 
-[![RK3528A · RK3528 / RK3528A Revue PCB : empilage, fanout, chemins de retour et protection · PDF 88](/assets/localized/figures/en/8aa5397895ff874853b8.png)](/assets/localized/figures/en/8aa5397895ff874853b8.png)
+[![RK3528A · RK3528 / RK3528A Revue PCB : empilage, fanout, chemins de retour et protection · PDF 88](/assets/localized/figures/en/8aa5397895ff874853b8.webp)](/assets/localized/figures/en/8aa5397895ff874853b8.webp)
 
 RK3528A · CN · PDF 88
 
-[![RK3528A · RK3528 / RK3528A Examen des PCB : empilement, fanout, chemins de retour et protection · PDF 89](/assets/localized/figures/en/ec98317b8dbba4f16126.png)](/assets/localized/figures/en/ec98317b8dbba4f16126.png)
+[![RK3528A · RK3528 / RK3528A Examen des PCB : empilement, fanout, chemins de retour et protection · PDF 89](/assets/localized/figures/en/ec98317b8dbba4f16126.webp)](/assets/localized/figures/en/ec98317b8dbba4f16126.webp)
 
 RK3528A · CN · PDF 89
 

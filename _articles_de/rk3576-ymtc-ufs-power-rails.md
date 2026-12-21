@@ -10,8 +10,8 @@ author: "ArmSoM"
 category: "storage"
 products: []
 tags: ["RK3576", "UFS", "YMTC", "AVL"]
-image: "/assets/guides-20261208/ymtc-ufs-rails.png"
-social_image: "/assets/guides-20261208/ymtc-ufs-rails.png"
+image: "/assets/guides-20261208/ymtc-ufs-rails.webp"
+social_image: "/assets/guides-20261208/ymtc-ufs-rails.webp"
 social_image_alt: "VCC, VCCQ und VCCQ2 der beiden UFS-Bausteine von YMTC"
 ---
 
@@ -27,7 +27,7 @@ Die Bestellangabe „256 GB UFS von YMTC“ reicht für einen Bauteiltausch nich
 
 Ein Strich steht für einen leeren Spannungseintrag der Quelle. Die Funktion der Lötanschlüsse und die Beschaltung jeder Versorgung entnehmen Sie dem vollständigen Datenblatt. T/A bezeichnet Rockchips Bewertung für die Plattform. Ob die vorhandene Leiterplatte den Baustein passend versorgt und anbindet, muss am Schaltplan geprüft werden. [UFS-Tabelle und Statuslegende](/de/articles/030-rockchip-ufs-avl/)
 
-![VCC, VCCQ und VCCQ2 der beiden UFS-Bausteine von YMTC](/assets/guides-20261208/ymtc-ufs-rails.png)
+![VCC, VCCQ und VCCQ2 der beiden UFS-Bausteine von YMTC](/assets/guides-20261208/ymtc-ufs-rails.webp)
 
 ## Von der Bestellnummer zum Schaltplan
 

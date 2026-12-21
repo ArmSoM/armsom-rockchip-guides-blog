@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 When creating a delivery image for a Raspberry Pi or ArmSoM, start by distinguishing between configurations shared by the operating system and the unique identity of each device.
@@ -33,7 +33,7 @@ When the system disk is replaced, only the carrier board is replaced, or the ent
 
 ## Board documentation and references
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · hardware and interface manual](https://docs.armsom.org/armsom-cm5) · [CM5 · product page](https://www.armsom.org/cm5)
 - [machine-id of systemd and mirror initialization](https://www.freedesktop.org/software/systemd/man/latest/machine-id.html)

@@ -75,11 +75,11 @@ Currently, there are two groups of APIs available on RK3562 / RK3566 / RK3568 / 
 
 When performing inference on an RKNN model, the raw data goes through three major processes: input processing, NPU running the model, and output processing. Currently, depending on the model input format and quantization method, there are two processing flows inside the interface: the general API and the zero-copy API, as shown in Figure 3-5 and Figure 3-6. The main difference between the two groups of APIs is that every time the frame data is updated, the general interface needs to copy the data allocated by the external module into the input memory of the NPU runtime, while the zero-copy process interface directly uses pre- allocated memory (including memory created by the NPU runtime or created by other external frameworks, such as the DRM framework), which reduces the overhead of memory copying, delivers better performance, and uses less bandwidth. When the user input data has only a virtual address, only the general API interface can be used; when the user input data has a physical address or fd, both groups of interfaces can be used. The general API and the zero- copy API cannot be called in a mixed manner.
 
-![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p071-vector-731.png)
+![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p071-vector-731.webp)
 
 Figure 3-5 Data processing flow of the general API
 
-![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p071-vector-734.png)
+![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p071-vector-734.webp)
 
 Figure 3-6 Data processing flow of the zero-copy API
 
@@ -106,7 +106,7 @@ The zero-copy API interface uses the rknn_tensor_memory structure, which needs t
 
 Input/output memory allocated by the runtime
 
-![Figure 3-7 Zero-copy API interface calling process (input/output allocated internally) ](/assets/images/rknn-v250/sdk-guide/en/p073-figure-01.png)
+![Figure 3-7 Zero-copy API interface calling process (input/output allocated internally) ](/assets/images/rknn-v250/sdk-guide/en/p073-figure-01.webp)
 
 Figure 3-7 Zero-copy API interface calling process (input/output allocated internally)
 
@@ -116,7 +116,7 @@ The input/output memory information structure created by the rknn_create_mem() i
 
 Input/output memory allocated externally
 
-![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p074-vector-754.png)
+![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p074-vector-754.webp)
 
 Figure 3-8 Zero-copy API interface calling process (input/output allocated externally)
 
@@ -124,7 +124,7 @@ As shown in Figure 3-8, when the input/output memory is allocated externally, th
 
 Input/output/weights/intermediate result memory allocated externally
 
-![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p075-vector-771.png)
+![Source technical figure ](/assets/images/rknn-v250/sdk-guide/en/p075-vector-771.webp)
 
 Figure 3-9 Zero-copy API interface calling process (input/output/weights/intermediate results allocated externally)
 

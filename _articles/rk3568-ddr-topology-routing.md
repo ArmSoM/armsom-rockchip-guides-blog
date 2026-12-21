@@ -9,7 +9,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "PCB"]
-image: "/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png"
+image: "/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp"
 excerpt: "RK3568 DDR design: devices, topology, ECC and routing constraints — Source-based circuits, interface constraints, PCB and validation boundaries."
 ---
 
@@ -159,31 +159,31 @@ English PCB pages 32–43 separate data, control and command routing. DDR3/DDR4 
 
 The source-page screenshots preserve circuit labels and context; article text and parameter tables remain editable. No matching English edition of the main Chinese guide was supplied, so its figures remain Chinese in all four languages. Images from the separate English PCB guide are labeled accordingly. Page references are physical PDF pages.
 
-[![RK3568 DDR design: devices, topology, ECC and routing constraints — Chinese hardware guide, PDF 31](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png)](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.png)
+[![RK3568 DDR design: devices, topology, ECC and routing constraints — Chinese hardware guide, PDF 31](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp)](/assets/localized/figures/en/21ea0cbd306bb7b4d2cb.webp)
 
 Chinese hardware guide · PDF 31
 
-[![RK3568 DDR design: devices, topology, ECC and routing constraints — Chinese hardware guide, PDF 34](/assets/localized/figures/en/6c280492fd9637669faa.png)](/assets/localized/figures/en/6c280492fd9637669faa.png)
+[![RK3568 DDR design: devices, topology, ECC and routing constraints — Chinese hardware guide, PDF 34](/assets/localized/figures/en/6c280492fd9637669faa.webp)](/assets/localized/figures/en/6c280492fd9637669faa.webp)
 
 Chinese hardware guide · PDF 34
 
-[![RK3568 DDR design: devices, topology, ECC and routing constraints — English high-speed PCB guide, PDF 44](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.png)
+[![RK3568 DDR design: devices, topology, ECC and routing constraints — English high-speed PCB guide, PDF 44](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p44.webp)
 
 English high-speed PCB guide · PDF 44
 
-[![RK3568 DDR design: devices, topology, ECC and routing constraints — English high-speed PCB guide, PDF 33](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.png)
+[![RK3568 DDR design: devices, topology, ECC and routing constraints — English high-speed PCB guide, PDF 33](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p33.webp)
 
 English high-speed PCB guide · PDF 33
 
-[![RK3568 DDR design: devices, topology, ECC and routing constraints — English high-speed PCB guide, PDF 34](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.png)
+[![RK3568 DDR design: devices, topology, ECC and routing constraints — English high-speed PCB guide, PDF 34](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p34.webp)
 
 English high-speed PCB guide · PDF 34
 
-[![RK3568 DDR design: devices, topology, ECC and routing constraints — English high-speed PCB guide, PDF 36](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.png)
+[![RK3568 DDR design: devices, topology, ECC and routing constraints — English high-speed PCB guide, PDF 36](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p36.webp)
 
 English high-speed PCB guide · PDF 36
 
-[![RK3568 DDR design: devices, topology, ECC and routing constraints — English high-speed PCB guide, PDF 37](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.png)](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.png)
+[![RK3568 DDR design: devices, topology, ECC and routing constraints — English high-speed PCB guide, PDF 37](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.webp)](/assets/rk3568-hardware-series/rk3568-pcb-en-p37.webp)
 
 English high-speed PCB guide · PDF 37
 

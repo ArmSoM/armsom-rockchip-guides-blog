@@ -34,7 +34,7 @@ translation_method: machine-assisted; editorial review pending
 
 Rockchip の redmine システムアクセス ウェブサイトは: https://redmine.rock-chips.com/. Redmine アカウントが自動的に作成され、アプリケーション・プロセスは次のようになります。
 
-![SDKアプリケーションプロセス](/docs/rockchip-bug-system/assets/en-p005-flowchart.png)
+![SDKアプリケーションプロセス](/docs/rockchip-bug-system/assets/en-p005-flowchart.webp)
 
 原則として、ユーザーは1つのRedmineアカウントのみを申請でき、特別な状況に応じて複数のRedmineアカウントが開設できます。 詳しくは、対応する事業やRockchipの連絡先にご連絡ください。申請をお手伝いし、承認後も受付けます。 例えば、複数のRockchipプラットフォームプロジェクトや、あなたの部門は大きくて比較的独立しています。これは、私たちとの間の不便なコミュニケーションに影響を及ぼします。
 
@@ -42,7 +42,7 @@ Rockchip の redmine システムアクセス ウェブサイトは: https://red
 
 上記の業務プロセスが完了すると、Rockchipシステムは次のようにEメール通知「Rockchip Redmineアカウント作成の成功」を送信します。
 
-![ソースインターフェイススクリーンショット — 6](/docs/rockchip-bug-system/assets/en-p006-figure-01.png)
+![ソースインターフェイススクリーンショット — 6](/docs/rockchip-bug-system/assets/en-p006-figure-01.webp)
 
 Rockchipは、作成したレッドマインアカウント、初期パスワード、および関連するメールアドレスを電子メールで送信し、Redmineアドレスに直接ログインすることができます。
 
@@ -50,7 +50,7 @@ Rockchipは、作成したレッドマインアカウント、初期パスワー
 
 再峰リンクを開くと、Rockchipが指定したログイン名と初期パスワードを使用してアカウントをアクティブにします。
 
-![ソースインターフェイススクリーンショット — 6](/docs/rockchip-bug-system/assets/en-p006-figure-02.png)
+![ソースインターフェイススクリーンショット — 6](/docs/rockchip-bug-system/assets/en-p006-figure-02.webp)
 
 これらの手順でRedmineにアクティブ化してログインし、Redmineのやりとりを開始できます。
 
@@ -62,23 +62,23 @@ Rockchipは、作成したレッドマインアカウント、初期パスワー
 
 下記のページ上部にあるドロップダウンリストから「FAEプロジェクト」を選択します。
 
-![ソースインターフェイススクリーンショット — 7](/docs/rockchip-bug-system/assets/en-p007-figure-01.png)
+![ソースインターフェイススクリーンショット — 7](/docs/rockchip-bug-system/assets/en-p007-figure-01.webp)
 
 #### 1.4.2 新規課題の創出 {#142-create-new-issue}
 
 . . 次のインターフェイスで、赤い箱の「新しい質問」の「+」をクリックします。
 
-![ソースインターフェイススクリーンショット — 7](/docs/rockchip-bug-system/assets/en-p007-figure-02.png)
+![ソースインターフェイススクリーンショット — 7](/docs/rockchip-bug-system/assets/en-p007-figure-02.webp)
 
 . . すると、テキストボックス「Redmine通知」がポップアップ表示されます。 作業効率を向上させることができる、慎重に注意してお読みください。 読書の後、通知テキストボックスを終了するには、「确认」ボタンをクリックしてください。
 
-![ソースインターフェイススクリーンショット — 8](/docs/rockchip-bug-system/assets/en-p008-figure-01.png)
+![ソースインターフェイススクリーンショット — 8](/docs/rockchip-bug-system/assets/en-p008-figure-01.webp)
 
 #### 1.4.3 課題の内容に記入 {#143-fill-in-the-content-of-the-issue}
 
 作成した問題のページを入力すると、問題の詳細は、技術的な担当者が問題を解決するために、この説明を通じて問題の特定の要件を理解することができるので、両方の側面の作業効率を向上させることができます。
 
-![ソースインターフェイスのスクリーンショット — 9](/docs/rockchip-bug-system/assets/en-p009-figure-01.png)
+![ソースインターフェイスのスクリーンショット — 9](/docs/rockchip-bug-system/assets/en-p009-figure-01.webp)
 
 ### 1.5 属性の紹介 {#15-attributes-introduction}
 
@@ -102,11 +102,11 @@ RockchipプラットフォームまたはRockchipビジネスで確認された�
 
 個人情報アカウントの基本的な情報、言語、複数のメール同時利用、メール通知のステータスなどを設定し、Redmineシステムの個人アカウント設定を導入しています。 Redmineインターフェイスの右上隅にある「マイアカウント」をクリックします。
 
-![ソースインターフェイススクリーンショット — 11](/docs/rockchip-bug-system/assets/en-p011-figure-01.png)
+![ソースインターフェイススクリーンショット — 11](/docs/rockchip-bug-system/assets/en-p011-figure-01.webp)
 
 続いて、次の「マイアカウント」設定ページに入ります。
 
-![ソースインターフェイススクリーンショット — 11](/docs/rockchip-bug-system/assets/en-p011-figure-02.png)
+![ソースインターフェイススクリーンショット — 11](/docs/rockchip-bug-system/assets/en-p011-figure-02.webp)
 
 ### 2.2 利用方法 {#22-usage-method}
 
@@ -114,7 +114,7 @@ RockchipプラットフォームまたはRockchipビジネスで確認された�
 
 「マイアカウント」画面の下部では、最初の名前、姓、メールアドレスを設定できます。
 
-![ソースインターフェイススクリーンショット — 12](/docs/rockchip-bug-system/assets/en-p012-figure-01.png)
+![ソースインターフェイススクリーンショット — 12](/docs/rockchip-bug-system/assets/en-p012-figure-01.webp)
 
 注意:お客様の特定の会社名と作業メールアドレスを使用して、Rockchipの識別とメンテナンスを容易にしてください。
 
@@ -122,91 +122,91 @@ RockchipプラットフォームまたはRockchipビジネスで確認された�
 
 . . 「マイアカウント」画面の下部にある「言語」をクリックし、ご希望の「言語」を選択します。
 
-![ソースインターフェイススクリーンショット — 12](/docs/rockchip-bug-system/assets/en-p012-figure-02.png)
+![ソースインターフェイススクリーンショット — 12](/docs/rockchip-bug-system/assets/en-p012-figure-02.webp)
 
 . . 「言語」ドロップダウンリストから特定の言語を選択し、「保存」をクリックします。
 
-![ソースインターフェイススクリーンショット — 13](/docs/rockchip-bug-system/assets/en-p013-figure-01.png)
+![ソースインターフェイススクリーンショット — 13](/docs/rockchip-bug-system/assets/en-p013-figure-01.webp)
 
 #### 2.2.3 メール通知の設定 {#223-setting-email-notification}
 
 プロジェクト要件に応じてRedmineシステムプッシュメール通知の内容をセットできます。 a. 「マイアカウント」インターフェイスの右側にある「メール通知」をクリックしてドロップダウンリストからクリックします。
 
-![ソースインターフェイススクリーンショット — 14](/docs/rockchip-bug-system/assets/en-p014-figure-01.png)
+![ソースインターフェイススクリーンショット — 14](/docs/rockchip-bug-system/assets/en-p014-figure-01.webp)
 
 . . 要件に応じて、対応するメール通知を選択します。 次のオプションは、選択したプロジェクトのすべてのプロジェクトでのイベントのために、私が見るものだけのために、または私が見ているものだけのために、私が見るものやlだけに割り当てられているものだけのために、私が見るものや私はイベントの所有者であるために、任意のイベントのために利用可能です
 
-![ソースインターフェイススクリーンショット — 15](/docs/rockchip-bug-system/assets/en-p015-figure-01.png)
+![ソースインターフェイススクリーンショット — 15](/docs/rockchip-bug-system/assets/en-p015-figure-01.webp)
 
 . . 提出された変更の通知が不要な場合は、「提出された変更の通知を送信しない」を選択してください。
 
-![ソースインターフェイススクリーンショット — 15](/docs/rockchip-bug-system/assets/en-p015-figure-02.png)
+![ソースインターフェイススクリーンショット — 15](/docs/rockchip-bug-system/assets/en-p015-figure-02.webp)
 
 #### 2.2.4 複数のユーザーの設定 {#224-setting-multiple-users}
 
 複数のメールボックスが同時に「課題」の更新情報を同時に受け取れるので、時間内に進捗状況を把握し、問題の解決の効率性を加速できるように、Redmineアカウントを複数人で利用することができます。 「マイアカウント」インターフェイスの右上隅にある「メール」をクリックします。
 
-![ソースインターフェイススクリーンショット — 16](/docs/rockchip-bug-system/assets/en-p016-figure-01.png)
+![ソースインターフェイススクリーンショット — 16](/docs/rockchip-bug-system/assets/en-p016-figure-01.webp)
 
 . . それから次のインターフェイスは、電子メールを加えます、保存するために「加えて下さい」を現れます。
 
-![ソースインターフェイススクリーンショット — 16](/docs/rockchip-bug-system/assets/en-p016-figure-02.png)
+![ソースインターフェイススクリーンショット — 16](/docs/rockchip-bug-system/assets/en-p016-figure-02.webp)
 
 . . メールアドレスが正常に追加された後、"Emailアドレス"のメインメールアドレスに"Issues"の動的な情報を受信することができ、次の「Email」リストのメールアドレスはこの情報を得ることができます。
 
-![ソースインターフェイススクリーンショット — 17](/docs/rockchip-bug-system/assets/en-p017-figure-01.png)
+![ソースインターフェイススクリーンショット — 17](/docs/rockchip-bug-system/assets/en-p017-figure-01.webp)
 
 d 追加が成功すると、2.2.1 設定基本情報にメールアドレスがメール通知されます。
 
-![ソースインターフェイススクリーンショット — 17](/docs/rockchip-bug-system/assets/en-p017-figure-02.png)
+![ソースインターフェイススクリーンショット — 17](/docs/rockchip-bug-system/assets/en-p017-figure-02.webp)
 
 . . 電子メールユーザーの辞任などのスタッフの変更の場合、メーリングリストの職業やプロジェクトの機密性を避けるために、リストから削除してください。
 
-![ソースインターフェイスのスクリーンショット — 18](/docs/rockchip-bug-system/assets/en-p018-figure-01.png)
+![ソースインターフェイスのスクリーンショット — 18](/docs/rockchip-bug-system/assets/en-p018-figure-01.webp)
 
 . . 削除が成功すると、2.1.1に設定されたメールアドレスがEメール通知を受け取ります。
 
-![ソースインターフェイスのスクリーンショット — 18](/docs/rockchip-bug-system/assets/en-p018-figure-02.png)
+![ソースインターフェイスのスクリーンショット — 18](/docs/rockchip-bug-system/assets/en-p018-figure-02.webp)
 
 #### 2.2.5 パスワード変更 {#225-change-password}
 
 . . 「マイアカウント」インターフェイスの右側にある「パスワードの変更」ボタンをクリックし、UIがポップアップ表示されます。
 
-![ソースインターフェイスのスクリーンショット — 18](/docs/rockchip-bug-system/assets/en-p018-figure-03.png)
+![ソースインターフェイスのスクリーンショット — 18](/docs/rockchip-bug-system/assets/en-p018-figure-03.webp)
 
 . . 現在のパスワードと新しいパスワードを入力した後、"適用"ボタンをクリックし、次のインターフェイスがポップアップ表示されます。つまり、変更は成功します。
 
-![ソースインターフェイスのスクリーンショット — 19](/docs/rockchip-bug-system/assets/en-p019-figure-01.png)
+![ソースインターフェイスのスクリーンショット — 19](/docs/rockchip-bug-system/assets/en-p019-figure-01.webp)
 
 . . 同時に、メールによる通知が届きます。
 
-![ソースインターフェイスのスクリーンショット — 19](/docs/rockchip-bug-system/assets/en-p019-figure-02.png)
+![ソースインターフェイスのスクリーンショット — 19](/docs/rockchip-bug-system/assets/en-p019-figure-02.webp)
 
 #### 2.2.6 パスワードの取得 {#226-retrieve-password}
 
 ご利用中のパスワードを忘れた場合は、基本情報の設定2.2.1にメール登録パスワードを設定することができます。 正式なRockchipアドレス: https://redmine.rock-chips.com/login を開き、「パスワードの紛失」ボタンをクリックします。
 
-![ソースインターフェイススクリーンショット — 20](/docs/rockchip-bug-system/assets/en-p020-figure-01.png)
+![ソースインターフェイススクリーンショット — 20](/docs/rockchip-bug-system/assets/en-p020-figure-01.webp)
 
 . . 次のインターフェースでは、基本情報の設定とボタン「送信」のメールを2.2.1に入力します。
 
-![ソースインターフェイススクリーンショット — 20](/docs/rockchip-bug-system/assets/en-p020-figure-02.png)
+![ソースインターフェイススクリーンショット — 20](/docs/rockchip-bug-system/assets/en-p020-figure-02.webp)
 
 . . 投稿が成功すると、次のメッセージが表示されます。
 
-![ソースインターフェイススクリーンショット — 20](/docs/rockchip-bug-system/assets/en-p020-figure-03.png)
+![ソースインターフェイススクリーンショット — 20](/docs/rockchip-bug-system/assets/en-p020-figure-03.webp)
 
 d. . 2.2.1 基本情報の設定メールアドレスを表示した場合は、ログイン名と次のリンクが表示されます。
 
-![パスワードリセットメール(英語のソースコピーを赤字で処理し、URLを完全にリセット)](/docs/rockchip-bug-system/assets/en-p021-figure-01-redacted.png)
+![パスワードリセットメール(英語のソースコピーを赤字で処理し、URLを完全にリセット)](/docs/rockchip-bug-system/assets/en-p021-figure-01-redacted.webp)
 
 . . 上記リンクを開いたら、アカウントに新しいパスワードを入力してください。
 
-![ソースインターフェイスのスクリーンショット — 21](/docs/rockchip-bug-system/assets/en-p021-figure-02.png)
+![ソースインターフェイスのスクリーンショット — 21](/docs/rockchip-bug-system/assets/en-p021-figure-02.webp)
 
 . . 上記のパスワードが設定された後、ログインページに移動して、再度ログインし、2.2.1設定基本情報は次のメッセージが表示されます。
 
-![ソースインターフェイスのスクリーンショット — 21](/docs/rockchip-bug-system/assets/en-p021-figure-03.png)
+![ソースインターフェイスのスクリーンショット — 21](/docs/rockchip-bug-system/assets/en-p021-figure-03.webp)
 
 ## 3. . システム上の材料の紹介 {#3-introduction-to-materials-on-the-system}
 

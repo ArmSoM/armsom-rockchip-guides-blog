@@ -45,7 +45,7 @@ The For-All driver likewise has Display and HDMI IN paths. The Display driver is
 
 <!-- source: CN V2.7 p10; unit 4 -->
 
-![Original technical figure — EN V2.3, p9](/docs/rockchip-rk628-porting/assets/en-p9-X182.png)
+![Original technical figure — EN V2.3, p9](/docs/rockchip-rk628-porting/assets/en-p9-X182.webp)
 
 *Original technical figure: EN V2.3, p9.*
 
@@ -55,7 +55,7 @@ The For-All driver likewise has Display and HDMI IN paths. The Display driver is
 
 <!-- source: CN V2.7 p11; unit 6 -->
 
-![Original technical figure — EN V2.3, p9](/assets/localized/figures/en/ad5c21dd5283554c4f93.png)
+![Original technical figure — EN V2.3, p9](/assets/localized/figures/en/ad5c21dd5283554c4f93.webp)
 
 *Original technical figure: EN V2.3, p9.*
 
@@ -505,7 +505,7 @@ The SoC communicates with RK628 over I2C. The typical 7-bit RK628 address is 0x5
 
 <!-- source: CN V2.7 p20; unit 57 -->
 
-![Original technical figure — EN V2.3, p13](/docs/rockchip-rk628-porting/assets/en-p13-X201.png)
+![Original technical figure — EN V2.3, p13](/docs/rockchip-rk628-porting/assets/en-p13-X201.webp)
 
 *Original technical figure: EN V2.3, p13.*
 
@@ -523,13 +523,13 @@ For example, slave addresses 0x50 and 0x51:
 
 <!-- source: CN V2.7 p20; unit 59 -->
 
-![Original technical figure — EN V2.3, p13](/docs/rockchip-rk628-porting/assets/en-p13-X202.png)
+![Original technical figure — EN V2.3, p13](/docs/rockchip-rk628-porting/assets/en-p13-X202.webp)
 
 *Original technical figure: EN V2.3, p13.*
 
 <!-- source: CN V2.7 p20; unit 60 -->
 
-![Original technical figure — EN V2.3, p13](/docs/rockchip-rk628-porting/assets/en-p13-X203.png)
+![Original technical figure — EN V2.3, p13](/docs/rockchip-rk628-porting/assets/en-p13-X203.webp)
 
 *Original technical figure: EN V2.3, p13.*
 
@@ -2053,7 +2053,7 @@ To support switching between resolutions, the current Misc RK628 is implemented 
 
 <!-- source: CN V2.7 p47; unit 241 -->
 
-![Original technical figure — EN V2.3, p37](/docs/rockchip-rk628-porting/assets/en-p37-X290.png)
+![Original technical figure — EN V2.3, p37](/docs/rockchip-rk628-porting/assets/en-p37-X290.webp)
 
 *Original technical figure: EN V2.3, p37.*
 
@@ -2738,7 +2738,7 @@ rk628_misc_pinctrl_set_mux(rk628, GPIO0_A6, I2SM0D2);
 
 <!-- source: CN V2.7 p56; unit 346 -->
 
-![Original technical figure — EN V2.3, p46](/docs/rockchip-rk628-porting/assets/en-p46-X330.png)
+![Original technical figure — EN V2.3, p46](/docs/rockchip-rk628-porting/assets/en-p46-X330.webp)
 
 *Original technical figure: EN V2.3, p46.*
 
@@ -2927,7 +2927,7 @@ The general APK workflow is shown below:
 
 <!-- source: CN V2.7 p59; unit 378 -->
 
-![Original technical figure — EN V2.3, p49](/docs/rockchip-rk628-porting/assets/en-p49-X343.png)
+![Original technical figure — EN V2.3, p49](/docs/rockchip-rk628-porting/assets/en-p49-X343.webp)
 
 *Original technical figure: EN V2.3, p49.*
 
@@ -2953,19 +2953,19 @@ Three driver areas need particular attention: initialization, hotplug interrupt 
 
 <!-- source: CN V2.7 p60; unit 384 -->
 
-![Original technical figure — EN V2.3, p51](/docs/rockchip-rk628-porting/assets/en-p51-X351.png)
+![Original technical figure — EN V2.3, p51](/docs/rockchip-rk628-porting/assets/en-p51-X351.webp)
 
 *Original technical figure: EN V2.3, p51.*
 
 <!-- source: CN V2.7 p60; unit 385 -->
 
-![Original technical figure — EN V2.3, p50](/docs/rockchip-rk628-porting/assets/en-p50-X348.png)
+![Original technical figure — EN V2.3, p50](/docs/rockchip-rk628-porting/assets/en-p50-X348.webp)
 
 *Original technical figure: EN V2.3, p50.*
 
 <!-- source: CN V2.7 p61; unit 386 -->
 
-![Original technical figure — EN V2.3, p52](/docs/rockchip-rk628-porting/assets/en-p52-X354.png)
+![Original technical figure — EN V2.3, p52](/docs/rockchip-rk628-porting/assets/en-p52-X354.webp)
 
 *Original technical figure: EN V2.3, p52.*
 
@@ -3055,7 +3055,7 @@ hpd-output-inverted: invert HPD output. Enable this if the hardware circuit inve
 
 <!-- source: CN V2.7 p62; unit 398 -->
 
-![Original technical figure — EN V2.3, p54](/docs/rockchip-rk628-porting/assets/en-p54-X361.png)
+![Original technical figure — EN V2.3, p54](/docs/rockchip-rk628-porting/assets/en-p54-X361.webp)
 
 *Original technical figure: EN V2.3, p54.*
 
@@ -3065,7 +3065,7 @@ plugin-det-gpios: HDMI insertion-detection GPIO. Check whether the circuit inver
 
 <!-- source: CN V2.7 p63; unit 400 -->
 
-![Original technical figure — EN V2.3, p54](/docs/rockchip-rk628-porting/assets/en-p54-X362.png)
+![Original technical figure — EN V2.3, p54](/docs/rockchip-rk628-porting/assets/en-p54-X362.webp)
 
 *Original technical figure: EN V2.3, p54.*
 
@@ -4237,7 +4237,7 @@ RK628F/H can internally split the HDMIRX image into left/right halves and send e
 
 <!-- source: CN V2.7 p80; unit 494 -->
 
-![Original technical figure — EN V2.3, p72](/docs/rockchip-rk628-porting/assets/en-p72-X413.png)
+![Original technical figure — EN V2.3, p72](/docs/rockchip-rk628-porting/assets/en-p72-X413.webp)
 
 *Original technical figure: EN V2.3, p72.*
 
@@ -4247,7 +4247,7 @@ This allows hosts with multiple MIPI interfaces, such as RK3588, to receive 4K60
 
 <!-- source: CN V2.7 p80; unit 496 -->
 
-![Original technical figure — EN V2.3, p72](/docs/rockchip-rk628-porting/assets/en-p72-X414.png)
+![Original technical figure — EN V2.3, p72](/docs/rockchip-rk628-porting/assets/en-p72-X414.webp)
 
 *Original technical figure: EN V2.3, p72.*
 
@@ -4645,7 +4645,7 @@ moduleId: must match index in the driver's DTS.
 
 <!-- source: CN V2.7 p85; unit 548 -->
 
-![Original technical figure — EN V2.3, p78](/docs/rockchip-rk628-porting/assets/en-p78-X436.png)
+![Original technical figure — EN V2.3, p78](/docs/rockchip-rk628-porting/assets/en-p78-X436.webp)
 
 *Original technical figure: EN V2.3, p78.*
 
@@ -4660,7 +4660,7 @@ Editable transcription of fully visible screenshot text. Cropped edge characters
 
 <!-- source: CN V2.7 p86; unit 549 -->
 
-![Original technical figure — EN V2.3, p78](/docs/rockchip-rk628-porting/assets/en-p78-X437.png)
+![Original technical figure — EN V2.3, p78](/docs/rockchip-rk628-porting/assets/en-p78-X437.webp)
 
 *Original technical figure: EN V2.3, p78.*
 
@@ -4688,7 +4688,7 @@ scaler.availableStreamConfigurations/scaler.availableMinFrameDurations/scaler.av
 
 <!-- source: CN V2.7 p86; unit 551 -->
 
-![Original technical figure — EN V2.3, p79](/docs/rockchip-rk628-porting/assets/en-p79-X441.png)
+![Original technical figure — EN V2.3, p79](/docs/rockchip-rk628-porting/assets/en-p79-X441.webp)
 
 *Original technical figure: EN V2.3, p79.*
 
@@ -4738,7 +4738,7 @@ sensor.orientation: image rotation; supports 0, 90, 180 and 270.
 
 <!-- source: CN V2.7 p87; unit 553 -->
 
-![Original technical figure — EN V2.3, p79](/docs/rockchip-rk628-porting/assets/en-p79-X442.png)
+![Original technical figure — EN V2.3, p79](/docs/rockchip-rk628-porting/assets/en-p79-X442.webp)
 
 *Original technical figure: EN V2.3, p79.*
 
@@ -4826,7 +4826,7 @@ rkCamera2/jni/native.cpp
 
 <!-- source: CN V2.7 p88; unit 567 -->
 
-![Original technical figure — EN V2.3, p81](/docs/rockchip-rk628-porting/assets/en-p81-X452.png)
+![Original technical figure — EN V2.3, p81](/docs/rockchip-rk628-porting/assets/en-p81-X452.webp)
 
 *Original technical figure: EN V2.3, p81.*
 
@@ -4857,7 +4857,7 @@ Code to obtain connection status and resolution:
 
 <!-- source: CN V2.7 p88; unit 569 -->
 
-![Original technical figure — EN V2.3, p81](/docs/rockchip-rk628-porting/assets/en-p81-X453.png)
+![Original technical figure — EN V2.3, p81](/docs/rockchip-rk628-porting/assets/en-p81-X453.webp)
 
 *Original technical figure: EN V2.3, p81.*
 
@@ -4897,7 +4897,7 @@ Because the APK accesses a device node, the source asks to check whether SELinux
 
 <!-- source: CN V2.7 p88; unit 571 -->
 
-![Original technical figure — EN V2.3, p81](/docs/rockchip-rk628-porting/assets/en-p81-X454.png)
+![Original technical figure — EN V2.3, p81](/docs/rockchip-rk628-porting/assets/en-p81-X454.webp)
 
 *Original technical figure: EN V2.3, p81.*
 
@@ -4922,7 +4922,7 @@ First complete driver debugging (see Driver Debugging). Then verify camera regis
 
 <!-- source: CN V2.7 p89; unit 574 -->
 
-![Original technical figure — EN V2.3, p82](/docs/rockchip-rk628-porting/assets/en-p82-X457.png)
+![Original technical figure — EN V2.3, p82](/docs/rockchip-rk628-porting/assets/en-p82-X457.webp)
 
 *Original technical figure: EN V2.3, p82.*
 
@@ -5441,7 +5441,7 @@ HDMIRX normally initializes audio when the driver loads, requiring no additional
 
 <!-- source: CN V2.7 p95; unit 653 -->
 
-![Original technical figure — EN V2.3, p86](/docs/rockchip-rk628-porting/assets/en-p86-X477.png)
+![Original technical figure — EN V2.3, p86](/docs/rockchip-rk628-porting/assets/en-p86-X477.webp)
 
 *Original technical figure: EN V2.3, p86.*
 
@@ -6232,7 +6232,7 @@ After COMBRXPHY locks, the HDMI RX controller should parse timing normally. Calc
 
 <!-- source: CN V2.7 p106; unit 740 -->
 
-![Original technical figure — EN V2.3, p100](/docs/rockchip-rk628-porting/assets/en-p100-X525.png)
+![Original technical figure — EN V2.3, p100](/docs/rockchip-rk628-porting/assets/en-p100-X525.webp)
 
 *Original technical figure: EN V2.3, p100.*
 
@@ -6252,7 +6252,7 @@ m00_b_rk628-csi rk628-csi: enable_stream: disable
 
 <!-- source: CN V2.7 p106; unit 742 -->
 
-![Original technical figure — EN V2.3, p100](/docs/rockchip-rk628-porting/assets/en-p100-X526.png)
+![Original technical figure — EN V2.3, p100](/docs/rockchip-rk628-porting/assets/en-p100-X526.webp)
 
 *Original technical figure: EN V2.3, p100.*
 
@@ -6286,7 +6286,7 @@ The source SDK already includes this commit. If absent, adapt the following chan
 
 <!-- source: CN V2.7 p106; unit 746 -->
 
-![Original technical figure — EN V2.3, p100](/docs/rockchip-rk628-porting/assets/en-p100-X527.png)
+![Original technical figure — EN V2.3, p100](/docs/rockchip-rk628-porting/assets/en-p100-X527.webp)
 
 *Original technical figure: EN V2.3, p100.*
 
@@ -6756,7 +6756,7 @@ setprop persist.vendor.camera.hal.debug 5
 
 <!-- source: CN V2.7 p112; unit 815 -->
 
-![Original technical figure — EN V2.3, p107](/docs/rockchip-rk628-porting/assets/en-p107-X551.png)
+![Original technical figure — EN V2.3, p107](/docs/rockchip-rk628-porting/assets/en-p107-X551.webp)
 
 *Original technical figure: EN V2.3, p107.*
 
@@ -7344,7 +7344,7 @@ First RK628:
 
 <!-- source: CN V2.7 p120; unit 878 -->
 
-![Original technical figure — EN V2.3, p115](/docs/rockchip-rk628-porting/assets/en-p115-X581.png)
+![Original technical figure — EN V2.3, p115](/docs/rockchip-rk628-porting/assets/en-p115-X581.webp)
 
 *Original technical figure: EN V2.3, p115.*
 
@@ -7364,7 +7364,7 @@ Second RK628:
 
 <!-- source: CN V2.7 p120; unit 880 -->
 
-![Original technical figure — EN V2.3, p115](/docs/rockchip-rk628-porting/assets/en-p115-X582.png)
+![Original technical figure — EN V2.3, p115](/docs/rockchip-rk628-porting/assets/en-p115-X582.webp)
 
 *Original technical figure: EN V2.3, p115.*
 

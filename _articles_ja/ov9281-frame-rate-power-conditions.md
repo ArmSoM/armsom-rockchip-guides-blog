@@ -14,7 +14,7 @@ tags:
 - CSI-2
 - RAW10
 image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions.webp
-social_image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions-share.png
+social_image: /assets/engineering-notes-20261208/ov9281-frame-rate-power-conditions-share.webp
 social_image_alt: OV9281 のフル解像度 RAW10 を CSI-2 の 2 レーンに配分した有効転送量
 ---
 

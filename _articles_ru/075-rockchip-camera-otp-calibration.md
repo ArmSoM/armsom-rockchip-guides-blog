@@ -52,7 +52,7 @@ D50 (5000K±100K); исключите посторонний свет из ок�
 
 <!-- Source EN PDF p.9, block 5 -->
 
-![Технический рисунок английского исходника, p.9](/docs/rockchip-camera-otp-calibration/assets/en-p09-figure1.png)
+![Технический рисунок английского исходника, p.9](/docs/rockchip-camera-otp-calibration/assets/en-p09-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.9.*
 
@@ -253,7 +253,7 @@ B_ave = среднее Blue в ROI - Black level
 
 <!-- Source EN PDF p.12, block 53 -->
 
-![Технический рисунок английского исходника, p.12](/docs/rockchip-camera-otp-calibration/assets/en-p12-figure1.png)
+![Технический рисунок английского исходника, p.12](/docs/rockchip-camera-otp-calibration/assets/en-p12-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.12.*
 
@@ -386,7 +386,7 @@ D50 (5000K±100K); исключите постороннее освещение.
 
 <!-- Source EN PDF p.16, block 75 -->
 
-![Технический рисунок английского исходника, p.16](/docs/rockchip-camera-otp-calibration/assets/en-p16-figure1.png)
+![Технический рисунок английского исходника, p.16](/docs/rockchip-camera-otp-calibration/assets/en-p16-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.16.*
 
@@ -430,13 +430,13 @@ D50 (5000K±100K); исключите постороннее освещение.
 
 DCC (коэффициент преобразования расфокусировки) описывает связь положения мотора и различия левого/правого изображения. Разделите изображение на области, перемещайте мотор равными шагами, вычисляйте pd в разных положениях и получите DCC каждой области линейной регрессией — DCCMAP.
 
-![Формула исходника, PDF p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-formula1.png)
+![Формула исходника, PDF p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-formula1.webp)
 
 `DCC = Δlensposition[dac]/Δphasedisparity[pixel]`
 
 <!-- Source EN PDF p.17, block 85 -->
 
-![Технический рисунок английского исходника, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure1.png)
+![Технический рисунок английского исходника, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.17.*
 
@@ -466,19 +466,19 @@ D50 (5000K±100K); исключите посторонний свет.
 
 <!-- Source EN PDF p.17, block 92 -->
 
-![Технический рисунок английского исходника, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure2.png)
+![Технический рисунок английского исходника, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure2.webp)
 
 *Технический рисунок английского исходника, PDF p.17.*
 
 <!-- Source EN PDF p.18, block 93 -->
 
-![Технический рисунок английского исходника, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure2.png)
+![Технический рисунок английского исходника, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure2.webp)
 
 *Технический рисунок английского исходника, PDF p.18.*
 
 <!-- Source EN PDF p.18, block 94 -->
 
-![Технический рисунок английского исходника, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure1.png)
+![Технический рисунок английского исходника, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.18.*
 
@@ -490,7 +490,7 @@ D50 (5000K±100K); исключите посторонний свет.
 
 Ширина мишени зависит от горизонтального FOV объектива и расстояния a; рекомендуется:
 
-![Формула исходника, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula1.png)
+![Формула исходника, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula1.webp)
 
 `S >= a * tan(FOV * pi/360) * 2/0.9`
 
@@ -502,11 +502,11 @@ D50 (5000K±100K); исключите посторонний свет.
 
 Ширина мишени зависит от горизонтального FOV объектива и расстояния a; рекомендуется:
 
-![Формула исходника, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula2.png)
+![Формула исходника, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula2.webp)
 
 `λ[mm] = (u[um]/1000) * raw_width/(6 * dccmap_width)`
 
-![Формула исходника, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula3.png)
+![Формула исходника, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula3.webp)
 
 `W[mm] = (a[mm] - f[mm])/f[mm] * λ[mm]`
 
@@ -520,7 +520,7 @@ D50 (5000K±100K); исключите посторонний свет.
 
 <!-- Source EN PDF p.18, block 101 -->
 
-![Технический рисунок английского исходника, p.18](/assets/localized/figures/en/e5902edf7a3856f4578e.png)
+![Технический рисунок английского исходника, p.18](/assets/localized/figures/en/e5902edf7a3856f4578e.webp)
 
 *Технический рисунок английского исходника, PDF p.18.*
 
@@ -560,7 +560,7 @@ D50 (5000K±100K); исключите посторонний свет.
 
 <!-- Source EN PDF p.19, block 110 -->
 
-![Технический рисунок английского исходника, p.19](/assets/localized/figures/en/9741ec641a6f47018c06.png)
+![Технический рисунок английского исходника, p.19](/assets/localized/figures/en/9741ec641a6f47018c06.webp)
 
 *Технический рисунок английского исходника, PDF p.19.*
 
@@ -572,7 +572,7 @@ D50 (5000K±100K); исключите посторонний свет.
 
 2\. Прогрейте камеру 3 минуты и переместите мотор в положение расфокусировки DAC0.
 
-![Формула исходника, PDF p.19](/docs/rockchip-camera-otp-calibration/assets/en-p19-formula1.png)
+![Формула исходника, PDF p.19](/docs/rockchip-camera-otp-calibration/assets/en-p19-formula1.webp)
 
 `DAC0 ∈ (DACinf + 0.2 * abs(DACinf - DACmacro), DACinf + 0.8 * abs(DACinf - DACmacro)]`
 
@@ -606,7 +606,7 @@ D50 (5000K±100K); исключите посторонний свет.
 
 <!-- Source EN PDF p.20, block 119 -->
 
-![Технический рисунок английского исходника, p.20](/assets/localized/figures/en/41f726579bebc14d6b65.png)
+![Технический рисунок английского исходника, p.20](/assets/localized/figures/en/41f726579bebc14d6b65.webp)
 
 *Технический рисунок английского исходника, PDF p.20.*
 
@@ -993,7 +993,7 @@ bool lsc_otp_verify(uint16_t *RawAddr, int width, int height, int bits,
 
 <!-- Source EN PDF p.30, block 177 -->
 
-![Технический рисунок английского исходника, p.30](/docs/rockchip-camera-otp-calibration/assets/en-p30-figure1.png)
+![Технический рисунок английского исходника, p.30](/docs/rockchip-camera-otp-calibration/assets/en-p30-figure1.webp)
 
 *Технический рисунок английского исходника, PDF p.30.*
 

@@ -30,7 +30,7 @@ RK3399 test conditions: CPU 4xA53+2xA72 at up to 1.8GHz; DDR up to 856MHz; GPU u
 
 ### 1.1 Buildroot scenario measurements
 
-![Buildroot source measurement table (Chinese original)](/docs/rockchip-linux-power-load-test/assets/cn-p4-1.png)
+![Buildroot source measurement table (Chinese original)](/docs/rockchip-linux-power-load-test/assets/cn-p4-1.webp)
 
 Buildroot source measurement table (Chinese original)
 
@@ -65,7 +65,7 @@ The source analysis gives the following values (original rounding retained; not 
 
 ### 1.2 Debian 9 scenario measurements
 
-![Debian 9 source measurement table (Chinese original)](/docs/rockchip-linux-power-load-test/assets/cn-p4-2.png)
+![Debian 9 source measurement table (Chinese original)](/docs/rockchip-linux-power-load-test/assets/cn-p4-2.webp)
 
 Debian 9 source measurement table (Chinese original)
 
@@ -110,7 +110,7 @@ First compare total power for the same scenario to assess whether board consumpt
 
 Understand the project power tree. The figure shows the RK3399 Excavator board. Derive the tree from the schematic, insert a series resistor in each relevant circuit (the source generally recommends 20mR), and measure current. The source separates VCC3V3_SYS, VDD_CPU_B, VDD_CPU_L, VDD_GPU, VDD_LOG, VDD_0V9, VDD_CENTER, VCC_DDR and VCC_1V8. First compare big/little CPU, GPU and DDR consumption and frequency scaling. If voltage is raised, check whether the increment is an integer multiple of 12.5mv. When scaling policy is normal, compare other peripherals.
 
-![RK3399 Excavator power tree (Chinese source)](/docs/rockchip-linux-power-load-test/assets/cn-p5-1.png)
+![RK3399 Excavator power tree (Chinese source)](/docs/rockchip-linux-power-load-test/assets/cn-p5-1.webp)
 
 RK3399 Excavator power tree (Chinese source)
 

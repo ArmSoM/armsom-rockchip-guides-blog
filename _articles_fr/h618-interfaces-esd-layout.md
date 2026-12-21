@@ -13,7 +13,7 @@ tags:
 - H618
 - conception matérielle
 - Allwinner
-image: /assets/localized/figures/en/bd039eecac4e61889b73.png
+image: /assets/localized/figures/en/bd039eecac4e61889b73.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -49,9 +49,9 @@ Conserver au moins une couche de sol continue. Placer la protection au connecteu
 
 Ces captures de pages de référence conservent les étiquettes de figures chinoises originales. Aucune édition correspondante en anglais n'a été trouvée; les quatre langues utilisent les originaux chinois. Les paramètres et les étapes du texte restent copiables; capture la vérification de support. Les numéros de page sont des pages PDF physiques.
 
-[![Interfaces H618 : mise en page USB, HDMI, Ethernet et ESD · Conception H618 · PDF 12](/assets/localized/figures/en/bd039eecac4e61889b73.png)](/assets/localized/figures/en/bd039eecac4e61889b73.png)
+[![Interfaces H618 : mise en page USB, HDMI, Ethernet et ESD · Conception H618 · PDF 12](/assets/localized/figures/en/bd039eecac4e61889b73.webp)](/assets/localized/figures/en/bd039eecac4e61889b73.webp)
 
-[![Interfaces H618 : mise en page USB, HDMI, Ethernet et ESD · Conception H618 · PDF 21](/assets/localized/figures/en/fe32f8d4bc74c00f805d.png)](/assets/localized/figures/en/fe32f8d4bc74c00f805d.png)
+[![Interfaces H618 : mise en page USB, HDMI, Ethernet et ESD · Conception H618 · PDF 21](/assets/localized/figures/en/fe32f8d4bc74c00f805d.webp)](/assets/localized/figures/en/fe32f8d4bc74c00f805d.webp)
 
 ## Choisir une plateforme ArmSoM {#choosing-an-armsom-platform}
 

@@ -38,7 +38,7 @@ Il s'agit d'une référence de plateforme de Rockchip CPUFreq, pas d'un tutoriel
 
 CPUFreq est un modèle de cadre défini par le développeur du noyau pour changer dynamiquement la fréquence et la tension du processeur en fonction du régulateur spécifié. Il peut être efficace pour réduire la consommation d'énergie du CPU en tenant compte des performances du CPU. Le cadre du CPUFreq est composé de gouverneurs, de membres de base, de chauffeurs, de statistiques. L'architecture du logiciel est la suivante:
 
-![Diagramme d'architecture de l'original anglais, PDF p. 5](/docs/rockchip-cpufreq/assets/en-p5-1.png)
+![Diagramme d'architecture de l'original anglais, PDF p. 5](/docs/rockchip-cpufreq/assets/en-p5-1.webp)
 
 Le gouverneur du CPUFreq :Il sert à déterminer quand changer la fréquence du CPU et à quelle fréquence elle sera modifiée. Le noyau comprend le régulateur suivant:
 

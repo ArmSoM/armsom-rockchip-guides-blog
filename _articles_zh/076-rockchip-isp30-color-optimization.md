@@ -91,7 +91,7 @@ ISP30（RK3588）与 ISP21（RK3566/RK3568）的 CCM 和 3DLUT 模块没有区�
 
 <!-- Source EN PDF p.10, block 15 -->
 
-![英文原稿图, PDF p.10, #15](/docs/rockchip-isp30-color-optimization/assets/en-p10-figure1.png)
+![英文原稿图, PDF p.10, #15](/docs/rockchip-isp30-color-optimization/assets/en-p10-figure1.webp)
 
 *英文原稿图, PDF p.10, #15.*
 
@@ -280,7 +280,7 @@ AWB 主统计窗口对应 JSON 的 autoPara.mainWindow，建议自动配置。�
 
 <!-- Source EN PDF p.15, block 51 -->
 
-![英文原稿图, PDF p.15, #51](/docs/rockchip-isp30-color-optimization/assets/en-p15-figure1.png)
+![英文原稿图, PDF p.15, #51](/docs/rockchip-isp30-color-optimization/assets/en-p15-figure1.webp)
 
 *英文原稿图, PDF p.15, #51.*
 
@@ -325,7 +325,7 @@ RGB 到 XY 的转换参数由校准工具自动生成，对应 JSON 的 autoPara
 
 <!-- Source EN PDF p.16, block 60 -->
 
-![英文原稿图, PDF p.16, #60](/docs/rockchip-isp30-color-optimization/assets/en-p16-figure1.png)
+![英文原稿图, PDF p.16, #60](/docs/rockchip-isp30-color-optimization/assets/en-p16-figure1.webp)
 
 *英文原稿图, PDF p.16, #60.*
 
@@ -350,7 +350,7 @@ XY 白点区间如上图，矩形框内的点为白点。有两种大小的区�
 
 <!-- Source EN PDF p.17, block 66 -->
 
-![英文原稿图, PDF p.17, #66](/docs/rockchip-isp30-color-optimization/assets/en-p17-figure1.png)
+![英文原稿图, PDF p.17, #66](/docs/rockchip-isp30-color-optimization/assets/en-p17-figure1.webp)
 
 *英文原稿图, PDF p.17, #66.*
 
@@ -402,7 +402,7 @@ y0,y1,y2,yoffset]
 
 <!-- Source EN PDF p.18, block 78 -->
 
-![英文原稿图, PDF p.18, #78](/docs/rockchip-isp30-color-optimization/assets/en-p18-figure1.png)
+![英文原稿图, PDF p.18, #78](/docs/rockchip-isp30-color-optimization/assets/en-p18-figure1.webp)
 
 *英文原稿图, PDF p.18, #78.*
 
@@ -441,7 +441,7 @@ y0,y1,y2,yoffset]
 
 <!-- Source EN PDF p.19, block 87 -->
 
-![英文原稿图, PDF p.19, #87](/docs/rockchip-isp30-color-optimization/assets/en-p19-figure1.png)
+![英文原稿图, PDF p.19, #87](/docs/rockchip-isp30-color-optimization/assets/en-p19-figure1.webp)
 
 *英文原稿图, PDF p.19, #87.*
 
@@ -463,7 +463,7 @@ lumalimit 模块提到，提高白点准确性需避免统计过亮/过暗点。
 
 <!-- Source EN PDF p.20, block 91 -->
 
-![英文原稿图, PDF p.20, #91](/docs/rockchip-isp30-color-optimization/assets/en-p20-figure1.png)
+![英文原稿图, PDF p.20, #91](/docs/rockchip-isp30-color-optimization/assets/en-p20-figure1.webp)
 
 *英文原稿图, PDF p.20, #91.*
 
@@ -519,7 +519,7 @@ lumalimit 模块提到，提高白点准确性需避免统计过亮/过暗点。
 
 <!-- Source EN PDF p.22, block 101 -->
 
-![英文原稿图, PDF p.22, #101](/docs/rockchip-isp30-color-optimization/assets/en-p22-figure1.png)
+![英文原稿图, PDF p.22, #101](/docs/rockchip-isp30-color-optimization/assets/en-p22-figure1.webp)
 
 *英文原稿图, PDF p.22, #101.*
 
@@ -654,7 +654,7 @@ WpType3 各光源概率计算参数。
 
 <!-- Source EN PDF p.26, block 126 -->
 
-![英文原稿图, PDF p.26, #126](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure1.png)
+![英文原稿图, PDF p.26, #126](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure1.webp)
 
 *英文原稿图, PDF p.26, #126.*
 
@@ -664,7 +664,7 @@ Prob_i = probLV_i * probDis_i * probWP_i
 
 <!-- Source EN PDF p.26, block 127 -->
 
-![英文原稿图, PDF p.26, #127](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure2.png)
+![英文原稿图, PDF p.26, #127](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure2.webp)
 
 *英文原稿图, PDF p.26, #127.*
 
@@ -682,7 +682,7 @@ probDis_i
 
 <!-- Source EN PDF p.26, block 130 -->
 
-![英文原稿图, PDF p.26, #130](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure3.png)
+![英文原稿图, PDF p.26, #130](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure3.webp)
 
 *英文原稿图, PDF p.26, #130.*
 
@@ -699,7 +699,7 @@ probDis_i
 
 <!-- Source EN PDF p.26, block 133 -->
 
-![英文原稿图, PDF p.26, #133](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure4.png)
+![英文原稿图, PDF p.26, #133](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure4.webp)
 
 *英文原稿图, PDF p.26, #133.*
 
@@ -725,7 +725,7 @@ probLV_i
 
 <!-- Source EN PDF p.27, block 138 -->
 
-![英文原稿图, PDF p.27, #138](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure1.png)
+![英文原稿图, PDF p.27, #138](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure1.webp)
 
 *英文原稿图, PDF p.27, #138.*
 
@@ -743,7 +743,7 @@ probLV_i
 
 <!-- Source EN PDF p.27, block 141 -->
 
-![英文原稿图, PDF p.27, #141](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure2.png)
+![英文原稿图, PDF p.27, #141](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure2.webp)
 
 *英文原稿图, PDF p.27, #141.*
 
@@ -788,7 +788,7 @@ probWP_i
 
 <!-- Source EN PDF p.28, block 149 -->
 
-![英文原稿图, PDF p.28, #149](/docs/rockchip-isp30-color-optimization/assets/en-p28-figure1.png)
+![英文原稿图, PDF p.28, #149](/docs/rockchip-isp30-color-optimization/assets/en-p28-figure1.webp)
 
 *英文原稿图, PDF p.28, #149.*
 
@@ -859,7 +859,7 @@ probWP_i
 
 <!-- Source EN PDF p.31, block 161 -->
 
-![英文原稿图, PDF p.31, #161](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure1.png)
+![英文原稿图, PDF p.31, #161](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure1.webp)
 
 *英文原稿图, PDF p.31, #161.*
 
@@ -873,7 +873,7 @@ probWP_i
 
 <!-- Source EN PDF p.31, block 164 -->
 
-![英文原稿图, PDF p.31, #164](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure2.png)
+![英文原稿图, PDF p.31, #164](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure2.webp)
 
 *英文原稿图, PDF p.31, #164.*
 
@@ -883,7 +883,7 @@ probWP_i
 
 <!-- Source EN PDF p.32, block 166 -->
 
-![英文原稿图, PDF p.32, #166](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure1.png)
+![英文原稿图, PDF p.32, #166](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure1.webp)
 
 *英文原稿图, PDF p.32, #166.*
 
@@ -893,7 +893,7 @@ probWP_i
 
 <!-- Source EN PDF p.32, block 168 -->
 
-![英文原稿图, PDF p.32, #168](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure2.png)
+![英文原稿图, PDF p.32, #168](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure2.webp)
 
 *英文原稿图, PDF p.32, #168.*
 
@@ -903,7 +903,7 @@ probWP_i
 
 <!-- Source EN PDF p.33, block 170 -->
 
-![英文原稿图, PDF p.33, #170](/docs/rockchip-isp30-color-optimization/assets/en-p33-figure1.png)
+![英文原稿图, PDF p.33, #170](/docs/rockchip-isp30-color-optimization/assets/en-p33-figure1.webp)
 
 *英文原稿图, PDF p.33, #170.*
 
@@ -1132,7 +1132,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.38, block 231 -->
 
-![英文原稿图, PDF p.38, #231](/docs/rockchip-isp30-color-optimization/assets/en-p38-figure1.png)
+![英文原稿图, PDF p.38, #231](/docs/rockchip-isp30-color-optimization/assets/en-p38-figure1.webp)
 
 *英文原稿图, PDF p.38, #231.*
 
@@ -1146,7 +1146,7 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.39, block 234 -->
 
-![英文原稿图, PDF p.39, #234](/docs/rockchip-isp30-color-optimization/assets/en-p39-figure1.png)
+![英文原稿图, PDF p.39, #234](/docs/rockchip-isp30-color-optimization/assets/en-p39-figure1.webp)
 
 *英文原稿图, PDF p.39, #234.*
 
@@ -1156,13 +1156,13 @@ The white point for calculating wbgain comes from the additional white point box
 
 <!-- Source EN PDF p.39, block 236 -->
 
-![英文原稿图, PDF p.39, #236](/assets/localized/figures/en/014c46032e77018a6696.png)
+![英文原稿图, PDF p.39, #236](/assets/localized/figures/en/014c46032e77018a6696.webp)
 
 *英文原稿图, PDF p.39, #236.*
 
 <!-- Source EN PDF p.40, block 237 -->
 
-![英文原稿图, PDF p.40, #237](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure1.png)
+![英文原稿图, PDF p.40, #237](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure1.webp)
 
 *英文原稿图, PDF p.40, #237.*
 
@@ -1180,7 +1180,7 @@ UV、XY 域白点区间调整操作：a) 在坐标系中，用鼠标拖动白点
 
 <!-- Source EN PDF p.40, block 241 -->
 
-![英文原稿图, PDF p.40, #241](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure2.png)
+![英文原稿图, PDF p.40, #241](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure2.webp)
 
 *英文原稿图, PDF p.40, #241.*
 
@@ -1190,7 +1190,7 @@ UV、XY 域白点区间调整操作：a) 在坐标系中，用鼠标拖动白点
 
 <!-- Source EN PDF p.41, block 243 -->
 
-![英文原稿图, PDF p.41, #243](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure1.png)
+![英文原稿图, PDF p.41, #243](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure1.webp)
 
 *英文原稿图, PDF p.41, #243.*
 
@@ -1200,13 +1200,13 @@ UV、XY 域白点区间调整操作：a) 在坐标系中，用鼠标拖动白点
 
 <!-- Source EN PDF p.41, block 245 -->
 
-![英文原稿图, PDF p.41, #245](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure2.png)
+![英文原稿图, PDF p.41, #245](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure2.webp)
 
 *英文原稿图, PDF p.41, #245.*
 
 <!-- Source EN PDF p.42, block 246 -->
 
-![英文原稿图, PDF p.42, #246](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure1.png)
+![英文原稿图, PDF p.42, #246](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure1.webp)
 
 *英文原稿图, PDF p.42, #246.*
 
@@ -1228,7 +1228,7 @@ UV、XY 域白点区间调整操作：a) 在坐标系中，用鼠标拖动白点
 
 <!-- Source EN PDF p.42, block 251 -->
 
-![英文原稿图, PDF p.42, #251](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure2.png)
+![英文原稿图, PDF p.42, #251](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure2.webp)
 
 *英文原稿图, PDF p.42, #251.*
 
@@ -1242,7 +1242,7 @@ UV、XY 域白点区间调整操作：a) 在坐标系中，用鼠标拖动白点
 
 <!-- Source EN PDF p.43, block 254 -->
 
-![英文原稿图, PDF p.43, #254](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure1.png)
+![英文原稿图, PDF p.43, #254](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure1.webp)
 
 *英文原稿图, PDF p.43, #254.*
 
@@ -1252,7 +1252,7 @@ UV、XY 域白点区间调整操作：a) 在坐标系中，用鼠标拖动白点
 
 <!-- Source EN PDF p.43, block 256 -->
 
-![英文原稿图, PDF p.43, #256](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure2.png)
+![英文原稿图, PDF p.43, #256](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure2.webp)
 
 *英文原稿图, PDF p.43, #256.*
 
@@ -1266,13 +1266,13 @@ UV、XY 域白点区间调整操作：a) 在坐标系中，用鼠标拖动白点
 
 <!-- Source EN PDF p.44, block 259 -->
 
-![英文原稿图, PDF p.44, #259](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure1.png)
+![英文原稿图, PDF p.44, #259](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure1.webp)
 
 *英文原稿图, PDF p.44, #259.*
 
 <!-- Source EN PDF p.44, block 260 -->
 
-![英文原稿图, PDF p.44, #260](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure2.png)
+![英文原稿图, PDF p.44, #260](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure2.webp)
 
 *英文原稿图, PDF p.44, #260.*
 
@@ -1330,7 +1330,7 @@ UV、XY 域白点区间调整操作：a) 在坐标系中，用鼠标拖动白点
 
 <!-- Source EN PDF p.45, block 269 -->
 
-![英文原稿图, PDF p.45, #269](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure1.png)
+![英文原稿图, PDF p.45, #269](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure1.webp)
 
 *英文原稿图, PDF p.45, #269.*
 
@@ -1340,7 +1340,7 @@ UV、XY 域白点区间调整操作：a) 在坐标系中，用鼠标拖动白点
 
 <!-- Source EN PDF p.45, block 271 -->
 
-![英文原稿图, PDF p.45, #271](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure2.png)
+![英文原稿图, PDF p.45, #271](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure2.webp)
 
 *英文原稿图, PDF p.45, #271.*
 
@@ -1370,7 +1370,7 @@ UV、XY 域白点区间调整操作：a) 在坐标系中，用鼠标拖动白点
 
 <!-- Source EN PDF p.46, block 278 -->
 
-![英文原稿图, PDF p.46, #278](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure1.png)
+![英文原稿图, PDF p.46, #278](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure1.webp)
 
 *英文原稿图, PDF p.46, #278.*
 
@@ -1380,7 +1380,7 @@ UV、XY 域白点区间调整操作：a) 在坐标系中，用鼠标拖动白点
 
 <!-- Source EN PDF p.46, block 280 -->
 
-![英文原稿图, PDF p.46, #280](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure2.png)
+![英文原稿图, PDF p.46, #280](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure2.webp)
 
 *英文原稿图, PDF p.46, #280.*
 
@@ -1406,7 +1406,7 @@ UV、XY 域白点区间调整操作：a) 在坐标系中，用鼠标拖动白点
 
 <!-- Source EN PDF p.47, block 286 -->
 
-![英文原稿图, PDF p.47, #286](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure1.png)
+![英文原稿图, PDF p.47, #286](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure1.webp)
 
 *英文原稿图, PDF p.47, #286.*
 
@@ -1420,7 +1420,7 @@ A 光源
 
 <!-- Source EN PDF p.47, block 289 -->
 
-![英文原稿图, PDF p.47, #289](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure2.png)
+![英文原稿图, PDF p.47, #289](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure2.webp)
 
 *英文原稿图, PDF p.47, #289.*
 
@@ -1430,7 +1430,7 @@ CWF：
 
 <!-- Source EN PDF p.48, block 291 -->
 
-![英文原稿图, PDF p.48, #291](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure1.png)
+![英文原稿图, PDF p.48, #291](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure1.webp)
 
 *英文原稿图, PDF p.48, #291.*
 
@@ -1440,7 +1440,7 @@ D50
 
 <!-- Source EN PDF p.48, block 293 -->
 
-![英文原稿图, PDF p.48, #293](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure2.png)
+![英文原稿图, PDF p.48, #293](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure2.webp)
 
 *英文原稿图, PDF p.48, #293.*
 
@@ -1450,7 +1450,7 @@ D65
 
 <!-- Source EN PDF p.49, block 295 -->
 
-![英文原稿图, PDF p.49, #295](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure1.png)
+![英文原稿图, PDF p.49, #295](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure1.webp)
 
 *英文原稿图, PDF p.49, #295.*
 
@@ -1460,7 +1460,7 @@ D75
 
 <!-- Source EN PDF p.49, block 297 -->
 
-![英文原稿图, PDF p.49, #297](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure2.png)
+![英文原稿图, PDF p.49, #297](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure2.webp)
 
 *英文原稿图, PDF p.49, #297.*
 
@@ -1470,7 +1470,7 @@ HZ
 
 <!-- Source EN PDF p.50, block 299 -->
 
-![英文原稿图, PDF p.50, #299](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure1.png)
+![英文原稿图, PDF p.50, #299](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure1.webp)
 
 *英文原稿图, PDF p.50, #299.*
 
@@ -1480,7 +1480,7 @@ TL84
 
 <!-- Source EN PDF p.50, block 301 -->
 
-![英文原稿图, PDF p.50, #301](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure2.png)
+![英文原稿图, PDF p.50, #301](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure2.webp)
 
 *英文原稿图, PDF p.50, #301.*
 
@@ -1514,7 +1514,7 @@ TL84
 
 <!-- Source EN PDF p.51, block 309 -->
 
-![英文原稿图, PDF p.51, #309](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure1.png)
+![英文原稿图, PDF p.51, #309](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure1.webp)
 
 *英文原稿图, PDF p.51, #309.*
 
@@ -1558,7 +1558,7 @@ processing awb_gain_algo 为本模块最终输出的 wbgain。
 
 <!-- Source EN PDF p.51, block 317 -->
 
-![英文原稿图, PDF p.51, #317](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure2.png)
+![英文原稿图, PDF p.51, #317](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure2.webp)
 
 *英文原稿图, PDF p.51, #317.*
 
@@ -1633,7 +1633,7 @@ wbgain 的变化量小于 tolerance 时，不更新 wbgain。
 
 <!-- Source EN PDF p.52, block 332 -->
 
-![英文原稿图, PDF p.52, #332](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure1.png)
+![英文原稿图, PDF p.52, #332](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure1.webp)
 
 *英文原稿图, PDF p.52, #332.*
 
@@ -1709,7 +1709,7 @@ type0: gain ==> stategy_result.gain ==> wbGainType1+wbGainType3 ==> wbgain_s1 ==
 
 <!-- Source EN PDF p.52, block 336 -->
 
-![英文原稿图, PDF p.52, #336](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure2.png)
+![英文原稿图, PDF p.52, #336](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure2.webp)
 
 *英文原稿图, PDF p.52, #336.*
 
@@ -1814,7 +1814,7 @@ type0: gain ==> stategy_result.gain ==> wbGainType1+wbGainType3 ==> wbgain_s1 ==
 
 <!-- Source EN PDF p.54, block 357 -->
 
-![英文原稿图, PDF p.54, #357](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure1.png)
+![英文原稿图, PDF p.54, #357](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure1.webp)
 
 *英文原稿图, PDF p.54, #357.*
 
@@ -1836,7 +1836,7 @@ type0: gain ==> stategy_result.gain ==> wbGainType1+wbGainType3 ==> wbgain_s1 ==
 
 <!-- Source EN PDF p.54, block 362 -->
 
-![英文原稿图, PDF p.54, #362](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure2.png)
+![英文原稿图, PDF p.54, #362](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure2.webp)
 
 *英文原稿图, PDF p.54, #362.*
 
@@ -1846,7 +1846,7 @@ type0: gain ==> stategy_result.gain ==> wbGainType1+wbGainType3 ==> wbgain_s1 ==
 
 <!-- Source EN PDF p.55, block 364 -->
 
-![英文原稿图, PDF p.55, #364](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure1.png)
+![英文原稿图, PDF p.55, #364](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure1.webp)
 
 *英文原稿图, PDF p.55, #364.*
 
@@ -1856,7 +1856,7 @@ type0: gain ==> stategy_result.gain ==> wbGainType1+wbGainType3 ==> wbgain_s1 ==
 
 <!-- Source EN PDF p.55, block 366 -->
 
-![英文原稿图, PDF p.55, #366](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure2.png)
+![英文原稿图, PDF p.55, #366](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure2.webp)
 
 *英文原稿图, PDF p.55, #366.*
 
@@ -1886,7 +1886,7 @@ AWB Simulaton 还显示该点 R G B 和 Y 值，需与 JSON 的 limitRange 比�
 
 <!-- Source EN PDF p.56, block 373 -->
 
-![英文原稿图, PDF p.56, #373](/docs/rockchip-isp30-color-optimization/assets/en-p56-figure1.png)
+![英文原稿图, PDF p.56, #373](/docs/rockchip-isp30-color-optimization/assets/en-p56-figure1.webp)
 
 *英文原稿图, PDF p.56, #373.*
 
@@ -1904,7 +1904,7 @@ AWB Simulaton 还显示该点 R G B 和 Y 值，需与 JSON 的 limitRange 比�
 
 <!-- Source EN PDF p.57, block 377 -->
 
-![英文原稿图, PDF p.57, #377](/docs/rockchip-isp30-color-optimization/assets/en-p57-figure1.png)
+![英文原稿图, PDF p.57, #377](/docs/rockchip-isp30-color-optimization/assets/en-p57-figure1.webp)
 
 *英文原稿图, PDF p.57, #377.*
 
@@ -1946,7 +1946,7 @@ AWB Simulaton 还显示该点 R G B 和 Y 值，需与 JSON 的 limitRange 比�
 
 <!-- Source EN PDF p.58, block 388 -->
 
-![英文原稿图, PDF p.58, #388](/docs/rockchip-isp30-color-optimization/assets/en-p58-figure1.png)
+![英文原稿图, PDF p.58, #388](/docs/rockchip-isp30-color-optimization/assets/en-p58-figure1.webp)
 
 *英文原稿图, PDF p.58, #388.*
 
@@ -1956,7 +1956,7 @@ AWB Simulaton 还显示该点 R G B 和 Y 值，需与 JSON 的 limitRange 比�
 
 <!-- Source EN PDF p.59, block 390 -->
 
-![英文原稿图, PDF p.59, #390](/docs/rockchip-isp30-color-optimization/assets/en-p59-figure1.png)
+![英文原稿图, PDF p.59, #390](/docs/rockchip-isp30-color-optimization/assets/en-p59-figure1.webp)
 
 *英文原稿图, PDF p.59, #390.*
 
@@ -2038,7 +2038,7 @@ b. 在 AWB Simulator 中检查对应光源行的 distance 是否大于 TH；若�
 
 <!-- Source EN PDF p.60, block 399 -->
 
-![英文原稿图, PDF p.60, #399](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure1.png)
+![英文原稿图, PDF p.60, #399](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure1.webp)
 
 *英文原稿图, PDF p.60, #399.*
 
@@ -2048,7 +2048,7 @@ b. 在 AWB Simulator 中检查对应光源行的 distance 是否大于 TH；若�
 
 <!-- Source EN PDF p.60, block 401 -->
 
-![英文原稿图, PDF p.60, #401](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure2.png)
+![英文原稿图, PDF p.60, #401](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure2.webp)
 
 *英文原稿图, PDF p.60, #401.*
 
@@ -2074,7 +2074,7 @@ b. 在 AWB Simulator 中检查对应光源行的 distance 是否大于 TH；若�
 
 <!-- Source EN PDF p.60, block 407 -->
 
-![英文原稿图, PDF p.60, #407](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure3.png)
+![英文原稿图, PDF p.60, #407](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure3.webp)
 
 *英文原稿图, PDF p.60, #407.*
 
@@ -2094,7 +2094,7 @@ b. 在 AWB Simulator 中检查对应光源行的 distance 是否大于 TH；若�
 
 <!-- Source EN PDF p.61, block 410 -->
 
-![英文原稿图, PDF p.61, #410](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure1.png)
+![英文原稿图, PDF p.61, #410](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure1.webp)
 
 *英文原稿图, PDF p.61, #410.*
 
@@ -2104,7 +2104,7 @@ b. 在 AWB Simulator 中检查对应光源行的 distance 是否大于 TH；若�
 
 <!-- Source EN PDF p.61, block 412 -->
 
-![英文原稿图, PDF p.61, #412](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure2.png)
+![英文原稿图, PDF p.61, #412](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure2.webp)
 
 *英文原稿图, PDF p.61, #412.*
 
@@ -2118,7 +2118,7 @@ b. 在 AWB Simulator 中检查对应光源行的 distance 是否大于 TH；若�
 
 <!-- Source EN PDF p.61, block 415 -->
 
-![英文原稿图, PDF p.61, #415](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure3.png)
+![英文原稿图, PDF p.61, #415](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure3.webp)
 
 *英文原稿图, PDF p.61, #415.*
 
@@ -2193,7 +2193,7 @@ CCM 标定工具支持基于 24 色卡预标定 3×3 CCM (aij)。
 
 <!-- Source EN PDF p.62, block 422 -->
 
-![英文原稿图, PDF p.62, #422](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure1.png)
+![英文原稿图, PDF p.62, #422](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure1.webp)
 
 *英文原稿图, PDF p.62, #422.*
 
@@ -2207,7 +2207,7 @@ CCM 标定工具支持基于 24 色卡预标定 3×3 CCM (aij)。
 
 <!-- Source EN PDF p.62, block 424 -->
 
-![英文原稿图, PDF p.62, #424](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure2.png)
+![英文原稿图, PDF p.62, #424](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure2.webp)
 
 *英文原稿图, PDF p.62, #424.*
 
@@ -2265,7 +2265,7 @@ ISP 参数位于 IQ json 文件的 ccm_calib 节点；json 参数仅在自动模
 
 <!-- Source EN PDF p.63, block 435 -->
 
-![英文原稿图, PDF p.63, #435](/docs/rockchip-isp30-color-optimization/assets/en-p63-figure1.png)
+![英文原稿图, PDF p.63, #435](/docs/rockchip-isp30-color-optimization/assets/en-p63-figure1.webp)
 
 *英文原稿图, PDF p.63, #435.*
 
@@ -2314,7 +2314,7 @@ ISP 参数位于 IQ json 文件的 ccm_calib 节点；json 参数仅在自动模
 
 CCM 模块有两种矩阵计算方法：(1) 选择标准白平衡增益与白平衡增益统计值欧氏距离最小的光源的 CCM 参数；(2) 将各光源标准白平衡增益与统计值之间的距离概率作为权重，加权计算 CCM 矩阵。各光源距离概率 prob 计算如下：
 
-![原稿距离概率矢量公式](/docs/rockchip-isp30-color-optimization/assets/en-p64-vector-formulas.png)
+![原稿距离概率矢量公式](/docs/rockchip-isp30-color-optimization/assets/en-p64-vector-formulas.webp)
 
 ```text
 dist = sqrt((Rgain-awbGain[0])^2 * wr + (Bgain-awbGain[1])^2 * wb)
@@ -2475,7 +2475,7 @@ prob = exp(-dist^2 / sigma^2)
 
 <!-- Source EN PDF p.67, block 479 -->
 
-![英文原稿图, PDF p.67, #479](/docs/rockchip-isp30-color-optimization/assets/en-p67-figure1.png)
+![英文原稿图, PDF p.67, #479](/docs/rockchip-isp30-color-optimization/assets/en-p67-figure1.webp)
 
 *英文原稿图, PDF p.67, #479.*
 
@@ -2517,7 +2517,7 @@ prob = exp(-dist^2 / sigma^2)
 
 <!-- Source EN PDF p.68, block 489 -->
 
-![英文原稿图, PDF p.68, #489](/docs/rockchip-isp30-color-optimization/assets/en-p68-figure1.png)
+![英文原稿图, PDF p.68, #489](/docs/rockchip-isp30-color-optimization/assets/en-p68-figure1.webp)
 
 *英文原稿图, PDF p.68, #489.*
 
@@ -2682,13 +2682,13 @@ b. 否则属于对比机算法缺陷。
 
 <!-- Source EN PDF p.70, block 526 -->
 
-![英文原稿图, PDF p.70, #526](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure1.png)
+![英文原稿图, PDF p.70, #526](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure1.webp)
 
 *英文原稿图, PDF p.70, #526.*
 
 <!-- Source EN PDF p.70, block 527 -->
 
-![英文原稿图, PDF p.70, #527](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure2.png)
+![英文原稿图, PDF p.70, #527](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure2.webp)
 
 *英文原稿图, PDF p.70, #527.*
 
@@ -2726,13 +2726,13 @@ b. 否则属于对比机算法缺陷。
 
 <!-- Source EN PDF p.71, block 536 -->
 
-![英文原稿图, PDF p.71, #536](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure1.png)
+![英文原稿图, PDF p.71, #536](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure1.webp)
 
 *英文原稿图, PDF p.71, #536.*
 
 <!-- Source EN PDF p.71, block 537 -->
 
-![英文原稿图, PDF p.71, #537](/assets/localized/figures/en/74d049e6f97d86f85725.png)
+![英文原稿图, PDF p.71, #537](/assets/localized/figures/en/74d049e6f97d86f85725.webp)
 
 *英文原稿图, PDF p.71, #537.*
 
@@ -2742,7 +2742,7 @@ b. 否则属于对比机算法缺陷。
 
 <!-- Source EN PDF p.71, block 539 -->
 
-![英文原稿图, PDF p.71, #539](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure3.png)
+![英文原稿图, PDF p.71, #539](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure3.webp)
 
 *英文原稿图, PDF p.71, #539.*
 
@@ -2756,7 +2756,7 @@ b. 否则属于对比机算法缺陷。
 
 <!-- Source EN PDF p.72, block 542 -->
 
-![英文原稿图, PDF p.72, #542](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure1.png)
+![英文原稿图, PDF p.72, #542](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure1.webp)
 
 *英文原稿图, PDF p.72, #542.*
 
@@ -2805,7 +2805,7 @@ b. 否则属于对比机算法缺陷。
 
 <!-- Source EN PDF p.72, block 547 -->
 
-![英文原稿图, PDF p.72, #547](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure2.png)
+![英文原稿图, PDF p.72, #547](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure2.webp)
 
 *英文原稿图, PDF p.72, #547.*
 
@@ -2819,7 +2819,7 @@ b. 否则属于对比机算法缺陷。
 
 <!-- Source EN PDF p.72, block 549 -->
 
-![英文原稿图, PDF p.72, #549](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure3.png)
+![英文原稿图, PDF p.72, #549](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure3.webp)
 
 *英文原稿图, PDF p.72, #549.*
 
@@ -2833,7 +2833,7 @@ a_i1 + a_i2 + a_i3 = 1
 
 <!-- Source EN PDF p.72, block 551 -->
 
-![英文原稿图, PDF p.72, #551](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure4.png)
+![英文原稿图, PDF p.72, #551](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure4.webp)
 
 *英文原稿图, PDF p.72, #551.*
 
@@ -2847,7 +2847,7 @@ a_ii >= 1
 
 <!-- Source EN PDF p.72, block 553 -->
 
-![英文原稿图, PDF p.72, #553](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure5.png)
+![英文原稿图, PDF p.72, #553](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure5.webp)
 
 *英文原稿图, PDF p.72, #553.*
 
@@ -2857,7 +2857,7 @@ a13
 
 <!-- Source EN PDF p.72, block 554 -->
 
-![英文原稿图, PDF p.72, #554](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure6.png)
+![英文原稿图, PDF p.72, #554](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure6.webp)
 
 *英文原稿图, PDF p.72, #554.*
 
@@ -2871,7 +2871,7 @@ a31
 
 <!-- Source EN PDF p.73, block 556 -->
 
-![英文原稿图, PDF p.73, #556](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure1.png)
+![英文原稿图, PDF p.73, #556](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure1.webp)
 
 *英文原稿图, PDF p.73, #556.*
 
@@ -2885,7 +2885,7 @@ a21 为负时，绝对值越大，校正后红色的 G 分量越小， 红色饱
 
 <!-- Source EN PDF p.73, block 558 -->
 
-![英文原稿图, PDF p.73, #558](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure2.png)
+![英文原稿图, PDF p.73, #558](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure2.webp)
 
 *英文原稿图, PDF p.73, #558.*
 
@@ -2899,7 +2899,7 @@ a23
 
 <!-- Source EN PDF p.73, block 561 -->
 
-![英文原稿图, PDF p.73, #561](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure3.png)
+![英文原稿图, PDF p.73, #561](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure3.webp)
 
 *英文原稿图, PDF p.73, #561.*
 
@@ -2909,7 +2909,7 @@ a13
 
 <!-- Source EN PDF p.73, block 562 -->
 
-![英文原稿图, PDF p.73, #562](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure4.png)
+![英文原稿图, PDF p.73, #562](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure4.webp)
 
 *英文原稿图, PDF p.73, #562.*
 
@@ -2919,7 +2919,7 @@ a31
 
 <!-- Source EN PDF p.73, block 563 -->
 
-![英文原稿图, PDF p.73, #563](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure5.png)
+![英文原稿图, PDF p.73, #563](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure5.webp)
 
 *英文原稿图, PDF p.73, #563.*
 
@@ -2929,7 +2929,7 @@ a13
 
 <!-- Source EN PDF p.73, block 564 -->
 
-![英文原稿图, PDF p.73, #564](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure6.png)
+![英文原稿图, PDF p.73, #564](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure6.webp)
 
 *英文原稿图, PDF p.73, #564.*
 
@@ -2943,7 +2943,7 @@ a31
 
 <!-- Source EN PDF p.73, block 566 -->
 
-![英文原稿图, PDF p.73, #566](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure7.png)
+![英文原稿图, PDF p.73, #566](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure7.webp)
 
 *英文原稿图, PDF p.73, #566.*
 
@@ -2953,7 +2953,7 @@ a23
 
 <!-- Source EN PDF p.73, block 567 -->
 
-![英文原稿图, PDF p.73, #567](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure8.png)
+![英文原稿图, PDF p.73, #567](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure8.webp)
 
 *英文原稿图, PDF p.73, #567.*
 
@@ -2967,7 +2967,7 @@ a21
 
 <!-- Source EN PDF p.73, block 569 -->
 
-![英文原稿图, PDF p.73, #569](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure9.png)
+![英文原稿图, PDF p.73, #569](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure9.webp)
 
 *英文原稿图, PDF p.73, #569.*
 
@@ -2977,7 +2977,7 @@ a23
 
 <!-- Source EN PDF p.73, block 570 -->
 
-![英文原稿图, PDF p.73, #570](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure10.png)
+![英文原稿图, PDF p.73, #570](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure10.webp)
 
 *英文原稿图, PDF p.73, #570.*
 
@@ -2987,7 +2987,7 @@ a21
 
 <!-- Source EN PDF p.73, block 572 -->
 
-![英文原稿图, PDF p.73, #572](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure11.png)
+![英文原稿图, PDF p.73, #572](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure11.webp)
 
 *英文原稿图, PDF p.73, #572.*
 
@@ -2997,7 +2997,7 @@ a13
 
 <!-- Source EN PDF p.73, block 573 -->
 
-![英文原稿图, PDF p.73, #573](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure12.png)
+![英文原稿图, PDF p.73, #573](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure12.webp)
 
 *英文原稿图, PDF p.73, #573.*
 
@@ -3007,7 +3007,7 @@ a11
 
 <!-- Source EN PDF p.73, block 574 -->
 
-![英文原稿图, PDF p.73, #574](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure13.png)
+![英文原稿图, PDF p.73, #574](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure13.webp)
 
 *英文原稿图, PDF p.73, #574.*
 
@@ -3021,7 +3021,7 @@ a12
 
 <!-- Source EN PDF p.73, block 576 -->
 
-![英文原稿图, PDF p.73, #576](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure14.png)
+![英文原稿图, PDF p.73, #576](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure14.webp)
 
 *英文原稿图, PDF p.73, #576.*
 
@@ -3031,7 +3031,7 @@ a33
 
 <!-- Source EN PDF p.73, block 577 -->
 
-![英文原稿图, PDF p.73, #577](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure15.png)
+![英文原稿图, PDF p.73, #577](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure15.webp)
 
 *英文原稿图, PDF p.73, #577.*
 
@@ -3041,7 +3041,7 @@ a31
 
 <!-- Source EN PDF p.73, block 578 -->
 
-![英文原稿图, PDF p.73, #578](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure16.png)
+![英文原稿图, PDF p.73, #578](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure16.webp)
 
 *英文原稿图, PDF p.73, #578.*
 
@@ -3051,7 +3051,7 @@ a32
 
 <!-- Source EN PDF p.73, block 580 -->
 
-![英文原稿图, PDF p.73, #580](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure17.png)
+![英文原稿图, PDF p.73, #580](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure17.webp)
 
 *英文原稿图, PDF p.73, #580.*
 
@@ -3061,7 +3061,7 @@ a21
 
 <!-- Source EN PDF p.73, block 581 -->
 
-![英文原稿图, PDF p.73, #581](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure18.png)
+![英文原稿图, PDF p.73, #581](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure18.webp)
 
 *英文原稿图, PDF p.73, #581.*
 
@@ -3079,7 +3079,7 @@ a22
 
 <!-- Source EN PDF p.73, block 584 -->
 
-![英文原稿图, PDF p.73, #584](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure19.png)
+![英文原稿图, PDF p.73, #584](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure19.webp)
 
 *英文原稿图, PDF p.73, #584.*
 
@@ -3089,7 +3089,7 @@ a22
 
 <!-- Source EN PDF p.73, block 585 -->
 
-![英文原稿图, PDF p.73, #585](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure20.png)
+![英文原稿图, PDF p.73, #585](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure20.webp)
 
 *英文原稿图, PDF p.73, #585.*
 
@@ -3099,7 +3099,7 @@ a23
 
 <!-- Source EN PDF p.73, block 586 -->
 
-![英文原稿图, PDF p.73, #586](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure21.png)
+![英文原稿图, PDF p.73, #586](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure21.webp)
 
 *英文原稿图, PDF p.73, #586.*
 
@@ -3109,7 +3109,7 @@ a21
 
 <!-- Source EN PDF p.73, block 587 -->
 
-![英文原稿图, PDF p.73, #587](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure22.png)
+![英文原稿图, PDF p.73, #587](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure22.webp)
 
 *英文原稿图, PDF p.73, #587.*
 
@@ -3119,7 +3119,7 @@ a31
 
 <!-- Source EN PDF p.73, block 588 -->
 
-![英文原稿图, PDF p.73, #588](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure23.png)
+![英文原稿图, PDF p.73, #588](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure23.webp)
 
 *英文原稿图, PDF p.73, #588.*
 
@@ -3129,7 +3129,7 @@ a32
 
 <!-- Source EN PDF p.73, block 589 -->
 
-![英文原稿图, PDF p.73, #589](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure24.png)
+![英文原稿图, PDF p.73, #589](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure24.webp)
 
 *英文原稿图, PDF p.73, #589.*
 
@@ -3147,7 +3147,7 @@ a33
 
 <!-- Source EN PDF p.73, block 593 -->
 
-![英文原稿图, PDF p.73, #593](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure25.png)
+![英文原稿图, PDF p.73, #593](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure25.webp)
 
 *英文原稿图, PDF p.73, #593.*
 
@@ -3157,7 +3157,7 @@ a33
 
 <!-- Source EN PDF p.74, block 595 -->
 
-![英文原稿图, PDF p.74, #595](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure1.png)
+![英文原稿图, PDF p.74, #595](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure1.webp)
 
 *英文原稿图, PDF p.74, #595.*
 
@@ -3167,7 +3167,7 @@ a33
 
 <!-- Source EN PDF p.74, block 597 -->
 
-![英文原稿图, PDF p.74, #597](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure2.png)
+![英文原稿图, PDF p.74, #597](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure2.webp)
 
 *英文原稿图, PDF p.74, #597.*
 
@@ -3181,7 +3181,7 @@ G' = a21*R + a22*G + a23*B
 
 <!-- Source EN PDF p.74, block 599 -->
 
-![英文原稿图, PDF p.74, #599](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure3.png)
+![英文原稿图, PDF p.74, #599](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure3.webp)
 
 *英文原稿图, PDF p.74, #599.*
 
@@ -3195,7 +3195,7 @@ G' = a21*R + a22*G + a23*B
 
 <!-- Source EN PDF p.74, block 601 -->
 
-![英文原稿图, PDF p.74, #601](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure4.png)
+![英文原稿图, PDF p.74, #601](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure4.webp)
 
 *英文原稿图, PDF p.74, #601.*
 
@@ -3209,7 +3209,7 @@ a21
 
 <!-- Source EN PDF p.74, block 603 -->
 
-![英文原稿图, PDF p.74, #603](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure5.png)
+![英文原稿图, PDF p.74, #603](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure5.webp)
 
 *英文原稿图, PDF p.74, #603.*
 
@@ -3219,7 +3219,7 @@ a22
 
 <!-- Source EN PDF p.74, block 605 -->
 
-![英文原稿图, PDF p.74, #605](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure6.png)
+![英文原稿图, PDF p.74, #605](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure6.webp)
 
 *英文原稿图, PDF p.74, #605.*
 
@@ -3233,7 +3233,7 @@ a22
 
 <!-- Source EN PDF p.74, block 607 -->
 
-![英文原稿图, PDF p.74, #607](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure7.png)
+![英文原稿图, PDF p.74, #607](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure7.webp)
 
 *英文原稿图, PDF p.74, #607.*
 
@@ -3247,7 +3247,7 @@ a22
 
 <!-- Source EN PDF p.75, block 610 -->
 
-![英文原稿图, PDF p.75, #610](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure1.png)
+![英文原稿图, PDF p.75, #610](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure1.webp)
 
 *英文原稿图, PDF p.75, #610.*
 
@@ -3257,7 +3257,7 @@ a22
 
 <!-- Source EN PDF p.75, block 612 -->
 
-![英文原稿图, PDF p.75, #612](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure2.png)
+![英文原稿图, PDF p.75, #612](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure2.webp)
 
 *英文原稿图, PDF p.75, #612.*
 
@@ -3271,7 +3271,7 @@ a22
 
 <!-- Source EN PDF p.75, block 614 -->
 
-![英文原稿图, PDF p.75, #614](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure4.png)
+![英文原稿图, PDF p.75, #614](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure4.webp)
 
 *英文原稿图, PDF p.75, #614.*
 
@@ -3281,7 +3281,7 @@ a23
 
 <!-- Source EN PDF p.75, block 615 -->
 
-![英文原稿图, PDF p.75, #615](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure3.png)
+![英文原稿图, PDF p.75, #615](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure3.webp)
 
 *英文原稿图, PDF p.75, #615.*
 
@@ -3291,7 +3291,7 @@ a22
 
 <!-- Source EN PDF p.75, block 616 -->
 
-![英文原稿图, PDF p.75, #616](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure5.png)
+![英文原稿图, PDF p.75, #616](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure5.webp)
 
 *英文原稿图, PDF p.75, #616.*
 
@@ -3305,7 +3305,7 @@ a21
 
 <!-- Source EN PDF p.75, block 618 -->
 
-![英文原稿图, PDF p.75, #618](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure6.png)
+![英文原稿图, PDF p.75, #618](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure6.webp)
 
 *英文原稿图, PDF p.75, #618.*
 
@@ -3315,7 +3315,7 @@ a21
 
 <!-- Source EN PDF p.75, block 620 -->
 
-![英文原稿图, PDF p.75, #620](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure7.png)
+![英文原稿图, PDF p.75, #620](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure7.webp)
 
 *英文原稿图, PDF p.75, #620.*
 
@@ -3329,7 +3329,7 @@ a31
 
 <!-- Source EN PDF p.75, block 622 -->
 
-![英文原稿图, PDF p.75, #622](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure8.png)
+![英文原稿图, PDF p.75, #622](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure8.webp)
 
 *英文原稿图, PDF p.75, #622.*
 
@@ -3339,7 +3339,7 @@ a32
 
 <!-- Source EN PDF p.75, block 623 -->
 
-![英文原稿图, PDF p.75, #623](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure9.png)
+![英文原稿图, PDF p.75, #623](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure9.webp)
 
 *英文原稿图, PDF p.75, #623.*
 
@@ -3349,13 +3349,13 @@ a33
 
 <!-- Source EN PDF p.75, block 625 -->
 
-![英文原稿图, PDF p.75, #625](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure10.png)
+![英文原稿图, PDF p.75, #625](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure10.webp)
 
 *英文原稿图, PDF p.75, #625.*
 
 <!-- Source EN PDF p.76, block 626 -->
 
-![英文原稿图, PDF p.76, #626](/docs/rockchip-isp30-color-optimization/assets/en-p76-figure1.png)
+![英文原稿图, PDF p.76, #626](/docs/rockchip-isp30-color-optimization/assets/en-p76-figure1.webp)
 
 *英文原稿图, PDF p.76, #626.*
 
@@ -3404,7 +3404,7 @@ CCM 使不同光源下色彩接近人眼视觉；3DLut 按偏好调整个别颜�
 
 <!-- Source EN PDF p.77, block 636 -->
 
-![英文原稿图, PDF p.77, #636](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure1.png)
+![英文原稿图, PDF p.77, #636](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure1.webp)
 
 *英文原稿图, PDF p.77, #636.*
 
@@ -3418,7 +3418,7 @@ CCM 使不同光源下色彩接近人眼视觉；3DLut 按偏好调整个别颜�
 
 <!-- Source EN PDF p.77, block 639 -->
 
-![英文原稿图, PDF p.77, #639](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure2.png)
+![英文原稿图, PDF p.77, #639](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure2.webp)
 
 *英文原稿图, PDF p.77, #639.*
 
@@ -3494,13 +3494,13 @@ RKISP 3D-LutTool 基于 LAB 模型，将 A-B（颜色通道）直角坐标转换
 
 <!-- Source EN PDF p.79, block 654 -->
 
-![英文原稿图, PDF p.79, #654](/docs/rockchip-isp30-color-optimization/assets/en-p79-figure1.png)
+![英文原稿图, PDF p.79, #654](/docs/rockchip-isp30-color-optimization/assets/en-p79-figure1.webp)
 
 *英文原稿图, PDF p.79, #654.*
 
 <!-- Source EN PDF p.80, block 655 -->
 
-![英文原稿图, PDF p.80, #655](/docs/rockchip-isp30-color-optimization/assets/en-p80-figure1.png)
+![英文原稿图, PDF p.80, #655](/docs/rockchip-isp30-color-optimization/assets/en-p80-figure1.webp)
 
 *英文原稿图, PDF p.80, #655.*
 
@@ -3510,13 +3510,13 @@ RKISP 3D-LutTool 基于 LAB 模型，将 A-B（颜色通道）直角坐标转换
 
 <!-- Source EN PDF p.81, block 657 -->
 
-![英文原稿图, PDF p.81, #657](/docs/rockchip-isp30-color-optimization/assets/en-p81-figure1.png)
+![英文原稿图, PDF p.81, #657](/docs/rockchip-isp30-color-optimization/assets/en-p81-figure1.webp)
 
 *英文原稿图, PDF p.81, #657.*
 
 <!-- Source EN PDF p.82, block 658 -->
 
-![英文原稿图, PDF p.82, #658](/docs/rockchip-isp30-color-optimization/assets/en-p82-figure1.png)
+![英文原稿图, PDF p.82, #658](/docs/rockchip-isp30-color-optimization/assets/en-p82-figure1.webp)
 
 *英文原稿图, PDF p.82, #658.*
 
@@ -3574,7 +3574,7 @@ RKISP 3D-LutTool 基于 LAB 模型，将 A-B（颜色通道）直角坐标转换
 
 <!-- Source EN PDF p.83, block 672 -->
 
-![英文原稿图, PDF p.83, #672](/docs/rockchip-isp30-color-optimization/assets/en-p83-figure1.png)
+![英文原稿图, PDF p.83, #672](/docs/rockchip-isp30-color-optimization/assets/en-p83-figure1.webp)
 
 *英文原稿图, PDF p.83, #672.*
 
@@ -3584,7 +3584,7 @@ RKISP 3D-LutTool 基于 LAB 模型，将 A-B（颜色通道）直角坐标转换
 
 <!-- Source EN PDF p.84, block 674 -->
 
-![英文原稿图, PDF p.84, #674](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure1.png)
+![英文原稿图, PDF p.84, #674](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure1.webp)
 
 *英文原稿图, PDF p.84, #674.*
 
@@ -3594,7 +3594,7 @@ RKISP 3D-LutTool 基于 LAB 模型，将 A-B（颜色通道）直角坐标转换
 
 <!-- Source EN PDF p.84, block 676 -->
 
-![英文原稿图, PDF p.84, #676](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure2.png)
+![英文原稿图, PDF p.84, #676](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure2.webp)
 
 *英文原稿图, PDF p.84, #676.*
 

@@ -13,8 +13,8 @@ tags:
 - Android
 - VINTF
 - HAL
-image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png
-social_image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png
+image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp
+social_image: /assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp
 social_image_alt: framework 側が要求するインスタンスと端末 manifest が宣言するインスタンスの対応
 ---
 
@@ -35,7 +35,7 @@ adb shell ls /odm/etc/vintf
 adb shell ls /system/etc/vintf
 ```
 
-![framework 側が要求するインスタンスと端末 manifest が宣言するインスタンスの対応](/assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.png)
+![framework 側が要求するインスタンスと端末 manifest が宣言するインスタンスの対応](/assets/engineering-notes-c-20261208/android-vintf-hal-instance-diagnosis-en.webp)
 
 ## 宣言の次に起動を調べる
 

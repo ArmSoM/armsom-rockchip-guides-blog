@@ -38,7 +38,7 @@ La source introduit Widevine comme fonctionnalité de DRM Google introduite apr�
 | L2 | Oui | Usine | Oui | Les clés ne sont jamais exposées dans clair pour accueillir CPU | Effacer les flux vidéo livrés au renduur |
 | L3 | Oui | Champ | Non | Effacer les clés exposées au processeur hôte | Effacer les flux vidéo livrés au décodeur |
 
-![Comparaison initiale du niveau de sécurité](/docs/rockchip-widevine-project-preparation/images/p004-01.png)
+![Comparaison initiale du niveau de sécurité](/docs/rockchip-widevine-project-preparation/images/p004-01.webp)
 
 * Comparaison originale du niveau de sécurité — source chinoise PDF; chiffre original, p. 4.*
 
@@ -46,7 +46,7 @@ Comme la demande de L2 était limitée, le guide offre principalement des L1 et 
 
 ### 1.2 Déroulement de la chaîne de production {#12-widevine-workflow}
 
-![Provisionnement, contenu et flux de travail de licence](/docs/rockchip-widevine-project-preparation/images/p005-01.png)
+![Provisionnement, contenu et flux de travail de licence](/docs/rockchip-widevine-project-preparation/images/p005-01.webp)
 
 *Provisionnement, contenu et flux de travail de licence — PDF source chinois; chiffre original, p. 5.*
 
@@ -58,7 +58,7 @@ Comme la demande de L2 était limitée, le guide offre principalement des L1 et 
 
 ### 2.1 Relations avec les projets {#21-project-relationships}
 
-![Google, Rockchip et les relations des fabricants d'appareils](/docs/rockchip-widevine-project-preparation/images/p006-01.png)
+![Google, Rockchip et les relations des fabricants d'appareils](/docs/rockchip-widevine-project-preparation/images/p006-01.webp)
 
 *Les relations entre les fabricants de Google, Rockchip et de dispositifs — Chinese source PDF; figure originale, p. 6.*
 
@@ -66,7 +66,7 @@ Le diagramme attribue la livraison de la boîte à clés à Google et les correc
 
 ### 2.2 Séquence de développement du projet {#22-project-development-sequence}
 
-![Flux de développement de projets L1](/assets/localized/figures/en/ddb8177d7bc2e40bc234.png)
+![Flux de développement de projets L1](/assets/localized/figures/en/ddb8177d7bc2e40bc234.webp)
 
 * Flux de développement de projet L1 — source chinoise PDF; chiffre original, p. 7.*
 
@@ -81,7 +81,7 @@ Le diagramme attribue la livraison de la boîte à clés à Google et les correc
 
 ### 2.3 Étapes de l'application de la boîte à clés {#23-keybox-application-steps}
 
-![Application de la boîte à clés et flux de production](/docs/rockchip-widevine-project-preparation/images/p008-01.png)
+![Application de la boîte à clés et flux de production](/docs/rockchip-widevine-project-preparation/images/p008-01.webp)
 
 *Clavier application et flux de production — PDF source chinois; chiffre original, p. 8.*
 
@@ -120,7 +120,7 @@ Cette partie cible principalement le PAO. Les projets de certification de VTT do
 3. Connectez-vous à [Plateforme d'intégration](https://integration.widevine.com/).
 4. Sous Gestion des périphériques →, utilisez les trois actions suivantes : ajouter un périphérique, modifier un enregistrement existant de périphérique ou générer des boîtes à clés pour un périphérique existant. La source épele le bouton correspondant `GENERATEKEYBOXS`.
 
-![Interface de gestion des périphériques](/docs/rockchip-widevine-project-preparation/images/p011-01.png)
+![Interface de gestion des périphériques](/docs/rockchip-widevine-project-preparation/images/p011-01.webp)
 
 * Interface de gestion des appareils — source chinoise PDF; figure originale, p. 11.*
 

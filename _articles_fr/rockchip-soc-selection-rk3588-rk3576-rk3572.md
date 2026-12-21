@@ -25,8 +25,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Référence de la plateforme
-image: /assets/engineering-guides-20261117/soc-selection-en.png
-social_image: /assets/engineering-guides-20261117/soc-selection-en.png
+image: /assets/engineering-guides-20261117/soc-selection-en.webp
+social_image: /assets/engineering-guides-20261117/soc-selection-en.webp
 social_image_alt: De la spécification SoC à un produit
 last_modified_at: '2026-12-01'
 translation_status: draft

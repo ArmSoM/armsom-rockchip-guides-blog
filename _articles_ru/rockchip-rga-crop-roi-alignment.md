@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Если кадр модели передается непосредственно в RGA, может быть сообщено об ошибке, когда цель находится близко к краю. Бизнес-основу и фактическую основу выборки следует хранить отдельно, чтобы облегчить объяснение различий в позициях после обрезки.
@@ -33,7 +33,7 @@ image: /assets/rk3576/sige5.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige5) · [Sige5 · Страница продукта](https://www.armsom.org/sige5)
 - [Интерфейс и ограничения Rockchip librga](https://github.com/airockchip/librga)

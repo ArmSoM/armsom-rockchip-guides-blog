@@ -63,15 +63,15 @@ Heterogeneous multi-core systems are computing systems that independently operat
 
 In heterogeneous multi-core systems, the two systems of traditional platforms are merged into one. In traditional platforms, Linux systems and real-time systems are typically two completely separate systems, requiring two complete processors and two sets of peripheral circuits. However, in heterogeneous multi-core systems, by properly allocating processor cores, peripherals, and other resources, the same SoC chip can independently run both Linux and real-time systems. This satisfies the requirements for rich system software functionality and hardware peripherals while meeting the system's real-time requirements.
 
-![Original Rockchip AMP illustration: 1.1.1 Introduction to Heterogeneous Multi-core Systems — 9](/docs/rockchip-amp/assets/en-p009-fig01.png)
+![Original Rockchip AMP illustration: 1.1.1 Introduction to Heterogeneous Multi-core Systems — 9](/docs/rockchip-amp/assets/en-p009-fig01.webp)
 
 Heterogeneous multi-core systems also support the simultaneous independent operation of multiple real- time systems on the same SoC chip.
 
-![Original Rockchip AMP illustration: 1.1.1 Introduction to Heterogeneous Multi-core Systems — 10](/docs/rockchip-amp/assets/en-p010-fig01.png)
+![Original Rockchip AMP illustration: 1.1.1 Introduction to Heterogeneous Multi-core Systems — 10](/docs/rockchip-amp/assets/en-p010-fig01.webp)
 
 Furthermore, heterogeneous multi-core systems support the operation of the same SoC chip in both SMP + AMP modes.
 
-![Original Rockchip AMP illustration: 1.1.1 Introduction to Heterogeneous Multi-core Systems — 10](/docs/rockchip-amp/assets/en-p010-fig02.png)
+![Original Rockchip AMP illustration: 1.1.1 Introduction to Heterogeneous Multi-core Systems — 10](/docs/rockchip-amp/assets/en-p010-fig02.webp)
 
 When applied to product design, heterogeneous multi-core systems offer significant advantages in cost- effectiveness and product size. They are now widely used in products across various industries such as power, industrial control, consumer electronics, and automotive electronics.
 
@@ -81,11 +81,11 @@ The Rockchip Heterogeneous Multi-core System is a general-purpose multi-core het
 
 In terms of the operating platform, Linux offers a standard Linux Kernel, RTOS provides the open-source RT-Thread, and Bare-metal offers a bare-metal development library based on the RK HAL hardware abstraction layer. At the same time, the Rockchip Heterogeneous Multi-core System supports customers in adapting to more operating platforms on their own, such as adapting a specified RTOS based on the RK HAL hardware abstraction layer.
 
-![Original Rockchip AMP illustration: 1.1.2 Rockchip Heterogeneous Multi-core System — 11](/docs/rockchip-amp/assets/en-p011-fig01.png)
+![Original Rockchip AMP illustration: 1.1.2 Rockchip Heterogeneous Multi-core System — 11](/docs/rockchip-amp/assets/en-p011-fig01.webp)
 
 In terms of the processor core, Rockchip Heterogeneous Multi-core System supports each homogenous ARM Cortex-A processor core in the SoC to run independently. It also supports heterogeneous ARM Cortex-M or RISC-V processor cores in the SoC to run independently. By reasonable allocation of processor core resources, Rockchip Multi-core Heterogeneous System assigns specific tasks to the most suitable processor core for processing, thereby enabling the SoC to exhibit superior performance and energy efficiency.
 
-![Original Rockchip AMP illustration: 1.1.2 Rockchip Heterogeneous Multi-core System — 11](/docs/rockchip-amp/assets/en-p011-fig02.png)
+![Original Rockchip AMP illustration: 1.1.2 Rockchip Heterogeneous Multi-core System — 11](/docs/rockchip-amp/assets/en-p011-fig02.webp)
 
 Currently, the Rockchip Multi-core Heterogeneous System mainly adopts an unsupervised AMP scheme. It does not use virtualization management, thereby achieving faster interrupt response when running real-time systems to meet the stringent hard real-time requirements in industry applications such as power and industrial control.
 
@@ -219,7 +219,7 @@ MCU
 
 In power relay protection devices, there are requirements for both the system's real-time capabilities, such as real-time collection and data analysis of various electrical quantities, and real-time response to protection control signals. There is also a demand for the system's richness, necessitating the use of complex software functions and hardware peripherals, such as display devices, USB devices, Ethernet devices, etc. By using Rockchip's multi-core heterogeneous system, the traditional platform's two systems are merged into one, and a single board can independently run the Linux system and real-time system simultaneously, achieving all the aforementioned functions.
 
-![Original Rockchip AMP illustration: 1.3.1 AP + AP Case: Power Relay Protection Device — 15](/docs/rockchip-amp/assets/en-p015-fig01.png)
+![Original Rockchip AMP illustration: 1.3.1 AP + AP Case: Power Relay Protection Device — 15](/docs/rockchip-amp/assets/en-p015-fig01.webp)
 
 Furthermore, thanks to the high-performance characteristics of the AP, when used for real-time system processing tasks, a more efficient operation and stronger computational power experience can also be obtained.
 
@@ -227,7 +227,7 @@ Furthermore, thanks to the high-performance characteristics of the AP, when used
 
 For robot vacuum cleaners, it is necessary to operate a Linux system and utilize complex peripherals such as WiFi, Camera, and Audio to achieve functionalities like network connectivity, map storage, and algorithm processing. Additionally, a real-time system is required to operate with simple peripherals such as PWM, SPI, UART, ADC, and GPIO to implement environmental perception, motion control, and condition monitoring. By employing Rockchip multi-core heterogeneous system, the traditional platform's two systems are merged into one, eliminating the need for an external MCU and achieving all the aforementioned functions.
 
-![Original Rockchip AMP illustration: 1.3.2 AP + MCU Case: Robot Vacuum Cleaner — 16](/docs/rockchip-amp/assets/en-p016-fig01.png)
+![Original Rockchip AMP illustration: 1.3.2 AP + MCU Case: Robot Vacuum Cleaner — 16](/docs/rockchip-amp/assets/en-p016-fig01.webp)
 
 Furthermore, using the internal MCU of the SoC as a real-time processor or co-processor also allows the Linux system to achieve a more complete performance release.
 
@@ -580,7 +580,7 @@ RK_PARAMETER="parameter.txt"                      # Partition table configuratio
 
 It is recommended to use the make menuconfig method for configuring the AMP SDK, as this method can automatically organize the dependency relationships between compilation macros, preventing the generation of invalid compilation configurations.
 
-![Original Rockchip AMP illustration: 3.1.1 Common Compilation Configuration File — 25](/docs/rockchip-amp/assets/en-p025-fig01.png)
+![Original Rockchip AMP illustration: 3.1.1 Common Compilation Configuration File — 25](/docs/rockchip-amp/assets/en-p025-fig01.webp)
 
 #### 3.1.2 AMP Firmware Packaging Configuration File
 
@@ -982,15 +982,15 @@ Chapter 5 Boot Solutions
 
 In Rockchip multi-core heterogeneous system, the AP + AP system architecture is divided into two types: Linux + RTOS / Bare-metal and RTOS + Bare-metal. In the Linux + RTOS / Bare-metal system architecture, the processor core running Linux acts as the Master Core. The processor core running RTOS / Bare-metal acts as the Remote Core. In the RTOS + Bare-metal system architecture, the first processor core to boot acts as the Master Core. Other processor cores act as Remote Core. The master core is responsible for the division and management of shared resources in the entire multi-core heterogeneous system and runs the master station service program.
 
-![Original Rockchip AMP illustration: 4.1.1 AP + AP System Architecture — 34](/docs/rockchip-amp/assets/en-p034-fig01.png)
+![Original Rockchip AMP illustration: 4.1.1 AP + AP System Architecture — 34](/docs/rockchip-amp/assets/en-p034-fig01.webp)
 
-![Original Rockchip AMP illustration: 4.1.1 AP + AP System Architecture — 35](/docs/rockchip-amp/assets/en-p035-fig01.png)
+![Original Rockchip AMP illustration: 4.1.1 AP + AP System Architecture — 35](/docs/rockchip-amp/assets/en-p035-fig01.webp)
 
 #### 4.1.2 AP + MCU System Architecture
 
 In the Rockchip multi-core heterogeneous system, the AP + MCU system architecture is Linux + MCU RTOS / Bare-metal. The AP processor core running Linux serves as the master core. The MCU processor core running RTOS / Bare-metal serves as the remote core. The master core is responsible for the allocation and management of shared resources in the entire multi-core heterogeneous system and runs the master station service program.
 
-![Original Rockchip AMP illustration: 4.1.2 AP + MCU System Architecture — 36](/docs/rockchip-amp/assets/en-p036-fig01.png)
+![Original Rockchip AMP illustration: 4.1.2 AP + MCU System Architecture — 36](/docs/rockchip-amp/assets/en-p036-fig01.webp)
 
 ### 4.2 Resource Configuration of the Linux Kernel
 
@@ -1929,7 +1929,7 @@ AP Cores (Application Processor), typically ARM Cortex-A processor cores.
 
 MCU Core (Micro Controller Unit), typically ARM Cortex-M or RISC-V processor cores.
 
-![Original Rockchip AMP illustration: 5.1 Rockchip SoC Processor Architecture — 58](/docs/rockchip-amp/assets/en-p058-fig01.png)
+![Original Rockchip AMP illustration: 5.1 Rockchip SoC Processor Architecture — 58](/docs/rockchip-amp/assets/en-p058-fig01.webp)
 
 ### 5.2 Dual AP Boot Solution
 
@@ -1941,7 +1941,7 @@ Taking the RK3562 as an example, the RK3562 is a quad-core ARM Cortex-A53 proces
 
 When using the Kernel + RT-Thread / HAL boot solution, the default RTOS runs on CPU3. During startup, the Bootloader operates on CPU0, loading first into U-Boot. In U-Boot, it reads and starts the AMP firmware running on CPU3. U-Boot continues to run on CPU0, loading and starting the Linux Kernel, which in turn starts up CPU1 and CPU2. The process flowchart is as follows:
 
-![Original Rockchip AMP illustration: 5.2.1.1 Example Firmware: Kernel + RT-Thread / HAL — 59](/docs/rockchip-amp/assets/en-p059-fig01.png)
+![Original Rockchip AMP illustration: 5.2.1.1 Example Firmware: Kernel + RT-Thread / HAL — 59](/docs/rockchip-amp/assets/en-p059-fig01.webp)
 
 The amp_linux.its packaging file for Kernel + RT-Thread / HAL, is configured as follows:
 
@@ -2021,7 +2021,7 @@ The amp_linux.its packaging file for Kernel + RT-Thread / HAL, is configured as 
 
 When using the Kernel + 3 * HAL boot solution, the default Linux runs on CPU0. During startup, the Bootloader runs on CPU0 and first loads into U-Boot. In U-Boot, it reads the amp.img firmware and loads the Bare-metal firmware in the order of loadables = "amp1", "amp2", "amp3"; , and starts the corresponding CPU1, CPU2, and CPU3 cores. U-Boot continues to run on CPU0 and continues to load the Linux Kernel. The process flowchart is as follows:
 
-![Original Rockchip AMP illustration: 5.2.1.2 Example Firmware: Kernel + 3 HAL — 61](/docs/rockchip-amp/assets/en-p061-fig01.png)
+![Original Rockchip AMP illustration: 5.2.1.2 Example Firmware: Kernel + 3 HAL — 61](/docs/rockchip-amp/assets/en-p061-fig01.webp)
 
 The configuration of packaging file amp_linux.its of the Kernel + 3 * HAL / RT-Thread is as follows:
 
@@ -2113,7 +2113,7 @@ configurations {
 
 When using the HAL + HAL boot solution, the primary bootloader operates on CPU0, first loads into U-Boot, reads the amp.img firmware, loads the bare-metal firmwares cpu1.bin, cpu2.bin, cpu3.bin, and starts the corresponding cores CPU1, CPU2, and CPU3 cores. U-Boot continues to run on CPU0, loading the remaining bare-metal cpu0.bin firmware. The process flowchart is as follows:
 
-![Original Rockchip AMP illustration: 5.2.2.1 Example Firmware: HAL + HAL — 63](/docs/rockchip-amp/assets/en-p063-fig01.png)
+![Original Rockchip AMP illustration: 5.2.2.1 Example Firmware: HAL + HAL — 63](/docs/rockchip-amp/assets/en-p063-fig01.webp)
 
 The packaging file amp_linux.its for HAL + HAL is configured as follows:
 
@@ -2193,7 +2193,7 @@ description = "FIT source file for Rockchip AMP";
 
 When using the RTOS + Bare-metal boot solution, the preliminary bootloader runs on CPU0, first loads into U-Boot, reads the amp.img firmware, loads the cpu1.bin (RTOS firmware) and cpu2.bin, cpu3.bin 2 Bare-metal firmwares, and starts the corresponding CPU1, CPU2, CPU3 cores. U-Boot continues to run on CPU0, continuing to load and start the Bare-metal firmware, that is, cpu0.bin. The flowchart is as follows:
 
-![Original Rockchip AMP illustration: 5.2.2.2 Example Firmware: RT-Thread + HAL — 66](/docs/rockchip-amp/assets/en-p066-fig01.png)
+![Original Rockchip AMP illustration: 5.2.2.2 Example Firmware: RT-Thread + HAL — 66](/docs/rockchip-amp/assets/en-p066-fig01.webp)
 
 The packaging file for RT-Thread + HAL, amp_linux.its, is configured as follows:
 
@@ -2277,7 +2277,7 @@ description = "FIT source file for Rockchip AMP";
 
 Using a Linux + 1 MCU boot solution, at startup, the Bootloader runs on CPU0, first loading into U-Boot. In U-Boot, it reads and starts the MCU running AMP firmware. U-Boot continues to run on CPU0, continues to load and start the Linux Kernel, and the Linux Kernel then starts up CPU1, CPU2, and CPU3. The process flowchart is as follows:
 
-![Original Rockchip AMP illustration: 5.3.1.1 Example Firmware: Kernel + MCU RT-Thread or HAL — 68](/docs/rockchip-amp/assets/en-p068-fig01.png)
+![Original Rockchip AMP illustration: 5.3.1.1 Example Firmware: Kernel + MCU RT-Thread or HAL — 68](/docs/rockchip-amp/assets/en-p068-fig01.webp)
 
 The packaging file for Kernel + MCU RT-Thread / HAL, amp_linux.its, is configured as follows:
 
@@ -2599,13 +2599,13 @@ RPMsg is a messaging mechanism implemented on VirtIO, which is a general archite
 
 Therefore, from an overall framework perspective, RPMsg is composed of inter-core interrupts between the Master Core and Remote Core, as well as three segments of Shared Memory: vring0, vring1, and vdev buffer.
 
-![Original Rockchip AMP illustration: 6.3.1 Standard Framework — 76](/docs/rockchip-amp/assets/en-p076-fig01.png)
+![Original Rockchip AMP illustration: 6.3.1 Standard Framework — 76](/docs/rockchip-amp/assets/en-p076-fig01.webp)
 
 #### 6.3.2 Communication Process
 
 In RPMsg, the master and remote cores communicate through interrupts and shared memory, with the master core responsible for memory management. There are two buffers, USED and AVAIL, for each communication direction, which can be divided into segments according to the RPMsg message format, and these memory blocks can be linked to form a ring.
 
-![Original Rockchip AMP illustration: 6.3.2 Communication Process — 77](/docs/rockchip-amp/assets/en-p077-fig01.png)
+![Original Rockchip AMP illustration: 6.3.2 Communication Process — 77](/docs/rockchip-amp/assets/en-p077-fig01.webp)
 
 Thus, when the master core and the remote core communicate:
 
@@ -2615,7 +2615,7 @@ Thus, when the master core and the remote core communicate:
 
 3. An interrupt is triggered to notify the Remote Core that there is data to be processed.
 
-![Original Rockchip AMP illustration: 6.3.2 Communication Process — 77](/docs/rockchip-amp/assets/en-p077-fig02.png)
+![Original Rockchip AMP illustration: 6.3.2 Communication Process — 77](/docs/rockchip-amp/assets/en-p077-fig02.webp)
 
 Similarly, when the remote core needs to communicate with the master core:
 
@@ -2625,13 +2625,13 @@ Similarly, when the remote core needs to communicate with the master core:
 
 3. An interrupt is triggered to notify the Master Core that there is data to be processed.
 
-![Original Rockchip AMP illustration: 6.3.2 Communication Process — 78](/docs/rockchip-amp/assets/en-p078-fig01.png)
+![Original Rockchip AMP illustration: 6.3.2 Communication Process — 78](/docs/rockchip-amp/assets/en-p078-fig01.webp)
 
 After completing the message transfer, the used buffer is released and waits for the next data to be sent. When the remote core sends, the process is the opposite of the master core's sending process. Shared data during communication is placed in the vdev buffer.
 
 The maximum data length that RPMsg can send at a time depends on the payload length, which is 512 Bytes by default in the SDK. Since RPMsg also has a 16-Byte data header, the maximum data volume that can be transferred at one time is 496 Bytes. For more details, refer to drivers/rpmsg/virtio_rpmsg_bus.c.
 
-![Original Rockchip AMP illustration: 6.3.2 Communication Process — 78](/docs/rockchip-amp/assets/en-p078-fig02.png)
+![Original Rockchip AMP illustration: 6.3.2 Communication Process — 78](/docs/rockchip-amp/assets/en-p078-fig02.webp)
 
 #### 6.3.3 RPMsg Adaptation
 
@@ -2639,7 +2639,7 @@ The maximum data length that RPMsg can send at a time depends on the payload len
 
 The main code structure of Linux Kernel RPMsg is as follows:
 
-![Original Rockchip AMP illustration: 6.3.3.1 Linux Kernel RPMsg Adaptation — 79](/docs/rockchip-amp/assets/en-p079-fig01.png)
+![Original Rockchip AMP illustration: 6.3.3.1 Linux Kernel RPMsg Adaptation — 79](/docs/rockchip-amp/assets/en-p079-fig01.webp)
 
 kernel/drivers/rpmsg/rockchip_rpmsg_mbox.c is a driver registered on the Platform Bus, also registering a device to the VirtIO Bus. It implements the physical layer based on the mailbox inter-core interrupt and Shared Memory underlying driver interface.
 
@@ -2696,7 +2696,7 @@ RPMsg-Lite is a third-party open-source solution with a structure similar to Lin
 
 The main code structure of RPMsg-Lite is as follows:
 
-![Original Rockchip AMP illustration: 6.3.3.2 RPMsg-Lite Adaptation — 81](/docs/rockchip-amp/assets/en-p081-fig01.png)
+![Original Rockchip AMP illustration: 6.3.3.2 RPMsg-Lite Adaptation — 81](/docs/rockchip-amp/assets/en-p081-fig01.webp)
 
 The implementation of RPMsg-Lite can be divided into three components, two of which are optional. The core component is located in rpmsg_lite.c. The two optional components are used to implement the receive blocking API (in rpmsg_queue.c) and the Name Service endpoint, which is used to create and declare endpoint nodes (in rpmsg_ns.c).
 
@@ -2704,7 +2704,7 @@ The actual memory access is implemented in virtqueue.c, which mainly defines the
 
 The porting part consists of two layers: environment and platform. The environment will be implemented separately for each environment, such as the bare-metal environment in rpmsg_env_bm.c, and the RT-Thread environment in rpmsg_env_rt_thread.c. Of course, developers can also refer to this part of the code to implement support for a specified RTOS. The platform is implemented in rpmsg_platform.c, mainly for interrupt configuration and triggering, as introduced above, different interrupts (MailBox or soft interrupts) can be used at this stage. If there are cache or shared memory address offsets, specific operations also need to be carried out in the platform. RPMsg-Lite can refer to:
 
-![Original Rockchip AMP illustration: 6.3.3.2 RPMsg-Lite Adaptation — 82](/docs/rockchip-amp/assets/en-p082-fig01.png)
+![Original Rockchip AMP illustration: 6.3.3.2 RPMsg-Lite Adaptation — 82](/docs/rockchip-amp/assets/en-p082-fig01.webp)
 
 ##### 6.3.3.3 MCU RPMsg-Lite Adaptation
 
@@ -4558,7 +4558,7 @@ The JTAG driver is located in the downloaded material package directory under /E
 
 The FT232H is a SoC from "Future Technology Devices International Ltd", which can communicate with a computer through a USB interface and provides extended capabilities for JTAG and SWD.
 
-![Original Rockchip AMP illustration: 9.2.1.2 Hardware Connection — 125](/docs/rockchip-amp/assets/en-p125-fig01.png)
+![Original Rockchip AMP illustration: 9.2.1.2 Hardware Connection — 125](/docs/rockchip-amp/assets/en-p125-fig01.webp)
 
 The FT232H mini board is shown in the figure above:
 
@@ -4594,7 +4594,7 @@ RT_Thread
 -c "adapter speed 15000"               # JTAG TCK rate, unit KHz
 ```
 
-![Original Rockchip AMP illustration: 9.2.2 Usage Example — 126](/docs/rockchip-amp/assets/en-p126-fig01.png)
+![Original Rockchip AMP illustration: 9.2.2 Usage Example — 126](/docs/rockchip-amp/assets/en-p126-fig01.webp)
 
 3. Enter the "Debug Configurations" configuration item, open the Source tab, and edit the "Path Mapping: New Mapping" item, add or modify the project path of the RK356x AMP SDK:
 
@@ -4603,13 +4603,13 @@ RT_Thread
 D:<AMP_SDK>\hal        # Project path for source code debugging tracking under Windows
 ```
 
-![Original Rockchip AMP illustration: 9.2.2 Usage Example — 126](/docs/rockchip-amp/assets/en-p126-fig02.png)
+![Original Rockchip AMP illustration: 9.2.2 Usage Example — 126](/docs/rockchip-amp/assets/en-p126-fig02.webp)
 
 The above two paths are actually the same, &lt;AMP_SDK&gt;/rk3562/hal/ is the path information needed for symbol table resolution. D:&lt;AMP_SDK&gt;\hal\ is the path for loading project source code under Windows. It is also necessary to ensure that the firmware downloaded to the development board is consistent with the debugging code.
 
 4. After the above configurations are completed, start debugging by clicking the "Debug" button under "Debug Configurations". At this time, the debugging information will be displayed in the "Debugger Console" window:
 
-![Original Rockchip AMP illustration: 9.2.2 Usage Example — 127](/docs/rockchip-amp/assets/en-p127-fig01.png)
+![Original Rockchip AMP illustration: 9.2.2 Usage Example — 127](/docs/rockchip-amp/assets/en-p127-fig01.webp)
 
 In the Console window, add the *.elf files for the 4 CPUs respectively with the following commands:
 
@@ -4630,21 +4630,21 @@ In the Console window, add the *.elf files for the 4 CPUs respectively with the 
 
 The Ozone tool is a commonly used embedded debugging tool with a convenient graphical interface. With the help of J-Link hardware, it can achieve real-time tracking of code, step-by-step execution, and multi-breakpoint triggering functions. Official website: Ozone – The Performance Analyzer (segger.com). The official provides two modes of commercial use license and non-commercial use license. Users should choose the appropriate license mode according to actual needs to ensure legal use.
 
-![Original Rockchip AMP illustration: 9.3.1 Setting Up the Windows Environment — 128](/docs/rockchip-amp/assets/en-p128-fig01.png)
+![Original Rockchip AMP illustration: 9.3.1 Setting Up the Windows Environment — 128](/docs/rockchip-amp/assets/en-p128-fig01.webp)
 
 Taking RK3562 as an example:
 
 1. Connect the J-Link device and the debugging board, open the Ozone software, the default pops up the project configuration option, or click File->New->New Project Wizard
 
-![Original Rockchip AMP illustration: 9.3.1 Setting Up the Windows Environment — 129](/docs/rockchip-amp/assets/en-p129-fig01.png)
+![Original Rockchip AMP illustration: 9.3.1 Setting Up the Windows Environment — 129](/docs/rockchip-amp/assets/en-p129-fig01.webp)
 
-![Original Rockchip AMP illustration: 9.3.1 Setting Up the Windows Environment — 130](/docs/rockchip-amp/assets/en-p130-fig01.png)
+![Original Rockchip AMP illustration: 9.3.1 Setting Up the Windows Environment — 130](/docs/rockchip-amp/assets/en-p130-fig01.webp)
 
 Select the connected J-Link device in the red box.
 
-![Original Rockchip AMP illustration: 9.3.1 Setting Up the Windows Environment — 131](/docs/rockchip-amp/assets/en-p131-fig01.png)
+![Original Rockchip AMP illustration: 9.3.1 Setting Up the Windows Environment — 131](/docs/rockchip-amp/assets/en-p131-fig01.webp)
 
-![Original Rockchip AMP illustration: 9.3.1 Setting Up the Windows Environment — 132](/docs/rockchip-amp/assets/en-p132-fig01.png)
+![Original Rockchip AMP illustration: 9.3.1 Setting Up the Windows Environment — 132](/docs/rockchip-amp/assets/en-p132-fig01.webp)
 
 2. Load the target file: Use Ozone's loading function to load the target file (usually the generated executable file) into the debugger. If the RK HAL code repository is in the Linux environment, and the Ozone debugging tool is installed in the Windows environment, you need to map the Linux path to a network disk in the Windows system first, for example, map "/home/xxx" in the Linux system to "Z:" in the Windows system. Then, in the lower left corner of the Ozone software interface, use the following command in the command line to map the project path, where the parameter "/home/xxx" is the Linux path mounted to Windows, and "Z:" is the corresponding Windows path.
 
@@ -4654,7 +4654,7 @@ Project.AddPathSubstitute "/home/xxx" "Z:"
 
 After completing this series of operations, you can get the following Ozone interface.
 
-![Original Rockchip AMP illustration: 9.3.1 Setting Up the Windows Environment — 133](/docs/rockchip-amp/assets/en-p133-fig01.png)
+![Original Rockchip AMP illustration: 9.3.1 Setting Up the Windows Environment — 133](/docs/rockchip-amp/assets/en-p133-fig01.webp)
 
 The buttons inside the red box are debug switches, which can achieve step-by-step debugging functions, and also add breakpoints directly on the code window for debugging.
 
@@ -4918,7 +4918,7 @@ The testing principle involves creating one or more real-time threads that opera
 
 The test will output the results, including the current delay time and maximum delay time for each cycle, etc. The test results are shown in the following figure:
 
-![Original Rockchip AMP illustration: 10.2.3 Test Results — 140](/docs/rockchip-amp/assets/en-p140-fig01.png)
+![Original Rockchip AMP illustration: 10.2.3 Test Results — 140](/docs/rockchip-amp/assets/en-p140-fig01.webp)
 
 The output of the test includes some key indicators, such as the following examples:
 

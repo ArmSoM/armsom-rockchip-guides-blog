@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 When choosing a portable screen for the ROCK series or ArmSoM, you must confirm whether the port on the board can output video, whether the screen can accept the corresponding mode, and how both sides are powered. You cannot draw conclusions based solely on the appearance of the joint.
@@ -33,7 +33,7 @@ Put the used board port, screen model, cable, external power supply and verifica
 
 ## Board documentation and references
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · hardware and interface manual](https://docs.armsom.org/armsom-sige7) · [Sige7 · product page](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B series hardware interface](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface)

@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 熱源は、PCB に近い SoC または NVMe SSD である可能性があります。 ROCK 5 または Sige7 のストレージ テストでは、ディスク コントローラーと SoC の温度とスループットの変化をそれぞれ観察する必要があります。 CPU クーラーを交換するだけでは、永続的な書き込みの問題が解決するとは限りません。
@@ -41,7 +41,7 @@ SSD とドライバーがサポートしている場合は、nvme smart-log を�
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Radxa ROCK 5B 公式FAQ](https://docs.radxa.com/en/rock5/rock5b/faq)

@@ -54,7 +54,7 @@ The handover should include interface configuration, BSP and model versions, cab
 
 ## Source illustration
 
-[![Source illustration — rk3588](/assets/hardware-design-series/rk3588-en.png)](/assets/hardware-design-series/rk3588-en.png)
+[![Source illustration — rk3588](/assets/hardware-design-series/rk3588-en.webp)](/assets/hardware-design-series/rk3588-en.webp)
 
 Original from the English document, shared by EN/RU/DE. Reference design, not an ArmSoM board schematic.
 
@@ -107,7 +107,7 @@ Check cold boot, UART and recovery, then individual peripherals and finally comb
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 edge AI hardware: from workload to validation · 1-3](/assets/rk3588-hardware-series/rk3588-en-p26.png)](/assets/rk3588-hardware-series/rk3588-en-p26.png)
+[![RK3588 edge AI hardware: from workload to validation · 1-3](/assets/rk3588-hardware-series/rk3588-en-p26.webp)](/assets/rk3588-hardware-series/rk3588-en-p26.webp)
 
 English original · PDF 26 · 1-3
 

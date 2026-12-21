@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/50ce26df0ff335c2650f.png"
+image: "/assets/localized/figures/en/50ce26df0ff335c2650f.webp"
 ---
 
 
@@ -42,7 +42,7 @@ Pfad zu Wärmeinterface, Kühler, Gehäuse und Umgebung, Anpressdruck und Isolat
 
 Für diese Reihe liegt kein entsprechendes englisches Designhandbuch vor. Alle vier Fassungen nutzen chinesische Originalausschnitte mit lokalisierten Beschriftungen. Bilder lassen sich in voller Auflösung öffnen; Text und Parametertabellen bleiben kopierbar. Seitenangaben beziehen sich auf physische PDF-Seiten.
 
-[![RK3588S-Thermik: Referenzwärmewiderstand und Systemprüfung · 4-1](/assets/localized/figures/en/50ce26df0ff335c2650f.png)](/assets/localized/figures/en/50ce26df0ff335c2650f.png)
+[![RK3588S-Thermik: Referenzwärmewiderstand und Systemprüfung · 4-1](/assets/localized/figures/en/50ce26df0ff335c2650f.webp)](/assets/localized/figures/en/50ce26df0ff335c2650f.webp)
 
 Chinesisches Original · PDF 230 · 4-1
 

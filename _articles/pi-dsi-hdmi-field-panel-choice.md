@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 When designing a Raspberry Pi or ArmSoM CM5 carrier board, in addition to the unit price of the panel, you also need to calculate driver adaptation, touch backhaul, wiring harness space, and on-site replacement time.
@@ -33,7 +33,7 @@ When trial production is carried out in small batches and panels are frequently 
 
 ## Board documentation and references
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 · hardware and interface manual](https://docs.armsom.org/armsom-cm5) · [CM5 · product page](https://www.armsom.org/cm5)
 - [Raspberry Pi computing module and carrier board documentation](https://www.raspberrypi.com/documentation/computers/compute-module.html)

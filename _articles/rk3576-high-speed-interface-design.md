@@ -51,7 +51,7 @@ Test each interface at the intended rate, then test adjacent interfaces and appl
 
 ## Source illustration
 
-[![Source illustration — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
+[![Source illustration — rk3576](/assets/hardware-design-series/rk3576-en.webp)](/assets/hardware-design-series/rk3576-en.webp)
 
 Original from the English document, shared by EN/RU/DE. Reference design, not an ArmSoM board schematic.
 
@@ -108,11 +108,11 @@ Place damping according to the source direction of the specific interface, not a
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3576 high-speed interfaces: impedance, return paths, stubs and channel review · 3-18](/assets/rk3576-hardware-series-2/rk3576-en-p180.png)](/assets/rk3576-hardware-series-2/rk3576-en-p180.png)
+[![RK3576 high-speed interfaces: impedance, return paths, stubs and channel review · 3-18](/assets/rk3576-hardware-series-2/rk3576-en-p180.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p180.webp)
 
 English original · PDF 180 · 3-18
 
-[![RK3576 high-speed interfaces: impedance, return paths, stubs and channel review · 3-29](/assets/rk3576-hardware-series-2/rk3576-en-p184.png)](/assets/rk3576-hardware-series-2/rk3576-en-p184.png)
+[![RK3576 high-speed interfaces: impedance, return paths, stubs and channel review · 3-29](/assets/rk3576-hardware-series-2/rk3576-en-p184.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p184.webp)
 
 English original · PDF 184 · 3-29
 

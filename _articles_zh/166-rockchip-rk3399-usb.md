@@ -48,7 +48,7 @@ Note:
 
 5. USB 3.1/DP Combo PHY 支持 4 x lanes,可以同时支持 USB 3.1 + DP 2 x lanes;RK3399 USB 控制器和 PHY 的内部连接关系(未包含 HSIC),以及对应的常⻅ USB 物理接口如下图 1-1所示。
 
-![原稿技术图1，中文PDF第6页](/docs/rockchip-rk3399-usb/assets/en-p006-figure-01.png)
+![原稿技术图1，中文PDF第6页](/docs/rockchip-rk3399-usb/assets/en-p006-figure-01.webp)
 
 *原稿技术图1，中文PDF第6页*
 
@@ -68,7 +68,7 @@ Note:
 
 RK3399 USB 可以支持如下图 2-1 常⻅的 USB 接口类型,产品设计时,可以根据实际的应用场景需求,灵活设计 USB 硬件电路。
 
-![原稿技术图2，中文PDF第7页](/docs/rockchip-rk3399-usb/assets/en-p007-figure-01.png)
+![原稿技术图2，中文PDF第7页](/docs/rockchip-rk3399-usb/assets/en-p007-figure-01.webp)
 
 *原稿技术图2，中文PDF第7页*
 
@@ -80,13 +80,13 @@ RK3399 USB 可以支持如下图 2-1 常⻅的 USB 接口类型,产品设计时,
 
 RK3588 Type-C0/1 可以支持全功能的 Type-C 接口功能,如下图 2-2 所示,主要支持的功能如下:支持 Type-C PD (需要配合外置 Type-C 控制器芯片)支持 USB 3.1 Gen1 5Gbps 数据传输支持 DP Alternate Mode
 
-![原稿技术图3，中文PDF第7页](/docs/rockchip-rk3399-usb/assets/en-p008-figure-01.png)
+![原稿技术图3，中文PDF第7页](/docs/rockchip-rk3399-usb/assets/en-p008-figure-01.webp)
 
 *原稿技术图3，中文PDF第7页*
 
 图 2-2 Type-C USB 3.1/DP 接口Type-C 接口的公头和母头的引脚完整定义如下图 2-3 所示。
 
-![原稿技术图4，中文PDF第8页](/docs/rockchip-rk3399-usb/assets/en-p008-figure-02.png)
+![原稿技术图4，中文PDF第8页](/docs/rockchip-rk3399-usb/assets/en-p008-figure-02.webp)
 
 *原稿技术图4，中文PDF第8页*
 
@@ -158,7 +158,7 @@ RK3399 Type-C0 可以拆分为独立的 Type-A USB 3.1 接口和 DP 接口使用
 
 RK3399 可以简化为 Type-C USB 2.0 only 接口。如下图 2-4 所示:支持 Type-C PD (需要配合外置 Type-C 控制器芯片)支持 USB 2.0 480Mbps 数据传输不支持 DP Alternate Mode这种设计方式,主要目的是为了简化硬件电路设计,但会降低 USB 最大传输速率。同时,为了适配这种接口设计,需要对 Linux USB DTS 进行较大的修改,请参考Type-C USB 2.0 only DTS 配置。
 
-![原稿技术图5，中文PDF第10页](/docs/rockchip-rk3399-usb/assets/en-p012-figure-01.png)
+![原稿技术图5，中文PDF第10页](/docs/rockchip-rk3399-usb/assets/en-p012-figure-01.webp)
 
 *原稿技术图5，中文PDF第10页*
 
@@ -170,7 +170,7 @@ RK3399 可以简化为 Type-C USB 2.0 only 接口。如下图 2-4 所示:支持 
 
 RK3399 最多可以支持 2 个 Type-A USB 3.1 接口,包括:Type-C0 to Type-A USB 3.1Type-C1 to Type-A USB 3.1
 
-![原稿技术图6，中文PDF第11页](/docs/rockchip-rk3399-usb/assets/en-p012-figure-02.png)
+![原稿技术图6，中文PDF第11页](/docs/rockchip-rk3399-usb/assets/en-p012-figure-02.webp)
 
 *原稿技术图6，中文PDF第11页*
 
@@ -180,7 +180,7 @@ RK3399 最多可以支持 2 个 Type-A USB 3.1 接口,包括:Type-C0 to Type-A U
 
 RK3399 最多可以支持 4 个 Type-A USB 2.0 接口,包括:Type-C0 to Type-A USB 2.0Type-C1 to Type-A USB 2.0USB 2.0 HOST0USB 2.0 HOST1
 
-![原稿技术图7，中文PDF第11页](/docs/rockchip-rk3399-usb/assets/en-p013-figure-01.png)
+![原稿技术图7，中文PDF第11页](/docs/rockchip-rk3399-usb/assets/en-p013-figure-01.webp)
 
 *原稿技术图7，中文PDF第11页*
 
@@ -192,7 +192,7 @@ RK3399 最多可以支持 4 个 Type-A USB 2.0 接口,包括:Type-C0 to Type-A U
 
 RK3399 Type-C0/1 可以支持 Micro USB 3.1 的接口设计。但考虑到 Micro USB 3.1 接口占用的 PCB 面积较大,目前产品上使用较少。Micro USB 3.1 与 Type-A USB 3.1的引脚区别,主要是增加了 OTG ID 脚,用于硬件自动检测 ID 电平和切换 软件自动切换 OTG Device/HOST mode。OTG ID 脚需要连接到 RK3399 TYPEC0_ID pin 脚(Type_C1 对应 TYPEC1_ID ),在芯片内部已经默认上拉 ID 到高电平 1.8V,外部电路不需要上拉。
 
-![原稿技术图8，中文PDF第12页](/docs/rockchip-rk3399-usb/assets/en-p013-figure-02.png)
+![原稿技术图8，中文PDF第12页](/docs/rockchip-rk3399-usb/assets/en-p013-figure-02.webp)
 
 *原稿技术图8，中文PDF第12页*
 
@@ -202,7 +202,7 @@ RK3399 Type-C0/1 可以支持 Micro USB 3.1 的接口设计。但考虑到 Micro
 
 RK3399 Type-C0 可以支持 Micro USB 2.0 的接口设计。这种设计方式,主要目的是为了简化硬件电路设计,但会降低 USB 最大传输速率。Micro USB 2.0 与 Type-A USB 2.0 的引脚区别,主要是增加了 OTG ID 脚,用于硬件自动检测 ID 电平和切换 OTG Device/HOST mode。OTG ID 脚需要连接到 RK3399 TYPEC0_ID pin 脚,在芯片内部已经默认上拉 ID 到高电平 1.8V,外部电路不需要上拉。
 
-![原稿技术图9，中文PDF第12页](/docs/rockchip-rk3399-usb/assets/en-p014-figure-01.png)
+![原稿技术图9，中文PDF第12页](/docs/rockchip-rk3399-usb/assets/en-p014-figure-01.webp)
 
 *原稿技术图9，中文PDF第12页*
 

@@ -48,7 +48,7 @@ SoC обычно содержит множество модулей: ARM, GPU, D
 
 Блок-схема приведена ниже.
 
-![Домены напряжения и питания RK3399](/docs/rockchip-power-analysis/assets/en-p005-figure-01.png)
+![Домены напряжения и питания RK3399](/docs/rockchip-power-analysis/assets/en-p005-figure-01.webp)
 
 *Домены напряжения и питания RK3399*
 
@@ -58,7 +58,7 @@ SoC обычно содержит множество модулей: ARM, GPU, D
 
 Пример RK3126+RK816: четыре канала BUCK RK816 питают ARM, LOG, DDR и IO RK3126, поскольку их токи относительно велики. BUCK — понижающий DCDC-преобразователь. Шесть LDO RK816 питают PLL, PHY и некоторую периферию RK3126 с обычно небольшими токами. Схема питания приведена ниже.
 
-![Питание RK3126 и RK816](/docs/rockchip-power-analysis/assets/en-p006-figure-01.png)
+![Питание RK3126 и RK816](/docs/rockchip-power-analysis/assets/en-p006-figure-01.webp)
 
 *Питание RK3126 и RK816*
 
@@ -91,7 +91,7 @@ cat /sys/class/thermal/thermal_zone0/temp
 
 Включите резистор R последовательно в цепь и измерьте падение напряжения U: ток I=U/R. Обычно используют 0.01 Ом, но сопротивление выбирают с учётом тока. На RK3399 EVB резисторы 0.01 Ом включены последовательно на выходах VDD_CPU_B, VDD_CPU_L, VCC_1V8 и VCC_DDR для измерения напряжения, как показано ниже.
 
-![Цепь измерения тока RK3399 EVB](/docs/rockchip-power-analysis/assets/en-p007-figure-01.png)
+![Цепь измерения тока RK3399 EVB](/docs/rockchip-power-analysis/assets/en-p007-figure-01.webp)
 
 *Цепь измерения тока RK3399 EVB*
 
@@ -99,13 +99,13 @@ cat /sys/class/thermal/thermal_zone0/temp
 
 При большом числе линий питания многоканальный регистратор напряжения и тока повышает эффективность измерений. Разработанный Rockchip инструмент PowerMeterage одновременно измеряет данные энергопотребления 20 каналов. Его интерфейс показан ниже.
 
-![Интерфейс PowerMeterage из источника](/docs/rockchip-power-analysis/assets/en-p008-figure-01.png)
+![Интерфейс PowerMeterage из источника](/docs/rockchip-power-analysis/assets/en-p008-figure-01.webp)
 
 *Интерфейс PowerMeterage из источника*
 
 Аппаратное подключение PowerMeterage:
 
-![Аппаратное подключение PowerMeterage](/assets/localized/figures/en/53535584b41b635e6817.png)
+![Аппаратное подключение PowerMeterage](/assets/localized/figures/en/53535584b41b635e6817.webp)
 
 *Аппаратное подключение PowerMeterage*
 

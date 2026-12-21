@@ -14,8 +14,8 @@ tags:
 - dtoverlay
 - DTBO
 - Rockchip
-image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png
-social_image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png
+image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.webp
+social_image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.webp
 social_image_alt: Die Basis oder ein früheres Overlay muss i2c3 bereitstellen.
 ---
 
@@ -27,7 +27,7 @@ Verweist das Gerät auf `&i2c3`, steht der externe Verweis meist unter `/__fixup
 
 Suchen Sie unter `/__symbols__` nach `i2c3`. Ist nur `i2c2` vorhanden, zuerst Schaltplan, Pins und Platinenrevision abgleichen. Bei Label-Verweisen zusätzlich prüfen, ob `dtc -@` die Symbole der Basis erzeugt hat.
 
-![Die Basis oder ein früheres Overlay muss i2c3 bereitstellen.](/assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png)
+![Die Basis oder ein früheres Overlay muss i2c3 bereitstellen.](/assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.webp)
 
 *Die Basis oder ein früheres Overlay muss i2c3 bereitstellen.*
 

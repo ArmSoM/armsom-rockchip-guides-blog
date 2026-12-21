@@ -13,8 +13,8 @@ tags:
 - RK3576
 - UFS
 - YMUS9B2TE3A2C1
-image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png
-social_image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png
+image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.webp
+social_image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.webp
 social_image_alt: Two different counts describe the same number of bytes.
 ---
 
@@ -26,7 +26,7 @@ Rockchip’s list gives 256 GB for this part. Check the populated BOM, then iden
 
 Suppose `--getsz` gives 500,000,000 and `--getss` gives 4096. The first counts fixed 512-byte units. The second reports the logical sector size. That gives 256,000,000,000 bytes, about 238.42 GiB, or 62,500,000 logical blocks of 4 KiB.
 
-![Two different counts describe the same number of bytes.](/assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png)
+![Two different counts describe the same number of bytes.](/assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.webp)
 
 *Two different counts describe the same number of bytes.*
 

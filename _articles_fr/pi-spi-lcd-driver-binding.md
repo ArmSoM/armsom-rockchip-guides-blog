@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Pour qu'un écran LCD affiche des images, cela dépend également de l'initialisation du contrôleur, de la synchronisation de réinitialisation, des broches de sélection des données et des commandes et du rétroéclairage. Lors du portage d'un petit écran Raspberry Pi, recherchez d'abord le modèle exact de la puce de contrôle du panneau.
@@ -33,7 +33,7 @@ Notez la fréquence de bus stable, la durée de rafraîchissement et l'utilisati
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Configuration matérielle et système du Raspberry Pi](https://www.raspberrypi.com/documentation/computers/configuration.html)

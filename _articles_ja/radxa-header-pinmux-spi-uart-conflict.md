@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 ドキュメントに記載されている SPI、UART、および PWM は、各機能セットが同じ物理ピン セットで同時に動作することを意味するものではありません。 ROCK 5B ピン ヘッダーを評価する場合、またはキャリア ボードを ArmSoM に置き換える場合は、プロジェクト全体のリソース割り当てを実行します。
@@ -33,7 +33,7 @@ SPI のみを有効にし、UART のみを有効にして、それらを同時�
 
 ## ボードの技術資料
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige5) · [Sige5 · 製品ページ](https://www.armsom.org/sige5)
 - [Radxa ROCK 5B の 40 ピン コネクタの検証](https://docs.radxa.com/en/rock5/rock5b/getting-started/interface-usage/pin-40-test)

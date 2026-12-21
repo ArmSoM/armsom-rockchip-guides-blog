@@ -28,21 +28,21 @@ Input range2.7–5.5V; low standby current10uA. Every listed output range is0.5�
 
 ## 1.3 Block diagram
 
-![Fig.1-1 Functional block diagram](/docs/rockchip-rk806-datasheet/images/figure-1-1.png)
+![Fig.1-1 Functional block diagram](/docs/rockchip-rk806-datasheet/images/figure-1-1.webp)
 
 Fig.1-1 Functional block diagram — English original, Rev1.3, PDF page 9.
 
 ## 1.4 Typical applications
 
-![Single RK806 application](/docs/rockchip-rk806-datasheet/images/figure-1-2.png)
+![Single RK806 application](/docs/rockchip-rk806-datasheet/images/figure-1-2.webp)
 
 Single RK806 application — English original, Rev1.3, PDF page 10.
 
-![Two RK806, I2C](/docs/rockchip-rk806-datasheet/images/figure-1-3.png)
+![Two RK806, I2C](/docs/rockchip-rk806-datasheet/images/figure-1-3.webp)
 
 Two RK806, I2C — English original, Rev1.3, PDF page 11.
 
-![Two RK806, SPI](/docs/rockchip-rk806-datasheet/images/figure-1-4.png)
+![Two RK806, SPI](/docs/rockchip-rk806-datasheet/images/figure-1-4.webp)
 
 Two RK806, SPI — English original, Rev1.3, PDF page 11.
 
@@ -56,19 +56,19 @@ RK806-1/-2/-3 are RoHS QFN68(7×7), supplied2000 pieces per tape and5 tapes per 
 | RK806-2 | RoHS | QFN68 (7×7) | 2000 pcs/tape;5 tapes/box;reels |
 | RK806-3 | RoHS | QFN68 (7×7) | 2000 pcs/tape;5 tapes/box;reels |
 
-![RK806-1 top marking](/docs/rockchip-rk806-datasheet/images/figure-mark-1.png)
+![RK806-1 top marking](/docs/rockchip-rk806-datasheet/images/figure-mark-1.webp)
 
 RK806-1 top marking — English original, Rev1.3, PDF page 12.
 
-![RK806-2 top marking](/docs/rockchip-rk806-datasheet/images/figure-mark-2.png)
+![RK806-2 top marking](/docs/rockchip-rk806-datasheet/images/figure-mark-2.webp)
 
 RK806-2 top marking — English original, Rev1.3, PDF page 12.
 
-![RK806-3 top marking](/docs/rockchip-rk806-datasheet/images/figure-mark-3.png)
+![RK806-3 top marking](/docs/rockchip-rk806-datasheet/images/figure-mark-3.webp)
 
 RK806-3 top marking — English original, Rev1.3, PDF page 13.
 
-![Fig.2-1 QFN68 dimensions](/docs/rockchip-rk806-datasheet/images/figure-2-1.png)
+![Fig.2-1 QFN68 dimensions](/docs/rockchip-rk806-datasheet/images/figure-2-1.webp)
 
 Fig.2-1 QFN68 dimensions — English original, Rev1.3, PDF page 13.
 
@@ -100,7 +100,7 @@ Fig.2-1 QFN68 dimensions — English original, Rev1.3, PDF page 13.
 
 Single-value REF/BSC and geometric tolerance cells span the source min/nom/max columns; the value is shown once, not an independent minimum.
 
-![Fig.2-2 Pin assignment, pitch0.35mm](/docs/rockchip-rk806-datasheet/images/figure-2-2.png)
+![Fig.2-2 Pin assignment, pitch0.35mm](/docs/rockchip-rk806-datasheet/images/figure-2-2.webp)
 
 Fig.2-2 Pin assignment, pitch0.35mm — English original, Rev1.3, PDF page 14.
 
@@ -396,15 +396,15 @@ Exceeding absolute maximum ratings may permanently damage the device and comprom
 
 The state machine has OFF, ACTIVE and SLEEP states, with power-on/down, reset and sleep-entry/exit transitions. Three power-on methods: (1) With VCCA,VCC1,VCC2 above VB_OK, hold PWRON low for500/20ms, programmable over I2C/SPI. Channels start at default voltages in the preset sequence with1ms intervals. RESETB becomes high after all rails are stable. T1 checks the external supply;3.5ms<T1<100ms is shown, and requirements must be met within100ms. The diagram also shows10ms and≤16ms intervals. (2) With those supplies above VB_OK, VDC high for more than2ms powers on; the same T1 requirement applies. (3) With0x5F<7>=0, OVP/UVLO triggers automatic restart after a powered-on fault; startup completes after normal system voltage is detected.
 
-![Fig.4-1 State/power-on timing](/docs/rockchip-rk806-datasheet/images/figure-4-1.png)
+![Fig.4-1 State/power-on timing](/docs/rockchip-rk806-datasheet/images/figure-4-1.webp)
 
 Fig.4-1 State/power-on timing — English original, Rev1.3, PDF page 25.
 
-![Fig.4-2 State/power-on timing](/docs/rockchip-rk806-datasheet/images/figure-4-2.png)
+![Fig.4-2 State/power-on timing](/docs/rockchip-rk806-datasheet/images/figure-4-2.webp)
 
 Fig.4-2 State/power-on timing — English original, Rev1.3, PDF page 25.
 
-![Fig.4-3 State/power-on timing](/docs/rockchip-rk806-datasheet/images/figure-4-3.png)
+![Fig.4-3 State/power-on timing](/docs/rockchip-rk806-datasheet/images/figure-4-3.webp)
 
 Fig.4-3 State/power-on timing — English original, Rev1.3, PDF page 26.
 
@@ -412,7 +412,7 @@ Fig.4-3 State/power-on timing — English original, Rev1.3, PDF page 26.
 
 Seven shutdown methods in ON or SLEEP: (1)0x76<6>=0 and PWRON low for6/8/10/12s (I2C-programmable debounce). RESETB goes low, then after1ms channels shut down in the configured sequence; the figure shows1ms spacing and6ms before EXT_EN. (2)Write0x72<0>=1, same sequence. (3)With0x5F<7>=1, any VCCA/VCC1/VCC2 below VB_UV (typ.2.7V) or above VB_OV (typ.6.0V) pulls SYNC low and immediately switches off. (4)With0x5E<3>=0, any of those supplies below VB_LO (typ.3.2V) for1ms shuts down with method1 sequence. (5)PWRCTRLn_FUN=010 and active PWRCTRLn (programmable polarity), same sequence. (6)Temperature above TSD (typ.140°C), same sequence. (7)With0x5F<7>=0, any monitored supply below VB_UV or above VB_OV switches off immediately; the source also says method1 sequence, and both descriptions are retained.
 
-![Fig.4-4 PWRON shutdown timing](/docs/rockchip-rk806-datasheet/images/figure-4-4.png)
+![Fig.4-4 PWRON shutdown timing](/docs/rockchip-rk806-datasheet/images/figure-4-4.webp)
 
 Fig.4-4 PWRON shutdown timing — English original, Rev1.3, PDF page 26.
 
@@ -420,7 +420,7 @@ Fig.4-4 PWRON shutdown timing — English original, Rev1.3, PDF page 26.
 
 The source says four reset methods but lists five.0x72<7:6>=00 means PMIC restart;01 means register reset, restoring all channels to defaults. In ON/SLEEP: (1)0x76<6>=1 and PWRON low6/8/10/12s restarts; debounce is I2C/SPI configurable. The waveform shows1ms channel intervals and244ms. (2)PWRCTRLn_FUN=011 and active PWRCTRLn, polarity set by PWRCTRLn_POL, restarts with the same sequence. (3)Pulling RESETB low restarts immediately, same sequence. (4)WDT active with0x73<4:3>=11 restarts, same sequence. (5)Writing0x72<7:5>=001 restarts, same sequence.
 
-![Fig.4-5 PWRON restart timing](/docs/rockchip-rk806-datasheet/images/figure-4-5.png)
+![Fig.4-5 PWRON restart timing](/docs/rockchip-rk806-datasheet/images/figure-4-5.webp)
 
 Fig.4-5 PWRON restart timing — English original, Rev1.3, PDF page 27.
 
@@ -563,31 +563,31 @@ Master/slave bus addresses are0x23/0x25 (the source calls them register addresse
 
 Every transfer begins with CMD, REG_L and REG_H. CMD contains R/W[7] (0 read,1 write), CRC_EN[6] (1 enabled,0 disabled), Len[3:0]. With CRC, Len=n−1, maximum16 data bytes; the host/slave sends CRC at position Len+1. Without CRC, Len is ignored and slave register addresses increment within0–255. REG_L is address bits7:0; REG_H is bits15:8 but RK806 ignores it as0. During REG_H in3-wire reads the host switches MO to input to prevent contention as slave SI becomes SO; both sides are inputs and the slave forces received data to0. CRC polynomial is X⁸+X⁴+X+1, initial0x00. The first explanation states REG_L=REG_H=0 during CRC computation; the later definition includes REG_L, REG_H and data. These source statements are retained, not silently reconciled. CRC writes require an additional CRC_CLK_DATA dummy byte after CRC for internal computation/transport; further unrecognized clocks after those8 bits cause CRC_ERR and RK806 stops working. CRC reads require no such dummy byte; clocks beyond CRC produce no response or invalid data. Waveforms: non-CRC single write increments the address after8 clocks regardless of Len; single CRC write adds Dummy1; multibyte CRC write sends at least one dummy packet for≤8 bytes and two for>8 bytes. Four-wire CRC reads return data and CRC on MISO. Three-wire CRC reads include the empty REG_H interval with forced0. Non-CRC reads auto-increment the address every8 clocks. These detailed packet counts coexist with the two-dummy-byte statement in4.1.8.
 
-![SPI waveform: spi-command](/docs/rockchip-rk806-datasheet/images/figure-spi-command.png)
+![SPI waveform: spi-command](/docs/rockchip-rk806-datasheet/images/figure-spi-command.webp)
 
 SPI waveform: spi-command — English original, Rev1.3, PDF page 33.
 
-![SPI waveform: spi-write-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-no-crc.png)
+![SPI waveform: spi-write-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-no-crc.webp)
 
 SPI waveform: spi-write-no-crc — English original, Rev1.3, PDF page 34.
 
-![SPI waveform: spi-write-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-crc.png)
+![SPI waveform: spi-write-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-crc.webp)
 
 SPI waveform: spi-write-crc — English original, Rev1.3, PDF page 34.
 
-![SPI waveform: spi-write-multi-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-multi-crc.png)
+![SPI waveform: spi-write-multi-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-multi-crc.webp)
 
 SPI waveform: spi-write-multi-crc — English original, Rev1.3, PDF page 34.
 
-![SPI waveform: spi-read-four-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-four-wire.png)
+![SPI waveform: spi-read-four-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-four-wire.webp)
 
 SPI waveform: spi-read-four-wire — English original, Rev1.3, PDF page 34.
 
-![SPI waveform: spi-read-three-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-three-wire.png)
+![SPI waveform: spi-read-three-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-three-wire.webp)
 
 SPI waveform: spi-read-three-wire — English original, Rev1.3, PDF page 35.
 
-![SPI waveform: spi-read-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-read-no-crc.png)
+![SPI waveform: spi-read-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-read-no-crc.webp)
 
 SPI waveform: spi-read-no-crc — English original, Rev1.3, PDF page 35.
 
@@ -595,51 +595,51 @@ SPI waveform: spi-read-no-crc — English original, Rev1.3, PDF page 35.
 
 Ten synchronous buck converters deliver up to6.5A,5A or3A. Enhanced constant-on-time (COT) control improves transient response;2MHz switching and the control architecture reduce external inductance/capacitance requirements. DVS permits linear, gradual voltage ramps during operation. Protection includes short-circuit protection. The source example uses BUCK1 at Vout=0.8V,Vin=5V,L=0.22uH,Cout=66uF,load0.065→6.5A,slew3A/uS using a MOSFET transition; rising-load droop is about38mV. Other bucks share the architecture. The electrical table separately specifies0.65→6.5A and1A/uS; these are different source conditions, not ArmSoM test results. The following original figures preserve rising/falling transients and efficiency curves with their plotted conditions.
 
-![Fig.4-6 BUCK1 load transient](/docs/rockchip-rk806-datasheet/images/figure-4-6.png)
+![Fig.4-6 BUCK1 load transient](/docs/rockchip-rk806-datasheet/images/figure-4-6.webp)
 
 Fig.4-6 BUCK1 load transient — English original, Rev1.3, PDF page 35.
 
-![Fig.4-7 BUCK1 load transient](/docs/rockchip-rk806-datasheet/images/figure-4-7.png)
+![Fig.4-7 BUCK1 load transient](/docs/rockchip-rk806-datasheet/images/figure-4-7.webp)
 
 Fig.4-7 BUCK1 load transient — English original, Rev1.3, PDF page 36.
 
-![Fig.4-8 BUCK1 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-8.png)
+![Fig.4-8 BUCK1 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-8.webp)
 
 Fig.4-8 BUCK1 efficiency — English original, Rev1.3, PDF page 36.
 
-![Fig.4-9 BUCK2 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-9.png)
+![Fig.4-9 BUCK2 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-9.webp)
 
 Fig.4-9 BUCK2 efficiency — English original, Rev1.3, PDF page 36.
 
-![Fig.4-10 BUCK3 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-10.png)
+![Fig.4-10 BUCK3 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-10.webp)
 
 Fig.4-10 BUCK3 efficiency — English original, Rev1.3, PDF page 37.
 
-![Fig.4-11 BUCK4 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-11.png)
+![Fig.4-11 BUCK4 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-11.webp)
 
 Fig.4-11 BUCK4 efficiency — English original, Rev1.3, PDF page 37.
 
-![Fig.4-12 BUCK5 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-12.png)
+![Fig.4-12 BUCK5 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-12.webp)
 
 Fig.4-12 BUCK5 efficiency — English original, Rev1.3, PDF page 37.
 
-![Fig.4-13 BUCK6 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-13.png)
+![Fig.4-13 BUCK6 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-13.webp)
 
 Fig.4-13 BUCK6 efficiency — English original, Rev1.3, PDF page 38.
 
-![Fig.4-14 BUCK7 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-14.png)
+![Fig.4-14 BUCK7 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-14.webp)
 
 Fig.4-14 BUCK7 efficiency — English original, Rev1.3, PDF page 38.
 
-![Fig.4-15 BUCK8 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-15.png)
+![Fig.4-15 BUCK8 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-15.webp)
 
 Fig.4-15 BUCK8 efficiency — English original, Rev1.3, PDF page 38.
 
-![Fig.4-16 BUCK9 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-16.png)
+![Fig.4-16 BUCK9 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-16.webp)
 
 Fig.4-16 BUCK9 efficiency — English original, Rev1.3, PDF page 39.
 
-![Fig.4-17 BUCK10 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-17.png)
+![Fig.4-17 BUCK10 efficiency](/docs/rockchip-rk806-datasheet/images/figure-4-17.webp)
 
 Fig.4-17 BUCK10 efficiency — English original, Rev1.3, PDF page 39.
 

@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 Si le système de fichiers racine ne peut pas être monté, comparez d'abord l'objet spécifié par les paramètres de démarrage avec le stockage réellement reconnu par le noyau. Ce jugement s'applique également à des échecs similaires lors du déploiement de la même application sur ArmSoM.
@@ -40,7 +40,7 @@ cat /proc/cmdline
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige5) · [Sige5 · Fiche produit](https://www.armsom.org/sige5)
 - [Entrepôt de construction du système officiel Orange Pi](https://github.com/orangepi-xunlong/orangepi-build)

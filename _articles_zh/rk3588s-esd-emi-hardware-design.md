@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/localized/figures/en/b78d566d01b36b422b06.png"
+image: "/assets/localized/figures/en/b78d566d01b36b422b06.webp"
 ---
 
 
@@ -43,7 +43,7 @@ TVS 应靠近连接器或放电点，给它短而低阻抗的地回路。敏感�
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S ESD 与 EMI：接口保护和整机回流 · 3-36](/assets/localized/figures/en/b78d566d01b36b422b06.png)](/assets/localized/figures/en/b78d566d01b36b422b06.png)
+[![RK3588S ESD 与 EMI：接口保护和整机回流 · 3-36](/assets/localized/figures/en/b78d566d01b36b422b06.webp)](/assets/localized/figures/en/b78d566d01b36b422b06.webp)
 
 中文原稿 · PDF 166 · 3-36
 

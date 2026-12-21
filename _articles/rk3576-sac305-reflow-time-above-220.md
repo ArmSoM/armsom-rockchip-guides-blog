@@ -15,8 +15,8 @@ tags:
 - RK3576
 - SAC305
 - SMT
-image: /assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-en.png
-social_image: /assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-en.png
+image: /assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-en.webp
+social_image: /assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-en.webp
 social_image_alt: The sketch separates soak, time above 220 °C and peak temperature.
 ---
 
@@ -33,7 +33,7 @@ A    243 s − 176 s = 67 s    ✓  60–80 s
 B    246 s − 192 s = 54 s    <  60 s
 ```
 
-![The sketch separates soak, time above 220 °C and peak temperature.](/assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-en.png)
+![The sketch separates soak, time above 220 °C and peak temperature.](/assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-en.webp)
 
 *The sketch separates soak, time above 220 °C and peak temperature.*
 

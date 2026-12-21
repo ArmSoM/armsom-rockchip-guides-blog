@@ -21,8 +21,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Platform reference
-image: /assets/engineering-guides-20261117/rk3572-amp-en.png
-social_image: /assets/engineering-guides-20261117/rk3572-amp-en.png
+image: /assets/engineering-guides-20261117/rk3572-amp-en.webp
+social_image: /assets/engineering-guides-20261117/rk3572-amp-en.webp
 social_image_alt: 'RK3572 AMP: allocate resources before boot'
 ---
 

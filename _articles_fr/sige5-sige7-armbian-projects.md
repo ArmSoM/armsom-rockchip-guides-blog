@@ -18,13 +18,13 @@ tags:
 - Rockchip
 - Debian
 - Ubuntu
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
 
-![Sige5 / Sige7 avec Armbian: six projets Linux à construire](/assets/rk3576/sige5.png)
+![Sige5 / Sige7 avec Armbian: six projets Linux à construire](/assets/rk3576/sige5.webp)
 
 *Image officielle du produit ArmSoM; les capacités illustrées de puce n'établissent pas un support complet d'accélération dans une image Armbian.*
 
@@ -44,7 +44,7 @@ Ce sont des attributs matériels, pas des garanties de débit sous Armbian. Le s
 Armbian a des entrées séparées [Sige5](https://armbian.com/boards/armsom-sige5) et [Sige7](https://armbian.com/boards/armsom-sige7). Les formes similaires de carte ne rendent pas les images interchangeables. Les entrées ont actuellement le statut de communauté; l'introduction compagnon couvre la sélection d'image et le premier démarrage.
 
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 *Image officielle du produit ArmSoM; les capacités illustrées de puce n'établissent pas un support complet d'accélération dans une image Armbian.*
 

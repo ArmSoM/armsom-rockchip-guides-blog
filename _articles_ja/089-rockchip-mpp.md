@@ -95,7 +95,7 @@ H.265/H.264/VP8/MJPEG
 
 <!-- source: EN PDF p7; unit 11 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 7](/docs/rockchip-mpp/assets/en-p007-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 7](/docs/rockchip-mpp/assets/en-p007-figure-01.webp)
 
 <!-- source: EN PDF p7; unit 12 -->
 
@@ -219,7 +219,7 @@ MPPコードを素早くコンパイルして使用したい場合は、MPPラ�
 
 <!-- source: EN PDF p9; unit 42 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ9](/docs/rockchip-mpp/assets/en-p009-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ9](/docs/rockchip-mpp/assets/en-p009-figure-01.webp)
 
 <!-- source: EN PDF p9; unit 43 -->
 
@@ -251,7 +251,7 @@ MppPacket と MapFrame を使用すると、一般的なビデオのエンコー
 
 <!-- source: EN PDF p10; unit 50 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ10](/docs/rockchip-mpp/assets/en-p010-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ10](/docs/rockchip-mpp/assets/en-p010-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -322,7 +322,7 @@ MppBuffer は主にハードウェアのメモリ ブロックを記述するた
 
 <!-- source: EN PDF p11; unit 58 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ11](/docs/rockchip-mpp/assets/en-p011-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ11](/docs/rockchip-mpp/assets/en-p011-figure-01.webp)
 
 <!-- source: EN PDF p11; unit 59 -->
 
@@ -334,7 +334,7 @@ MppBuffer は主にハードウェアのメモリ ブロックを記述するた
 
 <!-- source: EN PDF p11; unit 61 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ11](/docs/rockchip-mpp/assets/en-p011-figure-02.png)
+![オリジナルテクニカルフィギュア、英語PDFページ11](/docs/rockchip-mpp/assets/en-p011-figure-02.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -385,7 +385,7 @@ MppBufferGroup を使用するもう 1 つの方法は、外部インポート�
 
 <!-- source: EN PDF p12; unit 64 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ12](/docs/rockchip-mpp/assets/en-p012-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ12](/docs/rockchip-mpp/assets/en-p012-figure-01.webp)
 
 <!-- source: EN PDF p12; unit 65 -->
 
@@ -397,7 +397,7 @@ MppBufferGroup を使用するもう 1 つの方法は、外部インポート�
 
 <!-- source: EN PDF p13; unit 67 -->
 
-![オリジナルテクニカルフィギュア、英語PDF13ページ](/docs/rockchip-mpp/assets/en-p013-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDF13ページ](/docs/rockchip-mpp/assets/en-p013-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -471,7 +471,7 @@ MppPacket は主に、1 次元ビットストリーム データの関連情報�
 
 <!-- source: EN PDF p14; unit 73 -->
 
-![オリジナルテクニカルフィギュア、英語PDF 14ページ](/docs/rockchip-mpp/assets/en-p014-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDF 14ページ](/docs/rockchip-mpp/assets/en-p014-figure-01.webp)
 
 <!-- source: EN PDF p14; unit 74 -->
 
@@ -501,7 +501,7 @@ MppPacket は 1 次元メモリを記述する構造体であり、割り当て�
 
 <!-- source: EN PDF p15; unit 79 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 15](/docs/rockchip-mpp/assets/en-p015-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 15](/docs/rockchip-mpp/assets/en-p015-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -521,7 +521,7 @@ copy_init で MppPacket が生成されると、コピーが完了すると、�
 
 <!-- source: EN PDF p15; unit 81 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 15](/docs/rockchip-mpp/assets/en-p015-figure-02.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 15](/docs/rockchip-mpp/assets/en-p015-figure-02.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -545,7 +545,7 @@ MppBufferからMppPacketを生成する場合、MppBufferはMppPacket作成時�
 
 <!-- source: EN PDF p15; unit 83 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 15](/docs/rockchip-mpp/assets/en-p015-figure-03.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 15](/docs/rockchip-mpp/assets/en-p015-figure-03.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -580,7 +580,7 @@ MppFrame は主に、2 次元画像バッファの関連情報、有効なデー
 
 <!-- source: EN PDF p16; unit 87 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 16](/docs/rockchip-mpp/assets/en-p016-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 16](/docs/rockchip-mpp/assets/en-p016-figure-01.webp)
 
 <!-- source: EN PDF p16; unit 88 -->
 
@@ -605,7 +605,7 @@ MppFrame のその他の構成パラメータは以下にリストされてい�
 
 <!-- source: EN PDF p17; unit 91 -->
 
-![オリジナルテクニカルフィギュア、英語PDF 17ページ](/docs/rockchip-mpp/assets/en-p017-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDF 17ページ](/docs/rockchip-mpp/assets/en-p017-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -642,7 +642,7 @@ Figure コード/ログのコピー可能な転写 (ソース テキストは保
 
 <!-- source: EN PDF p18; unit 93 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 18](/docs/rockchip-mpp/assets/en-p018-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 18](/docs/rockchip-mpp/assets/en-p018-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -690,7 +690,7 @@ typedef enum {
 
 <!-- source: EN PDF p18; unit 94 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 18](/docs/rockchip-mpp/assets/en-p018-figure-02.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 18](/docs/rockchip-mpp/assets/en-p018-figure-02.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -724,7 +724,7 @@ MppPacketとMppFrameのインターフェースがユーザーの要件を満た
 
 <!-- source: EN PDF p19; unit 99 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 19](/docs/rockchip-mpp/assets/en-p019-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 19](/docs/rockchip-mpp/assets/en-p019-figure-01.webp)
 
 <!-- source: EN PDF p19; unit 100 -->
 
@@ -736,7 +736,7 @@ MppTaskは、キーワード値(MppMetaKey)で拡張できる構造で、サポ�
 
 <!-- source: EN PDF p19; unit 102 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 19](/docs/rockchip-mpp/assets/en-p019-figure-02.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 19](/docs/rockchip-mpp/assets/en-p019-figure-02.webp)
 
 <!-- source: EN PDF p19; unit 103 -->
 
@@ -760,7 +760,7 @@ MppCtx は、デコーダーやエンコーダとしてユーザーに提供さ�
 
 <!-- source: EN PDF p20; unit 108 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 20](/docs/rockchip-mpp/assets/en-p020-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 20](/docs/rockchip-mpp/assets/en-p020-figure-01.webp)
 
 <!-- source: EN PDF p20; unit 109 -->
 
@@ -812,7 +812,7 @@ MppApi 構造は MPP の API をカプセル化します。ユーザーは、Mpp
 
 <!-- source: EN PDF p23; unit 117 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 23](/docs/rockchip-mpp/assets/en-p023-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 23](/docs/rockchip-mpp/assets/en-p023-figure-01.webp)
 
 <!-- source: EN PDF p23; unit 118 -->
 
@@ -868,7 +868,7 @@ MPPの入力は、カプセル化された情報なしで生中継です。 生�
 
 <!-- source: EN PDF p24; unit 130 -->
 
-![オリジナルテクニカルフィギュア、英語PDF24ページ](/docs/rockchip-mpp/assets/en-p024-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDF24ページ](/docs/rockchip-mpp/assets/en-p024-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -1010,7 +1010,7 @@ rk_mpi_cmd.h で定義されている MpiCmd 列挙型は、制御インター�
 
 <!-- source: EN PDF p27; unit 161 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ27](/docs/rockchip-mpp/assets/en-p027-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ27](/docs/rockchip-mpp/assets/en-p027-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -1165,11 +1165,11 @@ MPPデコーダーのMPIインターフェイスはスレッドセーフで、�
 
 <!-- source: EN PDF p29; unit 195 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 29](/docs/rockchip-mpp/assets/en-p029-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 29](/docs/rockchip-mpp/assets/en-p029-figure-01.webp)
 
 <!-- source: EN PDF p29; unit 196 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 29](/docs/rockchip-mpp/assets/en-p029-figure-02.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 29](/docs/rockchip-mpp/assets/en-p029-figure-02.webp)
 
 <!-- source: EN PDF p29; unit 197 -->
 
@@ -1193,7 +1193,7 @@ MPPデコーダーのMPIインターフェイスはスレッドセーフで、�
 
 <!-- source: EN PDF p30; unit 202 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 30](/docs/rockchip-mpp/assets/en-p030-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 30](/docs/rockchip-mpp/assets/en-p030-figure-01.webp)
 
 <!-- source: EN PDF p30; unit 203 -->
 
@@ -1209,7 +1209,7 @@ MPPデコーダーのMPIインターフェイスはスレッドセーフで、�
 
 <!-- source: EN PDF p30; unit 206 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 30](/docs/rockchip-mpp/assets/en-p030-figure-02.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 30](/docs/rockchip-mpp/assets/en-p030-figure-02.webp)
 
 <!-- source: EN PDF p30; unit 207 -->
 
@@ -1245,7 +1245,7 @@ MPPデコーダーのMPIインターフェイスはスレッドセーフで、�
 
 <!-- source: EN PDF p31; unit 215 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 31](/docs/rockchip-mpp/assets/en-p031-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 31](/docs/rockchip-mpp/assets/en-p031-figure-01.webp)
 
 <!-- source: EN PDF p31; unit 216 -->
 
@@ -1277,7 +1277,7 @@ MPPデコーダーのMPIインターフェイスはスレッドセーフで、�
 
 <!-- source: EN PDF p31; unit 223 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 31](/docs/rockchip-mpp/assets/en-p031-figure-02.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 31](/docs/rockchip-mpp/assets/en-p031-figure-02.webp)
 
 <!-- source: EN PDF p31; unit 224 -->
 
@@ -1285,7 +1285,7 @@ MPPデコーダーのMPIインターフェイスはスレッドセーフで、�
 
 <!-- source: EN PDF p32; unit 225 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 32](/docs/rockchip-mpp/assets/en-p032-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 32](/docs/rockchip-mpp/assets/en-p032-figure-01.webp)
 
 <!-- source: EN PDF p32; unit 226 -->
 
@@ -1476,7 +1476,7 @@ MPP_RET mpp_enc_cfg_get_st(MppEncCfg cfg, const char *name, void *val);
 
 <!-- source: EN PDF p36; unit 265 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 36](/docs/rockchip-mpp/assets/en-p036-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 36](/docs/rockchip-mpp/assets/en-p036-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -1516,7 +1516,7 @@ typedef enum MppEncRcMode_e {
 
 <!-- source: EN PDF p38; unit 268 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 38](/docs/rockchip-mpp/assets/en-p038-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 38](/docs/rockchip-mpp/assets/en-p038-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -1567,7 +1567,7 @@ typedef enum {
 
 <!-- source: EN PDF p38; unit 269 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 38](/docs/rockchip-mpp/assets/en-p038-figure-02.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 38](/docs/rockchip-mpp/assets/en-p038-figure-02.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -1585,7 +1585,7 @@ typedef enum {
 
 <!-- source: EN PDF p38; unit 270 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 38](/docs/rockchip-mpp/assets/en-p038-figure-03.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 38](/docs/rockchip-mpp/assets/en-p038-figure-03.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -1608,7 +1608,7 @@ typedef enum MppEncRotationCfg_t {
 
 <!-- source: EN PDF p38; unit 271 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 38](/docs/rockchip-mpp/assets/en-p038-figure-04.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 38](/docs/rockchip-mpp/assets/en-p038-figure-04.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -1635,7 +1635,7 @@ Figure コード/ログのコピー可能な転写 (ソース テキストは保
 
 <!-- source: EN PDF p39; unit 273 -->
 
-![オリジナルテクニカルフィギュア、英語PDF 39ページ](/docs/rockchip-mpp/assets/en-p039-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDF 39ページ](/docs/rockchip-mpp/assets/en-p039-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -1669,7 +1669,7 @@ typedef enum {
 
 <!-- source: EN PDF p39; unit 274 -->
 
-![オリジナルテクニカルフィギュア、英語PDF 39ページ](/docs/rockchip-mpp/assets/en-p039-figure-02.png)
+![オリジナルテクニカルフィギュア、英語PDF 39ページ](/docs/rockchip-mpp/assets/en-p039-figure-02.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -1733,7 +1733,7 @@ typedef enum h264_profile_t {
 
 <!-- source: EN PDF p41; unit 277 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ41](/docs/rockchip-mpp/assets/en-p041-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ41](/docs/rockchip-mpp/assets/en-p041-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -1759,7 +1759,7 @@ rk_mpi_cmd.h ファイルで定義されている MpiCmd 列挙型は、制御�
 
 <!-- source: EN PDF p42; unit 281 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 42](/docs/rockchip-mpp/assets/en-p042-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 42](/docs/rockchip-mpp/assets/en-p042-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -1959,11 +1959,11 @@ MPP_ENC_SET_OSD_DATA_CFG
 
 <!-- source: EN PDF p44; unit 324 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 44](/docs/rockchip-mpp/assets/en-p044-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 44](/docs/rockchip-mpp/assets/en-p044-figure-01.webp)
 
 <!-- source: EN PDF p45; unit 325 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 45](/docs/rockchip-mpp/assets/en-p045-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 45](/docs/rockchip-mpp/assets/en-p045-figure-01.webp)
 
 <!-- source: EN PDF p45; unit 326 -->
 
@@ -2047,7 +2047,7 @@ MPPのデモプログラムは目まぐるしく変化します。以下の説�
 
 <!-- source: EN PDF p47; unit 346 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 47](/docs/rockchip-mpp/assets/en-p047-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 47](/docs/rockchip-mpp/assets/en-p047-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -2135,7 +2135,7 @@ mpi_dec_test -t 7 -i /data/ocrean.h264 -n 30
 
 <!-- source: EN PDF p48; unit 356 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 48](/docs/rockchip-mpp/assets/en-p048-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 48](/docs/rockchip-mpp/assets/en-p048-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -2267,7 +2267,7 @@ mpi_dec_testの印刷は解読の最高の記憶が19.92 MBであることを示
 
 <!-- source: EN PDF p50; unit 373 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 50](/docs/rockchip-mpp/assets/en-p050-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 50](/docs/rockchip-mpp/assets/en-p050-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 
@@ -2439,7 +2439,7 @@ mpi_enc_test -w 1920 -h 1080 -t 7 -i /data/ocrean.yuv -o /data/out.h264 -n 30
 
 <!-- source: EN PDF p53; unit 393 -->
 
-![オリジナルテクニカルフィギュア、英語PDFページ 53](/docs/rockchip-mpp/assets/en-p053-figure-01.png)
+![オリジナルテクニカルフィギュア、英語PDFページ 53](/docs/rockchip-mpp/assets/en-p053-figure-01.webp)
 
 Figure コード/ログのコピー可能な転写 (ソース テキストは保持されます。実行可能であることを主張するものではありません):
 

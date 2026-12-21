@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/545e8221ab28eba2d4dc.png
+image: /assets/localized/figures/en/545e8221ab28eba2d4dc.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,11 +51,11 @@ Avant d'arrêter 24MHz, vérifiez les dépendances de wake-source. Le chemin de 
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![Horloges RK3588S: 24MHz, 32kHz et layout · 2-1](/assets/localized/figures/en/545e8221ab28eba2d4dc.png)](/assets/localized/figures/en/545e8221ab28eba2d4dc.png)
+[![Horloges RK3588S: 24MHz, 32kHz et layout · 2-1](/assets/localized/figures/en/545e8221ab28eba2d4dc.webp)](/assets/localized/figures/en/545e8221ab28eba2d4dc.webp)
 
 Original chinois · PDF 22 · 2-1
 
-[![Horloges RK3588S: 24MHz, 32kHz et mise en page · 3-37](/assets/localized/figures/en/0bcdb790c90ac0383713.png)](/assets/localized/figures/en/0bcdb790c90ac0383713.png)
+[![Horloges RK3588S: 24MHz, 32kHz et mise en page · 3-37](/assets/localized/figures/en/0bcdb790c90ac0383713.webp)](/assets/localized/figures/en/0bcdb790c90ac0383713.webp)
 
 Original chinois · PDF 169 · 3-37
 

@@ -271,7 +271,7 @@ RKNN API は、NPU メモリの外部管理のためのメカニズムを提供�
 
 たとえば、下の図には2つのモデルがあります。 モデル1の内包占有率はモデル2よりも大きいです。 モデル1とモデル2が順次実行されている場合は、アドレス0x00000000~0x000c4000でメモリのブロックはモデル1とモデル2に割り当てられている必要があります。 モデル1の推論が終わったら、このメモリはモデル2で読み書きし、内部のテスタデータを記述してメモリを保存することができます。
 
-![図5-16 同じメモリアドレス空間を共有する2つのモデル内部テナーの例](/assets/images/rknn-v250/sdk-guide/en/p179-figure-01.png)
+![図5-16 同じメモリアドレス空間を共有する2つのモデル内部テナーの例](/assets/images/rknn-v250/sdk-guide/en/p179-figure-01.webp)
 
 図5-16 同じメモリアドレス空間を共有する2つのモデル内部テナーの例
 
@@ -307,7 +307,7 @@ int rknn_dup_context(rknn_context* context_in,rknn_context* context_out)
 
 context_in は初期化されたコンテキストで、context_out は context_in を再使用するコンテキストです。 下の図のように、2つの文脈のモデル構造は同じなので、コンテキストは再利用できます。
 
-![図5-17 同一モデルの2つのコンテクストを再使用例](/assets/images/rknn-v250/sdk-guide/en/p181-figure-01.png)
+![図5-17 同一モデルの2つのコンテクストを再使用例](/assets/images/rknn-v250/sdk-guide/en/p181-figure-01.webp)
 
 図5-17 同一モデルの2つのコンテクストを再使用例
 
@@ -317,7 +317,7 @@ context_in は初期化されたコンテキストで、context_out は context_
 
 下図に示すように、モデル A とモデル B の重量はまったく同じです。
 
-![図5-18 異なる解像度の共有重量を持つ2つのモデルの例](/assets/images/rknn-v250/sdk-guide/en/p182-figure-01.png)
+![図5-18 異なる解像度の共有重量を持つ2つのモデルの例](/assets/images/rknn-v250/sdk-guide/en/p182-figure-01.webp)
 
 図5-18 異なる解像度の共有重量を持つ2つのモデルの例
 

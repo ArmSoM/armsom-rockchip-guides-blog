@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 При подсчёте объектов, измерении расстояния и обнаружении с двух ракурсов ошибка сопоставления кадров порой важнее времени инференса. Определите, нужны ли две проекции одного объекта или одновременная экспозиция.
@@ -42,7 +42,7 @@ image: /assets/rk3588/sige7.png
 
 ## Документация платы и источники
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Руководство по аппаратной части и интерфейсам](https://docs.armsom.org/ru/armsom-sige7) · [Sige7 · Страница продукта](https://www.armsom.org/sige7)
 - [Воспроизводимый камерный конвейер с V4L2 и GStreamer](https://blog.armsom.org/ru/articles/005-v4l2-gstreamer-camera-pipeline/)

@@ -36,7 +36,7 @@ Il s'agit d'une référence de plateforme Rockchip HDMI-CEC basée sur le chinoi
 
 CEC signifie Contrôle de l'électronique grand public. Il permet un contrôle avancé des équipements audiovisuels domestiques connectés par HDMI, permettant aux utilisateurs de contrôler les appareils interconnectés avec une seule télécommande.
 
-![Chiffre technique de la source chinoise, p. 4](/assets/localized/figures/en/4c7735dafa07fb598492.png)
+![Chiffre technique de la source chinoise, p. 4](/assets/localized/figures/en/4c7735dafa07fb598492.webp)
 
 Comme illustré, la télécommande du téléviseur ou celle du décodeur peut contrôler à la fois le téléviseur et le boîtier.
 
@@ -44,11 +44,11 @@ Comme illustré, la télécommande du téléviseur ou celle du décodeur peut co
 
 CEC suppose que toutes les sources audiovisuelles se connectent directement ou indirectement à un écran racine. Les connexions HDMI forment une arborescence descendante : l'écran est la racine, les appareils de commutation sont les branches et les sources sont les feuilles. Chaque appareil a besoin d'exactement une adresse physique pour que CEC puisse l'adresser et le contrôler. Le logiciel attribue des adresses physiques sur tout le réseau CEC à l'aide d'EDID.
 
-![Chiffre technique de la source chinoise, p. 4](/assets/localized/figures/en/11793de7a0a49289f119.png)
+![Chiffre technique de la source chinoise, p. 4](/assets/localized/figures/en/11793de7a0a49289f119.webp)
 
 Chaque appareil sur le bus CEC doit lier une adresse logique identifiant son type. Chaque adresse logique ne peut appartenir qu'à un seul appareil, à l'exception de l'adresse 15. La plupart des appareils utilisent une seule adresse logique ; quelques-uns peuvent en utiliser jusqu’à deux.
 
-![Chiffre technique de la source chinoise, p. 5](/docs/rockchip-hdmi-cec/assets/cn-p5-1.png)
+![Chiffre technique de la source chinoise, p. 5](/docs/rockchip-hdmi-cec/assets/cn-p5-1.webp)
 
 | Adresse | Appareil |
 | --- | --- |
@@ -71,15 +71,15 @@ Chaque appareil sur le bus CEC doit lier une adresse logique identifiant son typ
 
 L'attribution des adresses logiques est illustrée ci-dessous. Un POLL MSG avec des adresses SRC et DST identiques vérifie si un autre appareil occupe déjà cette adresse.
 
-![Chiffre technique de la source chinoise, p. 6](/docs/rockchip-hdmi-cec/assets/cn-p6-1.png)
+![Chiffre technique de la source chinoise, p. 6](/docs/rockchip-hdmi-cec/assets/cn-p6-1.webp)
 
 Les appareils CEC communiquent en envoyant des messages CEC.
 
-![Chiffre technique de la source chinoise, p. 6](/docs/rockchip-hdmi-cec/assets/cn-p6-2.png)
+![Chiffre technique de la source chinoise, p. 6](/docs/rockchip-hdmi-cec/assets/cn-p6-2.webp)
 
 Un message CEC contient un ou plusieurs blocs. Chaque bloc possède 8 bits d'en-tête/données, un bit EOM et un bit ACK. EOM=1 marque le bloc final, sans autres données. L'expéditeur définit ACK sur 1 ; un destinataire qui reçoit avec succès le message le met à 0 comme accusé de réception.
 
-![Chiffre technique de la source chinoise, p. 6](/docs/rockchip-hdmi-cec/assets/cn-p6-3.png)
+![Chiffre technique de la source chinoise, p. 6](/docs/rockchip-hdmi-cec/assets/cn-p6-3.webp)
 
 Le bloc d'en-tête est le premier bloc. Ses quatre bits d'information supérieurs contiennent l'adresse logique de l'expéditeur et les quatre bits inférieurs l'adresse de destination. Un bloc de données contient un opcode ou des paramètres dans ses bits d'information.
 
@@ -113,9 +113,9 @@ frameworks/base/services/core/java/com/android/server/hdmi
 
 HDMI-CEC accède au matériel via un HAL, faisant abstraction des différences de protocole et de signalisation entre les appareils. Les fournisseurs peuvent implémenter leur propre HAL en utilisant la définition d'interface existante.
 
-![Chiffre technique de la source chinoise, p. 8](/docs/rockchip-hdmi-cec/assets/cn-p8-1.png)
+![Chiffre technique de la source chinoise, p. 8](/docs/rockchip-hdmi-cec/assets/cn-p8-1.webp)
 
-![Chiffre technique de la source chinoise, p. 8](/docs/rockchip-hdmi-cec/assets/cn-p8-2.png)
+![Chiffre technique de la source chinoise, p. 8](/docs/rockchip-hdmi-cec/assets/cn-p8-2.webp)
 
 ##### 2.1.1.2 HDMI-CEC HAL {#2112-hdmi-cec-hal}
 
@@ -460,7 +460,7 @@ Tous les appareils HDMI ne prennent pas en charge CEC. Vérifiez d'abord la pris
 
 ##### 2.3.1.1 Inscription des pilotes CEC {#2311-cec-driver-registration}
 
-![Chiffre technique de la source chinoise, p. 15](/docs/rockchip-hdmi-cec/assets/cn-p15-1.png)
+![Chiffre technique de la source chinoise, p. 15](/docs/rockchip-hdmi-cec/assets/cn-p15-1.webp)
 
 Le diagramme ci-dessus montre l'enregistrement du pilote CEC.
 
@@ -588,7 +588,7 @@ Enregistre un notificateur CEC et le lie à l'adaptateur.
 
 La CEC exige une initialisation correcte : activez les commutateurs pertinents, liez et enregistrez l'adresse logique et complètez la configuration du pilote. Les flux de FREMEMEWORK, JNI et HAL sont présentés ci-après:
 
-![Chiffre technique de la source chinoise, p. 19](/docs/rockchip-hdmi-cec/assets/cn-p19-1.png)
+![Chiffre technique de la source chinoise, p. 19](/docs/rockchip-hdmi-cec/assets/cn-p19-1.webp)
 
 Étapes importantes :
 
@@ -628,7 +628,7 @@ La HAL adapte ces différents flux. Lorsque FRAMEWORK demande un POLLE via hdmi_
 
 Flux d'initialisation du noyau CEC :
 
-![Chiffre technique de la source chinoise, p. 21](/docs/rockchip-hdmi-cec/assets/cn-p21-1.png)
+![Chiffre technique de la source chinoise, p. 21](/docs/rockchip-hdmi-cec/assets/cn-p21-1.webp)
 
 HAL invoque cec_adap_s_log_addrs par l'intermédiaire de IOCTL CEC_ADAP_S_LOG_ADDRS.
 
@@ -671,7 +671,7 @@ complet(&adap->config_completion) réveille le thread en attente de configuratio
 
 La transmission de la couche supérieure est simple : appelez sendCecCommand, comme indiqué.
 
-![Chiffre technique de la source chinoise, p. 22](/docs/rockchip-hdmi-cec/assets/cn-p22-1.png)
+![Chiffre technique de la source chinoise, p. 22](/docs/rockchip-hdmi-cec/assets/cn-p22-1.webp)
 
 Pour le paramètre HdmiCecMessage de sendCecCommand, voir:
 
@@ -681,7 +681,7 @@ frameworks/base/services/core/java/com/android/server/hdmi/HdmiCecMessageBuilder
 
 Flux du noyau :
 
-![Chiffre technique de la source chinoise, p. 23](/docs/rockchip-hdmi-cec/assets/cn-p23-1.png)
+![Chiffre technique de la source chinoise, p. 23](/docs/rockchip-hdmi-cec/assets/cn-p23-1.webp)
 
 HAL invoque finalement le pilote cec_transmit par l'intermédiaire de IOCTL CEC_TRANSMIT.
 
@@ -826,7 +826,7 @@ cec_transmit_done_ts collecte les erreurs et les réticule si nécessaire. Sans 
 
 #### 2.3.3 Réception de messages CEC {#233-receiving-cec-messages}
 
-![Chiffre technique de la source chinoise, p. 27](/docs/rockchip-hdmi-cec/assets/cn-p27-1.png)
+![Chiffre technique de la source chinoise, p. 27](/docs/rockchip-hdmi-cec/assets/cn-p27-1.webp)
 
 Un message CEC entrant déclenche une interruption. dw_hdmi_cec_hardirq lit les registres CEC RX DATA pour l'obtenir.
 
@@ -882,7 +882,7 @@ static void cec_queue_msg_fh(struct cec_fh *fh, const struct cec_msg *msg)
 
 Lorsque le thread de surveillance des événements uevent_loop de HAL reçoit le message, il récupère les messages en file d'attente via IOCTL CEC_RECEIVE.
 
-![Chiffre technique de la source chinoise, p. 28](/docs/rockchip-hdmi-cec/assets/cn-p28-1.png)
+![Chiffre technique de la source chinoise, p. 28](/docs/rockchip-hdmi-cec/assets/cn-p28-1.webp)
 
 FRAMEWORK passe les messages reçus vers le haut à travers les calques; onMessage envoie finalement chaque opcode à son gestionnaire correspondant, comme illustré.
 
@@ -901,7 +901,7 @@ Le pilote signale les changements d'état via ces types d'événements :
 
 Exemple de connexion à chaud HDMI :
 
-![Chiffre technique de la source chinoise, p. 29](/docs/rockchip-hdmi-cec/assets/cn-p29-1.png)
+![Chiffre technique de la source chinoise, p. 29](/docs/rockchip-hdmi-cec/assets/cn-p29-1.webp)
 
 Le plug/unplug HDMI déclenche une interruption HDMI, qui appelle cec_queue_pin_hpd_event pour créer un événement HPD CEC.
 
@@ -909,7 +909,7 @@ cec_queue_event_fh fait la queue et réveille poll_wait pour le signaler.
 
 HAL invoque cec_dqevent par l'intermédiaire de IOCTL CEC_DQEVENT pour récupérer l'événement et compléter la notification.
 
-![Chiffre technique de la source chinoise, p. 30](/docs/rockchip-hdmi-cec/assets/cn-p30-1.png)
+![Chiffre technique de la source chinoise, p. 30](/docs/rockchip-hdmi-cec/assets/cn-p30-1.webp)
 
 HAL gère différents types d'événements séparément ; HPD continue de progresser.
 
@@ -1200,7 +1200,7 @@ Chemin du nœud de débogage de l’état CEC :
 
 Le lire avec cat produit :
 
-![Chiffre technique de la source chinoise, p. 35](/docs/rockchip-hdmi-cec/assets/cn-p35-1.png)
+![Chiffre technique de la source chinoise, p. 35](/docs/rockchip-hdmi-cec/assets/cn-p35-1.webp)
 
 ```text
 configured: 0

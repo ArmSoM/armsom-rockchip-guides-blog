@@ -14,8 +14,8 @@ tags:
 - RKNN
 - librknnrt.so
 - RK3588
-image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png
-social_image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png
+image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.webp
+social_image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.webp
 social_image_alt: Deux segments utilisent le même fichier. La nouvelle copie sur disque a un autre inode.
 ---
 
@@ -27,7 +27,7 @@ Un lanceur peut confier le modèle à un processus enfant. Saisissez le PID du p
 
 Chaque ligne de maps indique les droits, le périphérique, l’inode et le chemin. Regroupez par périphérique et inode, car le code et les données occupent souvent des zones distinctes. `readelf` décrit les dépendances et chemins de l’exécutable. Un module peut charger la bibliothèque avec `dlopen` sans entrée `NEEDED` dans le programme principal.
 
-![Deux segments utilisent le même fichier. La nouvelle copie sur disque a un autre inode.](/assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png)
+![Deux segments utilisent le même fichier. La nouvelle copie sur disque a un autre inode.](/assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.webp)
 
 *Deux segments utilisent le même fichier. La nouvelle copie sur disque a un autre inode.*
 

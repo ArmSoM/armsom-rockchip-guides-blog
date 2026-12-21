@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige5
 - RK3576
-image: /assets/rk3576/sige5.png
+image: /assets/rk3576/sige5.webp
 ---
 
 When the network slows down, the entire collection link will be stopped. The recording needs to be continuous and the upload is allowed to be delayed. Different buffering and failure strategies should be adopted for the two. When designing, first write down how long each type of data is allowed to wait.
@@ -33,7 +33,7 @@ Pause the upload receiving end in the test environment and observe whether the r
 
 ## Board documentation and references
 
-![ArmSoM Sige5](/assets/rk3576/sige5.png)
+![ArmSoM Sige5](/assets/rk3576/sige5.webp)
 
 - [ArmSoM Sige5 · hardware and interface manual](https://docs.armsom.org/armsom-sige5) · [Sige5 · product page](https://www.armsom.org/sige5)
 - [Rockchip MPP and codec examples](https://github.com/rockchip-linux/mpp)

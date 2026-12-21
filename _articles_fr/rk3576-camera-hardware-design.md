@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM5
 - Sige5
-image: /assets/rk3576-hardware-series-2/rk3576-en-p102.png
+image: /assets/rk3576-hardware-series-2/rk3576-en-p102.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -56,11 +56,11 @@ CIF est assigné à VCCIO4 dans sa section mais VCCIO6 dans les notes de caméra
 
 Les pages de référence ci-dessous contiennent les chiffres de circuit ou de chronométrage pertinents ; cliquez pour la pleine résolution. Les désignateurs et les valeurs des composants appartiennent à la conception de référence et non à un schéma de produit ArmSoM.
 
-[![Matériel de caméra RK3576 : regroupement CSI, modes DCPHY et séquençage de puissance · 2-98](/assets/rk3576-hardware-series-2/rk3576-en-p102.png)](/assets/rk3576-hardware-series-2/rk3576-en-p102.png)
+[![Matériel de caméra RK3576 : regroupement CSI, modes DCPHY et séquençage de puissance · 2-98](/assets/rk3576-hardware-series-2/rk3576-en-p102.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p102.webp)
 
 Original anglais · PDF 102 · 2-98
 
-[![Matériel de caméra RK3576 : regroupement CSI, modes DCPHY et séquençage de puissance · 2-101](/assets/rk3576-hardware-series-2/rk3576-en-p104.png)](/assets/rk3576-hardware-series-2/rk3576-en-p104.png)
+[![Matériel de caméra RK3576 : regroupement CSI, modes DCPHY et séquençage de puissance · 2-101](/assets/rk3576-hardware-series-2/rk3576-en-p104.webp)](/assets/rk3576-hardware-series-2/rk3576-en-p104.webp)
 
 Original anglais · PDF 104 · 2-101
 

@@ -38,7 +38,7 @@ Source : Rockchip_Developer_Guide_RGB_MCU_CN.pdf, V1.7.1, 34 pages. Seul le chin
 
 RVB est également appelé DPI (Display Pixel Interface). Il utilise quatre signaux de synchronisation : Vsync, Hsync, Den (Enable) et DCLK (Dotclk). La méthode de synchronisation distingue le mode DE du mode SYNC. La synchronisation de sortie Rockchip RVB peut prendre en charge les deux.
 
-![Calendrier du mode DE](/docs/rockchip-rgb-mcu/assets/cn-p4-1.png)
+![Calendrier du mode DE](/docs/rockchip-rgb-mcu/assets/cn-p4-1.webp)
 
 *Synchronisation en mode DE*
 
@@ -48,7 +48,7 @@ La validité de DB[23:0] dépend uniquement de Den. La source indique que les do
 
 #### 1.1.2 Mode SYNCHRONISATION {#112-sync-mode}
 
-![Calendrier en mode SYNC](/docs/rockchip-rgb-mcu/assets/cn-p5-1.png)
+![Calendrier en mode SYNC](/docs/rockchip-rgb-mcu/assets/cn-p5-1.webp)
 
 *Synchronisation en mode SYNC*
 
@@ -60,7 +60,7 @@ MCU est également appelé DBI ou l'interface 8080. Il prend en charge la commun
 
 #### 1.2.1 Synchronisation d'écriture {#121-write-timing}
 
-![MCU temps d'écriture](/docs/rockchip-rgb-mcu/assets/cn-p6-1.png)
+![MCU temps d'écriture](/docs/rockchip-rgb-mcu/assets/cn-p6-1.webp)
 
 *Calendrier d'écriture du MCU*
 
@@ -68,7 +68,7 @@ Les CSX, D/CX et WRX roulent en séquence basse. Tant que DB[23:0] est valide, W
 
 #### 1.2.2 Synchronisation de lecture {#122-read-timing}
 
-![MCU lire la chronologie et les données initiales du mannequin](/docs/rockchip-rgb-mcu/assets/cn-p6-2.png)
+![MCU lire la chronologie et les données initiales du mannequin](/docs/rockchip-rgb-mcu/assets/cn-p6-2.webp)
 
 *Le MCU lit le timing et les données factices initiales*
 
@@ -383,7 +383,7 @@ L'exemple ci-dessous configure RV1126B pour utiliser les connexions matérielles
 
 ### 4.1 Afficher les chemins {#41-display-paths}
 
-![Voies RGB/MCU pour VOP 1.0/2.0](/docs/rockchip-rgb-mcu/assets/cn-p15-1.png)
+![Voies RGB/MCU pour VOP 1.0/2.0](/docs/rockchip-rgb-mcu/assets/cn-p15-1.webp)
 
 *Chemins RVB/MCU pour VOP 1.0/2.0*
 
@@ -467,7 +467,7 @@ Facultatif : configurez enable-delay-ms/reset-delay-ms/prepare-delay-ms/unprepa
 
 La fiche technique du panneau recommande des valeurs d'affichage-timings. Ils peuvent être ajustés dans les limites minimales/maximales spécifiées pour la demande. La fiche technique suivante correspond au nœud du panneau d'exemple:
 
-![Tableau de chronométrage du panneau d'origine](/docs/rockchip-rgb-mcu/assets/cn-p17-1.png)
+![Tableau de chronométrage du panneau d'origine](/docs/rockchip-rgb-mcu/assets/cn-p17-1.webp)
 
 *Exemple original de tableau de synchronisation des panneaux*
 
@@ -614,7 +614,7 @@ EXPORT_SYMBOL(drm_mode_vrefresh);
 
 Certains panneaux RVB nécessitent des commandes d'initialisation via SPI. drivers/gpu/drm/panel/panel-simple.c prend en charge le protocole d'interface série 3 fils 9 bits :
 
-![Protocole d'initialisation SPI 9 bits à trois fils](/docs/rockchip-rgb-mcu/assets/cn-p20-1.png)
+![Protocole d'initialisation SPI 9 bits à trois fils](/docs/rockchip-rgb-mcu/assets/cn-p20-1.webp)
 
 *Protocole d'initialisation SPI 9 bits à trois fils*
 
@@ -1017,7 +1017,7 @@ Chaque ligne de séquence contient, de gauche à droite : le type de commande c
 
 Le taux de trame est normalement configuré pendant l'initialisation de la séquence et doit correspondre au taux calculé dans la configuration du panneau. L'exemple du manuel pilote-IC indique:
 
-![Table de registre originale FRMCTR1 frame-rate-control](/docs/rockchip-rgb-mcu/assets/cn-p27-1.png)
+![Table de registre originale FRMCTR1 frame-rate-control](/docs/rockchip-rgb-mcu/assets/cn-p27-1.webp)
 
 *Tableau original de registre de la vitesse de l'image FRMCTR1*
 
@@ -1027,7 +1027,7 @@ Le taux de trame est normalement configuré pendant l'initialisation de la séqu
 | 1er paramètre | 1 | 1 | ↑ | XX | FRS[3:0] / 0 / 0 / DIVA[1:0] | B0h |
 | 2ème paramètre | 1 | 1 | ↑ | XX | 0 / 0 / 0 / RTNA[4:0] | 11h |
 
-![Extrait original de la cartographie FRS/frame-rate](/docs/rockchip-rgb-mcu/assets/cn-p27-2.png)
+![Extrait original de la cartographie FRS/frame-rate](/docs/rockchip-rgb-mcu/assets/cn-p27-2.webp)
 
 *Extrait original du mappage FRS/frame-rate*
 
@@ -1050,15 +1050,15 @@ Le taux de trame est normalement configuré pendant l'initialisation de la séqu
 
 mcu-timing configure les signaux de contrôle en mode normal CSN/WEN/REN. Ses propriétés correspondent aux intervalles ci-dessous. Les exigences détaillées en matière de synchronisation et d'intervalle proviennent de la fiche technique du panneau utilisé dans l'exemple DTS. Ce qui suit explique comment configurer le timing MCU et la fréquence d'horloge dans les timings d'affichage.
 
-![MCU temps de contrôle-signal en mode normal](/docs/rockchip-rgb-mcu/assets/cn-p28-1.png)
+![MCU temps de contrôle-signal en mode normal](/docs/rockchip-rgb-mcu/assets/cn-p28-1.webp)
 
 *Synchronisation du signal de commande en mode normal MCU*
 
-![Calendrier d'écriture/de lecture du groupe](/docs/rockchip-rgb-mcu/assets/cn-p28-2.png)
+![Calendrier d'écriture/de lecture du groupe](/docs/rockchip-rgb-mcu/assets/cn-p28-2.webp)
 
 *Temporisation d'écriture/lecture du panneau*
 
-![Exigences initiales de temps pour le pilote du panneau-IC](/docs/rockchip-rgb-mcu/assets/cn-p29-1.png)
+![Exigences initiales de temps pour le pilote du panneau-IC](/docs/rockchip-rgb-mcu/assets/cn-p29-1.webp)
 
 *Exigences de synchronisation du pilote de panneau d'origine-IC*
 
@@ -1262,13 +1262,13 @@ Pour les exigences d’application spécifiques, modifiez l’implémentation de
 
 Connexions matérielles ci-dessus.
 
-![Exemple de connexions RGB/MCU](/docs/rockchip-rgb-mcu/assets/cn-p33-1.png)
+![Exemple de connexions RGB/MCU](/docs/rockchip-rgb-mcu/assets/cn-p33-1.webp)
 
 *Exemple de connexions de broches RVB/MCU*
 
 2\. Utilisez la fiche technique du panneau pour configurer la polarité d'activation/réinitialisation, le séquencement d'alimentation et le canal PWM du rétroéclairage. Pour les panneaux MCU, configurez également la séquence d'initialisation correcte.
 
-![Exemple de réinitialisation, d'activation et de rétroéclairage Connexions PWM](/docs/rockchip-rgb-mcu/assets/cn-p33-2.png)
+![Exemple de réinitialisation, d'activation et de rétroéclairage Connexions PWM](/docs/rockchip-rgb-mcu/assets/cn-p33-2.webp)
 
 *Exemple de réinitialisation, d'activation et de rétroéclairage des connexions PWM*
 

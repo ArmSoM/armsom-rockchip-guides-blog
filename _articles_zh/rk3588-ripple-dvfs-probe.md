@@ -15,8 +15,8 @@ tags:
 - RK3588
 - DVFS
 - VDD_LOGIC
-image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png
-social_image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png
+image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.webp
+social_image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.webp
 social_image_alt: 在两个稳定段分别测纹波，跨段读数包含调压变化。
 ---
 
@@ -34,7 +34,7 @@ Vpp(B) = max(B) − min(B)
 ΔV = 0.90 V − 0.80 V = 100 mV
 ```
 
-![在两个稳定段分别测纹波，跨段读数包含调压变化。](/assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png)
+![在两个稳定段分别测纹波，跨段读数包含调压变化。](/assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.webp)
 
 *在两个稳定段分别测纹波，跨段读数包含调压变化。*
 

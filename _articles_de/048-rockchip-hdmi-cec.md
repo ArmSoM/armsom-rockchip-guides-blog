@@ -27,7 +27,7 @@ Dies ist eine Rockchip-HDMI-CEC-Plattformreferenz auf Grundlage der chinesischen
 
 CEC steht für Consumer Electronics Control. Es ermöglicht die erweiterte Steuerung von über HDMI verbundenen Heim-Audio-/Videogeräten, sodass Benutzer die miteinander verbundenen Geräte mit einer einzigen Fernbedienung bedienen können.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 4](/assets/localized/figures/en/4c7735dafa07fb598492.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 4](/assets/localized/figures/en/4c7735dafa07fb598492.webp)
 
 Wie dargestellt, kann sowohl die TV-Fernbedienung als auch die Fernbedienung der Set-Top-Box den Fernseher und die Box steuern.
 
@@ -35,11 +35,11 @@ Wie dargestellt, kann sowohl die TV-Fernbedienung als auch die Fernbedienung der
 
 CEC setzt voraus, dass alle audiovisuellen Quellen direkt oder indirekt mit einem zentralen Anzeigegerät verbunden sind. Die HDMI-Verbindungen bilden einen hierarchischen Baum: Das Anzeigegerät ist die Wurzel, Umschaltgeräte bilden Zweige und Quellen die Blätter. Jedes Gerät benötigt genau eine physische Adresse, damit CEC es adressieren und steuern kann. Die Software weist die physischen Adressen im gesamten CEC-Netz mithilfe von EDID zu.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 4](/assets/localized/figures/en/11793de7a0a49289f119.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 4](/assets/localized/figures/en/11793de7a0a49289f119.webp)
 
 Jedes Gerät am CEC-Bus muss eine logische Adresse binden, die seinen Typ kennzeichnet. Mit Ausnahme der Adresse 15 darf jede logische Adresse nur einem Gerät zugeordnet sein. Die meisten Geräte verwenden eine logische Adresse; einige wenige können bis zu zwei verwenden.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 5](/docs/rockchip-hdmi-cec/assets/cn-p5-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 5](/docs/rockchip-hdmi-cec/assets/cn-p5-1.webp)
 
 | Adresse | Gerät |
 | --- | --- |
@@ -62,15 +62,15 @@ Jedes Gerät am CEC-Bus muss eine logische Adresse binden, die seinen Typ kennze
 
 Die Zuweisung logischer Adressen ist nachfolgend dargestellt. Eine POLL MSG mit identischer SRC- und DST-Adresse prüft, ob ein anderes Gerät diese Adresse bereits belegt.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 6](/docs/rockchip-hdmi-cec/assets/cn-p6-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 6](/docs/rockchip-hdmi-cec/assets/cn-p6-1.webp)
 
 CEC-Geräte kommunizieren durch das Senden von CEC-Nachrichten.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 6](/docs/rockchip-hdmi-cec/assets/cn-p6-2.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 6](/docs/rockchip-hdmi-cec/assets/cn-p6-2.webp)
 
 Eine CEC-Nachricht besteht aus einem oder mehreren Blöcken. Jeder Block enthält 8 Header-/Datenbits, ein EOM-Bit und ein ACK-Bit. EOM=1 kennzeichnet den letzten Block, nach dem keine weiteren Daten folgen. Der Sender setzt ACK auf 1; ein Empfänger, der die Nachricht erfolgreich empfangen hat, setzt es zur Bestätigung auf 0.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 6](/docs/rockchip-hdmi-cec/assets/cn-p6-3.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 6](/docs/rockchip-hdmi-cec/assets/cn-p6-3.webp)
 
 Der Header Block ist der erste Block. Seine oberen vier Informationsbits enthalten die logische Adresse des Senders, die unteren vier die Zieladresse. Ein Data Block enthält in seinen Informationsbits einen Opcode oder Parameter.
 
@@ -104,9 +104,9 @@ frameworks/base/services/core/java/com/android/server/hdmi
 
 HDMI-CEC greift über eine HAL auf die Hardware zu und abstrahiert damit gerätespezifische Unterschiede in Protokoll und Signalisierung. Hersteller können auf Grundlage der vorhandenen Schnittstellendefinition eine eigene HAL implementieren.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 8](/docs/rockchip-hdmi-cec/assets/cn-p8-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 8](/docs/rockchip-hdmi-cec/assets/cn-p8-1.webp)
 
-![Technische Abbildung aus der chinesischen Quelle, S. 8](/docs/rockchip-hdmi-cec/assets/cn-p8-2.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 8](/docs/rockchip-hdmi-cec/assets/cn-p8-2.webp)
 
 ##### 2.1.1.2 HDMI-CEC-HAL
 
@@ -451,7 +451,7 @@ Nicht jedes HDMI-Gerät unterstützt CEC. Prüfen Sie zunächst, ob der Fernsehe
 
 ##### 2.3.1.1 Registrierung des CEC-Treibers
 
-![Technische Abbildung aus der chinesischen Quelle, S. 15](/docs/rockchip-hdmi-cec/assets/cn-p15-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 15](/docs/rockchip-hdmi-cec/assets/cn-p15-1.webp)
 
 Das obige Diagramm zeigt die Registrierung des CEC-Treibers.
 
@@ -579,7 +579,7 @@ Registriert einen CEC-Notifier und bindet ihn an den Adapter.
 
 CEC muss korrekt initialisiert werden: Die entsprechenden Schalter müssen aktiviert, die logische Adresse gebunden und gespeichert sowie die Treiberkonfiguration abgeschlossen werden. Die Abläufe in FRAMEWORK, JNI und HAL sind nachfolgend dargestellt:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 19](/docs/rockchip-hdmi-cec/assets/cn-p19-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 19](/docs/rockchip-hdmi-cec/assets/cn-p19-1.webp)
 
 Wichtige Phasen:
 
@@ -619,7 +619,7 @@ Die HAL vermittelt zwischen diesen unterschiedlichen Abläufen. Fordert FRAMEWOR
 
 Ablauf der CEC-Initialisierung im Kernel:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 21](/docs/rockchip-hdmi-cec/assets/cn-p21-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 21](/docs/rockchip-hdmi-cec/assets/cn-p21-1.webp)
 
 Die HAL ruft cec_adap_s_log_addrs über IOCTL CEC_ADAP_S_LOG_ADDRS auf.
 
@@ -662,7 +662,7 @@ complete(&adap->config_completion) weckt den auf die Konfiguration wartenden Thr
 
 Das Senden aus der oberen Schicht ist einfach: Rufen Sie wie dargestellt sendCecCommand auf.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 22](/docs/rockchip-hdmi-cec/assets/cn-p22-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 22](/docs/rockchip-hdmi-cec/assets/cn-p22-1.webp)
 
 Zum Parameter HdmiCecMessage von sendCecCommand siehe:
 
@@ -672,7 +672,7 @@ frameworks/base/services/core/java/com/android/server/hdmi/HdmiCecMessageBuilder
 
 Kernelablauf:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 23](/docs/rockchip-hdmi-cec/assets/cn-p23-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 23](/docs/rockchip-hdmi-cec/assets/cn-p23-1.webp)
 
 Schließlich ruft die HAL cec_transmit des Treibers über IOCTL CEC_TRANSMIT auf.
 
@@ -817,7 +817,7 @@ cec_transmit_done_ts sammelt Fehler und wiederholt die Übertragung bei Bedarf e
 
 #### 2.3.3 Empfangen von CEC-Nachrichten
 
-![Technische Abbildung aus der chinesischen Quelle, S. 27](/docs/rockchip-hdmi-cec/assets/cn-p27-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 27](/docs/rockchip-hdmi-cec/assets/cn-p27-1.webp)
 
 Eine eingehende CEC-Nachricht löst einen Interrupt aus. dw_hdmi_cec_hardirq liest die CEC RX DATA-Register, um sie abzurufen.
 
@@ -873,7 +873,7 @@ static void cec_queue_msg_fh(struct cec_fh *fh, const struct cec_msg *msg)
 
 Wenn der Ereignisüberwachungsthread uevent_loop der HAL das Nachrichtenereignis empfängt, ruft er die eingereihten Nachrichten über IOCTL CEC_RECEIVE ab.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 28](/docs/rockchip-hdmi-cec/assets/cn-p28-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 28](/docs/rockchip-hdmi-cec/assets/cn-p28-1.webp)
 
 FRAMEWORK reicht die empfangenen Nachrichten durch die Schichten nach oben; onMessage verteilt schließlich jeden Opcode wie dargestellt an den zugehörigen Handler.
 
@@ -892,7 +892,7 @@ Der Treiber meldet Zustandsänderungen über folgende Ereignistypen:
 
 HDMI-Hotplug-Beispiel:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 29](/docs/rockchip-hdmi-cec/assets/cn-p29-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 29](/docs/rockchip-hdmi-cec/assets/cn-p29-1.webp)
 
 Das Einstecken beziehungsweise Abziehen von HDMI löst einen HDMI-Interrupt aus. Dieser ruft cec_queue_pin_hpd_event auf, um ein HPD-CEC-Ereignis zu erzeugen.
 
@@ -900,7 +900,7 @@ cec_queue_event_fh reiht das Ereignis ein und weckt poll_wait, um es zu melden.
 
 Die HAL ruft cec_dqevent über IOCTL CEC_DQEVENT auf, um das Ereignis abzurufen und die Benachrichtigung abzuschließen.
 
-![Technische Abbildung aus der chinesischen Quelle, S. 30](/docs/rockchip-hdmi-cec/assets/cn-p30-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 30](/docs/rockchip-hdmi-cec/assets/cn-p30-1.webp)
 
 Die HAL behandelt unterschiedliche Ereignistypen getrennt; HPD wird weiter nach oben gereicht.
 
@@ -1191,7 +1191,7 @@ Pfad des CEC-Status-Debug-Knotens:
 
 Das Auslesen mit cat ergibt:
 
-![Technische Abbildung aus der chinesischen Quelle, S. 35](/docs/rockchip-hdmi-cec/assets/cn-p35-1.png)
+![Technische Abbildung aus der chinesischen Quelle, S. 35](/docs/rockchip-hdmi-cec/assets/cn-p35-1.webp)
 
 ```text
 configured: 0

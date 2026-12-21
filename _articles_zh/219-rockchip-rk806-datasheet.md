@@ -28,21 +28,21 @@ RK806是复杂电源管理IC，可用少量外部元件提供完整方案。十�
 
 ## 1.3 框图
 
-![图1-1 功能框图](/docs/rockchip-rk806-datasheet/images/figure-1-1.png)
+![图1-1 功能框图](/docs/rockchip-rk806-datasheet/images/figure-1-1.webp)
 
 图1-1 功能框图 — 英文原图，Rev1.3，PDF页 9.
 
 ## 1.4 典型应用
 
-![单RK806应用](/docs/rockchip-rk806-datasheet/images/figure-1-2.png)
+![单RK806应用](/docs/rockchip-rk806-datasheet/images/figure-1-2.webp)
 
 单RK806应用 — 英文原图，Rev1.3，PDF页 10.
 
-![双RK806，I2C](/docs/rockchip-rk806-datasheet/images/figure-1-3.png)
+![双RK806，I2C](/docs/rockchip-rk806-datasheet/images/figure-1-3.webp)
 
 双RK806，I2C — 英文原图，Rev1.3，PDF页 11.
 
-![双RK806，SPI](/docs/rockchip-rk806-datasheet/images/figure-1-4.png)
+![双RK806，SPI](/docs/rockchip-rk806-datasheet/images/figure-1-4.webp)
 
 双RK806，SPI — 英文原图，Rev1.3，PDF页 11.
 
@@ -56,19 +56,19 @@ RK806-1/-2/-3均为RoHS QFN68(7×7)，每卷带2000颗、每箱5卷。丝印：R
 | RK806-2 | RoHS | QFN68 (7×7) | 2000颗/卷带；5卷/箱；卷盘 |
 | RK806-3 | RoHS | QFN68 (7×7) | 2000颗/卷带；5卷/箱；卷盘 |
 
-![RK806-1顶面标记](/docs/rockchip-rk806-datasheet/images/figure-mark-1.png)
+![RK806-1顶面标记](/docs/rockchip-rk806-datasheet/images/figure-mark-1.webp)
 
 RK806-1顶面标记 — 英文原图，Rev1.3，PDF页 12.
 
-![RK806-2顶面标记](/docs/rockchip-rk806-datasheet/images/figure-mark-2.png)
+![RK806-2顶面标记](/docs/rockchip-rk806-datasheet/images/figure-mark-2.webp)
 
 RK806-2顶面标记 — 英文原图，Rev1.3，PDF页 12.
 
-![RK806-3顶面标记](/docs/rockchip-rk806-datasheet/images/figure-mark-3.png)
+![RK806-3顶面标记](/docs/rockchip-rk806-datasheet/images/figure-mark-3.webp)
 
 RK806-3顶面标记 — 英文原图，Rev1.3，PDF页 13.
 
-![图2-1 QFN68尺寸](/docs/rockchip-rk806-datasheet/images/figure-2-1.png)
+![图2-1 QFN68尺寸](/docs/rockchip-rk806-datasheet/images/figure-2-1.webp)
 
 图2-1 QFN68尺寸 — 英文原图，Rev1.3，PDF页 13.
 
@@ -100,7 +100,7 @@ RK806-3顶面标记 — 英文原图，Rev1.3，PDF页 13.
 
 原稿REF/BSC单值及形位公差跨最小/标称/最大列，本文单列一次，不代表独立最小值。
 
-![图2-2 引脚分配，间距0.35mm](/docs/rockchip-rk806-datasheet/images/figure-2-2.png)
+![图2-2 引脚分配，间距0.35mm](/docs/rockchip-rk806-datasheet/images/figure-2-2.webp)
 
 图2-2 引脚分配，间距0.35mm — 英文原图，Rev1.3，PDF页 14.
 
@@ -396,15 +396,15 @@ RK806-3顶面标记 — 英文原图，Rev1.3，PDF页 13.
 
 状态机有OFF、ACTIVE、SLEEP状态，通过上电、下电、复位、进入/退出睡眠转换。三种上电方式：（1）VCCA/VCC1/VCC2高于VB_OK时，PWRON保持低500/20ms，时间可经I2C/SPI配置；通道按预置顺序、默认电压启动，间隔1ms。各轨稳定后RESETB拉高。T1检查外部电源，图示3.5ms<T1<100ms，须100ms内满足要求，图还标10ms和≤16ms间隔。（2）上述电源高于VB_OK，VDC持续高超过2ms可上电，T1要求相同。（3）0x5F<7>=0时，上电后的OVP/UVLO故障触发自动重启，检测系统电压正常后完成上电。
 
-![图4-1 状态/开机时序](/docs/rockchip-rk806-datasheet/images/figure-4-1.png)
+![图4-1 状态/开机时序](/docs/rockchip-rk806-datasheet/images/figure-4-1.webp)
 
 图4-1 状态/开机时序 — 英文原图，Rev1.3，PDF页 25.
 
-![图4-2 状态/开机时序](/docs/rockchip-rk806-datasheet/images/figure-4-2.png)
+![图4-2 状态/开机时序](/docs/rockchip-rk806-datasheet/images/figure-4-2.webp)
 
 图4-2 状态/开机时序 — 英文原图，Rev1.3，PDF页 25.
 
-![图4-3 状态/开机时序](/docs/rockchip-rk806-datasheet/images/figure-4-3.png)
+![图4-3 状态/开机时序](/docs/rockchip-rk806-datasheet/images/figure-4-3.webp)
 
 图4-3 状态/开机时序 — 英文原图，Rev1.3，PDF页 26.
 
@@ -412,7 +412,7 @@ RK806-3顶面标记 — 英文原图，Rev1.3，PDF页 13.
 
 ON或SLEEP下七种关机方式：（1）0x76<6>=0且PWRON低6/8/10/12s，去抖时间可经I2C配；RESETB先低，1ms后各通道按设定顺序关闭，图示通道间1ms、EXT_EN前6ms。（2）写0x72<0>=1，同一时序。（3）0x5F<7>=1时，VCCA/VCC1/VCC2任一低于VB_UV（典型2.7V）或高于VB_OV（典型6.0V），SYNC拉低并立即关机。（4）0x5E<3>=0时，任一电源低于VB_LO（典型3.2V）达1ms，按方式1关机。（5）PWRCTRLn_FUN=010且PWRCTRLn有效，极性可配，按方式1。（6）温度高于TSD（典型140°C），按方式1。（7）0x5F<7>=0时，监测电源低于VB_UV或高于VB_OV即立即关机；原稿同时称时序同方式1，两种表述保留。
 
-![图4-4 PWRON关机时序](/docs/rockchip-rk806-datasheet/images/figure-4-4.png)
+![图4-4 PWRON关机时序](/docs/rockchip-rk806-datasheet/images/figure-4-4.webp)
 
 图4-4 PWRON关机时序 — 英文原图，Rev1.3，PDF页 26.
 
@@ -420,7 +420,7 @@ ON或SLEEP下七种关机方式：（1）0x76<6>=0且PWRON低6/8/10/12s，去抖
 
 原稿称四种复位方式，但实际列五种。0x72<7:6>=00表示重启PMIC，01表示复位寄存器、所有通道恢复默认。在ON/SLEEP下：（1）0x76<6>=1且PWRON低6/8/10/12s重启，去抖可经I2C/SPI配；波形标1ms通道间隔与244ms。（2）PWRCTRLn_FUN=011且PWRCTRLn有效，极性由PWRCTRLn_POL设置，按同一时序重启。（3）RESETB拉低立即重启，同一时序。（4）WDT有效且0x73<4:3>=11重启，同一时序。（5）写0x72<7:5>=001重启，同一时序。
 
-![图4-5 PWRON重启时序](/docs/rockchip-rk806-datasheet/images/figure-4-5.png)
+![图4-5 PWRON重启时序](/docs/rockchip-rk806-datasheet/images/figure-4-5.webp)
 
 图4-5 PWRON重启时序 — 英文原图，Rev1.3，PDF页 27.
 
@@ -563,31 +563,31 @@ ON或SLEEP下七种关机方式：（1）0x76<6>=0且PWRON低6/8/10/12s，去抖
 
 每次传输先发CMD、REG_L、REG_H。CMD包含R/W[7]（0读，1写）、CRC_EN[6]（1启用，0禁用）、Len[3:0]。带CRC时Len=n−1，数据最多16字节，主/从在Len+1位置发送CRC；无CRC时忽略Len，从端地址在0–255内递增。REG_L是地址低8位；REG_H是高8位，但RK806始终按0处理。三线读在REG_H时主端MO切输入，避免从端SI转SO与其冲突；两端均输入时从端强制接收0。CRC多项式X⁸+X⁴+X+1，初值0x00。前段称计算时REG_L=REG_H=0，后段称CRC覆盖REG_L、REG_H和数据，保留两处表述，不擅自统一。带CRC写完CRC后须另发CRC_CLK_DATA空字节，用于内部计算/传输；此8位之后若仍有从端无法识别的时钟，将置CRC_ERR且RK806停止工作。带CRC读无需该空包，CRC后继续时钟无响应或返回无效数据。波形：无CRC单字节写不论Len，每8时钟地址加1；单字节CRC写加Dummy1；多字节CRC写≤8字节至少1空包，>8字节2空包。四线CRC读在MISO返回数据和CRC，三线读REG_H空阶段强制0；无CRC读每8时钟地址加1。以上详细空包数与4.1.8的两个空字节说法分别保留。
 
-![SPI波形：spi-command](/docs/rockchip-rk806-datasheet/images/figure-spi-command.png)
+![SPI波形：spi-command](/docs/rockchip-rk806-datasheet/images/figure-spi-command.webp)
 
 SPI波形：spi-command — 英文原图，Rev1.3，PDF页 33.
 
-![SPI波形：spi-write-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-no-crc.png)
+![SPI波形：spi-write-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-no-crc.webp)
 
 SPI波形：spi-write-no-crc — 英文原图，Rev1.3，PDF页 34.
 
-![SPI波形：spi-write-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-crc.png)
+![SPI波形：spi-write-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-crc.webp)
 
 SPI波形：spi-write-crc — 英文原图，Rev1.3，PDF页 34.
 
-![SPI波形：spi-write-multi-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-multi-crc.png)
+![SPI波形：spi-write-multi-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-write-multi-crc.webp)
 
 SPI波形：spi-write-multi-crc — 英文原图，Rev1.3，PDF页 34.
 
-![SPI波形：spi-read-four-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-four-wire.png)
+![SPI波形：spi-read-four-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-four-wire.webp)
 
 SPI波形：spi-read-four-wire — 英文原图，Rev1.3，PDF页 34.
 
-![SPI波形：spi-read-three-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-three-wire.png)
+![SPI波形：spi-read-three-wire](/docs/rockchip-rk806-datasheet/images/figure-spi-read-three-wire.webp)
 
 SPI波形：spi-read-three-wire — 英文原图，Rev1.3，PDF页 35.
 
-![SPI波形：spi-read-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-read-no-crc.png)
+![SPI波形：spi-read-no-crc](/docs/rockchip-rk806-datasheet/images/figure-spi-read-no-crc.webp)
 
 SPI波形：spi-read-no-crc — 英文原图，Rev1.3，PDF页 35.
 
@@ -595,51 +595,51 @@ SPI波形：spi-read-no-crc — 英文原图，Rev1.3，PDF页 35.
 
 10路同步BUCK提供最高6.5A、5A或3A。增强恒定导通时间COT控制改善瞬态响应，2MHz开关与控制架构降低外部电感、电容需求。运行中DVS实现线性渐变调压，具备短路等保护。原稿BUCK1示例：Vout=0.8V，Vin=5V，L=0.22uH，Cout=66uF，负载0.065→6.5A，MOSFET切换实现3A/uS，负载上升压降约38mV；其余BUCK架构相同。电气表另列0.65→6.5A、1A/uS，属于不同原稿条件，不是ArmSoM实测。下方原图保留上升/下降瞬态及效率曲线和图示条件。
 
-![图4-6 BUCK1负载瞬态](/docs/rockchip-rk806-datasheet/images/figure-4-6.png)
+![图4-6 BUCK1负载瞬态](/docs/rockchip-rk806-datasheet/images/figure-4-6.webp)
 
 图4-6 BUCK1负载瞬态 — 英文原图，Rev1.3，PDF页 35.
 
-![图4-7 BUCK1负载瞬态](/docs/rockchip-rk806-datasheet/images/figure-4-7.png)
+![图4-7 BUCK1负载瞬态](/docs/rockchip-rk806-datasheet/images/figure-4-7.webp)
 
 图4-7 BUCK1负载瞬态 — 英文原图，Rev1.3，PDF页 36.
 
-![图4-8 BUCK1效率](/docs/rockchip-rk806-datasheet/images/figure-4-8.png)
+![图4-8 BUCK1效率](/docs/rockchip-rk806-datasheet/images/figure-4-8.webp)
 
 图4-8 BUCK1效率 — 英文原图，Rev1.3，PDF页 36.
 
-![图4-9 BUCK2效率](/docs/rockchip-rk806-datasheet/images/figure-4-9.png)
+![图4-9 BUCK2效率](/docs/rockchip-rk806-datasheet/images/figure-4-9.webp)
 
 图4-9 BUCK2效率 — 英文原图，Rev1.3，PDF页 36.
 
-![图4-10 BUCK3效率](/docs/rockchip-rk806-datasheet/images/figure-4-10.png)
+![图4-10 BUCK3效率](/docs/rockchip-rk806-datasheet/images/figure-4-10.webp)
 
 图4-10 BUCK3效率 — 英文原图，Rev1.3，PDF页 37.
 
-![图4-11 BUCK4效率](/docs/rockchip-rk806-datasheet/images/figure-4-11.png)
+![图4-11 BUCK4效率](/docs/rockchip-rk806-datasheet/images/figure-4-11.webp)
 
 图4-11 BUCK4效率 — 英文原图，Rev1.3，PDF页 37.
 
-![图4-12 BUCK5效率](/docs/rockchip-rk806-datasheet/images/figure-4-12.png)
+![图4-12 BUCK5效率](/docs/rockchip-rk806-datasheet/images/figure-4-12.webp)
 
 图4-12 BUCK5效率 — 英文原图，Rev1.3，PDF页 37.
 
-![图4-13 BUCK6效率](/docs/rockchip-rk806-datasheet/images/figure-4-13.png)
+![图4-13 BUCK6效率](/docs/rockchip-rk806-datasheet/images/figure-4-13.webp)
 
 图4-13 BUCK6效率 — 英文原图，Rev1.3，PDF页 38.
 
-![图4-14 BUCK7效率](/docs/rockchip-rk806-datasheet/images/figure-4-14.png)
+![图4-14 BUCK7效率](/docs/rockchip-rk806-datasheet/images/figure-4-14.webp)
 
 图4-14 BUCK7效率 — 英文原图，Rev1.3，PDF页 38.
 
-![图4-15 BUCK8效率](/docs/rockchip-rk806-datasheet/images/figure-4-15.png)
+![图4-15 BUCK8效率](/docs/rockchip-rk806-datasheet/images/figure-4-15.webp)
 
 图4-15 BUCK8效率 — 英文原图，Rev1.3，PDF页 38.
 
-![图4-16 BUCK9效率](/docs/rockchip-rk806-datasheet/images/figure-4-16.png)
+![图4-16 BUCK9效率](/docs/rockchip-rk806-datasheet/images/figure-4-16.webp)
 
 图4-16 BUCK9效率 — 英文原图，Rev1.3，PDF页 39.
 
-![图4-17 BUCK10效率](/docs/rockchip-rk806-datasheet/images/figure-4-17.png)
+![图4-17 BUCK10效率](/docs/rockchip-rk806-datasheet/images/figure-4-17.webp)
 
 图4-17 BUCK10效率 — 英文原图，Rev1.3，PDF页 39.
 

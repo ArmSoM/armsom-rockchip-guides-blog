@@ -14,7 +14,7 @@ tags:
 - 友善之臂
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 现场更常见的是光猫和网口都亮着，上游却无法到达业务服务。验收 NanoPi 多 WAN 网关时，要分别验证链路故障、上游故障和恢复主线后的状态。
@@ -33,7 +33,7 @@ image: /assets/rk3588/sige7.png
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [OpenWrt 多 WAN 与策略路由](https://openwrt.org/docs/guide-user/network/wan/multiwan/mwan3)

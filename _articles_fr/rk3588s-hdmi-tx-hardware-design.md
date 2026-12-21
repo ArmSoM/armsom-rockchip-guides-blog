@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/7d46f292ae2b09098913.png
+image: /assets/localized/figures/en/7d46f292ae2b09098913.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -55,11 +55,11 @@ Le texte du TMDS à la page 108 et la mise en page à la page 220 précisent 590
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![RK3588S HDMI TX: FRL, TMDS et circuits de compatibilité · 2-112](/assets/localized/figures/en/7d46f292ae2b09098913.png)](/assets/localized/figures/en/7d46f292ae2b09098913.png)
+[![RK3588S HDMI TX: FRL, TMDS et circuits de compatibilité · 2-112](/assets/localized/figures/en/7d46f292ae2b09098913.webp)](/assets/localized/figures/en/7d46f292ae2b09098913.webp)
 
 Original chinois · PDF 108 · 2-112
 
-[![RK3588S HDMI TX: FRL, TMDS et circuits de compatibilité · 2-119](/assets/localized/figures/en/162a13751e943b77b4ef.png)](/assets/localized/figures/en/162a13751e943b77b4ef.png)
+[![RK3588S HDMI TX: FRL, TMDS et circuits de compatibilité · 2-119](/assets/localized/figures/en/162a13751e943b77b4ef.webp)](/assets/localized/figures/en/162a13751e943b77b4ef.webp)
 
 Original chinois · PDF 112 · 2-119
 

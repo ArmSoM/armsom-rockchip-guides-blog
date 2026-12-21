@@ -14,7 +14,7 @@ tags:
 - FriendlyELEC
 - Forge1
 - RK3506J
-image: /assets/rk3506/forge1.jpg
+image: /assets/rk3506/forge1.webp
 ---
 
 Ersteres konzentriert sich auf die Anzahl der Verbindungen und die Weiterleitung, während letzteres auch physische Busse, Verkabelung, sicheres Herunterfahren und Wiederherstellen überprüft. Schreiben Sie zunächst die Lieferaufgaben in nachweisbare Aktionen um.
@@ -42,7 +42,7 @@ Listen Sie Platinen, Netzteile, Chassis, Anschlüsse, Erweiterungsmodule, Montag
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Forge1](/assets/rk3506/forge1.jpg)
+![ArmSoM Forge1](/assets/rk3506/forge1.webp)
 
 - [ArmSoM Forge1 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-forge1) · [Forge1 · Produktseite](https://www.armsom.org/product-page/forge1)
 - [FriendlyELEC NanoPi R6S Handbuch](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6S)

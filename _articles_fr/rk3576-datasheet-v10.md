@@ -18,7 +18,7 @@ tags:
 - Sige5
 - Rockchip
 - ArmSoM
-image: /assets/rk3576/block-diagram.png
+image: /assets/rk3576/block-diagram.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -40,7 +40,7 @@ La fiche technique V1.0 de **RK3576, datée du 2024-03-15, contient 46 pages** c
 
 ## Architecture et mémoire {#architecture-and-memory}
 
-![Schéma de bloc RK3576 V1.0](/assets/rk3576/block-diagram.png)
+![Schéma de bloc RK3576 V1.0](/assets/rk3576/block-diagram.webp)
 
 V1.0 décrit quatre carottes Cortex-A72 et quatre carottes Cortex-A53 avec 1MB et 512KB partagés respectivement L2. Deux canaux de mémoire 16 bits supportent LPDDR4/4X-4266 et LPDDR5-4800 avec jusqu'à 16GB espace d'adresse. Les options de stockage incluent eMMC 5.1, UFS 2.0 et série Flash; la connectivité de carte dépend de la conception.
 
@@ -52,11 +52,11 @@ V1.0 décrit quatre carottes Cortex-A72 et quatre carottes Cortex-A53 avec 1MB e
 
 ## Paquet et épingles {#package-and-pins}
 
-![Marquage et vue en haut du paquet, page 23](/assets/rk3576/marking-top.png)
+![Marquage et vue en haut du paquet, page 23](/assets/rk3576/marking-top.webp)
 
-![Paquets en bas et en bas, page 24](/assets/rk3576/package-bottom-side.png)
+![Paquets en bas et en bas, page 24](/assets/rk3576/package-bottom-side.webp)
 
-![Dimensions de l'emballage, page 25](/assets/rk3576/package-dimensions.png)
+![Dimensions de l'emballage, page 25](/assets/rk3576/package-dimensions.webp)
 
 V1.0 spécifie FCCSP698L, un corps 16.1 × 17.2mm, des billes 0.30mm et des emplacements mixtes 0,55/0,60/0.65mm. MSL est 3 et le matériau de la balle est SnAgCu. Ne pas générer une empreinte de pas à partir d'une description simplifiée à un seul point; utiliser la table de dimension originale et les fichiers officiels de conception.
 

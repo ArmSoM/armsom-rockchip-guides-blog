@@ -15,8 +15,8 @@ tags:
 - GMAC
 - iperf3
 - RGMII
-image: /assets/fae-engineering-20261214/rockchip-gmac-iperf3-tx-rx-signal-quality-en.png
-social_image: /assets/fae-engineering-20261214/rockchip-gmac-iperf3-tx-rx-signal-quality-en.png
+image: /assets/fae-engineering-20261214/rockchip-gmac-iperf3-tx-rx-signal-quality-en.webp
+social_image: /assets/fae-engineering-20261214/rockchip-gmac-iperf3-tx-rx-signal-quality-en.webp
 social_image_alt: Стрелки показывают направление полезных данных. Сигнал проверяют отдельно.
 ---
 
@@ -51,7 +51,7 @@ iperf3 -c 192.0.2.10 -i 1 -t 30 -R
 ip -s link show dev eth0
 ```
 
-![Стрелки показывают направление полезных данных. Сигнал проверяют отдельно.](/assets/fae-engineering-20261214/rockchip-gmac-iperf3-tx-rx-signal-quality-en.png)
+![Стрелки показывают направление полезных данных. Сигнал проверяют отдельно.](/assets/fae-engineering-20261214/rockchip-gmac-iperf3-tx-rx-signal-quality-en.webp)
 
 *Стрелки показывают направление полезных данных. Сигнал проверяют отдельно.*
 

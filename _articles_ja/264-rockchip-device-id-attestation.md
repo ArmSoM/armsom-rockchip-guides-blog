@@ -51,13 +51,13 @@ ID の認証により、シリアル番号や IMEI などのハードウェア�
 
 ### 2.2 プログラミングシーケンス {#22-programming-sequence}
 
-![典型的なキーボックスとIDの認証設定シーケンス](/assets/localized/figures/en/68a2679e5f62b51854c1.png)
+![典型的なキーボックスとIDの認証設定シーケンス](/assets/localized/figures/en/68a2679e5f62b51854c1.webp)
 
 *タイジカルキーボックスとID認証設定シーケンス — 中国語ソースPDF、元の図、p。 郵便番号
 
 `RKDevInfoWriteTool` と ID の認証で設定されたシリアル番号は同じデバイスで同一でなければなりません。 お客様は、対応するRockchipインターフェイスを使用してツールをカスタマイズできます。 次の図はリファレンスプログラミングシーケンスです。
 
-![参照の生産のプログラミングの順序](/assets/localized/figures/en/ac76666c3fd4425683dc.png)
+![参照の生産のプログラミングの順序](/assets/localized/figures/en/ac76666c3fd4425683dc.webp)
 
 *参考生産プログラミングシーケンス — 中国ソースPDF、元の図、p。 .* .*
 
@@ -72,7 +72,7 @@ RKP CSR 生成は、シリアル番号の保存が空の値から書かれた値
 
 `RKDevInfoTool-for-IDATTE-V1.0.0`か`rk_vendor_storage`を使用して下さい。
 
-![RKDevInfoTool IDの認証ダイアログ](/assets/localized/figures/en/4cc10f35d2cb1c59bbe7.png)
+![RKDevInfoTool IDの認証ダイアログ](/assets/localized/figures/en/4cc10f35d2cb1c59bbe7.webp)
 
 *RKDevInfoTool ID認証ダイアログ — 中国語のソースPDF、元の図、p。 必須項目
 

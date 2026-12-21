@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Maskrom et Loader sont à des étapes différentes, et l'état dans l'outil hôte est plus critique que "le voyant de la carte est allumé". Lorsque vous utilisez votre propre ROCK 5B, enregistrez la situation actuelle et les données que vous souhaitez conserver avant de choisir le processus de récupération officiel.
@@ -33,7 +33,7 @@ Enregistrez la sérigraphie sur la carte, les photos du port de données utilis�
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Instructions officielles de récupération de Maskrom Radxa ROCK 5B](https://docs.radxa.com/en/rock5/rock5b/low-level-dev/install-os/rkdevtool_maskrom)

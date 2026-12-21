@@ -581,7 +581,7 @@ ready-gpios-Ablauf: 1) Slave ruft spi_sync; 2) gibt GPIO_SLV_READY aus; 3) Maste
 
 <!-- cn PDF p.16 -->
 
-![Abbildung des englischen Originals (p.19)](/docs/rockchip-linux-spi/assets/en-p019-figure-01.png)
+![Abbildung des englischen Originals (p.19)](/docs/rockchip-linux-spi/assets/en-p019-figure-01.webp)
 
 *Abbildung des englischen Originals (p.19)*
 
@@ -680,7 +680,7 @@ Anwendung implementieren
 
 <!-- cn PDF p.18 -->
 
-![Abbildung des englischen Originals (p.21)](/docs/rockchip-linux-spi/assets/en-p021-figure-01.png)
+![Abbildung des englischen Originals (p.21)](/docs/rockchip-linux-spi/assets/en-p021-figure-01.webp)
 
 *Abbildung des englischen Originals (p.21)*
 

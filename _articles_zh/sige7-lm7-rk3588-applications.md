@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "AIM7", "Sige7", "LM7", "Rockchip", "ArmSoM"]
-image: "/assets/rk3588/sige7.png"
+image: "/assets/rk3588/sige7.webp"
 ---
 
 Sige7 和 LM7 都基于 RK3588，但面向不同的产品开发方式。Sige7 是带现成接口的单板计算机，适合先跑通应用；LM7 是 LGA 核心板，适合围绕整机定制底板。两者不是简单的性能高低排序。
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 ## 先选形态，再选配置
 
@@ -49,7 +49,7 @@ RK3588 可承担视觉、地图显示和任务调度，并与专用运动控制�
 
 ## 6. 定制商用终端
 
-![ArmSoM LM7 LGA 核心板](/assets/rk3588/lm7.png)
+![ArmSoM LM7 LGA 核心板](/assets/rk3588/lm7.webp)
 
 当原型已证明应用可行，LM7 可用于围绕外壳、专用接口和生产测试点设计底板。应规划电源时序、PCB 布线、可制造性、焊接返修与量产烧录。官方 LM7 标注模块供电 4V±5%，不能把 Sige7 的板级供电方式直接用于 LM7。
 

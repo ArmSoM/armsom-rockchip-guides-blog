@@ -1355,7 +1355,7 @@ wpa_cli -i wlan0 -p /var/run/wpa_supplicant scan_results
 
 <!-- source:en p29 unit:100 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p029-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p029-figure-01.webp)
 
 <!-- source:en p29 unit:101 -->
 
@@ -1678,7 +1678,7 @@ Bcm44338a1.hcd représente le fichier firmware pour le modèle correspondant de 
 
 <!-- source:en p34 unit:125 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p034-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p034-figure-01.webp)
 
 <!-- source:en p34 unit:126 -->
 
@@ -1686,7 +1686,7 @@ BT Scan: analyse hcitool
 
 <!-- source:en p35 unit:127 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p035-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p035-figure-01.webp)
 
 <!-- source:en p35 unit:128 -->
 
@@ -1917,7 +1917,7 @@ Tel que: Transmission de puissance, EVM, Déviation de fréquence cristalline, S
 
 <!-- source:en p38 unit:158 -->
 
-![Wi-Fi / BT](/assets/localized/figures/en/d998a58ba4e3b69522b0.png)
+![Wi-Fi / BT](/assets/localized/figures/en/d998a58ba4e3b69522b0.webp)
 
 802.11b / 20 MHz / 11 Mbps / Antenne 0
 
@@ -1940,7 +1940,7 @@ Essai passif S11 et essai actif en direct des antennes Wi-Fi dans les appareils 
 
 <!-- source:en p39 unit:161 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p039-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p039-figure-01.webp)
 
 Wi-Fi 2G TRP
 
@@ -2234,7 +2234,7 @@ Mesurer les niveaux de tension et la fréquence CLK des NIP correspondants selon
 
 <!-- source:en p44 unit:207 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p044-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p044-figure-01.webp)
 
 <!-- source:en p44 unit:208 -->
 
@@ -2250,7 +2250,7 @@ Remarque : Voici les exigences relatives au calendrier des modules AMPAK. Il est
 
 <!-- source:en p45 unit:211 -->
 
-![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p045-figure-01.png)
+![Wi-Fi / BT](/docs/rockchip-linux-wifi-bt/assets/en-p045-figure-01.webp)
 
 <!-- source:en p45 unit:212 -->
 
@@ -3750,7 +3750,7 @@ echo "88518 118025 177036" > /proc/sys/net/ipv4/udp_mem
 
 <!-- source:en p71 unit:396 -->
 
-![Wi-Fi / BT](/assets/localized/figures/en/d9e1fd87a12fd5c16ea8.png)
+![Wi-Fi / BT](/assets/localized/figures/en/d9e1fd87a12fd5c16ea8.webp)
 
 <!-- source:en p71 unit:397 -->
 

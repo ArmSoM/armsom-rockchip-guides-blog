@@ -14,7 +14,7 @@ tags:
 - RK1828
 - RKNN3
 - AI
-image: /assets/rk182x/m2-dimensions.png
+image: /assets/rk182x/m2-dimensions.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -54,13 +54,13 @@ RM182XMC0はRK182X M.2のキーM AIプロセッサ家族です:RM1820MC0およ�
 
 ## 4. . パワーとホストの配線 {#4-power-and-host-wiring}
 
-![モジュールとホスト接続、簡単なページ2](/assets/rk182x/m2-host.png)
+![モジュールとホスト接続、簡単なページ2](/assets/rk182x/m2-host.webp)
 
 ** M.2-slot3.3V と一緒に追加12V入力が必要です。** 図は PCIe0 EP を PCIe2.1 x1 で、CLKREQ、オプション WAKE、RESETN_IN/0Ω、オプション SMBus/I2C、ファン PWM/タコメータを介して RC をホストする接続します。 キーMは、このNVMe SSDを作らないか、任意のスロット電源/ソフトウェアの互換性を保証するものではありません。
 
 ## 5. .. 機械整理 {#5-mechanical-clearance}
 
-![ベアモジュールと冷却アセンブリ寸法](/assets/rk182x/m2-dimensions.png)
+![ベアモジュールと冷却アセンブリ寸法](/assets/rk182x/m2-dimensions.webp)
 
 側面図の棒モジュールは22×80mmwith6mmです。 冷却されたアセンブリは、25mmの広いand21.75mm高いmark81mm長く、マークされています。 配線、取り付け、空気の流れを2280ボードの輪郭を越えて許可して下さい。 完成品の製作・販売は出来ません。
 

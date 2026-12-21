@@ -14,8 +14,8 @@ tags:
 - PDM
 - P2 Pro
 - SDI
-image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png
-social_image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png
+image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.webp
+social_image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.webp
 social_image_alt: Les micros pilotent DATA à tour de rôle. Z indique une haute impédance.
 ---
 
@@ -42,7 +42,7 @@ print("L == R", sum(a == b for a, b in active), "/", len(active))
 
 Sur une ligne DATA commune, les micros utilisent des sélections L/R opposées et pilotent chacun leur créneau. Si un micro manque ou présente une mauvaise soudure, la ligne à haute impédance peut garder son niveau précédent. Le récepteur relit alors le même bit.
 
-![Les micros pilotent DATA à tour de rôle. Z indique une haute impédance.](/assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png)
+![Les micros pilotent DATA à tour de rôle. Z indique une haute impédance.](/assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.webp)
 
 *Les micros pilotent DATA à tour de rôle. Z indique une haute impédance.*
 

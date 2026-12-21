@@ -15,8 +15,8 @@ tags:
 - RK628H
 - HDMI IN
 - EDID
-image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.png
-social_image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.png
+image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.webp
+social_image: /assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.webp
 social_image_alt: Bei 1920 aktiven Pixeln ergeben sich für HBP 148 oder 560 Pixel.
 ---
 
@@ -37,7 +37,7 @@ B   2600 − 1920 − 80 − 40 = 560
 VFP = Vsync_start − Vactive
 ```
 
-![Bei 1920 aktiven Pixeln ergeben sich für HBP 148 oder 560 Pixel.](/assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.png)
+![Bei 1920 aktiven Pixeln ergeben sich für HBP 148 oder 560 Pixel.](/assets/fae-engineering-20261218/rk628-hdmi-input-hbp-vfp-timing-en.webp)
 
 *Bei 1920 aktiven Pixeln ergeben sich für HBP 148 oder 560 Pixel.*
 

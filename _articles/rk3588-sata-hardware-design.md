@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-en-p102.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p102.webp"
 ---
 
 
@@ -43,7 +43,7 @@ The reference uses 10nF in both TX and RX, preferably 0201; do not copy PCIe cap
 
 The reference pages below contain the relevant circuit or timing figures; click for full resolution. Designators and component values belong to the reference design, not an ArmSoM product schematic.
 
-[![RK3588 SATA: three controllers and shared PHYs · 2-94](/assets/rk3588-hardware-series/rk3588-en-p102.png)](/assets/rk3588-hardware-series/rk3588-en-p102.png)
+[![RK3588 SATA: three controllers and shared PHYs · 2-94](/assets/rk3588-hardware-series/rk3588-en-p102.webp)](/assets/rk3588-hardware-series/rk3588-en-p102.webp)
 
 English original · PDF 102 · 2-94
 

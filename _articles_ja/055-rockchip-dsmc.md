@@ -325,7 +325,7 @@ number on the pin */
 
 <!-- Source EN PDF p.9, block 23 -->
 
-![ソース技術図 — PDF 9](/docs/rockchip-dsmc/assets/en-p09-figure1.png)
+![ソース技術図 — PDF 9](/docs/rockchip-dsmc/assets/en-p09-figure1.webp)
 
 図の編集可能な転記:
 
@@ -350,7 +350,7 @@ Rockchip,ranges = `<0x0 0x10000000 0x0 0x2000000>` などの Rockchip,ranges プ
 
 <!-- Source EN PDF p.10, block 27 -->
 
-![ソース技術図 — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure1.png)
+![ソース技術図 — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure1.webp)
 
 図の編集可能な転記:
 
@@ -367,7 +367,7 @@ Rockchip,ranges = `<0x0 0x10000000 0x0 0x2000000>` などの Rockchip,ranges プ
 
 <!-- Source EN PDF p.10, block 29 -->
 
-![ソース技術図 — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure2.png)
+![ソース技術図 — PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure2.webp)
 
 図の編集可能な転記:
 
@@ -565,7 +565,7 @@ DSMC スレーブのメモリ空間の割り当ては、デバイスのメモリ
 
 <!-- Source EN PDF p.14, block 56 -->
 
-![ソース技術図 — PDF 14](/docs/rockchip-dsmc/assets/en-p14-figure1.png)
+![ソース技術図 — PDF 14](/docs/rockchip-dsmc/assets/en-p14-figure1.webp)
 
 図の編集可能な転記:
 
@@ -590,7 +590,7 @@ DSMC スレーブのメモリ空間の割り当ては、デバイスのメモリ
 
 <!-- Source EN PDF p.15, block 60 -->
 
-![ソース技術図 - PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure1.png)
+![ソース技術図 - PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure1.webp)
 
 図の編集可能な転記:
 
@@ -611,7 +611,7 @@ DSMC スレーブのメモリ空間の割り当ては、デバイスのメモリ
 
 <!-- Source EN PDF p.15, block 63 -->
 
-![ソース技術図 - PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure2.png)
+![ソース技術図 - PDF 15](/docs/rockchip-dsmc/assets/en-p15-figure2.webp)
 
 図の編集可能な転記:
 
@@ -652,7 +652,7 @@ DSMC がローカルバスプロトコルを使用し、ロックチップスの
 
 <!-- Source EN PDF p.16, block 70 -->
 
-![ソース技術図 - PDF 16](/docs/rockchip-dsmc/assets/en-p16-figure1.png)
+![ソース技術図 - PDF 16](/docs/rockchip-dsmc/assets/en-p16-figure1.webp)
 
 図の編集可能な転記:
 

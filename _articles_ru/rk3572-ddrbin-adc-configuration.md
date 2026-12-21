@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/ddrbin-config-6.png
+image: /assets/rk3572-hardware-20261119/ddrbin-config-6.webp
 ---
 
 ## Область применения
@@ -55,7 +55,7 @@ image: /assets/rk3572-hardware-20261119/ddrbin-config-6.png
 
 Проверьте rk3572, файл фактического PCB-шаблона, тип DRAM и Config по резисторам платы. Путь и имя результата определяются версией инструмента. Проверьте сообщения и изменённый файл перед упаковкой в SDK. Для платформ без таблицы ADC инструкция требует опустить тип DRAM и ADC-параметры; пример RK3572 нельзя переносить на всё семейство.
 
-[![Инструмент DDRBIN и поля настройки](/assets/rk3572-hardware-20261119/ddrbin-config-5.png)](/assets/rk3572-hardware-20261119/ddrbin-config-5.png)
+[![Инструмент DDRBIN и поля настройки](/assets/rk3572-hardware-20261119/ddrbin-config-5.webp)](/assets/rk3572-hardware-20261119/ddrbin-config-5.webp)
 
 *Инструмент DDRBIN и поля настройки*
 
@@ -63,7 +63,7 @@ image: /assets/rk3572-hardware-20261119/ddrbin-config-6.png
 
 В источнике используется `rk_ddrBin_tool_windows`: выберите платформу, DramType (в примере LPDDR4), ADC Config (2), импортируйте binary и заполните параметры шаблона. Не сопоставляйте поля Linux и GUI только по картинке: нужны документация той же версии, шаблон и проверка результата. Ёмкость и timing на снимке не являются настройками для другой памяти.
 
-[![Настройка DDR в Windows](/assets/rk3572-hardware-20261119/ddrbin-config-6.png)](/assets/rk3572-hardware-20261119/ddrbin-config-6.png)
+[![Настройка DDR в Windows](/assets/rk3572-hardware-20261119/ddrbin-config-6.webp)](/assets/rk3572-hardware-20261119/ddrbin-config-6.webp)
 
 *Настройка DDR в Windows*
 

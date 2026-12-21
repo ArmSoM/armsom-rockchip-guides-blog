@@ -40,7 +40,7 @@ Vendor storage is designed for storing SN, MAC and other vendor data. Features:
 
 ## 2 Vendor Storage Architecture
 
-![Vendor Storage architecture — PDF p.5](/docs/rockchip-vendor-storage/assets/en-original-p005-figure-01.png)
+![Vendor Storage architecture — PDF p.5](/docs/rockchip-vendor-storage/assets/en-original-p005-figure-01.webp)
 
 The diagram connects PC → USB → UBOOT and Linux Application → IOCTL NODE to Vendor Storage API; Kernel also connects to Vendor Storage API. Storage API provides the lower layer for EMMC, SPI NOR and NAND.
 
@@ -50,7 +50,7 @@ The diagram connects PC → USB → UBOOT and Linux Application → IOCTL NODE t
 
 ### 3.1 SPI NOR and EMMC
 
-![SPI NOR and EMMC data layouts — PDF p.6](/docs/rockchip-vendor-storage/assets/en-original-p006-figure-01.png)
+![SPI NOR and EMMC data layouts — PDF p.6](/docs/rockchip-vendor-storage/assets/en-original-p006-figure-01.webp)
 
 The original figure expands Header / Index / Data within each vendor block. Its SPI NOR labels show 4K before a 28K region, with four 4K block labels in the expanded vendor area. The EMMC labels show 3.5M before a 256K region, expanded into four 64K blocks. Keep these source labels and verify their applicability against the actual boot/storage layout; the diagram is not a universal partitioning command.
 
@@ -58,7 +58,7 @@ The original figure expands Header / Index / Data within each vendor block. Its 
 
 ### 3.2 SPI NAND / SLC NAND
 
-![MTD and FTL NAND data layouts — PDF p.7](/docs/rockchip-vendor-storage/assets/en-original-p007-figure-01.png)
+![MTD and FTL NAND data layouts — PDF p.7](/docs/rockchip-vendor-storage/assets/en-original-p007-figure-01.webp)
 
 - MTD: define a `vnvm` partition of 512KB or larger to enable vendor storage. The diagram shows four 4K blocks and Header / Index / Data within the `vnvm` area.
 - With FTL: the diagram places four 4K blocks in the reserved area of SPI/SLC NAND (FTL). The system API cannot access this reserved area.
@@ -201,7 +201,7 @@ int rk_vendor_write(u32 id, void *pbuf, u32 size);
 
 ### Makefile
 
-![Original Makefile configuration — PDF p.14](/docs/rockchip-vendor-storage/assets/en-original-p014-figure-01.png)
+![Original Makefile configuration — PDF p.14](/docs/rockchip-vendor-storage/assets/en-original-p014-figure-01.webp)
 
 ```makefile
 #
@@ -213,7 +213,7 @@ obj-$(CONFIG_ROCKCHIP_VENDOR_STORAGE) += rk_vendor_storage.o
 
 ### Menuconfig
 
-![Original menuconfig help — PDF p.14](/docs/rockchip-vendor-storage/assets/en-original-p014-figure-02.png)
+![Original menuconfig help — PDF p.14](/docs/rockchip-vendor-storage/assets/en-original-p014-figure-02.webp)
 
 ```text
 CONFIG_ROCKCHIP_VENDOR_STORAGE:
@@ -239,25 +239,25 @@ Select `y` to enable vendor storage support for SN, MAC, BT ADDR and similar dat
 
 **1.** Select the **SN** option, enter the SN value, and press **ENTER** to add the SN item to the write request list. The example uses `123SN`; the screenshot status is `Not found rockusb`.
 
-![Add SN to the request list — PDF p.15](/docs/rockchip-vendor-storage/assets/en-original-p015-figure-01.png)
+![Add SN to the request list — PDF p.15](/docs/rockchip-vendor-storage/assets/en-original-p015-figure-01.webp)
 
 <!-- PDF p.16 -->
 
 **2.** Press **Burning** to write data into vendor storage. The source shows `Burning OK.` and `Found one loader`.
 
-![Write operation result in the original — PDF p.16](/docs/rockchip-vendor-storage/assets/en-original-p016-figure-01.png)
+![Write operation result in the original — PDF p.16](/docs/rockchip-vendor-storage/assets/en-original-p016-figure-01.webp)
 
 <!-- PDF p.17 -->
 
 **3.** Select **SN** and press **Read** to read the data back from vendor storage. The example shows `123SN`, `Reading OK.` and `Found one loader`.
 
-![Read operation result in the original — PDF p.17](/docs/rockchip-vendor-storage/assets/en-original-p017-figure-01.png)
+![Read operation result in the original — PDF p.17](/docs/rockchip-vendor-storage/assets/en-original-p017-figure-01.webp)
 
 <!-- PDF p.18 -->
 
 ## 9 PC Tool Source Code
 
-![Original PC project file listing — PDF p.18](/docs/rockchip-vendor-storage/assets/en-original-p018-figure-01.png)
+![Original PC project file listing — PDF p.18](/docs/rockchip-vendor-storage/assets/en-original-p018-figure-01.webp)
 
 The source provides a project-directory screenshot, not the contents of these source files. The truncated name below remains truncated; its hidden suffix is not reconstructed.
 

@@ -57,13 +57,13 @@ msk ARCH=arm64 rockchip_defconfig rk3576.config rk3576_vehicle.config android-14
 
 EVB используют базовую плату и дочерние модули для расширяемости. Версии источника: RK3588M V22 и RK3576M V10. RK3588M поддерживает шесть SERDES-дисплейных плат, одну AHD-камерную, две SERDES-камерные, одну PCIe/SDIO Wi-Fi, одну RK3308-аудиоплату, одну PCIe-модемную/Ethernet-плату и встроенные Ethernet/GNSS/FM. Питание модулей независимо; будущие EVB могут менять аппаратные возможности.
 
-![Блок-схема автомобильной EVB RK3588M](/docs/rockchip-android14-car-sdk/images/hardware-rk3588m.png)
+![Блок-схема автомобильной EVB RK3588M](/docs/rockchip-android14-car-sdk/images/hardware-rk3588m.webp)
 
 Блок-схема автомобильной EVB RK3588M - Оригинальная иллюстрация;страница PDF 5 (CN).
 
 Следующий абзац источника тоже назван RK3588M, но сопровождается схемой RK3576M: три SERDES-дисплейные и три SERDES-камерные платы, PCIe Wi-Fi, RK2118-аудио, MCU, PCIe-модем/Ethernet, встроенные Ethernet/GNSS/FM и независимое питание модулей. Несоответствие названия отмечено, а не исправлено без предупреждения.
 
-![Блок-схема автомобильной EVB RK3576M](/docs/rockchip-android14-car-sdk/images/hardware-rk3576m.png)
+![Блок-схема автомобильной EVB RK3576M](/docs/rockchip-android14-car-sdk/images/hardware-rk3576m.webp)
 
 Блок-схема автомобильной EVB RK3576M - Оригинальная иллюстрация;страница PDF 5 (CN).
 
@@ -153,7 +153,7 @@ android/hardware/rockchip/audio/alsa_hal
 
 Примеры новых функций используют RK3588M и аналогичны для RK3576M. Планшетный SDK —AOSP, автомобильный —AAOS с UI Android14 и многопользовательским режимом, разделяющим права водителя/пассажиров. Поддержаны экраны, сенсоры, подсветки, аудиозоны и приборная панель; недостающие патчи предоставлялись через REDMINE. Пользователи работают независимо. API стандартные Google; ссылка источника:https://source.android.com/docs/devices/automotive. Car API с CarSensorManager расположен в /platform/packages/services/Car/car-lib; CarService в packages/services/Car/, APK в packages/apps/Car/, OEM-интерфейс свойств машины в hardware/interfaces/automotive/vehicle/. EVS обслуживает задний ход и AVM.
 
-![Архитектура Vehicle HAL и Android Automotive](/docs/rockchip-android14-car-sdk/images/aaos.png)
+![Архитектура Vehicle HAL и Android Automotive](/docs/rockchip-android14-car-sdk/images/aaos.webp)
 
 Архитектура Vehicle HAL и Android Automotive - Оригинальная иллюстрация;страница PDF 9 (CN).
 
@@ -237,7 +237,7 @@ device/rockchip/rk3588/rk3588m_u/audio/audio_policy_configuration.xml
 
 EVS (Enhanced View System) —каркас Android Automotive для раннего заднего вида и кругового обзора. Источник предупреждает: не все документированные функции Google EVS реализованы; Camera Group и Logical Multi-camera в этом состоянии отсутствуют.
 
-![Архитектура EVS](/docs/rockchip-android14-car-sdk/images/evs.png)
+![Архитектура EVS](/docs/rockchip-android14-car-sdk/images/evs.webp)
 
 Архитектура EVS - Оригинальная иллюстрация;страница PDF 11 (CN).
 

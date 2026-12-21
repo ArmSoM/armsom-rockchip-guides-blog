@@ -14,7 +14,7 @@ tags:
 - Rockchip
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Rockchip SoC の高速物理チャネルは再利用でき、ボード上のトレース、ジャンパ、デバイス ツリーが最終的に何を有効にできるかを共同で決定します。チップのブロック図は最初のレベルのみに答えることができます。
@@ -41,7 +41,7 @@ Rockchip SoC の高速物理チャネルは再利用でき、ボード上のト�
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [RK3576 と RK3588 を比較：エッジ Linux 向け ArmSoM ボードの選び方](https://blog.armsom.org/ja/articles/002-rk3576-vs-rk3588-edge-linux/)

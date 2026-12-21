@@ -16,13 +16,13 @@ tags:
 - datasheet
 - hardware design
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk730-v12-application.png
+image: /assets/rk3572-hardware-20261119/rk730-v12-application.webp
 last_modified_at: '2026-11-19'
 ---
 
 Обновлено по RK730 Datasheet V1.2. Параметры принадлежат производителю, а не аппаратным измерениям ArmSoM. Сверяйте ревизию кристалла, подключения платы, SDK/BSP и драйвер. Все рисунки взяты из предоставленного английского оригинала.
 
-[![RK730: питание, запуск и останов ADC/DAC](/assets/rk3572-hardware-20261119/rk730-v12-application.png)](/assets/rk3572-hardware-20261119/rk730-v12-application.png)
+[![RK730: питание, запуск и останов ADC/DAC](/assets/rk3572-hardware-20261119/rk730-v12-application.webp)](/assets/rk3572-hardware-20261119/rk730-v12-application.webp)
 
 *RK730: питание, запуск и останов ADC/DAC*
 

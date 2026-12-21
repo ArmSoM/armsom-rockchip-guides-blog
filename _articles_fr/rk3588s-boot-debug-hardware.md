@@ -16,7 +16,7 @@ tags:
 - conception matérielle
 - CM7s
 - Sige7s
-image: /assets/localized/figures/en/e7c14b11f574a0429971.png
+image: /assets/localized/figures/en/e7c14b11f574a0429971.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,11 +51,11 @@ SDMMC_DET doit être stable avant la fin de la remise à zéro : faible pour le 
 
 Aucun guide de conception en anglais correspondant n'a été trouvé pour ce lot. Les quatre éditions utilisent des captures d'écran source chinoises avec des légendes localisées. Ouvrez une image pour une résolution complète; les tableaux de texte et de paramètres de l'article restent copiables. Les références de page sont des pages PDF physiques.
 
-[![Boot et récupération RK3588S : Maskrom, JTAG et UART · 2-6](/assets/localized/figures/en/e7c14b11f574a0429971.png)](/assets/localized/figures/en/e7c14b11f574a0429971.png)
+[![Boot et récupération RK3588S : Maskrom, JTAG et UART · 2-6](/assets/localized/figures/en/e7c14b11f574a0429971.webp)](/assets/localized/figures/en/e7c14b11f574a0429971.webp)
 
 Original chinois · PDF 26 · 2-6
 
-[![Boot et récupération RK3588S: Maskrom, JTAG et UART · 2-10](/assets/localized/figures/en/7cb1376ed0444d5519d7.png)](/assets/localized/figures/en/7cb1376ed0444d5519d7.png)
+[![Boot et récupération RK3588S: Maskrom, JTAG et UART · 2-10](/assets/localized/figures/en/7cb1376ed0444d5519d7.webp)](/assets/localized/figures/en/7cb1376ed0444d5519d7.webp)
 
 Original chinois · PDF 29 · 2-10
 

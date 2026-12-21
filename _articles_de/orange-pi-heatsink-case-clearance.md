@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7S
 - RK3588S
-image: /assets/rk3588s/sige7s.png
+image: /assets/rk3588s/sige7s.webp
 ---
 
 Wenn Sie die drei im selben Gehäuse installieren, müssen Sie auch die Höhenstapelung, die Befestigungselemente und die Luftkanäle überprüfen. Wählen Sie beim Entwerfen eines Gehäuses für einen Orange Pi oder Sige7S die genaue Platinennummer und Komponentenversion aus und überprüfen Sie dann die höchsten Punkte anhand einer Schnittansicht.
@@ -33,7 +33,7 @@ Schließen Sie die Abdeckung, stecken Sie die letzten Kabel ein und lassen Sie d
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7S](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7S](/assets/rk3588s/sige7s.webp)
 
 - [ArmSoM Sige7S · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7s) · [Sige7S · Produktseite](https://www.armsom.org/sige7s)
 - [Offizielle Konfiguration auf Platinenebene des Orange Pi 5](https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5.conf)

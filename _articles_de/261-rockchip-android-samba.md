@@ -26,13 +26,13 @@ Die Anleitung V1.0.0 beschreibt Samba unter Rockchip Android 10/11 und nennt all
 
 Google stellt einen quelloffenen Android-Samba-Client bereit: [samba-documents-provider](https://github.com/google/samba-documents-provider/). Laut Originalanleitung gab es kein offiziell vorkompiliertes APK; man konnte selbst kompilieren oder eine fremde APK beziehen. Diese historische Angabe ist keine Prüfung des heutigen Veröffentlichungsstands.
 
-![Verbindungsdialog des Android Samba Client](/docs/rockchip-android-samba/images/p002-01.png)
+![Verbindungsdialog des Android Samba Client](/docs/rockchip-android-samba/images/p002-01.webp)
 
 *Verbindungsdialog des Android Samba Client — Originalabbildung aus der chinesischen PDF, p. 2.*
 
 Tragen Sie die Samba-Freigabe und die Kontodaten ein und wählen Sie `MOUNT`. Nach erfolgreichem Einhängen öffnet die App automatisch Google Files, um die Freigabe anzuzeigen.
 
-![Eingehängte Freigabe in Google Files](/docs/rockchip-android-samba/images/p003-01.png)
+![Eingehängte Freigabe in Google Files](/docs/rockchip-android-samba/images/p003-01.webp)
 
 *Eingehängte Freigabe in Google Files — Originalabbildung aus der chinesischen PDF, p. 3.*
 

@@ -35,7 +35,7 @@ The sole framework diagram comes from Chinese PDF page 4; no English original ex
 
 <!-- Source CN PDF p.4, unit 1 -->
 
-![CMA driver framework (original Chinese PDF, page 4)](/docs/rockchip-linux-cma/assets/cn-p004-X37.png)
+![CMA driver framework (original Chinese PDF, page 4)](/docs/rockchip-linux-cma/assets/cn-p004-X37.webp)
 
 *CMA driver framework (original Chinese PDF, page 4)*
 

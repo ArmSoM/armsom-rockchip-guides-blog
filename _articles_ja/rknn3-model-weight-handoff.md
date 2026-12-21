@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "ai"
 products: []
 tags: ["RKNN3", "RK3572", "YOLOv6", "モデル配布"]
-image: "/assets/guides-20261208/rknn3-model-manifest.png"
-social_image: "/assets/guides-20261208/rknn3-model-manifest.png"
+image: "/assets/guides-20261208/rknn3-model-manifest.webp"
+social_image: "/assets/guides-20261208/rknn3-model-manifest.webp"
 social_image_alt: "RKNN3 のモデル、重み、基準画像を同じチェックサム一覧で管理"
 ---
 
 開発機では YOLOv6 が動くのに、別の RK3572 に `.rknn` をコピーすると最初のフレームを処理する前に失敗する。Rockchip の RKNN3 サンプルには、同じ変換で出力した `.weight` も必要です。異なるビルドのファイルでも名前だけは一致することがあります。 [Rockchip YOLOv6 サンプル](https://github.com/airockchip/rknn3-model-zoo/blob/main/examples/yolov6/README.md)
 
-![RKNN3 のモデル、重み、基準画像を同じチェックサム一覧で管理](/assets/guides-20261208/rknn3-model-manifest.png)
+![RKNN3 のモデル、重み、基準画像を同じチェックサム一覧で管理](/assets/guides-20261208/rknn3-model-manifest.webp)
 
 ## 基準出力を得たディレクトリでチェックサムを作成する
 

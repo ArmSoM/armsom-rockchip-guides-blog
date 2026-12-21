@@ -30,7 +30,7 @@ Rockchip Android 平台使用 parameter 文件配置固件版本、存储分区�
 
 以下原图分别展示 GPT 与传统 cmdline 分区模式。不同项目、平台的文件可能不同；本稿以 RK3326 参考定义解释各项内容。图中代码另转录为文本，长 CMDLINE 合并为逻辑行。
 
-![图一：GPT 分区模式](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-01.png)
+![图一：GPT 分区模式](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-01.webp)
 
 ```text
 FIRMWARE_VER:8.1
@@ -45,7 +45,7 @@ TYPE:GPT
 CMDLINE:mtdparts=rk29xxnand:0x00002000@0x00004000(uboot),0x00002000@0x00006000(trust),0x00002000@0x00008000(misc),0x00008000@0x0000a000(resource),0x00010000@0x00012000(kernel),0x00010000@0x00022000(boot),0x00020000@0x00032000(recovery),0x00038000@0x00052000(backup),0x00002000@0x0008a000(security),0x00100000@0x0008c000(cache),0x00400000@0x0018c000(system),0x00008000@0x0058c000(metadata),0x00080000@0x00594000(vendor),0x00080000@0x00614000(oem),0x00000400@0x00694000(frp),-@0x00694400(userdata:grow)
 ```
 
-![图二：传统 cmdline 分区模式](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-02.png)
+![图二：传统 cmdline 分区模式](/docs/rockchip-parameter-file-format/assets/cn-p002-figure-02.webp)
 
 ```text
 FIRMWARE_VER:8.1

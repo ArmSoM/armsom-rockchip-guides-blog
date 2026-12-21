@@ -76,27 +76,27 @@ translation_method: machine-assisted; editorial review pending
 
 ・・・ 開発ボード**
 
-![図2-1 RK_EVB1_RK2118G_V20開発ボード](/assets/images/rknn-v250/rk2118/en/p005-figure-01.png)
+![図2-1 RK_EVB1_RK2118G_V20開発ボード](/assets/images/rknn-v250/rk2118/en/p005-figure-01.webp)
 
 図2-1 RK_EVB1_RK2118G_V20開発ボード
 
-![図2-2 RK_EVB1_RK2118G_V20開発ボード](/assets/images/rknn-v250/rk2118/en/p005-figure-02.png)
+![図2-2 RK_EVB1_RK2118G_V20開発ボード](/assets/images/rknn-v250/rk2118/en/p005-figure-02.webp)
 
 図2-2 RK_EVB1_RK2118G_V20開発ボード
 
 2 . 開発ボードとコンピュータを接続するためのデータケーブル**
 
-![図2-3 USB-C USBデータケーブル](/assets/images/rknn-v250/rk2118/en/p006-figure-01.png)
+![図2-3 USB-C USBデータケーブル](/assets/images/rknn-v250/rk2118/en/p006-figure-01.webp)
 
 図2-3 USB-C USBデータケーブル
 
-![図2-4 USB-A USBデータケーブル](/assets/images/rknn-v250/rk2118/en/p006-figure-02.png)
+![図2-4 USB-A USBデータケーブル](/assets/images/rknn-v250/rk2118/en/p006-figure-02.webp)
 
 図2-4 USB-A USBデータケーブル
 
 3。 電源アダプタ**
 
-![図2-5 12V-2A出力付き電源アダプタ](/assets/images/rknn-v250/rk2118/en/p006-figure-03.png)
+![図2-5 12V-2A出力付き電源アダプタ](/assets/images/rknn-v250/rk2118/en/p006-figure-03.webp)
 
 図2-5 12V-2A出力付き電源アダプタ
 

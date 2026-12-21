@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Pour les terminaux de conférence et la localisation des sources sonores, l'ordre des canaux, la fréquence d'échantillonnage et le gain affecteront les algorithmes ultérieurs. Lors du portage d'un projet Raspberry Pi, vous devez conserver les échantillons multicanaux d'origine avant d'activer la réduction du bruit ou le gain automatique.
@@ -40,7 +40,7 @@ arecord -L
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Outil audio de ligne de commande du projet ALSA](https://github.com/alsa-project/alsa-utils)

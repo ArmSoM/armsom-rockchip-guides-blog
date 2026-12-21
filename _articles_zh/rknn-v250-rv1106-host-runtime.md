@@ -159,7 +159,7 @@ dmesg | grep -i rknpu
 
 如下图所示,示例中的 RKNPU2 驱动版本为 0.8.5:
 
-![中文原稿配图 · PDF 15](/assets/images/rknn-v250/rv1106/en/p016-figure-01.png)
+![中文原稿配图 · PDF 15](/assets/images/rknn-v250/rv1106/en/p016-figure-01.webp)
 
 *中文原稿配图 · PDF 15*
 

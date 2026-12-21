@@ -89,7 +89,7 @@ $cp kernel/arch/arm64/boot/dts/rockchip/rk3588-evb1-lp4-v10-linux.dtb uefi/edk2-
 
 eMMCとSPI Nor Flashから起動するボード用のファームウェアを焼く方法は異なります:eMMCから起動
 
-![英語ソースからの書き込みダイアログ](/docs/rockchip-uefi/assets/en-p005-figure-01.png)
+![英語ソースからの書き込みダイアログ](/docs/rockchip-uefi/assets/en-p005-figure-01.webp)
 
 eMMCから起動するボードはパラメータファイルが必要です。そのため、以下の3つのファイルが焼く必要があります。
 
@@ -119,7 +119,7 @@ uuid:boot=7A3F0000-0000-446A-8000-702F00006273
 
 SPI ノルフラッシュからブート
 
-![英語ソースからの書き込みダイアログ](/docs/rockchip-uefi/assets/en-p006-figure-01.png)
+![英語ソースからの書き込みダイアログ](/docs/rockchip-uefi/assets/en-p006-figure-01.webp)
 
 SPI Nor Flash のファームウェアを eMMC と異なる方法で焼く方法は、パラメータファイルは必要ありません。
 

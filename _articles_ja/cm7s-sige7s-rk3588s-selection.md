@@ -17,7 +17,7 @@ tags:
 - Sige7S
 - ArmSoM
 - Rockchip
-image: /assets/rk3588s/cm7s.jpg
+image: /assets/rk3588s/cm7s.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -25,7 +25,7 @@ translation_method: machine-assisted; editorial review pending
 
 RK3588Sプラットフォームを選択すると、製品フォーマットが始まります。外部コネクタと組み立てられたボード、または独自のハードウェア内のコンピュートモジュールが必要ですか? **Sige7Sは、クイックアプリケーション開始をサポートし、CM7Sはキャリアカスタマイズをサポートしています。**これは、コンピューティングのパフォーマンスのランキングではありません。
 
-![ArmSoM CM7Sモジュール](/assets/rk3588s/cm7s.jpg)
+![ArmSoM CM7Sモジュール](/assets/rk3588s/cm7s.webp)
 
 ## 開発ルートの選択 {#choose-the-development-route}
 
@@ -39,7 +39,7 @@ CM7Sの文書は55の× 40の× 1.6 mmモジュールおよび3つの100ピン�
 
 ## Sige7S: 最初にアプリケーションに焦点を合わせて下さい {#sige7s-focus-first-on-the-application}
 
-![ArmSoM Sige7Sシングルボードコンピュータ](/assets/rk3588s/sige7s.png)
+![ArmSoM Sige7Sシングルボードコンピュータ](/assets/rk3588s/sige7s.webp)
 
 Sige7S のドキュメントでは、ギガビット・イーサネット、Wi-Fi 6、HDMI、USB および拡張ヘッダーがリストされています。 エッジ・インフェレンス・ターミナル、ディスプレイ・コントローラー、Linuxのプロトタイプの候補となります。 シリコンの最大の基板コネクタやドライバーの要件からカメラを選択し、ディスプレイを選択します。
 

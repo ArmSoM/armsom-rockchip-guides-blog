@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-22.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-22.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -38,7 +38,7 @@ Le support SDK du système de fichiers n'établit pas le support direct de BootR
 
 ## 2. eMMC: CMD, D0, CLK et STRB {#2-emmc-cmd-d0-clk-and-strb}
 
-[![Connexion de référence eMMC](/assets/rk3572-hardware-20261119/guide-en-2-18.png)](/assets/rk3572-hardware-20261119/guide-en-2-18.png)
+[![Connexion de référence eMMC](/assets/rk3572-hardware-20261119/guide-en-2-18.webp)](/assets/rk3572-hardware-20261119/guide-en-2-18.webp)
 
 * connexion de référence eMMC*
 
@@ -62,11 +62,11 @@ Le guide énumère les options de connexion pour les périphériques UFS 2.0/2.1
 | 2.1 / 2.2 | 3.3 V | — | 1.8 V |
 | 3.0 / 3.1 | 2.5 / 3.3 V | 1.2 V | — |
 
-[![Domaines d'entrée/sortie et d'offre de l'UFS](/assets/rk3572-hardware-20261119/guide-en-2-20.png)](/assets/rk3572-hardware-20261119/guide-en-2-20.png)
+[![Domaines d'entrée/sortie et d'offre de l'UFS](/assets/rk3572-hardware-20261119/guide-en-2-20.webp)](/assets/rk3572-hardware-20261119/guide-en-2-20.webp)
 
 *Frais d'entrée et de sortie et domaines d'approvisionnement*
 
-[![Connexion de référence UFS](/assets/rk3572-hardware-20261119/guide-en-2-22.png)](/assets/rk3572-hardware-20261119/guide-en-2-22.png)
+[![Connexion de référence UFS](/assets/rk3572-hardware-20261119/guide-en-2-22.webp)](/assets/rk3572-hardware-20261119/guide-en-2-22.webp)
 
 *Fixation de référence de l'UFS*
 
@@ -74,11 +74,11 @@ Connexion TX/RX directement. REFCLK utilise une résistance à la pression de la
 
 ## 4. FSPI: ne pas omettre les pull-ups sélection de puces {#4-fspi-do-not-omit-chip-select-pull-ups}
 
-[![Référence 4 bits FSPI0](/assets/rk3572-hardware-20261119/guide-en-2-24.png)](/assets/rk3572-hardware-20261119/guide-en-2-24.png)
+[![Référence 4 bits FSPI0](/assets/rk3572-hardware-20261119/guide-en-2-24.webp)](/assets/rk3572-hardware-20261119/guide-en-2-24.webp)
 
 *Référence quatre bits FSPI0*
 
-[![Référence 4 bits FSPI1](/assets/rk3572-hardware-20261119/guide-en-2-25.png)](/assets/rk3572-hardware-20261119/guide-en-2-25.png)
+[![Référence 4 bits FSPI1](/assets/rk3572-hardware-20261119/guide-en-2-25.webp)](/assets/rk3572-hardware-20261119/guide-en-2-25.webp)
 
 *Référence quatre bits FSPI1*
 

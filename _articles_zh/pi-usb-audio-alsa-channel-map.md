@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 对会议终端和声源定位，通道顺序、采样率和增益会影响后续算法。移植树莓派项目时，应先保留原始多通道样本，再启用降噪或自动增益。
@@ -40,7 +40,7 @@ arecord -L
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [ALSA 项目命令行音频工具](https://github.com/alsa-project/alsa-utils)

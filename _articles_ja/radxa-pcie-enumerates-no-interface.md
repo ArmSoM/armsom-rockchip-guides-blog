@@ -14,7 +14,7 @@ tags:
 - Radxa
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Linux がネットワーク インターフェイスを生成するには、デバイスをサポートするドライバーも正常にバインドされ、初期化される必要があります。 ROCK または ArmSoM 拡張ネットワーク カードが表示されない場合は、まずデバイスとドライバーの証拠を 2 セット保持します。
@@ -41,7 +41,7 @@ journalctl -k -b
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Radxa ROCK 5A の PCIe E Key インターフェイス](https://docs.radxa.com/en/rock5/rock5a/getting-started/interface-usage/pcie-e-key)

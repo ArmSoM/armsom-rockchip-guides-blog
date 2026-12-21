@@ -40,22 +40,22 @@ Key=2048
 ```
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p05-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p05-f01.png" alt="ブート画像の署名と検証フロー" width="1248" height="815" style="width:100%;max-width:1248px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p05-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p05-f01.webp" alt="ブート画像の署名と検証フロー" width="1248" height="815" style="width:100%;max-width:1248px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図1: ブートイメージ署名と検証フロー</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p06-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p06-f01.png" alt="SecureBootToolメインウィンドウ" width="900" height="600" style="width:100%;max-width:900px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p06-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p06-f01.webp" alt="SecureBootToolメインウィンドウ" width="900" height="600" style="width:100%;max-width:900px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図2: SecureBootToolメインウィンドウ</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p07-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p07-f01.png" alt="ターゲットチップを選択" width="256" height="71" style="width:100%;max-width:256px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p07-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p07-f01.webp" alt="ターゲットチップを選択" width="256" height="71" style="width:100%;max-width:256px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図3: ターゲットチップを選択</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p07-f02.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p07-f02.png" alt="eFuseまたはソフトウェアモードを選択" width="216" height="84" style="width:100%;max-width:216px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p07-f02.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p07-f02.webp" alt="eFuseまたはソフトウェアモードを選択" width="216" height="84" style="width:100%;max-width:216px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図4: eFuseまたはソフトウェアモードを選択します</strong></figcaption>
 </figure>
 
@@ -64,17 +64,17 @@ Key=2048
 ソースは、製品設計ごとに1つのキーペアを要求し、後でファームウェアを再使用し、別々にバックアップします。 生成、確認、保存、それからその場所からそれをロードします。 OpenSSL `.pem` RSA2048キーがサポートされています。 鍵を失うことは、将来の署名されたアップグレードと回復を防ぐことができます。 スクリーンショットは、生産鍵管理システムではなくワークフローを実証します。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p09-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p09-f01.png" alt="生成されたキーペアの保存を確認します" width="897" height="594" style="width:100%;max-width:897px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p09-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p09-f01.webp" alt="生成されたキーペアの保存を確認します" width="897" height="594" style="width:100%;max-width:897px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図5: 生成されたキーペアの保存の確認</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p10-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p10-f01.png" alt="鍵の保存ディレクトリを選択します。" width="906" height="596" style="width:100%;max-width:906px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p10-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p10-f01.webp" alt="鍵の保存ディレクトリを選択します。" width="906" height="596" style="width:100%;max-width:906px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図6: キーストレージディレクトリを選択します</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p11-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p11-f01.png" alt="保存された秘密鍵ファイルをロードする" width="969" height="775" style="width:100%;max-width:969px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p11-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p11-f01.webp" alt="保存された秘密鍵ファイルをロードする" width="969" height="775" style="width:100%;max-width:969px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図7:保存されたプライベートキーファイルをロードする</strong></figcaption>
 </figure>
 
@@ -94,22 +94,22 @@ create misc.img.... done.
 ```
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p12-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p12-f01.png" alt="カーネルを含むブートとリカバリ画像の構築" width="728" height="161" style="width:100%;max-width:728px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p12-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p12-f01.webp" alt="カーネルを含むブートとリカバリ画像の構築" width="728" height="161" style="width:100%;max-width:728px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図8: カーネルを含むブートとリカバリ画像のビルド</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p07-f03.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p07-f03.png" alt="サイン用ファームウェアで署名を開始" width="222" height="60" style="width:100%;max-width:222px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p07-f03.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p07-f03.webp" alt="サイン用ファームウェアで署名を開始" width="222" height="60" style="width:100%;max-width:222px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図9: サイン用ファームウェアで署名を開始</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p13-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p13-f01.png" alt="ファームウェアを選択してサインインします" width="963" height="784" style="width:100%;max-width:963px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p13-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p13-f01.webp" alt="ファームウェアを選択してサインインします" width="963" height="784" style="width:100%;max-width:963px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図10: ファームウェアを選択して署名する</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p14-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p14-f01.png" alt="成功のプロンプトに署名するファームウェア" width="888" height="594" style="width:100%;max-width:888px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p14-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p14-f01.webp" alt="成功のプロンプトに署名するファームウェア" width="888" height="594" style="width:100%;max-width:888px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図11: 成功プロンプトに署名するファームウェア</strong></figcaption>
 </figure>
 
@@ -118,22 +118,22 @@ create misc.img.... done.
 eFuse ツールを開き、署名済みの生産ファームウェアを選択し、[スタート] を押します。 空白のデバイスは、`maskromrockusb` で USB を上回る電力を供給し、自動プログラミングをトリガーします。複数のデバイスがサポートされています。 RK312XはeFuseの別の力が付いている据え付け品を、RK3288 PCBA提供しますソフトウェア制御された力を必要とします。 バッチの前に、プログラム1つの装置は、署名されたファームウェアをアップグレードし、すべての機能を確認します。 eFuseは、通常のボードでカジュアルに試用する手順ではなく、不可逆なプロビジョニングです。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p15-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p15-f01.png" alt="eFuse ツールを開きます" width="1224" height="744" style="width:100%;max-width:1224px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p15-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p15-f01.webp" alt="eFuse ツールを開きます" width="1224" height="744" style="width:100%;max-width:1224px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図12: eFuse ツールを開きます</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p16-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p16-f01.png" alt="署名された生産のファームウェアを選択します。" width="1206" height="792" style="width:100%;max-width:1206px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p16-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p16-f01.webp" alt="署名された生産のファームウェアを選択します。" width="1206" height="792" style="width:100%;max-width:1206px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図13:署名された生産ファームウェアを選択</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p17-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p17-f01.png" alt="ツールを起動し、デバイスを待ちます" width="1303" height="789" style="width:100%;max-width:1303px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p17-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p17-f01.webp" alt="ツールを起動し、デバイスを待ちます" width="1303" height="789" style="width:100%;max-width:1303px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図14: ツールを起動し、デバイスを待ちます</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p18-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p18-f01.png" alt="eFuseプログラミング結果の見解" width="868" height="657" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p18-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p18-f01.webp" alt="eFuseプログラミング結果の見解" width="868" height="657" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図15:eFuseプログラミング結果の調べ</strong></figcaption>
 </figure>
 
@@ -142,17 +142,17 @@ eFuse ツールを開き、署名済みの生産ファームウェアを選択�
 マッチング生産ツールで、署名されたファームウェアをアップグレードします。 セキュアブートがeFuseプログラミングなしで有効化されていないソース状態。 その負のテストは、符号なしのファームウェアを記述します: ブートは失敗し、`maskromrockusb`に残り、Loaderのアップグレード後にツールエラーを報告する必要があります。 元のスクリーンショットは従います。ArmSoM測定ではありません。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p20-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p20-f01.png" alt="バッチツールで署名されたファームウェアをロードする" width="868" height="682" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p20-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p20-f01.webp" alt="バッチツールで署名されたファームウェアをロードする" width="868" height="682" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図16: バッチツールで署名されたファームウェアをロードする</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p21-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p21-f01.png" alt="署名されたファームウェアのアップグレードを成功させる" width="868" height="683" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p21-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p21-f01.webp" alt="署名されたファームウェアのアップグレードを成功させる" width="868" height="683" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図17: 署名されたファームウェアのアップグレードが成功</strong></figcaption>
 </figure>
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/094883c784c1/p22-f01.png" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p22-f01.png" alt="署名されていないファームウェアによる否定的な検証" width="868" height="682" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/094883c784c1/p22-f01.webp" target="_blank" rel="noopener" aria-label="View full-size image"><img src="/assets/rockchip-tools/manuals/094883c784c1/p22-f01.webp" alt="署名されていないファームウェアによる否定的な検証" width="868" height="682" style="width:100%;max-width:868px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>図18: 署名されていないファームウェアによる否定的な検証</strong></figcaption>
 </figure>
 

@@ -72,7 +72,7 @@ RK356x USB PHY サポートリストは、以下の表2に示されています�
 
 USB3/SATAコンボPHY_0およびUSB3/SATA/QSGMIIコンボPHY_1は、同時に1つの作業モードをサポートできるだけでなく、USB3とSATAのQSGMIIインターフェイスは相互に排他的であるという点に注意する必要があります。 開発者は、対応する周辺インターフェースを有効にするために、製品フォームに応じてカーネルDTSを柔軟に設定できます。 USB DTSの設定方法は、RK356x USB DTS設定を参照してください。
 
-![オリジナルテクニカルフィギュア1、英語PDFページ6](/docs/rockchip-rk356x-usb/assets/en-p006-figure-01.png)
+![オリジナルテクニカルフィギュア1、英語PDFページ6](/docs/rockchip-rk356x-usb/assets/en-p006-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア1、英語PDF6*
 
@@ -82,7 +82,7 @@ USB3/SATAコンボPHY_0およびUSB3/SATA/QSGMIIコンボPHY_1は、同時に1�
 
 このセクションでは、RK356x USB が実用的なアプリケーションでサポートできるさまざまなハードウェア回路設計スキームを主に示しています。 下の図2-1に示すように、RK3568 USBインターフェイス図は、RK3568 USBは、1 USB 3.0 OTGインタフェース、1 USB 3.0ホストインターフェース、1 USB 3.0ホストインターフェース、2 USB 2.0ホストインターフェースを含む4つのUSB周辺インターフェースの合計をサポートすることを示しています。 同様に、RK3566 USBはまた1 USB 2.0 OTGインターフェイス、1 USB 3.0ホスト インターフェイス、1 USB 2.0のホスト インターフェイスおよび2 USB 2.0のホスト インターフェイスを含む4つのUSBの周辺インタフェースを、支えます。
 
-![オリジナルテクニカルフィギュア2、英語PDFページ7](/docs/rockchip-rk356x-usb/assets/en-p007-figure-01.png)
+![オリジナルテクニカルフィギュア2、英語PDFページ7](/docs/rockchip-rk356x-usb/assets/en-p007-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア2、英語PDFページ7*
 
@@ -133,13 +133,13 @@ RK356xは2 USB 2.0コンボPHYsを含んでいます。 具体的には、USB OT
 | USB_AVDD_1V8 | 1.62 | 1.8 | 1.98 | V |
 | USB_AVDD_0V9 | 0.81 | 0.9 | 0.99 | V |
 
-![オリジナルテクニカルフィギュア3、英語PDFページ8](/docs/rockchip-rk356x-usb/assets/en-p008-figure-01.png)
+![オリジナルテクニカルフィギュア3、英語PDFページ8](/docs/rockchip-rk356x-usb/assets/en-p008-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア3、英語PDFページ8*
 
 図2-2 USB 2.0 コンボPHY_0(OTGとHost_1用)電源回路
 
-![オリジナルテクニカルフィギュア4、英語PDFページ9](/docs/rockchip-rk356x-usb/assets/en-p009-figure-01.png)
+![オリジナルテクニカルフィギュア4、英語PDFページ9](/docs/rockchip-rk356x-usb/assets/en-p009-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア4、英語PDFページ9*
 
@@ -149,7 +149,7 @@ RK356xは2 USB 2.0コンボPHYsを含んでいます。 具体的には、USB OT
 
 2. ハードウェア回路図2-4で示されているUSB 2.0コンボPHY_1の電源を取り外し、コンボPHY_1の3つのパワーレールを地面に置きます。
 
-![オリジナルテクニカルフィギュア5、英語PDFページ10](/docs/rockchip-rk356x-usb/assets/en-p010-figure-01.png)
+![オリジナルテクニカルフィギュア5、英語PDFページ10](/docs/rockchip-rk356x-usb/assets/en-p010-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア5、英語PDF10*
 
@@ -191,7 +191,7 @@ RK3566 USB 3.0 Host_1は、回路図のUSB3 / SATA / QSGMIIコンボPHY_1(MULTI_
 | MULTI_PHY_AVDD_1V8 | 1.62 | 1.8 | 1.98 | V |
 | MULTI_PHY_AVDD_0V9 | 0.81 | 0.9 | 0.99 | V |
 
-![オリジナルテクニカルフィギュア6、英語PDFページ11](/docs/rockchip-rk356x-usb/assets/en-p011-figure-01.png)
+![オリジナルテクニカルフィギュア6、英語PDFページ11](/docs/rockchip-rk356x-usb/assets/en-p011-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア6、英語PDFページ11*
 
@@ -209,19 +209,19 @@ RK3566 USB 2.0 OTG Micro-B インターフェースのハードウェア回路�
 
 3. USBデバイス動的プラグ検出と充電タイプの検出機能が不要の場合、VBUSDETピンを3.3Vに固定するか、フローティングを放置する(3.3Vまで引き出すことをお勧めします)。 RK356xのSmomrom USBの関係はVBUSDETの信号の検出に頼りにないので、VBUSDETピンが浮遊している場合でも、Massrom USBは正常に動作し、ファームウェアをダウンロードすることができます。
 
-![オリジナルテクニカルフィギュア7、英語PDFページ12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-01.png)
+![オリジナルテクニカルフィギュア7、英語PDFページ12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア7、英語PDF12*
 
 図2-6 RK3566 USB2.0 OTGピン
 
-![オリジナルテクニカルフィギュア8、英語PDFページ12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-02.png)
+![オリジナルテクニカルフィギュア8、英語PDFページ12](/docs/rockchip-rk356x-usb/assets/en-p012-figure-02.webp)
 
 ※オリジナルテクニカルフィギュア8、英語PDF12*
 
 図2-7 RK3566 USB2.0 OTGマイクロBインターフェイス
 
-![オリジナルテクニカルフィギュア9、英語PDF13ページ](/docs/rockchip-rk356x-usb/assets/en-p013-figure-01.png)
+![オリジナルテクニカルフィギュア9、英語PDF13ページ](/docs/rockchip-rk356x-usb/assets/en-p013-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア9、英語PDF13*
 
@@ -245,19 +245,19 @@ RK3566 Type-C USB2 のハードウェア回路設計は図2-9から2-11にだけ
 
 抵抗器による Rd (5.1 kΩ ± 20%);
 
-![オリジナルテクニカルフィギュア10、英語PDF14ページ](/docs/rockchip-rk356x-usb/assets/en-p014-figure-01.png)
+![オリジナルテクニカルフィギュア10、英語PDF14ページ](/docs/rockchip-rk356x-usb/assets/en-p014-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア10、英語PDF14*
 
 図2-9 RK3566 USB2.0 OTGピン
 
-![オリジナルテクニカルフィギュア11、英語PDFページ14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-02.png)
+![オリジナルテクニカルフィギュア11、英語PDFページ14](/docs/rockchip-rk356x-usb/assets/en-p014-figure-02.webp)
 
 ※オリジナルテクニカルフィギュア11、英語PDF14*
 
 図2-10 RK3566 USB 2.0 OTGタイプCインターフェイス
 
-![オリジナルテクニカルフィギュア12、英語PDF14ページ](/assets/localized/figures/en/99bf24fc0e061ec6e54d.png)
+![オリジナルテクニカルフィギュア12、英語PDF14ページ](/assets/localized/figures/en/99bf24fc0e061ec6e54d.webp)
 
 ※オリジナルテクニカルフィギュア12、英語PDF14*
 
@@ -281,19 +281,19 @@ RK3566 Type-C USB2 + PD のハードウェア回路設計は図2-12から2-14で
 
 4. タイプC VBUS 5Vの電圧調整回路のための条件(PDの高圧現在の充満を支えるため);
 
-![オリジナルテクニカルフィギュア13、英語PDFページ15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-01.png)
+![オリジナルテクニカルフィギュア13、英語PDFページ15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア13、英語PDF15*
 
 図2-12 RK3566 Type-C USB 2.0 + PDインターフェイス
 
-![オリジナルテクニカルフィギュア14、英語PDFページ15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-02.png)
+![オリジナルテクニカルフィギュア14、英語PDFページ15](/docs/rockchip-rk356x-usb/assets/en-p015-figure-02.webp)
 
 ※オリジナルテクニカルフィギュア14、英語PDF15*
 
 図2-13 RK3566タイプC FUSB302回路
 
-![オリジナルテクニカルフィギュア15、英語PDF16ページ](/docs/rockchip-rk356x-usb/assets/en-p016-figure-01.png)
+![オリジナルテクニカルフィギュア15、英語PDF16ページ](/docs/rockchip-rk356x-usb/assets/en-p016-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア15、英語PDF16*
 
@@ -303,13 +303,13 @@ RK3566 Type-C USB2 + PD のハードウェア回路設計は図2-12から2-14で
 
 RK356x USB 2.0 ホストタイプ A インターフェイスのハードウェア回路は、他の Rockchip プラットフォームの SDK で見つかった一般的な USB 2.0 ホスト回路設計と同様に、図 2-15 と 2-16 に示されています。 そのため、回路設計の原則は、ここに詳しくありません。 USB 2.0ホストが製品に使用されていない場合は、USB 2.0ホストPHYの電源を切断することをお勧めします。 特定の方法については、セクションRK356x USB 2.0 PHYsの電源およびパワー消費量制御および図5の回路設計を参照してください。
 
-![オリジナルテクニカルフィギュア16、英語PDFページ16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-02.png)
+![オリジナルテクニカルフィギュア16、英語PDFページ16](/docs/rockchip-rk356x-usb/assets/en-p016-figure-02.webp)
 
 ※オリジナルテクニカルフィギュア16、英語PDF16*
 
 図2-15 RK356x USB 2.0ホストピン
 
-![オリジナルテクニカルフィギュア17、英語PDF17ページ](/docs/rockchip-rk356x-usb/assets/en-p017-figure-01.png)
+![オリジナルテクニカルフィギュア17、英語PDF17ページ](/docs/rockchip-rk356x-usb/assets/en-p017-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア17、英語PDF17*
 
@@ -327,19 +327,19 @@ RK3568 USB 3.0 OTG Type-A のインターフェース回路設計は図2-17か�
 
 4. USB3_OTG0_IDは使用しません、従ってそれは1.8Vに内部で引っ張られた破片が付いている浮遊する残ることができます;
 
-![オリジナルテクニカルフィギュア18、英語PDF 18ページ](/docs/rockchip-rk356x-usb/assets/en-p018-figure-01.png)
+![オリジナルテクニカルフィギュア18、英語PDF 18ページ](/docs/rockchip-rk356x-usb/assets/en-p018-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア18、英語PDF18*
 
 図2-17 RK3568 USB 3.0 OTGピン
 
-![オリジナルテクニカルフィギュア19、英語PDF 18ページ](/docs/rockchip-rk356x-usb/assets/en-p018-figure-02.png)
+![オリジナルテクニカルフィギュア19、英語PDF 18ページ](/docs/rockchip-rk356x-usb/assets/en-p018-figure-02.webp)
 
 *オリジナルテクニカルフィギュア19、英語PDF 18*
 
 図2-18 RK3568 USB 3.0 OTGタイプAインターフェイス
 
-![オリジナルテクニカルフィギュア20、英語PDFページ19](/docs/rockchip-rk356x-usb/assets/en-p019-figure-01.png)
+![オリジナルテクニカルフィギュア20、英語PDFページ19](/docs/rockchip-rk356x-usb/assets/en-p019-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア20、英語PDF19ページ*
 
@@ -353,19 +353,19 @@ RK3568 USB 3.0 OTG Type-A のインターフェース回路設計は図2-17か�
 
 RK3566/RK3568 USB 3.0 HOST Type-Aインターフェイスのハードウェア回路は、従来のセクションで説明するRK3568 USB 3.0 OTGタイプ-Aインターフェイスハードウェア回路と同じです。違いは、RK3566/RK3568 USB 3.0 HOSTはVBBETピンとIDピンを欠きます。 設計検討のため、RK3568 USB 3.0 OTGのタイプ Aインターフェイス ハードウェア回路を参照してください。
 
-![オリジナルテクニカルフィギュア21、英語PDFページ20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-01.png)
+![オリジナルテクニカルフィギュア21、英語PDFページ20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-01.webp)
 
 ※オリジナルテクニカルフィギュア21、英語PDF 20ページ*
 
 図2-20 RK356x USB3.0 HOST1ピン
 
-![オリジナルテクニカルフィギュア22、英語PDFページ20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-02.png)
+![オリジナルテクニカルフィギュア22、英語PDFページ20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-02.webp)
 
 ※オリジナルテクニカルフィギュア22、英語PDF20*
 
 図2-21 RK356x USB3.0 HOST1タイプ-Aインターフェイス
 
-![オリジナルテクニカルフィギュア23、英語PDFページ20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-03.png)
+![オリジナルテクニカルフィギュア23、英語PDFページ20](/docs/rockchip-rk356x-usb/assets/en-p020-figure-03.webp)
 
 *オリジナルテクニカルフィギュア23、英語PDF20*
 

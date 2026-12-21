@@ -130,7 +130,7 @@ A6: Le fournisseur a utilisé fio. Construisez votre propre fio avec libaio stat
 ./fio -filename=/dev/block/nvme0n1 -direct=1 -iodepth 4 -thread=1 -rw=write -ioengine=libaio -bs=1M -size=200G -numjobs=30 -runtime=60 -group_reporting -name=my
 ```
 
-![Tableau d'essai du fournisseur (original chinois)](/docs/rockchip-rk3399-pcie/assets/cn-p006-figure-01.png)
+![Tableau d'essai du fournisseur (original chinois)](/docs/rockchip-rk3399-pcie/assets/cn-p006-figure-01.webp)
 
 FIO · RK3399 EVB3 · PCIe1.0×4 · Charge utile:256 · SSD: Samsung SM961 MZVPW256HEGL
 
@@ -145,7 +145,7 @@ FIO · RK3399 EVB3 · PCIe1.0×4 · Charge utile:256 · SSD: Samsung SM961 MZVPW
 | 8K lire au hasard | 64 | 6 | libaio |  | 93934 |
 | 16K au hasard lire | 64 | 6 | libaio |  | 44893 |
 
-![Tableau d'essai du fournisseur (original chinois)](/docs/rockchip-rk3399-pcie/assets/cn-p006-figure-02.png)
+![Tableau d'essai du fournisseur (original chinois)](/docs/rockchip-rk3399-pcie/assets/cn-p006-figure-02.webp)
 
 FIO · RK3399 EVB3 · PCIe2.0×4 · Charge utile:256 · SSD: Samsung SM961 MZVPW256HEGL
 

@@ -55,7 +55,7 @@ Caractéristiques:
 
 <!-- English PDF p.5 -->
 
-![2. Architecture de stockage des fournisseurs : figure originale en anglais, page 5](/docs/rockchip-vendor-storage-v13/assets/en-p005-figure-01.png)
+![2. Architecture de stockage des fournisseurs : figure originale en anglais, page 5](/docs/rockchip-vendor-storage-v13/assets/en-p005-figure-01.webp)
 
 *2. Architecture de stockage des fournisseurs : figure originale en anglais, page 5*
 
@@ -69,7 +69,7 @@ Caractéristiques:
 
 <!-- English PDF p.6 -->
 
-![3.1 Structure des données de l'IPS NOR : figure originale en anglais, page 6](/docs/rockchip-vendor-storage-v13/assets/en-p006-figure-01.png)
+![3.1 Structure des données de l'IPS NOR : figure originale en anglais, page 6](/docs/rockchip-vendor-storage-v13/assets/en-p006-figure-01.webp)
 
 *3.1 SPI NOR Data-Disposition: figure originale en anglais, page 6*
 
@@ -79,7 +79,7 @@ Caractéristiques:
 
 <!-- English PDF p.6 -->
 
-![3.2 NAND brut et SPI NAND Data Layout: figure originale en anglais, page 6](/docs/rockchip-vendor-storage-v13/assets/en-p006-figure-02.png)
+![3.2 NAND brut et SPI NAND Data Layout: figure originale en anglais, page 6](/docs/rockchip-vendor-storage-v13/assets/en-p006-figure-02.webp)
 
 *3.2 NAND et SPI NAND Data Layout: figure originale en anglais, page 6*
 
@@ -89,7 +89,7 @@ Caractéristiques:
 
 <!-- English PDF p.7 -->
 
-![3.3 Présentation des données EMMC: figure originale en anglais, page 7](/docs/rockchip-vendor-storage-v13/assets/en-p007-figure-01.png)
+![3.3 Présentation des données EMMC: figure originale en anglais, page 7](/docs/rockchip-vendor-storage-v13/assets/en-p007-figure-01.webp)
 
 *3.3 Présentation des données EMMC: figure originale en anglais, page 7*
 
@@ -99,7 +99,7 @@ Caractéristiques:
 
 <!-- English PDF p.7 -->
 
-![3.4 Structure des données: figure originale en anglais, page 7](/docs/rockchip-vendor-storage-v13/assets/en-p007-figure-02.png)
+![3.4 Structure des données: figure originale en anglais, page 7](/docs/rockchip-vendor-storage-v13/assets/en-p007-figure-02.webp)
 
 *3.4 Structure des données: figure originale en anglais, page 7*
 
@@ -294,7 +294,7 @@ Menuconfig
 
 <!-- English PDF p.13 -->
 
-![4.1 API Pour le noyau NON GKI : figure originale en anglais, page 13](/docs/rockchip-vendor-storage-v13/assets/en-p013-figure-01.png)
+![4.1 API Pour le noyau NON GKI : figure originale en anglais, page 13](/docs/rockchip-vendor-storage-v13/assets/en-p013-figure-01.webp)
 
 *4.1 API Pour le noyau NON GKI : figure originale en anglais, page 13*
 
@@ -372,7 +372,7 @@ Sélectionnez l'option SN et la valeur SN d'entrée, appuyez sur la touche ENTER
 
 <!-- English PDF p.14 -->
 
-![5. Outil de démonstration PC: figure originale en anglais, page 14](/docs/rockchip-vendor-storage-v13/assets/en-p014-figure-01.png)
+![5. Outil de démonstration PC: figure originale en anglais, page 14](/docs/rockchip-vendor-storage-v13/assets/en-p014-figure-01.webp)
 
 *5. Outil de démonstration PC : figure originale en anglais, page 14*
 
@@ -382,7 +382,7 @@ Appuyez sur le bouton Graver écrira les données au stockage du fournisseur
 
 <!-- English PDF p.15 -->
 
-![5. Outil de démonstration PC: figure originale en anglais, page 15](/docs/rockchip-vendor-storage-v13/assets/en-p015-figure-01.png)
+![5. Outil de démonstration PC: figure originale en anglais, page 15](/docs/rockchip-vendor-storage-v13/assets/en-p015-figure-01.webp)
 
 *5. Outil de démonstration PC : figure originale en anglais, page 15*
 
@@ -392,7 +392,7 @@ Sélectionnez l'option SN et appuyez sur le bouton Lire pour lire le stockage de
 
 <!-- English PDF p.15 -->
 
-![5. Outil de démonstration PC: figure originale en anglais, page 15](/docs/rockchip-vendor-storage-v13/assets/en-p015-figure-02.png)
+![5. Outil de démonstration PC: figure originale en anglais, page 15](/docs/rockchip-vendor-storage-v13/assets/en-p015-figure-02.webp)
 
 *5. Outil de démonstration PC : figure originale en anglais, page 15*
 

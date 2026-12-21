@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-1-2.png
+image: /assets/rk3572-hardware-20261119/guide-en-1-2.webp
 ---
 
 ## Geltungsbereich
@@ -23,11 +23,11 @@ Dieser Leitfaden unterstützt den Entwurf von RK3572-Platinen und die Bewertung 
 
 Das RK3572-Paket enthält Datenblätter, Hardwareleitfaden, EVB-Handbücher, DDR-Vorlagen, Referenzschaltungen und Prüfberichte. Nacharbeit entsteht häufig durch vermischte Revisionen und Referenzen mit unterschiedlichen Einsatzzwecken. Diese Reihe folgt den technischen Entscheidungen und bindet jedes Schnittstellenthema an den passenden Hardwarestand.
 
-[![RK3572-EVB-Referenzanwendung](/assets/rk3572-hardware-20261119/guide-en-1-2.png)](/assets/rk3572-hardware-20261119/guide-en-1-2.png)
+[![RK3572-EVB-Referenzanwendung](/assets/rk3572-hardware-20261119/guide-en-1-2.webp)](/assets/rk3572-hardware-20261119/guide-en-1-2.webp)
 
 *RK3572-EVB-Referenzanwendung*
 
-[![RK3572-Funktions- und Schnittstellendiagramm](/assets/rk3572-hardware-20261119/guide-en-1-1.png)](/assets/rk3572-hardware-20261119/guide-en-1-1.png)
+[![RK3572-Funktions- und Schnittstellendiagramm](/assets/rk3572-hardware-20261119/guide-en-1-1.webp)](/assets/rk3572-hardware-20261119/guide-en-1-1.webp)
 
 *RK3572-Funktions- und Schnittstellendiagramm*
 

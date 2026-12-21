@@ -14,8 +14,8 @@ tags:
 - MCU
 - RGB888
 - '8080'
-image: /assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.png
-social_image: /assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.png
+image: /assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.webp
+social_image: /assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.webp
 social_image_alt: 同じパネルでもバス形式で必要クロックが変わります。破線は例の上限です。
 ---
 
@@ -34,7 +34,7 @@ social_image_alt: 同じパネルでもバス形式で必要クロックが変�
 24 × 345 × 505 × 9 × 3 = 112 897 800 Hz
 ```
 
-![同じパネルでもバス形式で必要クロックが変わります。破線は例の上限です。](/assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.png)
+![同じパネルでもバス形式で必要クロックが変わります。破線は例の上限です。](/assets/fae-engineering-20261215/rockchip-mcu-rgb888-3x8-write-cycle-en.webp)
 
 *同じパネルでもバス形式で必要クロックが変わります。破線は例の上限です。*
 

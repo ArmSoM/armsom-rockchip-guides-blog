@@ -52,7 +52,7 @@ Homogenizer or DNP light box that satisfies the above light source, the homogeni
 
 <!-- Source EN PDF p.9, block 5 -->
 
-![Technical figure from the English source, p.9](/docs/rockchip-camera-otp-calibration/assets/en-p09-figure1.png)
+![Technical figure from the English source, p.9](/docs/rockchip-camera-otp-calibration/assets/en-p09-figure1.webp)
 
 *Technical figure from the English source, PDF p.9.*
 
@@ -251,7 +251,7 @@ PDAF calibration is divided into two parts: Gain Map calibration and DCC Map cal
 
 <!-- Source EN PDF p.12, block 53 -->
 
-![Technical figure from the English source, p.12](/docs/rockchip-camera-otp-calibration/assets/en-p12-figure1.png)
+![Technical figure from the English source, p.12](/docs/rockchip-camera-otp-calibration/assets/en-p12-figure1.webp)
 
 *Technical figure from the English source, PDF p.12.*
 
@@ -384,7 +384,7 @@ Homogenizer or DNP light box that meets the above light source, integrating sphe
 
 <!-- Source EN PDF p.16, block 75 -->
 
-![Technical figure from the English source, p.16](/docs/rockchip-camera-otp-calibration/assets/en-p16-figure1.png)
+![Technical figure from the English source, p.16](/docs/rockchip-camera-otp-calibration/assets/en-p16-figure1.webp)
 
 *Technical figure from the English source, PDF p.16.*
 
@@ -428,13 +428,13 @@ If the difference between the left PD pixel and the right PD pixel corrected by 
 
 DCC (defocus conversion coefficient) represents the relationship between the motor position and the left and right image differences, divides the image into different regions, moves the motor in equal steps, calculates the pd value at different positions, and uses linear regression to obtain the DCC value of different regions ---DCCMAP
 
-![Source formula, PDF p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-formula1.png)
+![Source formula, PDF p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-formula1.webp)
 
 `DCC = Δlensposition[dac]/Δphasedisparity[pixel]`
 
 <!-- Source EN PDF p.17, block 85 -->
 
-![Technical figure from the English source, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure1.png)
+![Technical figure from the English source, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure1.webp)
 
 *Technical figure from the English source, PDF p.17.*
 
@@ -464,19 +464,19 @@ Standard plate: The standard plate is made of customized translucent film sheet,
 
 <!-- Source EN PDF p.17, block 92 -->
 
-![Technical figure from the English source, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure2.png)
+![Technical figure from the English source, p.17](/docs/rockchip-camera-otp-calibration/assets/en-p17-figure2.webp)
 
 *Technical figure from the English source, PDF p.17.*
 
 <!-- Source EN PDF p.18, block 93 -->
 
-![Technical figure from the English source, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure2.png)
+![Technical figure from the English source, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure2.webp)
 
 *Technical figure from the English source, PDF p.18.*
 
 <!-- Source EN PDF p.18, block 94 -->
 
-![Technical figure from the English source, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure1.png)
+![Technical figure from the English source, p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-figure1.webp)
 
 *Technical figure from the English source, PDF p.18.*
 
@@ -488,7 +488,7 @@ The calibration distance a is determined in the 2.1.1 AF base correction step
 
 The width of the standard depends on the horizontal FOV of the lens and the calibration distance a, which is recommended
 
-![Source formula, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula1.png)
+![Source formula, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula1.webp)
 
 `S >= a * tan(FOV * pi/360) * 2/0.9`
 
@@ -500,11 +500,11 @@ The calibration distance is determined in the 2.1.1 AF base correction step
 
 The width of the standard depends on the horizontal FOV of the lens and the calibration distance a, which is recommended
 
-![Source formula, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula2.png)
+![Source formula, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula2.webp)
 
 `λ[mm] = (u[um]/1000) * raw_width/(6 * dccmap_width)`
 
-![Source formula, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula3.png)
+![Source formula, PDF p.18](/docs/rockchip-camera-otp-calibration/assets/en-p18-formula3.webp)
 
 `W[mm] = (a[mm] - f[mm])/f[mm] * λ[mm]`
 
@@ -518,7 +518,7 @@ DCC calibration requires correct customization and placement of the standard boa
 
 <!-- Source EN PDF p.18, block 101 -->
 
-![Technical figure from the English source, p.18](/assets/localized/figures/en/e5902edf7a3856f4578e.png)
+![Technical figure from the English source, p.18](/assets/localized/figures/en/e5902edf7a3856f4578e.webp)
 
 *Technical figure from the English source, PDF p.18.*
 
@@ -558,7 +558,7 @@ The purpose of this step is to verify that the current calibrated dccmap is corr
 
 <!-- Source EN PDF p.19, block 110 -->
 
-![Technical figure from the English source, p.19](/assets/localized/figures/en/9741ec641a6f47018c06.png)
+![Technical figure from the English source, p.19](/assets/localized/figures/en/9741ec641a6f47018c06.webp)
 
 *Technical figure from the English source, PDF p.19.*
 
@@ -570,7 +570,7 @@ The purpose of this step is to verify that the current calibrated dccmap is corr
 
 2\. Turn on the camera to warm up for 3 minutes, and adjust the motor to a image blur position DAC0，
 
-![Source formula, PDF p.19](/docs/rockchip-camera-otp-calibration/assets/en-p19-formula1.png)
+![Source formula, PDF p.19](/docs/rockchip-camera-otp-calibration/assets/en-p19-formula1.webp)
 
 `DAC0 ∈ (DACinf + 0.2 * abs(DACinf - DACmacro), DACinf + 0.8 * abs(DACinf - DACmacro)]`
 
@@ -604,7 +604,7 @@ Move the motor from position 1 to position 5 during verification, and the five p
 
 <!-- Source EN PDF p.20, block 119 -->
 
-![Technical figure from the English source, p.20](/assets/localized/figures/en/41f726579bebc14d6b65.png)
+![Technical figure from the English source, p.20](/assets/localized/figures/en/41f726579bebc14d6b65.webp)
 
 *Technical figure from the English source, PDF p.20.*
 
@@ -991,7 +991,7 @@ Take the IMX258 pd pixel distribution as an example, as shown in the following f
 
 <!-- Source EN PDF p.30, block 177 -->
 
-![Technical figure from the English source, p.30](/docs/rockchip-camera-otp-calibration/assets/en-p30-figure1.png)
+![Technical figure from the English source, p.30](/docs/rockchip-camera-otp-calibration/assets/en-p30-figure1.webp)
 
 *Technical figure from the English source, PDF p.30.*
 

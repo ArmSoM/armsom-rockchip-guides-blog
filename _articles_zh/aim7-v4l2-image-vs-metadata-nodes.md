@@ -14,8 +14,8 @@ tags:
 - AIM7
 - RK3588
 - V4L2
-image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png
-social_image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png
+image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.webp
+social_image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.webp
 social_image_alt: 示例中的两个节点分别输出像素和元数据，编号随系统而变。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 示例中的两个节点分别输出像素和元数据，编�
 
 在 `VIDIOC_QUERYCAP` 结果中，若 Capabilities 含 Device Capabilities 标志，读 Device Caps。Video Capture 和 Video Capture Multiplanar 都可能提供图像。只有 Metadata Capture 的端点提供统计等数据。Video Output 则由应用向设备送数据。
 
-![示例中的两个节点分别输出像素和元数据，编号随系统而变。](/assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png)
+![示例中的两个节点分别输出像素和元数据，编号随系统而变。](/assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.webp)
 
 *示例中的两个节点分别输出像素和元数据，编号随系统而变。*
 

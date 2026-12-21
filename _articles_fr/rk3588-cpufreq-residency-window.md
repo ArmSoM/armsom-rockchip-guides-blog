@@ -15,8 +15,8 @@ tags:
 - RK3588
 - CPUFreq
 - Linux
-image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png
-social_image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png
+image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.webp
+social_image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.webp
 social_image_alt: Un rapport de temps de 1 à 4 donne une moyenne pondérée de 1,56 GHz.
 ---
 
@@ -28,7 +28,7 @@ Sur une carte RK3588 comme la Sige7, lisez related_cpus pour déterminer quels C
 
 Lorsque time_in_state est disponible, enregistrez la table juste avant et après la charge. Alignez les lignes par fréquence. Si 600 MHz gagne 200 unités et 1,8 GHz en gagne 800, ces deux états représentent 20% et 80% de l’intervalle. Leur moyenne pondérée vaut 1,56 GHz. L’unité des compteurs s’annule dans le rapport.
 
-![Un rapport de temps de 1 à 4 donne une moyenne pondérée de 1,56 GHz.](/assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png)
+![Un rapport de temps de 1 à 4 donne une moyenne pondérée de 1,56 GHz.](/assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.webp)
 
 *Un rapport de temps de 1 à 4 donne une moyenne pondérée de 1,56 GHz.*
 

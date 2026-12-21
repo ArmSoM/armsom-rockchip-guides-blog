@@ -14,7 +14,7 @@ tags:
 - RK3308
 - conception matérielle
 - ArmSoM
-image: /assets/localized/figures/en/2d04bfe2230db6369bd5.png
+image: /assets/localized/figures/en/2d04bfe2230db6369bd5.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -57,27 +57,27 @@ Source: tableau 2-10, PDF33. Préservez les différentes affectations loopback p
 
 Seuls les originaux chinois sont disponibles dans ce lot. Les quatre langues utilisent les mêmes images sources, conservant le contexte des figures; les étiquettes d'images ne sont pas traduites. La prose est modifiable. Les numéros de page sont des pages PDF physiques.
 
-[![Tableau de microphones RK3308 : analogique, I2S, PDM et loopback · PDF 33](/assets/localized/figures/en/2d04bfe2230db6369bd5.png)](/assets/localized/figures/en/2d04bfe2230db6369bd5.png)
+[![Tableau de microphones RK3308 : analogique, I2S, PDM et loopback · PDF 33](/assets/localized/figures/en/2d04bfe2230db6369bd5.webp)](/assets/localized/figures/en/2d04bfe2230db6369bd5.webp)
 
 PDF 33
 
-[![Les réseaux de microphones RK3308 : analogiques, I2S, PDM et loopback · PDF 34](/assets/localized/figures/en/56220819769743100bfb.png)](/assets/localized/figures/en/56220819769743100bfb.png)
+[![Les réseaux de microphones RK3308 : analogiques, I2S, PDM et loopback · PDF 34](/assets/localized/figures/en/56220819769743100bfb.webp)](/assets/localized/figures/en/56220819769743100bfb.webp)
 
 PDF 34
 
-[![Tableau de microphones RK3308 : analogique, I2S, PDM et loopback · PDF 39](/assets/localized/figures/en/854f1f4f509cbfc355b7.png)](/assets/localized/figures/en/854f1f4f509cbfc355b7.png)
+[![Tableau de microphones RK3308 : analogique, I2S, PDM et loopback · PDF 39](/assets/localized/figures/en/854f1f4f509cbfc355b7.webp)](/assets/localized/figures/en/854f1f4f509cbfc355b7.webp)
 
 PDF 39
 
-[![Les réseaux de microphone RK3308 : analogique, I2S, PDM et loopback · PDF 40](/assets/localized/figures/en/e060588d491b7ebf9b92.png)](/assets/localized/figures/en/e060588d491b7ebf9b92.png)
+[![Les réseaux de microphone RK3308 : analogique, I2S, PDM et loopback · PDF 40](/assets/localized/figures/en/e060588d491b7ebf9b92.webp)](/assets/localized/figures/en/e060588d491b7ebf9b92.webp)
 
 PDF 40
 
-[![Les réseaux de microphone RK3308 : analogique, I2S, PDM et loopback · PDF 41](/assets/localized/figures/en/3632dc592f524faeaf56.png)](/assets/localized/figures/en/3632dc592f524faeaf56.png)
+[![Les réseaux de microphone RK3308 : analogique, I2S, PDM et loopback · PDF 41](/assets/localized/figures/en/3632dc592f524faeaf56.webp)](/assets/localized/figures/en/3632dc592f524faeaf56.webp)
 
 PDF 41
 
-[![Les réseaux de microphone RK3308 : analogique, I2S, PDM et loopback · PDF 42](/assets/localized/figures/en/52c0765a78d905888a7b.png)](/assets/localized/figures/en/52c0765a78d905888a7b.png)
+[![Les réseaux de microphone RK3308 : analogique, I2S, PDM et loopback · PDF 42](/assets/localized/figures/en/52c0765a78d905888a7b.webp)](/assets/localized/figures/en/52c0765a78d905888a7b.webp)
 
 PDF 42
 

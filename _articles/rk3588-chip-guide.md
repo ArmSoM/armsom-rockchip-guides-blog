@@ -10,12 +10,12 @@ author: "ArmSoM"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "AIM7", "Sige7", "LM7", "Rockchip", "ArmSoM"]
-image: "/assets/rk3588/block-diagram.png"
+image: "/assets/rk3588/block-diagram.webp"
 ---
 
 RK3588 combines computing, imaging, video and fast peripherals in one platform. ArmSoM offers three starting points: Sige7 for direct application prototyping, AIM7 for a removable-module design, and LM7 for LGA integration. Start with how data enters, is processed and leaves the system, then choose the hardware.
 
-![Original RK3588 block diagram, V1.4 page 16](/assets/rk3588/block-diagram.png)
+![Original RK3588 block diagram, V1.4 page 16](/assets/rk3588/block-diagram.webp)
 
 ## Compute architecture and responsibilities
 

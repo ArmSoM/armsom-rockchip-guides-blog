@@ -15,7 +15,7 @@ tags:
 - RK3506
 - conception matérielle
 - ArmSoM
-image: /assets/localized/figures/en/bdd931e32247192fbac6.png
+image: /assets/localized/figures/en/bdd931e32247192fbac6.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -72,23 +72,23 @@ Source: PDF85-90. Vérifiez la tension du domaine PinMux, I/O et le logiciel DTS
 
 Seuls les originaux chinois sont disponibles dans ce lot. Les quatre langues utilisent les mêmes images sources, conservant le contexte des figures; les étiquettes d'images ne sont pas traduites. La prose est modifiable. Les numéros de page sont des pages PDF physiques.
 
-[![Interfaces industrielles RK3506 : RMII, FlexBus, DSMC et commandes · PDF 76](/assets/localized/figures/en/bdd931e32247192fbac6.png)](/assets/localized/figures/en/bdd931e32247192fbac6.png)
+[![Interfaces industrielles RK3506 : RMII, FlexBus, DSMC et commandes · PDF 76](/assets/localized/figures/en/bdd931e32247192fbac6.webp)](/assets/localized/figures/en/bdd931e32247192fbac6.webp)
 
 PDF 76
 
-[![Interfaces industrielles RK3506 : RMII, FlexBus, DSMC et commandes · PDF 79](/assets/localized/figures/en/beca1c7834ff107db949.png)](/assets/localized/figures/en/beca1c7834ff107db949.png)
+[![Interfaces industrielles RK3506 : RMII, FlexBus, DSMC et commandes · PDF 79](/assets/localized/figures/en/beca1c7834ff107db949.webp)](/assets/localized/figures/en/beca1c7834ff107db949.webp)
 
 PDF 79
 
-[![Interfaces industrielles RK3506 : RMII, FlexBus, DSMC et commandes · PDF 83](/assets/localized/figures/en/3a8c0cb96885ca50ed42.png)](/assets/localized/figures/en/3a8c0cb96885ca50ed42.png)
+[![Interfaces industrielles RK3506 : RMII, FlexBus, DSMC et commandes · PDF 83](/assets/localized/figures/en/3a8c0cb96885ca50ed42.webp)](/assets/localized/figures/en/3a8c0cb96885ca50ed42.webp)
 
 PDF 83
 
-[![Interfaces industrielles RK3506 : RMII, FlexBus, DSMC et commandes · PDF 124](/assets/localized/figures/en/4c5cffd2ec27092dba49.png)](/assets/localized/figures/en/4c5cffd2ec27092dba49.png)
+[![Interfaces industrielles RK3506 : RMII, FlexBus, DSMC et commandes · PDF 124](/assets/localized/figures/en/4c5cffd2ec27092dba49.webp)](/assets/localized/figures/en/4c5cffd2ec27092dba49.webp)
 
 PDF 124
 
-[![Interfaces industrielles RK3506 : RMII, FlexBus, DSMC et commandes · PDF 125](/assets/localized/figures/en/f12abe87974153c17366.png)](/assets/localized/figures/en/f12abe87974153c17366.png)
+[![Interfaces industrielles RK3506 : RMII, FlexBus, DSMC et commandes · PDF 125](/assets/localized/figures/en/f12abe87974153c17366.webp)](/assets/localized/figures/en/f12abe87974153c17366.webp)
 
 PDF 125
 

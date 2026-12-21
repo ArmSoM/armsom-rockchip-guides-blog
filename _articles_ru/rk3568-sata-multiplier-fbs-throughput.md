@@ -14,8 +14,8 @@ tags:
 - RK3568
 - SATA
 - FBS
-image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.png
-social_image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.png
+image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.webp
+social_image: /assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.webp
 social_image_alt: Складывайте скорости за общий интервал. Сумма отдельных пиков служит ориентиром.
 ---
 
@@ -32,7 +32,7 @@ lsblk -d -o NAME,TRAN,MODEL
 dmesg | grep -Ei 'ahci|pmp|fbs|sata link|reset'
 ```
 
-![Складывайте скорости за общий интервал. Сумма отдельных пиков служит ориентиром.](/assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.png)
+![Складывайте скорости за общий интервал. Сумма отдельных пиков служит ориентиром.](/assets/fae-engineering-20261215/rk3568-sata-multiplier-fbs-throughput-en.webp)
 
 *Складывайте скорости за общий интервал. Сумма отдельных пиков служит ориентиром.*
 

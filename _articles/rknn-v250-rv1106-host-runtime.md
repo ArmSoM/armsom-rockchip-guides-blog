@@ -159,7 +159,7 @@ dmesg | grep -i rknpu
 
 As shown in the following figure, the RKNPU2 driver version in this example is 0.8.5:
 
-![English source figure · PDF 16](/assets/images/rknn-v250/rv1106/en/p016-figure-01.png)
+![English source figure · PDF 16](/assets/images/rknn-v250/rv1106/en/p016-figure-01.webp)
 
 *English source figure · PDF 16*
 

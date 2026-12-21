@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 先确认传感器型号、排线针脚、方向、通道和电压，再研究树莓派的拍照命令如何替换。相同针数的接口可能把电源和信号接到不同位置。
@@ -40,7 +40,7 @@ media-ctl -p
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [Raspberry Pi 相机软件与连接说明](https://www.raspberrypi.com/documentation/accessories/camera-software.html)

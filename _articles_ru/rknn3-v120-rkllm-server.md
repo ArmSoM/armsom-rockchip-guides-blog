@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.png"
+image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp"
+social_image: "/assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp"
 social_image_alt: "Сервис моделей: Проверить модель → Запустить локальный сервис → Проверить запрос → Интегрировать и наблюдать"
 ---
 
@@ -20,7 +20,7 @@ social_image_alt: "Сервис моделей: Проверить модель 
 
 > Это авторское техническое объяснение и рекомендации по внедрению на основе официальной документации. Этот процесс не проверялся на оборудовании ArmSoM. Перед внедрением согласуйте целевой чип, SDK, Runtime, драйвер и прошивку.
 
-[![Сервис моделей: Проверить модель → Запустить локальный сервис → Проверить запрос → Интегрировать и наблюдать](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.png)](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.svg)
+[![Сервис моделей: Проверить модель → Запустить локальный сервис → Проверить запрос → Интегрировать и наблюдать](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.webp)](/assets/rknn3-v120/rknn3-v120-rkllm-server-en.svg)
 
 *Оригинальная схема ArmSoM: порядок работы, а не результаты аппаратных испытаний. Нажмите для открытия векторной версии.*
 

@@ -10,15 +10,15 @@ author: "ArmSoM"
 category: "interfaces"
 products: ["AIM7"]
 tags: ["AIM7", "RK3588", "V4L2", "синхронизация камер"]
-image: "/assets/armsom-aim7-four-camera-preview/demo-still.png"
-social_image: "/assets/armsom-aim7-four-camera-preview/demo-still.png"
+image: "/assets/armsom-aim7-four-camera-preview/demo-still.webp"
+social_image: "/assets/armsom-aim7-four-camera-preview/demo-still.webp"
 social_image_alt: "Предпросмотр четырёх камер на AIM7 и AIM-IO"
 ---
 
 В демонстрации ArmSoM связка AIM7 и AIM-IO одновременно выводит изображение двух IMX219 и двух OV13850. Оператору четырёх постов может быть достаточно видеть каждый участок. Для измерения движущейся детали кадры должны соответствовать достаточно близким моментам экспозиции. Критерий приёмки определяется задачей. [Документация AIM7](https://docs.armsom.org/armsom-aim7)
 
 
-![Предпросмотр четырёх камер на AIM7 и AIM-IO](/assets/armsom-aim7-four-camera-preview/demo-still.png)
+![Предпросмотр четырёх камер на AIM7 и AIM-IO](/assets/armsom-aim7-four-camera-preview/demo-still.webp)
 
 ## Поместите одно событие в поле зрения всех камер
 

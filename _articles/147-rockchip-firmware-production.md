@@ -47,7 +47,7 @@ Chinese uses Chinese figures; EN/RU/DE use corresponding English figures. The Ch
 
 ### 2.1 FactoryTool batch flashing
 
-![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p004-figure-01.png)
+![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p004-figure-01.webp)
 
 *English-source tool screenshot*
 
@@ -59,7 +59,7 @@ Usage:
 
 ### 2.2 OemTool: Demo image creation
 
-![English-source tool screenshot](/assets/localized/figures/en/eb6f90a9ee6f0790ed28.png)
+![English-source tool screenshot](/assets/localized/figures/en/eb6f90a9ee6f0790ed28.webp)
 
 *English-source tool screenshot*
 
@@ -75,7 +75,7 @@ Demo image creation steps:
 
 ### 2.3 SD_Firmware_Tool: SD upgrade cards
 
-![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p006-figure-01.png)
+![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p006-figure-01.webp)
 
 *English-source tool screenshot*
 
@@ -91,7 +91,7 @@ SD upgrade card creation:
 
 ### 2.4 SpiImageTool: programmer images
 
-![English-source tool screenshot](/assets/localized/figures/en/983578382c2aab2e5af9.png)
+![English-source tool screenshot](/assets/localized/figures/en/983578382c2aab2e5af9.webp)
 
 *English-source tool screenshot*
 
@@ -113,7 +113,7 @@ Programmer image creation:
 
 2. In AndroidTool/rockdev, run mkupdate.bat to generate update.img; on Ubuntu run mkupdate.sh. The screenshot shows mkupdate.bat:
 
-![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p007-figure-01.png)
+![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p007-figure-01.webp)
 
 *English-source tool screenshot*
 
@@ -124,13 +124,13 @@ RKImageMaker.exe -RK31 RK3188Loader(L)_V2.10.bin Image\update.img update.img -os
 
 Pay particular attention to -RK31: it must match the device. If unknown, open AndroidTool, enter Advanced Functions, select the platform loader file and click Download.
 
-![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p007-figure-02.png)
+![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p007-figure-02.webp)
 
 *English-source tool screenshot*
 
 Click Read Chip Info below. The information appears on the right; Image Chip Flag is the required parameter.
 
-![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p007-figure-03.png)
+![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p007-figure-03.webp)
 
 *English-source tool screenshot*
 
@@ -160,13 +160,13 @@ EXT_CSD[179] = 0x0 (默认值)
 
 ### 5.1 Download Boot failure: case 1
 
-![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p008-figure-01.png)
+![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p008-figure-01.webp)
 
 *English-source tool screenshot*
 
 Log message:
 
-![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p009-figure-01.png)
+![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p009-figure-01.webp)
 
 *English-source tool screenshot*
 
@@ -178,7 +178,7 @@ Possible causes:
 
 ### 5.2 Download Boot failure: case 2
 
-![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p009-figure-02.png)
+![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p009-figure-02.webp)
 
 *English-source tool screenshot*
 
@@ -186,7 +186,7 @@ Possible cause: DDR components or routing.
 
 ### 5.3 Prepare IDB failure
 
-![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p009-figure-03.png)
+![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p009-figure-03.webp)
 
 *English-source tool screenshot*
 
@@ -194,7 +194,7 @@ Possible cause: poor Flash solder joints or an unsupported chip.
 
 ### 5.4 Download IDB failure
 
-![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p010-figure-01.png)
+![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p010-figure-01.webp)
 
 *English-source tool screenshot*
 
@@ -206,7 +206,7 @@ Possible causes:
 
 ### 5.5 Firmware download failure
 
-![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p010-figure-02.png)
+![English-source tool screenshot](/docs/rockchip-firmware-production/assets/en-p010-figure-02.webp)
 
 *English-source tool screenshot*
 

@@ -14,7 +14,7 @@ tags:
 - 香橙派
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 引导程序、内核和根文件系统可能分别来自不同介质，而整盘克隆还可能复制相同的分区标识。完成 Orange Pi 或 ArmSoM 存储迁移后要逐层确认。
@@ -41,7 +41,7 @@ cat /proc/cmdline
 
 ## 板卡与技术资料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 硬件与接口手册](https://docs.armsom.org/zh/armsom-sige7) · [Sige7 产品页](https://www.armsom.org/sige7)
 - [util-linux 的 lsblk 手册源码](https://github.com/util-linux/util-linux/blob/master/lsblk-cmd/lsblk.8.adoc)

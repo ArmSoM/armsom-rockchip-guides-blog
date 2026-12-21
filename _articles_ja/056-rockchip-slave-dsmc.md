@@ -48,7 +48,7 @@ translation_method: machine-assisted; editorial review pending
 
 <!-- Source EN PDF p.4, block 2 -->
 
-![2つのRK3506 EVBのソース接続例](/docs/rockchip-slave-dsmc/assets/en-p04-figure1.png)
+![2つのRK3506 EVBのソース接続例](/docs/rockchip-slave-dsmc/assets/en-p04-figure1.webp)
 
 <!-- Source EN PDF p.4, block 3 -->
 

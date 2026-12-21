@@ -13,7 +13,7 @@ tags:
 - RK3568
 - ハードウェア設計
 - PCB
-image: /assets/rk3568-hardware-series/rk3568-cn-p20.png
+image: /assets/rk3568-hardware-series/rk3568-cn-p20.webp
 excerpt: 'RK3568のハードウェア設計: 10 回路、PCB および生産のトピック — ソースコードベースの回路、インターフェイス制約、PCB および検証境界。'
 last_modified_at: '2026-12-01'
 translation_status: draft

@@ -61,7 +61,7 @@ CM1 では、IO ボード上でソフトウェアと周辺操作を確立しま�
 
 ## ソースの図 {#source-illustration}
 
-[![ソースイラスト — rk3506](/assets/localized/figures/en/eeef761f533f9e46fd1a.png)](/assets/localized/figures/en/eeef761f533f9e46fd1a.png)
+[![ソースイラスト — rk3506](/assets/localized/figures/en/eeef761f533f9e46fd1a.webp)](/assets/localized/figures/en/eeef761f533f9e46fd1a.webp)
 
 中国語オリジナル、英語の数字が付属の素材にマッチしない RK3506G EVB EVB の RK3506J/CM1/Forge1。 参照設計、ArmSoM板の回路図ではない。
 

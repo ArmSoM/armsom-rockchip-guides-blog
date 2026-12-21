@@ -47,13 +47,13 @@ Une structure de table de pages à deux niveaux est utilisée :
 
 <!-- Source CN PDF p.4, unit 2 -->
 
-![Structure de la table des pages à deux niveaux de l'OIMMU — source FR PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure1.png)
+![Structure de la table des pages à deux niveaux de l'OIMMU — source FR PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure1.webp)
 
 *Structure de table de pages à deux niveaux IOMMU — source EN PDF p.6.*
 
 <!-- Source CN PDF p.4, unit 3 -->
 
-![Champs d'adresse virtuelle IOMMU 32 bits — source FR PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure2.png)
+![Champs d'adresse virtuelle IOMMU 32 bits — source FR PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure2.webp)
 
 *Champs d'adresse virtuelle IOMMU 32 bits — source EN PDF p.6.*
 
@@ -67,7 +67,7 @@ Structure ETTD :
 
 <!-- Source CN PDF p.4, unit 6 -->
 
-![IOMMU V1 Mise en page des DTE — source FR PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure3.png)
+![IOMMU V1 Mise en page des DTE — source FR PDF p.6](/docs/rockchip-iommu/assets/en-p06-figure3.webp)
 
 *Mise en page DTE IOMMU V1 — source EN PDF p.6.*
 
@@ -77,7 +77,7 @@ Structure DTE V2 (source chinoise V1.2.0) :
 
 <!-- Source CN PDF p.4, unit 8 -->
 
-![IMMU V2 Mise en page des ECD — source CN PDF p.4](/docs/rockchip-iommu/assets/cn-p04-figure4.png)
+![IMMU V2 Mise en page des ECD — source CN PDF p.4](/docs/rockchip-iommu/assets/cn-p04-figure4.webp)
 
 *Mise en page DTE IOMMU V2 — source CN PDF p.4.*
 
@@ -91,7 +91,7 @@ Structure du PTE :
 
 <!-- Source CN PDF p.5, unit 11 -->
 
-![IOMMU V1 Mise en page et autorisations des PTE — source FR PDF p.7](/docs/rockchip-iommu/assets/en-p07-figure1.png)
+![IOMMU V1 Mise en page et autorisations des PTE — source FR PDF p.7](/docs/rockchip-iommu/assets/en-p07-figure1.webp)
 
 *Mise en page et autorisations IOMMU V1 PTE — source EN PDF p.7.*
 
@@ -113,7 +113,7 @@ Structure PTE V2 (source chinoise V1.2.0) :
 
 <!-- Source CN PDF p.5, unit 16 -->
 
-![IMMU V2 Mise en page des PTE — source CN PDF p.5](/docs/rockchip-iommu/assets/cn-p05-figure2.png)
+![IMMU V2 Mise en page des PTE — source CN PDF p.5](/docs/rockchip-iommu/assets/cn-p05-figure2.webp)
 
 *Mise en page IOMMU V2 PTE — source CN PDF p.5.*
 

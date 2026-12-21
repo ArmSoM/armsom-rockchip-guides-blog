@@ -88,7 +88,7 @@ CM5 позволяет сосредоточиться на собственны�
 
 ## Иллюстрация из источника
 
-[![Иллюстрация из источника — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
+[![Иллюстрация из источника — rk3576](/assets/hardware-design-series/rk3576-en.webp)](/assets/hardware-design-series/rk3576-en.webp)
 
 Оригинал английского документа, общий для EN/RU/DE. Эталонный проект, а не схема платы ArmSoM.
 

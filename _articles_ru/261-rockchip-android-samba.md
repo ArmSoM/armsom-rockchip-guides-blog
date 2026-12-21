@@ -26,13 +26,13 @@ tags: ["ArmSoM", "Rockchip", "Android"]
 
 Google предоставляет открытый клиент Samba для Android: [samba-documents-provider](https://github.com/google/samba-documents-provider/). В исходном руководстве говорится, что официального готового APK нет: его можно собрать самостоятельно или получить сборку другого автора. Это утверждение исходника, а не проверка текущих выпусков.
 
-![Форма подключения Android Samba Client](/docs/rockchip-android-samba/images/p002-01.png)
+![Форма подключения Android Samba Client](/docs/rockchip-android-samba/images/p002-01.webp)
 
 *Форма подключения Android Samba Client — Исходный рисунок из китайского PDF, p. 2.*
 
 Введите общую папку сервера Samba и данные учетной записи, затем нажмите `MOUNT`. После успешного подключения приложение автоматически открывает Google Files для просмотра общей папки.
 
-![Подключенная папка в Google Files](/docs/rockchip-android-samba/images/p003-01.png)
+![Подключенная папка в Google Files](/docs/rockchip-android-samba/images/p003-01.webp)
 
 *Подключенная папка в Google Files — Исходный рисунок из китайского PDF, p. 3.*
 

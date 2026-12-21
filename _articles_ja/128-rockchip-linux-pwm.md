@@ -941,7 +941,7 @@ U-Boot は PWM 電圧規制の機能を持っている場合、PWM はまだカ�
 
 <!-- en PDF p.19 -->
 
-![オリジナルPDFファイル — p.19](/docs/rockchip-linux-pwm/assets/en-p019-figure-01.png)
+![オリジナルPDFファイル — p.19](/docs/rockchip-linux-pwm/assets/en-p019-figure-01.webp)
 
 脚状回路ピンとネットラベル(空白は数字のネットラベルを意味しません):
 

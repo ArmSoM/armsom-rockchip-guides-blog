@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Pour le comptage, la mesure de distance ou la détection à deux points de vue, une erreur d’appariement peut peser davantage que la durée d’inférence. Déterminez s’il suffit de voir le même objet sous deux angles ou si les expositions doivent être simultanées.
@@ -42,7 +42,7 @@ Un comptage à faible vitesse peut donner des tolérances d'appairage logiciel. 
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Création d'un pipeline de caméras reproductible avec V4L2 et GStreamer](https://blog.armsom.org/fr/articles/005-v4l2-gstreamer-camera-pipeline/)

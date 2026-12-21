@@ -173,7 +173,7 @@ La bibliothèque de dépendance bfloat16 ne parvient pas à installer
 
 Une erreur survient lors de l'installation de la bibliothèque de dépendance bfloat16, comme suit :
 
-![Figure 5-19 bfloat16 carnet de défaillance d'installation de bibliothèque dépendant](/assets/images/rknn-v250/sdk-guide/en/p185-figure-01.png)
+![Figure 5-19 bfloat16 carnet de défaillance d'installation de bibliothèque dépendant](/assets/images/rknn-v250/sdk-guide/en/p185-figure-01.webp)
 
 Figure 5-19 bfloat16 carnet de défaillance d'installation de bibliothèque dépendant
 

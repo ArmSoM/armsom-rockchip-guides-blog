@@ -38,7 +38,7 @@ translation_method: machine-assisted; editorial review pending
 
 CPUFreq は、指定されたガバナに従って CPU 周波数と電圧を動的に変更するためにカーネル開発者によって定義されたフレームワーク モデルです。 CPUの性能を考慮してCPUの消費電力を下げることが効果的です。 CPUFreq フレームワークは、ガバナー、コア、ドライバー、統計で構成されます。ソフトウェアのアーキテクチャは以下のとおりです。
 
-![建築図は、英語の原画からPDFまで。 5月5日](/docs/rockchip-cpufreq/assets/en-p5-1.png)
+![建築図は、英語の原画からPDFまで。 5月5日](/docs/rockchip-cpufreq/assets/en-p5-1.webp)
 
 CPUFreq ガバナー：CPU 周波数をいつ変更するか、どの周波数に変更するかを決定するために使用されます。カーネルには次のガバナーが含まれています。
 

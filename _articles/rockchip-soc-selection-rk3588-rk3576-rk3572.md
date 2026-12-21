@@ -27,8 +27,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Platform reference
-image: /assets/engineering-guides-20261117/soc-selection-en.png
-social_image: /assets/engineering-guides-20261117/soc-selection-en.png
+image: /assets/engineering-guides-20261117/soc-selection-en.webp
+social_image: /assets/engineering-guides-20261117/soc-selection-en.webp
 social_image_alt: From a SoC specification to a product
 ---
 

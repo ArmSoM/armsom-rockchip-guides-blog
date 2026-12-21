@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/en/21a76a0012720e82dfd6.png"
+image: "/assets/localized/figures/en/21a76a0012720e82dfd6.webp"
 ---
 
 # Минимальная система RK3506: тактирование, сброс и восстановление
@@ -35,23 +35,23 @@ SARADC_IN0 выделен для выбора загрузки; заземлен
 
 В этой подборке доступны только китайские оригиналы. Все четыре языка используют одинаковые исходные изображения с контекстом; надписи внутри не переведены. Текст редактируемый. Указаны физические страницы PDF.
 
-[![Минимальная система RK3506: тактирование, сброс и восстановление · PDF 20](/assets/localized/figures/en/21a76a0012720e82dfd6.png)](/assets/localized/figures/en/21a76a0012720e82dfd6.png)
+[![Минимальная система RK3506: тактирование, сброс и восстановление · PDF 20](/assets/localized/figures/en/21a76a0012720e82dfd6.webp)](/assets/localized/figures/en/21a76a0012720e82dfd6.webp)
 
 PDF 20
 
-[![Минимальная система RK3506: тактирование, сброс и восстановление · PDF 24](/assets/localized/figures/en/933351f5e3da0a514cee.png)](/assets/localized/figures/en/933351f5e3da0a514cee.png)
+[![Минимальная система RK3506: тактирование, сброс и восстановление · PDF 24](/assets/localized/figures/en/933351f5e3da0a514cee.webp)](/assets/localized/figures/en/933351f5e3da0a514cee.webp)
 
 PDF 24
 
-[![Минимальная система RK3506: тактирование, сброс и восстановление · PDF 25](/assets/localized/figures/en/a57d4c1073e93e4e0d93.png)](/assets/localized/figures/en/a57d4c1073e93e4e0d93.png)
+[![Минимальная система RK3506: тактирование, сброс и восстановление · PDF 25](/assets/localized/figures/en/a57d4c1073e93e4e0d93.webp)](/assets/localized/figures/en/a57d4c1073e93e4e0d93.webp)
 
 PDF 25
 
-[![Минимальная система RK3506: тактирование, сброс и восстановление · PDF 54](/assets/localized/figures/en/c6fdc238d23dfa8e2a8a.png)](/assets/localized/figures/en/c6fdc238d23dfa8e2a8a.png)
+[![Минимальная система RK3506: тактирование, сброс и восстановление · PDF 54](/assets/localized/figures/en/c6fdc238d23dfa8e2a8a.webp)](/assets/localized/figures/en/c6fdc238d23dfa8e2a8a.webp)
 
 PDF 54
 
-[![Минимальная система RK3506: тактирование, сброс и восстановление · PDF 100](/assets/localized/figures/en/a247c7b91490f3ecc044.png)](/assets/localized/figures/en/a247c7b91490f3ecc044.png)
+[![Минимальная система RK3506: тактирование, сброс и восстановление · PDF 100](/assets/localized/figures/en/a247c7b91490f3ecc044.webp)](/assets/localized/figures/en/a247c7b91490f3ecc044.webp)
 
 PDF 100
 

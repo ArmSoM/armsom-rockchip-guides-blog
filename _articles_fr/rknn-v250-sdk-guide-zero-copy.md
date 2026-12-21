@@ -82,11 +82,11 @@ Actuellement, il existe deux groupes d'API disponibles sur RK3562 / RK3566 / RK3
 
 Lors de l'inférence sur un modèle RKNN, les données brutes passent par trois processus majeurs : le traitement d'entrée, le NPU exécutant le modèle et le traitement de sortie. Actuellement, selon le format d'entrée et la méthode de quantification du modèle, il y a deux flux de traitement à l'intérieur de l'interface : l'API générale et l'API à copie zéro, comme le montrent les figures 3-5 et 3-6. La principale différence entre les deux groupes d'API est que chaque fois que les données du cadre sont mises à jour, l'interface générale doit copier les données attribuées par le module externe dans la mémoire d'entrée de l'exécution NPU, tandis que l'interface du processus de copie zéro utilise directement la mémoire pré- allouée (y compris la mémoire créée par l'exécution NPU ou créée par d'autres cadres externes, comme le cadre DRM), ce qui réduit le coût de la copie de mémoire, offre de meilleures performances et utilise moins de bande passante. Lorsque les données d'entrée de l'utilisateur n'ont qu'une adresse virtuelle, seule l'interface générale de l'API peut être utilisée; lorsque les données d'entrée de l'utilisateur ont une adresse physique ou fd, les deux groupes d'interfaces peuvent être utilisés. L'API générale et l'API à copie zéro ne peuvent pas être appelés de manière mixte.
 
-![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p071-vector-731.png)
+![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p071-vector-731.webp)
 
 Figure 3-5 Débit de traitement des données de l'API générale
 
-![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p071-vector-734.png)
+![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p071-vector-734.webp)
 
 Figure 3-6 Flux de traitement des données de l'API à copie zéro
 
@@ -113,7 +113,7 @@ L'interface API à copie zéro utilise la structure rknn_tensor_memory, qui doit
 
 Mémoire d'entrée/sortie attribuée par l'exécution
 
-![Figure 3-7 Processus d'appel d'interface API à copie zéro (entrée/sortie attribuée en interne)](/assets/images/rknn-v250/sdk-guide/en/p073-figure-01.png)
+![Figure 3-7 Processus d'appel d'interface API à copie zéro (entrée/sortie attribuée en interne)](/assets/images/rknn-v250/sdk-guide/en/p073-figure-01.webp)
 
 Figure 3-7 Processus d'appel d'interface API à copie zéro (entrée/sortie attribuée en interne)
 
@@ -123,7 +123,7 @@ La structure d'information de mémoire entrée/sortie créée par l'interface rk
 
 Mémoire d'entrée/sortie distribuée externement
 
-![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p074-vector-754.png)
+![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p074-vector-754.webp)
 
 Figure 3-8 Processus d'appel d'interface API à copie zéro (entrée/sortie attribuée de l'extérieur)
 
@@ -131,7 +131,7 @@ Comme le montre la figure 3-8, lorsque la mémoire entrée/sortie est attribuée
 
 Mémoire de résultat externe attribuée
 
-![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p075-vector-771.png)
+![Chiffre technique de la source](/assets/images/rknn-v250/sdk-guide/en/p075-vector-771.webp)
 
 Figure 3-9 Processus d'appel d'interface API à copie zéro (apport/sortie/poids/résultats intermédiaires attribués à l'extérieur)
 

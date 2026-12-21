@@ -13,7 +13,7 @@ tags:
 - RK3572
 - conception matérielle
 - ArmSoM
-image: /assets/rk3572-hardware-20261119/rk3572-v11-block.png
+image: /assets/rk3572-hardware-20261119/rk3572-v11-block.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -35,7 +35,7 @@ La sélection RK3572 dépend de la combinaison de processeur, NPU, multimédia e
 
 La source est la `Rockchip RK3572 Datasheet V1.1-20260413.pdf` de 47 pages. L'article précédent utilisait V1.0 (2026-03-24, 51 pages). Un changement de compte de page n'implique pas un changement proportionnel dans la fonctionnalité de puce. Les nouvelles valeurs et conditions ont priorité; v10 dans l'URL est conservé uniquement pour la continuité des liens.
 
-[![Schéma de bloc fonctionnel RK3572](/assets/rk3572-hardware-20261119/rk3572-v11-block.png)](/assets/rk3572-hardware-20261119/rk3572-v11-block.png)
+[![Schéma de bloc fonctionnel RK3572](/assets/rk3572-hardware-20261119/rk3572-v11-block.webp)](/assets/rk3572-hardware-20261119/rk3572-v11-block.webp)
 
 * Diagramme de bloc fonctionnel RK3572*
 

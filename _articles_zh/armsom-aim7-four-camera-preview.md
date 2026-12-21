@@ -43,7 +43,7 @@ image: "/assets/armsom-aim7-four-camera-preview/cover.jpg"
 
 AIM7 的 RK3588 集成四核 Cortex-A76、四核 Cortex-A55，以及最高 6 TOPS（INT8）NPU。具体接口由底板引出；这里讨论的是 **AIM7 与 AIM-IO 的演示组合**，不能把摄像头接线和系统配置直接套用到任意底板。[AIM7 产品与规格](https://www.armsom.org/aim7)
 
-[![AIM7、AIM-IO 与四路摄像头的实物预览演示](/assets/armsom-aim7-four-camera-preview/demo-still.png)](/assets/armsom-aim7-four-camera-preview/demo-still.png)
+[![AIM7、AIM-IO 与四路摄像头的实物预览演示](/assets/armsom-aim7-four-camera-preview/demo-still.webp)](/assets/armsom-aim7-four-camera-preview/demo-still.webp)
 
 *原始素材中的实物搭建与四路预览画面，保留现场接线及屏幕内容。*
 

@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: []
 tags: ["SDDiskTool", "Rockchip", "micrologiciel", "essais en usine"]
-image: "/assets/guides-20261208/sd-upgrade-en.png"
-social_image: "/assets/guides-20261208/sd-upgrade-en.png"
+image: "/assets/guides-20261208/sd-upgrade-en.webp"
+social_image: "/assets/guides-20261208/sd-upgrade-en.webp"
 social_image_alt: "Préparation de la microSD et contrôle de version après retrait"
 ---
 
 Le message de réussite de SDDiskTool confirme l’écriture côté PC. À la livraison, la question est de savoir quelle version tourne après retrait de la microSD et remise sous tension de la carte Rockchip. Définissez cet essai avant l’expédition, surtout si l’insertion de la microSD risque d’écraser le stockage embarqué.
 
-![Préparation de la microSD et contrôle de version après retrait](/assets/guides-20261208/sd-upgrade-en.png)
+![Préparation de la microSD et contrôle de version après retrait](/assets/guides-20261208/sd-upgrade-en.webp)
 
 ## Étiqueter les cartes selon leur fonction
 

@@ -94,7 +94,7 @@ Note: 仮想A/B(推奨しない)を有効にするには、BOARD_USES_AB_IMAGE�
 
 <!-- source:cn p5 unit:9 -->
 
-![中国語のソース図と編集可能な転写:p5](/docs/rockchip-android-ab-system-upgrading/assets/cn-p005-figure-01.png)
+![中国語のソース図と編集可能な転写:p5](/docs/rockchip-android-ab-system-upgrading/assets/cn-p005-figure-01.webp)
 
 ```text
 # Android fstab file.
@@ -195,7 +195,7 @@ vim device/rockchip/rk3326_s/BoardConfig.mk
 
 <!-- source:cn p6 unit:17 -->
 
-![中国語のソース図と編集可能な転写:p6](/docs/rockchip-android-ab-system-upgrading/assets/cn-p006-figure-01.png)
+![中国語のソース図と編集可能な転写:p6](/docs/rockchip-android-ab-system-upgrading/assets/cn-p006-figure-01.webp)
 
 ```text
 # Android fstab file.
@@ -307,7 +307,7 @@ Android >=12の場合、カーネルの設定は必要ありません。
 
 <!-- source:cn p7 unit:29 -->
 
-![中国語のソース図と編集可能な転写:p7](/docs/rockchip-android-ab-system-upgrading/assets/cn-p007-figure-01.png)
+![中国語のソース図と編集可能な転写:p7](/docs/rockchip-android-ab-system-upgrading/assets/cn-p007-figure-01.webp)
 
 ```text
 diff --git a/configs/rk3326_defconfig b/configs/rk3326_defconfig
@@ -333,7 +333,7 @@ B-partitionダウンロードエントリを追加し、各A/Bペアに同じフ
 
 <!-- source:cn p8 unit:32 -->
 
-![中国語のソース図と編集可能な転写:p8](/docs/rockchip-android-ab-system-upgrading/assets/cn-p008-figure-01.png)
+![中国語のソース図と編集可能な転写:p8](/docs/rockchip-android-ab-system-upgrading/assets/cn-p008-figure-01.webp)
 
 ```text
 RKDevTool v2.63
@@ -421,7 +421,7 @@ system/update_engine/scripts/update_device.py {升级包名字}
 
 <!-- source:cn p9 unit:46 -->
 
-![中国語のソース図と編集可能な転写:p9](/docs/rockchip-android-ab-system-upgrading/assets/cn-p009-figure-01.png)
+![中国語のソース図と編集可能な転写:p9](/docs/rockchip-android-ab-system-upgrading/assets/cn-p009-figure-01.webp)
 
 ```text
 sudo system/update_engine/scripts/update_device.py ~/rk3326_evb-ota-eng.jdy.zip
@@ -465,7 +465,7 @@ INFO:root:Serving request for /payload from /home/jdy/rk3326_evb-ota-eng.jdy.zip
 
 <!-- source:cn p10 unit:47 -->
 
-![中国語のソース図と編集可能な転写:p10](/docs/rockchip-android-ab-system-upgrading/assets/cn-p010-figure-01.png)
+![中国語のソース図と編集可能な転写:p10](/docs/rockchip-android-ab-system-upgrading/assets/cn-p010-figure-01.webp)
 
 ```text
 [INFO:update_engine_client_android.cc(90)] onStatusUpdate(UPDATE_STATUS_DOWNLOADING (3), 0.230193)
@@ -515,7 +515,7 @@ INFO:root:Serving request for /payload from /home/jdy/rk3326_evb-ota-eng.jdy.zip
 
 <!-- source:cn p10 unit:48 -->
 
-![中国語のソース図と編集可能な転写:p10](/docs/rockchip-android-ab-system-upgrading/assets/cn-p010-figure-02.png)
+![中国語のソース図と編集可能な転写:p10](/docs/rockchip-android-ab-system-upgrading/assets/cn-p010-figure-02.webp)
 
 ```text
 [INFO:update_engine_client_android.cc(90)] onStatusUpdate(UPDATE_STATUS_DOWNLOADING (3), 0.780538)
@@ -565,7 +565,7 @@ INFO:root:Serving request for /payload from /home/jdy/rk3326_evb-ota-eng.jdy.zip
 
 <!-- source:cn p11 unit:49 -->
 
-![中国語のソース図と編集可能な転写:p11](/docs/rockchip-android-ab-system-upgrading/assets/cn-p011-figure-01.png)
+![中国語のソース図と編集可能な転写:p11](/docs/rockchip-android-ab-system-upgrading/assets/cn-p011-figure-01.webp)
 
 ```text
 [INFO:update_engine_client_android.cc(90)] onStatusUpdate(UPDATE_STATUS_FINALIZING (5), 0.53)

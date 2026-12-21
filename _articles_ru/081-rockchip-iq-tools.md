@@ -103,7 +103,7 @@ RKISP2.x Tuner не требует установки: распакуйте ар
 
 <!-- Source EN PDF p.5, unit 18 -->
 
-![Технический рисунок английского PDF, страница 5](/docs/rockchip-iq-tools/assets/en-p005-figure-01.png)
+![Технический рисунок английского PDF, страница 5](/docs/rockchip-iq-tools/assets/en-p005-figure-01.webp)
 
 <!-- Source EN PDF p.5, unit 19 -->
 
@@ -115,7 +115,7 @@ RKISP2.x Tuner не требует установки: распакуйте ар
 
 <!-- Source EN PDF p.5, unit 21 -->
 
-![Технический рисунок английского PDF, страница 5](/docs/rockchip-iq-tools/assets/en-p005-figure-02.png)
+![Технический рисунок английского PDF, страница 5](/docs/rockchip-iq-tools/assets/en-p005-figure-02.webp)
 
 <!-- Source EN PDF p.5, unit 22 -->
 
@@ -127,7 +127,7 @@ RKISP2.x Tuner не требует установки: распакуйте ар
 
 <!-- Source EN PDF p.6, unit 24 -->
 
-![Технический рисунок английского PDF, страница 6](/assets/localized/figures/en/1586249be68d35cd742a.png)
+![Технический рисунок английского PDF, страница 6](/assets/localized/figures/en/1586249be68d35cd742a.webp)
 
 <!-- Source EN PDF p.6, unit 25 -->
 
@@ -139,7 +139,7 @@ RKISP2.x Tuner не требует установки: распакуйте ар
 
 <!-- Source EN PDF p.6, unit 27 -->
 
-![Технический рисунок английского PDF, страница 6](/assets/localized/figures/en/d23379ededc7d5cb20f6.png)
+![Технический рисунок английского PDF, страница 6](/assets/localized/figures/en/d23379ededc7d5cb20f6.webp)
 
 <!-- Source EN PDF p.6, unit 28 -->
 
@@ -159,7 +159,7 @@ RKISP2.x Tuner не требует установки: распакуйте ар
 
 <!-- Source EN PDF p.7, unit 32 -->
 
-![Технический рисунок английского PDF, страница 7](/docs/rockchip-iq-tools/assets/en-p007-figure-01.png)
+![Технический рисунок английского PDF, страница 7](/docs/rockchip-iq-tools/assets/en-p007-figure-01.webp)
 
 <!-- Source EN PDF p.7, unit 33 -->
 
@@ -179,7 +179,7 @@ RKISP2.x Tuner не требует установки: распакуйте ар
 
 <!-- Source EN PDF p.7, unit 37 -->
 
-![Технический рисунок английского PDF, страница 7](/docs/rockchip-iq-tools/assets/en-p007-figure-02.png)
+![Технический рисунок английского PDF, страница 7](/docs/rockchip-iq-tools/assets/en-p007-figure-02.webp)
 
 <!-- Source EN PDF p.7, unit 38 -->
 
@@ -195,7 +195,7 @@ RKISP2.x Tuner не требует установки: распакуйте ар
 
 <!-- Source EN PDF p.8, unit 41 -->
 
-![Технический рисунок английского PDF, страница 8](/docs/rockchip-iq-tools/assets/en-p008-figure-01.png)
+![Технический рисунок английского PDF, страница 8](/docs/rockchip-iq-tools/assets/en-p008-figure-01.webp)
 
 <!-- Source EN PDF p.8, unit 42 -->
 
@@ -219,7 +219,7 @@ RKISP2.x Tuner не требует установки: распакуйте ар
 
 <!-- Source EN PDF p.9, unit 47 -->
 
-![Технический рисунок английского PDF, страница 9](/docs/rockchip-iq-tools/assets/en-p009-figure-01.png)
+![Технический рисунок английского PDF, страница 9](/docs/rockchip-iq-tools/assets/en-p009-figure-01.webp)
 
 <!-- Source EN PDF p.9, unit 48 -->
 
@@ -251,7 +251,7 @@ RKISP2.x Tuner не требует установки: распакуйте ар
 
 <!-- Source EN PDF p.10, unit 55 -->
 
-![Технический рисунок английского PDF, страница 10](/docs/rockchip-iq-tools/assets/en-p010-figure-01.png)
+![Технический рисунок английского PDF, страница 10](/docs/rockchip-iq-tools/assets/en-p010-figure-01.webp)
 
 <!-- Source EN PDF p.10, unit 56 -->
 
@@ -259,7 +259,7 @@ RKISP2.x Tuner не требует установки: распакуйте ар
 
 <!-- Source EN PDF p.10, unit 57 -->
 
-![Технический рисунок английского PDF, страница 10](/docs/rockchip-iq-tools/assets/en-p010-figure-02.png)
+![Технический рисунок английского PDF, страница 10](/docs/rockchip-iq-tools/assets/en-p010-figure-02.webp)
 
 <!-- Source EN PDF p.10, unit 58 -->
 
@@ -279,7 +279,7 @@ GIC — баланс зелёных каналов (калибровка вхо�
 
 <!-- Source EN PDF p.11, unit 62 -->
 
-![Технический рисунок английского PDF, страница 11](/docs/rockchip-iq-tools/assets/en-p011-figure-01.png)
+![Технический рисунок английского PDF, страница 11](/docs/rockchip-iq-tools/assets/en-p011-figure-01.webp)
 
 <!-- Source EN PDF p.11, unit 63 -->
 
@@ -311,7 +311,7 @@ RKRAW Tool (2-5-1) просматривает jpg/bmp/png, raw, RKRawV1 и RKRaw
 
 <!-- Source EN PDF p.12, unit 70 -->
 
-![Технический рисунок английского PDF, страница 12](/docs/rockchip-iq-tools/assets/en-p012-figure-01.png)
+![Технический рисунок английского PDF, страница 12](/docs/rockchip-iq-tools/assets/en-p012-figure-01.webp)
 
 <!-- Source EN PDF p.12, unit 71 -->
 
@@ -319,7 +319,7 @@ RKRAW Tool (2-5-1) просматривает jpg/bmp/png, raw, RKRawV1 и RKRaw
 
 <!-- Source EN PDF p.12, unit 72 -->
 
-![Технический рисунок английского PDF, страница 12](/docs/rockchip-iq-tools/assets/en-p012-figure-02.png)
+![Технический рисунок английского PDF, страница 12](/docs/rockchip-iq-tools/assets/en-p012-figure-02.webp)
 
 <!-- Source EN PDF p.12, unit 73 -->
 
@@ -331,7 +331,7 @@ RKRAW Tool (2-5-1) просматривает jpg/bmp/png, raw, RKRawV1 и RKRaw
 
 <!-- Source EN PDF p.13, unit 75 -->
 
-![Технический рисунок английского PDF, страница 13](/docs/rockchip-iq-tools/assets/en-p013-figure-01.png)
+![Технический рисунок английского PDF, страница 13](/docs/rockchip-iq-tools/assets/en-p013-figure-01.webp)
 
 <!-- Source EN PDF p.13, unit 76 -->
 
@@ -347,7 +347,7 @@ RKISP 3D-LutTool (2-6-1): слева область LUT, справа предп
 
 <!-- Source EN PDF p.13, unit 79 -->
 
-![Технический рисунок английского PDF, страница 13](/docs/rockchip-iq-tools/assets/en-p013-figure-02.png)
+![Технический рисунок английского PDF, страница 13](/docs/rockchip-iq-tools/assets/en-p013-figure-02.webp)
 
 <!-- Source EN PDF p.13, unit 80 -->
 
@@ -355,11 +355,11 @@ RKISP 3D-LutTool (2-6-1): слева область LUT, справа предп
 
 <!-- Source EN PDF p.14, unit 81 -->
 
-![Технический рисунок английского PDF, страница 14](/docs/rockchip-iq-tools/assets/en-p014-figure-01.png)
+![Технический рисунок английского PDF, страница 14](/docs/rockchip-iq-tools/assets/en-p014-figure-01.webp)
 
 <!-- Source EN PDF p.14, unit 82 -->
 
-![Технический рисунок английского PDF, страница 14](/docs/rockchip-iq-tools/assets/en-p014-figure-02.png)
+![Технический рисунок английского PDF, страница 14](/docs/rockchip-iq-tools/assets/en-p014-figure-02.webp)
 
 <!-- Source EN PDF p.14, unit 83 -->
 
@@ -371,7 +371,7 @@ Save IQ File: перезапись существующей таблицы IQ л
 
 <!-- Source EN PDF p.14, unit 85 -->
 
-![Технический рисунок английского PDF, страница 14](/docs/rockchip-iq-tools/assets/en-p014-figure-03.png)
+![Технический рисунок английского PDF, страница 14](/docs/rockchip-iq-tools/assets/en-p014-figure-03.webp)
 
 <!-- Source EN PDF p.14, unit 86 -->
 
@@ -383,7 +383,7 @@ Save IQ File: перезапись существующей таблицы IQ л
 
 <!-- Source EN PDF p.15, unit 88 -->
 
-![Технический рисунок английского PDF, страница 15](/docs/rockchip-iq-tools/assets/en-p015-figure-01.png)
+![Технический рисунок английского PDF, страница 15](/docs/rockchip-iq-tools/assets/en-p015-figure-01.webp)
 
 <!-- Source EN PDF p.15, unit 89 -->
 
@@ -395,7 +395,7 @@ Save IQ File: перезапись существующей таблицы IQ л
 
 <!-- Source EN PDF p.15, unit 91 -->
 
-![Технический рисунок английского PDF, страница 15](/docs/rockchip-iq-tools/assets/en-p015-figure-02.png)
+![Технический рисунок английского PDF, страница 15](/docs/rockchip-iq-tools/assets/en-p015-figure-02.webp)
 
 <!-- Source EN PDF p.15, unit 92 -->
 
@@ -403,7 +403,7 @@ Save IQ File: перезапись существующей таблицы IQ л
 
 <!-- Source EN PDF p.16, unit 93 -->
 
-![Технический рисунок английского PDF, страница 16](/docs/rockchip-iq-tools/assets/en-p016-figure-01.png)
+![Технический рисунок английского PDF, страница 16](/docs/rockchip-iq-tools/assets/en-p016-figure-01.webp)
 
 <!-- Source EN PDF p.16, unit 94 -->
 
@@ -427,7 +427,7 @@ Save IQ File: перезапись существующей таблицы IQ л
 
 <!-- Source EN PDF p.16, unit 99 -->
 
-![Технический рисунок английского PDF, страница 16](/docs/rockchip-iq-tools/assets/en-p016-figure-02.png)
+![Технический рисунок английского PDF, страница 16](/docs/rockchip-iq-tools/assets/en-p016-figure-02.webp)
 
 <!-- Source EN PDF p.16, unit 100 -->
 
@@ -439,7 +439,7 @@ Save IQ File: перезапись существующей таблицы IQ л
 
 <!-- Source EN PDF p.16, unit 102 -->
 
-![Технический рисунок английского PDF, страница 16](/docs/rockchip-iq-tools/assets/en-p016-figure-03.png)
+![Технический рисунок английского PDF, страница 16](/docs/rockchip-iq-tools/assets/en-p016-figure-03.webp)
 
 <!-- Source EN PDF p.16, unit 103 -->
 
@@ -451,7 +451,7 @@ Save IQ File: перезапись существующей таблицы IQ л
 
 <!-- Source EN PDF p.17, unit 105 -->
 
-![Технический рисунок английского PDF, страница 17](/docs/rockchip-iq-tools/assets/en-p017-figure-01.png)
+![Технический рисунок английского PDF, страница 17](/docs/rockchip-iq-tools/assets/en-p017-figure-01.webp)
 
 <!-- Source EN PDF p.17, unit 106 -->
 
@@ -475,7 +475,7 @@ Reverse color: изменение цвета данных в предпросм�
 
 <!-- Source EN PDF p.18, unit 111 -->
 
-![Технический рисунок английского PDF, страница 18](/docs/rockchip-iq-tools/assets/en-p018-figure-01.png)
+![Технический рисунок английского PDF, страница 18](/docs/rockchip-iq-tools/assets/en-p018-figure-01.webp)
 
 <!-- Source EN PDF p.18, unit 112 -->
 
@@ -487,7 +487,7 @@ Reverse color: изменение цвета данных в предпросм�
 
 <!-- Source EN PDF p.18, unit 114 -->
 
-![Технический рисунок английского PDF, страница 18](/docs/rockchip-iq-tools/assets/en-p018-figure-02.png)
+![Технический рисунок английского PDF, страница 18](/docs/rockchip-iq-tools/assets/en-p018-figure-02.webp)
 
 <!-- Source EN PDF p.18, unit 115 -->
 
@@ -834,7 +834,7 @@ reboot
 
 <!-- Source EN PDF p.23, unit 190 -->
 
-![Технический рисунок английского PDF, страница 23](/docs/rockchip-iq-tools/assets/en-p023-figure-01.png)
+![Технический рисунок английского PDF, страница 23](/docs/rockchip-iq-tools/assets/en-p023-figure-01.webp)
 
 <!-- Source EN PDF p.23, unit 191 -->
 
@@ -850,7 +850,7 @@ reboot
 
 <!-- Source EN PDF p.23, unit 194 -->
 
-![Технический рисунок английского PDF, страница 23](/docs/rockchip-iq-tools/assets/en-p023-figure-02.png)
+![Технический рисунок английского PDF, страница 23](/docs/rockchip-iq-tools/assets/en-p023-figure-02.webp)
 
 <!-- Source EN PDF p.23, unit 195 -->
 
@@ -866,7 +866,7 @@ reboot
 
 <!-- Source EN PDF p.24, unit 198 -->
 
-![Технический рисунок английского PDF, страница 24](/docs/rockchip-iq-tools/assets/en-p024-figure-01.png)
+![Технический рисунок английского PDF, страница 24](/docs/rockchip-iq-tools/assets/en-p024-figure-01.webp)
 
 <!-- Source EN PDF p.24, unit 199 -->
 
@@ -874,7 +874,7 @@ reboot
 
 <!-- Source EN PDF p.24, unit 200 -->
 
-![Технический рисунок английского PDF, страница 24](/docs/rockchip-iq-tools/assets/en-p024-figure-02.png)
+![Технический рисунок английского PDF, страница 24](/docs/rockchip-iq-tools/assets/en-p024-figure-02.webp)
 
 <!-- Source EN PDF p.24, unit 201 -->
 
@@ -886,7 +886,7 @@ reboot
 
 <!-- Source EN PDF p.24, unit 203 -->
 
-![Технический рисунок английского PDF, страница 24](/docs/rockchip-iq-tools/assets/en-p024-figure-03.png)
+![Технический рисунок английского PDF, страница 24](/docs/rockchip-iq-tools/assets/en-p024-figure-03.webp)
 
 <!-- Source EN PDF p.24, unit 204 -->
 
@@ -898,7 +898,7 @@ reboot
 
 <!-- Source EN PDF p.25, unit 206 -->
 
-![Технический рисунок английского PDF, страница 25](/docs/rockchip-iq-tools/assets/en-p025-figure-01.png)
+![Технический рисунок английского PDF, страница 25](/docs/rockchip-iq-tools/assets/en-p025-figure-01.webp)
 
 <!-- Source EN PDF p.25, unit 207 -->
 
@@ -910,7 +910,7 @@ reboot
 
 <!-- Source EN PDF p.25, unit 209 -->
 
-![Технический рисунок английского PDF, страница 25](/docs/rockchip-iq-tools/assets/en-p025-figure-02.png)
+![Технический рисунок английского PDF, страница 25](/docs/rockchip-iq-tools/assets/en-p025-figure-02.webp)
 
 <!-- Source EN PDF p.25, unit 210 -->
 
@@ -922,7 +922,7 @@ reboot
 
 <!-- Source EN PDF p.25, unit 212 -->
 
-![Технический рисунок английского PDF, страница 25](/docs/rockchip-iq-tools/assets/en-p025-figure-03.png)
+![Технический рисунок английского PDF, страница 25](/docs/rockchip-iq-tools/assets/en-p025-figure-03.webp)
 
 <!-- Source EN PDF p.25, unit 213 -->
 
@@ -942,7 +942,7 @@ reboot
 
 <!-- Source EN PDF p.25, unit 217 -->
 
-![Технический рисунок английского PDF, страница 25](/docs/rockchip-iq-tools/assets/en-p025-figure-04.png)
+![Технический рисунок английского PDF, страница 25](/docs/rockchip-iq-tools/assets/en-p025-figure-04.webp)
 
 <!-- Source EN PDF p.25, unit 218 -->
 
@@ -954,7 +954,7 @@ reboot
 
 <!-- Source EN PDF p.26, unit 220 -->
 
-![Технический рисунок английского PDF, страница 26](/docs/rockchip-iq-tools/assets/en-p026-figure-01.png)
+![Технический рисунок английского PDF, страница 26](/docs/rockchip-iq-tools/assets/en-p026-figure-01.webp)
 
 <!-- Source EN PDF p.26, unit 221 -->
 
@@ -966,7 +966,7 @@ reboot
 
 <!-- Source EN PDF p.26, unit 223 -->
 
-![Технический рисунок английского PDF, страница 26](/docs/rockchip-iq-tools/assets/en-p026-figure-02.png)
+![Технический рисунок английского PDF, страница 26](/docs/rockchip-iq-tools/assets/en-p026-figure-02.webp)
 
 <!-- Source EN PDF p.26, unit 224 -->
 
@@ -978,7 +978,7 @@ reboot
 
 <!-- Source EN PDF p.27, unit 226 -->
 
-![Технический рисунок английского PDF, страница 27](/docs/rockchip-iq-tools/assets/en-p027-figure-01.png)
+![Технический рисунок английского PDF, страница 27](/docs/rockchip-iq-tools/assets/en-p027-figure-01.webp)
 
 <!-- Source EN PDF p.27, unit 227 -->
 
@@ -986,7 +986,7 @@ reboot
 
 <!-- Source EN PDF p.27, unit 228 -->
 
-![Технический рисунок английского PDF, страница 27](/docs/rockchip-iq-tools/assets/en-p027-figure-02.png)
+![Технический рисунок английского PDF, страница 27](/docs/rockchip-iq-tools/assets/en-p027-figure-02.webp)
 
 <!-- Source EN PDF p.27, unit 229 -->
 
@@ -1006,7 +1006,7 @@ reboot
 
 <!-- Source EN PDF p.27, unit 233 -->
 
-![Технический рисунок английского PDF, страница 27](/docs/rockchip-iq-tools/assets/en-p027-figure-03.png)
+![Технический рисунок английского PDF, страница 27](/docs/rockchip-iq-tools/assets/en-p027-figure-03.webp)
 
 <!-- Source EN PDF p.27, unit 234 -->
 
@@ -1014,7 +1014,7 @@ reboot
 
 <!-- Source EN PDF p.28, unit 235 -->
 
-![Технический рисунок английского PDF, страница 28](/docs/rockchip-iq-tools/assets/en-p028-figure-01.png)
+![Технический рисунок английского PDF, страница 28](/docs/rockchip-iq-tools/assets/en-p028-figure-01.webp)
 
 <!-- Source EN PDF p.28, unit 236 -->
 
@@ -1026,7 +1026,7 @@ reboot
 
 <!-- Source EN PDF p.28, unit 238 -->
 
-![Технический рисунок английского PDF, страница 28](/docs/rockchip-iq-tools/assets/en-p028-figure-02.png)
+![Технический рисунок английского PDF, страница 28](/docs/rockchip-iq-tools/assets/en-p028-figure-02.webp)
 
 <!-- Source EN PDF p.28, unit 239 -->
 
@@ -1038,7 +1038,7 @@ reboot
 
 <!-- Source EN PDF p.28, unit 241 -->
 
-![Технический рисунок английского PDF, страница 28](/docs/rockchip-iq-tools/assets/en-p028-figure-03.png)
+![Технический рисунок английского PDF, страница 28](/docs/rockchip-iq-tools/assets/en-p028-figure-03.webp)
 
 <!-- Source EN PDF p.28, unit 242 -->
 
@@ -1070,7 +1070,7 @@ reboot
 
 <!-- Source EN PDF p.29, unit 249 -->
 
-![Технический рисунок английского PDF, страница 29](/docs/rockchip-iq-tools/assets/en-p029-figure-01.png)
+![Технический рисунок английского PDF, страница 29](/docs/rockchip-iq-tools/assets/en-p029-figure-01.webp)
 
 <!-- Source EN PDF p.29, unit 250 -->
 
@@ -1082,7 +1082,7 @@ reboot
 
 <!-- Source EN PDF p.29, unit 252 -->
 
-![Технический рисунок английского PDF, страница 29](/docs/rockchip-iq-tools/assets/en-p029-figure-02.png)
+![Технический рисунок английского PDF, страница 29](/docs/rockchip-iq-tools/assets/en-p029-figure-02.webp)
 
 <!-- Source EN PDF p.29, unit 253 -->
 
@@ -1106,7 +1106,7 @@ reboot
 
 <!-- Source EN PDF p.30, unit 258 -->
 
-![Технический рисунок английского PDF, страница 30](/docs/rockchip-iq-tools/assets/en-p030-figure-01.png)
+![Технический рисунок английского PDF, страница 30](/docs/rockchip-iq-tools/assets/en-p030-figure-01.webp)
 
 <!-- Source EN PDF p.30, unit 259 -->
 
@@ -1138,7 +1138,7 @@ reboot
 
 <!-- Source EN PDF p.31, unit 266 -->
 
-![Технический рисунок английского PDF, страница 31](/docs/rockchip-iq-tools/assets/en-p031-figure-01.png)
+![Технический рисунок английского PDF, страница 31](/docs/rockchip-iq-tools/assets/en-p031-figure-01.webp)
 
 <!-- Source EN PDF p.31, unit 267 -->
 
@@ -1170,7 +1170,7 @@ reboot
 
 <!-- Source EN PDF p.31, unit 274 -->
 
-![Технический рисунок английского PDF, страница 31](/docs/rockchip-iq-tools/assets/en-p031-figure-02.png)
+![Технический рисунок английского PDF, страница 31](/docs/rockchip-iq-tools/assets/en-p031-figure-02.webp)
 
 <!-- Source EN PDF p.31, unit 275 -->
 
@@ -1202,7 +1202,7 @@ reboot
 
 <!-- Source EN PDF p.32, unit 282 -->
 
-![Технический рисунок английского PDF, страница 32](/docs/rockchip-iq-tools/assets/en-p032-figure-01.png)
+![Технический рисунок английского PDF, страница 32](/docs/rockchip-iq-tools/assets/en-p032-figure-01.webp)
 
 <!-- Source EN PDF p.32, unit 283 -->
 
@@ -1218,7 +1218,7 @@ reboot
 
 <!-- Source EN PDF p.33, unit 286 -->
 
-![Технический рисунок английского PDF, страница 33](/docs/rockchip-iq-tools/assets/en-p033-figure-01.png)
+![Технический рисунок английского PDF, страница 33](/docs/rockchip-iq-tools/assets/en-p033-figure-01.webp)
 
 Изображение патча полностью расшифровано ниже, оригинал оставлен для сверки. Это фрагмент исходника, не гарантия применимости к любому ядру.
 
@@ -1352,7 +1352,7 @@ RV1106: для сохранения тёмных деталей в Bayer2D/Bayer
 
 <!-- Source EN PDF p.35, unit 312 -->
 
-![Технический рисунок английского PDF, страница 35](/docs/rockchip-iq-tools/assets/en-p035-figure-01.png)
+![Технический рисунок английского PDF, страница 35](/docs/rockchip-iq-tools/assets/en-p035-figure-01.webp)
 
 <!-- Source EN PDF p.35, unit 313 -->
 
@@ -1364,7 +1364,7 @@ RV1106: для сохранения тёмных деталей в Bayer2D/Bayer
 
 <!-- Source EN PDF p.36, unit 315 -->
 
-![Технический рисунок английского PDF, страница 36](/docs/rockchip-iq-tools/assets/en-p036-figure-01.png)
+![Технический рисунок английского PDF, страница 36](/docs/rockchip-iq-tools/assets/en-p036-figure-01.webp)
 
 <!-- Source EN PDF p.36, unit 316 -->
 
@@ -1428,7 +1428,7 @@ Luma Shading обусловлен оптикой объектива. Если п
 
 <!-- Source EN PDF p.37, unit 329 -->
 
-![Технический рисунок английского PDF, страница 37](/docs/rockchip-iq-tools/assets/en-p037-figure-01.png)
+![Технический рисунок английского PDF, страница 37](/docs/rockchip-iq-tools/assets/en-p037-figure-01.webp)
 
 <!-- Source EN PDF p.37, unit 330 -->
 
@@ -1460,7 +1460,7 @@ Luma Shading обусловлен оптикой объектива. Если п
 
 <!-- Source EN PDF p.37, unit 337 -->
 
-![Технический рисунок английского PDF, страница 37](/docs/rockchip-iq-tools/assets/en-p037-figure-02.png)
+![Технический рисунок английского PDF, страница 37](/docs/rockchip-iq-tools/assets/en-p037-figure-02.webp)
 
 <!-- Source EN PDF p.37, unit 338 -->
 
@@ -1492,7 +1492,7 @@ Luma Shading обусловлен оптикой объектива. Если п
 
 <!-- Source EN PDF p.38, unit 345 -->
 
-![Технический рисунок английского PDF, страница 38](/docs/rockchip-iq-tools/assets/en-p038-figure-01.png)
+![Технический рисунок английского PDF, страница 38](/docs/rockchip-iq-tools/assets/en-p038-figure-01.webp)
 
 <!-- Source EN PDF p.38, unit 346 -->
 
@@ -1536,7 +1536,7 @@ Luma Shading обусловлен оптикой объектива. Если п
 
 <!-- Source EN PDF p.39, unit 356 -->
 
-![Технический рисунок английского PDF, страница 39](/docs/rockchip-iq-tools/assets/en-p039-figure-01.png)
+![Технический рисунок английского PDF, страница 39](/docs/rockchip-iq-tools/assets/en-p039-figure-01.webp)
 
 <!-- Source EN PDF p.39, unit 357 -->
 
@@ -1544,7 +1544,7 @@ Luma Shading обусловлен оптикой объектива. Если п
 
 <!-- Source EN PDF p.39, unit 358 -->
 
-![Технический рисунок английского PDF, страница 39](/docs/rockchip-iq-tools/assets/en-p039-figure-02.png)
+![Технический рисунок английского PDF, страница 39](/docs/rockchip-iq-tools/assets/en-p039-figure-02.webp)
 
 <!-- Source EN PDF p.39, unit 359 -->
 
@@ -1630,7 +1630,7 @@ Luma Shading обусловлен оптикой объектива. Если п
 
 <!-- Source EN PDF p.41, unit 379 -->
 
-![Технический рисунок английского PDF, страница 41](/docs/rockchip-iq-tools/assets/en-p041-figure-01.png)
+![Технический рисунок английского PDF, страница 41](/docs/rockchip-iq-tools/assets/en-p041-figure-01.webp)
 
 <!-- Source EN PDF p.41, unit 380 -->
 
@@ -1650,7 +1650,7 @@ Luma Shading обусловлен оптикой объектива. Если п
 
 <!-- Source EN PDF p.41, unit 384 -->
 
-![Технический рисунок английского PDF, страница 41](/docs/rockchip-iq-tools/assets/en-p041-figure-02.png)
+![Технический рисунок английского PDF, страница 41](/docs/rockchip-iq-tools/assets/en-p041-figure-02.webp)
 
 <!-- Source EN PDF p.41, unit 385 -->
 
@@ -1666,7 +1666,7 @@ Luma Shading обусловлен оптикой объектива. Если п
 
 <!-- Source EN PDF p.42, unit 388 -->
 
-![Технический рисунок английского PDF, страница 42](/docs/rockchip-iq-tools/assets/en-p042-figure-01.png)
+![Технический рисунок английского PDF, страница 42](/docs/rockchip-iq-tools/assets/en-p042-figure-01.webp)
 
 <!-- Source EN PDF p.42, unit 389 -->
 
@@ -1674,7 +1674,7 @@ Luma Shading обусловлен оптикой объектива. Если п
 
 <!-- Source EN PDF p.42, unit 390 -->
 
-![Технический рисунок английского PDF, страница 42](/docs/rockchip-iq-tools/assets/en-p042-figure-02.png)
+![Технический рисунок английского PDF, страница 42](/docs/rockchip-iq-tools/assets/en-p042-figure-02.webp)
 
 <!-- Source EN PDF p.42, unit 391 -->
 
@@ -1706,7 +1706,7 @@ d) Exclude WPC Range задаёт области не-белых точек и �
 
 <!-- Source EN PDF p.43, unit 398 -->
 
-![Технический рисунок английского PDF, страница 43](/docs/rockchip-iq-tools/assets/en-p043-figure-01.png)
+![Технический рисунок английского PDF, страница 43](/docs/rockchip-iq-tools/assets/en-p043-figure-01.webp)
 
 <!-- Source EN PDF p.43, unit 399 -->
 
@@ -1718,7 +1718,7 @@ a) После LoadImage выводятся данные белых точек. �
 
 <!-- Source EN PDF p.44, unit 401 -->
 
-![Технический рисунок английского PDF, страница 44](/docs/rockchip-iq-tools/assets/en-p044-figure-01.png)
+![Технический рисунок английского PDF, страница 44](/docs/rockchip-iq-tools/assets/en-p044-figure-01.webp)
 
 <!-- Source EN PDF p.44, unit 402 -->
 
@@ -1730,7 +1730,7 @@ b) Щелчок по изображению (чёрная стрелка) пок
 
 <!-- Source EN PDF p.45, unit 404 -->
 
-![Технический рисунок английского PDF, страница 45](/docs/rockchip-iq-tools/assets/en-p045-figure-01.png)
+![Технический рисунок английского PDF, страница 45](/docs/rockchip-iq-tools/assets/en-p045-figure-01.webp)
 
 <!-- Source EN PDF p.45, unit 405 -->
 
@@ -1738,7 +1738,7 @@ b) Щелчок по изображению (чёрная стрелка) пок
 
 <!-- Source EN PDF p.45, unit 406 -->
 
-![Технический рисунок английского PDF, страница 45](/docs/rockchip-iq-tools/assets/en-p045-figure-02.png)
+![Технический рисунок английского PDF, страница 45](/docs/rockchip-iq-tools/assets/en-p045-figure-02.webp)
 
 <!-- Source EN PDF p.45, unit 407 -->
 
@@ -1766,7 +1766,7 @@ b) Щелчок по изображению (чёрная стрелка) пок
 
 <!-- Source EN PDF p.46, unit 413 -->
 
-![Технический рисунок английского PDF, страница 46](/docs/rockchip-iq-tools/assets/en-p046-figure-01.png)
+![Технический рисунок английского PDF, страница 46](/docs/rockchip-iq-tools/assets/en-p046-figure-01.webp)
 
 <!-- Source EN PDF p.46, unit 414 -->
 
@@ -1782,7 +1782,7 @@ b) Нажмите FindChart для распознавания полей все�
 
 <!-- Source EN PDF p.47, unit 417 -->
 
-![Технический рисунок английского PDF, страница 47](/docs/rockchip-iq-tools/assets/en-p047-figure-01.png)
+![Технический рисунок английского PDF, страница 47](/docs/rockchip-iq-tools/assets/en-p047-figure-01.webp)
 
 <!-- Source EN PDF p.47, unit 418 -->
 
@@ -1794,7 +1794,7 @@ c) Выберите другие источники и проверьте рас
 
 <!-- Source EN PDF p.47, unit 420 -->
 
-![Технический рисунок английского PDF, страница 47](/docs/rockchip-iq-tools/assets/en-p047-figure-02.png)
+![Технический рисунок английского PDF, страница 47](/docs/rockchip-iq-tools/assets/en-p047-figure-02.webp)
 
 <!-- Source EN PDF p.47, unit 421 -->
 
@@ -1802,7 +1802,7 @@ c) Выберите другие источники и проверьте рас
 
 <!-- Source EN PDF p.48, unit 422 -->
 
-![Технический рисунок английского PDF, страница 48](/docs/rockchip-iq-tools/assets/en-p048-figure-01.png)
+![Технический рисунок английского PDF, страница 48](/docs/rockchip-iq-tools/assets/en-p048-figure-01.webp)
 
 <!-- Source EN PDF p.48, unit 423 -->
 
@@ -1818,7 +1818,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.48, unit 426 -->
 
-![Технический рисунок английского PDF, страница 48](/docs/rockchip-iq-tools/assets/en-p048-figure-02.png)
+![Технический рисунок английского PDF, страница 48](/docs/rockchip-iq-tools/assets/en-p048-figure-02.webp)
 
 <!-- Source EN PDF p.48, unit 427 -->
 
@@ -1826,7 +1826,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.49, unit 428 -->
 
-![Технический рисунок английского PDF, страница 49](/docs/rockchip-iq-tools/assets/en-p049-figure-01.png)
+![Технический рисунок английского PDF, страница 49](/docs/rockchip-iq-tools/assets/en-p049-figure-01.webp)
 
 <!-- Source EN PDF p.49, unit 429 -->
 
@@ -1862,7 +1862,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.50, unit 437 -->
 
-![Технический рисунок английского PDF, страница 50](/docs/rockchip-iq-tools/assets/en-p050-figure-01.png)
+![Технический рисунок английского PDF, страница 50](/docs/rockchip-iq-tools/assets/en-p050-figure-01.webp)
 
 <!-- Source EN PDF p.50, unit 438 -->
 
@@ -1870,7 +1870,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.50, unit 439 -->
 
-![Технический рисунок английского PDF, страница 50](/docs/rockchip-iq-tools/assets/en-p050-figure-02.png)
+![Технический рисунок английского PDF, страница 50](/docs/rockchip-iq-tools/assets/en-p050-figure-02.webp)
 
 <!-- Source EN PDF p.50, unit 440 -->
 
@@ -1898,7 +1898,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.51, unit 446 -->
 
-![Технический рисунок английского PDF, страница 51](/docs/rockchip-iq-tools/assets/en-p051-figure-01.png)
+![Технический рисунок английского PDF, страница 51](/docs/rockchip-iq-tools/assets/en-p051-figure-01.webp)
 
 <!-- Source EN PDF p.51, unit 447 -->
 
@@ -1906,7 +1906,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.51, unit 448 -->
 
-![Технический рисунок английского PDF, страница 51](/docs/rockchip-iq-tools/assets/en-p051-figure-02.png)
+![Технический рисунок английского PDF, страница 51](/docs/rockchip-iq-tools/assets/en-p051-figure-02.webp)
 
 <!-- Source EN PDF p.51, unit 449 -->
 
@@ -1926,7 +1926,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.52, unit 453 -->
 
-![Технический рисунок английского PDF, страница 52](/docs/rockchip-iq-tools/assets/en-p052-figure-01.png)
+![Технический рисунок английского PDF, страница 52](/docs/rockchip-iq-tools/assets/en-p052-figure-01.webp)
 
 <!-- Source EN PDF p.52, unit 454 -->
 
@@ -1938,7 +1938,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.52, unit 456 -->
 
-![Технический рисунок английского PDF, страница 52](/docs/rockchip-iq-tools/assets/en-p052-figure-02.png)
+![Технический рисунок английского PDF, страница 52](/docs/rockchip-iq-tools/assets/en-p052-figure-02.webp)
 
 <!-- Source EN PDF p.53, unit 457 -->
 
@@ -1946,7 +1946,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.53, unit 458 -->
 
-![Технический рисунок английского PDF, страница 53](/docs/rockchip-iq-tools/assets/en-p053-figure-01.png)
+![Технический рисунок английского PDF, страница 53](/docs/rockchip-iq-tools/assets/en-p053-figure-01.webp)
 
 <!-- Source EN PDF p.53, unit 459 -->
 
@@ -1954,7 +1954,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.53, unit 460 -->
 
-![Технический рисунок английского PDF, страница 53](/docs/rockchip-iq-tools/assets/en-p053-figure-02.png)
+![Технический рисунок английского PDF, страница 53](/docs/rockchip-iq-tools/assets/en-p053-figure-02.webp)
 
 <!-- Source EN PDF p.54, unit 461 -->
 
@@ -1962,7 +1962,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.54, unit 462 -->
 
-![Технический рисунок английского PDF, страница 54](/docs/rockchip-iq-tools/assets/en-p054-figure-01.png)
+![Технический рисунок английского PDF, страница 54](/docs/rockchip-iq-tools/assets/en-p054-figure-01.webp)
 
 <!-- Source EN PDF p.54, unit 463 -->
 
@@ -1970,7 +1970,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.54, unit 464 -->
 
-![Технический рисунок английского PDF, страница 54](/docs/rockchip-iq-tools/assets/en-p054-figure-02.png)
+![Технический рисунок английского PDF, страница 54](/docs/rockchip-iq-tools/assets/en-p054-figure-02.webp)
 
 <!-- Source EN PDF p.55, unit 465 -->
 
@@ -1978,7 +1978,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.55, unit 466 -->
 
-![Технический рисунок английского PDF, страница 55](/docs/rockchip-iq-tools/assets/en-p055-figure-01.png)
+![Технический рисунок английского PDF, страница 55](/docs/rockchip-iq-tools/assets/en-p055-figure-01.webp)
 
 <!-- Source EN PDF p.55, unit 467 -->
 
@@ -1986,7 +1986,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.55, unit 468 -->
 
-![Технический рисунок английского PDF, страница 55](/docs/rockchip-iq-tools/assets/en-p055-figure-02.png)
+![Технический рисунок английского PDF, страница 55](/docs/rockchip-iq-tools/assets/en-p055-figure-02.webp)
 
 <!-- Source EN PDF p.55, unit 469 -->
 
@@ -2018,7 +2018,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.56, unit 476 -->
 
-![Технический рисунок английского PDF, страница 56](/docs/rockchip-iq-tools/assets/en-p056-figure-01.png)
+![Технический рисунок английского PDF, страница 56](/docs/rockchip-iq-tools/assets/en-p056-figure-01.webp)
 
 <!-- Source EN PDF p.56, unit 477 -->
 
@@ -2030,7 +2030,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.57, unit 479 -->
 
-![Технический рисунок английского PDF, страница 57](/docs/rockchip-iq-tools/assets/en-p057-figure-01.png)
+![Технический рисунок английского PDF, страница 57](/docs/rockchip-iq-tools/assets/en-p057-figure-01.webp)
 
 <!-- Source EN PDF p.57, unit 480 -->
 
@@ -2050,7 +2050,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.57, unit 484 -->
 
-![Технический рисунок английского PDF, страница 57](/docs/rockchip-iq-tools/assets/en-p057-figure-02.png)
+![Технический рисунок английского PDF, страница 57](/docs/rockchip-iq-tools/assets/en-p057-figure-02.webp)
 
 <!-- Source EN PDF p.57, unit 485 -->
 
@@ -2066,7 +2066,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.58, unit 488 -->
 
-![Технический рисунок английского PDF, страница 58](/docs/rockchip-iq-tools/assets/en-p058-figure-01.png)
+![Технический рисунок английского PDF, страница 58](/docs/rockchip-iq-tools/assets/en-p058-figure-01.webp)
 
 <!-- Source EN PDF p.58, unit 489 -->
 
@@ -2090,7 +2090,7 @@ d) Нажмите save для завершения.
 
 <!-- Source EN PDF p.58, unit 494 -->
 
-![Технический рисунок английского PDF, страница 58](/docs/rockchip-iq-tools/assets/en-p058-figure-02.png)
+![Технический рисунок английского PDF, страница 58](/docs/rockchip-iq-tools/assets/en-p058-figure-02.webp)
 
 <!-- Source EN PDF p.58, unit 495 -->
 
@@ -2134,7 +2134,7 @@ b) При нормальной яркости возможны неверные 
 
 <!-- Source EN PDF p.59, unit 505 -->
 
-![Технический рисунок английского PDF, страница 59](/docs/rockchip-iq-tools/assets/en-p059-figure-01.png)
+![Технический рисунок английского PDF, страница 59](/docs/rockchip-iq-tools/assets/en-p059-figure-01.webp)
 
 <!-- Source EN PDF p.59, unit 506 -->
 
@@ -2206,7 +2206,7 @@ b) При нормальной яркости возможны неверные 
 
 <!-- Source EN PDF p.60, unit 523 -->
 
-![Технический рисунок английского PDF, страница 60](/docs/rockchip-iq-tools/assets/en-p060-figure-01.png)
+![Технический рисунок английского PDF, страница 60](/docs/rockchip-iq-tools/assets/en-p060-figure-01.webp)
 
 <!-- Source EN PDF p.60, unit 524 -->
 
@@ -2222,7 +2222,7 @@ b) При нормальной яркости возможны неверные 
 
 <!-- Source EN PDF p.60, unit 527 -->
 
-![Технический рисунок английского PDF, страница 60](/docs/rockchip-iq-tools/assets/en-p060-figure-02.png)
+![Технический рисунок английского PDF, страница 60](/docs/rockchip-iq-tools/assets/en-p060-figure-02.webp)
 
 <!-- Source EN PDF p.60, unit 528 -->
 
@@ -2238,7 +2238,7 @@ b) Если порог препятствует захвату (4-6-2-3), про
 
 <!-- Source EN PDF p.61, unit 531 -->
 
-![Технический рисунок английского PDF, страница 61](/docs/rockchip-iq-tools/assets/en-p061-figure-01.png)
+![Технический рисунок английского PDF, страница 61](/docs/rockchip-iq-tools/assets/en-p061-figure-01.webp)
 
 <!-- Source EN PDF p.61, unit 532 -->
 
@@ -2246,7 +2246,7 @@ b) Если порог препятствует захвату (4-6-2-3), про
 
 <!-- Source EN PDF p.61, unit 533 -->
 
-![Технический рисунок английского PDF, страница 61](/docs/rockchip-iq-tools/assets/en-p061-figure-02.png)
+![Технический рисунок английского PDF, страница 61](/docs/rockchip-iq-tools/assets/en-p061-figure-02.webp)
 
 <!-- Source EN PDF p.61, unit 534 -->
 
@@ -2258,7 +2258,7 @@ c) Подобрав порог, снова нажмите Start YNR Capture. П�
 
 <!-- Source EN PDF p.62, unit 536 -->
 
-![Технический рисунок английского PDF, страница 62](/docs/rockchip-iq-tools/assets/en-p062-figure-01.png)
+![Технический рисунок английского PDF, страница 62](/docs/rockchip-iq-tools/assets/en-p062-figure-01.webp)
 
 <!-- Source EN PDF p.62, unit 537 -->
 
@@ -2270,7 +2270,7 @@ c) Подобрав порог, снова нажмите Start YNR Capture. П�
 
 <!-- Source EN PDF p.63, unit 539 -->
 
-![Технический рисунок английского PDF, страница 63](/docs/rockchip-iq-tools/assets/en-p063-figure-01.png)
+![Технический рисунок английского PDF, страница 63](/docs/rockchip-iq-tools/assets/en-p063-figure-01.webp)
 
 <!-- Source EN PDF p.63, unit 540 -->
 
@@ -2286,7 +2286,7 @@ b) Если при максимальных выдержке и Gain яркое 
 
 <!-- Source EN PDF p.63, unit 543 -->
 
-![Технический рисунок английского PDF, страница 63](/docs/rockchip-iq-tools/assets/en-p063-figure-02.png)
+![Технический рисунок английского PDF, страница 63](/docs/rockchip-iq-tools/assets/en-p063-figure-02.webp)
 
 <!-- Source EN PDF p.63, unit 544 -->
 
@@ -2294,7 +2294,7 @@ b) Если при максимальных выдержке и Gain яркое 
 
 <!-- Source EN PDF p.64, unit 545 -->
 
-![Технический рисунок английского PDF, страница 64](/docs/rockchip-iq-tools/assets/en-p064-figure-01.png)
+![Технический рисунок английского PDF, страница 64](/docs/rockchip-iq-tools/assets/en-p064-figure-01.webp)
 
 <!-- Source EN PDF p.64, unit 546 -->
 
@@ -2330,7 +2330,7 @@ GIC & BayerNR и YNR & MFNR используют один набор Raw:
 
 <!-- Source EN PDF p.65, unit 554 -->
 
-![Технический рисунок английского PDF, страница 65](/docs/rockchip-iq-tools/assets/en-p065-figure-01.png)
+![Технический рисунок английского PDF, страница 65](/docs/rockchip-iq-tools/assets/en-p065-figure-01.webp)
 
 <!-- Source EN PDF p.65, unit 555 -->
 
@@ -2346,7 +2346,7 @@ GIC & BayerNR и YNR & MFNR используют один набор Raw:
 
 <!-- Source EN PDF p.65, unit 558 -->
 
-![Технический рисунок английского PDF, страница 65](/docs/rockchip-iq-tools/assets/en-p065-figure-02.png)
+![Технический рисунок английского PDF, страница 65](/docs/rockchip-iq-tools/assets/en-p065-figure-02.webp)
 
 <!-- Source EN PDF p.65, unit 559 -->
 
@@ -2378,7 +2378,7 @@ GIC & BayerNR и YNR & MFNR используют один набор Raw:
 
 <!-- Source EN PDF p.66, unit 566 -->
 
-![Технический рисунок английского PDF, страница 66](/docs/rockchip-iq-tools/assets/en-p066-figure-01.png)
+![Технический рисунок английского PDF, страница 66](/docs/rockchip-iq-tools/assets/en-p066-figure-01.webp)
 
 <!-- Source EN PDF p.66, unit 567 -->
 
@@ -2434,19 +2434,19 @@ FEC/LDCH требует map table с координатами изображен
 
 <!-- Source EN PDF p.68, unit 577 -->
 
-![Технический рисунок английского PDF, страница 68](/docs/rockchip-iq-tools/assets/en-p068-figure-01.png)
+![Технический рисунок английского PDF, страница 68](/docs/rockchip-iq-tools/assets/en-p068-figure-01.webp)
 
 <!-- Source EN PDF p.68, unit 578 -->
 
-![Технический рисунок английского PDF, страница 68](/docs/rockchip-iq-tools/assets/en-p068-figure-02.png)
+![Технический рисунок английского PDF, страница 68](/docs/rockchip-iq-tools/assets/en-p068-figure-02.webp)
 
 <!-- Source EN PDF p.68, unit 579 -->
 
-![Технический рисунок английского PDF, страница 68](/docs/rockchip-iq-tools/assets/en-p068-figure-03.png)
+![Технический рисунок английского PDF, страница 68](/docs/rockchip-iq-tools/assets/en-p068-figure-03.webp)
 
 <!-- Source EN PDF p.69, unit 580 -->
 
-![Технический рисунок английского PDF, страница 69](/docs/rockchip-iq-tools/assets/en-p069-figure-01.png)
+![Технический рисунок английского PDF, страница 69](/docs/rockchip-iq-tools/assets/en-p069-figure-01.webp)
 
 <!-- Source EN PDF p.69, unit 581 -->
 
@@ -2458,7 +2458,7 @@ FEC/LDCH требует map table с координатами изображен
 
 <!-- Source EN PDF p.69, unit 583 -->
 
-![Технический рисунок английского PDF, страница 69](/docs/rockchip-iq-tools/assets/en-p069-figure-02.png)
+![Технический рисунок английского PDF, страница 69](/docs/rockchip-iq-tools/assets/en-p069-figure-02.webp)
 
 <!-- Source EN PDF p.69, unit 584 -->
 
@@ -2470,7 +2470,7 @@ FEC/LDCH требует map table с координатами изображен
 
 <!-- Source EN PDF p.70, unit 586 -->
 
-![Технический рисунок английского PDF, страница 70](/docs/rockchip-iq-tools/assets/en-p070-figure-01.png)
+![Технический рисунок английского PDF, страница 70](/docs/rockchip-iq-tools/assets/en-p070-figure-01.webp)
 
 <!-- Source EN PDF p.70, unit 587 -->
 
@@ -2522,7 +2522,7 @@ e) Correct Direction для FEC: i. Только Correct X — горизонт�
 
 <!-- Source EN PDF p.71, unit 599 -->
 
-![Технический рисунок английского PDF, страница 71](/docs/rockchip-iq-tools/assets/en-p071-figure-01.png)
+![Технический рисунок английского PDF, страница 71](/docs/rockchip-iq-tools/assets/en-p071-figure-01.webp)
 
 <!-- Source EN PDF p.71, unit 600 -->
 
@@ -2578,7 +2578,7 @@ e) Correct Direction для FEC: i. Только Correct X — горизонт�
 
 <!-- Source EN PDF p.72, unit 613 -->
 
-![Технический рисунок английского PDF, страница 72](/docs/rockchip-iq-tools/assets/en-p072-figure-01.png)
+![Технический рисунок английского PDF, страница 72](/docs/rockchip-iq-tools/assets/en-p072-figure-01.webp)
 
 <!-- Source EN PDF p.72, unit 614 -->
 
@@ -2594,7 +2594,7 @@ e) Correct Direction для FEC: i. Только Correct X — горизонт�
 
 <!-- Source EN PDF p.73, unit 617 -->
 
-![Технический рисунок английского PDF, страница 73](/docs/rockchip-iq-tools/assets/en-p073-figure-01.png)
+![Технический рисунок английского PDF, страница 73](/docs/rockchip-iq-tools/assets/en-p073-figure-01.webp)
 
 <!-- Source EN PDF p.73, unit 618 -->
 
@@ -2650,7 +2650,7 @@ e) Correct Direction для FEC: i. Только Correct X — горизонт�
 
 <!-- Source EN PDF p.74, unit 631 -->
 
-![Технический рисунок английского PDF, страница 74](/docs/rockchip-iq-tools/assets/en-p074-figure-01.png)
+![Технический рисунок английского PDF, страница 74](/docs/rockchip-iq-tools/assets/en-p074-figure-01.webp)
 
 <!-- Source EN PDF p.74, unit 632 -->
 
@@ -2682,7 +2682,7 @@ Connect подключается к rkaiq_tool_server устройства; се
 
 <!-- Source EN PDF p.75, unit 639 -->
 
-![Технический рисунок английского PDF, страница 75](/docs/rockchip-iq-tools/assets/en-p075-figure-01.png)
+![Технический рисунок английского PDF, страница 75](/docs/rockchip-iq-tools/assets/en-p075-figure-01.webp)
 
 <!-- Source EN PDF p.75, unit 640 -->
 
@@ -2694,7 +2694,7 @@ Connect подключается к rkaiq_tool_server устройства; се
 
 <!-- Source EN PDF p.75, unit 642 -->
 
-![Технический рисунок английского PDF, страница 75](/docs/rockchip-iq-tools/assets/en-p075-figure-02.png)
+![Технический рисунок английского PDF, страница 75](/docs/rockchip-iq-tools/assets/en-p075-figure-02.webp)
 
 <!-- Source EN PDF p.75, unit 643 -->
 
@@ -2706,7 +2706,7 @@ Connect подключается к rkaiq_tool_server устройства; се
 
 <!-- Source EN PDF p.75, unit 645 -->
 
-![Технический рисунок английского PDF, страница 75](/docs/rockchip-iq-tools/assets/en-p075-figure-03.png)
+![Технический рисунок английского PDF, страница 75](/docs/rockchip-iq-tools/assets/en-p075-figure-03.webp)
 
 <!-- Source EN PDF p.75, unit 646 -->
 
@@ -2718,7 +2718,7 @@ Connect подключается к rkaiq_tool_server устройства; се
 
 <!-- Source EN PDF p.75, unit 648 -->
 
-![Технический рисунок английского PDF, страница 75](/docs/rockchip-iq-tools/assets/en-p075-figure-04.png)
+![Технический рисунок английского PDF, страница 75](/docs/rockchip-iq-tools/assets/en-p075-figure-04.webp)
 
 <!-- Source EN PDF p.75, unit 649 -->
 
@@ -2738,7 +2738,7 @@ Connect подключается к rkaiq_tool_server устройства; се
 
 <!-- Source EN PDF p.76, unit 653 -->
 
-![Технический рисунок английского PDF, страница 76](/docs/rockchip-iq-tools/assets/en-p076-figure-01.png)
+![Технический рисунок английского PDF, страница 76](/docs/rockchip-iq-tools/assets/en-p076-figure-01.webp)
 
 <!-- Source EN PDF p.76, unit 654 -->
 
@@ -2774,7 +2774,7 @@ Connect подключается к rkaiq_tool_server устройства; се
 
 <!-- Source EN PDF p.77, unit 662 -->
 
-![Технический рисунок английского PDF, страница 77](/docs/rockchip-iq-tools/assets/en-p077-figure-01.png)
+![Технический рисунок английского PDF, страница 77](/docs/rockchip-iq-tools/assets/en-p077-figure-01.webp)
 
 <!-- Source EN PDF p.77, unit 663 -->
 
@@ -2790,7 +2790,7 @@ Connect подключается к rkaiq_tool_server устройства; се
 
 <!-- Source EN PDF p.77, unit 666 -->
 
-![Технический рисунок английского PDF, страница 77](/docs/rockchip-iq-tools/assets/en-p077-figure-02.png)
+![Технический рисунок английского PDF, страница 77](/docs/rockchip-iq-tools/assets/en-p077-figure-02.webp)
 
 <!-- Source EN PDF p.77, unit 667 -->
 
@@ -2802,7 +2802,7 @@ Connect подключается к rkaiq_tool_server устройства; се
 
 <!-- Source EN PDF p.78, unit 669 -->
 
-![Технический рисунок английского PDF, страница 78](/docs/rockchip-iq-tools/assets/en-p078-figure-01.png)
+![Технический рисунок английского PDF, страница 78](/docs/rockchip-iq-tools/assets/en-p078-figure-01.webp)
 
 <!-- Source EN PDF p.78, unit 670 -->
 
@@ -2822,7 +2822,7 @@ Connect подключается к rkaiq_tool_server устройства; се
 
 <!-- Source EN PDF p.79, unit 674 -->
 
-![Технический рисунок английского PDF, страница 79](/docs/rockchip-iq-tools/assets/en-p079-figure-01.png)
+![Технический рисунок английского PDF, страница 79](/docs/rockchip-iq-tools/assets/en-p079-figure-01.webp)
 
 <!-- Source EN PDF p.79, unit 675 -->
 
@@ -2830,7 +2830,7 @@ Connect подключается к rkaiq_tool_server устройства; се
 
 <!-- Source EN PDF p.79, unit 676 -->
 
-![Технический рисунок английского PDF, страница 79](/docs/rockchip-iq-tools/assets/en-p079-figure-02.png)
+![Технический рисунок английского PDF, страница 79](/docs/rockchip-iq-tools/assets/en-p079-figure-02.webp)
 
 <!-- Source EN PDF p.79, unit 677 -->
 
@@ -2850,7 +2850,7 @@ Connect подключается к rkaiq_tool_server устройства; се
 
 <!-- Source EN PDF p.80, unit 681 -->
 
-![Технический рисунок английского PDF, страница 80](/docs/rockchip-iq-tools/assets/en-p080-figure-01.png)
+![Технический рисунок английского PDF, страница 80](/docs/rockchip-iq-tools/assets/en-p080-figure-01.webp)
 
 <!-- Source EN PDF p.80, unit 682 -->
 
@@ -2862,7 +2862,7 @@ Connect подключается к rkaiq_tool_server устройства; се
 
 <!-- Source EN PDF p.80, unit 684 -->
 
-![Технический рисунок английского PDF, страница 80](/docs/rockchip-iq-tools/assets/en-p080-figure-02.png)
+![Технический рисунок английского PDF, страница 80](/docs/rockchip-iq-tools/assets/en-p080-figure-02.webp)
 
 <!-- Source EN PDF p.80, unit 685 -->
 
@@ -2878,7 +2878,7 @@ Connect подключается к rkaiq_tool_server устройства; се
 
 <!-- Source EN PDF p.81, unit 688 -->
 
-![Технический рисунок английского PDF, страница 81](/docs/rockchip-iq-tools/assets/en-p081-figure-01.png)
+![Технический рисунок английского PDF, страница 81](/docs/rockchip-iq-tools/assets/en-p081-figure-01.webp)
 
 <!-- Source EN PDF p.81, unit 689 -->
 

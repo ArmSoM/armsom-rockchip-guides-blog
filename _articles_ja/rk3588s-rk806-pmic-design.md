@@ -16,7 +16,7 @@ tags:
 - ハードウェア設計
 - CM7s
 - スカイプ7s
-image: /assets/localized/figures/en/beb0e28f882f7793981c.png
+image: /assets/localized/figures/en/beb0e28f882f7793981c.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -51,11 +51,11 @@ EXT_ENはマスター/スレーブを割り当てます; SYNC/SYNC_CLKは示さ�
 
 対応する英語ガイドがこのバッチに見つかりませんでした。 中国語のソーススクリーンショットをローカライズしたキャプションで4つのエディションが利用できます。 完全な解像度の画像を開きます。 記事のテキストとパラメータテーブルはコピー可能になります。 ページの参照は、物理的なPDFページです。
 
-[![RK3588SとRK806:シングルとデュアルPMICパワーツリー・2-58](/assets/localized/figures/en/beb0e28f882f7793981c.png)](/assets/localized/figures/en/beb0e28f882f7793981c.png)
+[![RK3588SとRK806:シングルとデュアルPMICパワーツリー・2-58](/assets/localized/figures/en/beb0e28f882f7793981c.webp)](/assets/localized/figures/en/beb0e28f882f7793981c.webp)
 
 中国語オリジナル・PDF 70・2-58
 
-[![RK3588SとRK806:シングルとデュアルPMICパワーツリー・2-61](/assets/localized/figures/en/80c5f132a1200296fac2.png)](/assets/localized/figures/en/80c5f132a1200296fac2.png)
+[![RK3588SとRK806:シングルとデュアルPMICパワーツリー・2-61](/assets/localized/figures/en/80c5f132a1200296fac2.webp)](/assets/localized/figures/en/80c5f132a1200296fac2.webp)
 
 中国語オリジナル・PDF 73・2-61
 

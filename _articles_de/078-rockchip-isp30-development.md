@@ -35,7 +35,7 @@ Die Quelle nennt RK3588 / Linux 5.10; BuildRoot und Android sind mit Y, Debian u
 
 <!-- Source EN PDF p.16; unit 2 -->
 
-![Technische Originalabbildung — PDF S. 16](/assets/localized/figures/en/6d8627df1431a044139e.png)
+![Technische Originalabbildung — PDF S. 16](/assets/localized/figures/en/6d8627df1431a044139e.webp)
 
 <!-- Source EN PDF p.16; unit 3 -->
 
@@ -167,7 +167,7 @@ Die Hauptfunktionen des RkAiq-Softwaremoduls sind das Abrufen von Bildstatistike
 
 <!-- Source EN PDF p.18; unit 32 -->
 
-![Technische Originalabbildung — PDF S. 18](/docs/rockchip-isp30-development/assets/en-p018-X701.png)
+![Technische Originalabbildung — PDF S. 18](/docs/rockchip-isp30-development/assets/en-p018-X701.webp)
 
 <!-- Source EN PDF p.18; unit 33 -->
 
@@ -183,7 +183,7 @@ Das gesamte Software-/Hardwareblockdiagramm von ISP30 ist in Abbildung 1-1 darge
 
 <!-- Source EN PDF p.19; unit 36 -->
 
-![Technische Originalabbildung — PDF S. 19](/docs/rockchip-isp30-development/assets/en-p019-X706.png)
+![Technische Originalabbildung — PDF S. 19](/docs/rockchip-isp30-development/assets/en-p019-X706.webp)
 
 <!-- Source EN PDF p.19; unit 37 -->
 
@@ -215,7 +215,7 @@ Abbildung 1-2 Gesamtarchitektur von RkAiq
 
 <!-- Source EN PDF p.20; unit 44 -->
 
-![Technische Originalabbildung — PDF S. 20](/docs/rockchip-isp30-development/assets/en-p020-X710.png)
+![Technische Originalabbildung — PDF S. 20](/docs/rockchip-isp30-development/assets/en-p020-X710.webp)
 
 <!-- Source EN PDF p.20; unit 45 -->
 
@@ -251,7 +251,7 @@ Direkte Integration: RkAiq lib kann direkt in Anwendungen integriert werden.
 
 <!-- Source EN PDF p.22; unit 53 -->
 
-![Technische Originalabbildung — PDF S. 22](/docs/rockchip-isp30-development/assets/en-p022-X717.png)
+![Technische Originalabbildung — PDF S. 22](/docs/rockchip-isp30-development/assets/en-p022-X717.webp)
 
 <!-- Source EN PDF p.23; unit 54 -->
 
@@ -1937,7 +1937,7 @@ Hinweis: Die Offline-Bildverarbeitungsfunktion wurde nicht getestet.
 
 <!-- Source EN PDF p.46; unit 380 -->
 
-![Technische Originalabbildung — PDF S. 46](/docs/rockchip-isp30-development/assets/en-p046-X802.png)
+![Technische Originalabbildung — PDF S. 46](/docs/rockchip-isp30-development/assets/en-p046-X802.webp)
 
 <!-- Source EN PDF p.46; unit 381 -->
 
@@ -6483,7 +6483,7 @@ Bei korrekten Parametern ergibt sich beispielsweise folgendes LOG; es zeigt nur 
 
 <!-- Source EN PDF p.115; unit 1212 -->
 
-![Technische Originalabbildung — PDF S. 115](/docs/rockchip-isp30-development/assets/en-p115-X1039.png)
+![Technische Originalabbildung — PDF S. 115](/docs/rockchip-isp30-development/assets/en-p115-X1039.webp)
 
 <!-- Source EN PDF p.115; unit 1213 -->
 
@@ -6499,7 +6499,7 @@ Flimmern bei Belichtungsänderungen kann mehrere Ursachen haben:
 
 <!-- Source EN PDF p.115; unit 1216 -->
 
-![Technische Originalabbildung — PDF S. 115](/docs/rockchip-isp30-development/assets/en-p115-X1040.png)
+![Technische Originalabbildung — PDF S. 115](/docs/rockchip-isp30-development/assets/en-p115-X1040.webp)
 
 <!-- Source EN PDF p.115; unit 1217 -->
 
@@ -6515,7 +6515,7 @@ syncTest nachstellen: Zwei Belichtungssätze mit unterschiedlicher Zeit und Vers
 
 <!-- Source EN PDF p.116; unit 1220 -->
 
-![Technische Originalabbildung — PDF S. 116](/docs/rockchip-isp30-development/assets/en-p116-X1044.png)
+![Technische Originalabbildung — PDF S. 116](/docs/rockchip-isp30-development/assets/en-p116-X1044.webp)
 
 <!-- Source EN PDF p.116; unit 1221 -->
 
@@ -6523,7 +6523,7 @@ Wie die Abbildung zeigt, schwankt die Belichtung zwischen 59ms und 44ms. Das Ver
 
 <!-- Source EN PDF p.116; unit 1222 -->
 
-![Technische Originalabbildung — PDF S. 116](/docs/rockchip-isp30-development/assets/en-p116-X1045.png)
+![Technische Originalabbildung — PDF S. 116](/docs/rockchip-isp30-development/assets/en-p116-X1045.webp)
 
 <!-- Source EN PDF p.116; unit 1223 -->
 
@@ -6531,7 +6531,7 @@ Wie die Abbildung zeigt, schwankt die Belichtung zwischen 59ms und 44ms. Das Ver
 
 <!-- Source EN PDF p.116; unit 1224 -->
 
-![Technische Originalabbildung — PDF S. 116](/docs/rockchip-isp30-development/assets/en-p116-X1046.png)
+![Technische Originalabbildung — PDF S. 116](/docs/rockchip-isp30-development/assets/en-p116-X1046.webp)
 
 <!-- Source EN PDF p.117; unit 1225 -->
 
@@ -8956,7 +8956,7 @@ Das AF-Modul besteht aus AF-Informationsstatistik und AF-Steueralgorithmus. Das 
 
 <!-- Source EN PDF p.147; unit 1720 -->
 
-![Technische Originalabbildung — PDF S. 147](/docs/rockchip-isp30-development/assets/en-p147-X1161.png)
+![Technische Originalabbildung — PDF S. 147](/docs/rockchip-isp30-development/assets/en-p147-X1161.webp)
 
 <!-- Source EN PDF p.147; unit 1721 -->
 
@@ -8976,7 +8976,7 @@ windowB liefert hauptsächlich einen FV-Wert, Helligkeitsinformationen und die A
 
 <!-- Source EN PDF p.148; unit 1725 -->
 
-![Technische Originalabbildung — PDF S. 148](/docs/rockchip-isp30-development/assets/en-p148-X1167.png)
+![Technische Originalabbildung — PDF S. 148](/docs/rockchip-isp30-development/assets/en-p148-X1167.webp)
 
 <!-- Source EN PDF p.148; unit 1726 -->
 
@@ -23388,7 +23388,7 @@ ISP30 unterstützt die Verarbeitung von Bilddaten zur Gewinnung der für die 3A-
 
 <!-- Source EN PDF p.387; unit 4259 -->
 
-![Technische Originalabbildung — PDF S.387](/assets/localized/figures/en/e0061909610ccb7d02e2.png)
+![Technische Originalabbildung — PDF S.387](/assets/localized/figures/en/e0061909610ccb7d02e2.webp)
 
 <!-- Source EN PDF p.387; unit 4260 -->
 
@@ -24210,7 +24210,7 @@ Blockstatistik: Das Bild wird in 15x15 Blöcke aufgeteilt (siehe AWB-Blockschema
 
 <!-- Source EN PDF p.399; unit 4415 -->
 
-![Technische Originalabbildung — PDF S.399](/docs/rockchip-isp30-development/assets/en-p399-X2080.png)
+![Technische Originalabbildung — PDF S.399](/docs/rockchip-isp30-development/assets/en-p399-X2080.webp)
 
 <!-- Source EN PDF p.399; unit 4416 -->
 
@@ -24700,7 +24700,7 @@ AE-Protokoll im linearen Modus
 
 <!-- Source EN PDF p.409; unit 4487 -->
 
-![Technische Originalabbildung — PDF S.409](/docs/rockchip-isp30-development/assets/en-p409-X2117.png)
+![Technische Originalabbildung — PDF S.409](/docs/rockchip-isp30-development/assets/en-p409-X2117.webp)
 
 <!-- Source EN PDF p.409; unit 4488 -->
 
@@ -24833,7 +24833,7 @@ Zusammenfassend lassen sich die Helligkeit des aktuellen Bildes RawMeanLuma und 
 
 <!-- Source EN PDF p.411; unit 4510 -->
 
-![Technische Originalabbildung — PDF S.411](/docs/rockchip-isp30-development/assets/en-p411-X2122.png)
+![Technische Originalabbildung — PDF S.411](/docs/rockchip-isp30-development/assets/en-p411-X2122.webp)
 
 <!-- Source EN PDF p.411; unit 4511 -->
 
@@ -25100,7 +25100,7 @@ Im linearen Modus sieht das Merge-Protokoll wie folgt aus:
 
 <!-- Source EN PDF p.417; unit 4559 -->
 
-![Technische Originalabbildung — PDF S.417](/docs/rockchip-isp30-development/assets/en-p417-X2143.png)
+![Technische Originalabbildung — PDF S.417](/docs/rockchip-isp30-development/assets/en-p417-X2143.webp)
 
 <!-- Source EN PDF p.417; unit 4560 -->
 
@@ -25108,7 +25108,7 @@ Im HDR-Modus mit langer Basisbelichtung lautet die Merge-Protokollstufe 10000000
 
 <!-- Source EN PDF p.417; unit 4561 -->
 
-![Technische Originalabbildung — PDF S.417](/docs/rockchip-isp30-development/assets/en-p417-X2144.png)
+![Technische Originalabbildung — PDF S.417](/docs/rockchip-isp30-development/assets/en-p417-X2144.webp)
 
 <!-- Source EN PDF p.418; unit 4562 -->
 
@@ -25135,7 +25135,7 @@ Im HDR-Modus mit kurzer Basisbelichtung lautet die Merge-Protokollstufe 10000000
 
 <!-- Source EN PDF p.418; unit 4564 -->
 
-![Technische Originalabbildung — PDF S.418](/docs/rockchip-isp30-development/assets/en-p418-X2148.png)
+![Technische Originalabbildung — PDF S.418](/docs/rockchip-isp30-development/assets/en-p418-X2148.webp)
 
 <!-- Source EN PDF p.419; unit 4565 -->
 
@@ -25192,7 +25192,7 @@ Bei DRC-Protokollstufe 20ff3:
 
 <!-- Source EN PDF p.420; unit 4573 -->
 
-![Technische Originalabbildung — PDF S.420](/docs/rockchip-isp30-development/assets/en-p420-X2155.png)
+![Technische Originalabbildung — PDF S.420](/docs/rockchip-isp30-development/assets/en-p420-X2155.webp)
 
 <!-- Source EN PDF p.421; unit 4574 -->
 
@@ -25284,7 +25284,7 @@ Bei aktivierter Enhance-Funktion lautet die Dehaze-Protokollstufe 2000ff3.
 
 <!-- Source EN PDF p.423; unit 4588 -->
 
-![Technische Originalabbildung — PDF S.423](/docs/rockchip-isp30-development/assets/en-p423-X2168.png)
+![Technische Originalabbildung — PDF S.423](/docs/rockchip-isp30-development/assets/en-p423-X2168.webp)
 
 <!-- Source EN PDF p.423; unit 4589 -->
 
@@ -25309,7 +25309,7 @@ Bei aktivierter Dehaze-Funktion und cfg_alpha=0 lautet die Dehaze-Protokollstufe
 
 <!-- Source EN PDF p.424; unit 4591 -->
 
-![Technische Originalabbildung — PDF S.424](/docs/rockchip-isp30-development/assets/en-p424-X2172.png)
+![Technische Originalabbildung — PDF S.424](/docs/rockchip-isp30-development/assets/en-p424-X2172.webp)
 
 <!-- Source EN PDF p.424; unit 4592 -->
 
@@ -25335,7 +25335,7 @@ Bei aktivierter Dehaze-Funktion und cfg_alpha=1 lautet die Dehaze-Protokollstufe
 
 <!-- Source EN PDF p.424; unit 4594 -->
 
-![Technische Originalabbildung — PDF S.424](/docs/rockchip-isp30-development/assets/en-p424-X2173.png)
+![Technische Originalabbildung — PDF S.424](/docs/rockchip-isp30-development/assets/en-p424-X2173.webp)
 
 <!-- Source EN PDF p.425; unit 4595 -->
 
@@ -25360,7 +25360,7 @@ Bei aktivierter Hist-Funktion lautet die Dehaze-Protokollstufe 2000ff3.
 
 <!-- Source EN PDF p.425; unit 4597 -->
 
-![Technische Originalabbildung — PDF S.425](/docs/rockchip-isp30-development/assets/en-p425-X2176.png)
+![Technische Originalabbildung — PDF S.425](/docs/rockchip-isp30-development/assets/en-p425-X2176.webp)
 
 <!-- Source EN PDF p.426; unit 4598 -->
 
@@ -25429,7 +25429,7 @@ Untermodul CamHwIsp20
 
 <!-- Source EN PDF p.428; unit 4606 -->
 
-![Technische Originalabbildung — PDF S.428](/docs/rockchip-isp30-development/assets/en-p428-X2185.png)
+![Technische Originalabbildung — PDF S.428](/docs/rockchip-isp30-development/assets/en-p428-X2185.webp)
 
 <!-- Source EN PDF p.428; unit 4607 -->
 
@@ -25437,7 +25437,7 @@ Das obige Protokoll wird beim Laden der AIQ-Bibliothek nur einmal ausgegeben. Es
 
 <!-- Source EN PDF p.428; unit 4608 -->
 
-![Technische Originalabbildung — PDF S.428](/docs/rockchip-isp30-development/assets/en-p428-X2186.png)
+![Technische Originalabbildung — PDF S.428](/docs/rockchip-isp30-development/assets/en-p428-X2186.webp)
 
 <!-- Source EN PDF p.429; unit 4609 -->
 
@@ -25454,7 +25454,7 @@ Das obige Protokoll zeigt die neuen Parameter, welche die HWI-Schicht an den ISP
 
 <!-- Source EN PDF p.429; unit 4611 -->
 
-![Technische Originalabbildung — PDF S.429](/docs/rockchip-isp30-development/assets/en-p429-X2190.png)
+![Technische Originalabbildung — PDF S.429](/docs/rockchip-isp30-development/assets/en-p429-X2190.webp)
 
 <!-- Source EN PDF p.429; unit 4612 -->
 
@@ -25466,7 +25466,7 @@ Untermodul Isp20PollThread
 
 <!-- Source EN PDF p.429; unit 4614 -->
 
-![Technische Originalabbildung — PDF S.429](/docs/rockchip-isp30-development/assets/en-p429-X2191.png)
+![Technische Originalabbildung — PDF S.429](/docs/rockchip-isp30-development/assets/en-p429-X2191.webp)
 
 <!-- Source EN PDF p.429; unit 4615 -->
 
@@ -25483,7 +25483,7 @@ Das obige Protokoll zeigt den Start des Readbacks eines Bildes im Readback-Modus
 
 <!-- Source EN PDF p.429; unit 4617 -->
 
-![Technische Originalabbildung — PDF S.429](/docs/rockchip-isp30-development/assets/en-p429-X2192.png)
+![Technische Originalabbildung — PDF S.429](/docs/rockchip-isp30-development/assets/en-p429-X2192.webp)
 
 <!-- Source EN PDF p.429; unit 4618 -->
 
@@ -25503,7 +25503,7 @@ Untermodul SensorHw
 
 <!-- Source EN PDF p.430; unit 4621 -->
 
-![Technische Originalabbildung — PDF S.430](/docs/rockchip-isp30-development/assets/en-p430-X2195.png)
+![Technische Originalabbildung — PDF S.430](/docs/rockchip-isp30-development/assets/en-p430-X2195.webp)
 
 <!-- Source EN PDF p.430; unit 4622 -->
 
@@ -25552,7 +25552,7 @@ Die Speicheranordnung von raw12-Daten wird anhand eines 4-Byte-Speicherabschnitt
 
 <!-- Source EN PDF p.431; unit 4630 -->
 
-![Technische Originalabbildung — PDF S.431](/docs/rockchip-isp30-development/assets/en-p431-X2199.png)
+![Technische Originalabbildung — PDF S.431](/docs/rockchip-isp30-development/assets/en-p431-X2199.webp)
 
 Editierbare Transkription (die Originalabbildung enthält bereits chinesische Beschriftungen):
 
@@ -25573,7 +25573,7 @@ Die Speicheranordnung von raw12-Daten wird anhand eines 4-Byte-Speicherabschnitt
 
 <!-- Source EN PDF p.431; unit 4633 -->
 
-![Technische Originalabbildung — PDF S.431](/docs/rockchip-isp30-development/assets/en-p431-X2200.png)
+![Technische Originalabbildung — PDF S.431](/docs/rockchip-isp30-development/assets/en-p431-X2200.webp)
 
 Editierbare Transkription (die Originalabbildung enthält bereits chinesische Beschriftungen):
 
@@ -25589,7 +25589,7 @@ Editierbare Transkription (die Originalabbildung enthält bereits chinesische Be
 
 <!-- Source EN PDF p.431; unit 4635 -->
 
-![Technische Originalabbildung — PDF S.431](/assets/localized/figures/en/6254985e26f279e667fd.png)
+![Technische Originalabbildung — PDF S.431](/assets/localized/figures/en/6254985e26f279e667fd.webp)
 
 Editierbare Transkription (die Originalabbildung enthält bereits chinesische Beschriftungen):
 
@@ -25628,7 +25628,7 @@ Ein Datenblock besteht aus drei Teilen: Kennungs-ID, Blocklänge und Blockdaten.
 
 <!-- Source EN PDF p.432; unit 4640 -->
 
-![Technische Originalabbildung — PDF S.432](/docs/rockchip-isp30-development/assets/en-p432-X2208.png)
+![Technische Originalabbildung — PDF S.432](/docs/rockchip-isp30-development/assets/en-p432-X2208.webp)
 
 Editierbare Transkription (die Originalabbildung enthält bereits chinesische Beschriftungen):
 
@@ -25681,7 +25681,7 @@ Definition des RAW-Informationsblocks
 
 <!-- Source EN PDF p.432; unit 4643 -->
 
-![Technische Originalabbildung — PDF S.432](/assets/localized/figures/en/0ecbb9704eaf13f314a9.png)
+![Technische Originalabbildung — PDF S.432](/assets/localized/figures/en/0ecbb9704eaf13f314a9.webp)
 
 Editierbare Transkription (die Originalabbildung enthält bereits chinesische Beschriftungen):
 
@@ -25711,7 +25711,7 @@ Dieser Datenabschnitt kann RAW-Bilddaten, einen Puffer-fd oder eine virtuelle Ad
 
 <!-- Source EN PDF p.433; unit 4646 -->
 
-![Technische Originalabbildung — PDF S.433](/assets/localized/figures/en/fcb113aaa154735815ed.png)
+![Technische Originalabbildung — PDF S.433](/assets/localized/figures/en/fcb113aaa154735815ed.webp)
 
 Editierbare Transkription (die Originalabbildung enthält bereits chinesische Beschriftungen):
 
@@ -25725,7 +25725,7 @@ Definition des Bildstatistikblocks
 
 <!-- Source EN PDF p.433; unit 4648 -->
 
-![Technische Originalabbildung — PDF S.433](/docs/rockchip-isp30-development/assets/en-p433-X2214.png)
+![Technische Originalabbildung — PDF S.433](/docs/rockchip-isp30-development/assets/en-p433-X2214.webp)
 
 Editierbare Transkription (die Originalabbildung enthält bereits chinesische Beschriftungen):
 
@@ -25758,7 +25758,7 @@ Definition des Registerformatblocks
 
 <!-- Source EN PDF p.433; unit 4650 -->
 
-![Technische Originalabbildung — PDF S.433](/docs/rockchip-isp30-development/assets/en-p433-X2215.png)
+![Technische Originalabbildung — PDF S.433](/docs/rockchip-isp30-development/assets/en-p433-X2215.webp)
 
 Editierbare Transkription (die Originalabbildung enthält bereits chinesische Beschriftungen):
 
@@ -25776,7 +25776,7 @@ Definition des Registerblocks
 
 <!-- Source EN PDF p.433; unit 4652 -->
 
-![Technische Originalabbildung — PDF S.433](/assets/localized/figures/en/301e0dc72e840eaec30b.png)
+![Technische Originalabbildung — PDF S.433](/assets/localized/figures/en/301e0dc72e840eaec30b.webp)
 
 Editierbare Transkription (die Originalabbildung enthält bereits chinesische Beschriftungen):
 
@@ -25790,7 +25790,7 @@ Definition des Plattforminformationsblocks
 
 <!-- Source EN PDF p.433; unit 4654 -->
 
-![Technische Originalabbildung — PDF S.433](/assets/localized/figures/en/2229d989f447b5210308.png)
+![Technische Originalabbildung — PDF S.433](/assets/localized/figures/en/2229d989f447b5210308.webp)
 
 Editierbare Transkription (die Originalabbildung enthält bereits chinesische Beschriftungen):
 

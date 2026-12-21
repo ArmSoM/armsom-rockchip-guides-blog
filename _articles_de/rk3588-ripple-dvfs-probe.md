@@ -15,8 +15,8 @@ tags:
 - RK3588
 - DVFS
 - VDD_LOGIC
-image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png
-social_image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png
+image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.webp
+social_image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.webp
 social_image_alt: Getrennte Fenster schließen den Spannungssprung aus.
 ---
 
@@ -34,7 +34,7 @@ Vpp(B) = max(B) − min(B)
 ΔV = 0.90 V − 0.80 V = 100 mV
 ```
 
-![Getrennte Fenster schließen den Spannungssprung aus.](/assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png)
+![Getrennte Fenster schließen den Spannungssprung aus.](/assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.webp)
 
 *Getrennte Fenster schließen den Spannungssprung aus.*
 

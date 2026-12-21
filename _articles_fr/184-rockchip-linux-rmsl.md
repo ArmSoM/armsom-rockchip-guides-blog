@@ -214,7 +214,7 @@ UVC IR: /dev/video9: draw in (640, 480)[640 x 480]
 
 <!-- en PDF p.7; unit 31 -->
 
-![LMR · en PDF p.7](/docs/rockchip-linux-rmsl/assets/en-p007-figure-01.png)
+![LMR · en PDF p.7](/docs/rockchip-linux-rmsl/assets/en-p007-figure-01.webp)
 
 <!-- en PDF p.7; unit 32 -->
 
@@ -403,7 +403,7 @@ Afin de traiter le flux de données le plus efficacement possible et de prendre 
 
 Caméra RGB MJPG cadre IR caméra MJPG cadre
 
-![LMR · en PDF p.11](/docs/rockchip-linux-rmsl/assets/en-p011-vector-01.png)
+![LMR · en PDF p.11](/docs/rockchip-linux-rmsl/assets/en-p011-vector-01.webp)
 
 <!-- en PDF p.11; unit 66 -->
 

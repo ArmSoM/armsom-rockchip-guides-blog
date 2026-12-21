@@ -121,7 +121,7 @@ SoC Rockchip обычно содержит несколько независим
 
 <!-- en PDF p.11; unit 16 -->
 
-![Технический рисунок английского оригинала, PDF p.11](/docs/rockchip-linux-usb/assets/en-p011-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.11](/docs/rockchip-linux-usb/assets/en-p011-figure-01.webp)
 
 <!-- en PDF p.11; unit 17 -->
 
@@ -150,7 +150,7 @@ SoC Rockchip обычно содержит несколько независим
 
 <!-- en PDF p.12; unit 20 -->
 
-![Технический рисунок английского оригинала, PDF p.12](/docs/rockchip-linux-usb/assets/en-p012-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.12](/docs/rockchip-linux-usb/assets/en-p012-figure-01.webp)
 
 <!-- en PDF p.12; unit 21 -->
 
@@ -193,7 +193,7 @@ USB 3.0 xHCI Host:
 
 <!-- en PDF p.13; unit 25 -->
 
-![Технический рисунок английского оригинала, PDF p.13](/docs/rockchip-linux-usb/assets/en-p013-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.13](/docs/rockchip-linux-usb/assets/en-p013-figure-01.webp)
 
 <!-- en PDF p.13; unit 26 -->
 
@@ -209,7 +209,7 @@ PHY USB 2.0 существует в одно- и двухпортовом исп
 
 <!-- en PDF p.14; unit 29 -->
 
-![Технический рисунок английского оригинала, PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-01.webp)
 
 <!-- en PDF p.14; unit 30 -->
 
@@ -232,7 +232,7 @@ PHY USB 2.0 существует в одно- и двухпортовом исп
 
 <!-- en PDF p.14; unit 33 -->
 
-![Технический рисунок английского оригинала, PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-02.png)
+![Технический рисунок английского оригинала, PDF p.14](/docs/rockchip-linux-usb/assets/en-p014-figure-02.webp)
 
 <!-- en PDF p.14; unit 34 -->
 
@@ -264,7 +264,7 @@ USB 2.0 работает на 480MHz. Источник рекомендует ш
 
 <!-- en PDF p.15; unit 41 -->
 
-![Технический рисунок английского оригинала, PDF p.15](/assets/localized/figures/en/06232ec8ecf5a61a05d3.png)
+![Технический рисунок английского оригинала, PDF p.15](/assets/localized/figures/en/06232ec8ecf5a61a05d3.webp)
 
 <!-- en PDF p.15; unit 42 -->
 
@@ -272,7 +272,7 @@ USB 2.0 работает на 480MHz. Источник рекомендует ш
 
 <!-- en PDF p.16; unit 43 -->
 
-![Технический рисунок английского оригинала, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-01.webp)
 
 <!-- en PDF p.16; unit 44 -->
 
@@ -280,7 +280,7 @@ USB 2.0 работает на 480MHz. Источник рекомендует ш
 
 <!-- en PDF p.16; unit 45 -->
 
-![Технический рисунок английского оригинала, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-02.png)
+![Технический рисунок английского оригинала, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-02.webp)
 
 <!-- en PDF p.16; unit 46 -->
 
@@ -296,7 +296,7 @@ HSIC (High Speed Inter Chip) использует DDR 240MHz, обеспечив
 
 <!-- en PDF p.16; unit 49 -->
 
-![Технический рисунок английского оригинала, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-03.png)
+![Технический рисунок английского оригинала, PDF p.16](/docs/rockchip-linux-usb/assets/en-p016-figure-03.webp)
 
 <!-- en PDF p.16; unit 50 -->
 
@@ -328,7 +328,7 @@ HSIC (High Speed Inter Chip) использует DDR 240MHz, обеспечив
 
 <!-- en PDF p.17; unit 55 -->
 
-![Технический рисунок английского оригинала, PDF p.17](/docs/rockchip-linux-usb/assets/en-p017-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.17](/docs/rockchip-linux-usb/assets/en-p017-figure-01.webp)
 
 <!-- en PDF p.17; unit 56 -->
 
@@ -336,7 +336,7 @@ HSIC (High Speed Inter Chip) использует DDR 240MHz, обеспечив
 
 <!-- en PDF p.18; unit 57 -->
 
-![Технический рисунок английского оригинала, PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-01.webp)
 
 <!-- en PDF p.18; unit 58 -->
 
@@ -344,7 +344,7 @@ HSIC (High Speed Inter Chip) использует DDR 240MHz, обеспечив
 
 <!-- en PDF p.18; unit 59 -->
 
-![Технический рисунок английского оригинала, PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-02.png)
+![Технический рисунок английского оригинала, PDF p.18](/docs/rockchip-linux-usb/assets/en-p018-figure-02.webp)
 
 <!-- en PDF p.18; unit 60 -->
 
@@ -352,7 +352,7 @@ HSIC (High Speed Inter Chip) использует DDR 240MHz, обеспечив
 
 <!-- en PDF p.19; unit 61 -->
 
-![Технический рисунок английского оригинала, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-01.webp)
 
 <!-- en PDF p.19; unit 62 -->
 
@@ -368,15 +368,15 @@ USB 3.0 OTG обеспечивает до 5Gbps и совместим с USB 2.0
 
 <!-- en PDF p.19; unit 65 -->
 
-![Технический рисунок английского оригинала, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-02.png)
+![Технический рисунок английского оригинала, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-02.webp)
 
 <!-- en PDF p.19; unit 66 -->
 
-![Технический рисунок английского оригинала, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-03.png)
+![Технический рисунок английского оригинала, PDF p.19](/docs/rockchip-linux-usb/assets/en-p019-figure-03.webp)
 
 <!-- en PDF p.20; unit 67 -->
 
-![Технический рисунок английского оригинала, PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-01.webp)
 
 <!-- en PDF p.20; unit 68 -->
 
@@ -384,7 +384,7 @@ USB 3.0 OTG обеспечивает до 5Gbps и совместим с USB 2.0
 
 <!-- en PDF p.20; unit 69 -->
 
-![Технический рисунок английского оригинала, PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-02.png)
+![Технический рисунок английского оригинала, PDF p.20](/docs/rockchip-linux-usb/assets/en-p020-figure-02.webp)
 
 <!-- en PDF p.20; unit 70 -->
 
@@ -392,7 +392,7 @@ USB 3.0 OTG обеспечивает до 5Gbps и совместим с USB 2.0
 
 <!-- en PDF p.21; unit 71 -->
 
-![Технический рисунок английского оригинала, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-01.webp)
 
 <!-- en PDF p.21; unit 72 -->
 
@@ -400,7 +400,7 @@ USB 3.0 OTG обеспечивает до 5Gbps и совместим с USB 2.0
 
 <!-- en PDF p.21; unit 73 -->
 
-![Технический рисунок английского оригинала, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-02.png)
+![Технический рисунок английского оригинала, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-02.webp)
 
 <!-- en PDF p.21; unit 74 -->
 
@@ -408,11 +408,11 @@ USB 3.0 OTG обеспечивает до 5Gbps и совместим с USB 2.0
 
 <!-- en PDF p.21; unit 75 -->
 
-![Технический рисунок английского оригинала, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-03.png)
+![Технический рисунок английского оригинала, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-03.webp)
 
 <!-- en PDF p.21; unit 76 -->
 
-![Технический рисунок английского оригинала, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-04.png)
+![Технический рисунок английского оригинала, PDF p.21](/docs/rockchip-linux-usb/assets/en-p021-figure-04.webp)
 
 <!-- en PDF p.21; unit 77 -->
 
@@ -420,7 +420,7 @@ USB 3.0 OTG обеспечивает до 5Gbps и совместим с USB 2.0
 
 <!-- en PDF p.22; unit 78 -->
 
-![Технический рисунок английского оригинала, PDF p.22](/docs/rockchip-linux-usb/assets/en-p022-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.22](/docs/rockchip-linux-usb/assets/en-p022-figure-01.webp)
 
 <!-- en PDF p.22; unit 79 -->
 
@@ -478,7 +478,7 @@ GPIO не нужен.
 
 <!-- en PDF p.23; unit 90 -->
 
-![Технический рисунок английского оригинала, PDF p.23](/docs/rockchip-linux-usb/assets/en-p023-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.23](/docs/rockchip-linux-usb/assets/en-p023-figure-01.webp)
 
 <!-- en PDF p.23; unit 91 -->
 
@@ -508,7 +508,7 @@ OTG_ID GPIO автоматически переключает Device/Host, об�
 
 <!-- en PDF p.24; unit 97 -->
 
-![Технический рисунок английского оригинала, PDF p.24](/docs/rockchip-linux-usb/assets/en-p024-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.24](/docs/rockchip-linux-usb/assets/en-p024-figure-01.webp)
 
 <!-- en PDF p.24; unit 98 -->
 
@@ -1479,7 +1479,7 @@ will not take effect. */
 
 <!-- en PDF p.44; unit 217 -->
 
-![Технический рисунок английского оригинала, PDF p.44](/docs/rockchip-linux-usb/assets/en-p044-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.44](/docs/rockchip-linux-usb/assets/en-p044-figure-01.webp)
 
 <!-- en PDF p.44; unit 218 -->
 
@@ -1883,7 +1883,7 @@ USB 2.0 OTG использует DWC2 (рисунок 5-2). Интерфейсы
 
 <!-- en PDF p.53; unit 258 -->
 
-![Технический рисунок английского оригинала, PDF p.53](/docs/rockchip-linux-usb/assets/en-p053-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.53](/docs/rockchip-linux-usb/assets/en-p053-figure-01.webp)
 
 <!-- en PDF p.53; unit 259 -->
 
@@ -1891,7 +1891,7 @@ USB 2.0 OTG использует DWC2 (рисунок 5-2). Интерфейсы
 
 <!-- en PDF p.54; unit 260 -->
 
-![Технический рисунок английского оригинала, PDF p.54](/assets/localized/figures/en/fae42477e2abd8c5501a.png)
+![Технический рисунок английского оригинала, PDF p.54](/assets/localized/figures/en/fae42477e2abd8c5501a.webp)
 
 <!-- en PDF p.54; unit 261 -->
 
@@ -2037,7 +2037,7 @@ debuglevel ff580000.usb    op_state       unbind versio
 
 <!-- en PDF p.58; unit 277 -->
 
-![Технический рисунок английского оригинала, PDF p.58](/docs/rockchip-linux-usb/assets/en-p058-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.58](/docs/rockchip-linux-usb/assets/en-p058-figure-01.webp)
 
 <!-- en PDF p.58; unit 278 -->
 
@@ -2262,7 +2262,7 @@ USB 3.0 OTG использует DWC3, рисунок 5-5.
 
 <!-- en PDF p.62; unit 301 -->
 
-![Технический рисунок английского оригинала, PDF p.62](/docs/rockchip-linux-usb/assets/en-p062-figure-01.png)
+![Технический рисунок английского оригинала, PDF p.62](/docs/rockchip-linux-usb/assets/en-p062-figure-01.webp)
 
 <!-- en PDF p.62; unit 302 -->
 
@@ -2622,9 +2622,9 @@ Linux поддерживает следующие драйверы USB GPIO:
 
 <!-- en diagram text units 335–348: transcribed in flow appendix -->
 
-![Исходная схема; редактируемый текст в конце, PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.png)
+![Исходная схема; редактируемый текст в конце, PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.webp)
 
-![Исходная схема; редактируемый текст в конце, PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.png)
+![Исходная схема; редактируемый текст в конце, PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.webp)
 
 <!-- en PDF p.71; unit 349 -->
 
@@ -2640,9 +2640,9 @@ Linux поддерживает следующие драйверы USB GPIO:
 
 <!-- en diagram text units 352–362: transcribed in flow appendix -->
 
-![Исходная схема; редактируемый текст в конце, PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.png)
+![Исходная схема; редактируемый текст в конце, PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.webp)
 
-![Исходная схема; редактируемый текст в конце, PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.png)
+![Исходная схема; редактируемый текст в конце, PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.webp)
 
 <!-- en PDF p.74; unit 363 -->
 
@@ -3670,7 +3670,7 @@ DCP — Dedicated Charging Port: BC1.2 требует замкнуть D+ и D- 
 
 <!-- en PDF p.93; unit 508 -->
 
-![Технический рисунок английского оригинала, PDF p.93](/assets/localized/figures/en/83a8b999338ef973b019.png)
+![Технический рисунок английского оригинала, PDF p.93](/assets/localized/figures/en/83a8b999338ef973b019.webp)
 
 <!-- en PDF p.93; unit 509 -->
 
@@ -3678,7 +3678,7 @@ DCP — Dedicated Charging Port: BC1.2 требует замкнуть D+ и D- 
 
 <!-- en PDF p.94; unit 510 -->
 
-![Технический рисунок английского оригинала, PDF p.94](/assets/localized/figures/en/5e0941a3fb8008191597.png)
+![Технический рисунок английского оригинала, PDF p.94](/assets/localized/figures/en/5e0941a3fb8008191597.webp)
 
 <!-- en PDF p.94; unit 511 -->
 
@@ -3686,7 +3686,7 @@ DCP — Dedicated Charging Port: BC1.2 требует замкнуть D+ и D- 
 
 <!-- en PDF p.95; unit 512 -->
 
-![Технический рисунок английского оригинала, PDF p.95](/assets/localized/figures/en/60deeb567af56d83f79d.png)
+![Технический рисунок английского оригинала, PDF p.95](/assets/localized/figures/en/60deeb567af56d83f79d.webp)
 
 <!-- en PDF p.95; unit 513 -->
 
@@ -5037,13 +5037,13 @@ dev_mount udisk /mnt/udisk 1 /devices/platform/usb20_Host/usb2
 
 Каждая схема сохранена двумя фрагментами страниц исходного PDF, а не вместо редактируемого текста. VBUS: подключение/отключение Device → изменение VBUS → прерывание GPIO → проверка инвертированного GPIO. Low передаёт EXTCON_USB True; PHY повышает bvalid; прерывание нарастающего фронта планирует otg_sm_work; определение зарядного устройства; возобновление PHY; подтяжка DP и перечисление. High передаёт EXTCON_USB False; PHY понижает bvalid; прерывание отключения контроллера; callback Gadget disconnect; suspend PHY; конец. ID: кабель OTG → прерывание ID GPIO. Low передаёт EXTCON_USB_HOST True; PHY понижает IDDIG; прерывание спада ID; инициализация Host; включение VBUS regulator. High передаёт EXTCON_USB_HOST False; PHY повышает IDDIG; прерывание нарастающего фронта ID; инициализация Device; выключение VBUS regulator; конец.
 
-![Исходные векторные блок-схемы · EN PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.png)
+![Исходные векторные блок-схемы · EN PDF p.70](/docs/rockchip-linux-usb/assets/en-p070-flow.webp)
 
-![Исходные векторные блок-схемы · EN PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.png)
+![Исходные векторные блок-схемы · EN PDF p.71](/docs/rockchip-linux-usb/assets/en-p071-flow.webp)
 
-![Исходные векторные блок-схемы · EN PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.png)
+![Исходные векторные блок-схемы · EN PDF p.72](/docs/rockchip-linux-usb/assets/en-p072-flow.webp)
 
-![Исходные векторные блок-схемы · EN PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.png)
+![Исходные векторные блок-схемы · EN PDF p.73](/docs/rockchip-linux-usb/assets/en-p073-flow.webp)
 
 ## Полные таблицы VID/PID китайского V2.4.0
 

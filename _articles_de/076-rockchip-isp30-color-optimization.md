@@ -91,7 +91,7 @@ Der automatische Weißabgleich berechnet selbstständig WB-Gains für die Kanäl
 
 <!-- Source EN PDF p.10, block 15 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 10, Nr. 15](/docs/rockchip-isp30-color-optimization/assets/en-p10-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 10, Nr. 15](/docs/rockchip-isp30-color-optimization/assets/en-p10-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 10, Nr. 15.*
 
@@ -280,7 +280,7 @@ Entspricht dem JSON-Element autoPara.blkMeasureMode.
 
 <!-- Source EN PDF p.15, block 51 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 15, Nr. 51](/docs/rockchip-isp30-color-optimization/assets/en-p15-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 15, Nr. 51](/docs/rockchip-isp30-color-optimization/assets/en-p15-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 15, Nr. 51.*
 
@@ -325,7 +325,7 @@ Die Transformationsparameter vom RGB- in den XY-Bereich werden vom Kalibrierwerk
 
 <!-- Source EN PDF p.16, block 60 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 16, Nr. 60](/docs/rockchip-isp30-color-optimization/assets/en-p16-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 16, Nr. 60](/docs/rockchip-isp30-color-optimization/assets/en-p16-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 16, Nr. 60.*
 
@@ -350,7 +350,7 @@ Der Weißpunktbereich im XY-Farbraum ist oben dargestellt. Punkte innerhalb des 
 
 <!-- Source EN PDF p.17, block 66 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 17, Nr. 66](/docs/rockchip-isp30-color-optimization/assets/en-p17-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 17, Nr. 66](/docs/rockchip-isp30-color-optimization/assets/en-p17-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 17, Nr. 66.*
 
@@ -402,7 +402,7 @@ Zur Weißpunkterkennung wird die Helligkeitsdifferenz zwischen dem Szenenpunkt (
 
 <!-- Source EN PDF p.18, block 78 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 18, Nr. 78](/docs/rockchip-isp30-color-optimization/assets/en-p18-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 18, Nr. 78](/docs/rockchip-isp30-color-optimization/assets/en-p18-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 18, Nr. 78.*
 
@@ -441,7 +441,7 @@ Entspricht dem JSON-Parameter autoPara.extraWpRange.
 
 <!-- Source EN PDF p.19, block 87 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 19, Nr. 87](/docs/rockchip-isp30-color-optimization/assets/en-p19-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 19, Nr. 87](/docs/rockchip-isp30-color-optimization/assets/en-p19-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 19, Nr. 87.*
 
@@ -463,7 +463,7 @@ Beim Modul lumalimit wurde beschrieben, dass der Wertebereich für eine genauere
 
 <!-- Source EN PDF p.20, block 91 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 20, Nr. 91](/docs/rockchip-isp30-color-optimization/assets/en-p20-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 20, Nr. 91](/docs/rockchip-isp30-color-optimization/assets/en-p20-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 20, Nr. 91.*
 
@@ -519,7 +519,7 @@ Weißpunkte unterschiedlicher Blöcke können unterschiedliche Gewichte erhalten
 
 <!-- Source EN PDF p.22, block 101 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 22, Nr. 101](/docs/rockchip-isp30-color-optimization/assets/en-p22-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 22, Nr. 101](/docs/rockchip-isp30-color-optimization/assets/en-p22-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 22, Nr. 101.*
 
@@ -654,7 +654,7 @@ Parameter zur Wahrscheinlichkeitsberechnung für unterschiedliche Lichtquellen i
 
 <!-- Source EN PDF p.26, block 126 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 26, Nr. 126](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 26, Nr. 126](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 26, Nr. 126.*
 
@@ -664,7 +664,7 @@ Prob_i = probLV_i * probDis_i * probWP_i
 
 <!-- Source EN PDF p.26, block 127 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 26, Nr. 127](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 26, Nr. 127](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 26, Nr. 127.*
 
@@ -682,7 +682,7 @@ Aus dem euklidischen Abstand gain_dis zwischen dem WBGain des vorherigen Frames 
 
 <!-- Source EN PDF p.26, block 130 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 26, Nr. 130](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure3.png)
+![Abbildung aus der englischen Quelle, PDF S. 26, Nr. 130](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure3.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 26, Nr. 130.*
 
@@ -699,7 +699,7 @@ Entspricht der JSON-Struktur autoExtPara.probCalcDis.
 
 <!-- Source EN PDF p.26, block 133 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 26, Nr. 133](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure4.png)
+![Abbildung aus der englischen Quelle, PDF S. 26, Nr. 133](/docs/rockchip-isp30-color-optimization/assets/en-p26-figure4.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 26, Nr. 133.*
 
@@ -725,7 +725,7 @@ Für nicht eindeutig zuzuordnende Lichtquellen gilt beispielsweise PD50 = max(po
 
 <!-- Source EN PDF p.27, block 138 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 27, Nr. 138](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 27, Nr. 138](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 27, Nr. 138.*
 
@@ -743,7 +743,7 @@ Die zugehörigen JSON-Parameter lauten:
 
 <!-- Source EN PDF p.27, block 141 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 27, Nr. 141](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 27, Nr. 141](/docs/rockchip-isp30-color-optimization/assets/en-p27-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 27, Nr. 141.*
 
@@ -788,7 +788,7 @@ Die Verwendung wird derzeit nicht empfohlen. Entspricht der JSON-Struktur autoEx
 
 <!-- Source EN PDF p.28, block 149 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 28, Nr. 149](/docs/rockchip-isp30-color-optimization/assets/en-p28-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 28, Nr. 149](/docs/rockchip-isp30-color-optimization/assets/en-p28-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 28, Nr. 149.*
 
@@ -859,7 +859,7 @@ Ohne Farbtemperaturanpassung sieht das durch ct_out und cri_out beschriebene 2D-
 
 <!-- Source EN PDF p.31, block 161 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 31, Nr. 161](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 31, Nr. 161](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 31, Nr. 161.*
 
@@ -873,7 +873,7 @@ Anpassung des gesamten Farbstils:
 
 <!-- Source EN PDF p.31, block 164 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 31, Nr. 164](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 31, Nr. 164](/docs/rockchip-isp30-color-optimization/assets/en-p31-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 31, Nr. 164.*
 
@@ -883,7 +883,7 @@ Anpassung des gesamten Farbstils:
 
 <!-- Source EN PDF p.32, block 166 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 32, Nr. 166](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 32, Nr. 166](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 32, Nr. 166.*
 
@@ -893,7 +893,7 @@ Anpassung des gesamten Farbstils:
 
 <!-- Source EN PDF p.32, block 168 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 32, Nr. 168](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 32, Nr. 168](/docs/rockchip-isp30-color-optimization/assets/en-p32-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 32, Nr. 168.*
 
@@ -903,7 +903,7 @@ Die Wirkung der Farbtonanpassung ist nachfolgend dargestellt: In der Mitte befin
 
 <!-- Source EN PDF p.33, block 170 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 33, Nr. 170](/docs/rockchip-isp30-color-optimization/assets/en-p33-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 33, Nr. 170](/docs/rockchip-isp30-color-optimization/assets/en-p33-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 33, Nr. 170.*
 
@@ -1132,7 +1132,7 @@ Fotografieren Sie die X-Rite-Farbtafel mit 24 Feldern nacheinander unter den Lic
 
 <!-- Source EN PDF p.38, block 231 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 38, Nr. 231](/docs/rockchip-isp30-color-optimization/assets/en-p38-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 38, Nr. 231](/docs/rockchip-isp30-color-optimization/assets/en-p38-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 38, Nr. 231.*
 
@@ -1146,7 +1146,7 @@ Fotografieren Sie die X-Rite-Farbtafel mit 24 Feldern nacheinander unter den Lic
 
 <!-- Source EN PDF p.39, block 234 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 39, Nr. 234](/docs/rockchip-isp30-color-optimization/assets/en-p39-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 39, Nr. 234](/docs/rockchip-isp30-color-optimization/assets/en-p39-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 39, Nr. 234.*
 
@@ -1156,13 +1156,13 @@ Fotografieren Sie die X-Rite-Farbtafel mit 24 Feldern nacheinander unter den Lic
 
 <!-- Source EN PDF p.39, block 236 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 39, Nr. 236](/assets/localized/figures/en/014c46032e77018a6696.png)
+![Abbildung aus der englischen Quelle, PDF S. 39, Nr. 236](/assets/localized/figures/en/014c46032e77018a6696.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 39, Nr. 236.*
 
 <!-- Source EN PDF p.40, block 237 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 40, Nr. 237](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 40, Nr. 237](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 40, Nr. 237.*
 
@@ -1180,7 +1180,7 @@ Bedienung zur Anpassung der Weißpunktbereiche in UV und XY: a) Ziehen Sie die E
 
 <!-- Source EN PDF p.40, block 241 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 40, Nr. 241](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 40, Nr. 241](/docs/rockchip-isp30-color-optimization/assets/en-p40-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 40, Nr. 241.*
 
@@ -1190,7 +1190,7 @@ Bedienung zur Anpassung der Weißpunktbereiche in UV und XY: a) Ziehen Sie die E
 
 <!-- Source EN PDF p.41, block 243 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 41, Nr. 243](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 41, Nr. 243](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 41, Nr. 243.*
 
@@ -1200,13 +1200,13 @@ Bedienung zur Anpassung der Weißpunktbereiche in UV und XY: a) Ziehen Sie die E
 
 <!-- Source EN PDF p.41, block 245 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 41, Nr. 245](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 41, Nr. 245](/docs/rockchip-isp30-color-optimization/assets/en-p41-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 41, Nr. 245.*
 
 <!-- Source EN PDF p.42, block 246 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 42, Nr. 246](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 42, Nr. 246](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 42, Nr. 246.*
 
@@ -1228,7 +1228,7 @@ Bedienung zur Anpassung der Weißpunktbereiche in UV und XY: a) Ziehen Sie die E
 
 <!-- Source EN PDF p.42, block 251 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 42, Nr. 251](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 42, Nr. 251](/docs/rockchip-isp30-color-optimization/assets/en-p42-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 42, Nr. 251.*
 
@@ -1242,7 +1242,7 @@ Bedienung zur Anpassung der Weißpunktbereiche in UV und XY: a) Ziehen Sie die E
 
 <!-- Source EN PDF p.43, block 254 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 43, Nr. 254](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 43, Nr. 254](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 43, Nr. 254.*
 
@@ -1252,7 +1252,7 @@ Bedienung zur Anpassung der Weißpunktbereiche in UV und XY: a) Ziehen Sie die E
 
 <!-- Source EN PDF p.43, block 256 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 43, Nr. 256](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 43, Nr. 256](/docs/rockchip-isp30-color-optimization/assets/en-p43-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 43, Nr. 256.*
 
@@ -1266,13 +1266,13 @@ Bedienung zur Anpassung der Weißpunktbereiche in UV und XY: a) Ziehen Sie die E
 
 <!-- Source EN PDF p.44, block 259 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 44, Nr. 259](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 44, Nr. 259](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 44, Nr. 259.*
 
 <!-- Source EN PDF p.44, block 260 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 44, Nr. 260](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 44, Nr. 260](/docs/rockchip-isp30-color-optimization/assets/en-p44-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 44, Nr. 260.*
 
@@ -1330,7 +1330,7 @@ Fehlerbeispiel: Die Bereiche der großen Fenster schließen aneinander an, zwisc
 
 <!-- Source EN PDF p.45, block 269 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 45, Nr. 269](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 45, Nr. 269](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 45, Nr. 269.*
 
@@ -1340,7 +1340,7 @@ Korrektes Beispiel:
 
 <!-- Source EN PDF p.45, block 271 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 45, Nr. 271](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 45, Nr. 271](/docs/rockchip-isp30-color-optimization/assets/en-p45-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 45, Nr. 271.*
 
@@ -1370,7 +1370,7 @@ Liegt das eingekreiste siebte Farbfeld unter D75 innerhalb des hz-Bereichs, wird
 
 <!-- Source EN PDF p.46, block 278 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 46, Nr. 278](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 46, Nr. 278](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 46, Nr. 278.*
 
@@ -1380,7 +1380,7 @@ Nach erneuter Anpassung wird das siebte Feld B unter D75 im XY- und UV-Farbraum 
 
 <!-- Source EN PDF p.46, block 280 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 46, Nr. 280](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 46, Nr. 280](/docs/rockchip-isp30-color-optimization/assets/en-p46-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 46, Nr. 280.*
 
@@ -1406,7 +1406,7 @@ Endgültige Weißpunktbedingungen:
 
 <!-- Source EN PDF p.47, block 286 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 47, Nr. 286](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 47, Nr. 286](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 47, Nr. 286.*
 
@@ -1420,7 +1420,7 @@ Lichtquelle A
 
 <!-- Source EN PDF p.47, block 289 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 47, Nr. 289](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 47, Nr. 289](/docs/rockchip-isp30-color-optimization/assets/en-p47-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 47, Nr. 289.*
 
@@ -1430,7 +1430,7 @@ CWF:
 
 <!-- Source EN PDF p.48, block 291 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 48, Nr. 291](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 48, Nr. 291](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 48, Nr. 291.*
 
@@ -1440,7 +1440,7 @@ D50
 
 <!-- Source EN PDF p.48, block 293 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 48, Nr. 293](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 48, Nr. 293](/docs/rockchip-isp30-color-optimization/assets/en-p48-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 48, Nr. 293.*
 
@@ -1450,7 +1450,7 @@ D65
 
 <!-- Source EN PDF p.49, block 295 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 49, Nr. 295](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 49, Nr. 295](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 49, Nr. 295.*
 
@@ -1460,7 +1460,7 @@ D75
 
 <!-- Source EN PDF p.49, block 297 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 49, Nr. 297](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 49, Nr. 297](/docs/rockchip-isp30-color-optimization/assets/en-p49-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 49, Nr. 297.*
 
@@ -1470,7 +1470,7 @@ HZ
 
 <!-- Source EN PDF p.50, block 299 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 50, Nr. 299](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 50, Nr. 299](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 50, Nr. 299.*
 
@@ -1480,7 +1480,7 @@ TL84
 
 <!-- Source EN PDF p.50, block 301 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 50, Nr. 301](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 50, Nr. 301](/docs/rockchip-isp30-color-optimization/assets/en-p50-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 50, Nr. 301.*
 
@@ -1514,7 +1514,7 @@ Für das AWB-Debugging wird export persist_camera_engine_log=0x2ff4 verwendet.
 
 <!-- Source EN PDF p.51, block 309 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 51, Nr. 309](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 51, Nr. 309](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 51, Nr. 309.*
 
@@ -1558,7 +1558,7 @@ processing awb_gain_algo ist der endgültig von diesem Modul ausgegebene WBGain.
 
 <!-- Source EN PDF p.51, block 317 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 51, Nr. 317](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 51, Nr. 317](/docs/rockchip-isp30-color-optimization/assets/en-p51-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 51, Nr. 317.*
 
@@ -1633,7 +1633,7 @@ Wenn die WBGain-Änderung unter tolerance liegt, wird WBGain nicht aktualisiert.
 
 <!-- Source EN PDF p.52, block 332 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 52, Nr. 332](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 52, Nr. 332](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 52, Nr. 332.*
 
@@ -1709,7 +1709,7 @@ type0: gain ==> stategy_result.gain ==> wbGainType1+wbGainType3 ==> wbgain_s1 ==
 
 <!-- Source EN PDF p.52, block 336 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 52, Nr. 336](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 52, Nr. 336](/docs/rockchip-isp30-color-optimization/assets/en-p52-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 52, Nr. 336.*
 
@@ -1814,7 +1814,7 @@ Rechts ist die problematische Szene dargestellt, links das Ergebnis nach erneute
 
 <!-- Source EN PDF p.54, block 357 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 54, Nr. 357](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 54, Nr. 357](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 54, Nr. 357.*
 
@@ -1836,7 +1836,7 @@ Vorgehen:
 
 <!-- Source EN PDF p.54, block 362 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 54, Nr. 362](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 54, Nr. 362](/docs/rockchip-isp30-color-optimization/assets/en-p54-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 54, Nr. 362.*
 
@@ -1846,7 +1846,7 @@ Vorgehen:
 
 <!-- Source EN PDF p.55, block 364 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 55, Nr. 364](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 55, Nr. 364](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 55, Nr. 364.*
 
@@ -1856,7 +1856,7 @@ Es werden nur wenige Weißpunkte erkannt; die Aufnahme ist tatsächlich dunkel. 
 
 <!-- Source EN PDF p.55, block 366 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 55, Nr. 366](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 55, Nr. 366](/docs/rockchip-isp30-color-optimization/assets/en-p55-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 55, Nr. 366.*
 
@@ -1886,7 +1886,7 @@ Nach Änderung der XY- und UV-Weißpunktbereiche ergibt sich die folgende Erkenn
 
 <!-- Source EN PDF p.56, block 373 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 56, Nr. 373](/docs/rockchip-isp30-color-optimization/assets/en-p56-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 56, Nr. 373](/docs/rockchip-isp30-color-optimization/assets/en-p56-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 56, Nr. 373.*
 
@@ -1904,7 +1904,7 @@ Nach Verbindung von Werkzeug und Board kann „Get online Image“ Online-Bilder
 
 <!-- Source EN PDF p.57, block 377 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 57, Nr. 377](/docs/rockchip-isp30-color-optimization/assets/en-p57-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 57, Nr. 377](/docs/rockchip-isp30-color-optimization/assets/en-p57-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 57, Nr. 377.*
 
@@ -1946,7 +1946,7 @@ Diese Funktion hilft, die Wirkung unterschiedlicher WBGains für die AWB-Abstimm
 
 <!-- Source EN PDF p.58, block 388 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 58, Nr. 388](/docs/rockchip-isp30-color-optimization/assets/en-p58-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 58, Nr. 388](/docs/rockchip-isp30-color-optimization/assets/en-p58-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 58, Nr. 388.*
 
@@ -1956,7 +1956,7 @@ Klicken Sie auf Run Simulator2, um das Ergebnis von blc-lsc-wb-ccm-gamma zu erha
 
 <!-- Source EN PDF p.59, block 390 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 59, Nr. 390](/docs/rockchip-isp30-color-optimization/assets/en-p59-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 59, Nr. 390](/docs/rockchip-isp30-color-optimization/assets/en-p59-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 59, Nr. 390.*
 
@@ -2038,7 +2038,7 @@ Wie unten dargestellt, wird das 22. Feld der Farbtafel nicht vollständig als we
 
 <!-- Source EN PDF p.60, block 399 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 60, Nr. 399](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 60, Nr. 399](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 60, Nr. 399.*
 
@@ -2048,7 +2048,7 @@ Unter D65 wird der Punkt auf u = 60 abgebildet und liegt damit zwischen u1(54) u
 
 <!-- Source EN PDF p.60, block 401 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 60, Nr. 401](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 60, Nr. 401](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 60, Nr. 401.*
 
@@ -2074,7 +2074,7 @@ Im Protokoll zeigt sich laut diesem Quellbeispiel mode=1 als manueller Modus.
 
 <!-- Source EN PDF p.60, block 407 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 60, Nr. 407](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure3.png)
+![Abbildung aus der englischen Quelle, PDF S. 60, Nr. 407](/docs/rockchip-isp30-color-optimization/assets/en-p60-figure3.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 60, Nr. 407.*
 
@@ -2094,7 +2094,7 @@ Eine Änderung des Weißabgleichmodus behebt das Problem.
 
 <!-- Source EN PDF p.61, block 410 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 61, Nr. 410](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 61, Nr. 410](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 61, Nr. 410.*
 
@@ -2104,7 +2104,7 @@ Das tatsächliche Ergebnis zeigt einen fehlerhaften Weißabgleich:
 
 <!-- Source EN PDF p.61, block 412 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 61, Nr. 412](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 61, Nr. 412](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 61, Nr. 412.*
 
@@ -2118,7 +2118,7 @@ Spätere Tests ergaben, dass ein ungeeigneter Infrarotfilter das nahe Infrarot n
 
 <!-- Source EN PDF p.61, block 415 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 61, Nr. 415](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure3.png)
+![Abbildung aus der englischen Quelle, PDF S. 61, Nr. 415](/docs/rockchip-isp30-color-optimization/assets/en-p61-figure3.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 61, Nr. 415.*
 
@@ -2193,7 +2193,7 @@ Das CCM-Kalibrierwerkzeug unterstützt die Vorkalibrierung einer 3x3-CCM (aij) m
 
 <!-- Source EN PDF p.62, block 422 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 62, Nr. 422](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 62, Nr. 422](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 62, Nr. 422.*
 
@@ -2207,7 +2207,7 @@ Mehrere CCM-Gruppen für unterschiedliche Farbtemperaturen werden unterstützt. 
 
 <!-- Source EN PDF p.62, block 424 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 62, Nr. 424](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 62, Nr. 424](/docs/rockchip-isp30-color-optimization/assets/en-p62-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 62, Nr. 424.*
 
@@ -2265,7 +2265,7 @@ Für Pixel innerhalb des angegebenen Y-Bereichs kann die Farbkorrekturstärke an
 
 <!-- Source EN PDF p.63, block 435 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 63, Nr. 435](/docs/rockchip-isp30-color-optimization/assets/en-p63-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 63, Nr. 435](/docs/rockchip-isp30-color-optimization/assets/en-p63-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 63, Nr. 435.*
 
@@ -2314,7 +2314,7 @@ Im Knoten TuningPara:
 
 Das CCM-Modul bietet zwei Berechnungsmethoden: (1) Auswahl der CCM-Parameter jener Lichtquelle, deren Standard-Weißabgleich-Gain den kleinsten euklidischen Abstand zum statistischen Gain aufweist; (2) gewichtete Berechnung der CCM-Matrix mit den Abstandswahrscheinlichkeiten zwischen den Standard-Gains jeder Lichtquelle und dem statistischen Gain. Die Abstandswahrscheinlichkeit prob jeder Lichtquelle wird wie folgt berechnet:
 
-![Vektorgleichungen der Abstandswahrscheinlichkeit aus der Quelle](/docs/rockchip-isp30-color-optimization/assets/en-p64-vector-formulas.png)
+![Vektorgleichungen der Abstandswahrscheinlichkeit aus der Quelle](/docs/rockchip-isp30-color-optimization/assets/en-p64-vector-formulas.webp)
 
 ```text
 dist = sqrt((Rgain-awbGain[0])^2 * wr + (Bgain-awbGain[1])^2 * wb)
@@ -2475,7 +2475,7 @@ Beispielbild:
 
 <!-- Source EN PDF p.67, block 479 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 67, Nr. 479](/docs/rockchip-isp30-color-optimization/assets/en-p67-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 67, Nr. 479](/docs/rockchip-isp30-color-optimization/assets/en-p67-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 67, Nr. 479.*
 
@@ -2517,7 +2517,7 @@ Bei Farbstichen der Felder 13–15 oder anderer besonders wichtiger Felder könn
 
 <!-- Source EN PDF p.68, block 489 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 68, Nr. 489](/docs/rockchip-isp30-color-optimization/assets/en-p68-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 68, Nr. 489](/docs/rockchip-isp30-color-optimization/assets/en-p68-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 68, Nr. 489.*
 
@@ -2682,13 +2682,13 @@ Im linken Farbdifferenzdiagramm weichen die Felder 6 und 18 relativ stark ab. Se
 
 <!-- Source EN PDF p.70, block 526 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 70, Nr. 526](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 70, Nr. 526](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 70, Nr. 526.*
 
 <!-- Source EN PDF p.70, block 527 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 70, Nr. 527](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 70, Nr. 527](/docs/rockchip-isp30-color-optimization/assets/en-p70-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 70, Nr. 527.*
 
@@ -2726,13 +2726,13 @@ Verändern Sie die betreffende Farbe einer RK-Aufnahme mit Werkzeugen wie FastSt
 
 <!-- Source EN PDF p.71, block 536 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 71, Nr. 536](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 71, Nr. 536](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 71, Nr. 536.*
 
 <!-- Source EN PDF p.71, block 537 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 71, Nr. 537](/assets/localized/figures/en/74d049e6f97d86f85725.png)
+![Abbildung aus der englischen Quelle, PDF S. 71, Nr. 537](/assets/localized/figures/en/74d049e6f97d86f85725.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 71, Nr. 537.*
 
@@ -2742,7 +2742,7 @@ Beispiel: Passen Sie die B-Komponente als Zielwert an. Verringern Sie den B-Kana
 
 <!-- Source EN PDF p.71, block 539 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 71, Nr. 539](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure3.png)
+![Abbildung aus der englischen Quelle, PDF S. 71, Nr. 539](/docs/rockchip-isp30-color-optimization/assets/en-p71-figure3.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 71, Nr. 539.*
 
@@ -2756,7 +2756,7 @@ Das RK-Grün hat hier RGB 64 85 90, das Ziel RGB 65 86 69. Die CCM muss daher so
 
 <!-- Source EN PDF p.72, block 542 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 72, Nr. 542](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 72, Nr. 542](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 72, Nr. 542.*
 
@@ -2805,7 +2805,7 @@ Die Formel der Farbkorrekturmatrix lautet:
 
 <!-- Source EN PDF p.72, block 547 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 72, Nr. 547](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 72, Nr. 547](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 72, Nr. 547.*
 
@@ -2819,7 +2819,7 @@ Damit der Weißabgleich erhalten bleibt, müssen die Parameter folgende Bedingun
 
 <!-- Source EN PDF p.72, block 549 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 72, Nr. 549](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure3.png)
+![Abbildung aus der englischen Quelle, PDF S. 72, Nr. 549](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure3.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 72, Nr. 549.*
 
@@ -2833,7 +2833,7 @@ Jeder Ausgangskanal wird hauptsächlich aus der Farbkomponente des entsprechende
 
 <!-- Source EN PDF p.72, block 551 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 72, Nr. 551](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure4.png)
+![Abbildung aus der englischen Quelle, PDF S. 72, Nr. 551](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure4.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 72, Nr. 551.*
 
@@ -2847,7 +2847,7 @@ Halten Sie zugleich die Unterschiede zwischen den Hauptdiagonalelementen möglic
 
 <!-- Source EN PDF p.72, block 553 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 72, Nr. 553](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure5.png)
+![Abbildung aus der englischen Quelle, PDF S. 72, Nr. 553](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure5.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 72, Nr. 553.*
 
@@ -2857,7 +2857,7 @@ a13
 
 <!-- Source EN PDF p.72, block 554 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 72, Nr. 554](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure6.png)
+![Abbildung aus der englischen Quelle, PDF S. 72, Nr. 554](/docs/rockchip-isp30-color-optimization/assets/en-p72-figure6.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 72, Nr. 554.*
 
@@ -2871,7 +2871,7 @@ Ist a13 positiv, wird stark gesättigtes Rot violettstichig; ist a31 positiv, wi
 
 <!-- Source EN PDF p.73, block 556 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 556](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 556](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 556.*
 
@@ -2885,7 +2885,7 @@ Ist a21 negativ, führt ein größerer Betrag zu einer kleineren korrigierten G-
 
 <!-- Source EN PDF p.73, block 558 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 558](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 558](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 558.*
 
@@ -2899,7 +2899,7 @@ a23
 
 <!-- Source EN PDF p.73, block 561 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 561](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure3.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 561](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure3.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 561.*
 
@@ -2909,7 +2909,7 @@ a13
 
 <!-- Source EN PDF p.73, block 562 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 562](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure4.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 562](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure4.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 562.*
 
@@ -2919,7 +2919,7 @@ a31
 
 <!-- Source EN PDF p.73, block 563 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 563](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure5.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 563](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure5.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 563.*
 
@@ -2929,7 +2929,7 @@ a13
 
 <!-- Source EN PDF p.73, block 564 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 564](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure6.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 564](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure6.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 564.*
 
@@ -2943,7 +2943,7 @@ Bei violettstichigem Blau (Rot) und positivem a13 (a31) verringern Sie die R- (B
 
 <!-- Source EN PDF p.73, block 566 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 566](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure7.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 566](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure7.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 566.*
 
@@ -2953,7 +2953,7 @@ a23
 
 <!-- Source EN PDF p.73, block 567 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 567](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure8.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 567](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure8.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 567.*
 
@@ -2967,7 +2967,7 @@ Bei übersättigtem Blau (Rot) und negativem a23 (a21) erhöhen Sie G, indem Sie
 
 <!-- Source EN PDF p.73, block 569 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 569](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure9.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 569](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure9.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 569.*
 
@@ -2977,7 +2977,7 @@ a23
 
 <!-- Source EN PDF p.73, block 570 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 570](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure10.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 570](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure10.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 570.*
 
@@ -2987,7 +2987,7 @@ a21
 
 <!-- Source EN PDF p.73, block 572 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 572](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure11.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 572](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure11.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 572.*
 
@@ -2997,7 +2997,7 @@ a13
 
 <!-- Source EN PDF p.73, block 573 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 573](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure12.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 573](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure12.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 573.*
 
@@ -3007,7 +3007,7 @@ a11
 
 <!-- Source EN PDF p.73, block 574 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 574](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure13.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 574](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure13.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 574.*
 
@@ -3021,7 +3021,7 @@ Bei bläulichem Violett erhöhen Sie R durch Erhöhen von a13 und Verringern von
 
 <!-- Source EN PDF p.73, block 576 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 576](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure14.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 576](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure14.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 576.*
 
@@ -3031,7 +3031,7 @@ a33
 
 <!-- Source EN PDF p.73, block 577 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 577](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure15.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 577](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure15.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 577.*
 
@@ -3041,7 +3041,7 @@ a31
 
 <!-- Source EN PDF p.73, block 578 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 578](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure16.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 578](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure16.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 578.*
 
@@ -3051,7 +3051,7 @@ a32
 
 <!-- Source EN PDF p.73, block 580 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 580](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure17.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 580](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure17.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 580.*
 
@@ -3061,7 +3061,7 @@ a21
 
 <!-- Source EN PDF p.73, block 581 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 581](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure18.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 581](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure18.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 581.*
 
@@ -3079,7 +3079,7 @@ Bei gelbgrüner Haut reduzieren Sie G und erhöhen B: a22 deutlich verringern, a
 
 <!-- Source EN PDF p.73, block 584 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 584](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure19.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 584](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure19.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 584.*
 
@@ -3089,7 +3089,7 @@ a22
 
 <!-- Source EN PDF p.73, block 585 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 585](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure20.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 585](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure20.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 585.*
 
@@ -3099,7 +3099,7 @@ a23
 
 <!-- Source EN PDF p.73, block 586 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 586](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure21.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 586](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure21.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 586.*
 
@@ -3109,7 +3109,7 @@ a21
 
 <!-- Source EN PDF p.73, block 587 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 587](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure22.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 587](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure22.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 587.*
 
@@ -3119,7 +3119,7 @@ a31
 
 <!-- Source EN PDF p.73, block 588 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 588](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure23.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 588](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure23.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 588.*
 
@@ -3129,7 +3129,7 @@ a32
 
 <!-- Source EN PDF p.73, block 589 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 589](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure24.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 589](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure24.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 589.*
 
@@ -3147,7 +3147,7 @@ a33
 
 <!-- Source EN PDF p.73, block 593 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 593](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure25.png)
+![Abbildung aus der englischen Quelle, PDF S. 73, Nr. 593](/docs/rockchip-isp30-color-optimization/assets/en-p73-figure25.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 73, Nr. 593.*
 
@@ -3157,7 +3157,7 @@ Die RGB-Anpassung in FastStone zeigt, dass eine Verringerung der G-Komponente de
 
 <!-- Source EN PDF p.74, block 595 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 595](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 595](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 74, Nr. 595.*
 
@@ -3167,7 +3167,7 @@ Die Kunststofffläche im roten Rahmen erscheint orange, RGB = [212, 78, 80]. Geg
 
 <!-- Source EN PDF p.74, block 597 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 597](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 597](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 74, Nr. 597.*
 
@@ -3181,7 +3181,7 @@ G' = a21*R + a22*G + a23*B
 
 <!-- Source EN PDF p.74, block 599 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 599](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure3.png)
+![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 599](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure3.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 74, Nr. 599.*
 
@@ -3195,7 +3195,7 @@ Ursprüngliche Korrekturkoeffizienten:
 
 <!-- Source EN PDF p.74, block 601 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 601](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure4.png)
+![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 601](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure4.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 74, Nr. 601.*
 
@@ -3209,7 +3209,7 @@ Da die rote Kunststofffläche die größte R-Komponente besitzt, verringern Sie 
 
 <!-- Source EN PDF p.74, block 603 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 603](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure5.png)
+![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 603](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure5.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 74, Nr. 603.*
 
@@ -3219,7 +3219,7 @@ a22
 
 <!-- Source EN PDF p.74, block 605 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 605](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure6.png)
+![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 605](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure6.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 74, Nr. 605.*
 
@@ -3233,7 +3233,7 @@ Angepasste Korrekturkoeffizienten:
 
 <!-- Source EN PDF p.74, block 607 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 607](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure7.png)
+![Abbildung aus der englischen Quelle, PDF S. 74, Nr. 607](/docs/rockchip-isp30-color-optimization/assets/en-p74-figure7.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 74, Nr. 607.*
 
@@ -3247,7 +3247,7 @@ Rote Kunststofffläche: RGB = [208, 56, 76].
 
 <!-- Source EN PDF p.75, block 610 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 610](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 610](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 75, Nr. 610.*
 
@@ -3257,7 +3257,7 @@ Die Hautfarbe im roten Rahmen ist gelbgrün, RGB = [216, 174, 124]. Die G-Kompon
 
 <!-- Source EN PDF p.75, block 612 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 612](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 612](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 75, Nr. 612.*
 
@@ -3271,7 +3271,7 @@ Ursprüngliche Korrekturkoeffizienten:
 
 <!-- Source EN PDF p.75, block 614 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 614](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure4.png)
+![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 614](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure4.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 75, Nr. 614.*
 
@@ -3281,7 +3281,7 @@ a23
 
 <!-- Source EN PDF p.75, block 615 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 615](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure3.png)
+![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 615](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure3.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 75, Nr. 615.*
 
@@ -3291,7 +3291,7 @@ a22
 
 <!-- Source EN PDF p.75, block 616 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 616](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure5.png)
+![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 616](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure5.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 75, Nr. 616.*
 
@@ -3305,7 +3305,7 @@ Verringern Sie wie in Beispiel 1 die G-Komponente: a22 deutlich verringern, a23 
 
 <!-- Source EN PDF p.75, block 618 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 618](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure6.png)
+![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 618](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure6.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 75, Nr. 618.*
 
@@ -3315,7 +3315,7 @@ Hautfarbe nach diesem Schritt: RGB = [212, 169, 124].
 
 <!-- Source EN PDF p.75, block 620 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 620](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure7.png)
+![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 620](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure7.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 75, Nr. 620.*
 
@@ -3329,7 +3329,7 @@ Da R groß ist, erhöhen Sie a31 deutlich, um B zu vergrößern. Verringern Sie 
 
 <!-- Source EN PDF p.75, block 622 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 622](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure8.png)
+![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 622](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure8.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 75, Nr. 622.*
 
@@ -3339,7 +3339,7 @@ a32
 
 <!-- Source EN PDF p.75, block 623 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 623](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure9.png)
+![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 623](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure9.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 75, Nr. 623.*
 
@@ -3349,13 +3349,13 @@ a33
 
 <!-- Source EN PDF p.75, block 625 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 625](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure10.png)
+![Abbildung aus der englischen Quelle, PDF S. 75, Nr. 625](/docs/rockchip-isp30-color-optimization/assets/en-p75-figure10.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 75, Nr. 625.*
 
 <!-- Source EN PDF p.76, block 626 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 76, Nr. 626](/docs/rockchip-isp30-color-optimization/assets/en-p76-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 76, Nr. 626](/docs/rockchip-isp30-color-optimization/assets/en-p76-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 76, Nr. 626.*
 
@@ -3404,7 +3404,7 @@ Dreidimensionale Nachschlagetabellen (3DLUT)
 
 <!-- Source EN PDF p.77, block 636 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 77, Nr. 636](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 77, Nr. 636](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 77, Nr. 636.*
 
@@ -3418,7 +3418,7 @@ Jede Farbe kann unabhängig auf einen anderen Wert abgebildet werden.
 
 <!-- Source EN PDF p.77, block 639 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 77, Nr. 639](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 77, Nr. 639](/docs/rockchip-isp30-color-optimization/assets/en-p77-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 77, Nr. 639.*
 
@@ -3494,13 +3494,13 @@ RKISP 3D-LutTool wandelt auf Grundlage des LAB-Farbmodells das kartesische A-B-K
 
 <!-- Source EN PDF p.79, block 654 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 79, Nr. 654](/docs/rockchip-isp30-color-optimization/assets/en-p79-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 79, Nr. 654](/docs/rockchip-isp30-color-optimization/assets/en-p79-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 79, Nr. 654.*
 
 <!-- Source EN PDF p.80, block 655 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 80, Nr. 655](/docs/rockchip-isp30-color-optimization/assets/en-p80-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 80, Nr. 655](/docs/rockchip-isp30-color-optimization/assets/en-p80-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 80, Nr. 655.*
 
@@ -3510,13 +3510,13 @@ Abbildung 4.4-1: Erhöhte Grünsättigung
 
 <!-- Source EN PDF p.81, block 657 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 81, Nr. 657](/docs/rockchip-isp30-color-optimization/assets/en-p81-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 81, Nr. 657](/docs/rockchip-isp30-color-optimization/assets/en-p81-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 81, Nr. 657.*
 
 <!-- Source EN PDF p.82, block 658 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 82, Nr. 658](/docs/rockchip-isp30-color-optimization/assets/en-p82-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 82, Nr. 658](/docs/rockchip-isp30-color-optimization/assets/en-p82-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 82, Nr. 658.*
 
@@ -3574,7 +3574,7 @@ Anpassung der Gesichtshautfarbe:
 
 <!-- Source EN PDF p.83, block 672 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 83, Nr. 672](/docs/rockchip-isp30-color-optimization/assets/en-p83-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 83, Nr. 672](/docs/rockchip-isp30-color-optimization/assets/en-p83-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 83, Nr. 672.*
 
@@ -3584,7 +3584,7 @@ Anpassung der Gesichtshautfarbe:
 
 <!-- Source EN PDF p.84, block 674 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 84, Nr. 674](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure1.png)
+![Abbildung aus der englischen Quelle, PDF S. 84, Nr. 674](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure1.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 84, Nr. 674.*
 
@@ -3594,7 +3594,7 @@ Anpassung der Gesichtshautfarbe:
 
 <!-- Source EN PDF p.84, block 676 -->
 
-![Abbildung aus der englischen Quelle, PDF S. 84, Nr. 676](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure2.png)
+![Abbildung aus der englischen Quelle, PDF S. 84, Nr. 676](/docs/rockchip-isp30-color-optimization/assets/en-p84-figure2.webp)
 
 *Abbildung aus der englischen Quelle, PDF S. 84, Nr. 676.*
 

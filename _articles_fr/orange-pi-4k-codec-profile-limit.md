@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Deux vidéos de même taille peuvent exercer des pressions complètement différentes sur le matériel et les lecteurs. Pour créer un terminal de lecture Orange Pi ou ArmSoM, créez d'abord une carte de données de flux pour le fichier défaillant.
@@ -41,7 +41,7 @@ Remplacez sample.mp4 par votre propre fichier de test.
 
 ## Documentation de la carte et références
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Guide du matériel et des interfaces](https://docs.armsom.org/fr/armsom-sige7) · [Sige7 · Fiche produit](https://www.armsom.org/sige7)
 - [Document ffprobe de FFmpeg](https://ffmpeg.org/ffprobe.html)

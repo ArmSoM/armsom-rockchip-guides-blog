@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-12-01'
-image: /assets/rk3572-hardware-20261119/guide-en-2-54.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-54.webp
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
 ---
@@ -29,13 +29,13 @@ RK3572の電源設計は接続電圧柵よりです。 ドメインシーケン�
 
 パッケージは、RK806-5/RK806S-5 および RK809C-8 と RK805B-8 ブランチにバッテリープロジェクトを直接します。 RK806とRK806Sの対応する-5種類のバリエーションは、互換性のあるオプションとして提示されますが、メーカー、入力推奨事項、OTP構成は依然として問題ありません。 RK806-2はRK806-5の直接代わりではないです。 ベース名 RK806 は、電源シーケンスを識別しません。
 
-[![典型的なRK806の関係](/assets/rk3572-hardware-20261119/guide-en-2-50.png)](/assets/rk3572-hardware-20261119/guide-en-2-50.png)
+[![典型的なRK806の関係](/assets/rk3572-hardware-20261119/guide-en-2-50.webp)](/assets/rk3572-hardware-20261119/guide-en-2-50.webp)
 
 *典型的なRK806の関係*
 
 ## 2. . パワーツリーとローカルインターフェイスシーケンス {#2-power-tree-and-local-interface-sequences}
 
-[![RK3572 の力木](/assets/rk3572-hardware-20261119/guide-en-2-54.png)](/assets/rk3572-hardware-20261119/guide-en-2-54.png)
+[![RK3572 の力木](/assets/rk3572-hardware-20261119/guide-en-2-54.webp)](/assets/rk3572-hardware-20261119/guide-en-2-54.webp)
 
 *RK3572 パワーツリー*
 

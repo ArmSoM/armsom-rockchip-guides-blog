@@ -18,7 +18,7 @@ tags:
 - AIM7
 - Sige7
 - LM7
-image: /assets/rk3588-hardware-series/rk3588-en-p68.png
+image: /assets/rk3588-hardware-series/rk3588-en-p68.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -52,11 +52,11 @@ PCIe3.0ポートが使用される場合、両方のポートは0.75Vと1.8Vが�
 
 以下の参照ページには、関連する回路またはタイミング図が含まれています。クリックするとフル解像度になります。指定子とコンポーネントの値は、ArmSoM 製品回路図ではなく、リファレンス デザインに属します。
 
-[![RK3588 レール: 起動要件と未使用 PHYs · 2-49](/assets/rk3588-hardware-series/rk3588-en-p68.png)](/assets/rk3588-hardware-series/rk3588-en-p68.png)
+[![RK3588 レール: 起動要件と未使用 PHYs · 2-49](/assets/rk3588-hardware-series/rk3588-en-p68.webp)](/assets/rk3588-hardware-series/rk3588-en-p68.webp)
 
 英語オリジナル・PDF 68・2-49
 
-[![RK3588レール:起動要件と未使用のPHYs・2-51](/assets/rk3588-hardware-series/rk3588-en-p70.png)](/assets/rk3588-hardware-series/rk3588-en-p70.png)
+[![RK3588レール:起動要件と未使用のPHYs・2-51](/assets/rk3588-hardware-series/rk3588-en-p70.webp)](/assets/rk3588-hardware-series/rk3588-en-p70.webp)
 
 オリジナル・PDF 70・2-51
 

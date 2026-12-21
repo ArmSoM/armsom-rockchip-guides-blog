@@ -15,8 +15,8 @@ tags:
 - RK3308
 - ALSA
 - I2S
-image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png
-social_image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png
+image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.webp
+social_image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.webp
 social_image_alt: 48 kHz 双声道十秒录音的文件大小由样本存储宽度决定。
 ---
 
@@ -28,7 +28,7 @@ social_image_alt: 48 kHz 双声道十秒录音的文件大小由样本存储宽�
 
 前一种得到 2,880,000 字节，后一种得到 3,840,000 字节，相差 960,000 字节。若硬件每帧使用两个 32 位时隙，48 kHz 的 LRCLK 对应 3.072 MHz 的 BCLK。只改变应用侧文件打包方式，无法据此推断引脚时钟已经改变。
 
-![48 kHz 双声道十秒录音的文件大小由样本存储宽度决定。](/assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png)
+![48 kHz 双声道十秒录音的文件大小由样本存储宽度决定。](/assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.webp)
 
 *48 kHz 双声道十秒录音的文件大小由样本存储宽度决定。*
 

@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "ai"
 products: []
 tags: ["RKNN3", "RK3572", "YOLOv6", "развёртывание"]
-image: "/assets/guides-20261208/rknn3-model-manifest.png"
-social_image: "/assets/guides-20261208/rknn3-model-manifest.png"
+image: "/assets/guides-20261208/rknn3-model-manifest.webp"
+social_image: "/assets/guides-20261208/rknn3-model-manifest.webp"
 social_image_alt: "Модель RKNN3, веса и эталонное изображение в одном списке контрольных сумм"
 ---
 
 Демонстрация YOLOv6 работает на стенде. Коллега копирует файл `.rknn` на второй RK3572, а приложение завершается ещё до обработки первого кадра. Для примера Rockchip RKNN3 также нужен файл `.weight`, полученный при той же конвертации. Одинаковые имена могут скрывать несовместимую пару из разных сборок. [Пример YOLOv6 от Rockchip](https://github.com/airockchip/rknn3-model-zoo/blob/main/examples/yolov6/README.md)
 
-![Модель RKNN3, веса и эталонное изображение в одном списке контрольных сумм](/assets/guides-20261208/rknn3-model-manifest.png)
+![Модель RKNN3, веса и эталонное изображение в одном списке контрольных сумм](/assets/guides-20261208/rknn3-model-manifest.webp)
 
 ## Составьте список контрольных сумм на рабочем стенде
 

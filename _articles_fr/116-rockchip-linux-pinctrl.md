@@ -58,7 +58,7 @@ gpio1b7_sel
 
 RK3588 I2C5 IOMUX est montré ci-dessous.
 
-![Routement RK3588 I2C5, chiffre source en anglais](/docs/rockchip-linux-pinctrl/assets/en-p006-figure-01.png)
+![Routement RK3588 I2C5, chiffre source en anglais](/docs/rockchip-linux-pinctrl/assets/en-p006-figure-01.webp)
 
 *Renvoi RK3588 I2C5, chiffre source en anglais*
 

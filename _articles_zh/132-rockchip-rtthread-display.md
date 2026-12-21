@@ -43,7 +43,7 @@ CRTC:显示控制器,在 rockchip 平台是 SOC 内部 VOP(部分文档也称为
 
 RK2108
 
-![RK2108显示通路](/docs/rockchip-rtthread-display/assets/cn-p004-figure-01.png)
+![RK2108显示通路](/docs/rockchip-rtthread-display/assets/cn-p004-figure-01.webp)
 
 *RK2108显示通路*
 
@@ -51,7 +51,7 @@ RK2108
 
 ## 2. 软件框架
 
-![显示软件框架](/docs/rockchip-rtthread-display/assets/cn-p005-figure-01.png)
+![显示软件框架](/docs/rockchip-rtthread-display/assets/cn-p005-figure-01.webp)
 
 *显示软件框架*
 
@@ -188,7 +188,7 @@ rt-thread GUI 应用和驱动通过各种 control(类似 linux 下的 IOCTL)交�
 | uint8_t *colorMatrixCoe | 转换矩阵系数 |
 | uint8_t *colorMatrixOffset | 转换矩阵偏移 |
 
-![颜色转换矩阵原图](/docs/rockchip-rtthread-display/assets/cn-p010-figure-01.png)
+![颜色转换矩阵原图](/docs/rockchip-rtthread-display/assets/cn-p010-figure-01.webp)
 
 *颜色转换矩阵原图*
 
@@ -239,7 +239,7 @@ colorMatrixCoe[3][3] = {
 
 RK2108
 
-![RK2108数据对齐要求](/docs/rockchip-rtthread-display/assets/cn-p011-figure-01.png)
+![RK2108数据对齐要求](/docs/rockchip-rtthread-display/assets/cn-p011-figure-01.webp)
 
 *RK2108数据对齐要求*
 
@@ -289,7 +289,7 @@ cd bsp/rockchip-pisces
 
 4. 打开 Kconfig 文件 ,搜索 ”Panel Type”,参考其他 config RT_USING_PANEL 配置定义新屏的配置RT_USING_PANEL_NEW_PANEL;
 
-![Kconfig新增面板示例](/docs/rockchip-rtthread-display/assets/cn-p012-figure-01.png)
+![Kconfig新增面板示例](/docs/rockchip-rtthread-display/assets/cn-p012-figure-01.webp)
 
 *Kconfig新增面板示例*
 
@@ -308,7 +308,7 @@ cd bsp/rockchip-pisces
 
 ### 6.3 常见的扫描时序图
 
-![显示扫描时序](/docs/rockchip-rtthread-display/assets/cn-p012-figure-02.png)
+![显示扫描时序](/docs/rockchip-rtthread-display/assets/cn-p012-figure-02.webp)
 
 *显示扫描时序*
 
@@ -354,7 +354,7 @@ cd bsp/rockchip-pisces
 
 1. 下面以 MIPI DSI CMD 为例说明:
 
-![初始化命令截图片段](/docs/rockchip-rtthread-display/assets/cn-p014-figure-01.png)
+![初始化命令截图片段](/docs/rockchip-rtthread-display/assets/cn-p014-figure-01.webp)
 
 *初始化命令截图片段*
 
@@ -379,7 +379,7 @@ struct rockchip_cmd cmd_on[] =
 
 2. 第一条命令的解析如下:
 
-![第一条初始化命令](/docs/rockchip-rtthread-display/assets/cn-p014-figure-02.png)
+![第一条初始化命令](/docs/rockchip-rtthread-display/assets/cn-p014-figure-02.webp)
 
 *第一条初始化命令*
 
@@ -392,7 +392,7 @@ Data Type:0x05 (DCS Short Write)Delay:0x05 (5 ms)Payload Length:0x01 (1 Bytes)Pa
 
 3. 第二条命令解析如下:
 
-![第二条初始化命令](/docs/rockchip-rtthread-display/assets/cn-p015-figure-01.png)
+![第二条初始化命令](/docs/rockchip-rtthread-display/assets/cn-p015-figure-01.webp)
 
 *第二条初始化命令*
 
@@ -405,7 +405,7 @@ Data Type:0x29 (Gereric Long Write)Delay:0x00 (0 ms)Payload Length:0x03 (3 Bytes
 
 4. Data Type 定义
 
-![处理器源数据包类型表](/docs/rockchip-rtthread-display/assets/cn-p015-figure-02.png)
+![处理器源数据包类型表](/docs/rockchip-rtthread-display/assets/cn-p015-figure-02.webp)
 
 *处理器源数据包类型表*
 
@@ -440,7 +440,7 @@ Data Type:0x29 (Gereric Long Write)Delay:0x00 (0 ms)Payload Length:0x03 (3 Bytes
 | 0x0D | 00 1101 | 打包像素流，30-bit RGB，10-10-10 | 长 |
 | 0x1D | 01 1101 | 打包像素流，36-bit RGB，12-12-12 | 长 |
 
-![数据包类型续表](/docs/rockchip-rtthread-display/assets/cn-p016-figure-01.png)
+![数据包类型续表](/docs/rockchip-rtthread-display/assets/cn-p016-figure-01.webp)
 
 *数据包类型续表*
 
@@ -455,7 +455,7 @@ Data Type:0x29 (Gereric Long Write)Delay:0x00 (0 ms)Payload Length:0x03 (3 Bytes
 
 5. DCS Write
 
-![DCS Write类型](/docs/rockchip-rtthread-display/assets/cn-p016-figure-02.png)
+![DCS Write类型](/docs/rockchip-rtthread-display/assets/cn-p016-figure-02.webp)
 
 *DCS Write类型*
 
@@ -469,7 +469,7 @@ DCS packet 包括一个字节的 dcs 命令,以及 n 个字节的 parameters。�
 
 6. Generic Write
 
-![Generic Write类型](/docs/rockchip-rtthread-display/assets/cn-p016-figure-03.png)
+![Generic Write类型](/docs/rockchip-rtthread-display/assets/cn-p016-figure-03.webp)
 
 *Generic Write类型*
 
@@ -490,7 +490,7 @@ Gerneic Packet 包括 n 个字节的 parameters。如果 n < 3,将以 Short Pack
 
 10. Example
 
-![调光设置与命令示例](/docs/rockchip-rtthread-display/assets/cn-p017-figure-01.png)
+![调光设置与命令示例](/docs/rockchip-rtthread-display/assets/cn-p017-figure-01.webp)
 
 *调光设置与命令示例*
 
@@ -665,7 +665,7 @@ RT_ASSERT(ret == RT_EOK);
 
 1. 同时支持 X 和 Y 方向区域刷新屏的配置 demo
 
-![XY区域刷新坐标](/docs/rockchip-rtthread-display/assets/cn-p021-figure-01.png)
+![XY区域刷新坐标](/docs/rockchip-rtthread-display/assets/cn-p021-figure-01.webp)
 
 *XY区域刷新坐标*
 
@@ -727,7 +727,7 @@ RT_ASSERT(ret == RT_EOK);
 
 2. 只支持 Y 方向不支持 X 方向区域刷新配置 demo
 
-![仅Y区域刷新坐标](/docs/rockchip-rtthread-display/assets/cn-p023-figure-01.png)
+![仅Y区域刷新坐标](/docs/rockchip-rtthread-display/assets/cn-p023-figure-01.webp)
 
 *仅Y区域刷新坐标*
 

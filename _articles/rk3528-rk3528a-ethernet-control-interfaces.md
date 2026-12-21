@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige1"]
 tags: ["RK3528", "RK3528A", "hardware design"]
-image: "/assets/rk3528-hardware-series/rk3528-p76.png"
+image: "/assets/rk3528-hardware-series/rk3528-p76.webp"
 ---
 
 # RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM
@@ -109,35 +109,35 @@ Source tables 2-24, 2-25, 2-27, 2-29 and 2-31, PDF pages 82–86. All interface 
 
 No corresponding English original was supplied. All four languages use the Chinese PDF figures below, labeled separately by chip and physical page; RK3528 images are not presented as RK3528A images.
 
-[![RK3528 · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 76](/assets/rk3528-hardware-series/rk3528-p76.png)](/assets/rk3528-hardware-series/rk3528-p76.png)
+[![RK3528 · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 76](/assets/rk3528-hardware-series/rk3528-p76.webp)](/assets/rk3528-hardware-series/rk3528-p76.webp)
 
 RK3528 · CN · PDF 76
 
-[![RK3528 · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 79](/assets/localized/figures/en/10930c7f1953660f2c91.png)](/assets/localized/figures/en/10930c7f1953660f2c91.png)
+[![RK3528 · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 79](/assets/localized/figures/en/10930c7f1953660f2c91.webp)](/assets/localized/figures/en/10930c7f1953660f2c91.webp)
 
 RK3528 · CN · PDF 79
 
-[![RK3528 · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 78](/assets/localized/figures/en/502a27838b6cd247b31a.png)](/assets/localized/figures/en/502a27838b6cd247b31a.png)
+[![RK3528 · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 78](/assets/localized/figures/en/502a27838b6cd247b31a.webp)](/assets/localized/figures/en/502a27838b6cd247b31a.webp)
 
 RK3528 · CN · PDF 78
 
-[![RK3528 · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 80](/assets/localized/figures/en/69a83b93a17d94154872.png)](/assets/localized/figures/en/69a83b93a17d94154872.png)
+[![RK3528 · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 80](/assets/localized/figures/en/69a83b93a17d94154872.webp)](/assets/localized/figures/en/69a83b93a17d94154872.webp)
 
 RK3528 · CN · PDF 80
 
-[![RK3528A · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 76](/assets/localized/figures/en/dab7714bb304a78cf6a8.png)](/assets/localized/figures/en/dab7714bb304a78cf6a8.png)
+[![RK3528A · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 76](/assets/localized/figures/en/dab7714bb304a78cf6a8.webp)](/assets/localized/figures/en/dab7714bb304a78cf6a8.webp)
 
 RK3528A · CN · PDF 76
 
-[![RK3528A · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 79](/assets/localized/figures/en/cd8c51a535f0e61d56a8.png)](/assets/localized/figures/en/cd8c51a535f0e61d56a8.png)
+[![RK3528A · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 79](/assets/localized/figures/en/cd8c51a535f0e61d56a8.webp)](/assets/localized/figures/en/cd8c51a535f0e61d56a8.webp)
 
 RK3528A · CN · PDF 79
 
-[![RK3528A · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 78](/assets/localized/figures/en/02eec563a527afea2ffd.png)](/assets/localized/figures/en/02eec563a527afea2ffd.png)
+[![RK3528A · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 78](/assets/localized/figures/en/02eec563a527afea2ffd.webp)](/assets/localized/figures/en/02eec563a527afea2ffd.webp)
 
 RK3528A · CN · PDF 78
 
-[![RK3528A · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 80](/assets/localized/figures/en/6e7b8a869639cf489824.png)](/assets/localized/figures/en/6e7b8a869639cf489824.png)
+[![RK3528A · RK3528 / RK3528A networking and control: RGMII, PHY, UART, I2C and PWM · PDF 80](/assets/localized/figures/en/6e7b8a869639cf489824.webp)](/assets/localized/figures/en/6e7b8a869639cf489824.webp)
 
 RK3528A · CN · PDF 80
 

@@ -14,7 +14,7 @@ tags:
 - Raspberry Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 まずはセンサーのモデル、ケーブルのピン、方向、チャンネル、電圧を確認し、Raspberry Piのカメラコマンドを置き換える方法を検討します。同じ数のピンを持つインターフェイスでも、電源と信号を異なる場所に接続できます。
@@ -40,7 +40,7 @@ media-ctl -p
 
 ## ボードの技術資料
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · ハードウェアとインターフェースの手引き](https://docs.armsom.org/ja/armsom-sige7) · [Sige7 · 製品ページ](https://www.armsom.org/sige7)
 - [Raspberry Pi カメラ ソフトウェアと接続手順](https://www.raspberrypi.com/documentation/accessories/camera-software.html)

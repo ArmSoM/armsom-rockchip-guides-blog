@@ -24,7 +24,7 @@ tags: ["ArmSoM", "Rockchip", "Android"]
 
 MediaInfo в Windows/Linux показывает кодек, разрешение, битрейт, развёртку, глубину цвета. Сверяйте Datasheet/Codec Benchmark — необходимые сведения о чипе, запросите у поставщика.
 
-![Рисунок 1, страница PDF 3 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p03-1.png)
+![Рисунок 1, страница PDF 3 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p03-1.webp)
 
 Рисунок 1, страница PDF 3 (китайский PDF)
 
@@ -221,11 +221,11 @@ adb shell busybox top
 top -H -p $(pidof com.quectel.quecencdectester)
 ```
 
-![Рисунок 1, страница PDF 9 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p09-2.png)
+![Рисунок 1, страница PDF 9 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p09-2.webp)
 
 Рисунок 1, страница PDF 9 (китайский PDF)
 
-![Рисунок 2, страница PDF 9 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p09-3.png)
+![Рисунок 2, страница PDF 9 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p09-3.webp)
 
 Рисунок 2, страница PDF 9 (китайский PDF)
 
@@ -236,7 +236,7 @@ simpleperf record -o /sdcard/perf.data -g -p 1349 --duration 10
 simpleperf report -i /sdcard/perf.data -g caller > /sdcard/perfdata
 ```
 
-![Рисунок 1, страница PDF 10 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p10-4.png)
+![Рисунок 1, страница PDF 10 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p10-4.webp)
 
 Рисунок 1, страница PDF 10 (китайский PDF)
 
@@ -253,7 +253,7 @@ showmap $(pidof xxx)
 
 showmap показывает карты,RSS/PSS вK. dmabuf черезION/DRM/dmaBufferHeap обеспечивает zero-copy; проверьте выделение/освобождение при инициализации, завершении,info-change. malloc изalloc/malloc анализируется Malloc Debug. /dmabuf —DMA; malloc/anon:scudo —malloc.
 
-![Рисунок 1, страница PDF 11 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p11-5.png)
+![Рисунок 1, страница PDF 11 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p11-5.webp)
 
 Рисунок 1, страница PDF 11 (китайский PDF)
 
@@ -313,7 +313,7 @@ adb shell "logcat -c ;logcat" > hwc
 
 Конечная типографская кавычка команды исправлена наASCII.4)При error frame проверьте потери входа. Dump по1.4(источник ошибочно глава4); H264:eseye/Vega,H265:HEVCAnalyzer. Проверьте просмотр иPOC; при верном входе передайте файл иLogcat.
 
-![Рисунок 1, страница PDF 13 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p13-6.png)
+![Рисунок 1, страница PDF 13 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p13-6.webp)
 
 Рисунок 1, страница PDF 13 (китайский PDF)
 
@@ -324,7 +324,7 @@ adb shell "logcat -c ;logcat" > hwc
 1. eseye/Vega проверяетQP кадра,пример16–29. Блоки>40 могут размываться; настройте битрейт. При нормальномQP захватите вход.
 2. Универсальной таблицы нет:факт≥цель с высокимQP —возможно цель мала; увеличьте. Факт<цель:проверьтеBITRATE_MODE_VBR. Факт намного выше:настройтеQP вручную.
 
-![Рисунок 1, страница PDF 14 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p14-7.png)
+![Рисунок 1, страница PDF 14 (китайский PDF)](/docs/rockchip-android-multimedia-faq/images/pdf-p14-7.webp)
 
 Рисунок 1, страница PDF 14 (китайский PDF)
 

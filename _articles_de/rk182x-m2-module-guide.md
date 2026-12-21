@@ -9,7 +9,7 @@ date: "2026-11-02"
 author: "ArmSoM"
 category: "ai"
 tags: ["RK182X", "RK1820", "RK1828", "RKNN3", "AI"]
-image: "/assets/rk182x/m2-dimensions.png"
+image: "/assets/rk182x/m2-dimensions.webp"
 ---
 
 RM182XMC0 bezeichnet RK182X-KI-Coprozessormodule mit M.2 Key M: RM1820MC0 und RM1828MC0. Dieser Artikel ordnet Spezifikationen, Leistungsdaten, Versorgung, Abbildungen und Bestellangaben des bereitgestellten zweiseitigen Rev1.0-Briefs für ArmSoM-Evaluierungen. Quellenmessungen sind keine ArmSoM-Tests.
@@ -46,13 +46,13 @@ Host, Firmware, Quantisierung, Ausgabelänge, Sampling, Kühlung und Messgrenzen
 
 ## 4. Versorgung und Host-Verbindung
 
-![Modul und Host, Brief Seite2](/assets/rk182x/m2-host.png)
+![Modul und Host, Brief Seite2](/assets/rk182x/m2-host.webp)
 
 **Zusätzlich zu3.3V am M.2-Slot ist12V erforderlich.** Das Diagramm verbindet PCIe0 EP mit Host-RC über PCIe2.1 x1 und zeigt CLKREQ, optionales WAKE, RESETN_IN/0Ω, optionales SMBus/I2C und Lüfter-PWM/Drehzahl. Key M macht das Modul weder zum NVMe-SSD noch garantiert es universelle Slot-/Softwarekompatibilität.
 
 ## 5. Bauraum
 
-![Modul und Kühlkörpermaße](/assets/rk182x/m2-dimensions.png)
+![Modul und Kühlkörpermaße](/assets/rk182x/m2-dimensions.webp)
 
 Ohne Kühler22×80mm, seitlich6mm markiert. Mit Kühler81mm Länge, 25mm Breite, 21.75mm Höhe. Stromleitung, Befestigung und Luftstrom zusätzlich zum2280-Umriss berücksichtigen. Dies ist keine vollständige Fertigungszeichnung mit Toleranzen.
 

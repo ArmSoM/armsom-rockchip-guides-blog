@@ -14,7 +14,7 @@ tags:
 - Orange Pi
 - Sige7
 - RK3588
-image: /assets/rk3588/sige7.png
+image: /assets/rk3588/sige7.webp
 ---
 
 Wenn das Orange Pi NAS beim Durchsuchen von Fotos nur langsam ist, finden Sie zunächst heraus, wo die Wartezeit auftritt, und entscheiden Sie sich dann für ein Netzwerk- oder Festplatten-Upgrade oder einen Austausch des Motherboards.
@@ -33,7 +33,7 @@ Zeichnen Sie auf, wie lange es dauert, die Startseite des Albums zu öffnen, zum
 
 ## Board-Dokumentation und Quellen
 
-![ArmSoM Sige7](/assets/rk3588/sige7.png)
+![ArmSoM Sige7](/assets/rk3588/sige7.webp)
 
 - [ArmSoM Sige7 · Handbuch zu Hardware und Schnittstellen](https://docs.armsom.org/de/armsom-sige7) · [Sige7 · Produktseite](https://www.armsom.org/sige7)
 - [Samba-Konfigurationshandbuch](https://www.samba.org/samba/docs/current/man-html/smb.conf.5.html)

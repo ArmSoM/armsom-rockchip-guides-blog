@@ -173,7 +173,7 @@ bfloat16 依存ライブラリはインストールできません
 
 以下のようにbfloat16依存ライブラリをインストールする際にエラーが発生します。
 
-![図5-19 bfloat16依存ライブラリのインストール失敗ログ](/assets/images/rknn-v250/sdk-guide/en/p185-figure-01.png)
+![図5-19 bfloat16依存ライブラリのインストール失敗ログ](/assets/images/rknn-v250/sdk-guide/en/p185-figure-01.webp)
 
 図5-19 bfloat16依存ライブラリのインストール失敗ログ
 

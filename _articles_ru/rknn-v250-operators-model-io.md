@@ -112,7 +112,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RK3566/RK3568
 
-![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/9e7fce8fd887d17b6d1e.png)
+![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/9e7fce8fd887d17b6d1e.webp)
 
 Редактируемая транскрипция оригинала (объединённые ячейки развёрнуты):
 
@@ -148,7 +148,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RK3588
 
-![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/b50420eb03e306bceffd.png)
+![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/b50420eb03e306bceffd.webp)
 
 Редактируемая транскрипция оригинала (объединённые ячейки развёрнуты):
 
@@ -184,7 +184,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RV1103/RV1106
 
-![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/55dcc5a81691f0338d42.png)
+![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/55dcc5a81691f0338d42.webp)
 
 Редактируемая транскрипция оригинала (объединённые ячейки развёрнуты):
 
@@ -206,7 +206,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RK3562
 
-![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/4e260903742a1124939b.png)
+![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/4e260903742a1124939b.webp)
 
 Редактируемая транскрипция оригинала (объединённые ячейки развёрнуты):
 
@@ -242,7 +242,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RK3576/RV1126B
 
-![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/d4f97bf9b07277ebace1.png)
+![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/d4f97bf9b07277ebace1.webp)
 
 Редактируемая транскрипция оригинала (объединённые ячейки развёрнуты):
 
@@ -278,7 +278,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RK2118
 
-![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/dde47a6f2a3dcfc0da65.png)
+![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/dde47a6f2a3dcfc0da65.webp)
 
 Редактируемая транскрипция оригинала (объединённые ячейки развёрнуты):
 
@@ -299,7 +299,7 @@ tags: ["RKNN", "Toolkit2", "NPU", "V2.5.0", "RKNN2"]
 
 ## RV1103B
 
-![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/8b6d874991154778cbf0.png)
+![Ограничения входа модели из исходного PDF](/assets/localized/figures/en/8b6d874991154778cbf0.webp)
 
 Редактируемая транскрипция оригинала (объединённые ячейки развёрнуты):
 

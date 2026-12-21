@@ -88,7 +88,7 @@ CM5 ermöglicht den Fokus auf eigene Schnittstellen, Gehäuse und Anwendung. Dar
 
 ## Abbildung aus der Quelle
 
-[![Abbildung aus der Quelle — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
+[![Abbildung aus der Quelle — rk3576](/assets/hardware-design-series/rk3576-en.webp)](/assets/hardware-design-series/rk3576-en.webp)
 
 Original aus dem englischen Dokument, gemeinsam für EN/RU/DE. Referenzdesign, kein ArmSoM-Platinenschaltplan.
 

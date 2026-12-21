@@ -13,7 +13,7 @@ tags:
 - H618
 - ハードウェア設計
 - オールウィンター
-image: /assets/localized/figures/en/bd039eecac4e61889b73.png
+image: /assets/localized/figures/en/bd039eecac4e61889b73.webp
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -49,9 +49,9 @@ USB0は、OTG/flashingをサポートしており、USB1とUSB3はホストで�
 
 これらは、元の中国図ラベルを保持するページキャプチャです。 マッチング英語のエディションが見つかりませんでした。中国語のオリジナルを4言語で使用しています。 テキストパラメータと手順はコピー可能であり、サポートチェックをキャプチャします。 ページの数字は、物理的なPDFページです。
 
-[![H618インターフェイス:USB、HDMI、イーサネットおよびESDのレイアウト・H618設計・PDF 12](/assets/localized/figures/en/bd039eecac4e61889b73.png)](/assets/localized/figures/en/bd039eecac4e61889b73.png)
+[![H618インターフェイス:USB、HDMI、イーサネットおよびESDのレイアウト・H618設計・PDF 12](/assets/localized/figures/en/bd039eecac4e61889b73.webp)](/assets/localized/figures/en/bd039eecac4e61889b73.webp)
 
-[![H618 インターフェイス: USB、HDMI、イーサネットおよびESD のレイアウト · H618-設計 · PDF 21](/assets/localized/figures/en/fe32f8d4bc74c00f805d.png)](/assets/localized/figures/en/fe32f8d4bc74c00f805d.png)
+[![H618 インターフェイス: USB、HDMI、イーサネットおよびESD のレイアウト · H618-設計 · PDF 21](/assets/localized/figures/en/fe32f8d4bc74c00f805d.webp)](/assets/localized/figures/en/fe32f8d4bc74c00f805d.webp)
 
 ## ArmSoMプラットフォームの選択 {#choosing-an-armsom-platform}
 

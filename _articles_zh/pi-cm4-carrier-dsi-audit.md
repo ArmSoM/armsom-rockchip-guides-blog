@@ -14,7 +14,7 @@ tags:
 - 树莓派
 - CM5
 - RK3576
-image: /assets/rk3576/cm5.png
+image: /assets/rk3576/cm5.webp
 ---
 
 手头已有 Raspberry Pi CM4 载板、屏幕和排线时，先沿原理图追踪正在使用的 DSI 接口，再把这一路映射到 ArmSoM CM5 的连接器。这样可以在购买样机之前发现缺少信号的问题。
@@ -42,7 +42,7 @@ image: /assets/rk3576/cm5.png
 
 ## 板卡与技术资料
 
-![ArmSoM CM5](/assets/rk3576/cm5.png)
+![ArmSoM CM5](/assets/rk3576/cm5.webp)
 
 - [ArmSoM CM5 硬件与接口手册](https://docs.armsom.org/zh/armsom-cm5) · [CM5 产品页](https://www.armsom.org/cm5)
 - [Raspberry Pi 计算模块与载板文档](https://www.raspberrypi.com/documentation/computers/compute-module.html)

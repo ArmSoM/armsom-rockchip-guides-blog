@@ -82,13 +82,13 @@ Recovery: конфигурации платформ вынесены в buildroo
 
 Образы разделов из package-file упаковываются в update.img в каталоге rockdev/; этот файл используется для обновления. Ошибка “Error!imageHead.uiTag !=0x57464B52” означает ошибку упаковки. Пересоздайте update.img указанным способом и повторите.
 
-![Ошибка пакета обновления](/docs/rockchip-linux-recovery/assets/en-p006-figure-01.png)
+![Ошибка пакета обновления](/docs/rockchip-linux-recovery/assets/en-p006-figure-01.webp)
 
 #### 1.3.2 Выполнение обновления
 
 Поместите update.img в корень SD-карты или USB-накопителя либо в /userdata устройства. В обычной системе выполните update ota /xxx/update.img: устройство перейдёт в recovery и начнёт обновление. Точки монтирования: USB — /udisk; SD — /mnt/sdcard/ или /sdcard; flash — /userdata/. После успеха устройство перезапускается в обычную систему. Схема процесса приведена ниже.
 
-![Процесс обновления OTA](/docs/rockchip-linux-recovery/assets/en-p007-figure-01.png)
+![Процесс обновления OTA](/docs/rockchip-linux-recovery/assets/en-p007-figure-01.webp)
 
 ### 1.4 Восстановление заводского состояния
 
@@ -110,7 +110,7 @@ touch .rkdebug
 
 Журнал обновления recovery выводится через последовательный порт:
 
-![Включение журналов recovery](/docs/rockchip-linux-recovery/assets/en-p009-figure-01.png)
+![Включение журналов recovery](/docs/rockchip-linux-recovery/assets/en-p009-figure-01.webp)
 
 Другой способ — после успешного обновления прочитать журнал в userdata/recovery на устройстве. В тексте источник пишет Log, в команде — log; учитывайте регистр.
 
@@ -137,7 +137,7 @@ vim recovery.mk
 
 Откройте recovery.mk из buildroot/package/rockchip/recovery, как показано на рисунке.
 
-![Сборка без экрана](/docs/rockchip-linux-recovery/assets/en-p010-figure-01.png)
+![Сборка без экрана](/docs/rockchip-linux-recovery/assets/en-p010-figure-01.webp)
 
 При BR2_PACKAGE_RECOVERY_NO_UI макрос RecoveryNoUi получает true; иначе подключаются библиотеки отображения.
 
@@ -191,7 +191,7 @@ root@linaro-alip :~# ls /dev/block/
 
 Раздел описывает создание загрузочной SD-карты и обновление устройства с ещё не прошитым чипом. Используйте инструмент из tools\windows\SDDiskTool в каталоге проекта.
 
-![Создание SD-карты обновления](/docs/rockchip-linux-recovery/assets/en-p012-figure-01.png)
+![Создание SD-карты обновления](/docs/rockchip-linux-recovery/assets/en-p012-figure-01.webp)
 
 Выберите подготовленный update.img и нажмите запуск создания; при успехе появится сообщение. В корне SD-карты будут два файла, а выбранный update.img переименуется в sdupdate.img. Вставьте карту в устройство и снова подайте питание. Следующий журнал подтверждает успешную загрузку с SD.
 
@@ -256,11 +256,11 @@ misc — первые четыре буквы miscellaneous («разное»). 
 
 2. Recovery: после входа в recovery читается часть recovery раздела misc, определяющая обновление, удаление пользовательских данных и другие действия. Структура misc показана ниже.
 
-![Структура misc BootLoader Msg](/docs/rockchip-linux-recovery/assets/en-p014-figure-01.png)
+![Структура misc BootLoader Msg](/docs/rockchip-linux-recovery/assets/en-p014-figure-01.webp)
 
 Пример RK3308: откройте misc.img как двоичный файл в WinHex или UltraEdit. Структура BootLoader Msg начинается со смещения 16K (16384 байта) от начала файла.
 
-![Пример двоичного смещения misc](/docs/rockchip-linux-recovery/assets/en-p014-figure-02.png)
+![Пример двоичного смещения misc](/docs/rockchip-linux-recovery/assets/en-p014-figure-02.webp)
 
 Поддерживаемые команды recovery перечислены в OPTIONS файла external/recovery/recovery.c.
 
@@ -284,7 +284,7 @@ cd device/rockchip/rkxxxx
 vim BoardConfig.mk
 ```
 
-![Выбор misc в BoardConfig.mk](/docs/rockchip-linux-recovery/assets/en-p015-figure-01.png)
+![Выбор misc в BoardConfig.mk](/docs/rockchip-linux-recovery/assets/en-p015-figure-01.webp)
 
 На рисунке по умолчанию выбран wipe_all-misc.img. После записи такого misc форматируются пользовательский раздел /userdata или /data и настраиваемый /oem. Для входа сразу в обычную систему замените файл misc image в BoardConfig.mk на blank-misc.img, затем пересоберите прошивку.
 
@@ -410,7 +410,7 @@ choice the update bin of recovery. (rkupdate)  --->
 
 Тогда external/recovery/Makefile не компилирует код отображения.
 
-![Объектные файлы под управлением RecoveryNoUi](/docs/rockchip-linux-recovery/assets/en-p018-figure-01.png)
+![Объектные файлы под управлением RecoveryNoUi](/docs/rockchip-linux-recovery/assets/en-p018-figure-01.webp)
 
 4. Пересобрать пакет recovery.
 
@@ -434,7 +434,7 @@ make recovery-dirclean && make recovery
 
 Для упаковки других команд recovery в misc или использования пустого misc измените mkfirmware.sh в корне проекта, как показано на рисунке.
 
-![Выбор misc в mkfirmware.sh](/docs/rockchip-linux-recovery/assets/en-p019-figure-01.png)
+![Выбор misc в mkfirmware.sh](/docs/rockchip-linux-recovery/assets/en-p019-figure-01.webp)
 
 #### 4.3.3 Файловая система vfat для userdata
 
@@ -523,7 +523,7 @@ export RK_USERDATA_FS_TYPE=vfat
 
 Если в BoardConfig.mk выбран wipe_all-misc.img, но требуется сохранить userdata/oem, источник предлагает изменить main в external/recovery/reocvery.c (опечатка пути; правильное имя recovery.c). Китайский источник предлагает закомментировать, английский — удалить код в красной рамке ниже. Затем пересобрать и записать recovery. Это изменение поведения сброса требует проверки под конкретный проект.
 
-![Ветвь wipe_all](/docs/rockchip-linux-recovery/assets/en-p021-figure-01.png)
+![Ветвь wipe_all](/docs/rockchip-linux-recovery/assets/en-p021-figure-01.webp)
 
 #### 4.3.5 Проблемы обновления с SD
 
@@ -545,7 +545,7 @@ rkbin/tools$./ddrbin_tool ddrbin_param.txt
 
 4. Изменить DTS ядра. Для смены отладочного UART недостаточно ddr.bin: требуется также настройка ядра.
 
-![Настройка UART отладчика FIQ](/docs/rockchip-linux-recovery/assets/en-p022-figure-01.png)
+![Настройка UART отладчика FIQ](/docs/rockchip-linux-recovery/assets/en-p022-figure-01.webp)
 
 5. Изменить cmdline в kernel/arch/arm64/boot/dts/rockchip/rk1808-evb-v10.dts.
 
@@ -559,7 +559,7 @@ snd_aloop.index=7";
 
 Адрес 0xff550000 замените по выбранному UART. Адреса ищутся в arch/arm64/boot/dts/rockchip/rk1808.dtsi или соответствующем дереве другой платформы. Для RK1808: uart2 — serial@ff550000, uart1 — serial@ff540000.
 
-![Адреса регистров UART RK1808](/docs/rockchip-linux-recovery/assets/en-p022-figure-02.png)
+![Адреса регистров UART RK1808](/docs/rockchip-linux-recovery/assets/en-p022-figure-02.webp)
 
 6. Собрать прошивку. U-Boot: ./build.sh uboot либо ./make.sh rk1808 внутри u-boot. Созданные файлы находятся в u-boot:
 

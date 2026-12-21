@@ -157,7 +157,7 @@ dmesg | grep -i rknpu
 
 Die folgende Abbildung zeigt das Quellbeispiel mit RKNPU2-Treiberversion 0.8.8.
 
-![Abbildung der englischen Quelle · PDF 16](/assets/images/rknn-v250/sdkquick/en/p016-figure-01.png)
+![Abbildung der englischen Quelle · PDF 16](/assets/images/rknn-v250/sdkquick/en/p016-figure-01.webp)
 
 *Abbildung der englischen Quelle · PDF 16*
 

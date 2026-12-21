@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-en-2-11.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-11.webp
 ---
 
 ## Область применения
@@ -34,11 +34,11 @@ image: /assets/rk3572-hardware-20261119/guide-en-2-11.png
 
 Предельные значения не подтверждают любую комбинацию ёмкости, корпуса и rank. Надпись «64-bit DRAM» относится к организации корпуса и схеме подключения, а не к ширине контроллера RK3572. Для двух микросхем опорная схема требует одинаковой ёмкости. Согласуйте модель, корпус и CS с шаблоном и DDRBIN.
 
-[![Соединение точка-точка с 32-битной DRAM](/assets/rk3572-hardware-20261119/guide-en-2-11.png)](/assets/rk3572-hardware-20261119/guide-en-2-11.png)
+[![Соединение точка-точка с 32-битной DRAM](/assets/rk3572-hardware-20261119/guide-en-2-11.webp)](/assets/rk3572-hardware-20261119/guide-en-2-11.webp)
 
 *Соединение точка-точка с 32-битной DRAM*
 
-[![Альтернативная топология корпуса DRAM](/assets/rk3572-hardware-20261119/guide-en-2-12.png)](/assets/rk3572-hardware-20261119/guide-en-2-12.png)
+[![Альтернативная топология корпуса DRAM](/assets/rk3572-hardware-20261119/guide-en-2-12.webp)](/assets/rk3572-hardware-20261119/guide-en-2-12.webp)
 
 *Альтернативная топология корпуса DRAM*
 
@@ -65,11 +65,11 @@ image: /assets/rk3572-hardware-20261119/guide-en-2-11.png
 
 Таблица отражает примеры руководства; для конкретной DRAM руководствуйтесь её datasheet. ZQ SoC подключается через 120 Ω, 1% к DDRPHY_VDDQ_S0. ZQ DRAM — через 240 Ω, 1%: к VDD2 для LPDDR4, к VDDQ для LPDDR4X/LPDDR5. ODT_CA LPDDR4 подключается к VDD2. Проверяйте и номинал, и сеть: схемы ZQ на двух сторонах различаются.
 
-[![Вывод DDR ZQ RK3572](/assets/rk3572-hardware-20261119/guide-en-2-9.png)](/assets/rk3572-hardware-20261119/guide-en-2-9.png)
+[![Вывод DDR ZQ RK3572](/assets/rk3572-hardware-20261119/guide-en-2-9.webp)](/assets/rk3572-hardware-20261119/guide-en-2-9.webp)
 
 *Вывод DDR ZQ RK3572*
 
-[![Опорные соединения ZQ и ODT DRAM](/assets/rk3572-hardware-20261119/guide-en-2-10.png)](/assets/rk3572-hardware-20261119/guide-en-2-10.png)
+[![Опорные соединения ZQ и ODT DRAM](/assets/rk3572-hardware-20261119/guide-en-2-10.webp)](/assets/rk3572-hardware-20261119/guide-en-2-10.webp)
 
 *Опорные соединения ZQ и ODT DRAM*
 
@@ -91,17 +91,17 @@ LPDDR5 разделяет CK команд и WCK данных, работающ�
 
 Значения ps и mil не задают универсального коэффициента: задержка зависит от слоёв, диэлектрика и переходов. Проверяйте время распространения с учётом vias. Обычный зазор — минимум 2W; для тактов и стробов относительно других линий желательно 3W, минимум 2W. Шаг меандра S — минимум 3W; плотные зигзаги не заменяют анализ задержек.
 
-[![Требования к шагу меандра](/assets/rk3572-hardware-20261119/guide-en-3-113.png)](/assets/rk3572-hardware-20261119/guide-en-3-113.png)
+[![Требования к шагу меандра](/assets/rk3572-hardware-20261119/guide-en-3-113.webp)](/assets/rk3572-hardware-20261119/guide-en-3-113.webp)
 
 *Требования к шагу меандра*
 
 ## 6. Опорные плоскости, возвратные vias и питание
 
-[![Возвратные vias возле смены слоя](/assets/rk3572-hardware-20261119/guide-en-3-109.png)](/assets/rk3572-hardware-20261119/guide-en-3-109.png)
+[![Возвратные vias возле смены слоя](/assets/rk3572-hardware-20261119/guide-en-3-109.webp)](/assets/rk3572-hardware-20261119/guide-en-3-109.webp)
 
 *Возвратные vias возле смены слоя*
 
-[![Расположение сигнальных и возвратных vias](/assets/rk3572-hardware-20261119/guide-en-3-110.png)](/assets/rk3572-hardware-20261119/guide-en-3-110.png)
+[![Расположение сигнальных и возвратных vias](/assets/rk3572-hardware-20261119/guide-en-3-110.webp)](/assets/rk3572-hardware-20261119/guide-en-3-110.webp)
 
 *Расположение сигнальных и возвратных vias*
 
