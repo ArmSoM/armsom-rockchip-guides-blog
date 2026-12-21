@@ -14,8 +14,8 @@ tags:
 - RKNN
 - librknnrt.so
 - RK3588
-image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-ja.png
-social_image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-ja.png
+image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png
+social_image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png
 social_image_alt: 二つの領域が同じファイルを参照し、置き換え後のファイルは別の inode を持つ例です。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 二つの領域が同じファイルを参照し、置き換�
 
 maps の各行には権限、デバイス番号、inode、パスが並びます。コードとデータは別の行に出るため、デバイス番号と inode でまとめます。`readelf` が示すのは実行ファイルの依存関係と検索パスです。プラグインが `dlopen` で開くライブラリは本体の `NEEDED` に出ないことがあります。
 
-![二つの領域が同じファイルを参照し、置き換え後のファイルは別の inode を持つ例です。](/assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-ja.png)
+![二つの領域が同じファイルを参照し、置き換え後のファイルは別の inode を持つ例です。](/assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png)
 
 *二つの領域が同じファイルを参照し、置き換え後のファイルは別の inode を持つ例です。*
 

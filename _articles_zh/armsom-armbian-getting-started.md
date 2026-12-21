@@ -10,10 +10,10 @@ author: "ArmSoM"
 category: "linux"
 products: ["Sige5", "Sige7", "CM5"]
 tags: ["Armbian", "Linux", "ArmSoM", "Rockchip", "Debian", "Ubuntu"]
-image: "/assets/armbian-series/workflow-zh.svg"
+image: "/assets/armbian-series/workflow-en.svg"
 ---
 
-![ArmSoM × Armbian：从镜像选择到第一个 Linux 项目](/assets/armbian-series/workflow-zh.svg)
+![ArmSoM × Armbian：从镜像选择到第一个 Linux 项目](/assets/armbian-series/workflow-en.svg)
 
 *开发流程示意：先匹配硬件和镜像，再验证应用与维护。*
 

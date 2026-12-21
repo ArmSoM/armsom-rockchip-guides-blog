@@ -15,8 +15,8 @@ tags:
 - GMAC
 - iperf3
 - RGMII
-image: /assets/fae-engineering-20261214/rockchip-gmac-iperf3-tx-rx-signal-quality-ja.png
-social_image: /assets/fae-engineering-20261214/rockchip-gmac-iperf3-tx-rx-signal-quality-ja.png
+image: /assets/fae-engineering-20261214/rockchip-gmac-iperf3-tx-rx-signal-quality-en.png
+social_image: /assets/fae-engineering-20261214/rockchip-gmac-iperf3-tx-rx-signal-quality-en.png
 social_image_alt: 矢印は主データの向きです。信号品質は別に測ります。
 ---
 
@@ -51,7 +51,7 @@ iperf3 -c 192.0.2.10 -i 1 -t 30 -R
 ip -s link show dev eth0
 ```
 
-![矢印は主データの向きです。信号品質は別に測ります。](/assets/fae-engineering-20261214/rockchip-gmac-iperf3-tx-rx-signal-quality-ja.png)
+![矢印は主データの向きです。信号品質は別に測ります。](/assets/fae-engineering-20261214/rockchip-gmac-iperf3-tx-rx-signal-quality-en.png)
 
 *矢印は主データの向きです。信号品質は別に測ります。*
 

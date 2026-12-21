@@ -16,8 +16,8 @@ tags:
 - PMIC
 - RK3576
 - RK3588
-image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-zh.png
-social_image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-zh.png
+image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png
+social_image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png
 social_image_alt: 匹配表节选，每行独立阅读，不能据此直接代料。
 ---
 
@@ -29,7 +29,7 @@ social_image_alt: 匹配表节选，每行独立阅读，不能据此直接代�
 
 RK3588 有一行写着两颗 RK806-2。另一行 RK3588/J/S 把 RK806-1 和外部 RK860 组合列出。若把两行拼在一起，只在 BOM 中把两颗改成一颗，哪些电源轨改由外部器件供应就无从追踪。
 
-![匹配表节选，每行独立阅读，不能据此直接代料。](/assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-zh.png)
+![匹配表节选，每行独立阅读，不能据此直接代料。](/assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png)
 
 *匹配表节选，每行独立阅读，不能据此直接代料。*
 

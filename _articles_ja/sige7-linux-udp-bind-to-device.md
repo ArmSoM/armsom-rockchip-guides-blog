@@ -16,8 +16,8 @@ tags:
 - Linux
 - UDP
 - SO_BINDTODEVICE
-image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-ja.png
-social_image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-ja.png
+image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png
+social_image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png
 social_image_alt: Sige7 の eth0 は SSH 管理用。eth1 に固定した UDP ソケットは 192.0.2.10 から 192.0.2.20 のポート 5005 に送信する。
 ---
 
@@ -27,7 +27,7 @@ Linux の UDP ソケットに **`SO_BINDTODEVICE`** を設定し、続いてデ�
 
 RK3588 搭載の [ArmSoM Sige7](https://www.armsom.org/sige7) には 2.5GbE ポートが 2 つあります。一方を管理ネットワークに、もう一方をデータ収集用 PC に直結します。SSH はつながり、送信プログラムはバイト数を表示しているのに、PC には何も届かない場合を考えます。カーネルが選ぶ経路、実際にパケットが出たポート、受信プロセスが読み取った内容を順に確認します。
 
-![Sige7 の eth0 は SSH 管理用。eth1 に固定した UDP ソケットは 192.0.2.10 から 192.0.2.20 のポート 5005 に送信する。](/assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-ja.png)
+![Sige7 の eth0 は SSH 管理用。eth1 に固定した UDP ソケットは 192.0.2.10 から 192.0.2.20 のポート 5005 に送信する。](/assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png)
 
 *独立した試験ネットワークでの構成例です。コネクターの左右だけでインターフェース名を判断せず、実機で対応を確認してください。*
 

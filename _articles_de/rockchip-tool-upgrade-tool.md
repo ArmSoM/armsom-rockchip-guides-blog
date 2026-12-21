@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "upgrade_tool"]
 
 {% raw %}
 
-![upgrade_tool](/assets/rockchip-tools/flows/upgrade-tool-de.svg)
+![upgrade_tool](/assets/rockchip-tools/flows/upgrade-tool-en.svg)
 
 ## Kommandozeilenhandbuch: Versionen und Geltungsbereich
 

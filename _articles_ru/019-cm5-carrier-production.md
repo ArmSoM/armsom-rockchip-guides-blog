@@ -15,7 +15,7 @@ last_modified_at: "2026-11-09"
 
 # Носитель ArmSoM CM5: от прототипа Raspberry Pi к продукту
 
-![Путь разработки продукта на CM5](../assets/localized/ru/019-cm5-production.svg)
+![Путь разработки продукта на CM5](/assets/019-cm5-production.svg)
 
 CM5 — вычислительный модуль RK3576 размером 55 × 40 mm. Он может сократить сроки разработки, но переносит риски на носитель: последовательность питания, высокоскоростную разводку, выбор разъёмов, теплопередачу и производственные испытания.
 
@@ -49,7 +49,7 @@ ArmSoM указывает, что проблема вывода 21 на CM5 v1.2
 
 <!-- hardware-design-series expansion -->
 
-![План чтения](/assets/hardware-design-series/cm5-carrier-production-ru.svg)
+![План чтения](/assets/hardware-design-series/cm5-carrier-production-en.svg)
 
 ## Область применения и источники
 
@@ -88,7 +88,7 @@ CM5 позволяет сосредоточиться на собственны�
 
 ## Иллюстрация из источника
 
-[![Иллюстрация из источника — rk3576](/assets/localized/figures/ru/bb9ed60cd4618a9b6599.png)](/assets/localized/figures/ru/bb9ed60cd4618a9b6599.png)
+[![Иллюстрация из источника — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
 
 Оригинал английского документа, общий для EN/RU/DE. Эталонный проект, а не схема платы ArmSoM.
 

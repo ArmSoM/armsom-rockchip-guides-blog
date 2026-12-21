@@ -82,7 +82,7 @@ $cp kernel/arch/arm64/boot/dts/rockchip/rk3588-evb1-lp4-v10-linux.dtb uefi/edk2-
 
 EMMC启动板子和SPI Nor Flash启动板子的烧录有所不同:EMMC启动
 
-![中文原稿烧录示意](/docs/rockchip-uefi/assets/cn-p005-figure-01.png)
+![中文原稿烧录示意](/docs/rockchip-uefi/assets/en-p005-figure-01.png)
 
 EMMC启动的板子需要有一个parameter文件,因此至少需要烧录3个文件:
 
@@ -114,7 +114,7 @@ uuid:boot=7A3F0000-0000-446A-8000-702F00006273
 
 SPI Nor Flash启动
 
-![中文原稿烧录示意](/docs/rockchip-uefi/assets/cn-p006-figure-01.png)
+![中文原稿烧录示意](/docs/rockchip-uefi/assets/en-p006-figure-01.png)
 
 SPI Nor Flash 烧录和EMMC不同,不需要parameter文件,只需:
 

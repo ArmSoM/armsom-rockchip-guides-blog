@@ -14,8 +14,8 @@ tags:
 - PCIe
 - AER
 - Linux
-image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-fr.png
-social_image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-fr.png
+image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png
+social_image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png
 social_image_alt: Les deux compteurs gagnent trois ; un même signalement peut contribuer aux deux.
 ---
 
@@ -27,7 +27,7 @@ Avec lspci -t, identifiez le périphérique testé et son port racine. Notez leu
 
 Supposons que Receiver Error passe de 2 à 5 sur le périphérique et que les messages d’erreurs corrigibles reçus au port passent de 8 à 11. Les deux écarts valent trois. Un signalement en aval peut aussi atteindre le port. Leur somme ne démontre pas six incidents distincts et ne donne pas un taux de perte de paquets.
 
-![Les deux compteurs gagnent trois ; un même signalement peut contribuer aux deux.](/assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-fr.png)
+![Les deux compteurs gagnent trois ; un même signalement peut contribuer aux deux.](/assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png)
 
 *Les deux compteurs gagnent trois ; un même signalement peut contribuer aux deux.*
 

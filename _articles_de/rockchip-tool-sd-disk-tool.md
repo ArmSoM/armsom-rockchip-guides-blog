@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "SDDiskTool"]
 
 {% raw %}
 
-![SDDiskTool](/assets/rockchip-tools/flows/sd-disk-tool-de.svg)
+![SDDiskTool](/assets/rockchip-tools/flows/sd-disk-tool-en.svg)
 
 SDDiskTool erstellt unterschiedliche Rockchip-Medien: Upgrade Firmware, PCBA Test und SD Boot. Das entspricht nicht dem allgemeinen Schreiben beliebiger Linux-Datenträgerabbilder.
 

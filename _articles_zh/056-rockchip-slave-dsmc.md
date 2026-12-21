@@ -43,7 +43,7 @@ Slave Double Data Rate Serial Memory Controller（SLAVE DSMC）作为DSMC的slav
 
 <!-- Source CN PDF p.4, block 2 -->
 
-![原文双 RK3506 EVB 连接示例](/docs/rockchip-slave-dsmc/assets/cn-p04-figure1.png)
+![原文双 RK3506 EVB 连接示例](/docs/rockchip-slave-dsmc/assets/en-p04-figure1.png)
 
 <!-- Source CN PDF p.4, block 3 -->
 

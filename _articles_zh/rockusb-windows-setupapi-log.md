@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: []
 tags: ["Rockusb", "Windows", "RKDevTool", "SetupAPI"]
-image: "/assets/guides-20261208/rockusb-zh.png"
-social_image: "/assets/guides-20261208/rockusb-zh.png"
+image: "/assets/guides-20261208/rockusb-en.png"
+social_image: "/assets/guides-20261208/rockusb-en.png"
 social_image_alt: "ArmSoM 驱动安装环节示意"
 ---
 
 RKDevTool 的设备列表为空时，最有用的线索是插线那一刻 Windows 发生了什么。先关掉烧录任务，只接一块板，记下时间。接下来要回答三个问题：电脑看到了新设备吗，它给这个设备绑定了哪个驱动，板子当时运行在什么模式？
 
-![ArmSoM 驱动安装环节示意](/assets/guides-20261208/rockusb-zh.png)
+![ArmSoM 驱动安装环节示意](/assets/guides-20261208/rockusb-en.png)
 
 ## 第一次拔插只看设备管理器
 

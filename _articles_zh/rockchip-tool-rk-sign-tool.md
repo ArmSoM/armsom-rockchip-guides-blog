@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "rk_sign_tool and sign_tool"]
 
 {% raw %}
 
-![rk_sign_tool and sign_tool](/assets/rockchip-tools/flows/rk-sign-tool-zh.svg)
+![rk_sign_tool and sign_tool](/assets/rockchip-tools/flows/rk-sign-tool-en.svg)
 
 ## sign_tool V1.0 手册：签名、校验与外部签名
 

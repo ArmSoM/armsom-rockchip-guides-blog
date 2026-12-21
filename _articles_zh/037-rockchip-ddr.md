@@ -440,7 +440,7 @@ rkbin/tools/ddrbin_tool
 
 <!-- Source CN PDF p.13, block 73 -->
 
-![原文技术图 — PDF 13](/docs/rockchip-ddr/assets/cn-p13-figure1.png)
+![技术图，对应 PDF 13](/docs/rockchip-ddr/assets/en-p12-figure1.png)
 
 截图可编辑转录（保留原始字段与数值）：
 
@@ -457,7 +457,7 @@ rkbin/tools/ddrbin_tool
 
 <!-- Source CN PDF p.13, block 75 -->
 
-![原文技术图 — PDF 13](/docs/rockchip-ddr/assets/cn-p13-figure2.png)
+![技术图，对应 PDF 13](/docs/rockchip-ddr/assets/en-p12-figure2.png)
 
 截图可编辑转录（保留原始字段与数值）：
 
@@ -471,7 +471,7 @@ rkbin/tools/ddrbin_tool
 
 <!-- Source CN PDF p.13, block 77 -->
 
-![原文技术图 — PDF 13](/docs/rockchip-ddr/assets/cn-p13-figure3.png)
+![技术图，对应 PDF 13](/docs/rockchip-ddr/assets/en-p13-figure1.png)
 
 截图可编辑转录（保留原始字段与数值）：
 
@@ -551,7 +551,7 @@ out
 
 <!-- Source CN PDF p.14, block 90 -->
 
-![原文技术图 — PDF 14](/docs/rockchip-ddr/assets/cn-p14-figure1.png)
+![技术图，对应 PDF 14](/docs/rockchip-ddr/assets/en-p14-figure1.png)
 
 截图可编辑转录（保留原始字段与数值）：
 
@@ -924,7 +924,7 @@ base:0x0, size:0x40000000
 
 <!-- Source CN PDF p.20, block 147 -->
 
-![原文技术图 — PDF 20](/assets/localized/figures/zh/d9a1501c7b6216c65c0d.png)
+![技术图，对应 PDF 20](/docs/rockchip-ddr/assets/en-p20-figure1.png)
 
 <!-- Source CN PDF p.20, block 148 -->
 
@@ -950,7 +950,7 @@ Starting kernel ...
 
 <!-- Source CN PDF p.21, block 152 -->
 
-![原文技术图 — PDF 21](/docs/rockchip-ddr/assets/cn-p21-figure1.png)
+![技术图，对应 PDF 21](/docs/rockchip-ddr/assets/en-p21-figure1.png)
 
 <!-- Source CN PDF p.21, block 153 -->
 
@@ -2296,7 +2296,7 @@ power-down，如果时间大于 7.8us，就是自刷新，不要混淆。
 
 <!-- Source CN PDF p.41, block 338 -->
 
-![原文技术图 — PDF 41](/docs/rockchip-ddr/assets/cn-p41-figure1.png)
+![技术图，对应 PDF 41](/docs/rockchip-ddr/assets/en-p42-figure1.png)
 
 截图可编辑转录（保留原始字段与数值）：
 
@@ -2314,7 +2314,7 @@ power-down，如果时间大于 7.8us，就是自刷新，不要混淆。
 
 <!-- Source CN PDF p.41, block 340 -->
 
-![原文技术图 — PDF 41](/docs/rockchip-ddr/assets/cn-p41-figure2.png)
+![技术图，对应 PDF 41](/docs/rockchip-ddr/assets/en-p43-figure1.png)
 
 截图可编辑转录（保留原始字段与数值）：
 
@@ -2938,7 +2938,7 @@ LPDDR5 厂商 ID 对照表：
 
 <!-- Source CN PDF p.50, block 458 -->
 
-![原文技术图 — PDF 50](/docs/rockchip-ddr/assets/cn-p50-figure1.png)
+![技术图，对应 PDF 50](/docs/rockchip-ddr/assets/en-p52-figure1.png)
 
 <!-- Source CN PDF p.50, block 459 -->
 
@@ -2970,7 +2970,7 @@ LPDDR4、LPDDR4X、LPDDR5、LPDDR5X颗粒自身带有温度传感器，能根据
 
 <!-- Source CN PDF p.51, block 466 -->
 
-![原文技术图 — PDF 51](/docs/rockchip-ddr/assets/cn-p51-figure1.png)
+![技术图，对应 PDF 51](/docs/rockchip-ddr/assets/en-p53-figure1.png)
 
 截图可编辑转录（保留原始字段与数值）：
 
@@ -3164,7 +3164,7 @@ LPDDR4、LPDDR4X、LPDDR5、LPDDR5X颗粒自身带有温度传感器，能根据
 
 <!-- Source CN PDF p.54, block 509 -->
 
-![原文技术图 — PDF 54](/docs/rockchip-ddr/assets/cn-p54-figure1.png)
+![技术图，对应 PDF 54](/docs/rockchip-ddr/assets/en-p56-figure1.png)
 
 截图可编辑转录（保留原始字段与数值）：
 
@@ -3197,7 +3197,7 @@ Boot1 Release Time: 2017-06-12, version: 2.37
 
 <!-- Source CN PDF p.55, block 514 -->
 
-![原文技术图 — PDF 55](/docs/rockchip-ddr/assets/cn-p55-figure1.png)
+![技术图，对应 PDF 55](/docs/rockchip-ddr/assets/en-p57-figure1.png)
 
 <!-- Source CN PDF p.55, block 515 -->
 
@@ -3205,7 +3205,7 @@ Boot1 Release Time: 2017-06-12, version: 2.37
 
 <!-- Source CN PDF p.55, block 516 -->
 
-![原文技术图 — PDF 55](/docs/rockchip-ddr/assets/cn-p55-figure2.png)
+![技术图，对应 PDF 55](/docs/rockchip-ddr/assets/en-p58-figure1.png)
 
 <!-- Source CN PDF p.55, block 517 -->
 
@@ -5646,7 +5646,7 @@ Loader需要使用rkbin/bin/rkxx目录（与常规ddrbin同目录）下带eyesca
 
 <!-- Source CN PDF p.82, block 1028 -->
 
-![原文技术图 — PDF 82](/docs/rockchip-ddr/assets/cn-p82-figure1.png)
+![技术图，对应 PDF 82](/docs/rockchip-ddr/assets/en-p86-figure1.png)
 
 <!-- Source CN PDF p.82, block 1029 -->
 
@@ -5662,7 +5662,7 @@ Loader需要使用rkbin/bin/rkxx目录（与常规ddrbin同目录）下带eyesca
 
 <!-- Source CN PDF p.83, block 1032 -->
 
-![原文技术图 — PDF 83](/docs/rockchip-ddr/assets/cn-p83-figure1.png)
+![技术图，对应 PDF 83](/docs/rockchip-ddr/assets/en-p87-figure1.png)
 
 <!-- Source CN PDF p.83, block 1033 -->
 
@@ -5670,7 +5670,7 @@ Loader需要使用rkbin/bin/rkxx目录（与常规ddrbin同目录）下带eyesca
 
 <!-- Source CN PDF p.84, block 1034 -->
 
-![原文技术图 — PDF 84](/docs/rockchip-ddr/assets/cn-p84-figure1.png)
+![技术图，对应 PDF 84](/docs/rockchip-ddr/assets/en-p88-figure1.png)
 
 <!-- Source CN PDF p.84, block 1035 -->
 
@@ -5678,7 +5678,7 @@ Loader需要使用rkbin/bin/rkxx目录（与常规ddrbin同目录）下带eyesca
 
 <!-- Source CN PDF p.84, block 1036 -->
 
-![原文技术图 — PDF 84](/docs/rockchip-ddr/assets/cn-p84-figure2.png)
+![技术图，对应 PDF 84](/docs/rockchip-ddr/assets/en-p88-figure2.png)
 
 <!-- Source CN PDF p.84, block 1037 -->
 
@@ -5686,7 +5686,7 @@ Loader需要使用rkbin/bin/rkxx目录（与常规ddrbin同目录）下带eyesca
 
 <!-- Source CN PDF p.85, block 1038 -->
 
-![原文技术图 — PDF 85](/assets/localized/figures/zh/d28c96917385f98d0975.png)
+![技术图，对应 PDF 85](/docs/rockchip-ddr/assets/en-p89-figure1.png)
 
 截图可编辑转录（保留原始字段与数值）：
 
@@ -5741,7 +5741,7 @@ RV1109、RV1126、RK3566、RK3568、RK3528、RK3562
 
 <!-- Source CN PDF p.85, block 1048 -->
 
-![原文技术图 — PDF 85](/assets/localized/figures/zh/28006ee7c1d8353c4eb4.png)
+![技术图，对应 PDF 85](/docs/rockchip-ddr/assets/en-p90-figure1.png)
 
 截图可编辑转录（保留原始字段与数值）：
 
@@ -5761,7 +5761,7 @@ RV1109、RV1126、RK3566、RK3568、RK3528、RK3562
 
 <!-- Source CN PDF p.86, block 1051 -->
 
-![原文技术图 — PDF 86](/docs/rockchip-ddr/assets/cn-p86-figure1.png)
+![技术图，对应 PDF 86](/docs/rockchip-ddr/assets/en-p90-figure2.png)
 
 截图可编辑转录（保留原始字段与数值）：
 
@@ -5822,11 +5822,11 @@ ddr_dq_eye
 
 <!-- Source CN PDF p.87, block 1061 -->
 
-![原文技术图 — PDF 87](/docs/rockchip-ddr/assets/cn-p87-figure1.png)
+![技术图，对应 PDF 87](/docs/rockchip-ddr/assets/en-p91-figure1.png)
 
 <!-- Source CN PDF p.87, block 1062 -->
 
-![原文技术图 — PDF 87](/docs/rockchip-ddr/assets/cn-p87-figure2.png)
+![技术图，对应 PDF 87](/docs/rockchip-ddr/assets/en-p91-figure2.png)
 
 <!-- Source CN PDF p.87, block 1063 -->
 
@@ -6141,7 +6141,7 @@ Note：Windows 7 系统需要右键“以管理员身份运行”。
 
 <!-- Source CN PDF p.95, block 1118 -->
 
-![原文技术图 — PDF 95](/docs/rockchip-ddr/assets/cn-p95-figure1.png)
+![技术图，对应 PDF 95](/docs/rockchip-ddr/assets/en-p100-figure1.png)
 
 <!-- Source CN PDF p.95, block 1119 -->
 
@@ -6165,7 +6165,7 @@ DDR4 x16 DDP (Dual Die Package) 的颗粒需要看作是两片 x8 的颗粒。�
 
 <!-- Source CN PDF p.96, block 1124 -->
 
-![原文技术图 — PDF 96](/docs/rockchip-ddr/assets/cn-p96-figure1.png)
+![技术图，对应 PDF 96](/docs/rockchip-ddr/assets/en-p101-figure1.png)
 
 <!-- Source CN PDF p.96, block 1125 -->
 
@@ -6197,7 +6197,7 @@ DDR4 x16 DDP (Dual Die Package) 的颗粒需要看作是两片 x8 的颗粒。�
 
 <!-- Source CN PDF p.97, block 1132 -->
 
-![原文技术图 — PDF 97](/docs/rockchip-ddr/assets/cn-p97-figure1.png)
+![技术图，对应 PDF 97](/docs/rockchip-ddr/assets/en-p102-figure1.png)
 
 <!-- Source CN PDF p.97, block 1133 -->
 
@@ -6205,7 +6205,7 @@ DDR4 x16 DDP (Dual Die Package) 的颗粒需要看作是两片 x8 的颗粒。�
 
 <!-- Source CN PDF p.97, block 1134 -->
 
-![原文技术图 — PDF 97](/docs/rockchip-ddr/assets/cn-p97-figure2.png)
+![技术图，对应 PDF 97](/docs/rockchip-ddr/assets/en-p102-figure2.png)
 
 <!-- Source CN PDF p.98, block 1135 -->
 
@@ -6225,7 +6225,7 @@ DDR4 x16 DDP (Dual Die Package) 的颗粒需要看作是两片 x8 的颗粒。�
 
 <!-- Source CN PDF p.98, block 1139 -->
 
-![原文技术图 — PDF 98](/docs/rockchip-ddr/assets/cn-p98-figure1.png)
+![技术图，对应 PDF 98](/docs/rockchip-ddr/assets/en-p103-figure1.png)
 
 <!-- Source CN PDF p.98, block 1140 -->
 
@@ -6241,7 +6241,7 @@ DDR4 x16 DDP (Dual Die Package) 的颗粒需要看作是两片 x8 的颗粒。�
 
 <!-- Source CN PDF p.99, block 1143 -->
 
-![原文技术图 — PDF 99](/docs/rockchip-ddr/assets/cn-p99-figure1.png)
+![技术图，对应 PDF 99](/docs/rockchip-ddr/assets/en-p104-figure1.png)
 
 <!-- Source CN PDF p.99, block 1144 -->
 
@@ -6249,7 +6249,7 @@ DDR4 x16 DDP (Dual Die Package) 的颗粒需要看作是两片 x8 的颗粒。�
 
 <!-- Source CN PDF p.99, block 1145 -->
 
-![原文技术图 — PDF 99](/docs/rockchip-ddr/assets/cn-p99-figure2.png)
+![技术图，对应 PDF 99](/docs/rockchip-ddr/assets/en-p104-figure2.png)
 
 <!-- Source CN PDF p.100, block 1146 -->
 
@@ -6289,7 +6289,7 @@ DDR4 x16 DDP (Dual Die Package) 的颗粒需要看作是两片 x8 的颗粒。�
 
 <!-- Source CN PDF p.101, block 1155 -->
 
-![原文技术图 — PDF 101](/assets/localized/figures/zh/2a7272afc9fd62bf5c81.png)
+![技术图，对应 PDF 101](/docs/rockchip-ddr/assets/en-p106-figure1.png)
 
 <!-- Source CN PDF p.101, block 1156 -->
 
@@ -6365,7 +6365,7 @@ CA 总线不允许调换，对应关系一般没有歧义。
 
 <!-- Source CN PDF p.103, block 1174 -->
 
-![原文技术图 — PDF 103](/docs/rockchip-ddr/assets/cn-p103-figure1.png)
+![技术图，对应 PDF 103](/docs/rockchip-ddr/assets/en-p108-figure1.png)
 
 <!-- Source CN PDF p.103, block 1175 -->
 

@@ -15,8 +15,8 @@ tags:
 - RK3308
 - ALSA
 - I2S
-image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-ru.png
-social_image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-ru.png
+image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png
+social_image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png
 social_image_alt: Размер десяти секунд стерео PCM 48 кГц зависит от ширины контейнера.
 ---
 
@@ -28,7 +28,7 @@ social_image_alt: Размер десяти секунд стерео PCM 48 к�
 
 Получаются 2 880 000 и 3 840 000 байт, разница 960 000. При двух физических слотах по 32 бита и LRCLK 48 кГц частота BCLK составляет 3,072 МГц. Из изменения упаковки на стороне приложения нельзя вывести изменение частоты на выводе.
 
-![Размер десяти секунд стерео PCM 48 кГц зависит от ширины контейнера.](/assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-ru.png)
+![Размер десяти секунд стерео PCM 48 кГц зависит от ширины контейнера.](/assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png)
 
 *Размер десяти секунд стерео PCM 48 кГц зависит от ширины контейнера.*
 

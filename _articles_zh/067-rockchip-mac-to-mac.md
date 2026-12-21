@@ -428,7 +428,7 @@ RGMII 接口需要配置 Delayline， 一般的做法是通过 PHY 来扫这个�
 
 <!-- Source CN PDF p.10, unit 44 -->
 
-![MAC-to-MAC TXC/TXD 相位波形 — 来源 CN PDF p.10](/docs/rockchip-mac-to-mac/assets/cn-p10-figure1.png)
+![MAC-to-MAC TXC/TXD 相位波形 — 来源 CN PDF p.10](/docs/rockchip-mac-to-mac/assets/en-p11-figure1.png)
 
 *MAC-to-MAC TXC/TXD 相位波形 — 来源 CN PDF p.10.*
 

@@ -15,8 +15,8 @@ tags:
 - RK3588
 - AV1
 - HEVC
-image: /assets/fae-engineering-20261218/rk3588-av1-8k-frame-size-vs-4k60-zh.png
-social_image: /assets/fae-engineering-20261218/rk3588-av1-8k-frame-size-vs-4k60-zh.png
+image: /assets/fae-engineering-20261218/rk3588-av1-8k-frame-size-vs-4k60-en.png
+social_image: /assets/fae-engineering-20261218/rk3588-av1-8k-frame-size-vs-4k60-en.png
 social_image_alt: AV1 的画幅上限、AV1 的标注帧率与 HEVC 解码能力需要分开读。
 ---
 
@@ -34,7 +34,7 @@ ffprobe -v error -select_streams v:0 \
   -of default=noprint_wrappers=1 sample.mkv
 ```
 
-![AV1 的画幅上限、AV1 的标注帧率与 HEVC 解码能力需要分开读。](/assets/fae-engineering-20261218/rk3588-av1-8k-frame-size-vs-4k60-zh.png)
+![AV1 的画幅上限、AV1 的标注帧率与 HEVC 解码能力需要分开读。](/assets/fae-engineering-20261218/rk3588-av1-8k-frame-size-vs-4k60-en.png)
 
 *AV1 的画幅上限、AV1 的标注帧率与 HEVC 解码能力需要分开读。*
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/rk3588s-hardware-series/rk3588s-cn-p108.png"
+image: "/assets/localized/figures/en/7d46f292ae2b09098913.png"
 ---
 
 
@@ -47,11 +47,11 @@ REXT 为 8.2kΩ、1%。DDC 必须做 5V 电平转换，CEC 的 TX 参考为 27k�
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S HDMI TX：FRL、TMDS 与兼容电路 · 2-112](/assets/rk3588s-hardware-series/rk3588s-cn-p108.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p108.png)
+[![RK3588S HDMI TX：FRL、TMDS 与兼容电路 · 2-112](/assets/localized/figures/en/7d46f292ae2b09098913.png)](/assets/localized/figures/en/7d46f292ae2b09098913.png)
 
 中文原稿 · PDF 108 · 2-112
 
-[![RK3588S HDMI TX：FRL、TMDS 与兼容电路 · 2-119](/assets/localized/figures/zh/162a13751e943b77b4ef.png)](/assets/localized/figures/zh/162a13751e943b77b4ef.png)
+[![RK3588S HDMI TX：FRL、TMDS 与兼容电路 · 2-119](/assets/localized/figures/en/162a13751e943b77b4ef.png)](/assets/localized/figures/en/162a13751e943b77b4ef.png)
 
 中文原稿 · PDF 112 · 2-119
 

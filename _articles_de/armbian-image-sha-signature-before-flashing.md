@@ -13,8 +13,8 @@ tags:
 - Armbian
 - SHA-256
 - OpenPGP
-image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-de.png
-social_image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-de.png
+image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png
+social_image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png
 social_image_alt: Dasselbe komprimierte Image wird anhand von Hashwert und separater Signatur geprüft
 ---
 
@@ -32,7 +32,7 @@ sha256sum -c "$image.sha"
 gpg --verify "$image.asc" "$image"
 ```
 
-![Dasselbe komprimierte Image wird anhand von Hashwert und separater Signatur geprüft](/assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-de.png)
+![Dasselbe komprimierte Image wird anhand von Hashwert und separater Signatur geprüft](/assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png)
 
 ## Abweichungen untersuchen
 

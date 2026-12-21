@@ -14,8 +14,8 @@ tags:
 - DRM
 - KMS
 - page flip
-image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-fr.png
-social_image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-fr.png
+image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png
+social_image: /assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png
 social_image_alt: Le basculement passe de A à B ; A redevient disponible après l’événement correspondant.
 ---
 
@@ -27,7 +27,7 @@ Supposons que A soit en cours de balayage et que B soit prêt. Demandez un bascu
 
 Associez un numéro de trame à la demande et traitez l’événement correspondant à cette demande et à ce CRTC. Dans cet exemple B alimente maintenant l’affichage et A redevient disponible. Les mémoires doivent être distinctes. Un autre CRTC, un plan ou un accélérateur peut encore utiliser A.
 
-![Le basculement passe de A à B ; A redevient disponible après l’événement correspondant.](/assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-fr.png)
+![Le basculement passe de A à B ; A redevient disponible après l’événement correspondant.](/assets/engineering-notes-d-20261208/linux-drm-page-flip-buffer-reuse-en.png)
 
 *Le basculement passe de A à B ; A redevient disponible après l’événement correspondant.*
 

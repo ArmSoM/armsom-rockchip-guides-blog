@@ -102,7 +102,7 @@ RK3588 USB 控制器和 PHY 的内部连接关系,以及对应的常⻅ USB 物�
 
 <!-- cn PDF p.6; unit 16 -->
 
-![中文原稿技术图 · PDF p.6](/assets/localized/figures/zh/1bc0d1018470fbda2866.png)
+![技术图（中文稿对应位置） · PDF p.6](/docs/rockchip-rk3588-usb/assets/en-p007-figure-01.png)
 
 <!-- cn PDF p.6; unit 17 -->
 
@@ -146,7 +146,7 @@ RK3588 USB 可以支持如下图 2 常⻅的 USB 接口类型,产品设计时,�
 
 <!-- cn PDF p.7; unit 28 -->
 
-![中文原稿技术图 · PDF p.7](/assets/localized/figures/zh/7b538977b1881ce483e4.png)
+![技术图（中文稿对应位置） · PDF p.7](/docs/rockchip-rk3588-usb/assets/en-p008-figure-01.png)
 
 <!-- cn PDF p.7; unit 29 -->
 
@@ -166,7 +166,7 @@ RK3588 Type-C0/1 可以支持全功能的 Type-C 接口功能[1],如下图 3 所
 
 <!-- cn PDF p.7; unit 33 -->
 
-![中文原稿技术图 · PDF p.7](/docs/rockchip-rk3588-usb/assets/cn-p007-figure-02.png)
+![技术图（中文稿对应位置） · PDF p.7](/docs/rockchip-rk3588-usb/assets/en-p009-figure-01.png)
 
 <!-- cn PDF p.8; unit 34 -->
 
@@ -174,7 +174,7 @@ RK3588 Type-C0/1 可以支持全功能的 Type-C 接口功能[1],如下图 3 所
 
 <!-- cn PDF p.8; unit 35 -->
 
-![中文原稿技术图 · PDF p.8](/docs/rockchip-rk3588-usb/assets/cn-p008-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.8](/docs/rockchip-rk3588-usb/assets/en-p009-figure-02.png)
 
 <!-- cn PDF p.8; unit 36 -->
 
@@ -244,7 +244,7 @@ RK3588 Type-C0/1 可以简化为 Type-C USB 2.0 only 接口。如下图 5 所示
 
 <!-- cn PDF p.11; unit 47 -->
 
-![中文原稿技术图 · PDF p.11](/docs/rockchip-rk3588-usb/assets/cn-p011-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.11](/docs/rockchip-rk3588-usb/assets/en-p012-figure-01.png)
 
 <!-- cn PDF p.11; unit 48 -->
 
@@ -264,7 +264,7 @@ RK3588 最多可以支持 3 个 Type-A USB 3.1 接口,包括:Type-C0 to Type-A U
 
 <!-- cn PDF p.12; unit 52 -->
 
-![中文原稿技术图 · PDF p.12](/docs/rockchip-rk3588-usb/assets/cn-p012-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.12](/docs/rockchip-rk3588-usb/assets/en-p013-figure-01.png)
 
 <!-- cn PDF p.12; unit 53 -->
 
@@ -280,7 +280,7 @@ RK3588 最多可以支持 4 个 Type-A USB 2.0 接口,包括:Type-C0 to Type-A U
 
 <!-- cn PDF p.12; unit 56 -->
 
-![中文原稿技术图 · PDF p.12](/docs/rockchip-rk3588-usb/assets/cn-p012-figure-02.png)
+![技术图（中文稿对应位置） · PDF p.12](/docs/rockchip-rk3588-usb/assets/en-p014-figure-01.png)
 
 <!-- cn PDF p.12; unit 57 -->
 
@@ -300,7 +300,7 @@ RK3588 Type-C0/1 可以支持 Micro USB 3.1 的接口设计。但考虑到 Micro
 
 <!-- cn PDF p.13; unit 61 -->
 
-![中文原稿技术图 · PDF p.13](/docs/rockchip-rk3588-usb/assets/cn-p013-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.13](/docs/rockchip-rk3588-usb/assets/en-p014-figure-02.png)
 
 <!-- cn PDF p.13; unit 62 -->
 
@@ -316,7 +316,7 @@ RK3588 Type-C0 可以支持 Micro USB 2.0 的接口设计。这种设计方式,�
 
 <!-- cn PDF p.13; unit 65 -->
 
-![中文原稿技术图 · PDF p.13](/docs/rockchip-rk3588-usb/assets/cn-p013-figure-02.png)
+![技术图（中文稿对应位置） · PDF p.13](/docs/rockchip-rk3588-usb/assets/en-p015-figure-01.png)
 
 <!-- cn PDF p.13; unit 66 -->
 
@@ -336,7 +336,7 @@ Config1: USB 2.0 HOST0 + USB 2.0 HOST1 Combo with USB3_HOST2Config2: USB 2.0 HOS
 
 <!-- cn PDF p.14; unit 70 -->
 
-![中文原稿技术图 · PDF p.14](/assets/localized/figures/zh/7a7141192d6c4c8523d8.png)
+![技术图（中文稿对应位置） · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p016-figure-01.png)
 
 <!-- cn PDF p.14; unit 71 -->
 
@@ -344,7 +344,7 @@ Config1: USB 2.0 HOST0 + USB 2.0 HOST1 Combo with USB3_HOST2Config2: USB 2.0 HOS
 
 <!-- cn PDF p.14; unit 72 -->
 
-![中文原稿技术图 · PDF p.14](/assets/localized/figures/zh/6ce94d5ebbd8a26e9ac0.png)
+![技术图（中文稿对应位置） · PDF p.14](/docs/rockchip-rk3588-usb/assets/en-p016-figure-02.png)
 
 <!-- cn PDF p.14; unit 73 -->
 
@@ -364,7 +364,7 @@ USB30/PCIE2.0/SATA30 MULTI2RK3588S 少了 USB30/DP1.4 MULTI1 这组接口。
 
 <!-- cn PDF p.15; unit 77 -->
 
-![中文原稿技术图 · PDF p.15](/assets/localized/figures/zh/91175a00e9d05a190b38.png)
+![技术图（中文稿对应位置） · PDF p.15](/docs/rockchip-rk3588-usb/assets/en-p017-figure-01.png)
 
 <!-- cn PDF p.15; unit 78 -->
 
@@ -434,7 +434,7 @@ RK3588 支持 4 个 独立的 USB 2.0 PHY。RK3588S 相比 RK3588 少了 1 个 U
 
 <!-- cn PDF p.16; unit 89 -->
 
-![中文原稿技术图 · PDF p.16](/docs/rockchip-rk3588-usb/assets/cn-p016-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.16](/docs/rockchip-rk3588-usb/assets/en-p019-figure-01.png)
 
 <!-- cn PDF p.16; unit 90 -->
 
@@ -551,7 +551,7 @@ RK3588 支持两个独立的 USB 3.1/DP Combo PHY 。RK3588S 相比 RK3588 少�
 
 <!-- cn PDF p.19; unit 111 -->
 
-![中文原稿技术图 · PDF p.19](/docs/rockchip-rk3588-usb/assets/cn-p019-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.19](/docs/rockchip-rk3588-usb/assets/en-p022-figure-01.png)
 
 <!-- cn PDF p.19; unit 112 -->
 
@@ -625,7 +625,7 @@ RK3588 支持 1 个 USB3.1/SATA/PCIe Combo PHY。在芯片内部,这个 PHY 属�
 
 <!-- cn PDF p.20; unit 125 -->
 
-![中文原稿技术图 · PDF p.20](/docs/rockchip-rk3588-usb/assets/cn-p020-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.20](/docs/rockchip-rk3588-usb/assets/en-p024-figure-01.png)
 
 <!-- cn PDF p.20; unit 126 -->
 
@@ -703,7 +703,7 @@ RK3588 Maskrom 固定使用 Type-C0 USB 2.0 作为下载固件的功能。相关
 
 <!-- cn PDF p.22; unit 142 -->
 
-![中文原稿技术图 · PDF p.22](/assets/localized/figures/zh/3c6fc19262d60c4c6408.png)
+![技术图（中文稿对应位置） · PDF p.22](/docs/rockchip-rk3588-usb/assets/en-p026-figure-01.png)
 
 <!-- cn PDF p.22; unit 143 -->
 
@@ -743,7 +743,7 @@ RK3588 Maskrom 固定使用 Type-C0 USB 2.0 作为下载固件的功能。相关
 
 <!-- cn PDF p.23; unit 152 -->
 
-![中文原稿技术图 · PDF p.23](/assets/localized/figures/zh/baf3fac9ebb265be3d9f.png)
+![技术图（中文稿对应位置） · PDF p.23](/docs/rockchip-rk3588-usb/assets/en-p027-figure-01.png)
 
 <!-- cn PDF p.23; unit 153 -->
 
@@ -751,7 +751,7 @@ RK3588 Maskrom 固定使用 Type-C0 USB 2.0 作为下载固件的功能。相关
 
 <!-- cn PDF p.23; unit 154 -->
 
-![中文原稿技术图 · PDF p.23](/docs/rockchip-rk3588-usb/assets/cn-p023-figure-02.png)
+![技术图（中文稿对应位置） · PDF p.23](/docs/rockchip-rk3588-usb/assets/en-p027-figure-02.png)
 
 <!-- cn PDF p.23; unit 155 -->
 
@@ -759,7 +759,7 @@ RK3588 Maskrom 固定使用 Type-C0 USB 2.0 作为下载固件的功能。相关
 
 <!-- cn PDF p.24; unit 156 -->
 
-![中文原稿技术图 · PDF p.24](/docs/rockchip-rk3588-usb/assets/cn-p024-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.24](/docs/rockchip-rk3588-usb/assets/en-p028-figure-01.png)
 
 <!-- cn PDF p.24; unit 157 -->
 
@@ -791,7 +791,7 @@ RK3588 Maskrom 固定使用 Type-C0 USB 2.0 作为下载固件的功能。相关
 
 <!-- cn PDF p.25; unit 164 -->
 
-![中文原稿技术图 · PDF p.25](/assets/localized/figures/zh/9eba7ce51f7a3e2fd3b2.png)
+![技术图（中文稿对应位置） · PDF p.25](/docs/rockchip-rk3588-usb/assets/en-p029-figure-01.png)
 
 <!-- cn PDF p.25; unit 165 -->
 
@@ -799,7 +799,7 @@ RK3588 Maskrom 固定使用 Type-C0 USB 2.0 作为下载固件的功能。相关
 
 <!-- cn PDF p.25; unit 166 -->
 
-![中文原稿技术图 · PDF p.25](/docs/rockchip-rk3588-usb/assets/cn-p025-figure-02.png)
+![技术图（中文稿对应位置） · PDF p.25](/docs/rockchip-rk3588-usb/assets/en-p029-figure-02.png)
 
 <!-- cn PDF p.25; unit 167 -->
 
@@ -831,7 +831,7 @@ RK3588 Maskrom 固定使用 Type-C0 USB 2.0 作为下载固件的功能。相关
 
 <!-- cn PDF p.26; unit 174 -->
 
-![中文原稿技术图 · PDF p.26](/docs/rockchip-rk3588-usb/assets/cn-p026-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.26](/docs/rockchip-rk3588-usb/assets/en-p030-figure-01.png)
 
 <!-- cn PDF p.26; unit 175 -->
 
@@ -839,7 +839,7 @@ RK3588 Maskrom 固定使用 Type-C0 USB 2.0 作为下载固件的功能。相关
 
 <!-- cn PDF p.26; unit 176 -->
 
-![中文原稿技术图 · PDF p.26](/docs/rockchip-rk3588-usb/assets/cn-p026-figure-02.png)
+![技术图（中文稿对应位置） · PDF p.26](/docs/rockchip-rk3588-usb/assets/en-p031-figure-01.png)
 
 <!-- cn PDF p.26; unit 177 -->
 
@@ -871,7 +871,7 @@ RK3588 Maskrom 固定使用 Type-C0 USB 2.0 作为下载固件的功能。相关
 
 <!-- cn PDF p.27; unit 185 -->
 
-![中文原稿技术图 · PDF p.27](/docs/rockchip-rk3588-usb/assets/cn-p027-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p032-figure-01.png)
 
 <!-- cn PDF p.27; unit 186 -->
 
@@ -879,7 +879,7 @@ RK3588 Maskrom 固定使用 Type-C0 USB 2.0 作为下载固件的功能。相关
 
 <!-- cn PDF p.27; unit 187 -->
 
-![中文原稿技术图 · PDF p.27](/docs/rockchip-rk3588-usb/assets/cn-p027-figure-02.png)
+![技术图（中文稿对应位置） · PDF p.27](/docs/rockchip-rk3588-usb/assets/en-p032-figure-02.png)
 
 <!-- cn PDF p.27; unit 188 -->
 
@@ -903,7 +903,7 @@ RK3588 Maskrom 固定使用 Type-C0 USB 2.0 作为下载固件的功能。相关
 
 <!-- cn PDF p.28; unit 193 -->
 
-![中文原稿技术图 · PDF p.28](/docs/rockchip-rk3588-usb/assets/cn-p028-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.28](/docs/rockchip-rk3588-usb/assets/en-p033-figure-01.png)
 
 <!-- cn PDF p.28; unit 194 -->
 

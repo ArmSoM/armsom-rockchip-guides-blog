@@ -14,8 +14,8 @@ tags:
 - dtoverlay
 - DTBO
 - Rockchip
-image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-fr.png
-social_image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-fr.png
+image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png
+social_image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png
 social_image_alt: La référence i2c3 doit être fournie par la base ou une surcouche antérieure.
 ---
 
@@ -27,7 +27,7 @@ Si le périphérique vise `&i2c3`, la référence externe figure généralement 
 
 Cherchez `i2c3` dans `/__symbols__`. Si seul `i2c2` apparaît, vérifiez le schéma, les broches et la révision avant de changer de contrôleur. Pour une cible nommée, vérifiez aussi la génération des symboles de la base avec `dtc -@`.
 
-![La référence i2c3 doit être fournie par la base ou une surcouche antérieure.](/assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-fr.png)
+![La référence i2c3 doit être fournie par la base ou une surcouche antérieure.](/assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png)
 
 *La référence i2c3 doit être fournie par la base ou une surcouche antérieure.*
 

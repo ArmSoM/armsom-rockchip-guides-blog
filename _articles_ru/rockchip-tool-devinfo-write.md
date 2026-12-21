@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "RKDevInfoWriteTool"]
 
 {% raw %}
 
-![RKDevInfoWriteTool](/assets/rockchip-tools/flows/devinfo-write-ru.svg)
+![RKDevInfoWriteTool](/assets/rockchip-tools/flows/devinfo-write-en.svg)
 
 Интерфейс RKDevInfoWriteTool содержит SN, Wi-Fi, LAN, Bluetooth и защитные поля. Наличие поля не подтверждает его поддержку платой. Назначение идентификаторов и security provisioning следует разделять.
 

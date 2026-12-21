@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: []
 tags: ["Rockusb", "Windows", "RKDevTool", "SetupAPI"]
-image: "/assets/guides-20261208/rockusb-fr.png"
-social_image: "/assets/guides-20261208/rockusb-fr.png"
+image: "/assets/guides-20261208/rockusb-en.png"
+social_image: "/assets/guides-20261208/rockusb-en.png"
 social_image_alt: "Installation du pilote et identification de la carte"
 ---
 
 Si la liste de RKDevTool reste vide, vérifiez trois points avant toute écriture. Windows a-t-il vu un nouveau périphérique USB ? Quel pilote lui a-t-il associé ? La carte est-elle dans le mode de téléchargement attendu ? Branchez une seule carte et notez l’heure du branchement.
 
-![Installation du pilote et identification de la carte](/assets/guides-20261208/rockusb-fr.png)
+![Installation du pilote et identification de la carte](/assets/guides-20261208/rockusb-en.png)
 
 ## Suivre un branchement dans le Gestionnaire de périphériques
 

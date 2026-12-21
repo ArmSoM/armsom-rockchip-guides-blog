@@ -27,8 +27,8 @@ tags:
 - ArmSoM
 - Zero5
 content_type: platform-reference
-image: /assets/npu-rknn2-rknn3/route-de.png
-social_image: /assets/npu-rknn2-rknn3/route-de.png
+image: /assets/npu-rknn2-rknn3/route-en.png
+social_image: /assets/npu-rknn2-rknn3/route-en.png
 social_image_alt: RKNN2 für RK3588 und RK3576; RKNN3 für RK3572
 last_modified_at: '2026-11-26'
 ---
@@ -43,7 +43,7 @@ Dieser Leitfaden führt von der Auswahl des Softwarestacks über die Prüfung de
 
 > Geltungsbereich: Plattformhinweise für Entwickler von Sige7, AIM7 und LM7 mit RK3588 sowie CM5 und Sige5 mit RK3576. Der RK3572-Teil ist eine Referenz auf Basis des offiziellen SDK. Board-Image, Kernel-Treiber und Runtime müssen gesondert zusammenpassen. Dokumentation und Beispielquellcode wurden geprüft; ein Inferenztest auf ArmSoM-Hardware wurde nicht durchgeführt. Messungen eines anderen Autors werden nicht als ArmSoM-Ergebnisse dargestellt.
 
-![RKNN2 oder RKNN3 anhand des tatsächlich rechnenden Chips auswählen](/assets/npu-rknn2-rknn3/route-de.svg)
+![RKNN2 oder RKNN3 anhand des tatsächlich rechnenden Chips auswählen](/assets/npu-rknn2-rknn3/route-en.svg)
 
 ## 1. Erst den Softwarestack, dann die Pakete wählen
 
@@ -69,7 +69,7 @@ Produktdaten stehen in der [Sige7-Dokumentation](https://docs.armsom.org/armsom-
 
 ## 2. Konvertierung, verbundene Prüfung und lokale Ausführung trennen
 
-![Drei Phasen: Konvertierung, Prüfung mit verbundenem Board und Bereitstellung](/assets/npu-rknn2-rknn3/workflow-de.svg)
+![Drei Phasen: Konvertierung, Prüfung mit verbundenem Board und Bereitstellung](/assets/npu-rknn2-rknn3/workflow-en.svg)
 
 | Phase | Ausführungsort | Benötigtes Ergebnis |
 | --- | --- | --- |
@@ -296,7 +296,7 @@ Zero5 wird hier als Produkt in Planung vorgestellt. Endgültige Schnittstellen, 
 
 Bestimmen Sie zuerst den Aufrufer: ein APK mit Kameraansicht, einen gemeinsam genutzten Systemprozess oder einen Client für ein lokales Sprachmodell. Davon hängen Modellbesitz, Gerätezugriff, Ergebnisübergabe und Wiederherstellung nach Fehlern ab.
 
-![Drei Android-Zugänge zur NPU: JNI, Systemdienst und lokales HTTP](/assets/npu-rknn2-rknn3/android-de.svg)
+![Drei Android-Zugänge zur NPU: JNI, Systemdienst und lokales HTTP](/assets/npu-rknn2-rknn3/android-en.svg)
 
 | Zugang | Typischer Einsatz | Aufgabenverteilung |
 | --- | --- | --- |

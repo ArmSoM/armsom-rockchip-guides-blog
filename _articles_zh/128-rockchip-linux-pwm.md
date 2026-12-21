@@ -947,7 +947,7 @@ U-Boot 如果有用 PWM 调压功能,到了 kernel 阶段,此时 PWM 仍然是�
 
 <!-- cn PDF p.18 -->
 
-![中文 PDF 原图 — p.18](/docs/rockchip-linux-pwm/assets/cn-p018-figure-01.png)
+![中文 PDF 原图 — p.18](/docs/rockchip-linux-pwm/assets/en-p019-figure-01.png)
 
 原理图可读引脚与网络标识转录（空白表示图中未标网络）：
 

@@ -14,8 +14,8 @@ tags:
 - SPI NAND
 - MTD
 - UBI
-image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-ja.png
-social_image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-ja.png
+image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png
+social_image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png
 social_image_alt: 予備を引くと 128 ブロックのうち 123 が残り、必要な 124 に届きません。
 ---
 
@@ -32,7 +32,7 @@ cat /proc/mtd
 cat /sys/class/mtd/mtd0/erasesize
 ```
 
-![予備を引くと 128 ブロックのうち 123 が残り、必要な 124 に届きません。](/assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-ja.png)
+![予備を引くと 128 ブロックのうち 123 が残り、必要な 124 に届きません。](/assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png)
 
 *予備を引くと 128 ブロックのうち 123 が残り、必要な 124 に届きません。*
 

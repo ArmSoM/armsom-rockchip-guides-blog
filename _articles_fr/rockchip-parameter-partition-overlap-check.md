@@ -14,8 +14,8 @@ tags:
 - GPT
 - parameter.txt
 - eMMC
-image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-fr.png
-social_image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-fr.png
+image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.png
+social_image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.png
 social_image_alt: À partir de 20 Mio, l’extension empiète de 2 Mio sur la partition suivante.
 ---
 
@@ -35,7 +35,7 @@ print(hex(end), overlap * 512 // (1024**2))
 # 0xb000 2
 ```
 
-![À partir de 20 Mio, l’extension empiète de 2 Mio sur la partition suivante.](/assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-fr.png)
+![À partir de 20 Mio, l’extension empiète de 2 Mio sur la partition suivante.](/assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.png)
 
 *À partir de 20 Mio, l’extension empiète de 2 Mio sur la partition suivante.*
 

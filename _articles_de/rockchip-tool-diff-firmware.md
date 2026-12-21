@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "Linux_Diff_Firmware"]
 
 {% raw %}
 
-![Linux_Diff_Firmware](/assets/rockchip-tools/flows/diff-firmware-de.svg)
+![Linux_Diff_Firmware](/assets/rockchip-tools/flows/diff-firmware-en.svg)
 
 Ein differenzielles Update beschreibt den Übergang von einer bestimmten alten zu einer bestimmten neuen Firmware. Die Übertragungsmenge kann sinken; eine feste Einsparquote lässt sich daraus nicht ableiten.
 

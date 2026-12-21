@@ -14,8 +14,8 @@ tags:
 - MEMS
 - P2 Pro
 - PCB
-image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-zh.png
-social_image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-zh.png
+image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png
+social_image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png
 social_image_alt: 底部进音结构示意，重点检查通孔对齐和密封面。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 底部进音结构示意，重点检查通孔对齐和密封�
 
 沿面板孔、硅胶垫、PCB 孔一直画到麦克风底部。窄入口后接大空腔可能产生共振。垫片偏移会挡住孔，密封圈内未封的过孔还可能把机内声引入前腔。复装后若峰谷位置改变，优先查漏隙与压缩量。
 
-![底部进音结构示意，重点检查通孔对齐和密封面。](/assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-zh.png)
+![底部进音结构示意，重点检查通孔对齐和密封面。](/assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png)
 
 *底部进音结构示意，重点检查通孔对齐和密封面。*
 

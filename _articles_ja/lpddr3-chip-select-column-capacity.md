@@ -14,8 +14,8 @@ tags:
 - LPDDR3
 - DDR
 - AVL
-image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-ja.png
-social_image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-ja.png
+image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.png
+social_image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.png
 social_image_alt: 列アドレスを共通化すると CS0 だけ容量が減ります。
 ---
 
@@ -35,7 +35,7 @@ CS0   2 GiB × 2¹⁰ / 2¹¹ = 1 GiB
 CS1   1 GiB × 2¹⁰ / 2¹⁰ = 1 GiB
 ```
 
-![列アドレスを共通化すると CS0 だけ容量が減ります。](/assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-ja.png)
+![列アドレスを共通化すると CS0 だけ容量が減ります。](/assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.png)
 
 *列アドレスを共通化すると CS0 だけ容量が減ります。*
 

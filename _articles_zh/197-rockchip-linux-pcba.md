@@ -30,7 +30,7 @@ PCBA 测试用于帮助在量产的过程中快速地甄别产品功能的好坏
 
 运行 PCBA 工具的安装程序 PCBATool_Setup_xxxx.exe,成功安装后会在指定目录生成可执行程序及各种相关的配置文件和工具中用到的其他程序和库文件。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 4](/docs/rockchip-linux-pcba/assets/cn-p004-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 4](/docs/rockchip-linux-pcba/assets/en-p006-figure-01.png)
 
 图 1‐1 PCBA Tool安装其中:"CamData"目录用来保存 camera 测试中抓取的摄像头某一时刻的一帧图片。保存为bmp格式。暂未使用。"Language"目录:存放工具语言配置文件。"Log"目录:存放工具测试过程中的各种log文件,方便后续查找问题原因。"Config.ini":工具配置文件,记录工具的配置项、语言配置与其他配置的信息。注意:如果指定自定义的安装目录,请使用全英文路径,避免工具中使用 ADB 工具在非英文路径下执行失败的问题。
 
@@ -38,7 +38,7 @@ PCBA 测试用于帮助在量产的过程中快速地甄别产品功能的好坏
 
 图1-2 为 PCBA 测试工具打开后的主界面:
 
-![Rockchip Linux PCBA 测试开发指南 — cn 5](/assets/localized/figures/zh/7892c3613b851163c6f7.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 5](/assets/localized/figures/en/833cd136afb75f0e1ecf.png)
 
 图 1‐2 PCBA Tool图形界面如上图所示,PCBA Tool 主要分为四个部分:第1部分为设备信息,测试开始后会获取设备名称及设备的 MAC 地址,并且通过加载测试项可以获取提前编写好的测试配置,下方为设置测试项及控制测试启动与停止,以及人工测试项判断通过与否的按钮;第2部分为测试项的显示列表框,将会显示测试类别与测试结果;第3部分为测试各个测试项过程中的信息显示列表框,将显示测试过程及结果;
 
@@ -233,11 +233,11 @@ PCBA 测试用于帮助在量产的过程中快速地甄别产品功能的好坏
 
 以上为JSON文件示例,分为三个部分:meta:基本属性, version 字段为版本信息; author 为作者信息; description 为测试详细描述; needreboot 为测试结束后是否需要重启。test_group:测试项属性, test_item 为测试项,用于程序识别; test_bin_name 为测试板端运行的可执行程序名称,PC端工具配对应用程序执行测试; name 为测试项名称; description 为测试项详细描述; test_type 为测试项类型,现有 manual 和 auto 两种, manual 表示人工测试项,需要通过测试工具主界面按钮判定测试项通过情况, auto 为自动测试项,测试工具会自动判断并显示测试项通过情况; is_loop_test , is_first , is_last , is_check_sn 字段作为定制化测试项字段,配置false,暂不使用。mes_config:mes服务器设置,定制化测试项字段,用于将测试结果上传云端,配置 use_mes 为false,暂不使用,如需定制化开发,可在基础上进行修改目前公共部分支持配置项为:SD卡测试、按键测试、WIFI测试、蓝牙测试、放音测试、录音测试、USBhost测试、RTC测试、摄像头测试等,后续会进一步添加其他公共部分测试。RK3308平台支持的配置项为:SD 卡测试、WIFI测试、蓝牙测试、DDR 测试、环⻨测试、USB host 测试、LED 灯测试、放音测试、录音测试、按键测试、PDM Mic 测试、Audio Line in 测试、SPDIFIN/OUT 测试等,后续还可以添加扩展的测试项。其他 Rockchip 平台的芯片可以按照需求及硬件开发板情况去配置相应的测试项目。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 10](/docs/rockchip-linux-pcba/assets/cn-p010-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 10](/assets/localized/figures/en/b4c005ea3cb6937f7f11.png)
 
 图 1‐3 PCBA 测试项配置选择窗口
 
-![Rockchip Linux PCBA 测试开发指南 — cn 10](/docs/rockchip-linux-pcba/assets/cn-p010-figure-02.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 10](/assets/localized/figures/en/92de8ba58e8d054e6d3d.png)
 
 图 1‐4 PCBA 配置完成窗口
 
@@ -279,11 +279,11 @@ Step1:正确安装 PCBA 测试工具后,启动工具,如果工具右下⻆显示
 
 Step3:点击【开始测试】按钮后,首先同时测试所有的自动测试项以及第一个人工测试项;自动测试项无需点击【通过】或者【不通过 】。如下图1-5所示。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 12](/assets/localized/figures/zh/6210177b00d55b266056.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 12](/assets/localized/figures/en/6739bd2010eee9603665.png)
 
 图 1‐5 PCBA 启动测试Step4:人工测试项都是单项测试,每一项测试完成后都必须点击通过或者不通过来结束当前测试项,然后进入下一个测试项测试。 除按键测试会在信息提示框中显示出来按键具体键名(需设备端程序指定),测试完成后会弹窗提示外,其他的测试项均需要人工判断通过或者不通过。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 12](/assets/localized/figures/zh/2a8906246468432857b1.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 12](/assets/localized/figures/en/d24dcc2ed71f1b310eba.png)
 
 图 1‐6 PCBA 按键测试
 
@@ -310,39 +310,39 @@ PCBA 测试工具如需进行二次开发,扩展相关测试项目,相对比较�
 
 安装软件开发环境 VS2022(勾选使用默认C++桌面开发,并且注意需要勾选 v143 生成工具的 C++MFC 工具),如下图1-8所示。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 13](/docs/rockchip-linux-pcba/assets/cn-p013-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 13](/docs/rockchip-linux-pcba/assets/en-p017-figure-01.png)
 
 图 1‐8 PCBA桌面应用工具开发环境打开源码工程,资源视图中 IDD_SETTING_DIALOG 对话框中添加新的测试项,添加一个CheckBox 控件,重命名ID及caption。SettingBase.h 头文件中添加测试项字符串变量及是否选择布尔型变量。
 
 在 CIniSettingBase 类定义:
 
-![Rockchip Linux PCBA 测试开发指南 — cn 14](/assets/localized/figures/zh/067dc09041e722e9e939.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 14](/docs/rockchip-linux-pcba/assets/en-p018-figure-01.png)
 
-![Rockchip Linux PCBA 测试开发指南 — cn 14](/assets/localized/figures/zh/164b68b48bb2f111f7a3.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 14](/docs/rockchip-linux-pcba/assets/en-p018-figure-02.png)
 
 图 1‐9 添加测试项字符串变量及是否选择布尔型变量SettingBase.cpp 源码文件中 LoadToolSetting 接口中添加对这两个变量的初始化赋值。可参考其他测试项变量的赋值。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 14](/assets/localized/figures/zh/02978edfb3ff1d7e966d.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 14](/docs/rockchip-linux-pcba/assets/en-p018-figure-03.png)
 
-![Rockchip Linux PCBA 测试开发指南 — cn 14](/assets/localized/figures/zh/ee93e48d2f9ebed828fa.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 14](/docs/rockchip-linux-pcba/assets/en-p018-figure-04.png)
 
 图 1‐10 变量的初始化赋值Config.ini 文件中添加测试项名称及是否默认选择设置。以 SD 卡测试项为例,如下图1-8。SdcardName 为 SD 卡测试项变量名, echo_sdcard_test 为具体板端运行的bin程序名称。SdcardTest 变量表示默认选中状态,0表示默认未被选中,1表示默认被选中。代码中将解析这两个变量的值。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 14](/docs/rockchip-linux-pcba/assets/cn-p014-figure-05.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 14](/docs/rockchip-linux-pcba/assets/en-p018-figure-05.png)
 
 图 1‐11 PCBA config.ini 变量说明语言配置文件 Chinese.ini /English.ini 中添加相应的测试项中英文字符,用来在软件界面中显示。同样以 SD 卡测试项为例:根据新添加的测试项的ID号,添加测试项中文显示。[DIALOG_129]: 129表示 IDD_SETTING_DIALOG 对话框资源 ID。BUTTON_1010: 1010表示 SD 卡测试项的资源 ID,冒号后面表示将在软件界面上显示的名称“SD卡”。
 
 说明:资源ID可以在VS工程中,打开resource.h中查看具体某个对话框或者复选框等控件的ID编号。echo_sdcard_test 这里跟 config.ini 中 SdcardName 变量值保持一致。等号后的内容为软件界面测试项列表框中显示的字符串。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 15](/docs/rockchip-linux-pcba/assets/cn-p015-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 15](/docs/rockchip-linux-pcba/assets/en-p019-figure-01.png)
 
-![Rockchip Linux PCBA 测试开发指南 — cn 15](/docs/rockchip-linux-pcba/assets/cn-p015-figure-02.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 15](/docs/rockchip-linux-pcba/assets/en-p019-figure-02.png)
 
 图 1‐12 PCBA Chinese.ini变量说明PcbaTest.cpp 源文件及 PcbaTest.h 中:添加新加测试项的测试接口。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 15](/docs/rockchip-linux-pcba/assets/cn-p015-figure-03.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 15](/docs/rockchip-linux-pcba/assets/en-p019-figure-03.png)
 
-![Rockchip Linux PCBA 测试开发指南 — cn 15](/docs/rockchip-linux-pcba/assets/cn-p015-figure-04.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 15](/docs/rockchip-linux-pcba/assets/en-p019-figure-04.png)
 
 图 1‐13 添加新加测试项的测试接口IPSearchDlg.cpp 源文件中:initTestCase 接口添加选中该新加测试项的代码,可参考其他测试项代码。例如:
 
@@ -367,7 +367,7 @@ else if (strTestName.compare(m_Configs.strCpuTest) == 0)
 
 说明:TestCase 结构体具体定义如下图
 
-![Rockchip Linux PCBA 测试开发指南 — cn 16](/docs/rockchip-linux-pcba/assets/cn-p016-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 16](/docs/rockchip-linux-pcba/assets/en-p020-figure-01.png)
 
 图 1‐14 测试项结构体具体定义ConfigDlg.cpp 源文件中:BOOL CConfigDlg::OnInitDialog() 中添加获取测试项复选框选中状态。例如:
 
@@ -389,11 +389,11 @@ BST_CHECKED);
 
 安装Inno SetupInno Setup 是一个免费的 Window上执行的可执行程序安装制作软件,小巧、简便。软件下载地址:inno setup下载地址。PCBATool_packagePCBATool_package 是打包工具的存放目录。将编译成功后将要发布的 PCBA 可执行程序及 ini 配置文件,支持的语言配置文件以及工具使用到的工具动态库dll放在该目录中。打开 pcbatool_setup.iss,这是 Inno Setup 的配置文件,修改必要的 App 信息后,执行“Run(” F9快捷键),运行无误后将在PCBATool_package目录的同级output目录生成打包的安装文件,同时会运行安装过程。如不需安装,点取消按钮;需要安装的话,执行安装过程。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 17](/assets/localized/figures/zh/003b265dcbba7296adea.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 17](/assets/localized/figures/en/05c951919c1442106444.png)
 
 图 1‐15 PCBATool_package目录内容
 
-![Rockchip Linux PCBA 测试开发指南 — cn 17](/docs/rockchip-linux-pcba/assets/cn-p017-figure-02.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 17](/docs/rockchip-linux-pcba/assets/en-p021-figure-02.png)
 
 图 1‐16 Info Setup Compiler编辑可打包的工具具体内容
 
@@ -409,7 +409,7 @@ git clone ssh://10.10.10.29:29418/linux/rk_pcba_tool
 
 ### 2.1 设计框图
 
-![Rockchip Linux PCBA 测试开发指南 — cn 18](/assets/localized/figures/zh/8e4d8dcccd53c8bc012e.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 18](/docs/rockchip-linux-pcba/assets/en-p022-figure-01.png)
 
 图 2‐1 PCBA设计框图变量说明
 
@@ -419,7 +419,7 @@ git clone ssh://10.10.10.29:29418/linux/rk_pcba_tool
 
 ### 2.2 设计流程
 
-![Rockchip Linux PCBA 测试开发指南 — cn 19](/assets/localized/figures/zh/ea5da062c11987565148.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 19](/docs/rockchip-linux-pcba/assets/en-p023-figure-01.png)
 
 图 2‐2 PCBA测试流程图变量说明
 
@@ -690,7 +690,7 @@ PCBA测试代码是在设备端执行的具体测试项的二进制程序,可以
 
 设备进行 PCBA 测试时,设备端是作为 TCP 中的服务器端,PC 端作为客戶端;设备与 PC 的交互主要体现在 echo_pcbatest_server.c 代码中。 echo_pcbatest_server.c 中设备和PC的交互流程如下图所示:
 
-![Rockchip Linux PCBA 测试开发指南 — cn 26](/docs/rockchip-linux-pcba/assets/cn-p026-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 26](/docs/rockchip-linux-pcba/assets/en-p030-figure-01.png)
 
 图 3‐1 PCBA设备端测试代码框架
 
@@ -721,7 +721,7 @@ PCBA测试代码是在设备端执行的具体测试项的二进制程序,可以
 #include "wifibt/wireless.config"
 ```
 
-![Rockchip Linux PCBA 测试开发指南 — cn 27](/docs/rockchip-linux-pcba/assets/cn-p027-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 27](/docs/rockchip-linux-pcba/assets/en-p032-figure-01.png)
 
 图 3‐2 pcba在rootfs中的具体配置
 
@@ -783,11 +783,11 @@ export RK_CFG_PCBA=rockchip_rk3308_pcba
 
 为了方便 PCBA 测试及一次烧写固件即可完成 PCBA 测试,测试完成后重启机器即可进入正常系统(main system)的目的,可以将 PCBA 的测试程序集成到 recovery 模式中去进行测试,需要第一次烧写特定的 misc 分区(该misc分区中有进入 PCBA 测试的特殊命令)后,启动 PCBA 测试,具体命令⻅图3 - 7中测试,可用 UE 或其他十六进制编辑器修改该 misc.img 内容。RK3308的 EVB 板的 PCBA 测试程序编译方式如下:PCBA 的详⻅配置文件如下图3 - 3。配置文件路径为:根目录 /buildroot/configs/rockchip/pcba_test.config
 
-![Rockchip Linux PCBA 测试开发指南 — cn 29](/docs/rockchip-linux-pcba/assets/cn-p029-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 29](/docs/rockchip-linux-pcba/assets/en-p034-figure-01.png)
 
 图 3‐3 pcba在recovery中的具体配置注意:该配置中所配置项中可能仅适合3308平台项目,如果是其他平台,则可根据自身平台需要添加或者删除其中某些配置,以便适配自身平台软硬件配置。Recovery 配置为:(recovery配置路径buildroot/configs/rockchip_rk3308_recovery_defconfig )
 
-![Rockchip Linux PCBA 测试开发指南 — cn 29](/docs/rockchip-linux-pcba/assets/cn-p029-figure-02.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 29](/docs/rockchip-linux-pcba/assets/en-p034-figure-02.png)
 
 图 3‐4 recovery的具体配置从上图中可看出,recovery 的配置文件中包含了 PCBA 的详细配置。工程根目录下执行:
 
@@ -797,7 +797,7 @@ export RK_CFG_PCBA=rockchip_rk3308_pcba
 
 编译后的执行文件如下图所示:
 
-![Rockchip Linux PCBA 测试开发指南 — cn 30](/docs/rockchip-linux-pcba/assets/cn-p030-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 30](/docs/rockchip-linux-pcba/assets/en-p034-figure-03.png)
 
 图 3‐5 PCBA测试项代码编译结果因硬件设备设计的不同,客戶需要根据自身板级配置对 exteral/rk_pcba_test 中的测试项代码做相应修改,SDK 中提供的代码仅针对 RK EVB 板做适配,有些测项代码可能不适配客戶自己的硬件配置。如有修改设备端PCBA 的测试代码,请在修改代码后,SDK 工程根目录执行
 
@@ -824,13 +824,13 @@ asound.conf  init.d  inittab  profile.d
 
 3. 需要修改 buildroot/package/rockchip/rockchip-pcba/Config.in 与 rockchip-pcba.mk 如下:
 
-![Rockchip Linux PCBA 测试开发指南 — cn 31](/docs/rockchip-linux-pcba/assets/cn-p031-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 31](/docs/rockchip-linux-pcba/assets/en-p035-figure-01.png)
 
 图 3‐6 pcba config与Makefile的修改该修改在 recovery 模式中去掉了data 目录对 userdata 的软链接,否则会影响到正常系统开机音频播放的功能。重新创建了data 目录,并将生成在 userdata 目录下的 binary 程序拷⻉到data目录。
 
 4. PCBA 在 recovery 中测试,misc 分区需烧录带 PCBA 测试命令的 misc.img。如图3 - 7所给出的,PCBA 在 misc 中的命令格式。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 31](/docs/rockchip-linux-pcba/assets/cn-p031-figure-02.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 31](/docs/rockchip-linux-pcba/assets/en-p036-figure-01.png)
 
 图 3‐7 misc.img中pcba测试的命令格式
 
@@ -847,7 +847,7 @@ asound.conf  init.d  inittab  profile.d
 
 6. 修改echo_pcbatest_server.c, 测试成功并完成后准备重启设备。exit_pcba_test_mode 接口中如下图所示,增加 recovery 模式的判断及重置恢复出厂设置命令(misc中写 wipe_all 命令),准备重启后再次进入 recovery 模式格式化用戶分区后进入正常系统。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 32](/docs/rockchip-linux-pcba/assets/cn-p032-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 32](/docs/rockchip-linux-pcba/assets/en-p036-figure-02.png)
 
 图 3‐9 echo_pcbatest_server.c的修改
 
@@ -1001,11 +1001,11 @@ exit 0
 
 如图5-1所示,打开工具时提示如下错误"Initialize RKupdate dll failed"。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 35](/docs/rockchip-linux-pcba/assets/cn-p035-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 35](/docs/rockchip-linux-pcba/assets/en-p041-figure-01.png)
 
 图 5‐1 pcba tool打开报错问题原因:导致该错误的原因是工具安装目录时,可能配置了错误的文件路径导致。解决方法:如下图所示,在工具安装目录下,打开 config.ini,修改 LogPath 与 TestPath 这两项的途径为当前工具安装目录。比如这里我们工具安装路径在 D:\ROCKCHIP\PCBATool 目录下。设置LogPath= D:\ROCKCHIP\PCBAToo\Log\设置TestPath=D:\ROCKCHIP\PCBAToo\test\
 
-![Rockchip Linux PCBA 测试开发指南 — cn 36](/docs/rockchip-linux-pcba/assets/cn-p036-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 36](/docs/rockchip-linux-pcba/assets/en-p041-figure-02.png)
 
 图 5‐2 pcba config.ini配置文件
 
@@ -1013,7 +1013,7 @@ exit 0
 
 如图5-3所示,打开工具后提示 "adb forward fail" 错误。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 36](/assets/localized/figures/zh/03c4c4ac64885b3260d2.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 36](/docs/rockchip-linux-pcba/assets/en-p042-figure-01.png)
 
 图 5‐3 adb forward fail 错误问题原因:导致该问题的原因可能是 ADB 端识别到多个设备,导致工具无法正确启动 ADB 程序启动服务。解决方法:
 
@@ -1030,7 +1030,7 @@ adb start-server
 
 如果在 Window 10 系统下运行该 PCBA 测试工具, 可能会遇到发现 ADB 设备而无法正常连接设备的情况。导致该问题的原因是程序与系统不兼容导致的。解决方法是尝试使用 win7 兼容模式打开该测试程序。右击工具图标--》属性--》兼容性标签⻚--》“以兼容模式运行这个程序”。
 
-![Rockchip Linux PCBA 测试开发指南 — cn 37](/docs/rockchip-linux-pcba/assets/cn-p037-figure-01.png)
+![Rockchip Linux PCBA 测试开发指南 — cn 37](/docs/rockchip-linux-pcba/assets/en-p043-figure-01.png)
 
 图 5‐4 Win 10 系统下无法正常连接设备错误
 

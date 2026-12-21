@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-cn-p117.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p126.png"
 ---
 
 
@@ -48,11 +48,11 @@ image: "/assets/rk3576-hardware-series-2/rk3576-cn-p117.png"
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 音频硬件：SAI、PDM、ASRC 与麦克风布局 · 2-129](/assets/rk3576-hardware-series-2/rk3576-cn-p117.png)](/assets/rk3576-hardware-series-2/rk3576-cn-p117.png)
+[![RK3576 音频硬件：SAI、PDM、ASRC 与麦克风布局 · 2-129](/assets/rk3576-hardware-series-2/rk3576-en-p126.png)](/assets/rk3576-hardware-series-2/rk3576-en-p126.png)
 
 中文原稿 · PDF 117 · 2-129
 
-[![RK3576 音频硬件：SAI、PDM、ASRC 与麦克风布局 · 2-137](/assets/localized/figures/zh/deb69bbc06e207850f7c.png)](/assets/localized/figures/zh/deb69bbc06e207850f7c.png)
+[![RK3576 音频硬件：SAI、PDM、ASRC 与麦克风布局 · 2-137](/assets/rk3576-hardware-series-2/rk3576-en-p143.png)](/assets/rk3576-hardware-series-2/rk3576-en-p143.png)
 
 中文原稿 · PDF 131 · 2-137
 

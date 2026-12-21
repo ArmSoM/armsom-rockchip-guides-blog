@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: []
 tags: ["SDDiskTool", "Rockchip", "ファームウェア", "工場試験"]
-image: "/assets/guides-20261208/sd-upgrade-ja.png"
-social_image: "/assets/guides-20261208/sd-upgrade-ja.png"
+image: "/assets/guides-20261208/sd-upgrade-en.png"
+social_image: "/assets/guides-20261208/sd-upgrade-en.png"
 social_image_alt: "SD 更新カードの作成と取り外し後のビルド確認"
 ---
 
 SDDiskTool の成功表示で分かるのは PC 側のカード作成結果です。納品時には、カードを抜いて電源を入れ直しても予定のファームウェアが起動するかを確認します。挿入時に内蔵ストレージを書き換えるカードなら、出荷前に検収手順を決めておきます。
 
-![SD 更新カードの作成と取り外し後のビルド確認](/assets/guides-20261208/sd-upgrade-ja.png)
+![SD 更新カードの作成と取り外し後のビルド確認](/assets/guides-20261208/sd-upgrade-en.png)
 
 ## 用途別にカードを明記する
 

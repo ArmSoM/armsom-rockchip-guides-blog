@@ -27,8 +27,8 @@ tags:
 - ArmSoM
 - Zero5
 content_type: platform-reference
-image: /assets/npu-rknn2-rknn3/route-zh.png
-social_image: /assets/npu-rknn2-rknn3/route-zh.png
+image: /assets/npu-rknn2-rknn3/route-en.png
+social_image: /assets/npu-rknn2-rknn3/route-en.png
 social_image_alt: RK3588、RK3576 选择 RKNN2；RK3572 选择 RKNN3
 last_modified_at: '2026-11-26'
 ---
@@ -43,7 +43,7 @@ last_modified_at: '2026-11-26'
 
 > 适用范围：面向 Sige7、AIM7、LM7 等 RK3588 平台，以及 CM5、Sige5 等 RK3576 平台的开发者；RK3572 部分是官方 SDK 平台参考。板卡镜像、内核驱动和 Runtime 必须另行匹配。本篇完成文档与示例代码核对，未进行 ArmSoM 硬件推理测试，也不把参考文章中的第三方测试结果当作 ArmSoM 实测。
 
-![按实际执行推理的芯片选择 RKNN2 或 RKNN3](/assets/npu-rknn2-rknn3/route-zh.svg)
+![按实际执行推理的芯片选择 RKNN2 或 RKNN3](/assets/npu-rknn2-rknn3/route-en.svg)
 
 ## 1. 先选软件栈，再选安装包
 
@@ -69,7 +69,7 @@ last_modified_at: '2026-11-26'
 
 ## 2. 分清转换、联板验证和独立部署
 
-![模型转换、联板验证、板端部署的三个阶段](/assets/npu-rknn2-rknn3/workflow-zh.svg)
+![模型转换、联板验证、板端部署的三个阶段](/assets/npu-rknn2-rknn3/workflow-en.svg)
 
 | 阶段 | 在哪里执行 | 需要得到什么 |
 | --- | --- | --- |
@@ -296,7 +296,7 @@ Zero5 目前按产品规划介绍，最终接口、内存选项、系统镜像�
 
 选接口之前先确定调用者：是带相机界面的 APK、多个应用共享的系统进程，还是调用本地语言模型的客户端？这决定模型由谁持有、谁能访问设备、结果如何传回，以及出错后由谁恢复。
 
-![Android 应用通过 JNI、系统服务或本机 HTTP 调用 NPU 的三种路径](/assets/npu-rknn2-rknn3/android-zh.svg)
+![Android 应用通过 JNI、系统服务或本机 HTTP 调用 NPU 的三种路径](/assets/npu-rknn2-rknn3/android-en.svg)
 
 | 方式 | 典型用途 | 主要责任 |
 | --- | --- | --- |

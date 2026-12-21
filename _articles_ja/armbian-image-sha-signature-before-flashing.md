@@ -13,8 +13,8 @@ tags:
 - Armbian
 - SHA-256
 - OpenPGP
-image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-ja.png
-social_image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-ja.png
+image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png
+social_image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png
 social_image_alt: 圧縮イメージに対してハッシュと分離署名をそれぞれ検証する流れ
 ---
 
@@ -32,7 +32,7 @@ sha256sum -c "$image.sha"
 gpg --verify "$image.asc" "$image"
 ```
 
-![圧縮イメージに対してハッシュと分離署名をそれぞれ検証する流れ](/assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-ja.png)
+![圧縮イメージに対してハッシュと分離署名をそれぞれ検証する流れ](/assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png)
 
 ## 不一致を処理する
 

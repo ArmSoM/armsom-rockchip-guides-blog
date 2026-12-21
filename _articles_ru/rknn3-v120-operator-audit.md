@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-operator-audit-ru.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-operator-audit-ru.png"
+image: "/assets/rknn3-v120/rknn3-v120-operator-audit-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v120-operator-audit-en.png"
 social_image_alt: "Ограничения операторов: Составить список узлов → Выбрать платформу → Проверить типы и формы → Создать минимальный пример"
 ---
 
@@ -20,7 +20,7 @@ social_image_alt: "Ограничения операторов: Составит
 
 > Это авторское техническое объяснение и рекомендации по внедрению на основе официальной документации. Этот процесс не проверялся на оборудовании ArmSoM. Перед внедрением согласуйте целевой чип, SDK, Runtime, драйвер и прошивку.
 
-[![Ограничения операторов: Составить список узлов → Выбрать платформу → Проверить типы и формы → Создать минимальный пример](/assets/rknn3-v120/rknn3-v120-operator-audit-ru.png)](/assets/rknn3-v120/rknn3-v120-operator-audit-ru.svg)
+[![Ограничения операторов: Составить список узлов → Выбрать платформу → Проверить типы и формы → Создать минимальный пример](/assets/rknn3-v120/rknn3-v120-operator-audit-en.png)](/assets/rknn3-v120/rknn3-v120-operator-audit-en.svg)
 
 *Оригинальная схема ArmSoM: порядок работы, а не результаты аппаратных испытаний. Нажмите для открытия векторной версии.*
 

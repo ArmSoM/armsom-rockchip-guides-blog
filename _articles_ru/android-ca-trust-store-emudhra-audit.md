@@ -25,8 +25,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Справочник по платформе
-image: /assets/engineering-guides-20261117/android-trust-ru.png
-social_image: /assets/engineering-guides-20261117/android-trust-ru.png
+image: /assets/engineering-guides-20261117/android-trust-en.png
+social_image: /assets/engineering-guides-20261117/android-trust-en.png
 social_image_alt: 'Android TLS: четыре пути проверки'
 ---
 
@@ -34,7 +34,7 @@ social_image_alt: 'Android TLS: четыре пути проверки'
 
 Руководство предназначено для сопровождающих собственные Android-прошивки. Команды проверяют разрешённые устройства и SDK; они не доказывают завершённую проверку образа ArmSoM. Предоставленная статья задаёт направление расследования, а меры определяются уведомлениями, веткой SDK и зависимостями приложения.
 
-![Android TLS: четыре пути проверки](/assets/engineering-guides-20261117/android-trust-ru.svg)
+![Android TLS: четыре пути проверки](/assets/engineering-guides-20261117/android-trust-en.svg)
 
 ## 1. Устанавливаем факты и границы исправления
 

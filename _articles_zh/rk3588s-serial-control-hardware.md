@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/rk3588s-hardware-series/rk3588s-cn-p145.png"
+image: "/assets/localized/figures/en/9188ec454aa0b143771d.png"
 ---
 
 
@@ -43,7 +43,7 @@ I2C 上拉参考 2.2kΩ，实际值取决于总线负载和电平；HDMI DDC 是
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S UART、SPI、CAN、I2C 与 PWM 分配 · 2-147](/assets/rk3588s-hardware-series/rk3588s-cn-p145.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p145.png)
+[![RK3588S UART、SPI、CAN、I2C 与 PWM 分配 · 2-147](/assets/localized/figures/en/9188ec454aa0b143771d.png)](/assets/localized/figures/en/9188ec454aa0b143771d.png)
 
 中文原稿 · PDF 145 · 2-147
 

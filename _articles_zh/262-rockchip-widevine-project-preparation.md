@@ -32,17 +32,17 @@ ArmSoM 开发者平台参考。来源：cover V1.0 / revision table V2.0。使�
 | L2 | 是 | 工厂 | 是 | 主机 CPU 不接触明文密钥 | 明文视频流交给渲染器 |
 | L3 | 是 | 现场 | 否 | 主机 CPU 可接触明文密钥 | 明文视频流交给解码器 |
 
-![安全等级对照原表](/assets/localized/figures/zh/77775569e0f13ad07192.png)
+![安全等级对照原表](/docs/rockchip-widevine-project-preparation/images/p004-01.png)
 
-*安全等级对照原表 — 中文原稿图, p. 4.*
+*安全等级对照原表 — 技术图（中文稿对应位置）, p. 4.*
 
 原稿说明因 L2 需求较少，主要提供 L1、L3。L3 为内容和 Keybox 提供基本保护，对芯片和方案无特殊要求，适合内容提供商没有特殊要求的场景。L1 使用 Rockchip TrustZone 硬件机制保护 Keybox、加解密密钥和解密后码流，适合内容提供商明确要求 TrustZone 与安全视频路径（Secure Video Path）的场景。
 
 ### 1.2 Widevine 工作流程
 
-![Provisioning、内容与许可证工作流程](/assets/localized/figures/zh/1c501223ca02ca7435dc.png)
+![Provisioning、内容与许可证工作流程](/docs/rockchip-widevine-project-preparation/images/p005-01.png)
 
-*Provisioning、内容与许可证工作流程 — 中文原稿图, p. 5.*
+*Provisioning、内容与许可证工作流程 — 技术图（中文稿对应位置）, p. 5.*
 
 1. 加密服务器将明文内容加密后存入内容库，通过标准 HTTP 服务器向客户端设备传送加密内容。
 2. Provisioning Server 分发设备唯一证书。原稿将此步骤描述为非必须、用于增强安全性。设备以 Widevine Keybox 为信任根获取证书，应用使用 RSA 签名证书而非 Keybox 本身发起许可证请求。
@@ -52,17 +52,17 @@ ArmSoM 开发者平台参考。来源：cover V1.0 / revision table V2.0。使�
 
 ### 2.1 项目关系
 
-![Google、Rockchip 与设备制造商关系](/assets/localized/figures/zh/10fdc002936adc11de6b.png)
+![Google、Rockchip 与设备制造商关系](/docs/rockchip-widevine-project-preparation/images/p006-01.png)
 
-*Google、Rockchip 与设备制造商关系 — 中文原稿图, p. 6.*
+*Google、Rockchip 与设备制造商关系 — 技术图（中文稿对应位置）, p. 6.*
 
 关系图表示 Google 提供 Keybox、Rockchip 提供 SDK 和 Widevine 补丁，设备制造商集成两方输入。
 
 ### 2.2 项目开发流程
 
-![L1 项目开发流程图](/docs/rockchip-widevine-project-preparation/images/p007-01.png)
+![L1 项目开发流程图](/assets/localized/figures/en/ddb8177d7bc2e40bc234.png)
 
-*L1 项目开发流程图 — 中文原稿图, p. 7.*
+*L1 项目开发流程图 — 技术图（中文稿对应位置）, p. 7.*
 
 1. 选择 Rockchip 平台，L1 需支持 TrustZone。
 2. 获取支持 Widevine L1 的 Rockchip Android SDK。
@@ -75,9 +75,9 @@ ArmSoM 开发者平台参考。来源：cover V1.0 / revision table V2.0。使�
 
 ### 2.3 Keybox 申请步骤
 
-![Keybox 申请及生产流程](/assets/localized/figures/zh/b514327566b79f75441d.png)
+![Keybox 申请及生产流程](/docs/rockchip-widevine-project-preparation/images/p008-01.png)
 
-*Keybox 申请及生产流程 — 中文原稿图, p. 8.*
+*Keybox 申请及生产流程 — 技术图（中文稿对应位置）, p. 8.*
 
 原图蓝色框为 OEM 负责的步骤：
 
@@ -114,9 +114,9 @@ ArmSoM 开发者平台参考。来源：cover V1.0 / revision table V2.0。使�
 3. 登录 [Integration Platform](https://integration.widevine.com/)。
 4. 在 Devices → Management 中执行添加设备、编辑已有设备记录、为已有设备生成 Keybox 三种操作。原文按钮拼写为 `GENERATEKEYBOXS`。
 
-![Device Management 界面](/assets/localized/figures/zh/9b6cb73ba0adc0a4ec03.png)
+![Device Management 界面](/docs/rockchip-widevine-project-preparation/images/p011-01.png)
 
-*Device Management 界面 — 中文原稿图, p. 11.*
+*Device Management 界面 — 技术图（中文稿对应位置）, p. 11.*
 
 ### 3.3 Google 合约注意事项
 

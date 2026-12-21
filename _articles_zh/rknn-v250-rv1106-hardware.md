@@ -50,7 +50,7 @@ tags: ["RKNN", "Toolkit2", "RV1103", "RV1106", "Mini Runtime"]
 
 RV1103 开发板
 
-![中文原稿配图 · PDF 8](/assets/images/rknn-v250/rv1106/cn/p008-figure-01.png)
+![中文原稿配图 · PDF 8](/assets/images/rknn-v250/rv1106/en/p010-figure-01.png)
 
 *中文原稿配图 · PDF 8*
 
@@ -58,7 +58,7 @@ RV1103 开发板
 
 RV1103B 开发板
 
-![中文原稿配图 · PDF 9](/assets/images/rknn-v250/rv1106/cn/p009-figure-01.png)
+![中文原稿配图 · PDF 9](/assets/images/rknn-v250/rv1106/en/p010-figure-02.png)
 
 *中文原稿配图 · PDF 9*
 
@@ -66,7 +66,7 @@ RV1103B 开发板
 
 RV1106 开发板
 
-![中文原稿配图 · PDF 10](/assets/images/rknn-v250/rv1106/cn/p010-figure-01.png)
+![中文原稿配图 · PDF 10](/assets/images/rknn-v250/rv1106/en/p011-figure-01.png)
 
 *中文原稿配图 · PDF 10*
 
@@ -74,7 +74,7 @@ RV1106 开发板
 
 Micro USB 数据线
 
-![中文原稿配图 · PDF 10](/assets/images/rknn-v250/rv1106/cn/p010-figure-02.png)
+![中文原稿配图 · PDF 10](/assets/images/rknn-v250/rv1106/en/p011-figure-02.png)
 
 *中文原稿配图 · PDF 10*
 
@@ -82,7 +82,7 @@ Micro USB 数据线
 
 电源适配器
 
-![中文原稿配图 · PDF 11](/assets/images/rknn-v250/rv1106/cn/p011-figure-01.png)
+![中文原稿配图 · PDF 11](/assets/images/rknn-v250/rv1106/en/p012-figure-01.png)
 
 *中文原稿配图 · PDF 11*
 
@@ -100,7 +100,7 @@ Micro USB 数据线
 
 4. 打开电源开关,等待开发板系统启动完成。
 
-![中文原稿配图 · PDF 12](/assets/images/rknn-v250/rv1106/cn/p012-figure-01.png)
+![中文原稿配图 · PDF 12](/assets/images/rknn-v250/rv1106/en/p013-figure-01.png)
 
 *中文原稿配图 · PDF 12*
 

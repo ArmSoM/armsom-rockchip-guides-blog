@@ -13,8 +13,8 @@ tags:
 - RKNN
 - INT8
 - post-processing
-image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-ja.png
-social_image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-ja.png
+image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.png
+social_image: /assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.png
 social_image_alt: 同じ出力テンソルの三つの整数がしきい値前後のスコアに対応する例
 ---
 
@@ -33,7 +33,7 @@ q = 20     (20 + 5) × 0.02 = 0.50
 q = 21     (21 + 5) × 0.02 = 0.52
 ```
 
-![同じ出力テンソルの三つの整数がしきい値前後のスコアに対応する例](/assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-ja.png)
+![同じ出力テンソルの三つの整数がしきい値前後のスコアに対応する例](/assets/engineering-notes-c-20261208/rknn-int8-score-threshold-boundary-en.png)
 
 ## 候補の経路を追う
 

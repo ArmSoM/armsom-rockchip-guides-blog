@@ -14,8 +14,8 @@ tags:
 - MEMS
 - P2 Pro
 - PCB
-image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-de.png
-social_image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-de.png
+image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png
+social_image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png
 social_image_alt: Ausrichtung und Dichtflächen am unteren Einlass prüfen.
 ---
 
@@ -27,7 +27,7 @@ Fixieren Sie Quelle und Mikrofon. Halten Sie Abstand, Winkel und Verstärkung ko
 
 Verfolgen Sie den Weg durch Frontplatte, Silikondichtung und Platine zum unteren Einlass. Ein enger Hals vor einem großen Hohlraum kann Resonanzen erzeugen. Versatz verdeckt den Einlass, eine offene Durchkontaktierung innerhalb der Dichtung lässt Schall aus dem Gehäuse durch. Wandern die Spitzen nach der Montage, prüfen Sie Dichtheit und Kompression.
 
-![Ausrichtung und Dichtflächen am unteren Einlass prüfen.](/assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-de.png)
+![Ausrichtung und Dichtflächen am unteren Einlass prüfen.](/assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png)
 
 *Ausrichtung und Dichtflächen am unteren Einlass prüfen.*
 

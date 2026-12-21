@@ -15,8 +15,8 @@ tags:
 - RK3576
 - SAC305
 - SMT
-image: /assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-de.png
-social_image: /assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-de.png
+image: /assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-en.png
+social_image: /assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-en.png
 social_image_alt: Die Skizze trennt Haltephase, Zeit über 220 °C und Spitze.
 ---
 
@@ -33,7 +33,7 @@ A    243 s − 176 s = 67 s    ✓  60–80 s
 B    246 s − 192 s = 54 s    <  60 s
 ```
 
-![Die Skizze trennt Haltephase, Zeit über 220 °C und Spitze.](/assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-de.png)
+![Die Skizze trennt Haltephase, Zeit über 220 °C und Spitze.](/assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-en.png)
 
 *Die Skizze trennt Haltephase, Zeit über 220 °C und Spitze.*
 

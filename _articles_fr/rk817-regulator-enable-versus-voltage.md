@@ -13,8 +13,8 @@ tags:
 - RK817
 - PMIC
 - regulator
-image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-fr.png
-social_image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-fr.png
+image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png
+social_image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png
 social_image_alt: La consigne, la sortie du régulateur et la broche du périphérique renseignent des points distincts
 ---
 
@@ -36,7 +36,7 @@ done
 cat /sys/kernel/debug/regulator/regulator_summary
 ```
 
-![La consigne, la sortie du régulateur et la broche du périphérique renseignent des points distincts](/assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-fr.png)
+![La consigne, la sortie du régulateur et la broche du périphérique renseignent des points distincts](/assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png)
 
 ## Mesurer aux deux extrémités
 

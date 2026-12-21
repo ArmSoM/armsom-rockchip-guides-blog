@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "RKDevTool"]
 
 {% raw %}
 
-![RKDevTool](/assets/rockchip-tools/flows/rkdevtool-zh.svg)
+![RKDevTool](/assets/rockchip-tools/flows/rkdevtool-en.svg)
 
 ## RKDevTool 手册整合：分区、固件及高级操作
 
@@ -41,7 +41,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "RKDevTool"]
 配置导入后，删除不需要的下载项，为保留的项目选择镜像文件，再指定目标存储。设备只有一种存储时，可省略存储选择。工具自带的默认配置不一定适用于当前项目。2018 V1.2 的导入入口如下，界面文字有所不同。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p04-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p04-f01.png" alt="V1.2 的分区配置导入菜单" width="835" height="464" style="width:100%;max-width:835px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p04-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p04-f01.png" alt="V1.2 的分区配置导入菜单" width="835" height="464" style="width:100%;max-width:835px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 3：V1.2 的分区配置导入菜单</strong></figcaption>
 </figure>
 
@@ -50,7 +50,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "RKDevTool"]
 配置完成后，在下载区右击并选择“导出配置”，保存为 `ConfigFile`。下次可直接导入这个配置文件。V1.2 还说明：替换工具目录的 `config.cfg`，可以让工具启动时加载该配置。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p05-f02.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p05-f02.png" alt="导出当前分区配置，保留镜像及分区对应关系" width="834" height="465" style="width:100%;max-width:834px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p05-f02.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p05-f02.png" alt="导出当前分区配置，保留镜像及分区对应关系" width="834" height="465" style="width:100%;max-width:834px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 4：导出当前分区配置，保留镜像及分区对应关系</strong></figcaption>
 </figure>
 
@@ -59,7 +59,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "RKDevTool"]
 如果要指定工具启动时自动加载的文件，可修改 `Config.ini` 中的 `DEFAULT_IMAGE_CONFIG`。保存配置后重启工具，使修改生效。图中的路径是原稿示例，应替换为本项目的配置位置。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p05-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p05-f01.png" alt="Config.ini 中的 DEFAULT_IMAGE_CONFIG 配置项" width="757" height="524" style="width:100%;max-width:757px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p05-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p05-f01.png" alt="Config.ini 中的 DEFAULT_IMAGE_CONFIG 配置项" width="757" height="524" style="width:100%;max-width:757px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 5：Config.ini 中的 DEFAULT_IMAGE_CONFIG 配置项</strong></figcaption>
 </figure>
 
@@ -77,14 +77,14 @@ Maskrom 下的 Boot 下载会执行 Loader 中的 DDR 初始化，并把 usbplug
 2018 V1.2 提供另一条入口：在高级功能区选择 Boot 文件，再点击“下载”。它同样用于把 Boot 下载到内存。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p08-f02.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p08-f02.png" alt="V1.2 高级功能中的 Boot 下载入口" width="792" height="257" style="width:100%;max-width:792px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p08-f02.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p08-f02.png" alt="V1.2 高级功能中的 Boot 下载入口" width="792" height="257" style="width:100%;max-width:792px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 7：V1.2 高级功能中的 Boot 下载入口</strong></figcaption>
 </figure>
 
 在 V1.2 的下载列表中，也可以通过 Loader 下拉框选择 `LoaderToDDR`。两种入口对应同一类内存下载操作；重试前先重启设备，并检查 DDR 焊接、主控、Loader 匹配情况及 USB 通信。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p09-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p09-f01.png" alt="V1.2 列表中的 LoaderToDDR 选项" width="751" height="509" style="width:100%;max-width:751px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p08-f03.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p08-f03.png" alt="V1.2 列表中的 LoaderToDDR 选项" width="751" height="509" style="width:100%;max-width:751px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 8：V1.2 列表中的 LoaderToDDR 选项</strong></figcaption>
 </figure>
 
@@ -109,7 +109,7 @@ Maskrom 下的 Boot 下载会执行 Loader 中的 DDR 初始化，并把 usbplug
 旧版 V1.2 同样要求核对下载项前的分区地址。下图展示 Maskrom 设备的列表；如果地址未正确加载，先选择本项目 parameter，不要直接使用零地址。需要沿用设备现有分区布局时，可使用“设备分区表”读取、解析并加载。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p06-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p06-f01.png" alt="V1.2 分区下载列表及设备状态" width="790" height="616" style="width:100%;max-width:790px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p06-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p06-f01.png" alt="V1.2 分区下载列表及设备状态" width="790" height="616" style="width:100%;max-width:790px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 11：V1.2 分区下载列表及设备状态</strong></figcaption>
 </figure>
 
@@ -132,7 +132,7 @@ Maskrom 下的 Boot 下载会执行 Loader 中的 DDR 初始化，并把 usbplug
 2018 V1.2 对应的入口如下；该功能的前提同样是设备处于 Loader。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p11-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p11-f01.png" alt="V1.2 的 Loader → Maskrom 切换入口" width="769" height="571" style="width:100%;max-width:769px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p10-f02.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p10-f02.png" alt="V1.2 的 Loader → Maskrom 切换入口" width="769" height="571" style="width:100%;max-width:769px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 14：V1.2 的 Loader → Maskrom 切换入口</strong></figcaption>
 </figure>
 
@@ -155,7 +155,7 @@ Maskrom 下的 Boot 下载会执行 Loader 中的 DDR 初始化，并把 usbplug
 2018 V1.2 的升级界面如下。该版本说明 Firmware 也可以选择 Loader 文件；使用完整 update.img 与单独 Loader 时，应确认自己实际要执行的操作。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p07-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p07-f01.png" alt="V1.2 的固件选择与 Upgrade 操作区" width="798" height="631" style="width:100%;max-width:798px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p07-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p07-f01.png" alt="V1.2 的固件选择与 Upgrade 操作区" width="798" height="631" style="width:100%;max-width:798px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 17：V1.2 的固件选择与 Upgrade 操作区</strong></figcaption>
 </figure>
 
@@ -189,14 +189,14 @@ Maskrom 下的 Boot 下载会执行 Loader 中的 DDR 初始化，并把 usbplug
 V1.2 的输出区同样显示芯片标志。出现“校验芯片失败”时，用这里读到的值检查固件或 Loader 的打包配置。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p13-f02.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p13-f02.png" alt="V1.2 的芯片信息读取与 Image Chip Flag 输出" width="834" height="217" style="width:100%;max-width:834px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p12-f02.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p12-f02.png" alt="V1.2 的芯片信息读取与 Image Chip Flag 输出" width="834" height="217" style="width:100%;max-width:834px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 21：V1.2 的芯片信息读取与 Image Chip Flag 输出</strong></figcaption>
 </figure>
 
 下图为手册中的打包配置示例，标出了芯片字段。它用于说明“打包标志应与读取结果一致”，不能把图中的芯片值直接套用到另一块板卡。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p13-f03.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p13-f03.png" alt="打包配置中的芯片字段示例" width="836" height="161" style="width:100%;max-width:836px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p12-f03.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p12-f03.png" alt="打包配置中的芯片字段示例" width="836" height="161" style="width:100%;max-width:836px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 22：打包配置中的芯片字段示例</strong></figcaption>
 </figure>
 
@@ -221,7 +221,7 @@ V1.2 的输出区同样显示芯片标志。出现“校验芯片失败”时，
 旧版 V1.2 的解包按钮位于高级功能区。解包结果用于检查固件内容，不会因此自动完成设备烧录。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p08-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p08-f01.png" alt="V1.2 高级功能区的固件解包入口" width="796" height="259" style="width:100%;max-width:796px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p08-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p08-f01.png" alt="V1.2 高级功能区的固件解包入口" width="796" height="259" style="width:100%;max-width:796px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 25：V1.2 高级功能区的固件解包入口</strong></figcaption>
 </figure>
 
@@ -230,28 +230,28 @@ V1.2 的输出区同样显示芯片标志。出现“校验芯片失败”时，
 V1.2 可以使用 parameter 或 `partition_table.img` 下载 GPT。使用 parameter 时，首先确认文件中包含 `TYPE:GPT`。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p09-f02.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p09-f02.png" alt="parameter 中的 TYPE:GPT 属性" width="801" height="288" style="width:100%;max-width:801px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p09-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p09-f01.png" alt="parameter 中的 TYPE:GPT 属性" width="801" height="288" style="width:100%;max-width:801px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 26：parameter 中的 TYPE:GPT 属性</strong></figcaption>
 </figure>
 
 最后一个分区需要使用 `grow` 属性，才能把剩余存储空间分配给该分区。保留本项目实际的分区地址和名称，不照抄示例布局。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p09-f03.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p09-f03.png" alt="最后一个分区的 grow 属性" width="835" height="119" style="width:100%;max-width:835px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p09-f02.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p09-f02.png" alt="最后一个分区的 grow 属性" width="835" height="119" style="width:100%;max-width:835px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 27：最后一个分区的 grow 属性</strong></figcaption>
 </figure>
 
 检查分区描述后，在下载区选择相应的 parameter 或 GPT 镜像。下图展示 V1.2 的选择位置。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p10-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p10-f01.png" alt="下载区选择 GPT 分区描述文件" width="784" height="520" style="width:100%;max-width:784px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p09-f03.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p09-f03.png" alt="下载区选择 GPT 分区描述文件" width="784" height="520" style="width:100%;max-width:784px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 28：下载区选择 GPT 分区描述文件</strong></figcaption>
 </figure>
 
 下载前通过 `Read Capability` 检查扩展能力。`DirectLBA` 必须为 enable；若未开启，工具会提示不支持写 GPT。该条件不能用“强制按地址写”绕过。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p10-f02.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p10-f02.png" alt="Read Capability 输出中的 DirectLBA 能力" width="835" height="539" style="width:100%;max-width:835px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p10-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p10-f01.png" alt="Read Capability 输出中的 DirectLBA 能力" width="835" height="539" style="width:100%;max-width:835px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 29：Read Capability 输出中的 DirectLBA 能力</strong></figcaption>
 </figure>
 
@@ -262,7 +262,7 @@ V1.2 可以使用 parameter 或 `partition_table.img` 下载 GPT。使用 parame
 V1.2 的“清空序列号”用于清除统一动态库工具写入的序列号。英文手册进一步说明会涉及 IDBlock sector3 中的 SN、MAC 等内容；执行前明确需要清除哪些设备信息。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p12-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p12-f01.png" alt="V1.2 的清空序列号入口" width="789" height="623" style="width:100%;max-width:789px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p11-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p11-f01.png" alt="V1.2 的清空序列号入口" width="789" height="623" style="width:100%;max-width:789px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 30：V1.2 的清空序列号入口</strong></figcaption>
 </figure>
 
@@ -271,7 +271,7 @@ V1.2 的“清空序列号”用于清除统一动态库工具写入的序列号
 “下载项不存在”应先检查相应分区的镜像路径。中文示例指向 kernel 分区；英文示例提示 boot 文件缺失。按照错误提示定位具体文件。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p12-f02.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p12-f02.png" alt="下载项缺失提示：检查消息中指定的镜像文件" width="412" height="267" style="width:100%;max-width:412px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p11-f02.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p11-f02.png" alt="下载项缺失提示：检查消息中指定的镜像文件" width="412" height="267" style="width:100%;max-width:412px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 31：下载项缺失提示：检查消息中指定的镜像文件</strong></figcaption>
 </figure>
 
@@ -280,7 +280,7 @@ V1.2 的“清空序列号”用于清除统一动态库工具写入的序列号
 检查固件是否被其他程序占用、格式是否正确、文件是否损坏。校验芯片失败则回到“读取 Chip 信息”，核对 `Image Chip Flag` 与 Loader/固件的打包标志。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p13-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p13-f01.png" alt="固件加载失败提示" width="282" height="267" style="width:100%;max-width:282px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p12-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p12-f01.png" alt="固件加载失败提示" width="282" height="267" style="width:100%;max-width:282px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 32：固件加载失败提示</strong></figcaption>
 </figure>
 
@@ -295,7 +295,7 @@ V1.2 的“清空序列号”用于清除统一动态库工具写入的序列号
 遇到下图所示提示时，通过 `Read Capability` 确认 `DirectLBA` 是否开启，再检查本项目的 GPT 配置。
 
 <figure style="margin:1.6rem 0">
-<a href="/assets/rockchip-tools/manuals/27081f89d32f/p14-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/27081f89d32f/p14-f01.png" alt="不支持 GPT 时检查 DirectLBA" width="835" height="219" style="width:100%;max-width:835px;height:auto;margin:0 auto"></a>
+<a href="/assets/rockchip-tools/manuals/6a8a5813c129/p13-f01.png" target="_blank" rel="noopener" aria-label="查看原尺寸图片"><img src="/assets/rockchip-tools/manuals/6a8a5813c129/p13-f01.png" alt="不支持 GPT 时检查 DirectLBA" width="835" height="219" style="width:100%;max-width:835px;height:auto;margin:0 auto"></a>
 <figcaption style="margin-top:.6rem;font-size:.9em;line-height:1.55"><strong>图 33：不支持 GPT 时检查 DirectLBA</strong></figcaption>
 </figure>
 

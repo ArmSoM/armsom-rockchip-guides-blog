@@ -95,7 +95,7 @@ RK3588 是一颗高性能、低功耗的应用处理器芯片,专为 ARM PC、�
 
 <!-- source:cn p12 unit:9 -->
 
-![RK3588 EVB7](/assets/localized/figures/zh/8ea452af8b6423062f11.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p012-figure-01.png)
 
 <!-- source:cn p12 unit:10 -->
 
@@ -115,7 +115,7 @@ RK3588 EVB7 系统采用 RK3588 的芯片配套 RK806-1 单 PMIC 供电方案,�
 
 <!-- source:cn p13 unit:14 -->
 
-![RK3588 EVB7](/assets/localized/figures/zh/a2753749809d6846f4dc.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p013-system-block.png)
 
 <!-- source:cn p13 unit:15 -->
 
@@ -262,7 +262,7 @@ RK3588 EVB7 功能接口分布图:
 
 <!-- source:cn p15 unit:45 -->
 
-![RK3588 EVB7](/assets/localized/figures/zh/5d2ec66d7222596920fb.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p015-figure-01.png)
 
 <!-- source:cn p15 unit:46 -->
 
@@ -270,7 +270,7 @@ RK3588 EVB7 功能接口分布图:
 
 <!-- source:cn p16 unit:47 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p016-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p016-figure-01.png)
 
 <!-- source:cn p16 unit:48 -->
 
@@ -338,7 +338,7 @@ EVB 驱动升级前需要先安装驱动,以下介绍 Windows 系统驱动安装
 
 <!-- source:cn p17 unit:64 -->
 
-![RK3588 EVB7](/assets/localized/figures/zh/1c401e30924b67da5482.png)
+![RK3588 EVB7](/assets/localized/figures/en/4517bf2bb55ded10b633.png)
 
 <!-- source:cn p17 unit:65 -->
 
@@ -378,11 +378,11 @@ RK3588 EVB7 固件升级方式有两种:
 
 <!-- source:cn p18 unit:74 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p018-figure-01.png)
+![RK3588 EVB7](/assets/localized/figures/en/5299183841e28e860a94.png)
 
 <!-- source:cn p18 unit:75 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p018-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p018-figure-02.png)
 
 <!-- source:cn p18 unit:76 -->
 
@@ -414,11 +414,11 @@ RK3588 EVB7 固件升级方式有两种:
 
 <!-- source:cn p19 unit:83 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p019-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p019-figure-01.png)
 
 <!-- source:cn p19 unit:84 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p019-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p019-figure-02.png)
 
 <!-- source:cn p19 unit:85 -->
 
@@ -438,7 +438,7 @@ RK3588 EVB7 固件升级方式有两种:
 
 <!-- source:cn p20 unit:89 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p020-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p020-figure-01.png)
 
 <!-- source:cn p20 unit:90 -->
 
@@ -450,11 +450,11 @@ RK3588 EVB7 固件升级方式有两种:
 
 <!-- source:cn p21 unit:92 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p021-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p021-figure-01.png)
 
 <!-- source:cn p21 unit:93 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p021-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p021-figure-02.png)
 
 <!-- source:cn p21 unit:94 -->
 
@@ -462,7 +462,7 @@ RK3588 EVB7 固件升级方式有两种:
 
 <!-- source:cn p22 unit:95 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p022-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p022-figure-01.png)
 
 <!-- source:cn p22 unit:96 -->
 
@@ -490,7 +490,7 @@ RK3588 EVB7 固件升级方式有两种:
 
 <!-- source:cn p22 unit:102 -->
 
-![RK3588 EVB7](/assets/localized/figures/zh/016cb2f3bbf6b1df3326.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p022-figure-02.png)
 
 <!-- source:cn p22 unit:103 -->
 
@@ -506,7 +506,7 @@ RK3588 EVB7 固件升级方式有两种:
 
 <!-- source:cn p23 unit:106 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p023-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p023-figure-01.png)
 
 <!-- source:cn p23 unit:107 -->
 
@@ -518,7 +518,7 @@ RK3588 EVB7 固件升级方式有两种:
 
 <!-- source:cn p24 unit:109 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p024-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p024-figure-01.png)
 
 <!-- source:cn p24 unit:110 -->
 
@@ -562,15 +562,15 @@ RK3588 EVB7 固件升级方式有两种:
 
 <!-- source:cn p25 unit:117 -->
 
-![RK3588 EVB7](/assets/localized/figures/zh/734d6f5b9619831a50f0.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p025-figure-01.png)
 
 <!-- source:cn p25 unit:118 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p025-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p025-figure-02.png)
 
 <!-- source:cn p26 unit:119 -->
 
-![RK3588 EVB7](/assets/localized/figures/zh/55285ee09b9870123f47.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p026-figure-01.png)
 
 <!-- source:cn p26 unit:120 -->
 
@@ -606,11 +606,11 @@ EVB7 对应的参考图、PCB 版本信息如下:
 
 <!-- source:cn p27 unit:128 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p027-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p027-figure-01.png)
 
 <!-- source:cn p27 unit:129 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p027-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p027-figure-02.png)
 
 <!-- source:cn p27 unit:130 -->
 
@@ -630,7 +630,7 @@ EVB7 对应的参考图、PCB 版本信息如下:
 
 <!-- source:cn p28 unit:134 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p028-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-01.png)
 
 <!-- source:cn p28 unit:135 -->
 
@@ -638,7 +638,7 @@ EVB7 对应的参考图、PCB 版本信息如下:
 
 <!-- source:cn p28 unit:136 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p028-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-02.png)
 
 <!-- source:cn p28 unit:137 -->
 
@@ -650,7 +650,7 @@ EVB 进 MASKROM 烧写的按键位置:
 
 <!-- source:cn p29 unit:139 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p029-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p028-figure-03.png)
 
 <!-- source:cn p29 unit:140 -->
 
@@ -666,7 +666,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 <!-- source:cn p29 unit:143 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p029-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p029-figure-01.png)
 
 <!-- source:cn p29 unit:144 -->
 
@@ -686,7 +686,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 <!-- source:cn p30 unit:148 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p030-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p029-figure-02.png)
 
 <!-- source:cn p30 unit:149 -->
 
@@ -702,7 +702,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 <!-- source:cn p30 unit:152 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p030-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p030-figure-01.png)
 
 <!-- source:cn p30 unit:153 -->
 
@@ -730,7 +730,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 <!-- source:cn p31 unit:159 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p031-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p030-figure-02.png)
 
 <!-- source:cn p31 unit:160 -->
 
@@ -758,7 +758,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 <!-- source:cn p31 unit:166 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p031-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p031-figure-01.png)
 
 <!-- source:cn p31 unit:167 -->
 
@@ -774,7 +774,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 <!-- source:cn p32 unit:170 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p032-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p031-figure-02.png)
 
 <!-- source:cn p32 unit:171 -->
 
@@ -790,7 +790,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 <!-- source:cn p32 unit:174 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p032-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p032-figure-01.png)
 
 <!-- source:cn p32 unit:175 -->
 
@@ -822,7 +822,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 <!-- source:cn p33 unit:182 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p033-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p032-figure-02.png)
 
 <!-- source:cn p33 unit:183 -->
 
@@ -838,7 +838,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 <!-- source:cn p33 unit:186 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p033-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p033-figure-01.png)
 
 <!-- source:cn p33 unit:187 -->
 
@@ -854,7 +854,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 <!-- source:cn p34 unit:190 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p034-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p033-figure-02.png)
 
 <!-- source:cn p34 unit:191 -->
 
@@ -862,7 +862,7 @@ RTC 电路采用 HYM8563TS 芯片,可由开发板或者自带纽扣电池(默认
 
 <!-- source:cn p34 unit:192 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p034-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p034-figure-01.png)
 
 <!-- source:cn p34 unit:193 -->
 
@@ -878,7 +878,7 @@ MIPI D/CPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 6108
 
 <!-- source:cn p35 unit:196 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p035-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p034-figure-02.png)
 
 <!-- source:cn p35 unit:197 -->
 
@@ -939,7 +939,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 <!-- source:cn p37 unit:202 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p037-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p036-figure-01.png)
 
 <!-- source:cn p37 unit:203 -->
 
@@ -1012,7 +1012,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 <!-- source:cn p38 unit:210 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p038-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p038-figure-01.png)
 
 <!-- source:cn p38 unit:211 -->
 
@@ -1028,7 +1028,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 <!-- source:cn p39 unit:214 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p039-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p038-figure-02.png)
 
 <!-- source:cn p39 unit:215 -->
 
@@ -1044,7 +1044,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 <!-- source:cn p39 unit:218 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p039-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p039-figure-01.png)
 
 <!-- source:cn p39 unit:219 -->
 
@@ -1060,7 +1060,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 <!-- source:cn p40 unit:222 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p040-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p039-figure-02.png)
 
 <!-- source:cn p40 unit:223 -->
 
@@ -1076,7 +1076,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 <!-- source:cn p40 unit:226 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p040-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p040-figure-01.png)
 
 <!-- source:cn p40 unit:227 -->
 
@@ -1092,7 +1092,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 <!-- source:cn p41 unit:230 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p041-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p040-figure-02.png)
 
 <!-- source:cn p41 unit:231 -->
 
@@ -1124,7 +1124,7 @@ MIPI DPHY 输入接口采用间距 0.8mm 的立式 80pin 插座(型号为 61082-
 
 <!-- source:cn p41 unit:238 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p041-figure-02.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p041-figure-01.png)
 
 <!-- source:cn p41 unit:239 -->
 
@@ -1173,7 +1173,7 @@ IMX415 模组扩展 24pin 接口信号顺序如下:表 3-3 IMX415 模组扩展�
 
 <!-- source:cn p43 unit:244 -->
 
-![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/cn-p043-figure-01.png)
+![RK3588 EVB7](/docs/rockchip-rk3588-evb7/assets/en-p042-figure-01.png)
 
 <!-- source:cn p43 unit:245 -->
 

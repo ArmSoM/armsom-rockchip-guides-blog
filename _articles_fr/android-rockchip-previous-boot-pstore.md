@@ -13,8 +13,8 @@ tags:
 - Android
 - ramoops
 - pstore
-image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-fr.png
-social_image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-fr.png
+image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png
+social_image: /assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png
 social_image_alt: La trace conservée et le journal du noyau suivant appartiennent à deux démarrages distincts
 ---
 
@@ -33,7 +33,7 @@ adb shell ls -la /sys/fs/pstore
 adb pull /sys/fs/pstore ./pstore-capture
 ```
 
-![La trace conservée et le journal du noyau suivant appartiennent à deux démarrages distincts](/assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-fr.png)
+![La trace conservée et le journal du noyau suivant appartiennent à deux démarrages distincts](/assets/engineering-notes-c-20261208/android-rockchip-previous-boot-pstore-en.png)
 
 ## Comprendre un répertoire vide
 

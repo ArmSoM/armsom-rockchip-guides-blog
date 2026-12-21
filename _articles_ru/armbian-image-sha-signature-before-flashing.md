@@ -13,8 +13,8 @@ tags:
 - Armbian
 - SHA-256
 - OpenPGP
-image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-ru.png
-social_image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-ru.png
+image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png
+social_image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png
 social_image_alt: Проверка одного сжатого образа по контрольной сумме и отдельной подписи
 ---
 
@@ -32,7 +32,7 @@ sha256sum -c "$image.sha"
 gpg --verify "$image.asc" "$image"
 ```
 
-![Проверка одного сжатого образа по контрольной сумме и отдельной подписи](/assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-ru.png)
+![Проверка одного сжатого образа по контрольной сумме и отдельной подписи](/assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png)
 
 ## Разберите расхождение
 

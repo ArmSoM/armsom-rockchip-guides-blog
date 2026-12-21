@@ -383,15 +383,15 @@ Volume Control如果在 Windows 系统上使用 UAC2,音量控制一定是要关
 
 UAC1 和 UAC2 的测试方法完全一样,这里以 UAC1 为例配置脚本执行成功后,连接 USB 到 PC,PC 端可以识别到 USB Audio 设备,如下图 2-1 Windows-USB-Audio-Class1,图 2-2 Ubuntu-USB-Audio-Class1-Output 和图 2-3 Ubuntu-USB-Audio-Class1-Input。
 
-![原稿配图 — PDF p16](/docs/rockchip-usb-gadget-uac/assets/cn-p016-figure-01.png)
+![配图，对应 PDF p16](/docs/rockchip-usb-gadget-uac/assets/cn-p016-figure-01.png)
 
 图 2-1 Windows-USB-Audio-Class1
 
-![原稿配图 — PDF p17](/docs/rockchip-usb-gadget-uac/assets/cn-p017-figure-01.png)
+![配图，对应 PDF p17](/assets/localized/figures/en/8903b8389a72e376f41b.png)
 
 图 2-2 Ubuntu-USB-Audio-Class1-Output
 
-![原稿配图 — PDF p17](/docs/rockchip-usb-gadget-uac/assets/cn-p017-figure-02.png)
+![配图，对应 PDF p17](/assets/localized/figures/en/9b5367fec920c54b5cf8.png)
 
 图 2-3 Ubuntu-USB-Audio-Class1-InputRK3308 端的串口打印如下 USB UAC1 正常枚举的日志:
 
@@ -431,7 +431,7 @@ controlC2  pcmC0D0p   pcmC2D0c   pcmC7D0p   timer
 
 打开 Windows 声音设置,如下图 2-4 Windows-Audio-Setting,分别选择 USB-Audio 作为声音输出设备和声音输入设备(⻨克⻛)。
 
-![原稿配图 — PDF p19](/assets/localized/figures/zh/4a960f1f9c8be3d48c89.png)
+![配图，对应 PDF p19](/assets/localized/figures/en/4a960f1f9c8be3d48c89.png)
 
 图 2-4 Windows-Audio-Setting测试 Windows UAC1 放音功能:在 RK3308 端的串口执行如下的 UAC1 放音命令:
 
@@ -455,15 +455,15 @@ aplay /tmp/test.wav -c 2 -r 48000 -D hw:2,0
 
 执行完上述命令后,PC 端可以使用 Windows 自带的 “Voice Recorder”软件保存录音文件,如下图 2-5 Windows-Voice-Recorder。
 
-![原稿配图 — PDF p20](/assets/localized/figures/zh/97b25989ff7244d475c7.png)
+![配图，对应 PDF p20](/assets/localized/figures/en/97b25989ff7244d475c7.png)
 
 图 2-5 Windows-Voice-Recorder除了上述的录音测试方法,也可以使用 Windows 的录音侦听功能,实时播放录音的音频,方法如下:打开“声音设置” --> “声音控制面板” --> "录制" --> “属性” --> "侦听" ,勾选“侦听此设备”,并选择播放的扬声器。如下图 2-6 Windows-Capture-Listen-1 和图 2-7 Windows-Capture-Listen-2。
 
-![原稿配图 — PDF p21](/docs/rockchip-usb-gadget-uac/assets/cn-p021-figure-01.png)
+![配图，对应 PDF p21](/docs/rockchip-usb-gadget-uac/assets/cn-p021-figure-01.png)
 
 图 2-6 Windows-Capture-Listen-1
 
-![原稿配图 — PDF p22](/docs/rockchip-usb-gadget-uac/assets/cn-p022-figure-01.png)
+![配图，对应 PDF p22](/docs/rockchip-usb-gadget-uac/assets/cn-p022-figure-01.png)
 
 图 2-7 Windows-Capture-Listen-2
 
@@ -471,11 +471,11 @@ aplay /tmp/test.wav -c 2 -r 48000 -D hw:2,0
 
 打开 Ubuntu 声音设置,如下图 2-8 Ubuntu-Audio-Setting-Output 和图 2-9 Ubuntu-Audio-Setting-Input,分别选择 USB-Audio 作为声音输出设备和声音输入设备(⻨克⻛)。
 
-![原稿配图 — PDF p23](/docs/rockchip-usb-gadget-uac/assets/cn-p023-figure-01.png)
+![配图，对应 PDF p23](/assets/localized/figures/en/8903b8389a72e376f41b.png)
 
 图 2-8 Ubuntu-Audio-Setting-Output
 
-![原稿配图 — PDF p23](/docs/rockchip-usb-gadget-uac/assets/cn-p023-figure-02.png)
+![配图，对应 PDF p23](/assets/localized/figures/en/9b5367fec920c54b5cf8.png)
 
 图 2-9 Ubuntu-Audio-Setting-Input测试 Ubuntu UAC1 放音功能:在 RK3308 端的串口执行如下的 UAC1 放音命令:
 
@@ -503,7 +503,7 @@ sudo apt install audacity
 
 audacity 录音界面如下图 2-10 所示。
 
-![原稿配图 — PDF p24](/docs/rockchip-usb-gadget-uac/assets/cn-p024-figure-01.png)
+![配图，对应 PDF p24](/docs/rockchip-usb-gadget-uac/assets/cn-p024-figure-01.png)
 
 图 2-10 Ubuntu-audacity
 
@@ -553,7 +553,7 @@ echo ff400000.usb > ../../UDC
 
 Note:“idProduct ” 可以根据产品自行定义,但不能与产品的其他USB Function idProduct 冲突“UDC” 为USB 控制器名称,对应/sys/class/udc/控制器名称Windows 会对设备驱动记忆,更改配置后最好卸载驱动,让Windows 重新识别设备配置脚本执行成功后,连接 USB 到 PC,PC 端可以识别到 USB Audio 设备,如图 3-1
 
-![原稿配图 — PDF p26](/docs/rockchip-usb-gadget-uac/assets/cn-p026-figure-01.png)
+![配图，对应 PDF p26](/assets/localized/figures/en/933f41a67e7fbefdd890.png)
 
 图 3-1 Windows-USB-Audio-Class1-LegacyRK3308 端的串口打印如下 USB UAC1 Legacy 正常枚举的日志:
 
@@ -647,11 +647,11 @@ echo ff400000.usb > ../../UDC
 
 Note:“idProduct ” 可以根据产品自行定义,但不能与产品的其他USB Function idProduct 冲突“UDC” 为USB 控制器名称,对应/sys/class/udc/控制器名称Windows 会对设备驱动记忆,更改配置后最好卸载驱动,让Windows 重新识别设备配置脚本执行成功后,连接 USB 到 PC,PC 端可以识别到 USB Audio 设备,如下图 4-1 Windows-USB-Audio-Source 和图 4-2 Ubuntu-USB-Audio-Source
 
-![原稿配图 — PDF p29](/docs/rockchip-usb-gadget-uac/assets/cn-p029-figure-01.png)
+![配图，对应 PDF p29](/assets/localized/figures/en/10c0cbab7993c3feab93.png)
 
 图 4-1 Windows-USB-Audio-Source
 
-![原稿配图 — PDF p29](/docs/rockchip-usb-gadget-uac/assets/cn-p029-figure-02.png)
+![配图，对应 PDF p29](/assets/localized/figures/en/bf61213d8eeb72db6d65.png)
 
 图 4-2 Ubuntu-USB-Audio-SourceRK3308 端的串口打印如下 USB Audio Source 正常枚举的日志:
 
@@ -695,7 +695,7 @@ aplay /tmp/test.wav -r 44100 -c 2 -D hw:2,0
 
 Note:测试使用的音频文件test.wav 的采样率,应与录音的采样率一致,否则,测试时可能出现杂音或者无声音此外,因为 Audio Source 支持 15 种不同的采样率,所以 PC 端可以动态配置采样率,方法如下:打开“声音设置” --> “声音控制面板” --> "录制" --> “属性” --> “高级”,选择对应的采样率。如下图 4-3 所示。
 
-![原稿配图 — PDF p31](/docs/rockchip-usb-gadget-uac/assets/cn-p031-figure-01.png)
+![配图，对应 PDF p31](/docs/rockchip-usb-gadget-uac/assets/cn-p031-figure-01.png)
 
 图 4-3 Windows-USB-Audio-Source-Setting
 

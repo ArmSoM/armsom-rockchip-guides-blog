@@ -45,7 +45,7 @@ For-All 版本驱动一样也分为 Display 通路和 HDMI IN 通路，Display �
 
 <!-- source: CN V2.7 p10; unit 4 -->
 
-![原始技术图 — CN V2.7, p10](/assets/localized/figures/zh/4ae265bf645bdb51358b.png)
+![原始技术图 — CN V2.7, p10](/docs/rockchip-rk628-porting/assets/en-p9-X182.png)
 
 *原始技术图: CN V2.7, p10.*
 
@@ -55,7 +55,7 @@ For-All 版本驱动一样也分为 Display 通路和 HDMI IN 通路，Display �
 
 <!-- source: CN V2.7 p11; unit 6 -->
 
-![原始技术图 — CN V2.7, p11](/assets/localized/figures/zh/ad5c21dd5283554c4f93.png)
+![原始技术图 — CN V2.7, p11](/assets/localized/figures/en/ad5c21dd5283554c4f93.png)
 
 *原始技术图: CN V2.7, p11.*
 
@@ -505,7 +505,7 @@ SOC 使用 I2C 与 RK628 进行通信，RK628 典型的 7bit I2C 地址为 0x50�
 
 <!-- source: CN V2.7 p20; unit 57 -->
 
-![原始技术图 — CN V2.7, p20](/docs/rockchip-rk628-porting/assets/cn-p20-X250.png)
+![原始技术图 — CN V2.7, p20](/docs/rockchip-rk628-porting/assets/en-p13-X201.png)
 
 *原始技术图: CN V2.7, p20.*
 
@@ -523,13 +523,13 @@ SOC 使用 I2C 与 RK628 进行通信，RK628 典型的 7bit I2C 地址为 0x50�
 
 <!-- source: CN V2.7 p20; unit 59 -->
 
-![原始技术图 — CN V2.7, p20](/docs/rockchip-rk628-porting/assets/cn-p20-X251.png)
+![原始技术图 — CN V2.7, p20](/docs/rockchip-rk628-porting/assets/en-p13-X202.png)
 
 *原始技术图: CN V2.7, p20.*
 
 <!-- source: CN V2.7 p20; unit 60 -->
 
-![原始技术图 — CN V2.7, p20](/assets/localized/figures/zh/242e595c7136492f1217.png)
+![原始技术图 — CN V2.7, p20](/docs/rockchip-rk628-porting/assets/en-p13-X203.png)
 
 *原始技术图: CN V2.7, p20.*
 
@@ -2055,7 +2055,7 @@ SSC（展频）参考 “驱动核心配置” -  “输出信号调节” - “
 
 <!-- source: CN V2.7 p47; unit 241 -->
 
-![原始技术图 — CN V2.7, p47](/assets/localized/figures/zh/f5d36c3c498725775bff.png)
+![原始技术图 — CN V2.7, p47](/docs/rockchip-rk628-porting/assets/en-p37-X290.png)
 
 *原始技术图: CN V2.7, p47.*
 
@@ -2740,7 +2740,7 @@ rk628_misc_pinctrl_set_mux(rk628, GPIO0_A6, I2SM0D2);
 
 <!-- source: CN V2.7 p56; unit 346 -->
 
-![原始技术图 — CN V2.7, p56](/assets/localized/figures/zh/4c3280c5fbb475760517.png)
+![原始技术图 — CN V2.7, p56](/docs/rockchip-rk628-porting/assets/en-p46-X330.png)
 
 *原始技术图: CN V2.7, p56.*
 
@@ -2929,7 +2929,7 @@ APK 大致工作流程如下图所示：
 
 <!-- source: CN V2.7 p59; unit 378 -->
 
-![原始技术图 — CN V2.7, p59](/assets/localized/figures/zh/13f3bd2e5246d514826f.png)
+![原始技术图 — CN V2.7, p59](/docs/rockchip-rk628-porting/assets/en-p49-X343.png)
 
 *原始技术图: CN V2.7, p59.*
 
@@ -2955,19 +2955,19 @@ RK628 驱动需要重点关注的主要有三个部分：初始化、热拔插�
 
 <!-- source: CN V2.7 p60; unit 384 -->
 
-![原始技术图 — CN V2.7, p60](/docs/rockchip-rk628-porting/assets/cn-p60-X433.png)
+![原始技术图 — CN V2.7, p60](/docs/rockchip-rk628-porting/assets/en-p51-X351.png)
 
 *原始技术图: CN V2.7, p60.*
 
 <!-- source: CN V2.7 p60; unit 385 -->
 
-![原始技术图 — CN V2.7, p60](/assets/localized/figures/zh/38d9b3fe6ec323435ec3.png)
+![原始技术图 — CN V2.7, p60](/docs/rockchip-rk628-porting/assets/en-p50-X348.png)
 
 *原始技术图: CN V2.7, p60.*
 
 <!-- source: CN V2.7 p61; unit 386 -->
 
-![原始技术图 — CN V2.7, p61](/docs/rockchip-rk628-porting/assets/cn-p61-X437.png)
+![原始技术图 — CN V2.7, p61](/docs/rockchip-rk628-porting/assets/en-p52-X354.png)
 
 *原始技术图: CN V2.7, p61.*
 
@@ -3057,7 +3057,7 @@ hpd-output-inverted：HPD 输出取反配置，若 HPD 输出电平在电路上�
 
 <!-- source: CN V2.7 p62; unit 398 -->
 
-![原始技术图 — CN V2.7, p62](/docs/rockchip-rk628-porting/assets/cn-p62-X442.png)
+![原始技术图 — CN V2.7, p62](/docs/rockchip-rk628-porting/assets/en-p54-X361.png)
 
 *原始技术图: CN V2.7, p62.*
 
@@ -3067,7 +3067,7 @@ plugin-det-gpios：HDMI 插入检测 GPIO 引脚，注意电路上是否有对�
 
 <!-- source: CN V2.7 p63; unit 400 -->
 
-![原始技术图 — CN V2.7, p63](/assets/localized/figures/zh/625c2ce38d463107fa06.png)
+![原始技术图 — CN V2.7, p63](/docs/rockchip-rk628-porting/assets/en-p54-X362.png)
 
 *原始技术图: CN V2.7, p63.*
 
@@ -4239,7 +4239,7 @@ RK628F/H 内部支持可以将 HDMIRX 接收的图像 split 分割成左右两�
 
 <!-- source: CN V2.7 p80; unit 494 -->
 
-![原始技术图 — CN V2.7, p80](/docs/rockchip-rk628-porting/assets/cn-p80-X494.png)
+![原始技术图 — CN V2.7, p80](/docs/rockchip-rk628-porting/assets/en-p72-X413.png)
 
 *原始技术图: CN V2.7, p80.*
 
@@ -4249,7 +4249,7 @@ RK628F/H 内部支持可以将 HDMIRX 接收的图像 split 分割成左右两�
 
 <!-- source: CN V2.7 p80; unit 496 -->
 
-![原始技术图 — CN V2.7, p80](/docs/rockchip-rk628-porting/assets/cn-p80-X495.png)
+![原始技术图 — CN V2.7, p80](/docs/rockchip-rk628-porting/assets/en-p72-X414.png)
 
 *原始技术图: CN V2.7, p80.*
 
@@ -4647,7 +4647,7 @@ moduleId：需要与驱动 dts 中配置的 index 一致；
 
 <!-- source: CN V2.7 p85; unit 548 -->
 
-![原始技术图 — CN V2.7, p85](/docs/rockchip-rk628-porting/assets/cn-p85-X514.png)
+![原始技术图 — CN V2.7, p85](/docs/rockchip-rk628-porting/assets/en-p78-X436.png)
 
 *原始技术图: CN V2.7, p85.*
 
@@ -4662,7 +4662,7 @@ moduleId：需要与驱动 dts 中配置的 index 一致；
 
 <!-- source: CN V2.7 p86; unit 549 -->
 
-![原始技术图 — CN V2.7, p86](/docs/rockchip-rk628-porting/assets/cn-p86-X520.png)
+![原始技术图 — CN V2.7, p86](/docs/rockchip-rk628-porting/assets/en-p78-X437.png)
 
 *原始技术图: CN V2.7, p86.*
 
@@ -4690,7 +4690,7 @@ scaler.availableStreamConfigurations/scaler.availableMinFrameDurations/scaler.av
 
 <!-- source: CN V2.7 p86; unit 551 -->
 
-![原始技术图 — CN V2.7, p86](/docs/rockchip-rk628-porting/assets/cn-p86-X521.png)
+![原始技术图 — CN V2.7, p86](/docs/rockchip-rk628-porting/assets/en-p79-X441.png)
 
 *原始技术图: CN V2.7, p86.*
 
@@ -4740,7 +4740,7 @@ sensor.orientation：图像旋转角度，支持 0、90、180、270；
 
 <!-- source: CN V2.7 p87; unit 553 -->
 
-![原始技术图 — CN V2.7, p87](/docs/rockchip-rk628-porting/assets/cn-p87-X524.png)
+![原始技术图 — CN V2.7, p87](/docs/rockchip-rk628-porting/assets/en-p79-X442.png)
 
 *原始技术图: CN V2.7, p87.*
 
@@ -4828,7 +4828,7 @@ rkCamera2/jni/native.cpp
 
 <!-- source: CN V2.7 p88; unit 567 -->
 
-![原始技术图 — CN V2.7, p88](/docs/rockchip-rk628-porting/assets/cn-p88-X533.png)
+![原始技术图 — CN V2.7, p88](/docs/rockchip-rk628-porting/assets/en-p81-X452.png)
 
 *原始技术图: CN V2.7, p88.*
 
@@ -4859,7 +4859,7 @@ static void openDevice(JNIEnv *env, jobject thiz)
 
 <!-- source: CN V2.7 p88; unit 569 -->
 
-![原始技术图 — CN V2.7, p88](/docs/rockchip-rk628-porting/assets/cn-p88-X534.png)
+![原始技术图 — CN V2.7, p88](/docs/rockchip-rk628-porting/assets/en-p81-X453.png)
 
 *原始技术图: CN V2.7, p88.*
 
@@ -4899,7 +4899,7 @@ static void getDeviceFormat(int *format)
 
 <!-- source: CN V2.7 p88; unit 571 -->
 
-![原始技术图 — CN V2.7, p88](/docs/rockchip-rk628-porting/assets/cn-p88-X535.png)
+![原始技术图 — CN V2.7, p88](/docs/rockchip-rk628-porting/assets/en-p81-X454.png)
 
 *原始技术图: CN V2.7, p88.*
 
@@ -4924,7 +4924,7 @@ APK 调试前首先需要先将驱动调试完成，参考驱动调试方法章�
 
 <!-- source: CN V2.7 p89; unit 574 -->
 
-![原始技术图 — CN V2.7, p89](/docs/rockchip-rk628-porting/assets/cn-p89-X538.png)
+![原始技术图 — CN V2.7, p89](/docs/rockchip-rk628-porting/assets/en-p82-X457.png)
 
 *原始技术图: CN V2.7, p89.*
 
@@ -5443,7 +5443,7 @@ HDMIRX 一般是在驱动加载的时候，就会去初始化音频模块，不�
 
 <!-- source: CN V2.7 p95; unit 653 -->
 
-![原始技术图 — CN V2.7, p95](/assets/localized/figures/zh/d9826c68403501189f3f.png)
+![原始技术图 — CN V2.7, p95](/docs/rockchip-rk628-porting/assets/en-p86-X477.png)
 
 *原始技术图: CN V2.7, p95.*
 
@@ -6234,7 +6234,7 @@ COMBRXPHY 正常锁定后，HDMI RX 控制器能正常解析到 Timing，Timing 
 
 <!-- source: CN V2.7 p106; unit 740 -->
 
-![原始技术图 — CN V2.7, p106](/assets/localized/figures/zh/a60e0cbf2a8393357740.png)
+![原始技术图 — CN V2.7, p106](/docs/rockchip-rk628-porting/assets/en-p100-X525.png)
 
 *原始技术图: CN V2.7, p106.*
 
@@ -6254,7 +6254,7 @@ m00_b_rk628-csi rk628-csi: enable_stream: disable
 
 <!-- source: CN V2.7 p106; unit 742 -->
 
-![原始技术图 — CN V2.7, p106](/docs/rockchip-rk628-porting/assets/cn-p106-X607.png)
+![原始技术图 — CN V2.7, p106](/docs/rockchip-rk628-porting/assets/en-p100-X526.png)
 
 *原始技术图: CN V2.7, p106.*
 
@@ -6288,7 +6288,7 @@ rk3288:/ # cat /vendor/ueventd.rc | grep subdev
 
 <!-- source: CN V2.7 p106; unit 746 -->
 
-![原始技术图 — CN V2.7, p106](/docs/rockchip-rk628-porting/assets/cn-p106-X608.png)
+![原始技术图 — CN V2.7, p106](/docs/rockchip-rk628-porting/assets/en-p100-X527.png)
 
 *原始技术图: CN V2.7, p106.*
 
@@ -6758,7 +6758,7 @@ setprop persist.vendor.camera.hal.debug 5
 
 <!-- source: CN V2.7 p112; unit 815 -->
 
-![原始技术图 — CN V2.7, p112](/docs/rockchip-rk628-porting/assets/cn-p112-X629.png)
+![原始技术图 — CN V2.7, p112](/docs/rockchip-rk628-porting/assets/en-p107-X551.png)
 
 *原始技术图: CN V2.7, p112.*
 
@@ -7354,7 +7354,7 @@ moduleId：需要与 dts 中的 index 一致
 
 <!-- source: CN V2.7 p120; unit 878 -->
 
-![原始技术图 — CN V2.7, p120](/docs/rockchip-rk628-porting/assets/cn-p120-X659.png)
+![原始技术图 — CN V2.7, p120](/docs/rockchip-rk628-porting/assets/en-p115-X581.png)
 
 *原始技术图: CN V2.7, p120.*
 
@@ -7374,7 +7374,7 @@ moduleId：需要与 dts 中的 index 一致
 
 <!-- source: CN V2.7 p120; unit 880 -->
 
-![原始技术图 — CN V2.7, p120](/docs/rockchip-rk628-porting/assets/cn-p120-X660.png)
+![原始技术图 — CN V2.7, p120](/docs/rockchip-rk628-porting/assets/en-p115-X582.png)
 
 *原始技术图: CN V2.7, p120.*
 

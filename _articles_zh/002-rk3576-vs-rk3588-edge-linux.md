@@ -14,8 +14,8 @@ evidence_label: "平台选型参考"
 products: ["Sige5", "Sige7", "CM5", "AIM7", "LM7"]
 tags: ["RK3576", "RK3588", "Linux", "ArmSoM", "Sige5", "Sige7", "CM5", "AIM7", "LM7"]
 keywords: "RK3576 vs RK3588, ArmSoM, Sige5, Sige7, CM5, AIM7, LM7, Linux"
-image: "/assets/localized/zh/002-rk3576-vs-rk3588-edge-linux-flow.svg"
-social_image: "/assets/social/002-rk3576-vs-rk3588-edge-linux-zh.png"
+image: "/assets/002-rk3576-vs-rk3588-edge-linux-flow.svg"
+social_image: "/assets/social/002-rk3576-vs-rk3588-edge-linux-en.png"
 social_image_alt: "RK3576 还是 RK3588？从实际板卡选起"
 ---
 
@@ -23,7 +23,7 @@ social_image_alt: "RK3576 还是 RK3588？从实际板卡选起"
 
 本文把芯片规格、ArmSoM 板卡、Linux 软件和验收方法串起来。资料核对日期为 2026 年 11 月 18 日；场景建议属于工程选型分析，并非 ArmSoM 对比实测结果。实际功能取决于硬件版本、载板与 BSP。
 
-![RK3576 与 RK3588 对应的 ArmSoM 板卡、核心板及选型要点](/assets/localized/zh/002-rk3576-vs-rk3588-edge-linux-flow.svg)
+![RK3576 与 RK3588 对应的 ArmSoM 板卡、核心板及选型要点](/assets/002-rk3576-vs-rk3588-edge-linux-flow.svg)
 
 ## 1. RK3576 与 RK3588 的关键区别
 
@@ -203,7 +203,7 @@ thermal zone 的温度通常以千分之一摄氏度表示，示例中的 cpufre
 
 ## 7. 做能真正影响选型的验收
 
-![边缘 Linux 应用从输入到结果的验证链路及各阶段观测指标](/assets/localized/zh/002-rk3576-vs-rk3588-edge-linux-validation.svg)
+![边缘 Linux 应用从输入到结果的验证链路及各阶段观测指标](/assets/002-rk3576-vs-rk3588-edge-linux-validation.svg)
 
 两个候选平台使用相同输入数据、模型设置与业务配置；允许使用各自所需的驱动及目标模型转换，但要记录差异。例如“两路 1080p 摄像头加事件录像”可以是测试需求，不能写成任一产品已通过的结果。
 

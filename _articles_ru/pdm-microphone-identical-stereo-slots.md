@@ -14,8 +14,8 @@ tags:
 - PDM
 - P2 Pro
 - SDI
-image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-ru.png
-social_image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-ru.png
+image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png
+social_image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png
 social_image_alt: Микрофоны поочерёдно управляют DATA. Z означает высокий импеданс.
 ---
 
@@ -42,7 +42,7 @@ print("L == R", sum(a == b for a, b in active), "/", len(active))
 
 На общей линии DATA микрофоны с противоположным выбором L/R передают по очереди. Если один отсутствует или плохо припаян, линия в высокоимпедансном состоянии может сохранять последний уровень. Приёмник повторно считывает тот же бит.
 
-![Микрофоны поочерёдно управляют DATA. Z означает высокий импеданс.](/assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-ru.png)
+![Микрофоны поочерёдно управляют DATA. Z означает высокий импеданс.](/assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png)
 
 *Микрофоны поочерёдно управляют DATA. Z означает высокий импеданс.*
 

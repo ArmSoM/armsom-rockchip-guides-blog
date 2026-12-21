@@ -14,8 +14,8 @@ tags:
 - Sige5
 - Armbian
 - ext4
-image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-fr.png
-social_image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-fr.png
+image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png
+social_image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png
 social_image_alt: Dans cet exemple arrondi, l’écart principal se situe entre la carte et la partition.
 ---
 
@@ -29,7 +29,7 @@ Avec une carte de 59,5 Gio, une partition de 8 Gio et un système de fichiers de
 
 Utilisez les mêmes unités. Une carte de 64 Go représente environ 59,6 Gio. Cette conversion ne suffit pas à expliquer les 8 Gio de la racine. Comparez la colonne SIZE de `lsblk` au total de df, tous deux en octets.
 
-![Dans cet exemple arrondi, l’écart principal se situe entre la carte et la partition.](/assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-fr.png)
+![Dans cet exemple arrondi, l’écart principal se situe entre la carte et la partition.](/assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png)
 
 *Dans cet exemple arrondi, l’écart principal se situe entre la carte et la partition.*
 

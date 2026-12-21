@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "USB SQ Tool"]
 
 {% raw %}
 
-![USB SQ Tool](/assets/rockchip-tools/flows/usb-sq-tool-de.svg)
+![USB SQ Tool](/assets/rockchip-tools/flows/usb-sq-tool-en.svg)
 
 ## Vollständige technische Referenz USB SQ Tool V1.4.0
 

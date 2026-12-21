@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "boot_merger"]
 
 {% raw %}
 
-![boot_merger](/assets/rockchip-tools/flows/boot-merger-de.svg)
+![boot_merger](/assets/rockchip-tools/flows/boot-merger-en.svg)
 
 `boot_merger` fasst frühe Boot-Komponenten zu einem Loader zusammen. Die Dateierstellung schreibt noch kein Board. Die Pakete enthalten Programm und Versionshinweise, jedoch kein vollständiges eigenständiges Handbuch.
 

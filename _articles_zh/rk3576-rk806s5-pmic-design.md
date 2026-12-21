@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series/rk3576-cn-p67.png"
+image: "/assets/rk3576-hardware-series/rk3576-en-p72.png"
 ---
 
 
@@ -48,11 +48,11 @@ FB 与 VOUT 的选择受具体 BUCK/OTP 配置影响，不能统一改接。外�
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 设计指南参考图 · 2-49](/assets/rk3576-hardware-series/rk3576-cn-p67.png)](/assets/rk3576-hardware-series/rk3576-cn-p67.png)
+[![RK3576 设计指南参考图 · 2-49](/assets/rk3576-hardware-series/rk3576-en-p72.png)](/assets/rk3576-hardware-series/rk3576-en-p72.png)
 
 中文原稿 · PDF 67 · 2-49
 
-[![RK3576 设计指南参考图 · 2-50](/assets/localized/figures/zh/139c808df46b9195f750.png)](/assets/localized/figures/zh/139c808df46b9195f750.png)
+[![RK3576 设计指南参考图 · 2-50](/assets/rk3576-hardware-series/rk3576-en-p73.png)](/assets/rk3576-hardware-series/rk3576-en-p73.png)
 
 中文原稿 · PDF 68 · 2-50
 

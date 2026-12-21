@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "android"
 products: []
 tags: ["RK3668", "Android", "APK", "arm64-v8a"]
-image: "/assets/rk3668-rel02/zh/page-4.png"
-social_image: "/assets/rk3668-rel02/zh/page-4.png"
+image: "/assets/rk3668-rel02/en/page-4.png"
+social_image: "/assets/rk3668-rel02/en/page-4.png"
 social_image_alt: "RK3668 REL02 资料中的 CPU 架构与应用说明"
 ---
 
 如果 Android 项目依赖多年前采购的相机 SDK，迁移 RK3668 时，最早应向供应商确认的是有没有 `arm64-v8a` 版原生库。Rockchip 的 RK3668 Application REL02 写明平台只支持 64 位程序。Java 或 Kotlin 界面能重新编译，藏在 SDK 里的 32 位 JNI 或命令行工具仍可能卡住整条业务流程。[RK3668 原厂 REL02 资料](https://blog.armsom.org/downloads/rk3668/RK3668-SoC-Application-REL02-20261009.pdf)
 
-![RK3668 REL02 资料中的 CPU 架构与应用说明](/assets/rk3668-rel02/zh/page-4.png)
+![RK3668 REL02 资料中的 CPU 架构与应用说明](/assets/rk3668-rel02/en/page-4.png)
 
 ## 从真正交付的 APK 开始盘点
 

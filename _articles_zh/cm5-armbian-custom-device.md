@@ -10,10 +10,10 @@ author: "ArmSoM"
 category: "linux"
 products: ["CM5"]
 tags: ["Armbian", "Linux", "ArmSoM", "Rockchip", "Debian", "Ubuntu"]
-image: "/assets/localized/figures/zh/59e02f2ac18d212dd42f.png"
+image: "/assets/rk3576/cm5.png"
 ---
 
-![CM5 + Armbian：从计算模块原型到定制 Linux 设备](/assets/localized/figures/zh/59e02f2ac18d212dd42f.png)
+![CM5 + Armbian：从计算模块原型到定制 Linux 设备](/assets/rk3576/cm5.png)
 
 *ArmSoM 官方产品图；图中芯片功能不代表当前 Armbian 镜像已支持全部硬件加速。*
 
@@ -51,7 +51,7 @@ CM5 使用 RK3576。模块提供计算基础，载板决定电源、连接器和
 **边缘视觉节点：** 将采集、推理和网络输出分开验证。先用固定文件输入比较模型结果，再接入摄像头并评估散热。NPU和视频加速需要匹配的软件栈；CPU参考实现可以帮助区别模型错误与驱动问题。
 
 
-![开发流程示意：先匹配硬件和镜像，再验证应用与维护。](/assets/armbian-series/workflow-zh.svg)
+![开发流程示意：先匹配硬件和镜像，再验证应用与维护。](/assets/armbian-series/workflow-en.svg)
 
 ## 5. 分阶段点亮自己的载板
 

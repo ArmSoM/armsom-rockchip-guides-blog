@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "boot_merger"]
 
 {% raw %}
 
-![boot_merger](/assets/rockchip-tools/flows/boot-merger-ru.svg)
+![boot_merger](/assets/rockchip-tools/flows/boot-merger-en.svg)
 
 `boot_merger` объединяет компоненты ранней загрузки в Loader; создание файла само по себе не прошивает плату. Пакеты содержат программу и историю изменений, но не полное отдельное руководство.
 

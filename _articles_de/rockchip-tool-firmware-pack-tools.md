@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "afptool, rkImageMaker and rockdev"]
 
 {% raw %}
 
-![afptool, rkImageMaker and rockdev](/assets/rockchip-tools/flows/firmware-pack-tools-de.svg)
+![afptool, rkImageMaker and rockdev](/assets/rockchip-tools/flows/firmware-pack-tools-en.svg)
 
 In rockdev bündelt `afptool` die Dateien aus `package-file`; `rkImageMaker` kombiniert diesen Inhalt mit Loader und Chipinformationen. Ein Firmware-Container ist kein direkt schreibbares Rohabbild des Datenträgers.
 

@@ -23,8 +23,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: 平台参考
-image: /assets/engineering-guides-20261117/android-trust-zh.png
-social_image: /assets/engineering-guides-20261117/android-trust-zh.png
+image: /assets/engineering-guides-20261117/android-trust-en.png
+social_image: /assets/engineering-guides-20261117/android-trust-en.png
 social_image_alt: Android TLS：分别检查四条信任路径
 ---
 
@@ -32,7 +32,7 @@ social_image_alt: Android TLS：分别检查四条信任路径
 
 本文面向维护定制 Android 固件的团队。命令用于授权设备与 SDK 的核查，不代表已经在某款 ArmSoM 镜像上完成安全验证。用户提供的文章是问题线索，具体处置应以厂商公告、目标分支及应用依赖为准。
 
-![Android TLS：分别检查四条信任路径](/assets/engineering-guides-20261117/android-trust-zh.svg)
+![Android TLS：分别检查四条信任路径](/assets/engineering-guides-20261117/android-trust-en.svg)
 
 ## 1. 事件事实与处置边界
 

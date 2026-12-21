@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-lite-python-inference-zh.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-lite-python-inference-zh.png"
+image: "/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png"
 social_image_alt: "板端 Python 推理: 载入匹配产物 → 核对张量属性 → 提交并等待完成 → 读取结果与释放"
 ---
 
@@ -20,7 +20,7 @@ Python 适合把推理接入摄像头、消息队列和原型应用，但高级�
 
 > 本文为基于官方文档的原创技术解读与实施建议。尚未在 ArmSoM 硬件上验证本流程；具体支持范围需匹配目标芯片、SDK、Runtime、驱动和固件。
 
-[![板端 Python 推理: 载入匹配产物 → 核对张量属性 → 提交并等待完成 → 读取结果与释放](/assets/rknn3-v120/rknn3-v120-lite-python-inference-zh.png)](/assets/rknn3-v120/rknn3-v120-lite-python-inference-zh.svg)
+[![板端 Python 推理: 载入匹配产物 → 核对张量属性 → 提交并等待完成 → 读取结果与释放](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png)](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.svg)
 
 *ArmSoM 原创流程图：实施步骤示意，不代表硬件测试结果。点击可查看矢量图。*
 

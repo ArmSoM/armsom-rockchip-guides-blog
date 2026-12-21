@@ -580,9 +580,9 @@ echo 类型 id 循环次数 传输⻓度 &gt; /dev/spi_misc_testecho setspeed id
 
 <!-- cn PDF p.16 -->
 
-![中文原稿图 (p.16)](/docs/rockchip-linux-spi/assets/cn-p016-figure-01.png)
+![技术图（中文稿对应位置） (p.16)](/docs/rockchip-linux-spi/assets/en-p019-figure-01.png)
 
-*中文原稿图 (p.16)*
+*技术图（中文稿对应位置） (p.16)*
 
 <!-- cn PDF p.16 -->
 
@@ -679,9 +679,9 @@ static const struct file_operations spidev_rkmst_misc_fops = {}          //注�
 
 <!-- cn PDF p.18 -->
 
-![中文原稿图 (p.18)](/assets/localized/figures/zh/acbc779e4f9c4a6d773d.png)
+![技术图（中文稿对应位置） (p.18)](/docs/rockchip-linux-spi/assets/en-p021-figure-01.png)
 
-*中文原稿图 (p.18)*
+*技术图（中文稿对应位置） (p.18)*
 
 <!-- cn PDF p.18 -->
 

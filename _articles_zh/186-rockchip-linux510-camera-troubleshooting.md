@@ -719,7 +719,7 @@ RV1106 / RV1103 平台下, 还有BP、MP的下采样通道、BP的下采样通�
 
 <!-- cn PDF p.18; unit 123 -->
 
-![原稿图 · CN PDF p.18](/docs/rockchip-linux510-camera-troubleshooting/assets/cn-p018-figure-01.png)
+![原稿图 · CN PDF p.18](/docs/rockchip-linux510-camera-troubleshooting/assets/en-p021-figure-01.png)
 
 ```c
 ret = rn6752_write(client, 0x80, 0x31);

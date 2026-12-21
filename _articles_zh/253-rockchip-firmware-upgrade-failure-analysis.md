@@ -199,7 +199,7 @@ Flash ID第二个byte 为容量信息,下表为常用容量的ID:
 
 2. 打印信息如下,只贴了两片NAND FLASH,但是系统却认到4片NAND FLASH,这种情况是是NAND FLASHCS没有焊好。
 
-![原稿截图或图表，PDF第10页，第14图](/assets/localized/figures/zh/dc51314430f7f75ae406.png)
+![原稿截图或图表，PDF第10页，第14图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p010-figure-01.png)
 
 3. 打印信息如下,贴了两片NAND FLASH,系统也可以认到两片NANDFLASH的ID,但是ID是错误的,根据前面的表格,第一个字节是2c,是美光的NAND FLASH,第二个字节是8C,是错误的,正确的应该是88,可以确定是NAND FLASH没有焊好。
 
@@ -209,7 +209,7 @@ Flash ID第二个byte 为容量信息,下表为常用容量的ID:
 
 量产工具提示写入ID_BLOCK失败：
 
-![原稿截图或图表，PDF第11页，第16图](/assets/localized/figures/zh/6b83396022819731c41d.png)
+![原稿截图或图表，PDF第11页，第16图](/assets/localized/figures/en/6b83396022819731c41d.png)
 
 开发工具提示写入ID_BLOCK失败:
 
@@ -225,7 +225,7 @@ Flash ID第二个byte 为容量信息,下表为常用容量的ID:
 
 并且LOG目录中有几个bin文件:
 
-![原稿截图或图表，PDF第12页，第20图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p012-figure-03.png)
+![原稿截图或图表，PDF第12页，第20图](/assets/localized/figures/en/125b08234da50d649109.png)
 
 用文件内容比较工具比较文件名前缀相同,后缀为“flash”和”file”的两个文件,例如比较:
 
@@ -233,7 +233,7 @@ Flash ID第二个byte 为容量信息,下表为常用容量的ID:
 
 下面这种情况,只有一个bits或者几个bits差异的,是DDR问题,参考“2.2.下载BootCode成功后测试设备失败”的处理方法。
 
-![原稿截图或图表，PDF第13页，第22图](/assets/localized/figures/zh/463f8f78eaa67bb17143.png)
+![原稿截图或图表，PDF第13页，第22图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p013-figure-02.png)
 
 下面这种情况,有非常多的bits不同,一般是NANDFLASH有问题,可以多升级几次固件看是否可以解决. 如果NAND FLASH电源纹波太大或者没有使用滤波电容,可能也会出现这个问题。电源正常的情况下多次升级不能解决的,需要更换NAND FLASH解决。
 
@@ -243,7 +243,7 @@ Flash ID第二个byte 为容量信息,下表为常用容量的ID:
 
 量产工具提示下载固件失败：
 
-![原稿截图或图表，PDF第14页，第24图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p014-figure-01.png)
+![原稿截图或图表，PDF第14页，第24图](/assets/localized/figures/en/57ce9b4014559971daeb.png)
 
 量产工具log目录下log提示WriteLBA failed,出错代码 (-3):
 
@@ -261,11 +261,11 @@ Flash ID第二个byte 为容量信息,下表为常用容量的ID:
 
 这种情况下log目下还会生成两个,一个是固件要写到flash的数据,一个是flash里面读出来错误 数据:
 
-![原稿截图或图表，PDF第15页，第28图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p015-figure-02.png)
+![原稿截图或图表，PDF第15页，第28图](/assets/localized/figures/en/53f5c7e24e52644f0eda.png)
 
 用文件内容比较工具比较这两个文件:下面这种情况,只有一个bits或者几个bits差异的,是DDR问题,参考“2.2.下载BootCode成功后测试设备失败”的处理方法。
 
-![原稿截图或图表，PDF第16页，第29图](/assets/localized/figures/zh/17098a41e982ba315dd9.png)
+![原稿截图或图表，PDF第16页，第29图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-01.png)
 
 ![原稿截图或图表，PDF第16页，第30图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p016-figure-02.png)
 
@@ -285,7 +285,7 @@ Flash ID第二个byte 为容量信息,下表为常用容量的ID:
 
 量产工具下载时提示芯片校验失败，通常是所选固件与SoC不匹配；开发阶段也可能是固件打包参数错。原稿称开发工具不校验芯片信息，错误固件可能导致不开机或回到升级模式，应改刷正确固件。
 
-![原稿截图或图表，PDF第17页，第33图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p017-figure-01.png)
+![原稿截图或图表，PDF第17页，第33图](/assets/localized/figures/en/4bb112bb7a31b1d3da6f.png)
 
 上图的固件是rk30的,打包时参数配置错误,配置成RK29了。解决办法:打开文件mkupdate.bat,修改
 
@@ -409,7 +409,7 @@ Start RockUsb...
 
 原稿给出读写电流100-300mA、待机100-700uA。影响因素有速度模式、EMMC频率和容量、接口电压、温度、厂商工艺及上拉电阻。下图仅是某个未明确型号的EMMC典型参考，不是所有器件的保证限值。
 
-![原稿截图或图表，PDF第25页，第45图](/assets/localized/figures/zh/763cd45208bddac56ceb.png)
+![原稿截图或图表，PDF第25页，第45图](/docs/rockchip-firmware-upgrade-failure-analysis/assets/cn-p025-figure-01.png)
 
 Ta=25°C @3.3V
 

@@ -15,8 +15,8 @@ tags:
 - RK3576
 - SAC305
 - SMT
-image: /assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-zh.png
-social_image: /assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-zh.png
+image: /assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-en.png
+social_image: /assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-en.png
 social_image_alt: 示意曲线标出恒温段、220 ℃ 以上区间与峰值。
 ---
 
@@ -33,7 +33,7 @@ A    243 s − 176 s = 67 s    ✓  60–80 s
 B    246 s − 192 s = 54 s    <  60 s
 ```
 
-![示意曲线标出恒温段、220 ℃ 以上区间与峰值。](/assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-zh.png)
+![示意曲线标出恒温段、220 ℃ 以上区间与峰值。](/assets/fae-engineering-20261214/rk3576-sac305-reflow-time-above-220-en.png)
 
 *示意曲线标出恒温段、220 ℃ 以上区间与峰值。*
 

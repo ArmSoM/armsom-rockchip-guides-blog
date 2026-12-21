@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "DDR_UserTool"]
 
 {% raw %}
 
-![DDR_UserTool](/assets/rockchip-tools/flows/ddr-user-tool-de.svg)
+![DDR_UserTool](/assets/rockchip-tools/flows/ddr-user-tool-en.svg)
 
 DDR_UserTool unterstützt DDR-Inbetriebnahme und Tests. Das Archiv enthält einen umfangreichen, plattformspezifischen `TestFile`-Baum. Es ist weder der Bandbreiten-Probe noch der Editor für DDR-Initialisierungsdateien.
 

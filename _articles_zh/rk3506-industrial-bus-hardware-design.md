@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506", "hardware design", "ArmSoM"]
-image: "/assets/rk3506-hardware-series/rk3506-cn-p76.png"
+image: "/assets/localized/figures/en/bdd931e32247192fbac6.png"
 ---
 
 # RK3506 工业接口：RMII、FlexBus、DSMC 与控制信号
@@ -64,23 +64,23 @@ RMII 原稿要求单端 50Ω±10%、时钟数据差 <100mil、长度 <4in；Flex
 
 本批只有中文原稿，四语使用相同中文原图。以下为保留图表上下文的原稿截图，图片未翻译；正文可复制。页码为 PDF 物理页码。
 
-[![RK3506 工业接口：RMII、FlexBus、DSMC 与控制信号 · PDF 76](/assets/rk3506-hardware-series/rk3506-cn-p76.png)](/assets/rk3506-hardware-series/rk3506-cn-p76.png)
+[![RK3506 工业接口：RMII、FlexBus、DSMC 与控制信号 · PDF 76](/assets/localized/figures/en/bdd931e32247192fbac6.png)](/assets/localized/figures/en/bdd931e32247192fbac6.png)
 
 PDF 76
 
-[![RK3506 工业接口：RMII、FlexBus、DSMC 与控制信号 · PDF 79](/assets/localized/figures/zh/beca1c7834ff107db949.png)](/assets/localized/figures/zh/beca1c7834ff107db949.png)
+[![RK3506 工业接口：RMII、FlexBus、DSMC 与控制信号 · PDF 79](/assets/localized/figures/en/beca1c7834ff107db949.png)](/assets/localized/figures/en/beca1c7834ff107db949.png)
 
 PDF 79
 
-[![RK3506 工业接口：RMII、FlexBus、DSMC 与控制信号 · PDF 83](/assets/rk3506-hardware-series/rk3506-cn-p83.png)](/assets/rk3506-hardware-series/rk3506-cn-p83.png)
+[![RK3506 工业接口：RMII、FlexBus、DSMC 与控制信号 · PDF 83](/assets/localized/figures/en/3a8c0cb96885ca50ed42.png)](/assets/localized/figures/en/3a8c0cb96885ca50ed42.png)
 
 PDF 83
 
-[![RK3506 工业接口：RMII、FlexBus、DSMC 与控制信号 · PDF 124](/assets/localized/figures/zh/4c5cffd2ec27092dba49.png)](/assets/localized/figures/zh/4c5cffd2ec27092dba49.png)
+[![RK3506 工业接口：RMII、FlexBus、DSMC 与控制信号 · PDF 124](/assets/localized/figures/en/4c5cffd2ec27092dba49.png)](/assets/localized/figures/en/4c5cffd2ec27092dba49.png)
 
 PDF 124
 
-[![RK3506 工业接口：RMII、FlexBus、DSMC 与控制信号 · PDF 125](/assets/rk3506-hardware-series/rk3506-cn-p125.png)](/assets/rk3506-hardware-series/rk3506-cn-p125.png)
+[![RK3506 工业接口：RMII、FlexBus、DSMC 与控制信号 · PDF 125](/assets/localized/figures/en/f12abe87974153c17366.png)](/assets/localized/figures/en/f12abe87974153c17366.png)
 
 PDF 125
 

@@ -157,7 +157,7 @@ dmesg | grep -i rknpu
 
 如下图所示,当前RKNPU2驱动版本为0.8.8。
 
-![中文原稿配图 · PDF 16](/assets/images/rknn-v250/sdkquick/cn/p016-figure-01.png)
+![中文原稿配图 · PDF 16](/assets/images/rknn-v250/sdkquick/en/p016-figure-01.png)
 
 *中文原稿配图 · PDF 16*
 

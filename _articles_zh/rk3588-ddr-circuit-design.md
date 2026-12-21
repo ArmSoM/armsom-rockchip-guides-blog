@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-cn-p35.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p40.png"
 ---
 
 
@@ -42,11 +42,11 @@ V1.3 描述四个 16bit 通道、总线 64bit，每通道最大寻址 8GB、总�
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3588 DDR 原理图：LPDDR4/4X/5 与容量配置 · 2-12](/assets/rk3588-hardware-series/rk3588-cn-p35.png)](/assets/rk3588-hardware-series/rk3588-cn-p35.png)
+[![RK3588 DDR 原理图：LPDDR4/4X/5 与容量配置 · 2-12](/assets/rk3588-hardware-series/rk3588-en-p40.png)](/assets/rk3588-hardware-series/rk3588-en-p40.png)
 
 中文原稿 · PDF 35 · 2-12
 
-[![RK3588 DDR 原理图：LPDDR4/4X/5 与容量配置 · 2-18](/assets/localized/figures/zh/dc8f1914b27de144f320.png)](/assets/localized/figures/zh/dc8f1914b27de144f320.png)
+[![RK3588 DDR 原理图：LPDDR4/4X/5 与容量配置 · 2-18](/assets/rk3588-hardware-series/rk3588-en-p43.png)](/assets/rk3588-hardware-series/rk3588-en-p43.png)
 
 中文原稿 · PDF 38 · 2-18
 

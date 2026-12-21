@@ -10,13 +10,13 @@ author: "ArmSoM Editorial"
 category: production
 products: ["CM5", "Sige5"]
 tags: ["Rockchip", "ArmSoM", "hardware design"]
-image: "/assets/hardware-design-series/rk3576-hardware-bringup-zh.svg"
+image: "/assets/hardware-design-series/rk3576-hardware-bringup-en.svg"
 last_modified_at: "2026-11-09"
 ---
 
 # RK3576 硬件设计入门：最小系统与首次上电检查
 
-![阅读路线](/assets/hardware-design-series/rk3576-hardware-bringup-zh.svg)
+![阅读路线](/assets/hardware-design-series/rk3576-hardware-bringup-en.svg)
 
 ## 适用范围与资料
 
@@ -54,7 +54,7 @@ RK3576 硬件设计指南 V1.1 的第 2.1 节依次讨论时钟、复位、引�
 
 ## 原文配图
 
-[![原文配图 — rk3576](/assets/hardware-design-series/rk3576-cn.png)](/assets/hardware-design-series/rk3576-cn.png)
+[![原文配图 — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
 
 中文稿原图。 参考设计，不是 ArmSoM 板卡原理图。
 
@@ -113,7 +113,7 @@ RK3576 硬件设计指南 V1.1 的第 2.1 节依次讨论时钟、复位、引�
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 设计指南参考图 · 1-2 / 1-3](/assets/rk3576-hardware-series/rk3576-cn-p23.png)](/assets/rk3576-hardware-series/rk3576-cn-p23.png)
+[![RK3576 设计指南参考图 · 1-2 / 1-3](/assets/rk3576-hardware-series/rk3576-en-p22.png)](/assets/rk3576-hardware-series/rk3576-en-p22.png)
 
 中文原稿 · PDF 23 · 1-2 / 1-3
 

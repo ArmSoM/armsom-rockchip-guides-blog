@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "Linux_Diff_Firmware"]
 
 {% raw %}
 
-![Linux_Diff_Firmware](/assets/rockchip-tools/flows/diff-firmware-ru.svg)
+![Linux_Diff_Firmware](/assets/rockchip-tools/flows/diff-firmware-en.svg)
 
 Дифференциальный пакет описывает переход между конкретными старой и новой прошивками. Он может уменьшить объём передачи, но универсального коэффициента уменьшения нет.
 

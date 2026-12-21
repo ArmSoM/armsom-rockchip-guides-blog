@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V0.1.0"]
-image: "/assets/rknn3-v120/rknn3-v010-mcp-deployment-de.png"
-social_image: "/assets/rknn3-v120/rknn3-v010-mcp-deployment-de.png"
+image: "/assets/rknn3-v120/rknn3-v010-mcp-deployment-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v010-mcp-deployment-en.png"
 social_image_alt: "MCP-Bereitstellung prüfen: Aufgabe und Zugriff klären → Plan prüfen → Lokale Schritte dokumentieren → Dateien und Ergebnisse prüfen"
 ---
 
@@ -20,7 +20,7 @@ Natürliche Sprache erleichtert die Werkzeugnutzung. Eine technische Übergabe b
 
 > Dieser eigenständige Fachartikel erläutert offizielle Dokumentation und gibt Umsetzungsempfehlungen. Der Ablauf wurde nicht auf ArmSoM-Hardware geprüft. Zielchip, SDK, Runtime, Treiber und Firmware müssen vor der Bereitstellung zusammenpassen.
 
-[![MCP-Bereitstellung prüfen: Aufgabe und Zugriff klären → Plan prüfen → Lokale Schritte dokumentieren → Dateien und Ergebnisse prüfen](/assets/rknn3-v120/rknn3-v010-mcp-deployment-de.png)](/assets/rknn3-v120/rknn3-v010-mcp-deployment-de.svg)
+[![MCP-Bereitstellung prüfen: Aufgabe und Zugriff klären → Plan prüfen → Lokale Schritte dokumentieren → Dateien und Ergebnisse prüfen](/assets/rknn3-v120/rknn3-v010-mcp-deployment-en.png)](/assets/rknn3-v120/rknn3-v010-mcp-deployment-en.svg)
 
 *Originale Ablaufgrafik von ArmSoM: Arbeitsschritte, keine Hardware-Messergebnisse. Anklicken öffnet die Vektorfassung.*
 

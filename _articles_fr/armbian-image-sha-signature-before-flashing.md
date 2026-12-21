@@ -13,8 +13,8 @@ tags:
 - Armbian
 - SHA-256
 - OpenPGP
-image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-fr.png
-social_image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-fr.png
+image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png
+social_image: /assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png
 social_image_alt: Vérification du même fichier compressé par son empreinte et sa signature détachée
 ---
 
@@ -32,7 +32,7 @@ sha256sum -c "$image.sha"
 gpg --verify "$image.asc" "$image"
 ```
 
-![Vérification du même fichier compressé par son empreinte et sa signature détachée](/assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-fr.png)
+![Vérification du même fichier compressé par son empreinte et sa signature détachée](/assets/engineering-notes-c-20261208/armbian-image-sha-signature-before-flashing-en.png)
 
 ## Traiter une différence
 

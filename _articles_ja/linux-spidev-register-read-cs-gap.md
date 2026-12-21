@@ -15,8 +15,8 @@ tags:
 - SPI
 - spidev
 - CS
-image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-ja.png
-social_image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-ja.png
+image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png
+social_image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png
 social_image_alt: 命令から応答に移る間も CS を有効に保ちます。
 ---
 
@@ -45,7 +45,7 @@ int read_id(int fd, uint8_t cmd, uint8_t *id)
 }
 ```
 
-![命令から応答に移る間も CS を有効に保ちます。](/assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-ja.png)
+![命令から応答に移る間も CS を有効に保ちます。](/assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png)
 
 *命令から応答に移る間も CS を有効に保ちます。*
 

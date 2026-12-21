@@ -14,8 +14,8 @@ tags:
 - SocketCAN
 - CAN FD
 - Linux
-image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-fr.png
-social_image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-fr.png
+image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png
+social_image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png
 social_image_alt: Trois trames sont visibles localement ; la séquence 42 manque dans le journal distant.
 ---
 
@@ -27,7 +27,7 @@ Une socket CAN_RAW émet tandis qu’une seconde écoute la même interface. Le 
 
 BRS demande le changement de débit pendant la phase de données CAN FD. Le drapeau dans la trace locale ne prouve pas la réception par un destinataire précis. En fonctionnement normal, un ACK atteste qu’un nœud a acquitté la trame, sans garantir sa lecture par l’application. Un CAN virtuel ou un bouclage interne ne valide pas deux cartes reliées physiquement.
 
-![Trois trames sont visibles localement ; la séquence 42 manque dans le journal distant.](/assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-fr.png)
+![Trois trames sont visibles localement ; la séquence 42 manque dans le journal distant.](/assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png)
 
 *Trois trames sont visibles localement ; la séquence 42 manque dans le journal distant.*
 

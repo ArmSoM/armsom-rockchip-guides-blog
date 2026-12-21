@@ -14,8 +14,8 @@ tags:
 - Forge1
 - Linux
 - fsync
-image: /assets/fae-engineering-20261214/linux-atomic-config-fsync-rename-forge1-ru.png
-social_image: /assets/fae-engineering-20261214/linux-atomic-config-fsync-rename-forge1-ru.png
+image: /assets/fae-engineering-20261214/linux-atomic-config-fsync-rename-forge1-en.png
+social_image: /assets/fae-engineering-20261214/linux-atomic-config-fsync-rename-forge1-en.png
 social_image_alt: У записи файла, замены имени и синхронизации каталога разные гарантии.
 ---
 
@@ -57,7 +57,7 @@ def save_config(target, settings):
 save_config(Path("demo-settings.json"), {"revision": 2})
 ```
 
-![У записи файла, замены имени и синхронизации каталога разные гарантии.](/assets/fae-engineering-20261214/linux-atomic-config-fsync-rename-forge1-ru.png)
+![У записи файла, замены имени и синхронизации каталога разные гарантии.](/assets/fae-engineering-20261214/linux-atomic-config-fsync-rename-forge1-en.png)
 
 *У записи файла, замены имени и синхронизации каталога разные гарантии.*
 

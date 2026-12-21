@@ -11,12 +11,12 @@ author: "ArmSoM Editorial"
 category: production
 products: ["P2pro"]
 tags: ["Rockchip", "ArmSoM", "hardware design"]
-image: "/assets/hardware-design-series/rk3308-hardware-variant-compatibility-de.svg"
+image: "/assets/hardware-design-series/rk3308-hardware-variant-compatibility-en.svg"
 ---
 
 # RK3308-Varianten: Hardwarekompatibilität für P2-Pro-Audioprojekte
 
-![Leseweg](/assets/hardware-design-series/rk3308-hardware-variant-compatibility-de.svg)
+![Leseweg](/assets/hardware-design-series/rk3308-hardware-variant-compatibility-en.svg)
 
 ## Geltungsbereich und Quellen
 
@@ -53,7 +53,7 @@ Auf P2 Pro zunächst Aufnahme, Wiedergabe, Speicher und Netzwerk prüfen. Nach H
 
 ## Abbildung aus der Quelle
 
-[![Abbildung aus der Quelle — rk3308](/assets/localized/figures/de/e120dbfe6a3c58f49ab2.png)](/assets/localized/figures/de/e120dbfe6a3c58f49ab2.png)
+[![Abbildung aus der Quelle — rk3308](/assets/hardware-design-series/rk3308-en.png)](/assets/hardware-design-series/rk3308-en.png)
 
 Original aus dem englischen Dokument, gemeinsam für EN/RU/DE. Referenzdesign, kein ArmSoM-Platinenschaltplan.
 

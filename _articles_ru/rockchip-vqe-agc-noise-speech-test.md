@@ -14,8 +14,8 @@ tags:
 - VQE
 - AGC
 - Audio
-image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-ru.png
-social_image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-ru.png
+image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png
+social_image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png
 social_image_alt: Три временных окна отделяют близкую речь, шум паузы и тихую речь.
 ---
 
@@ -36,7 +36,7 @@ for f in raw.wav agc-a.wav agc-b.wav; do
 done
 ```
 
-![Три временных окна отделяют близкую речь, шум паузы и тихую речь.](/assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-ru.png)
+![Три временных окна отделяют близкую речь, шум паузы и тихую речь.](/assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png)
 
 *Три временных окна отделяют близкую речь, шум паузы и тихую речь.*
 

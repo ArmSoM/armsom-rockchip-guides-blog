@@ -161,7 +161,7 @@ sh /rockchip-test/video/test_gst_multivideo.sh
 
 SD 卡插入 PC 端,在 PC 端执行SD_Firmware_Tool.exe,选择固件升级/SD启动,选择固件-update.img,开始创建。将 SDK 进入maskrom擦除flash后,断电。插入制作好的 SD 卡,将 SDK 上电开机,会自动烧写固件。
 
-![Rockchip Linux 软件与系统测试指南 — cn 8](/docs/rockchip-linux-software-test/assets/cn-p008-figure-01.png)
+![Rockchip Linux 软件与系统测试指南 — cn 8](/docs/rockchip-linux-software-test/assets/en-p006-figure-01.png)
 
 #### 1.1.9 查看内存
 
@@ -230,7 +230,7 @@ su linaro-c "DISPLAY=:0 xrandr--output HDMI-1--above DSI-1"
 
 方法一:打开左下⻆的 Sound&amp;Video -&gt; PulseAudio Volume Control -&gt; Playback
 
-![Rockchip Linux 软件与系统测试指南 — cn 10](/assets/localized/figures/zh/7076503776fdd54ea25e.png)
+![Rockchip Linux 软件与系统测试指南 — cn 10](/assets/localized/figures/en/d8716d33a4874489035d.png)
 
 方法二:使用 aplay 来确认声卡和选择声卡播放:
 

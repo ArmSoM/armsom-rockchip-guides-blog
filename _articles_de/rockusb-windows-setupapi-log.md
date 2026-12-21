@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: []
 tags: ["Rockusb", "Windows", "RKDevTool", "SetupAPI"]
-image: "/assets/guides-20261208/rockusb-de.png"
-social_image: "/assets/guides-20261208/rockusb-de.png"
+image: "/assets/guides-20261208/rockusb-en.png"
+social_image: "/assets/guides-20261208/rockusb-en.png"
 social_image_alt: "Treiberinstallation und Erkennung des Boards"
 ---
 
 Bleibt das Gerätefenster von RKDevTool leer, lassen sich drei Dinge prüfen, bevor Sie einen Schreibvorgang starten. Hat Windows ein neues USB-Gerät erkannt? Welchen Treiber hat es zugeordnet? Befindet sich das Board im erwarteten Downloadmodus? Schließen Sie nur ein Board an und notieren Sie die Uhrzeit.
 
-![Treiberinstallation und Erkennung des Boards](/assets/guides-20261208/rockusb-de.png)
+![Treiberinstallation und Erkennung des Boards](/assets/guides-20261208/rockusb-en.png)
 
 ## Einen Anschlussvorgang im Geräte-Manager verfolgen
 

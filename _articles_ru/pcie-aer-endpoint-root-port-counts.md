@@ -14,8 +14,8 @@ tags:
 - PCIe
 - AER
 - Linux
-image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-ru.png
-social_image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-ru.png
+image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png
+social_image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png
 social_image_alt: В обеих точках прирост три; одно сообщение может учитываться в обеих.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: В обеих точках прирост три; одно с�
 
 Пусть Receiver Error у устройства вырос с 2 до 5, а число принятых корневым портом сообщений об исправимых ошибках — с 8 до 11. Обе разности равны трём. Сообщение нижестоящего устройства может попасть и в верхний счётчик. Шесть независимых сбоев из этих чисел не следуют; долю потерянных пакетов они также не дают.
 
-![В обеих точках прирост три; одно сообщение может учитываться в обеих.](/assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-ru.png)
+![В обеих точках прирост три; одно сообщение может учитываться в обеих.](/assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png)
 
 *В обеих точках прирост три; одно сообщение может учитываться в обеих.*
 

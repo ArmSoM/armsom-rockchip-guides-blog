@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-operator-audit-de.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-operator-audit-de.png"
+image: "/assets/rknn3-v120/rknn3-v120-operator-audit-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v120-operator-audit-en.png"
 social_image_alt: "Operatorbeschränkungen: Graphknoten erfassen → Zielplattform auswählen → Typen und Formen prüfen → Minimalfall erstellen"
 ---
 
@@ -20,7 +20,7 @@ Ein häufiger Fehler lautet: Wenn der Operator im Handbuch steht, muss er in jed
 
 > Dieser eigenständige Fachartikel erläutert offizielle Dokumentation und gibt Umsetzungsempfehlungen. Der Ablauf wurde nicht auf ArmSoM-Hardware geprüft. Zielchip, SDK, Runtime, Treiber und Firmware müssen vor der Bereitstellung zusammenpassen.
 
-[![Operatorbeschränkungen: Graphknoten erfassen → Zielplattform auswählen → Typen und Formen prüfen → Minimalfall erstellen](/assets/rknn3-v120/rknn3-v120-operator-audit-de.png)](/assets/rknn3-v120/rknn3-v120-operator-audit-de.svg)
+[![Operatorbeschränkungen: Graphknoten erfassen → Zielplattform auswählen → Typen und Formen prüfen → Minimalfall erstellen](/assets/rknn3-v120/rknn3-v120-operator-audit-en.png)](/assets/rknn3-v120/rknn3-v120-operator-audit-en.svg)
 
 *Originale Ablaufgrafik von ArmSoM: Arbeitsschritte, keine Hardware-Messergebnisse. Anklicken öffnet die Vektorfassung.*
 

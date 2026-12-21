@@ -15,8 +15,8 @@ tags:
 - SPI
 - spidev
 - CS
-image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-fr.png
-social_image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-fr.png
+image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png
+social_image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png
 social_image_alt: CS reste actif entre la commande et la réponse.
 ---
 
@@ -45,7 +45,7 @@ int read_id(int fd, uint8_t cmd, uint8_t *id)
 }
 ```
 
-![CS reste actif entre la commande et la réponse.](/assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-fr.png)
+![CS reste actif entre la commande et la réponse.](/assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png)
 
 *CS reste actif entre la commande et la réponse.*
 

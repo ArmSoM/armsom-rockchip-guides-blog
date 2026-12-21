@@ -14,8 +14,8 @@ tags:
 - AIM7
 - RK3588
 - V4L2
-image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-ru.png
-social_image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-ru.png
+image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png
+social_image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png
 social_image_alt: В этом примере один узел выдаёт пиксели, другой — метаданные. Номера могут меняться.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: В этом примере один узел выдаёт пи
 
 Если поле Capabilities в `VIDIOC_QUERYCAP` содержит флаг Device Capabilities, читайте Device Caps. Изображения передают Video Capture и Video Capture Multiplanar. Узел только с Metadata Capture выдаёт, например, статистику. Video Output принимает данные от приложения.
 
-![В этом примере один узел выдаёт пиксели, другой — метаданные. Номера могут меняться.](/assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-ru.png)
+![В этом примере один узел выдаёт пиксели, другой — метаданные. Номера могут меняться.](/assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png)
 
 *В этом примере один узел выдаёт пиксели, другой — метаданные. Номера могут меняться.*
 

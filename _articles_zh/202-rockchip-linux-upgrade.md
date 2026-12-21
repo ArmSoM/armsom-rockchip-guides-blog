@@ -202,7 +202,7 @@ sudo apt install bsdiff
 
 通过对新、旧OTA固件(update.img)解包、差分、打包,制作补丁包。
 
-![Rockchip Linux updateEngine 升级方案完整指南 — diff](/docs/rockchip-linux-upgrade/assets/cn-differential-flow.png)
+![Rockchip Linux updateEngine 升级方案完整指南 — diff](/docs/rockchip-linux-upgrade/assets/en-differential-flow.png)
 
 差分流程：旧、新 update.img 分别解包；对应 uboot/trust/boot/rootfs 做差分，得到差分固件；新包中不做差分的分区直接参与打包，与差分结果一起生成 diff_img。
 
@@ -280,7 +280,7 @@ AvbABData:slot_a 和 slot_b 的引导信息
 
 #### 4.2.3 引导流程图
 
-![Rockchip Linux updateEngine 升级方案完整指南 — cn 12](/docs/rockchip-linux-upgrade/assets/cn-p012-figure-01.png)
+![Rockchip Linux updateEngine 升级方案完整指南 — cn 12](/docs/rockchip-linux-upgrade/assets/en-p014-figure-01.png)
 
 ### 4.3 编译配置
 
@@ -493,7 +493,7 @@ SD卡启动盘升级指将通过SDDiskTool 制卡工具制作的SD卡插入到�
 
 如图所示,使用工程目录 tools\windows\SDDiskTool 中的 SD 卡启动盘升级制作工具制作 SD 卡启动盘。
 
-![Rockchip Linux updateEngine 升级方案完整指南 — cn 17](/docs/rockchip-linux-upgrade/assets/cn-p017-figure-01.png)
+![Rockchip Linux updateEngine 升级方案完整指南 — cn 17](/docs/rockchip-linux-upgrade/assets/en-p020-figure-01.png)
 
 选择固件中选择打包好的 update.img 文件。所有准备工作完成后,点击开始创建按钮,如果创建成功,会弹窗提示。此时 SD 卡中根目录会存在两个文件,其中选择升级的固件 update.img,会被命名为 sdupdate.img.所有准备工作做好后,设备中插入 SD 卡,并重新上电。
 

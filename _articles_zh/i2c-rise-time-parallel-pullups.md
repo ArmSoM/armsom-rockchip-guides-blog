@@ -13,8 +13,8 @@ tags:
 - I2C
 - Fast-mode
 - pull-up
-image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-zh.png
-social_image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-zh.png
+image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.png
+social_image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.png
 social_image_alt: 3.3 V 和 200 pF 算例的允许上拉范围与两只 4.7 kΩ 的并联结果
 ---
 
@@ -33,7 +33,7 @@ Rmax = 300 ns / (0.8473 × 200 pF) ≈ 1.77 kΩ
 tr ≈ 0.8473 × 2350 Ω × 200 pF ≈ 398 ns
 ```
 
-![3.3 V 和 200 pF 算例的允许上拉范围与两只 4.7 kΩ 的并联结果](/assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-zh.png)
+![3.3 V 和 200 pF 算例的允许上拉范围与两只 4.7 kΩ 的并联结果](/assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.png)
 
 ## 把计算变成测量
 

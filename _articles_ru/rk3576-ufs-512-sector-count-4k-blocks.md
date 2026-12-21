@@ -13,8 +13,8 @@ tags:
 - RK3576
 - UFS
 - YMUS9B2TE3A2C1
-image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-ru.png
-social_image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-ru.png
+image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png
+social_image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png
 social_image_alt: Два счётчика дают одинаковый объём при правильном выборе единиц.
 ---
 
@@ -26,7 +26,7 @@ social_image_alt: Два счётчика дают одинаковый объё
 
 Пусть `--getsz` вернул 500 000 000, а `--getss` — 4096. Первый параметр считает единицы по 512 байт, второй сообщает размер логического сектора. Получаем 256 000 000 000 байт, около 238,42 ГиБ, или 62 500 000 блоков по 4 КиБ.
 
-![Два счётчика дают одинаковый объём при правильном выборе единиц.](/assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-ru.png)
+![Два счётчика дают одинаковый объём при правильном выборе единиц.](/assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png)
 
 *Два счётчика дают одинаковый объём при правильном выборе единиц.*
 

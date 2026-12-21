@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-moe-export-zh.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-moe-export-zh.png"
+image: "/assets/rknn3-v120/rknn3-v120-moe-export-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v120-moe-export-en.png"
 social_image_alt: "MoE 模型导出: 核对专家结构 → 检查权重布局 → 验证单层数值 → 验证整模型与设备"
 ---
 
@@ -20,7 +20,7 @@ MoE 的稀疏激活方式让“每次使用多少专家”和“总共保存多�
 
 > 本文为基于官方文档的原创技术解读与实施建议。尚未在 ArmSoM 硬件上验证本流程；具体支持范围需匹配目标芯片、SDK、Runtime、驱动和固件。
 
-[![MoE 模型导出: 核对专家结构 → 检查权重布局 → 验证单层数值 → 验证整模型与设备](/assets/rknn3-v120/rknn3-v120-moe-export-zh.png)](/assets/rknn3-v120/rknn3-v120-moe-export-zh.svg)
+[![MoE 模型导出: 核对专家结构 → 检查权重布局 → 验证单层数值 → 验证整模型与设备](/assets/rknn3-v120/rknn3-v120-moe-export-en.png)](/assets/rknn3-v120/rknn3-v120-moe-export-en.svg)
 
 *ArmSoM 原创流程图：实施步骤示意，不代表硬件测试结果。点击可查看矢量图。*
 

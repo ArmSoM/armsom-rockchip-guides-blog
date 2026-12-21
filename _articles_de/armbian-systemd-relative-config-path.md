@@ -14,8 +14,8 @@ tags:
 - Armbian
 - systemd
 - CM5
-image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-de.png
-social_image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-de.png
+image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png
+social_image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png
 social_image_alt: Je nach Arbeitsverzeichnis ergibt derselbe relative Dateiname zwei verschiedene Pfade.
 ---
 
@@ -27,7 +27,7 @@ Wechseln Sie vor dem Start nach `/opt/vision`, wird `config/cam.ini` als `/opt/v
 
 Ersetzen Sie `vision.service` durch den eigenen Dienst. Lesen Sie Unit und Drop-ins. Bei unverändertem Wurzelverzeichnis startet ein Systemdienst standardmäßig in / und sucht dann `/config/cam.ini`. Der letzte Befehl prüft das Verzeichnis des laufenden Hauptprozesses.
 
-![Je nach Arbeitsverzeichnis ergibt derselbe relative Dateiname zwei verschiedene Pfade.](/assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-de.png)
+![Je nach Arbeitsverzeichnis ergibt derselbe relative Dateiname zwei verschiedene Pfade.](/assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png)
 
 *Je nach Arbeitsverzeichnis ergibt derselbe relative Dateiname zwei verschiedene Pfade.*
 

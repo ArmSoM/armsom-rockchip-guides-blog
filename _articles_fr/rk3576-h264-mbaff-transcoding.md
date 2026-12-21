@@ -15,8 +15,8 @@ tags:
 - RK3576
 - H.264
 - MBAFF
-image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-fr.png
-social_image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-fr.png
+image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.png
+social_image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.png
 social_image_alt: Décoder, conserver le flux et réencoder exigent des fonctions différentes.
 ---
 
@@ -38,7 +38,7 @@ ffmpeg -hide_banner -loglevel info -i sample.mp4 -map 0:v:0 \
   grep -E 'frame_mbs_only_flag|mb_adaptive_frame_field_flag'
 ```
 
-![Décoder, conserver le flux et réencoder exigent des fonctions différentes.](/assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-fr.png)
+![Décoder, conserver le flux et réencoder exigent des fonctions différentes.](/assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.png)
 
 *Décoder, conserver le flux et réencoder exigent des fonctions différentes.*
 

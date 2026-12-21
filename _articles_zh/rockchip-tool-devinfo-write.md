@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "RKDevInfoWriteTool"]
 
 {% raw %}
 
-![RKDevInfoWriteTool](/assets/rockchip-tools/flows/devinfo-write-zh.svg)
+![RKDevInfoWriteTool](/assets/rockchip-tools/flows/devinfo-write-en.svg)
 
 RKDevInfoWriteTool 界面包含 SN、Wi-Fi、LAN、Bluetooth 等设备信息，也有安全相关字段；看到某个字段不代表目标板支持该项。设备身份分配与安全配置应分成不同生产流程。
 

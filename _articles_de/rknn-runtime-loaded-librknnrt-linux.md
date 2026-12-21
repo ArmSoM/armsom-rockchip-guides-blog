@@ -14,8 +14,8 @@ tags:
 - RKNN
 - librknnrt.so
 - RK3588
-image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-de.png
-social_image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-de.png
+image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png
+social_image: /assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png
 social_image_alt: Zwei Segmente gehören zur selben Datei. Die neue Datei auf dem Datenträger hat einen anderen Inode.
 ---
 
@@ -27,7 +27,7 @@ Ein Starter kann das Modell von einem Kindprozess laden lassen. Geben Sie dessen
 
 In maps stehen Rechte, Gerät, Inode und Pfad. Gruppieren Sie nach Gerät und Inode, da Code und Daten oft getrennt abgebildet sind. `readelf` zeigt Abhängigkeiten und Suchpfade des Hauptprogramms. Ein Plugin kann die Bibliothek per `dlopen` ohne `NEEDED`-Eintrag im Hauptprogramm laden.
 
-![Zwei Segmente gehören zur selben Datei. Die neue Datei auf dem Datenträger hat einen anderen Inode.](/assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-de.png)
+![Zwei Segmente gehören zur selben Datei. Die neue Datei auf dem Datenträger hat einen anderen Inode.](/assets/engineering-notes-e-20261214/rknn-runtime-loaded-librknnrt-linux-en.png)
 
 *Zwei Segmente gehören zur selben Datei. Die neue Datei auf dem Datenträger hat einen anderen Inode.*
 

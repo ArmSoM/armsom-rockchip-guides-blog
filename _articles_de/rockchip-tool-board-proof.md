@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "BoardProofTool"]
 
 {% raw %}
 
-![BoardProofTool](/assets/rockchip-tools/flows/board-proof-de.svg)
+![BoardProofTool](/assets/rockchip-tools/flows/board-proof-en.svg)
 
 Das Windows-Paket enthält `ProofDll.dll`, `RKUpgrade_DLL.dll` und Qt. Version 1.01 korrigiert laut Historie den Verlust des letzten CPU-ID-Bytes. Ein vollständiges PDF zu Schutzalgorithmus oder Provisionierungsprotokoll fehlt.
 

@@ -14,8 +14,8 @@ tags:
 - MEMS
 - P2 Pro
 - PCB
-image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-ru.png
-social_image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-ru.png
+image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png
+social_image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png
 social_image_alt: Проверьте соосность отверстий и прилегание уплотнения.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: Проверьте соосность отверстий и п
 
 Проследите путь через панель, силикон и плату до нижнего порта. Узкая горловина с широкой полостью может резонировать. Смещение прокладки перекрывает отверстие, а незакрытый переход внутри уплотнения пропускает звук из корпуса. Если пики смещаются после сборки, проверьте герметичность и сжатие.
 
-![Проверьте соосность отверстий и прилегание уплотнения.](/assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-ru.png)
+![Проверьте соосность отверстий и прилегание уплотнения.](/assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png)
 
 *Проверьте соосность отверстий и прилегание уплотнения.*
 

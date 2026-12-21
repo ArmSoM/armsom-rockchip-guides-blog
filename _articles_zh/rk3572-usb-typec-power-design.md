@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-zh-2-68.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-68.png
 ---
 
 ## 适用范围
@@ -27,19 +27,19 @@ RK3572 的 USB 口需要同时规划数据角色和供电角色。Type-C 是连�
 
 RK3572 有两组 USB3 DRD 路径，每组中的 USB2 与 SuperSpeed 部分应配置为同一 HOST/DEVICE 角色，不能人为拆成相反角色。Combo PHY0 可选 USB3 DRD0、PCIe0 M0 或 SATA0 M0；Combo PHY1 可选 USB3 DRD1、PCIe0 M1 或 SATA0 M1。不同名字的接口不等于可以在同一 PHY 上同时运行。
 
-[![Combo PHY0 的复用关系](/assets/rk3572-hardware-20261119/guide-zh-2-63.png)](/assets/rk3572-hardware-20261119/guide-zh-2-63.png)
+[![Combo PHY0 的复用关系](/assets/rk3572-hardware-20261119/guide-en-2-63.png)](/assets/rk3572-hardware-20261119/guide-en-2-63.png)
 
 *Combo PHY0 的复用关系*
 
-[![USB3 DRD0 参考连接](/assets/rk3572-hardware-20261119/guide-zh-2-68.png)](/assets/rk3572-hardware-20261119/guide-zh-2-68.png)
+[![USB3 DRD0 参考连接](/assets/rk3572-hardware-20261119/guide-en-2-68.png)](/assets/rk3572-hardware-20261119/guide-en-2-68.png)
 
 *USB3 DRD0 参考连接*
 
-[![Combo PHY1 的复用关系](/assets/rk3572-hardware-20261119/guide-zh-2-69.png)](/assets/rk3572-hardware-20261119/guide-zh-2-69.png)
+[![Combo PHY1 的复用关系](/assets/rk3572-hardware-20261119/guide-en-2-69.png)](/assets/rk3572-hardware-20261119/guide-en-2-69.png)
 
 *Combo PHY1 的复用关系*
 
-[![USB3 DRD1 参考连接](/assets/rk3572-hardware-20261119/guide-zh-2-74.png)](/assets/rk3572-hardware-20261119/guide-zh-2-74.png)
+[![USB3 DRD1 参考连接](/assets/rk3572-hardware-20261119/guide-en-2-74.png)](/assets/rk3572-hardware-20261119/guide-en-2-74.png)
 
 *USB3 DRD1 参考连接*
 
@@ -47,7 +47,7 @@ RK3572 有两组 USB3 DRD 路径，每组中的 USB2 与 SuperSpeed 部分应配
 
 即使产品主要作为 USB Host，仍应为 USB DRD0 的 DP/DM、VBUSDET 和强制 Maskrom 操作保留维护入口。参考方案允许 USB2 DRD0 与选择了 PCIe/SATA 的高速 PHY 配合使用，但必须遵循对应复用图，而不是将未选中的 SuperSpeed 通道继续连接。USB DRD0 和 DRD1 的编号也不能在原理图与设备树之间随意交换。
 
-[![USB2 DRD0 与维护连接](/assets/rk3572-hardware-20261119/guide-zh-2-75.png)](/assets/rk3572-hardware-20261119/guide-zh-2-75.png)
+[![USB2 DRD0 与维护连接](/assets/rk3572-hardware-20261119/guide-en-2-75.png)](/assets/rk3572-hardware-20261119/guide-en-2-75.png)
 
 *USB2 DRD0 与维护连接*
 
@@ -60,7 +60,7 @@ RK3572 有两组 USB3 DRD 路径，每组中的 USB2 与 SuperSpeed 部分应配
 | DP / DM | 2.2 Ω 串联电阻 |
 | SuperSpeed TX / RX | TX: 100 nF, 0201; RX: 0 Ω |
 
-[![VBUS 检测分压参考](/assets/rk3572-hardware-20261119/guide-zh-2-76.png)](/assets/rk3572-hardware-20261119/guide-zh-2-76.png)
+[![VBUS 检测分压参考](/assets/rk3572-hardware-20261119/guide-en-2-76.png)](/assets/rk3572-hardware-20261119/guide-en-2-76.png)
 
 *VBUS 检测分压参考*
 
@@ -68,7 +68,7 @@ RK3572 有两组 USB3 DRD 路径，每组中的 USB2 与 SuperSpeed 部分应配
 
 ## 4. Host 限流与 Type-C CC 检测
 
-[![USB Host 限流参考电路](/assets/rk3572-hardware-20261119/guide-zh-2-80.png)](/assets/rk3572-hardware-20261119/guide-zh-2-80.png)
+[![USB Host 限流参考电路](/assets/rk3572-hardware-20261119/guide-en-2-80.png)](/assets/rk3572-hardware-20261119/guide-en-2-80.png)
 
 *USB Host 限流参考电路*
 
@@ -76,7 +76,7 @@ Host 的 5 V 输出应经过限流开关，GPIO 控制电平按参考 3.3 V 域�
 
 ## 5. ESD 与 PCB 参数要一起选
 
-[![Type-C 接口保护参考](/assets/rk3572-hardware-20261119/guide-zh-2-81.png)](/assets/rk3572-hardware-20261119/guide-zh-2-81.png)
+[![Type-C 接口保护参考](/assets/rk3572-hardware-20261119/guide-en-2-81.png)](/assets/rk3572-hardware-20261119/guide-en-2-81.png)
 
 *Type-C 接口保护参考*
 

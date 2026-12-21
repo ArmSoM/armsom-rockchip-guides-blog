@@ -13,8 +13,8 @@ tags:
 - I2C
 - Fast-mode
 - pull-up
-image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-ja.png
-social_image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-ja.png
+image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.png
+social_image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.png
 social_image_alt: 200 pF の例におけるプルアップ抵抗の範囲と 4.7 kΩ 2 本の並列値
 ---
 
@@ -33,7 +33,7 @@ Rmax = 300 ns / (0.8473 × 200 pF) ≈ 1.77 kΩ
 tr ≈ 0.8473 × 2350 Ω × 200 pF ≈ 398 ns
 ```
 
-![200 pF の例におけるプルアップ抵抗の範囲と 4.7 kΩ 2 本の並列値](/assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-ja.png)
+![200 pF の例におけるプルアップ抵抗の範囲と 4.7 kΩ 2 本の並列値](/assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.png)
 
 ## 受信端で確かめる
 

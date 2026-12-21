@@ -13,8 +13,8 @@ tags:
 - GPIO
 - SoM
 - RESET_N
-image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-de.png
-social_image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-de.png
+image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png
+social_image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png
 social_image_alt: Pegel bei aktivem und freigegebenem Low-aktivem Reset
 ---
 
@@ -32,7 +32,7 @@ gpioinfo --help
 gpioinfo
 ```
 
-![Pegel bei aktivem und freigegebenem Low-aktivem Reset](/assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-de.png)
+![Pegel bei aktivem und freigegebenem Low-aktivem Reset](/assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png)
 
 ## Einen normalen Start beobachten
 

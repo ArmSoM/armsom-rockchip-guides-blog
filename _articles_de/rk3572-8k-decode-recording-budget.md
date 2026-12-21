@@ -13,8 +13,8 @@ tags:
 - RK3572
 - Zero5
 - H.265
-image: /assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-de.png
-social_image: /assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-de.png
+image: /assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-en.png
+social_image: /assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-en.png
 social_image_alt: Die RK3572-Grenzen hängen von Richtung und Format ab.
 ---
 
@@ -32,7 +32,7 @@ ffprobe -v error -select_streams v:0 \
   -of default=noprint_wrappers=1 sample.mp4
 ```
 
-![Die RK3572-Grenzen hängen von Richtung und Format ab.](/assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-de.png)
+![Die RK3572-Grenzen hängen von Richtung und Format ab.](/assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-en.png)
 
 *Die RK3572-Grenzen hängen von Richtung und Format ab.*
 

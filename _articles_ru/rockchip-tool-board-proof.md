@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "BoardProofTool"]
 
 {% raw %}
 
-![BoardProofTool](/assets/rockchip-tools/flows/board-proof-ru.svg)
+![BoardProofTool](/assets/rockchip-tools/flows/board-proof-en.svg)
 
 Windows-пакет BoardProofTool содержит `ProofDll.dll`, `RKUpgrade_DLL.dll` и Qt. История 1.01 исправляет потерю последнего байта CPU ID. Полного PDF с алгоритмом защиты или протоколом provisioning в пакете нет.
 

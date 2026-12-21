@@ -14,8 +14,8 @@ tags:
 - GStreamer
 - PTS
 - GstSegment
-image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-ru.png
-social_image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-ru.png
+image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png
+social_image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png
 social_image_alt: На обеих шкалах кадр расположен на 240 мс правее начала сегмента.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: На обеих шкалах кадр расположен н�
 
 Пусть формат TIME, rate=1, offset=0, начало сегмента 12,000 с, а base равна 3,000 с. Буфер с PTS 12,240 с находится на 0,240 с дальше начала сегмента. Его время работы равно 3,240 с. После перемотки PTS вполне может сохранять координату на шкале файла.
 
-![На обеих шкалах кадр расположен на 240 мс правее начала сегмента.](/assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-ru.png)
+![На обеих шкалах кадр расположен на 240 мс правее начала сегмента.](/assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png)
 
 *На обеих шкалах кадр расположен на 240 мс правее начала сегмента.*
 

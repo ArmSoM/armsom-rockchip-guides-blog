@@ -71,7 +71,7 @@ MPP平台在系统架构的层次图如下图:
 
 <!-- source: CN PDF p6; unit 10 -->
 
-![原稿技术图，中文 PDF 第6页](/assets/localized/figures/zh/313abebf183bdae328c2.png)
+![技术图，对应中文 PDF 第6页](/docs/rockchip-mpp/assets/en-p007-figure-01.png)
 
 <!-- source: CN PDF p6; unit 11 -->
 
@@ -207,7 +207,7 @@ MPP支持的编解码功能随运行的芯片平台规格不同区别很大,请�
 
 <!-- source: CN PDF p8; unit 44 -->
 
-![原稿技术图，中文 PDF 第8页](/assets/localized/figures/zh/6dd338aba335c69c5791.png)
+![技术图，对应中文 PDF 第8页](/docs/rockchip-mpp/assets/en-p009-figure-01.png)
 
 <!-- source: CN PDF p8; unit 45 -->
 
@@ -239,7 +239,7 @@ MppFrame为二维帧数据封装,可以从MppMem和MppBuffer生成,主要用于�
 
 <!-- source: CN PDF p8; unit 52 -->
 
-![原稿技术图，中文 PDF 第8页](/docs/rockchip-mpp/assets/cn-p008-figure-02.png)
+![技术图，对应中文 PDF 第8页](/docs/rockchip-mpp/assets/en-p010-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -322,7 +322,7 @@ MppBuffer主要用于描述供硬件使用的内存块(即缓存),提供了内�
 
 <!-- source: CN PDF p9; unit 63 -->
 
-![原稿技术图，中文 PDF 第9页](/docs/rockchip-mpp/assets/cn-p009-figure-01.png)
+![技术图，对应中文 PDF 第9页](/docs/rockchip-mpp/assets/en-p011-figure-01.png)
 
 <!-- source: CN PDF p9; unit 64 -->
 
@@ -334,7 +334,7 @@ MppBuffer主要用于描述供硬件使用的内存块(即缓存),提供了内�
 
 <!-- source: CN PDF p10; unit 66 -->
 
-![原稿技术图，中文 PDF 第10页](/docs/rockchip-mpp/assets/cn-p010-figure-01.png)
+![技术图，对应中文 PDF 第10页](/docs/rockchip-mpp/assets/en-p011-figure-02.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -383,7 +383,7 @@ mpp_buffer_group_put(group);
 
 <!-- source: CN PDF p11; unit 69 -->
 
-![原稿技术图，中文 PDF 第11页](/docs/rockchip-mpp/assets/cn-p011-figure-01.png)
+![技术图，对应中文 PDF 第11页](/docs/rockchip-mpp/assets/en-p012-figure-01.png)
 
 <!-- source: CN PDF p11; unit 70 -->
 
@@ -395,7 +395,7 @@ mpp_buffer_group_put(group);
 
 <!-- source: CN PDF p12; unit 72 -->
 
-![原稿技术图，中文 PDF 第12页](/docs/rockchip-mpp/assets/cn-p012-figure-01.png)
+![技术图，对应中文 PDF 第12页](/docs/rockchip-mpp/assets/en-p013-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -471,7 +471,7 @@ MppPacket主要用于描述一维码流的相关信息,特别是有效数据的�
 
 <!-- source: CN PDF p13; unit 79 -->
 
-![原稿技术图，中文 PDF 第13页](/docs/rockchip-mpp/assets/cn-p013-figure-01.png)
+![技术图，对应中文 PDF 第13页](/docs/rockchip-mpp/assets/en-p014-figure-01.png)
 
 <!-- source: CN PDF p13; unit 80 -->
 
@@ -501,7 +501,7 @@ MppPacket做为描述一维内存的结构体,在使用时需要使用malloc出�
 
 <!-- source: CN PDF p14; unit 85 -->
 
-![原稿技术图，中文 PDF 第14页](/docs/rockchip-mpp/assets/cn-p014-figure-01.png)
+![技术图，对应中文 PDF 第14页](/docs/rockchip-mpp/assets/en-p015-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -521,7 +521,7 @@ free(data);
 
 <!-- source: CN PDF p14; unit 87 -->
 
-![原稿技术图，中文 PDF 第14页](/docs/rockchip-mpp/assets/cn-p014-figure-02.png)
+![技术图，对应中文 PDF 第14页](/docs/rockchip-mpp/assets/en-p015-figure-02.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -545,7 +545,7 @@ free(data);
 
 <!-- source: CN PDF p14; unit 89 -->
 
-![原稿技术图，中文 PDF 第14页](/docs/rockchip-mpp/assets/cn-p014-figure-03.png)
+![技术图，对应中文 PDF 第14页](/docs/rockchip-mpp/assets/en-p015-figure-03.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -584,7 +584,7 @@ MppFrame主要用于定义二维图像缓存的相关信息,有效数据的位�
 
 <!-- source: CN PDF p15; unit 94 -->
 
-![原稿技术图，中文 PDF 第15页](/assets/localized/figures/zh/b48d603069a7ebaf0ea5.png)
+![技术图，对应中文 PDF 第15页](/docs/rockchip-mpp/assets/en-p016-figure-01.png)
 
 <!-- source: CN PDF p15; unit 95 -->
 
@@ -610,7 +610,7 @@ MppFrame的其他配置参数成员如下:
 
 <!-- source: CN PDF p16; unit 98 -->
 
-![原稿技术图，中文 PDF 第16页](/docs/rockchip-mpp/assets/cn-p016-figure-01.png)
+![技术图，对应中文 PDF 第16页](/docs/rockchip-mpp/assets/en-p017-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -639,7 +639,7 @@ MppFrame的其他配置参数成员如下:
 
 <!-- source: CN PDF p16; unit 99 -->
 
-![原稿技术图，中文 PDF 第16页](/docs/rockchip-mpp/assets/cn-p016-figure-02.png)
+![技术图，对应中文 PDF 第16页](/docs/rockchip-mpp/assets/en-p018-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -694,7 +694,7 @@ typedef enum {
 
 <!-- source: CN PDF p17; unit 101 -->
 
-![原稿技术图，中文 PDF 第17页](/assets/localized/figures/zh/51ea36e118c5e6f9b86a.png)
+![技术图，对应中文 PDF 第17页](/docs/rockchip-mpp/assets/en-p018-figure-02.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -732,7 +732,7 @@ typedef enum {
 
 <!-- source: CN PDF p17; unit 107 -->
 
-![原稿技术图，中文 PDF 第17页](/assets/localized/figures/zh/c6af503118bec8755f9c.png)
+![技术图，对应中文 PDF 第17页](/docs/rockchip-mpp/assets/en-p019-figure-01.png)
 
 <!-- source: CN PDF p17; unit 108 -->
 
@@ -744,7 +744,7 @@ MppTask是一个通过关键字key值(MppMetaKey)来进行扩展的结构,可以
 
 <!-- source: CN PDF p18; unit 110 -->
 
-![原稿技术图，中文 PDF 第18页](/assets/localized/figures/zh/b7b97007141932ed4713.png)
+![技术图，对应中文 PDF 第18页](/docs/rockchip-mpp/assets/en-p019-figure-02.png)
 
 <!-- source: CN PDF p18; unit 111 -->
 
@@ -776,7 +776,7 @@ MppCtx是提供给用戶使用的MPP实例上下文句柄,用于指代解码器�
 
 <!-- source: CN PDF p19; unit 118 -->
 
-![原稿技术图，中文 PDF 第19页](/assets/localized/figures/zh/e59aee480b4c7defc83f.png)
+![技术图，对应中文 PDF 第19页](/docs/rockchip-mpp/assets/en-p020-figure-01.png)
 
 <!-- source: CN PDF p19; unit 119 -->
 
@@ -831,7 +831,7 @@ MPI(Media Process Interface)是MPP提供给用戶的接口,用于提供硬件编
 
 <!-- source: CN PDF p22; unit 128 -->
 
-![原稿技术图，中文 PDF 第22页](/assets/localized/figures/zh/eb4d04c25c1b68c8a82d.png)
+![技术图，对应中文 PDF 第22页](/docs/rockchip-mpp/assets/en-p023-figure-01.png)
 
 <!-- source: CN PDF p22; unit 129 -->
 
@@ -887,7 +887,7 @@ MPP的输入都是没有封装信息的裸码流,裸码流输入有两种形式:
 
 <!-- source: CN PDF p23; unit 141 -->
 
-![原稿技术图，中文 PDF 第23页](/docs/rockchip-mpp/assets/cn-p023-figure-01.png)
+![技术图，对应中文 PDF 第23页](/docs/rockchip-mpp/assets/en-p024-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -1033,7 +1033,7 @@ decode函数是decode_put_packet与decode_get_frame数据的结合,为用戶提�
 
 <!-- source: CN PDF p25; unit 173 -->
 
-![原稿技术图，中文 PDF 第25页](/assets/localized/figures/zh/3f673f4b1cff59703909.png)
+![技术图，对应中文 PDF 第25页](/docs/rockchip-mpp/assets/en-p027-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -1196,11 +1196,11 @@ MPP解码器的MPI接口是线程安全的,可以在多线环境下使用。单�
 
 <!-- source: CN PDF p27; unit 209 -->
 
-![原稿技术图，中文 PDF 第27页](/docs/rockchip-mpp/assets/cn-p027-figure-01.png)
+![技术图，对应中文 PDF 第27页](/docs/rockchip-mpp/assets/en-p029-figure-01.png)
 
 <!-- source: CN PDF p27; unit 210 -->
 
-![原稿技术图，中文 PDF 第27页](/docs/rockchip-mpp/assets/cn-p027-figure-02.png)
+![技术图，对应中文 PDF 第27页](/docs/rockchip-mpp/assets/en-p029-figure-02.png)
 
 <!-- source: CN PDF p27; unit 211 -->
 
@@ -1224,7 +1224,7 @@ MPP解码器的MPI接口是线程安全的,可以在多线环境下使用。单�
 
 <!-- source: CN PDF p28; unit 216 -->
 
-![原稿技术图，中文 PDF 第28页](/assets/localized/figures/zh/3728e902ad7586fc9475.png)
+![技术图，对应中文 PDF 第28页](/docs/rockchip-mpp/assets/en-p030-figure-01.png)
 
 <!-- source: CN PDF p28; unit 217 -->
 
@@ -1236,7 +1236,7 @@ MPP解码器的MPI接口是线程安全的,可以在多线环境下使用。单�
 
 <!-- source: CN PDF p28; unit 219 -->
 
-![原稿技术图，中文 PDF 第28页](/docs/rockchip-mpp/assets/cn-p028-figure-02.png)
+![技术图，对应中文 PDF 第28页](/docs/rockchip-mpp/assets/en-p030-figure-02.png)
 
 <!-- source: CN PDF p28; unit 220 -->
 
@@ -1276,7 +1276,7 @@ MPP解码器的MPI接口是线程安全的,可以在多线环境下使用。单�
 
 <!-- source: CN PDF p29; unit 229 -->
 
-![原稿技术图，中文 PDF 第29页](/assets/localized/figures/zh/177168d65468cad59644.png)
+![技术图，对应中文 PDF 第29页](/docs/rockchip-mpp/assets/en-p031-figure-01.png)
 
 <!-- source: CN PDF p29; unit 230 -->
 
@@ -1312,7 +1312,7 @@ MPP解码器的MPI接口是线程安全的,可以在多线环境下使用。单�
 
 <!-- source: CN PDF p29; unit 238 -->
 
-![原稿技术图，中文 PDF 第29页](/assets/localized/figures/zh/bb9e197fd35c9a75f915.png)
+![技术图，对应中文 PDF 第29页](/docs/rockchip-mpp/assets/en-p031-figure-02.png)
 
 <!-- source: CN PDF p29; unit 239 -->
 
@@ -1320,7 +1320,7 @@ MPP解码器的MPI接口是线程安全的,可以在多线环境下使用。单�
 
 <!-- source: CN PDF p30; unit 240 -->
 
-![原稿技术图，中文 PDF 第30页](/assets/localized/figures/zh/a448e821762145de2d52.png)
+![技术图，对应中文 PDF 第30页](/docs/rockchip-mpp/assets/en-p032-figure-01.png)
 
 <!-- source: CN PDF p30; unit 241 -->
 
@@ -1537,7 +1537,7 @@ MPP_RET mpp_enc_cfg_get_st(MppEncCfg cfg, const char *name, void *val);
 
 <!-- source: CN PDF p34; unit 284 -->
 
-![原稿技术图，中文 PDF 第34页](/docs/rockchip-mpp/assets/cn-p034-figure-01.png)
+![技术图，对应中文 PDF 第34页](/docs/rockchip-mpp/assets/en-p036-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -1553,7 +1553,7 @@ typedef enum MppEncRcMode_e {
 
 <!-- source: CN PDF p34; unit 285 -->
 
-![原稿技术图，中文 PDF 第34页](/docs/rockchip-mpp/assets/cn-p034-figure-02.png)
+![技术图，对应中文 PDF 第34页](/docs/rockchip-mpp/assets/cn-p034-figure-02.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -1567,7 +1567,7 @@ typedef enum MppEncRcPriority_e {
 
 <!-- source: CN PDF p34; unit 286 -->
 
-![原稿技术图，中文 PDF 第34页](/docs/rockchip-mpp/assets/cn-p034-figure-03.png)
+![技术图，对应中文 PDF 第34页](/docs/rockchip-mpp/assets/cn-p034-figure-03.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -1610,7 +1610,7 @@ typedef enum MppEncRcDropFrmMode_e {
 
 <!-- source: CN PDF p35; unit 288 -->
 
-![原稿技术图，中文 PDF 第35页](/docs/rockchip-mpp/assets/cn-p035-figure-01.png)
+![技术图，对应中文 PDF 第35页](/docs/rockchip-mpp/assets/cn-p035-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -1640,7 +1640,7 @@ typedef enum MppEncRcSuperFrameMode_t {
 
 <!-- source: CN PDF p36; unit 290 -->
 
-![原稿技术图，中文 PDF 第36页](/docs/rockchip-mpp/assets/cn-p036-figure-01.png)
+![技术图，对应中文 PDF 第36页](/docs/rockchip-mpp/assets/en-p038-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -1691,7 +1691,7 @@ typedef enum {
 
 <!-- source: CN PDF p36; unit 291 -->
 
-![原稿技术图，中文 PDF 第36页](/assets/localized/figures/zh/c51d42219c0cda6c00c7.png)
+![技术图，对应中文 PDF 第36页](/docs/rockchip-mpp/assets/en-p038-figure-02.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -1729,7 +1729,7 @@ typedef enum {
 
 <!-- source: CN PDF p37; unit 293 -->
 
-![原稿技术图，中文 PDF 第37页](/docs/rockchip-mpp/assets/cn-p037-figure-01.png)
+![技术图，对应中文 PDF 第37页](/docs/rockchip-mpp/assets/en-p039-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -1763,7 +1763,7 @@ typedef enum {
 
 <!-- source: CN PDF p37; unit 294 -->
 
-![原稿技术图，中文 PDF 第37页](/docs/rockchip-mpp/assets/cn-p037-figure-02.png)
+![技术图，对应中文 PDF 第37页](/docs/rockchip-mpp/assets/en-p039-figure-02.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -1843,7 +1843,7 @@ typedef enum h264_profile_t {
 
 <!-- source: CN PDF p39; unit 297 -->
 
-![原稿技术图，中文 PDF 第39页](/docs/rockchip-mpp/assets/cn-p039-figure-01.png)
+![技术图，对应中文 PDF 第39页](/docs/rockchip-mpp/assets/en-p041-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -1869,7 +1869,7 @@ typedef enum MppEncSplitMode_e {
 
 <!-- source: CN PDF p40; unit 301 -->
 
-![原稿技术图，中文 PDF 第40页](/assets/localized/figures/zh/31eaf4cee4ad254698f1.png)
+![技术图，对应中文 PDF 第40页](/docs/rockchip-mpp/assets/en-p042-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -2097,11 +2097,11 @@ MPP_ENC_SET_OSD_DATA_CFG
 
 <!-- source: CN PDF p42; unit 351 -->
 
-![原稿技术图，中文 PDF 第42页](/docs/rockchip-mpp/assets/cn-p042-figure-01.png)
+![技术图，对应中文 PDF 第42页](/docs/rockchip-mpp/assets/en-p044-figure-01.png)
 
 <!-- source: CN PDF p42; unit 352 -->
 
-![原稿技术图，中文 PDF 第42页](/docs/rockchip-mpp/assets/cn-p042-figure-02.png)
+![技术图，对应中文 PDF 第42页](/docs/rockchip-mpp/assets/en-p045-figure-01.png)
 
 <!-- source: CN PDF p42; unit 353 -->
 
@@ -2189,7 +2189,7 @@ MPP的demo程序变化比较快,以下说明仅供参考,具体情况以实际�
 
 <!-- source: CN PDF p44; unit 374 -->
 
-![原稿技术图，中文 PDF 第44页](/docs/rockchip-mpp/assets/cn-p044-figure-01.png)
+![技术图，对应中文 PDF 第44页](/docs/rockchip-mpp/assets/en-p047-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -2277,7 +2277,7 @@ mpi_dec_test -t 7 -i /data/ocrean.h264 -n 30
 
 <!-- source: CN PDF p45; unit 384 -->
 
-![原稿技术图，中文 PDF 第45页](/docs/rockchip-mpp/assets/cn-p045-figure-01.png)
+![技术图，对应中文 PDF 第45页](/docs/rockchip-mpp/assets/en-p048-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -2408,7 +2408,7 @@ I mpi_dec_test: test success max memory 19.92 MB
 
 <!-- source: CN PDF p47; unit 403 -->
 
-![原稿技术图，中文 PDF 第47页](/docs/rockchip-mpp/assets/cn-p047-figure-01.png)
+![技术图，对应中文 PDF 第47页](/docs/rockchip-mpp/assets/en-p050-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 
@@ -2568,7 +2568,7 @@ mpi_enc_test -w 1920 -h 1080 -t 7 -i /data/ocrean.yuv -o /data/out.h264 -n 30
 
 <!-- source: CN PDF p49; unit 420 -->
 
-![原稿技术图，中文 PDF 第49页](/docs/rockchip-mpp/assets/cn-p049-figure-01.png)
+![技术图，对应中文 PDF 第49页](/docs/rockchip-mpp/assets/en-p053-figure-01.png)
 
 图中代码/日志的可复制转录（保留原文，不代表可直接运行）：
 

@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-zh-2-98.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-98.png
 ---
 
 ## 适用范围
@@ -34,11 +34,11 @@ RK3572 有两组 MIPI D-PHY CSI RX，支持 D-PHY 1.2、最高 2.5 Gbit/s/lane�
 | CSI2 D0/D1 | CSI2 D0/D1 + CLK2 |
 | CSI2 D2/D3 | CSI3 D0/D1 + CLK3 |
 
-[![CSI0/CSI1 lane 分配](/assets/rk3572-hardware-20261119/guide-zh-2-95.png)](/assets/rk3572-hardware-20261119/guide-zh-2-95.png)
+[![CSI0/CSI1 lane 分配](/assets/rk3572-hardware-20261119/guide-en-2-95.png)](/assets/rk3572-hardware-20261119/guide-en-2-95.png)
 
 *CSI0/CSI1 lane 分配*
 
-[![CSI2/CSI3 lane 分配](/assets/rk3572-hardware-20261119/guide-zh-2-96.png)](/assets/rk3572-hardware-20261119/guide-zh-2-96.png)
+[![CSI2/CSI3 lane 分配](/assets/rk3572-hardware-20261119/guide-en-2-96.png)](/assets/rk3572-hardware-20261119/guide-en-2-96.png)
 
 *CSI2/CSI3 lane 分配*
 
@@ -54,7 +54,7 @@ CIF 支持 BT.601 RAW 8/10/12-bit 与 8-bit YCbCr422、BT.656 8-bit，以及 BT.
 
 ## 4. VOP 输出与 HDMI/eDP 复用
 
-[![VOP 与显示接口关系](/assets/rk3572-hardware-20261119/guide-zh-2-98.png)](/assets/rk3572-hardware-20261119/guide-zh-2-98.png)
+[![VOP 与显示接口关系](/assets/rk3572-hardware-20261119/guide-en-2-98.png)](/assets/rk3572-hardware-20261119/guide-en-2-98.png)
 
 *VOP 与显示接口关系*
 
@@ -62,15 +62,15 @@ HDMI 与 eDP 使用组合 PHY，不能把二者作为两路独立并发输出。
 
 ## 5. HDMI：REXT、耦合电容与 TMDS 偏置
 
-[![HDMI REXT 参考电阻](/assets/rk3572-hardware-20261119/guide-zh-2-100.png)](/assets/rk3572-hardware-20261119/guide-zh-2-100.png)
+[![HDMI REXT 参考电阻](/assets/rk3572-hardware-20261119/guide-en-2-100.png)](/assets/rk3572-hardware-20261119/guide-en-2-100.png)
 
 *HDMI REXT 参考电阻*
 
-[![HDMI 差分通道耦合](/assets/rk3572-hardware-20261119/guide-zh-2-101.png)](/assets/rk3572-hardware-20261119/guide-zh-2-101.png)
+[![HDMI 差分通道耦合](/assets/rk3572-hardware-20261119/guide-en-2-101.png)](/assets/rk3572-hardware-20261119/guide-en-2-101.png)
 
 *HDMI 差分通道耦合*
 
-[![TMDS 偏置与开关电路](/assets/rk3572-hardware-20261119/guide-zh-2-102.png)](/assets/rk3572-hardware-20261119/guide-zh-2-102.png)
+[![TMDS 偏置与开关电路](/assets/rk3572-hardware-20261119/guide-en-2-102.png)](/assets/rk3572-hardware-20261119/guide-en-2-102.png)
 
 *TMDS 偏置与开关电路*
 
@@ -78,11 +78,11 @@ REXT 使用 8.2 kΩ、1% 对地并靠近 SoC。差分通道串联 220 nF、建�
 
 ## 6. HDMI 控制脚的电平匹配
 
-[![CEC 隔离参考](/assets/rk3572-hardware-20261119/guide-zh-2-107.png)](/assets/rk3572-hardware-20261119/guide-zh-2-107.png)
+[![CEC 隔离参考](/assets/rk3572-hardware-20261119/guide-en-2-107.png)](/assets/rk3572-hardware-20261119/guide-en-2-107.png)
 
 *CEC 隔离参考*
 
-[![DDC 电平转换参考](/assets/rk3572-hardware-20261119/guide-zh-2-108.png)](/assets/rk3572-hardware-20261119/guide-zh-2-108.png)
+[![DDC 电平转换参考](/assets/rk3572-hardware-20261119/guide-en-2-108.png)](/assets/rk3572-hardware-20261119/guide-en-2-108.png)
 
 *DDC 电平转换参考*
 
@@ -90,11 +90,11 @@ HPD 按选择的 VCCIO6 或 PMUIO1 电源域匹配。CEC 使用 3.3 V 与 27 kΩ
 
 ## 7. eDP、DSI 与面板控制
 
-[![eDP 主链路交流耦合](/assets/rk3572-hardware-20261119/guide-zh-2-110.png)](/assets/rk3572-hardware-20261119/guide-zh-2-110.png)
+[![eDP 主链路交流耦合](/assets/rk3572-hardware-20261119/guide-en-2-110.png)](/assets/rk3572-hardware-20261119/guide-en-2-110.png)
 
 *eDP 主链路交流耦合*
 
-[![eDP AUX 参考连接](/assets/rk3572-hardware-20261119/guide-zh-2-111.png)](/assets/rk3572-hardware-20261119/guide-zh-2-111.png)
+[![eDP AUX 参考连接](/assets/rk3572-hardware-20261119/guide-en-2-111.png)](/assets/rk3572-hardware-20261119/guide-en-2-111.png)
 
 *eDP AUX 参考连接*
 

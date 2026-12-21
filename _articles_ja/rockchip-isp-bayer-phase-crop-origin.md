@@ -14,8 +14,8 @@ tags:
 - Rockchip ISP
 - Bayer
 - RAW
-image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-ja.png
-social_image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-ja.png
+image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png
+social_image: /assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png
 social_image_alt: RGGB の原点から右または下に一画素移すと異なる Bayer 配列になります。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: RGGB の原点から右または下に一画素移すと異な
 
 元の先頭二行が RG と GB なら、一列目を除くと先頭は GR と BG、つまり GRBG になります。一行目だけ除けば GBRG、縦横とも一画素ずらすと BGGR です。幅と高さが同じ画像でも開始位置の偶奇によって解釈が変わります。
 
-![RGGB の原点から右または下に一画素移すと異なる Bayer 配列になります。](/assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-ja.png)
+![RGGB の原点から右または下に一画素移すと異なる Bayer 配列になります。](/assets/engineering-notes-d-20261208/rockchip-isp-bayer-phase-crop-origin-en.png)
 
 *RGGB の原点から右または下に一画素移すと異なる Bayer 配列になります。*
 

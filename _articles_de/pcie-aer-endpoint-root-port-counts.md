@@ -14,8 +14,8 @@ tags:
 - PCIe
 - AER
 - Linux
-image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-de.png
-social_image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-de.png
+image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png
+social_image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png
 social_image_alt: Beide Zähler steigen um drei; dieselbe Meldung kann an beiden Stellen erfasst werden.
 ---
 
@@ -27,7 +27,7 @@ Mit lspci -t Endgerät und übergeordneten Root-Port identifizieren. Beide PCI-A
 
 Steigt Receiver Error am Endgerät von 2 auf 5 und der Zähler korrigierbarer Meldungen am Root-Port von 8 auf 11, betragen beide Differenzen drei. Eine Meldung aus dem nachgelagerten Zweig kann auch den Port erreichen. Daraus sechs unabhängige Fehler oder eine Paketverlustrate abzuleiten wäre unbegründet.
 
-![Beide Zähler steigen um drei; dieselbe Meldung kann an beiden Stellen erfasst werden.](/assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-de.png)
+![Beide Zähler steigen um drei; dieselbe Meldung kann an beiden Stellen erfasst werden.](/assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png)
 
 *Beide Zähler steigen um drei; dieselbe Meldung kann an beiden Stellen erfasst werden.*
 

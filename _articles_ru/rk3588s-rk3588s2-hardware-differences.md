@@ -10,13 +10,13 @@ author: "ArmSoM Editorial"
 category: production
 products: ["CM7s"]
 tags: ["Rockchip", "ArmSoM", "hardware design"]
-image: "/assets/hardware-design-series/rk3588s-rk3588s2-hardware-differences-ru.svg"
+image: "/assets/hardware-design-series/rk3588s-rk3588s2-hardware-differences-en.svg"
 last_modified_at: "2026-11-09"
 ---
 
 # RK3588S и RK3588S2: что проверить перед изменением платы
 
-![План чтения](/assets/hardware-design-series/rk3588s-rk3588s2-hardware-differences-ru.svg)
+![План чтения](/assets/hardware-design-series/rk3588s-rk3588s2-hardware-differences-en.svg)
 
 ## Область применения и источники
 
@@ -59,7 +59,7 @@ last_modified_at: "2026-11-09"
 
 ## Иллюстрация из источника
 
-[![Иллюстрация из источника — s2](/assets/localized/figures/ru/8730ca95ff6a48827127.png)](/assets/localized/figures/ru/8730ca95ff6a48827127.png)
+[![Иллюстрация из источника — s2](/assets/localized/figures/en/8730ca95ff6a48827127.png)](/assets/localized/figures/en/8730ca95ff6a48827127.png)
 
 Китайский оригинал; соответствующая английская иллюстрация в материалах не найдена. Эталонный проект, а не схема платы ArmSoM.
 
@@ -111,11 +111,11 @@ RK3588S содержит два D/C Combo RX и один выделенный DP
 
 Соответствующее английское руководство для этой партии не найдено. Все четыре версии используют снимки китайского оригинала с локализованными подписями. Откройте изображение в полном разрешении; текст и таблицы можно копировать. Номера относятся к физическим страницам PDF.
 
-[![RK3588S и RK3588S2: PHY камер и совместимость · 1-2](/assets/localized/figures/ru/20e86657453d343a49fe.png)](/assets/localized/figures/ru/20e86657453d343a49fe.png)
+[![RK3588S и RK3588S2: PHY камер и совместимость · 1-2](/assets/localized/figures/en/20e86657453d343a49fe.png)](/assets/localized/figures/en/20e86657453d343a49fe.png)
 
 Китайский оригинал · PDF 18 · 1-2
 
-[![RK3588S и RK3588S2: PHY камер и совместимость · 1-3](/assets/localized/figures/ru/3bb2b80602aff74e6c23.png)](/assets/localized/figures/ru/3bb2b80602aff74e6c23.png)
+[![RK3588S и RK3588S2: PHY камер и совместимость · 1-3](/assets/localized/figures/en/3bb2b80602aff74e6c23.png)](/assets/localized/figures/en/3bb2b80602aff74e6c23.png)
 
 Китайский оригинал · PDF 19 · 1-3
 

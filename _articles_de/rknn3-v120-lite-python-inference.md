@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-lite-python-inference-de.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-lite-python-inference-de.png"
+image: "/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png"
 social_image_alt: "Python auf dem Zielgerät: Dateisatz laden → Tensorattribute prüfen → Starten und abwarten → Ergebnisse und Freigabe"
 ---
 
@@ -20,7 +20,7 @@ Python verbindet Inferenz gut mit Kameras, Warteschlangen und Prototypen. Eine h
 
 > Dieser eigenständige Fachartikel erläutert offizielle Dokumentation und gibt Umsetzungsempfehlungen. Der Ablauf wurde nicht auf ArmSoM-Hardware geprüft. Zielchip, SDK, Runtime, Treiber und Firmware müssen vor der Bereitstellung zusammenpassen.
 
-[![Python auf dem Zielgerät: Dateisatz laden → Tensorattribute prüfen → Starten und abwarten → Ergebnisse und Freigabe](/assets/rknn3-v120/rknn3-v120-lite-python-inference-de.png)](/assets/rknn3-v120/rknn3-v120-lite-python-inference-de.svg)
+[![Python auf dem Zielgerät: Dateisatz laden → Tensorattribute prüfen → Starten und abwarten → Ergebnisse und Freigabe](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.png)](/assets/rknn3-v120/rknn3-v120-lite-python-inference-en.svg)
 
 *Originale Ablaufgrafik von ArmSoM: Arbeitsschritte, keine Hardware-Messergebnisse. Anklicken öffnet die Vektorfassung.*
 

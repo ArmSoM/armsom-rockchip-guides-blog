@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "DriverAssitant"]
 
 {% raw %}
 
-![DriverAssitant](/assets/rockchip-tools/flows/driver-assistant-de.svg)
+![DriverAssitant](/assets/rockchip-tools/flows/driver-assistant-en.svg)
 
 DriverAssitant installiert und entfernt Rockchip-USB-Treiber. Das Werkzeug bereitet den Host vor; es schreibt selbst keine Firmware. Eine falsche Treiberzuordnung verhindert die Kommunikation mit RKDevTool.
 

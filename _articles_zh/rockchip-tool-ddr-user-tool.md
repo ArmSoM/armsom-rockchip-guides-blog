@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "DDR_UserTool"]
 
 {% raw %}
 
-![DDR_UserTool](/assets/rockchip-tools/flows/ddr-user-tool-zh.svg)
+![DDR_UserTool](/assets/rockchip-tools/flows/ddr-user-tool-en.svg)
 
 DDR_UserTool 用于 DDR 调试与测试流程，压缩包包含大量按平台分类的 `TestFile` 配置。它与测量带宽的程序、修改 DDR 初始化二进制的工具不是同一个用途。
 

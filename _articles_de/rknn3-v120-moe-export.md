@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-moe-export-de.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-moe-export-de.png"
+image: "/assets/rknn3-v120/rknn3-v120-moe-export-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v120-moe-export-en.png"
 social_image_alt: "MoE-Modellexport: Expertenstruktur prüfen → Gewichtslayout prüfen → Einzelschicht vergleichen → Modell und Gerät prüfen"
 ---
 
@@ -20,7 +20,7 @@ MoE unterscheidet zwischen den pro Berechnung aktiven Experten und der insgesamt
 
 > Dieser eigenständige Fachartikel erläutert offizielle Dokumentation und gibt Umsetzungsempfehlungen. Der Ablauf wurde nicht auf ArmSoM-Hardware geprüft. Zielchip, SDK, Runtime, Treiber und Firmware müssen vor der Bereitstellung zusammenpassen.
 
-[![MoE-Modellexport: Expertenstruktur prüfen → Gewichtslayout prüfen → Einzelschicht vergleichen → Modell und Gerät prüfen](/assets/rknn3-v120/rknn3-v120-moe-export-de.png)](/assets/rknn3-v120/rknn3-v120-moe-export-de.svg)
+[![MoE-Modellexport: Expertenstruktur prüfen → Gewichtslayout prüfen → Einzelschicht vergleichen → Modell und Gerät prüfen](/assets/rknn3-v120/rknn3-v120-moe-export-en.png)](/assets/rknn3-v120/rknn3-v120-moe-export-en.svg)
 
 *Originale Ablaufgrafik von ArmSoM: Arbeitsschritte, keine Hardware-Messergebnisse. Anklicken öffnet die Vektorfassung.*
 

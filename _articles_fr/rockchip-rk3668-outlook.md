@@ -15,7 +15,7 @@ tags:
 - RK3668
 - perspectives de la plateforme
 - EI bord
-image: /assets/localized/zh/rockchip-next-generation/rk3668-overview.svg
+image: /assets/localized/en/rockchip-next-generation/rk3668-overview.svg
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -25,7 +25,7 @@ De l'IA de bord et de la robotique aux périphériques multimédias et de stocka
 
 ** ArmSoM prévoit de suivre de près le développement de la plateforme RK3668 et d'introduire des produits connexes dès que les conditions de développement du produit seront remplies.** Cet article organise les informations disponibles pour les développeurs tout en distinguant les spécifications prévues, les comparaisons des fournisseurs et les capacités réelles du produit.
 
-![Perspectives RK3668: 6nm, six A725 plus deux A520 cœurs, Mali G2 Pro MC4 et 44 TOPS calcul à faible teneur en carbone](/assets/localized/zh/rockchip-next-generation/rk3668-overview.svg)
+![Perspectives RK3668: 6nm, six A725 plus deux A520 cœurs, Mali G2 Pro MC4 et 44 TOPS calcul à faible teneur en carbone](/assets/localized/en/rockchip-next-generation/rk3668-overview.svg)
 
 *Une infographie basée sur la description de spécification fournie, pas un diagramme d'architecture de puces ou une photographie d'un produit ArmSoM. La présentation originale n'a pas été cochée page par page.*
 
@@ -110,7 +110,7 @@ ArmSoM prévoit suivre cette plateforme et introduire rapidement les produits co
 
 Les projets qui envisagent la plateforme peuvent déjà collecter leurs charges de travail, leurs dépendances logicielles, leurs exigences en matière de modèles, leurs combinaisons périphériques et leurs budgets d'alimentation/refroidissement. Une fois les spécifications finales et les plateformes de développement disponibles, utilisez des tâches réelles pour décider s'il faut migrer.
 
-![Quatre étapes d'évaluation : confirmation des spécifications, échantillons et logiciels, validation des panneaux et livraison des produits](/assets/localized/zh/rockchip-next-generation/development-checkpoints.svg)
+![Quatre étapes d'évaluation : confirmation des spécifications, échantillons et logiciels, validation des panneaux et livraison des produits](/assets/localized/en/rockchip-next-generation/development-checkpoints.svg)
 
 *Un diagramme éditorial d'évaluation du développement de ArmSoM, et non un calendrier de livraison ou une déclaration indiquant que les étapes ont été terminées.*
 

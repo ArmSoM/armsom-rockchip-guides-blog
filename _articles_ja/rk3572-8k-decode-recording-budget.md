@@ -13,8 +13,8 @@ tags:
 - RK3572
 - Zero5
 - H.265
-image: /assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-ja.png
-social_image: /assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-ja.png
+image: /assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-en.png
+social_image: /assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-en.png
 social_image_alt: RK3572 では処理方向と形式によって上限が変わります。
 ---
 
@@ -32,7 +32,7 @@ ffprobe -v error -select_streams v:0 \
   -of default=noprint_wrappers=1 sample.mp4
 ```
 
-![RK3572 では処理方向と形式によって上限が変わります。](/assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-ja.png)
+![RK3572 では処理方向と形式によって上限が変わります。](/assets/fae-engineering-20261214/rk3572-8k-decode-recording-budget-en.png)
 
 *RK3572 では処理方向と形式によって上限が変わります。*
 

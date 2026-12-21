@@ -14,8 +14,8 @@ tags:
 - Sige7
 - NAS
 - Linux
-image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-ja.png
-social_image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-ja.png
+image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png
+social_image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png
 social_image_alt: 両方の長さは 8 GiB ですが、コピー先の割り当て量は 6 GiB 増えています。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 両方の長さは 8 GiB ですが、コピー先の割り当�
 
 スパースファイルの穴は読み出すとゼロになり、通常データブロックを消費しません。長さ 8 GiB、使用量 2 GiB のイメージを考えます。コピー時に穴をゼロで埋めて書き込むと、コピー先では 8 GiB を使っても SHA-256 は一致します。
 
-![両方の長さは 8 GiB ですが、コピー先の割り当て量は 6 GiB 増えています。](/assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-ja.png)
+![両方の長さは 8 GiB ですが、コピー先の割り当て量は 6 GiB 増えています。](/assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png)
 
 *両方の長さは 8 GiB ですが、コピー先の割り当て量は 6 GiB 増えています。*
 

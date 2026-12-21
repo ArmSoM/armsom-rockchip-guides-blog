@@ -19,8 +19,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: 平台参考
-image: /assets/engineering-guides-20261117/rk3572-amp-zh.png
-social_image: /assets/engineering-guides-20261117/rk3572-amp-zh.png
+image: /assets/engineering-guides-20261117/rk3572-amp-en.png
+social_image: /assets/engineering-guides-20261117/rk3572-amp-en.png
 social_image_alt: RK3572 AMP：资源先分清，再启动双系统
 ---
 
@@ -28,7 +28,7 @@ social_image_alt: RK3572 AMP：资源先分清，再启动双系统
 
 本文以用户提供的 **RK3572 EVB1、Android 16、Linux 6.12** 项目记录为参考，整理成 ArmSoM 项目评估流程。它不是某款 ArmSoM RK3572 产品的已验证镜像教程；文中的地址、路径和配置属于该示例基线。截图在恢复章节截断，缺失部分不补造。
 
-![RK3572 AMP：资源先分清，再启动双系统](/assets/engineering-guides-20261117/rk3572-amp-zh.svg)
+![RK3572 AMP：资源先分清，再启动双系统](/assets/engineering-guides-20261117/rk3572-amp-en.svg)
 
 ## 1. 四种组合先选定一种
 

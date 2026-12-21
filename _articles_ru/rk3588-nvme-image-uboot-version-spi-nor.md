@@ -15,8 +15,8 @@ tags:
 - NVMe
 - SPI NOR
 - U-Boot
-image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-ru.png
-social_image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-ru.png
+image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png
+social_image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png
 social_image_alt: Консоль показывает сборку загрузчика, а таблица монтирования указывает активный корневой раздел.
 ---
 
@@ -35,7 +35,7 @@ cat /proc/cmdline
 cat /proc/mtd
 ```
 
-![Консоль показывает сборку загрузчика, а таблица монтирования указывает активный корневой раздел.](/assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-ru.png)
+![Консоль показывает сборку загрузчика, а таблица монтирования указывает активный корневой раздел.](/assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png)
 
 *Консоль показывает сборку загрузчика, а таблица монтирования указывает активный корневой раздел.*
 

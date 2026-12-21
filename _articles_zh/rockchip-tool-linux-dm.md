@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "Linux SecurityDM"]
 
 {% raw %}
 
-![Linux SecurityDM](/assets/rockchip-tools/flows/linux-dm-zh.svg)
+![Linux SecurityDM](/assets/rockchip-tools/flows/linux-dm-en.svg)
 
 Linux SecurityDM 1.01 包含历史 `mkdm.sh`、配置、启动镜像工具以及嵌套 ramdisk 压缩包。`dmv`、`fde`、`fde-s`、`ramdisk` 模式分别服务于完整性、加密和镜像准备，不能互相替代。
 

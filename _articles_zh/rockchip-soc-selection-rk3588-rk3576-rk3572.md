@@ -25,8 +25,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: 平台参考
-image: /assets/engineering-guides-20261117/soc-selection-zh.png
-social_image: /assets/engineering-guides-20261117/soc-selection-zh.png
+image: /assets/engineering-guides-20261117/soc-selection-en.png
+social_image: /assets/engineering-guides-20261117/soc-selection-en.png
 social_image_alt: 从芯片参数到可交付产品
 ---
 
@@ -34,7 +34,7 @@ social_image_alt: 从芯片参数到可交付产品
 
 本文把用户提供的九芯片对比资料改编为工程选型指南。表格是芯片层面的参考，不是 ArmSoM 板卡功能承诺，也不把第三方判断写成实测。制程、功耗、频率、供货状态和生命周期不从型号或发布时间推断。
 
-![从芯片参数到可交付产品](/assets/engineering-guides-20261117/soc-selection-zh.svg)
+![从芯片参数到可交付产品](/assets/engineering-guides-20261117/soc-selection-en.svg)
 
 ## 1. 先用 CPU 与加速器缩小范围
 

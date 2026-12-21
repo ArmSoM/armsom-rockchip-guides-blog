@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "ParameterTool"]
 
 {% raw %}
 
-![ParameterTool](/assets/rockchip-tools/flows/parameter-tool-de.svg)
+![ParameterTool](/assets/rockchip-tools/flows/parameter-tool-en.svg)
 
 Partitionsparameter verbinden Firmware-Inhalte mit Speicheradressen. Das Paket enthält `parameter_tool.exe`, Konfiguration und ein verschachteltes boot_merger-ZIP, jedoch kein separates PDF. Dieser Ablauf beschreibt deshalb Datenprüfung statt unbelegter Schaltflächen.
 

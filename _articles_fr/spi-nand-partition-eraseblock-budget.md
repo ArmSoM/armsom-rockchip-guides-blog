@@ -14,8 +14,8 @@ tags:
 - SPI NAND
 - MTD
 - UBI
-image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-fr.png
-social_image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-fr.png
+image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png
+social_image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png
 social_image_alt: Sur 128 blocs, 123 restent disponibles. Il en faut 124 pour l’image.
 ---
 
@@ -32,7 +32,7 @@ cat /proc/mtd
 cat /sys/class/mtd/mtd0/erasesize
 ```
 
-![Sur 128 blocs, 123 restent disponibles. Il en faut 124 pour l’image.](/assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-fr.png)
+![Sur 128 blocs, 123 restent disponibles. Il en faut 124 pour l’image.](/assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png)
 
 *Sur 128 blocs, 123 restent disponibles. Il en faut 124 pour l’image.*
 

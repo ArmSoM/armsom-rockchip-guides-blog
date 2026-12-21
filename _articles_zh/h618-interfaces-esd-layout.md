@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: []
 tags: ["H618", "hardware design", "Allwinner"]
-image: "/assets/allwinner-hardware-series/h618-design-p12.png"
+image: "/assets/localized/figures/en/bd039eecac4e61889b73.png"
 ---
 
 # H618 外围接口：USB、HDMI、网络与 ESD 布局
@@ -43,9 +43,9 @@ USB0 支持 OTG/烧录，USB1、USB3 为 HOST，端口编号不能与 USB3.0 协
 
 以下为中文原稿参考页截图，保留原图标注；本批未找到对应英文稿，四语共用中文原图。正文参数与步骤可复制，截图用于核对。页码均为 PDF 物理页码。
 
-[![H618 外围接口：USB、HDMI、网络与 ESD 布局 · H618-design · PDF 12](/assets/allwinner-hardware-series/h618-design-p12.png)](/assets/allwinner-hardware-series/h618-design-p12.png)
+[![H618 外围接口：USB、HDMI、网络与 ESD 布局 · H618-design · PDF 12](/assets/localized/figures/en/bd039eecac4e61889b73.png)](/assets/localized/figures/en/bd039eecac4e61889b73.png)
 
-[![H618 外围接口：USB、HDMI、网络与 ESD 布局 · H618-design · PDF 21](/assets/allwinner-hardware-series/h618-design-p21.png)](/assets/allwinner-hardware-series/h618-design-p21.png)
+[![H618 外围接口：USB、HDMI、网络与 ESD 布局 · H618-design · PDF 21](/assets/localized/figures/en/fe32f8d4bc74c00f805d.png)](/assets/localized/figures/en/fe32f8d4bc74c00f805d.png)
 
 ## ArmSoM 平台选择
 

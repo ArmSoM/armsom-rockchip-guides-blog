@@ -15,8 +15,8 @@ tags:
 - RK3576
 - U-Boot
 - UART
-image: /assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-de.png
-social_image: /assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-de.png
+image: /assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-en.png
+social_image: /assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-en.png
 social_image_alt: Empfang, Antwort und Start lassen sich einzeln prüfen.
 ---
 
@@ -37,7 +37,7 @@ index:0   cmdsize:10   acksize:8    wakeup? no
 index:1   cmdsize:8    acksize:10   wakeup? yes
 ```
 
-![Empfang, Antwort und Start lassen sich einzeln prüfen.](/assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-de.png)
+![Empfang, Antwort und Start lassen sich einzeln prüfen.](/assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-en.png)
 
 *Empfang, Antwort und Start lassen sich einzeln prüfen.*
 

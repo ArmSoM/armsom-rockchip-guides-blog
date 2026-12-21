@@ -14,8 +14,8 @@ tags:
 - AIM7
 - RK3588
 - V4L2
-image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-de.png
-social_image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-de.png
+image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png
+social_image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png
 social_image_alt: Die Beispielknoten liefern unterschiedliche Daten. Die Nummerierung kann variieren.
 ---
 
@@ -27,7 +27,7 @@ Listen Sie mit `v4l-utils` auf dem AIM7 die Knoten je Gerät auf. Ersetzen Sie `
 
 Enthält Capabilities bei `VIDIOC_QUERYCAP` das Flag Device Capabilities, gilt Device Caps. Video Capture und Video Capture Multiplanar können Bilder liefern. Ein reiner Metadata-Capture-Knoten liefert etwa Statistiken. Video Output nimmt Anwendungsdaten entgegen.
 
-![Die Beispielknoten liefern unterschiedliche Daten. Die Nummerierung kann variieren.](/assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-de.png)
+![Die Beispielknoten liefern unterschiedliche Daten. Die Nummerierung kann variieren.](/assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png)
 
 *Die Beispielknoten liefern unterschiedliche Daten. Die Nummerierung kann variieren.*
 

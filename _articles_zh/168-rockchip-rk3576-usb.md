@@ -75,7 +75,7 @@ RK3576 USB 控制器和 PHY 的内部连接关系,以及对应的常⻅ USB 物�
 
 <!-- cn PDF p.5; unit 12 -->
 
-![中文原稿技术图 · PDF p.5](/assets/localized/figures/zh/a379ed92558aa7934216.png)
+![技术图（中文稿对应位置） · PDF p.5](/docs/rockchip-rk3576-usb/assets/en-p006-figure-01.png)
 
 <!-- cn PDF p.5; unit 13 -->
 
@@ -111,7 +111,7 @@ Swap off:Lane0/1/2/3 TxData mapping to Lane0/1/2/3_TXDP/NSwap on: Lane0/1/2/3 Tx
 
 <!-- cn PDF p.6; unit 21 -->
 
-![中文原稿技术图 · PDF p.6](/assets/localized/figures/zh/70395159952fc8890955.png)
+![技术图（中文稿对应位置） · PDF p.6](/docs/rockchip-rk3576-usb/assets/en-p007-figure-01.png)
 
 <!-- cn PDF p.6; unit 22 -->
 
@@ -119,7 +119,7 @@ Swap off:Lane0/1/2/3 TxData mapping to Lane0/1/2/3_TXDP/NSwap on: Lane0/1/2/3 Tx
 
 <!-- cn PDF p.6; unit 23 -->
 
-![中文原稿技术图 · PDF p.6](/assets/localized/figures/zh/cdf548b8f2cc8b8b3706.png)
+![技术图（中文稿对应位置） · PDF p.6](/docs/rockchip-rk3576-usb/assets/en-p008-figure-01.png)
 
 <!-- cn PDF p.6; unit 24 -->
 
@@ -127,7 +127,7 @@ Swap off:Lane0/1/2/3 TxData mapping to Lane0/1/2/3_TXDP/NSwap on: Lane0/1/2/3 Tx
 
 <!-- cn PDF p.6; unit 25 -->
 
-![中文原稿技术图 · PDF p.6](/docs/rockchip-rk3576-usb/assets/cn-p006-figure-03.png)
+![技术图（中文稿对应位置） · PDF p.6](/docs/rockchip-rk3576-usb/assets/en-p008-figure-02.png)
 
 <!-- cn PDF p.6; unit 26 -->
 
@@ -171,7 +171,7 @@ RK3576 支持 2 个 独立的 USB 2.0 PHY。在芯片内部,所有 USB 2.0 PHY �
 
 <!-- cn PDF p.7; unit 36 -->
 
-![中文原稿技术图 · PDF p.7](/docs/rockchip-rk3576-usb/assets/cn-p007-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.7](/docs/rockchip-rk3576-usb/assets/en-p009-figure-01.png)
 
 <!-- cn PDF p.7; unit 37 -->
 
@@ -259,7 +259,7 @@ RK3576 USB3.1 OTG0 使用 USB 3.1/DP Combo PHY 。在芯片内部,USB 3.1/DP Com
 
 <!-- cn PDF p.9; unit 57 -->
 
-![中文原稿技术图 · PDF p.9](/docs/rockchip-rk3576-usb/assets/cn-p009-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.9](/docs/rockchip-rk3576-usb/assets/en-p011-figure-01.png)
 
 <!-- cn PDF p.9; unit 58 -->
 
@@ -341,7 +341,7 @@ RK3576 USB3.1 OTG1使用 USB3.1/PCIe/SATA Combo PHY1。在芯片内部,这个 PH
 
 <!-- cn PDF p.10; unit 73 -->
 
-![中文原稿技术图 · PDF p.10](/docs/rockchip-rk3576-usb/assets/cn-p010-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.10](/docs/rockchip-rk3576-usb/assets/en-p013-figure-01.png)
 
 <!-- cn PDF p.10; unit 74 -->
 
@@ -519,7 +519,7 @@ USB2 支持通过 DP/DM 唤醒系统,该功能对二级待机时的供电有特�
 
 <!-- cn PDF p.13; unit 116 -->
 
-![中文原稿技术图 · PDF p.13](/assets/localized/figures/zh/95353253b82699d76f1b.png)
+![技术图（中文稿对应位置） · PDF p.13](/docs/rockchip-rk3576-usb/assets/en-p016-figure-01.png)
 
 <!-- cn PDF p.13; unit 117 -->
 
@@ -527,7 +527,7 @@ USB2 支持通过 DP/DM 唤醒系统,该功能对二级待机时的供电有特�
 
 <!-- cn PDF p.13; unit 118 -->
 
-![中文原稿技术图 · PDF p.13](/assets/localized/figures/zh/fcd2cd76596defda7266.png)
+![技术图（中文稿对应位置） · PDF p.13](/docs/rockchip-rk3576-usb/assets/en-p017-figure-01.png)
 
 <!-- cn PDF p.13; unit 119 -->
 
@@ -535,7 +535,7 @@ USB2 支持通过 DP/DM 唤醒系统,该功能对二级待机时的供电有特�
 
 <!-- cn PDF p.14; unit 120 -->
 
-![中文原稿技术图 · PDF p.14](/docs/rockchip-rk3576-usb/assets/cn-p014-figure-01.png)
+![技术图（中文稿对应位置） · PDF p.14](/docs/rockchip-rk3576-usb/assets/en-p017-figure-02.png)
 
 <!-- cn PDF p.14; unit 121 -->
 
@@ -567,7 +567,7 @@ USB2 支持通过 DP/DM 唤醒系统,该功能对二级待机时的供电有特�
 
 <!-- cn PDF p.15; unit 128 -->
 
-![中文原稿技术图 · PDF p.15](/assets/localized/figures/zh/3b8c06597b2791a03896.png)
+![技术图（中文稿对应位置） · PDF p.15](/docs/rockchip-rk3576-usb/assets/en-p018-figure-01.png)
 
 <!-- cn PDF p.15; unit 129 -->
 
@@ -575,7 +575,7 @@ USB2 支持通过 DP/DM 唤醒系统,该功能对二级待机时的供电有特�
 
 <!-- cn PDF p.15; unit 130 -->
 
-![中文原稿技术图 · PDF p.15](/assets/localized/figures/zh/960d96bbb4bba90b4b3a.png)
+![技术图（中文稿对应位置） · PDF p.15](/docs/rockchip-rk3576-usb/assets/en-p018-figure-02.png)
 
 <!-- cn PDF p.15; unit 131 -->
 
@@ -607,7 +607,7 @@ USB2 支持通过 DP/DM 唤醒系统,该功能对二级待机时的供电有特�
 
 <!-- cn PDF p.16; unit 138 -->
 
-![中文原稿技术图 · PDF p.16](/assets/localized/figures/zh/ac2796fc0888b69a6bdc.png)
+![技术图（中文稿对应位置） · PDF p.16](/docs/rockchip-rk3576-usb/assets/en-p019-figure-01.png)
 
 <!-- cn PDF p.16; unit 139 -->
 
@@ -615,7 +615,7 @@ USB2 支持通过 DP/DM 唤醒系统,该功能对二级待机时的供电有特�
 
 <!-- cn PDF p.16; unit 140 -->
 
-![中文原稿技术图 · PDF p.16](/assets/localized/figures/zh/0623d025413b2aaa2d11.png)
+![技术图（中文稿对应位置） · PDF p.16](/docs/rockchip-rk3576-usb/assets/en-p020-figure-01.png)
 
 <!-- cn PDF p.16; unit 141 -->
 
@@ -631,7 +631,7 @@ USB2 支持通过 DP/DM 唤醒系统,该功能对二级待机时的供电有特�
 
 <!-- cn PDF p.17; unit 144 -->
 
-![中文原稿技术图 · PDF p.17](/assets/localized/figures/zh/d5d7a5e6cabf9425a615.png)
+![技术图（中文稿对应位置） · PDF p.17](/docs/rockchip-rk3576-usb/assets/en-p020-figure-02.png)
 
 <!-- cn PDF p.17; unit 145 -->
 
@@ -2358,7 +2358,7 @@ VBUSDET 内部约 40kΩ 下拉，设备模式参考高电平 2.7–3.3V，典型
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 设计指南参考图 · 2-71 / 2-72](/assets/rk3576-hardware-series/rk3576-cn-p83.png)](/assets/rk3576-hardware-series/rk3576-cn-p83.png)
+[![RK3576 设计指南参考图 · 2-71 / 2-72](/assets/rk3576-hardware-series/rk3576-en-p90.png)](/assets/rk3576-hardware-series/rk3576-en-p90.png)
 
 中文原稿 · PDF 83 · 2-71 / 2-72
 

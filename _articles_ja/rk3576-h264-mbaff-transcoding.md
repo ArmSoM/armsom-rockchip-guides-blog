@@ -15,8 +15,8 @@ tags:
 - RK3576
 - H.264
 - MBAFF
-image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-ja.png
-social_image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-ja.png
+image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.png
+social_image: /assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.png
 social_image_alt: デコード、元ストリームの保持、再符号化で必要な機能は異なります。
 ---
 
@@ -38,7 +38,7 @@ ffmpeg -hide_banner -loglevel info -i sample.mp4 -map 0:v:0 \
   grep -E 'frame_mbs_only_flag|mb_adaptive_frame_field_flag'
 ```
 
-![デコード、元ストリームの保持、再符号化で必要な機能は異なります。](/assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-ja.png)
+![デコード、元ストリームの保持、再符号化で必要な機能は異なります。](/assets/fae-engineering-20261215/rk3576-h264-mbaff-transcoding-en.png)
 
 *デコード、元ストリームの保持、再符号化で必要な機能は異なります。*
 

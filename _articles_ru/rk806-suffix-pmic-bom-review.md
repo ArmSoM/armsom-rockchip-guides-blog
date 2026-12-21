@@ -16,8 +16,8 @@ tags:
 - PMIC
 - RK3576
 - RK3588
-image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-ru.png
-social_image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-ru.png
+image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png
+social_image: /assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png
 social_image_alt: Рассматривайте каждый пример отдельно при проверке замены.
 ---
 
@@ -29,7 +29,7 @@ social_image_alt: Рассматривайте каждый пример отд�
 
 В одном варианте RK3588 используются два RK806-2. В другой строке RK3588/J/S объединены RK806-1 и внешние RK860. Если просто уменьшить количество до одного, потеряется информация о питании отдельных цепей.
 
-![Рассматривайте каждый пример отдельно при проверке замены.](/assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-ru.png)
+![Рассматривайте каждый пример отдельно при проверке замены.](/assets/fae-engineering-20261214/rk806-suffix-pmic-bom-review-en.png)
 
 *Рассматривайте каждый пример отдельно при проверке замены.*
 

@@ -14,8 +14,8 @@ tags:
 - RockUSB
 - Windows
 - USB
-image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-ja.png
-social_image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-ja.png
+image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png
+social_image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png
 social_image_alt: 同じホストの二つの作業台を、USB(1)、USB(2) というパス末尾の例で示します。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 同じホストの二つの作業台を、USB(1)、USB(2) と�
 
 書き込みが止まっている状態で A から B へ移動し、二つのプロパティを読み直します。図の USB(1) と USB(2) は末尾の例です。実際の記録には完全なパスを残します。次に二台目を A に挿し、両方のインスタンスをポートと照合します。
 
-![同じホストの二つの作業台を、USB(1)、USB(2) というパス末尾の例で示します。](/assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-ja.png)
+![同じホストの二つの作業台を、USB(1)、USB(2) というパス末尾の例で示します。](/assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png)
 
 *同じホストの二つの作業台を、USB(1)、USB(2) というパス末尾の例で示します。*
 

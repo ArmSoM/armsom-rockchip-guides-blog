@@ -13,8 +13,8 @@ tags:
 - Android
 - HIDL
 - Rockchip
-image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-ru.png
-social_image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-ru.png
+image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png
+social_image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png
 social_image_alt: Корень пакета и версия определяют путь к ICapture.hal.
 ---
 
@@ -26,7 +26,7 @@ social_image_alt: Корень пакета и версия определяют
 
 В учебном примере для `vendor.demo.camera@1.0::ICapture` задан ключ `-r vendor.demo:vendor/demo/interfaces`. Замените `vendor.demo` каталогом справа и добавьте camera, 1.0 и `ICapture.hal`. Из корня исходников проверьте объявления и импорт, подставив реальный путь.
 
-![Корень пакета и версия определяют путь к ICapture.hal.](/assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-ru.png)
+![Корень пакета и версия определяют путь к ICapture.hal.](/assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png)
 
 *Корень пакета и версия определяют путь к ICapture.hal.*
 

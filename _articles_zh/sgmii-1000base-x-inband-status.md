@@ -13,8 +13,8 @@ tags:
 - SGMII
 - 1000BASE-X
 - PCS
-image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-zh.png
-social_image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-zh.png
+image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.png
+social_image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.png
 social_image_alt: SGMII 与 1000BASE-X 可共享串行速率，但带内控制字含义不同
 ---
 
@@ -32,7 +32,7 @@ ethtool eth0
 ip -s link show dev eth0
 ```
 
-![SGMII 与 1000BASE-X 可共享串行速率，但带内控制字含义不同](/assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-zh.png)
+![SGMII 与 1000BASE-X 可共享串行速率，但带内控制字含义不同](/assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.png)
 
 ## 如何留下能复核的结果
 

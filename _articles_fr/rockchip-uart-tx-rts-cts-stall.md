@@ -14,8 +14,8 @@ tags:
 - UART
 - RTS
 - CTS
-image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-fr.png
-social_image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-fr.png
+image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png
+social_image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png
 social_image_alt: Les lignes de contrôle se croisent pour autoriser chaque émetteur.
 ---
 
@@ -34,7 +34,7 @@ cat /proc/cmdline
 cat /proc/tty/driver/serial
 ```
 
-![Les lignes de contrôle se croisent pour autoriser chaque émetteur.](/assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-fr.png)
+![Les lignes de contrôle se croisent pour autoriser chaque émetteur.](/assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png)
 
 *Les lignes de contrôle se croisent pour autoriser chaque émetteur.*
 

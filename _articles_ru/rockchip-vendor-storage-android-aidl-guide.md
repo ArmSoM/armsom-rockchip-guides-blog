@@ -26,8 +26,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Справочник по платформе
-image: /assets/engineering-guides-20261117/vendor-storage-ru.png
-social_image: /assets/engineering-guides-20261117/vendor-storage-ru.png
+image: /assets/engineering-guides-20261117/vendor-storage-en.png
+social_image: /assets/engineering-guides-20261117/vendor-storage-en.png
 social_image_alt: 'VendorStorage: определить путь данных'
 ---
 
@@ -35,7 +35,7 @@ social_image_alt: 'VendorStorage: определить путь данных'
 
 Руководство ArmSoM перерабатывает предоставленный пример Android 16 AIDL V2. Соответствующий SDK нового сервиса здесь не был получен и скомпилирован; имена следует сверить со своей веткой. Старые API описаны в статье [Vendor Storage V1.3](/ru/articles/100-rockchip-vendor-storage-v13/).
 
-![VendorStorage: определить путь данных](/assets/engineering-guides-20261117/vendor-storage-ru.svg)
+![VendorStorage: определить путь данных](/assets/engineering-guides-20261117/vendor-storage-en.svg)
 
 ## 1. Выбираем путь доступа
 

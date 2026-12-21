@@ -15,8 +15,8 @@ tags:
 - NVMe
 - SPI NOR
 - U-Boot
-image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-fr.png
-social_image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-fr.png
+image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png
+social_image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png
 social_image_alt: La console identifie le chargeur et la table de montage localise la racine active.
 ---
 
@@ -35,7 +35,7 @@ cat /proc/cmdline
 cat /proc/mtd
 ```
 
-![La console identifie le chargeur et la table de montage localise la racine active.](/assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-fr.png)
+![La console identifie le chargeur et la table de montage localise la racine active.](/assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png)
 
 *La console identifie le chargeur et la table de montage localise la racine active.*
 

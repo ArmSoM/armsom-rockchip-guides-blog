@@ -14,8 +14,8 @@ tags:
 - RK3588
 - BGA
 - SMT
-image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-zh.png
-social_image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-zh.png
+image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.png
+social_image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.png
 social_image_alt: 圆角方孔示意，宽度、圆角和厚度分别标注。
 ---
 
@@ -33,7 +33,7 @@ V = A × t
 V(0.12) / V(0.10) = 1.20
 ```
 
-![圆角方孔示意，宽度、圆角和厚度分别标注。](/assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-zh.png)
+![圆角方孔示意，宽度、圆角和厚度分别标注。](/assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.png)
 
 *圆角方孔示意，宽度、圆角和厚度分别标注。*
 

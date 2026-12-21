@@ -13,8 +13,8 @@ tags:
 - RockUSB
 - Windows
 - PnPUtil
-image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-fr.png
-social_image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-fr.png
+image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png
+social_image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png
 social_image_alt: Dans cet exemple, le paquet le plus ancien a le rang numérique le plus bas et l’emporte.
 ---
 
@@ -32,7 +32,7 @@ pnputil /enum-devices /instanceid "$id" /drivers
 
 Prenons `oem14.inf` et `oem37.inf`. Le second est plus récent, mais la valeur numérique du rang du premier est inférieure. Windows retient le premier. Les rangs du schéma sont simplifiés. Gardez toutes les valeurs hexadécimales dans le relevé.
 
-![Dans cet exemple, le paquet le plus ancien a le rang numérique le plus bas et l’emporte.](/assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-fr.png)
+![Dans cet exemple, le paquet le plus ancien a le rang numérique le plus bas et l’emporte.](/assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png)
 
 *Dans cet exemple, le paquet le plus ancien a le rang numérique le plus bas et l’emporte.*
 

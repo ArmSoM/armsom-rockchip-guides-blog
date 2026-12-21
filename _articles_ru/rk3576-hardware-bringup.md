@@ -10,13 +10,13 @@ author: "ArmSoM Editorial"
 category: production
 products: ["CM5", "Sige5"]
 tags: ["Rockchip", "ArmSoM", "hardware design"]
-image: "/assets/hardware-design-series/rk3576-hardware-bringup-ru.svg"
+image: "/assets/hardware-design-series/rk3576-hardware-bringup-en.svg"
 last_modified_at: "2026-11-09"
 ---
 
 # Запуск платы RK3576: минимальная система и проверка первого включения
 
-![План чтения](/assets/hardware-design-series/rk3576-hardware-bringup-ru.svg)
+![План чтения](/assets/hardware-design-series/rk3576-hardware-bringup-en.svg)
 
 ## Область применения и источники
 
@@ -54,7 +54,7 @@ last_modified_at: "2026-11-09"
 
 ## Иллюстрация из источника
 
-[![Иллюстрация из источника — rk3576](/assets/localized/figures/ru/bb9ed60cd4618a9b6599.png)](/assets/localized/figures/ru/bb9ed60cd4618a9b6599.png)
+[![Иллюстрация из источника — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
 
 Оригинал английского документа, общий для EN/RU/DE. Эталонный проект, а не схема платы ArmSoM.
 
@@ -113,7 +113,7 @@ last_modified_at: "2026-11-09"
 
 Ниже страницы источника со схемами или временными диаграммами; нажмите для полного разрешения. Обозначения и номиналы относятся к эталонной схеме, не к схеме изделия ArmSoM.
 
-[![Рисунок руководства RK3576 · 1-2 / 1-3](/assets/localized/figures/ru/7263db95b71d819ac49d.png)](/assets/localized/figures/ru/7263db95b71d819ac49d.png)
+[![Рисунок руководства RK3576 · 1-2 / 1-3](/assets/rk3576-hardware-series/rk3576-en-p22.png)](/assets/rk3576-hardware-series/rk3576-en-p22.png)
 
 Английский оригинал · PDF 22 · 1-2 / 1-3
 

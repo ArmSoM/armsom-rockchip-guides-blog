@@ -10,10 +10,10 @@ author: "ArmSoM"
 category: "linux"
 products: ["Sige5", "Sige7", "CM5"]
 tags: ["Armbian", "Linux", "ArmSoM", "Rockchip", "Debian", "Ubuntu"]
-image: "/assets/armbian-series/workflow-ru.svg"
+image: "/assets/armbian-series/workflow-en.svg"
 ---
 
-![ArmSoM × Armbian: от выбора образа до первого проекта на Linux](/assets/armbian-series/workflow-ru.svg)
+![ArmSoM × Armbian: от выбора образа до первого проекта на Linux](/assets/armbian-series/workflow-en.svg)
 
 *Процесс разработки: согласовать оборудование и образ, проверить приложение и обслуживание.*
 

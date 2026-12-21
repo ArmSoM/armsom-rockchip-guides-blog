@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "Linux SecurityAVB"]
 
 {% raw %}
 
-![Linux SecurityAVB](/assets/rockchip-tools/flows/linux-avb-de.svg)
+![Linux SecurityAVB](/assets/rockchip-tools/flows/linux-avb-en.svg)
 
 ## Vollständige technische Anleitung Linux AVB V2.2.5
 

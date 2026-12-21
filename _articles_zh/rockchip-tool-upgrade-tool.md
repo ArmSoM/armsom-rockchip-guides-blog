@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "upgrade_tool"]
 
 {% raw %}
 
-![upgrade_tool](/assets/rockchip-tools/flows/upgrade-tool-zh.svg)
+![upgrade_tool](/assets/rockchip-tools/flows/upgrade-tool-en.svg)
 
 ## 命令行开发工具手册：版本与适用范围
 

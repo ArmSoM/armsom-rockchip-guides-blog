@@ -14,8 +14,8 @@ tags:
 - Sige5
 - Armbian
 - ext4
-image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-ja.png
-social_image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-ja.png
+image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png
+social_image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png
 social_image_alt: 概算例ではカードとパーティションの間に大きな差があります。
 ---
 
@@ -29,7 +29,7 @@ Sige5 で `findmnt` を実行し、ルートのマウント元を確認します
 
 単位もそろえます。公称 64 GB は約 59.6 GiB です。この換算だけで 8 GiB になることはありません。以下ではどちらもバイトで表示し、`lsblk` の SIZE と df の総容量を比較します。
 
-![概算例ではカードとパーティションの間に大きな差があります。](/assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-ja.png)
+![概算例ではカードとパーティションの間に大きな差があります。](/assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png)
 
 *概算例ではカードとパーティションの間に大きな差があります。*
 

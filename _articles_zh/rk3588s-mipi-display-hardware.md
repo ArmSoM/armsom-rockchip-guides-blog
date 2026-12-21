@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/rk3588s-hardware-series/rk3588s-cn-p115.png"
+image: "/assets/localized/figures/en/b61be9491fa540a07f51.png"
 ---
 
 
@@ -44,11 +44,11 @@ image: "/assets/rk3588s-hardware-series/rk3588s-cn-p115.png"
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S MIPI 显示：D-PHY、C-PHY 与屏幕配套 · 2-124](/assets/rk3588s-hardware-series/rk3588s-cn-p115.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p115.png)
+[![RK3588S MIPI 显示：D-PHY、C-PHY 与屏幕配套 · 2-124](/assets/localized/figures/en/b61be9491fa540a07f51.png)](/assets/localized/figures/en/b61be9491fa540a07f51.png)
 
 中文原稿 · PDF 115 · 2-124
 
-[![RK3588S MIPI 显示：D-PHY、C-PHY 与屏幕配套 · 3-121](/assets/rk3588s-hardware-series/rk3588s-cn-p222.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p222.png)
+[![RK3588S MIPI 显示：D-PHY、C-PHY 与屏幕配套 · 3-121](/assets/localized/figures/en/44c7e83c19c217171802.png)](/assets/localized/figures/en/44c7e83c19c217171802.png)
 
 中文原稿 · PDF 222 · 3-121
 

@@ -14,8 +14,8 @@ tags:
 - GStreamer
 - PTS
 - GstSegment
-image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-ja.png
-social_image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-ja.png
+image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png
+social_image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png
 social_image_alt: 同一フレームはどちらの時間軸でもセグメント先頭から 240 ms の位置にあります。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 同一フレームはどちらの時間軸でもセグメン�
 
 形式を TIME、rate=1、offset=0 とし、start が 12.000 秒、base が 3.000 秒とします。PTS が 12.240 秒のバッファーはセグメント先頭から 0.240 秒進んでおり、実行時間は 3.240 秒です。シーク後の PTS に元のメディア上の時刻が現れても矛盾しません。
 
-![同一フレームはどちらの時間軸でもセグメント先頭から 240 ms の位置にあります。](/assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-ja.png)
+![同一フレームはどちらの時間軸でもセグメント先頭から 240 ms の位置にあります。](/assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png)
 
 *同一フレームはどちらの時間軸でもセグメント先頭から 240 ms の位置にあります。*
 

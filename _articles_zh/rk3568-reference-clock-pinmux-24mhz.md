@@ -14,8 +14,8 @@ tags:
 - RK3568
 - CLK_WIFI
 - Pinmux
-image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-zh.png
-social_image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-zh.png
+image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.png
+social_image: /assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.png
 social_image_alt: 从时钟提供者到外设，逐段核对频率、引脚归属和实际周期。
 ---
 
@@ -33,7 +33,7 @@ grep -iE 'wifi|clkout|cifout' clk/clk_summary
 grep -iE 'wifi|clkout|cifout' pinctrl/*/pinmux-pins
 ```
 
-![从时钟提供者到外设，逐段核对频率、引脚归属和实际周期。](/assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-zh.png)
+![从时钟提供者到外设，逐段核对频率、引脚归属和实际周期。](/assets/fae-engineering-20261218/rk3568-reference-clock-pinmux-24mhz-en.png)
 
 *从时钟提供者到外设，逐段核对频率、引脚归属和实际周期。*
 

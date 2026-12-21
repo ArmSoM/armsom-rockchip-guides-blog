@@ -16,8 +16,8 @@ tags:
 - Linux
 - UDP
 - SO_BINDTODEVICE
-image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-ru.png
-social_image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-ru.png
+image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png
+social_image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png
 social_image_alt: На Sige7 сеанс SSH остаётся на eth0, а UDP-сокет на eth1 отправляет данные с 192.0.2.10 на порт 5005 узла 192.0.2.20.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: На Sige7 сеанс SSH остаётся на eth0, а UDP-�
 
 У [ArmSoM Sige7](https://www.armsom.org/sige7) на базе RK3588 два порта 2.5GbE. Один кабель идёт в сеть управления, второй подключён напрямую к компьютеру для сбора данных. Допустим, SSH работает, программа выводит число отправленных байтов, но компьютер ничего не получает. Чтобы найти причину, сравните маршрут, фактический выход пакета и данные, которые прочитал процесс на другом конце кабеля.
 
-![На Sige7 сеанс SSH остаётся на eth0, а UDP-сокет на eth1 отправляет данные с 192.0.2.10 на порт 5005 узла 192.0.2.20.](/assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-ru.png)
+![На Sige7 сеанс SSH остаётся на eth0, а UDP-сокет на eth1 отправляет данные с 192.0.2.10 на порт 5005 узла 192.0.2.20.](/assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png)
 
 *Пример для изолированного стенда. Названия интерфейсов условны. Проверьте соответствие разъёмов на своей плате.*
 

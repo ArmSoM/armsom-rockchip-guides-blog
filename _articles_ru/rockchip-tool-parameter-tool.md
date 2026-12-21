@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "ParameterTool"]
 
 {% raw %}
 
-![ParameterTool](/assets/rockchip-tools/flows/parameter-tool-ru.svg)
+![ParameterTool](/assets/rockchip-tools/flows/parameter-tool-en.svg)
 
 Параметры разделов связывают упаковку образов с адресами записи. Пакет содержит `parameter_tool.exe`, конфигурацию и вложенный boot_merger ZIP, но не отдельное PDF-руководство. Поэтому здесь описана проверка данных, а не неподтверждённые кнопки.
 

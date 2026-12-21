@@ -14,8 +14,8 @@ tags:
 - UART
 - RTS
 - CTS
-image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-zh.png
-social_image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-zh.png
+image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png
+social_image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png
 social_image_alt: 双向通信要交叉连接请求与许可线。
 ---
 
@@ -34,7 +34,7 @@ cat /proc/cmdline
 cat /proc/tty/driver/serial
 ```
 
-![双向通信要交叉连接请求与许可线。](/assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-zh.png)
+![双向通信要交叉连接请求与许可线。](/assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png)
 
 *双向通信要交叉连接请求与许可线。*
 

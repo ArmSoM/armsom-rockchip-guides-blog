@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "rk_ddrbin_tool"]
 
 {% raw %}
 
-![rk_ddrbin_tool](/assets/rockchip-tools/flows/ddrbin-tool-ru.svg)
+![rk_ddrbin_tool](/assets/rockchip-tools/flows/ddrbin-tool-en.svg)
 
 DDR binary инициализирует память до запуска Linux. `rk_ddrbin_tool` меняет поддерживаемые параметры совместимого бинарного файла, но не заменяет анализ разводки или подбор Loader.
 

@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "upgrade_tool"]
 
 {% raw %}
 
-![upgrade_tool](/assets/rockchip-tools/flows/upgrade-tool-ru.svg)
+![upgrade_tool](/assets/rockchip-tools/flows/upgrade-tool-en.svg)
 
 ## Руководство командной строки: версии и применимость
 

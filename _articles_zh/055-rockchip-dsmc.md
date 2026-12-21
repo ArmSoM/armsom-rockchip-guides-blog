@@ -288,7 +288,7 @@ dsmc_lb_slave3: lb-slave3 {
 
 <!-- Source CN PDF p.9, block 19 -->
 
-![原文技术图 — PDF 9](/assets/localized/figures/zh/67174b5145c8d94e0f69.png)
+![技术图，对应 PDF 9](/docs/rockchip-dsmc/assets/en-p09-figure1.png)
 
 原图内容的可编辑转录：
 
@@ -313,7 +313,7 @@ dsmc_lb_slave3: lb-slave3 {
 
 <!-- Source CN PDF p.9, block 23 -->
 
-![原文技术图 — PDF 9](/docs/rockchip-dsmc/assets/cn-p09-figure2.png)
+![技术图，对应 PDF 9](/docs/rockchip-dsmc/assets/en-p10-figure1.png)
 
 原图内容的可编辑转录：
 
@@ -330,7 +330,7 @@ dsmc_lb_slave3: lb-slave3 {
 
 <!-- Source CN PDF p.10, block 25 -->
 
-![原文技术图 — PDF 10](/assets/localized/figures/zh/864f28bbea5f5e90b085.png)
+![技术图，对应 PDF 10](/docs/rockchip-dsmc/assets/en-p10-figure2.png)
 
 原图内容的可编辑转录：
 
@@ -525,7 +525,7 @@ DSMC slave的空间分配由 rockchip,ranges 属性控制，配置的是从设�
 
 <!-- Source CN PDF p.13, block 52 -->
 
-![原文技术图 — PDF 13](/docs/rockchip-dsmc/assets/cn-p13-figure1.png)
+![技术图，对应 PDF 13](/docs/rockchip-dsmc/assets/en-p14-figure1.png)
 
 原图内容的可编辑转录：
 
@@ -550,7 +550,7 @@ Note：DSMC理论上支持不同片选CS是不同厂家PSRAM，支持容量不�
 
 <!-- Source CN PDF p.14, block 56 -->
 
-![原文技术图 — PDF 14](/assets/localized/figures/zh/67174b5145c8d94e0f69.png)
+![技术图，对应 PDF 14](/docs/rockchip-dsmc/assets/en-p15-figure1.png)
 
 原图内容的可编辑转录：
 
@@ -571,7 +571,7 @@ Note：DSMC理论上支持不同片选CS是不同厂家PSRAM，支持容量不�
 
 <!-- Source CN PDF p.14, block 59 -->
 
-![原文技术图 — PDF 14](/assets/localized/figures/zh/aa6d5570be657250682c.png)
+![技术图，对应 PDF 14](/docs/rockchip-dsmc/assets/en-p15-figure2.png)
 
 原图内容的可编辑转录：
 
@@ -616,7 +616,7 @@ un-merged-FIFO时，host端传输的数据经过FIFO后，slave端会再次写�
 
 <!-- Source CN PDF p.15, block 67 -->
 
-![原文技术图 — PDF 15](/docs/rockchip-dsmc/assets/cn-p15-figure1.png)
+![技术图，对应 PDF 15](/docs/rockchip-dsmc/assets/en-p16-figure1.png)
 
 原图内容的可编辑转录：
 

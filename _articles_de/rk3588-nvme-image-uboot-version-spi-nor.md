@@ -15,8 +15,8 @@ tags:
 - NVMe
 - SPI NOR
 - U-Boot
-image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-de.png
-social_image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-de.png
+image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png
+social_image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png
 social_image_alt: Die Konsole zeigt den Bootloader, die Mount-Tabelle das aktive Root-Dateisystem.
 ---
 
@@ -35,7 +35,7 @@ cat /proc/cmdline
 cat /proc/mtd
 ```
 
-![Die Konsole zeigt den Bootloader, die Mount-Tabelle das aktive Root-Dateisystem.](/assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-de.png)
+![Die Konsole zeigt den Bootloader, die Mount-Tabelle das aktive Root-Dateisystem.](/assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png)
 
 *Die Konsole zeigt den Bootloader, die Mount-Tabelle das aktive Root-Dateisystem.*
 

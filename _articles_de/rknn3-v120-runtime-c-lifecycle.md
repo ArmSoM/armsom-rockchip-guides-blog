@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-de.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-de.png"
+image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png"
 social_image_alt: "Lebenszyklus der C Runtime: Kontext anlegen → Modell laden und starten → Ausführen und synchronisieren → Abhängigkeiten freigeben"
 ---
 
@@ -20,7 +20,7 @@ Lang laufende C/C++-Anwendungen benötigen klare Ressourcenverwaltung. Wann ein 
 
 > Dieser eigenständige Fachartikel erläutert offizielle Dokumentation und gibt Umsetzungsempfehlungen. Der Ablauf wurde nicht auf ArmSoM-Hardware geprüft. Zielchip, SDK, Runtime, Treiber und Firmware müssen vor der Bereitstellung zusammenpassen.
 
-[![Lebenszyklus der C Runtime: Kontext anlegen → Modell laden und starten → Ausführen und synchronisieren → Abhängigkeiten freigeben](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-de.png)](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-de.svg)
+[![Lebenszyklus der C Runtime: Kontext anlegen → Modell laden und starten → Ausführen und synchronisieren → Abhängigkeiten freigeben](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png)](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.svg)
 
 *Originale Ablaufgrafik von ArmSoM: Arbeitsschritte, keine Hardware-Messergebnisse. Anklicken öffnet die Vektorfassung.*
 

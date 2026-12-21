@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-cn-p78.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p88.png"
 ---
 
 
@@ -45,7 +45,7 @@ SD 卡 VDD 为 3.3V，不能因为 SD3.0 协商后 VCCIO2 切换到 1.8V，就�
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3588 SDMMC 与 SDIO Wi-Fi：电压切换和防护 · 2-67](/assets/rk3588-hardware-series/rk3588-cn-p78.png)](/assets/rk3588-hardware-series/rk3588-cn-p78.png)
+[![RK3588 SDMMC 与 SDIO Wi-Fi：电压切换和防护 · 2-67](/assets/rk3588-hardware-series/rk3588-en-p88.png)](/assets/rk3588-hardware-series/rk3588-en-p88.png)
 
 中文原稿 · PDF 78 · 2-67
 

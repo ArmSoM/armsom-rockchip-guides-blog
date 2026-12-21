@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "ParameterTool"]
 
 {% raw %}
 
-![ParameterTool](/assets/rockchip-tools/flows/parameter-tool-zh.svg)
+![ParameterTool](/assets/rockchip-tools/flows/parameter-tool-en.svg)
 
 分区参数连接固件打包与存储写入位置。ParameterTool 包包含 `parameter_tool.exe`、配置，以及嵌套 boot_merger 压缩包，没有独立使用 PDF，因此本文聚焦可核查的分区审查流程，不编造未记录的界面按钮。
 

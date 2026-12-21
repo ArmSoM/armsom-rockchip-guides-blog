@@ -14,8 +14,8 @@ tags:
 - Armbian
 - systemd
 - CM5
-image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-ru.png
-social_image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-ru.png
+image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png
+social_image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png
 social_image_alt: Один относительный путь указывает на разные файлы в зависимости от рабочего каталога.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: Один относительный путь указывае�
 
 Замените `vision.service` именем своей службы. Изучите основной юнит и дополнения. При стандартном корне без настройки рабочего каталога системная служба стартует из / и ищет `/config/cam.ini`. Последняя команда проверяет каталог работающего процесса.
 
-![Один относительный путь указывает на разные файлы в зависимости от рабочего каталога.](/assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-ru.png)
+![Один относительный путь указывает на разные файлы в зависимости от рабочего каталога.](/assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png)
 
 *Один относительный путь указывает на разные файлы в зависимости от рабочего каталога.*
 

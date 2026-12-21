@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "SecureBootTool"]
 
 {% raw %}
 
-![SecureBootTool](/assets/rockchip-tools/flows/secureboot-tool-ru.svg)
+![SecureBootTool](/assets/rockchip-tools/flows/secureboot-tool-en.svg)
 
 ## Историческое руководство Secure Boot V1.2
 

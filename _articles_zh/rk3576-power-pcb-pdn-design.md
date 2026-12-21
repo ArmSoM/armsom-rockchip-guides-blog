@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM5", "Sige5"]
 tags: ["RK3576", "hardware design", "CM5", "Sige5"]
-image: "/assets/rk3576-hardware-series-2/rk3576-cn-p177.png"
+image: "/assets/rk3576-hardware-series-2/rk3576-en-p195.png"
 ---
 
 
@@ -48,11 +48,11 @@ CPU_BIG 参考 PDN 目标按频段分别为 0.025/0.035/0.11Ω，见下表，属
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 电源 PCB 与 PDN：RK806S-5、反馈和大电流回路 · 3-46](/assets/rk3576-hardware-series-2/rk3576-cn-p177.png)](/assets/rk3576-hardware-series-2/rk3576-cn-p177.png)
+[![RK3576 电源 PCB 与 PDN：RK806S-5、反馈和大电流回路 · 3-46](/assets/rk3576-hardware-series-2/rk3576-en-p195.png)](/assets/rk3576-hardware-series-2/rk3576-en-p195.png)
 
 中文原稿 · PDF 177 · 3-46
 
-[![RK3576 电源 PCB 与 PDN：RK806S-5、反馈和大电流回路 · 3-57](/assets/rk3576-hardware-series-2/rk3576-cn-p183.png)](/assets/rk3576-hardware-series-2/rk3576-cn-p183.png)
+[![RK3576 电源 PCB 与 PDN：RK806S-5、反馈和大电流回路 · 3-57](/assets/localized/figures/en/c79a9b07f345124b063d.png)](/assets/localized/figures/en/c79a9b07f345124b063d.png)
 
 中文原稿 · PDF 183 · 3-57
 

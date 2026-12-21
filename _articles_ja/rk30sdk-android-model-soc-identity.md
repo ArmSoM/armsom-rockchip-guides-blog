@@ -13,8 +13,8 @@ tags:
 - Android
 - rk30sdk
 - Device Tree
-image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-ja.png
-social_image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-ja.png
+image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png
+social_image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png
 social_image_alt: 製品名、動作中のデバイスツリー、実装 BOM で識別を照合する図
 ---
 
@@ -34,7 +34,7 @@ adb shell getprop ro.build.fingerprint
 adb exec-out cat /sys/firmware/devicetree/base/compatible | tr '\000' '\n'
 ```
 
-![製品名、動作中のデバイスツリー、実装 BOM で識別を照合する図](/assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-ja.png)
+![製品名、動作中のデバイスツリー、実装 BOM で識別を照合する図](/assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png)
 
 ## 基板資料を確定する
 

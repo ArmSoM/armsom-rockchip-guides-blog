@@ -26,8 +26,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Plattformreferenz
-image: /assets/engineering-guides-20261117/vendor-storage-de.png
-social_image: /assets/engineering-guides-20261117/vendor-storage-de.png
+image: /assets/engineering-guides-20261117/vendor-storage-en.png
+social_image: /assets/engineering-guides-20261117/vendor-storage-en.png
 social_image_alt: 'VendorStorage: den Datenweg bestimmen'
 ---
 
@@ -35,7 +35,7 @@ social_image_alt: 'VendorStorage: den Datenweg bestimmen'
 
 Dieser ArmSoM-Leitfaden verarbeitet das bereitgestellte Android-16-AIDL-V2-Beispiel. Die passende neue SDK-Implementierung wurde hier nicht beschafft und kompiliert. Die Namen sind deshalb mit dem Zielbranch abzugleichen. Ältere APIs beschreibt der vorhandene Artikel [Vendor Storage V1.3](/de/articles/100-rockchip-vendor-storage-v13/).
 
-![VendorStorage: den Datenweg bestimmen](/assets/engineering-guides-20261117/vendor-storage-de.svg)
+![VendorStorage: den Datenweg bestimmen](/assets/engineering-guides-20261117/vendor-storage-en.svg)
 
 ## 1. Den richtigen Datenweg wählen
 

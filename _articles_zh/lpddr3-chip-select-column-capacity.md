@@ -14,8 +14,8 @@ tags:
 - LPDDR3
 - DDR
 - AVL
-image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-zh.png
-social_image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-zh.png
+image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.png
+social_image: /assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.png
 social_image_alt: 两片选统一列地址范围后，只有 CS0 丢失最高列地址位对应的容量。
 ---
 
@@ -35,7 +35,7 @@ CS0   2 GiB × 2¹⁰ / 2¹¹ = 1 GiB
 CS1   1 GiB × 2¹⁰ / 2¹⁰ = 1 GiB
 ```
 
-![两片选统一列地址范围后，只有 CS0 丢失最高列地址位对应的容量。](/assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-zh.png)
+![两片选统一列地址范围后，只有 CS0 丢失最高列地址位对应的容量。](/assets/fae-engineering-20261215/lpddr3-chip-select-column-capacity-en.png)
 
 *两片选统一列地址范围后，只有 CS0 丢失最高列地址位对应的容量。*
 

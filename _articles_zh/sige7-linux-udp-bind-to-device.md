@@ -16,8 +16,8 @@ tags:
 - Linux
 - UDP
 - SO_BINDTODEVICE
-image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-zh.png
-social_image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-zh.png
+image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png
+social_image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png
 social_image_alt: Sige7 的两条以太网链路，eth0 保留 SSH 管理连接，绑定 eth1 的 UDP 报文从 192.0.2.10 发往 192.0.2.20 的 5005 端口。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: Sige7 的两条以太网链路，eth0 保留 SSH 管理连接�
 
 以 [ArmSoM Sige7](https://www.armsom.org/sige7)（RK3588）的两个 2.5GbE 网口为例。一根线接管理网，另一根线直连采集电脑。偶尔会遇到这样的现象：SSH 正常，发送程序也打印了字节数，采集电脑却没有收到报文。要定位问题，需要分别查路由、实际出口和对端收到的内容。
 
-![Sige7 的两条以太网链路，eth0 保留 SSH 管理连接，绑定 eth1 的 UDP 报文从 192.0.2.10 发往 192.0.2.20 的 5005 端口。](/assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-zh.png)
+![Sige7 的两条以太网链路，eth0 保留 SSH 管理连接，绑定 eth1 的 UDP 报文从 192.0.2.10 发往 192.0.2.20 的 5005 端口。](/assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png)
 
 *示例拓扑。网口名是示意值，不能根据插座左右位置推断。两端地址仅用于隔离的实验网络。*
 

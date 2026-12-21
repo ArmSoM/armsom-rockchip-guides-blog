@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "BoardProofTool"]
 
 {% raw %}
 
-![BoardProofTool](/assets/rockchip-tools/flows/board-proof-zh.svg)
+![BoardProofTool](/assets/rockchip-tools/flows/board-proof-en.svg)
 
 BoardProofTool 是包含 `ProofDll.dll`、`RKUpgrade_DLL.dll` 和 Qt 依赖的 Windows 包。修订记录明确修复“丢失 CPU ID 最后一个字节”，这关系到设备身份使用，但包内没有完整 PDF 来定义保护算法或生产配置协议。
 

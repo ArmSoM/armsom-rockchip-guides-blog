@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-accuracy-performance-de.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-accuracy-performance-de.png"
+image: "/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.png"
 social_image_alt: "Genauigkeit und Leistung: Originalmodell als Basis → Konvertierung vergleichen → Zielgerät prüfen → Arbeitslast abnehmen"
 ---
 
@@ -20,7 +20,7 @@ Eine erfolgreiche Konvertierung belegt zunächst nur erzeugte Dateien. Korrekte 
 
 > Dieser eigenständige Fachartikel erläutert offizielle Dokumentation und gibt Umsetzungsempfehlungen. Der Ablauf wurde nicht auf ArmSoM-Hardware geprüft. Zielchip, SDK, Runtime, Treiber und Firmware müssen vor der Bereitstellung zusammenpassen.
 
-[![Genauigkeit und Leistung: Originalmodell als Basis → Konvertierung vergleichen → Zielgerät prüfen → Arbeitslast abnehmen](/assets/rknn3-v120/rknn3-v120-accuracy-performance-de.png)](/assets/rknn3-v120/rknn3-v120-accuracy-performance-de.svg)
+[![Genauigkeit und Leistung: Originalmodell als Basis → Konvertierung vergleichen → Zielgerät prüfen → Arbeitslast abnehmen](/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.png)](/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.svg)
 
 *Originale Ablaufgrafik von ArmSoM: Arbeitsschritte, keine Hardware-Messergebnisse. Anklicken öffnet die Vektorfassung.*
 

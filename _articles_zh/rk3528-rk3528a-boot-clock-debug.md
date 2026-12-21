@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige1"]
 tags: ["RK3528", "RK3528A", "hardware design"]
-image: "/assets/rk3528-hardware-series/rk3528-p18.png"
+image: "/assets/localized/figures/en/e08c4db7ca03d1f4b835.png"
 ---
 
 # RK3528 / RK3528A 启动与调试：时钟、复位、Maskrom 和串口
@@ -45,27 +45,27 @@ NPOR 为低有效输入，外部上拉电源要与 PMUIO_VCC3V3 一致。启动�
 
 未提供对应英文原稿，四语均使用下列中文 PDF 原图，分别标注芯片和物理页码；不把 RK3528 原图冒充 RK3528A 图。
 
-[![RK3528 · RK3528 / RK3528A 启动与调试：时钟、复位、Maskrom 和串口 · PDF 18](/assets/rk3528-hardware-series/rk3528-p18.png)](/assets/rk3528-hardware-series/rk3528-p18.png)
+[![RK3528 · RK3528 / RK3528A 启动与调试：时钟、复位、Maskrom 和串口 · PDF 18](/assets/localized/figures/en/e08c4db7ca03d1f4b835.png)](/assets/localized/figures/en/e08c4db7ca03d1f4b835.png)
 
 RK3528 · CN · PDF 18
 
-[![RK3528 · RK3528 / RK3528A 启动与调试：时钟、复位、Maskrom 和串口 · PDF 20](/assets/rk3528-hardware-series/rk3528-p20.png)](/assets/rk3528-hardware-series/rk3528-p20.png)
+[![RK3528 · RK3528 / RK3528A 启动与调试：时钟、复位、Maskrom 和串口 · PDF 20](/assets/localized/figures/en/3d6a4abb8685dd006751.png)](/assets/localized/figures/en/3d6a4abb8685dd006751.png)
 
 RK3528 · CN · PDF 20
 
-[![RK3528 · RK3528 / RK3528A 启动与调试：时钟、复位、Maskrom 和串口 · PDF 19](/assets/localized/figures/zh/cc0b81223ea3698544db.png)](/assets/localized/figures/zh/cc0b81223ea3698544db.png)
+[![RK3528 · RK3528 / RK3528A 启动与调试：时钟、复位、Maskrom 和串口 · PDF 19](/assets/localized/figures/en/cc0b81223ea3698544db.png)](/assets/localized/figures/en/cc0b81223ea3698544db.png)
 
 RK3528 · CN · PDF 19
 
-[![RK3528A · RK3528 / RK3528A 启动与调试：时钟、复位、Maskrom 和串口 · PDF 18](/assets/rk3528-hardware-series/rk3528a-p18.png)](/assets/rk3528-hardware-series/rk3528a-p18.png)
+[![RK3528A · RK3528 / RK3528A 启动与调试：时钟、复位、Maskrom 和串口 · PDF 18](/assets/localized/figures/en/9e4c17f6536f255085d6.png)](/assets/localized/figures/en/9e4c17f6536f255085d6.png)
 
 RK3528A · CN · PDF 18
 
-[![RK3528A · RK3528 / RK3528A 启动与调试：时钟、复位、Maskrom 和串口 · PDF 20](/assets/localized/figures/zh/955db56ab7d87f16e415.png)](/assets/localized/figures/zh/955db56ab7d87f16e415.png)
+[![RK3528A · RK3528 / RK3528A 启动与调试：时钟、复位、Maskrom 和串口 · PDF 20](/assets/localized/figures/en/955db56ab7d87f16e415.png)](/assets/localized/figures/en/955db56ab7d87f16e415.png)
 
 RK3528A · CN · PDF 20
 
-[![RK3528A · RK3528 / RK3528A 启动与调试：时钟、复位、Maskrom 和串口 · PDF 19](/assets/localized/figures/zh/3ed939ce07fb691be03f.png)](/assets/localized/figures/zh/3ed939ce07fb691be03f.png)
+[![RK3528A · RK3528 / RK3528A 启动与调试：时钟、复位、Maskrom 和串口 · PDF 19](/assets/localized/figures/en/3ed939ce07fb691be03f.png)](/assets/localized/figures/en/3ed939ce07fb691be03f.png)
 
 RK3528A · CN · PDF 19
 

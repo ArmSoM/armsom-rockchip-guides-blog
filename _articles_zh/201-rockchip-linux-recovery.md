@@ -84,7 +84,7 @@ external/recovery/ :主要生成 recovery 二进制 bin 程序,recovery 模式�
 
 命令执行成功后,会将package-file指定的分区镜像打包生成update.img 升级固件,放在 rockdev/目录下。使用该update.img 升级。如果升级过程中遇到错误“Error!imageHead.uiTag !=0x57464B52”,该错误表明固件打包有错误,请按照上述操作,重新生成 update.img 重试。
 
-![升级包错误日志](/docs/rockchip-linux-recovery/assets/cn-p005-figure-01.png)
+![升级包错误日志](/docs/rockchip-linux-recovery/assets/en-p006-figure-01.png)
 
 #### 1.3.2 升级过程
 
@@ -92,7 +92,7 @@ external/recovery/ :主要生成 recovery 二进制 bin 程序,recovery 模式�
 
 U 盘的挂载路径: /udisksdcard 的挂载路径: /mnt/sdcard/ 或/sdcardflash 的挂载路径: /userdata/升级成功后会 reboot 到正常的 normal 系统。升级流程图如下:
 
-![OTA 升级流程](/docs/rockchip-linux-recovery/assets/cn-p006-figure-01.png)
+![OTA 升级流程](/docs/rockchip-linux-recovery/assets/en-p007-figure-01.png)
 
 ### 1.4 恢复出厂模式
 
@@ -114,7 +114,7 @@ touch .rkdebug
 
 可将Recovery 模式中升级的 log 在串口中打印出来。
 
-![开启 Recovery 调试日志](/docs/rockchip-linux-recovery/assets/cn-p008-figure-01.png)
+![开启 Recovery 调试日志](/docs/rockchip-linux-recovery/assets/en-p009-figure-01.png)
 
 另外一种是通过查看 userdata/recovery/Log 文件升级之后,在设备 userdata/recovery 目录中查看 log 文件。
 
@@ -141,7 +141,7 @@ vim recovery.mk
 
 打开 buildroot/package/rockchip/recovery 中的 recovery Makefile 文件如下图所示:
 
-![无屏编译配置](/assets/localized/figures/zh/8f611598eba72bbf5a3e.png)
+![无屏编译配置](/docs/rockchip-linux-recovery/assets/en-p010-figure-01.png)
 
 上图中,若配置了BR2_PACKAGE_RECOVERY_NO_UI,则定义RecoveryNoUi的宏定义为true。否则会链接显示相关的库。
 
@@ -195,7 +195,7 @@ root@linaro-alip:~# ls /dev/block/
 
 本章节主要为了解决使用 SD 卡启动,进行裸片升级的需求,详细描述 SD 卡启动盘的制作及相关升级的问题。使用工程目录中 tools\windows\SDDiskTool 中的 SD 卡启动盘升级制作工具制作 SD卡启动盘。
 
-![SDDiskTool 制作升级卡](/docs/rockchip-linux-recovery/assets/cn-p011-figure-01.png)
+![SDDiskTool 制作升级卡](/docs/rockchip-linux-recovery/assets/en-p012-figure-01.png)
 
 选择固件中选择打包好的 update.img 文件。所有准备工作完成后,点击开始创建按钮,如果创建成功,会弹窗提示。此时 SD 卡中根目录会存在两个文件,其中选择升级的固件 update.img,会被命名为 sdupdate.img.所有准备工作做好后,设备中插入 SD 卡,并重新上电。Log 中如果出现下面内容,说明 SD 卡启动设备成功:
 
@@ -260,11 +260,11 @@ misc 其实是英文 miscellaneous 的前四个字母,杂项、混合体、大�
 
 2) Recovery:在设备进入 recovery 模式中,可以读取 misc 分区中 recovery 部分的内容,从而执行不同的动作,或升级分区固件,或擦除用戶分区数据,或其他操作等等。misc 分区的结构及内容:misc 分区的结构组成详⻅下图。
 
-![misc BootLoader Msg 结构](/assets/localized/figures/zh/73e10865557c96cfe068.png)
+![misc BootLoader Msg 结构](/docs/rockchip-linux-recovery/assets/en-p014-figure-01.png)
 
 下面以 RK3308 平台使用的 misc 分区为例,使用 winhex 或 ultraEdit 等工具,以二进制形式打开misc.img 文件,在距文件开始位置偏移 16K(16384 Byte)字节位置处开始,存放 BootLoader Msg结构体的内容。
 
-![misc 二进制偏移示例](/docs/rockchip-linux-recovery/assets/cn-p013-figure-02.png)
+![misc 二进制偏移示例](/docs/rockchip-linux-recovery/assets/en-p014-figure-02.png)
 
 Recovery 中支持的命令部分,可参考 external/recovery/recovery.c 中 OPTIONS 结构中内容。
 
@@ -287,7 +287,7 @@ cd device/rockchip/rkxxxx
 vim BoardConfig.mk
 ```
 
-![BoardConfig.mk 中选择 misc](/docs/rockchip-linux-recovery/assets/cn-p014-figure-01.png)
+![BoardConfig.mk 中选择 misc](/docs/rockchip-linux-recovery/assets/en-p015-figure-01.png)
 
 从上图中可看到,默认使用 wipe_all-misc.img 作为 misc 分区的固件,使用该 misc固件,烧写后会格式化用戶(/userdata 或/data )分区与客制(/oem)分区的数据。若希望开机不进入 recovery 模式,而进入正常系统,可以修改 BoardConfig.mk 这里 misc image 的具体文件为 blank-misc.img 。然后重新编译,生成新的固件。
 
@@ -413,7 +413,7 @@ Starting network: cannot find/open a drm device: No such file or directory
 
 external/recovery/Makefile 中就不会编译与显示相关的代码。
 
-![RecoveryNoUi 影响的对象文件](/docs/rockchip-linux-recovery/assets/cn-p017-figure-01.png)
+![RecoveryNoUi 影响的对象文件](/docs/rockchip-linux-recovery/assets/en-p018-figure-01.png)
 
 4、重新编译 recovery包
 
@@ -437,7 +437,7 @@ make recovery-dirclean && make recovery
 
 如果想修改 misc 固件中打包不同的 recovery 命令,或者使用空白的 misc 分区固件。可按如下方式修改:工程根目录下:修改 mkfirmware.sh。
 
-![mkfirmware.sh 中选择 misc](/docs/rockchip-linux-recovery/assets/cn-p018-figure-01.png)
+![mkfirmware.sh 中选择 misc](/docs/rockchip-linux-recovery/assets/en-p019-figure-01.png)
 
 #### 4.3.3 userdata 分区设置为 vfat 文件系统
 
@@ -529,7 +529,7 @@ export RK_USERDATA_FS_TYPE=vfat
 
 BoardConfig.mk 中配置了 wipe_all-misc.img ,却不希望格式化用戶或客制(userdata 或 oem)分区,此时需要修改 recovery 的代码。修改 external/recovery/reocvery.c : main 函数中如下图的代码,将下图红框中的代码注释掉后,重新编译 recovery 分区固件,烧写 recovery 分区固件即可。
 
-![wipe_all 分支代码](/docs/rockchip-linux-recovery/assets/cn-p020-figure-01.png)
+![wipe_all 分支代码](/docs/rockchip-linux-recovery/assets/en-p021-figure-01.png)
 
 #### 4.3.5 SD卡升级问题
 
@@ -551,7 +551,7 @@ rkbin/tools$./ddrbin_tool ddrbin_param.txt
 
 4. 修改 kernel dts配置。修改调试串口,除了 ddr.bin 修改外,内核也需要修改。
 
-![FIQ debugger UART 配置](/docs/rockchip-linux-recovery/assets/cn-p020-figure-02.png)
+![FIQ debugger UART 配置](/docs/rockchip-linux-recovery/assets/en-p022-figure-01.png)
 
 5. 修改启动参数 cmdline:kernel/arch/arm64/boot/dts/rockchip/rk1808-evb-v10.dts
 
@@ -565,7 +565,7 @@ snd_aloop.index=7";
 
 此处 0xff550000 这个地址要根据实际的串口修改,各个不同串口地址在arch/arm64/boot/dts/rockchip/rk1808.dtsi 这个文件里可以搜索找到,其他平台类似,查找对应平台的设备树文件。如:RK1808 平台 uart2: serial@ff550000, uart1: serial@ff540000。
 
-![RK1808 UART 寄存器地址](/docs/rockchip-linux-recovery/assets/cn-p021-figure-01.png)
+![RK1808 UART 寄存器地址](/docs/rockchip-linux-recovery/assets/en-p022-figure-02.png)
 
 6. 编译固件uboot编译: ./build.sh uboot 或者进入u-boot目录中,执行 ./make.sh rk1808编译后生成文件在 u-boot 目录下:
 

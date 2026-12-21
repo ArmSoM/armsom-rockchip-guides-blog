@@ -14,8 +14,8 @@ tags:
 - dtoverlay
 - DTBO
 - Rockchip
-image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-zh.png
-social_image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-zh.png
+image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png
+social_image: /assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png
 social_image_alt: 覆盖层引用 i2c3，基础树要提供对应标签或由更早的覆盖层补足。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 覆盖层引用 i2c3，基础树要提供对应标签或由更
 
 在基础树的 `/__symbols__` 下读取 `i2c3`。若只导出 `i2c2`，即使能找到另一个 I²C 控制器也不能直接替换。回到原理图核对引脚、控制器和板卡版本。用标签寻址时，还要确认基础树构建时通过 `dtc -@` 生成了符号。
 
-![覆盖层引用 i2c3，基础树要提供对应标签或由更早的覆盖层补足。](/assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-zh.png)
+![覆盖层引用 i2c3，基础树要提供对应标签或由更早的覆盖层补足。](/assets/engineering-notes-e-20261214/rockchip-dtoverlay-dtbo-missing-symbols-en.png)
 
 *覆盖层引用 i2c3，基础树要提供对应标签或由更早的覆盖层补足。*
 

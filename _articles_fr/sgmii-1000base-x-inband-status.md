@@ -13,8 +13,8 @@ tags:
 - SGMII
 - 1000BASE-X
 - PCS
-image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-fr.png
-social_image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-fr.png
+image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.png
+social_image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.png
 social_image_alt: Même cadence série, interprétations différentes du mot de contrôle aux extrémités
 ---
 
@@ -32,7 +32,7 @@ ethtool eth0
 ip -s link show dev eth0
 ```
 
-![Même cadence série, interprétations différentes du mot de contrôle aux extrémités](/assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-fr.png)
+![Même cadence série, interprétations différentes du mot de contrôle aux extrémités](/assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.png)
 
 ## Relever les deux extrémités
 

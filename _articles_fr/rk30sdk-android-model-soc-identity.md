@@ -13,8 +13,8 @@ tags:
 - Android
 - rk30sdk
 - Device Tree
-image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-fr.png
-social_image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-fr.png
+image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png
+social_image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png
 social_image_alt: 'Trois sources à recouper : nom du produit, arbre chargé et nomenclature de la carte'
 ---
 
@@ -34,7 +34,7 @@ adb shell getprop ro.build.fingerprint
 adb exec-out cat /sys/firmware/devicetree/base/compatible | tr '\000' '\n'
 ```
 
-![Trois sources à recouper : nom du produit, arbre chargé et nomenclature de la carte](/assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-fr.png)
+![Trois sources à recouper : nom du produit, arbre chargé et nomenclature de la carte](/assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png)
 
 ## Retrouver les documents matériels
 

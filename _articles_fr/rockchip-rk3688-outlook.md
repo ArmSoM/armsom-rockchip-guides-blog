@@ -15,7 +15,7 @@ tags:
 - RK3688
 - perspectives de la plateforme
 - EI bord
-image: /assets/localized/zh/rockchip-next-generation/rk3688-outlook.svg
+image: /assets/localized/en/rockchip-next-generation/rk3688-outlook.svg
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -25,7 +25,7 @@ RK3688 est une direction importante pour la plateforme phare de la nouvelle gén
 
 **ArmSoM prévoit de suivre de près le développement de la plateforme RK3688 et d'introduire rapidement les produits connexes une fois que l'approvisionnement en puces, le support logiciel et la validation du produit le permettent.** Cet article sépare les progrès publics vérifiés, les objectifs de performance historiques et les conseils de développement, sans appliquer les paramètres RK3668 à RK3688.
 
-![Perspectives RK3688 : une cible GPU historique et phare de processus avancé de 2 TFLOPS, cible NPU historique de 32 TOPS et l'ordre de lancement divulgué dans le rapport du troisième trimestre](/assets/localized/zh/rockchip-next-generation/rk3688-outlook.svg)
+![Perspectives RK3688 : une cible GPU historique et phare de processus avancé de 2 TFLOPS, cible NPU historique de 32 TOPS et l'ordre de lancement divulgué dans le rapport du troisième trimestre](/assets/localized/en/rockchip-next-generation/rk3688-outlook.svg)
 
 *Une infographie basée sur les divulgations officielles. Les objectifs de rendement datent de juillet 2025; les progrès font référence au rapport du troisième trimestre 2026. Ce n'est pas une spécification finale ou une photographie de produit.*
 
@@ -88,7 +88,7 @@ ArmSoM prévoit suivre cette plateforme et introduire rapidement les produits co
 
 Les projets qui envisagent la plateforme peuvent déjà collecter leurs charges de travail, leurs dépendances logicielles, leurs exigences en matière de modèles, leurs combinaisons périphériques et leurs budgets d'alimentation/refroidissement. Une fois les spécifications finales et les plateformes de développement disponibles, utilisez des tâches réelles pour décider s'il faut migrer.
 
-![Quatre étapes d'évaluation : confirmation des spécifications, échantillons et logiciels, validation des panneaux et livraison des produits](/assets/localized/zh/rockchip-next-generation/development-checkpoints.svg)
+![Quatre étapes d'évaluation : confirmation des spécifications, échantillons et logiciels, validation des panneaux et livraison des produits](/assets/localized/en/rockchip-next-generation/development-checkpoints.svg)
 
 *Un diagramme éditorial d'évaluation du développement de ArmSoM, et non un calendrier de livraison ou une déclaration indiquant que les étapes ont été terminées.*
 

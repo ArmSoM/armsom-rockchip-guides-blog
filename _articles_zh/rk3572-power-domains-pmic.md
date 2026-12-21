@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-zh-2-54.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-54.png
 ---
 
 ## 适用范围
@@ -27,13 +27,13 @@ image: /assets/rk3572-hardware-20261119/guide-zh-2-54.png
 
 本资料包建议普通非电池 AIoT 项目参考 RK806-5/RK806S-5 方案，电池项目参考 RK809C-8 + RK805B-8 分支。RK806 与 RK806S 的对应 -5 版本在资料中为兼容方案，但厂家、输入建议和具体 OTP 配置需要核对；不能用 RK806-2 直接替代 RK806-5。单看“RK806”基础型号无法确定上电顺序。
 
-[![RK806 典型连接](/assets/rk3572-hardware-20261119/guide-zh-2-50.png)](/assets/rk3572-hardware-20261119/guide-zh-2-50.png)
+[![RK806 典型连接](/assets/rk3572-hardware-20261119/guide-en-2-50.png)](/assets/rk3572-hardware-20261119/guide-en-2-50.png)
 
 *RK806 典型连接*
 
 ## 2. 电源树与接口局部次序
 
-[![RK3572 电源树](/assets/rk3572-hardware-20261119/guide-zh-2-54.png)](/assets/rk3572-hardware-20261119/guide-zh-2-54.png)
+[![RK3572 电源树](/assets/rk3572-hardware-20261119/guide-en-2-54.png)](/assets/rk3572-hardware-20261119/guide-en-2-54.png)
 
 *RK3572 电源树*
 

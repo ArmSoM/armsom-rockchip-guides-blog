@@ -13,8 +13,8 @@ tags:
 - Android
 - HIDL
 - Rockchip
-image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-ja.png
-social_image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-ja.png
+image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png
+social_image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png
 social_image_alt: パッケージルートとバージョンから ICapture.hal の場所を求めます。
 ---
 
@@ -26,7 +26,7 @@ HIDL を使う Rockchip Android のブランチでは、並列ビルドの出力
 
 架空の例で `vendor.demo.camera@1.0::ICapture` に `-r vendor.demo:vendor/demo/interfaces` が指定されています。`vendor.demo` を右側のディレクトリに置き換え、camera、1.0、`ICapture.hal` をつなぎます。実際のパスに読み替え、ソースツリーのルートで宣言を確認します。
 
-![パッケージルートとバージョンから ICapture.hal の場所を求めます。](/assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-ja.png)
+![パッケージルートとバージョンから ICapture.hal の場所を求めます。](/assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png)
 
 *パッケージルートとバージョンから ICapture.hal の場所を求めます。*
 

@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-zh-2-1.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-1.png
 ---
 
 ## 适用范围
@@ -25,7 +25,7 @@ RK3572 首板没有串口输出时，先检查电源、主时钟、复位和启�
 
 ## 1. 24 MHz 主时钟与负载电容
 
-[![24 MHz 晶体参考电路](/assets/rk3572-hardware-20261119/guide-zh-2-1.png)](/assets/rk3572-hardware-20261119/guide-zh-2-1.png)
+[![24 MHz 晶体参考电路](/assets/rk3572-hardware-20261119/guide-en-2-1.png)](/assets/rk3572-hardware-20261119/guide-en-2-1.png)
 
 *24 MHz 晶体参考电路*
 
@@ -51,7 +51,7 @@ RK3572 首板没有串口输出时，先检查电源、主时钟、复位和启�
 
 ## 3. 复位脉宽与电源稳定时间不是同一项
 
-[![RK3572 复位电路](/assets/rk3572-hardware-20261119/guide-zh-2-3.png)](/assets/rk3572-hardware-20261119/guide-zh-2-3.png)
+[![RK3572 复位电路](/assets/rk3572-hardware-20261119/guide-en-2-3.png)](/assets/rk3572-hardware-20261119/guide-en-2-3.png)
 
 *RK3572 复位电路*
 
@@ -59,7 +59,7 @@ NPOR_u 位于 P32，低有效。指南要求低脉冲至少覆盖 100 个 24 MHz
 
 RESET_L 上拉到 PMUIO0_VCC1V8，参考去抖电容为 100 nF。外部看门狗优先使用开漏输出，避免推挽输出与 PMIC 双向 RESETB 竞争。热保护可经 TSADC、RST_OUT 与复位控制链路触发；不要把该引脚当作普通调试 GPIO。
 
-[![复位与热保护路径](/assets/rk3572-hardware-20261119/guide-zh-2-4.png)](/assets/rk3572-hardware-20261119/guide-zh-2-4.png)
+[![复位与热保护路径](/assets/rk3572-hardware-20261119/guide-en-2-4.png)](/assets/rk3572-hardware-20261119/guide-en-2-4.png)
 
 *复位与热保护路径*
 
@@ -81,7 +81,7 @@ SARADC_IN0_BOOT 参与启动顺序选择，拉低进入 USB Maskrom；SARADC_IN1
 | 10 | 10 kΩ | 88.7 kΩ | 3680 | EMMC → SDMMC0_m0 → USB |
 | 11 | 10 kΩ | NC | 4095 | EMMC → USB |
 
-[![启动 ADC 电阻配置](/assets/rk3572-hardware-20261119/guide-zh-2-5.png)](/assets/rk3572-hardware-20261119/guide-zh-2-5.png)
+[![启动 ADC 电阻配置](/assets/rk3572-hardware-20261119/guide-en-2-5.png)](/assets/rk3572-hardware-20261119/guide-en-2-5.png)
 
 *启动 ADC 电阻配置*
 

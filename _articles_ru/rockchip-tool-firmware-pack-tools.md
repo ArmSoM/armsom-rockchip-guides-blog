@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "afptool, rkImageMaker and rockdev"]
 
 {% raw %}
 
-![afptool, rkImageMaker and rockdev](/assets/rockchip-tools/flows/firmware-pack-tools-ru.svg)
+![afptool, rkImageMaker and rockdev](/assets/rockchip-tools/flows/firmware-pack-tools-en.svg)
 
 В каталоге rockdev `afptool` упаковывает файлы из `package-file`, а `rkImageMaker` добавляет Loader и сведения о чипе. Такой контейнер прошивки не равен сырому образу диска.
 

@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "EfuseTool"]
 
 {% raw %}
 
-![EfuseTool](/assets/rockchip-tools/flows/efuse-tool-ru.svg)
+![EfuseTool](/assets/rockchip-tools/flows/efuse-tool-en.svg)
 
 EfuseTool связан с записью защитной информации, включая хеш открытого ключа. Состояние eFuse/OTP может быть необратимым; нужен процесс конкретной платы, а не обычная инструкция восстановления.
 

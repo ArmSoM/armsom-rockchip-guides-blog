@@ -14,8 +14,8 @@ tags:
 - PDM
 - P2 Pro
 - SDI
-image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-ja.png
-social_image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-ja.png
+image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png
+social_image: /assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png
 social_image_alt: マイクが交互に DATA を駆動します。Z は高インピーダンスです。
 ---
 
@@ -42,7 +42,7 @@ print("L == R", sum(a == b for a, b in active), "/", len(active))
 
 DATA を共有するマイクは L/R を逆に設定し、交互に駆動します。片方が未実装またははんだ不良だと、高インピーダンスになった線に直前のレベルが残り、受信側が同じビットを読むことがあります。
 
-![マイクが交互に DATA を駆動します。Z は高インピーダンスです。](/assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-ja.png)
+![マイクが交互に DATA を駆動します。Z は高インピーダンスです。](/assets/fae-engineering-20261214/pdm-microphone-identical-stereo-slots-en.png)
 
 *マイクが交互に DATA を駆動します。Z は高インピーダンスです。*
 

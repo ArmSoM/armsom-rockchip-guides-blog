@@ -14,8 +14,8 @@ tags:
 - PulseAudio
 - ALSA
 - ES8388
-image: /assets/fae-engineering-20261215/pulseaudio-headset-mic-source-routing-de.png
-social_image: /assets/fae-engineering-20261215/pulseaudio-headset-mic-source-routing-de.png
+image: /assets/fae-engineering-20261215/pulseaudio-headset-mic-source-routing-en.png
+social_image: /assets/fae-engineering-20261215/pulseaudio-headset-mic-source-routing-en.png
 social_image_alt: Von der Buchsenerkennung über die Eingangsliste zum Aufnahmestrom der Anwendung.
 ---
 
@@ -36,7 +36,7 @@ pactl list short source-outputs
 pactl list sources
 ```
 
-![Von der Buchsenerkennung über die Eingangsliste zum Aufnahmestrom der Anwendung.](/assets/fae-engineering-20261215/pulseaudio-headset-mic-source-routing-de.png)
+![Von der Buchsenerkennung über die Eingangsliste zum Aufnahmestrom der Anwendung.](/assets/fae-engineering-20261215/pulseaudio-headset-mic-source-routing-en.png)
 
 *Von der Buchsenerkennung über die Eingangsliste zum Aufnahmestrom der Anwendung.*
 

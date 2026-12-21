@@ -98,7 +98,7 @@ MEDIA_BUS_FMT_RGB888_1X7X4_SPWG : vesa-24
 
 ## 2. 电气特性
 
-![原文技术图 — PDF 5](/assets/localized/figures/zh/67a38d264e0e37a5e8a0.png)
+![技术图，对应 PDF 5](/docs/rockchip-lvds/assets/en-p5-X49.png)
 
 LVDS 驱动器的典型实现电路如上图所示，本质上是一个由恒流源驱动的差分放大电路。
 
@@ -146,11 +146,11 @@ LVDS 驱动器的典型实现电路如上图所示，本质上是一个由恒流
 
 这 5 种场景的实际效果如下图所示:
 
-![原文技术图 — PDF 9](/assets/localized/figures/zh/2ee0e0017afc0d02abcd.png)
+![技术图，对应 PDF 9](/docs/rockchip-lvds/assets/en-p9-X66.jpg)
 
 对于 RK356X ， Video Port 和 LVDS 的分配关系如下图所示：
 
-![原文技术图 — PDF 10](/assets/localized/figures/zh/67f65e03b9e7a2584e46.png)
+![技术图，对应 PDF 10](/docs/rockchip-lvds/assets/en-p10-X69.jpg)
 
 ## 5. 不同场景的 LVDS 配置示例
 
@@ -212,7 +212,7 @@ LVDS 驱动器的典型实现电路如上图所示，本质上是一个由恒流
 
 对于单通道 LVDS ，在 RK356X 上， LVDS 与 VP 具有 4 种分配关系，如下图所示：
 
-![原文技术图 — PDF 11](/assets/localized/figures/zh/0b5262624e130cd29773.png)
+![技术图，对应 PDF 11](/docs/rockchip-lvds/assets/en-p12-X81.png)
 
 下面以 VP1 输出 LVDS0 为例，简要介绍 DTS 的配置过程：
 
@@ -321,7 +321,7 @@ panel {
 
 输出。下图展示了所有可能的分配方式。
 
-![原文技术图 — PDF 14](/assets/localized/figures/zh/281d777043a400f284ab.png)
+![技术图，对应 PDF 14](/docs/rockchip-lvds/assets/en-p14-X88.png)
 
 下面的例子展示了均使用 VP1 进行输出，即图中的方式 1 ：
 
@@ -428,7 +428,7 @@ panel {
 
 在实际使用中，需要指定好 Video Port 的分配方式。一共有 2 种可能的分配方式，如下图所示：
 
-![原文技术图 — PDF 16](/assets/localized/figures/zh/7cf7671476ebae826323.png)
+![技术图，对应 PDF 16](/docs/rockchip-lvds/assets/en-p17-X100.png)
 
 下面的 DTS 示例分别对应图中的方式 1 与 方式  ：
 
@@ -486,7 +486,7 @@ panel {
 
 在 VP1 或者 VP2 上进行输出。其可能的分配方式如下图所示。
 
-![原文技术图 — PDF 18](/assets/localized/figures/zh/281d777043a400f284ab.png)
+![技术图，对应 PDF 18](/docs/rockchip-lvds/assets/en-p19-X106.png)
 
 下面的例子展示了均使用 VP1 进行输出， 即图中的方式 1 ：
 
@@ -545,7 +545,7 @@ panel {
 
 在 Video Port 与 LVDS 的分配方式上，可以指定均从 VP1 或均从 VP2 进行输出：
 
-![原文技术图 — PDF 19](/assets/localized/figures/zh/281d777043a400f284ab.png)
+![技术图，对应 PDF 19](/docs/rockchip-lvds/assets/en-p21-X112.png)
 
 ```text
 /* 均使用 VP1 进行输出 */
@@ -579,13 +579,13 @@ cat /sys/kernel/debug/dri/0/summary
 
 当启用了 Dual LVDS ，且驱动已经成功加载时，将显示名为 LVDS-DUAL 的 Connector 节点：
 
-![原文技术图 — PDF 21](/docs/rockchip-lvds/assets/cn-p21-X101.jpg)
+![技术图，对应 PDF 21](/docs/rockchip-lvds/assets/en-p22-X115.jpg)
 
 注意，对于一个VP接两个单通道LVDS屏，每个屏幕显示 VP 中的半边内容的场景，同样将显示为LVDS-DUAL。
 
 当使用了两个单通道的 LVDS 屏幕时，可以看到不同的 LVDS Connector 节点：
 
-![原文技术图 — PDF 21](/docs/rockchip-lvds/assets/cn-p21-X102.jpg)
+![技术图，对应 PDF 21](/docs/rockchip-lvds/assets/en-p23-X120.jpg)
 
 此时， LVDS Connector 分配到哪个 VP 下取决于具体的配置。
 

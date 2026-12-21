@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-cn-p236.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p262.png"
 ---
 
 
@@ -43,11 +43,11 @@ LPDDR5 表 3-13：同 Byte 的 DQ/DM 相对 DQS/WCLK ≤25mil，地址控制相�
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3588 DDR 布线：等长与等延时 · 3-131](/assets/rk3588-hardware-series/rk3588-cn-p236.png)](/assets/rk3588-hardware-series/rk3588-cn-p236.png)
+[![RK3588 DDR 布线：等长与等延时 · 3-131](/assets/rk3588-hardware-series/rk3588-en-p262.png)](/assets/rk3588-hardware-series/rk3588-en-p262.png)
 
 中文原稿 · PDF 236 · 3-131
 
-[![RK3588 DDR 布线：等长与等延时 · table:3-13](/assets/rk3588-hardware-series/rk3588-cn-p234.png)](/assets/rk3588-hardware-series/rk3588-cn-p234.png)
+[![RK3588 DDR 布线：等长与等延时 · table:3-13](/assets/rk3588-hardware-series/rk3588-en-p260.png)](/assets/rk3588-hardware-series/rk3588-en-p260.png)
 
 中文原稿 · PDF 234 · table:3-13
 

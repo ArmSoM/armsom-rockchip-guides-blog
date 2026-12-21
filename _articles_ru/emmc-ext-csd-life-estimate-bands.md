@@ -13,8 +13,8 @@ tags:
 - eMMC
 - EXT_CSD
 - PRE_EOL_INFO
-image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-ru.png
-social_image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-ru.png
+image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png
+social_image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png
 social_image_alt: Отдельные диапазоны типов A и B рядом с состоянием резерва eMMC
 ---
 
@@ -33,7 +33,7 @@ cat /sys/block/mmcblk0/device/cid
 sudo mmc extcsd read /dev/mmcblk0 | grep -Ei 'life.*time|pre.?eol'
 ```
 
-![Отдельные диапазоны типов A и B рядом с состоянием резерва eMMC](/assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-ru.png)
+![Отдельные диапазоны типов A и B рядом с состоянием резерва eMMC](/assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png)
 
 ## Оформите наблюдение
 

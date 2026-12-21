@@ -14,8 +14,8 @@ tags:
 - RK3588
 - BGA
 - SMT
-image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-ja.png
-social_image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-ja.png
+image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.png
+social_image: /assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.png
 social_image_alt: 開口幅、角半径、厚さを分けて指定します。
 ---
 
@@ -33,7 +33,7 @@ V = A × t
 V(0.12) / V(0.10) = 1.20
 ```
 
-![開口幅、角半径、厚さを分けて指定します。](/assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-ja.png)
+![開口幅、角半径、厚さを分けて指定します。](/assets/fae-engineering-20261214/rk3588-stencil-paste-transfer-spi-en.png)
 
 *開口幅、角半径、厚さを分けて指定します。*
 

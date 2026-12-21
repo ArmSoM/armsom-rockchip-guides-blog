@@ -9,7 +9,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["Sige3"]
 tags: ["RK3568", "hardware design", "PCB"]
-image: "/assets/rk3568-hardware-series/rk3568-cn-p63.png"
+image: "/assets/localized/figures/en/3ad031645b7713d9f24a.png"
 excerpt: "RK3568 电源与 IO 域：RK809-5、分立方案和待机 — 依据原稿核对电路、接口约束、PCB 与验证边界。"
 ---
 
@@ -108,11 +108,11 @@ PMUIO0 固定 1.8V，PMUIO1 固定 3.3V；PMUIO2 与 VCCIO1–7 可配置 1.8V/3
 
 下列为原稿页面截图，供核对电路、图例与上下文，正文及参数表保留为可编辑文字。中文主指南没有对应英文整稿，因此其截图在四语中均保留中文；独立英文 PCB 稿的截图明确标为英文来源。PDF 页码均为物理页码。
 
-[![RK3568 电源与 IO 域：RK809-5、分立方案和待机 — 中文硬件设计指南, PDF 63](/assets/rk3568-hardware-series/rk3568-cn-p63.png)](/assets/rk3568-hardware-series/rk3568-cn-p63.png)
+[![RK3568 电源与 IO 域：RK809-5、分立方案和待机 — 中文硬件设计指南, PDF 63](/assets/localized/figures/en/3ad031645b7713d9f24a.png)](/assets/localized/figures/en/3ad031645b7713d9f24a.png)
 
 中文硬件设计指南 · PDF 63
 
-[![RK3568 电源与 IO 域：RK809-5、分立方案和待机 — 中文硬件设计指南, PDF 65](/assets/localized/figures/zh/3931ac2d2fa776ffb863.png)](/assets/localized/figures/zh/3931ac2d2fa776ffb863.png)
+[![RK3568 电源与 IO 域：RK809-5、分立方案和待机 — 中文硬件设计指南, PDF 65](/assets/localized/figures/en/3931ac2d2fa776ffb863.png)](/assets/localized/figures/en/3931ac2d2fa776ffb863.png)
 
 中文硬件设计指南 · PDF 65
 

@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "DDR Bandwidth Tool"]
 
 {% raw %}
 
-![DDR Bandwidth Tool](/assets/rockchip-tools/flows/ddr-bandwidth-de.svg)
+![DDR Bandwidth Tool](/assets/rockchip-tools/flows/ddr-bandwidth-en.svg)
 
 ## Vollständiges DDR-Bandbreitenhandbuch V1.4.1
 

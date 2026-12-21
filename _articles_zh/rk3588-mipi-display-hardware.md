@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["AIM7", "Sige7", "LM7"]
 tags: ["RK3588", "hardware design", "AIM7", "Sige7", "LM7"]
-image: "/assets/rk3588-hardware-series/rk3588-cn-p135.png"
+image: "/assets/rk3588-hardware-series/rk3588-en-p147.png"
 ---
 
 
@@ -44,11 +44,11 @@ image: "/assets/rk3588-hardware-series/rk3588-cn-p135.png"
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3588 MIPI 显示：D-PHY、C-PHY 与屏幕配套 · 2-153](/assets/rk3588-hardware-series/rk3588-cn-p135.png)](/assets/rk3588-hardware-series/rk3588-cn-p135.png)
+[![RK3588 MIPI 显示：D-PHY、C-PHY 与屏幕配套 · 2-153](/assets/rk3588-hardware-series/rk3588-en-p147.png)](/assets/rk3588-hardware-series/rk3588-en-p147.png)
 
 中文原稿 · PDF 135 · 2-153
 
-[![RK3588 MIPI 显示：D-PHY、C-PHY 与屏幕配套 · 3-166](/assets/rk3588-hardware-series/rk3588-cn-p257.png)](/assets/rk3588-hardware-series/rk3588-cn-p257.png)
+[![RK3588 MIPI 显示：D-PHY、C-PHY 与屏幕配套 · 3-166](/assets/rk3588-hardware-series/rk3588-en-p285.png)](/assets/rk3588-hardware-series/rk3588-en-p285.png)
 
 中文原稿 · PDF 257 · 3-166
 

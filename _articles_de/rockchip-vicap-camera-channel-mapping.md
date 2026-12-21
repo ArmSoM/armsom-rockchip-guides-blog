@@ -14,8 +14,8 @@ tags:
 - VICAP
 - V4L2
 - Camera
-image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-de.png
-social_image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-de.png
+image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png
+social_image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png
 social_image_alt: Ein markiertes Objektiv bleibt auch bei neuer Knotennummer erkennbar.
 ---
 
@@ -36,7 +36,7 @@ v4l2-ctl -d /dev/video3 --all
 v4l2-ctl -d /dev/video3 --list-formats-ext
 ```
 
-![Ein markiertes Objektiv bleibt auch bei neuer Knotennummer erkennbar.](/assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-de.png)
+![Ein markiertes Objektiv bleibt auch bei neuer Knotennummer erkennbar.](/assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png)
 
 *Ein markiertes Objektiv bleibt auch bei neuer Knotennummer erkennbar.*
 

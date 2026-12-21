@@ -14,8 +14,8 @@ tags:
 - SocketCAN
 - CAN FD
 - Linux
-image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-de.png
-social_image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-de.png
+image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png
+social_image: /assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png
 social_image_alt: Lokal erscheinen drei Frames. Im Protokoll der Gegenanwendung fehlt Nummer 42.
 ---
 
@@ -27,7 +27,7 @@ Ein CAN_RAW-Socket sendet, ein zweiter hört auf derselben Schnittstelle zu. Da 
 
 BRS fordert bei CAN FD den Bitratenwechsel in der Datenphase an. Das lokal protokollierte Flag belegt keinen Empfang bei einem bestimmten Peer. Ein ACK zeigt im regulären Busbetrieb die Bestätigung durch einen Knoten. Es sagt nichts über den Lesezugriff einer Anwendung. Virtueller CAN und interner Loopback prüfen keine physische Verbindung zweier Boards.
 
-![Lokal erscheinen drei Frames. Im Protokoll der Gegenanwendung fehlt Nummer 42.](/assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-de.png)
+![Lokal erscheinen drei Frames. Im Protokoll der Gegenanwendung fehlt Nummer 42.](/assets/engineering-notes-d-20261208/socketcan-local-echo-peer-reception-en.png)
 
 *Lokal erscheinen drei Frames. Im Protokoll der Gegenanwendung fehlt Nummer 42.*
 

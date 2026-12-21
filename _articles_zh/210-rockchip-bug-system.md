@@ -26,7 +26,7 @@ ArmSoM 开发流程参考，依据 Rockchip Bug 系统中英 V1.1.3 原稿（24/
 
 Rockchip Bug系统访问的网站是:https://redmine.rock-chips.com/。现在,Redmine账号将由Rockchip系统自动创建,申请流程如下:SDK_申请流程
 
-![SDK 申请流程](/docs/rockchip-bug-system/assets/cn-p004-flowchart.png)
+![SDK 申请流程](/docs/rockchip-bug-system/assets/en-p005-flowchart.png)
 
 Rockchip规定是一用戶只能申请一个Redmine账号,据特殊情况可以开通多个Redmine账号,具体请与Rockchip对应商务或者接口人沟通,协助在Rockchip内部申请,批准后即可开通。如:您们有较多Rockchip平台的项目,或者您们部⻔较大且人员较多还相对独立,这影响到我们双方不便利的沟通等原因均可。
 
@@ -34,7 +34,7 @@ Rockchip规定是一用戶只能申请一个Redmine账号,据特殊情况可以�
 
 您完成如上的商务流程后,Rockchip系统会发送一份邮件通知《Rockchip Redmine账号创建成功》如下:
 
-![原稿操作界面 — 4](/docs/rockchip-bug-system/assets/cn-p004-figure-01.png)
+![原稿操作界面 — 4](/docs/rockchip-bug-system/assets/en-p006-figure-01.png)
 
 Rockchip会将创建好的Redmine账号、初始密码及已关联邮箱,通过邮件发送给您,然后您可直接使用Redmine地址进行登录。
 
@@ -42,7 +42,7 @@ Rockchip会将创建好的Redmine账号、初始密码及已关联邮箱,通过�
 
 您使用Rockchip提供登录名和初始化密码激活您的账号。
 
-![原稿操作界面 — 5](/docs/rockchip-bug-system/assets/cn-p005-figure-01.png)
+![原稿操作界面 — 5](/docs/rockchip-bug-system/assets/en-p006-figure-02.png)
 
 您通过这些步骤激活并登录您的Redmine,接下来开始您的Redmine之旅。
 
@@ -54,23 +54,23 @@ Rockchip会将创建好的Redmine账号、初始密码及已关联邮箱,通过�
 
 在如下⻚面的右上方下拉列表选择“FAE项目”,如下图:
 
-![原稿操作界面 — 5](/docs/rockchip-bug-system/assets/cn-p005-figure-02.png)
+![原稿操作界面 — 5](/docs/rockchip-bug-system/assets/en-p007-figure-01.png)
 
 #### 1.4.2 创建问题
 
 a. 在如下面界面,点击红色框中“+”的“新建问题”;
 
-![原稿操作界面 — 6](/docs/rockchip-bug-system/assets/cn-p006-figure-01.png)
+![原稿操作界面 — 6](/docs/rockchip-bug-system/assets/en-p007-figure-02.png)
 
 b. 接着弹出一个文本框“Redmine 提示,请仔细阅读注意事项,这能提高您的工作效率;在看完后,点击“确定”按钮后,退出通知文本框;
 
-![原稿操作界面 — 6](/docs/rockchip-bug-system/assets/cn-p006-figure-02.png)
+![原稿操作界面 — 6](/docs/rockchip-bug-system/assets/en-p008-figure-01.png)
 
 #### 1.4.3 填写问题具体内容
 
 当您进入创建问题⻚面后,填写主题问题详细内容,让配合解决该问题的技术人员仅通过此次描述就能理解具体需求,这样能提高双方工作效率;
 
-![原稿操作界面 — 7](/docs/rockchip-bug-system/assets/cn-p007-figure-01.png)
+![原稿操作界面 — 7](/docs/rockchip-bug-system/assets/en-p009-figure-01.png)
 
 ### 1.5 属性的说明
 
@@ -92,11 +92,11 @@ Rockchip已把Redmine系统中的共性问题提取出来,方便您随时能自�
 
 在此分别介绍Redmine系统的个人账号设置,如设置个人账号基础信息、语言、多人邮件同时使用,邮件通知状态等。在 Redmine任一界面的右上⻆,点击进入‘我的账号’;
 
-![原稿操作界面 — 9](/docs/rockchip-bug-system/assets/cn-p009-figure-01.png)
+![原稿操作界面 — 9](/docs/rockchip-bug-system/assets/en-p011-figure-01.png)
 
 然后进入如下“我的账号”设置界面。
 
-![原稿操作界面 — 9](/docs/rockchip-bug-system/assets/cn-p009-figure-02.png)
+![原稿操作界面 — 9](/docs/rockchip-bug-system/assets/en-p011-figure-02.png)
 
 ### 2.2 设置方法
 
@@ -104,7 +104,7 @@ Rockchip已把Redmine系统中的共性问题提取出来,方便您随时能自�
 
 在‘我的账号’界面的下方,可以设置名字、姓氏和邮件地址。
 
-![原稿操作界面 — 9](/docs/rockchip-bug-system/assets/cn-p009-figure-03.png)
+![原稿操作界面 — 9](/docs/rockchip-bug-system/assets/en-p012-figure-01.png)
 
 注:请用贵司的具体公司名称及工作邮件地址,便于Rockchip识别和维护,以免影响贵司账号使用。
 
@@ -112,91 +112,91 @@ Rockchip已把Redmine系统中的共性问题提取出来,方便您随时能自�
 
 a. 在‘我的账号’界面的下方,点击选择您需要的“语言”。
 
-![原稿操作界面 — 10](/docs/rockchip-bug-system/assets/cn-p010-figure-01.png)
+![原稿操作界面 — 10](/docs/rockchip-bug-system/assets/en-p012-figure-02.png)
 
 b. 在“语言”下拉列表选择具体语言后,点击按钮“保存”即可。
 
-![原稿操作界面 — 11](/docs/rockchip-bug-system/assets/cn-p011-figure-01.png)
+![原稿操作界面 — 11](/docs/rockchip-bug-system/assets/en-p013-figure-01.png)
 
 #### 2.2.3 设置邮件通知
 
 您可以根据贵司项目需求,设置Redmine系统推送邮件通知内容。a. 在‘我的账号’界面右边,点击“邮件通知”下拉列表。
 
-![原稿操作界面 — 12](/docs/rockchip-bug-system/assets/cn-p012-figure-01.png)
+![原稿操作界面 — 12](/docs/rockchip-bug-system/assets/en-p014-figure-01.png)
 
 b. 根据您的需求,选择对应邮件通知,有如下选项供选择:收取我的项目的所有通知收取选中项目的所有通知只收取我关注或参与的项目的通知只发送我关注或指派给我的相关信息只发送我关注或我创建的相关信息不收取任何通知
 
-![原稿操作界面 — 13](/docs/rockchip-bug-system/assets/cn-p013-figure-01.png)
+![原稿操作界面 — 13](/docs/rockchip-bug-system/assets/en-p015-figure-01.png)
 
 c. 如果不需要收到自己提交的修改的通知,把如下“不要发送对我自己提交的修改的通知”选中即可。
 
-![原稿操作界面 — 13](/docs/rockchip-bug-system/assets/cn-p013-figure-02.png)
+![原稿操作界面 — 13](/docs/rockchip-bug-system/assets/en-p015-figure-02.png)
 
 #### 2.2.4 设置多人使用
 
 一个Redmine账号可以多人同时使用,这样多个邮箱能同时收到一条“问题”的更新信息,能及时了解进展情况,加快了解决问题的效率。a. 在‘我的账号’界面右上⻆,点击进入‘电子邮件’;
 
-![原稿操作界面 — 14](/docs/rockchip-bug-system/assets/cn-p014-figure-01.png)
+![原稿操作界面 — 14](/docs/rockchip-bug-system/assets/en-p016-figure-01.png)
 
 b. 随后弹出如下界面,请添加邮箱,点击‘新增’保存即可。
 
-![原稿操作界面 — 14](/docs/rockchip-bug-system/assets/cn-p014-figure-02.png)
+![原稿操作界面 — 14](/docs/rockchip-bug-system/assets/en-p016-figure-02.png)
 
 c. 添加邮箱成功后,除了在‘邮箱地址’的主邮箱能收到“问题”的动态信息,如下‘电子邮件’列表中邮件地址均可以获取到这信息;
 
-![原稿操作界面 — 15](/docs/rockchip-bug-system/assets/cn-p015-figure-01.png)
+![原稿操作界面 — 15](/docs/rockchip-bug-system/assets/en-p017-figure-01.png)
 
 d. 添加成功后,在2.2.1 设置基本信息设置的邮件地址会如有邮件通知。
 
-![原稿操作界面 — 15](/docs/rockchip-bug-system/assets/cn-p015-figure-02.png)
+![原稿操作界面 — 15](/docs/rockchip-bug-system/assets/en-p017-figure-02.png)
 
 e. 如邮箱使用者离职等人员变动,请及时将其从列表中删除,避免并造成对邮件列表的占用和项目的保密性。
 
-![原稿操作界面 — 15](/docs/rockchip-bug-system/assets/cn-p015-figure-03.png)
+![原稿操作界面 — 15](/docs/rockchip-bug-system/assets/en-p018-figure-01.png)
 
 f. 删除成功后,在2.2.1 设置基本信息设置的邮件地址会如有邮件通知。
 
-![原稿操作界面 — 16](/docs/rockchip-bug-system/assets/cn-p016-figure-01.png)
+![原稿操作界面 — 16](/docs/rockchip-bug-system/assets/en-p018-figure-02.png)
 
 #### 2.2.5 修改密码
 
 a. 在‘我的账号’界面右边,点击按钮“修改密码”,弹出如界面;
 
-![原稿操作界面 — 16](/docs/rockchip-bug-system/assets/cn-p016-figure-02.png)
+![原稿操作界面 — 16](/docs/rockchip-bug-system/assets/en-p018-figure-03.png)
 
 b. 在您输入当前密码和新密码后,点击“按钮”应用弹出如下界面,即修改成功。
 
-![原稿操作界面 — 17](/docs/rockchip-bug-system/assets/cn-p017-figure-01.png)
+![原稿操作界面 — 17](/docs/rockchip-bug-system/assets/en-p019-figure-01.png)
 
 c. 同时,您将收到以下电子邮件通知。
 
-![原稿操作界面 — 17](/docs/rockchip-bug-system/assets/cn-p017-figure-02.png)
+![原稿操作界面 — 17](/docs/rockchip-bug-system/assets/en-p019-figure-02.png)
 
 #### 2.2.6 找回密码
 
 如果在使用过程中忘记了密码,通过2.2.1 设置基本信息设置的邮件找回密码。a. 打开Rockchip官方访问地址:https://redmine.rock-chips.com/login,点击按钮“忘记密码”。
 
-![原稿操作界面 — 18](/docs/rockchip-bug-system/assets/cn-p018-figure-01.png)
+![原稿操作界面 — 18](/docs/rockchip-bug-system/assets/en-p020-figure-01.png)
 
 b. 在如下界面,填写2.2.1 设置基本信息的邮件,点击按钮"提交"。
 
-![原稿操作界面 — 18](/docs/rockchip-bug-system/assets/cn-p018-figure-02.png)
+![原稿操作界面 — 18](/docs/rockchip-bug-system/assets/en-p020-figure-02.png)
 
 c . “提交”成功后,有如下提示:
 
-![原稿操作界面 — 18](/docs/rockchip-bug-system/assets/cn-p018-figure-03.png)
+![原稿操作界面 — 18](/docs/rockchip-bug-system/assets/en-p020-figure-03.png)
 
 d. 查看2.2.1 设置基本信息的邮箱,将收到如下带有登录名的链接。（图中完整重置链接已遮盖；请使用自己的授权邮件。）
 
-![重置密码邮件（中文原稿脱敏副本，完整重置链接已遮盖）](/docs/rockchip-bug-system/assets/cn-p019-figure-01-redacted.png)
+![重置密码邮件（中文原稿脱敏副本，完整重置链接已遮盖）](/docs/rockchip-bug-system/assets/en-p021-figure-01-redacted.png)
 
 e. 打开如上链接后,输入该账号新密码。
 
-![原稿操作界面 — 19](/docs/rockchip-bug-system/assets/cn-p019-figure-02.png)
+![原稿操作界面 — 19](/docs/rockchip-bug-system/assets/en-p021-figure-02.png)
 
 g. 设置完如上密码后,跳转到登录⻚面再次登录,同时2.2.1 设置基本信息的邮箱收到如下信息:
 
-![原稿操作界面 — 19](/docs/rockchip-bug-system/assets/cn-p019-figure-03.png)
+![原稿操作界面 — 19](/docs/rockchip-bug-system/assets/en-p021-figure-03.png)
 
 ## 3. 系统上的资料说明
 

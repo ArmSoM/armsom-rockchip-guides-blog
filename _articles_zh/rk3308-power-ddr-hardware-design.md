@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["P2pro"]
 tags: ["RK3308", "hardware design", "ArmSoM"]
-image: "/assets/rk3308-hardware-series/rk3308-cn-p19.png"
+image: "/assets/localized/figures/en/fd38e082e1b92bb7e1d3.png"
 ---
 
 # RK3308 电源与 DDR：独立供电、待机和 S 版本差异
@@ -48,23 +48,23 @@ image: "/assets/rk3308-hardware-series/rk3308-cn-p19.png"
 
 本批只有中文原稿，四语使用相同中文原图。以下为保留图表上下文的原稿截图，图片未翻译；正文可复制。页码为 PDF 物理页码。
 
-[![RK3308 电源与 DDR：独立供电、待机和 S 版本差异 · PDF 19](/assets/rk3308-hardware-series/rk3308-cn-p19.png)](/assets/rk3308-hardware-series/rk3308-cn-p19.png)
+[![RK3308 电源与 DDR：独立供电、待机和 S 版本差异 · PDF 19](/assets/localized/figures/en/fd38e082e1b92bb7e1d3.png)](/assets/localized/figures/en/fd38e082e1b92bb7e1d3.png)
 
 PDF 19
 
-[![RK3308 电源与 DDR：独立供电、待机和 S 版本差异 · PDF 22](/assets/localized/figures/zh/b7d45fe279bbd4fa9d01.png)](/assets/localized/figures/zh/b7d45fe279bbd4fa9d01.png)
+[![RK3308 电源与 DDR：独立供电、待机和 S 版本差异 · PDF 22](/assets/localized/figures/en/b7d45fe279bbd4fa9d01.png)](/assets/localized/figures/en/b7d45fe279bbd4fa9d01.png)
 
 PDF 22
 
-[![RK3308 电源与 DDR：独立供电、待机和 S 版本差异 · PDF 25](/assets/localized/figures/zh/f27e8b62b883a0e1fc47.png)](/assets/localized/figures/zh/f27e8b62b883a0e1fc47.png)
+[![RK3308 电源与 DDR：独立供电、待机和 S 版本差异 · PDF 25](/assets/localized/figures/en/f27e8b62b883a0e1fc47.png)](/assets/localized/figures/en/f27e8b62b883a0e1fc47.png)
 
 PDF 25
 
-[![RK3308 电源与 DDR：独立供电、待机和 S 版本差异 · PDF 27](/assets/localized/figures/zh/a8f7bbe42a5b601e0abc.png)](/assets/localized/figures/zh/a8f7bbe42a5b601e0abc.png)
+[![RK3308 电源与 DDR：独立供电、待机和 S 版本差异 · PDF 27](/assets/localized/figures/en/a8f7bbe42a5b601e0abc.png)](/assets/localized/figures/en/a8f7bbe42a5b601e0abc.png)
 
 PDF 27
 
-[![RK3308 电源与 DDR：独立供电、待机和 S 版本差异 · PDF 29](/assets/localized/figures/zh/8871130bc5e39bc66653.png)](/assets/localized/figures/zh/8871130bc5e39bc66653.png)
+[![RK3308 电源与 DDR：独立供电、待机和 S 版本差异 · PDF 29](/assets/localized/figures/en/8871130bc5e39bc66653.png)](/assets/localized/figures/en/8871130bc5e39bc66653.png)
 
 PDF 29
 

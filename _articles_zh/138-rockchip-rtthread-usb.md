@@ -152,7 +152,7 @@ USB 框架是基于 RT-Thread 提供的 I/O 设备模型框架 实现的,如下�
 
 <!-- cn PDF p.7 -->
 
-![中文原稿配图 (p.7)](/docs/rockchip-rtthread-usb/assets/cn-p007-figure-01.png)
+![中文原稿配图 (p.7)](/assets/localized/figures/en/3c9f689349e71ed9bdfd.png)
 
 *中文原稿配图 (p.7)*
 
@@ -1023,7 +1023,7 @@ Note.
 
 <!-- cn PDF p.23 -->
 
-![中文原稿配图 (p.23)](/assets/localized/figures/zh/8be9f0480af8629f726c.png)
+![中文原稿配图 (p.23)](/assets/localized/figures/en/8be9f0480af8629f726c.png)
 
 *中文原稿配图 (p.23)*
 

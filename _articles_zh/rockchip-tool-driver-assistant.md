@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "DriverAssitant"]
 
 {% raw %}
 
-![DriverAssitant](/assets/rockchip-tools/flows/driver-assistant-zh.svg)
+![DriverAssitant](/assets/rockchip-tools/flows/driver-assistant-en.svg)
 
 Windows 绑定了错误驱动时，烧录软件无法与板卡正常通讯。DriverAssitant 用于安装和卸载 Rockchip USB 驱动，是主机准备环节，本身不负责烧录固件。
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/rk3588s-hardware-series/rk3588s-cn-p200.png"
+image: "/assets/localized/figures/en/17b5d4e3f26ab06694ca.png"
 ---
 
 
@@ -45,11 +45,11 @@ LPDDR5 同 Byte 的 DQ/DM 相对 DQS/WCLK ≤25mil，地址控制相对 CLK ≤4
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S DDR 布线：等长与等延时 · 3-85](/assets/rk3588s-hardware-series/rk3588s-cn-p200.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p200.png)
+[![RK3588S DDR 布线：等长与等延时 · 3-85](/assets/localized/figures/en/17b5d4e3f26ab06694ca.png)](/assets/localized/figures/en/17b5d4e3f26ab06694ca.png)
 
 中文原稿 · PDF 200 · 3-85
 
-[![RK3588S DDR 布线：等长与等延时 · 3-91](/assets/rk3588s-hardware-series/rk3588s-cn-p203.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p203.png)
+[![RK3588S DDR 布线：等长与等延时 · 3-91](/assets/localized/figures/en/e98a377c14e581138ca4.png)](/assets/localized/figures/en/e98a377c14e581138ca4.png)
 
 中文原稿 · PDF 203 · 3-91
 

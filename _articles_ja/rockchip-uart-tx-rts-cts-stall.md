@@ -14,8 +14,8 @@ tags:
 - UART
 - RTS
 - CTS
-image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-ja.png
-social_image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-ja.png
+image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png
+social_image: /assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png
 social_image_alt: 相互に送信を許可するために制御線を交差接続します。
 ---
 
@@ -34,7 +34,7 @@ cat /proc/cmdline
 cat /proc/tty/driver/serial
 ```
 
-![相互に送信を許可するために制御線を交差接続します。](/assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-ja.png)
+![相互に送信を許可するために制御線を交差接続します。](/assets/fae-engineering-20261218/rockchip-uart-tx-rts-cts-stall-en.png)
 
 *相互に送信を許可するために制御線を交差接続します。*
 

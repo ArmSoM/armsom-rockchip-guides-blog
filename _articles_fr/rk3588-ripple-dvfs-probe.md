@@ -15,8 +15,8 @@ tags:
 - RK3588
 - DVFS
 - VDD_LOGIC
-image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-fr.png
-social_image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-fr.png
+image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png
+social_image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png
 social_image_alt: Deux fenêtres stables isolent l’ondulation du changement de tension.
 ---
 
@@ -34,7 +34,7 @@ Vpp(B) = max(B) − min(B)
 ΔV = 0.90 V − 0.80 V = 100 mV
 ```
 
-![Deux fenêtres stables isolent l’ondulation du changement de tension.](/assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-fr.png)
+![Deux fenêtres stables isolent l’ondulation du changement de tension.](/assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png)
 
 *Deux fenêtres stables isolent l’ondulation du changement de tension.*
 

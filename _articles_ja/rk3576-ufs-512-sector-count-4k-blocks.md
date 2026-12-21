@@ -13,8 +13,8 @@ tags:
 - RK3576
 - UFS
 - YMUS9B2TE3A2C1
-image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-ja.png
-social_image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-ja.png
+image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png
+social_image: /assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png
 social_image_alt: 単位を合わせると二つの数え方で同じ容量になります。
 ---
 
@@ -26,7 +26,7 @@ Rockchip の一覧ではこの部品は 256 GB です。実装表と部品を照
 
 `--getsz` が 500,000,000、`--getss` が 4096 とします。前者は常に 512 バイト単位、後者は論理セクターのサイズです。合計 256,000,000,000 バイト、約 238.42 GiB で、4 KiB の論理ブロックなら 62,500,000 個です。
 
-![単位を合わせると二つの数え方で同じ容量になります。](/assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-ja.png)
+![単位を合わせると二つの数え方で同じ容量になります。](/assets/engineering-notes-e-20261214/rk3576-ufs-512-sector-count-4k-blocks-en.png)
 
 *単位を合わせると二つの数え方で同じ容量になります。*
 

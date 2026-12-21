@@ -14,8 +14,8 @@ tags:
 - RKNN
 - YOLOv8
 - COCO
-image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-ru.png
-social_image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-ru.png
+image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png
+social_image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png
 social_image_alt: Индекс 11 означает stop sign; после пропуска 12 ему соответствует ID 13.
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: Индекс 11 означает stop sign; после про�
 
 В примере YOLOv8 из Rockchip Model Zoo индекс 0 означает person, его идентификатор в COCO равен 1. Для проверки возьмите также индекс 11. Это stop sign с идентификатором 13. Прибавление единицы даёт ошибочное значение 12. На одном классе person такой дефект незаметен.
 
-![Индекс 11 означает stop sign; после пропуска 12 ему соответствует ID 13.](/assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-ru.png)
+![Индекс 11 означает stop sign; после пропуска 12 ему соответствует ID 13.](/assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png)
 
 *Индекс 11 означает stop sign; после пропуска 12 ему соответствует ID 13.*
 

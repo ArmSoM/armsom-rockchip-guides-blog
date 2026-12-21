@@ -73,7 +73,7 @@ tags: ["RKNN", "Toolkit2", "V2.5.0", "NPU"]
 
 用戶可参考如下流程图了解RKNN的整体开发步骤,流程主要分为3个部分:模型转换、模型评估和板端部署运行。
 
-![图1-5 RKNN 开发流程图 ](/assets/images/rknn-v250/sdk-guide/cn/p024-figure-01.png)
+![图1-5 RKNN 开发流程图 ](/assets/images/rknn-v250/sdk-guide/en/p025-figure-01.png)
 
 图1-5 RKNN 开发流程图
 

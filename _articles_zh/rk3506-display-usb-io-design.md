@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM1", "Forge1"]
 tags: ["RK3506", "hardware design", "ArmSoM"]
-image: "/assets/localized/figures/zh/afab3e8a30201a13f20f.png"
+image: "/assets/localized/figures/en/afab3e8a30201a13f20f.png"
 ---
 
 # RK3506 显示、USB 与 RM_IO：接口分配检查
@@ -35,27 +35,27 @@ RM_IO0–31 可以映射 function ID0–98，但同一功能只能映射一个 R
 
 本批只有中文原稿，四语使用相同中文原图。以下为保留图表上下文的原稿截图，图片未翻译；正文可复制。页码为 PDF 物理页码。
 
-[![RK3506 显示、USB 与 RM_IO：接口分配检查 · PDF 56](/assets/localized/figures/zh/afab3e8a30201a13f20f.png)](/assets/localized/figures/zh/afab3e8a30201a13f20f.png)
+[![RK3506 显示、USB 与 RM_IO：接口分配检查 · PDF 56](/assets/localized/figures/en/afab3e8a30201a13f20f.png)](/assets/localized/figures/en/afab3e8a30201a13f20f.png)
 
 PDF 56
 
-[![RK3506 显示、USB 与 RM_IO：接口分配检查 · PDF 60](/assets/rk3506-hardware-series/rk3506-cn-p60.png)](/assets/rk3506-hardware-series/rk3506-cn-p60.png)
+[![RK3506 显示、USB 与 RM_IO：接口分配检查 · PDF 60](/assets/localized/figures/en/30a821c00eb65a90a38d.png)](/assets/localized/figures/en/30a821c00eb65a90a38d.png)
 
 PDF 60
 
-[![RK3506 显示、USB 与 RM_IO：接口分配检查 · PDF 62](/assets/rk3506-hardware-series/rk3506-cn-p62.png)](/assets/rk3506-hardware-series/rk3506-cn-p62.png)
+[![RK3506 显示、USB 与 RM_IO：接口分配检查 · PDF 62](/assets/localized/figures/en/2a179311b4b2f4c9cf0e.png)](/assets/localized/figures/en/2a179311b4b2f4c9cf0e.png)
 
 PDF 62
 
-[![RK3506 显示、USB 与 RM_IO：接口分配检查 · PDF 64](/assets/rk3506-hardware-series/rk3506-cn-p64.png)](/assets/rk3506-hardware-series/rk3506-cn-p64.png)
+[![RK3506 显示、USB 与 RM_IO：接口分配检查 · PDF 64](/assets/localized/figures/en/8901a1ce89aed113b4f7.png)](/assets/localized/figures/en/8901a1ce89aed113b4f7.png)
 
 PDF 64
 
-[![RK3506 显示、USB 与 RM_IO：接口分配检查 · PDF 121](/assets/rk3506-hardware-series/rk3506-cn-p121.png)](/assets/rk3506-hardware-series/rk3506-cn-p121.png)
+[![RK3506 显示、USB 与 RM_IO：接口分配检查 · PDF 121](/assets/localized/figures/en/4d08103334eccd577975.png)](/assets/localized/figures/en/4d08103334eccd577975.png)
 
 PDF 121
 
-[![RK3506 显示、USB 与 RM_IO：接口分配检查 · PDF 122](/assets/rk3506-hardware-series/rk3506-cn-p122.png)](/assets/rk3506-hardware-series/rk3506-cn-p122.png)
+[![RK3506 显示、USB 与 RM_IO：接口分配检查 · PDF 122](/assets/localized/figures/en/2a26e94a35ce9050ca4a.png)](/assets/localized/figures/en/2a26e94a35ce9050ca4a.png)
 
 PDF 122
 

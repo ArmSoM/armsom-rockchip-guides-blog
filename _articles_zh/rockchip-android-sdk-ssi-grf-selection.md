@@ -25,8 +25,8 @@ tags:
 - RK3572
 content_type: platform-reference
 evidence_label: 平台参考
-image: /assets/engineering-guides-20261117/android-sdk-zh.png
-social_image: /assets/engineering-guides-20261117/android-sdk-zh.png
+image: /assets/engineering-guides-20261117/android-sdk-en.png
+social_image: /assets/engineering-guides-20261117/android-sdk-en.png
 social_image_alt: Android 升级：先确认交付形态
 ---
 
@@ -34,7 +34,7 @@ social_image_alt: Android 升级：先确认交付形态
 
 本文为 ArmSoM Android 项目提供选型与交付检查方法。下方版本表来自用户提供的第三方资料快照，不等同于 ArmSoM 固件下载清单、GMS 认证清单或原厂当前承诺；具体产品以板卡文档、SDK 发布说明和测试结果为准。
 
-![Android 升级：先确认交付形态](/assets/engineering-guides-20261117/android-sdk-zh.svg)
+![Android 升级：先确认交付形态](/assets/engineering-guides-20261117/android-sdk-en.svg)
 
 ## 1. 三个术语，三个不同层次
 

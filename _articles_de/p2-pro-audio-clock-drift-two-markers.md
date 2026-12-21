@@ -14,8 +14,8 @@ tags:
 - P2 Pro
 - RK3308
 - ALSA
-image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-de.png
-social_image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-de.png
+image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png
+social_image: /assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png
 social_image_alt: Nach dem Abgleich der ersten Marken zählt B bis zur zweiten Marke 144 Frames mehr.
 ---
 
@@ -27,7 +27,7 @@ A bezeichnet den Aufnahmepfad des P2 Pro, B einen unabhängigen USB-Rekorder. St
 
 Im Beispiel liegen die Marken von A bei Frame 4.800 und 2.884.800, die von B bei 7.200 und 2.887.344. Der Startversatz beträgt 2.400 Frames. Im Messintervall zählt B 144 Frames mehr. Bei 48 kHz entspricht das 3 ms oder +50 ppm relativ zu A.
 
-![Nach dem Abgleich der ersten Marken zählt B bis zur zweiten Marke 144 Frames mehr.](/assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-de.png)
+![Nach dem Abgleich der ersten Marken zählt B bis zur zweiten Marke 144 Frames mehr.](/assets/engineering-notes-e-20261214/p2-pro-audio-clock-drift-two-markers-en.png)
 
 *Nach dem Abgleich der ersten Marken zählt B bis zur zweiten Marke 144 Frames mehr.*
 

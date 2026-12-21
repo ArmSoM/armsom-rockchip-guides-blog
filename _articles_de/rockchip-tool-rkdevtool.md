@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "RKDevTool"]
 
 {% raw %}
 
-![RKDevTool](/assets/rockchip-tools/flows/rkdevtool-de.svg)
+![RKDevTool](/assets/rockchip-tools/flows/rkdevtool-en.svg)
 
 ## RKDevTool-Handbuch: Partitionen, Firmware und erweiterte Vorgänge
 

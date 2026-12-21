@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "rk_ddrbin_tool"]
 
 {% raw %}
 
-![rk_ddrbin_tool](/assets/rockchip-tools/flows/ddrbin-tool-zh.svg)
+![rk_ddrbin_tool](/assets/rockchip-tools/flows/ddrbin-tool-en.svg)
 
 DDR binary 在 Linux 启动前控制内存初始化。`rk_ddrbin_tool` 修改受支持 DDR 二进制中的参数，不能替代布线分析，也不能把任意不兼容 Loader 自动修好。
 

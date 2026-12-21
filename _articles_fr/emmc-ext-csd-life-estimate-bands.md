@@ -13,8 +13,8 @@ tags:
 - eMMC
 - EXT_CSD
 - PRE_EOL_INFO
-image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-fr.png
-social_image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-fr.png
+image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png
+social_image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png
 social_image_alt: Deux plages d’usure distinctes accompagnées de l’état des blocs de réserve de l’eMMC
 ---
 
@@ -33,7 +33,7 @@ cat /sys/block/mmcblk0/device/cid
 sudo mmc extcsd read /dev/mmcblk0 | grep -Ei 'life.*time|pre.?eol'
 ```
 
-![Deux plages d’usure distinctes accompagnées de l’état des blocs de réserve de l’eMMC](/assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-fr.png)
+![Deux plages d’usure distinctes accompagnées de l’état des blocs de réserve de l’eMMC](/assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png)
 
 ## Rédiger le relevé
 

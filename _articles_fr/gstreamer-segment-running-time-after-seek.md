@@ -14,8 +14,8 @@ tags:
 - GStreamer
 - PTS
 - GstSegment
-image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-fr.png
-social_image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-fr.png
+image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png
+social_image: /assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png
 social_image_alt: Sur les deux axes, la même trame se trouve 240 ms après le début du segment.
 ---
 
@@ -27,7 +27,7 @@ Sur un même pad de sortie du décodeur ou d’entrée du récepteur, relevez l�
 
 Prenons le format TIME, rate=1, offset=0, start=12,000 s et base=3,000 s. Un tampon de PTS 12,240 s se trouve à 0,240 s du début du segment. Son temps d’exécution vaut donc 3,240 s. Le PTS peut conserver sa position sur la chronologie du média après un déplacement.
 
-![Sur les deux axes, la même trame se trouve 240 ms après le début du segment.](/assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-fr.png)
+![Sur les deux axes, la même trame se trouve 240 ms après le début du segment.](/assets/engineering-notes-d-20261208/gstreamer-segment-running-time-after-seek-en.png)
 
 *Sur les deux axes, la même trame se trouve 240 ms après le début du segment.*
 

@@ -15,8 +15,8 @@ tags:
 - RK3588
 - CPUFreq
 - Linux
-image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-zh.png
-social_image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-zh.png
+image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png
+social_image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png
 social_image_alt: 示例中两档驻留时间之比为 1 比 4，加权平均为 1.56 GHz。
 ---
 
@@ -28,7 +28,7 @@ social_image_alt: 示例中两档驻留时间之比为 1 比 4，加权平均为
 
 内核提供统计时，在工作负载启动前和结束后各保存一份 time_in_state。按频率值匹配两份表并相减。假设 600 MHz 增加 200 个计数，1.8 GHz 增加 800 个，两档占该区间 20% 和 80%；按驻留时间加权得到 1.56 GHz。单位在求占比时抵消。
 
-![示例中两档驻留时间之比为 1 比 4，加权平均为 1.56 GHz。](/assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-zh.png)
+![示例中两档驻留时间之比为 1 比 4，加权平均为 1.56 GHz。](/assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png)
 
 *示例中两档驻留时间之比为 1 比 4，加权平均为 1.56 GHz。*
 

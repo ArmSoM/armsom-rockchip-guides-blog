@@ -10,14 +10,14 @@ author: "ArmSoM"
 category: "linux"
 products: []
 tags: ["SDDiskTool", "Rockchip", "прошивка", "заводские испытания"]
-image: "/assets/guides-20261208/sd-upgrade-ru.png"
-social_image: "/assets/guides-20261208/sd-upgrade-ru.png"
+image: "/assets/guides-20261208/sd-upgrade-en.png"
+social_image: "/assets/guides-20261208/sd-upgrade-en.png"
 social_image_alt: "Подготовка SD-карты обновления и проверка версии без карты"
 ---
 
 Сообщение SDDiskTool подтверждает запись карты на ПК. Для заказчика важнее, какая прошивка запустится после извлечения SD-карты и повторного включения питания. Определите такую проверку до отправки, особенно если установка карты может перезаписать встроенный накопитель.
 
-![Подготовка SD-карты обновления и проверка версии без карты](/assets/guides-20261208/sd-upgrade-ru.png)
+![Подготовка SD-карты обновления и проверка версии без карты](/assets/guides-20261208/sd-upgrade-en.png)
 
 ## Подпишите назначение каждой карты
 

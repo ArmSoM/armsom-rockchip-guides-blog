@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V0.1.0"]
-image: "/assets/rknn3-v120/rknn3-v010-mcp-deployment-ru.png"
-social_image: "/assets/rknn3-v120/rknn3-v010-mcp-deployment-ru.png"
+image: "/assets/rknn3-v120/rknn3-v010-mcp-deployment-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v010-mcp-deployment-en.png"
 social_image_alt: "Проверка внедрения MCP: Определить задачу и доступ → Проверить план → Записать локальные действия → Принять файлы и результаты"
 ---
 
@@ -20,7 +20,7 @@ social_image_alt: "Проверка внедрения MCP: Определить
 
 > Это авторское техническое объяснение и рекомендации по внедрению на основе официальной документации. Этот процесс не проверялся на оборудовании ArmSoM. Перед внедрением согласуйте целевой чип, SDK, Runtime, драйвер и прошивку.
 
-[![Проверка внедрения MCP: Определить задачу и доступ → Проверить план → Записать локальные действия → Принять файлы и результаты](/assets/rknn3-v120/rknn3-v010-mcp-deployment-ru.png)](/assets/rknn3-v120/rknn3-v010-mcp-deployment-ru.svg)
+[![Проверка внедрения MCP: Определить задачу и доступ → Проверить план → Записать локальные действия → Принять файлы и результаты](/assets/rknn3-v120/rknn3-v010-mcp-deployment-en.png)](/assets/rknn3-v120/rknn3-v010-mcp-deployment-en.svg)
 
 *Оригинальная схема ArmSoM: порядок работы, а не результаты аппаратных испытаний. Нажмите для открытия векторной версии.*
 

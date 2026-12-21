@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "boot_merger"]
 
 {% raw %}
 
-![boot_merger](/assets/rockchip-tools/flows/boot-merger-zh.svg)
+![boot_merger](/assets/rockchip-tools/flows/boot-merger-en.svg)
 
 `boot_merger` 将早期启动组件打包为 Loader，位于固件烧录之前；生成 Loader 本身不会写入板卡。当前下载包主要提供程序和修订说明，没有完整独立使用手册。
 

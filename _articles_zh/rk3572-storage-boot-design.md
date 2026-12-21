@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-zh-2-22.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-22.png
 ---
 
 ## 适用范围
@@ -36,7 +36,7 @@ SDK 中支持某个文件系统，并不代表 BootROM 能直接加载该介质�
 
 ## 2. eMMC：CMD、D0、CLK 与 STRB
 
-[![eMMC 参考连接](/assets/rk3572-hardware-20261119/guide-zh-2-18.png)](/assets/rk3572-hardware-20261119/guide-zh-2-18.png)
+[![eMMC 参考连接](/assets/rk3572-hardware-20261119/guide-en-2-18.png)](/assets/rk3572-hardware-20261119/guide-en-2-18.png)
 
 *eMMC 参考连接*
 
@@ -60,11 +60,11 @@ eMMC 和 FSPI0 共享域电压，不要因为某个 Flash 支持 3.3 V 就把整
 | 2.1 / 2.2 | 3.3 V | — | 1.8 V |
 | 3.0 / 3.1 | 2.5 / 3.3 V | 1.2 V | — |
 
-[![UFS I/O 与电源关系](/assets/rk3572-hardware-20261119/guide-zh-2-20.png)](/assets/rk3572-hardware-20261119/guide-zh-2-20.png)
+[![UFS I/O 与电源关系](/assets/rk3572-hardware-20261119/guide-en-2-20.png)](/assets/rk3572-hardware-20261119/guide-en-2-20.png)
 
 *UFS I/O 与电源关系*
 
-[![UFS 参考连接](/assets/rk3572-hardware-20261119/guide-zh-2-22.png)](/assets/rk3572-hardware-20261119/guide-zh-2-22.png)
+[![UFS 参考连接](/assets/rk3572-hardware-20261119/guide-en-2-22.png)](/assets/rk3572-hardware-20261119/guide-en-2-22.png)
 
 *UFS 参考连接*
 
@@ -72,11 +72,11 @@ TX/RX 直接连接；REFCLK 在 SoC 侧串 0 Ω，器件侧预留对地电容；
 
 ## 4. FSPI：片选上拉不能遗漏
 
-[![FSPI0 四线参考连接](/assets/rk3572-hardware-20261119/guide-zh-2-24.png)](/assets/rk3572-hardware-20261119/guide-zh-2-24.png)
+[![FSPI0 四线参考连接](/assets/rk3572-hardware-20261119/guide-en-2-24.png)](/assets/rk3572-hardware-20261119/guide-en-2-24.png)
 
 *FSPI0 四线参考连接*
 
-[![FSPI1 四线参考连接](/assets/rk3572-hardware-20261119/guide-zh-2-25.png)](/assets/rk3572-hardware-20261119/guide-zh-2-25.png)
+[![FSPI1 四线参考连接](/assets/rk3572-hardware-20261119/guide-en-2-25.png)](/assets/rk3572-hardware-20261119/guide-en-2-25.png)
 
 *FSPI1 四线参考连接*
 

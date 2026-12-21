@@ -11,12 +11,12 @@ author: "ArmSoM Editorial"
 category: production
 products: ["CM5", "CM7s", "AIM7", "LM7", "Sige7"]
 tags: ["Rockchip", "ArmSoM", "hardware design"]
-image: "/assets/hardware-design-series/rockchip-hardware-production-checklist-zh.svg"
+image: "/assets/hardware-design-series/rockchip-hardware-production-checklist-en.svg"
 ---
 
 # Rockchip 设备从样机到量产：工艺要求与测试清单
 
-![阅读路线](/assets/hardware-design-series/rockchip-hardware-production-checklist-zh.svg)
+![阅读路线](/assets/hardware-design-series/rockchip-hardware-production-checklist-en.svg)
 
 ## 适用范围与资料
 
@@ -58,7 +58,7 @@ RK3576 生产工艺要求 V1.0 的 §1.3 给出以下建议，供工艺工程师
 
 ## 原文配图
 
-[![原文配图 — production](/assets/localized/figures/zh/c970b520b90854bb7042.png)](/assets/localized/figures/zh/c970b520b90854bb7042.png)
+[![原文配图 — production](/assets/localized/figures/en/c970b520b90854bb7042.png)](/assets/localized/figures/en/c970b520b90854bb7042.png)
 
 中文稿原图。 参考设计，不是 ArmSoM 板卡原理图。
 
@@ -82,9 +82,9 @@ RK3576 生产工艺要求 V1.0 的 §1.3 给出以下建议，供工艺工程师
 
 
 
-[![RK3588 原厂回流曲线示意](/assets/localized/figures/zh/7d3a06c15dd5dd8e7cee.png)](/assets/localized/figures/zh/7d3a06c15dd5dd8e7cee.png)
+[![RK3588 原厂回流曲线示意](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.png)](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.png)
 
-*RK3588 原厂回流曲线示意 — 中文原图；本批未找到对应英文图. `RK3588 Production Process Requirements V1.0_20230215.pdf`, PDF p. 6.*
+*RK3588 原厂回流曲线示意 — 配图（中文稿对应位置）；本批未找到对应英文图. `RK3588 Production Process Requirements V1.0_20230215.pdf`, PDF p. 6.*
 
 
 
@@ -98,9 +98,9 @@ RK3588 原文还给出焊膏冷藏 2–10℃、回温 3–4h 的参考。实际�
 
 
 
-[![RK3588 钢网开窗原图](/assets/hardware-reference-20261110/rk3588-production-p08.png)](/assets/hardware-reference-20261110/rk3588-production-p08.png)
+[![RK3588 钢网开窗原图](/assets/localized/figures/en/17fbb0e2adb1f2f05738.png)](/assets/localized/figures/en/17fbb0e2adb1f2f05738.png)
 
-*RK3588 钢网开窗原图 — 中文原图；本批未找到对应英文图. `RK3588 Production Process Requirements V1.0_20230215.pdf`, PDF p. 8.*
+*RK3588 钢网开窗原图 — 配图（中文稿对应位置）；本批未找到对应英文图. `RK3588 Production Process Requirements V1.0_20230215.pdf`, PDF p. 8.*
 
 
 

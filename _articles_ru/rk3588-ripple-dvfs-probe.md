@@ -15,8 +15,8 @@ tags:
 - RK3588
 - DVFS
 - VDD_LOGIC
-image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-ru.png
-social_image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-ru.png
+image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png
+social_image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png
 social_image_alt: Стабильные участки измеряют отдельно от перехода.
 ---
 
@@ -34,7 +34,7 @@ Vpp(B) = max(B) − min(B)
 ΔV = 0.90 V − 0.80 V = 100 mV
 ```
 
-![Стабильные участки измеряют отдельно от перехода.](/assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-ru.png)
+![Стабильные участки измеряют отдельно от перехода.](/assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png)
 
 *Стабильные участки измеряют отдельно от перехода.*
 

@@ -51,7 +51,7 @@ hdcp1：HDMIRX、HDMITX0 和 HDMITX1
 
 <!-- Source CN PDF p.4, block 5 -->
 
-![原文技术图 — PDF 4](/docs/rockchip-rk3588-hdcp/assets/cn-p04-figure1.png)
+![技术图，对应 PDF 4](/docs/rockchip-rk3588-hdcp/assets/en-p04-figure1.png)
 
 原图内容的可编辑转录：
 
@@ -455,7 +455,7 @@ RKTools/windows/Rockchip_HdcpKey_Writer_V1.0.1.7z
 
 <!-- Source CN PDF p.10, block 70 -->
 
-![原文技术图 — PDF 10](/docs/rockchip-rk3588-hdcp/assets/cn-p10-figure1.png)
+![技术图，对应 PDF 10](/assets/localized/figures/en/8df7dc1554493cc4c6fe.png)
 
 <!-- Source CN PDF p.10, block 71 -->
 
@@ -467,7 +467,7 @@ RKTools/windows/Rockchip_HdcpKey_Writer_V1.0.1.7z
 
 <!-- Source CN PDF p.10, block 73 -->
 
-![原文技术图 — PDF 10](/assets/localized/figures/zh/3384222a9193fede397e.png)
+![技术图，对应 PDF 10](/assets/localized/figures/en/428d270705a34aa20939.png)
 
 <!-- Source CN PDF p.11, block recovered-74 -->
 
@@ -491,7 +491,7 @@ HDMITX HDCP 1.4 不需要特别配置 dts，驱动默认注册。
 
 <!-- Source CN PDF p.11, block 78 -->
 
-![原文技术图 — PDF 11](/docs/rockchip-rk3588-hdcp/assets/cn-p11-figure1.png)
+![技术图，对应 PDF 11](/assets/localized/figures/en/8562a086d7825d64208e.png)
 
 <!-- Source CN PDF p.11, block 79 -->
 
@@ -527,7 +527,7 @@ Key 拆分和转换工具， 与 HDMI RX 一致， 参考 3.1.2.1 章节。
 
 <!-- Source CN PDF p.12, block 86 -->
 
-![原文技术图 — PDF 12](/assets/localized/figures/zh/06657e5853863e0b1c84.png)
+![技术图，对应 PDF 12](/assets/localized/figures/en/74bed926fbb6a86b7ef5.png)
 
 <!-- Source CN PDF p.12, block 87 -->
 
@@ -643,7 +643,7 @@ HDCP2.3 RX KEY 的烧写
 
 <!-- Source CN PDF p.14, block 107 -->
 
-![原文技术图 — PDF 14](/assets/localized/figures/zh/7c5894fd17c9c884b044.png)
+![技术图，对应 PDF 14](/assets/localized/figures/en/08d6daa794734ae41ae1.png)
 
 <!-- Source CN PDF p.14, block 108 -->
 

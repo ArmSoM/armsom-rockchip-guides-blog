@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "RKPCBATool"]
 
 {% raw %}
 
-![RKPCBATool](/assets/rockchip-tools/flows/pcba-tool-zh.svg)
+![RKPCBATool](/assets/rockchip-tools/flows/pcba-tool-en.svg)
 
 ## PCBA 手册已经转成可阅读的四语正文
 

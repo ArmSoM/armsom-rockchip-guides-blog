@@ -27,8 +27,8 @@ tags:
 - RK3572
 content_type: platform-reference
 evidence_label: Plattformreferenz
-image: /assets/engineering-guides-20261117/android-sdk-de.png
-social_image: /assets/engineering-guides-20261117/android-sdk-de.png
+image: /assets/engineering-guides-20261117/android-sdk-en.png
+social_image: /assets/engineering-guides-20261117/android-sdk-en.png
 social_image_alt: 'Android: zuerst die SDK-Auslieferung klären'
 ---
 
@@ -36,7 +36,7 @@ social_image_alt: 'Android: zuerst die SDK-Auslieferung klären'
 
 Dieser Leitfaden unterstützt Android-Projekte mit ArmSoM. Die folgende Tabelle ist eine bereitgestellte Drittanbieteraufnahme, keine ArmSoM-Downloadliste, GMS-Zertifizierungsliste oder aktuelle Herstellerzusage. Für ein Produkt zählen Boarddokumentation, SDK-Releasehinweise und Tests.
 
-![Android: zuerst die SDK-Auslieferung klären](/assets/engineering-guides-20261117/android-sdk-de.svg)
+![Android: zuerst die SDK-Auslieferung klären](/assets/engineering-guides-20261117/android-sdk-en.svg)
 
 ## 1. Drei Begriffe auf unterschiedlichen Ebenen
 

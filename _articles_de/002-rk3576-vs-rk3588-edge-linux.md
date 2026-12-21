@@ -14,8 +14,8 @@ evidence_label: "Plattformvergleich"
 products: ["Sige5", "Sige7", "CM5", "AIM7", "LM7"]
 tags: ["RK3576", "RK3588", "Linux", "ArmSoM", "Sige5", "Sige7", "CM5", "AIM7", "LM7"]
 keywords: "RK3576 vs RK3588, ArmSoM, Sige5, Sige7, CM5, AIM7, LM7, Linux"
-image: "/assets/localized/de/002-rk3576-vs-rk3588-edge-linux-flow.svg"
-social_image: "/assets/social/002-rk3576-vs-rk3588-edge-linux-de.png"
+image: "/assets/002-rk3576-vs-rk3588-edge-linux-flow.svg"
+social_image: "/assets/social/002-rk3576-vs-rk3588-edge-linux-en.png"
 social_image_alt: "RK3576 oder RK3588? Das Board entscheidet"
 ---
 
@@ -23,7 +23,7 @@ social_image_alt: "RK3576 oder RK3588? Das Board entscheidet"
 
 Dieser Leitfaden verbindet Chipdaten mit ArmSoM-Boards, Linux-Software und einem Abnahmeverfahren. Die Dokumentation wurde am 18. November 2026 geprüft. Die Anwendungsempfehlungen sind technische Einschätzungen und keine Ergebnisse eines ArmSoM-Vergleichstests. Tatsächliche Betriebsarten hängen von Boardrevision, Trägerplatine und BSP ab.
 
-![RK3576 und RK3588: Auswahl nach ArmSoM-Boards, Modulen und Schnittstellen](/assets/localized/de/002-rk3576-vs-rk3588-edge-linux-flow.svg)
+![RK3576 und RK3588: Auswahl nach ArmSoM-Boards, Modulen und Schnittstellen](/assets/002-rk3576-vs-rk3588-edge-linux-flow.svg)
 
 ## 1. Was unterscheidet RK3576 und RK3588?
 
@@ -203,7 +203,7 @@ Temperaturen der Thermal-Zonen werden üblicherweise in Tausendstel Grad Celsius
 
 ## 7. Eine aussagekräftige Abnahme durchführen
 
-![Linux-Anwendungspfad mit Messpunkten von der Eingabe bis zum Ergebnis](/assets/localized/de/002-rk3576-vs-rk3588-edge-linux-validation.svg)
+![Linux-Anwendungspfad mit Messpunkten von der Eingabe bis zum Ergebnis](/assets/002-rk3576-vs-rk3588-edge-linux-validation.svg)
 
 Verwenden Sie auf beiden Kandidaten gleiche Eingabedaten, Modelleinstellungen und Dienstkonfigurationen. Erforderliche boardspezifische Treiber und zielabhängige Modellkonvertierungen sind zulässig; dokumentieren Sie die Unterschiede. Eine Vorgabe wie „zwei 1080p-Kamerastreams mit Ereignisaufzeichnung“ ist eine Testdefinition und keine Behauptung, dass ein Produkt sie bereits erfüllt hat.
 

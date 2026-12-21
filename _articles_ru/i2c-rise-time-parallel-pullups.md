@@ -13,8 +13,8 @@ tags:
 - I2C
 - Fast-mode
 - pull-up
-image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-ru.png
-social_image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-ru.png
+image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.png
+social_image: /assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.png
 social_image_alt: Расчётный диапазон подтяжки и два параллельных резистора при нагрузке 200 пФ
 ---
 
@@ -33,7 +33,7 @@ Rmax = 300 ns / (0.8473 × 200 pF) ≈ 1.77 kΩ
 tr ≈ 0.8473 × 2350 Ω × 200 pF ≈ 398 ns
 ```
 
-![Расчётный диапазон подтяжки и два параллельных резистора при нагрузке 200 пФ](/assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-ru.png)
+![Расчётный диапазон подтяжки и два параллельных резистора при нагрузке 200 пФ](/assets/engineering-notes-c-20261208/i2c-rise-time-parallel-pullups-en.png)
 
 ## Проверьте сигнал у приёмника
 

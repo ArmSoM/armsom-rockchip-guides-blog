@@ -15,8 +15,8 @@ tags:
 - RK3576
 - UFS
 - Vendor Storage
-image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-ru.png
-social_image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-ru.png
+image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.png
+social_image: /assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.png
 social_image_alt: Метка B видна в текущем сеансе. После холодного запуска снова читается A.
 ---
 
@@ -34,7 +34,7 @@ Boot 1   UFS → RAM     read = A
 Boot 2   UFS → RAM     read = A
 ```
 
-![Метка B видна в текущем сеансе. После холодного запуска снова читается A.](/assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-ru.png)
+![Метка B видна в текущем сеансе. После холодного запуска снова читается A.](/assets/fae-engineering-20261215/rk3576-ufs-vendor-storage-cold-boot-en.png)
 
 *Метка B видна в текущем сеансе. После холодного запуска снова читается A.*
 

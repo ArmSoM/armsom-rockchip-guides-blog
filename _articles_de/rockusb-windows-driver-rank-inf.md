@@ -13,8 +13,8 @@ tags:
 - RockUSB
 - Windows
 - PnPUtil
-image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-de.png
-social_image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-de.png
+image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png
+social_image: /assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png
 social_image_alt: Im Beispiel gewinnt das ältere Paket mit dem kleineren Rangwert.
 ---
 
@@ -32,7 +32,7 @@ pnputil /enum-devices /instanceid "$id" /drivers
 
 Angenommen, `oem14.inf` und `oem37.inf` liegen im Treiberspeicher. Das zweite Paket ist neuer, das erste hat den kleineren Rangwert und gewinnt. Die Grafik vereinfacht die Zahlen. Im Prüfbericht sollten die vollständigen Hexadezimalwerte stehen.
 
-![Im Beispiel gewinnt das ältere Paket mit dem kleineren Rangwert.](/assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-de.png)
+![Im Beispiel gewinnt das ältere Paket mit dem kleineren Rangwert.](/assets/engineering-notes-e-20261214/rockusb-windows-driver-rank-inf-en.png)
 
 *Im Beispiel gewinnt das ältere Paket mit dem kleineren Rangwert.*
 

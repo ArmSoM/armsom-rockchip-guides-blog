@@ -11,12 +11,12 @@ author: "ArmSoM Editorial"
 category: production
 products: ["CM1", "Forge1"]
 tags: ["Rockchip", "ArmSoM", "hardware design"]
-image: "/assets/hardware-design-series/rk3506-industrial-hmi-hardware-zh.svg"
+image: "/assets/hardware-design-series/rk3506-industrial-hmi-hardware-en.svg"
 ---
 
 # RK3506 工业 HMI 硬件设计：结合 CM1 与 Forge1 选择开发路径
 
-![阅读路线](/assets/hardware-design-series/rk3506-industrial-hmi-hardware-zh.svg)
+![阅读路线](/assets/hardware-design-series/rk3506-industrial-hmi-hardware-en.svg)
 
 ## 适用范围与资料
 
@@ -54,7 +54,7 @@ CM1 适合需要自定义接口与结构的模块化项目；Forge1 可作为工
 
 ## 原文配图
 
-[![原文配图 — rk3506](/assets/localized/figures/zh/eeef761f533f9e46fd1a.png)](/assets/localized/figures/zh/eeef761f533f9e46fd1a.png)
+[![原文配图 — rk3506](/assets/localized/figures/en/eeef761f533f9e46fd1a.png)](/assets/localized/figures/en/eeef761f533f9e46fd1a.png)
 
 中文稿原图。 RK3506G EVB ≠ RK3506J / CM1 / Forge1. 参考设计，不是 ArmSoM 板卡原理图。
 

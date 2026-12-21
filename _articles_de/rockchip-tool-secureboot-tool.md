@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "SecureBootTool"]
 
 {% raw %}
 
-![SecureBootTool](/assets/rockchip-tools/flows/secureboot-tool-de.svg)
+![SecureBootTool](/assets/rockchip-tools/flows/secureboot-tool-en.svg)
 
 ## Historische Secure-Boot-Anwendungshinweise V1.2
 

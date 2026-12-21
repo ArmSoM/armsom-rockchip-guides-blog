@@ -24,8 +24,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: 平台参考
-image: /assets/engineering-guides-20261117/vendor-storage-zh.png
-social_image: /assets/engineering-guides-20261117/vendor-storage-zh.png
+image: /assets/engineering-guides-20261117/vendor-storage-en.png
+social_image: /assets/engineering-guides-20261117/vendor-storage-en.png
 social_image_alt: VendorStorage：先分清三种数据路径
 ---
 
@@ -33,7 +33,7 @@ social_image_alt: VendorStorage：先分清三种数据路径
 
 这篇 ArmSoM 工程指南围绕用户提供的 Android 16 AIDL V2 示例整理。最新服务接口尚未在本次工作中取得匹配 SDK 源码编译验证，因此文中相应名称是待对照分支的集成线索；旧 SDK 接口可参考站内 [Vendor Storage V1.3 文档](/zh/articles/100-rockchip-vendor-storage-v13/)。
 
-![VendorStorage：先分清三种数据路径](/assets/engineering-guides-20261117/vendor-storage-zh.svg)
+![VendorStorage：先分清三种数据路径](/assets/engineering-guides-20261117/vendor-storage-en.svg)
 
 ## 1. 先选择正确的数据路径
 

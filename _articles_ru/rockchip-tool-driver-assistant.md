@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "DriverAssitant"]
 
 {% raw %}
 
-![DriverAssitant](/assets/rockchip-tools/flows/driver-assistant-ru.svg)
+![DriverAssitant](/assets/rockchip-tools/flows/driver-assistant-en.svg)
 
 DriverAssitant устанавливает и удаляет USB-драйверы Rockchip. Это подготовка компьютера, а не программа записи прошивки. Неверная привязка драйвера мешает RKDevTool связаться с платой.
 

@@ -49,9 +49,9 @@ gpio1b7_sel
 
 下面是 RK3588 I2C5 的 IOMUX。
 
-![RK3588 I2C5 复用路径，中文原图](/docs/rockchip-linux-pinctrl/assets/cn-p005-figure-01.png)
+![RK3588 I2C5 复用路径，配图（中文稿对应位置）](/docs/rockchip-linux-pinctrl/assets/en-p006-figure-01.png)
 
-*RK3588 I2C5 复用路径，中文原图*
+*RK3588 I2C5 复用路径，配图（中文稿对应位置）*
 
 多通路复用支持硬件设计更为灵活,当外设工作电压是1.8V或3.3V,可以选择不同电压域VCCIO的引脚。注意:多通路复用的寄存器配置,对TX类的引脚没有用,对RX类的引脚起作用。
 

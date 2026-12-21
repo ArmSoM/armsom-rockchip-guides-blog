@@ -50,7 +50,7 @@ Rockchip 的 SDK（包括所有发布的软件资料）申请流程如下。
 
 <!-- source:cn p4 unit:5f -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p004-application-flow.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p005-application-flow.png)
 
 <!-- source:cn p4 unit:6 -->
 
@@ -62,7 +62,7 @@ Rockchip 的 SDK（包括所有发布的软件资料）申请流程如下。
 
 <!-- source:cn p5 unit:8 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p005-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p006-figure-01.png)
 
 <!-- source:cn p5 unit:9 -->
 
@@ -70,19 +70,15 @@ Rockchip 的 SDK（包括所有发布的软件资料）申请流程如下。
 
 <!-- source:cn p6 unit:10 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p006-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p007-figure-01.png)
 
 <!-- source:cn p6 unit:11 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p006-figure-02.png)
-
-<!-- source:cn p7 unit:12 -->
-
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p007-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p007-figure-02.png)
 
 <!-- source:cn p7 unit:13 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p007-figure-02.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p008-figure-01.png)
 
 <!-- source:cn p7 unit:14 -->
 
@@ -159,7 +155,7 @@ total 12
 
 <!-- source:cn p9 unit:28 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p009-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p010-figure-01.png)
 
 <!-- source:cn p9 unit:29 -->
 
@@ -167,7 +163,7 @@ total 12
 
 <!-- source:cn p10 unit:30 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p010-figure-01.png)
+![SDK](/assets/localized/figures/en/b01373c8a99501c979da.png)
 
 <!-- source:cn p10 unit:31 -->
 
@@ -175,7 +171,7 @@ total 12
 
 <!-- source:cn p11 unit:32 -->
 
-![SDK](/assets/localized/figures/zh/372deb2e5daaea81227c.png)
+![SDK](/assets/localized/figures/en/372deb2e5daaea81227c.png)
 
 <!-- source:cn p11 unit:33 -->
 
@@ -201,7 +197,7 @@ xx@ubuntu:~$ tar zcvf id_rsa_backup.tag.gz ~/.ssh
 
 <!-- source:cn p12 unit:38 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p012-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p013-figure-01.png)
 
 <!-- source:cn p12 unit:39 -->
 
@@ -209,7 +205,7 @@ xx@ubuntu:~$ tar zcvf id_rsa_backup.tag.gz ~/.ssh
 
 <!-- source:cn p13 unit:40 -->
 
-![SDK](/assets/localized/figures/zh/5cb7fba3a36dbf336a27.png)
+![SDK](/assets/localized/figures/en/5cb7fba3a36dbf336a27.png)
 
 <!-- source:cn p13 unit:41 -->
 
@@ -217,7 +213,7 @@ xx@ubuntu:~$ tar zcvf id_rsa_backup.tag.gz ~/.ssh
 
 <!-- source:cn p14 unit:42 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p014-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p015-figure-01.png)
 
 <!-- source:cn p14 unit:43 -->
 
@@ -229,11 +225,11 @@ xx@ubuntu:~$ tar zcvf id_rsa_backup.tag.gz ~/.ssh
 
 <!-- source:cn p15 unit:45 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p015-figure-01.png)
+![SDK](/assets/localized/figures/en/2e32e201be1483826052.png)
 
 <!-- source:cn p15 unit:46 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p015-figure-02.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p016-figure-02.png)
 
 <!-- source:cn p16 unit:47 -->
 
@@ -337,7 +333,7 @@ Do you want to retry (y/n)?
 
 <!-- source:cn p18 unit:66 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p018-figure-01.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p019-figure-01.png)
 
 <!-- source:cn p18 unit:67 -->
 
@@ -353,7 +349,7 @@ Do you want to retry (y/n)?
 
 <!-- source:cn p19 unit:70 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p019-figure-01.png)
+![SDK](/assets/localized/figures/en/f993d702b6785c81b4d5.png)
 
 <!-- source:cn p19 unit:71 -->
 
@@ -361,7 +357,7 @@ Do you want to retry (y/n)?
 
 <!-- source:cn p20 unit:72 -->
 
-![SDK](/assets/localized/figures/zh/5cb7fba3a36dbf336a27.png)
+![SDK](/assets/localized/figures/en/5cb7fba3a36dbf336a27.png)
 
 <!-- source:cn p20 unit:73 -->
 
@@ -369,7 +365,7 @@ Do you want to retry (y/n)?
 
 <!-- source:cn p21 unit:74 -->
 
-![SDK](/assets/localized/figures/zh/3bc3cdd8c0109fbcad5b.png)
+![SDK](/assets/localized/figures/en/3bc3cdd8c0109fbcad5b.png)
 
 <!-- source:cn p22 unit:76 -->
 
@@ -434,7 +430,7 @@ Rockchip 的 SDK 在通过内部测试验收标准后,才会对外正式发布�
 
 <!-- source:cn p23 unit:86f -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p023-hardware-flow.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p024-hardware-flow.png)
 
 <!-- source:cn p23 unit:88 -->
 
@@ -720,7 +716,7 @@ Rockchip SDK 代码管理采用与 Google 同步的 Repo 工具。建议保留 S
 
 <!-- source:cn p33 unit:133 -->
 
-![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/cn-p033-version-control.png)
+![SDK](/docs/rockchip-sdk-application-and-synchronization/assets/en-p035-version-control.png)
 
 <!-- source:cn p33 unit:135 -->
 

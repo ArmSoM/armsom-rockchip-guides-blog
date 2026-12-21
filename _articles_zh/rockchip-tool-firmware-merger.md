@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "Firmware_Merger"]
 
 {% raw %}
 
-![Firmware_Merger](/assets/rockchip-tools/flows/firmware-merger-zh.svg)
+![Firmware_Merger](/assets/rockchip-tools/flows/firmware-merger-en.svg)
 
 Firmware_Merger 从 `setting.ini` 生成固件文件，适用于需要明确整片存储布局的生产流程。选择烧写工具之前，必须先区分原手册的三种输出格式。
 

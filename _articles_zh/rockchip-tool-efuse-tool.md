@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "EfuseTool"]
 
 {% raw %}
 
-![EfuseTool](/assets/rockchip-tools/flows/efuse-tool-zh.svg)
+![EfuseTool](/assets/rockchip-tools/flows/efuse-tool-en.svg)
 
 EfuseTool 涉及公钥哈希等安全信息写入，eFuse/OTP 状态可能不可逆，应纳入板卡专用的生产配置流程，而不是当成普通恢复刷机工具。
 

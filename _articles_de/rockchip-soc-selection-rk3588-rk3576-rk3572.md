@@ -27,8 +27,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Plattformreferenz
-image: /assets/engineering-guides-20261117/soc-selection-de.png
-social_image: /assets/engineering-guides-20261117/soc-selection-de.png
+image: /assets/engineering-guides-20261117/soc-selection-en.png
+social_image: /assets/engineering-guides-20261117/soc-selection-en.png
 social_image_alt: Von der SoC-Spezifikation zum Produkt
 ---
 
@@ -36,7 +36,7 @@ social_image_alt: Von der SoC-Spezifikation zum Produkt
 
 Dieser Artikel verarbeitet den bereitgestellten Vergleich von neun Chips zu einer technischen Auswahlhilfe. Chipdaten sind keine Zusicherung von ArmSoM-Boardfunktionen. Fremde Messungen werden nicht als eigene Tests dargestellt; Fertigung, Leistungsaufnahme, Takt, Verfügbarkeit und Lebenszyklus werden nicht aus Modellnummern abgeleitet.
 
-![Von der SoC-Spezifikation zum Produkt](/assets/engineering-guides-20261117/soc-selection-de.svg)
+![Von der SoC-Spezifikation zum Produkt](/assets/engineering-guides-20261117/soc-selection-en.svg)
 
 ## 1. Auswahl nach CPU und Beschleunigern eingrenzen
 

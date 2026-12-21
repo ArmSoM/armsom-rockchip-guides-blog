@@ -21,8 +21,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Справочник по платформе
-image: /assets/engineering-guides-20261117/rk3572-amp-ru.png
-social_image: /assets/engineering-guides-20261117/rk3572-amp-ru.png
+image: /assets/engineering-guides-20261117/rk3572-amp-en.png
+social_image: /assets/engineering-guides-20261117/rk3572-amp-en.png
 social_image_alt: 'RK3572 AMP: сначала распределить ресурсы'
 ---
 
@@ -30,7 +30,7 @@ social_image_alt: 'RK3572 AMP: сначала распределить ресу�
 
 Руководство ArmSoM опирается на предоставленную запись проекта **RK3572 EVB1, Android 16, Linux 6.12**. Это не проверенный образ для конкретного продукта ArmSoM RK3572. Адреса, пути и параметры относятся к примеру. Скриншот обрывается в разделе восстановления; отсутствующие шаги не восстановлены предположениями.
 
-![RK3572 AMP: сначала распределить ресурсы](/assets/engineering-guides-20261117/rk3572-amp-ru.svg)
+![RK3572 AMP: сначала распределить ресурсы](/assets/engineering-guides-20261117/rk3572-amp-en.svg)
 
 ## 1. Выбираем один из четырёх вариантов
 

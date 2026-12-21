@@ -15,8 +15,8 @@ tags:
 - RK3588
 - DVFS
 - VDD_LOGIC
-image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-ja.png
-social_image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-ja.png
+image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png
+social_image: /assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png
 social_image_alt: 二つの安定区間に分けて電圧切り替えを除きます。
 ---
 
@@ -34,7 +34,7 @@ Vpp(B) = max(B) − min(B)
 ΔV = 0.90 V − 0.80 V = 100 mV
 ```
 
-![二つの安定区間に分けて電圧切り替えを除きます。](/assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-ja.png)
+![二つの安定区間に分けて電圧切り替えを除きます。](/assets/fae-engineering-20261214/rk3588-ripple-dvfs-probe-en.png)
 
 *二つの安定区間に分けて電圧切り替えを除きます。*
 

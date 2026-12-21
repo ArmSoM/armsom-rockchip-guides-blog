@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "Linux SecurityDM"]
 
 {% raw %}
 
-![Linux SecurityDM](/assets/rockchip-tools/flows/linux-dm-de.svg)
+![Linux SecurityDM](/assets/rockchip-tools/flows/linux-dm-en.svg)
 
 Linux SecurityDM 1.01 enthält das historische `mkdm.sh`, Konfiguration, Boot-Image-Werkzeuge und ein verschachteltes Ramdisk-Archiv. `dmv`, `fde`, `fde-s` und `ramdisk` erfüllen unterschiedliche Integritäts-, Verschlüsselungs- und Verpackungsaufgaben.
 

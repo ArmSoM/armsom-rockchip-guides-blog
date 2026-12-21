@@ -15,8 +15,8 @@ tags:
 - SPI
 - spidev
 - CS
-image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-zh.png
-social_image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-zh.png
+image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png
+social_image: /assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png
 social_image_alt: 命令与响应跨过第八个时钟时，片选应持续有效。
 ---
 
@@ -45,7 +45,7 @@ int read_id(int fd, uint8_t cmd, uint8_t *id)
 }
 ```
 
-![命令与响应跨过第八个时钟时，片选应持续有效。](/assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-zh.png)
+![命令与响应跨过第八个时钟时，片选应持续有效。](/assets/fae-engineering-20261218/linux-spidev-register-read-cs-gap-en.png)
 
 *命令与响应跨过第八个时钟时，片选应持续有效。*
 

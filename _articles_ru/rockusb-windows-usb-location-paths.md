@@ -14,8 +14,8 @@ tags:
 - RockUSB
 - Windows
 - USB
-image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-ru.png
-social_image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-ru.png
+image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png
+social_image: /assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png
 social_image_alt: Два разъёма одного компьютера с условными окончаниями путей USB(1) и USB(2).
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: Два разъёма одного компьютера с у�
 
 Когда запись не выполняется, переместите плату из A в B и повторите чтение. Окончания USB(1) и USB(2) на рисунке условны. На стенде сохраняйте полные пути. Верните вторую плату в A и сопоставьте оба активных экземпляра с разъёмами.
 
-![Два разъёма одного компьютера с условными окончаниями путей USB(1) и USB(2).](/assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-ru.png)
+![Два разъёма одного компьютера с условными окончаниями путей USB(1) и USB(2).](/assets/engineering-notes-d-20261208/rockusb-windows-usb-location-paths-en.png)
 
 *Два разъёма одного компьютера с условными окончаниями путей USB(1) и USB(2).*
 

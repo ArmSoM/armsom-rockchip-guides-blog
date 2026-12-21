@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "Firmware_Merger"]
 
 {% raw %}
 
-![Firmware_Merger](/assets/rockchip-tools/flows/firmware-merger-de.svg)
+![Firmware_Merger](/assets/rockchip-tools/flows/firmware-merger-en.svg)
 
 Firmware_Merger erzeugt ein Abbild anhand von `setting.ini`. Das ist für Fertigungsabläufe mit festgelegtem Speicherlayout nützlich. Wählen Sie zuerst das Format und danach das Schreibwerkzeug.
 

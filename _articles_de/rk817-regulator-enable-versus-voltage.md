@@ -13,8 +13,8 @@ tags:
 - RK817
 - PMIC
 - regulator
-image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-de.png
-social_image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-de.png
+image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png
+social_image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png
 social_image_alt: Sollwert, Reglerausgang und Verbraucherspannung sind getrennte Beobachtungen
 ---
 
@@ -36,7 +36,7 @@ done
 cat /sys/kernel/debug/regulator/regulator_summary
 ```
 
-![Sollwert, Reglerausgang und Verbraucherspannung sind getrennte Beobachtungen](/assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-de.png)
+![Sollwert, Reglerausgang und Verbraucherspannung sind getrennte Beobachtungen](/assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png)
 
 ## An beiden Enden messen
 

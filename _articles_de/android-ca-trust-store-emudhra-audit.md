@@ -25,8 +25,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Plattformreferenz
-image: /assets/engineering-guides-20261117/android-trust-de.png
-social_image: /assets/engineering-guides-20261117/android-trust-de.png
+image: /assets/engineering-guides-20261117/android-trust-en.png
+social_image: /assets/engineering-guides-20261117/android-trust-en.png
 social_image_alt: 'Android TLS: vier Vertrauenspfade'
 ---
 
@@ -34,7 +34,7 @@ social_image_alt: 'Android TLS: vier Vertrauenspfade'
 
 Dieser Leitfaden richtet sich an Teams mit eigener Android-Firmware. Die Befehle prüfen autorisierte Geräte und SDKs; sie dokumentieren keinen abgeschlossenen Sicherheitstest eines ArmSoM-Images. Die Vorlage liefert einen Untersuchungsanlass. Maßgeblich sind aktuelle Hinweise, Zielbranch und Anwendungsabhängigkeiten.
 
-![Android TLS: vier Vertrauenspfade](/assets/engineering-guides-20261117/android-trust-de.svg)
+![Android TLS: vier Vertrauenspfade](/assets/engineering-guides-20261117/android-trust-en.svg)
 
 ## 1. Vorfall und Wirkung einer Korrektur eingrenzen
 

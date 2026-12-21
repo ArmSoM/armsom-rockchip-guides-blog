@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "programmer_image_tool"]
 
 {% raw %}
 
-![programmer_image_tool](/assets/rockchip-tools/flows/programmer-image-tool-de.svg)
+![programmer_image_tool](/assets/rockchip-tools/flows/programmer-image-tool-en.svg)
 
 ## programmer_image_tool: sämtliche Beispiele beider Handbücher
 

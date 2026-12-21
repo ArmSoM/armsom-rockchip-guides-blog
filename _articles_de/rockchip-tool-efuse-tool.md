@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "EfuseTool"]
 
 {% raw %}
 
-![EfuseTool](/assets/rockchip-tools/flows/efuse-tool-de.svg)
+![EfuseTool](/assets/rockchip-tools/flows/efuse-tool-en.svg)
 
 EfuseTool betrifft Sicherheitsdaten wie öffentliche Schlüsselhashes. eFuse-/OTP-Zustände können irreversibel sein; das Werkzeug gehört in einen boardspezifischen Fertigungsablauf, nicht in einen gewöhnlichen Recovery-Prozess.
 

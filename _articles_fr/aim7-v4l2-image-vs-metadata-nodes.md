@@ -14,8 +14,8 @@ tags:
 - AIM7
 - RK3588
 - V4L2
-image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-fr.png
-social_image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-fr.png
+image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png
+social_image: /assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png
 social_image_alt: Dans cet exemple, les nœuds fournissent des données distinctes. Leur numéro peut changer.
 ---
 
@@ -27,7 +27,7 @@ Avec `v4l-utils` sur l’AIM7, listez les nœuds par périphérique. Remplacez `
 
 Si Capabilities de `VIDIOC_QUERYCAP` inclut le drapeau Device Capabilities, consultez Device Caps. Video Capture et Video Capture Multiplanar peuvent fournir des images. Un nœud limité à Metadata Capture fournit par exemple des statistiques. Video Output reçoit les données de l’application.
 
-![Dans cet exemple, les nœuds fournissent des données distinctes. Leur numéro peut changer.](/assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-fr.png)
+![Dans cet exemple, les nœuds fournissent des données distinctes. Leur numéro peut changer.](/assets/engineering-notes-e-20261214/aim7-v4l2-image-vs-metadata-nodes-en.png)
 
 *Dans cet exemple, les nœuds fournissent des données distinctes. Leur numéro peut changer.*
 

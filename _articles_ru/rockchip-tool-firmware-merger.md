@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "Firmware_Merger"]
 
 {% raw %}
 
-![Firmware_Merger](/assets/rockchip-tools/flows/firmware-merger-ru.svg)
+![Firmware_Merger](/assets/rockchip-tools/flows/firmware-merger-en.svg)
 
 Firmware_Merger формирует файл по `setting.ini` для производственного процесса с заданной разметкой накопителя. Сначала выберите формат, затем средство записи.
 

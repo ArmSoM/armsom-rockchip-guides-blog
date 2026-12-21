@@ -55,7 +55,7 @@ RGMII/RMII 主要模式连接图罗列如下：
 
 <!-- source: CN PDF p5; unit 5 -->
 
-![原始模式连接图, CN p5](/docs/rockchip-gmac-mode-configuration/assets/cn-p5-X112.png)
+![原始模式连接图, CN p5](/docs/rockchip-gmac-mode-configuration/assets/en-p6-X116.png)
 
 *原始模式连接图: CN PDF p5.*
 
@@ -69,7 +69,7 @@ RGMII/RMII 主要模式连接图罗列如下：
 
 <!-- source: CN PDF p6; unit 8 -->
 
-![原始模式连接图, CN p6](/docs/rockchip-gmac-mode-configuration/assets/cn-p6-X119.png)
+![原始模式连接图, CN p6](/docs/rockchip-gmac-mode-configuration/assets/en-p7-X121.png)
 
 *原始模式连接图: CN PDF p6.*
 
@@ -83,7 +83,7 @@ TXCLK 所需时钟由 PHY 提供，PHY 25M 时钟由主控提供。
 
 <!-- source: CN PDF p7; unit 11 -->
 
-![原始模式连接图, CN p7](/docs/rockchip-gmac-mode-configuration/assets/cn-p7-X123.png)
+![原始模式连接图, CN p7](/docs/rockchip-gmac-mode-configuration/assets/en-p8-X125.png)
 
 *原始模式连接图: CN PDF p7.*
 
@@ -97,7 +97,7 @@ TXCLK 所需时钟由 PHY 提供，PHY 25M 时钟由晶振提供。
 
 <!-- source: CN PDF p8; unit 14 -->
 
-![原始模式连接图, CN p8](/docs/rockchip-gmac-mode-configuration/assets/cn-p8-X127.png)
+![原始模式连接图, CN p8](/docs/rockchip-gmac-mode-configuration/assets/en-p9-X129.png)
 
 *原始模式连接图: CN PDF p8.*
 
@@ -115,7 +115,7 @@ TXCLK 所需时钟由 PHY 提供，PHY 25M 时钟由晶振提供。
 
 <!-- source: CN PDF p9; unit 18 -->
 
-![原始模式连接图, CN p9](/docs/rockchip-gmac-mode-configuration/assets/cn-p9-X132.png)
+![原始模式连接图, CN p9](/docs/rockchip-gmac-mode-configuration/assets/en-p10-X134.png)
 
 *原始模式连接图: CN PDF p9.*
 
@@ -129,7 +129,7 @@ PHY 提供 RMII 所需时钟
 
 <!-- source: CN PDF p10; unit 21 -->
 
-![原始模式连接图, CN p10](/docs/rockchip-gmac-mode-configuration/assets/cn-p10-X136.png)
+![原始模式连接图, CN p10](/docs/rockchip-gmac-mode-configuration/assets/en-p11-X138.png)
 
 *原始模式连接图: CN PDF p10.*
 

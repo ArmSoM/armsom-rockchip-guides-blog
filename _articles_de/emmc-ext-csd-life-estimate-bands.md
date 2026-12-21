@@ -13,8 +13,8 @@ tags:
 - eMMC
 - EXT_CSD
 - PRE_EOL_INFO
-image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-de.png
-social_image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-de.png
+image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png
+social_image: /assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png
 social_image_alt: Getrennte Lebensdauerbereiche für Typ A und B neben dem Reserveblockstatus
 ---
 
@@ -33,7 +33,7 @@ cat /sys/block/mmcblk0/device/cid
 sudo mmc extcsd read /dev/mmcblk0 | grep -Ei 'life.*time|pre.?eol'
 ```
 
-![Getrennte Lebensdauerbereiche für Typ A und B neben dem Reserveblockstatus](/assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-de.png)
+![Getrennte Lebensdauerbereiche für Typ A und B neben dem Reserveblockstatus](/assets/engineering-notes-c-20261208/emmc-ext-csd-life-estimate-bands-en.png)
 
 ## Den Befund dokumentieren
 

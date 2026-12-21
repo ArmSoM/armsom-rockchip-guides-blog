@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "SDDiskTool"]
 
 {% raw %}
 
-![SDDiskTool](/assets/rockchip-tools/flows/sd-disk-tool-zh.svg)
+![SDDiskTool](/assets/rockchip-tools/flows/sd-disk-tool-en.svg)
 
 SDDiskTool 制作不同用途的 Rockchip 可移动介质，界面提供 Upgrade Firmware、PCBA Test、SD Boot。它们并不等同于把任意 Linux 发行版磁盘镜像写进卡里。
 

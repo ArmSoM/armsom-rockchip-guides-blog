@@ -14,8 +14,8 @@ tags:
 - UART
 - 8N1
 - FIFO
-image: /assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-zh.png
-social_image: /assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-zh.png
+image: /assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.png
+social_image: /assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.png
 social_image_alt: 同一段连续数据分两次送达，拼接后才能判断有没有丢字节。
 ---
 
@@ -38,7 +38,7 @@ read #1     40  41
 read #2             42  43  44
 ```
 
-![同一段连续数据分两次送达，拼接后才能判断有没有丢字节。](/assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-zh.png)
+![同一段连续数据分两次送达，拼接后才能判断有没有丢字节。](/assets/fae-engineering-20261218/rockchip-uart-rx-burst-loss-en.png)
 
 *同一段连续数据分两次送达，拼接后才能判断有没有丢字节。*
 

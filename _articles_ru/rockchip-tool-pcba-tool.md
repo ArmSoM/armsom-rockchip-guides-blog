@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "RKPCBATool"]
 
 {% raw %}
 
-![RKPCBATool](/assets/rockchip-tools/flows/pcba-tool-ru.svg)
+![RKPCBATool](/assets/rockchip-tools/flows/pcba-tool-en.svg)
 
 ## Руководство PCBA уже доступно в четырёх языковых статьях
 

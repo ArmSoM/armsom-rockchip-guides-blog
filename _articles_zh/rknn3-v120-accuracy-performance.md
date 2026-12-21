@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-accuracy-performance-zh.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-accuracy-performance-zh.png"
+image: "/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.png"
 social_image_alt: "精度与性能: 原始模型基线 → 转换结果比对 → 目标设备验证 → 业务负载验收"
 ---
 
@@ -20,7 +20,7 @@ social_image_alt: "精度与性能: 原始模型基线 → 转换结果比对 �
 
 > 本文为基于官方文档的原创技术解读与实施建议。尚未在 ArmSoM 硬件上验证本流程；具体支持范围需匹配目标芯片、SDK、Runtime、驱动和固件。
 
-[![精度与性能: 原始模型基线 → 转换结果比对 → 目标设备验证 → 业务负载验收](/assets/rknn3-v120/rknn3-v120-accuracy-performance-zh.png)](/assets/rknn3-v120/rknn3-v120-accuracy-performance-zh.svg)
+[![精度与性能: 原始模型基线 → 转换结果比对 → 目标设备验证 → 业务负载验收](/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.png)](/assets/rknn3-v120/rknn3-v120-accuracy-performance-en.svg)
 
 *ArmSoM 原创流程图：实施步骤示意，不代表硬件测试结果。点击可查看矢量图。*
 

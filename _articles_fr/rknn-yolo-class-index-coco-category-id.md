@@ -14,8 +14,8 @@ tags:
 - RKNN
 - YOLOv8
 - COCO
-image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-fr.png
-social_image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-fr.png
+image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png
+social_image: /assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png
 social_image_alt: L’indice 11 désigne stop sign ; l’identifiant COCO saute 12 et vaut 13.
 ---
 
@@ -27,7 +27,7 @@ Fixez l’image et le modèle sur la carte ArmSoM. Relevez l’indice de classe 
 
 Dans l’exemple COCO de YOLOv8 du Rockchip Model Zoo, l’indice 0 désigne person et l’identifiant vaut 1. Essayez aussi l’indice 11. Il désigne stop sign et son identifiant est 13. Un simple décalage de +1 donnerait 12. Un test limité à person laisse passer l’erreur.
 
-![L’indice 11 désigne stop sign ; l’identifiant COCO saute 12 et vaut 13.](/assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-fr.png)
+![L’indice 11 désigne stop sign ; l’identifiant COCO saute 12 et vaut 13.](/assets/engineering-notes-d-20261208/rknn-yolo-class-index-coco-category-id-en.png)
 
 *L’indice 11 désigne stop sign ; l’identifiant COCO saute 12 et vaut 13.*
 

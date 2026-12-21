@@ -15,8 +15,8 @@ tags:
 - RK3588
 - CPUFreq
 - Linux
-image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-ja.png
-social_image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-ja.png
+image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png
+social_image: /assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png
 social_image_alt: 滞在時間の比が 1 対 4 の例で、加重平均は 1.56 GHz です。
 ---
 
@@ -28,7 +28,7 @@ Sige7 などの RK3588 ボードで policy ごとの related_cpus を読み、�
 
 カーネルが time_in_state を提供していれば負荷の直前と直後に保存し、周波数をキーとして行をそろえます。600 MHz が 200 カウント、1.8 GHz が 800 カウント増えた二状態の例では、割合は 20% と 80%、時間加重平均は 1.56 GHz です。単位は割合の計算で相殺されます。
 
-![滞在時間の比が 1 対 4 の例で、加重平均は 1.56 GHz です。](/assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-ja.png)
+![滞在時間の比が 1 対 4 の例で、加重平均は 1.56 GHz です。](/assets/engineering-notes-d-20261208/rk3588-cpufreq-residency-window-en.png)
 
 *滞在時間の比が 1 対 4 の例で、加重平均は 1.56 GHz です。*
 

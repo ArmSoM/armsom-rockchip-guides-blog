@@ -14,8 +14,8 @@ tags:
 - MEMS
 - P2 Pro
 - PCB
-image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-fr.png
-social_image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-fr.png
+image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png
+social_image: /assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png
 social_image_alt: Contrôler le centrage des trous et les surfaces de contact.
 ---
 
@@ -27,7 +27,7 @@ Immobilisez la source et le micro. Conservez distance, angle et gain. Désactive
 
 Suivez le trajet à travers la façade, le silicone et le circuit imprimé jusqu’à l’entrée inférieure. Un col étroit devant une cavité peut résonner. Un joint décalé peut obstruer l’entrée. Un via ouvert à l’intérieur du joint laisse passer les sons internes. Si les pics se déplacent au remontage, contrôlez les fuites et la compression.
 
-![Contrôler le centrage des trous et les surfaces de contact.](/assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-fr.png)
+![Contrôler le centrage des trous et les surfaces de contact.](/assets/fae-engineering-20261214/mems-microphone-enclosure-port-gasket-en.png)
 
 *Contrôler le centrage des trous et les surfaces de contact.*
 

@@ -14,8 +14,8 @@ tags:
 - Sige5
 - Armbian
 - ext4
-image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-de.png
-social_image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-de.png
+image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png
+social_image: /assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png
 social_image_alt: Der größte Unterschied liegt im Beispiel zwischen Karte und Partition. Die Werte sind gerundet.
 ---
 
@@ -29,7 +29,7 @@ Bei 59,5 GiB Kartenkapazität, 8 GiB Partition und 7,8 GiB Dateisystem liegt der
 
 Vergleichen Sie dieselben Einheiten. Nominell 64 GB entsprechen ungefähr 59,6 GiB. Damit lässt sich eine 8-GiB-Partition nicht erklären. Vergleichen Sie SIZE in `lsblk` mit der Gesamtgröße in df, jeweils in Bytes.
 
-![Der größte Unterschied liegt im Beispiel zwischen Karte und Partition. Die Werte sind gerundet.](/assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-de.png)
+![Der größte Unterschied liegt im Beispiel zwischen Karte und Partition. Die Werte sind gerundet.](/assets/engineering-notes-e-20261214/sige5-armbian-ext4-sd-card-capacity-en.png)
 
 *Der größte Unterschied liegt im Beispiel zwischen Karte und Partition. Die Werte sind gerundet.*
 

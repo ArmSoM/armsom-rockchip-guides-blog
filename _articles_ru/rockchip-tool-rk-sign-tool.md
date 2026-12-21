@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "rk_sign_tool and sign_tool"]
 
 {% raw %}
 
-![rk_sign_tool and sign_tool](/assets/rockchip-tools/flows/rk-sign-tool-ru.svg)
+![rk_sign_tool and sign_tool](/assets/rockchip-tools/flows/rk-sign-tool-en.svg)
 
 ## sign_tool V1.0: подпись, проверка и внешнее подписание
 

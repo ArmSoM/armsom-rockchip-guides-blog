@@ -304,7 +304,7 @@ cat /sys/kernel/debug/rknpu/version
 
 <!-- PDF p.12; extraction unit 47 -->
 
-![RKLLM 原稿技术配图 — PDF p.12](/docs/rockchip-rkllm-sdk/assets/cn-p012-figure-02.png)
+![RKLLM 原稿技术配图 — PDF p.12](/docs/rockchip-rkllm-sdk/assets/en-p013-figure-02.png)
 
 原图可复制转录（日志原文；不是 ArmSoM 实测；已模糊账号不恢复）:
 
@@ -1834,7 +1834,7 @@ export RKLLM_LOG_LEVEL=2  //除了性能数据，还会打印cache长度等更�
 
 <!-- PDF p.46; extraction unit 254 -->
 
-![RKLLM 原稿技术配图 — PDF p.46](/assets/localized/figures/zh/dba6e11ac7a0ee7c9806.png)
+![RKLLM 原稿技术配图 — PDF p.46](/docs/rockchip-rkllm-sdk/assets/en-p056-figure-02.png)
 
 原图可复制转录（日志原文；不是 ArmSoM 实测；已模糊账号不恢复）:
 
@@ -2021,7 +2021,7 @@ rkllm_server_demo 目录下的 build_rkllm_server_flask.sh 即为 RKLLM-Server-F
 
 <!-- PDF p.50; extraction unit 276 -->
 
-![RKLLM 原稿技术配图 — PDF p.50](/docs/rockchip-rkllm-sdk/assets/cn-p050-figure-02.png)
+![RKLLM 原稿技术配图 — PDF p.50](/docs/rockchip-rkllm-sdk/assets/en-p060-figure-02.png)
 
 原图可复制转录（日志原文；不是 ArmSoM 实测；已模糊账号不恢复）:
 
@@ -2055,7 +2055,7 @@ Press CTRL+C to quit
 
 <!-- PDF p.51; extraction unit 280 -->
 
-![RKLLM 原稿技术配图 — PDF p.51](/docs/rockchip-rkllm-sdk/assets/cn-p051-figure-02.png)
+![RKLLM 原稿技术配图 — PDF p.51](/docs/rockchip-rkllm-sdk/assets/en-p061-figure-02.png)
 
 <!-- PDF p.51; extraction unit 281 -->
 
@@ -2523,7 +2523,7 @@ A:The current temperature in San Francisco is 26.1°C. Tomorrow, the temperature
 
 <!-- PDF p.60; extraction unit 320 -->
 
-![RKLLM 原稿技术配图 — PDF p.60](/assets/localized/figures/zh/7a45b3480d5060391bb2.png)
+![RKLLM 原稿技术配图 — PDF p.60](/docs/rockchip-rkllm-sdk/assets/en-p072-figure-02.png)
 
 <!-- PDF p.60; extraction unit 321 -->
 
@@ -2574,7 +2574,7 @@ A:The current temperature in San Francisco is 26.1°C. Tomorrow, the temperature
 
 <!-- PDF p.61; extraction unit 329 -->
 
-![RKLLM 原稿技术配图 — PDF p.61](/assets/localized/figures/zh/c6e709181935b902ca33.png)
+![RKLLM 原稿技术配图 — PDF p.61](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-02.png)
 
 原图可复制转录（日志原文；不是 ArmSoM 实测；已模糊账号不恢复）:
 
@@ -2608,7 +2608,7 @@ RKLLM-Server-Gradio 与 RKLLM-Server-Flask 的部署实现的基本一致，同�
 
 <!-- PDF p.62; extraction unit 334 -->
 
-![RKLLM 原稿技术配图 — PDF p.62](/assets/localized/figures/zh/3f97cc1cf0db9a9b943b.png)
+![RKLLM 原稿技术配图 — PDF p.62](/docs/rockchip-rkllm-sdk/assets/en-p074-figure-03.png)
 
 <!-- PDF p.62; extraction unit 335 -->
 
@@ -2640,7 +2640,7 @@ client = Client("http://172.16.10.xx:8080/")
 
 <!-- PDF p.63; extraction unit 339 -->
 
-![RKLLM 原稿技术配图 — PDF p.63](/docs/rockchip-rkllm-sdk/assets/cn-p063-figure-02.png)
+![RKLLM 原稿技术配图 — PDF p.63](/assets/localized/figures/en/0593f27d5a192716617a.png)
 
 原图可复制转录（日志原文；不是 ArmSoM 实测；已模糊账号不恢复）:
 

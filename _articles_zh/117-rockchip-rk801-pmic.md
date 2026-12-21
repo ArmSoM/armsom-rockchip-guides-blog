@@ -60,9 +60,9 @@ RK801 是一款高性能 PMIC,RK801 集成 4 个大电流 DCDC、2 个 LDO、1 �
 
 <!-- cn PDF p.5 -->
 
-![中文原图 — p.5](/docs/rockchip-rk801-pmic/assets/cn-p005-figure-01.png)
+![配图（中文稿对应位置） — p.5](/docs/rockchip-rk801-pmic/assets/en-p006-figure-01.png)
 
-*中文原图 — p.5*
+*配图（中文稿对应位置） — p.5*
 
 <!-- cn PDF p.5 -->
 
@@ -70,15 +70,15 @@ RK801 是一款高性能 PMIC,RK801 集成 4 个大电流 DCDC、2 个 LDO、1 �
 
 <!-- cn PDF p.6 -->
 
-![中文原图 — p.6](/assets/localized/figures/zh/90755be9586b648c5a0a.png)
+![配图（中文稿对应位置） — p.6](/docs/rockchip-rk801-pmic/assets/en-p007-figure-01.png)
 
-*中文原图 — p.6*
+*配图（中文稿对应位置） — p.6*
 
 <!-- cn PDF p.6 -->
 
-![中文原图 — p.6](/assets/localized/figures/zh/9e83004ffece4c0e8eff.png)
+![配图（中文稿对应位置） — p.6](/docs/rockchip-rk801-pmic/assets/en-p007-figure-02.png)
 
-*中文原图 — p.6*
+*配图（中文稿对应位置） — p.6*
 
 <!-- cn PDF p.6 -->
 
@@ -272,9 +272,9 @@ DTS 的配置包括:I2C 挂载、主体、regulator等部分。如下以 arch/ar
 
 <!-- cn PDF p.9 -->
 
-![中文原图 — p.9](/docs/rockchip-rk801-pmic/assets/cn-p009-figure-01.png)
+![配图（中文稿对应位置） — p.9](/docs/rockchip-rk801-pmic/assets/en-p011-figure-01.png)
 
-*中文原图 — p.9*
+*配图（中文稿对应位置） — p.9*
 
 <!-- cn PDF p.9 -->
 

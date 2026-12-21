@@ -13,8 +13,8 @@ tags:
 - RK817
 - PMIC
 - regulator
-image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-ja.png
-social_image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-ja.png
+image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png
+social_image: /assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png
 social_image_alt: 設定電圧、レギュレーター出力、負荷端子を別の観測点として示した例
 ---
 
@@ -36,7 +36,7 @@ done
 cat /sys/kernel/debug/regulator/regulator_summary
 ```
 
-![設定電圧、レギュレーター出力、負荷端子を別の観測点として示した例](/assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-ja.png)
+![設定電圧、レギュレーター出力、負荷端子を別の観測点として示した例](/assets/engineering-notes-c-20261208/rk817-regulator-enable-versus-voltage-en.png)
 
 ## 供給経路の両端で測る
 

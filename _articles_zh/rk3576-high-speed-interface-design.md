@@ -10,13 +10,13 @@ author: "ArmSoM Editorial"
 category: production
 products: ["CM5", "Sige5"]
 tags: ["Rockchip", "ArmSoM", "hardware design"]
-image: "/assets/hardware-design-series/rk3576-high-speed-interface-design-zh.svg"
+image: "/assets/hardware-design-series/rk3576-high-speed-interface-design-en.svg"
 last_modified_at: "2026-11-09"
 ---
 
 # RK3576 高速接口设计：原理图与 PCB 如何配合检查
 
-![阅读路线](/assets/hardware-design-series/rk3576-high-speed-interface-design-zh.svg)
+![阅读路线](/assets/hardware-design-series/rk3576-high-speed-interface-design-en.svg)
 
 ## 适用范围与资料
 
@@ -53,7 +53,7 @@ last_modified_at: "2026-11-09"
 
 ## 原文配图
 
-[![原文配图 — rk3576](/assets/hardware-design-series/rk3576-cn.png)](/assets/hardware-design-series/rk3576-cn.png)
+[![原文配图 — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
 
 中文稿原图。 参考设计，不是 ArmSoM 板卡原理图。
 
@@ -110,11 +110,11 @@ PCIe 数据参考 85Ω、PCIe REFCLK 100Ω、eDP 90Ω，DP 专用 100Ω而共享
 
 下图为原稿参考页，包含对应电路图或时序图；点击可查看大图。位号和元件值属于参考设计，不是 ArmSoM 产品原理图。
 
-[![RK3576 高速接口设计：阻抗、回流、残桩与整链路检查 · 3-16](/assets/rk3576-hardware-series-2/rk3576-cn-p165.png)](/assets/rk3576-hardware-series-2/rk3576-cn-p165.png)
+[![RK3576 高速接口设计：阻抗、回流、残桩与整链路检查 · 3-16](/assets/rk3576-hardware-series-2/rk3576-en-p180.png)](/assets/rk3576-hardware-series-2/rk3576-en-p180.png)
 
 中文原稿 · PDF 165 · 3-16
 
-[![RK3576 高速接口设计：阻抗、回流、残桩与整链路检查 · 3-27](/assets/rk3576-hardware-series-2/rk3576-cn-p168.png)](/assets/rk3576-hardware-series-2/rk3576-cn-p168.png)
+[![RK3576 高速接口设计：阻抗、回流、残桩与整链路检查 · 3-27](/assets/rk3576-hardware-series-2/rk3576-en-p184.png)](/assets/rk3576-hardware-series-2/rk3576-en-p184.png)
 
 中文原稿 · PDF 168 · 3-27
 

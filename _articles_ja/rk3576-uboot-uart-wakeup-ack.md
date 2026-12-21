@@ -15,8 +15,8 @@ tags:
 - RK3576
 - U-Boot
 - UART
-image: /assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-ja.png
-social_image: /assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-ja.png
+image: /assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-en.png
+social_image: /assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-en.png
 social_image_alt: 受信、応答、起動の三つに分けてログを読みます。
 ---
 
@@ -37,7 +37,7 @@ index:0   cmdsize:10   acksize:8    wakeup? no
 index:1   cmdsize:8    acksize:10   wakeup? yes
 ```
 
-![受信、応答、起動の三つに分けてログを読みます。](/assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-ja.png)
+![受信、応答、起動の三つに分けてログを読みます。](/assets/fae-engineering-20261214/rk3576-uboot-uart-wakeup-ack-en.png)
 
 *受信、応答、起動の三つに分けてログを読みます。*
 

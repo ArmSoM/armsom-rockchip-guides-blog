@@ -10,10 +10,10 @@ author: "ArmSoM"
 category: "linux"
 products: ["CM5"]
 tags: ["Armbian", "Linux", "ArmSoM", "Rockchip", "Debian", "Ubuntu"]
-image: "/assets/localized/figures/de/59e02f2ac18d212dd42f.png"
+image: "/assets/rk3576/cm5.png"
 ---
 
-![CM5 mit Armbian: vom Modulprototyp zum eigenen Linux-Gerät](/assets/localized/figures/de/59e02f2ac18d212dd42f.png)
+![CM5 mit Armbian: vom Modulprototyp zum eigenen Linux-Gerät](/assets/rk3576/cm5.png)
 
 *Offizielle ArmSoM-Produktabbildung; Chipfunktionen belegen nicht die vollständige Beschleunigungsunterstützung eines Armbian-Images.*
 
@@ -51,7 +51,7 @@ Schaltpläne, Modulbelegung und Trägerdesign vergleichen, bevor Funktionen akti
 **Edge-Vision-Knoten:** Erfassung, Inferenz und Netzausgabe getrennt prüfen. Erst feste Dateien vergleichen, dann Kamera anschließen und Kühlung bewerten. NPU und Videobeschleunigung benötigen passende Software. Ein CPU-Referenzpfad trennt Modellfehler von Treiberproblemen.
 
 
-![Entwicklungsablauf: Hardware und Image zuordnen, dann Anwendung und Wartung prüfen.](/assets/armbian-series/workflow-de.svg)
+![Entwicklungsablauf: Hardware und Image zuordnen, dann Anwendung und Wartung prüfen.](/assets/armbian-series/workflow-en.svg)
 
 ## 5. Eigene Trägerplatine schrittweise starten
 

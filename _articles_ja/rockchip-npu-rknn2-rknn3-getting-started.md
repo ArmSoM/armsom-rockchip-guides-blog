@@ -27,8 +27,8 @@ tags:
 - ArmSoM
 - Zero5
 content_type: platform-reference
-image: /assets/npu-rknn2-rknn3/route-ja.png
-social_image: /assets/npu-rknn2-rknn3/route-ja.png
+image: /assets/npu-rknn2-rknn3/route-en.png
+social_image: /assets/npu-rknn2-rknn3/route-en.png
 social_image_alt: RK3588・RK3576 は RKNN2、RK3572 は RKNN3
 last_modified_at: '2026-12-01'
 ---
@@ -41,7 +41,7 @@ ArmSoM は、小型エッジ AI 機器向けに、RK3572 を搭載する **Zero5
 
 > 対象範囲：Sige7、AIM7、LM7 などの RK3588 製品、CM5、Sige5 などの RK3576 製品を利用する開発者向けのプラットフォーム解説です。RK3572 の手順は公式 SDK に基づきます。ボードの OS イメージ、カーネルドライバー、Runtime は別途対応を確認してください。資料とサンプルコードを照合しており、ArmSoM 実機での推論性能測定を報告するものではありません。
 
-![推論を行うチップに応じて RKNN2 または RKNN3 を選択](/assets/npu-rknn2-rknn3/route-ja.svg)
+![推論を行うチップに応じて RKNN2 または RKNN3 を選択](/assets/npu-rknn2-rknn3/route-en.svg)
 
 ## 1. パッケージを入れる前にスタックを選ぶ
 
@@ -67,7 +67,7 @@ ArmSoM は、小型エッジ AI 機器向けに、RK3572 を搭載する **Zero5
 
 ## 2. 変換、接続評価、単体実行を分ける
 
-![モデル変換、ボード接続評価、ボード上での単体実行という三段階](/assets/npu-rknn2-rknn3/workflow-ja.svg)
+![モデル変換、ボード接続評価、ボード上での単体実行という三段階](/assets/npu-rknn2-rknn3/workflow-en.svg)
 
 | 段階 | 実行場所 | 確認する成果 |
 | --- | --- | --- |
@@ -294,7 +294,7 @@ Zero5 は本記事では計画段階の製品として紹介しています。�
 
 先に呼び出し元を決めます。カメラ画面を持つ APK、複数アプリで共有するシステムプロセス、ローカル言語モデルのクライアントでは、モデルの所有者、デバイス権限、結果の受け渡し、障害復旧が変わります。
 
-![Android の三つの NPU 組み込み経路：JNI、システムサービス、ローカル HTTP](/assets/npu-rknn2-rknn3/android-ja.svg)
+![Android の三つの NPU 組み込み経路：JNI、システムサービス、ローカル HTTP](/assets/npu-rknn2-rknn3/android-en.svg)
 
 | 組み込み方法 | 主な用途 | 役割分担 |
 | --- | --- | --- |

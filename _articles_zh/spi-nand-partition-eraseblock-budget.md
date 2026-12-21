@@ -14,8 +14,8 @@ tags:
 - SPI NAND
 - MTD
 - UBI
-image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-zh.png
-social_image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-zh.png
+image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png
+social_image: /assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png
 social_image_alt: 128 个物理块中预留 5 块，镜像需要的 124 块比预算多一块。
 ---
 
@@ -32,7 +32,7 @@ cat /proc/mtd
 cat /sys/class/mtd/mtd0/erasesize
 ```
 
-![128 个物理块中预留 5 块，镜像需要的 124 块比预算多一块。](/assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-zh.png)
+![128 个物理块中预留 5 块，镜像需要的 124 块比预算多一块。](/assets/fae-engineering-20261215/spi-nand-partition-eraseblock-budget-en.png)
 
 *128 个物理块中预留 5 块，镜像需要的 124 块比预算多一块。*
 

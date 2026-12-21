@@ -14,8 +14,8 @@ tags:
 - GPT
 - parameter.txt
 - eMMC
-image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-zh.png
-social_image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-zh.png
+image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.png
+social_image: /assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.png
 social_image_alt: 原分区到 20 MiB 结束，扩容后侵入下一分区 2 MiB。
 ---
 
@@ -35,7 +35,7 @@ print(hex(end), overlap * 512 // (1024**2))
 # 0xb000 2
 ```
 
-![原分区到 20 MiB 结束，扩容后侵入下一分区 2 MiB。](/assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-zh.png)
+![原分区到 20 MiB 结束，扩容后侵入下一分区 2 MiB。](/assets/fae-engineering-20261218/rockchip-parameter-partition-overlap-check-en.png)
 
 *原分区到 20 MiB 结束，扩容后侵入下一分区 2 MiB。*
 

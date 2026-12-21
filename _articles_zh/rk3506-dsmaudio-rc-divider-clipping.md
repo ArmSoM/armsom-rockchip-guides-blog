@@ -14,8 +14,8 @@ tags:
 - RK3506G
 - DSMAudio
 - RC
-image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-zh.png
-social_image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-zh.png
+image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png
+social_image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png
 social_image_alt: 单支路等效电路中，R2 同时参与分压和时间常数计算。
 ---
 
@@ -33,7 +33,7 @@ R_eq = (R1 × R2) / (R1 + R2) ≈ 848 Ω
 f_c = 1 / (2π × R_eq × C) ≈ 33.5 kHz
 ```
 
-![单支路等效电路中，R2 同时参与分压和时间常数计算。](/assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-zh.png)
+![单支路等效电路中，R2 同时参与分压和时间常数计算。](/assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png)
 
 *单支路等效电路中，R2 同时参与分压和时间常数计算。*
 

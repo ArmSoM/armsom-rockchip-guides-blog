@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-moe-export-ru.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-moe-export-ru.png"
+image: "/assets/rknn3-v120/rknn3-v120-moe-export-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v120-moe-export-en.png"
 social_image_alt: "Экспорт модели MoE: Проверить экспертов → Проверить раскладку весов → Сравнить один слой → Проверить модель и устройство"
 ---
 
@@ -20,7 +20,7 @@ MoE разделяет число экспертов, используемых �
 
 > Это авторское техническое объяснение и рекомендации по внедрению на основе официальной документации. Этот процесс не проверялся на оборудовании ArmSoM. Перед внедрением согласуйте целевой чип, SDK, Runtime, драйвер и прошивку.
 
-[![Экспорт модели MoE: Проверить экспертов → Проверить раскладку весов → Сравнить один слой → Проверить модель и устройство](/assets/rknn3-v120/rknn3-v120-moe-export-ru.png)](/assets/rknn3-v120/rknn3-v120-moe-export-ru.svg)
+[![Экспорт модели MoE: Проверить экспертов → Проверить раскладку весов → Сравнить один слой → Проверить модель и устройство](/assets/rknn3-v120/rknn3-v120-moe-export-en.png)](/assets/rknn3-v120/rknn3-v120-moe-export-en.svg)
 
 *Оригинальная схема ArmSoM: порядок работы, а не результаты аппаратных испытаний. Нажмите для открытия векторной версии.*
 

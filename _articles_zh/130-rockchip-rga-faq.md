@@ -1137,7 +1137,7 @@ Q2.11:使用RGA其他功能正常,仅在RGB与YUV格式转换时出现严重色�
 
 <!-- cn PDF p.28 -->
 
-![中文 PDF 原图 — p.28](/docs/rockchip-rga-faq/assets/cn-p028-figure-01.png)
+![中文 PDF 原图 — p.28](/docs/rockchip-rga-faq/assets/en-p031-figure-01.png)
 
 *中文 PDF 原图 — p.28*
 
@@ -1147,7 +1147,7 @@ Q2.11:使用RGA其他功能正常,仅在RGB与YUV格式转换时出现严重色�
 
 <!-- cn PDF p.28 -->
 
-![中文 PDF 原图 — p.28](/docs/rockchip-rga-faq/assets/cn-p028-figure-02.png)
+![中文 PDF 原图 — p.28](/docs/rockchip-rga-faq/assets/en-p032-figure-01.png)
 
 *中文 PDF 原图 — p.28*
 
@@ -1161,7 +1161,7 @@ Q2.12:RGA如何实现OSD叠加字幕?预期:
 
 <!-- cn PDF p.29 -->
 
-![中文 PDF 原图 — p.29](/docs/rockchip-rga-faq/assets/cn-p029-figure-01.png)
+![中文 PDF 原图 — p.29](/docs/rockchip-rga-faq/assets/en-p033-figure-01.png)
 
 *中文 PDF 原图 — p.29*
 
@@ -1214,7 +1214,7 @@ Q2.16:调用RGA执行alpha叠加,前景图像的alpha值为0x0,为什么结果�
 
 <!-- cn PDF p.31 -->
 
-![中文 PDF 原图 — p.31](/docs/rockchip-rga-faq/assets/cn-p031-figure-01.png)
+![中文 PDF 原图 — p.31](/docs/rockchip-rga-faq/assets/en-p035-figure-01.png)
 
 *中文 PDF 原图 — p.31*
 
@@ -1224,7 +1224,7 @@ Q2.16:调用RGA执行alpha叠加,前景图像的alpha值为0x0,为什么结果�
 
 <!-- cn PDF p.31 -->
 
-![中文 PDF 原图 — p.31](/docs/rockchip-rga-faq/assets/cn-p031-figure-02.png)
+![中文 PDF 原图 — p.31](/docs/rockchip-rga-faq/assets/en-p035-figure-02.png)
 
 *中文 PDF 原图 — p.31*
 
@@ -1234,7 +1234,7 @@ Q2.16:调用RGA执行alpha叠加,前景图像的alpha值为0x0,为什么结果�
 
 <!-- cn PDF p.32 -->
 
-![中文 PDF 原图 — p.32](/docs/rockchip-rga-faq/assets/cn-p032-figure-01.png)
+![中文 PDF 原图 — p.32](/docs/rockchip-rga-faq/assets/en-p036-figure-01.png)
 
 *中文 PDF 原图 — p.32*
 
@@ -1252,7 +1252,7 @@ Q2.18:调用RGA执行图像旋转时,结果图像被拉伸?预期:
 
 <!-- cn PDF p.33 -->
 
-![中文 PDF 原图 — p.33](/docs/rockchip-rga-faq/assets/cn-p033-figure-01.png)
+![中文 PDF 原图 — p.33](/docs/rockchip-rga-faq/assets/en-p037-figure-01.png)
 
 *中文 PDF 原图 — p.33*
 
@@ -1262,7 +1262,7 @@ Q2.18:调用RGA执行图像旋转时,结果图像被拉伸?预期:
 
 <!-- cn PDF p.34 -->
 
-![中文 PDF 原图 — p.34](/docs/rockchip-rga-faq/assets/cn-p034-figure-01.png)
+![中文 PDF 原图 — p.34](/docs/rockchip-rga-faq/assets/en-p038-figure-01.png)
 
 *中文 PDF 原图 — p.34*
 
@@ -1276,7 +1276,7 @@ Q2.19:RGB888输出缩放后结果显示图像是斜的,并且有黑线?原图(19
 
 <!-- cn PDF p.34 -->
 
-![中文 PDF 原图 — p.34](/docs/rockchip-rga-faq/assets/cn-p034-figure-02.png)
+![中文 PDF 原图 — p.34](/docs/rockchip-rga-faq/assets/en-p038-figure-02.png)
 
 *中文 PDF 原图 — p.34*
 
@@ -1286,7 +1286,7 @@ Q2.19:RGB888输出缩放后结果显示图像是斜的,并且有黑线?原图(19
 
 <!-- cn PDF p.35 -->
 
-![中文 PDF 原图 — p.35](/docs/rockchip-rga-faq/assets/cn-p035-figure-01.png)
+![中文 PDF 原图 — p.35](/docs/rockchip-rga-faq/assets/en-p039-figure-01.png)
 
 *中文 PDF 原图 — p.35*
 
@@ -1304,7 +1304,7 @@ Q2.21:调用RGA处理图像后出现黑色或绿色的小条纹,这是什么原�
 
 <!-- cn PDF p.36 -->
 
-![中文 PDF 原图 — p.36](/docs/rockchip-rga-faq/assets/cn-p036-figure-01.png)
+![中文 PDF 原图 — p.36](/docs/rockchip-rga-faq/assets/en-p040-figure-01.png)
 
 *中文 PDF 原图 — p.36*
 

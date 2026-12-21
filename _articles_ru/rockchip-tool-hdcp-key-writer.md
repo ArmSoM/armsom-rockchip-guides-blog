@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "HDCP Key Writer"]
 
 {% raw %}
 
-![HDCP Key Writer](/assets/rockchip-tools/flows/hdcp-key-writer-ru.svg)
+![HDCP Key Writer](/assets/rockchip-tools/flows/hdcp-key-writer-en.svg)
 
 ## HDCP Key Writer V1.0.1: настройки и упаковка
 

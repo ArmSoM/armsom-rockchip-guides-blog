@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "afptool, rkImageMaker and rockdev"]
 
 {% raw %}
 
-![afptool, rkImageMaker and rockdev](/assets/rockchip-tools/flows/firmware-pack-tools-zh.svg)
+![afptool, rkImageMaker and rockdev](/assets/rockchip-tools/flows/firmware-pack-tools-en.svg)
 
 rockdev 打包目录分两步工作：`afptool` 按 `package-file` 组织文件，`rkImageMaker` 再组合这些数据、Loader 和芯片信息。固件容器不是可以直接当作磁盘写入的原始镜像。
 

@@ -10,7 +10,7 @@ author: "ArmSoM Editorial"
 category: "production"
 products: ["CM7s", "Sige7s"]
 tags: ["RK3588S", "hardware design", "CM7s", "Sige7s"]
-image: "/assets/rk3588s-hardware-series/rk3588s-cn-p114.png"
+image: "/assets/localized/figures/en/37be56fd631aa0732179.png"
 ---
 
 
@@ -44,7 +44,7 @@ TYPEC0_DP0 的三路电源和 8.2kΩ、1% REXT 即使不使用该接口也要按
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S DP 与 eDP：PHY 复用、AUX 与耦合 · 2-122](/assets/rk3588s-hardware-series/rk3588s-cn-p114.png)](/assets/rk3588s-hardware-series/rk3588s-cn-p114.png)
+[![RK3588S DP 与 eDP：PHY 复用、AUX 与耦合 · 2-122](/assets/localized/figures/en/37be56fd631aa0732179.png)](/assets/localized/figures/en/37be56fd631aa0732179.png)
 
 中文原稿 · PDF 114 · 2-122
 

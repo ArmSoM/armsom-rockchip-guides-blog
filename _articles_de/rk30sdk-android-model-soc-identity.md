@@ -13,8 +13,8 @@ tags:
 - Android
 - rk30sdk
 - Device Tree
-image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-de.png
-social_image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-de.png
+image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png
+social_image: /assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png
 social_image_alt: Produktname, geladener Gerätebaum und Stückliste als unterschiedliche Identitätsnachweise
 ---
 
@@ -34,7 +34,7 @@ adb shell getprop ro.build.fingerprint
 adb exec-out cat /sys/firmware/devicetree/base/compatible | tr '\000' '\n'
 ```
 
-![Produktname, geladener Gerätebaum und Stückliste als unterschiedliche Identitätsnachweise](/assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-de.png)
+![Produktname, geladener Gerätebaum und Stückliste als unterschiedliche Identitätsnachweise](/assets/engineering-notes-c-20261208/rk30sdk-android-model-soc-identity-en.png)
 
 ## Mit Hardwareunterlagen abgleichen
 

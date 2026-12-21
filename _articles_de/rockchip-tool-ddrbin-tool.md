@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "rk_ddrbin_tool"]
 
 {% raw %}
 
-![rk_ddrbin_tool](/assets/rockchip-tools/flows/ddrbin-tool-de.svg)
+![rk_ddrbin_tool](/assets/rockchip-tools/flows/ddrbin-tool-en.svg)
 
 Der DDR-Binary initialisiert den Speicher vor Linux. `rk_ddrbin_tool` verändert unterstützte Parameter eines passenden Binaries. Es ersetzt weder die Analyse der Verdrahtung noch die Auswahl eines kompatiblen Loaders.
 

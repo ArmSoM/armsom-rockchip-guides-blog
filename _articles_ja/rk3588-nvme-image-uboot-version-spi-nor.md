@@ -15,8 +15,8 @@ tags:
 - NVMe
 - SPI NOR
 - U-Boot
-image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-ja.png
-social_image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-ja.png
+image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png
+social_image: /assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png
 social_image_alt: シリアル表示でローダーの版を、マウント情報でルートの所在を確認します。
 ---
 
@@ -35,7 +35,7 @@ cat /proc/cmdline
 cat /proc/mtd
 ```
 
-![シリアル表示でローダーの版を、マウント情報でルートの所在を確認します。](/assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-ja.png)
+![シリアル表示でローダーの版を、マウント情報でルートの所在を確認します。](/assets/fae-engineering-20261215/rk3588-nvme-image-uboot-version-spi-nor-en.png)
 
 *シリアル表示でローダーの版を、マウント情報でルートの所在を確認します。*
 

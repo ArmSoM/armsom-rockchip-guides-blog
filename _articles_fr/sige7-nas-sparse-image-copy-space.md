@@ -14,8 +14,8 @@ tags:
 - Sige7
 - NAS
 - Linux
-image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-fr.png
-social_image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-fr.png
+image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png
+social_image: /assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png
 social_image_alt: Les deux images ont une longueur de 8 Gio. La copie occupe 6 Gio de plus.
 ---
 
@@ -27,7 +27,7 @@ Suspendez les écritures ou utilisez un instantané cohérent. L’exemple compa
 
 Les trous d’un fichier creux se lisent comme des zéros et ne consomment généralement aucun bloc de données. Prenons une image de 8 Gio qui occupe 2 Gio. Si la copie matérialise les trous en écrivant des zéros, la destination peut occuper 8 Gio et conserver la même empreinte SHA-256.
 
-![Les deux images ont une longueur de 8 Gio. La copie occupe 6 Gio de plus.](/assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-fr.png)
+![Les deux images ont une longueur de 8 Gio. La copie occupe 6 Gio de plus.](/assets/engineering-notes-e-20261214/sige7-nas-sparse-image-copy-space-en.png)
 
 *Les deux images ont une longueur de 8 Gio. La copie occupe 6 Gio de plus.*
 

@@ -40,9 +40,9 @@ excerpt: "Rockchip 双存储开发完整指南：NOR + eMMC/NVMe、PCIe EP、打
 
 <!-- Chinese baseline PDF p.4 -->
 
-![2.1 RK 通用双存储方案启动：中文原图，第 4 页](/assets/localized/figures/zh/d6652f7a5cc69a1ff708.png)
+![2.1 RK 通用双存储方案启动：配图（中文稿对应位置），第 4 页](/docs/rockchip-dual-storage/assets/en-p005-figure-01.png)
 
-*2.1 RK 通用双存储方案启动：中文原图，第 4 页*
+*2.1 RK 通用双存储方案启动：配图（中文稿对应位置），第 4 页*
 
 <!-- Chinese baseline PDF p.4 -->
 
@@ -71,9 +71,9 @@ RK 部分 SOC 支持 PCIe EP 功能,支持设计为 PCIe EP 标准卡对接通�
 
 <!-- Chinese baseline PDF p.5 -->
 
-![2.2 RK PCIe EP 双存储方案启动：中文原图，第 5 页](/assets/localized/figures/zh/86b6ba74e5446d0bf3ce.png)
+![2.2 RK PCIe EP 双存储方案启动：配图（中文稿对应位置），第 5 页](/docs/rockchip-dual-storage/assets/en-p006-figure-01.png)
 
-*2.2 RK PCIe EP 双存储方案启动：中文原图，第 5 页*
+*2.2 RK PCIe EP 双存储方案启动：配图（中文稿对应位置），第 5 页*
 
 <!-- Chinese baseline PDF p.5 -->
 
@@ -430,9 +430,9 @@ RK 烧录工具支持多存储烧录的方式。windows:RKDevTool_Release_v2.93 
 
 <!-- Chinese baseline PDF p.12 -->
 
-![5. 固件烧录：中文原图，第 12 页](/docs/rockchip-dual-storage/assets/cn-p012-figure-01.png)
+![5. 固件烧录：配图（中文稿对应位置），第 12 页](/docs/rockchip-dual-storage/assets/en-p013-figure-01.png)
 
-*5. 固件烧录：中文原图，第 12 页*
+*5. 固件烧录：配图（中文稿对应位置），第 12 页*
 
 <!-- Chinese baseline PDF p.12 -->
 
@@ -569,9 +569,9 @@ CMDLINE: mtdparts=sfc_nor:0x00040000@0x00180000(vnvm),0x00600000@0x00200000(uboo
 
 <!-- Chinese baseline PDF p.15 -->
 
-![8.1 Nor Flash 固件分区布局裁剪建议：中文原图，第 15 页](/docs/rockchip-dual-storage/assets/cn-p015-figure-01.png)
+![8.1 Nor Flash 固件分区布局裁剪建议：配图（中文稿对应位置），第 15 页](/docs/rockchip-dual-storage/assets/en-p016-figure-01.png)
 
-*8.1 Nor Flash 固件分区布局裁剪建议：中文原图，第 15 页*
+*8.1 Nor Flash 固件分区布局裁剪建议：配图（中文稿对应位置），第 15 页*
 
 配置截图的可复制转录如下；保留原图空值及注释，不将其视为推荐默认配置：
 
@@ -611,9 +611,9 @@ AndroidTool 工具配置文件修改:
 
 <!-- Chinese baseline PDF p.15 -->
 
-![8.1 Nor Flash 固件分区布局裁剪建议：中文原图，第 15 页](/docs/rockchip-dual-storage/assets/cn-p015-figure-02.png)
+![8.1 Nor Flash 固件分区布局裁剪建议：配图（中文稿对应位置），第 15 页](/docs/rockchip-dual-storage/assets/en-p017-figure-01.png)
 
-*8.1 Nor Flash 固件分区布局裁剪建议：中文原图，第 15 页*
+*8.1 Nor Flash 固件分区布局裁剪建议：配图（中文稿对应位置），第 15 页*
 
 <!-- Chinese baseline PDF p.15 -->
 

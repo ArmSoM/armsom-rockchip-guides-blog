@@ -11,12 +11,12 @@ author: "ArmSoM Editorial"
 category: production
 products: ["CM5", "CM7s", "AIM7", "LM7", "Sige7"]
 tags: ["Rockchip", "ArmSoM", "hardware design"]
-image: "/assets/hardware-design-series/rockchip-hardware-production-checklist-de.svg"
+image: "/assets/hardware-design-series/rockchip-hardware-production-checklist-en.svg"
 ---
 
 # Vom Rockchip-Prototyp zur Serie: Prozessvorgaben und Prüfunterlagen
 
-![Leseweg](/assets/hardware-design-series/rockchip-hardware-production-checklist-de.svg)
+![Leseweg](/assets/hardware-design-series/rockchip-hardware-production-checklist-en.svg)
 
 ## Geltungsbereich und Quellen
 
@@ -58,7 +58,7 @@ Versorgungsprüfung, Boot, Schnittstellenfunktion und Dauerlast getrennt behande
 
 ## Abbildung aus der Quelle
 
-[![Abbildung aus der Quelle — production](/assets/localized/figures/de/c970b520b90854bb7042.png)](/assets/localized/figures/de/c970b520b90854bb7042.png)
+[![Abbildung aus der Quelle — production](/assets/localized/figures/en/c970b520b90854bb7042.png)](/assets/localized/figures/en/c970b520b90854bb7042.png)
 
 Chinesisches Original; keine entsprechende englische Abbildung in den Materialien gefunden. Referenzdesign, kein ArmSoM-Platinenschaltplan.
 
@@ -82,7 +82,7 @@ Haltezeit, Zeit oberhalb des Liquidus und Dicke unterscheiden sich. Die jeweils 
 
 
 
-[![RK3588-Reflowprofil aus der Quelle](/assets/localized/figures/de/7d3a06c15dd5dd8e7cee.png)](/assets/localized/figures/de/7d3a06c15dd5dd8e7cee.png)
+[![RK3588-Reflowprofil aus der Quelle](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.png)](/assets/localized/figures/en/7d3a06c15dd5dd8e7cee.png)
 
 *RK3588-Reflowprofil aus der Quelle — Chinesische Originalabbildung; in dieser Auswahl liegt keine entsprechende englische Abbildung vor. `RK3588 Production Process Requirements V1.0_20230215.pdf`, PDF p. 6.*
 
@@ -98,7 +98,7 @@ Gehäuse, Kupfer, Platinendicke, Dichte und Wärmekapazität verändern das Erw�
 
 
 
-[![Originale RK3588-Schablonenabbildung](/assets/localized/figures/de/17fbb0e2adb1f2f05738.png)](/assets/localized/figures/de/17fbb0e2adb1f2f05738.png)
+[![Originale RK3588-Schablonenabbildung](/assets/localized/figures/en/17fbb0e2adb1f2f05738.png)](/assets/localized/figures/en/17fbb0e2adb1f2f05738.png)
 
 *Originale RK3588-Schablonenabbildung — Chinesische Originalabbildung; in dieser Auswahl liegt keine entsprechende englische Abbildung vor. `RK3588 Production Process Requirements V1.0_20230215.pdf`, PDF p. 8.*
 

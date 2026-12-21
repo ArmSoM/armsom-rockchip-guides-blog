@@ -15,8 +15,8 @@ tags:
 - RK3308
 - ALSA
 - I2S
-image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-ja.png
-social_image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-ja.png
+image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png
+social_image: /assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png
 social_image_alt: 48 kHz ステレオを 10 秒録音した場合の容量はサンプルの格納幅で決まります。
 ---
 
@@ -28,7 +28,7 @@ social_image_alt: 48 kHz ステレオを 10 秒録音した場合の容量はサ
 
 密に詰めると 2,880,000 バイト、4 バイト容器なら 3,840,000 バイトです。一方、物理フレームが 32 ビットの二スロットなら LRCLK が 48 kHz のとき BCLK は 3.072 MHz です。アプリ側のパッキングの変化だけでは端子のクロックは決まりません。
 
-![48 kHz ステレオを 10 秒録音した場合の容量はサンプルの格納幅で決まります。](/assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-ja.png)
+![48 kHz ステレオを 10 秒録音した場合の容量はサンプルの格納幅で決まります。](/assets/engineering-notes-d-20261208/alsa-s24-3le-recording-size-i2s-slots-en.png)
 
 *48 kHz ステレオを 10 秒録音した場合の容量はサンプルの格納幅で決まります。*
 

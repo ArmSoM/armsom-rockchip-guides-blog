@@ -27,8 +27,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Справочник по платформе
-image: /assets/engineering-guides-20261117/soc-selection-ru.png
-social_image: /assets/engineering-guides-20261117/soc-selection-ru.png
+image: /assets/engineering-guides-20261117/soc-selection-en.png
+social_image: /assets/engineering-guides-20261117/soc-selection-en.png
 social_image_alt: От характеристик SoC к устройству
 ---
 
@@ -36,7 +36,7 @@ social_image_alt: От характеристик SoC к устройству
 
 Предоставленное сравнение девяти чипов переработано в инженерное руководство. Характеристики кристалла не гарантируют функции платы ArmSoM. Чужие измерения не выдаются за наши испытания; техпроцесс, потребление, частоты, поставки и жизненный цикл не выводятся из названия модели.
 
-![От характеристик SoC к устройству](/assets/engineering-guides-20261117/soc-selection-ru.svg)
+![От характеристик SoC к устройству](/assets/engineering-guides-20261117/soc-selection-en.svg)
 
 ## 1. Сужаем выбор по CPU и ускорителям
 

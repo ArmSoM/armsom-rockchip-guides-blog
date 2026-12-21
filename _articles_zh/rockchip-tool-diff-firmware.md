@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "Linux_Diff_Firmware"]
 
 {% raw %}
 
-![Linux_Diff_Firmware](/assets/rockchip-tools/flows/diff-firmware-zh.svg)
+![Linux_Diff_Firmware](/assets/rockchip-tools/flows/diff-firmware-en.svg)
 
 差分升级描述从指定旧固件到指定新固件的变化，有机会减少传输体积，但大小取决于实际镜像，不能承诺固定压缩比例。
 

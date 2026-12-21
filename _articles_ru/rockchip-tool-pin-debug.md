@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "PinDebug"]
 
 {% raw %}
 
-![PinDebug](/assets/rockchip-tools/flows/pin-debug-ru.svg)
+![PinDebug](/assets/rockchip-tools/flows/pin-debug-en.svg)
 
 ## Полное руководство PinDebug V1.1
 

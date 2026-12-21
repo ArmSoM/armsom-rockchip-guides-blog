@@ -14,8 +14,8 @@ tags:
 - PCIe
 - AER
 - Linux
-image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-zh.png
-social_image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-zh.png
+image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png
+social_image: /assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png
 social_image_alt: 同一观测区间内两个位置都增加 3，二者可能包含同一份错误报告。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 同一观测区间内两个位置都增加 3，二者可能包
 
 例如端点报告的可纠正 Receiver Error 从 2 变 5，根端口收到的可纠正错误消息从 8 变 11。各自的差值都是 3。下游报告的事件也可能计入上游接收的消息；把两个 3 相加成“6 次独立故障”缺少依据。这些数也不能直接换算成丢包率。
 
-![同一观测区间内两个位置都增加 3，二者可能包含同一份错误报告。](/assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-zh.png)
+![同一观测区间内两个位置都增加 3，二者可能包含同一份错误报告。](/assets/engineering-notes-d-20261208/pcie-aer-endpoint-root-port-counts-en.png)
 
 *同一观测区间内两个位置都增加 3，二者可能包含同一份错误报告。*
 

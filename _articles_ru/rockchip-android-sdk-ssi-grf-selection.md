@@ -27,8 +27,8 @@ tags:
 - RK3572
 content_type: platform-reference
 evidence_label: Справочник по платформе
-image: /assets/engineering-guides-20261117/android-sdk-ru.png
-social_image: /assets/engineering-guides-20261117/android-sdk-ru.png
+image: /assets/engineering-guides-20261117/android-sdk-en.png
+social_image: /assets/engineering-guides-20261117/android-sdk-en.png
 social_image_alt: 'Android: сначала определите состав SDK'
 ---
 
@@ -36,7 +36,7 @@ social_image_alt: 'Android: сначала определите состав SDK
 
 Руководство помогает планировать Android-проекты ArmSoM. Таблица ниже — предоставленный сторонний обзор, а не перечень образов ArmSoM, сертификаций GMS или актуальных обязательств производителя. Для продукта определяющими остаются документация платы, release notes и испытания.
 
-![Android: сначала определите состав SDK](/assets/engineering-guides-20261117/android-sdk-ru.svg)
+![Android: сначала определите состав SDK](/assets/engineering-guides-20261117/android-sdk-en.svg)
 
 ## 1. Три понятия разных уровней
 

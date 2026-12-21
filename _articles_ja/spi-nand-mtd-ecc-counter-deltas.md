@@ -14,8 +14,8 @@ tags:
 - SPI NAND
 - ECC
 - MTD
-image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-ja.png
-social_image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-ja.png
+image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png
+social_image: /assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png
 social_image_alt: 同じ MTD の観測区間で増えたのは訂正ビット数の 6 だけです。
 ---
 
@@ -27,7 +27,7 @@ social_image_alt: 同じ MTD の観測区間で増えたのは訂正ビット数
 
 対象領域、読み取り量、二つの採取時刻を記録します。corrected_bits が 17 から 23、ecc_failures は両方 0、bad_blocks は両方 2 なら、区間中に 6 ビットが訂正されています。二つの不良ブロックは観測開始前から数えられていたものです。
 
-![同じ MTD の観測区間で増えたのは訂正ビット数の 6 だけです。](/assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-ja.png)
+![同じ MTD の観測区間で増えたのは訂正ビット数の 6 だけです。](/assets/engineering-notes-d-20261208/spi-nand-mtd-ecc-counter-deltas-en.png)
 
 *同じ MTD の観測区間で増えたのは訂正ビット数の 6 だけです。*
 

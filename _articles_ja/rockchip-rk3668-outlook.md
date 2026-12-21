@@ -15,7 +15,7 @@ tags:
 - RK3668
 - プラットフォームの展望
 - エッジAI
-image: /assets/localized/zh/rockchip-next-generation/rk3668-overview.svg
+image: /assets/localized/en/rockchip-next-generation/rk3668-overview.svg
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -25,7 +25,7 @@ translation_method: machine-assisted; editorial review pending
 
 **ArmSoMは、RK3668プラットフォームの開発を密接にフォローし、製品開発の条件が満たされているとすぐに関連製品を導入する予定です。** この記事では、計画された仕様、ベンダーの比較、実際の製品機能の区別しながら、開発者のための利用可能な情報を整理しています。**
 
-![RK3668の見通し: 6nm、6 A725 と 2 A520 コア、マリ G2 プロ MC4 と 44 TOPS スペーサー コンピューティング](/assets/localized/zh/rockchip-next-generation/rk3668-overview.svg)
+![RK3668の見通し: 6nm、6 A725 と 2 A520 コア、マリ G2 プロ MC4 と 44 TOPS スペーサー コンピューティング](/assets/localized/en/rockchip-next-generation/rk3668-overview.svg)
 
 ※付属の仕様説明に基づくインフォグラフィック、チップアーキテクチャ図やArmSoM製品の写真ではなく。 オリジナルプレゼンテーションはページからチェックされていない*
 
@@ -110,7 +110,7 @@ ArmSoMは、このプラットフォームを追跡し、チップ供給、ソ�
 
 プラットフォームを検討するプロジェクトは、すでにワークロード、ソフトウェアの依存関係、モデル要件、周辺機器の組み合わせ、および電力/冷却予算を収集することができます。 最終仕様と開発プラットフォームが利用可能になったら、実際のタスクを使用して移行するかどうかを決定します。
 
-![4つの評価段階:指定確認、サンプルおよびソフトウェア、板検証およびプロダクト配達](/assets/localized/zh/rockchip-next-generation/development-checkpoints.svg)
+![4つの評価段階:指定確認、サンプルおよびソフトウェア、板検証およびプロダクト配達](/assets/localized/en/rockchip-next-generation/development-checkpoints.svg)
 
 ※開発評価のArmSoM編集図、配信スケジュールやステージが完成したステートメントではありません。*
 

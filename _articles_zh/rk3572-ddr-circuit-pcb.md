@@ -14,7 +14,7 @@ tags:
 - ArmSoM
 date: '2026-11-19'
 last_modified_at: '2026-11-19'
-image: /assets/rk3572-hardware-20261119/guide-zh-2-11.png
+image: /assets/rk3572-hardware-20261119/guide-en-2-11.png
 ---
 
 ## 适用范围
@@ -34,11 +34,11 @@ RK3572 的 DDR 设计必须同时确定颗粒组织、电路连接、PCB 模板�
 
 上限不等于任意容量、封装和 rank 组合都可用。参考图中的“64-bit DRAM”描述封装组织与连接方案，不会把 RK3572 控制器变成 64-bit。两颗 DRAM 的参考方案要求容量一致；型号、封装和 CS 组织应与模板及 DDRBIN 配套。
 
-[![32-bit DRAM 点对点连接](/assets/rk3572-hardware-20261119/guide-zh-2-11.png)](/assets/rk3572-hardware-20261119/guide-zh-2-11.png)
+[![32-bit DRAM 点对点连接](/assets/rk3572-hardware-20261119/guide-en-2-11.png)](/assets/rk3572-hardware-20261119/guide-en-2-11.png)
 
 *32-bit DRAM 点对点连接*
 
-[![另一种 DRAM 封装拓扑](/assets/rk3572-hardware-20261119/guide-zh-2-12.png)](/assets/rk3572-hardware-20261119/guide-zh-2-12.png)
+[![另一种 DRAM 封装拓扑](/assets/rk3572-hardware-20261119/guide-en-2-12.png)](/assets/rk3572-hardware-20261119/guide-en-2-12.png)
 
 *另一种 DRAM 封装拓扑*
 
@@ -65,11 +65,11 @@ RK3572 的 DDR 设计必须同时确定颗粒组织、电路连接、PCB 模板�
 
 上表为指南对应供电示例，具体颗粒仍以其数据手册为准。SoC 端 ZQ 使用 120 Ω、1% 电阻接 DDRPHY_VDDQ_S0；DRAM 端 ZQ 使用 240 Ω、1%：LPDDR4 接 VDD2，LPDDR4X/LPDDR5 接 VDDQ。LPDDR4 的 ODT_CA 接 VDD2。阻值与连接方向都要逐网检查，不能把两端 ZQ 当成相同电路。
 
-[![RK3572 DDR ZQ 引脚](/assets/rk3572-hardware-20261119/guide-zh-2-9.png)](/assets/rk3572-hardware-20261119/guide-zh-2-9.png)
+[![RK3572 DDR ZQ 引脚](/assets/rk3572-hardware-20261119/guide-en-2-9.png)](/assets/rk3572-hardware-20261119/guide-en-2-9.png)
 
 *RK3572 DDR ZQ 引脚*
 
-[![DRAM ZQ 与 ODT 参考连接](/assets/rk3572-hardware-20261119/guide-zh-2-10.png)](/assets/rk3572-hardware-20261119/guide-zh-2-10.png)
+[![DRAM ZQ 与 ODT 参考连接](/assets/rk3572-hardware-20261119/guide-en-2-10.png)](/assets/rk3572-hardware-20261119/guide-en-2-10.png)
 
 *DRAM ZQ 与 ODT 参考连接*
 
@@ -91,17 +91,17 @@ LPDDR5 将命令时钟 CK 与数据时钟 WCK 分开，WCK 可为 CK 的 2 倍�
 
 表中 ps 与 mil 为指南给出的两套约束表达，不应据此推导通用换算率；实际延时取决于层叠、介质和过孔。优先按飞行时间校核，并计入过孔延时。普通信号间距至少 2W；时钟或选通信号相对其他线建议至少 3W，最低 2W。蛇形线 S 至少 3W，避免靠密集折返制造形式上的等长。
 
-[![蛇形线的间距约束](/assets/rk3572-hardware-20261119/guide-zh-3-113.png)](/assets/rk3572-hardware-20261119/guide-zh-3-113.png)
+[![蛇形线的间距约束](/assets/rk3572-hardware-20261119/guide-en-3-113.png)](/assets/rk3572-hardware-20261119/guide-en-3-113.png)
 
 *蛇形线的间距约束*
 
 ## 6. 参考平面、回流过孔与电源完整性
 
-[![换层附近的回流过孔](/assets/rk3572-hardware-20261119/guide-zh-3-109.png)](/assets/rk3572-hardware-20261119/guide-zh-3-109.png)
+[![换层附近的回流过孔](/assets/rk3572-hardware-20261119/guide-en-3-109.png)](/assets/rk3572-hardware-20261119/guide-en-3-109.png)
 
 *换层附近的回流过孔*
 
-[![信号与回流过孔排列](/assets/rk3572-hardware-20261119/guide-zh-3-110.png)](/assets/rk3572-hardware-20261119/guide-zh-3-110.png)
+[![信号与回流过孔排列](/assets/rk3572-hardware-20261119/guide-en-3-110.png)](/assets/rk3572-hardware-20261119/guide-en-3-110.png)
 
 *信号与回流过孔排列*
 

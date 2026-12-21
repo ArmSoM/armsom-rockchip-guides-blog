@@ -14,8 +14,8 @@ tags:
 - VQE
 - AGC
 - Audio
-image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-ja.png
-social_image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-ja.png
+image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png
+social_image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png
 social_image_alt: 三つの固定区間で近距離の声、休止中のノイズ、小声を比べます。
 ---
 
@@ -36,7 +36,7 @@ for f in raw.wav agc-a.wav agc-b.wav; do
 done
 ```
 
-![三つの固定区間で近距離の声、休止中のノイズ、小声を比べます。](/assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-ja.png)
+![三つの固定区間で近距離の声、休止中のノイズ、小声を比べます。](/assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png)
 
 *三つの固定区間で近距離の声、休止中のノイズ、小声を比べます。*
 

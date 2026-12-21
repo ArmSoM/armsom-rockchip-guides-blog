@@ -15,7 +15,7 @@ tags:
 - RK3688
 - プラットフォームの展望
 - エッジAI
-image: /assets/localized/zh/rockchip-next-generation/rk3688-outlook.svg
+image: /assets/localized/en/rockchip-next-generation/rk3688-outlook.svg
 last_modified_at: '2026-12-01'
 translation_status: draft
 translation_method: machine-assisted; editorial review pending
@@ -25,7 +25,7 @@ RK3688は、Rockchipの次世代フラッグシッププラットフォームの
 
 **ArmSoMは、RK3688プラットフォームの開発を密接にフォローし、関連する製品を紹介する予定です。チップ供給、ソフトウェアサポート、製品検証が許可されると、関連する製品が迅速に導入されます。**この記事では、RK3668パラメータをRK3688に適用することなく、検証済みの公開進捗、歴史的なパフォーマンス目標、開発のアドバイスを分離しています。
 
-![RK3688の見通し: 高度なプロセスの旗艦、歴史的なGPUターゲットの2 TFLOPS、32 TOPSの歴史的なNPUターゲットおよび3番目の四半期報告書で開示された起動注文](/assets/localized/zh/rockchip-next-generation/rk3688-outlook.svg)
+![RK3688の見通し: 高度なプロセスの旗艦、歴史的なGPUターゲットの2 TFLOPS、32 TOPSの歴史的なNPUターゲットおよび3番目の四半期報告書で開示された起動注文](/assets/localized/en/rockchip-next-generation/rk3688-outlook.svg)
 
 ※公式開示に基づく情報 業績目標は2025年7月以降、第3四半期報告書の発表です。 最終仕様や製品写真ではありません。*
 
@@ -88,7 +88,7 @@ ArmSoMは、このプラットフォームを追跡し、チップ供給、ソ�
 
 プラットフォームを検討するプロジェクトは、すでにワークロード、ソフトウェアの依存関係、モデル要件、周辺機器の組み合わせ、および電力/冷却予算を収集することができます。 最終仕様と開発プラットフォームが利用可能になったら、実際のタスクを使用して移行するかどうかを決定します。
 
-![4つの評価段階:指定確認、サンプルおよびソフトウェア、板検証およびプロダクト配達](/assets/localized/zh/rockchip-next-generation/development-checkpoints.svg)
+![4つの評価段階:指定確認、サンプルおよびソフトウェア、板検証およびプロダクト配達](/assets/localized/en/rockchip-next-generation/development-checkpoints.svg)
 
 ※開発評価のArmSoM編集図、配信スケジュールやステージが完成したステートメントではありません。*
 

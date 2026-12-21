@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-ru.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-ru.png"
+image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png"
 social_image_alt: "Конвертация в Python: Зафиксировать настройки → Проверять коды возврата → Экспортировать комплект → Сохранить журналы и хеши"
 ---
 
@@ -20,7 +20,7 @@ social_image_alt: "Конвертация в Python: Зафиксировать 
 
 > Это авторское техническое объяснение и рекомендации по внедрению на основе официальной документации. Этот процесс не проверялся на оборудовании ArmSoM. Перед внедрением согласуйте целевой чип, SDK, Runtime, драйвер и прошивку.
 
-[![Конвертация в Python: Зафиксировать настройки → Проверять коды возврата → Экспортировать комплект → Сохранить журналы и хеши](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-ru.png)](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-ru.svg)
+[![Конвертация в Python: Зафиксировать настройки → Проверять коды возврата → Экспортировать комплект → Сохранить журналы и хеши](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.png)](/assets/rknn3-v120/rknn3-v120-toolkit-python-workflow-en.svg)
 
 *Оригинальная схема ArmSoM: порядок работы, а не результаты аппаратных испытаний. Нажмите для открытия векторной версии.*
 

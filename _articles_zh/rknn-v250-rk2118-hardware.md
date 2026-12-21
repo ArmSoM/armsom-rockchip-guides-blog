@@ -71,27 +71,27 @@ tags: ["RK2118", "RKNN", "Toolkit2", "RT-Thread"]
 
 **1. 开发板**
 
-![图2-1 RK_EVB1_RK2118G_V20开发板](/assets/images/rknn-v250/rk2118/cn/p005-figure-01.png)
+![图2-1 RK_EVB1_RK2118G_V20开发板](/assets/images/rknn-v250/rk2118/en/p005-figure-01.png)
 
 图2-1 RK_EVB1_RK2118G_V20开发板
 
-![图2-2 RK_EVB1_RK2118G_V20开发板侧面](/assets/images/rknn-v250/rk2118/cn/p005-figure-02.png)
+![图2-2 RK_EVB1_RK2118G_V20开发板侧面](/assets/images/rknn-v250/rk2118/en/p005-figure-02.png)
 
 图2-2 RK_EVB1_RK2118G_V20开发板侧面
 
 **2. 连接开发板和计算机的数据线**
 
-![图2-3 USB-C 数据线](/assets/images/rknn-v250/rk2118/cn/p006-figure-01.png)
+![图2-3 USB-C 数据线](/assets/images/rknn-v250/rk2118/en/p006-figure-01.png)
 
 图2-3 USB-C 数据线
 
-![图2-4 USB-A 数据线](/assets/images/rknn-v250/rk2118/cn/p006-figure-02.png)
+![图2-4 USB-A 数据线](/assets/images/rknn-v250/rk2118/en/p006-figure-02.png)
 
 图2-4 USB-A 数据线
 
 **3. 电源适配器**
 
-![图2-5 输出 12V-2A 的电源适配器](/assets/images/rknn-v250/rk2118/cn/p006-figure-03.png)
+![图2-5 输出 12V-2A 的电源适配器](/assets/images/rknn-v250/rk2118/en/p006-figure-03.png)
 
 图2-5 输出 12V-2A 的电源适配器
 

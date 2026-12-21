@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "RKDevInfoWriteTool"]
 
 {% raw %}
 
-![RKDevInfoWriteTool](/assets/rockchip-tools/flows/devinfo-write-de.svg)
+![RKDevInfoWriteTool](/assets/rockchip-tools/flows/devinfo-write-en.svg)
 
 RKDevInfoWriteTool enthält Felder für SN, Wi-Fi, LAN, Bluetooth und Sicherheitsdaten. Ein sichtbares Feld belegt keine Board-Unterstützung. Identitätsvergabe und Sicherheitsprovisionierung gehören in getrennte Abläufe.
 

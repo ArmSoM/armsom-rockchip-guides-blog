@@ -15,7 +15,7 @@ last_modified_at: "2026-11-09"
 
 # ArmSoM CM5 载板设计：从 Raspberry Pi 原型走向产品
 
-![CM5 产品化路径](../assets/localized/zh/019-cm5-production.svg)
+![CM5 产品化路径](/assets/019-cm5-production.svg)
 
 CM5 是一款 55 × 40 mm 的 RK3576 计算模块。它有助于缩短产品开发周期，但也将风险转移到载板：供电时序、高速布线、连接器选择、热传导和制造测试。
 
@@ -49,7 +49,7 @@ ArmSoM 文档指出，CM5 v1.2 的引脚 21 问题已在 v1.3 修复；生产文
 
 <!-- hardware-design-series expansion -->
 
-![阅读路线](/assets/hardware-design-series/cm5-carrier-production-zh.svg)
+![阅读路线](/assets/hardware-design-series/cm5-carrier-production-en.svg)
 
 ## 适用范围与资料
 
@@ -88,7 +88,7 @@ RK3576 指南提供芯片级约束，CM5 文档提供模块级边界，载板原
 
 ## 原文配图
 
-[![原文配图 — rk3576](/assets/hardware-design-series/rk3576-cn.png)](/assets/hardware-design-series/rk3576-cn.png)
+[![原文配图 — rk3576](/assets/hardware-design-series/rk3576-en.png)](/assets/hardware-design-series/rk3576-en.png)
 
 中文稿原图。 参考设计，不是 ArmSoM 板卡原理图。
 

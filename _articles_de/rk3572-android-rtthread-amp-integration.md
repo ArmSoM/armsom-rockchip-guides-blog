@@ -21,8 +21,8 @@ tags:
 - ArmSoM
 content_type: platform-reference
 evidence_label: Plattformreferenz
-image: /assets/engineering-guides-20261117/rk3572-amp-de.png
-social_image: /assets/engineering-guides-20261117/rk3572-amp-de.png
+image: /assets/engineering-guides-20261117/rk3572-amp-en.png
+social_image: /assets/engineering-guides-20261117/rk3572-amp-en.png
 social_image_alt: 'RK3572 AMP: Ressourcen vor dem Start klären'
 ---
 
@@ -30,7 +30,7 @@ social_image_alt: 'RK3572 AMP: Ressourcen vor dem Start klären'
 
 Dieser ArmSoM-Leitfaden basiert auf dem bereitgestellten Projekt **RK3572 EVB1, Android 16, Linux 6.12**. Er ist keine validierte Image-Anleitung für ein bestimmtes ArmSoM-RK3572-Produkt. Adressen, Pfade und Einstellungen gehören zur Beispielbasis. Der Screenshot endet im Wiederherstellungsabschnitt; fehlende Schritte werden nicht erfunden.
 
-![RK3572 AMP: Ressourcen vor dem Start klären](/assets/engineering-guides-20261117/rk3572-amp-de.svg)
+![RK3572 AMP: Ressourcen vor dem Start klären](/assets/engineering-guides-20261117/rk3572-amp-en.svg)
 
 ## 1. Eine von vier Kombinationen wählen
 

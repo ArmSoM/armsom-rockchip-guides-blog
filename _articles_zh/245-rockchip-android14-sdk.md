@@ -353,7 +353,7 @@ msk ARCH=arm64 rockchip_defconfig android-14.config rk356x.config && msk ARCH=ar
 
 ## 烧录工具和产物
 
-![原稿烧录工具界面](/docs/rockchip-android14-sdk/images/flash-tool.png)
+![原稿烧录工具界面](/docs/rockchip-android14-sdk/images/flash-tool-en.png)
 
 原稿烧录工具界面 - 原稿技术图；PDF页 16 (CN).
 
@@ -430,7 +430,7 @@ fastboot flash odm odm.img
 adb reboot bootloader
 ```
 
-![fastbootd设备界面](/docs/rockchip-android14-sdk/images/fastbootd.png)
+![fastbootd设备界面](/docs/rockchip-android14-sdk/images/fastbootd-en.png)
 
 fastbootd设备界面 - 原稿技术图；PDF页 18 (CN).
 
@@ -570,15 +570,15 @@ rk3562_u-user \
 
 重要补丁发布于https://redmine.rock-chips.com/projects/rockchip_patch/issues。订阅：用已注册Rockchip Redmine账号登录→我的账号→邮件通知选择“收取选中项目的所有通知”→勾选补丁发布项目→保存，后续发布通知发送至注册邮箱。本任务未订阅或改变外部账户。
 
-![打开我的账号](/assets/localized/figures/zh/63e8294484c45fa46a29.png)
+![打开我的账号](/docs/rockchip-android14-sdk/images/redmine-account-en.png)
 
 打开我的账号 - 原稿技术图；PDF页 23 (CN).
 
-![选择邮件通知范围](/docs/rockchip-android14-sdk/images/redmine-notifications.png)
+![选择邮件通知范围](/docs/rockchip-android14-sdk/images/redmine-notifications-en.png)
 
 选择邮件通知范围 - 原稿技术图；PDF页 24 (CN).
 
-![选择补丁项目并保存](/docs/rockchip-android14-sdk/images/redmine-project.png)
+![选择补丁项目并保存](/docs/rockchip-android14-sdk/images/redmine-project-en.png)
 
 选择补丁项目并保存 - 原稿技术图；PDF页 24 (CN).
 
@@ -987,13 +987,13 @@ PCBA用于量产快速识别故障，项目包括LCD、Wi-Fi、蓝牙、DDR/EMMC
 
 DeviceTest检查整机装配后的外设，计算器输入000.=进入。产线点TEST CHECKED逐项测试，成功点pass、失败点failed；红色为失败，其余通过，据此维修。需定制时向FAE申请源码。
 
-![DeviceTest选择/结果](/assets/localized/figures/zh/b94f54d22a33b3023e48.png)
+![DeviceTest选择/结果](/docs/rockchip-android14-sdk/images/devicetest-start-en.png)
 
 DeviceTest选择/结果 - 原稿技术图；PDF页 33 (CN).
 
 ## 主机工具
 
-![Windows烧录工具](/docs/rockchip-android14-sdk/images/windows-tool.png)
+![Windows烧录工具](/docs/rockchip-android14-sdk/images/windows-tool-en.png)
 
 Windows烧录工具 - 原稿技术图；PDF页 34 (CN).
 
@@ -1473,7 +1473,7 @@ index 29b9e98..c1b21cf 100644
 
 SN须字母开头，最多14字节。内核LZ4错误可能主机版本过旧，原稿要求1.8.3+，用lz4 -v查看。其方案用Android产物覆盖/usr/bin/lz4，会改变系统工具，应用前核实兼容性并保留恢复方式。原版本输出也含“refusing to read from a console”。
 
-![LZ4编译错误](/docs/rockchip-android14-sdk/images/lz4-error.png)
+![LZ4编译错误](/docs/rockchip-android14-sdk/images/lz4-error-en.png)
 
 LZ4编译错误 - 原稿技术图；PDF页 51 (CN).
 
@@ -1560,11 +1560,11 @@ B-1：生成RSA密钥，user@host替换邮箱。妥善保管id_rsa及口令，�
 ssh-keygen -t rsa -C "user@host"
 ```
 
-![RSA密钥生成示例](/docs/rockchip-android14-sdk/images/keygen.png)
+![RSA密钥生成示例](/docs/rockchip-android14-sdk/images/keygen-en.png)
 
 RSA密钥生成示例 - 原稿技术图；PDF页 55 (CN).
 
-![生成的密钥文件名](/docs/rockchip-android14-sdk/images/public-key.png)
+![生成的密钥文件名](/docs/rockchip-android14-sdk/images/public-key-en.png)
 
 生成的密钥文件名 - 原稿技术图；PDF页 55 (CN).
 
@@ -1579,11 +1579,11 @@ eval `keychain --eval ~/.ssh/id_rsa`
 
 B-3：原稿通过安全复制id_rsa到其它授权机器~/.ssh/id_rsa复用身份，这会扩散同一私钥，不得发送第三方或不可信机器。私钥错误产生图示认证失败，正确身份可克隆。原错误“Agent admitted failture to sign using the key”（原拼写）可按例ssh-add ~/.ssh/id_rsa。
 
-![错误身份/认证错误](/docs/rockchip-android14-sdk/images/wrong-key.png)
+![错误身份/认证错误](/docs/rockchip-android14-sdk/images/wrong-key-en.png)
 
 错误身份/认证错误 - 原稿技术图；PDF页 56 (CN).
 
-![正确身份克隆](/docs/rockchip-android14-sdk/images/clone-success.png)
+![正确身份克隆](/docs/rockchip-android14-sdk/images/clone-success-en.png)
 
 正确身份克隆 - 原稿技术图；PDF页 56 (CN).
 
@@ -1601,11 +1601,11 @@ vi .ssh/config
 IdentityFile ~/.ssh1/id_rsa
 ```
 
-![ssh_config手册](/docs/rockchip-android14-sdk/images/ssh-manual.png)
+![ssh_config手册](/docs/rockchip-android14-sdk/images/ssh-manual-en.png)
 
 ssh_config手册 - 原稿技术图；PDF页 57 (CN).
 
-![替代IdentityFile](/docs/rockchip-android14-sdk/images/ssh-config.png)
+![替代IdentityFile](/docs/rockchip-android14-sdk/images/ssh-config-en.png)
 
 替代IdentityFile - 原稿技术图；PDF页 57 (CN).
 

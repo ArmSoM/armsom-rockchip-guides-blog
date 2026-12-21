@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-first-deployment-ru.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-first-deployment-ru.png"
+image: "/assets/rknn3-v120/rknn3-v120-first-deployment-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v120-first-deployment-en.png"
 social_image_alt: "Первое развёртывание: Проверить окружение → Проверить соединение → Запустить базовую модель → Сохранить входы и выходы"
 ---
 
@@ -20,7 +20,7 @@ social_image_alt: "Первое развёртывание: Проверить �
 
 > Это авторское техническое объяснение и рекомендации по внедрению на основе официальной документации. Этот процесс не проверялся на оборудовании ArmSoM. Перед внедрением согласуйте целевой чип, SDK, Runtime, драйвер и прошивку.
 
-[![Первое развёртывание: Проверить окружение → Проверить соединение → Запустить базовую модель → Сохранить входы и выходы](/assets/rknn3-v120/rknn3-v120-first-deployment-ru.png)](/assets/rknn3-v120/rknn3-v120-first-deployment-ru.svg)
+[![Первое развёртывание: Проверить окружение → Проверить соединение → Запустить базовую модель → Сохранить входы и выходы](/assets/rknn3-v120/rknn3-v120-first-deployment-en.png)](/assets/rknn3-v120/rknn3-v120-first-deployment-en.svg)
 
 *Оригинальная схема ArmSoM: порядок работы, а не результаты аппаратных испытаний. Нажмите для открытия векторной версии.*
 

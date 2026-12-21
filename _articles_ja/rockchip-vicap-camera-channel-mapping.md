@@ -14,8 +14,8 @@ tags:
 - VICAP
 - V4L2
 - Camera
-image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-ja.png
-social_image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-ja.png
+image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png
+social_image: /assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png
 social_image_alt: ノード番号が変わってもレンズの目印で映像を追跡できます。
 ---
 
@@ -36,7 +36,7 @@ v4l2-ctl -d /dev/video3 --all
 v4l2-ctl -d /dev/video3 --list-formats-ext
 ```
 
-![ノード番号が変わってもレンズの目印で映像を追跡できます。](/assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-ja.png)
+![ノード番号が変わってもレンズの目印で映像を追跡できます。](/assets/fae-engineering-20261218/rockchip-vicap-camera-channel-mapping-en.png)
 
 *ノード番号が変わってもレンズの目印で映像を追跡できます。*
 

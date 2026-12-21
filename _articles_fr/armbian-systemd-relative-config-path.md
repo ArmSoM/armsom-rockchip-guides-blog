@@ -14,8 +14,8 @@ tags:
 - Armbian
 - systemd
 - CM5
-image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-fr.png
-social_image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-fr.png
+image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png
+social_image: /assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png
 social_image_alt: Le même nom relatif mène à deux fichiers selon le répertoire de départ.
 ---
 
@@ -27,7 +27,7 @@ Après un passage dans `/opt/vision`, ouvrir `config/cam.ini` revient à lire `/
 
 Remplacez `vision.service` par votre unité. Examinez aussi les surcharges. Avec la racine habituelle et sans répertoire imposé, un service système démarre dans / et tente donc `/config/cam.ini`. La dernière commande vérifie le processus principal encore actif.
 
-![Le même nom relatif mène à deux fichiers selon le répertoire de départ.](/assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-fr.png)
+![Le même nom relatif mène à deux fichiers selon le répertoire de départ.](/assets/engineering-notes-e-20261214/armbian-systemd-relative-config-path-en.png)
 
 *Le même nom relatif mène à deux fichiers selon le répertoire de départ.*
 

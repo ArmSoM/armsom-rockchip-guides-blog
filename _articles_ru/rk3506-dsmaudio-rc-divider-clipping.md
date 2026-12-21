@@ -14,8 +14,8 @@ tags:
 - RK3506G
 - DSMAudio
 - RC
-image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-ru.png
-social_image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-ru.png
+image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png
+social_image: /assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png
 social_image_alt: В модели одного плеча R2 определяет и ослабление, и постоянную времени.
 ---
 
@@ -33,7 +33,7 @@ R_eq = (R1 × R2) / (R1 + R2) ≈ 848 Ω
 f_c = 1 / (2π × R_eq × C) ≈ 33.5 kHz
 ```
 
-![В модели одного плеча R2 определяет и ослабление, и постоянную времени.](/assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-ru.png)
+![В модели одного плеча R2 определяет и ослабление, и постоянную времени.](/assets/fae-engineering-20261215/rk3506-dsmaudio-rc-divider-clipping-en.png)
 
 *В модели одного плеча R2 определяет и ослабление, и постоянную времени.*
 

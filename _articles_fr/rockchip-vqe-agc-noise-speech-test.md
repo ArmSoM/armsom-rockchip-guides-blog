@@ -14,8 +14,8 @@ tags:
 - VQE
 - AGC
 - Audio
-image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-fr.png
-social_image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-fr.png
+image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png
+social_image: /assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png
 social_image_alt: Trois fenêtres fixes séparent parole proche, bruit de pause et voix douce.
 ---
 
@@ -36,7 +36,7 @@ for f in raw.wav agc-a.wav agc-b.wav; do
 done
 ```
 
-![Trois fenêtres fixes séparent parole proche, bruit de pause et voix douce.](/assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-fr.png)
+![Trois fenêtres fixes séparent parole proche, bruit de pause et voix douce.](/assets/fae-engineering-20261218/rockchip-vqe-agc-noise-speech-test-en.png)
 
 *Trois fenêtres fixes séparent parole proche, bruit de pause et voix douce.*
 

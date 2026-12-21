@@ -65,7 +65,7 @@ excerpt: "完整整理 V2.3.2 的开发板连接、Miniforge、Toolkit2、RKNPU2
 
 <!-- source: CN PDF p3; unit 9 -->
 
-![中文原稿技术图，第3](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p003-figure-01.png)
+![技术图（中文稿对应位置），第3](/docs/rockchip-rknn-sdk-quick-start/assets/en-p004-figure-01.png)
 
 <!-- source: CN PDF p3; unit 10 -->
 
@@ -73,7 +73,7 @@ excerpt: "完整整理 V2.3.2 的开发板连接、Miniforge、Toolkit2、RKNPU2
 
 <!-- source: CN PDF p4; unit 11 -->
 
-![中文原稿技术图，第4](/assets/localized/figures/zh/0c8c0179d1a0e26ae6fa.png)
+![技术图（中文稿对应位置），第4](/docs/rockchip-rknn-sdk-quick-start/assets/en-p004-figure-02.png)
 
 <!-- source: CN PDF p4; unit 12 -->
 
@@ -81,7 +81,7 @@ excerpt: "完整整理 V2.3.2 的开发板连接、Miniforge、Toolkit2、RKNPU2
 
 <!-- source: CN PDF p4; unit 13 -->
 
-![中文原稿技术图，第4](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p004-figure-02.png)
+![技术图（中文稿对应位置），第4](/docs/rockchip-rknn-sdk-quick-start/assets/en-p005-figure-01.png)
 
 <!-- source: CN PDF p4; unit 14 -->
 
@@ -89,7 +89,7 @@ excerpt: "完整整理 V2.3.2 的开发板连接、Miniforge、Toolkit2、RKNPU2
 
 <!-- source: CN PDF p5; unit 15 -->
 
-![中文原稿技术图，第5](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p005-figure-01.png)
+![技术图（中文稿对应位置），第5](/docs/rockchip-rknn-sdk-quick-start/assets/en-p005-figure-02.png)
 
 <!-- source: CN PDF p5; unit 16 -->
 
@@ -97,7 +97,7 @@ excerpt: "完整整理 V2.3.2 的开发板连接、Miniforge、Toolkit2、RKNPU2
 
 <!-- source: CN PDF p5; unit 17 -->
 
-![中文原稿技术图，第5](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p005-figure-02.png)
+![技术图（中文稿对应位置），第5](/docs/rockchip-rknn-sdk-quick-start/assets/en-p006-figure-01.png)
 
 <!-- source: CN PDF p5; unit 18 -->
 
@@ -105,7 +105,7 @@ excerpt: "完整整理 V2.3.2 的开发板连接、Miniforge、Toolkit2、RKNPU2
 
 <!-- source: CN PDF p6; unit 19 -->
 
-![中文原稿技术图，第6](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p006-figure-01.png)
+![技术图（中文稿对应位置），第6](/docs/rockchip-rknn-sdk-quick-start/assets/en-p006-figure-02.png)
 
 <!-- source: CN PDF p6; unit 20 -->
 
@@ -113,7 +113,7 @@ excerpt: "完整整理 V2.3.2 的开发板连接、Miniforge、Toolkit2、RKNPU2
 
 <!-- source: CN PDF p6; unit 21 -->
 
-![中文原稿技术图，第6](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p006-figure-02.png)
+![技术图（中文稿对应位置），第6](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-01.png)
 
 <!-- source: CN PDF p6; unit 22 -->
 
@@ -125,7 +125,7 @@ excerpt: "完整整理 V2.3.2 的开发板连接、Miniforge、Toolkit2、RKNPU2
 
 <!-- source: CN PDF p6; unit 24 -->
 
-![中文原稿技术图，第6](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p006-figure-03.png)
+![技术图（中文稿对应位置），第6](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-02.png)
 
 <!-- source: CN PDF p6; unit 25 -->
 
@@ -133,7 +133,7 @@ excerpt: "完整整理 V2.3.2 的开发板连接、Miniforge、Toolkit2、RKNPU2
 
 <!-- source: CN PDF p7; unit 26 -->
 
-![中文原稿技术图，第7](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p007-figure-01.png)
+![技术图（中文稿对应位置），第7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p007-figure-03.png)
 
 <!-- source: CN PDF p7; unit 27 -->
 
@@ -141,7 +141,7 @@ excerpt: "完整整理 V2.3.2 的开发板连接、Miniforge、Toolkit2、RKNPU2
 
 <!-- source: CN PDF p7; unit 28 -->
 
-![中文原稿技术图，第7](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p007-figure-02.png)
+![技术图（中文稿对应位置），第7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-01.png)
 
 <!-- source: CN PDF p7; unit 29 -->
 
@@ -153,7 +153,7 @@ excerpt: "完整整理 V2.3.2 的开发板连接、Miniforge、Toolkit2、RKNPU2
 
 <!-- source: CN PDF p7; unit 31 -->
 
-![中文原稿技术图，第7](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p007-figure-03.png)
+![技术图（中文稿对应位置），第7](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-02.png)
 
 <!-- source: CN PDF p7; unit 32 -->
 
@@ -161,7 +161,7 @@ excerpt: "完整整理 V2.3.2 的开发板连接、Miniforge、Toolkit2、RKNPU2
 
 <!-- source: CN PDF p8; unit 33 -->
 
-![中文原稿技术图，第8](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p008-figure-01.png)
+![技术图（中文稿对应位置），第8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p008-figure-03.png)
 
 <!-- source: CN PDF p8; unit 34 -->
 
@@ -193,7 +193,7 @@ excerpt: "完整整理 V2.3.2 的开发板连接、Miniforge、Toolkit2、RKNPU2
 
 <!-- source: CN PDF p8; unit 41 -->
 
-![中文原稿技术图，第8](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p008-figure-02.png)
+![技术图（中文稿对应位置），第8](/docs/rockchip-rknn-sdk-quick-start/assets/en-p009-figure-01.png)
 
 <!-- source: CN PDF p8; unit 42 -->
 
@@ -672,7 +672,7 @@ dmesg | grep -i rknpu
 
 <!-- source: CN PDF p14; unit 132 -->
 
-![中文原稿技术图，第14](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p014-figure-01.png)
+![技术图（中文稿对应位置），第14](/docs/rockchip-rknn-sdk-quick-start/assets/en-p014-figure-01.png)
 
 图中原始日志的可复制转录（原图中错误消息照录，非 ArmSoM 实测）：
 
@@ -1077,7 +1077,7 @@ python yolov5.py --model_path ../model/yolov5s_relu.onnx --img_show
 
 <!-- source: CN PDF p19; unit 194 -->
 
-![中文原稿技术图，第19](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p019-figure-01.png)
+![技术图（中文稿对应位置），第19](/docs/rockchip-rknn-sdk-quick-start/assets/en-p020-figure-01.png)
 
 <!-- source: CN PDF p19; unit 195 -->
 
@@ -1367,7 +1367,7 @@ adb pull /data/rknn_yolov5_demo/out.png .
 
 <!-- source: CN PDF p23; unit 240 -->
 
-![中文原稿技术图，第23](/docs/rockchip-rknn-sdk-quick-start/assets/cn-p023-figure-01.png)
+![技术图（中文稿对应位置），第23](/docs/rockchip-rknn-sdk-quick-start/assets/en-p025-figure-01.png)
 
 <!-- source: CN PDF p23; unit 241 -->
 

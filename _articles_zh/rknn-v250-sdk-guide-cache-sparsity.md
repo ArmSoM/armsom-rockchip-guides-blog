@@ -122,7 +122,7 @@ int rknn_mem_sync(rknn_context context, rknn_tensor_mem* mem, rknn_mem_sync_mode
 
 模型权重稀疏化在训练阶段根据用戶自定义的方式,进行权重置零操作,具体方式有4:2输入方向稀疏化,4:2输出方向稀疏化,16:4输入输出稀疏化,16:4输出输入稀疏化。其中4:2输入方向稀疏化实现原理如图4-9所示,将模型权重沿输入方向,在连续的4个数值中选择两个置零。需要注意的是,当模型权重指定方向非4对齐时,会进行补齐操作。
 
-![图4-9 4:2 输入方向稀疏化原理图 ](/assets/images/rknn-v250/sdk-guide/cn/p114-figure-01.png)
+![图4-9 4:2 输入方向稀疏化原理图 ](/assets/images/rknn-v250/sdk-guide/en/p130-figure-01.png)
 
 图4-9 4:2 输入方向稀疏化原理图
 
@@ -227,11 +227,11 @@ rknn.config(target_platform=’rk3576’, sparse_infer=True)
 | --- | --- |
 | RKNN_LOG_LEVEL=4 |  |
 
-![图4-10 4:2 输入方向稀疏化Python打印日志 ](/assets/images/rknn-v250/sdk-guide/cn/p116-figure-01.png)
+![图4-10 4:2 输入方向稀疏化Python打印日志 ](/assets/images/rknn-v250/sdk-guide/en/p132-figure-01.png)
 
 图4-10 4:2 输入方向稀疏化Python打印日志
 
-![图4-11 4:2 输入方向稀疏化C API打印日志 ](/assets/images/rknn-v250/sdk-guide/cn/p116-figure-02.png)
+![图4-11 4:2 输入方向稀疏化C API打印日志 ](/assets/images/rknn-v250/sdk-guide/en/p133-figure-01.png)
 
 图4-11 4:2 输入方向稀疏化C API打印日志
 

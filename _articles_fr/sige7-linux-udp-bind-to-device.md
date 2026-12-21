@@ -16,8 +16,8 @@ tags:
 - Linux
 - UDP
 - SO_BINDTODEVICE
-image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-fr.png
-social_image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-fr.png
+image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png
+social_image: /assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png
 social_image_alt: Sur le Sige7, SSH passe par eth0. Le socket UDP lié à eth1 envoie les données de 192.0.2.10 vers le port 5005 de 192.0.2.20.
 ---
 
@@ -27,7 +27,7 @@ Sous Linux, appliquez **`SO_BINDTODEVICE`** au socket UDP, puis liez ce socket �
 
 L’[ArmSoM Sige7](https://www.armsom.org/sige7) équipé du RK3588 possède deux ports 2,5 GbE. Un câble rejoint le réseau de gestion et l’autre relie directement la carte au PC d’acquisition. Supposons que SSH fonctionne et que le programme affiche un nombre d’octets envoyés, mais que le PC ne reçoive rien. Pour localiser le problème, comparez la route choisie par Linux, le port où apparaît le paquet et les données lues par le processus distant.
 
-![Sur le Sige7, SSH passe par eth0. Le socket UDP lié à eth1 envoie les données de 192.0.2.10 vers le port 5005 de 192.0.2.20.](/assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-fr.png)
+![Sur le Sige7, SSH passe par eth0. Le socket UDP lié à eth1 envoie les données de 192.0.2.10 vers le port 5005 de 192.0.2.20.](/assets/fae-engineering-20261221/sige7-linux-udp-bind-to-device-en.png)
 
 *Exemple de câblage sur un réseau de test isolé. Vérifiez les noms sur votre carte avant d’attribuer un rôle à chaque prise.*
 

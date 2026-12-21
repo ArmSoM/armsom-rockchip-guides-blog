@@ -13,8 +13,8 @@ tags:
 - SGMII
 - 1000BASE-X
 - PCS
-image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-ru.png
-social_image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-ru.png
+image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.png
+social_image: /assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.png
 social_image_alt: Одинаковая символьная скорость при разном назначении служебного слова
 ---
 
@@ -32,7 +32,7 @@ ethtool eth0
 ip -s link show dev eth0
 ```
 
-![Одинаковая символьная скорость при разном назначении служебного слова](/assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-ru.png)
+![Одинаковая символьная скорость при разном назначении служебного слова](/assets/engineering-notes-c-20261208/sgmii-1000base-x-inband-status-en.png)
 
 ## Соберите данные с двух сторон
 

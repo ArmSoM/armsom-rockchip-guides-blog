@@ -13,8 +13,8 @@ tags:
 - GPIO
 - SoM
 - RESET_N
-image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-ru.png
-social_image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-ru.png
+image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png
+social_image: /assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png
 social_image_alt: Уровни вывода при активном и отпущенном сигнале сброса active-low
 ---
 
@@ -32,7 +32,7 @@ gpioinfo --help
 gpioinfo
 ```
 
-![Уровни вывода при активном и отпущенном сигнале сброса active-low](/assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-ru.png)
+![Уровни вывода при активном и отпущенном сигнале сброса active-low](/assets/engineering-notes-c-20261208/som-gpio-active-low-reset-polarity-en.png)
 
 ## Посмотрите штатный запуск
 

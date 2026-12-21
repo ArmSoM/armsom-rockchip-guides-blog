@@ -11,12 +11,12 @@ author: "ArmSoM Editorial"
 category: production
 products: ["P2pro"]
 tags: ["Rockchip", "ArmSoM", "hardware design"]
-image: "/assets/hardware-design-series/rk3308-hardware-variant-compatibility-zh.svg"
+image: "/assets/hardware-design-series/rk3308-hardware-variant-compatibility-en.svg"
 ---
 
 # RK3308 系列芯片差异与兼容检查：P2 Pro 音频项目参考
 
-![阅读路线](/assets/hardware-design-series/rk3308-hardware-variant-compatibility-zh.svg)
+![阅读路线](/assets/hardware-design-series/rk3308-hardware-variant-compatibility-en.svg)
 
 ## 适用范围与资料
 
@@ -53,7 +53,7 @@ image: "/assets/hardware-design-series/rk3308-hardware-variant-compatibility-zh.
 
 ## 原文配图
 
-[![原文配图 — rk3308](/assets/hardware-design-series/rk3308-cn.png)](/assets/hardware-design-series/rk3308-cn.png)
+[![原文配图 — rk3308](/assets/hardware-design-series/rk3308-en.png)](/assets/hardware-design-series/rk3308-en.png)
 
 中文稿原图。 参考设计，不是 ArmSoM 板卡原理图。
 

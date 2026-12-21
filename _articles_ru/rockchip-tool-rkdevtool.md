@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "RKDevTool"]
 
 {% raw %}
 
-![RKDevTool](/assets/rockchip-tools/flows/rkdevtool-ru.svg)
+![RKDevTool](/assets/rockchip-tools/flows/rkdevtool-en.svg)
 
 ## Руководство RKDevTool: разделы, прошивка и расширенные функции
 

@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "DDR_UserTool"]
 
 {% raw %}
 
-![DDR_UserTool](/assets/rockchip-tools/flows/ddr-user-tool-ru.svg)
+![DDR_UserTool](/assets/rockchip-tools/flows/ddr-user-tool-en.svg)
 
 DDR_UserTool относится к запуску и тестированию памяти. Архив содержит большой каталог конфигураций `TestFile` по платформам. Это другой инструмент, чем измеритель пропускной способности или редактор DDR binary.
 

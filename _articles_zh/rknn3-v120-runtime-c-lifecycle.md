@@ -11,8 +11,8 @@ category: "ai"
 products: []
 reference_products: ["Sige7", "Sige5", "CM5"]
 tags: ["RKNN3", "RK182X", "RK3572", "Rockchip", "ArmSoM", "V1.2.0"]
-image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-zh.png"
-social_image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-zh.png"
+image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png"
+social_image: "/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png"
 social_image_alt: "C Runtime 生命周期: 建立上下文 → 载入并初始化模型 → 执行与同步 → 按依赖顺序释放"
 ---
 
@@ -20,7 +20,7 @@ C/C++ 集成往往承担长期运行和资源控制，因此“何时可以释�
 
 > 本文为基于官方文档的原创技术解读与实施建议。尚未在 ArmSoM 硬件上验证本流程；具体支持范围需匹配目标芯片、SDK、Runtime、驱动和固件。
 
-[![C Runtime 生命周期: 建立上下文 → 载入并初始化模型 → 执行与同步 → 按依赖顺序释放](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-zh.png)](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-zh.svg)
+[![C Runtime 生命周期: 建立上下文 → 载入并初始化模型 → 执行与同步 → 按依赖顺序释放](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.png)](/assets/rknn3-v120/rknn3-v120-runtime-c-lifecycle-en.svg)
 
 *ArmSoM 原创流程图：实施步骤示意，不代表硬件测试结果。点击可查看矢量图。*
 

@@ -14,8 +14,8 @@ tags:
 - USB Audio
 - UAC
 - ALSA
-image: /assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-de.png
-social_image: /assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-de.png
+image: /assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.png
+social_image: /assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.png
 social_image_alt: UAC bezieht sich auf den Host. Bei Wiedergabe empfängt das USB-Gerät Daten.
 ---
 
@@ -34,7 +34,7 @@ aplay -D hw:1,0 probe-48k-stereo.wav
 arecord -D hw:1,0 -f S16_LE -r 48000 -c 2 -d 5 -t wav uac-test.wav
 ```
 
-![UAC bezieht sich auf den Host. Bei Wiedergabe empfängt das USB-Gerät Daten.](/assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-de.png)
+![UAC bezieht sich auf den Host. Bei Wiedergabe empfängt das USB-Gerät Daten.](/assets/fae-engineering-20261218/linux-uac-gadget-stream-direction-silence-en.png)
 
 *UAC bezieht sich auf den Host. Bei Wiedergabe empfängt das USB-Gerät Daten.*
 

@@ -10,13 +10,13 @@ author: "ArmSoM Editorial"
 category: production
 products: ["CM7s"]
 tags: ["Rockchip", "ArmSoM", "hardware design"]
-image: "/assets/hardware-design-series/rk3588s-rk3588s2-hardware-differences-zh.svg"
+image: "/assets/hardware-design-series/rk3588s-rk3588s2-hardware-differences-en.svg"
 last_modified_at: "2026-11-09"
 ---
 
 # RK3588S 与 RK3588S2 有什么区别？改版前需要核对什么
 
-![阅读路线](/assets/hardware-design-series/rk3588s-rk3588s2-hardware-differences-zh.svg)
+![阅读路线](/assets/hardware-design-series/rk3588s-rk3588s2-hardware-differences-en.svg)
 
 ## 适用范围与资料
 
@@ -59,7 +59,7 @@ AN37/AN38 从接地球位变为时钟功能，是不能遗漏的硬件差异。�
 
 ## 原文配图
 
-[![原文配图 — s2](/assets/hardware-design-series/s2-cn.png)](/assets/hardware-design-series/s2-cn.png)
+[![原文配图 — s2](/assets/localized/figures/en/8730ca95ff6a48827127.png)](/assets/localized/figures/en/8730ca95ff6a48827127.png)
 
 中文稿原图。 参考设计，不是 ArmSoM 板卡原理图。
 
@@ -111,11 +111,11 @@ RK3588S 为两个 D/C Combo RX 加一个专用 DPHY RX；RK3588S2 为一个 D/C 
 
 本批没有对应英文设计指南，四语统一采用中文原稿截图，图注已本地化。点击图片查看清晰原图；图片用于核对电路和布局，正文与参数表可复制。页码为 PDF 物理页码。
 
-[![RK3588S 与 RK3588S2：摄像头 PHY 和兼容边界 · 1-2](/assets/localized/figures/zh/20e86657453d343a49fe.png)](/assets/localized/figures/zh/20e86657453d343a49fe.png)
+[![RK3588S 与 RK3588S2：摄像头 PHY 和兼容边界 · 1-2](/assets/localized/figures/en/20e86657453d343a49fe.png)](/assets/localized/figures/en/20e86657453d343a49fe.png)
 
 中文原稿 · PDF 18 · 1-2
 
-[![RK3588S 与 RK3588S2：摄像头 PHY 和兼容边界 · 1-3](/assets/localized/figures/zh/3bb2b80602aff74e6c23.png)](/assets/localized/figures/zh/3bb2b80602aff74e6c23.png)
+[![RK3588S 与 RK3588S2：摄像头 PHY 和兼容边界 · 1-3](/assets/localized/figures/en/3bb2b80602aff74e6c23.png)](/assets/localized/figures/en/3bb2b80602aff74e6c23.png)
 
 中文原稿 · PDF 19 · 1-3
 

@@ -13,8 +13,8 @@ tags:
 - Android
 - HIDL
 - Rockchip
-image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-zh.png
-social_image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-zh.png
+image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png
+social_image: /assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png
 social_image_alt: 从示例包根和版本推导出 ICapture.hal 的位置。
 ---
 
@@ -26,7 +26,7 @@ social_image_alt: 从示例包根和版本推导出 ICapture.hal 的位置。
 
 假设接口名为 `vendor.demo.camera@1.0::ICapture`，命令里有 `-r vendor.demo:vendor/demo/interfaces`。用右侧目录替换 `vendor.demo`，再拼上 camera、1.0 和 `ICapture.hal`。下面是教学用的包名，在源码根目录用实际路径检查声明与导入。
 
-![从示例包根和版本推导出 ICapture.hal 的位置。](/assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-zh.png)
+![从示例包根和版本推导出 ICapture.hal 的位置。](/assets/engineering-notes-e-20261214/android-hidl-gen-package-root-build-error-en.png)
 
 *从示例包根和版本推导出 ICapture.hal 的位置。*
 

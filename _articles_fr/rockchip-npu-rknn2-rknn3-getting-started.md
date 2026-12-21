@@ -27,8 +27,8 @@ tags:
 - ArmSoM
 - Zero5
 content_type: platform-reference
-image: /assets/npu-rknn2-rknn3/route-fr.png
-social_image: /assets/npu-rknn2-rknn3/route-fr.png
+image: /assets/npu-rknn2-rknn3/route-en.png
+social_image: /assets/npu-rknn2-rknn3/route-en.png
 social_image_alt: RKNN2 pour RK3588 et RK3576 ; RKNN3 pour RK3572
 last_modified_at: '2026-12-01'
 ---
@@ -41,7 +41,7 @@ Ce guide suit un ordre pratique : choisir la pile, inspecter la carte, créer un
 
 > Périmètre : guide de plateforme pour les développeurs utilisant des produits RK3588 tels que Sige7, AIM7 et LM7, ou RK3576 tels que CM5 et Sige5. La partie RK3572 s’appuie sur le SDK officiel. Vérifiez séparément l’image système, le pilote du noyau et le Runtime de votre carte. Cet article a été confronté à la documentation et aux exemples de code ; il ne rapporte pas de mesure d’inférence réalisée sur du matériel ArmSoM et ne présente pas les mesures d’un tiers comme des résultats ArmSoM.
 
-![Choisir RKNN2 ou RKNN3 selon la puce qui exécute l’inférence](/assets/npu-rknn2-rknn3/route-fr.svg)
+![Choisir RKNN2 ou RKNN3 selon la puce qui exécute l’inférence](/assets/npu-rknn2-rknn3/route-en.svg)
 
 ## 1. Choisir la pile avant d’installer les paquets
 
@@ -67,7 +67,7 @@ Pour les caractéristiques des produits, consultez les documentations [Sige7](ht
 
 ## 2. Distinguer conversion, évaluation connectée et déploiement
 
-![Trois étapes : conversion du modèle, évaluation connectée et déploiement sur la carte](/assets/npu-rknn2-rknn3/workflow-fr.svg)
+![Trois étapes : conversion du modèle, évaluation connectée et déploiement sur la carte](/assets/npu-rknn2-rknn3/workflow-en.svg)
 
 | Étape | Lieu d’exécution | Résultat attendu |
 | --- | --- | --- |
@@ -294,7 +294,7 @@ Zero5 est présenté ici comme un produit en préparation. Ses interfaces défin
 
 Identifiez l’appelant avant de choisir l’interface : APK avec vue caméra, processus système partagé ou client d’un modèle de langage local. Ce choix détermine la propriété du modèle, l’accès au périphérique, la transmission des résultats et la reprise après erreur.
 
-![Trois voies Android vers le NPU : JNI, service système et HTTP local](/assets/npu-rknn2-rknn3/android-fr.svg)
+![Trois voies Android vers le NPU : JNI, service système et HTTP local](/assets/npu-rknn2-rknn3/android-en.svg)
 
 | Intégration | Usage typique | Répartition des responsabilités |
 | --- | --- | --- |

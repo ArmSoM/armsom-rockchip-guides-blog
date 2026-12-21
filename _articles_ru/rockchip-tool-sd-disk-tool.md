@@ -14,7 +14,7 @@ tags: ["ArmSoM", "Rockchip", "Tools", "SDDiskTool"]
 
 {% raw %}
 
-![SDDiskTool](/assets/rockchip-tools/flows/sd-disk-tool-ru.svg)
+![SDDiskTool](/assets/rockchip-tools/flows/sd-disk-tool-en.svg)
 
 SDDiskTool создаёт разные носители Rockchip: Upgrade Firmware, PCBA Test и SD Boot. Это не универсальная запись произвольного дискового образа Linux.
 
